@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [harvest lobby](harvest-lobby/) across three floors | Test access from both ends | Review the route to the [harvest station](harvest-station/) |
-| Frame builder | Build lakeside seating on the [garden route](garden-link/) | Frame the view with cut stone and spruce | Test sightlines and leave room for a promenade |
-| Workshop | Collect remaining drops along the middle beds | Replant displaced cane and cactus | Survey the southern extension of the [arcades](field-arcades/) |
+| House lead | Build the [hemp span](hemp-span/) above the existing crop | Test the light grid | Review the [harvest lobby](harvest-lobby/) approaches |
+| Frame builder | Light the lakeside bench by the [garden route](garden-link/) | Survey the promenade | Connect a second destination |
+| Workshop | Build the outer cactus planter | Build [southern walks](south-arcades/) and fit the four roof lamps | Verify lighting and crop access |
 | Survey | Map the west walk along the cane | Verify the route to the counter | Plan the west return around obstructions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.

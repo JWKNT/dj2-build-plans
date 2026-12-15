@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "project": "south-arcades",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -6,
+      0,
+      13
+    ],
+    [
+      6,
+      3,
+      22
+    ]
+  ],
+  "phases": {
+    "piers": "Continue the two existing post lines. Relocate displaced cactus columns to clear sand first.",
+    "caps": "Fit the four blue caps at the same height as the northern caps.",
+    "roof": "Extend both pairs of slab lanes to the south crossing. Use lower slabs.",
+    "lamps": "Recess two lights per side on the inner lane, three blocks on each side of the central water source."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:wooden_slab",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "variant": "oak"
+      },
+      "count": 36
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-6, 0, 17, "X", "piers"],
+    [5, 0, 17, "X", "piers"],
+    [-6, 0, 22, "X", "piers"],
+    [5, 0, 22, "X", "piers"],
+    [-6, 1, 17, "X", "piers"],
+    [5, 1, 17, "X", "piers"],
+    [-6, 1, 22, "X", "piers"],
+    [5, 1, 22, "X", "piers"],
+    [-6, 2, 17, "B", "caps"],
+    [5, 2, 17, "B", "caps"],
+    [-6, 2, 22, "B", "caps"],
+    [5, 2, 22, "B", "caps"],
+    [-6, 3, 13, "R", "roof"],
+    [-5, 3, 13, "R", "roof"],
+    [5, 3, 13, "R", "roof"],
+    [6, 3, 13, "R", "roof"],
+    [-6, 3, 14, "R", "roof"],
+    [-5, 3, 14, "L", "lamps"],
+    [5, 3, 14, "L", "lamps"],
+    [6, 3, 14, "R", "roof"],
+    [-6, 3, 15, "R", "roof"],
+    [-5, 3, 15, "R", "roof"],
+    [5, 3, 15, "R", "roof"],
+    [6, 3, 15, "R", "roof"],
+    [-6, 3, 16, "R", "roof"],
+    [-5, 3, 16, "R", "roof"],
+    [5, 3, 16, "R", "roof"],
+    [6, 3, 16, "R", "roof"],
+    [-6, 3, 17, "R", "roof"],
+    [-5, 3, 17, "R", "roof"],
+    [5, 3, 17, "R", "roof"],
+    [6, 3, 17, "R", "roof"],
+    [-6, 3, 18, "R", "roof"],
+    [-5, 3, 18, "R", "roof"],
+    [5, 3, 18, "R", "roof"],
+    [6, 3, 18, "R", "roof"],
+    [-6, 3, 19, "R", "roof"],
+    [-5, 3, 19, "R", "roof"],
+    [5, 3, 19, "R", "roof"],
+    [6, 3, 19, "R", "roof"],
+    [-6, 3, 20, "R", "roof"],
+    [-5, 3, 20, "L", "lamps"],
+    [5, 3, 20, "L", "lamps"],
+    [6, 3, 20, "R", "roof"],
+    [-6, 3, 21, "R", "roof"],
+    [-5, 3, 21, "R", "roof"],
+    [5, 3, 21, "R", "roof"],
+    [6, 3, 21, "R", "roof"],
+    [-6, 3, 22, "R", "roof"],
+    [-5, 3, 22, "R", "roof"],
+    [5, 3, 22, "R", "roof"],
+    [6, 3, 22, "R", "roof"]
+  ],
+  "changes": [],
+  "protect": [
+    "Hemp and water",
+    "South crossing",
+    "West planting beds"
+  ],
+  "notes": [
+    "Leave the hemp bed intact. The roof continues the northern walks without repeating the last two posts."
+  ]
+}

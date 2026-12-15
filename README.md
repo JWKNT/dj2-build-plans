@@ -20,6 +20,8 @@
 | [Field arcades](field-arcades/) | 1 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
 | [Garden link](garden-link/) | 1 | Built. Level garden crossing and plinth bridge. | The center floor tile of pearl house |
 | [Harvest lobby](harvest-lobby/) | 2 | Built. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
+| [South arcades](south-arcades/) | 1 | In progress. Twin arcades along the hemp field. | The crafting table at the field edge |
+| [Hemp span](hemp-span/) | 1 | In progress. Three open steel arches with nine pendants over the hemp bed. | The crafting table at the field edge |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

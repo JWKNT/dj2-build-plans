@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "project": "hemp-span",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      3,
+      14
+    ],
+    [
+      4,
+      5,
+      20
+    ]
+  ],
+  "phases": {
+    "heels": "Attach four segmented metal blocks to the inner faces of the arcade lights above the hemp.",
+    "lights": "Set nine pendants at the same height as the four arcade lights. The center lamp goes directly above the irrigation source.",
+    "ribs": "Raise three stepped arches between the walks. Carry each change of height on a metal column block.",
+    "ridge": "Tie the crowns with the seven-block ridge. Drop a metal collar from the crown of each arch onto the central lamp.",
+    "glazing": "Fill the four pairs of gaps in the lower rails with ornate steel glass. Leave the remainder open to the sky."
+  },
+  "palette": {
+    "J": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 15
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 9
+    },
+    "U": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 23
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-4, 3, 14, "U", "heels"],
+    [-3, 3, 14, "L", "lights"],
+    [0, 3, 14, "L", "lights"],
+    [3, 3, 14, "L", "lights"],
+    [4, 3, 14, "U", "heels"],
+    [-3, 3, 17, "L", "lights"],
+    [0, 3, 17, "L", "lights"],
+    [3, 3, 17, "L", "lights"],
+    [-4, 3, 20, "U", "heels"],
+    [-3, 3, 20, "L", "lights"],
+    [0, 3, 20, "L", "lights"],
+    [3, 3, 20, "L", "lights"],
+    [4, 3, 20, "U", "heels"],
+    [-3, 4, 14, "J", "ribs"],
+    [-2, 4, 14, "U", "ribs"],
+    [0, 4, 14, "U", "ridge"],
+    [2, 4, 14, "U", "ribs"],
+    [3, 4, 14, "J", "ribs"],
+    [-3, 4, 15, "V", "glazing"],
+    [3, 4, 15, "V", "glazing"],
+    [-3, 4, 16, "V", "glazing"],
+    [3, 4, 16, "V", "glazing"],
+    [-3, 4, 17, "J", "ribs"],
+    [-2, 4, 17, "U", "ribs"],
+    [0, 4, 17, "U", "ridge"],
+    [2, 4, 17, "U", "ribs"],
+    [3, 4, 17, "J", "ribs"],
+    [-3, 4, 18, "V", "glazing"],
+    [3, 4, 18, "V", "glazing"],
+    [-3, 4, 19, "V", "glazing"],
+    [3, 4, 19, "V", "glazing"],
+    [-3, 4, 20, "J", "ribs"],
+    [-2, 4, 20, "U", "ribs"],
+    [0, 4, 20, "U", "ridge"],
+    [2, 4, 20, "U", "ribs"],
+    [3, 4, 20, "J", "ribs"],
+    [-2, 5, 14, "J", "ribs"],
+    [-1, 5, 14, "U", "ribs"],
+    [0, 5, 14, "J", "ridge"],
+    [1, 5, 14, "U", "ribs"],
+    [2, 5, 14, "J", "ribs"],
+    [0, 5, 15, "U", "ridge"],
+    [0, 5, 16, "U", "ridge"],
+    [-2, 5, 17, "J", "ribs"],
+    [-1, 5, 17, "U", "ribs"],
+    [0, 5, 17, "J", "ridge"],
+    [1, 5, 17, "U", "ribs"],
+    [2, 5, 17, "J", "ribs"],
+    [0, 5, 18, "U", "ridge"],
+    [0, 5, 19, "U", "ridge"],
+    [-2, 5, 20, "J", "ribs"],
+    [-1, 5, 20, "U", "ribs"],
+    [0, 5, 20, "J", "ridge"],
+    [1, 5, 20, "U", "ribs"],
+    [2, 5, 20, "J", "ribs"]
+  ],
+  "changes": [],
+  "protect": [
+    "Planted hemp",
+    "Central water",
+    "Both arcades and all crossings"
+  ],
+  "notes": [
+    "Install the two end arches first. Extend the ridge to carry the middle arch, then fit the glass from the sides. The four existing arcade lamps are outside this plan."
+  ]
+}
