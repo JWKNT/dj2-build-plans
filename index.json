@@ -799,6 +799,16 @@
       "plan": "harvest-ceilings/plan.json",
       "structure": "harvest-ceilings/structure.nbt",
       "blocks": 231
+    },
+    {
+      "id": "east-machine-canopy",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "east-machine-canopy/plan.json",
+      "structure": "east-machine-canopy/structure.nbt",
+      "blocks": 48
     }
   ],
   "assemblies": [
