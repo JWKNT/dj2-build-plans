@@ -450,6 +450,16 @@
       "plan": "bay-teahouse/plan.json",
       "structure": "bay-teahouse/structure.nbt",
       "blocks": 112
+    },
+    {
+      "id": "harvest-switchback",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
+      "plan": "harvest-switchback/plan.json",
+      "structure": "harvest-switchback/structure.nbt",
+      "blocks": 98
     }
   ]
 }

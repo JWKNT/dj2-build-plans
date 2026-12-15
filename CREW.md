@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the gap east of the [lobby](harvest-lobby/) | Design a two-wide route to stores | Check the [unloader](harvest-unloader/) under load |
-| Frame builder | Lay out the lily garden at the [teahouse](bay-teahouse/) | Plant the stone pockets | Check the lake view and the boat channel |
+| House lead | Finish the [switchback](harvest-switchback/) | Fit side rails before opening the upper landing | Check the [unloader](harvest-unloader/) under load |
+| Frame builder | Light the east bank near the [teahouse](bay-teahouse/) | Plant the stone pockets | Check the lake view and the boat channel |
 | Workshop | Build the [cactus court](cactus-court/) | Enclose the rim and make a two-wide entrance | Check the view and tree clearance |
 | Survey | Fire 22 glass in the heated forge | Hand off to the workshop builder | Audit the ladder queue at both ends |
 

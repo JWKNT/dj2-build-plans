@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "harvest-switchback",
+  "completed_phases": [
+    "bridge",
+    "core",
+    "head"
+  ],
+  "checked": []
+}

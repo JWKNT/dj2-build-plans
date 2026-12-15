@@ -1,0 +1,78 @@
+# Harvest Switchback
+
+**In progress** · House lead · Revision 1
+
+Anchor at the flush lamp opposite the first open window east of the harvest ladder. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.
+
+## Construction order
+
+1. **bridge** (16) Span the gap in marble. Leave the existing machine parapet in place.
+2. **core** (32) Build the marble landings and the stepped backing, working up from the machine deck.
+3. **head** (4) Support the north return from below. Keep the corridor floor closed until the guards are in.
+4. **cheeks** (30) Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.
+5. **light** (2) Light the outside of both bends. Check the two original lamps beside the lower entry.
+6. **treads** (14) Set dolomite between the komatiite thresholds. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| B | `chisel:tyrian` | 11 | variation=11 | 13 |
+| E | `chisel:tyrian` | 13 | variation=13 | 1 |
+| K | `undergroundbiomes:igneous_stone_stairs_south` | 6 | facing=south, half=bottom, shape=straight, type=komatiite | 2 |
+| M | `chisel:marble2` | 7 | variation=7 | 52 |
+| N | `undergroundbiomes:sedimentary_stone_stairs_north` | 5 | facing=north, half=bottom, shape=straight, type=dolomite | 2 |
+| P | `minecraft:torch` | 5 | facing=up | 2 |
+| R | `undergroundbiomes:sedimentary_stone_stairs_west` | 5 | facing=west, half=bottom, shape=straight, type=dolomite | 6 |
+| S | `chisel:tyrian` | 15 | variation=15 | 13 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 0 |
+| U | `undergroundbiomes:sedimentary_stone_stairs_south` | 5 | facing=south, half=bottom, shape=straight, type=dolomite | 2 |
+| W | `chisel:cobblestone2` | 0 | variation=0 | 3 |
+| Y | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 2 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -3, 1, 2 | W | Remove the parapet only after the return and its side guards are ready. |
+| -2, 1, 2 | W | Remove the parapet only after the return and its side guards are ready. |
+| -3, 0, 1 | T | Replace the floor tile after supporting it from below. |
+| -2, 0, 1 | T | Replace the floor tile after supporting it from below. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -6
+
+![Layer -6](layer--6.svg)
+
+### Y -5
+
+![Layer -5](layer--5.svg)
+
+### Y -4
+
+![Layer -4](layer--4.svg)
+
+### Y -3
+
+![Layer -3](layer--3.svg)
+
+### Y -2
+
+![Layer -2](layer--2.svg)
+
+### Y -1
+
+![Layer -1](layer--1.svg)
+
+### Y +0
+
+![Layer 0](layer-0.svg)

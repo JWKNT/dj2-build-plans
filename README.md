@@ -39,6 +39,7 @@
 | [Cactus court](cactus-court/) | 1 | In progress. A seven by seven nursery extension with a two-wide threshold. | The soil directly beneath the oak |
 | [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
 | [Bay teahouse](bay-teahouse/) | 2 | Built. Oak pavilion with a glazed ridge and a lakeside bench. | The center floor tile of pearl house |
+| [Harvest switchback](harvest-switchback/) | 1 | In progress. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
