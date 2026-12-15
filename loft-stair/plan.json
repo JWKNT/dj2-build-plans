@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "project": "loft-stair",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      4,
+      -12
+    ],
+    [
+      19,
+      10,
+      -4
+    ]
+  ],
+  "phases": {
+    "retained": "Keep the six original west rail blocks below the flight.",
+    "core": "Step the cobble foundation up to the landing. Fill the space between the two sides.",
+    "sides": "Build the stringers in large stone tiles, raising the west side directly on the old rail.",
+    "flight": "Run two lanes of north-facing cobblestone stairs up six courses.",
+    "caps": "Fit pale diorite feet and heads. Set a lamp on each side of the third step and flank the west lamp with bronze.",
+    "landing": "Set a light beside the small tiles. Widen the west corner with diorite where the landing meets the loft.",
+    "bridge": "Cross the gap east of the stair with three blocks. Frame the central cut stone in pale diorite."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
+    },
+    "B": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 48
+    },
+    "C": {
+      "id": "minecraft:cobblestone",
+      "meta": 0,
+      "properties": {},
+      "count": 40
+    },
+    "D": {
+      "id": "chisel:diorite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 7
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 3
+    },
+    "N": {
+      "id": "minecraft:stone_stairs",
+      "meta": 3,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 12
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 1,
+      "properties": {
+        "variation": "1"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 1
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 1
+    },
+    "W": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-1, 4, -11, "B", "sides"],
+    [0, 4, -11, "C", "core"],
+    [1, 4, -11, "C", "core"],
+    [2, 4, -11, "B", "sides"],
+    [-1, 4, -10, "R", "retained"],
+    [0, 4, -10, "C", "core"],
+    [1, 4, -10, "C", "core"],
+    [2, 4, -10, "B", "sides"],
+    [-1, 4, -9, "R", "retained"],
+    [0, 4, -9, "C", "core"],
+    [1, 4, -9, "C", "core"],
+    [2, 4, -9, "B", "sides"],
+    [-1, 4, -8, "W", "retained"],
+    [0, 4, -8, "C", "core"],
+    [1, 4, -8, "C", "core"],
+    [2, 4, -8, "B", "sides"],
+    [-1, 4, -7, "W", "retained"],
+    [0, 4, -7, "C", "core"],
+    [1, 4, -7, "C", "core"],
+    [2, 4, -7, "B", "sides"],
+    [-1, 4, -6, "W", "retained"],
+    [0, 4, -6, "C", "core"],
+    [1, 4, -6, "C", "core"],
+    [2, 4, -6, "B", "sides"],
+    [-1, 4, -5, "W", "retained"],
+    [0, 4, -5, "N", "flight"],
+    [1, 4, -5, "N", "flight"],
+    [2, 4, -5, "B", "sides"],
+    [-1, 4, -4, "D", "caps"],
+    [2, 4, -4, "D", "caps"],
+    [-1, 5, -11, "B", "sides"],
+    [0, 5, -11, "C", "core"],
+    [1, 5, -11, "C", "core"],
+    [2, 5, -11, "B", "sides"],
+    [-1, 5, -10, "B", "sides"],
+    [0, 5, -10, "C", "core"],
+    [1, 5, -10, "C", "core"],
+    [2, 5, -10, "B", "sides"],
+    [-1, 5, -9, "B", "sides"],
+    [0, 5, -9, "C", "core"],
+    [1, 5, -9, "C", "core"],
+    [2, 5, -9, "B", "sides"],
+    [-1, 5, -8, "B", "sides"],
+    [0, 5, -8, "C", "core"],
+    [1, 5, -8, "C", "core"],
+    [2, 5, -8, "B", "sides"],
+    [-1, 5, -7, "B", "sides"],
+    [0, 5, -7, "C", "core"],
+    [1, 5, -7, "C", "core"],
+    [2, 5, -7, "B", "sides"],
+    [-1, 5, -6, "B", "sides"],
+    [0, 5, -6, "N", "flight"],
+    [1, 5, -6, "N", "flight"],
+    [2, 5, -6, "B", "sides"],
+    [-1, 5, -5, "A", "caps"],
+    [2, 5, -5, "A", "caps"],
+    [-1, 6, -11, "B", "sides"],
+    [0, 6, -11, "C", "core"],
+    [1, 6, -11, "C", "core"],
+    [2, 6, -11, "B", "sides"],
+    [-1, 6, -10, "B", "sides"],
+    [0, 6, -10, "C", "core"],
+    [1, 6, -10, "C", "core"],
+    [2, 6, -10, "B", "sides"],
+    [-1, 6, -9, "B", "sides"],
+    [0, 6, -9, "C", "core"],
+    [1, 6, -9, "C", "core"],
+    [2, 6, -9, "B", "sides"],
+    [-1, 6, -8, "B", "sides"],
+    [0, 6, -8, "C", "core"],
+    [1, 6, -8, "C", "core"],
+    [2, 6, -8, "B", "sides"],
+    [-1, 6, -7, "B", "sides"],
+    [0, 6, -7, "N", "flight"],
+    [1, 6, -7, "N", "flight"],
+    [2, 6, -7, "B", "sides"],
+    [-1, 6, -6, "F", "caps"],
+    [2, 6, -6, "A", "caps"],
+    [-1, 7, -11, "B", "sides"],
+    [0, 7, -11, "C", "core"],
+    [1, 7, -11, "C", "core"],
+    [2, 7, -11, "B", "sides"],
+    [-1, 7, -10, "B", "sides"],
+    [0, 7, -10, "C", "core"],
+    [1, 7, -10, "C", "core"],
+    [2, 7, -10, "B", "sides"],
+    [-1, 7, -9, "B", "sides"],
+    [0, 7, -9, "C", "core"],
+    [1, 7, -9, "C", "core"],
+    [2, 7, -9, "B", "sides"],
+    [-1, 7, -8, "B", "sides"],
+    [0, 7, -8, "N", "flight"],
+    [1, 7, -8, "N", "flight"],
+    [2, 7, -8, "B", "sides"],
+    [-1, 7, -7, "L", "caps"],
+    [2, 7, -7, "L", "caps"],
+    [-1, 8, -11, "B", "sides"],
+    [0, 8, -11, "C", "core"],
+    [1, 8, -11, "C", "core"],
+    [2, 8, -11, "B", "sides"],
+    [-1, 8, -10, "B", "sides"],
+    [0, 8, -10, "C", "core"],
+    [1, 8, -10, "C", "core"],
+    [2, 8, -10, "B", "sides"],
+    [-1, 8, -9, "B", "sides"],
+    [0, 8, -9, "N", "flight"],
+    [1, 8, -9, "N", "flight"],
+    [2, 8, -9, "B", "sides"],
+    [-1, 8, -8, "F", "caps"],
+    [2, 8, -8, "A", "caps"],
+    [0, 9, -12, "D", "landing"],
+    [-1, 9, -11, "B", "sides"],
+    [0, 9, -11, "T", "landing"],
+    [1, 9, -11, "L", "landing"],
+    [2, 9, -11, "B", "sides"],
+    [17, 9, -11, "D", "bridge"],
+    [18, 9, -11, "S", "bridge"],
+    [19, 9, -11, "D", "bridge"],
+    [-1, 9, -10, "B", "sides"],
+    [0, 9, -10, "N", "flight"],
+    [1, 9, -10, "N", "flight"],
+    [2, 9, -10, "B", "sides"],
+    [-1, 9, -9, "A", "caps"],
+    [2, 9, -9, "A", "caps"],
+    [-1, 10, -11, "D", "caps"],
+    [2, 10, -11, "D", "caps"],
+    [-1, 10, -10, "A", "caps"],
+    [2, 10, -10, "A", "caps"]
+  ],
+  "changes": [],
+  "protect": [
+    "Roof hatch and approach",
+    "Heater and power line",
+    "Refill drawer and hopper"
+  ],
+  "notes": [
+    "From the [forge terrace](../forge-terrace/) take the west side of the court. Both lanes climb north, clear of the hatch and its glowstone curb.",
+    "The builder walked the route in both directions. Reported light levels were 8 to 14 along the stairs, 13 to 14 on the landing and 10 to 12 on the roof bridge."
+  ]
+}

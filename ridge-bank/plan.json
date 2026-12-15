@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "project": "ridge-bank",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      15,
+      6,
+      -1
+    ],
+    [
+      18,
+      8,
+      2
+    ]
+  ],
+  "phases": {
+    "pier": "Run a three-block gabbro pier up to the floating rail.",
+    "face": "Step the facing down by one block at its southern corner. Carry the stone around the return.",
+    "planting": "Retain the acacia shrubs and establish three grass blocks along the foot. Plant the strip with bone meal."
+  },
+  "palette": {
+    "G": {
+      "id": "undergroundbiomes:igneous_cobble",
+      "meta": 4,
+      "properties": {
+        "type": "gabbro"
+      },
+      "count": 16
+    },
+    "P": {
+      "id": "minecraft:grass",
+      "meta": 0,
+      "properties": {
+        "snowy": "false"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [15, 6, -1, "P", "planting"],
+    [15, 6, 0, "P", "planting"],
+    [15, 6, 1, "P", "planting"],
+    [16, 6, 1, "G", "face"],
+    [17, 6, 1, "G", "face"],
+    [18, 6, 1, "G", "face"],
+    [18, 6, 2, "G", "pier"],
+    [16, 7, -1, "G", "face"],
+    [16, 7, 0, "G", "face"],
+    [16, 7, 1, "G", "face"],
+    [17, 7, 1, "G", "face"],
+    [18, 7, 1, "G", "face"],
+    [18, 7, 2, "G", "pier"],
+    [16, 8, -1, "G", "face"],
+    [16, 8, 0, "G", "face"],
+    [16, 8, 1, "G", "face"],
+    [17, 8, 1, "G", "face"],
+    [18, 8, 1, "G", "face"],
+    [18, 8, 2, "G", "pier"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing acacia shrubs",
+    "Stair width",
+    "Parapet and lamps"
+  ],
+  "notes": [
+    "This first section supports the landing above the lake. The builder used gabbro to match the parapets. The grass strip records its finished surface. Retain the soil beneath."
+  ]
+}

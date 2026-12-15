@@ -583,17 +583,6 @@
       "blocks": 42
     },
     {
-      "id": "crusher-walk",
-      "revision": 2,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the center komatiite tread beside the waterwheel window",
-      "plan": "crusher-walk/plan.json",
-      "structure": "crusher-walk/structure.nbt",
-      "blocks": 51,
-      "reservations": "press-canopy/power.json"
-    },
-    {
       "id": "crusher-truss",
       "revision": 2,
       "status": "Built",
@@ -870,6 +859,37 @@
       "plan": "beach-gateway/plan.json",
       "structure": "beach-gateway/structure.nbt",
       "blocks": 20
+    },
+    {
+      "id": "crusher-walk",
+      "revision": 3,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "crusher-walk/plan.json",
+      "structure": "crusher-walk/structure.nbt",
+      "blocks": 51,
+      "reservations": "press-canopy/power.json"
+    },
+    {
+      "id": "ridge-bank",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "ridge-bank/plan.json",
+      "structure": "ridge-bank/structure.nbt",
+      "blocks": 19
+    },
+    {
+      "id": "loft-stair",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "loft-stair/plan.json",
+      "structure": "loft-stair/structure.nbt",
+      "blocks": 128
     }
   ],
   "assemblies": [

@@ -82,8 +82,10 @@
 | [Summit deck](summit-deck/) | 3 | Built. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |
 | [Beach gateway](beach-gateway/) | 1 | Built. A chalk and acacia gateway and two matching trail markers. | The center floor tile of pearl house |
-| [Crusher walk](crusher-walk/) | 2 | Built. Steel glass over the mill vents and a marked steel pickup. | The center komatiite tread beside the waterwheel window |
 | [East machine canopy](east-machine-canopy/) | 3 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
+| [Crusher walk](crusher-walk/) | 3 | Built. Illuminated steel lattice and a marked steel pickup. | The center komatiite tread beside the waterwheel window |
+| [Ridge bank](ridge-bank/) | 1 | Built. A gabbro pier and planted return below the lower flight. | The center floor tile of pearl house |
+| [Loft stair](loft-stair/) | 1 | Built. A lit double stair to the loft and a three-wide crossing to the skylight roof. | The cincinnasite forge beneath the heater |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

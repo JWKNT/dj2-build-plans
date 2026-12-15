@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "crusher-walk",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center komatiite tread beside the waterwheel window",
@@ -27,7 +27,7 @@
     "outside": "Keep the outer oak border up to the light and the new stone bay.",
     "ends": "Use Nailed Panel to mark both ends and the two inside corners.",
     "turns": "Place paired bronze Factory plates and a blue Tyrian tile at each turn. Replace one board at a time from an adjacent position.",
-    "walk": "Center the Factory grille between two steel glass panels. Align each window with an Aqua Lamp in the canopy below. Fit graphite Tyrian at the ends and a stone turn beside the stair.",
+    "walk": "Center the Factory grille between two Ornate Steel glass panels. Align each window with an Aqua Lamp in the canopy below. For revision 2 installations, chisel both Steel-Framed panes in place to Ornate Steel. Fit graphite Tyrian at the ends and a stone turn beside the stair.",
     "bay": "Extend the stone toward the pickup and place the striped marker on the west side of the steel chest."
   },
   "palette": {
@@ -57,9 +57,9 @@
     },
     "G": {
       "id": "chisel:glass",
-      "meta": 9,
+      "meta": 6,
       "properties": {
-        "variation": "9"
+        "variation": "6"
       },
       "count": 2
     },

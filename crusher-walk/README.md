@@ -1,6 +1,6 @@
 # Crusher Walk
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
@@ -17,7 +17,7 @@ The [machine canopy](../east-machine-canopy/) supplies the backing for all nine 
 2. **outside** (14) Keep the outer oak border up to the light and the new stone bay.
 3. **ends** (4) Use Nailed Panel to mark both ends and the two inside corners.
 4. **turns** (6) Place paired bronze Factory plates and a blue Tyrian tile at each turn. Replace one board at a time from an adjacent position.
-5. **walk** (6) Center the Factory grille between two steel glass panels. Align each window with an Aqua Lamp in the canopy below. Fit graphite Tyrian at the ends and a stone turn beside the stair.
+5. **walk** (6) Center the Factory grille between two Ornate Steel glass panels. Align each window with an Aqua Lamp in the canopy below. For revision 2 installations, chisel both Steel-Framed panes in place to Ornate Steel. Fit graphite Tyrian at the ends and a stone turn beside the stair.
 6. **bay** (3) Extend the stone toward the pickup and place the striped marker on the west side of the steel chest.
 
 ## Target palette
@@ -27,7 +27,7 @@ The [machine canopy](../east-machine-canopy/) supplies the backing for all nine 
 | B | `chisel:tyrian` | 11 | variation=11 | 2 |
 | E | `chisel:tyrian` | 13 | variation=13 | 2 |
 | F | `chisel:factory` | 14 | variation=14 | 4 |
-| G | `chisel:glass` | 9 | variation=9 | 2 |
+| G | `chisel:glass` | 6 | variation=6 | 2 |
 | K | `chisel:planks-oak` | 2 | variation=2 | 32 |
 | N | `chisel:planks-oak` | 3 | variation=3 | 4 |
 | O | `chisel:planks-oak` | 0 | variation=0 | 0 |
