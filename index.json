@@ -684,6 +684,16 @@
       "structure": "press-canopy/structure.nbt",
       "blocks": 41,
       "reservations": "press-canopy/power.json"
+    },
+    {
+      "id": "forge-runner",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "forge-runner/plan.json",
+      "structure": "forge-runner/structure.nbt",
+      "blocks": 29
     }
   ],
   "assemblies": [

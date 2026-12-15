@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "project": "forge-runner",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      -3,
+      -8
+    ],
+    [
+      5,
+      -3,
+      3
+    ]
+  ],
+  "phases": {
+    "bench": "Work the three rows outside the parts chest and engineer\u2019s bench. Frame small tiles with two braids and arrayed bricks.",
+    "forge": "Repeat the medallion below the heater. A narrow strip joins the two stations at the middle pier.",
+    "turn": "Turn east past the armor stand to the existing diamond at the harvest junction."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 21
+    },
+    "D": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 4
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [2, -3, -8, "A", "bench"],
+    [1, -3, -7, "A", "bench"],
+    [2, -3, -7, "R", "bench"],
+    [3, -3, -7, "A", "bench"],
+    [1, -3, -6, "A", "bench"],
+    [2, -3, -6, "D", "bench"],
+    [3, -3, -6, "A", "bench"],
+    [1, -3, -5, "A", "bench"],
+    [2, -3, -5, "R", "bench"],
+    [3, -3, -5, "A", "bench"],
+    [2, -3, -4, "A", "bench"],
+    [1, -3, -3, "A", "forge"],
+    [2, -3, -3, "D", "forge"],
+    [3, -3, -3, "A", "forge"],
+    [2, -3, -2, "A", "forge"],
+    [1, -3, -1, "A", "forge"],
+    [2, -3, -1, "R", "forge"],
+    [3, -3, -1, "A", "forge"],
+    [1, -3, 0, "A", "forge"],
+    [2, -3, 0, "D", "forge"],
+    [3, -3, 0, "A", "forge"],
+    [1, -3, 1, "A", "forge"],
+    [2, -3, 1, "R", "forge"],
+    [3, -3, 1, "A", "forge"],
+    [2, -3, 2, "A", "forge"],
+    [2, -3, 3, "D", "turn"],
+    [3, -3, 3, "A", "turn"],
+    [4, -3, 3, "A", "turn"],
+    [5, -3, 3, "A", "turn"]
+  ],
+  "changes": [
+    [
+      2,
+      -3,
+      -8,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      -7,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -7,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      -7,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      -6,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -6,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      -6,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      -5,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -5,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      -5,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -4,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      -3,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -3,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      -3,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -2,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      -1,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      -1,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      -1,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      0,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      0,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      0,
+      "T",
+      "Carve in place."
+    ],
+    [
+      1,
+      -3,
+      1,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      1,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      1,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      2,
+      "T",
+      "Carve in place."
+    ],
+    [
+      2,
+      -3,
+      3,
+      "T",
+      "Carve in place."
+    ],
+    [
+      3,
+      -3,
+      3,
+      "T",
+      "Carve in place."
+    ],
+    [
+      4,
+      -3,
+      3,
+      "T",
+      "Carve in place."
+    ],
+    [
+      5,
+      -3,
+      3,
+      "T",
+      "Carve in place."
+    ]
+  ],
+  "protect": [
+    "Paving support",
+    "Armor stand",
+    "Furnace access"
+  ],
+  "notes": [
+    "Carve in place with an iron chisel in single mode. Use one reverse step for arrayed bricks, two reverse steps for braid, or one forward step for small tiles.",
+    "The aisle spans an open room. Check the walking surface and leave the [forge ceiling](../forge-ceiling/) lights clear."
+  ]
+}
