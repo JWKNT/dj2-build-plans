@@ -83,16 +83,6 @@
       "blocks": 10
     },
     {
-      "id": "furnace-beam",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the connector above the blast furnace on the service side",
-      "plan": "furnace-beam/plan.json",
-      "structure": "furnace-beam/structure.nbt",
-      "blocks": 7
-    },
-    {
       "id": "annex-windows",
       "revision": 2,
       "status": "Built",
@@ -890,6 +880,16 @@
       "plan": "loft-stair/plan.json",
       "structure": "loft-stair/structure.nbt",
       "blocks": 128
+    },
+    {
+      "id": "furnace-beam",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the connector above the blast furnace on the service side",
+      "plan": "furnace-beam/plan.json",
+      "structure": "furnace-beam/structure.nbt",
+      "blocks": 16
     }
   ],
   "assemblies": [

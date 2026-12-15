@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "furnace-beam",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the connector above the blast furnace on the service side",
@@ -13,8 +13,8 @@
   "bounds": [
     [
       -3,
-      1,
-      1
+      -4,
+      0
     ],
     [
       3,
@@ -23,7 +23,10 @@
     ]
   ],
   "phases": {
-    "beam": "Work from the service aisle. Face north. Fit the seven panels against the upper stone course, one block above the connector."
+    "beam": "Keep the seven panels against the stone above the connector. Center the silver key between the blue runs.",
+    "retained": "Keep the original east grille under the graphite end.",
+    "jamb": "Replace the five stone blocks beside the east preheater. Center a silver belt between blue panels and cap the ends in graphite.",
+    "corners": "Match the east grille on the west side. Hang a blue panel below each grille and leave three full blocks clear over both approaches."
   },
   "palette": {
     "B": {
@@ -32,13 +35,29 @@
       "properties": {
         "variation": "11"
       },
-      "count": 4
+      "count": 8
     },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
+      },
+      "count": 4
+    },
+    "J": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "K": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
       },
       "count": 2
     },
@@ -48,10 +67,19 @@
       "properties": {
         "variation": "15"
       },
-      "count": 1
+      "count": 2
     }
   },
   "blocks": [
+    [3, -4, 0, "E", "jamb"],
+    [3, -3, 0, "B", "jamb"],
+    [3, -2, 0, "S", "jamb"],
+    [3, -1, 0, "B", "jamb"],
+    [-3, -1, 1, "B", "corners"],
+    [3, -1, 1, "B", "corners"],
+    [3, 0, 0, "E", "jamb"],
+    [-3, 0, 1, "K", "corners"],
+    [3, 0, 1, "K", "retained"],
     [-3, 1, 1, "E", "beam"],
     [-2, 1, 1, "B", "beam"],
     [-1, 1, 1, "B", "beam"],
@@ -60,13 +88,50 @@
     [2, 1, 1, "B", "beam"],
     [3, 1, 1, "E", "beam"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      3,
+      0,
+      0,
+      "J",
+      "Recover the stone from the east post. Replace one block at a time, starting at the top."
+    ],
+    [
+      3,
+      -1,
+      0,
+      "J",
+      "Recover the stone from the east post. Replace one block at a time, starting at the top."
+    ],
+    [
+      3,
+      -2,
+      0,
+      "J",
+      "Recover the stone from the east post. Replace one block at a time, starting at the top."
+    ],
+    [
+      3,
+      -3,
+      0,
+      "J",
+      "Recover the stone from the east post. Replace one block at a time, starting at the top."
+    ],
+    [
+      3,
+      -4,
+      0,
+      "J",
+      "Recover the stone from the east post. Replace one block at a time, starting at the top."
+    ]
+  ],
   "protect": [
     "Connector and wire paths",
     "Stone mount",
-    "Hopper and furnace"
+    "Hopper, chest, preheaters and furnace"
   ],
   "notes": [
-    "Retain the stone that supports the connector. Keep the space under the beam open along the entire span."
+    "Look north from the [illuminated walkway](../crusher-walk/). Keep the [mill stair](../mill-stair/) on the left and the [engineer entrance](../engineer-niche/) on the right open.",
+    "Preserve the connector mount and the cable paths. Both preheaters and the steel output chest remain accessible. The [power plan](../press-canopy/power.json) uses the mill stair anchor."
   ]
 }

@@ -7,7 +7,6 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Press pickup](press-pickup/) | 1 | Built. Metal press collection point. | The chest beside the furnace stair |
-| [Furnace beam](furnace-beam/) | 1 | Built. Blue metal span over the service aisle. | The connector above the blast furnace on the service side |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
@@ -86,6 +85,7 @@
 | [Crusher walk](crusher-walk/) | 3 | Built. Illuminated steel lattice and a marked steel pickup. | The center komatiite tread beside the waterwheel window |
 | [Ridge bank](ridge-bank/) | 1 | Built. A gabbro pier and planted return below the lower flight. | The center floor tile of pearl house |
 | [Loft stair](loft-stair/) | 1 | Built. A lit double stair to the loft and a three-wide crossing to the skylight roof. | The cincinnasite forge beneath the heater |
+| [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
