@@ -13,13 +13,13 @@
     },
     {
       "id": "nursery",
-      "revision": 1,
-      "status": "Proposed, hold edits",
+      "revision": 2,
+      "status": "In progress",
       "owner": "Lead builder",
       "anchor": "the soil directly beneath the oak",
       "plan": "nursery/plan.json",
       "structure": "nursery/structure.nbt",
-      "blocks": 290
+      "blocks": 330
     },
     {
       "id": "harvest-ceilings",

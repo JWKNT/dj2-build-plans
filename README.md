@@ -5,7 +5,7 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Lead builder working on the enclosure. Bracket, mosaic and sill complete. | Center floor lamp |
-| [Nursery](nursery/) | 1 | Proposed. Hold changes until assigned. | Oak soil |
+| [Nursery](nursery/) | 2 | Lead builder centering paths and fitting the paired planters. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
 ![Compass rose under the water](fishing-court/layer-0.svg)

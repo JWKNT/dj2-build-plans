@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "nursery",
-  "revision": 1,
-  "status": "Proposed, hold edits",
+  "revision": 2,
+  "status": "In progress",
   "owner": "Lead builder",
   "anchor": "the soil directly beneath the oak",
   "axes": [
@@ -23,11 +23,12 @@
     ]
   ],
   "phases": {
-    "retain": "Verify before touching the connectors. Preserve the mature trees, the soil and the east-facing chest.",
-    "extend": "Add the north floor from the underside or a safe end. Keep the old paths open.",
-    "guard": "Fit both new rails and portal returns before clearing any of the previous glass. Budget fresh glass unless recovery is proven.",
-    "repost": "Move the end torch one block up onto a new solid post. Keep the far edge protected.",
-    "relight": "Check every walkable tile after the torch moves. Complete the change list only with the assigned builder present."
+    "retain": "Keep the trees, soil, old southern ledges and east-facing chest. Restore the temporary access glass on the birch pad.",
+    "extend": "Fit the north floors from the ends. Keep traffic out of the work area. Preserve the old rails while installing each new shelf.",
+    "guard": "Fit the north and south rails plus the portal returns before clearing the former lane. Set aside one extra glass block for temporary access.",
+    "plant": "Lamp each end of all four shelves. Set persistent acacia leaves between the lamps. Fit the north trim before sealing the north rail.",
+    "repost": "Replace the end torch with a solid base. Check the far edge.",
+    "relight": "Return the torch above its post and check every walkable tile after dark."
   },
   "palette": {
     "C": {
@@ -47,6 +48,16 @@
       },
       "count": 2
     },
+    "F": {
+      "id": "minecraft:leaves2",
+      "meta": 4,
+      "properties": {
+        "variant": "acacia",
+        "decayable": "false",
+        "check_decay": "false"
+      },
+      "count": 12
+    },
     "G": {
       "id": "minecraft:glass",
       "meta": 0,
@@ -58,6 +69,14 @@
       "meta": 0,
       "properties": {},
       "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
     },
     "R": {
       "id": "minecraft:torch",
@@ -73,7 +92,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 219
+      "count": 239
     }
   },
   "blocks": [
@@ -95,6 +114,12 @@
     [15, 0, -4, "T", "retain"],
     [16, 0, -4, "T", "retain"],
     [17, 0, -4, "T", "retain"],
+    [-10, 0, -3, "T", "extend"],
+    [-9, 0, -3, "T", "extend"],
+    [-8, 0, -3, "T", "extend"],
+    [-7, 0, -3, "T", "extend"],
+    [-6, 0, -3, "T", "extend"],
+    [-5, 0, -3, "T", "extend"],
     [-4, 0, -3, "T", "retain"],
     [-3, 0, -3, "T", "retain"],
     [-2, 0, -3, "T", "retain"],
@@ -104,6 +129,10 @@
     [2, 0, -3, "T", "retain"],
     [3, 0, -3, "T", "retain"],
     [4, 0, -3, "T", "retain"],
+    [5, 0, -3, "T", "extend"],
+    [6, 0, -3, "T", "extend"],
+    [7, 0, -3, "T", "extend"],
+    [8, 0, -3, "T", "extend"],
     [9, 0, -3, "T", "retain"],
     [10, 0, -3, "T", "retain"],
     [11, 0, -3, "T", "retain"],
@@ -253,6 +282,12 @@
     [15, 0, 2, "T", "retain"],
     [16, 0, 2, "T", "retain"],
     [17, 0, 2, "T", "retain"],
+    [-10, 0, 3, "T", "retain"],
+    [-9, 0, 3, "T", "retain"],
+    [-8, 0, 3, "T", "retain"],
+    [-7, 0, 3, "T", "retain"],
+    [-6, 0, 3, "T", "retain"],
+    [-5, 0, 3, "T", "retain"],
     [-4, 0, 3, "T", "retain"],
     [-3, 0, 3, "T", "retain"],
     [-2, 0, 3, "T", "retain"],
@@ -262,6 +297,10 @@
     [2, 0, 3, "T", "retain"],
     [3, 0, 3, "T", "retain"],
     [4, 0, 3, "T", "retain"],
+    [5, 0, 3, "T", "retain"],
+    [6, 0, 3, "T", "retain"],
+    [7, 0, 3, "T", "retain"],
+    [8, 0, 3, "T", "retain"],
     [9, 0, 3, "T", "retain"],
     [10, 0, 3, "T", "retain"],
     [11, 0, 3, "T", "retain"],
@@ -307,8 +346,18 @@
     [15, 1, -4, "G", "retain"],
     [16, 1, -4, "G", "retain"],
     [17, 1, -4, "T", "retain"],
+    [-10, 1, -3, "L", "plant"],
+    [-9, 1, -3, "F", "plant"],
+    [-8, 1, -3, "F", "plant"],
+    [-7, 1, -3, "F", "plant"],
+    [-6, 1, -3, "F", "plant"],
+    [-5, 1, -3, "L", "plant"],
     [-4, 1, -3, "G", "retain"],
     [4, 1, -3, "G", "retain"],
+    [5, 1, -3, "L", "plant"],
+    [6, 1, -3, "F", "plant"],
+    [7, 1, -3, "F", "plant"],
+    [8, 1, -3, "L", "plant"],
     [9, 1, -3, "G", "retain"],
     [17, 1, -3, "G", "retain"],
     [-10, 1, -2, "G", "guard"],
@@ -344,8 +393,18 @@
     [8, 1, 2, "G", "guard"],
     [9, 1, 2, "G", "guard"],
     [17, 1, 2, "G", "retain"],
+    [-10, 1, 3, "L", "plant"],
+    [-9, 1, 3, "F", "plant"],
+    [-8, 1, 3, "F", "plant"],
+    [-7, 1, 3, "F", "plant"],
+    [-6, 1, 3, "F", "plant"],
+    [-5, 1, 3, "L", "plant"],
     [-4, 1, 3, "G", "retain"],
     [4, 1, 3, "G", "retain"],
+    [5, 1, 3, "L", "plant"],
+    [6, 1, 3, "F", "plant"],
+    [7, 1, 3, "F", "plant"],
+    [8, 1, 3, "L", "plant"],
     [9, 1, 3, "G", "retain"],
     [17, 1, 3, "G", "retain"],
     [-4, 1, 4, "T", "retain"],
@@ -374,231 +433,168 @@
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      -10,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      -10,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       -9,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      -9,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      -9,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       -8,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      -8,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      -8,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       -7,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      -7,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      -7,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       -6,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      -6,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      -6,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       -5,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      -5,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      -5,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       5,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      5,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      5,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       6,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      6,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      6,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       7,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      7,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      7,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       8,
       1,
       -1,
       "G",
-      "Clear after new north rail is secure."
-    ],
-    [
-      8,
-      1,
-      3,
-      "G",
-      "Clear after new south rail is secure."
-    ],
-    [
-      8,
-      0,
-      3,
-      "T",
-      "Recover after both replacement rails and the entire new walk are verified."
+      "Clear after both new rails are secure."
     ],
     [
       -4,
       1,
       -1,
       "G",
-      "Clear the north side of the portal after both rails are secure."
+      "Clear after both new rails are secure."
     ],
     [
       4,
       1,
       -1,
       "G",
-      "Clear the north side of the portal after both rails are secure."
+      "Clear after both new rails are secure."
     ],
     [
       9,
       1,
       -1,
       "G",
-      "Clear the north side of the portal after both rails are secure."
+      "Clear after both new rails are secure."
+    ],
+    [
+      -10,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      -9,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      -8,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      -7,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      -6,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      -5,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      5,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      6,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      7,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      8,
+      1,
+      3,
+      "G",
+      "Replace from behind the new south rail. Preserve the stone beneath."
+    ],
+    [
+      9,
+      1,
+      -2,
+      "G",
+      "Temporary access from the birch pad. Restore this pane immediately after sealing the new north rail."
     ],
     [
       17,
@@ -613,8 +609,9 @@
     "Existing chest at (-4,1,-2), including its inventory and east approach."
   ],
   "notes": [
-    "The oak is at X 0 and the birch at X 13. Both are on Z 0. The connectors have three clear lanes at Z \u22121, 0 and +1. Use the side lanes to pass the trunks.",
-    "The access wall at X \u221211 belongs to the garden. Keep its entry, ladder and service lane clear. The structure contains only the designed hardscape. Trees can grow freely.",
-    "The block at (\u22124, +1, \u22122) is the existing chest. The front opens east. Preserve the container, contents and lid clearance."
+    "The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z \u22121, 0 and +1. Use the side lanes to pass each trunk.",
+    "The glass lines at Z \u22122 and +2 frame a lit hedge on each side. Use acacia leaf items with metadata 0. The placed persistent leaf state uses metadata 4.",
+    "The garden access wall at X \u221211 lies outside this project. Keep the ladder and service lane clear. The chest at (\u22124, +1, \u22122) opens east. Preserve the inventory and lid clearance.",
+    "The changes below describe the transition from the original off-center paths. Skip completed changes. The trees are living features and are omitted from the structure."
   ]
 }
