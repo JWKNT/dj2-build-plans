@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "project": "harvest-station",
-  "revision": 2,
-  "status": "Built",
-  "owner": "Workshop",
+  "revision": 3,
+  "status": "In progress",
+  "owner": "House lead",
   "anchor": "the crafting table at the field edge",
   "axes": [
     "east",
@@ -14,21 +14,32 @@
     [
       -4,
       0,
-      0
+      -1
     ],
     [
       5,
-      3,
+      5,
       1
     ]
   ],
   "phases": {
-    "posts": "Stand the two posts on the floor at the ends of the run. Leave a passage between the drawer and the east post. Cap each with chiseled oak.",
-    "bench": "Retain the central table. Face the chest and four-compartment drawer south. Leave both lids and fronts clear.",
-    "roof": "Use twenty lower oak slabs for the two-row canopy. Overhang the first aisle lane.",
-    "labels": "Attach both signs to the post caps. Use HARVEST and thirteen dashes for the top two lines. On the west post add \u201cCrop intake\u201d and \u201cChest on right\u201d. On the east add \u201cField storage\u201d and \u201cDrawer on left\u201d."
+    "posts": "Retain both oak posts and their end blocks.",
+    "bench": "Retain the lit worktop, chest, table and four-compartment drawer.",
+    "labels": "Keep the south-facing signs on the posts. Crop intake is at the west end and field storage at the east.",
+    "beam": "Remove both rows of oak slabs for reuse. Join the two end posts with a silver beam, blue ends and two black blocks below the lamps.",
+    "windows": "Install three pairs of steel-framed windows, two amber lights and blue end frames.",
+    "cap": "Align the dark ribs with the lamps and posts. Fit blue panels over the windows.",
+    "eaves": "Fit the twenty recovered oak slabs along the two sides of the cap. Keep every slab in the lower half."
   },
   "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 10
+    },
     "C": {
       "id": "minecraft:chest",
       "meta": 3,
@@ -47,6 +58,22 @@
       },
       "count": 1
     },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
     "K": {
       "id": "minecraft:crafting_table",
       "meta": 0,
@@ -59,7 +86,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 4
     },
     "O": {
       "id": "chisel:planks-oak",
@@ -77,6 +104,14 @@
         "variant": "oak"
       },
       "count": 20
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
     },
     "X": {
       "id": "minecraft:log",
@@ -112,35 +147,206 @@
     [5, 2, 0, "O", "posts"],
     [-4, 2, 1, "Y", "labels"],
     [5, 2, 1, "Y", "labels"],
-    [-4, 3, 0, "R", "roof"],
-    [-3, 3, 0, "R", "roof"],
-    [-2, 3, 0, "R", "roof"],
-    [-1, 3, 0, "R", "roof"],
-    [0, 3, 0, "R", "roof"],
-    [1, 3, 0, "R", "roof"],
-    [2, 3, 0, "R", "roof"],
-    [3, 3, 0, "R", "roof"],
-    [4, 3, 0, "R", "roof"],
-    [5, 3, 0, "R", "roof"],
-    [-4, 3, 1, "R", "roof"],
-    [-3, 3, 1, "R", "roof"],
-    [-2, 3, 1, "R", "roof"],
-    [-1, 3, 1, "R", "roof"],
-    [0, 3, 1, "R", "roof"],
-    [1, 3, 1, "R", "roof"],
-    [2, 3, 1, "R", "roof"],
-    [3, 3, 1, "R", "roof"],
-    [4, 3, 1, "R", "roof"],
-    [5, 3, 1, "R", "roof"]
+    [-4, 3, 0, "B", "beam"],
+    [-3, 3, 0, "S", "beam"],
+    [-2, 3, 0, "S", "beam"],
+    [-1, 3, 0, "E", "beam"],
+    [0, 3, 0, "S", "beam"],
+    [1, 3, 0, "S", "beam"],
+    [2, 3, 0, "E", "beam"],
+    [3, 3, 0, "S", "beam"],
+    [4, 3, 0, "S", "beam"],
+    [5, 3, 0, "B", "beam"],
+    [-4, 4, 0, "B", "windows"],
+    [-3, 4, 0, "F", "windows"],
+    [-2, 4, 0, "F", "windows"],
+    [-1, 4, 0, "L", "windows"],
+    [0, 4, 0, "F", "windows"],
+    [1, 4, 0, "F", "windows"],
+    [2, 4, 0, "L", "windows"],
+    [3, 4, 0, "F", "windows"],
+    [4, 4, 0, "F", "windows"],
+    [5, 4, 0, "B", "windows"],
+    [-4, 5, -1, "R", "eaves"],
+    [-3, 5, -1, "R", "eaves"],
+    [-2, 5, -1, "R", "eaves"],
+    [-1, 5, -1, "R", "eaves"],
+    [0, 5, -1, "R", "eaves"],
+    [1, 5, -1, "R", "eaves"],
+    [2, 5, -1, "R", "eaves"],
+    [3, 5, -1, "R", "eaves"],
+    [4, 5, -1, "R", "eaves"],
+    [5, 5, -1, "R", "eaves"],
+    [-4, 5, 0, "E", "cap"],
+    [-3, 5, 0, "B", "cap"],
+    [-2, 5, 0, "B", "cap"],
+    [-1, 5, 0, "E", "cap"],
+    [0, 5, 0, "B", "cap"],
+    [1, 5, 0, "B", "cap"],
+    [2, 5, 0, "E", "cap"],
+    [3, 5, 0, "B", "cap"],
+    [4, 5, 0, "B", "cap"],
+    [5, 5, 0, "E", "cap"],
+    [-4, 5, 1, "R", "eaves"],
+    [-3, 5, 1, "R", "eaves"],
+    [-2, 5, 1, "R", "eaves"],
+    [-1, 5, 1, "R", "eaves"],
+    [0, 5, 1, "R", "eaves"],
+    [1, 5, 1, "R", "eaves"],
+    [2, 5, 1, "R", "eaves"],
+    [3, 5, 1, "R", "eaves"],
+    [4, 5, 1, "R", "eaves"],
+    [5, 5, 1, "R", "eaves"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -4,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -4,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -3,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -3,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -2,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -2,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -1,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -1,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      0,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      0,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      1,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      1,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      2,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      2,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      3,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      3,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      4,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      4,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      5,
+      3,
+      0,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      5,
+      3,
+      1,
+      "R",
+      "Recover before building the beam. Reuse on the eaves."
+    ]
+  ],
   "protect": [
-    "North path beside the drawer",
-    "Komatiite kerb behind the posts",
-    "Two clear lanes on the south side",
-    "Crops and irrigation"
+    "Counter and signs",
+    "Both paths",
+    "Landing stair",
+    "Crop beds"
   ],
   "notes": [
-    "Face north from the field aisle. Place a full-depth oak drawer by hand from the aisle. The structure describes blocks only. It omits drawer tile data and all contents."
+    "The lamps divide the clerestory into three bays. Both aisles and the passage beside the drawer stay open. Face north to read the labels. The structure omits sign lettering and container contents."
   ]
 }
