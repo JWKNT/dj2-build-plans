@@ -10,7 +10,7 @@ Anchor at the center Big Tile of the ground floor. North is up. Count east from 
 
 The tea room opens onto the lamp walk. A marble band separates the lower windows from a smaller sleeping loft. At sunset the west terrace faces the water. The roof admits daylight through two offset glazed strips.
 
-**254 of 614 blocks verified.** The marble sills, four colored inserts and 24 glass blocks complete the lower window bays. The five ladder rungs face north. The first loft joists carry five recessed lights. Keep the ladder opening clear. The frame builder can run `lookup.py pearl-house X Y Z --handoff --remaining` for outstanding oak through layer +4. Check each target on site and skip existing work. The original 60-block assignment now excludes the installed oak ladder backing.
+**420 of 614 blocks recorded.** The frame builder confirmed all 59 lower oak placements. The loft floor has five inset lamps. Leave the ladder opening clear. Run `lookup.py pearl-house X Y Z --handoff --remaining` for the 43 loft uprights on layers +6 through +8. The frame builder also owns the six missing oak supports at +5. Find them with `--phase salon --remaining` and filter for oak. Check each target in game.
 
 The new timber frame replaces the former tower. The nine floor-level lamps become the bases of wall posts. Clay colors are muted in game. Gather the ladder as an ordinary ladder item and match its final facing after placement.
 
