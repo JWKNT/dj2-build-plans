@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "project": "boathouse",
   "completed_phases": [
     "piles",
@@ -10,7 +10,8 @@
     "walk",
     "seats",
     "passing",
-    "bridge"
+    "bridge",
+    "channel"
   ],
   "checked": []
 }

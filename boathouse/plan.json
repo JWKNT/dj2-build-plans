@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "boathouse",
-  "revision": 4,
+  "revision": 5,
   "status": "In progress",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -31,6 +31,7 @@
     "seats": "Set the chest between two west-facing seats. Keep the lid clear.",
     "passing": "Extend the north edge of the house approach to two lanes. Finish the oak strip with a stone return.",
     "bridge": "Connect the house to the garden landing with a straight oak walk.",
+    "channel": "Restore the lower six water cells first. Fill the surface and the recess between the marble steps. Verify still water before launching the boat.",
     "caps": "Top each oak post with a vertical spruce log.",
     "roof": "Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.",
     "ridge": "Cap the ridge with a single row of lower oak slabs.",
@@ -144,6 +145,14 @@
       },
       "count": 9
     },
+    "W": {
+      "id": "minecraft:water",
+      "meta": 0,
+      "properties": {
+        "level": "0"
+      },
+      "count": 13
+    },
     "X": {
       "id": "minecraft:log",
       "meta": 0,
@@ -169,12 +178,25 @@
     [-3, -3, 7, "X", "piles"],
     [0, -3, 7, "X", "piles"],
     [3, -3, 7, "X", "piles"],
+    [0, -3, 8, "W", "channel"],
+    [1, -3, 8, "W", "channel"],
     [2, -3, 8, "T", "boarding"],
+    [0, -3, 9, "W", "channel"],
+    [1, -3, 9, "W", "channel"],
+    [0, -3, 10, "W", "channel"],
+    [1, -3, 10, "W", "channel"],
     [0, -3, 11, "X", "piles"],
     [-3, -2, 7, "X", "piles"],
     [0, -2, 7, "X", "piles"],
     [3, -2, 7, "X", "piles"],
+    [0, -2, 8, "W", "channel"],
+    [1, -2, 8, "W", "channel"],
     [2, -2, 8, "M", "boarding"],
+    [0, -2, 9, "W", "channel"],
+    [1, -2, 9, "W", "channel"],
+    [2, -2, 9, "W", "channel"],
+    [0, -2, 10, "W", "channel"],
+    [1, -2, 10, "W", "channel"],
     [2, -2, 10, "M", "boarding"],
     [-3, -2, 11, "X", "piles"],
     [0, -2, 11, "X", "piles"],

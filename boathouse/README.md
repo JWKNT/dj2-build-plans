@@ -1,6 +1,6 @@
 # Boathouse
 
-**In progress** · Frame builder · Revision 4
+**In progress** · Frame builder · Revision 5
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
@@ -18,10 +18,11 @@ The entrance faces west. Keep the three-wide boat channel open. The north posts 
 6. **seats** (3) Set the chest between two west-facing seats. Keep the lid clear.
 7. **passing** (4) Extend the north edge of the house approach to two lanes. Finish the oak strip with a stone return.
 8. **bridge** (6) Connect the house to the garden landing with a straight oak walk.
-9. **caps** (6) Top each oak post with a vertical spruce log.
-10. **roof** (54) Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.
-11. **ridge** (9) Cap the ridge with a single row of lower oak slabs.
-12. **pendants** (2) Hang the last two lamps below the ridge line.
+9. **channel** (13) Restore the lower six water cells first. Fill the surface and the recess between the marble steps. Verify still water before launching the boat.
+10. **caps** (6) Top each oak post with a vertical spruce log.
+11. **roof** (54) Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.
+12. **ridge** (9) Cap the ridge with a single row of lower oak slabs.
+13. **pendants** (2) Hang the last two lamps below the ridge line.
 
 ## Target palette
 
@@ -39,6 +40,7 @@ The entrance faces west. Keep the three-wide boat channel open. The north posts 
 | S | `minecraft:spruce_stairs` | 2 | half=bottom, shape=straight, facing=south | 21 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 2 |
 | V | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 9 |
+| W | `minecraft:water` | 0 | level=0 | 13 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 34 |
 | Y | `minecraft:log` | 1 | axis=y, variant=spruce | 6 |
 

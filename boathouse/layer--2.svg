@@ -185,8 +185,8 @@
 <rect x="80" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="506" fill="#fff">.</text>
 <rect x="112" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="506" fill="#fff">.</text>
 <rect x="144" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="506" fill="#fff">.</text>
-<rect x="176" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="506" fill="#fff">.</text>
-<rect x="208" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="506" fill="#fff">.</text>
+<rect x="176" y="486" width="30" height="30" rx="3" fill="#499fab"/><text x="191" y="506" fill="#102330">W</text>
+<rect x="208" y="486" width="30" height="30" rx="3" fill="#499fab"/><text x="223" y="506" fill="#102330">W</text>
 <rect x="240" y="486" width="30" height="30" rx="3" fill="#f7f7f2"/><text x="255" y="506" fill="#102330">M</text>
 <rect x="272" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="506" fill="#fff">.</text>
 <rect x="304" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="506" fill="#fff">.</text>
@@ -197,9 +197,9 @@
 <rect x="80" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="538" fill="#fff">.</text>
 <rect x="112" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="538" fill="#fff">.</text>
 <rect x="144" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="538" fill="#fff">.</text>
-<rect x="176" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="538" fill="#fff">.</text>
-<rect x="208" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="538" fill="#fff">.</text>
-<rect x="240" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="538" fill="#fff">.</text>
+<rect x="176" y="518" width="30" height="30" rx="3" fill="#499fab"/><text x="191" y="538" fill="#102330">W</text>
+<rect x="208" y="518" width="30" height="30" rx="3" fill="#499fab"/><text x="223" y="538" fill="#102330">W</text>
+<rect x="240" y="518" width="30" height="30" rx="3" fill="#499fab"/><text x="255" y="538" fill="#102330">W</text>
 <rect x="272" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="538" fill="#fff">.</text>
 <rect x="304" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="538" fill="#fff">.</text>
 <rect x="336" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="538" fill="#fff">.</text>
@@ -209,8 +209,8 @@
 <rect x="80" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="570" fill="#fff">.</text>
 <rect x="112" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="570" fill="#fff">.</text>
 <rect x="144" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="570" fill="#fff">.</text>
-<rect x="176" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="570" fill="#fff">.</text>
-<rect x="208" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="570" fill="#fff">.</text>
+<rect x="176" y="550" width="30" height="30" rx="3" fill="#499fab"/><text x="191" y="570" fill="#102330">W</text>
+<rect x="208" y="550" width="30" height="30" rx="3" fill="#499fab"/><text x="223" y="570" fill="#102330">W</text>
 <rect x="240" y="550" width="30" height="30" rx="3" fill="#f7f7f2"/><text x="255" y="570" fill="#102330">M</text>
 <rect x="272" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="570" fill="#fff">.</text>
 <rect x="304" y="550" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="570" fill="#fff">.</text>

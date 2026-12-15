@@ -192,16 +192,6 @@
       "blocks": 7
     },
     {
-      "id": "boathouse",
-      "revision": 4,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "boathouse/plan.json",
-      "structure": "boathouse/structure.nbt",
-      "blocks": 148
-    },
-    {
       "id": "workshop-turns",
       "revision": 1,
       "status": "Built",
@@ -220,6 +210,16 @@
       "plan": "press-entry/plan.json",
       "structure": "press-entry/structure.nbt",
       "blocks": 2
+    },
+    {
+      "id": "boathouse",
+      "revision": 5,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "boathouse/plan.json",
+      "structure": "boathouse/structure.nbt",
+      "blocks": 161
     }
   ]
 }
