@@ -544,7 +544,7 @@
     {
       "id": "engineer-niche",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the bench half beside the parts chest",
       "plan": "engineer-niche/plan.json",

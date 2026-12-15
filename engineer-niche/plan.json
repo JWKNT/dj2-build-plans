@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "engineer-niche",
   "revision": 1,
-  "status": "In progress",
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the bench half beside the parts chest",
   "axes": [
@@ -23,7 +23,7 @@
     ]
   ],
   "phases": {
-    "back": "Seat the blue panels on the old sill and rise one dark block at each end. Keep the center sightline to the mill open.",
+    "back": "Seat the blue panels on the old sill. Use a temporary step in the aisle to reach the two dark end blocks above the panels. Remove the step and check the sightline to the mill.",
     "posts": "On each side of the bench and parts chest place a black foot, a silver column and a bronze cap.",
     "head": "Set a bronze key between twin grilles over the worktop. Keep the lid, vise and blueprint surface clear."
   },
