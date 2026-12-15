@@ -54,8 +54,9 @@
 | [Reed quay](reed-quay/) | 1 | Built. A chalk landing with two seats under a reed roof. | The center floor tile of pearl house |
 | [Ridge return](ridge-return/) | 3 | Built. A two-wide hillside return with ten inset lights and a stone seat. | The center floor tile of pearl house |
 | [Turbine vault](turbine-vault/) | 2 | Built. Double Tyrian beams with silver ties over the machine walk. | The ladder rung level with the middle gallery floor at foot height |
-| [West outlook](west-outlook/) | 1 | In progress. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Machine gates](machine-gates/) | 3 | Built. Five lit entries from the crop walk to the machine hall. | The ladder rung level with the middle gallery floor at foot height |
+| [Ridge garden](ridge-garden/) | 1 | Built. Three planted terraces with a shaded seat above the lake. | The center floor tile of pearl house |
+| [West outlook](west-outlook/) | 2 | In progress. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

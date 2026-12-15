@@ -1,17 +1,17 @@
 # West Outlook
 
-**In progress** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 Use the [turbine vault](../turbine-vault/) anchor. The bay faces west across the water. Preserve the view down the central aisle.
-The existing sill is three blocks across. Open the middle onto the first supported tile, then walk out to build. Keep the side blocks until the guards are in.
+The existing sill is three blocks across. Open the middle onto the first supported tile, then walk out to build. Fit each side guard before removing the corresponding sill block. Reuse the recovered stone to finish the corners.
 
 ## Construction order
 
-1. **deck** (31) Fit the threshold from the south walkway. Build a central strip from the gate toward the sunset and fill out both sides. The two ends have clipped corners.
+1. **deck** (33) Fit the threshold from the south walkway. Build a central strip from the gate toward the sunset and fill out both sides. Keep the inner end full width and clip the two corners at the outer end.
 2. **posts** (24) Raise bronze feet, silver shafts and bronze heads at the four outer corners.
 3. **ties** (6) Link each pair to the strip of stone above. Keep both lamps uncovered.
 4. **lanterns** (12) Set four bronze plinths against the posts. Stand a torch on each and fit a steel-framed glass cap from the column.
@@ -27,7 +27,7 @@ The existing sill is three blocks across. Open the middle onto the first support
 | F | `chisel:factory` | 14 | variation=14 | 12 |
 | P | `minecraft:torch` | 5 | facing=up | 4 |
 | S | `chisel:tyrian` | 15 | variation=15 | 10 |
-| T | `chisel:cobblestone` | 7 | variation=7 | 2 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 4 |
 | V | `chisel:factory` | 15 | variation=15 | 18 |
 
 ## Changes to existing blocks

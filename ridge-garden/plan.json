@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "project": "ridge-garden",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      9,
+      0,
+      5
+    ],
+    [
+      20,
+      7,
+      13
+    ]
+  ],
+  "phases": {
+    "approach": "Descend from the ridge landing to the lake bench on two parallel flights.",
+    "steps": "Climb east in two stages past the beds to the arbor.",
+    "walls": "Run both chalk retaining walls north from the stairs.",
+    "beds": "Level the grass at three heights. Keep the shrubs along the northern edge.",
+    "arbor": "Face the seats toward the lake. Rest an acacia leaf roof on the two oak posts.",
+    "lights": "Place a glass cap above each torch. Use the facing in the block list to locate its backing.",
+    "return": "Follow the lower contour back to the ridge on a two-wide chalk path."
+  },
+  "palette": {
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 6
+    },
+    "H": {
+      "id": "minecraft:leaves2",
+      "meta": 4,
+      "properties": {
+        "check_decay": "false",
+        "decayable": "false",
+        "variant": "acacia"
+      },
+      "count": 12
+    },
+    "J": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 4
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 35
+    },
+    "P": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    },
+    "Q": {
+      "id": "minecraft:grass",
+      "meta": 0,
+      "properties": {
+        "snowy": "false"
+      },
+      "count": 34
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 4
+    },
+    "U": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
+    },
+    "X": {
+      "id": "minecraft:stone_stairs",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "facing": "east",
+        "shape": "straight"
+      },
+      "count": 4
+    },
+    "Z": {
+      "id": "minecraft:stone_stairs",
+      "meta": 2,
+      "properties": {
+        "half": "bottom",
+        "facing": "south",
+        "shape": "straight"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [9, 0, 9, "P", "lights"],
+    [9, 1, 7, "Z", "approach"],
+    [10, 1, 7, "Z", "approach"],
+    [9, 1, 8, "K", "approach"],
+    [10, 1, 8, "K", "approach"],
+    [9, 1, 9, "G", "lights"],
+    [10, 1, 9, "K", "approach"],
+    [12, 1, 10, "R", "lights"],
+    [14, 1, 13, "R", "lights"],
+    [18, 1, 13, "R", "lights"],
+    [11, 2, 5, "Q", "beds"],
+    [12, 2, 5, "Q", "beds"],
+    [13, 2, 5, "Q", "beds"],
+    [14, 2, 5, "Q", "beds"],
+    [11, 2, 6, "Q", "beds"],
+    [12, 2, 6, "Q", "beds"],
+    [13, 2, 6, "Q", "beds"],
+    [14, 2, 6, "Q", "beds"],
+    [11, 2, 7, "Q", "beds"],
+    [12, 2, 7, "Q", "beds"],
+    [13, 2, 7, "Q", "beds"],
+    [14, 2, 7, "Q", "beds"],
+    [15, 2, 7, "R", "lights"],
+    [11, 2, 8, "Q", "beds"],
+    [12, 2, 8, "Q", "beds"],
+    [13, 2, 8, "Q", "beds"],
+    [14, 2, 8, "Q", "beds"],
+    [11, 2, 9, "Q", "beds"],
+    [12, 2, 9, "Q", "beds"],
+    [13, 2, 9, "Q", "beds"],
+    [14, 2, 9, "Q", "beds"],
+    [9, 2, 10, "Z", "approach"],
+    [10, 2, 10, "Z", "approach"],
+    [11, 2, 10, "K", "steps"],
+    [12, 2, 10, "G", "lights"],
+    [13, 2, 10, "K", "steps"],
+    [14, 2, 10, "K", "steps"],
+    [9, 2, 11, "K", "approach"],
+    [10, 2, 11, "K", "approach"],
+    [9, 2, 12, "K", "approach"],
+    [10, 2, 12, "K", "approach"],
+    [11, 2, 12, "K", "return"],
+    [12, 2, 12, "K", "return"],
+    [13, 2, 12, "K", "return"],
+    [14, 2, 12, "K", "return"],
+    [15, 2, 12, "K", "return"],
+    [16, 2, 12, "K", "return"],
+    [17, 2, 12, "K", "return"],
+    [18, 2, 12, "K", "return"],
+    [11, 2, 13, "K", "return"],
+    [12, 2, 13, "K", "return"],
+    [13, 2, 13, "K", "return"],
+    [14, 2, 13, "G", "lights"],
+    [15, 2, 13, "K", "return"],
+    [16, 2, 13, "K", "return"],
+    [17, 2, 13, "K", "return"],
+    [18, 2, 13, "G", "lights"],
+    [15, 3, 5, "K", "walls"],
+    [16, 3, 5, "Q", "beds"],
+    [17, 3, 5, "Q", "beds"],
+    [15, 3, 6, "K", "walls"],
+    [16, 3, 6, "Q", "beds"],
+    [17, 3, 6, "Q", "beds"],
+    [15, 3, 7, "G", "lights"],
+    [16, 3, 7, "Q", "beds"],
+    [17, 3, 7, "Q", "beds"],
+    [18, 3, 7, "U", "lights"],
+    [15, 3, 8, "K", "walls"],
+    [16, 3, 8, "Q", "beds"],
+    [17, 3, 8, "Q", "beds"],
+    [15, 3, 9, "K", "walls"],
+    [16, 3, 9, "Q", "beds"],
+    [17, 3, 9, "Q", "beds"],
+    [15, 3, 10, "X", "steps"],
+    [16, 3, 10, "K", "steps"],
+    [17, 3, 10, "K", "steps"],
+    [18, 4, 5, "K", "walls"],
+    [18, 4, 6, "K", "walls"],
+    [19, 4, 6, "Q", "beds"],
+    [18, 4, 7, "G", "lights"],
+    [19, 4, 7, "Q", "beds"],
+    [18, 4, 8, "K", "walls"],
+    [19, 4, 8, "Q", "beds"],
+    [18, 4, 9, "K", "walls"],
+    [19, 4, 9, "Q", "beds"],
+    [18, 4, 10, "X", "steps"],
+    [19, 4, 10, "K", "steps"],
+    [20, 5, 6, "J", "arbor"],
+    [19, 5, 7, "X", "arbor"],
+    [19, 5, 8, "X", "arbor"],
+    [20, 5, 9, "J", "arbor"],
+    [20, 6, 6, "J", "arbor"],
+    [20, 6, 9, "J", "arbor"],
+    [18, 7, 6, "H", "arbor"],
+    [19, 7, 6, "H", "arbor"],
+    [20, 7, 6, "H", "arbor"],
+    [18, 7, 7, "H", "arbor"],
+    [19, 7, 7, "H", "arbor"],
+    [20, 7, 7, "H", "arbor"],
+    [18, 7, 8, "H", "arbor"],
+    [19, 7, 8, "H", "arbor"],
+    [20, 7, 8, "H", "arbor"],
+    [18, 7, 9, "H", "arbor"],
+    [19, 7, 9, "H", "arbor"],
+    [20, 7, 9, "H", "arbor"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing acacia shrubs",
+    "Lake bench",
+    "Ridge landing"
+  ],
+  "notes": [
+    "Connect [ridge return](../ridge-return/) to the [lake bench](../lake-bench/). The builder walked the route and measured light levels of 8 to 12 on the flat stretches.",
+    "Apply bone meal to the three grass beds. The layout records the beds and hardscape. Individual wildflowers may vary."
+  ]
+}

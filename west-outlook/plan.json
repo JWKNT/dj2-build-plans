@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "west-outlook",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -23,7 +23,7 @@
     ]
   ],
   "phases": {
-    "deck": "Fit the threshold from the south walkway. Build a central strip from the gate toward the sunset and fill out both sides. The two ends have clipped corners.",
+    "deck": "Fit the threshold from the south walkway. Build a central strip from the gate toward the sunset and fill out both sides. Keep the inner end full width and clip the two corners at the outer end.",
     "posts": "Raise bronze feet, silver shafts and bronze heads at the four outer corners.",
     "ties": "Link each pair to the strip of stone above. Keep both lamps uncovered.",
     "lanterns": "Set four bronze plinths against the posts. Stand a torch on each and fit a steel-framed glass cap from the column.",
@@ -84,7 +84,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 2
+      "count": 4
     },
     "V": {
       "id": "chisel:factory",
@@ -101,6 +101,7 @@
     [-24, 0, -6, "B", "deck"],
     [-23, 0, -6, "B", "deck"],
     [-22, 0, -6, "B", "deck"],
+    [-21, 0, -6, "T", "deck"],
     [-27, 0, -5, "B", "deck"],
     [-26, 0, -5, "S", "deck"],
     [-25, 0, -5, "S", "deck"],
@@ -127,21 +128,22 @@
     [-24, 0, -2, "B", "deck"],
     [-23, 0, -2, "B", "deck"],
     [-22, 0, -2, "B", "deck"],
+    [-21, 0, -2, "T", "deck"],
     [-26, 1, -6, "F", "posts"],
     [-25, 1, -6, "F", "lanterns"],
     [-24, 1, -6, "C", "windows"],
     [-23, 1, -6, "F", "lanterns"],
     [-22, 1, -6, "F", "posts"],
+    [-21, 1, -6, "C", "windows"],
     [-27, 1, -5, "C", "windows"],
-    [-21, 1, -5, "C", "windows"],
     [-27, 1, -4, "C", "windows"],
     [-27, 1, -3, "C", "windows"],
-    [-21, 1, -3, "C", "windows"],
     [-26, 1, -2, "F", "posts"],
     [-25, 1, -2, "F", "lanterns"],
     [-24, 1, -2, "C", "windows"],
     [-23, 1, -2, "F", "lanterns"],
     [-22, 1, -2, "F", "posts"],
+    [-21, 1, -2, "C", "windows"],
     [-26, 2, -6, "V", "posts"],
     [-25, 2, -6, "P", "lanterns"],
     [-24, 2, -6, "C", "windows"],
@@ -211,6 +213,6 @@
   ],
   "notes": [
     "Use the [turbine vault](../turbine-vault/) anchor. The bay faces west across the water. Preserve the view down the central aisle.",
-    "The existing sill is three blocks across. Open the middle onto the first supported tile, then walk out to build. Keep the side blocks until the guards are in."
+    "The existing sill is three blocks across. Open the middle onto the first supported tile, then walk out to build. Fit each side guard before removing the corresponding sill block. Reuse the recovered stone to finish the corners."
   ]
 }

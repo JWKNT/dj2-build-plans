@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "ridge-garden",
+  "completed_phases": [
+    "approach",
+    "steps",
+    "walls",
+    "beds",
+    "arbor",
+    "lights",
+    "return"
+  ],
+  "checked": []
+}
