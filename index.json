@@ -788,18 +788,29 @@
       "structure": "cobble-spring/structure.nbt",
       "blocks": 33,
       "reservations": "cobble-spring/keep.json"
+    },
+    {
+      "id": "relay-bay",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "relay-bay/plan.json",
+      "structure": "relay-bay/structure.nbt",
+      "blocks": 52,
+      "reservations": "relay-bay/keep.json"
     }
   ],
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "middle-gallery/plan.json",
       "structure": "middle-gallery/structure.nbt",
-      "blocks": 502,
+      "blocks": 554,
       "sources": "middle-gallery/sources.json",
       "reservations": "middle-gallery/reservations.json"
     }

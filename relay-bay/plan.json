@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "project": "relay-bay",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      0,
+      -9
+    ],
+    [
+      -9,
+      5,
+      -7
+    ]
+  ],
+  "phases": {
+    "crown": "Hang two marble keys from the ceiling. Wrap the dark cornice around each one. Step back above the north panes for the cable run.",
+    "sill": "Place the center block first, then extend the blue ends from it. Leave the conduit space beneath the north ends empty.",
+    "lamp": "Stand a torch on each dark center block before enclosing the sides.",
+    "glass": "Glaze the ends and cover the torch from above.",
+    "case": "Fit the outside rib and glass strip. Keep the south corners below the cornice open to the stairs."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 16
+    },
+    "C": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 16
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 16
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-13, 0, -9, "E", "case"],
+    [-12, 0, -9, "B", "sill"],
+    [-10, 0, -9, "B", "sill"],
+    [-9, 0, -9, "E", "case"],
+    [-13, 0, -8, "E", "case"],
+    [-12, 0, -8, "E", "sill"],
+    [-10, 0, -8, "E", "sill"],
+    [-9, 0, -8, "E", "case"],
+    [-12, 0, -7, "B", "sill"],
+    [-10, 0, -7, "B", "sill"],
+    [-13, 1, -9, "B", "case"],
+    [-12, 1, -9, "C", "glass"],
+    [-10, 1, -9, "C", "glass"],
+    [-9, 1, -9, "B", "case"],
+    [-13, 1, -8, "C", "case"],
+    [-12, 1, -8, "R", "lamp"],
+    [-10, 1, -8, "R", "lamp"],
+    [-9, 1, -8, "C", "case"],
+    [-12, 1, -7, "C", "glass"],
+    [-10, 1, -7, "C", "glass"],
+    [-13, 2, -9, "B", "case"],
+    [-12, 2, -9, "C", "glass"],
+    [-10, 2, -9, "C", "glass"],
+    [-9, 2, -9, "B", "case"],
+    [-13, 2, -8, "C", "case"],
+    [-12, 2, -8, "C", "glass"],
+    [-10, 2, -8, "C", "glass"],
+    [-9, 2, -8, "C", "case"],
+    [-12, 2, -7, "C", "glass"],
+    [-10, 2, -7, "C", "glass"],
+    [-13, 3, -9, "E", "crown"],
+    [-9, 3, -9, "E", "crown"],
+    [-13, 3, -8, "C", "crown"],
+    [-12, 3, -8, "B", "crown"],
+    [-10, 3, -8, "B", "crown"],
+    [-9, 3, -8, "C", "crown"],
+    [-13, 3, -7, "B", "crown"],
+    [-12, 3, -7, "B", "crown"],
+    [-10, 3, -7, "B", "crown"],
+    [-9, 3, -7, "B", "crown"],
+    [-13, 4, -9, "B", "crown"],
+    [-9, 4, -9, "B", "crown"],
+    [-13, 4, -8, "E", "crown"],
+    [-12, 4, -8, "E", "crown"],
+    [-10, 4, -8, "E", "crown"],
+    [-9, 4, -8, "E", "crown"],
+    [-13, 4, -7, "E", "crown"],
+    [-12, 4, -7, "E", "crown"],
+    [-10, 4, -7, "E", "crown"],
+    [-9, 4, -7, "E", "crown"],
+    [-12, 5, -7, "M", "crown"],
+    [-10, 5, -7, "M", "crown"]
+  ],
+  "changes": [],
+  "protect": [
+    "Both vertical cable runs",
+    "Upper connections and floor relays",
+    "Machine aisle and stair mouths"
+  ],
+  "notes": [
+    "The two lanterns flank the original power pole beside the [cobble spring](../cobble-spring/). The north aisle runs uninterrupted from the spring to the next machine.",
+    "The [service clearances](keep.json) mark the live drops, floor openings and walking space. Check the wires before placing blocks. The pole and wiring are existing equipment."
+  ]
+}

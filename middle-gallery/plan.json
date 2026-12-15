@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "middle-gallery",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -30,7 +30,8 @@
     "machine-gates": "See the [machine gates](../machine-gates/) for the work sequence and existing supports.",
     "west-outlook": "See the [west outlook](../west-outlook/) for the work sequence and existing supports.",
     "turbine-west": "See the [turbine west](../turbine-west/) for the work sequence and existing supports.",
-    "turbine-canopy": "See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports."
+    "turbine-canopy": "See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.",
+    "relay-bay": "See the [relay bay](../relay-bay/) for the work sequence and existing supports."
   },
   "palette": {
     "A": {
@@ -55,7 +56,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 122
+      "count": 138
     },
     "D": {
       "id": "chisel:tyrian",
@@ -63,7 +64,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 46
+      "count": 62
     },
     "E": {
       "id": "chisel:tyrian",
@@ -79,7 +80,7 @@
       "properties": {
         "variation": "9"
       },
-      "count": 35
+      "count": 51
     },
     "G": {
       "id": "chisel:factory",
@@ -125,7 +126,15 @@
       "properties": {
         "facing": "up"
       },
-      "count": 4
+      "count": 6
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
     }
   },
   "blocks": [
@@ -202,6 +211,16 @@
     [-12, -1, 0, "B", "machine-gates"],
     [-8, -1, 0, "B", "machine-gates"],
     [-4, -1, 0, "B", "machine-gates"],
+    [-13, 0, -9, "D", "relay-bay"],
+    [-12, 0, -9, "C", "relay-bay"],
+    [-10, 0, -9, "C", "relay-bay"],
+    [-9, 0, -9, "D", "relay-bay"],
+    [-13, 0, -8, "D", "relay-bay"],
+    [-12, 0, -8, "D", "relay-bay"],
+    [-10, 0, -8, "D", "relay-bay"],
+    [-9, 0, -8, "D", "relay-bay"],
+    [-12, 0, -7, "C", "relay-bay"],
+    [-10, 0, -7, "C", "relay-bay"],
     [-26, 0, -6, "C", "west-outlook"],
     [-25, 0, -6, "C", "west-outlook"],
     [-24, 0, -6, "C", "west-outlook"],
@@ -245,6 +264,16 @@
     [0, 0, 3, "A", "harvest-lobby"],
     [0, 0, 4, "A", "harvest-lobby"],
     [0, 0, 5, "C", "harvest-lobby"],
+    [-13, 1, -9, "C", "relay-bay"],
+    [-12, 1, -9, "F", "relay-bay"],
+    [-10, 1, -9, "F", "relay-bay"],
+    [-9, 1, -9, "C", "relay-bay"],
+    [-13, 1, -8, "F", "relay-bay"],
+    [-12, 1, -8, "L", "relay-bay"],
+    [-10, 1, -8, "L", "relay-bay"],
+    [-9, 1, -8, "F", "relay-bay"],
+    [-12, 1, -7, "F", "relay-bay"],
+    [-10, 1, -7, "F", "relay-bay"],
     [-26, 1, -6, "K", "west-outlook"],
     [-25, 1, -6, "K", "west-outlook"],
     [-24, 1, -6, "F", "west-outlook"],
@@ -273,7 +302,17 @@
     [-20, 2, -16, "G", "turbine-west"],
     [-20, 2, -13, "G", "turbine-west"],
     [-20, 2, -10, "G", "turbine-west"],
+    [-13, 2, -9, "C", "relay-bay"],
+    [-12, 2, -9, "F", "relay-bay"],
+    [-10, 2, -9, "F", "relay-bay"],
+    [-9, 2, -9, "C", "relay-bay"],
+    [-13, 2, -8, "F", "relay-bay"],
+    [-12, 2, -8, "F", "relay-bay"],
+    [-10, 2, -8, "F", "relay-bay"],
+    [-9, 2, -8, "F", "relay-bay"],
     [-20, 2, -7, "G", "turbine-west"],
+    [-12, 2, -7, "F", "relay-bay"],
+    [-10, 2, -7, "F", "relay-bay"],
     [-26, 2, -6, "G", "west-outlook"],
     [-25, 2, -6, "L", "west-outlook"],
     [-24, 2, -6, "F", "west-outlook"],
@@ -297,7 +336,17 @@
     [-20, 3, -16, "G", "turbine-west"],
     [-20, 3, -13, "G", "turbine-west"],
     [-20, 3, -10, "G", "turbine-west"],
+    [-13, 3, -9, "D", "relay-bay"],
+    [-9, 3, -9, "D", "relay-bay"],
+    [-13, 3, -8, "F", "relay-bay"],
+    [-12, 3, -8, "C", "relay-bay"],
+    [-10, 3, -8, "C", "relay-bay"],
+    [-9, 3, -8, "F", "relay-bay"],
     [-20, 3, -7, "G", "turbine-west"],
+    [-13, 3, -7, "C", "relay-bay"],
+    [-12, 3, -7, "C", "relay-bay"],
+    [-10, 3, -7, "C", "relay-bay"],
+    [-9, 3, -7, "C", "relay-bay"],
     [-26, 3, -6, "G", "west-outlook"],
     [-25, 3, -6, "F", "west-outlook"],
     [-24, 3, -6, "F", "west-outlook"],
@@ -330,8 +379,18 @@
     [-19, 4, -10, "G", "turbine-canopy"],
     [-14, 4, -10, "G", "turbine-canopy"],
     [-20, 4, -9, "F", "turbine-west"],
+    [-13, 4, -9, "C", "relay-bay"],
+    [-9, 4, -9, "C", "relay-bay"],
     [-20, 4, -8, "F", "turbine-west"],
+    [-13, 4, -8, "D", "relay-bay"],
+    [-12, 4, -8, "D", "relay-bay"],
+    [-10, 4, -8, "D", "relay-bay"],
+    [-9, 4, -8, "D", "relay-bay"],
     [-20, 4, -7, "G", "turbine-west"],
+    [-13, 4, -7, "D", "relay-bay"],
+    [-12, 4, -7, "D", "relay-bay"],
+    [-10, 4, -7, "D", "relay-bay"],
+    [-9, 4, -7, "D", "relay-bay"],
     [-26, 4, -6, "G", "west-outlook"],
     [-22, 4, -6, "G", "west-outlook"],
     [-26, 4, -2, "G", "west-outlook"],
@@ -415,6 +474,8 @@
     [-20, 5, -9, "C", "turbine-west"],
     [-20, 5, -8, "C", "turbine-west"],
     [-20, 5, -7, "K", "turbine-west"],
+    [-12, 5, -7, "M", "relay-bay"],
+    [-10, 5, -7, "M", "relay-bay"],
     [-26, 5, -6, "G", "west-outlook"],
     [-22, 5, -6, "G", "west-outlook"],
     [-16, 5, -5, "G", "turbine-vault"],
@@ -637,9 +698,9 @@
     "All existing equipment, access routes and utilities"
   ],
   "notes": [
-    "Eight projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.",
+    "Nine projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.",
     "",
-    "The [placement reservations](reservations.json) include the chair positions, the center aisle and the west openings. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.",
+    "The [placement reservations](reservations.json) include the chair positions, the center aisle, west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.",
     "",
     "Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.",
     "",

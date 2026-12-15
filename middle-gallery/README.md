@@ -1,14 +1,14 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Eight projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
+Nine projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
 
-The [placement reservations](reservations.json) include the chair positions, the center aisle and the west openings. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
+The [placement reservations](reservations.json) include the chair positions, the center aisle, west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
 
 Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.
 
@@ -26,6 +26,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 6. **west-outlook** (86) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
 7. **turbine-west** (28) See the [west windows](../turbine-west/) for the work sequence and existing supports.
 8. **turbine-canopy** (42) See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.
+9. **relay-bay** (52) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
 
 ## Target palette
 
@@ -33,16 +34,17 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 |---|---|---:|---|---:|
 | A | `chisel:cobblestone` | 7 | variation=7 | 85 |
 | B | `chisel:glowstone1` | 15 | variation=15 | 23 |
-| C | `chisel:tyrian` | 11 | variation=11 | 122 |
-| D | `chisel:tyrian` | 13 | variation=13 | 46 |
+| C | `chisel:tyrian` | 11 | variation=11 | 138 |
+| D | `chisel:tyrian` | 13 | variation=13 | 62 |
 | E | `chisel:tyrian` | 15 | variation=15 | 51 |
-| F | `chisel:glass` | 9 | variation=9 | 35 |
+| F | `chisel:glass` | 9 | variation=9 | 51 |
 | G | `chisel:factory` | 15 | variation=15 | 66 |
 | H | `chisel:factory1` | 3 | variation=3 | 12 |
 | I | `chisel:factory1` | 0 | variation=0 | 9 |
 | J | `minecraft:glowstone` | 0 |  | 3 |
 | K | `chisel:factory` | 14 | variation=14 | 46 |
-| L | `minecraft:torch` | 5 | facing=up | 4 |
+| L | `minecraft:torch` | 5 | facing=up | 6 |
+| M | `chisel:marble2` | 7 | variation=7 | 2 |
 
 ## Layers
 

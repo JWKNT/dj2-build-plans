@@ -39,10 +39,16 @@
       "revision": 1,
       "path": "turbine-canopy/plan.json",
       "sha256": "4d825bc6b95688eb7f8e550cd357b6e63f85e8431fb74b6110cb74684995d1ad"
+    },
+    "relay-bay": {
+      "revision": 1,
+      "path": "relay-bay/plan.json",
+      "sha256": "413b715df362d45cae7dcbe6292d0e0f6fa498b0cf4882ebeafca1d6662db7da"
     }
   },
   "attachments": {
     "west-outlook/seating.json": "804fd901841d8b211365081d4dc06db75fff751445b8d99b729460ff434202cb",
-    "middle-gallery/reservations.json": "963f04eecf8f3919530e3a0c6cc244e85aeb9506432988ac1dd5a1fae05a5caa"
+    "relay-bay/keep.json": "54689263fa99ae821835eed70670e47f28fdf5b8863fab2e3d49c3f4bd835def",
+    "middle-gallery/reservations.json": "7c89e8b4ce919d7d05c0eb0dc7792b51c93cb53fcce3a6129b62253cdb273884"
   }
 }

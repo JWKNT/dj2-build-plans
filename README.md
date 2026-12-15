@@ -2,7 +2,7 @@
 
 [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
-[Middle gallery assembly](middle-gallery/) combines eight plans using a single ladder anchor. The combined map has 502 structural positions and separate furniture and clearance records.
+[Middle gallery assembly](middle-gallery/) combines nine plans using a single ladder anchor. The combined map has 554 structural positions and separate furniture and clearance records.
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
@@ -75,6 +75,7 @@
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
 | [Cactus entry](cactus-entry/) | 1 | Built. Silver piers and a steel glass lantern at the upper cactus entrance. | The westernmost lattice light on the upper bridge |
 | [Cobble spring](cobble-spring/) | 2 | Built. Shielded cobblestone generator with an east-facing pickup drawer. | The collection hopper just behind the oak drawer |
+| [Relay bay](relay-bay/) | 1 | Built. Two glazed lamp cabinets flanking the power pole. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

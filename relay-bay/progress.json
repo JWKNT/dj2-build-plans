@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "relay-bay",
+  "completed_phases": [
+    "crown",
+    "sill",
+    "lamp",
+    "glass",
+    "case"
+  ],
+  "checked": []
+}

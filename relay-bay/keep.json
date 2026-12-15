@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "cells": [
+    [
+      -16,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -16,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -15,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -15,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -14,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -14,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -13,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -13,
+      0,
+      -7,
+      "Stair access"
+    ],
+    [
+      -13,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -13,
+      1,
+      -7,
+      "Stair access"
+    ],
+    [
+      -13,
+      2,
+      -7,
+      "Stair access"
+    ],
+    [
+      -12,
+      -1,
+      -9,
+      "Below-floor cable"
+    ],
+    [
+      -12,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -12,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -12,
+      3,
+      -9,
+      "Overhead cable clearance"
+    ],
+    [
+      -12,
+      4,
+      -9,
+      "Overhead cable clearance"
+    ],
+    [
+      -12,
+      5,
+      -9,
+      "Overhead cable clearance"
+    ],
+    [
+      -11,
+      -1,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      -1,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      -1,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -11,
+      0,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      0,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      0,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -11,
+      1,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      1,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      1,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      2,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      2,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      2,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      3,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      3,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      3,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      4,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      4,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      4,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      5,
+      -9,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      5,
+      -8,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -11,
+      5,
+      -7,
+      "Existing relay, pole and wire space"
+    ],
+    [
+      -10,
+      -1,
+      -9,
+      "Below-floor cable"
+    ],
+    [
+      -10,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -10,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -10,
+      3,
+      -9,
+      "Overhead cable clearance"
+    ],
+    [
+      -10,
+      4,
+      -9,
+      "Overhead cable clearance"
+    ],
+    [
+      -10,
+      5,
+      -9,
+      "Overhead cable clearance"
+    ],
+    [
+      -9,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -9,
+      0,
+      -7,
+      "Stair access"
+    ],
+    [
+      -9,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -9,
+      1,
+      -7,
+      "Stair access"
+    ],
+    [
+      -9,
+      2,
+      -7,
+      "Stair access"
+    ],
+    [
+      -8,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -8,
+      1,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -7,
+      0,
+      -10,
+      "Machine aisle"
+    ],
+    [
+      -7,
+      1,
+      -10,
+      "Machine aisle"
+    ]
+  ]
+}
