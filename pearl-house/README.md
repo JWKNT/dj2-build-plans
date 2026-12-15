@@ -1,6 +1,6 @@
 # Pearl House
 
-**In progress** · House builder · Revision 3
+**Built** · House builder · Revision 3
 
 Anchor at the center Big Tile of the ground floor. North is up. Count east from the left and south from the top.
 
@@ -10,7 +10,7 @@ Anchor at the center Big Tile of the ground floor. North is up. Count east from 
 
 The tea room opens onto the lamp walk. A marble band separates the lower windows from a smaller sleeping loft. At sunset the west terrace faces the water. The roof admits daylight through two offset glazed strips.
 
-**547 of 614 blocks recorded.** The entrance lamp and colored window panels are in place. The north lintel carries a glazed roof with inset lamps. Leave the ladder and the temporary roof access clear. The frame builder finished all 49 assigned oak blocks. The balcony rail is complete. Use the current `--handoff` for four west post tips. The lead builder has the remaining roof.
+**All 614 shell blocks recorded.** The oak and marble roof encloses a raised glass lantern with two inset lights. The lowest block light measured across 78 roof samples was 8. All 57 open loft and balcony tiles measured at least 10. The ladder is clear. Furnishings are a separate project.
 
 The new timber frame replaces the former tower. The nine floor-level lamps become the bases of wall posts. Clay colors are muted in game. Gather the ladder as an ordinary ladder item and match its final facing after placement.
 

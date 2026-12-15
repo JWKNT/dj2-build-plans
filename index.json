@@ -34,49 +34,22 @@
     {
       "id": "pearl-house",
       "revision": 3,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House builder",
       "anchor": "the center Big Tile of the ground floor",
       "plan": "pearl-house/plan.json",
       "structure": "pearl-house/structure.nbt",
-      "blocks": 614,
-      "handoff": {
-        "revision": 3,
-        "positions": [
-          [
-            -5,
-            9,
-            -3
-          ],
-          [
-            -5,
-            10,
-            -3
-          ],
-          [
-            -5,
-            9,
-            3
-          ],
-          [
-            -5,
-            10,
-            3
-          ]
-        ],
-        "code": "O",
-        "count": 4
-      }
+      "blocks": 614
     },
     {
       "id": "pearl-piers",
-      "revision": 2,
-      "status": "Walk built, check house footings",
+      "revision": 3,
+      "status": "Walk built, east crossing assigned",
       "owner": "Lead builder",
       "anchor": "the same center floor tile as Pearl House",
       "plan": "pearl-piers/plan.json",
       "structure": "pearl-piers/structure.nbt",
-      "blocks": 48
+      "blocks": 51
     }
   ]
 }

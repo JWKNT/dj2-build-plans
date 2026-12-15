@@ -1,26 +1,26 @@
 # Pearl Piers
 
-**Walk built, check house footings** · Lead builder · Revision 2
+**Walk built, east crossing assigned** · Lead builder · Revision 3
 
 Anchor at the same center floor tile as Pearl House. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-This plan uses the same origin as the house. Only the lead builder works below deck level or on the approach.
-The first two phases record the built walkway. Only the house footings are outstanding. Depths are estimates until confirmed in the lake.
+The lamp walk and brackets are complete. The frame builder has the east crossing. The lead builder will verify footing depths from the water before placing the piers.
 
 ## Construction order
 
 1. **walk** (19) Complete. A three-wide landing leads up to a pair of flush lamps. The last row of oak meets the north edge of the plinth.
 2. **brackets** (4) Complete. Two short stone brackets carry the lamps back to the landing at water level. The flowing channel stays open beneath.
 3. **piers** (25) Provisional. Inspect the nine bearing points. Where the bed is lower than expected, reassess from a safe position before placing.
+4. **crossing** (3) From the northeast corner of the plinth, extend the deck one tile east. Step down onto the next oak tile and turn south on level oak toward shore.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | L | `chisel:glowstone1` | 15 | variation=15 | 2 |
-| O | `chisel:planks-oak` | 0 | variation=0 | 16 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 19 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 30 |
 
 ## Layers

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "pearl-piers",
-  "revision": 2,
-  "status": "Walk built, check house footings",
+  "revision": 3,
+  "status": "Walk built, east crossing assigned",
   "owner": "Lead builder",
   "anchor": "the same center floor tile as Pearl House",
   "axes": [
@@ -17,7 +17,7 @@
       -11
     ],
     [
-      4,
+      6,
       0,
       3
     ]
@@ -25,7 +25,8 @@
   "phases": {
     "walk": "Complete. A three-wide landing leads up to a pair of flush lamps. The last row of oak meets the north edge of the plinth.",
     "brackets": "Complete. Two short stone brackets carry the lamps back to the landing at water level. The flowing channel stays open beneath.",
-    "piers": "Provisional. Inspect the nine bearing points. Where the bed is lower than expected, reassess from a safe position before placing."
+    "piers": "Provisional. Inspect the nine bearing points. Where the bed is lower than expected, reassess from a safe position before placing.",
+    "crossing": "From the northeast corner of the plinth, extend the deck one tile east. Step down onto the next oak tile and turn south on level oak toward shore."
   },
   "palette": {
     "L": {
@@ -42,7 +43,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 16
+      "count": 19
     },
     "T": {
       "id": "chisel:cobblestone",
@@ -79,6 +80,8 @@
     [1, -1, -10, "T", "brackets"],
     [-1, -1, -9, "T", "brackets"],
     [1, -1, -9, "T", "brackets"],
+    [6, -1, -5, "O", "crossing"],
+    [6, -1, -4, "O", "crossing"],
     [-4, -1, -3, "T", "piers"],
     [0, -1, -3, "T", "piers"],
     [-4, -1, 0, "T", "piers"],
@@ -101,7 +104,8 @@
     [1, 0, -7, "O", "walk"],
     [-1, 0, -6, "O", "walk"],
     [0, 0, -6, "O", "walk"],
-    [1, 0, -6, "O", "walk"]
+    [1, 0, -6, "O", "walk"],
+    [5, 0, -5, "O", "crossing"]
   ],
   "changes": [],
   "protect": [
@@ -109,7 +113,6 @@
     "Flowing water under the bridge and the lake outside the approved pier cells."
   ],
   "notes": [
-    "This plan uses the same origin as the house. Only the lead builder works below deck level or on the approach.",
-    "The first two phases record the built walkway. Only the house footings are outstanding. Depths are estimates until confirmed in the lake."
+    "The lamp walk and brackets are complete. The frame builder has the east crossing. The lead builder will verify footing depths from the water before placing the piers."
   ]
 }

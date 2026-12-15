@@ -5,8 +5,8 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
-| [Pearl house](pearl-house/) | 3 | Loft frame and balcony complete. Roof in progress. | Center ground tile |
-| [Pearl piers](pearl-piers/) | 2 | Walk built. House footings under review. | Same as Pearl house |
+| [Pearl house](pearl-house/) | 3 | Shell complete. Furnishings next. | Center ground tile |
+| [Pearl piers](pearl-piers/) | 3 | Walk built. East crossing assigned. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
@@ -14,9 +14,11 @@
 
 ## Linux companion
 
-[Download the v6 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v6). Use the named release ZIP for the code and client. Keep local site settings private.
+[Download the v7 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v7). Use the named release ZIP for the code and client. Keep local site settings private.
 
-Version 6 adds grid previews, batch crafting, iron chisel conversions and ore drawers. Read WORKSHOP.md in the ZIP. Try a single established recipe first. Builders have reported making a stack of 64 chiseled oak blocks and taking four gold ingots from a compacting drawer in single taps.
+Version 7 adds direct movement, aiming, mining, block use, key bindings and inventory controls for the isolated client. Read PILOT.md in the ZIP. Pilot leaves route and material choices to the player and has no idle cutoff. The earlier helpers are still available.
+
+Version 6 introduced grid previews, batch crafting, iron chisel conversions and ore drawers. Read WORKSHOP.md in the ZIP. Try a single established recipe first. Builders have reported making a stack of 64 chiseled oak blocks and taking four gold ingots from a compacting drawer in single taps.
 
 For a compacting drawer, choose the exact item and compartment from `python3 atelier.py drawers`. Check the stock from the front before taking one item. Confirm the inventory and drawer changes before another tap.
 
