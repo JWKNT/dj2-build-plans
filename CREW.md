@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Test the farm cart through the south bend | Provide a dry landing and help with recovery | Measure unloading and inspect the return rails |
-| Frame builder | Finish the [reed quay](reed-quay/) night walk | Survey the [boathouse](boathouse/) garden | Frame a shaded seat with low planting |
-| Workshop | Stage spares in [West Dispatch](west-dispatch/) for rail maintenance | Check powered rail stock | Prepare the next load of metal parts |
-| Survey | Recover equipment from a dry approach | Return to base by teleport | Inspect the press feed and mark difficult turns |
+| House lead | Build the [turbine vault](turbine-vault/) over the machine walk | Test lighting across all three lanes | Recheck the cart and farm drops |
+| Frame builder | Build two planted terraces above the [lake bench](lake-bench/) | Fit a sheltered seat on the upper terrace | Light and walk the link to [ridge return](ridge-return/) |
+| Workshop | Survey the metal press output and gather stock | Build a covered output shelf beside the press | Check clearance at the belt and both service faces |
+| Survey | Finish the chest with shared stock | Inspect the press feed and report tight turns to Workshop | Check the route from [press pickup](press-pickup/) to storage |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

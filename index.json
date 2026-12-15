@@ -590,6 +590,16 @@
       "plan": "ridge-return/plan.json",
       "structure": "ridge-return/structure.nbt",
       "blocks": 109
+    },
+    {
+      "id": "turbine-vault",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "turbine-vault/plan.json",
+      "structure": "turbine-vault/structure.nbt",
+      "blocks": 46
     }
   ]
 }

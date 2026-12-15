@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "project": "turbine-vault",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -18,
+      5,
+      -5
+    ],
+    [
+      -2,
+      6,
+      -3
+    ]
+  ],
+  "phases": {
+    "rails": "Lay two blue Tyrian beams along the ceiling above the machine walk. At each gate pier exchange the blue for bronze on both runs.",
+    "ties": "Tie the two bronze panels together with a silver panel. Leave the existing line of ceiling lamps open alongside these ties.",
+    "brackets": "Drop the eight silver brackets beneath the bronze joints. Leave the floor and all three lanes open."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 26
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 8
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-16, 5, -5, "V", "brackets"],
+    [-12, 5, -5, "V", "brackets"],
+    [-8, 5, -5, "V", "brackets"],
+    [-4, 5, -5, "V", "brackets"],
+    [-16, 5, -3, "V", "brackets"],
+    [-12, 5, -3, "V", "brackets"],
+    [-8, 5, -3, "V", "brackets"],
+    [-4, 5, -3, "V", "brackets"],
+    [-18, 6, -5, "B", "rails"],
+    [-17, 6, -5, "B", "rails"],
+    [-16, 6, -5, "F", "rails"],
+    [-15, 6, -5, "B", "rails"],
+    [-14, 6, -5, "B", "rails"],
+    [-13, 6, -5, "B", "rails"],
+    [-12, 6, -5, "F", "rails"],
+    [-11, 6, -5, "B", "rails"],
+    [-10, 6, -5, "B", "rails"],
+    [-9, 6, -5, "B", "rails"],
+    [-8, 6, -5, "F", "rails"],
+    [-7, 6, -5, "B", "rails"],
+    [-6, 6, -5, "B", "rails"],
+    [-5, 6, -5, "B", "rails"],
+    [-4, 6, -5, "F", "rails"],
+    [-3, 6, -5, "B", "rails"],
+    [-2, 6, -5, "B", "rails"],
+    [-16, 6, -4, "V", "ties"],
+    [-12, 6, -4, "V", "ties"],
+    [-8, 6, -4, "V", "ties"],
+    [-4, 6, -4, "V", "ties"],
+    [-18, 6, -3, "B", "rails"],
+    [-17, 6, -3, "B", "rails"],
+    [-16, 6, -3, "F", "rails"],
+    [-15, 6, -3, "B", "rails"],
+    [-14, 6, -3, "B", "rails"],
+    [-13, 6, -3, "B", "rails"],
+    [-12, 6, -3, "F", "rails"],
+    [-11, 6, -3, "B", "rails"],
+    [-10, 6, -3, "B", "rails"],
+    [-9, 6, -3, "B", "rails"],
+    [-8, 6, -3, "F", "rails"],
+    [-7, 6, -3, "B", "rails"],
+    [-6, 6, -3, "B", "rails"],
+    [-5, 6, -3, "B", "rails"],
+    [-4, 6, -3, "F", "rails"],
+    [-3, 6, -3, "B", "rails"],
+    [-2, 6, -3, "B", "rails"]
+  ],
+  "changes": [],
+  "protect": [
+    "Ceiling lights",
+    "Cable and connector clearance over the machines",
+    "All through lanes on the machine floor"
+  ],
+  "notes": [
+    "Use the [machine gates](../machine-gates/) anchor. Stand on the machine side of each opening facing the crops. Align each silver tie with a cream pier."
+  ]
+}
