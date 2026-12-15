@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "project": "sunset-terrace",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      0,
+      -6
+    ],
+    [
+      -2,
+      1,
+      4
+    ]
+  ],
+  "phases": {
+    "approach": "Wrap two rows of oak around the northwest corner. Retain the three stone tiles already on the route.",
+    "deck": "Clip the four corners of the seven by nine deck. Fit four flush lights as the rows advance.",
+    "seating": "Face the seats west. The raised backs of both stair benches sit on their east side.",
+    "rails": "Use oak fence along the north and south edges. Keep the entrance and the sunset view clear."
+  },
+  "palette": {
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "N": {
+      "id": "minecraft:oak_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 6
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 66
+    },
+    "R": {
+      "id": "minecraft:fence",
+      "meta": 0,
+      "properties": {
+        "east": "false",
+        "west": "false",
+        "north": "false",
+        "south": "false"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-8, 0, -6, "O", "approach"],
+    [-7, 0, -6, "O", "approach"],
+    [-6, 0, -6, "O", "approach"],
+    [-5, 0, -6, "O", "approach"],
+    [-4, 0, -6, "O", "approach"],
+    [-3, 0, -6, "O", "approach"],
+    [-2, 0, -6, "O", "approach"],
+    [-8, 0, -5, "O", "approach"],
+    [-7, 0, -5, "O", "approach"],
+    [-6, 0, -5, "O", "approach"],
+    [-5, 0, -5, "O", "approach"],
+    [-12, 0, -4, "O", "deck"],
+    [-11, 0, -4, "O", "deck"],
+    [-10, 0, -4, "O", "deck"],
+    [-9, 0, -4, "O", "deck"],
+    [-8, 0, -4, "O", "deck"],
+    [-13, 0, -3, "O", "deck"],
+    [-12, 0, -3, "O", "deck"],
+    [-11, 0, -3, "O", "deck"],
+    [-10, 0, -3, "O", "deck"],
+    [-9, 0, -3, "O", "deck"],
+    [-8, 0, -3, "O", "deck"],
+    [-7, 0, -3, "O", "deck"],
+    [-13, 0, -2, "O", "deck"],
+    [-12, 0, -2, "O", "deck"],
+    [-11, 0, -2, "L", "deck"],
+    [-10, 0, -2, "O", "deck"],
+    [-9, 0, -2, "L", "deck"],
+    [-8, 0, -2, "O", "deck"],
+    [-7, 0, -2, "O", "deck"],
+    [-13, 0, -1, "O", "deck"],
+    [-12, 0, -1, "O", "deck"],
+    [-11, 0, -1, "O", "deck"],
+    [-10, 0, -1, "O", "deck"],
+    [-9, 0, -1, "O", "deck"],
+    [-8, 0, -1, "O", "deck"],
+    [-7, 0, -1, "O", "deck"],
+    [-13, 0, 0, "O", "deck"],
+    [-12, 0, 0, "O", "deck"],
+    [-11, 0, 0, "O", "deck"],
+    [-10, 0, 0, "O", "deck"],
+    [-9, 0, 0, "O", "deck"],
+    [-8, 0, 0, "O", "deck"],
+    [-7, 0, 0, "O", "deck"],
+    [-13, 0, 1, "O", "deck"],
+    [-12, 0, 1, "O", "deck"],
+    [-11, 0, 1, "O", "deck"],
+    [-10, 0, 1, "O", "deck"],
+    [-9, 0, 1, "O", "deck"],
+    [-8, 0, 1, "O", "deck"],
+    [-7, 0, 1, "O", "deck"],
+    [-13, 0, 2, "O", "deck"],
+    [-12, 0, 2, "O", "deck"],
+    [-11, 0, 2, "L", "deck"],
+    [-10, 0, 2, "O", "deck"],
+    [-9, 0, 2, "L", "deck"],
+    [-8, 0, 2, "O", "deck"],
+    [-7, 0, 2, "O", "deck"],
+    [-13, 0, 3, "O", "deck"],
+    [-12, 0, 3, "O", "deck"],
+    [-11, 0, 3, "O", "deck"],
+    [-10, 0, 3, "O", "deck"],
+    [-9, 0, 3, "O", "deck"],
+    [-8, 0, 3, "O", "deck"],
+    [-7, 0, 3, "O", "deck"],
+    [-12, 0, 4, "O", "deck"],
+    [-11, 0, 4, "O", "deck"],
+    [-10, 0, 4, "O", "deck"],
+    [-9, 0, 4, "O", "deck"],
+    [-8, 0, 4, "O", "deck"],
+    [-12, 1, -4, "R", "rails"],
+    [-11, 1, -4, "R", "rails"],
+    [-10, 1, -4, "R", "rails"],
+    [-8, 1, -3, "N", "seating"],
+    [-8, 1, -2, "N", "seating"],
+    [-8, 1, -1, "N", "seating"],
+    [-8, 1, 1, "N", "seating"],
+    [-8, 1, 2, "N", "seating"],
+    [-8, 1, 3, "N", "seating"],
+    [-12, 1, 4, "R", "rails"],
+    [-11, 1, 4, "R", "rails"],
+    [-10, 1, 4, "R", "rails"],
+    [-9, 1, 4, "R", "rails"],
+    [-8, 1, 4, "R", "rails"]
+  ],
+  "changes": [],
+  "protect": [
+    "Plinth and posts",
+    "Lamp walk",
+    "Lake bed and water channels"
+  ],
+  "notes": [
+    "The water below is deep. Survey the bed before extending the four piers. They are outside this deck plan. Fence connections form on placement."
+  ]
+}

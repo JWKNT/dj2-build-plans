@@ -100,6 +100,16 @@
       "plan": "furnace-stair/plan.json",
       "structure": "furnace-stair/structure.nbt",
       "blocks": 21
+    },
+    {
+      "id": "sunset-terrace",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "sunset-terrace/plan.json",
+      "structure": "sunset-terrace/structure.nbt",
+      "blocks": 84
     }
   ]
 }
