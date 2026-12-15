@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "project": "dawn-corner",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      10,
+      2,
+      0
+    ],
+    [
+      13,
+      4,
+      2
+    ]
+  ],
+  "phases": {
+    "sill": "Keep the existing graphite rail and both Factory bases.",
+    "glass": "Glaze the southeast corner first. Turn the steel frame around the corner and work out to each end.",
+    "jambs": "Exchange the torches for graphite posts with blue caps. Leave the two side openings and their far lights in place."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 6
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [13, 2, 0, "A", "sill"],
+    [13, 2, 1, "E", "sill"],
+    [10, 2, 2, "A", "sill"],
+    [11, 2, 2, "E", "sill"],
+    [12, 2, 2, "E", "sill"],
+    [13, 2, 2, "E", "sill"],
+    [13, 3, 0, "E", "jambs"],
+    [13, 3, 1, "V", "glass"],
+    [10, 3, 2, "E", "jambs"],
+    [11, 3, 2, "V", "glass"],
+    [12, 3, 2, "V", "glass"],
+    [13, 3, 2, "V", "glass"],
+    [13, 4, 0, "B", "jambs"],
+    [13, 4, 1, "V", "glass"],
+    [10, 4, 2, "B", "jambs"],
+    [11, 4, 2, "V", "glass"],
+    [12, 4, 2, "V", "glass"],
+    [13, 4, 2, "V", "glass"]
+  ],
+  "changes": [
+    [
+      10,
+      3,
+      2,
+      "R",
+      "Recover the standing torch before completing the jamb."
+    ],
+    [
+      13,
+      3,
+      0,
+      "R",
+      "Recover the standing torch before completing the jamb."
+    ]
+  ],
+  "protect": [
+    "XP controls and access",
+    "Recessed ceiling lamp",
+    "Remaining rail lights"
+  ],
+  "notes": [
+    "Follow the [east passage](../east-passage/) onto the XP deck. The south and east views meet at a glazed corner. Keep daylight and the recessed ceiling light clear.",
+    "The final walk-level light check covered 30 positions. The minimum was 8."
+  ]
+}

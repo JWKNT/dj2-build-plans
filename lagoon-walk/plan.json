@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "lagoon-walk",
-  "revision": 1,
-  "status": "Built",
+  "revision": 2,
+  "status": "In progress",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
   "axes": [
@@ -18,15 +18,18 @@
     ],
     [
       -3,
-      -1,
+      0,
       20
     ]
   ],
   "phases": {
-    "walk": "Curve the cobblestone past the beach stair. Widen the first bend to three blocks. Set two lamps flush with the path.",
+    "walk": "Follow the chalk and granite path to the beach stair. Retain both lamps and the two planting pockets.",
     "bridge": "Fit three lower oak slabs over the inlet. Leave the channel underneath open.",
     "lookout": "Lay the square landing with an andesite lake edge, a centered lamp and a narrow threshold.",
-    "bench": "Face the two stone stairs east. Sit on the lower side to look west across the water."
+    "bench": "Face the two stone stairs east. Sit on the lower side to look west across the water.",
+    "jetty": "Extend two rows west from the beach. Use two columns of chalk, a brick band and two columns of black granite. Align the outer edge with the mooring light.",
+    "mooring": "Build up from gabbro to an oak fence post. Light the cap. Retain the glowstone across the jetty.",
+    "seat": "Turn both stair backs south, keeping a continuous seat along the edge of the walk."
   },
   "palette": {
     "A": {
@@ -35,7 +38,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 8
+      "count": 6
     },
     "B": {
       "id": "minecraft:stone_stairs",
@@ -47,6 +50,38 @@
       },
       "count": 2
     },
+    "F": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
+    },
+    "H": {
+      "id": "undergroundbiomes:igneous_stone",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 6
+    },
+    "J": {
+      "id": "undergroundbiomes:igneous_brick",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 2
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 9
+    },
     "L": {
       "id": "chisel:glowstone1",
       "meta": 15,
@@ -54,6 +89,35 @@
         "variation": "15"
       },
       "count": 3
+    },
+    "N": {
+      "id": "minecraft:stone_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 2
+    },
+    "O": {
+      "id": "minecraft:fence",
+      "meta": 0,
+      "properties": {
+        "east": "false",
+        "west": "false",
+        "south": "false",
+        "north": "false"
+      },
+      "count": 1
+    },
+    "P": {
+      "id": "minecraft:grass",
+      "meta": 0,
+      "properties": {
+        "snowy": "false"
+      },
+      "count": 2
     },
     "R": {
       "id": "minecraft:wooden_slab",
@@ -70,24 +134,45 @@
       "properties": {
         "variation": "7"
       },
-      "count": 17
+      "count": 7
+    },
+    "W": {
+      "id": "undergroundbiomes:igneous_cobble_wall",
+      "meta": 4,
+      "properties": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "type": "gabbro",
+        "up": "false",
+        "west": "false"
+      },
+      "count": 1
     }
   },
   "blocks": [
-    [-6, -2, 13, "A", "walk"],
-    [-5, -2, 13, "A", "walk"],
-    [-4, -2, 13, "T", "walk"],
-    [-3, -2, 13, "T", "walk"],
-    [-9, -2, 14, "T", "walk"],
-    [-8, -2, 14, "T", "walk"],
-    [-7, -2, 14, "T", "walk"],
-    [-6, -2, 14, "T", "walk"],
+    [-11, -2, 13, "H", "jetty"],
+    [-10, -2, 13, "H", "jetty"],
+    [-9, -2, 13, "J", "jetty"],
+    [-8, -2, 13, "K", "jetty"],
+    [-7, -2, 13, "K", "jetty"],
+    [-6, -2, 13, "H", "walk"],
+    [-5, -2, 13, "H", "walk"],
+    [-4, -2, 13, "K", "walk"],
+    [-3, -2, 13, "K", "walk"],
+    [-11, -2, 14, "H", "jetty"],
+    [-10, -2, 14, "H", "jetty"],
+    [-9, -2, 14, "J", "jetty"],
+    [-8, -2, 14, "K", "jetty"],
+    [-7, -2, 14, "K", "jetty"],
+    [-6, -2, 14, "K", "walk"],
     [-5, -2, 14, "L", "walk"],
-    [-4, -2, 14, "T", "walk"],
-    [-3, -2, 14, "T", "walk"],
+    [-4, -2, 14, "K", "walk"],
+    [-3, -2, 14, "K", "walk"],
+    [-11, -2, 15, "W", "mooring"],
     [-9, -2, 15, "L", "walk"],
-    [-8, -2, 15, "T", "walk"],
-    [-7, -2, 15, "T", "walk"],
+    [-8, -2, 15, "P", "walk"],
+    [-7, -2, 15, "P", "walk"],
     [-6, -2, 15, "T", "walk"],
     [-5, -2, 15, "T", "walk"],
     [-10, -2, 16, "A", "walk"],
@@ -102,19 +187,59 @@
     [-14, -2, 20, "A", "lookout"],
     [-13, -2, 20, "T", "lookout"],
     [-12, -2, 20, "T", "lookout"],
+    [-11, -1, 15, "O", "mooring"],
+    [-6, -1, 15, "N", "seat"],
+    [-5, -1, 15, "N", "seat"],
     [-12, -1, 16, "R", "bridge"],
     [-11, -1, 16, "R", "bridge"],
     [-11, -1, 17, "R", "bridge"],
     [-12, -1, 19, "B", "bench"],
-    [-12, -1, 20, "B", "bench"]
+    [-12, -1, 20, "B", "bench"],
+    [-11, 0, 15, "F", "mooring"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -9,
+      -2,
+      14,
+      "T",
+      "Reuse the former paving and tie the jetty into the walk."
+    ],
+    [
+      -8,
+      -2,
+      14,
+      "T",
+      "Reuse the former paving and tie the jetty into the walk."
+    ],
+    [
+      -7,
+      -2,
+      14,
+      "T",
+      "Reuse the former paving and tie the jetty into the walk."
+    ],
+    [
+      -5,
+      -1,
+      15,
+      "B",
+      "Reorient the two east-facing steps so that the high edges run together along the south side."
+    ],
+    [
+      -6,
+      -1,
+      15,
+      "B",
+      "Reorient the two east-facing steps so that the high edges run together along the south side."
+    ]
+  ],
   "protect": [
     "Open inlet",
     "Flower terraces",
     "Beach stair"
   ],
   "notes": [
-    "Start at the beach below the hill stair. The slabs are one half step above the paving."
+    "The jetty branches west from the beach. Approach from open water west of the lamp. The oak boat docked between the lights and its passenger stepped onto the granite dry. Stay clear of the low slab bridge to the south."
   ]
 }

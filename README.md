@@ -29,7 +29,6 @@
 | [Wheat span](wheat-span/) | 1 | Built. Steel and glass arches above the wheat. | The crafting table at the field edge |
 | [Field arcades](field-arcades/) | 4 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
 | [Bank garden](bank-garden/) | 1 | Built. Three ascending beds of lilacs, peonies and sunflowers. | The center floor tile of pearl house |
-| [Lagoon walk](lagoon-walk/) | 1 | Built. A low bridge to a lakeside bench. | The center floor tile of pearl house |
 | [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Sandbar](sandbar/) | 2 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |
 | [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
@@ -91,6 +90,8 @@
 | [Press spares](press-spares/) | 2 | Built. Open clearance beneath the output row. | The iron output chest of the metal press |
 | [Ridge bank](ridge-bank/) | 3 | Built. Stepped granite and planted gabbro returns along the climb. | The center floor tile of pearl house |
 | [Passage windows](passage-windows/) | 1 | Built. Two steel-framed windows beside the east passage. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [Dawn corner](dawn-corner/) | 1 | Built. Wraparound steel glazing at the sunrise corner of the XP deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [Lagoon walk](lagoon-walk/) | 2 | In progress. A two-wide jetty, a low bridge and twin seats by the water. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

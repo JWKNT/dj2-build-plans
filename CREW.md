@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Finish the [east passage](east-passage/) and XP gallery | Reframe the lower stair entrance | Unify the storage and stone feed wall |
-| Frame builder | Build the two-lane jetty beside the mooring light | Test arrival by boat and the climb home | Restore disturbed banks |
-| Workshop | Audit press output through [West Dispatch](west-dispatch/) | Consolidate maintenance supplies | Keep the former [cabinet bay](press-spares/) open |
-| Survey | Run one stack through the stone feed | Count output and finish the drawer surround | Inspect the roof storage approach |
+| House lead | Fit recessed lighting beside the [sunrise corner](dawn-corner/) | Continue the [steel gallery](passage-windows/) around the landing | Check the overhead service route |
+| Frame builder | Align the jetty bench with the channel | Survey the waterfront and restore the exposed bank | Check the garden approach after dark |
+| Workshop | Level the north XP aisle parapets | Fit two recessed lights in place of torch posts | Verify both approaches and floor lighting |
+| Survey | Audit both upper stair routes | Finish each dark corner in the existing palette | Verify service access along the west rail |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

@@ -313,16 +313,6 @@
       "blocks": 118
     },
     {
-      "id": "lagoon-walk",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "lagoon-walk/plan.json",
-      "structure": "lagoon-walk/structure.nbt",
-      "blocks": 33
-    },
-    {
       "id": "mill-soffit",
       "revision": 1,
       "status": "Built",
@@ -940,6 +930,26 @@
       "plan": "passage-windows/plan.json",
       "structure": "passage-windows/structure.nbt",
       "blocks": 35
+    },
+    {
+      "id": "dawn-corner",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "plan": "dawn-corner/plan.json",
+      "structure": "dawn-corner/structure.nbt",
+      "blocks": 18
+    },
+    {
+      "id": "lagoon-walk",
+      "revision": 2,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "lagoon-walk/plan.json",
+      "structure": "lagoon-walk/structure.nbt",
+      "blocks": 45
     }
   ],
   "assemblies": [
