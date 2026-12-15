@@ -9,7 +9,16 @@
       "anchor": "the middle recessed light in the compass rose",
       "plan": "fishing-court/plan.json",
       "structure": "fishing-court/structure.nbt",
-      "blocks": 662
+      "blocks": 662,
+      "handoff": {
+        "phase": "deck",
+        "revision": 1,
+        "exclude": [],
+        "min_dx": 1,
+        "max_dx": 7,
+        "count": 46,
+        "role": "East deck builder"
+      }
     },
     {
       "id": "nursery",

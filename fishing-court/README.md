@@ -9,16 +9,18 @@ Anchor at the middle recessed light in the compass rose. North is up. Count east
 The three old guard blocks are outside the structure bounds. Keep them through construction. The new approach meets the old pavilion at the north end.
 Leave two blocks of headroom above the deck. The two water layers represent final still sources. Fill them in stages by hand. Use the coordinates for planning and do not paste into the live base.
 
-## Foundation handoff closed
+## East deck handoff
 
-The assigned builder reported 94 Big Tiles placed at relative Y +1 and returned the court to the lead. Keep (0, +1, −5) clear for the return stair until the lead verifies the landing. There are no open assignments.
+The foundation is complete. The lead verified 94 tiles and closed the landing with the last tile. The existing pavilion guard stays in place.
+
+The east builder holds deck offsets X +1 through +7 including one pier column. Use `--handoff` to select the 46 positions. Supply 20 B, 22 O and 4 P. The lead holds X 0 and all negative X positions, including the lamp. Coordinate before sharing the pier. Leave the parapet and water phases untouched.
 
 ## Construction order
 
 1. **bracket** (18) Built. The support steps up from the existing lower terrace.
 2. **mosaic** (201) Built. All 201 tiles were matched against the plan before covering them.
 3. **sill** (9) Built. Retain the three-wide return stair while access is needed.
-4. **foundation** (95) Fit the lower retaining ring and pier. Leave a stair route through the sill.
+4. **foundation** (95) Built. The final stair tile is in place.
 5. **deck** (98) Fit the top ring and pier, working from outside toward the stair. Add the flush lamp.
 6. **parapet** (41) Enclose the exposed rim, verify light and headroom and check the full walking loop.
 7. **water-base** (100) After testing the seal, make 100 still sources on the mosaic. Verify each cell.

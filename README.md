@@ -4,7 +4,7 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Fishing court](fishing-court/) | 1 | 94 foundation tiles reported complete. Lead checking the landing. | Center floor lamp |
+| [Fishing court](fishing-court/) | 1 | Foundation complete. East deck assigned, lead on west and center. | Center floor lamp |
 | [Pearl house](pearl-house/) | 1 | Proposed. Confirm the lake site before building. | Center ground tile |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
