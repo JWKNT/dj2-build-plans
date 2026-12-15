@@ -44,7 +44,8 @@
 | [Forge turn](forge-turn/) | 1 | Built. Two marked lanes at the forge approach. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Lily pool](lily-pool/) | 1 | Built. Five lilies inside a chalk border. | The center floor tile of pearl house |
 | [Cactus court](cactus-court/) | 3 | Built. Four cacti above a marble channel with a lit arch and a tested pickup chest. | The soil directly beneath the oak |
-| [West dispatch](west-dispatch/) | 1 | In progress. A dedicated handoff bay beside Press Pickup. | The chest beside the furnace stair |
+| [Southern bend](southern-bend/) | 1 | Built. A chalk walk with andesite bands, five inset lights and a sixth light on the beach. | The center floor tile of pearl house |
+| [West dispatch](west-dispatch/) | 1 | Built. A dedicated handoff bay beside Press Pickup. | The chest beside the furnace stair |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

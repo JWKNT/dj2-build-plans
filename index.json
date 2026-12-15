@@ -492,9 +492,19 @@
       "blocks": 178
     },
     {
+      "id": "southern-bend",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "southern-bend/plan.json",
+      "structure": "southern-bend/structure.nbt",
+      "blocks": 44
+    },
+    {
       "id": "west-dispatch",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the chest beside the furnace stair",
       "plan": "west-dispatch/plan.json",

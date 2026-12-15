@@ -1,6 +1,6 @@
 # West Dispatch
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 1
 
 Anchor at the chest beside the furnace stair. North is up. Count east from the left and south from the top.
 

@@ -2,6 +2,12 @@
   "schema": 1,
   "revision": 1,
   "project": "west-dispatch",
-  "completed_phases": [],
+  "completed_phases": [
+    "back",
+    "jamb",
+    "grille",
+    "cabinet",
+    "label"
+  ],
   "checked": []
 }

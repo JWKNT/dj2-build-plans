@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "project": "southern-bend",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -3,
+      37
+    ],
+    [
+      5,
+      -1,
+      47
+    ]
+  ],
+  "phases": {
+    "walk": "Follow the chalk edge out of the landing. Carry the paired andesite inlays around the outside bend.",
+    "lamps": "Fit the lights directly below the five path covers and the lower beach cover and check their supports.",
+    "glass": "Set clear glass flush with the path or sand. Walk the inside and outside turns."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 6
+    },
+    "E": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 6
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 26
+    },
+    "N": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [0, -3, 41, "E", "lamps"],
+    [-3, -2, 37, "S", "lamps"],
+    [1, -2, 37, "N", "lamps"],
+    [5, -2, 38, "S", "lamps"],
+    [0, -2, 41, "G", "glass"],
+    [4, -2, 42, "N", "lamps"],
+    [4, -2, 46, "S", "lamps"],
+    [-4, -1, 37, "K", "walk"],
+    [-3, -1, 37, "G", "glass"],
+    [-2, -1, 37, "K", "walk"],
+    [-1, -1, 37, "K", "walk"],
+    [0, -1, 37, "K", "walk"],
+    [1, -1, 37, "G", "glass"],
+    [2, -1, 37, "K", "walk"],
+    [3, -1, 37, "K", "walk"],
+    [-4, -1, 38, "K", "walk"],
+    [-3, -1, 38, "A", "walk"],
+    [-2, -1, 38, "K", "walk"],
+    [-1, -1, 38, "K", "walk"],
+    [0, -1, 38, "K", "walk"],
+    [1, -1, 38, "A", "walk"],
+    [2, -1, 38, "K", "walk"],
+    [3, -1, 38, "K", "walk"],
+    [4, -1, 38, "A", "walk"],
+    [5, -1, 38, "G", "glass"],
+    [3, -1, 39, "K", "walk"],
+    [4, -1, 39, "K", "walk"],
+    [5, -1, 39, "A", "walk"],
+    [4, -1, 40, "K", "walk"],
+    [5, -1, 40, "K", "walk"],
+    [4, -1, 41, "K", "walk"],
+    [5, -1, 41, "K", "walk"],
+    [4, -1, 42, "G", "glass"],
+    [5, -1, 42, "A", "walk"],
+    [4, -1, 43, "K", "walk"],
+    [5, -1, 43, "K", "walk"],
+    [4, -1, 44, "K", "walk"],
+    [5, -1, 44, "K", "walk"],
+    [4, -1, 45, "K", "walk"],
+    [5, -1, 45, "K", "walk"],
+    [4, -1, 46, "G", "glass"],
+    [5, -1, 46, "A", "walk"],
+    [4, -1, 47, "K", "walk"],
+    [5, -1, 47, "K", "walk"]
+  ],
+  "changes": [],
+  "protect": [
+    "Lily pool",
+    "Rice and sandbar",
+    "Boat route"
+  ],
+  "notes": [
+    "Block light measured 8 to 12 on the finished walk.",
+    "Keep the approach two blocks wide. The inside radius gains a third paving stone at the turn."
+  ]
+}

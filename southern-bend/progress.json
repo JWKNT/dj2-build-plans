@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "southern-bend",
+  "completed_phases": [
+    "walk",
+    "lamps",
+    "glass"
+  ],
+  "checked": []
+}
