@@ -472,16 +472,6 @@
       "blocks": 10
     },
     {
-      "id": "cactus-court",
-      "revision": 2,
-      "status": "In progress",
-      "owner": "House lead and workshop",
-      "anchor": "the soil directly beneath the oak",
-      "plan": "cactus-court/plan.json",
-      "structure": "cactus-court/structure.nbt",
-      "blocks": 180
-    },
-    {
       "id": "lily-pool",
       "revision": 1,
       "status": "Built",
@@ -490,6 +480,16 @@
       "plan": "lily-pool/plan.json",
       "structure": "lily-pool/structure.nbt",
       "blocks": 27
+    },
+    {
+      "id": "cactus-court",
+      "revision": 3,
+      "status": "In progress",
+      "owner": "House lead and workshop",
+      "anchor": "the soil directly beneath the oak",
+      "plan": "cactus-court/plan.json",
+      "structure": "cactus-court/structure.nbt",
+      "blocks": 178
     }
   ]
 }

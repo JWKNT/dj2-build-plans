@@ -1,11 +1,12 @@
 # Cactus Court
 
-**In progress** · House lead and workshop · Revision 2
+**In progress** · House lead and workshop · Revision 3
 
 Anchor at the soil directly beneath the oak. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+Revision 3 uses one central lamp. All four corner drops reached the north chest in a single collection test.
 The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.
 The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting.
 
@@ -19,7 +20,7 @@ The drawing shows the filled channel. Use the two marked sources only. Remove st
 6. **sill** (1) Close the left opening beside the chest after leaving the tray.
 7. **pickup** (2) Face the chest north toward the nursery. Sneak against its south face to connect the hopper. Check the output direction.
 8. **glass** (24) Complete the upper ring in clear glass. Open the chest to verify lid clearance.
-9. **arch** (19) Rise from the middle of each side. Carry a marble arch between the two lights and run the blue ridge north to south.
+9. **arch** (17) Rise from the middle of each side. Turn the stepped marble shoulders inward. Set one light in the crown with blue Tyrian caps to the north and south.
 10. **breakers** (2) Hang two oak fence posts from the ends of the ridge, level with the second growth.
 11. **sand** (4) Seat one sand block on each pad.
 12. **stream** (25) Place sources only at (9,2,10) and (13,2,10). Numbers 1 through 6 are expected flow levels. Test pickup on each side.
@@ -36,7 +37,7 @@ The drawing shows the filled channel. Use the two marked sources only. Remove st
 | 4 | `minecraft:water` | 4 | level=4 | 5 |
 | 5 | `minecraft:water` | 5 | level=5 | 3 |
 | 6 | `minecraft:water` | 6 | level=6 | 1 |
-| B | `chisel:tyrian` | 11 | variation=11 | 7 |
+| B | `chisel:tyrian` | 11 | variation=11 | 6 |
 | C | `minecraft:chest` | 2 | facing=north | 1 |
 | D | `chisel:cobblestone2` | 0 | variation=0 | 8 |
 | F | `chisel:glass` | 9 | variation=9 | 22 |
@@ -44,7 +45,7 @@ The drawing shows the filled channel. Use the two marked sources only. Remove st
 | H | `minecraft:hopper` | 2 | enabled=true, facing=north | 1 |
 | J | `chisel:factory` | 13 | variation=13 | 4 |
 | K | `minecraft:cactus` | 0 | age=0 | 4 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 1 |
 | M | `chisel:marble2` | 7 | variation=7 | 30 |
 | O | `chisel:planks-oak` | 0 | variation=0 | 25 |
 | R | `minecraft:fence` | 0 | east=false, west=false, north=false, south=false | 2 |

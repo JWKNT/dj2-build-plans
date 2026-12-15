@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "cactus-court",
   "completed_phases": [
     "border",
@@ -10,7 +10,9 @@
     "pads",
     "sill",
     "pickup",
-    "glass"
+    "glass",
+    "sand",
+    "stream"
   ],
   "checked": []
 }

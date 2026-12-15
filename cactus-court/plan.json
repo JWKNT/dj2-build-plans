@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cactus-court",
-  "revision": 2,
+  "revision": 3,
   "status": "In progress",
   "owner": "House lead and workshop",
   "anchor": "the soil directly beneath the oak",
@@ -31,7 +31,7 @@
     "sill": "Close the left opening beside the chest after leaving the tray.",
     "pickup": "Face the chest north toward the nursery. Sneak against its south face to connect the hopper. Check the output direction.",
     "glass": "Complete the upper ring in clear glass. Open the chest to verify lid clearance.",
-    "arch": "Rise from the middle of each side. Carry a marble arch between the two lights and run the blue ridge north to south.",
+    "arch": "Rise from the middle of each side. Turn the stepped marble shoulders inward. Set one light in the crown with blue Tyrian caps to the north and south.",
     "breakers": "Hang two oak fence posts from the ends of the ridge, level with the second growth.",
     "sand": "Seat one sand block on each pad.",
     "stream": "Place sources only at (9,2,10) and (13,2,10). Numbers 1 through 6 are expected flow levels. Test pickup on each side.",
@@ -100,7 +100,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 7
+      "count": 6
     },
     "C": {
       "id": "minecraft:chest",
@@ -163,7 +163,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 1
     },
     "M": {
       "id": "chisel:marble2",
@@ -376,19 +376,17 @@
     [10, 5, 9, "K", "plants"],
     [12, 5, 9, "K", "plants"],
     [11, 6, 7, "R", "breakers"],
-    [8, 6, 8, "L", "arch"],
+    [8, 6, 8, "D", "arch"],
     [9, 6, 8, "M", "arch"],
     [13, 6, 8, "M", "arch"],
-    [14, 6, 8, "L", "arch"],
+    [14, 6, 8, "D", "arch"],
     [11, 6, 9, "R", "breakers"],
     [11, 7, 7, "B", "arch"],
-    [8, 7, 8, "D", "arch"],
     [9, 7, 8, "M", "arch"],
     [10, 7, 8, "M", "arch"],
-    [11, 7, 8, "B", "arch"],
+    [11, 7, 8, "L", "arch"],
     [12, 7, 8, "M", "arch"],
     [13, 7, 8, "M", "arch"],
-    [14, 7, 8, "D", "arch"],
     [11, 7, 9, "B", "arch"]
   ],
   "changes": [],
@@ -398,6 +396,7 @@
     "Two clear approach tiles north of the chest"
   ],
   "notes": [
+    "Revision 3 uses one central lamp. All four corner drops reached the north chest in a single collection test.",
     "The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.",
     "The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting."
   ]

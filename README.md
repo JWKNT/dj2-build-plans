@@ -42,8 +42,8 @@
 | [East bank lights](east-bank-lights/) | 1 | Built. Eight flush lamps and sixteen sunflowers. | The center floor tile of pearl house |
 | [Nursery](nursery/) | 4 | Built. The birch walk now serves the cactus court. | The soil directly beneath the oak |
 | [Forge turn](forge-turn/) | 1 | Built. Two marked lanes at the forge approach. | The flush lamp opposite the first open window east of the harvest ladder |
-| [Cactus court](cactus-court/) | 2 | In progress. A glazed cactus court with a lit arch and one collection chest. | The soil directly beneath the oak |
 | [Lily pool](lily-pool/) | 1 | Built. Five lilies inside a chalk border. | The center floor tile of pearl house |
+| [Cactus court](cactus-court/) | 3 | In progress. A glazed cactus court with a lit arch and one collection chest. | The soil directly beneath the oak |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
