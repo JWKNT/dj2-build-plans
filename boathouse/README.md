@@ -1,16 +1,16 @@
 # Boathouse
 
-**In progress** · Frame builder · Revision 1
+**In progress** · Frame builder · Revision 2
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The entrance faces west. Keep the three-wide boat channel open. The north posts take six, seven and six oak logs from west to east. The south posts take five, six and three.
+The entrance faces west. Keep the three-wide boat channel open. The north posts take six, seven and six oak logs from west to east. The south posts take five, six and four, including the buried southeast footing.
 
 ## Construction order
 
-1. **piles** (33) Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.
+1. **piles** (34) Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.
 2. **deck** (11) Join the posts with chiseled oak. Sink a lamp on either side of the entrance.
 3. **seats** (3) Set the chest between two west-facing seats. Keep the lid clear.
 4. **caps** (6) Top each oak post with a vertical spruce log.
@@ -31,7 +31,7 @@ The entrance faces west. Keep the three-wide boat channel open. The north posts 
 | O | `chisel:planks-oak` | 0 | variation=0 | 9 |
 | S | `minecraft:spruce_stairs` | 2 | half=bottom, shape=straight, facing=south | 21 |
 | V | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 9 |
-| X | `minecraft:log` | 0 | axis=y, variant=oak | 33 |
+| X | `minecraft:log` | 0 | axis=y, variant=oak | 34 |
 | Y | `minecraft:log` | 1 | axis=y, variant=spruce | 6 |
 
 ## Layers

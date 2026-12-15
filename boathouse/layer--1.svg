@@ -68,7 +68,7 @@
 <rect x="176" y="198" width="30" height="30" rx="3" fill="#975a28"/><text x="191" y="218" fill="#102330">X</text>
 <rect x="208" y="198" width="30" height="30" rx="3" fill="#d4b278"/><text x="223" y="218" fill="#102330">O</text>
 <rect x="240" y="198" width="30" height="30" rx="3" fill="#d4b278"/><text x="255" y="218" fill="#102330">O</text>
-<rect x="272" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="218" fill="#fff">.</text>
+<rect x="272" y="198" width="30" height="30" rx="3" fill="#975a28"/><text x="287" y="218" fill="#102330">X</text>
 <rect x="304" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="218" fill="#fff">.</text>
 <text x="23" y="250">12</text>
 <rect x="48" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="250" fill="#fff">.</text>

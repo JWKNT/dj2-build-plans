@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "boathouse",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -122,7 +122,7 @@
         "axis": "y",
         "variant": "oak"
       },
-      "count": 33
+      "count": 34
     },
     "Y": {
       "id": "minecraft:log",
@@ -161,6 +161,7 @@
     [0, -1, 11, "X", "piles"],
     [1, -1, 11, "O", "deck"],
     [2, -1, 11, "O", "deck"],
+    [3, -1, 11, "X", "piles"],
     [-3, 0, 7, "X", "piles"],
     [0, 0, 7, "X", "piles"],
     [3, 0, 7, "X", "piles"],
@@ -261,6 +262,6 @@
     "Water below the slip"
   ],
   "notes": [
-    "The entrance faces west. Keep the three-wide boat channel open. The north posts take six, seven and six oak logs from west to east. The south posts take five, six and three."
+    "The entrance faces west. Keep the three-wide boat channel open. The north posts take six, seven and six oak logs from west to east. The south posts take five, six and four, including the buried southeast footing."
   ]
 }

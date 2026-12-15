@@ -10,7 +10,9 @@
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
-| [Boathouse](boathouse/) | 1 | In progress. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
+| [Tool wall](tool-wall/) | 1 | Built. Eight tool hooks over the workbenches. | The stencil table in the six-station workshop island |
+| [Boathouse](boathouse/) | 2 | In progress. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
+| [Workshop aisle](workshop-aisle/) | 1 | Built. Two metal bands beside the tool island. | The northern flush lamp in the factory strip west of the tool island |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

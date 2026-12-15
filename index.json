@@ -162,14 +162,34 @@
       "blocks": 40
     },
     {
-      "id": "boathouse",
+      "id": "tool-wall",
       "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the stencil table in the six-station workshop island",
+      "plan": "tool-wall/plan.json",
+      "structure": "tool-wall/structure.nbt",
+      "blocks": 4
+    },
+    {
+      "id": "boathouse",
+      "revision": 2,
       "status": "In progress",
       "owner": "Frame builder",
       "anchor": "the center floor tile of Pearl House",
       "plan": "boathouse/plan.json",
       "structure": "boathouse/structure.nbt",
-      "blocks": 118
+      "blocks": 119
+    },
+    {
+      "id": "workshop-aisle",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the northern flush lamp in the factory strip west of the tool island",
+      "plan": "workshop-aisle/plan.json",
+      "structure": "workshop-aisle/structure.nbt",
+      "blocks": 16
     }
   ]
 }

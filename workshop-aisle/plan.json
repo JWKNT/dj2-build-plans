@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "project": "workshop-aisle",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the northern flush lamp in the factory strip west of the tool island",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      6
+    ]
+  ],
+  "phases": {
+    "backing": "Finish the two missing blue ceiling panels from the lower gallery. Check both from above.",
+    "inlay": "Follow the two staggered bands along the existing factory spine. Keep both recessed lamps."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 0
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 9
+    },
+    "C": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 0
+    },
+    "D": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 7
+    }
+  },
+  "blocks": [
+    [1, -1, 4, "B", "backing"],
+    [1, -1, 5, "B", "backing"],
+    [-1, 0, 0, "B", "inlay"],
+    [1, 0, 0, "S", "inlay"],
+    [-1, 0, 1, "S", "inlay"],
+    [1, 0, 1, "B", "inlay"],
+    [-1, 0, 2, "B", "inlay"],
+    [1, 0, 2, "S", "inlay"],
+    [-1, 0, 3, "S", "inlay"],
+    [1, 0, 3, "B", "inlay"],
+    [-1, 0, 4, "B", "inlay"],
+    [1, 0, 4, "S", "inlay"],
+    [-1, 0, 5, "S", "inlay"],
+    [1, 0, 5, "B", "inlay"],
+    [-1, 0, 6, "B", "inlay"],
+    [1, 0, 6, "S", "inlay"]
+  ],
+  "changes": [
+    [
+      -1,
+      0,
+      6,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      6,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      -1,
+      0,
+      3,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      3,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      -1,
+      0,
+      2,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      2,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      -1,
+      0,
+      1,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      1,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      -1,
+      0,
+      0,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      0,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      -1,
+      0,
+      5,
+      "C",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      5,
+      "D",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      -1,
+      0,
+      4,
+      "A",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ],
+    [
+      1,
+      0,
+      4,
+      "A",
+      "Lift one tile at a time after fitting the backing. Recover the stone."
+    ]
+  ],
+  "protect": [
+    "Factory spine and both lamps",
+    "Tool benches and all work in progress"
+  ],
+  "notes": [
+    "Stand on the center strip while changing the side tiles. The silver and blue edges trade sides at each step."
+  ]
+}

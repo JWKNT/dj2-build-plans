@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "project": "tool-wall",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the stencil table in the six-station workshop island",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      2,
+      -1
+    ],
+    [
+      2,
+      2,
+      -1
+    ]
+  ],
+  "phases": {
+    "brackets": "Join each blue panel to the inside face of its factory post, directly above the drawers.",
+    "racks": "Stand at the benches on the south side. Look north, then mount two oak BiblioCraft racks below the header. Check the hooks from the south."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "K": {
+      "id": "bibliocraft:toolrack",
+      "meta": 0,
+      "properties": {
+        "woodtype": "oak"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-1, 2, -1, "B", "brackets"],
+    [0, 2, -1, "K", "racks"],
+    [1, 2, -1, "K", "racks"],
+    [2, 2, -1, "B", "brackets"]
+  ],
+  "changes": [],
+  "protect": [
+    "All six linked stations",
+    "Compacting drawers",
+    "Experience drain and sign",
+    "Central opening below the racks"
+  ],
+  "notes": [
+    "The racks have four hooks each. Stock everyday tools in opposite corners so each handle is easy to see. The NBT omits inventories and facing data. Set both rack fronts toward the benches by hand."
+  ]
+}
