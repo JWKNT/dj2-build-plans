@@ -1,20 +1,19 @@
 # Pearl Piers
 
-**Survey first, lead only** · Lead builder · Revision 1
+**Walk built, check house footings** · Lead builder · Revision 2
 
-Anchor at the same center floor tile as Pearl House revision 2. North is up. Count east from the left and south from the top.
+Anchor at the same center floor tile as Pearl House. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-This companion plan shares the house origin. No tiles overlap its 131-block plinth. Only the lead works below deck level or on the approach.
-Depths are provisional. Recheck each footing and approach in game. Stop on an occupied target, insufficient reach or a changed bed. Only the specified pier cells may displace water. No fill between columns.
-The twin lights mark the transition from the portal walk to the terrace. Keep their faces flush with the oak.
+This plan uses the same origin as the house. Only the lead builder works below deck level or on the approach.
+The first two phases record the built walkway. Only the house footings are outstanding. Depths are estimates until confirmed in the lake.
 
 ## Construction order
 
-1. **walk** (19) From the existing boardwalk, project three oak tiles at Y −1. Place the hidden stone tie one south of the middle tile, step up onto oak, then extend the walk three wide. End flush against the north lip of the house.
-2. **bents** (7) Support the lamp pair with two stone piers. Verify each column against the live bottom first.
-3. **piers** (25) The house has nine bearing points. The northeast corner is intended to rest directly on the shore. Check all nine in the water before closing the floor above.
+1. **walk** (19) Complete. A three-wide landing leads up to a pair of flush lamps. The last row of oak meets the north edge of the plinth.
+2. **brackets** (4) Complete. Two short stone brackets carry the lamps back to the landing at water level. The flowing channel stays open beneath.
+3. **piers** (25) Provisional. Inspect the nine bearing points. Where the bed is lower than expected, reassess from a safe position before placing.
 
 ## Target palette
 
@@ -22,7 +21,7 @@ The twin lights mark the transition from the portal walk to the terrace. Keep th
 |---|---|---:|---|---:|
 | L | `chisel:glowstone1` | 15 | variation=15 | 2 |
 | O | `chisel:planks-oak` | 0 | variation=0 | 16 |
-| T | `chisel:cobblestone` | 7 | variation=7 | 33 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 30 |
 
 ## Layers
 

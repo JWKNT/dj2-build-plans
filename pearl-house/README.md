@@ -1,10 +1,14 @@
 # Pearl House
 
-**Survey and stage, confirm footprint before placement** · House builder · Revision 2
+**In progress** · House builder · Revision 2
 
 Anchor at the center Big Tile of the ground floor. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+Only the first two north rows of the plinth are released. Start from the lamp walk. The nine tiles at south offset −5 and eleven at −4 form a landing. Light both ends. All later rows and the old upper design are on hold for a new timber frame.
+
+Use `lookup.py pearl-house X Y Z --handoff` for just the released positions. The elevation below shows the previous exterior proposal.
 
 ![Exterior from both approaches](elevation.svg)
 An open marble arch faces north. The upper room steps back to reveal a west terrace, with a glazed lantern rising over the opposite end. The footprint is 13 × 11 and the tip is 22 blocks above the floor tile.

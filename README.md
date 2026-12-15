@@ -5,8 +5,8 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
-| [Pearl house](pearl-house/) | 2 | Survey and stage. Confirm footprint before placement. | Center ground tile |
-| [Pearl piers](pearl-piers/) | 1 | Lead only. Verify depths on site. | Same as Pearl house |
+| [Pearl house](pearl-house/) | 2 | North landing only. Use `--handoff` for 20 tiles. | Center ground tile |
+| [Pearl piers](pearl-piers/) | 2 | Walk built. House footings under review. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
@@ -16,7 +16,7 @@
 
 [Download the v5 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v5). Use the named release ZIP for the code and client. Keep local site settings private.
 
-Version 5 bundles the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A live Linux test of the new nursery routine is pending.
+Version 5 bundles the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A Linux builder confirmed a one-tree trial with four logs harvested, the oak replanted and all four logs filed in the drawer.
 
 ### Lake staircase
 
