@@ -71,3 +71,7 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +6
 
 ![Layer 6](layer-6.svg)
+
+## Seating
+
+Follow the four [seat and back placements](seating.json) after the structure is complete. Stand one block west of each chair and face east. Fit a birch seat on the blue floor, then attach the back to the same seat. Keep the aisle between the seats clear.

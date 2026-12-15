@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit seating at the [west outlook](west-outlook/) | Check the press canopy and output shelving | Align the machine hall west wall with the new hangers |
+| House lead | Survey the machine hall west wall | Align the side windows with the [west outlook](west-outlook/) | Inspect the press canopy and spare parts bin |
 | Frame builder | Add wildflowers to the [ridge garden](ridge-garden/) | Fit steps from the arbor to the crest | Light the climb and test the night route |
 | Workshop | Build the metal press canopy and three lanterns | Test the belt and both service aisles | Fit the press spares sign and verify both lids |
-| Survey | Supply birch seating materials to [West Dispatch](west-dispatch/) | Test the press canopy approach | Walk through the [machine gates](machine-gates/) to the new crossing |
+| Survey | Verify the south crossing into the [west outlook](west-outlook/) | Inspect views and access around both chairs | Check the upper approach to the press aisle |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "project": "west-outlook",
+  "shell_revision": 3,
+  "revision": 1,
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "actions": [
+    {
+      "target": [
+        -24,
+        1,
+        -5
+      ],
+      "stand": [
+        -25,
+        1,
+        -5
+      ],
+      "face": "east",
+      "item": "bibliocraft:seat@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        -24,
+        1,
+        -5
+      ],
+      "stand": [
+        -25,
+        1,
+        -5
+      ],
+      "face": "east",
+      "item": "bibliocraft:seatback1@2",
+      "action": "attach"
+    },
+    {
+      "target": [
+        -24,
+        1,
+        -3
+      ],
+      "stand": [
+        -25,
+        1,
+        -3
+      ],
+      "face": "east",
+      "item": "bibliocraft:seat@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        -24,
+        1,
+        -3
+      ],
+      "stand": [
+        -25,
+        1,
+        -3
+      ],
+      "face": "east",
+      "item": "bibliocraft:seatback1@2",
+      "action": "attach"
+    }
+  ],
+  "status": "Built"
+}
