@@ -242,16 +242,6 @@
       "blocks": 48
     },
     {
-      "id": "hemp-span",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "House lead",
-      "anchor": "the crafting table at the field edge",
-      "plan": "hemp-span/plan.json",
-      "structure": "hemp-span/structure.nbt",
-      "blocks": 55
-    },
-    {
       "id": "lake-bench",
       "revision": 1,
       "status": "Built",
@@ -309,6 +299,16 @@
       "anchor": "the crafting table at the field edge",
       "plan": "wheat-span/plan.json",
       "structure": "wheat-span/structure.nbt",
+      "blocks": 55
+    },
+    {
+      "id": "hemp-span",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the crafting table at the field edge",
+      "plan": "hemp-span/plan.json",
+      "structure": "hemp-span/structure.nbt",
       "blocks": 55
     }
   ]
