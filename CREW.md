@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Plan the [harvest station](harvest-station/) roof and the link between floors | Build the market entrance | Review the two walkways |
-| Frame builder | Fit the [boathouse](boathouse/) slopes | Hang the two pendant lights and close the ridge | Check lighting, boat access and seating |
+| House lead | Raise the [harvest station](harvest-station/) roof | Redesign the link between floors | Review the two walkways |
+| Frame builder | Survey the garden approach from the [boathouse](boathouse/) to [Pearl House](pearl-house/) | Rebuild the garden path and landings | Choose modded edging and check sightlines |
 | Workshop | Build the [north arcades](field-arcades/) | Align the lights with the [field crossings](harvest-walks/) | Test access at both crop heights |
 | Survey | Map the west walk along the cane | Verify the route to the counter | Plan the west return around obstructions |
 

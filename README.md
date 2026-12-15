@@ -16,8 +16,8 @@
 | [Press entry](press-entry/) | 1 | Built. Two low markers at the press hall entrance. | The third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing |
 | [Harvest walks](harvest-walks/) | 1 | Built. Two level field crossings with four recessed lamps. | The crafting table at the field edge |
 | [Harvest station](harvest-station/) | 3 | In progress. Glazed market roof and labeled harvest storage. | The crafting table at the field edge |
-| [Boathouse](boathouse/) | 5 | In progress. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
 | [Field arcades](field-arcades/) | 1 | In progress. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
+| [Boathouse](boathouse/) | 5 | Built. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

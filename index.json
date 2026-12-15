@@ -222,16 +222,6 @@
       "blocks": 65
     },
     {
-      "id": "boathouse",
-      "revision": 5,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "boathouse/plan.json",
-      "structure": "boathouse/structure.nbt",
-      "blocks": 161
-    },
-    {
       "id": "field-arcades",
       "revision": 1,
       "status": "In progress",
@@ -240,6 +230,16 @@
       "plan": "field-arcades/plan.json",
       "structure": "field-arcades/structure.nbt",
       "blocks": 62
+    },
+    {
+      "id": "boathouse",
+      "revision": 5,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "boathouse/plan.json",
+      "structure": "boathouse/structure.nbt",
+      "blocks": 161
     }
   ]
 }

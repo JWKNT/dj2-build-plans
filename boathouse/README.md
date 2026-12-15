@@ -1,6 +1,6 @@
 # Boathouse
 
-**In progress** · Frame builder · Revision 5
+**Built** · Frame builder · Revision 5
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
