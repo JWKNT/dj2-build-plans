@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "press-pickup",
   "revision": 1,
-  "status": "In progress",
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the chest beside the furnace stair",
   "axes": [
@@ -107,9 +107,9 @@
   "notes": [
     "Face north from the aisle. Leave both through lanes and the view above the grille clear. The cabinet holds finished press orders.",
     "Write these four lines on the sign, top to bottom.",
-    "\u2022 PRESS PICKUP",
-    "\u2022 -------------",
-    "\u2022 Finished parts",
-    "\u2022 Plates + rods"
+    "- `PRESS PICKUP`",
+    "- `-------------`",
+    "- `Finished parts`",
+    "- `Plates + rods`"
   ]
 }

@@ -114,7 +114,7 @@
     {
       "id": "press-pickup",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the chest beside the furnace stair",
       "plan": "press-pickup/plan.json",

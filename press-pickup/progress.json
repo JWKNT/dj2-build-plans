@@ -2,6 +2,11 @@
   "schema": 1,
   "revision": 1,
   "project": "press-pickup",
-  "completed_phases": [],
+  "completed_phases": [
+    "back",
+    "cabinet",
+    "frame",
+    "label"
+  ],
   "checked": []
 }
