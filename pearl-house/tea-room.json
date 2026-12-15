@@ -175,5 +175,6 @@
       "item": "bibliocraft:table@2",
       "action": "place"
     }
-  ]
+  ],
+  "status": "Built"
 }

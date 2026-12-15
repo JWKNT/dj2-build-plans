@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the Pearl House tea room | Survey footings from the water | Review the foundry layout |
-| Frame builder | Fit paired low planters in the east shore trench | Check the view from the path | Repair any gaps and inspect the bank |
-| Workshop | Inspect the aisle north of the nursery | Stage two flower pots and contrasting red and white blooms | Check birch and oak reserves |
-| Survey | Inspect clearance for the relay post | Check light north of the presses and crusher | Light dark tiles and report cable conflicts |
+| House lead | Plan the link from the stair landing to the press floor | File tagged intake items | Assess the remaining lake footings |
+| Frame builder | Source a poppy for the west window | Check the sightlines over the planted east bank | Inspect the lake approach and rail |
+| Workshop | Verify essence stock and spare drawer capacity | Lay out bulk storage near the grow room | Consolidate spare materials |
+| Survey | Inspect the east face of the smeltery | Map a three-wide service loop | Report machinery, deck edges and overhead obstructions |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

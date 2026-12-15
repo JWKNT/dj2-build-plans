@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "project": "pearl-house",
+  "shell_revision": 3,
+  "revision": 1,
+  "status": "Built",
+  "anchor": "center ground tile",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "actions": [
+    {
+      "target": [
+        1,
+        6,
+        -2
+      ],
+      "stand": [
+        1,
+        6,
+        -1
+      ],
+      "face": "north",
+      "item": "minecraft:bed@0",
+      "action": "place",
+      "head": [
+        1,
+        6,
+        -3
+      ]
+    },
+    {
+      "target": [
+        0,
+        6,
+        -3
+      ],
+      "stand": [
+        0,
+        6,
+        -1
+      ],
+      "face": "north",
+      "item": "bibliocraft:bookcase@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        2,
+        6,
+        -3
+      ],
+      "stand": [
+        2,
+        6,
+        -1
+      ],
+      "face": "north",
+      "item": "bibliocraft:bookcase@2",
+      "action": "place"
+    }
+  ]
+}

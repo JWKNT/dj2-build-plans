@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "project": "pearl-house",
+  "shell_revision": 3,
+  "revision": 2,
+  "status": "Pots fitted",
+  "anchor": "center ground tile",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "actions": [
+    {
+      "target": [
+        -4,
+        1,
+        -1
+      ],
+      "stand": [
+        -2,
+        1,
+        -1
+      ],
+      "item": "chisel:tyrian@13",
+      "action": "place"
+    },
+    {
+      "target": [
+        -4,
+        2,
+        -1
+      ],
+      "stand": [
+        -2,
+        1,
+        -1
+      ],
+      "item": "minecraft:flower_pot@0",
+      "action": "place"
+    },
+    {
+      "target": [
+        4,
+        1,
+        -1
+      ],
+      "stand": [
+        2,
+        1,
+        -1
+      ],
+      "item": "chisel:tyrian@13",
+      "action": "place"
+    },
+    {
+      "target": [
+        4,
+        2,
+        -1
+      ],
+      "stand": [
+        2,
+        1,
+        -1
+      ],
+      "item": "minecraft:flower_pot@0",
+      "action": "place"
+    },
+    {
+      "target": [
+        4,
+        2,
+        -1
+      ],
+      "stand": [
+        2,
+        1,
+        -1
+      ],
+      "item": "minecraft:red_flower@1",
+      "action": "plant"
+    }
+  ]
+}

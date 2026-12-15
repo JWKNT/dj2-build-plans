@@ -16,6 +16,10 @@ The new timber frame replaces the former tower. The nine floor-level lamps becom
 
 The [tea room study](tea-room.svg) shows the furnishing concept. The structure file contains the shell only. The [tea room placement list](tea-room.json) gives all eleven BiblioCraft actions relative to the house anchor. Each entry includes where to stand, where to aim and the item to use. Fit each birch seat and attach its back from the table side. Join three table sections across the middle after fitting the chairs. Keep both side aisles open, with a clear path to the ladder and west terrace.
 
+The [loft furniture](loft.json) uses one bed and two birch bookcases beneath the north windows. The head and foot belong to a single bed. Face north while placing the cases so they open toward the room. Keep the passage from the ladder to the west balcony open.
+
+Both [window bays](window-bays.json) have a black Tyrian stand and a terracotta pot. The east pot holds a blue orchid. The west pot awaits a flower. All furniture files use the shell anchor and record the standing tile for each action.
+
 The [lamp walk and supporting piers](../pearl-piers/) share the floor anchor. Survey each footing separately.
 
 ## Construction order
