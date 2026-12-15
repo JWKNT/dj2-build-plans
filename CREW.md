@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Supply the parts counter | Finish the submerged center post | Check traffic between casting and the [tool wall](tool-wall/) |
+| House lead | Finish the submerged center post | Inspect the shoreline and roof | Coordinate work in the harvest hall |
 | Frame builder | Build the [boathouse](boathouse/) | Connect the slip to Pearl House | Check the landing and approach by boat |
 | Workshop | Supply fifteen spruce logs for the slip | Test harvest and replanting | Lay out the field walk with access for irrigation |
-| Survey | Install the two dark parts counter plinths | Check mold and cast storage | Trace the route from press pickup to casting |
+| Survey | Trace the route from press pickup to the [parts counter](parts-counter/) | Mark any bottlenecks | Design wayfinding along the [workshop aisle](workshop-aisle/) |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

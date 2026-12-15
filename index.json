@@ -172,16 +172,6 @@
       "blocks": 4
     },
     {
-      "id": "boathouse",
-      "revision": 2,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "boathouse/plan.json",
-      "structure": "boathouse/structure.nbt",
-      "blocks": 119
-    },
-    {
       "id": "workshop-aisle",
       "revision": 1,
       "status": "Built",
@@ -190,6 +180,26 @@
       "plan": "workshop-aisle/plan.json",
       "structure": "workshop-aisle/structure.nbt",
       "blocks": 16
+    },
+    {
+      "id": "boathouse",
+      "revision": 3,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "boathouse/plan.json",
+      "structure": "boathouse/structure.nbt",
+      "blocks": 134
+    },
+    {
+      "id": "parts-counter",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Survey",
+      "anchor": "the flush lamp between the tool island and casting annex",
+      "plan": "parts-counter/plan.json",
+      "structure": "parts-counter/structure.nbt",
+      "blocks": 7
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "parts-counter",
+  "completed_phases": [
+    "feet",
+    "drawers",
+    "pickup",
+    "glass"
+  ],
+  "checked": []
+}

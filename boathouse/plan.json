@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "boathouse",
-  "revision": 2,
+  "revision": 3,
   "status": "In progress",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -25,6 +25,7 @@
   "phases": {
     "piles": "Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.",
     "deck": "Join the posts with chiseled oak. Sink a lamp on either side of the entrance.",
+    "walk": "Wrap a level oak walk around the north and east sides. Join the southern beach at the southeast post.",
     "seats": "Set the chest between two west-facing seats. Keep the lid clear.",
     "caps": "Top each oak post with a vertical spruce log.",
     "roof": "Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.",
@@ -94,7 +95,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 9
+      "count": 24
     },
     "S": {
       "id": "minecraft:spruce_stairs",
@@ -145,6 +146,14 @@
     [3, -2, 7, "X", "piles"],
     [-3, -2, 11, "X", "piles"],
     [0, -2, 11, "X", "piles"],
+    [-3, -1, 6, "O", "walk"],
+    [-2, -1, 6, "O", "walk"],
+    [-1, -1, 6, "O", "walk"],
+    [0, -1, 6, "O", "walk"],
+    [1, -1, 6, "O", "walk"],
+    [2, -1, 6, "O", "walk"],
+    [3, -1, 6, "O", "walk"],
+    [4, -1, 6, "O", "walk"],
     [-3, -1, 7, "X", "piles"],
     [-2, -1, 7, "L", "deck"],
     [-1, -1, 7, "O", "deck"],
@@ -152,9 +161,13 @@
     [1, -1, 7, "O", "deck"],
     [2, -1, 7, "O", "deck"],
     [3, -1, 7, "X", "piles"],
+    [4, -1, 7, "O", "walk"],
     [3, -1, 8, "O", "deck"],
+    [4, -1, 8, "O", "walk"],
     [3, -1, 9, "O", "deck"],
+    [4, -1, 9, "O", "walk"],
     [3, -1, 10, "O", "deck"],
+    [4, -1, 10, "O", "walk"],
     [-3, -1, 11, "X", "piles"],
     [-2, -1, 11, "L", "deck"],
     [-1, -1, 11, "O", "deck"],
@@ -162,6 +175,9 @@
     [1, -1, 11, "O", "deck"],
     [2, -1, 11, "O", "deck"],
     [3, -1, 11, "X", "piles"],
+    [4, -1, 11, "O", "walk"],
+    [3, -1, 12, "O", "walk"],
+    [4, -1, 12, "O", "walk"],
     [-3, 0, 7, "X", "piles"],
     [0, 0, 7, "X", "piles"],
     [3, 0, 7, "X", "piles"],

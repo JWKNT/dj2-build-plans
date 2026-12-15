@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "project": "parts-counter",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Survey",
+  "anchor": "the flush lamp between the tool island and casting annex",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      1,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ]
+  ],
+  "phases": {
+    "feet": "Place the two dark Tyrian end posts. Leave both aisles open.",
+    "drawers": "Face south from the casting side to install two birch double drawers. Check that each pair opens toward casting.",
+    "pickup": "Mount the chest on the east post. Test the lid from the north side.",
+    "glass": "Fit two steel-framed glass blocks over the floor lamp and its eastern neighbor."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 2,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 1
+    },
+    "D": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 1,
+      "properties": {
+        "block": "full2",
+        "variant": "birch",
+        "facing": "north"
+      },
+      "count": 2
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-2, 1, 0, "E", "feet"],
+    [-1, 1, 0, "D", "drawers"],
+    [0, 1, 0, "F", "glass"],
+    [1, 1, 0, "F", "glass"],
+    [2, 1, 0, "D", "drawers"],
+    [3, 1, 0, "E", "feet"],
+    [3, 2, 0, "C", "pickup"]
+  ],
+  "changes": [],
+  "protect": [
+    "Recessed lamp",
+    "Mold and hopper chests",
+    "Casting faucets",
+    "Two lanes beside the dining room"
+  ],
+  "notes": [
+    "Install storage by hand. The structure contains no inventories. Check the birch finish and north-facing fronts on site."
+  ]
+}

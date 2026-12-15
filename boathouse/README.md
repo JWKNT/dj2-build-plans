@@ -1,6 +1,6 @@
 # Boathouse
 
-**In progress** · Frame builder · Revision 2
+**In progress** · Frame builder · Revision 3
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
@@ -12,11 +12,12 @@ The entrance faces west. Keep the three-wide boat channel open. The north posts 
 
 1. **piles** (34) Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.
 2. **deck** (11) Join the posts with chiseled oak. Sink a lamp on either side of the entrance.
-3. **seats** (3) Set the chest between two west-facing seats. Keep the lid clear.
-4. **caps** (6) Top each oak post with a vertical spruce log.
-5. **roof** (54) Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.
-6. **ridge** (9) Cap the ridge with a single row of lower oak slabs.
-7. **pendants** (2) Hang the last two lamps below the ridge line.
+3. **walk** (15) Wrap a level oak walk around the north and east sides. Join the southern beach at the southeast post.
+4. **seats** (3) Set the chest between two west-facing seats. Keep the lid clear.
+5. **caps** (6) Top each oak post with a vertical spruce log.
+6. **roof** (54) Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.
+7. **ridge** (9) Cap the ridge with a single row of lower oak slabs.
+8. **pendants** (2) Hang the last two lamps below the ridge line.
 
 ## Target palette
 
@@ -28,7 +29,7 @@ The entrance faces west. Keep the three-wide boat channel open. The north posts 
 | E | `minecraft:oak_stairs` | 0 | half=bottom, shape=straight, facing=east | 2 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 4 |
 | N | `minecraft:spruce_stairs` | 3 | half=bottom, shape=straight, facing=north | 21 |
-| O | `chisel:planks-oak` | 0 | variation=0 | 9 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 24 |
 | S | `minecraft:spruce_stairs` | 2 | half=bottom, shape=straight, facing=south | 21 |
 | V | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 9 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 34 |
