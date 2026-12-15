@@ -1,6 +1,6 @@
 # Tackle Station
 
-**In progress** · Frame builder · Revision 1
+**Built** · Frame builder · Revision 1
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 

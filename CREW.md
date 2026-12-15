@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [cane return](cane-return/) | Test the boathouse approach | Supply materials for the north greenhouse |
-| Frame builder | Build the [channel lights](channel-lights/) | Finish the [tackle station](tackle-station/) and pavilion | Test the channel and casting lanes |
-| Workshop | Deliver spruce for the pavilion | Build the [wheat span](wheat-span/) | Test the two crossings and field paths |
-| Survey | Walk the new cane return from the market | Check both drawer fronts | Report gaps on the outer walk |
+| House lead | Test the boat lane in both directions | Review the machine aisle | Plan the next hall rebuild |
+| Frame builder | Finish the [channel lights](channel-lights/) | Clear temporary access and inspect the slip | Verify pavilion stair shapes |
+| Workshop | Build the [wheat span](wheat-span/) | Test the two crossings and field paths | Check clearance at the market |
+| Survey | Survey the middle floor from the [lift lobby](harvest-lobby/) | Map the machine aisle and field entrance | Record light and headroom |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

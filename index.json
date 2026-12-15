@@ -302,16 +302,6 @@
       "blocks": 55
     },
     {
-      "id": "tackle-station",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "tackle-station/plan.json",
-      "structure": "tackle-station/structure.nbt",
-      "blocks": 23
-    },
-    {
       "id": "field-arcades",
       "revision": 3,
       "status": "Built",
@@ -340,6 +330,16 @@
       "plan": "cane-return/plan.json",
       "structure": "cane-return/structure.nbt",
       "blocks": 6
+    },
+    {
+      "id": "tackle-station",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "tackle-station/plan.json",
+      "structure": "tackle-station/structure.nbt",
+      "blocks": 23
     }
   ]
 }
