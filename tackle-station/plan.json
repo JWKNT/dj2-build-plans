@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "project": "tackle-station",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      0,
+      -8
+    ],
+    [
+      -5,
+      3,
+      -7
+    ]
+  ],
+  "phases": {
+    "deck": "Lay a two-wide oak landing with a single inset lamp in front of the bench.",
+    "posts": "Fit two oak posts at the east end of the landing.",
+    "roof": "Use a single layer of lower oak slabs over the whole landing.",
+    "seat": "Turn two stone stairs south so the seat looks north over the lake.",
+    "locker": "Place the rod chest beside the seat, facing west. Check that it opens."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 4,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "N": {
+      "id": "minecraft:stone_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 2
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 7
+    },
+    "R": {
+      "id": "minecraft:wooden_slab",
+      "meta": 0,
+      "properties": {
+        "variant": "oak",
+        "half": "bottom"
+      },
+      "count": 8
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-8, 0, -8, "O", "deck"],
+    [-7, 0, -8, "O", "deck"],
+    [-6, 0, -8, "O", "deck"],
+    [-5, 0, -8, "O", "deck"],
+    [-8, 0, -7, "O", "deck"],
+    [-7, 0, -7, "L", "deck"],
+    [-6, 0, -7, "O", "deck"],
+    [-5, 0, -7, "O", "deck"],
+    [-8, 1, -8, "N", "seat"],
+    [-7, 1, -8, "N", "seat"],
+    [-6, 1, -8, "C", "locker"],
+    [-5, 1, -8, "X", "posts"],
+    [-5, 1, -7, "X", "posts"],
+    [-5, 2, -8, "X", "posts"],
+    [-5, 2, -7, "X", "posts"],
+    [-8, 3, -8, "R", "roof"],
+    [-7, 3, -8, "R", "roof"],
+    [-6, 3, -8, "R", "roof"],
+    [-5, 3, -8, "R", "roof"],
+    [-8, 3, -7, "R", "roof"],
+    [-7, 3, -7, "R", "roof"],
+    [-6, 3, -7, "R", "roof"],
+    [-5, 3, -7, "R", "roof"]
+  ],
+  "changes": [],
+  "protect": [
+    "Terrace lamp",
+    "Fishing pier",
+    "North casting lane"
+  ],
+  "notes": [
+    "Route light measured 11 to 13. The seat measured 11 to 12."
+  ]
+}

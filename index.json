@@ -272,16 +272,6 @@
       "blocks": 21
     },
     {
-      "id": "field-arcades",
-      "revision": 2,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "field-arcades/plan.json",
-      "structure": "field-arcades/structure.nbt",
-      "blocks": 62
-    },
-    {
       "id": "south-arcades",
       "revision": 2,
       "status": "Built",
@@ -310,6 +300,26 @@
       "plan": "hemp-span/plan.json",
       "structure": "hemp-span/structure.nbt",
       "blocks": 55
+    },
+    {
+      "id": "tackle-station",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "tackle-station/plan.json",
+      "structure": "tackle-station/structure.nbt",
+      "blocks": 23
+    },
+    {
+      "id": "field-arcades",
+      "revision": 3,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "field-arcades/plan.json",
+      "structure": "field-arcades/structure.nbt",
+      "blocks": 62
     }
   ]
 }

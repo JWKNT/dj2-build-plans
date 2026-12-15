@@ -5,9 +5,9 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Inspect the completed [hemp span](hemp-span/) | Supply trim and lighting | Plan the west return and storage access |
-| Frame builder | Roof the floating pavilion | Build a sheltered tackle station | Check the casting lanes and boat channel |
+| Frame builder | Mark the boat approach with four floating lamps | Finish the [tackle station](tackle-station/) and pavilion | Test the channel and casting lanes |
 | Workshop | Deliver spruce for the pavilion | Build the [wheat span](wheat-span/) | Test the two crossings and field paths |
-| Survey | Recess the west pier opposite the east one | Fit the corner by the drawer wall | Test the cane loop |
+| Survey | Walk the new cane return from the market | Check both drawer fronts | Report gaps on the outer walk |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
