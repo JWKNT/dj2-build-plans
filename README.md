@@ -4,7 +4,7 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Fishing court](fishing-court/) | 1 | Railing verified. Lead filling the basin. | Center floor lamp |
+| [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 1 | Proposed. Confirm the lake site before building. | Center ground tile |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |

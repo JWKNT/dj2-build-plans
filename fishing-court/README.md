@@ -1,19 +1,16 @@
 # Fishing Court
 
-**In progress** · Lead builder · Revision 1
+**Built** · Lead builder · Revision 1
 
 Anchor at the middle recessed light in the compass rose. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The three old guard blocks are outside the structure bounds. Keep them through construction. The new approach meets the old pavilion at the north end.
-Leave two blocks of headroom above the deck. The two water layers represent final still sources. Fill them in stages by hand. Use the coordinates for planning and do not paste into the live base.
+## Final inspection
 
-## Basin inspection
+[Verified progress](progress.json) · All 662 targets are in place. The court is open. The three temporary guards listed in the change log have been removed. This plan is for reference.
 
-[Progress snapshot](progress.json) · 462 of 662 targets verified. The glass assignment is closed. The lead builder will fill both layers. Leave the three temporary guard blocks in place until the water and access checks are complete.
-
-All 34 blue glass blocks, seven lamps, 98 deck blocks and the 100 mosaic tiles under the water matched the plan. The lower retaining wall was intact and the basin was empty. The lowest block light measured at foot height on the deck was 11.
+The mosaic sits under two layers of 100 still water sources. Each layer took 14 bucket pours. A test cast from the pier reached the water. The return walk covered both sides of the deck and the three-wide entrance has two blocks of headroom. The lowest block light measured at foot height was 11 on the deck and 9 at the entrance.
 
 ## Construction order
 
@@ -23,8 +20,8 @@ All 34 blue glass blocks, seven lamps, 98 deck blocks and the 100 mosaic tiles u
 4. **foundation** (95) Built. The final stair tile is in place.
 5. **deck** (98) Built and checked, including the flush lamp.
 6. **parapet** (41) Built and checked. The deck has two blocks of headroom.
-7. **water-base** (100) After testing the seal, make 100 still sources on the mosaic. Verify each cell.
-8. **water-surface** (100) Fill the upper layer only after checking the lower level. Test casting, return routes and lighting.
+7. **water-base** (100) Verified 100 still sources over the mosaic.
+8. **water-surface** (100) Verified 100 still sources and tested the pier.
 
 ## Target palette
 
@@ -42,7 +39,7 @@ All 34 blue glass blocks, seven lamps, 98 deck blocks and the 100 mosaic tiles u
 
 ## Changes to existing blocks
 
-Check the expected key at every location. Pause on a mismatch.
+These historical changes are complete. The keys identify the original guard blocks.
 
 | Offset (east, up, south) | Expected | Instruction |
 |---|---|---|
