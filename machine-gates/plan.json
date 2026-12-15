@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "machine-gates",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -26,7 +26,7 @@
     "piers": "Work one pier at a time. Replace the marked stair with a stone foot. Fit the lower band, then work down from the stone cap.",
     "beam": "Bridge all five bays in blue Tyrian at the upper stair line.",
     "keys": "Center a lamp over each three-wide opening. Fit silver panels to either side.",
-    "shoulders": "Put a dark shoulder beneath each silver panel. Keep three full blocks above the steps clear.",
+    "shoulders": "Fit the nine dark shoulders, leaving the west end open above the crossing. Walk from the machine floor onto the side path and return.",
     "floor": "Exchange the four marked oak floor tiles for lamps. Match the center line of each pier and check the walk without temporary lighting."
   },
   "palette": {
@@ -44,7 +44,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 10
+      "count": 9
     },
     "J": {
       "id": "chisel:factory",
@@ -127,7 +127,6 @@
     [-12, 3, -2, "J", "piers"],
     [-8, 3, -2, "J", "piers"],
     [-4, 3, -2, "J", "piers"],
-    [-19, 4, -2, "E", "shoulders"],
     [-17, 4, -2, "E", "shoulders"],
     [-16, 4, -2, "U", "piers"],
     [-15, 4, -2, "E", "shoulders"],
@@ -236,6 +235,13 @@
       0,
       "O",
       "Exchange for a flush field lamp"
+    ],
+    [
+      -19,
+      4,
+      -2,
+      "E",
+      "Remove this single shoulder so the player can climb onto the west walk. Reuse it in the lookout threshold."
     ]
   ],
   "protect": [

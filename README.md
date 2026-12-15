@@ -28,7 +28,6 @@
 | [Fishing pavilion](fishing-pavilion/) | 2 | Built. Covered fishing deck with twin lights and a charred skirt. | The center floor tile of pearl house |
 | [Beach landing](beach-landing/) | 2 | Built. Low stone landing on the south shore. | The center floor tile of pearl house |
 | [Garden climb](garden-climb/) | 2 | Built. Twin paths up the hill from the beach. | The center floor tile of pearl house |
-| [Machine gates](machine-gates/) | 2 | Built. Five lit entries from the crop walk to the machine hall. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheat span](wheat-span/) | 1 | Built. Steel and glass arches above the wheat. | The crafting table at the field edge |
 | [Field arcades](field-arcades/) | 4 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
 | [Bank garden](bank-garden/) | 1 | Built. Three ascending beds of lilacs, peonies and sunflowers. | The center floor tile of pearl house |
@@ -55,6 +54,8 @@
 | [Reed quay](reed-quay/) | 1 | Built. A chalk landing with two seats under a reed roof. | The center floor tile of pearl house |
 | [Ridge return](ridge-return/) | 3 | Built. A two-wide hillside return with ten inset lights and a stone seat. | The center floor tile of pearl house |
 | [Turbine vault](turbine-vault/) | 2 | Built. Double Tyrian beams with silver ties over the machine walk. | The ladder rung level with the middle gallery floor at foot height |
+| [West outlook](west-outlook/) | 1 | In progress. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
+| [Machine gates](machine-gates/) | 3 | Built. Five lit entries from the crop walk to the machine hall. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

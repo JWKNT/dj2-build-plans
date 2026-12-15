@@ -21,7 +21,7 @@
 <text x="608" y="24">-2</text>
 <text x="640" y="24">-1</text>
 <text x="23" y="58">-2</text>
-<rect x="48" y="38" width="30" height="30" rx="3" fill="#626673"/><text x="63" y="58" fill="#fff">E</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="58" fill="#102330">×</text>
 <rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
 <rect x="112" y="38" width="30" height="30" rx="3" fill="#626673"/><text x="127" y="58" fill="#fff">E</text>
 <rect x="144" y="38" width="30" height="30" rx="3" fill="#794830"/><text x="159" y="58" fill="#102330">U</text>

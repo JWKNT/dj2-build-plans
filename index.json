@@ -332,16 +332,6 @@
       "blocks": 20
     },
     {
-      "id": "machine-gates",
-      "revision": 2,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the ladder rung level with the middle gallery floor at foot height",
-      "plan": "machine-gates/plan.json",
-      "structure": "machine-gates/structure.nbt",
-      "blocks": 72
-    },
-    {
       "id": "wheat-span",
       "revision": 1,
       "status": "Built",
@@ -600,6 +590,26 @@
       "plan": "turbine-vault/plan.json",
       "structure": "turbine-vault/structure.nbt",
       "blocks": 46
+    },
+    {
+      "id": "west-outlook",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "west-outlook/plan.json",
+      "structure": "west-outlook/structure.nbt",
+      "blocks": 84
+    },
+    {
+      "id": "machine-gates",
+      "revision": 3,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "machine-gates/plan.json",
+      "structure": "machine-gates/structure.nbt",
+      "blocks": 71
     }
   ]
 }

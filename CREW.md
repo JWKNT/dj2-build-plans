@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the west end of the [turbine vault](turbine-vault/) | Recheck the cart and farm drops | Redesign the machine hall overlook |
-| Frame builder | Build two planted terraces above the [lake bench](lake-bench/) | Fit a sheltered seat on the upper terrace | Light and walk the link to [ridge return](ridge-return/) |
-| Workshop | Survey the metal press output and gather stock | Build a covered output shelf beside the press | Check clearance at the belt and both service faces |
-| Survey | Finish the chest with shared stock | Inspect the press feed and report tight turns to Workshop | Check the route from [press pickup](press-pickup/) to storage |
+| House lead | Extend the [west outlook](west-outlook/) deck | Hang the bronze frame and light the glass bays | Fit seating and open the gate |
+| Frame builder | Finish the garden link to the [lake bench](lake-bench/) | Check arbor seating and plantings | Walk the night route to [ridge return](ridge-return/) |
+| Workshop | Build the overhead canopy along the metal press | Test all three lamps and the press lanes | Fit the press spares sign and verify both lids |
+| Survey | Walk the press approaches | Stage seat components in [West Dispatch](west-dispatch/) | Inspect passage to the press canopy |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

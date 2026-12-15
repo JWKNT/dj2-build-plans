@@ -1,6 +1,6 @@
 # Machine Gates
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -13,7 +13,7 @@ Use the same anchor as the lift lobby. The machine floor lies north and crops li
 1. **piers** (28) Work one pier at a time. Replace the marked stair with a stone foot. Fit the lower band, then work down from the stone cap.
 2. **beam** (15) Bridge all five bays in blue Tyrian at the upper stair line.
 3. **keys** (15) Center a lamp over each three-wide opening. Fit silver panels to either side.
-4. **shoulders** (10) Put a dark shoulder beneath each silver panel. Keep three full blocks above the steps clear.
+4. **shoulders** (9) Fit the nine dark shoulders, leaving the west end open above the crossing. Walk from the machine floor onto the side path and return.
 5. **floor** (4) Exchange the four marked oak floor tiles for lamps. Match the center line of each pier and check the walk without temporary lighting.
 
 ## Target palette
@@ -21,7 +21,7 @@ Use the same anchor as the lift lobby. The machine floor lies north and crops li
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 15 |
-| E | `chisel:tyrian` | 13 | variation=13 | 10 |
+| E | `chisel:tyrian` | 13 | variation=13 | 9 |
 | J | `chisel:factory` | 15 | variation=15 | 12 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 9 |
 | N | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 0 |
@@ -44,6 +44,7 @@ Check the expected key at every location. Pause on a mismatch.
 | -12, -1, 0 | O | Exchange for a flush field lamp |
 | -8, -1, 0 | O | Exchange for a flush field lamp |
 | -4, -1, 0 | O | Exchange for a flush field lamp |
+| -19, 4, -2 | E | Remove this single shoulder so the player can climb onto the west walk. Reuse it in the lookout threshold. |
 
 ## Layers
 
