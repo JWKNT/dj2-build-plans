@@ -2,8 +2,8 @@
   "schema": 1,
   "project": "pearl-house",
   "shell_revision": 3,
-  "revision": 2,
-  "status": "Pots fitted",
+  "revision": 3,
+  "status": "Built",
   "anchor": "center ground tile",
   "axes": [
     "east",
@@ -38,6 +38,20 @@
       ],
       "item": "minecraft:flower_pot@0",
       "action": "place"
+    },
+    {
+      "target": [
+        -4,
+        2,
+        -1
+      ],
+      "stand": [
+        -2,
+        1,
+        -1
+      ],
+      "item": "minecraft:red_flower@0",
+      "action": "plant"
     },
     {
       "target": [

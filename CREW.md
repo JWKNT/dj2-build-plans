@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Plan the link from the stair landing to the press floor | File tagged intake items | Assess the remaining lake footings |
-| Frame builder | Source a poppy for the west window | Check the sightlines over the planted east bank | Inspect the lake approach and rail |
-| Workshop | Verify essence stock and spare drawer capacity | Lay out bulk storage near the grow room | Consolidate spare materials |
-| Survey | Inspect the east face of the smeltery | Map a three-wide service loop | Report machinery, deck edges and overhead obstructions |
+| House lead | Verify supports below the [mill stair](mill-stair/) | Fit the landing, lintel and steps | Assess the remaining lake footings |
+| Frame builder | Plan a stepped east bank garden | Check planting from the sleeping loft | Inspect the lake approach and rail |
+| Workshop | Lay out bulk storage near the grow room | Check the drawer materials and access | Consolidate spare materials |
+| Survey | Trace services below the casting hall | Check both floors for dark spots | Report machinery, deck edges and overhead obstructions |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

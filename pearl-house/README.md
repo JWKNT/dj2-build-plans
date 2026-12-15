@@ -18,7 +18,7 @@ The [tea room study](tea-room.svg) shows the furnishing concept. The structure f
 
 The [loft furniture](loft.json) uses one bed and two birch bookcases beneath the north windows. The head and foot belong to a single bed. Face north while placing the cases so they open toward the room. Keep the passage from the ladder to the west balcony open.
 
-Both [window bays](window-bays.json) have a black Tyrian stand and a terracotta pot. The east pot holds a blue orchid. The west pot awaits a flower. All furniture files use the shell anchor and record the standing tile for each action.
+Both [window bays](window-bays.json) have a black Tyrian stand and a terracotta pot. The east pot holds a blue orchid. A red poppy sits in the west pot. All furniture files use the shell anchor and record the standing tile for each action.
 
 The [lamp walk and supporting piers](../pearl-piers/) share the floor anchor. Survey each footing separately.
 

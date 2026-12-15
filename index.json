@@ -50,6 +50,16 @@
       "plan": "pearl-piers/plan.json",
       "structure": "pearl-piers/structure.nbt",
       "blocks": 51
+    },
+    {
+      "id": "mill-stair",
+      "revision": 1,
+      "status": "Surveyed",
+      "owner": "Lead builder",
+      "anchor": "the bottom komatiite stair in the blind recess beside the waterwheel window",
+      "plan": "mill-stair/plan.json",
+      "structure": "mill-stair/structure.nbt",
+      "blocks": 14
     }
   ]
 }

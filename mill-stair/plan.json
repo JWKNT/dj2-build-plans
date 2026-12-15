@@ -1,0 +1,303 @@
+{
+  "schema": 1,
+  "project": "mill-stair",
+  "revision": 1,
+  "status": "Surveyed",
+  "owner": "Lead builder",
+  "anchor": "the bottom komatiite stair in the blind recess beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -4
+    ],
+    [
+      1,
+      5,
+      0
+    ]
+  ],
+  "phases": {
+    "retain": "Keep the original north-facing tread. Check the two stone supports on the east and both blocks under the upper sill.",
+    "deck": "Fit five steel-framed glass panels over the open drop and a flush lamp at the north return. Verify hidden cells from below first.",
+    "guard": "Close the open northwest corner against the existing glass partition with a dark Tyrian rail.",
+    "lintel": "Set the center light and dark crown. Take down the column and reuse its two brass end caps on either side of the light.",
+    "stair": "Open the three-wide passage. Fit both outer treads facing north and clear the upper sill last. Test both directions and light levels."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "I": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 14,
+      "properties": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 0
+    },
+    "J": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "K": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "N": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 6,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 3
+    },
+    "Q": {
+      "id": "chisel:cobblestone2",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 0
+    },
+    "U": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 0
+    },
+    "Y": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 0
+    },
+    "Z": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 5
+    }
+  },
+  "blocks": [
+    [-1, 0, -4, "L", "deck"],
+    [-1, 0, -3, "Z", "deck"],
+    [-1, 0, -2, "Z", "deck"],
+    [0, 0, -2, "Z", "deck"],
+    [-1, 0, -1, "Z", "deck"],
+    [0, 0, -1, "Z", "deck"],
+    [-1, 0, 0, "N", "stair"],
+    [0, 0, 0, "N", "retain"],
+    [1, 0, 0, "N", "stair"],
+    [-1, 1, -4, "E", "guard"],
+    [-1, 4, 0, "K", "lintel"],
+    [0, 4, 0, "L", "lintel"],
+    [1, 4, 0, "K", "lintel"],
+    [0, 5, 0, "E", "lintel"]
+  ],
+  "changes": [
+    [
+      1,
+      1,
+      2,
+      "Y",
+      "Recover after the lintel lamp is live"
+    ],
+    [
+      1,
+      4,
+      1,
+      "K",
+      "Reuse both end caps in the lintel and store the other panels"
+    ],
+    [
+      1,
+      3,
+      1,
+      "V",
+      "Reuse both end caps in the lintel and store the other panels"
+    ],
+    [
+      1,
+      2,
+      1,
+      "V",
+      "Reuse both end caps in the lintel and store the other panels"
+    ],
+    [
+      1,
+      1,
+      1,
+      "U",
+      "Reuse both end caps in the lintel and store the other panels"
+    ],
+    [
+      1,
+      0,
+      1,
+      "K",
+      "Reuse both end caps in the lintel and store the other panels"
+    ],
+    [
+      -1,
+      4,
+      0,
+      "J",
+      "Exchange for a recovered cap"
+    ],
+    [
+      1,
+      4,
+      0,
+      "J",
+      "Exchange for a recovered cap"
+    ],
+    [
+      -1,
+      3,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      1,
+      3,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      -1,
+      2,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      1,
+      2,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      -1,
+      1,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      1,
+      1,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      -1,
+      0,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      1,
+      0,
+      0,
+      "J",
+      "Open only over a finished deck and fit the stair immediately after lifting the foot"
+    ],
+    [
+      0,
+      3,
+      0,
+      "J",
+      "Clear under the new lintel"
+    ],
+    [
+      0,
+      2,
+      0,
+      "I",
+      "Recover this inverted stair for one side of the flight"
+    ],
+    [
+      0,
+      1,
+      -1,
+      "Q",
+      "Remove only after confirming glass underneath"
+    ],
+    [
+      0,
+      1,
+      -3,
+      "J",
+      "Open the upper landing last"
+    ],
+    [
+      1,
+      1,
+      -3,
+      "J",
+      "Open the upper landing last"
+    ]
+  ],
+  "protect": [
+    "Waterwheel and its enclosing walls",
+    "Preheater and service bay to the east",
+    "All wiring and connectors",
+    "Glass partition north of the landing"
+  ],
+  "notes": [
+    "The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.",
+    "The lead builder owns all cuts. This drawing is for coordination until the deck supports have been inspected. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements."
+  ]
+}
