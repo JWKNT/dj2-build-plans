@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Redesign the forge approach and ceiling | Check the route from the [engineer niche](engineer-niche/) to the presses | Audit the casting system and service access |
-| Frame builder | Build the return from the [south overlook](south-overlook/) | Close the circuit at the beach climb | Test night lighting and boat clearance |
-| Workshop | Resupply [West Dispatch](west-dispatch/) from the power hall spring | Smelt half the order for stone | Count spare glass and available conduit facades |
+| House lead | Supply the workshop from the spring | Fit a ceiling over the [forge apron](forge-apron/) and bench | Redesign the route to the presses |
+| Frame builder | Plant the [ridge return](ridge-return/) bench | Site a sheltered boat stop on the loop | Build a lit quay with seating for two |
+| Workshop | Smelt sixteen clear glass for [West Dispatch](west-dispatch/) | Turn half the spring order into stone | Check spare lamp and glass stocks for the boat stop |
 | Survey | Inspect [cactus court](cactus-court/) yield and check for jams | Audit the spring route for congestion and lighting | Test simultaneous cabinet access |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.

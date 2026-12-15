@@ -550,6 +550,26 @@
       "plan": "engineer-niche/plan.json",
       "structure": "engineer-niche/structure.nbt",
       "blocks": 16
+    },
+    {
+      "id": "forge-apron",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "forge-apron/plan.json",
+      "structure": "forge-apron/structure.nbt",
+      "blocks": 4
+    },
+    {
+      "id": "ridge-return",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "ridge-return/plan.json",
+      "structure": "ridge-return/structure.nbt",
+      "blocks": 100
     }
   ]
 }

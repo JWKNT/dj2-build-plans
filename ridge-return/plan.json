@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "project": "ridge-return",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      8,
+      -1,
+      13
+    ],
+    [
+      13,
+      3,
+      57
+    ]
+  ],
+  "phases": {
+    "rise": "Climb east from the lookout. Turn north at the first lamp and follow the chalk to the seat.",
+    "pass": "Descend two levels between the fourth and fifth bands. Keep the center of the pass level.",
+    "ridge": "Climb three steps to the crest, cross the high walk and step down onto the garden landing.",
+    "lights": "Use the south face for seven torches. Stand the fourth upright. All eight sit one block below the walk.",
+    "glass": "Set clear glass level with the andesite in each band.",
+    "bench": "Fit the two east-facing stairs on the west edge of the first rise."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 8
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 56
+    },
+    "P": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 7
+    },
+    "U": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
+    },
+    "X": {
+      "id": "minecraft:stone_stairs",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "facing": "east",
+        "shape": "straight"
+      },
+      "count": 6
+    },
+    "Y": {
+      "id": "minecraft:stone_stairs",
+      "meta": 3,
+      "properties": {
+        "half": "bottom",
+        "facing": "north",
+        "shape": "straight"
+      },
+      "count": 8
+    },
+    "Z": {
+      "id": "minecraft:stone_stairs",
+      "meta": 2,
+      "properties": {
+        "half": "bottom",
+        "facing": "south",
+        "shape": "straight"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [9, -1, 30, "P", "lights"],
+    [10, -1, 36, "P", "lights"],
+    [9, 0, 29, "K", "pass"],
+    [10, 0, 29, "K", "pass"],
+    [9, 0, 30, "G", "glass"],
+    [10, 0, 30, "A", "pass"],
+    [9, 0, 31, "K", "pass"],
+    [10, 0, 31, "K", "pass"],
+    [9, 0, 32, "K", "pass"],
+    [10, 0, 32, "K", "pass"],
+    [9, 0, 33, "K", "pass"],
+    [10, 0, 33, "K", "pass"],
+    [9, 0, 34, "K", "pass"],
+    [10, 0, 34, "K", "pass"],
+    [9, 0, 35, "K", "pass"],
+    [10, 0, 35, "K", "pass"],
+    [9, 0, 36, "A", "pass"],
+    [10, 0, 36, "G", "glass"],
+    [9, 0, 37, "K", "pass"],
+    [10, 0, 37, "K", "pass"],
+    [9, 0, 38, "K", "pass"],
+    [10, 0, 38, "K", "pass"],
+    [9, 0, 39, "K", "pass"],
+    [10, 0, 39, "K", "pass"],
+    [9, 0, 40, "K", "pass"],
+    [10, 0, 40, "K", "pass"],
+    [9, 0, 42, "U", "lights"],
+    [11, 0, 56, "X", "rise"],
+    [11, 0, 57, "X", "rise"],
+    [10, 1, 24, "P", "lights"],
+    [9, 1, 27, "K", "ridge"],
+    [10, 1, 27, "K", "ridge"],
+    [9, 1, 28, "Y", "ridge"],
+    [10, 1, 28, "Y", "ridge"],
+    [9, 1, 41, "Z", "pass"],
+    [10, 1, 41, "Z", "pass"],
+    [9, 1, 42, "G", "glass"],
+    [10, 1, 42, "A", "pass"],
+    [9, 1, 43, "K", "pass"],
+    [10, 1, 43, "K", "pass"],
+    [9, 1, 46, "P", "lights"],
+    [10, 1, 50, "P", "lights"],
+    [13, 1, 54, "P", "lights"],
+    [12, 1, 56, "X", "rise"],
+    [12, 1, 57, "X", "rise"],
+    [9, 2, 13, "K", "ridge"],
+    [10, 2, 13, "K", "ridge"],
+    [9, 2, 18, "P", "lights"],
+    [9, 2, 23, "K", "ridge"],
+    [10, 2, 23, "K", "ridge"],
+    [9, 2, 24, "A", "ridge"],
+    [10, 2, 24, "G", "glass"],
+    [9, 2, 25, "K", "ridge"],
+    [10, 2, 25, "K", "ridge"],
+    [9, 2, 26, "Y", "ridge"],
+    [10, 2, 26, "Y", "ridge"],
+    [9, 2, 44, "Z", "rise"],
+    [10, 2, 44, "Z", "rise"],
+    [9, 2, 45, "K", "rise"],
+    [10, 2, 45, "K", "rise"],
+    [9, 2, 46, "G", "glass"],
+    [10, 2, 46, "A", "rise"],
+    [9, 2, 47, "K", "rise"],
+    [10, 2, 47, "K", "rise"],
+    [9, 2, 48, "K", "rise"],
+    [10, 2, 48, "K", "rise"],
+    [9, 2, 49, "K", "rise"],
+    [10, 2, 49, "K", "rise"],
+    [9, 2, 50, "A", "rise"],
+    [10, 2, 50, "G", "glass"],
+    [10, 2, 51, "K", "rise"],
+    [11, 2, 51, "K", "rise"],
+    [10, 2, 52, "K", "rise"],
+    [11, 2, 52, "K", "rise"],
+    [11, 2, 53, "K", "rise"],
+    [12, 2, 53, "K", "rise"],
+    [12, 2, 54, "A", "rise"],
+    [13, 2, 54, "G", "glass"],
+    [12, 2, 55, "Y", "rise"],
+    [13, 2, 55, "Y", "rise"],
+    [9, 3, 14, "Z", "ridge"],
+    [10, 3, 14, "Z", "ridge"],
+    [9, 3, 15, "K", "ridge"],
+    [10, 3, 15, "K", "ridge"],
+    [9, 3, 16, "K", "ridge"],
+    [10, 3, 16, "K", "ridge"],
+    [9, 3, 17, "K", "ridge"],
+    [10, 3, 17, "K", "ridge"],
+    [9, 3, 18, "G", "glass"],
+    [10, 3, 18, "A", "ridge"],
+    [9, 3, 19, "K", "ridge"],
+    [10, 3, 19, "K", "ridge"],
+    [9, 3, 20, "K", "ridge"],
+    [10, 3, 20, "K", "ridge"],
+    [9, 3, 21, "K", "ridge"],
+    [10, 3, 21, "K", "ridge"],
+    [9, 3, 22, "Y", "ridge"],
+    [10, 3, 22, "Y", "ridge"],
+    [8, 3, 46, "X", "bench"],
+    [8, 3, 47, "X", "bench"]
+  ],
+  "changes": [],
+  "protect": [
+    "Low overlook",
+    "Garden landing",
+    "Clear sightline to the water"
+  ],
+  "notes": [
+    "The builder walked all 90 surface blocks and recorded light levels of 8 to 12. The eight torches and two seat blocks bring the total to 100."
+  ]
+}

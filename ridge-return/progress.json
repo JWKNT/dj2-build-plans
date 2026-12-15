@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "ridge-return",
+  "completed_phases": [
+    "rise",
+    "pass",
+    "ridge",
+    "lights",
+    "glass",
+    "bench"
+  ],
+  "checked": []
+}
