@@ -650,6 +650,16 @@
       "plan": "crusher-walk/plan.json",
       "structure": "crusher-walk/structure.nbt",
       "blocks": 45
+    },
+    {
+      "id": "crusher-truss",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "crusher-truss/plan.json",
+      "structure": "crusher-truss/structure.nbt",
+      "blocks": 25
     }
   ],
   "assemblies": [

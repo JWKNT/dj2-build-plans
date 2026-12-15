@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Design the upper steelwork over the [crusher walk](crusher-walk/) | Source metal and glass for the overhead frame | Check the press lighting and spares bin |
+| House lead | Build both lights on the [crusher truss](crusher-truss/) | Inspect headroom and light along the [crusher walk](crusher-walk/) | Review the press border and spares bin |
 | Frame builder | Finish and light the first landing above the [ridge garden](ridge-garden/) | Build the next flight and continue toward the summit | Cut work shelves and check the return path |
 | Workshop | Install the three press lanterns and test the belt | Finish the dark floor border up to the hazard panels | Label the spares bin and test both lids |
-| Survey | Deliver twelve glass to West Dispatch | Smelt and deliver twenty-four stone | Walk the upper press approach and report obstructions |
+| Survey | Deliver stone to West Dispatch | Walk the upper press approach and report obstructions | Supply stone stairs and lighting for the ridge climb |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

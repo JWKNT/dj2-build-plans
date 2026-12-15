@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "project": "crusher-truss",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      3,
+      7
+    ],
+    [
+      6,
+      4,
+      9
+    ]
+  ],
+  "phases": {
+    "arms": "Start at the three existing heads on the south wall. Extend north over the walkway. Complete the dark back of each lantern before adding a light.",
+    "lights": "Mount an east-facing torch on each dark back. Check the light before fitting glass.",
+    "rail": "Tie the arms together with dark Tyrian and bronze plates along the machine side.",
+    "lenses": "Close the east and lower faces with steel-framed glass. Keep three blocks of headroom along the full aisle."
+  },
+  "palette": {
+    "C": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 10
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 7
+    },
+    "P": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-1, 3, 8, "C", "lenses"],
+    [0, 3, 8, "C", "lenses"],
+    [3, 3, 8, "C", "lenses"],
+    [4, 3, 8, "C", "lenses"],
+    [-2, 4, 7, "F", "rail"],
+    [-1, 4, 7, "E", "rail"],
+    [0, 4, 7, "E", "rail"],
+    [1, 4, 7, "F", "rail"],
+    [2, 4, 7, "E", "rail"],
+    [3, 4, 7, "E", "rail"],
+    [4, 4, 7, "E", "rail"],
+    [5, 4, 7, "F", "rail"],
+    [6, 4, 7, "E", "rail"],
+    [-2, 4, 8, "E", "arms"],
+    [-1, 4, 8, "P", "lights"],
+    [0, 4, 8, "C", "lenses"],
+    [1, 4, 8, "F", "arms"],
+    [2, 4, 8, "E", "arms"],
+    [3, 4, 8, "P", "lights"],
+    [4, 4, 8, "C", "lenses"],
+    [5, 4, 8, "F", "arms"],
+    [6, 4, 8, "E", "arms"],
+    [-2, 4, 9, "E", "arms"],
+    [1, 4, 9, "F", "arms"],
+    [5, 4, 9, "F", "arms"]
+  ],
+  "changes": [],
+  "protect": [
+    "Overhead power lines",
+    "Tank access",
+    "Skylights and roof ribs",
+    "Machine ports and chest lids"
+  ],
+  "notes": [
+    "Use the [mill stair](../mill-stair/) origin. The two light wells sit over the smooth south lane of the [crusher walk](../crusher-walk/)."
+  ]
+}
