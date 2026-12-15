@@ -10,7 +10,9 @@
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |
+| [Shore link](shore-link/) | 1 | In progress. Widen the path to the plaza. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
+| [Harvest frame](harvest-frame/) | 1 | Built around the [drawer wall](grow-room/). | Lower center drawer |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
 ![Compass rose under the water](fishing-court/layer-0.svg)

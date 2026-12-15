@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "project": "shore-link",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -1,
+      -16
+    ],
+    [
+      0,
+      -1,
+      -12
+    ]
+  ],
+  "phases": {
+    "walk": "Extend the oak landing five rows north alongside the existing spruce edge. Check the approach from both directions."
+  },
+  "palette": {
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 10
+    }
+  },
+  "blocks": [
+    [-1, -1, -16, "O", "walk"],
+    [0, -1, -16, "O", "walk"],
+    [-1, -1, -15, "O", "walk"],
+    [0, -1, -15, "O", "walk"],
+    [-1, -1, -14, "O", "walk"],
+    [0, -1, -14, "O", "walk"],
+    [-1, -1, -13, "O", "walk"],
+    [0, -1, -13, "O", "walk"],
+    [-1, -1, -12, "O", "walk"],
+    [0, -1, -12, "O", "walk"]
+  ],
+  "changes": [],
+  "protect": [
+    "Spruce border",
+    "Plaza column",
+    "Sandstone path",
+    "Lamp walk"
+  ],
+  "notes": [
+    "The metal column stays on the plaza. Keep the existing spruce strip in place. The boardwalk meets the three-wide lamp walk at its lowest level."
+  ]
+}

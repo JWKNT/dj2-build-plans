@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "project": "harvest-frame",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the lower center drawer of the harvest wall",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -1,
+      -9
+    ],
+    [
+      0,
+      2,
+      2
+    ]
+  ],
+  "phases": {
+    "lighting": "Recess the three lights in the west walk. Check lighting before recovering the torches.",
+    "jambs": "Stand two oak logs vertically on each side of the drawers.",
+    "lintel": "Set three gold plates over the jambs and center. Fit oak planks between them."
+  },
+  "palette": {
+    "F": {
+      "id": "chisel:factory",
+      "meta": 10,
+      "properties": {
+        "variation": "10"
+      },
+      "count": 3
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 2
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-1, -1, -9, "L", "lighting"],
+    [-1, -1, -4, "L", "lighting"],
+    [-1, -1, -2, "L", "lighting"],
+    [0, 0, -2, "X", "jambs"],
+    [0, 0, 2, "X", "jambs"],
+    [0, 1, -2, "X", "jambs"],
+    [0, 1, 2, "X", "jambs"],
+    [0, 2, -2, "F", "lintel"],
+    [0, 2, -1, "O", "lintel"],
+    [0, 2, 0, "F", "lintel"],
+    [0, 2, 1, "O", "lintel"],
+    [0, 2, 2, "F", "lintel"]
+  ],
+  "changes": [],
+  "protect": [
+    "Six harvest drawers",
+    "Irrigation",
+    "Ladder"
+  ],
+  "notes": [
+    "Stand in the path looking east. The six drawer fronts remain clear and flush with the oak. The structure contains the frame and path lights only."
+  ]
+}

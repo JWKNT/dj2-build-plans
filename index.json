@@ -80,6 +80,26 @@
       "plan": "furnace-stair/plan.json",
       "structure": "furnace-stair/structure.nbt",
       "blocks": 15
+    },
+    {
+      "id": "shore-link",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "shore-link/plan.json",
+      "structure": "shore-link/structure.nbt",
+      "blocks": 10
+    },
+    {
+      "id": "harvest-frame",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the lower center drawer of the harvest wall",
+      "plan": "harvest-frame/plan.json",
+      "structure": "harvest-frame/structure.nbt",
+      "blocks": 12
     }
   ]
 }

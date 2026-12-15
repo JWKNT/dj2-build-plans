@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [foundry lantern](foundry-lantern/) from below | Refit the mechanical bay beside the [mill stair](mill-stair/) | Assess the remaining lake footings |
-| Frame builder | Inspect the lake approach and rail | Design the shoreline path | Plant the east bank flower pockets |
-| Workshop | Fit the lintel above the [drawer wall](grow-room/) | Review sightlines from the west aisle | Consolidate spare materials |
-| Survey | Check the furnace bay and stair lighting | Survey the west wall | Confirm clearances behind proposed casing and storage |
+| House lead | Refit the [furnace stair](furnace-stair/) | Reshape the furnace bay | Check the footings at the lake |
+| Frame builder | Widen the [shore link](shore-link/) | Walk it both ways | Plan the dock edging |
+| Workshop | Light the field paths beyond the [harvest frame](harvest-frame/) | Design a harvesting station | Consolidate spare materials |
+| Survey | Find a recess for press deliveries | Review machine layout | Verify the shortcut to the press floor |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

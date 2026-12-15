@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "harvest-frame",
+  "completed_phases": [
+    "lighting",
+    "jambs",
+    "lintel"
+  ],
+  "checked": []
+}
