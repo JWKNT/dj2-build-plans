@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Raise the [harvest station](harvest-station/) roof | Redesign the link between floors | Review the two walkways |
-| Frame builder | Survey the garden approach from the [boathouse](boathouse/) to [Pearl House](pearl-house/) | Rebuild the garden path and landings | Choose modded edging and check sightlines |
-| Workshop | Build the [north arcades](field-arcades/) | Align the lights with the [field crossings](harvest-walks/) | Test access at both crop heights |
+| House lead | Redesign the link between floors at the [harvest station](harvest-station/) | Tie the lower gallery into the market | Review the two walkways |
+| Frame builder | Link the [boathouse](boathouse/) garden to [Pearl House](pearl-house/) and level the crossing | Build a lit bend with lake seating | Test the two approaches and record block runs |
+| Workshop | Build the [north arcades](field-arcades/) | Align the lights with the [field crossings](harvest-walks/) | Cover middle harvest pickup without losing crop beds |
 | Survey | Map the west walk along the cane | Verify the route to the counter | Plan the west return around obstructions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.

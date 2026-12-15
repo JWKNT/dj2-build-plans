@@ -5,7 +5,11 @@
   "completed_phases": [
     "posts",
     "bench",
-    "labels"
+    "labels",
+    "beam",
+    "windows",
+    "cap",
+    "eaves"
   ],
   "checked": []
 }

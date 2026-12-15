@@ -1,6 +1,6 @@
 # Harvest Station
 
-**In progress** · House lead · Revision 3
+**Built** · House lead · Revision 3
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
