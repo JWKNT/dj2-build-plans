@@ -94,7 +94,7 @@
 | [North gallery](north-gallery/) | 1 | Built. Level graphite rails and two recessed lights around the north turn. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Press floor lights](press-floor-lights/) | 1 | Built. Two pairs of flush lamps at the ends of the press aisle. | The center komatiite tread beside the waterwheel window |
 | [Lagoon walk](lagoon-walk/) | 3 | Built. A two-wide jetty, a low bridge and twin seats by the water. | The center floor tile of pearl house |
-| [East lights](east-lights/) | 1 | Built. Four lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

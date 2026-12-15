@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "east-lights",
   "completed_phases": [
+    "beam",
     "gallery",
     "cap",
     "lamps",

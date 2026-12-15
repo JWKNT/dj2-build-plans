@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "east-lights",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
@@ -14,7 +14,7 @@
     [
       0,
       2,
-      -3
+      -4
     ],
     [
       13,
@@ -23,19 +23,28 @@
     ]
   ],
   "phases": {
+    "beam": "Face the XP controls with a graphite lintel. Fit blue end blocks and two flush lights with a dark spacer.",
     "gallery": "Fit two lattice lights in the north wall opposite the steel windows.",
     "cap": "Complete the graphite ceiling corner above the northeast post.",
     "lamps": "Suspend the lamps over the Factory bases to light both open sides.",
     "posts": "Recover the remaining torches and fill beneath each lamp with graphite."
   },
   "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 3
+      "count": 6
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -43,7 +52,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 6
     },
     "R": {
       "id": "minecraft:torch",
@@ -61,6 +70,13 @@
     [7, 3, 2, "E", "posts"],
     [13, 4, -3, "L", "lamps"],
     [7, 4, 2, "L", "lamps"],
+    [6, 5, -4, "B", "beam"],
+    [7, 5, -4, "E", "beam"],
+    [8, 5, -4, "L", "beam"],
+    [9, 5, -4, "E", "beam"],
+    [10, 5, -4, "L", "beam"],
+    [11, 5, -4, "E", "beam"],
+    [12, 5, -4, "B", "beam"],
     [13, 5, -3, "E", "cap"]
   ],
   "changes": [
@@ -89,6 +105,34 @@
       13,
       3,
       -3,
+      "R",
+      "Recover the standing torch if still present."
+    ],
+    [
+      6,
+      2,
+      -1,
+      "R",
+      "Recover the standing torch if still present."
+    ],
+    [
+      6,
+      2,
+      -4,
+      "R",
+      "Recover the standing torch if still present."
+    ],
+    [
+      9,
+      2,
+      -4,
+      "R",
+      "Recover the standing torch if still present."
+    ],
+    [
+      12,
+      2,
+      -4,
       "R",
       "Recover the standing torch if still present."
     ]

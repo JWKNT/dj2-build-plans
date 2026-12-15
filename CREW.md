@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Light the [sunrise corner](dawn-corner/) | Continue the [steel gallery](passage-windows/) around the landing | Check access to the XP controls |
+| House lead | Walk the [north gallery](north-gallery/) and inspect the [new lighting](east-lights/) | Plan the next full-room refit | Reconcile material stock after the build |
 | Frame builder | Shape the exposed bank beside the [jetty](lagoon-walk/) | Extend the grass pockets beside the inlet | Check the shoreline after dark |
-| Workshop | Finish the [press floor lights](press-floor-lights/) and inspect the output aisle | Reconcile the press hall trim | Recheck clearance beneath the output row |
-| Survey | Recess the planter lights above the main stair | Check the upper court from both directions | Inspect service access along the west rail |
+| Workshop | Recess the remaining press floor lights | Map the complete oak floor beside the crusher | Verify lighting along the machine fronts |
+| Survey | Map the upper court and roof connections | Propose a new layout for the most disconnected room | Survey supplies and lighting for the refit |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

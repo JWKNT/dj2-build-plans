@@ -973,13 +973,13 @@
     },
     {
       "id": "east-lights",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
       "plan": "east-lights/plan.json",
       "structure": "east-lights/structure.nbt",
-      "blocks": 7
+      "blocks": 14
     }
   ],
   "assemblies": [
