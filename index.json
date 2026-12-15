@@ -11,13 +11,47 @@
       "structure": "fishing-court/structure.nbt",
       "blocks": 662,
       "handoff": {
-        "phase": "deck",
+        "phase": "parapet",
         "revision": 1,
-        "exclude": [],
-        "min_dx": 1,
-        "max_dx": 7,
-        "count": 46,
-        "role": "East deck builder"
+        "exclude": [
+          [
+            -7,
+            3,
+            0
+          ],
+          [
+            -5,
+            3,
+            -6
+          ],
+          [
+            -5,
+            3,
+            6
+          ],
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            5,
+            3,
+            -6
+          ],
+          [
+            5,
+            3,
+            6
+          ],
+          [
+            7,
+            3,
+            0
+          ]
+        ],
+        "count": 34,
+        "role": "Glazing builder"
       }
     },
     {
