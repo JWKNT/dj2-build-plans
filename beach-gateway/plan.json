@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "project": "beach-gateway",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      8,
+      0,
+      6
+    ],
+    [
+      21,
+      8,
+      58
+    ]
+  ],
+  "phases": {
+    "posts": "Seat two oak posts on the sloping bank. Extend the south leg two blocks farther down.",
+    "lintel": "Span both posts with four blocks of chalk. Leave the stairs open below.",
+    "cap": "Fit an acacia cap flush with the chalk to echo the pavilion roof.",
+    "markers": "Mark the trailhead and garden turn with two oak logs under a chalk cap."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:planks",
+      "meta": 4,
+      "properties": {
+        "variant": "acacia"
+      },
+      "count": 4
+    },
+    "I": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "variant": "oak",
+        "axis": "y"
+      },
+      "count": 10
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [11, 0, 58, "I", "posts"],
+    [11, 1, 58, "I", "posts"],
+    [11, 2, 55, "I", "posts"],
+    [11, 2, 58, "I", "posts"],
+    [8, 3, 12, "I", "markers"],
+    [11, 3, 55, "I", "posts"],
+    [11, 3, 58, "I", "posts"],
+    [8, 4, 12, "I", "markers"],
+    [11, 4, 55, "K", "lintel"],
+    [11, 4, 56, "K", "lintel"],
+    [11, 4, 57, "K", "lintel"],
+    [11, 4, 58, "K", "lintel"],
+    [8, 5, 12, "K", "markers"],
+    [11, 5, 55, "A", "cap"],
+    [11, 5, 56, "A", "cap"],
+    [11, 5, 57, "A", "cap"],
+    [11, 5, 58, "A", "cap"],
+    [21, 6, 6, "I", "markers"],
+    [21, 7, 6, "I", "markers"],
+    [21, 8, 6, "K", "markers"]
+  ],
+  "changes": [],
+  "protect": [
+    "Inset lights",
+    "Stair width",
+    "View from the shore"
+  ],
+  "notes": [
+    "The gateway frames the first stair of the [ridge return](../ridge-return/). The markers lead toward the [summit pavilion](../summit-deck/).",
+    "The builder measured a minimum of eight along the walking route at night. The grass beyond the pavilion needs separate lighting."
+  ]
+}

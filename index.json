@@ -483,16 +483,6 @@
       "blocks": 27
     },
     {
-      "id": "engineer-niche",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the bench half beside the parts chest",
-      "plan": "engineer-niche/plan.json",
-      "structure": "engineer-niche/structure.nbt",
-      "blocks": 16
-    },
-    {
       "id": "forge-apron",
       "revision": 1,
       "status": "Built",
@@ -842,14 +832,44 @@
       "blocks": 6
     },
     {
+      "id": "forge-terrace",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "forge-terrace/plan.json",
+      "structure": "forge-terrace/structure.nbt",
+      "blocks": 60
+    },
+    {
       "id": "summit-deck",
-      "revision": 2,
-      "status": "In progress",
+      "revision": 3,
+      "status": "Built",
       "owner": "Frame builder",
       "anchor": "the center floor tile of Pearl House",
       "plan": "summit-deck/plan.json",
       "structure": "summit-deck/structure.nbt",
       "blocks": 101
+    },
+    {
+      "id": "engineer-niche",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center of the opening three blocks below the bronze key",
+      "plan": "engineer-niche/plan.json",
+      "structure": "engineer-niche/structure.nbt",
+      "blocks": 43
+    },
+    {
+      "id": "beach-gateway",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "beach-gateway/plan.json",
+      "structure": "beach-gateway/structure.nbt",
+      "blocks": 20
     }
   ],
   "assemblies": [

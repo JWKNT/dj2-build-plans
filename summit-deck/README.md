@@ -1,6 +1,6 @@
 # Summit Deck
 
-**In progress** · Frame builder · Revision 2
+**Built** · Frame builder · Revision 3
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
@@ -32,14 +32,6 @@ The center torch is mounted on the north wall of the cavity, facing south. The g
 | P | `minecraft:planks` | 0 | variant=oak | 10 |
 | S | `minecraft:stone_stairs` | 0 | facing=east, half=bottom, shape=straight | 2 |
 | U | `minecraft:torch` | 3 | facing=south | 1 |
-
-## Changes to existing blocks
-
-Check the expected key at every location. Pause on a mismatch.
-
-| Offset (east, up, south) | Expected | Instruction |
-|---|---|---|
-| 27, 32, -9 | O | Replace this one temporary chiseled plank with plain oak. |
 
 ## Layers
 

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "chest": {
+    "block": "minecraft:chest",
+    "offset": [
+      -4,
+      0,
+      -3
+    ],
+    "facing": "south"
+  },
+  "bench": {
+    "block": "immersiveengineering:wooden_device0",
+    "meta": 2,
+    "master": [
+      -3,
+      0,
+      -3
+    ],
+    "dummy": [
+      -2,
+      0,
+      -3
+    ],
+    "facing": "north",
+    "hit_x": 0.77,
+    "place_once": true
+  }
+}

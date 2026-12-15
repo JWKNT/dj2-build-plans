@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "project": "forge-terrace",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      3,
+      -3
+    ],
+    [
+      6,
+      4,
+      8
+    ]
+  ],
+  "phases": {
+    "threshold": "Retain the seven big tiles west of the court. Preserve the hopper under the middle tile.",
+    "court": "Border an arrayed brick court with small tiles. Set one Aqua Lamp at the midpoint of each long side.",
+    "rail": "Run the andesite parapet between pale diorite caps. Flank the cobble drawer with bronze and inset a third lamp near the south end.",
+    "corner": "Fit the fourth lamp into the south parapet. Retain the rest of the existing wall."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 5
+    },
+    "B": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 20
+    },
+    "D": {
+      "id": "chisel:diorite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 20
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 7
+    }
+  },
+  "blocks": [
+    [0, 3, -3, "T", "threshold"],
+    [1, 3, -3, "S", "court"],
+    [2, 3, -3, "S", "court"],
+    [3, 3, -3, "S", "court"],
+    [4, 3, -3, "S", "court"],
+    [5, 3, -3, "S", "court"],
+    [6, 3, -3, "S", "court"],
+    [0, 3, -2, "T", "threshold"],
+    [1, 3, -2, "S", "court"],
+    [2, 3, -2, "B", "court"],
+    [3, 3, -2, "B", "court"],
+    [4, 3, -2, "B", "court"],
+    [5, 3, -2, "B", "court"],
+    [6, 3, -2, "S", "court"],
+    [0, 3, -1, "T", "threshold"],
+    [1, 3, -1, "S", "court"],
+    [2, 3, -1, "B", "court"],
+    [3, 3, -1, "B", "court"],
+    [4, 3, -1, "B", "court"],
+    [5, 3, -1, "B", "court"],
+    [6, 3, -1, "S", "court"],
+    [0, 3, 0, "T", "threshold"],
+    [1, 3, 0, "S", "court"],
+    [2, 3, 0, "B", "court"],
+    [3, 3, 0, "B", "court"],
+    [4, 3, 0, "B", "court"],
+    [5, 3, 0, "B", "court"],
+    [6, 3, 0, "S", "court"],
+    [0, 3, 1, "T", "threshold"],
+    [1, 3, 1, "L", "court"],
+    [2, 3, 1, "B", "court"],
+    [3, 3, 1, "B", "court"],
+    [4, 3, 1, "B", "court"],
+    [5, 3, 1, "B", "court"],
+    [6, 3, 1, "L", "court"],
+    [0, 3, 2, "T", "threshold"],
+    [1, 3, 2, "S", "court"],
+    [2, 3, 2, "B", "court"],
+    [3, 3, 2, "B", "court"],
+    [4, 3, 2, "B", "court"],
+    [5, 3, 2, "B", "court"],
+    [6, 3, 2, "S", "court"],
+    [0, 3, 3, "T", "threshold"],
+    [1, 3, 3, "S", "court"],
+    [2, 3, 3, "S", "court"],
+    [3, 3, 3, "S", "court"],
+    [4, 3, 3, "S", "court"],
+    [5, 3, 3, "S", "court"],
+    [6, 3, 3, "S", "court"],
+    [-1, 4, -3, "D", "rail"],
+    [-1, 4, -2, "A", "rail"],
+    [-1, 4, -1, "A", "rail"],
+    [-1, 4, 0, "F", "rail"],
+    [-1, 4, 2, "F", "rail"],
+    [-1, 4, 3, "A", "rail"],
+    [-1, 4, 4, "A", "rail"],
+    [-1, 4, 5, "L", "rail"],
+    [-1, 4, 6, "A", "rail"],
+    [-1, 4, 7, "D", "rail"],
+    [5, 4, 8, "L", "corner"]
+  ],
+  "changes": [],
+  "protect": [
+    "Refill walk",
+    "Heater and power feed",
+    "Service hatch",
+    "Cobble drawer"
+  ],
+  "notes": [
+    "The west rail shares its middle opening with the [stone line](../stone-line/). That plan includes the east-facing drawer, its hoppers and the pickup below.",
+    "The builder measured light levels of at least eight along the walk and twelve to fourteen at the south corner. Check after dark before removing temporary lights."
+  ]
+}

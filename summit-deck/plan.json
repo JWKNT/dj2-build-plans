@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "summit-deck",
-  "revision": 2,
-  "status": "In progress",
+  "revision": 3,
+  "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
   "axes": [
@@ -204,15 +204,7 @@
     [31, 32, -8, "A", "eaves"],
     [32, 32, -8, "A", "eaves"]
   ],
-  "changes": [
-    [
-      27,
-      32,
-      -9,
-      "O",
-      "Replace this one temporary chiseled plank with plain oak."
-    ]
-  ],
+  "changes": [],
   "protect": [
     "Upper boardwalk",
     "Sightline from the upper turn",

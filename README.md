@@ -46,7 +46,6 @@
 | [South overlook](south-overlook/) | 1 | Built. Low chalk lookout and two inset lights along the east edge. | The center floor tile of pearl house |
 | [Basin cabinet](basin-cabinet/) | 1 | Built. Recessed water service cabinet and grille canopy. | The chest beside the furnace stair |
 | [Supply coffers](supply-coffers/) | 1 | Built. Two recessed ceiling bays across the supply aisle. | The chest beside the furnace stair |
-| [Engineer niche](engineer-niche/) | 1 | Built. A fitted workbench overlooking the mill. | The bench half beside the parts chest |
 | [Forge apron](forge-apron/) | 1 | Built. Bronze panels and a black plinth below the forge. | The cincinnasite forge beneath the heater |
 | [Forge ceiling](forge-ceiling/) | 2 | Built. Two light strips and a bronze band across the workshop aisle. | The cincinnasite forge beneath the heater |
 | [Reed quay](reed-quay/) | 1 | Built. A chalk landing with two seats under a reed roof. | The center floor tile of pearl house |
@@ -81,7 +80,10 @@
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 3 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Stone line](stone-line/) | 4 | Built. Concealed cobble feed and eye-level stone pickup for the south furnace. | The cincinnasite forge beneath the heater |
-| [Summit deck](summit-deck/) | 2 | In progress. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
+| [Forge terrace](forge-terrace/) | 1 | Built. A roof court with four flush lights and a capped refill rail. | The cincinnasite forge beneath the heater |
+| [Summit deck](summit-deck/) | 3 | Built. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
+| [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |
+| [Beach gateway](beach-gateway/) | 1 | Built. A chalk and acacia gateway and two matching trail markers. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
