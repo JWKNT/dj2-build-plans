@@ -41,14 +41,14 @@
       "sha256": "4d825bc6b95688eb7f8e550cd357b6e63f85e8431fb74b6110cb74684995d1ad"
     },
     "relay-bay": {
-      "revision": 1,
+      "revision": 2,
       "path": "relay-bay/plan.json",
-      "sha256": "413b715df362d45cae7dcbe6292d0e0f6fa498b0cf4882ebeafca1d6662db7da"
+      "sha256": "825342044858c1bc866a7af862139f113c1c4f819a06643154c986024fdd3dae"
     }
   },
   "attachments": {
     "west-outlook/seating.json": "804fd901841d8b211365081d4dc06db75fff751445b8d99b729460ff434202cb",
-    "relay-bay/keep.json": "54689263fa99ae821835eed70670e47f28fdf5b8863fab2e3d49c3f4bd835def",
-    "middle-gallery/reservations.json": "7c89e8b4ce919d7d05c0eb0dc7792b51c93cb53fcce3a6129b62253cdb273884"
+    "relay-bay/keep.json": "a82fb68cb0babc8cc9b263dc70d20f7c04b019bd8200909c6cb44576fd247548",
+    "middle-gallery/reservations.json": "0a4ab1ae0e7510a4dde9cb589581967eb2e44a546cd666b561bcc5685cfab6d5"
   }
 }

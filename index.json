@@ -791,26 +791,26 @@
     },
     {
       "id": "relay-bay",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "relay-bay/plan.json",
       "structure": "relay-bay/structure.nbt",
-      "blocks": 52,
+      "blocks": 57,
       "reservations": "relay-bay/keep.json"
     }
   ],
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "middle-gallery/plan.json",
       "structure": "middle-gallery/structure.nbt",
-      "blocks": 554,
+      "blocks": 559,
       "sources": "middle-gallery/sources.json",
       "reservations": "middle-gallery/reservations.json"
     }

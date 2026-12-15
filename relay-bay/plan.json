@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "relay-bay",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -12,12 +12,12 @@
   ],
   "bounds": [
     [
-      -13,
+      -15,
       0,
       -9
     ],
     [
-      -9,
+      -7,
       5,
       -7
     ]
@@ -27,16 +27,23 @@
     "sill": "Place the center block first, then extend the blue ends from it. Leave the conduit space beneath the north ends empty.",
     "lamp": "Stand a torch on each dark center block before enclosing the sides.",
     "glass": "Glaze the ends and cover the torch from above.",
-    "case": "Fit the outside rib and glass strip. Keep the south corners below the cornice open to the stairs."
+    "case": "Fit the outside rib and glass strip. Keep the south corners below the cornice open to the stairs.",
+    "pendants": "Add a blue ceiling block on the east to match the existing one on the west. Hang each Aqua Lamp from a bronze fitting. Recover the two torch stands once the lamps are lit."
   },
   "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
+    },
     "B": {
       "id": "chisel:tyrian",
       "meta": 11,
       "properties": {
         "variation": "11"
       },
-      "count": 16
+      "count": 17
     },
     "C": {
       "id": "chisel:glass",
@@ -54,6 +61,14 @@
       },
       "count": 16
     },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
     "M": {
       "id": "chisel:marble2",
       "meta": 7,
@@ -69,6 +84,14 @@
         "facing": "up"
       },
       "count": 2
+    },
+    "Y": {
+      "id": "chisel:factory",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 0
     }
   },
   "blocks": [
@@ -104,28 +127,62 @@
     [-10, 2, -7, "C", "glass"],
     [-13, 3, -9, "E", "crown"],
     [-9, 3, -9, "E", "crown"],
+    [-15, 3, -8, "A", "pendants"],
     [-13, 3, -8, "C", "crown"],
     [-12, 3, -8, "B", "crown"],
     [-10, 3, -8, "B", "crown"],
     [-9, 3, -8, "C", "crown"],
+    [-7, 3, -8, "A", "pendants"],
     [-13, 3, -7, "B", "crown"],
     [-12, 3, -7, "B", "crown"],
     [-10, 3, -7, "B", "crown"],
     [-9, 3, -7, "B", "crown"],
     [-13, 4, -9, "B", "crown"],
     [-9, 4, -9, "B", "crown"],
+    [-15, 4, -8, "F", "pendants"],
     [-13, 4, -8, "E", "crown"],
     [-12, 4, -8, "E", "crown"],
     [-10, 4, -8, "E", "crown"],
     [-9, 4, -8, "E", "crown"],
+    [-7, 4, -8, "F", "pendants"],
     [-13, 4, -7, "E", "crown"],
     [-12, 4, -7, "E", "crown"],
     [-10, 4, -7, "E", "crown"],
     [-9, 4, -7, "E", "crown"],
+    [-7, 5, -8, "B", "pendants"],
     [-12, 5, -7, "M", "crown"],
     [-10, 5, -7, "M", "crown"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -15,
+      1,
+      -8,
+      "R",
+      "Recover after the hanging lamp is lit."
+    ],
+    [
+      -15,
+      0,
+      -8,
+      "Y",
+      "Remove the striped stand once the torch is clear."
+    ],
+    [
+      -7,
+      1,
+      -8,
+      "R",
+      "Recover after the hanging lamp is lit."
+    ],
+    [
+      -7,
+      0,
+      -8,
+      "Y",
+      "Remove the striped stand once the torch is clear."
+    ]
+  ],
   "protect": [
     "Both vertical cable runs",
     "Upper connections and floor relays",

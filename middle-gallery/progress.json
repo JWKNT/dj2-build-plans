@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "middle-gallery",
   "completed_phases": [
     "harvest-lobby",

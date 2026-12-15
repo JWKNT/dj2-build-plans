@@ -1,6 +1,6 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -26,7 +26,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 6. **west-outlook** (86) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
 7. **turbine-west** (28) See the [west windows](../turbine-west/) for the work sequence and existing supports.
 8. **turbine-canopy** (42) See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.
-9. **relay-bay** (52) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
+9. **relay-bay** (57) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
 
 ## Target palette
 
@@ -34,7 +34,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 |---|---|---:|---|---:|
 | A | `chisel:cobblestone` | 7 | variation=7 | 85 |
 | B | `chisel:glowstone1` | 15 | variation=15 | 23 |
-| C | `chisel:tyrian` | 11 | variation=11 | 138 |
+| C | `chisel:tyrian` | 11 | variation=11 | 139 |
 | D | `chisel:tyrian` | 13 | variation=13 | 62 |
 | E | `chisel:tyrian` | 15 | variation=15 | 51 |
 | F | `chisel:glass` | 9 | variation=9 | 51 |
@@ -42,9 +42,10 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 | H | `chisel:factory1` | 3 | variation=3 | 12 |
 | I | `chisel:factory1` | 0 | variation=0 | 9 |
 | J | `minecraft:glowstone` | 0 |  | 3 |
-| K | `chisel:factory` | 14 | variation=14 | 46 |
+| K | `chisel:factory` | 14 | variation=14 | 48 |
 | L | `minecraft:torch` | 5 | facing=up | 6 |
-| M | `chisel:marble2` | 7 | variation=7 | 2 |
+| M | `divinerpg:aqua_lamp` | 0 |  | 2 |
+| N | `chisel:marble2` | 7 | variation=7 | 2 |
 
 ## Layers
 

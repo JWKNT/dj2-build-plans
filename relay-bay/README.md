@@ -1,6 +1,6 @@
 # Relay Bay
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -16,16 +16,31 @@ The [service clearances](keep.json) mark the live drops, floor openings and walk
 3. **lamp** (2) Stand a torch on each dark center block before enclosing the sides.
 4. **glass** (10) Glaze the ends and cover the torch from above.
 5. **case** (12) Fit the outside rib and glass strip. Keep the south corners below the cornice open to the stairs.
+6. **pendants** (5) Add a blue ceiling block on the east to match the existing one on the west. Hang each Aqua Lamp from a bronze fitting. Recover the two torch stands once the lamps are lit.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| B | `chisel:tyrian` | 11 | variation=11 | 16 |
+| A | `divinerpg:aqua_lamp` | 0 |  | 2 |
+| B | `chisel:tyrian` | 11 | variation=11 | 17 |
 | C | `chisel:glass` | 9 | variation=9 | 16 |
 | E | `chisel:tyrian` | 13 | variation=13 | 16 |
+| F | `chisel:factory` | 14 | variation=14 | 2 |
 | M | `chisel:marble2` | 7 | variation=7 | 2 |
 | R | `minecraft:torch` | 5 | facing=up | 2 |
+| Y | `chisel:factory` | 6 | variation=6 | 0 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -15, 1, -8 | R | Recover after the hanging lamp is lit. |
+| -15, 0, -8 | Y | Remove the striped stand once the torch is clear. |
+| -7, 1, -8 | R | Recover after the hanging lamp is lit. |
+| -7, 0, -8 | Y | Remove the striped stand once the torch is clear. |
 
 ## Layers
 
