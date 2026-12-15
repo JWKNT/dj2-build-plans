@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "project": "boathouse",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -4,
+      6
+    ],
+    [
+      4,
+      6,
+      12
+    ]
+  ],
+  "phases": {
+    "piles": "Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.",
+    "deck": "Join the posts with chiseled oak. Sink a lamp on either side of the entrance.",
+    "seats": "Set the chest between two west-facing seats. Keep the lid clear.",
+    "caps": "Top each oak post with a vertical spruce log.",
+    "roof": "Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.",
+    "ridge": "Cap the ridge with a single row of lower oak slabs.",
+    "pendants": "Hang the last two lamps below the ridge line."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:oak_stairs",
+      "meta": 2,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "facing": "south"
+      },
+      "count": 6
+    },
+    "B": {
+      "id": "minecraft:oak_stairs",
+      "meta": 3,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "facing": "north"
+      },
+      "count": 6
+    },
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 4,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "minecraft:oak_stairs",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "facing": "east"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "N": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 3,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "facing": "north"
+      },
+      "count": 21
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 9
+    },
+    "S": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 2,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "facing": "south"
+      },
+      "count": 21
+    },
+    "V": {
+      "id": "minecraft:wooden_slab",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "variant": "oak"
+      },
+      "count": 9
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 33
+    },
+    "Y": {
+      "id": "minecraft:log",
+      "meta": 1,
+      "properties": {
+        "axis": "y",
+        "variant": "spruce"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [0, -4, 7, "X", "piles"],
+    [-3, -3, 7, "X", "piles"],
+    [0, -3, 7, "X", "piles"],
+    [3, -3, 7, "X", "piles"],
+    [0, -3, 11, "X", "piles"],
+    [-3, -2, 7, "X", "piles"],
+    [0, -2, 7, "X", "piles"],
+    [3, -2, 7, "X", "piles"],
+    [-3, -2, 11, "X", "piles"],
+    [0, -2, 11, "X", "piles"],
+    [-3, -1, 7, "X", "piles"],
+    [-2, -1, 7, "L", "deck"],
+    [-1, -1, 7, "O", "deck"],
+    [0, -1, 7, "X", "piles"],
+    [1, -1, 7, "O", "deck"],
+    [2, -1, 7, "O", "deck"],
+    [3, -1, 7, "X", "piles"],
+    [3, -1, 8, "O", "deck"],
+    [3, -1, 9, "O", "deck"],
+    [3, -1, 10, "O", "deck"],
+    [-3, -1, 11, "X", "piles"],
+    [-2, -1, 11, "L", "deck"],
+    [-1, -1, 11, "O", "deck"],
+    [0, -1, 11, "X", "piles"],
+    [1, -1, 11, "O", "deck"],
+    [2, -1, 11, "O", "deck"],
+    [-3, 0, 7, "X", "piles"],
+    [0, 0, 7, "X", "piles"],
+    [3, 0, 7, "X", "piles"],
+    [3, 0, 8, "E", "seats"],
+    [3, 0, 9, "C", "seats"],
+    [3, 0, 10, "E", "seats"],
+    [-3, 0, 11, "X", "piles"],
+    [0, 0, 11, "X", "piles"],
+    [3, 0, 11, "X", "piles"],
+    [-3, 1, 7, "X", "piles"],
+    [0, 1, 7, "X", "piles"],
+    [3, 1, 7, "X", "piles"],
+    [-3, 1, 11, "X", "piles"],
+    [0, 1, 11, "X", "piles"],
+    [3, 1, 11, "X", "piles"],
+    [-3, 2, 7, "X", "piles"],
+    [0, 2, 7, "X", "piles"],
+    [3, 2, 7, "X", "piles"],
+    [-3, 2, 11, "X", "piles"],
+    [0, 2, 11, "X", "piles"],
+    [3, 2, 11, "X", "piles"],
+    [-4, 3, 6, "A", "roof"],
+    [-3, 3, 6, "S", "roof"],
+    [-2, 3, 6, "S", "roof"],
+    [-1, 3, 6, "S", "roof"],
+    [0, 3, 6, "S", "roof"],
+    [1, 3, 6, "S", "roof"],
+    [2, 3, 6, "S", "roof"],
+    [3, 3, 6, "S", "roof"],
+    [4, 3, 6, "A", "roof"],
+    [-3, 3, 7, "Y", "caps"],
+    [0, 3, 7, "Y", "caps"],
+    [3, 3, 7, "Y", "caps"],
+    [-3, 3, 11, "Y", "caps"],
+    [0, 3, 11, "Y", "caps"],
+    [3, 3, 11, "Y", "caps"],
+    [-4, 3, 12, "B", "roof"],
+    [-3, 3, 12, "N", "roof"],
+    [-2, 3, 12, "N", "roof"],
+    [-1, 3, 12, "N", "roof"],
+    [0, 3, 12, "N", "roof"],
+    [1, 3, 12, "N", "roof"],
+    [2, 3, 12, "N", "roof"],
+    [3, 3, 12, "N", "roof"],
+    [4, 3, 12, "B", "roof"],
+    [-4, 4, 7, "A", "roof"],
+    [-3, 4, 7, "S", "roof"],
+    [-2, 4, 7, "S", "roof"],
+    [-1, 4, 7, "S", "roof"],
+    [0, 4, 7, "S", "roof"],
+    [1, 4, 7, "S", "roof"],
+    [2, 4, 7, "S", "roof"],
+    [3, 4, 7, "S", "roof"],
+    [4, 4, 7, "A", "roof"],
+    [-4, 4, 11, "B", "roof"],
+    [-3, 4, 11, "N", "roof"],
+    [-2, 4, 11, "N", "roof"],
+    [-1, 4, 11, "N", "roof"],
+    [0, 4, 11, "N", "roof"],
+    [1, 4, 11, "N", "roof"],
+    [2, 4, 11, "N", "roof"],
+    [3, 4, 11, "N", "roof"],
+    [4, 4, 11, "B", "roof"],
+    [-4, 5, 8, "A", "roof"],
+    [-3, 5, 8, "S", "roof"],
+    [-2, 5, 8, "S", "roof"],
+    [-1, 5, 8, "S", "roof"],
+    [0, 5, 8, "S", "roof"],
+    [1, 5, 8, "S", "roof"],
+    [2, 5, 8, "S", "roof"],
+    [3, 5, 8, "S", "roof"],
+    [4, 5, 8, "A", "roof"],
+    [-1, 5, 9, "L", "pendants"],
+    [2, 5, 9, "L", "pendants"],
+    [-4, 5, 10, "B", "roof"],
+    [-3, 5, 10, "N", "roof"],
+    [-2, 5, 10, "N", "roof"],
+    [-1, 5, 10, "N", "roof"],
+    [0, 5, 10, "N", "roof"],
+    [1, 5, 10, "N", "roof"],
+    [2, 5, 10, "N", "roof"],
+    [3, 5, 10, "N", "roof"],
+    [4, 5, 10, "B", "roof"],
+    [-4, 6, 9, "V", "ridge"],
+    [-3, 6, 9, "V", "ridge"],
+    [-2, 6, 9, "V", "ridge"],
+    [-1, 6, 9, "V", "ridge"],
+    [0, 6, 9, "V", "ridge"],
+    [1, 6, 9, "V", "ridge"],
+    [2, 6, 9, "V", "ridge"],
+    [3, 6, 9, "V", "ridge"],
+    [4, 6, 9, "V", "ridge"]
+  ],
+  "changes": [],
+  "protect": [
+    "Lake bed",
+    "Pearl House path",
+    "Water below the slip"
+  ],
+  "notes": [
+    "The entrance faces west. Keep the three-wide boat channel open. The north posts take six, seven and six oak logs from west to east. The south posts take five, six and three."
+  ]
+}
