@@ -1,6 +1,6 @@
 # Forge Ceiling
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
@@ -10,22 +10,28 @@ Start two blocks east and two above the forge. Follow the aisle from the parts c
 
 ## Construction order
 
-1. **lamps** (4) Set the two pairs of flush lights above the workbench and the forge.
-2. **rails** (10) Flank each band with silver panels. Leave four clear blocks below every panel.
+1. **lamps** (2) Mount both east-facing torches on the existing stone ledge.
+2. **rails** (10) Flank the two light wells with silver panels.
 3. **bands** (8) Run bronze across the center between two blue bands. Mark the exit with a final blue band. Keep the heater and its feed accessible from below.
+4. **glass** (6) Fit steel-framed glass beside each torch and across its underside. Check three blocks of clear height below each lantern.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 6 |
+| C | `chisel:glass` | 9 | variation=9 | 6 |
 | F | `chisel:factory` | 14 | variation=14 | 2 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 4 |
+| P | `minecraft:torch` | 1 | facing=east | 2 |
 | V | `chisel:factory` | 15 | variation=15 | 10 |
 
 ## Layers
 
 Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +1
+
+![Layer 1](layer-1.svg)
 
 ### Y +2
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "forge-ceiling",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the Cincinnasite forge beneath the heater",
   "axes": [
@@ -13,7 +13,7 @@
   "bounds": [
     [
       2,
-      2,
+      1,
       -7
     ],
     [
@@ -23,9 +23,10 @@
     ]
   ],
   "phases": {
-    "lamps": "Set the two pairs of flush lights above the workbench and the forge.",
-    "rails": "Flank each band with silver panels. Leave four clear blocks below every panel.",
-    "bands": "Run bronze across the center between two blue bands. Mark the exit with a final blue band. Keep the heater and its feed accessible from below."
+    "lamps": "Mount both east-facing torches on the existing stone ledge.",
+    "rails": "Flank the two light wells with silver panels.",
+    "bands": "Run bronze across the center between two blue bands. Mark the exit with a final blue band. Keep the heater and its feed accessible from below.",
+    "glass": "Fit steel-framed glass beside each torch and across its underside. Check three blocks of clear height below each lantern."
   },
   "palette": {
     "B": {
@@ -33,6 +34,14 @@
       "meta": 11,
       "properties": {
         "variation": "11"
+      },
+      "count": 6
+    },
+    "C": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
       },
       "count": 6
     },
@@ -44,13 +53,13 @@
       },
       "count": 2
     },
-    "L": {
-      "id": "chisel:glowstone1",
-      "meta": 15,
+    "P": {
+      "id": "minecraft:torch",
+      "meta": 1,
       "properties": {
-        "variation": "15"
+        "facing": "east"
       },
-      "count": 4
+      "count": 2
     },
     "V": {
       "id": "chisel:factory",
@@ -62,10 +71,14 @@
     }
   },
   "blocks": [
+    [2, 1, -6, "C", "glass"],
+    [3, 1, -6, "C", "glass"],
+    [2, 1, 0, "C", "glass"],
+    [3, 1, 0, "C", "glass"],
     [2, 2, -7, "V", "rails"],
     [3, 2, -7, "V", "rails"],
-    [2, 2, -6, "L", "lamps"],
-    [3, 2, -6, "L", "lamps"],
+    [2, 2, -6, "P", "lamps"],
+    [3, 2, -6, "C", "glass"],
     [2, 2, -5, "V", "rails"],
     [3, 2, -5, "V", "rails"],
     [2, 2, -4, "B", "bands"],
@@ -76,8 +89,8 @@
     [3, 2, -2, "B", "bands"],
     [2, 2, -1, "V", "rails"],
     [3, 2, -1, "V", "rails"],
-    [2, 2, 0, "L", "lamps"],
-    [3, 2, 0, "L", "lamps"],
+    [2, 2, 0, "P", "lamps"],
+    [3, 2, 0, "C", "glass"],
     [2, 2, 1, "V", "rails"],
     [3, 2, 1, "V", "rails"],
     [2, 2, 2, "B", "bands"],
