@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "beach-landing",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
   "axes": [
@@ -17,15 +17,24 @@
       11
     ],
     [
-      -5,
-      -2,
-      12
+      7,
+      2,
+      13
     ]
   ],
   "phases": {
-    "landing": "Make a three-by-two stone apron in the shallows with the top flush with the beach. Keep the north edge clear for docking."
+    "landing": "Make a three-by-two stone apron in the shallows with the top flush with the beach. Keep the north edge clear for docking.",
+    "slope": "Light the climb from the beach toward the southeast garden."
   },
   "palette": {
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
     "T": {
       "id": "chisel:cobblestone",
       "meta": 7,
@@ -41,7 +50,9 @@
     [-5, -2, 11, "T", "landing"],
     [-7, -2, 12, "T", "landing"],
     [-6, -2, 12, "T", "landing"],
-    [-5, -2, 12, "T", "landing"]
+    [-5, -2, 12, "T", "landing"],
+    [3, 0, 13, "L", "slope"],
+    [7, 2, 13, "L", "slope"]
   ],
   "changes": [],
   "protect": [
