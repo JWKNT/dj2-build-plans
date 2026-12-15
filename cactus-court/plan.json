@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "project": "cactus-court",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the soil directly beneath the oak",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      8,
+      0,
+      5
+    ],
+    [
+      14,
+      1,
+      11
+    ]
+  ],
+  "phases": {
+    "border": "Set the stone sill and four Factory grilles. Support the approach before opening the nursery rail.",
+    "floor": "Keep the center dry until the complete perimeter is safe.",
+    "rim": "Use full framed glass and keep the two north entry cells clear."
+  },
+  "palette": {
+    "F": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 22
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 4
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 25
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 20
+    }
+  },
+  "blocks": [
+    [8, 0, 5, "J", "border"],
+    [9, 0, 5, "T", "border"],
+    [10, 0, 5, "T", "border"],
+    [11, 0, 5, "T", "border"],
+    [12, 0, 5, "T", "border"],
+    [13, 0, 5, "T", "border"],
+    [14, 0, 5, "J", "border"],
+    [8, 0, 6, "T", "border"],
+    [9, 0, 6, "O", "floor"],
+    [10, 0, 6, "O", "floor"],
+    [11, 0, 6, "O", "floor"],
+    [12, 0, 6, "O", "floor"],
+    [13, 0, 6, "O", "floor"],
+    [14, 0, 6, "T", "border"],
+    [8, 0, 7, "T", "border"],
+    [9, 0, 7, "O", "floor"],
+    [10, 0, 7, "O", "floor"],
+    [11, 0, 7, "O", "floor"],
+    [12, 0, 7, "O", "floor"],
+    [13, 0, 7, "O", "floor"],
+    [14, 0, 7, "T", "border"],
+    [8, 0, 8, "T", "border"],
+    [9, 0, 8, "O", "floor"],
+    [10, 0, 8, "O", "floor"],
+    [11, 0, 8, "O", "floor"],
+    [12, 0, 8, "O", "floor"],
+    [13, 0, 8, "O", "floor"],
+    [14, 0, 8, "T", "border"],
+    [8, 0, 9, "T", "border"],
+    [9, 0, 9, "O", "floor"],
+    [10, 0, 9, "O", "floor"],
+    [11, 0, 9, "O", "floor"],
+    [12, 0, 9, "O", "floor"],
+    [13, 0, 9, "O", "floor"],
+    [14, 0, 9, "T", "border"],
+    [8, 0, 10, "T", "border"],
+    [9, 0, 10, "O", "floor"],
+    [10, 0, 10, "O", "floor"],
+    [11, 0, 10, "O", "floor"],
+    [12, 0, 10, "O", "floor"],
+    [13, 0, 10, "O", "floor"],
+    [14, 0, 10, "T", "border"],
+    [8, 0, 11, "J", "border"],
+    [9, 0, 11, "T", "border"],
+    [10, 0, 11, "T", "border"],
+    [11, 0, 11, "T", "border"],
+    [12, 0, 11, "T", "border"],
+    [13, 0, 11, "T", "border"],
+    [14, 0, 11, "J", "border"],
+    [8, 1, 5, "F", "rim"],
+    [9, 1, 5, "F", "rim"],
+    [12, 1, 5, "F", "rim"],
+    [13, 1, 5, "F", "rim"],
+    [14, 1, 5, "F", "rim"],
+    [8, 1, 6, "F", "rim"],
+    [14, 1, 6, "F", "rim"],
+    [8, 1, 7, "F", "rim"],
+    [14, 1, 7, "F", "rim"],
+    [8, 1, 8, "F", "rim"],
+    [14, 1, 8, "F", "rim"],
+    [8, 1, 9, "F", "rim"],
+    [14, 1, 9, "F", "rim"],
+    [8, 1, 10, "F", "rim"],
+    [14, 1, 10, "F", "rim"],
+    [8, 1, 11, "F", "rim"],
+    [9, 1, 11, "F", "rim"],
+    [10, 1, 11, "F", "rim"],
+    [11, 1, 11, "F", "rim"],
+    [12, 1, 11, "F", "rim"],
+    [13, 1, 11, "F", "rim"],
+    [14, 1, 11, "F", "rim"]
+  ],
+  "changes": [],
+  "protect": [
+    "Birch trunk and canopy",
+    "Nursery ring outside the entry",
+    "Footpath to the ladder"
+  ],
+  "notes": [
+    "Join the south edge of the tree nursery. Preserve the lane around the birch. The planting and collection details follow the access check."
+  ]
+}

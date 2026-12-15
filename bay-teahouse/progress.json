@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "bay-teahouse",
+  "completed_phases": [
+    "piers",
+    "deck",
+    "posts"
+  ],
+  "checked": []
+}

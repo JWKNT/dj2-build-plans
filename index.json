@@ -420,6 +420,26 @@
       "plan": "cane-gallery/plan.json",
       "structure": "cane-gallery/structure.nbt",
       "blocks": 116
+    },
+    {
+      "id": "bay-teahouse",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "bay-teahouse/plan.json",
+      "structure": "bay-teahouse/structure.nbt",
+      "blocks": 94
+    },
+    {
+      "id": "cactus-court",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Workshop",
+      "anchor": "the soil directly beneath the oak",
+      "plan": "cactus-court/plan.json",
+      "structure": "cactus-court/structure.nbt",
+      "blocks": 71
     }
   ]
 }

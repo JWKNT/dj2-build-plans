@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "project": "bay-teahouse",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -6,
+      -5,
+      40
+    ],
+    [
+      0,
+      5,
+      46
+    ]
+  ],
+  "phases": {
+    "piers": "Seat the southwest pier on the sand footing. Keep all seven submerged logs upright.",
+    "deck": "Run the birch stripe from the landing to the lake. Use oak logs at all four corners.",
+    "posts": "Continue the corner posts three blocks above the deck.",
+    "roof": "Face every stair inward, bottom half. Run the clear glass ridge north to south."
+  },
+  "palette": {
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 7
+    },
+    "I": {
+      "id": "chisel:planks-birch",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 5
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 16
+    },
+    "Q": {
+      "id": "minecraft:sand",
+      "meta": 0,
+      "properties": {
+        "variant": "sand"
+      },
+      "count": 1
+    },
+    "R": {
+      "id": "minecraft:oak_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 14
+    },
+    "U": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 7
+    },
+    "V": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 1,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 7
+    },
+    "W": {
+      "id": "minecraft:oak_stairs",
+      "meta": 1,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 14
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 23
+    }
+  },
+  "blocks": [
+    [-5, -5, 45, "Q", "piers"],
+    [-5, -4, 45, "X", "piers"],
+    [-5, -3, 45, "X", "piers"],
+    [-1, -3, 45, "X", "piers"],
+    [-5, -2, 41, "X", "piers"],
+    [-1, -2, 41, "X", "piers"],
+    [-5, -2, 45, "X", "piers"],
+    [-1, -2, 45, "X", "piers"],
+    [-5, -1, 41, "X", "deck"],
+    [-4, -1, 41, "O", "deck"],
+    [-3, -1, 41, "I", "deck"],
+    [-2, -1, 41, "O", "deck"],
+    [-1, -1, 41, "X", "deck"],
+    [-5, -1, 42, "O", "deck"],
+    [-4, -1, 42, "O", "deck"],
+    [-3, -1, 42, "I", "deck"],
+    [-2, -1, 42, "O", "deck"],
+    [-1, -1, 42, "O", "deck"],
+    [-5, -1, 43, "O", "deck"],
+    [-4, -1, 43, "O", "deck"],
+    [-3, -1, 43, "I", "deck"],
+    [-2, -1, 43, "O", "deck"],
+    [-1, -1, 43, "O", "deck"],
+    [-5, -1, 44, "O", "deck"],
+    [-4, -1, 44, "O", "deck"],
+    [-3, -1, 44, "I", "deck"],
+    [-2, -1, 44, "O", "deck"],
+    [-1, -1, 44, "O", "deck"],
+    [-5, -1, 45, "X", "deck"],
+    [-4, -1, 45, "O", "deck"],
+    [-3, -1, 45, "I", "deck"],
+    [-2, -1, 45, "O", "deck"],
+    [-1, -1, 45, "X", "deck"],
+    [-5, 0, 41, "X", "posts"],
+    [-1, 0, 41, "X", "posts"],
+    [-5, 0, 45, "X", "posts"],
+    [-1, 0, 45, "X", "posts"],
+    [-5, 1, 41, "X", "posts"],
+    [-1, 1, 41, "X", "posts"],
+    [-5, 1, 45, "X", "posts"],
+    [-1, 1, 45, "X", "posts"],
+    [-6, 2, 40, "U", "roof"],
+    [0, 2, 40, "V", "roof"],
+    [-6, 2, 41, "U", "roof"],
+    [-5, 2, 41, "X", "posts"],
+    [-1, 2, 41, "X", "posts"],
+    [0, 2, 41, "V", "roof"],
+    [-6, 2, 42, "U", "roof"],
+    [0, 2, 42, "V", "roof"],
+    [-6, 2, 43, "U", "roof"],
+    [0, 2, 43, "V", "roof"],
+    [-6, 2, 44, "U", "roof"],
+    [0, 2, 44, "V", "roof"],
+    [-6, 2, 45, "U", "roof"],
+    [-5, 2, 45, "X", "posts"],
+    [-1, 2, 45, "X", "posts"],
+    [0, 2, 45, "V", "roof"],
+    [-6, 2, 46, "U", "roof"],
+    [0, 2, 46, "V", "roof"],
+    [-5, 3, 40, "R", "roof"],
+    [-1, 3, 40, "W", "roof"],
+    [-5, 3, 41, "R", "roof"],
+    [-1, 3, 41, "W", "roof"],
+    [-5, 3, 42, "R", "roof"],
+    [-1, 3, 42, "W", "roof"],
+    [-5, 3, 43, "R", "roof"],
+    [-1, 3, 43, "W", "roof"],
+    [-5, 3, 44, "R", "roof"],
+    [-1, 3, 44, "W", "roof"],
+    [-5, 3, 45, "R", "roof"],
+    [-1, 3, 45, "W", "roof"],
+    [-5, 3, 46, "R", "roof"],
+    [-1, 3, 46, "W", "roof"],
+    [-4, 4, 40, "R", "roof"],
+    [-2, 4, 40, "W", "roof"],
+    [-4, 4, 41, "R", "roof"],
+    [-2, 4, 41, "W", "roof"],
+    [-4, 4, 42, "R", "roof"],
+    [-2, 4, 42, "W", "roof"],
+    [-4, 4, 43, "R", "roof"],
+    [-2, 4, 43, "W", "roof"],
+    [-4, 4, 44, "R", "roof"],
+    [-2, 4, 44, "W", "roof"],
+    [-4, 4, 45, "R", "roof"],
+    [-2, 4, 45, "W", "roof"],
+    [-4, 4, 46, "R", "roof"],
+    [-2, 4, 46, "W", "roof"],
+    [-3, 5, 40, "G", "roof"],
+    [-3, 5, 41, "G", "roof"],
+    [-3, 5, 42, "G", "roof"],
+    [-3, 5, 43, "G", "roof"],
+    [-3, 5, 44, "G", "roof"],
+    [-3, 5, 45, "G", "roof"],
+    [-3, 5, 46, "G", "roof"]
+  ],
+  "changes": [],
+  "protect": [
+    "Two-wide access from the sandbar",
+    "Lake view",
+    "Skylight above the birch stripe"
+  ],
+  "notes": [
+    "The deck and four corner posts are in. The frame builder has the roof. Keep two clear lanes at the north entrance. Landing steps, seating and trusses will follow."
+  ]
+}
