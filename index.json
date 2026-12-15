@@ -112,16 +112,6 @@
       "blocks": 7
     },
     {
-      "id": "harvest-station",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "harvest-station/plan.json",
-      "structure": "harvest-station/structure.nbt",
-      "blocks": 33
-    },
-    {
       "id": "annex-windows",
       "revision": 2,
       "status": "Built",
@@ -210,6 +200,26 @@
       "plan": "press-entry/plan.json",
       "structure": "press-entry/structure.nbt",
       "blocks": 2
+    },
+    {
+      "id": "harvest-station",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "harvest-station/plan.json",
+      "structure": "harvest-station/structure.nbt",
+      "blocks": 35
+    },
+    {
+      "id": "harvest-walks",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "harvest-walks/plan.json",
+      "structure": "harvest-walks/structure.nbt",
+      "blocks": 18
     },
     {
       "id": "boathouse",

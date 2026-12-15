@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "project": "harvest-walks",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -2,
+      4
+    ],
+    [
+      4,
+      -2,
+      10
+    ]
+  ],
+  "phases": {
+    "crossings": "Set each nine-block timber strip at the height of the crop bed. Inset the two lights at the third and seventh positions."
+  },
+  "palette": {
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 14
+    }
+  },
+  "blocks": [
+    [-4, -2, 4, "O", "crossings"],
+    [-3, -2, 4, "O", "crossings"],
+    [-2, -2, 4, "L", "crossings"],
+    [-1, -2, 4, "O", "crossings"],
+    [0, -2, 4, "O", "crossings"],
+    [1, -2, 4, "O", "crossings"],
+    [2, -2, 4, "L", "crossings"],
+    [3, -2, 4, "O", "crossings"],
+    [4, -2, 4, "O", "crossings"],
+    [-4, -2, 10, "O", "crossings"],
+    [-3, -2, 10, "O", "crossings"],
+    [-2, -2, 10, "L", "crossings"],
+    [-1, -2, 10, "O", "crossings"],
+    [0, -2, 10, "O", "crossings"],
+    [1, -2, 10, "O", "crossings"],
+    [2, -2, 10, "L", "crossings"],
+    [3, -2, 10, "O", "crossings"],
+    [4, -2, 10, "O", "crossings"]
+  ],
+  "changes": [],
+  "protect": [
+    "Irrigation",
+    "Planted rows",
+    "Raised rim paths"
+  ],
+  "notes": [
+    "Keep the central water between the walks. Check the two adjacent crop rows after installation."
+  ]
+}

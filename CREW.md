@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the harvest hall from both floors | Plan the connections between harvest, storage and stairs | Test the new drop point |
-| Frame builder | Install the oak end rows and spruce caps | Finish the [boathouse](boathouse/) roof, ridge and lamps | Verify seating and chest access |
-| Workshop | Supply the spruce stair batches for the slip | Repeat the harvest walk on the second row | Extend concealed irrigation access and inset lighting |
-| Survey | Build a drop point on the upper farm landing | Connect it to the path from the [press entrance](press-entry/) | Test storage and walking access |
+| House lead | Plan the [harvest station](harvest-station/) roof and the link between floors | Build the market entrance | Review the two walkways |
+| Frame builder | Fit the [boathouse](boathouse/) slopes | Hang the two pendant lights and close the ridge | Check lighting, boat access and seating |
+| Workshop | Design covered aisles beside the [field crossings](harvest-walks/) | Source the posts and lights | Test access at both crop heights |
+| Survey | Map the west walk along the cane | Verify the route to the counter | Plan the west return around obstructions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

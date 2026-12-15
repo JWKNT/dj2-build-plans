@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-station",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the crafting table at the field edge",
@@ -25,7 +25,8 @@
   "phases": {
     "posts": "Stand the two posts on the floor at the ends of the run. Leave a passage between the drawer and the east post. Cap each with chiseled oak.",
     "bench": "Retain the central table. Face the chest and four-compartment drawer south. Leave both lids and fronts clear.",
-    "roof": "Use twenty lower oak slabs for the two-row canopy. Overhang the first aisle lane."
+    "roof": "Use twenty lower oak slabs for the two-row canopy. Overhang the first aisle lane.",
+    "labels": "Attach both signs to the post caps. Use HARVEST and thirteen dashes for the top two lines. On the west post add \u201cCrop intake\u201d and \u201cChest on right\u201d. On the east add \u201cField storage\u201d and \u201cDrawer on left\u201d."
   },
   "palette": {
     "C": {
@@ -85,6 +86,14 @@
         "variant": "oak"
       },
       "count": 4
+    },
+    "Y": {
+      "id": "minecraft:wall_sign",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 2
     }
   },
   "blocks": [
@@ -101,6 +110,8 @@
     [5, 1, 0, "X", "posts"],
     [-4, 2, 0, "O", "posts"],
     [5, 2, 0, "O", "posts"],
+    [-4, 2, 1, "Y", "labels"],
+    [5, 2, 1, "Y", "labels"],
     [-4, 3, 0, "R", "roof"],
     [-3, 3, 0, "R", "roof"],
     [-2, 3, 0, "R", "roof"],

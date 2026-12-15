@@ -6,7 +6,6 @@
 |---|---:|---|---|
 | [Press pickup](press-pickup/) | 1 | Built. Metal press collection point. | The chest beside the furnace stair |
 | [Furnace beam](furnace-beam/) | 1 | Built. Blue metal span over the service aisle. | The connector above the blast furnace on the service side |
-| [Harvest station](harvest-station/) | 1 | Built. Oak harvest counter with a shallow canopy. | The crafting table at the field edge |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
@@ -15,6 +14,8 @@
 | [Parts counter](parts-counter/) | 1 | Built. Four compartments, a pickup chest and an illuminated worktop. | The flush lamp between the tool island and casting annex |
 | [Workshop turns](workshop-turns/) | 1 | Built. Matching lamps above the two turns past the tool racks. | The northern flush lamp in the factory strip west of the tool island |
 | [Press entry](press-entry/) | 1 | Built. Two low markers at the press hall entrance. | The third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing |
+| [Harvest station](harvest-station/) | 2 | Built. Oak harvest counter with a shallow canopy and two storage signs. | The crafting table at the field edge |
+| [Harvest walks](harvest-walks/) | 1 | Built. Two level field crossings with four recessed lamps. | The crafting table at the field edge |
 | [Boathouse](boathouse/) | 5 | In progress. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |

@@ -1,6 +1,6 @@
 # Harvest Station
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
@@ -13,6 +13,7 @@ Face north from the field aisle. Place a full-depth oak drawer by hand from the 
 1. **posts** (6) Stand the two posts on the floor at the ends of the run. Leave a passage between the drawer and the east post. Cap each with chiseled oak.
 2. **bench** (7) Retain the central table. Face the chest and four-compartment drawer south. Leave both lids and fronts clear.
 3. **roof** (20) Use twenty lower oak slabs for the two-row canopy. Overhang the first aisle lane.
+4. **labels** (2) Attach both signs to the post caps. Use HARVEST and thirteen dashes for the top two lines. On the west post add “Crop intake” and “Chest on right”. On the east add “Field storage” and “Drawer on left”.
 
 ## Target palette
 
@@ -25,6 +26,7 @@ Face north from the field aisle. Place a full-depth oak drawer by hand from the 
 | O | `chisel:planks-oak` | 0 | variation=0 | 4 |
 | R | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 20 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 4 |
+| Y | `minecraft:wall_sign` | 3 | facing=south | 2 |
 
 ## Layers
 

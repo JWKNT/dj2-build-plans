@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "harvest-walks",
+  "completed_phases": [
+    "crossings"
+  ],
+  "checked": []
+}
