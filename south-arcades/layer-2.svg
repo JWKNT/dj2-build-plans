@@ -127,7 +127,7 @@
 <rect x="400" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="415" y="282" fill="#fff">.</text>
 <rect x="432" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="447" y="282" fill="#fff">.</text>
 <text x="23" y="314">21</text>
-<rect x="48" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="314" fill="#fff">.</text>
+<rect x="48" y="294" width="30" height="30" rx="3" fill="#2e5474"/><text x="63" y="314" fill="#fff">B</text>
 <rect x="80" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="314" fill="#fff">.</text>
 <rect x="112" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="314" fill="#fff">.</text>
 <rect x="144" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="314" fill="#fff">.</text>
@@ -138,10 +138,10 @@
 <rect x="304" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="314" fill="#fff">.</text>
 <rect x="336" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="314" fill="#fff">.</text>
 <rect x="368" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="383" y="314" fill="#fff">.</text>
-<rect x="400" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="415" y="314" fill="#fff">.</text>
+<rect x="400" y="294" width="30" height="30" rx="3" fill="#2e5474"/><text x="415" y="314" fill="#fff">B</text>
 <rect x="432" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="447" y="314" fill="#fff">.</text>
 <text x="23" y="346">22</text>
-<rect x="48" y="326" width="30" height="30" rx="3" fill="#2e5474"/><text x="63" y="346" fill="#fff">B</text>
+<rect x="48" y="326" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="346" fill="#102330">×</text>
 <rect x="80" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="346" fill="#fff">.</text>
 <rect x="112" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="346" fill="#fff">.</text>
 <rect x="144" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="346" fill="#fff">.</text>
@@ -152,6 +152,6 @@
 <rect x="304" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="346" fill="#fff">.</text>
 <rect x="336" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="346" fill="#fff">.</text>
 <rect x="368" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="383" y="346" fill="#fff">.</text>
-<rect x="400" y="326" width="30" height="30" rx="3" fill="#2e5474"/><text x="415" y="346" fill="#fff">B</text>
+<rect x="400" y="326" width="30" height="30" rx="3" fill="#ff8974"/><text x="415" y="346" fill="#102330">×</text>
 <rect x="432" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="447" y="346" fill="#fff">.</text>
 </g></svg>

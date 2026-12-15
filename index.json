@@ -232,16 +232,6 @@
       "blocks": 65
     },
     {
-      "id": "field-arcades",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "field-arcades/plan.json",
-      "structure": "field-arcades/structure.nbt",
-      "blocks": 62
-    },
-    {
       "id": "harvest-lobby",
       "revision": 2,
       "status": "Built",
@@ -272,16 +262,6 @@
       "blocks": 25
     },
     {
-      "id": "south-arcades",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "south-arcades/plan.json",
-      "structure": "south-arcades/structure.nbt",
-      "blocks": 52
-    },
-    {
       "id": "garden-link",
       "revision": 2,
       "status": "Built",
@@ -300,6 +280,26 @@
       "plan": "fishing-pavilion/plan.json",
       "structure": "fishing-pavilion/structure.nbt",
       "blocks": 21
+    },
+    {
+      "id": "field-arcades",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "field-arcades/plan.json",
+      "structure": "field-arcades/structure.nbt",
+      "blocks": 62
+    },
+    {
+      "id": "south-arcades",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "south-arcades/plan.json",
+      "structure": "south-arcades/structure.nbt",
+      "blocks": 52
     }
   ]
 }

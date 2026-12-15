@@ -1,12 +1,12 @@
 # South Arcades
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Leave the hemp bed intact. The roof continues the northern walks without repeating the last two posts.
+Move the end posts one tile inward and leave the full south walk open. The roof continues the northern walks without repeating the last two posts.
 
 ## Construction order
 
@@ -23,6 +23,19 @@ Leave the hemp bed intact. The roof continues the northern walks without repeati
 | L | `chisel:glowstone1` | 15 | variation=15 | 4 |
 | R | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 36 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 8 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -6, 0, 22 | X | piers |
+| -6, 1, 22 | X | piers |
+| -6, 2, 22 | B | piers |
+| 5, 0, 22 | X | piers |
+| 5, 1, 22 | X | piers |
+| 5, 2, 22 | B | piers |
 
 ## Layers
 

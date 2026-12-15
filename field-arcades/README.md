@@ -1,12 +1,12 @@
 # Field Arcades
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-First section only. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction.
+Recess the last east post one tile so the crossing stays open. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction.
 
 ## Construction order
 
@@ -23,6 +23,16 @@ First section only. Verify each planted strip before placing supports. Test the 
 | L | `chisel:glowstone1` | 15 | variation=15 | 4 |
 | R | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 40 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 12 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 5, 0, 12 | X | piers |
+| 5, 1, 12 | X | piers |
+| 5, 2, 12 | B | piers |
 
 ## Layers
 
