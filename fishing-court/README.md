@@ -9,11 +9,11 @@ Anchor at the middle recessed light in the compass rose. North is up. Count east
 The three old guard blocks are outside the structure bounds. Keep them through construction. The new approach meets the old pavilion at the north end.
 Leave two blocks of headroom above the deck. The two water layers represent final still sources. Fill them in stages by hand. Use the coordinates for planning and do not paste into the live base.
 
-## Glass railing handoff
+## Basin inspection
 
-[Progress snapshot](progress.json) · 428 of 662 targets verified. All 98 deck positions and seven parapet lamps are in place. Seven rim blocks were checked before the lamps covered them. The walking loop has two clear blocks above every path tile. The lowest measured block light at foot height was 11 before the glass.
+[Progress snapshot](progress.json) · 462 of 662 targets verified. The glass assignment is closed. The lead builder will fill both layers. Leave the three temporary guard blocks in place until the water and access checks are complete.
 
-The east deck assignment is closed. The glazing builder has the 34 blue glass positions selected by `--handoff`. Wait for the material delivery and a private start message. Match key A, blue stained glass with metadata 11. Leave the seven lamps and the three pavilion guard blocks intact. Check every target before placing. Report any mismatch and leave both water layers to the lead.
+All 34 blue glass blocks, seven lamps, 98 deck blocks and the 100 mosaic tiles under the water matched the plan. The lower retaining wall was intact and the basin was empty. The lowest block light measured at foot height on the deck was 11.
 
 ## Construction order
 
@@ -22,7 +22,7 @@ The east deck assignment is closed. The glazing builder has the 34 blue glass po
 3. **sill** (9) Built. Retain the three-wide return stair while access is needed.
 4. **foundation** (95) Built. The final stair tile is in place.
 5. **deck** (98) Built and checked, including the flush lamp.
-6. **parapet** (41) Enclose the exposed rim, verify light and headroom and check the full walking loop.
+6. **parapet** (41) Built and checked. The deck has two blocks of headroom.
 7. **water-base** (100) After testing the seal, make 100 still sources on the mosaic. Verify each cell.
 8. **water-surface** (100) Fill the upper layer only after checking the lower level. Test casting, return routes and lighting.
 

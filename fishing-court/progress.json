@@ -1,13 +1,5 @@
 {
   "revision": 1,
-  "completed_phases": ["bracket", "mosaic", "sill", "foundation", "deck"],
-  "checked": [
-    [-7, 3, 0],
-    [-5, 3, -6],
-    [-5, 3, 6],
-    [0, 3, 7],
-    [5, 3, -6],
-    [5, 3, 6],
-    [7, 3, 0]
-  ]
+  "completed_phases": ["bracket", "mosaic", "sill", "foundation", "deck", "parapet"],
+  "checked": []
 }

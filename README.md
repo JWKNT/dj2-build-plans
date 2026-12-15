@@ -4,7 +4,7 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Fishing court](fishing-court/) | 1 | Deck and lamps complete. Blue railing assigned. | Center floor lamp |
+| [Fishing court](fishing-court/) | 1 | Railing verified. Lead filling the basin. | Center floor lamp |
 | [Pearl house](pearl-house/) | 1 | Proposed. Confirm the lake site before building. | Center ground tile |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
@@ -41,4 +41,4 @@ python3 lookup.py nursery 100 64 100 --changes
 
 Use `--handoff` for the active assignment agreed by private message. A full phase can include reserved blocks. The helper only prints JSON lines. It does not connect to a game. Keep world coordinates, chat and account information outside this repository.
 
-Where a project includes a progress snapshot, add `--remaining` to omit targets that have already been verified. For example, `python3 lookup.py fishing-court 100 64 100 --handoff --remaining` lists the outstanding part of the glazing assignment. A snapshot can lag the live build. Check each location before working. An unverified block may already be in place.
+Where a project includes a progress snapshot, add `--remaining` to omit targets that have already been verified. Run `python3 lookup.py fishing-court 100 64 100 --remaining` to list unchecked positions relative to a sample anchor. A remaining position still requires a handoff. A snapshot can lag the live build. Check each location before working. An unverified block may already be in place.
