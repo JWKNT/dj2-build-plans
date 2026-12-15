@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "ridge-return",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -12,7 +12,7 @@
   ],
   "bounds": [
     [
-      7,
+      6,
       -1,
       13
     ],
@@ -26,8 +26,8 @@
     "rise": "Climb east from the lookout. Turn north at the first lamp and follow the chalk to the seat.",
     "pass": "Descend two levels between the fourth and fifth bands. Keep the center of the pass level.",
     "ridge": "Climb three steps to the crest, cross the high walk and step down onto the garden landing.",
-    "lights": "Use the south face for seven torches. Stand the fourth upright. All eight sit one block below the walk.",
-    "glass": "Set clear glass level with the andesite in each band.",
+    "lights": "Fit eight south-facing torches and two upright torches. All ten sit one block below their glass caps.",
+    "glass": "Set glass level with the andesite bands. Add the two slope lights by the first bend and beside the bench path.",
     "bench": "Fit the two east-facing stairs on the west edge of the first rise.",
     "planting": "Set the dandelion among the northern poppies. Plant the southern group one block lower at the outside edge."
   },
@@ -44,7 +44,7 @@
       "id": "minecraft:glass",
       "meta": 0,
       "properties": {},
-      "count": 8
+      "count": 10
     },
     "H": {
       "id": "minecraft:red_flower",
@@ -68,7 +68,7 @@
       "properties": {
         "type": "chalk"
       },
-      "count": 56
+      "count": 55
     },
     "P": {
       "id": "minecraft:torch",
@@ -76,7 +76,7 @@
       "properties": {
         "facing": "south"
       },
-      "count": 7
+      "count": 8
     },
     "U": {
       "id": "minecraft:torch",
@@ -84,7 +84,7 @@
       "properties": {
         "facing": "up"
       },
-      "count": 1
+      "count": 2
     },
     "X": {
       "id": "minecraft:stone_stairs",
@@ -120,6 +120,7 @@
   "blocks": [
     [9, -1, 30, "P", "lights"],
     [10, -1, 36, "P", "lights"],
+    [6, -1, 47, "U", "lights"],
     [9, 0, 29, "K", "pass"],
     [10, 0, 29, "K", "pass"],
     [9, 0, 30, "G", "glass"],
@@ -145,6 +146,7 @@
     [9, 0, 40, "K", "pass"],
     [10, 0, 40, "K", "pass"],
     [9, 0, 42, "U", "lights"],
+    [6, 0, 47, "G", "glass"],
     [11, 0, 56, "X", "rise"],
     [11, 0, 57, "X", "rise"],
     [10, 1, 24, "P", "lights"],
@@ -161,6 +163,7 @@
     [9, 1, 46, "P", "lights"],
     [7, 1, 48, "H", "planting"],
     [10, 1, 50, "P", "lights"],
+    [11, 1, 53, "P", "lights"],
     [13, 1, 54, "P", "lights"],
     [12, 1, 56, "X", "rise"],
     [12, 1, 57, "X", "rise"],
@@ -198,7 +201,7 @@
     [11, 2, 51, "K", "rise"],
     [10, 2, 52, "K", "rise"],
     [11, 2, 52, "K", "rise"],
-    [11, 2, 53, "K", "rise"],
+    [11, 2, 53, "G", "glass"],
     [12, 2, 53, "K", "rise"],
     [12, 2, 54, "A", "rise"],
     [13, 2, 54, "G", "glass"],
@@ -232,6 +235,6 @@
     "Clear sightline to the water"
   ],
   "notes": [
-    "The builder walked all 90 surface blocks and recorded light levels of 8 to 12. The eight torches and two seat blocks complete the path. Six wildflowers frame the bench."
+    "The builder walked all 90 surface blocks and recorded light levels of 8 to 12. Two additional glass lights raised the dim sections of the slope to 9 and 10. Six wildflowers frame the bench."
   ]
 }

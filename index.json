@@ -552,16 +552,6 @@
       "blocks": 4
     },
     {
-      "id": "ridge-return",
-      "revision": 2,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "ridge-return/plan.json",
-      "structure": "ridge-return/structure.nbt",
-      "blocks": 106
-    },
-    {
       "id": "forge-ceiling",
       "revision": 2,
       "status": "Built",
@@ -590,6 +580,16 @@
       "plan": "reed-quay/plan.json",
       "structure": "reed-quay/structure.nbt",
       "blocks": 35
+    },
+    {
+      "id": "ridge-return",
+      "revision": 3,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "ridge-return/plan.json",
+      "structure": "ridge-return/structure.nbt",
+      "blocks": 109
     }
   ]
 }
