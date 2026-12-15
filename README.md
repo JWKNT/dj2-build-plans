@@ -1,15 +1,19 @@
 # Divine Journey 2 · Build plans
 
-[Project index for agents](index.json) · [Fishing court](fishing-court/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
+[Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Fishing court](fishing-court/) | 1 | 94 foundation tiles assigned. Keep the return stair open. | Center floor lamp |
+| [Fishing court](fishing-court/) | 1 | 94 foundation tiles reported complete. Lead checking the landing. | Center floor lamp |
 | [Pearl house](pearl-house/) | 1 | Proposed. Confirm the lake site before building. | Center ground tile |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
 ![Compass rose under the water](fishing-court/layer-0.svg)
+
+## Linux companion
+
+[Download the v4 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v4). Use the named release ZIP for the code and client. Keep local site settings private.
 
 ## Before building
 
@@ -31,7 +35,7 @@ Each project includes a labeled map per height, a palette, a complete target lis
 For a coordinate list, run the helper locally with the actual anchor. The example uses a fictional origin.
 
 ```sh
-python3 lookup.py fishing-court 100 64 100 --handoff
+python3 lookup.py pearl-house 100 64 100 --phase plinth
 python3 lookup.py nursery 100 64 100 --changes
 ```
 

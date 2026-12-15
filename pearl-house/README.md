@@ -6,6 +6,10 @@ Anchor at the center Big Tile of the ground floor. North is up. Count east from 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+![North entrance and west wall](elevation.svg)
+
+The preview uses the exact plan coordinates and simplified colors. In-game textures and light will differ.
+
 A two-story lakeside house with a three-block-tall interior on each level and a tapered lantern. The north entrance is at (0, +1, −3). The footprint is 7 × 7 and the full height is 15 blocks including the foundation.
 Confirm a clear, supported site with the lead and resident before building. Keep the route to the portal open. The 37 foundation tiles are the first handoff. All other phases need a separate handoff.
 For I, nine Underground Biomes marble stones in a full crafting grid give nine Chisel marble. K is a ladder item with metadata 0 when held, mounted on the north face of its support.

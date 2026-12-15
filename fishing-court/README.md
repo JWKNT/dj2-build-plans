@@ -9,9 +9,9 @@ Anchor at the middle recessed light in the compass rose. North is up. Count east
 The three old guard blocks are outside the structure bounds. Keep them through construction. The new approach meets the old pavilion at the north end.
 Leave two blocks of headroom above the deck. The two water layers represent final still sources. Fill them in stages by hand. Use the coordinates for planning and do not paste into the live base.
 
-## Active handoff
+## Foundation handoff closed
 
-The assigned foundation builder has 94 Big Tiles at relative Y +1. Leave (0, +1, −5) open for the return stair. The lead holds the last tile and all subsequent phases. Keep both the approach and the existing guards intact. Use `--handoff` from the [project index](../) for the 94 exact positions and report completion by `/tell`.
+The assigned builder reported 94 Big Tiles placed at relative Y +1 and returned the court to the lead. Keep (0, +1, −5) clear for the return stair until the lead verifies the landing. There are no open assignments.
 
 ## Construction order
 
