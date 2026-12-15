@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="296" height="284" viewBox="0 0 296 284">
-<rect width="296" height="284" rx="10" fill="#11212e"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="316" viewBox="0 0 296 316">
+<rect width="296" height="316" rx="10" fill="#11212e"/>
 <g text-anchor="middle" font-family="monospace" font-size="13" fill="#bbd7df">
 <text x="64" y="24">-6</text>
 <text x="96" y="24">-5</text>
@@ -8,7 +8,7 @@
 <text x="192" y="24">-2</text>
 <text x="224" y="24">-1</text>
 <text x="256" y="24">0</text>
-<text x="23" y="58">40</text>
+<text x="23" y="58">39</text>
 <rect x="48" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="58" fill="#fff">.</text>
 <rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
 <rect x="112" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="58" fill="#fff">.</text>
@@ -16,7 +16,7 @@
 <rect x="176" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="58" fill="#fff">.</text>
 <rect x="208" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="58" fill="#fff">.</text>
 <rect x="240" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="58" fill="#fff">.</text>
-<text x="23" y="90">41</text>
+<text x="23" y="90">40</text>
 <rect x="48" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="90" fill="#fff">.</text>
 <rect x="80" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="90" fill="#fff">.</text>
 <rect x="112" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="90" fill="#fff">.</text>
@@ -24,7 +24,7 @@
 <rect x="176" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="90" fill="#fff">.</text>
 <rect x="208" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="90" fill="#fff">.</text>
 <rect x="240" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="90" fill="#fff">.</text>
-<text x="23" y="122">42</text>
+<text x="23" y="122">41</text>
 <rect x="48" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="122" fill="#fff">.</text>
 <rect x="80" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="122" fill="#fff">.</text>
 <rect x="112" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="122" fill="#fff">.</text>
@@ -32,7 +32,7 @@
 <rect x="176" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="122" fill="#fff">.</text>
 <rect x="208" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="122" fill="#fff">.</text>
 <rect x="240" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="122" fill="#fff">.</text>
-<text x="23" y="154">43</text>
+<text x="23" y="154">42</text>
 <rect x="48" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="154" fill="#fff">.</text>
 <rect x="80" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="154" fill="#fff">.</text>
 <rect x="112" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="154" fill="#fff">.</text>
@@ -40,7 +40,7 @@
 <rect x="176" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="154" fill="#fff">.</text>
 <rect x="208" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="154" fill="#fff">.</text>
 <rect x="240" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="154" fill="#fff">.</text>
-<text x="23" y="186">44</text>
+<text x="23" y="186">43</text>
 <rect x="48" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="186" fill="#fff">.</text>
 <rect x="80" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="186" fill="#fff">.</text>
 <rect x="112" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="186" fill="#fff">.</text>
@@ -48,20 +48,28 @@
 <rect x="176" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="186" fill="#fff">.</text>
 <rect x="208" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="186" fill="#fff">.</text>
 <rect x="240" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="186" fill="#fff">.</text>
-<text x="23" y="218">45</text>
+<text x="23" y="218">44</text>
 <rect x="48" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="218" fill="#fff">.</text>
-<rect x="80" y="198" width="30" height="30" rx="3" fill="#e4daab"/><text x="95" y="218" fill="#102330">Q</text>
+<rect x="80" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="218" fill="#fff">.</text>
 <rect x="112" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="218" fill="#fff">.</text>
 <rect x="144" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="218" fill="#fff">.</text>
 <rect x="176" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="218" fill="#fff">.</text>
 <rect x="208" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="218" fill="#fff">.</text>
 <rect x="240" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="218" fill="#fff">.</text>
-<text x="23" y="250">46</text>
+<text x="23" y="250">45</text>
 <rect x="48" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="250" fill="#fff">.</text>
-<rect x="80" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="250" fill="#fff">.</text>
+<rect x="80" y="230" width="30" height="30" rx="3" fill="#e4daab"/><text x="95" y="250" fill="#102330">Q</text>
 <rect x="112" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="250" fill="#fff">.</text>
 <rect x="144" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="250" fill="#fff">.</text>
 <rect x="176" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="250" fill="#fff">.</text>
 <rect x="208" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="250" fill="#fff">.</text>
 <rect x="240" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="250" fill="#fff">.</text>
+<text x="23" y="282">46</text>
+<rect x="48" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="282" fill="#fff">.</text>
+<rect x="80" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="282" fill="#fff">.</text>
+<rect x="112" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="282" fill="#fff">.</text>
+<rect x="144" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="282" fill="#fff">.</text>
+<rect x="176" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="282" fill="#fff">.</text>
+<rect x="208" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="223" y="282" fill="#fff">.</text>
+<rect x="240" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="282" fill="#fff">.</text>
 </g></svg>

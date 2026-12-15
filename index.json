@@ -422,16 +422,6 @@
       "blocks": 116
     },
     {
-      "id": "bay-teahouse",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "bay-teahouse/plan.json",
-      "structure": "bay-teahouse/structure.nbt",
-      "blocks": 94
-    },
-    {
       "id": "cactus-court",
       "revision": 1,
       "status": "In progress",
@@ -450,6 +440,16 @@
       "plan": "harvest-unloader/plan.json",
       "structure": "harvest-unloader/structure.nbt",
       "blocks": 8
+    },
+    {
+      "id": "bay-teahouse",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "bay-teahouse/plan.json",
+      "structure": "bay-teahouse/structure.nbt",
+      "blocks": 112
     }
   ]
 }

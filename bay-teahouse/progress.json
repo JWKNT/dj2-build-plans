@@ -1,11 +1,16 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "bay-teahouse",
   "completed_phases": [
     "piers",
     "deck",
-    "posts"
+    "landing",
+    "posts",
+    "trusses",
+    "roof",
+    "lights",
+    "seats"
   ],
   "checked": []
 }
