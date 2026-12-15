@@ -38,6 +38,7 @@
 | [Cane gallery](cane-gallery/) | 1 | Built. Four lantern beams supporting a two-wide gallery. | The ladder rung level with the middle gallery floor at foot height |
 | [Bay teahouse](bay-teahouse/) | 1 | In progress. Oak pavilion with a birch centerline and a glazed ridge. | The center floor tile of pearl house |
 | [Cactus court](cactus-court/) | 1 | In progress. A seven by seven nursery extension with a two-wide threshold. | The soil directly beneath the oak |
+| [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

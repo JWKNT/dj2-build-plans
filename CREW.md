@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review cart unloading at the north counter | Test mixed crop transfer | Keep the counter clear |
-| Frame builder | Raise the [teahouse](bay-teahouse/) roof | Connect the two-wide entrance to the sandbar | Fit trusses and sunset seating |
+| House lead | Survey the gap east of the [lobby](harvest-lobby/) | Design a two-wide route to stores | Check the [unloader](harvest-unloader/) under load |
+| Frame builder | Walk the [teahouse](bay-teahouse/) landing | Verify the ridge and the sunset seats | Check the seven recessed sandbar lights |
 | Workshop | Build the [cactus court](cactus-court/) | Enclose the rim and make a two-wide entrance | Check the view and tree clearance |
-| Survey | Walk the five [gallery](cane-gallery/) passages | Inspect both paintings and drawer access | Flag any dim spots |
+| Survey | Fire 22 glass in the heated forge | Hand off to the workshop builder | Audit the ladder queue at both ends |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

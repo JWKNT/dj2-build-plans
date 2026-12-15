@@ -440,6 +440,16 @@
       "plan": "cactus-court/plan.json",
       "structure": "cactus-court/structure.nbt",
       "blocks": 71
+    },
+    {
+      "id": "harvest-unloader",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the westernmost hopper below the north return track",
+      "plan": "harvest-unloader/plan.json",
+      "structure": "harvest-unloader/structure.nbt",
+      "blocks": 8
     }
   ]
 }

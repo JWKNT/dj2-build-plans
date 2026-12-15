@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "project": "harvest-unloader",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the westernmost hopper below the north return track",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      3,
+      1,
+      0
+    ]
+  ],
+  "phases": {
+    "track": "Seat each dropper rail directly above an enabled hopper. Keep both outer rails straight and the six adjacent bends intact.",
+    "canopy": "After collecting any old rails in the last hopper, restore the four persistent acacia leaves under the beam."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:leaves2",
+      "meta": 4,
+      "properties": {
+        "variant": "acacia",
+        "decayable": "false",
+        "check_decay": "false"
+      },
+      "count": 4
+    },
+    "D": {
+      "id": "tconstruct:wood_rail_trapdoor",
+      "meta": 1,
+      "properties": {
+        "shape": "east_west"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:rail",
+      "meta": 1,
+      "properties": {
+        "shape": "east_west"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [0, 1, -1, "A", "canopy"],
+    [1, 1, -1, "A", "canopy"],
+    [2, 1, -1, "A", "canopy"],
+    [3, 1, -1, "A", "canopy"],
+    [0, 1, 0, "D", "track"],
+    [1, 1, 0, "D", "track"],
+    [2, 1, 0, "D", "track"],
+    [3, 1, 0, "D", "track"]
+  ],
+  "changes": [
+    [
+      0,
+      1,
+      0,
+      "R",
+      "Replace the straight rail over its hopper while the cart is parked."
+    ],
+    [
+      1,
+      1,
+      0,
+      "R",
+      "Replace the straight rail over its hopper while the cart is parked."
+    ],
+    [
+      2,
+      1,
+      0,
+      "R",
+      "Replace the straight rail over its hopper while the cart is parked."
+    ],
+    [
+      3,
+      1,
+      0,
+      "R",
+      "Replace the straight rail over its hopper while the cart is parked."
+    ]
+  ],
+  "protect": [
+    "All hopper connections",
+    "Drawer stock",
+    "Brake lever and service hatch"
+  ],
+  "notes": [
+    "Park the cart on the east brake before lifting any rail. Shear the acacia screen from the aisle. Check the entire line before releasing the brake and restarting the cart southbound.",
+    "The first measured lap took about a minute. Fourteen aubergines and two seeds cleared while a berry was collected."
+  ]
+}
