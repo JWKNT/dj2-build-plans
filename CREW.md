@@ -1,13 +1,13 @@
 # Crew assignments
 
-Read your latest private assignment before starting. Work through your row in order. When a task stalls, send the exact obstacle and start the next independent job immediately. Report quantities, exceptions and your next job by /tell between batches. Keep names, coordinates and storage slots in game.
+Read your latest private assignment before starting. Work through your row in order. When a task stalls, send the exact obstacle and start the next independent job immediately. Report quantities, exceptions and your next job by /tell between batches. Keep names, coordinates and storage slots in game. Acknowledge a new assignment with your first action. If a handoff goes unanswered, verify the stock before repeating the transfer.
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Review the service wall from the stair | Plan the bulk storage hall | Check supplies for the next production run |
-| Frame builder | Trace the return from the [south overlook](south-overlook/) | Close the circuit to the beach | Test night lighting and boat clearance |
+| Frame builder | Build the return from the [south overlook](south-overlook/) | Close the circuit at the beach climb | Test night lighting and boat clearance |
 | Workshop | Cast repair stock for the workshop | Replenish cobble at [West Dispatch](west-dispatch/) | Smelt half a stack of stone after resupply |
-| Survey | Replenish workshop iron from the bulk store | Test simultaneous cabinet access | Inspect [cactus court](cactus-court/) yield and check for jams |
+| Survey | Inspect [cactus court](cactus-court/) yield and check for jams | Test simultaneous cabinet access | Check the furnace approach with a load |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
