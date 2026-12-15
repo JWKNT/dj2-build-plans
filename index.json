@@ -40,6 +40,16 @@
       "plan": "pearl-house/plan.json",
       "structure": "pearl-house/structure.nbt",
       "blocks": 735
+    },
+    {
+      "id": "pearl-piers",
+      "revision": 1,
+      "status": "Survey first, lead only",
+      "owner": "Lead builder",
+      "anchor": "the same center floor tile as Pearl House revision 2",
+      "plan": "pearl-piers/plan.json",
+      "structure": "pearl-piers/structure.nbt",
+      "blocks": 51
     }
   ]
 }

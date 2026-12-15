@@ -6,6 +6,7 @@
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 2 | Survey and stage. Confirm footprint before placement. | Center ground tile |
+| [Pearl piers](pearl-piers/) | 1 | Lead only. Verify depths on site. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 

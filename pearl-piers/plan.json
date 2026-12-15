@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "project": "pearl-piers",
+  "revision": 1,
+  "status": "Survey first, lead only",
+  "owner": "Lead builder",
+  "anchor": "the same center floor tile as Pearl House revision 2",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -6,
+      -11
+    ],
+    [
+      4,
+      0,
+      3
+    ]
+  ],
+  "phases": {
+    "walk": "From the existing boardwalk, project three oak tiles at Y \u22121. Place the hidden stone tie one south of the middle tile, step up onto oak, then extend the walk three wide. End flush against the north lip of the house.",
+    "bents": "Support the lamp pair with two stone piers. Verify each column against the live bottom first.",
+    "piers": "The house has nine bearing points. The northeast corner is intended to rest directly on the shore. Check all nine in the water before closing the floor above."
+  },
+  "palette": {
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 16
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 33
+    }
+  },
+  "blocks": [
+    [-4, -6, -3, "T", "piers"],
+    [-4, -6, 0, "T", "piers"],
+    [1, -5, -9, "T", "bents"],
+    [-4, -5, -3, "T", "piers"],
+    [-4, -5, 0, "T", "piers"],
+    [-4, -5, 3, "T", "piers"],
+    [1, -4, -9, "T", "bents"],
+    [-4, -4, -3, "T", "piers"],
+    [-4, -4, 0, "T", "piers"],
+    [-4, -4, 3, "T", "piers"],
+    [1, -3, -9, "T", "bents"],
+    [-4, -3, -3, "T", "piers"],
+    [-4, -3, 0, "T", "piers"],
+    [-4, -3, 3, "T", "piers"],
+    [-1, -2, -9, "T", "bents"],
+    [1, -2, -9, "T", "bents"],
+    [-4, -2, -3, "T", "piers"],
+    [0, -2, -3, "T", "piers"],
+    [-4, -2, 0, "T", "piers"],
+    [0, -2, 0, "T", "piers"],
+    [-4, -2, 3, "T", "piers"],
+    [0, -2, 3, "T", "piers"],
+    [-1, -1, -11, "O", "walk"],
+    [0, -1, -11, "O", "walk"],
+    [1, -1, -11, "O", "walk"],
+    [0, -1, -10, "T", "walk"],
+    [-1, -1, -9, "T", "bents"],
+    [1, -1, -9, "T", "bents"],
+    [-4, -1, -3, "T", "piers"],
+    [0, -1, -3, "T", "piers"],
+    [-4, -1, 0, "T", "piers"],
+    [0, -1, 0, "T", "piers"],
+    [4, -1, 0, "T", "piers"],
+    [-4, -1, 3, "T", "piers"],
+    [0, -1, 3, "T", "piers"],
+    [4, -1, 3, "T", "piers"],
+    [-1, 0, -10, "O", "walk"],
+    [0, 0, -10, "O", "walk"],
+    [1, 0, -10, "O", "walk"],
+    [-1, 0, -9, "L", "walk"],
+    [0, 0, -9, "O", "walk"],
+    [1, 0, -9, "L", "walk"],
+    [-1, 0, -8, "O", "walk"],
+    [0, 0, -8, "O", "walk"],
+    [1, 0, -8, "O", "walk"],
+    [-1, 0, -7, "O", "walk"],
+    [0, 0, -7, "O", "walk"],
+    [1, 0, -7, "O", "walk"],
+    [-1, 0, -6, "O", "walk"],
+    [0, 0, -6, "O", "walk"],
+    [1, 0, -6, "O", "walk"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing path and both portal approaches.",
+    "Natural banks, water outside the marked cells and all blocks below the footing targets."
+  ],
+  "notes": [
+    "This companion plan shares the house origin. No tiles overlap its 131-block plinth. Only the lead works below deck level or on the approach.",
+    "Depths are provisional. Recheck each footing and approach in game. Stop on an occupied target, insufficient reach or a changed bed. Only the specified pier cells may displace water. No fill between columns.",
+    "The twin lights mark the transition from the portal walk to the terrace. Keep their faces flush with the oak."
+  ]
+}
