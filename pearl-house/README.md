@@ -1,39 +1,36 @@
 # Pearl House
 
-**Proposed, hold edits** · House builder · Revision 1
+**Survey and stage, confirm footprint before placement** · House builder · Revision 2
 
 Anchor at the center Big Tile of the ground floor. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-![North entrance and west wall](elevation.svg)
-
-The preview uses the exact plan coordinates and simplified colors. In-game textures and light will differ.
-
-A two-story lakeside house with a three-block-tall interior on each level and a tapered lantern. The north entrance is at (0, +1, −3). The footprint is 7 × 7 and the full height is 15 blocks including the foundation.
-Confirm a clear, supported site with the lead and resident before building. Keep the route to the portal open. The 37 foundation tiles are the first handoff. All other phases need a separate handoff.
-For I, nine Underground Biomes marble stones in a full crafting grid give nine Chisel marble. K is a ladder item with metadata 0 when held, mounted on the north face of its support.
-Leave the doorway open. Check the front approach, ladder clearance, night lighting and both views across the lake before furnishing.
+![Exterior from both approaches](elevation.svg)
+An open marble arch faces north. The upper room steps back to reveal a west terrace, with a glazed lantern rising over the opposite end. The footprint is 13 × 11 and the tip is 22 blocks above the floor tile.
+This revision replaces the small tower. Check the revision, origin and phase with the lead before working. Terrain supports are site specific and outside the blueprint. Preserve the shore and leave existing installations accessible.
+Use the entrance at (0, +1, −4). The ladder is at (+3, +1…+5, +3) and the balcony door at (−2, +6, 0). Ladder items have metadata 0 in hand. The plan records their facing after installation.
+I is marble with Big Tile finish. Convert a full grid of Underground Biomes marble stone to Chisel marble before shaping.
 
 ## Construction order
 
-1. **plinth** (37) Build a level octagon. The north edge is three wide. Keep the approach clear. Supplies by key are 37 T.
-2. **hall** (86) Build the glazed entry hall. Set the back wall before attaching the north-facing ladder. Fit the oak loft floor around the ladder. Supplies by key are 8 B, 12 G, 35 I, 4 K, 6 L, 19 O, 2 S.
-3. **loft** (85) Build the upstairs room and its blue lintels. Leave the ladder landing clear. Seal with the silver ceiling. Supplies by key are 8 B, 16 G, 32 I, 5 L, 24 S.
-4. **crown** (50) Build the four short points first and the glass lantern from inside out. Finish with the marble tip. Recover temporary access blocks. Supplies by key are 1 B, 9 G, 30 I, 6 L, 4 S.
+1. **plinth** (131) Stake out the 13 × 11 platform with three tiles omitted at each corner. The north and south edges are nine wide. Survey shoreline supports before starting. Leave the portal route open. Supplies by key are 131 T.
+2. **hall** (242) Set the entrance ribs and glazed walls. Stack the south ladder on the north face of the wall at (+3, +1…+5, +4). Close the cedar-colored oak floor around it. Supplies by key are 14 B, 20 G, 126 I, 5 K, 13 L, 50 O, 14 S.
+3. **loggia** (230) Raise the west parapet, then the upstairs room. Leave the one-wide west balcony door open. Put in the luminous ceiling before working higher. Supplies by key are 14 B, 29 G, 114 I, 16 L, 57 S.
+4. **spire** (132) Raise the eastern lantern from its roof ring. Step each flying rib inward from the eaves. Complete the four prongs around the central light. Remove temporary access and check lighting and sight lines from shore. Supplies by key are 11 B, 20 G, 80 I, 12 L, 9 S.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| B | `chisel:tyrian` | 11 | variation=11 | 17 |
-| G | `minecraft:glass` | 0 |  | 37 |
-| I | `chisel:marble2` | 7 | variation=7 | 97 |
-| K | `minecraft:ladder` | 2 | facing=north | 4 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 17 |
-| O | `chisel:planks-oak` | 0 | variation=0 | 19 |
-| S | `chisel:tyrian` | 15 | variation=15 | 30 |
-| T | `chisel:cobblestone` | 7 | variation=7 | 37 |
+| B | `chisel:tyrian` | 11 | variation=11 | 39 |
+| G | `minecraft:glass` | 0 |  | 69 |
+| I | `chisel:marble2` | 7 | variation=7 | 320 |
+| K | `minecraft:ladder` | 2 | facing=north | 5 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 41 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 50 |
+| S | `chisel:tyrian` | 15 | variation=15 | 80 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 131 |
 
 ## Layers
 
@@ -98,3 +95,35 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +14
 
 ![Layer 14](layer-14.svg)
+
+### Y +15
+
+![Layer 15](layer-15.svg)
+
+### Y +16
+
+![Layer 16](layer-16.svg)
+
+### Y +17
+
+![Layer 17](layer-17.svg)
+
+### Y +18
+
+![Layer 18](layer-18.svg)
+
+### Y +19
+
+![Layer 19](layer-19.svg)
+
+### Y +20
+
+![Layer 20](layer-20.svg)
+
+### Y +21
+
+![Layer 21](layer-21.svg)
+
+### Y +22
+
+![Layer 22](layer-22.svg)

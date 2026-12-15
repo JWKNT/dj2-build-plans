@@ -33,13 +33,13 @@
     },
     {
       "id": "pearl-house",
-      "revision": 1,
-      "status": "Proposed, hold edits",
+      "revision": 2,
+      "status": "Survey and stage, confirm footprint before placement",
       "owner": "House builder",
       "anchor": "the center Big Tile of the ground floor",
       "plan": "pearl-house/plan.json",
       "structure": "pearl-house/structure.nbt",
-      "blocks": 258
+      "blocks": 735
     }
   ]
 }
