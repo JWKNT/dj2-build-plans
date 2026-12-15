@@ -272,16 +272,6 @@
       "blocks": 52
     },
     {
-      "id": "wheat-span",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "wheat-span/plan.json",
-      "structure": "wheat-span/structure.nbt",
-      "blocks": 55
-    },
-    {
       "id": "hemp-span",
       "revision": 1,
       "status": "Built",
@@ -370,6 +360,16 @@
       "plan": "machine-gates/plan.json",
       "structure": "machine-gates/structure.nbt",
       "blocks": 72
+    },
+    {
+      "id": "wheat-span",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "wheat-span/plan.json",
+      "structure": "wheat-span/structure.nbt",
+      "blocks": 55
     }
   ]
 }
