@@ -11,8 +11,11 @@
     "sill",
     "pickup",
     "glass",
+    "arch",
+    "breakers",
     "sand",
-    "stream"
+    "stream",
+    "plants"
   ],
   "checked": []
 }

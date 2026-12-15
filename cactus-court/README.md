@@ -1,6 +1,6 @@
 # Cactus Court
 
-**In progress** · House lead and workshop · Revision 3
+**Built** · House lead and workshop · Revision 3
 
 Anchor at the soil directly beneath the oak. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,7 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 Revision 3 uses one central lamp. All four corner drops reached the north chest in a single collection test.
 The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.
 The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting.
+Keep the north chest accessible. Leave the four base plants intact. The two fence posts harvest the second growth. Check the water and hopper before moving the glass.
 
 ## Construction order
 

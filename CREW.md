@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Press five plates and assemble the [cactus court](cactus-court/) hopper | Fit the arch, lights and breakers | Check pickup from all four pads |
-| Frame builder | Extend the shore walk from Pearl House past the [lily pool](lily-pool/) | Recess lights at bends and finish the overlook | Check the remaining shore for lighting gaps |
-| Workshop | Install the pickup chest and supply the second chest | Bring two oak fences, four sand and four cacti | Test the lid and the launch side of the nursery walk |
-| Survey | Supply 24 clear full glass blocks to the nursery | Review both marked lanes at the [forge turn](forge-turn/) | Check the alternate approach to the furnace |
+| House lead | Review the [cactus court](cactus-court/) and test natural yield | Lay out the west dispatch counter | Review the service floor from the main stair |
+| Frame builder | Lay 37 cells on the path past the [lily pool](lily-pool/) | Recess three lights and carry the border around the overlook | Check the remaining shore for lighting gaps |
+| Workshop | Stage the sign, chest and blue trim for west dispatch | Verify the backing, torch support and pickup clearance | Identify a source for replacement glowstone |
+| Survey | Audit bulk iron and the workshop bins | Test two simultaneous crate stations clear of the bench | Check the alternate approach to the furnace |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

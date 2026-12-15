@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "cactus-court",
   "revision": 3,
-  "status": "In progress",
+  "status": "Built",
   "owner": "House lead and workshop",
   "anchor": "the soil directly beneath the oak",
   "axes": [
@@ -398,6 +398,7 @@
   "notes": [
     "Revision 3 uses one central lamp. All four corner drops reached the north chest in a single collection test.",
     "The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.",
-    "The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting."
+    "The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting.",
+    "Keep the north chest accessible. Leave the four base plants intact. The two fence posts harvest the second growth. Check the water and hopper before moving the glass."
   ]
 }
