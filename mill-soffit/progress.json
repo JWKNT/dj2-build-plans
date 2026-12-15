@@ -3,7 +3,13 @@
   "revision": 1,
   "project": "mill-soffit",
   "completed_phases": [
-    "retained"
+    "retained",
+    "spine",
+    "returns",
+    "recess",
+    "edge",
+    "posts",
+    "brackets"
   ],
   "checked": []
 }

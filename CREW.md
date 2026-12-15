@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Rebuild the [metal ceiling](mill-soffit/) under the machine gates | Refit the service posts | Check duct and ladder access |
-| Frame builder | Pave the shore walk below the [bank garden](bank-garden/) | Build the sandbar overlook | Extend the path around the lagoon |
-| Workshop | Diagnose overflow at the middle farm | Check the rail loop, hoppers and storage | Collect loose harvests and clear the paths |
-| Survey | Survey the cane overlook | Mark open edges | Plan a balcony that keeps the crop paths clear |
+| House lead | Measure mixed cart unloading at the inspection shelf | Design the west cane gallery | Improve the cactus corner and passing clearance |
+| Frame builder | Extend the [lagoon walk](lagoon-walk/) along the sandbar | Widen the bay at the bend | Check light and lake views |
+| Workshop | Trace the full harvest cart loop | Confirm track continuity and lap time | Collect loose harvests and clear the paths |
+| Survey | Inventory metal, glass and storage upgrades | Map the upper landing | Plan a passing bay |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

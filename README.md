@@ -31,8 +31,9 @@
 | [Machine gates](machine-gates/) | 2 | Built. Five lit entries from the crop walk to the machine hall. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheat span](wheat-span/) | 1 | Built. Steel and glass arches above the wheat. | The crafting table at the field edge |
 | [Field arcades](field-arcades/) | 4 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
-| [Mill soffit](mill-soffit/) | 1 | In progress. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Bank garden](bank-garden/) | 1 | Built. Three ascending beds of lilacs, peonies and sunflowers. | The center floor tile of pearl house |
+| [Lagoon walk](lagoon-walk/) | 1 | Built. A low bridge to a lakeside bench. | The center floor tile of pearl house |
+| [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
