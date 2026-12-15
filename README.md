@@ -13,7 +13,7 @@
 
 ## Linux companion
 
-[Download the v4 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v4). Use the named release ZIP for the code and client. Keep local site settings private.
+[Download the v4.1 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v4.1). Use the named release ZIP for the code and client. Keep local site settings private.
 
 ## Before building
 
