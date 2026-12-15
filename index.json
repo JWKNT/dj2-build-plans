@@ -94,7 +94,7 @@
     {
       "id": "furnace-stair",
       "revision": 2,
-      "status": "In progress",
+      "status": "Built",
       "owner": "Lead builder",
       "anchor": "the single oak drawer below the furnace-side rail",
       "plan": "furnace-stair/plan.json",

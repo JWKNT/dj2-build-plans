@@ -4,7 +4,8 @@
   "project": "furnace-stair",
   "completed_phases": [
     "furnace",
-    "aisle"
+    "aisle",
+    "end"
   ],
   "checked": []
 }

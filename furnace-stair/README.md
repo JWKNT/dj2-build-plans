@@ -1,6 +1,6 @@
 # Furnace Stair
 
-**In progress** · Lead builder · Revision 2
+**Built** · Lead builder · Revision 2
 
 Anchor at the single oak drawer below the furnace-side rail. North is up. Count east from the left and south from the top.
 
