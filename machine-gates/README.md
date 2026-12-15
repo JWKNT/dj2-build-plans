@@ -1,6 +1,6 @@
 # Machine Gates
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -14,6 +14,7 @@ Use the same anchor as the lift lobby. The machine floor lies north and crops li
 2. **beam** (15) Bridge all five bays in blue Tyrian at the upper stair line.
 3. **keys** (15) Center a lamp over each three-wide opening. Fit silver panels to either side.
 4. **shoulders** (10) Put a dark shoulder beneath each silver panel. Keep three full blocks above the steps clear.
+5. **floor** (4) Exchange the four marked oak floor tiles for lamps. Match the center line of each pier and check the walk without temporary lighting.
 
 ## Target palette
 
@@ -22,8 +23,9 @@ Use the same anchor as the lift lobby. The machine floor lies north and crops li
 | B | `chisel:tyrian` | 11 | variation=11 | 15 |
 | E | `chisel:tyrian` | 13 | variation=13 | 10 |
 | J | `chisel:factory` | 15 | variation=15 | 12 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 5 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 9 |
 | N | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 0 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 0 |
 | S | `chisel:tyrian` | 15 | variation=15 | 10 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 8 |
 | U | `chisel:factory` | 14 | variation=14 | 8 |
@@ -38,10 +40,18 @@ Check the expected key at every location. Pause on a mismatch.
 | -12, 0, -2 | N | Replace with stone footing |
 | -8, 0, -2 | N | Replace with stone footing |
 | -4, 0, -2 | N | Replace with stone footing |
+| -16, -1, 0 | O | Exchange for a flush field lamp |
+| -12, -1, 0 | O | Exchange for a flush field lamp |
+| -8, -1, 0 | O | Exchange for a flush field lamp |
+| -4, -1, 0 | O | Exchange for a flush field lamp |
 
 ## Layers
 
 Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -1
+
+![Layer -1](layer--1.svg)
 
 ### Y +0
 

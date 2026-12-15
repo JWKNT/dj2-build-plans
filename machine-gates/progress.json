@@ -1,25 +1,13 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "machine-gates",
   "completed_phases": [
-    "piers"
+    "piers",
+    "beam",
+    "keys",
+    "shoulders",
+    "floor"
   ],
-  "checked": [
-    [
-      -3,
-      6,
-      -2
-    ],
-    [
-      -2,
-      6,
-      -2
-    ],
-    [
-      -1,
-      6,
-      -2
-    ]
-  ]
+  "checked": []
 }

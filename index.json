@@ -352,16 +352,6 @@
       "blocks": 8
     },
     {
-      "id": "machine-gates",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "House lead",
-      "anchor": "the ladder rung level with the middle gallery floor at foot height",
-      "plan": "machine-gates/plan.json",
-      "structure": "machine-gates/structure.nbt",
-      "blocks": 68
-    },
-    {
       "id": "garden-climb",
       "revision": 2,
       "status": "Built",
@@ -370,6 +360,16 @@
       "plan": "garden-climb/plan.json",
       "structure": "garden-climb/structure.nbt",
       "blocks": 20
+    },
+    {
+      "id": "machine-gates",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "machine-gates/plan.json",
+      "structure": "machine-gates/structure.nbt",
+      "blocks": 72
     }
   ]
 }

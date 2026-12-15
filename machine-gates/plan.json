@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "machine-gates",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
   "axes": [
@@ -13,20 +13,21 @@
   "bounds": [
     [
       -19,
-      0,
+      -1,
       -2
     ],
     [
       -1,
       6,
-      -2
+      0
     ]
   ],
   "phases": {
     "piers": "Work one pier at a time. Replace the marked stair with a stone foot. Fit the lower band, then work down from the stone cap.",
     "beam": "Bridge all five bays in blue Tyrian at the upper stair line.",
     "keys": "Center a lamp over each three-wide opening. Fit silver panels to either side.",
-    "shoulders": "Put a dark shoulder beneath each silver panel. Keep three full blocks above the steps clear."
+    "shoulders": "Put a dark shoulder beneath each silver panel. Keep three full blocks above the steps clear.",
+    "floor": "Exchange the four marked oak floor tiles for lamps. Match the center line of each pier and check the walk without temporary lighting."
   },
   "palette": {
     "B": {
@@ -59,7 +60,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 5
+      "count": 9
     },
     "N": {
       "id": "undergroundbiomes:igneous_stone_stairs_north",
@@ -69,6 +70,14 @@
         "half": "bottom",
         "shape": "straight",
         "type": "komatiite"
+      },
+      "count": 0
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
       },
       "count": 0
     },
@@ -98,6 +107,10 @@
     }
   },
   "blocks": [
+    [-16, -1, 0, "L", "floor"],
+    [-12, -1, 0, "L", "floor"],
+    [-8, -1, 0, "L", "floor"],
+    [-4, -1, 0, "L", "floor"],
     [-16, 0, -2, "T", "piers"],
     [-12, 0, -2, "T", "piers"],
     [-8, 0, -2, "T", "piers"],
@@ -195,6 +208,34 @@
       -2,
       "N",
       "Replace with stone footing"
+    ],
+    [
+      -16,
+      -1,
+      0,
+      "O",
+      "Exchange for a flush field lamp"
+    ],
+    [
+      -12,
+      -1,
+      0,
+      "O",
+      "Exchange for a flush field lamp"
+    ],
+    [
+      -8,
+      -1,
+      0,
+      "O",
+      "Exchange for a flush field lamp"
+    ],
+    [
+      -4,
+      -1,
+      0,
+      "O",
+      "Exchange for a flush field lamp"
     ]
   ],
   "protect": [
