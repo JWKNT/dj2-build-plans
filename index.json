@@ -694,6 +694,16 @@
       "plan": "forge-runner/plan.json",
       "structure": "forge-runner/structure.nbt",
       "blocks": 29
+    },
+    {
+      "id": "forge-front",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "forge-front/plan.json",
+      "structure": "forge-front/structure.nbt",
+      "blocks": 18
     }
   ],
   "assemblies": [

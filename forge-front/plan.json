@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "project": "forge-front",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      -2,
+      -9
+    ],
+    [
+      1,
+      1,
+      2
+    ]
+  ],
+  "phases": {
+    "lamps": "Carve the two original glowstone blocks in place to match the gold lattice at the forge.",
+    "trim": "Set silver on either side of the bench. Turn bronze over the lights. Use the existing ledge as backing.",
+    "vents": "Fit a grille on each side of the forge. Keep the recesses below them open.",
+    "feet": "Run dark Tyrian along the base of the furnace wall and under both lamp posts."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "H": {
+      "id": "minecraft:glowstone",
+      "meta": 0,
+      "properties": {},
+      "count": 0
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "undergroundbiomes:metamorphic_stone",
+      "meta": 6,
+      "properties": {
+        "type": "soapstone"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [0, -2, -9, "E", "feet"],
+    [0, -2, -3, "E", "feet"],
+    [0, -2, -2, "E", "feet"],
+    [0, -2, -1, "E", "feet"],
+    [0, -2, 1, "E", "feet"],
+    [0, -2, 2, "E", "feet"],
+    [0, -1, -9, "V", "trim"],
+    [0, -1, -3, "V", "trim"],
+    [0, 0, -9, "L", "lamps"],
+    [0, 0, -3, "L", "lamps"],
+    [0, 0, -1, "J", "vents"],
+    [0, 0, 1, "J", "vents"],
+    [1, 1, -9, "F", "trim"],
+    [1, 1, -8, "V", "trim"],
+    [1, 1, -4, "V", "trim"],
+    [1, 1, -3, "F", "trim"],
+    [1, 1, -2, "F", "trim"],
+    [1, 1, 2, "F", "trim"]
+  ],
+  "changes": [
+    [
+      0,
+      0,
+      -9,
+      "H",
+      "Reshape with the iron chisel in single mode."
+    ],
+    [
+      0,
+      0,
+      -3,
+      "H",
+      "Reshape with the iron chisel in single mode."
+    ],
+    [
+      0,
+      -2,
+      -9,
+      "S",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -1,
+      -9,
+      "M",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      1,
+      1,
+      -9,
+      "M",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      1,
+      1,
+      -8,
+      "M",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      1,
+      1,
+      -4,
+      "M",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -2,
+      -3,
+      "S",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -1,
+      -3,
+      "M",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      1,
+      1,
+      -3,
+      "M",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -2,
+      -2,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      1,
+      1,
+      -2,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -2,
+      -1,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      0,
+      -1,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -2,
+      1,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      0,
+      1,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      0,
+      -2,
+      2,
+      "A",
+      "Replace the original stone with the matching panel."
+    ],
+    [
+      1,
+      1,
+      2,
+      "A",
+      "Replace the original stone with the matching panel."
+    ]
+  ],
+  "protect": [
+    "Furnace mouths and both recessed openings",
+    "MV feed and heater",
+    "Bench and parts chest",
+    "Nearby armor stand"
+  ],
+  "notes": [
+    "Face west from the [stone runner](../forge-runner/). The ironwork joins the [bench](../engineer-niche/) and the [forge apron](../forge-apron/). The bronze returns project one block into the aisle at ceiling height.",
+    "Keep the upper furnace faces exposed. Test the parts chest, heater and all three furnaces after fitting the surround."
+  ]
+}

@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Prove the replacement MV feed under furnace load | Check [cable clearances](press-canopy/) across the mill hall | Plan the next furnace frontage from the [crusher walk](crusher-walk/) |
-| Frame builder | Cut the second landing above the [ridge garden](ridge-garden/) and light the turn | Continue the stair to the summit | Measure every landing on the descent and resolve dark spots |
-| Workshop | Recess a press pillar light behind steel glass and check the pilot | Repeat across all four pillars if light and wire clearance hold | Keep spare MV coils and a service kit at dispatch |
-| Survey | Stage glass for the press lamps at dispatch | Check coke oven creosote and stage one bucket if available | Coordinate with Workshop on insulated MV coils |
+| House lead | Review the [forge front](forge-front/) and [aisle](forge-runner/) from both approaches | Plan a permanent home for the paired practice dummies | Extend the metalwork into the opposite gallery |
+| Frame builder | Continue the [ridge garden](ridge-garden/) stair to the crest | Build a lit overlook facing the base | Measure each landing on the descent and resolve dark spots |
+| Workshop | Build a four-sided steel glass lamp on the first press pillar | Verify the cable paths and repeat on the remaining three pillars | Check foot light and replenish the spares box |
+| Survey | Survey two locations for the practice terrace | Check the route to each site and identify their supports | Inspect stock of steel glass and Tyrian |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
