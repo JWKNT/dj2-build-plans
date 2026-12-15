@@ -14,6 +14,7 @@ def main():
     group.add_argument("--phase")
     group.add_argument("--changes", action="store_true")
     group.add_argument("--handoff", action="store_true", help="Only the current delegated subset")
+    cli.add_argument("--remaining", action="store_true", help="Omit targets verified in the latest progress snapshot")
     args = cli.parse_args()
     entry = projects[args.project]
     plan = json.loads((ROOT/entry["plan"]).read_text())
@@ -30,6 +31,20 @@ def main():
                 and job.get("min_dx", r[0]) <= r[0] <= job.get("max_dx", r[0])]
         if len(rows) != job["count"] or len({tuple(r[:3]) for r in rows}) != len(rows):
             cli.error("Handoff size or position conflict")
+    if args.remaining:
+        path = (ROOT/entry["plan"]).with_name("progress.json")
+        if args.changes or not path.is_file():
+            cli.error("Choose a target list with a progress snapshot")
+        progress = json.loads(path.read_text())
+        if progress["revision"] != plan["revision"]:
+            cli.error("Progress belongs to a different revision")
+        done = set(progress["completed_phases"])
+        checked = {tuple(p) for p in progress["checked"]}
+        available = {tuple(r[:3]) for r in plan["blocks"] if r[-1] not in done}
+        if (not done.issubset(plan["phases"]) or len(checked) != len(progress["checked"])
+                or not checked.issubset(available)):
+            cli.error("Progress contains invalid or duplicate targets")
+        rows = [r for r in rows if r[-1] not in done and tuple(r[:3]) not in checked]
     for x, y, z, code, label in rows:
         if args.phase and args.phase != label:
             continue

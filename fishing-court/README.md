@@ -13,7 +13,9 @@ Leave two blocks of headroom above the deck. The two water layers represent fina
 
 The foundation is complete. The lead verified 94 tiles and closed the landing with the last tile. The existing pavilion guard stays in place.
 
-The east builder holds deck offsets X +1 through +7 including one pier column. Use `--handoff` to select the 46 positions. Supply 20 B, 22 O and 4 P. The lead holds X 0 and all negative X positions, including the lamp. Coordinate before sharing the pier. Leave the parapet and water phases untouched.
+[Progress snapshot](progress.json) · 372 of 662 targets verified. The full blue rim and four east pier planks are in place. The lead has fitted four of seven parapet lamps to light the work area. Leave the remaining lamps, temporary lighting and glass to the lead.
+
+The east builder holds deck offsets X +1 through +7 including one pier column. Use `--handoff` to select the 46 positions. Of the original 20 B, 22 O and 4 P, only the 22 O remain unverified. Add `--remaining` to filter the handoff. The lead holds X 0 and all negative X positions, including the lamp. Coordinate before sharing the pier. Leave the parapet and water phases untouched.
 
 ## Construction order
 
