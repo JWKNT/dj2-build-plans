@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "ridge-return",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -12,7 +12,7 @@
   ],
   "bounds": [
     [
-      8,
+      7,
       -1,
       13
     ],
@@ -28,7 +28,8 @@
     "ridge": "Climb three steps to the crest, cross the high walk and step down onto the garden landing.",
     "lights": "Use the south face for seven torches. Stand the fourth upright. All eight sit one block below the walk.",
     "glass": "Set clear glass level with the andesite in each band.",
-    "bench": "Fit the two east-facing stairs on the west edge of the first rise."
+    "bench": "Fit the two east-facing stairs on the west edge of the first rise.",
+    "planting": "Set the dandelion among the northern poppies. Plant the southern group one block lower at the outside edge."
   },
   "palette": {
     "A": {
@@ -44,6 +45,22 @@
       "meta": 0,
       "properties": {},
       "count": 8
+    },
+    "H": {
+      "id": "minecraft:red_flower",
+      "meta": 0,
+      "properties": {
+        "type": "poppy"
+      },
+      "count": 5
+    },
+    "I": {
+      "id": "minecraft:yellow_flower",
+      "meta": 0,
+      "properties": {
+        "type": "dandelion"
+      },
+      "count": 1
     },
     "K": {
       "id": "undergroundbiomes:sedimentary_stone",
@@ -142,6 +159,7 @@
     [9, 1, 43, "K", "pass"],
     [10, 1, 43, "K", "pass"],
     [9, 1, 46, "P", "lights"],
+    [7, 1, 48, "H", "planting"],
     [10, 1, 50, "P", "lights"],
     [13, 1, 54, "P", "lights"],
     [12, 1, 56, "X", "rise"],
@@ -157,16 +175,21 @@
     [10, 2, 25, "K", "ridge"],
     [9, 2, 26, "Y", "ridge"],
     [10, 2, 26, "Y", "ridge"],
+    [8, 2, 44, "H", "planting"],
     [9, 2, 44, "Z", "rise"],
     [10, 2, 44, "Z", "rise"],
+    [7, 2, 45, "I", "planting"],
+    [8, 2, 45, "H", "planting"],
     [9, 2, 45, "K", "rise"],
     [10, 2, 45, "K", "rise"],
     [9, 2, 46, "G", "glass"],
     [10, 2, 46, "A", "rise"],
     [9, 2, 47, "K", "rise"],
     [10, 2, 47, "K", "rise"],
+    [8, 2, 48, "H", "planting"],
     [9, 2, 48, "K", "rise"],
     [10, 2, 48, "K", "rise"],
+    [8, 2, 49, "H", "planting"],
     [9, 2, 49, "K", "rise"],
     [10, 2, 49, "K", "rise"],
     [9, 2, 50, "A", "rise"],
@@ -209,6 +232,6 @@
     "Clear sightline to the water"
   ],
   "notes": [
-    "The builder walked all 90 surface blocks and recorded light levels of 8 to 12. The eight torches and two seat blocks bring the total to 100."
+    "The builder walked all 90 surface blocks and recorded light levels of 8 to 12. The eight torches and two seat blocks complete the path. Six wildflowers frame the bench."
   ]
 }

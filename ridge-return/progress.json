@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "ridge-return",
   "completed_phases": [
     "rise",
@@ -8,7 +8,8 @@
     "ridge",
     "lights",
     "glass",
-    "bench"
+    "bench",
+    "planting"
   ],
   "checked": []
 }

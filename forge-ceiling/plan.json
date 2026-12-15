@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "project": "forge-ceiling",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      2,
+      2,
+      -7
+    ],
+    [
+      3,
+      2,
+      3
+    ]
+  ],
+  "phases": {
+    "lamps": "Set the two pairs of flush lights above the workbench and the forge.",
+    "rails": "Flank each band with silver panels. Leave four clear blocks below every panel.",
+    "bands": "Run bronze across the center between two blue bands. Mark the exit with a final blue band. Keep the heater and its feed accessible from below."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 10
+    }
+  },
+  "blocks": [
+    [2, 2, -7, "V", "rails"],
+    [3, 2, -7, "V", "rails"],
+    [2, 2, -6, "L", "lamps"],
+    [3, 2, -6, "L", "lamps"],
+    [2, 2, -5, "V", "rails"],
+    [3, 2, -5, "V", "rails"],
+    [2, 2, -4, "B", "bands"],
+    [3, 2, -4, "B", "bands"],
+    [2, 2, -3, "F", "bands"],
+    [3, 2, -3, "F", "bands"],
+    [2, 2, -2, "B", "bands"],
+    [3, 2, -2, "B", "bands"],
+    [2, 2, -1, "V", "rails"],
+    [3, 2, -1, "V", "rails"],
+    [2, 2, 0, "L", "lamps"],
+    [3, 2, 0, "L", "lamps"],
+    [2, 2, 1, "V", "rails"],
+    [3, 2, 1, "V", "rails"],
+    [2, 2, 2, "B", "bands"],
+    [3, 2, 2, "B", "bands"],
+    [2, 2, 3, "V", "rails"],
+    [3, 2, 3, "V", "rails"]
+  ],
+  "changes": [],
+  "protect": [
+    "Heater feed",
+    "Both furnace fronts",
+    "Armor stands and parts chest"
+  ],
+  "notes": [
+    "Start two blocks east and two above the forge. Follow the aisle from the parts chest toward the harvest stairs."
+  ]
+}

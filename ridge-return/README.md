@@ -1,12 +1,12 @@
 # Ridge Return
 
-**Built** · Frame builder · Revision 1
+**Built** · Frame builder · Revision 2
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The builder walked all 90 surface blocks and recorded light levels of 8 to 12. The eight torches and two seat blocks bring the total to 100.
+The builder walked all 90 surface blocks and recorded light levels of 8 to 12. The eight torches and two seat blocks complete the path. Six wildflowers frame the bench.
 
 ## Construction order
 
@@ -16,6 +16,7 @@ The builder walked all 90 surface blocks and recorded light levels of 8 to 12. T
 4. **lights** (8) Use the south face for seven torches. Stand the fourth upright. All eight sit one block below the walk.
 5. **glass** (8) Set clear glass level with the andesite in each band.
 6. **bench** (2) Fit the two east-facing stairs on the west edge of the first rise.
+7. **planting** (6) Set the dandelion among the northern poppies. Plant the southern group one block lower at the outside edge.
 
 ## Target palette
 
@@ -23,6 +24,8 @@ The builder walked all 90 surface blocks and recorded light levels of 8 to 12. T
 |---|---|---:|---|---:|
 | A | `chisel:andesite` | 7 | variation=7 | 8 |
 | G | `minecraft:glass` | 0 |  | 8 |
+| H | `minecraft:red_flower` | 0 | type=poppy | 5 |
+| I | `minecraft:yellow_flower` | 0 | type=dandelion | 1 |
 | K | `undergroundbiomes:sedimentary_stone` | 1 | type=chalk | 56 |
 | P | `minecraft:torch` | 3 | facing=south | 7 |
 | U | `minecraft:torch` | 5 | facing=up | 1 |
