@@ -10,6 +10,8 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 
 Use the [mill stair](../mill-stair/) origin. The two light wells sit over the smooth south lane of the [crusher walk](../crusher-walk/).
 
+The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+
 ## Construction order
 
 1. **arms** (8) Start at the three existing heads on the south wall. Extend north over the walkway. Complete the dark back of each lantern before adding a light.

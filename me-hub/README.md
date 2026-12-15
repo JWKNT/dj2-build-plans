@@ -1,5 +1,7 @@
 # Aster Hall · ME hub
 
+![Aster Hall, floor plan and both controller frames](overview.png)
+
 **In progress** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.

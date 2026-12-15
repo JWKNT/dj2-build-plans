@@ -11,6 +11,8 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 The [engineer entrance](../engineer-niche/) and [mill stair](../mill-stair/) now share a marked walking lane. Use the mill stair as the anchor here.
 The [machine canopy](../east-machine-canopy/) supports the pickup and the return. Keep its opening clear. Maintain access to the tank and the chest beneath the [furnace beam](../furnace-beam/).
 
+The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+
 ## Construction order
 
 1. **inside** (13) Retain the straight stretches of Fancy oak north and south of the machines.

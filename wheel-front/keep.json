@@ -354,6 +354,90 @@
       3,
       -1,
       "Mill stair"
+    ],
+    [
+      -7,
+      4,
+      10,
+      "Insulated MV riser"
+    ],
+    [
+      -6,
+      1,
+      9,
+      "Insulated MV riser"
+    ],
+    [
+      -6,
+      2,
+      9,
+      "Insulated MV riser"
+    ],
+    [
+      -6,
+      3,
+      9,
+      "Insulated MV riser"
+    ],
+    [
+      -6,
+      3,
+      10,
+      "Insulated MV riser"
+    ],
+    [
+      -6,
+      4,
+      10,
+      "Insulated MV riser"
+    ],
+    [
+      -5,
+      0,
+      8,
+      "Insulated MV riser"
+    ],
+    [
+      -5,
+      0,
+      9,
+      "Insulated MV riser"
+    ],
+    [
+      -5,
+      1,
+      9,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
+      -3,
+      8,
+      "MV relay"
+    ],
+    [
+      -4,
+      -2,
+      8,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
+      -1,
+      8,
+      "MV relay"
+    ],
+    [
+      -4,
+      -1,
+      9,
+      "Relay support"
+    ],
+    [
+      -4,
+      0,
+      8,
+      "Insulated MV riser"
     ]
   ]
 }

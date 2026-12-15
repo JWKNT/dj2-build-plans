@@ -11,6 +11,8 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 Align with the [mill stair](../mill-stair/). Keep the [space beneath the output chest](../press-spares/) open.
 Keep the center lane open. The metal press sends finished parts to the iron chest.
 
+The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+
 ## Overhead feed
 
 Use the mill stair anchor and count east, up, south. The MV relay at `(-3, 6, 8)` hangs from a silver Factory panel. Two bare MV coils connect the post at `(-7, 5, 10)` through that relay to the mill at `(4, 4, 0)`. A direct connection would cut through the canopy and hanger. The structure file contains the trim only. A third span runs from the mill junction to the second relay at `(1, 6, 4)` under a blue Tyrian beam. Two insulated MV leads descend from the second relay to the machine connectors at `(0, 2, 5)` and `(2, 2, 4)`. These replace both diagonal feeds from the mill junction. The power file includes the cable paths and both ceiling mounts.

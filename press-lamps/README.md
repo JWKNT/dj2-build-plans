@@ -9,6 +9,8 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 The lamps face the [press canopy](../press-canopy/). The north lantern sits beside a live cable at offset (-14, 2, 2). Keep that space clear.
 The builder confirmed four standing torches. A second inspection found all ten glass blocks and measured 9 to 12 light along the aisle.
 
+The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+
 ## Construction order
 
 1. **recess** (4) Move each wall torch onto the solid base inside its pillar. Work one pillar at a time.

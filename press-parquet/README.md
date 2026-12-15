@@ -9,6 +9,8 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 Follow the [west lamps](../press-lamps/) between the two stairways. The long edges repeat the [crusher walk](../crusher-walk/) pattern.
 Use a single-mode iron chisel. Work from the adjacent board to keep the walkway intact.
 
+The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+
 ## Construction order
 
 1. **spine** (6) Carve the center lane to Planked between the four lamps.

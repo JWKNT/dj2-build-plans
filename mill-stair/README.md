@@ -11,6 +11,8 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.
 The lamp at the foot of the stair lights both the oak approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.
 
+The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+
 ## Construction order
 
 1. **retain** (1) Keep the original north-facing tread. Check the two stone supports on the east and both blocks under the upper sill.
