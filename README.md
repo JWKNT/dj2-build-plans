@@ -5,7 +5,7 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
-| [Pearl house](pearl-house/) | 3 | Floor and low lamps complete. 60 oak blocks assigned for the lower frame. | Center ground tile |
+| [Pearl house](pearl-house/) | 3 | Lower glazing and ladder complete. Loft under construction. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 2 | Walk built. House footings under review. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |

@@ -43,7 +43,7 @@
       "handoff": {
         "revision": 3,
         "phase": "salon",
-        "count": 60,
+        "count": 59,
         "code": "O",
         "max_dy": 4,
         "exclude": [
@@ -125,6 +125,11 @@
           [
             5,
             2,
+            4
+          ],
+          [
+            3,
+            4,
             4
           ]
         ]
