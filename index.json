@@ -852,16 +852,6 @@
       "blocks": 125
     },
     {
-      "id": "ridge-bank",
-      "revision": 2,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "ridge-bank/plan.json",
-      "structure": "ridge-bank/structure.nbt",
-      "blocks": 75
-    },
-    {
       "id": "oven-gallery",
       "revision": 2,
       "status": "Built",
@@ -930,6 +920,26 @@
       "plan": "press-spares/plan.json",
       "structure": "press-spares/structure.nbt",
       "blocks": 2
+    },
+    {
+      "id": "ridge-bank",
+      "revision": 3,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "ridge-bank/plan.json",
+      "structure": "ridge-bank/structure.nbt",
+      "blocks": 85
+    },
+    {
+      "id": "passage-windows",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "plan": "passage-windows/plan.json",
+      "structure": "passage-windows/structure.nbt",
+      "blocks": 35
     }
   ],
   "assemblies": [

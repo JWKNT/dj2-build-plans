@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "project": "passage-windows",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      6,
+      5,
+      2
+    ]
+  ],
+  "phases": {
+    "parapet": "Preserve the whole sill and all three Factory bases above the drop.",
+    "posts": "Frame the west corner first. Lift the other two torches one at a time. Check floor light after each change. Raise graphite uprights and cap with blue.",
+    "west": "Fit a two by two light of Ornate Steel glass immediately above the graphite sill. Add a silver lintel and continue the blue band.",
+    "east": "Repeat at the deck end. Check the side turn, both walking lanes and the view through the glass."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 7
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 13
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [0, 1, 2, "A", "parapet"],
+    [1, 1, 2, "E", "parapet"],
+    [2, 1, 2, "E", "parapet"],
+    [3, 1, 2, "A", "parapet"],
+    [4, 1, 2, "E", "parapet"],
+    [5, 1, 2, "E", "parapet"],
+    [6, 1, 2, "A", "parapet"],
+    [0, 2, 2, "E", "posts"],
+    [1, 2, 2, "V", "west"],
+    [2, 2, 2, "V", "west"],
+    [3, 2, 2, "E", "posts"],
+    [4, 2, 2, "V", "east"],
+    [5, 2, 2, "V", "east"],
+    [6, 2, 2, "E", "posts"],
+    [0, 3, 2, "E", "posts"],
+    [1, 3, 2, "V", "west"],
+    [2, 3, 2, "V", "west"],
+    [3, 3, 2, "E", "posts"],
+    [4, 3, 2, "V", "east"],
+    [5, 3, 2, "V", "east"],
+    [6, 3, 2, "E", "posts"],
+    [0, 4, 2, "E", "posts"],
+    [1, 4, 2, "S", "west"],
+    [2, 4, 2, "S", "west"],
+    [3, 4, 2, "E", "posts"],
+    [4, 4, 2, "S", "east"],
+    [5, 4, 2, "S", "east"],
+    [6, 4, 2, "E", "posts"],
+    [0, 5, 2, "B", "posts"],
+    [1, 5, 2, "B", "west"],
+    [2, 5, 2, "B", "west"],
+    [3, 5, 2, "B", "posts"],
+    [4, 5, 2, "B", "east"],
+    [5, 5, 2, "B", "east"],
+    [6, 5, 2, "B", "posts"]
+  ],
+  "changes": [
+    [
+      3,
+      2,
+      2,
+      "R",
+      "Recover the torch before raising the upright."
+    ],
+    [
+      6,
+      2,
+      2,
+      "R",
+      "Recover the torch before raising the upright."
+    ]
+  ],
+  "protect": [
+    "Existing Factory bases and sill",
+    "Walking surfaces and stair clearance",
+    "Lights on the north rail"
+  ],
+  "notes": [
+    "Align with the [east passage](../east-passage/). Both windows face south. Keep the XP deck controls and the north turn accessible."
+  ]
+}

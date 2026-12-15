@@ -1,12 +1,12 @@
 # Ridge Bank
 
-**Built** · Frame builder · Revision 2
+**Built** · Frame builder · Revision 3
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Gabbro supports the lower landing. Two higher walls follow the rising stair in black granite. The builder supplied the heights of each column and the three planted exceptions.
+Black granite follows the stair pitch. Gabbro turns the corners and ties the two eastern banks to the landing below. The crew walked the entire trail after planting the returns.
 
 ## Construction order
 
@@ -16,15 +16,16 @@ Gabbro supports the lower landing. Two higher walls follow the rising stair in b
 4. **flight** (40) Step twelve columns of black granite along the north bank. Fit gabbro at the two lower corners and a brick coping on the ten unplanted columns.
 5. **landing** (13) Wrap the five shorter columns above the landing with the same black granite and a brick coping.
 6. **pockets** (3) Keep the three grass pockets at the top of the wall. Preserve the vegetation above them.
+7. **returns** (10) Follow the two eastern bends with gabbro. Leave the five grass pockets at the recorded heights and keep the approach open.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `undergroundbiomes:igneous_brick` | 1 | type=black_granite | 15 |
-| G | `undergroundbiomes:igneous_cobble` | 4 | type=gabbro | 18 |
+| G | `undergroundbiomes:igneous_cobble` | 4 | type=gabbro | 23 |
 | K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 36 |
-| P | `minecraft:grass` | 0 | snowy=false | 6 |
+| P | `minecraft:grass` | 0 | snowy=false | 11 |
 
 ## Layers
 

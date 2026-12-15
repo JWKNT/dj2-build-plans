@@ -82,7 +82,6 @@
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
-| [Ridge bank](ridge-bank/) | 2 | Built. Gabbro at the lower landing and stepped black granite along the climb. | The center floor tile of pearl house |
 | [Oven gallery](oven-gallery/) | 2 | Built. Twin coke ovens and a single dark beam above both mill entrances. | The center komatiite tread beside the waterwheel window |
 | [West arcade](west-arcade/) | 2 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
@@ -90,6 +89,8 @@
 | [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |
 | [East passage](east-passage/) | 1 | Built. Two straight lanes from the grand stair to the XP deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Press spares](press-spares/) | 2 | Built. Open clearance beneath the output row. | The iron output chest of the metal press |
+| [Ridge bank](ridge-bank/) | 3 | Built. Stepped granite and planted gabbro returns along the climb. | The center floor tile of pearl house |
+| [Passage windows](passage-windows/) | 1 | Built. Two steel-framed windows beside the east passage. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

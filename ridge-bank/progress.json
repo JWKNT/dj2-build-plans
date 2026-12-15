@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "ridge-bank",
   "completed_phases": [
     "pier",
@@ -8,7 +8,8 @@
     "planting",
     "flight",
     "landing",
-    "pockets"
+    "pockets",
+    "returns"
   ],
   "checked": []
 }

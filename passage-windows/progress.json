@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "passage-windows",
+  "completed_phases": [
+    "parapet",
+    "posts",
+    "west",
+    "east"
+  ],
+  "checked": []
+}
