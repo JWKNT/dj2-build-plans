@@ -1,18 +1,13 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "cobble-spring",
   "completed_phases": [
+    "collection",
     "base",
     "rim",
     "trim",
     "cap"
   ],
-  "checked": [
-    [
-      0,
-      0,
-      0
-    ]
-  ]
+  "checked": []
 }

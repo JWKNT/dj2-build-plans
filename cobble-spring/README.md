@@ -1,12 +1,11 @@
 # Cobble Spring
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the collection hopper just behind the oak drawer. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Refit the four-compartment drawer in front of the east-facing hopper. The stone casing is complete. Leave the slab and the hopper in place.
 The east aisle serves both the mining opening and the four-compartment drawer. The frame on the left marks cobblestone.
 The structure contains the dry shell and empty storage. Set the drawer facing east by hand if the loader resets the facing. [Working cells and label](keep.json) are listed separately.
 

@@ -769,17 +769,6 @@
       "reservations": "west-practice-court/keep.json"
     },
     {
-      "id": "cobble-spring",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "House lead",
-      "anchor": "the collection hopper just behind the oak drawer",
-      "plan": "cobble-spring/plan.json",
-      "structure": "cobble-spring/structure.nbt",
-      "blocks": 33,
-      "reservations": "cobble-spring/keep.json"
-    },
-    {
       "id": "cactus-entry",
       "revision": 1,
       "status": "Built",
@@ -788,6 +777,17 @@
       "plan": "cactus-entry/plan.json",
       "structure": "cactus-entry/structure.nbt",
       "blocks": 11
+    },
+    {
+      "id": "cobble-spring",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the collection hopper just behind the oak drawer",
+      "plan": "cobble-spring/plan.json",
+      "structure": "cobble-spring/structure.nbt",
+      "blocks": 33,
+      "reservations": "cobble-spring/keep.json"
     }
   ],
   "assemblies": [

@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Test the pickup at the [cobble spring](cobble-spring/) and return a stack to shared storage | Inspect both upper cactus entrances | Refit the lower service gallery |
+| House lead | Refit the service gallery beside the [cobble spring](cobble-spring/) | Bring the power relays inside a service bay | Inspect the far end of the [cactus walk](cactus-entry/) |
 | Frame builder | Complete the ridge and overlook parapets | Light all three flights and retest at night | Mark the trailhead from below |
-| Workshop | Restore the east-facing drawer at the [cobble spring](cobble-spring/) | Continue the upper cactus trim to the second entrance | Verify lights and harvest access on both sides |
+| Workshop | Deliver sixteen steel glass blocks to West Dispatch | Measure the drawer end of the [cactus walk](cactus-entry/) | Lay out a harvest counter with separate access to each drawer |
 | Survey | Fit a recessed lamp at the lower stair landing | Check both lanes and inspect the lower approach | Walk the gallery and mark dark corners |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "cobble-spring",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the collection hopper just behind the oak drawer",
   "axes": [
@@ -142,7 +142,6 @@
     "Glass cover"
   ],
   "notes": [
-    "Refit the four-compartment drawer in front of the east-facing hopper. The stone casing is complete. Leave the slab and the hopper in place.",
     "The east aisle serves both the mining opening and the four-compartment drawer. The frame on the left marks cobblestone.",
     "The structure contains the dry shell and empty storage. Set the drawer facing east by hand if the loader resets the facing. [Working cells and label](keep.json) are listed separately."
   ]
