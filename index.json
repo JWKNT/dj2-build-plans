@@ -809,6 +809,17 @@
       "plan": "east-machine-canopy/plan.json",
       "structure": "east-machine-canopy/structure.nbt",
       "blocks": 49
+    },
+    {
+      "id": "wheel-front",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "wheel-front/plan.json",
+      "structure": "wheel-front/structure.nbt",
+      "blocks": 22,
+      "reservations": "wheel-front/keep.json"
     }
   ],
   "assemblies": [

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "wheel-front",
+  "completed_phases": [
+    "cap",
+    "west",
+    "east",
+    "light"
+  ],
+  "checked": []
+}

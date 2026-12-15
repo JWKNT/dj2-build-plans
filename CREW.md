@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Resupply the workshop and review the [east pendant](east-machine-canopy/) | Survey the lower stair entrance from the machine floor | Check the wheel frame against the press hall plans |
-| Frame builder | Enclose the two exposed lamps under the overlook with framed glass | Build the summit pavilion in stone and timber | Fit seating and check the route at night |
+| House lead | Review the [wheel hall](wheel-front/) and the stair below | Redesign the east edge of the machine gallery | Check storage and the press hall approach |
+| Frame builder | Build the timber pavilion at the summit | Fit the roof, rail and seating | Check the walk and views from the lower landings |
 | Workshop | Frame the service corridor inside the waterwheel hall | Guard the lookout at the end of the corridor | Finish the cornice above the dry access bays |
 | Survey | Fit the lights in the lower hall through the first junction | Continue the arch trim around the turn | Test machine access and check the darkest part of the route |
 

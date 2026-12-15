@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "project": "wheel-front",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -12,
+      1,
+      -1
+    ],
+    [
+      -2,
+      5,
+      0
+    ]
+  ],
+  "phases": {
+    "cap": "Seat the two concealed blocks behind the cornice, above the west post of each wheel.",
+    "west": "Use silver Factory panels on both sides of the western waterfall.",
+    "east": "Frame each bronze pair with dark Tyrian above and below. Leave the existing bases in place.",
+    "light": "Mount the four torches on the south faces. Raise the second torch from the west by one block."
+  },
+  "palette": {
+    "C": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 5
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 4
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-12, 1, -1, "V", "west"],
+    [-8, 1, -1, "V", "west"],
+    [-6, 1, -1, "E", "east"],
+    [-2, 1, -1, "E", "east"],
+    [-12, 1, 0, "T", "light"],
+    [-6, 1, 0, "T", "light"],
+    [-2, 1, 0, "T", "light"],
+    [-12, 2, -1, "V", "west"],
+    [-8, 2, -1, "V", "west"],
+    [-6, 2, -1, "F", "east"],
+    [-2, 2, -1, "F", "east"],
+    [-8, 2, 0, "T", "light"],
+    [-12, 3, -1, "V", "west"],
+    [-8, 3, -1, "V", "west"],
+    [-6, 3, -1, "F", "east"],
+    [-2, 3, -1, "F", "east"],
+    [-12, 4, -1, "V", "west"],
+    [-8, 4, -1, "V", "west"],
+    [-6, 4, -1, "E", "east"],
+    [-2, 4, -1, "E", "east"],
+    [-12, 5, -1, "C", "cap"],
+    [-6, 5, -1, "E", "cap"]
+  ],
+  "changes": [],
+  "protect": [
+    "Water channels, wheel drives and feed pools",
+    "Service corridor and stair entrance",
+    "Overhead power connections"
+  ],
+  "notes": [
+    "The two waterfalls flank a narrow service corridor. The three open lanes at the east end lead to the [mill stair](../mill-stair/).",
+    "Replace one existing post block at a time. Keep both wheels turning and the water feeds open. Check the [reserved openings](keep.json) and [overhead power route](../press-canopy/power.json) first.",
+    "The structure contains only the four posts, two backing blocks and their lights. Use the full reference in a dry planning world. Inspect each support and water path before changing a live post."
+  ]
+}
