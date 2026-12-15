@@ -851,17 +851,6 @@
       "blocks": 20
     },
     {
-      "id": "crusher-walk",
-      "revision": 3,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the center komatiite tread beside the waterwheel window",
-      "plan": "crusher-walk/plan.json",
-      "structure": "crusher-walk/structure.nbt",
-      "blocks": 51,
-      "reservations": "press-canopy/power.json"
-    },
-    {
       "id": "ridge-bank",
       "revision": 1,
       "status": "Built",
@@ -890,6 +879,27 @@
       "plan": "furnace-beam/plan.json",
       "structure": "furnace-beam/structure.nbt",
       "blocks": 16
+    },
+    {
+      "id": "roof-walk",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "roof-walk/plan.json",
+      "structure": "roof-walk/structure.nbt",
+      "blocks": 64
+    },
+    {
+      "id": "crusher-walk",
+      "revision": 4,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "crusher-walk/plan.json",
+      "structure": "crusher-walk/structure.nbt",
+      "blocks": 55,
+      "reservations": "press-canopy/power.json"
     }
   ],
   "assemblies": [

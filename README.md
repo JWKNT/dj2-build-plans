@@ -82,10 +82,11 @@
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |
 | [Beach gateway](beach-gateway/) | 1 | Built. A chalk and acacia gateway and two matching trail markers. | The center floor tile of pearl house |
 | [East machine canopy](east-machine-canopy/) | 3 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
-| [Crusher walk](crusher-walk/) | 3 | Built. Illuminated steel lattice and a marked steel pickup. | The center komatiite tread beside the waterwheel window |
 | [Ridge bank](ridge-bank/) | 1 | Built. A gabbro pier and planted return below the lower flight. | The center floor tile of pearl house |
 | [Loft stair](loft-stair/) | 1 | Built. A lit double stair to the loft and a three-wide crossing to the skylight roof. | The cincinnasite forge beneath the heater |
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
+| [Roof walk](roof-walk/) | 1 | Built. Two stone paths linking the loft stair to the skylight hall. | The cincinnasite forge beneath the heater |
+| [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

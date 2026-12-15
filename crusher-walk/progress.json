@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "project": "crusher-walk",
   "completed_phases": [
     "inside",
@@ -8,7 +8,8 @@
     "ends",
     "turns",
     "walk",
-    "bay"
+    "bay",
+    "return"
   ],
   "checked": []
 }

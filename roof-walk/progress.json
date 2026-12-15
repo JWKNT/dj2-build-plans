@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "roof-walk",
+  "completed_phases": [
+    "loft",
+    "hall",
+    "thresholds",
+    "curbs",
+    "lights"
+  ],
+  "checked": []
+}

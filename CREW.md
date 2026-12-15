@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the forge stair and roof access from the upper gallery | Connect the roof plans to the [forge terrace](forge-terrace/) | Check the stock for new machine walls and light fittings |
-| Frame builder | Review the [planted bank](ridge-bank/) from the lake | Support the remaining exposed faces | Tie the garden junction to the water with a planted landing |
-| Workshop | Link the loft and skylight roofs with a continuous paving pattern | Guard the exposed turns and keep the stair visible | Verify lighting and report the final stair cross sections |
-| Survey | Check stair access from the roof court | Refit the lower marble hall toward storage | Verify both lights and frame the entrance |
+| House lead | Extend the [steel walkway](crusher-walk/) around the fluid tank | Check both sides of the [furnace surround](furnace-beam/) | Review the mill ceiling and wheel windows |
+| Frame builder | Finish the retaining walls above the [planted bank](ridge-bank/) | Rebuild the beach climb with a planted landing | Check the route at night from the garden |
+| Workshop | Continue the [roof walk](roof-walk/) around the skylight hall | Build a continuous cornice with pale ribs | Check all turns and report the final roof sections |
+| Survey | Survey the marble corridor west from the lower gateway | Frame the machine gallery with lit marble bays | Check headroom and report the wall pattern |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

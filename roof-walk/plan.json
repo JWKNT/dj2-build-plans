@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "project": "roof-walk",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      9,
+      -13
+    ],
+    [
+      27,
+      10,
+      -9
+    ]
+  ],
+  "phases": {
+    "loft": "Carry arrayed brick along the inside of the loft runner. Use small tiles along the southern edge except at the bridge.",
+    "hall": "Mirror those two bands on the north edge of the skylight hall. Face the small tiles toward the loft.",
+    "thresholds": "Fit a bar of three big tiles on each side of the crossing, meeting the pale edges of the bridge.",
+    "curbs": "Raise one big tile at each exposed east turn. Keep the stair exit level and both lanes open.",
+    "lights": "Reset both torches as soon as their supporting blocks are replaced. Keep the remaining roof lights."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 30
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 24
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [1, 9, -13, "A", "loft"],
+    [2, 9, -13, "A", "loft"],
+    [3, 9, -13, "A", "loft"],
+    [4, 9, -13, "A", "loft"],
+    [5, 9, -13, "A", "loft"],
+    [6, 9, -13, "A", "loft"],
+    [7, 9, -13, "A", "loft"],
+    [8, 9, -13, "A", "loft"],
+    [9, 9, -13, "A", "loft"],
+    [10, 9, -13, "A", "loft"],
+    [11, 9, -13, "A", "loft"],
+    [12, 9, -13, "A", "loft"],
+    [13, 9, -13, "A", "loft"],
+    [14, 9, -13, "A", "loft"],
+    [15, 9, -13, "A", "loft"],
+    [16, 9, -13, "A", "loft"],
+    [17, 9, -13, "A", "loft"],
+    [18, 9, -13, "A", "loft"],
+    [19, 9, -13, "A", "loft"],
+    [1, 9, -12, "S", "loft"],
+    [2, 9, -12, "S", "loft"],
+    [3, 9, -12, "S", "loft"],
+    [4, 9, -12, "S", "loft"],
+    [5, 9, -12, "S", "loft"],
+    [6, 9, -12, "S", "loft"],
+    [7, 9, -12, "S", "loft"],
+    [8, 9, -12, "S", "loft"],
+    [9, 9, -12, "S", "loft"],
+    [10, 9, -12, "S", "loft"],
+    [11, 9, -12, "S", "loft"],
+    [12, 9, -12, "S", "loft"],
+    [13, 9, -12, "S", "loft"],
+    [14, 9, -12, "S", "loft"],
+    [15, 9, -12, "S", "loft"],
+    [16, 9, -12, "S", "loft"],
+    [17, 9, -12, "T", "thresholds"],
+    [18, 9, -12, "T", "thresholds"],
+    [19, 9, -12, "T", "thresholds"],
+    [17, 9, -10, "T", "thresholds"],
+    [18, 9, -10, "T", "thresholds"],
+    [19, 9, -10, "T", "thresholds"],
+    [20, 9, -10, "S", "hall"],
+    [21, 9, -10, "S", "hall"],
+    [22, 9, -10, "S", "hall"],
+    [23, 9, -10, "S", "hall"],
+    [24, 9, -10, "S", "hall"],
+    [25, 9, -10, "S", "hall"],
+    [26, 9, -10, "S", "hall"],
+    [27, 9, -10, "S", "hall"],
+    [17, 9, -9, "A", "hall"],
+    [18, 9, -9, "A", "hall"],
+    [19, 9, -9, "A", "hall"],
+    [20, 9, -9, "A", "hall"],
+    [21, 9, -9, "A", "hall"],
+    [22, 9, -9, "A", "hall"],
+    [23, 9, -9, "A", "hall"],
+    [24, 9, -9, "A", "hall"],
+    [25, 9, -9, "A", "hall"],
+    [26, 9, -9, "A", "hall"],
+    [27, 9, -9, "A", "hall"],
+    [12, 10, -13, "R", "lights"],
+    [17, 10, -13, "R", "lights"],
+    [19, 10, -13, "T", "curbs"],
+    [27, 10, -10, "T", "curbs"]
+  ],
+  "changes": [],
+  "protect": [
+    "Stair landing",
+    "Bridge",
+    "Skylight and glowstone"
+  ],
+  "notes": [
+    "Continue from the [loft stair and bridge](../loft-stair/). That plan supplies the three blocks across the gap.",
+    "The builder reported walking the complete route in both directions without jumping. Reported block light was 9 to 14 over the loft, 10 to 12 on the bridge and at least 8 on the hall."
+  ]
+}
