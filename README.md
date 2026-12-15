@@ -6,7 +6,6 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Press pickup](press-pickup/) | 1 | Built. Metal press collection point. | The chest beside the furnace stair |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
@@ -41,10 +40,10 @@
 | [Lily pool](lily-pool/) | 1 | Built. Five lilies inside a chalk border. | The center floor tile of pearl house |
 | [Cactus court](cactus-court/) | 3 | Built. Four cacti above a marble channel with a lit arch and a tested pickup chest. | The soil directly beneath the oak |
 | [Southern bend](southern-bend/) | 1 | Built. A chalk walk with andesite bands, five inset lights and a sixth light on the beach. | The center floor tile of pearl house |
-| [West dispatch](west-dispatch/) | 1 | Built. A dedicated handoff bay beside Press Pickup. | The chest beside the furnace stair |
+| [West dispatch](west-dispatch/) | 1 | Built. One collection point for finished metal orders and building supplies. | The graphite block two spaces west of the West Dispatch chest |
 | [South overlook](south-overlook/) | 1 | Built. Low chalk lookout and two inset lights along the east edge. | The center floor tile of pearl house |
-| [Basin cabinet](basin-cabinet/) | 1 | Built. Recessed water service cabinet and grille canopy. | The chest beside the furnace stair |
-| [Supply coffers](supply-coffers/) | 1 | Built. Two recessed ceiling bays across the supply aisle. | The chest beside the furnace stair |
+| [Basin cabinet](basin-cabinet/) | 1 | Built. Recessed water service cabinet and grille canopy. | The graphite block two spaces west of the West Dispatch chest |
+| [Supply coffers](supply-coffers/) | 1 | Built. Two recessed ceiling bays across the supply aisle. | The graphite block two spaces west of the West Dispatch chest |
 | [Forge apron](forge-apron/) | 1 | Built. Bronze panels and a black plinth below the forge. | The cincinnasite forge beneath the heater |
 | [Forge ceiling](forge-ceiling/) | 2 | Built. Two light strips and a bronze band across the workshop aisle. | The cincinnasite forge beneath the heater |
 | [Reed quay](reed-quay/) | 1 | Built. A chalk landing with two seats under a reed roof. | The center floor tile of pearl house |
@@ -64,11 +63,9 @@
 | [Press lamps](press-lamps/) | 1 | Built. Four recessed lamps along the west wall. | The center komatiite tread beside the waterwheel window |
 | [Press parquet](press-parquet/) | 1 | Built. Paired oak borders and four panels aligned to the pillar lamps. | The center komatiite tread beside the waterwheel window |
 | [Upper crossing](upper-crossing/) | 1 | Built. A forty-block stone runner from the court to the library. | The westernmost lattice light on the upper bridge |
-| [West arcade](west-arcade/) | 1 | Built. Paired blue and bronze arches framing the practice court. | The westernmost lattice light on the upper bridge |
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
 | [Cobble spring](cobble-spring/) | 2 | Built. Shielded cobblestone generator with an east-facing pickup drawer. | The collection hopper just behind the oak drawer |
 | [Relay bay](relay-bay/) | 2 | Built. Glazed relay cabinets and hanging Aqua Lamps above the machine stairs. | The ladder rung level with the middle gallery floor at foot height |
-| [Harvest station](harvest-station/) | 4 | Built. Silver posts and a blue worktop beneath the glazed market roof. | The crafting table at the field edge |
 | [Cactus entry](cactus-entry/) | 2 | Built. Three entrances and a blue cap over the harvest drawers. | The westernmost lattice light on the upper bridge |
 | [Cane return](cane-return/) | 2 | Built. Flush floor windows above two recessed wall torches. | The crafting table at the field edge |
 | [Cane gallery](cane-gallery/) | 2 | Built. A double gallery with a blue support for the recessed cane light. | The ladder rung level with the middle gallery floor at foot height |
@@ -88,6 +85,10 @@
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
 | [Ridge bank](ridge-bank/) | 2 | Built. Gabbro at the lower landing and stepped black granite along the climb. | The center floor tile of pearl house |
 | [Oven gallery](oven-gallery/) | 2 | Built. Twin coke ovens and a single dark beam above both mill entrances. | The center komatiite tread beside the waterwheel window |
+| [West arcade](west-arcade/) | 2 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
+| [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
+| [Harvest station](harvest-station/) | 5 | Built. One harvest intake and an oak counter under the glazed roof. | The crafting table at the field edge |
+| [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

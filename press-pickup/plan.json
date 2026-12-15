@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "press-pickup",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
-  "anchor": "the chest beside the furnace stair",
+  "anchor": "the graphite block two spaces west of the West Dispatch chest",
   "axes": [
     "east",
     "up",
@@ -24,9 +24,8 @@
   ],
   "phases": {
     "back": "Seat the blue backplate on the existing sill.",
-    "cabinet": "Stand south of the cabinet. Place the chest with its latch toward the aisle.",
     "frame": "Raise two metal jambs and join the brass corners with the grille.",
-    "label": "Mount the pickup sign flat against the backplate and verify chest access."
+    "infill": "Remove the empty pickup chest and sign. Complete the lower strip in graphite and the row above in silver."
   },
   "palette": {
     "B": {
@@ -37,21 +36,13 @@
       },
       "count": 1
     },
-    "C": {
-      "id": "minecraft:chest",
-      "meta": 3,
-      "properties": {
-        "facing": "south"
-      },
-      "count": 1
-    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 2
+      "count": 3
     },
     "F": {
       "id": "chisel:factory",
@@ -75,24 +66,16 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
-    },
-    "Y": {
-      "id": "minecraft:wall_sign",
-      "meta": 3,
-      "properties": {
-        "facing": "south"
-      },
-      "count": 1
+      "count": 3
     }
   },
   "blocks": [
     [-1, 0, 0, "E", "frame"],
-    [0, 0, 0, "C", "cabinet"],
+    [0, 0, 0, "E", "infill"],
     [1, 0, 0, "E", "frame"],
     [0, 1, -1, "B", "back"],
     [-1, 1, 0, "V", "frame"],
-    [0, 1, 0, "Y", "label"],
+    [0, 1, 0, "V", "infill"],
     [1, 1, 0, "V", "frame"],
     [-1, 2, 0, "F", "frame"],
     [0, 2, 0, "J", "frame"],
@@ -102,14 +85,9 @@
   "protect": [
     "Existing sill",
     "Both lights on the sill",
-    "Clearance above chest"
+    "West Dispatch access"
   ],
   "notes": [
-    "Face north from the aisle. Leave both through lanes and the view above the grille clear. The cabinet holds finished press orders.",
-    "Write these four lines on the sign, top to bottom.",
-    "- `PRESS PICKUP`",
-    "- `-------------`",
-    "- `Finished parts`",
-    "- `Plates + rods`"
+    "This bay has been closed. Collect finished parts and project supplies at [West Dispatch](../west-dispatch/), two blocks east. Keep both through lanes clear."
   ]
 }

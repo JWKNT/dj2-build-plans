@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-station",
-  "revision": 4,
+  "revision": 5,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the crafting table at the field edge",
@@ -24,8 +24,8 @@
   ],
   "phases": {
     "posts": "Set silver Factory panels under the two oak sign caps. Replace one post at a time.",
-    "bench": "Inlay a blue panel on each side of the crafting table. Keep the chest, two lights and drawer accessible.",
-    "labels": "Keep the south-facing signs on the posts. Crop intake is at the west end and field storage at the east.",
+    "bench": "Set the crafting table between two blue panels and two lights. Keep the west intake lid clear and finish the east end in flush oak.",
+    "labels": "Keep the west sign facing south on its post. Remove the old east sign once the unused drawer is gone.",
     "beam": "Remove both rows of oak slabs for reuse. Join the two end posts with a silver beam, blue ends and two black blocks below the lamps.",
     "windows": "Install three pairs of steel-framed windows, two amber lights and blue end frames.",
     "cap": "Align the dark ribs with the lamps and posts. Fit blue panels over the windows.",
@@ -45,16 +45,6 @@
       "meta": 3,
       "properties": {
         "facing": "south"
-      },
-      "count": 1
-    },
-    "D": {
-      "id": "storagedrawers:basicdrawers",
-      "meta": 2,
-      "properties": {
-        "block": "full4",
-        "facing": "south",
-        "variant": "oak"
       },
       "count": 1
     },
@@ -94,7 +84,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 2
+      "count": 3
     },
     "R": {
       "id": "minecraft:wooden_slab",
@@ -136,7 +126,7 @@
       "properties": {
         "facing": "south"
       },
-      "count": 2
+      "count": 1
     }
   },
   "blocks": [
@@ -147,14 +137,13 @@
     [0, 0, 0, "K", "bench"],
     [1, 0, 0, "B", "bench"],
     [2, 0, 0, "L", "bench"],
-    [3, 0, 0, "D", "bench"],
+    [3, 0, 0, "O", "bench"],
     [5, 0, 0, "V", "posts"],
     [-4, 1, 0, "V", "posts"],
     [5, 1, 0, "V", "posts"],
     [-4, 2, 0, "O", "posts"],
     [5, 2, 0, "O", "posts"],
     [-4, 2, 1, "Y", "labels"],
-    [5, 2, 1, "Y", "labels"],
     [-4, 3, 0, "B", "beam"],
     [-3, 3, 0, "S", "beam"],
     [-2, 3, 0, "S", "beam"],
@@ -391,12 +380,13 @@
     ]
   ],
   "protect": [
-    "Counter and signs",
+    "West intake chest and label",
+    "Crafting table",
     "Both paths",
     "Landing stair",
     "Crop beds"
   ],
   "notes": [
-    "The table divides the counter into a chest side and a drawer side. Leave the lid clear and the opening by the drawer free. Keep the sign text and container contents in place."
+    "The west chest is the harvest intake. Move wheat and seeds to the main storage wall. The east end is a solid counter. The working collection drawers by the fields remain in service."
   ]
 }

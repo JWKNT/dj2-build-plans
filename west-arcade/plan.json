@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "west-arcade",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the westernmost lattice light on the upper bridge",
@@ -23,35 +23,19 @@
     ]
   ],
   "phases": {
-    "footing": "Extend the bridge one block on both sides. Stop the north row at the press window.",
-    "rail": "Set silver caps at each pier and at the press end. Infill with blue panels.",
-    "piers": "Raise the four bronze piers with vent bands and silver caps. Add the bronze returns under the roof.",
-    "roof": "Join the two arches along both flanks. Keep the central pair of skylights open."
+    "footing": "Retain the graphite footing on both sides of the crossing.",
+    "rail": "Continue the graphite between the silver column bases. Run the dark band out to each end.",
+    "piers": "Chisel the bronze and vented panels into solid silver. Carry that finish around the returns and along both lintels.",
+    "roof": "Unify the blue roof strips in graphite. Keep the two silver center panels, the four outer vents and both openings to the sky."
   },
   "palette": {
-    "B": {
-      "id": "chisel:tyrian",
-      "meta": 11,
-      "properties": {
-        "variation": "11"
-      },
-      "count": 15
-    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 17
-    },
-    "F": {
-      "id": "chisel:factory",
-      "meta": 14,
-      "properties": {
-        "variation": "14"
-      },
-      "count": 12
+      "count": 32
     },
     "J": {
       "id": "chisel:factory",
@@ -59,7 +43,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 8
+      "count": 4
     },
     "V": {
       "id": "chisel:factory",
@@ -67,7 +51,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 12
+      "count": 28
     }
   },
   "blocks": [
@@ -84,53 +68,53 @@
     [9, 0, 2, "E", "footing"],
     [10, 0, 2, "E", "footing"],
     [11, 0, 2, "E", "footing"],
-    [5, 1, -2, "B", "rail"],
+    [5, 1, -2, "E", "rail"],
     [6, 1, -2, "V", "rail"],
-    [7, 1, -2, "B", "rail"],
-    [8, 1, -2, "B", "rail"],
+    [7, 1, -2, "E", "rail"],
+    [8, 1, -2, "E", "rail"],
     [9, 1, -2, "V", "rail"],
     [10, 1, -2, "V", "rail"],
-    [5, 1, 2, "B", "rail"],
+    [5, 1, 2, "E", "rail"],
     [6, 1, 2, "V", "rail"],
-    [7, 1, 2, "B", "rail"],
-    [8, 1, 2, "B", "rail"],
+    [7, 1, 2, "E", "rail"],
+    [8, 1, 2, "E", "rail"],
     [9, 1, 2, "V", "rail"],
     [10, 1, 2, "V", "rail"],
-    [11, 1, 2, "B", "rail"],
-    [6, 2, -2, "F", "piers"],
-    [9, 2, -2, "F", "piers"],
-    [6, 2, 2, "F", "piers"],
-    [9, 2, 2, "F", "piers"],
-    [6, 3, -2, "J", "piers"],
-    [9, 3, -2, "J", "piers"],
-    [6, 3, 2, "J", "piers"],
-    [9, 3, 2, "J", "piers"],
+    [11, 1, 2, "E", "rail"],
+    [6, 2, -2, "V", "piers"],
+    [9, 2, -2, "V", "piers"],
+    [6, 2, 2, "V", "piers"],
+    [9, 2, 2, "V", "piers"],
+    [6, 3, -2, "V", "piers"],
+    [9, 3, -2, "V", "piers"],
+    [6, 3, 2, "V", "piers"],
+    [9, 3, 2, "V", "piers"],
     [6, 4, -2, "V", "piers"],
-    [7, 4, -2, "F", "piers"],
-    [8, 4, -2, "F", "piers"],
+    [7, 4, -2, "V", "piers"],
+    [8, 4, -2, "V", "piers"],
     [9, 4, -2, "V", "piers"],
-    [6, 4, -1, "F", "piers"],
-    [9, 4, -1, "F", "piers"],
-    [6, 4, 1, "F", "piers"],
-    [9, 4, 1, "F", "piers"],
+    [6, 4, -1, "V", "piers"],
+    [9, 4, -1, "V", "piers"],
+    [6, 4, 1, "V", "piers"],
+    [9, 4, 1, "V", "piers"],
     [6, 4, 2, "V", "piers"],
-    [7, 4, 2, "F", "piers"],
-    [8, 4, 2, "F", "piers"],
+    [7, 4, 2, "V", "piers"],
+    [8, 4, 2, "V", "piers"],
     [9, 4, 2, "V", "piers"],
     [6, 5, -2, "E", "roof"],
     [7, 5, -2, "J", "roof"],
     [8, 5, -2, "J", "roof"],
     [9, 5, -2, "E", "roof"],
-    [6, 5, -1, "B", "roof"],
-    [7, 5, -1, "B", "roof"],
-    [8, 5, -1, "B", "roof"],
-    [9, 5, -1, "B", "roof"],
+    [6, 5, -1, "E", "roof"],
+    [7, 5, -1, "E", "roof"],
+    [8, 5, -1, "E", "roof"],
+    [9, 5, -1, "E", "roof"],
     [6, 5, 0, "V", "roof"],
     [9, 5, 0, "V", "roof"],
-    [6, 5, 1, "B", "roof"],
-    [7, 5, 1, "B", "roof"],
-    [8, 5, 1, "B", "roof"],
-    [9, 5, 1, "B", "roof"],
+    [6, 5, 1, "E", "roof"],
+    [7, 5, 1, "E", "roof"],
+    [8, 5, 1, "E", "roof"],
+    [9, 5, 1, "E", "roof"],
     [6, 5, 2, "E", "roof"],
     [7, 5, 2, "J", "roof"],
     [8, 5, 2, "J", "roof"],
@@ -144,6 +128,6 @@
   ],
   "notes": [
     "Frame the sunset along the [upper crossing](../upper-crossing/). The arch legs sit beyond the three lanes. Keep at least three clear blocks above the full path.",
-    "The structure includes only the metalwork. The crossing and [practice court](../west-practice-court/) use the same anchor."
+    "The arches were refinished in place. Minimum measured block light along the three lanes was 11. Keep the press lamps clear."
   ]
 }

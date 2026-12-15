@@ -1,30 +1,28 @@
 # West Arcade
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the westernmost lattice light on the upper bridge. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 Frame the sunset along the [upper crossing](../upper-crossing/). The arch legs sit beyond the three lanes. Keep at least three clear blocks above the full path.
-The structure includes only the metalwork. The crossing and [practice court](../west-practice-court/) use the same anchor.
+The arches were refinished in place. Minimum measured block light along the three lanes was 11. Keep the press lamps clear.
 
 ## Construction order
 
-1. **footing** (13) Extend the bridge one block on both sides. Stop the north row at the press window.
-2. **rail** (13) Set silver caps at each pier and at the press end. Infill with blue panels.
-3. **piers** (20) Raise the four bronze piers with vent bands and silver caps. Add the bronze returns under the roof.
-4. **roof** (18) Join the two arches along both flanks. Keep the central pair of skylights open.
+1. **footing** (13) Retain the graphite footing on both sides of the crossing.
+2. **rail** (13) Continue the graphite between the silver column bases. Run the dark band out to each end.
+3. **piers** (20) Chisel the bronze and vented panels into solid silver. Carry that finish around the returns and along both lintels.
+4. **roof** (18) Unify the blue roof strips in graphite. Keep the two silver center panels, the four outer vents and both openings to the sky.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| B | `chisel:tyrian` | 11 | variation=11 | 15 |
-| E | `chisel:tyrian` | 13 | variation=13 | 17 |
-| F | `chisel:factory` | 14 | variation=14 | 12 |
-| J | `chisel:factory` | 13 | variation=13 | 8 |
-| V | `chisel:factory` | 15 | variation=15 | 12 |
+| E | `chisel:tyrian` | 13 | variation=13 | 32 |
+| J | `chisel:factory` | 13 | variation=13 | 4 |
+| V | `chisel:factory` | 15 | variation=15 | 28 |
 
 ## Layers
 

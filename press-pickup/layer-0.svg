@@ -10,6 +10,6 @@
 <rect x="112" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="58" fill="#fff">.</text>
 <text x="23" y="90">0</text>
 <rect x="48" y="70" width="30" height="30" rx="3" fill="#626673"/><text x="63" y="90" fill="#fff">E</text>
-<rect x="80" y="70" width="30" height="30" rx="3" fill="#af5d30" stroke="#ffd463" stroke-width="3"/><text x="95" y="90" fill="#fff">C</text>
+<rect x="80" y="70" width="30" height="30" rx="3" fill="#626673" stroke="#ffd463" stroke-width="3"/><text x="95" y="90" fill="#fff">E</text>
 <rect x="112" y="70" width="30" height="30" rx="3" fill="#626673"/><text x="127" y="90" fill="#fff">E</text>
 </g></svg>

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "project": "press-bands",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -14,
+      0,
+      1
+    ],
+    [
+      -14,
+      5,
+      10
+    ]
+  ],
+  "phases": {
+    "base": "Reface the lower grilles and blue panels with black Factory panels and graphite Tyrian. Keep every machine in place.",
+    "beam": "Repeat the two dark finishes over the four existing lamps. Use the chisel in single mode and leave the power connections in place.",
+    "cap": "Finish the top edge in a single row of graphite. Retain all ten blocks."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 16
+    },
+    "U": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 14
+    }
+  },
+  "blocks": [
+    [-14, 0, 1, "U", "base"],
+    [-14, 0, 2, "U", "base"],
+    [-14, 0, 3, "U", "base"],
+    [-14, 0, 4, "U", "base"],
+    [-14, 0, 5, "E", "base"],
+    [-14, 0, 6, "E", "base"],
+    [-14, 0, 7, "U", "base"],
+    [-14, 0, 8, "U", "base"],
+    [-14, 0, 9, "U", "base"],
+    [-14, 0, 10, "U", "base"],
+    [-14, 4, 1, "U", "beam"],
+    [-14, 4, 2, "E", "beam"],
+    [-14, 4, 3, "E", "beam"],
+    [-14, 4, 4, "U", "beam"],
+    [-14, 4, 5, "U", "beam"],
+    [-14, 4, 6, "U", "beam"],
+    [-14, 4, 7, "U", "beam"],
+    [-14, 4, 8, "E", "beam"],
+    [-14, 4, 9, "E", "beam"],
+    [-14, 4, 10, "U", "beam"],
+    [-14, 5, 1, "E", "cap"],
+    [-14, 5, 2, "E", "cap"],
+    [-14, 5, 3, "E", "cap"],
+    [-14, 5, 4, "E", "cap"],
+    [-14, 5, 5, "E", "cap"],
+    [-14, 5, 6, "E", "cap"],
+    [-14, 5, 7, "E", "cap"],
+    [-14, 5, 8, "E", "cap"],
+    [-14, 5, 9, "E", "cap"],
+    [-14, 5, 10, "E", "cap"]
+  ],
+  "changes": [],
+  "protect": [
+    "Machine ports and charger",
+    "Overhead wire and connector",
+    "Four torches and all lamp glass"
+  ],
+  "notes": [
+    "These bands surround the [press lamps](../press-lamps/). The [west arcade](../west-arcade/) continues the graphite rail past the workshop.",
+    "The eighteen finish changes were made in place. Preserve the steel glass and machine faces between the bands."
+  ]
+}

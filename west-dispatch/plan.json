@@ -4,7 +4,7 @@
   "revision": 1,
   "status": "Built",
   "owner": "House lead",
-  "anchor": "the chest beside the furnace stair",
+  "anchor": "the graphite block two spaces west of the West Dispatch chest",
   "axes": [
     "east",
     "up",
@@ -129,12 +129,12 @@
     ]
   ],
   "protect": [
-    "Press Pickup cabinet and both original jambs",
+    "Closed pickup bay and both original jambs",
     "Bucket drawers, water basin and cauldron",
     "Ceiling lamps and sill"
   ],
   "notes": [
-    "West Dispatch shares its left jamb with Press Pickup. Use the right bay for project handoffs. Keep finished metal orders in the left bay.",
+    "West Dispatch handles both finished metal orders and project handoffs. The old pickup bay to the west is closed.",
     "Write the following lines on the wall sign.",
     "- `WEST DISPATCH`",
     "- `-------------`",

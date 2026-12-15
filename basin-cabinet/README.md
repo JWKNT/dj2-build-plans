@@ -2,7 +2,7 @@
 
 **Built** · House lead · Revision 1
 
-Anchor at the chest beside the furnace stair. North is up. Count east from the left and south from the top.
+Anchor at the graphite block two spaces west of the West Dispatch chest. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 

@@ -6,7 +6,7 @@ Anchor at the iron output chest of the metal press. North is up. Count east from
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Use the lower chest for maintenance stock. Keep finished orders at [press pickup](../press-pickup/).
+Use the lower chest for maintenance stock. Collect finished orders at [West Dispatch](../west-dispatch/).
 Write the label from top to bottom.
 - `PRESS`
 - `SPARES`

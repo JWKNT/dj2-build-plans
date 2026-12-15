@@ -34,7 +34,7 @@
 <rect x="304" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="90" fill="#fff">.</text>
 <rect x="336" y="70" width="30" height="30" rx="3" fill="#d4b278"/><text x="351" y="90" fill="#102330">O</text>
 <text x="23" y="122">1</text>
-<rect x="48" y="102" width="30" height="30" rx="3" fill="#b48350"/><text x="63" y="122" fill="#102330">Y</text>
+<rect x="48" y="102" width="30" height="30" rx="3" fill="#858082"/><text x="63" y="122" fill="#102330">Y</text>
 <rect x="80" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="122" fill="#fff">.</text>
 <rect x="112" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="122" fill="#fff">.</text>
 <rect x="144" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="122" fill="#fff">.</text>
@@ -43,5 +43,5 @@
 <rect x="240" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="122" fill="#fff">.</text>
 <rect x="272" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="122" fill="#fff">.</text>
 <rect x="304" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="122" fill="#fff">.</text>
-<rect x="336" y="102" width="30" height="30" rx="3" fill="#b48350"/><text x="351" y="122" fill="#102330">Y</text>
+<rect x="336" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="122" fill="#fff">.</text>
 </g></svg>

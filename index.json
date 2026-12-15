@@ -73,16 +73,6 @@
       "blocks": 21
     },
     {
-      "id": "press-pickup",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the chest beside the furnace stair",
-      "plan": "press-pickup/plan.json",
-      "structure": "press-pickup/structure.nbt",
-      "blocks": 10
-    },
-    {
       "id": "annex-windows",
       "revision": 2,
       "status": "Built",
@@ -437,7 +427,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the chest beside the furnace stair",
+      "anchor": "the graphite block two spaces west of the West Dispatch chest",
       "plan": "west-dispatch/plan.json",
       "structure": "west-dispatch/structure.nbt",
       "blocks": 7
@@ -457,7 +447,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the chest beside the furnace stair",
+      "anchor": "the graphite block two spaces west of the West Dispatch chest",
       "plan": "basin-cabinet/plan.json",
       "structure": "basin-cabinet/structure.nbt",
       "blocks": 9
@@ -467,7 +457,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the chest beside the furnace stair",
+      "anchor": "the graphite block two spaces west of the West Dispatch chest",
       "plan": "supply-coffers/plan.json",
       "structure": "supply-coffers/structure.nbt",
       "blocks": 27
@@ -667,16 +657,6 @@
       "blocks": 116
     },
     {
-      "id": "west-arcade",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the westernmost lattice light on the upper bridge",
-      "plan": "west-arcade/plan.json",
-      "structure": "west-arcade/structure.nbt",
-      "blocks": 64
-    },
-    {
       "id": "west-practice-court",
       "revision": 3,
       "status": "Built",
@@ -708,16 +688,6 @@
       "structure": "relay-bay/structure.nbt",
       "blocks": 57,
       "reservations": "relay-bay/keep.json"
-    },
-    {
-      "id": "harvest-station",
-      "revision": 4,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the crafting table at the field edge",
-      "plan": "harvest-station/plan.json",
-      "structure": "harvest-station/structure.nbt",
-      "blocks": 65
     },
     {
       "id": "cactus-entry",
@@ -910,6 +880,46 @@
       "plan": "oven-gallery/plan.json",
       "structure": "oven-gallery/structure.nbt",
       "blocks": 42
+    },
+    {
+      "id": "west-arcade",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "west-arcade/plan.json",
+      "structure": "west-arcade/structure.nbt",
+      "blocks": 64
+    },
+    {
+      "id": "press-pickup",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the graphite block two spaces west of the West Dispatch chest",
+      "plan": "press-pickup/plan.json",
+      "structure": "press-pickup/structure.nbt",
+      "blocks": 10
+    },
+    {
+      "id": "harvest-station",
+      "revision": 5,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the crafting table at the field edge",
+      "plan": "harvest-station/plan.json",
+      "structure": "harvest-station/structure.nbt",
+      "blocks": 64
+    },
+    {
+      "id": "press-bands",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "press-bands/plan.json",
+      "structure": "press-bands/structure.nbt",
+      "blocks": 30
     }
   ],
   "assemblies": [

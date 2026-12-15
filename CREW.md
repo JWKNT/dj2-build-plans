@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [mill entrances](oven-gallery/) and their sightlines | Reconcile workshop stock with the main drawers | Clear redundant staging areas and verify machine access |
-| Frame builder | Finish the planted beach landing below the [ridge bank](ridge-bank/) | Complete both east retaining walls | Walk the whole climb and inspect the lights |
-| Workshop | Return spare iron to central storage | Combine press pickup with West Dispatch | Locate the main wheat supply and check capacity |
-| Survey | Build the planted overlook at the garden end | Join the path to the upper landing | Check sightlines and access along the garden side |
+| House lead | Check [press wall](press-bands/) and [arcade](west-arcade/) finishes | Design the lower stair junction | Unify the storage and stone feed wall |
+| Frame builder | Finish the two east banks with reclaimed stone | Review the beach climb at night | Remove loose staging and fix dark steps |
+| Workshop | Consolidate empty maintenance storage | Stage tiles and matching stairs in WORKS | Walk the lower approaches and map the XP bay |
+| Survey | Check the upper stone feed and both adjacent tiles | Trace the hopper to the pickup drawer | Report how to recess the exposed feed while retaining access |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
