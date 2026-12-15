@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "harvest-lobby",
-  "completed_phases": [],
+  "completed_phases": [
+    "landing",
+    "crown",
+    "lower"
+  ],
   "checked": []
 }

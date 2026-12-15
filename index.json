@@ -232,16 +232,6 @@
       "blocks": 65
     },
     {
-      "id": "harvest-lobby",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "House lead",
-      "anchor": "the ladder rung level with the middle gallery floor at foot height",
-      "plan": "harvest-lobby/plan.json",
-      "structure": "harvest-lobby/structure.nbt",
-      "blocks": 48
-    },
-    {
       "id": "field-arcades",
       "revision": 1,
       "status": "Built",
@@ -260,6 +250,16 @@
       "plan": "garden-link/plan.json",
       "structure": "garden-link/structure.nbt",
       "blocks": 5
+    },
+    {
+      "id": "harvest-lobby",
+      "revision": 2,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "harvest-lobby/plan.json",
+      "structure": "harvest-lobby/structure.nbt",
+      "blocks": 48
     }
   ]
 }

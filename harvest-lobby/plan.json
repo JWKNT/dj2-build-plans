@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-lobby",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -12,9 +12,9 @@
   ],
   "bounds": [
     [
-      0,
+      -1,
       -2,
-      -2
+      -1
     ],
     [
       1,
@@ -28,7 +28,7 @@
     "posts": "Frame the middle shaft and the far end of the window. Match both ladder lamps at the fourth block.",
     "frame": "Fit the low stone curb and silver sill. Set a lit transom over the center pane. Close the top with a blue beam.",
     "glass": "Glaze two rows between the sill and transom with six steel-framed windows.",
-    "lower": "Hang the two lights and stone end blocks from the underside of the walk, leaving three clear blocks over the lower floor."
+    "lower": "Hang the two lights and westward stone returns from the underside of the walk, leaving three clear blocks over the lower floor."
   },
   "palette": {
     "B": {
@@ -81,10 +81,10 @@
     }
   },
   "blocks": [
-    [0, -2, -2, "T", "lower"],
+    [-1, -2, -1, "T", "lower"],
     [0, -2, -1, "L", "lower"],
+    [-1, -2, 1, "T", "lower"],
     [0, -2, 1, "L", "lower"],
-    [0, -2, 2, "T", "lower"],
     [0, 0, -1, "B", "posts"],
     [0, 0, 1, "B", "posts"],
     [0, 0, 2, "T", "frame"],

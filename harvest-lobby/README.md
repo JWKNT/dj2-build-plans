@@ -1,6 +1,6 @@
 # Harvest Lobby
 
-**In progress** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -15,7 +15,7 @@ The window looks east toward the garden. The open ladder runs on the west face o
 3. **posts** (18) Frame the middle shaft and the far end of the window. Match both ladder lamps at the fourth block.
 4. **frame** (12) Fit the low stone curb and silver sill. Set a lit transom over the center pane. Close the top with a blue beam.
 5. **glass** (6) Glaze two rows between the sill and transom with six steel-framed windows.
-6. **lower** (4) Hang the two lights and stone end blocks from the underside of the walk, leaving three clear blocks over the lower floor.
+6. **lower** (4) Hang the two lights and westward stone returns from the underside of the walk, leaving three clear blocks over the lower floor.
 
 ## Target palette
 

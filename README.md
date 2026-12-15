@@ -17,9 +17,9 @@
 | [Harvest walks](harvest-walks/) | 1 | Built. Two level field crossings with four recessed lamps. | The crafting table at the field edge |
 | [Boathouse](boathouse/) | 5 | Built. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
 | [Harvest station](harvest-station/) | 3 | Built. Glazed market roof and labeled harvest storage. | The crafting table at the field edge |
-| [Harvest lobby](harvest-lobby/) | 1 | In progress. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [Field arcades](field-arcades/) | 1 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
 | [Garden link](garden-link/) | 1 | Built. Level garden crossing and plinth bridge. | The center floor tile of pearl house |
+| [Harvest lobby](harvest-lobby/) | 2 | In progress. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
