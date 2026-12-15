@@ -725,6 +725,17 @@
       "structure": "press-lamps/structure.nbt",
       "blocks": 14,
       "reservations": "press-lamps/keep.json"
+    },
+    {
+      "id": "press-parquet",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "press-parquet/plan.json",
+      "structure": "press-parquet/structure.nbt",
+      "blocks": 24,
+      "reservations": "press-lamps/keep.json"
     }
   ],
   "assemblies": [

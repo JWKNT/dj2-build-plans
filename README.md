@@ -69,6 +69,7 @@
 | [Forge front](forge-front/) | 1 | Built. Lattice lamps, vent panels and a continuous dark plinth. | The cincinnasite forge beneath the heater |
 | [Grand stair frame](grand-stair-frame/) | 1 | Built. Blue glass set in bronze with lattice lights on the lower approach. | The cincinnasite forge beneath the heater |
 | [Press lamps](press-lamps/) | 1 | Built. Four recessed lamps along the west wall. | The center komatiite tread beside the waterwheel window |
+| [Press parquet](press-parquet/) | 1 | Built. Paired oak borders and four panels aligned to the pillar lamps. | The center komatiite tread beside the waterwheel window |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

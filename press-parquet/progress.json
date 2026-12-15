@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "press-parquet",
+  "completed_phases": [
+    "spine",
+    "panels",
+    "edges"
+  ],
+  "checked": []
+}
