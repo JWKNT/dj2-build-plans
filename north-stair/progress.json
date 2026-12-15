@@ -4,7 +4,8 @@
   "project": "north-stair",
   "completed_phases": [
     "lights",
-    "wings"
+    "wings",
+    "stair"
   ],
   "checked": []
 }

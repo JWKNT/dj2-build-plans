@@ -1,6 +1,6 @@
 # North Stair
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 1
 
 Anchor at the bottom center tread going up to the north roof. North is up. Count east from the left and south from the top.
 

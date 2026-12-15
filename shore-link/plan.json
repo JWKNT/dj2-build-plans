@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "shore-link",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -17,14 +17,15 @@
       -16
     ],
     [
-      0,
+      2,
       -1,
-      -12
+      -11
     ]
   ],
   "phases": {
     "walk": "Extend the oak landing five rows north alongside the existing spruce edge. Check the approach from both directions.",
-    "border": "Cap the spruce border in matching stone at both ends."
+    "border": "Cap the spruce border in matching stone at both ends.",
+    "corners": "Add two stone shoulders to widen the turn at the lamp walk to five blocks."
   },
   "palette": {
     "O": {
@@ -49,7 +50,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 2
+      "count": 4
     }
   },
   "blocks": [
@@ -67,7 +68,9 @@
     [0, -1, -13, "O", "walk"],
     [-2, -1, -12, "T", "border"],
     [-1, -1, -12, "O", "walk"],
-    [0, -1, -12, "O", "walk"]
+    [0, -1, -12, "O", "walk"],
+    [-2, -1, -11, "T", "corners"],
+    [2, -1, -11, "T", "corners"]
   ],
   "changes": [],
   "protect": [

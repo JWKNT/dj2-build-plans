@@ -82,16 +82,6 @@
       "blocks": 12
     },
     {
-      "id": "shore-link",
-      "revision": 2,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "shore-link/plan.json",
-      "structure": "shore-link/structure.nbt",
-      "blocks": 15
-    },
-    {
       "id": "furnace-stair",
       "revision": 2,
       "status": "Built",
@@ -152,9 +142,19 @@
       "blocks": 86
     },
     {
+      "id": "shore-link",
+      "revision": 3,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "shore-link/plan.json",
+      "structure": "shore-link/structure.nbt",
+      "blocks": 17
+    },
+    {
       "id": "north-stair",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the bottom center tread going up to the north roof",
       "plan": "north-stair/plan.json",

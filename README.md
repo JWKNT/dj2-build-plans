@@ -9,14 +9,14 @@
 | [Harvest station](harvest-station/) | 1 | Built. Oak harvest counter with a shallow canopy. | The crafting table at the field edge |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
-| [North stair](north-stair/) | 1 | In progress. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
+| [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |
-| [Shore link](shore-link/) | 2 | Built. Widen the path to the plaza. | Same as Pearl house |
+| [Shore link](shore-link/) | 3 | Built. Five-wide turn into the lamp walk. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest frame](harvest-frame/) | 1 | Built around the [drawer wall](grow-room/). | Lower center drawer |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
