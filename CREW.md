@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the turbine hall from the [west windows](turbine-west/) | Redesign the ceiling over the generator | Check the press canopy and spares bin |
-| Frame builder | Climb from the [ridge garden](ridge-garden/) with a stone switchback | Light the turns and walk both ways | Reserve a summit view across the lake |
-| Workshop | Inlay the press floor with dark Tyrian and blue corners | Fit the canopy lamps and test the belt | Label the spares bin and test both lids |
-| Survey | Replenish West Dispatch with stone and glass | Check the upper approach to the press aisle | Supply the ridge stair builder |
+| House lead | Design the upper steelwork over the [crusher walk](crusher-walk/) | Source metal and glass for the overhead frame | Check the press lighting and spares bin |
+| Frame builder | Finish and light the first landing above the [ridge garden](ridge-garden/) | Build the next flight and continue toward the summit | Cut work shelves and check the return path |
+| Workshop | Install the three press lanterns and test the belt | Finish the dark floor border up to the hazard panels | Label the spares bin and test both lids |
+| Survey | Deliver twelve glass to West Dispatch | Smelt and deliver twenty-four stone | Walk the upper press approach and report obstructions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "crusher-walk",
+  "completed_phases": [
+    "inside",
+    "outside",
+    "ends",
+    "turns"
+  ],
+  "checked": []
+}

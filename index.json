@@ -640,6 +640,16 @@
       "plan": "turbine-canopy/plan.json",
       "structure": "turbine-canopy/structure.nbt",
       "blocks": 42
+    },
+    {
+      "id": "crusher-walk",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "crusher-walk/plan.json",
+      "structure": "crusher-walk/structure.nbt",
+      "blocks": 45
     }
   ],
   "assemblies": [

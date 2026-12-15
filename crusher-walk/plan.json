@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "project": "crusher-walk",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      -1,
+      1
+    ],
+    [
+      7,
+      -1,
+      9
+    ]
+  ],
+  "phases": {
+    "inside": "Chisel the existing oak along the three exposed machine faces to Fancy. Leave the clear walking lane smooth.",
+    "outside": "Repeat the pattern along the stair and window walls. Stop at the light, the iron chest and the tank.",
+    "ends": "Use Nailed Panel to mark both ends and the two inside corners.",
+    "turns": "Place paired bronze Factory plates and a blue Tyrian tile at each turn. Replace one board at a time from an adjacent position."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "K": {
+      "id": "chisel:planks-oak",
+      "meta": 2,
+      "properties": {
+        "variation": "2"
+      },
+      "count": 35
+    },
+    "N": {
+      "id": "chisel:planks-oak",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 4
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-2, -1, 1, "N", "ends"],
+    [-1, -1, 1, "K", "outside"],
+    [1, -1, 1, "K", "outside"],
+    [2, -1, 1, "K", "outside"],
+    [3, -1, 1, "K", "outside"],
+    [5, -1, 1, "F", "turns"],
+    [6, -1, 1, "F", "turns"],
+    [6, -1, 2, "B", "turns"],
+    [7, -1, 2, "K", "outside"],
+    [-2, -1, 3, "K", "inside"],
+    [-1, -1, 3, "K", "inside"],
+    [0, -1, 3, "K", "inside"],
+    [1, -1, 3, "K", "inside"],
+    [2, -1, 3, "K", "inside"],
+    [3, -1, 3, "K", "inside"],
+    [4, -1, 3, "K", "inside"],
+    [5, -1, 3, "K", "inside"],
+    [6, -1, 3, "N", "ends"],
+    [7, -1, 3, "K", "outside"],
+    [5, -1, 4, "K", "inside"],
+    [7, -1, 4, "K", "outside"],
+    [5, -1, 5, "K", "inside"],
+    [7, -1, 5, "K", "outside"],
+    [5, -1, 6, "K", "inside"],
+    [-1, -1, 7, "K", "inside"],
+    [0, -1, 7, "K", "inside"],
+    [1, -1, 7, "K", "inside"],
+    [2, -1, 7, "K", "inside"],
+    [3, -1, 7, "K", "inside"],
+    [4, -1, 7, "K", "inside"],
+    [5, -1, 7, "K", "inside"],
+    [6, -1, 7, "N", "ends"],
+    [7, -1, 7, "K", "outside"],
+    [6, -1, 8, "B", "turns"],
+    [7, -1, 8, "K", "outside"],
+    [-2, -1, 9, "N", "ends"],
+    [-1, -1, 9, "K", "outside"],
+    [0, -1, 9, "K", "outside"],
+    [1, -1, 9, "K", "outside"],
+    [2, -1, 9, "K", "outside"],
+    [3, -1, 9, "K", "outside"],
+    [4, -1, 9, "K", "outside"],
+    [5, -1, 9, "F", "turns"],
+    [6, -1, 9, "F", "turns"],
+    [7, -1, 9, "K", "outside"]
+  ],
+  "changes": [
+    [
+      6,
+      -1,
+      1,
+      "O",
+      "Replace with metal."
+    ],
+    [
+      5,
+      -1,
+      1,
+      "O",
+      "Replace with metal."
+    ],
+    [
+      6,
+      -1,
+      2,
+      "O",
+      "Replace with metal."
+    ],
+    [
+      6,
+      -1,
+      9,
+      "O",
+      "Replace with metal."
+    ],
+    [
+      5,
+      -1,
+      9,
+      "O",
+      "Replace with metal."
+    ],
+    [
+      6,
+      -1,
+      8,
+      "O",
+      "Replace with metal."
+    ],
+    [
+      -2,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      -1,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      0,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      1,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      2,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      3,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      4,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      5,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      6,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      -1,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      0,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      1,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      2,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      3,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      4,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      5,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      6,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      5,
+      -1,
+      4,
+      "O",
+      "Carve in place."
+    ],
+    [
+      5,
+      -1,
+      5,
+      "O",
+      "Carve in place."
+    ],
+    [
+      5,
+      -1,
+      6,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      2,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      3,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      4,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      5,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      7,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      8,
+      "O",
+      "Carve in place."
+    ],
+    [
+      7,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      -2,
+      -1,
+      1,
+      "O",
+      "Carve in place."
+    ],
+    [
+      -1,
+      -1,
+      1,
+      "O",
+      "Carve in place."
+    ],
+    [
+      1,
+      -1,
+      1,
+      "O",
+      "Carve in place."
+    ],
+    [
+      2,
+      -1,
+      1,
+      "O",
+      "Carve in place."
+    ],
+    [
+      3,
+      -1,
+      1,
+      "O",
+      "Carve in place."
+    ],
+    [
+      -2,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      -1,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      0,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      1,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      2,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      3,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ],
+    [
+      4,
+      -1,
+      9,
+      "O",
+      "Carve in place."
+    ]
+  ],
+  "protect": [
+    "Stair light",
+    "Crusher and conveyors",
+    "Tank, ducts and chests",
+    "Wall torches and power lines"
+  ],
+  "notes": [
+    "Align with the [mill stair](../mill-stair/). The two blue tiles mark the ends of the passage past the tank.",
+    "Keep existing boards in place when changing their pattern. The six metal pieces are the only replacements."
+  ]
+}
