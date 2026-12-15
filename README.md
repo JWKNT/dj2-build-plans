@@ -16,7 +16,16 @@
 
 [Download the v6 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v6). Use the named release ZIP for the code and client. Keep local site settings private.
 
-Version 6 adds grid previews, batch crafting, iron chisel conversions and ore drawers. Read WORKSHOP.md in the ZIP. Try a single established recipe first. Live workshop testing is pending.
+Version 6 adds grid previews, batch crafting, iron chisel conversions and ore drawers. Read WORKSHOP.md in the ZIP. Try a single established recipe first. Builders have reported making a stack of 64 chiseled oak blocks and taking four gold ingots from a compacting drawer in single taps.
+
+For a compacting drawer, choose the exact item and compartment from `python3 atelier.py drawers`. Check the stock from the front before taking one item. Confirm the inventory and drawer changes before another tap.
+
+```sh
+python3 nursery.py stock "$X" "$Y" "$Z" --index 1 --item minecraft:gold_ingot@0
+python3 nursery.py take "$X" "$Y" "$Z" --index 1 --item minecraft:gold_ingot@0 --amount 1
+```
+
+If the tool says “check connection, position and readiness”, inspect `python3 atelier.py state`. The nursery helper expects an isolated client in continuous mode in the overworld, 20 health, at least 12 food, and a stationary player on the ground with no open screen, ladder or stop reason.
 
 Version 5 introduced the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A Linux builder confirmed a one-tree trial with four logs harvested, the oak replanted and all four logs filed in the drawer.
 

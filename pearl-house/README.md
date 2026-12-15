@@ -10,7 +10,7 @@ Anchor at the center Big Tile of the ground floor. North is up. Count east from 
 
 The tea room opens onto the lamp walk. A marble band separates the lower windows from a smaller sleeping loft. At sunset the west terrace faces the water. The roof admits daylight through two offset glazed strips.
 
-The floor and low lamps are complete. Sixteen oak blocks start the frame. Run `lookup.py pearl-house X Y Z --remaining` for a progress check. The assigned frame builder can run `lookup.py pearl-house X Y Z --handoff` for the next 60 oak blocks through layer +4. Finish the posts, then extend the lintels from their ends. Keep the center light socket open. Skip any occupied target and report it privately.
+The floor and low lamps are complete. The first sixteen oak blocks, 28 marble blocks and 18 glass blocks are in place. Four window bays await their colored clay inserts. Run `lookup.py pearl-house X Y Z --remaining` for a progress check. The assigned frame builder can run `lookup.py pearl-house X Y Z --handoff` for the next 60 oak blocks through layer +4. Finish the posts, then extend the lintels from their ends. Keep the center light socket open. Skip any occupied target and report it privately.
 
 The new timber frame replaces the former tower. The nine floor-level lamps become the bases of wall posts. Clay colors are muted in game. Gather the ladder as an ordinary ladder item and match its final facing after placement.
 
