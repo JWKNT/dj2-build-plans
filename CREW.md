@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Rebuild the basin beside [West Dispatch](west-dispatch/) | Tie the bucket drawers into the service wall | Check natural yield at the [cactus court](cactus-court/) |
-| Frame builder | Build the lake overlook past the [southern bend](southern-bend/) | Test the lit approach at night | Survey the shore for a return route |
-| Workshop | Locate bulk cobble and replenish [West Dispatch](west-dispatch/) | Smelt half a stack for the workshop | Map the cobble supply route and available machines |
-| Survey | Replenish workshop iron from the bulk store | Test separate stations for simultaneous pickups | Check the alternate approach to the furnace |
+| House lead | Review the service wall from the stair | Plan the bulk storage hall | Check supplies for the next production run |
+| Frame builder | Trace the return from the [south overlook](south-overlook/) | Close the circuit to the beach | Test night lighting and boat clearance |
+| Workshop | Cast repair stock for the workshop | Replenish cobble at [West Dispatch](west-dispatch/) | Smelt half a stack of stone after resupply |
+| Survey | Replenish workshop iron from the bulk store | Test simultaneous cabinet access | Inspect [cactus court](cactus-court/) yield and check for jams |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

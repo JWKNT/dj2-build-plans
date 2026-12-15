@@ -46,6 +46,8 @@
 | [Cactus court](cactus-court/) | 3 | Built. Four cacti above a marble channel with a lit arch and a tested pickup chest. | The soil directly beneath the oak |
 | [Southern bend](southern-bend/) | 1 | Built. A chalk walk with andesite bands, five inset lights and a sixth light on the beach. | The center floor tile of pearl house |
 | [West dispatch](west-dispatch/) | 1 | Built. A dedicated handoff bay beside Press Pickup. | The chest beside the furnace stair |
+| [South overlook](south-overlook/) | 1 | Built. Low chalk lookout and two inset lights along the east edge. | The center floor tile of pearl house |
+| [Basin cabinet](basin-cabinet/) | 1 | Built. Recessed water service cabinet and grille canopy. | The chest beside the furnace stair |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

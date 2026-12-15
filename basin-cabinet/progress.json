@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "basin-cabinet",
+  "completed_phases": [
+    "plinth",
+    "shadow",
+    "canopy"
+  ],
+  "checked": []
+}

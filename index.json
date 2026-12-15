@@ -510,6 +510,26 @@
       "plan": "west-dispatch/plan.json",
       "structure": "west-dispatch/structure.nbt",
       "blocks": 7
+    },
+    {
+      "id": "south-overlook",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "south-overlook/plan.json",
+      "structure": "south-overlook/structure.nbt",
+      "blocks": 29
+    },
+    {
+      "id": "basin-cabinet",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the chest beside the furnace stair",
+      "plan": "basin-cabinet/plan.json",
+      "structure": "basin-cabinet/structure.nbt",
+      "blocks": 9
     }
   ]
 }

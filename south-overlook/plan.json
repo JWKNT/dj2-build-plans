@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "project": "south-overlook",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      5,
+      -2,
+      48
+    ],
+    [
+      10,
+      -1,
+      58
+    ]
+  ],
+  "phases": {
+    "walk": "Carry the chalk walk along the contour. A pair of inlays marks each of the two lit bands.",
+    "deck": "Run the chalk centerline to the end of the point. Keep the western edge in andesite and leave the sightline open.",
+    "lights": "Orient the two walk torches north. Face the deck torches toward each other beneath the east rim.",
+    "glass": "Fit glass flush with all four openings. Check the walk and deck after dark."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 6
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 15
+    },
+    "N": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 3
+    },
+    "S": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [5, -2, 50, "N", "lights"],
+    [7, -2, 54, "N", "lights"],
+    [10, -2, 56, "S", "lights"],
+    [10, -2, 58, "N", "lights"],
+    [5, -1, 48, "K", "walk"],
+    [6, -1, 48, "K", "walk"],
+    [5, -1, 49, "K", "walk"],
+    [6, -1, 49, "K", "walk"],
+    [5, -1, 50, "G", "glass"],
+    [6, -1, 50, "A", "walk"],
+    [6, -1, 51, "K", "walk"],
+    [7, -1, 51, "K", "walk"],
+    [6, -1, 52, "K", "walk"],
+    [7, -1, 52, "K", "walk"],
+    [7, -1, 53, "K", "walk"],
+    [8, -1, 53, "K", "walk"],
+    [7, -1, 54, "G", "glass"],
+    [8, -1, 54, "A", "walk"],
+    [8, -1, 55, "K", "walk"],
+    [9, -1, 55, "K", "walk"],
+    [8, -1, 56, "A", "deck"],
+    [9, -1, 56, "K", "deck"],
+    [10, -1, 56, "G", "glass"],
+    [8, -1, 57, "A", "deck"],
+    [9, -1, 57, "K", "deck"],
+    [10, -1, 57, "A", "deck"],
+    [8, -1, 58, "A", "deck"],
+    [9, -1, 58, "K", "deck"],
+    [10, -1, 58, "G", "glass"]
+  ],
+  "changes": [],
+  "protect": [
+    "Southern bend",
+    "Boat channel",
+    "Open view across the water"
+  ],
+  "notes": [
+    "The approach has eight double rows. The deck extends one block past the grass point.",
+    "The builder walked all 25 surface blocks and reported block light 9 to 12 at night."
+  ]
+}

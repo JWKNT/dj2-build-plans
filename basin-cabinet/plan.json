@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "project": "basin-cabinet",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the chest beside the furnace stair",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      4,
+      0,
+      -1
+    ],
+    [
+      6,
+      3,
+      0
+    ]
+  ],
+  "phases": {
+    "plinth": "Set two dark Tyrian blocks beneath the bucket drawers. Keep their front faces and both floor positions clear.",
+    "shadow": "Replace the stone directly above each drawer with recessed blue Tyrian.",
+    "canopy": "Continue the blue band between the two lamps. Fit paired grilles below it, with a brass return above the approach to the cauldron."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 1
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "N": {
+      "id": "chisel:granite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [4, 0, -1, "E", "plinth"],
+    [5, 0, -1, "E", "plinth"],
+    [4, 2, -1, "B", "shadow"],
+    [5, 2, -1, "B", "shadow"],
+    [4, 2, 0, "J", "canopy"],
+    [5, 2, 0, "J", "canopy"],
+    [6, 2, 0, "F", "canopy"],
+    [4, 3, 0, "B", "canopy"],
+    [5, 3, 0, "B", "canopy"]
+  ],
+  "changes": [
+    [
+      4,
+      0,
+      -1,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ],
+    [
+      4,
+      2,
+      -1,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ],
+    [
+      4,
+      3,
+      0,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ],
+    [
+      5,
+      0,
+      -1,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ],
+    [
+      5,
+      2,
+      -1,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ],
+    [
+      5,
+      3,
+      0,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ],
+    [
+      6,
+      2,
+      0,
+      "N",
+      "Recover pink granite. Keep the bucket drawers, cauldron and both overhead lights in place."
+    ]
+  ],
+  "protect": [
+    "Both bucket drawers",
+    "Cauldron and basin",
+    "Skylight and lamps"
+  ],
+  "notes": [
+    "The recessed counter marks the change from package pickup to water service. Match the grille height of the two dispatch bays.",
+    "Read both drawers before and after work. Leave the square of water under the blue skylight open."
+  ]
+}

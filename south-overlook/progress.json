@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "south-overlook",
+  "completed_phases": [
+    "walk",
+    "deck",
+    "lights",
+    "glass"
+  ],
+  "checked": []
+}
