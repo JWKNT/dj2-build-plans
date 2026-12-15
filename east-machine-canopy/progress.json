@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "east-machine-canopy",
   "completed_phases": [
     "rim",
     "lining",
     "grille",
     "feet",
-    "lamp"
+    "lamp",
+    "windows"
   ],
   "checked": []
 }

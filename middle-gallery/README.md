@@ -1,6 +1,6 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 7
+**Built** · House lead · Revision 8
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -41,12 +41,12 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 | E | `chisel:tyrian` | 15 | variation=15 | 51 |
 | F | `chisel:glass` | 9 | variation=9 | 57 |
 | G | `chisel:factory` | 15 | variation=15 | 74 |
-| H | `chisel:factory1` | 3 | variation=3 | 18 |
+| H | `chisel:factory1` | 3 | variation=3 | 16 |
 | I | `chisel:factory1` | 0 | variation=0 | 9 |
 | J | `minecraft:glowstone` | 0 |  | 3 |
 | K | `chisel:factory` | 14 | variation=14 | 60 |
 | L | `minecraft:torch` | 5 | facing=up | 6 |
-| M | `divinerpg:aqua_lamp` | 0 |  | 5 |
+| M | `divinerpg:aqua_lamp` | 0 |  | 7 |
 | N | `chisel:marble2` | 7 | variation=7 | 11 |
 | O | `chisel:limestone2` | 7 | variation=7 | 3 |
 | P | `undergroundbiomes:igneous_stone_stairs_east` | 6 | facing=east, half=bottom, shape=straight, type=komatiite | 3 |

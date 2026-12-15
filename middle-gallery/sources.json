@@ -46,9 +46,9 @@
       "sha256": "10a17f9241d8300098ad15dbfc9f356457df3c8a2db278a9c3ddd25004d32e4d"
     },
     "east-machine-canopy": {
-      "revision": 2,
+      "revision": 3,
       "path": "east-machine-canopy/plan.json",
-      "sha256": "db51db8f896b4968920f74b01b3a3a0f7c58c8700d0cb5bd65761ba3a6b78061"
+      "sha256": "c6aa9b54414af979849e83c9560a55d4f17ca4721845139ceb20b4333a9ceb95"
     },
     "arc-crossing": {
       "revision": 3,

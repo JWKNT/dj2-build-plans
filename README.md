@@ -56,7 +56,6 @@
 | [West outlook](west-outlook/) | 3 | Built. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Turbine west](turbine-west/) | 1 | Built. Three open windows with glass above the generator. | The ladder rung level with the middle gallery floor at foot height |
 | [Turbine canopy](turbine-canopy/) | 1 | Built. Recessed Tyrian panel with four brass grilles over the diesel bay. | The ladder rung level with the middle gallery floor at foot height |
-| [Crusher walk](crusher-walk/) | 1 | Built. Framed oak around the crusher with bronze and blue metal turns. | The center komatiite tread beside the waterwheel window |
 | [Crusher truss](crusher-truss/) | 2 | Built. Two steel-glass lanterns on a bronze and Tyrian frame. | The center komatiite tread beside the waterwheel window |
 | [Press spares](press-spares/) | 1 | Built. A signed bin for spare molds under the metal press output. | The iron output chest of the metal press |
 | [Press canopy](press-canopy/) | 1 | Built. A three-lamp canopy and dark thresholds over the press aisle. | The center komatiite tread beside the waterwheel window |
@@ -75,7 +74,6 @@
 | [Cane return](cane-return/) | 2 | Built. Flush floor windows above two recessed wall torches. | The crafting table at the field edge |
 | [Cane gallery](cane-gallery/) | 2 | Built. A double gallery with a blue support for the recessed cane light. | The ladder rung level with the middle gallery floor at foot height |
 | [Harvest ceilings](harvest-ceilings/) | 2 | Built. Paired farm ceilings and the east recess under the cane crossing. | The stone irrigation cap in the northern ceiling |
-| [East machine canopy](east-machine-canopy/) | 2 | Built. A vented metal frame over the east machine. | The ladder rung level with the middle gallery floor at foot height |
 | [Arc crossing](arc-crossing/) | 3 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 3 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
@@ -84,6 +82,8 @@
 | [Summit deck](summit-deck/) | 3 | Built. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |
 | [Beach gateway](beach-gateway/) | 1 | Built. A chalk and acacia gateway and two matching trail markers. | The center floor tile of pearl house |
+| [Crusher walk](crusher-walk/) | 2 | Built. Steel glass over the mill vents and a marked steel pickup. | The center komatiite tread beside the waterwheel window |
+| [East machine canopy](east-machine-canopy/) | 3 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

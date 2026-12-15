@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "middle-gallery",
-  "revision": 7,
+  "revision": 8,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -98,7 +98,7 @@
       "properties": {
         "variation": "3"
       },
-      "count": 18
+      "count": 16
     },
     "I": {
       "id": "chisel:factory1",
@@ -134,7 +134,7 @@
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 5
+      "count": 7
     },
     "N": {
       "id": "chisel:marble2",
@@ -528,9 +528,9 @@
     [-14, 5, -15, "C", "turbine-canopy"],
     [-7, 5, -15, "C", "east-machine-canopy"],
     [-6, 5, -15, "G", "east-machine-canopy"],
-    [-5, 5, -15, "H", "east-machine-canopy"],
+    [-5, 5, -15, "M", "east-machine-canopy"],
     [-4, 5, -15, "H", "east-machine-canopy"],
-    [-3, 5, -15, "H", "east-machine-canopy"],
+    [-3, 5, -15, "M", "east-machine-canopy"],
     [-2, 5, -15, "G", "east-machine-canopy"],
     [-1, 5, -15, "C", "east-machine-canopy"],
     [-20, 5, -14, "C", "turbine-west"],

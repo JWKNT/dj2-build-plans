@@ -584,13 +584,13 @@
     },
     {
       "id": "crusher-walk",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "crusher-walk/plan.json",
       "structure": "crusher-walk/structure.nbt",
-      "blocks": 45,
+      "blocks": 51,
       "reservations": "press-canopy/power.json"
     },
     {
@@ -782,7 +782,7 @@
     },
     {
       "id": "east-machine-canopy",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -875,7 +875,7 @@
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 7,
+      "revision": 8,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",

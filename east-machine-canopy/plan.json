@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "east-machine-canopy",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -25,16 +25,17 @@
   "phases": {
     "rim": "Keep both west corners. Join the steel glass cover and blue lamp mount to a blue perimeter with bronze and silver accents.",
     "lining": "Install the two dark strips and the four silver corners around the opening.",
-    "grille": "Center a row of three vents at each end of the opening.",
+    "grille": "Center three vents at the south end and a single vent at the north end.",
     "feet": "Hang bronze fittings under the two east corners.",
-    "lamp": "Suspend an Aqua Lamp from the southeast fitting. Keep three clear blocks below it."
+    "lamp": "Suspend an Aqua Lamp from the southeast fitting. Keep three clear blocks below it.",
+    "windows": "Fit two Aqua Lamps on either side of the north vent. Verify the overhead feed and the light on both sides of the glass."
   },
   "palette": {
     "A": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 1
+      "count": 3
     },
     "B": {
       "id": "chisel:tyrian",
@@ -66,7 +67,7 @@
       "properties": {
         "variation": "3"
       },
-      "count": 6
+      "count": 4
     },
     "R": {
       "id": "minecraft:torch",
@@ -105,9 +106,9 @@
     [-1, 5, -16, "F", "rim"],
     [-7, 5, -15, "B", "rim"],
     [-6, 5, -15, "V", "lining"],
-    [-5, 5, -15, "G", "grille"],
+    [-5, 5, -15, "A", "windows"],
     [-4, 5, -15, "G", "grille"],
-    [-3, 5, -15, "G", "grille"],
+    [-3, 5, -15, "A", "windows"],
     [-2, 5, -15, "V", "lining"],
     [-1, 5, -15, "B", "rim"],
     [-7, 5, -14, "B", "rim"],
@@ -158,6 +159,20 @@
       -8,
       "Y",
       "Remove the striped stand and check the floor."
+    ],
+    [
+      -3,
+      5,
+      -15,
+      "G",
+      "From the lower gallery recover the outer vent and immediately fit a lamp beneath the glass."
+    ],
+    [
+      -5,
+      5,
+      -15,
+      "G",
+      "From the lower gallery recover the outer vent and immediately fit a lamp beneath the glass."
     ]
   ],
   "protect": [
@@ -167,7 +182,7 @@
     "Machine control face"
   ],
   "notes": [
-    "The three by five opening is centered over the machine. Leave it clear for maintenance. The original wood remains above the canopy.",
+    "Maintain the three by five opening over the machine. The [crusher walk](../crusher-walk/) uses two steel glass panels directly above the pair of Aqua Lamps. Its plan has a separate stair anchor.",
     "The [relay bay](../relay-bay/) and the [west canopy](../turbine-canopy/) share this ladder reference. Leave the power connections and the covered light at the west end in place."
   ]
 }
