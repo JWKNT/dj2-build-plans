@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the collection hopper just behind the oak drawer",
+  "cells": [
+    [
+      0,
+      -1,
+      1,
+      "Solid hempcrete under the drain"
+    ],
+    [
+      0,
+      0,
+      1,
+      "Water drain"
+    ],
+    [
+      0,
+      1,
+      1,
+      "Flowing water"
+    ],
+    [
+      0,
+      1,
+      2,
+      "Water source"
+    ],
+    [
+      0,
+      1,
+      -1,
+      "Lava source"
+    ],
+    [
+      0,
+      1,
+      0,
+      "Regenerating cobblestone"
+    ],
+    [
+      2,
+      0,
+      0,
+      "Mining position"
+    ],
+    [
+      3,
+      0,
+      0,
+      "Drawer pickup"
+    ]
+  ],
+  "furniture": [
+    {
+      "item": "minecraft:item_frame",
+      "at": [
+        2,
+        1,
+        1
+      ],
+      "facing": "east",
+      "display": "minecraft:cobblestone"
+    }
+  ]
+}

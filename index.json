@@ -767,6 +767,17 @@
       "structure": "west-practice-court/structure.nbt",
       "blocks": 160,
       "reservations": "west-practice-court/keep.json"
+    },
+    {
+      "id": "cobble-spring",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the collection hopper just behind the oak drawer",
+      "plan": "cobble-spring/plan.json",
+      "structure": "cobble-spring/structure.nbt",
+      "blocks": 33,
+      "reservations": "cobble-spring/keep.json"
     }
   ],
   "assemblies": [

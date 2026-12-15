@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "project": "cobble-spring",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the collection hopper just behind the oak drawer",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -2
+    ],
+    [
+      1,
+      2,
+      3
+    ]
+  ],
+  "phases": {
+    "collection": "Place the oak drawer facing east. Attach the hopper to its back so the spout points east. Confirm transfer before closing the side.",
+    "base": "Build the andesite base and dolomite ends over the solid floor. Keep the drain position open inside.",
+    "rim": "Close the sides. Set a bottom slab over the drawer, leaving the upper half of the opening free.",
+    "trim": "Frame the back with black metal and gold end caps.",
+    "cap": "Cover the trough with four steel glass blocks after commissioning."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 12
+    },
+    "C": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
+    "D": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 5,
+      "properties": {
+        "type": "dolomite"
+      },
+      "count": 8
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "H": {
+      "id": "minecraft:hopper",
+      "meta": 5,
+      "properties": {
+        "enabled": "true",
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 2,
+      "properties": {
+        "block": "full4",
+        "facing": "east",
+        "variant": "oak"
+      },
+      "count": 1
+    },
+    "S": {
+      "id": "minecraft:stone_slab",
+      "meta": 3,
+      "properties": {
+        "variant": "cobblestone",
+        "half": "bottom"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [0, 0, -2, "A", "base"],
+    [1, 0, -2, "D", "base"],
+    [-1, 0, -1, "A", "base"],
+    [0, 0, -1, "A", "base"],
+    [1, 0, -1, "A", "base"],
+    [-1, 0, 0, "A", "base"],
+    [0, 0, 0, "H", "collection"],
+    [1, 0, 0, "R", "collection"],
+    [-1, 0, 1, "A", "base"],
+    [1, 0, 1, "A", "base"],
+    [-1, 0, 2, "A", "base"],
+    [0, 0, 2, "A", "base"],
+    [1, 0, 2, "A", "base"],
+    [0, 0, 3, "A", "base"],
+    [1, 0, 3, "D", "base"],
+    [0, 1, -2, "D", "rim"],
+    [-1, 1, -1, "D", "rim"],
+    [1, 1, -1, "C", "rim"],
+    [-1, 1, 0, "D", "rim"],
+    [1, 1, 0, "S", "rim"],
+    [-1, 1, 1, "D", "rim"],
+    [1, 1, 1, "A", "rim"],
+    [-1, 1, 2, "D", "rim"],
+    [1, 1, 2, "C", "rim"],
+    [0, 1, 3, "D", "rim"],
+    [-1, 2, -1, "J", "trim"],
+    [0, 2, -1, "C", "cap"],
+    [-1, 2, 0, "E", "trim"],
+    [0, 2, 0, "C", "cap"],
+    [-1, 2, 1, "E", "trim"],
+    [0, 2, 1, "C", "cap"],
+    [-1, 2, 2, "J", "trim"],
+    [0, 2, 2, "C", "cap"]
+  ],
+  "changes": [],
+  "protect": [
+    "Bottom guard slab",
+    "Hempcrete floor below the drain",
+    "Front service aisle",
+    "Glass cover"
+  ],
+  "notes": [
+    "Refit the four-compartment drawer in front of the east-facing hopper. The stone casing is complete. Leave the slab and the hopper in place.",
+    "The east aisle serves both the mining opening and the four-compartment drawer. The frame on the left marks cobblestone.",
+    "The structure contains the dry shell and empty storage. Set the drawer facing east by hand if the loader resets the facing. [Working cells and label](keep.json) are listed separately."
+  ]
+}

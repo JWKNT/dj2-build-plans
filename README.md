@@ -73,6 +73,7 @@
 | [Upper crossing](upper-crossing/) | 1 | Built. A forty-block stone runner from the court to the library. | The westernmost lattice light on the upper bridge |
 | [West arcade](west-arcade/) | 1 | Built. Paired blue and bronze arches framing the practice court. | The westernmost lattice light on the upper bridge |
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
+| [Cobble spring](cobble-spring/) | 1 | In progress. Shielded cobblestone generator with an east-facing pickup drawer. | The collection hopper just behind the oak drawer |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
