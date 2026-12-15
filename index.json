@@ -43,6 +43,16 @@
       "plan": "harvest-ceilings/plan.json",
       "structure": "harvest-ceilings/structure.nbt",
       "blocks": 231
+    },
+    {
+      "id": "pearl-house",
+      "revision": 1,
+      "status": "Proposed, hold edits",
+      "owner": "House builder",
+      "anchor": "the center Big Tile of the ground floor",
+      "plan": "pearl-house/plan.json",
+      "structure": "pearl-house/structure.nbt",
+      "blocks": 258
     }
   ]
 }
