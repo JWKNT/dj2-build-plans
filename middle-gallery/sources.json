@@ -10,11 +10,6 @@
       "path": "mill-soffit/plan.json",
       "sha256": "552626c23efe8fb6baef260f1f1d4ff2b6256032fa6e9b4c2c3f7fdf72c6add7"
     },
-    "cane-gallery": {
-      "revision": 1,
-      "path": "cane-gallery/plan.json",
-      "sha256": "a709ee6622ee2c9f952772242c3c602798bea9e65675afb7906cd30569b22462"
-    },
     "turbine-vault": {
       "revision": 2,
       "path": "turbine-vault/plan.json",
@@ -44,6 +39,11 @@
       "revision": 2,
       "path": "relay-bay/plan.json",
       "sha256": "825342044858c1bc866a7af862139f113c1c4f819a06643154c986024fdd3dae"
+    },
+    "cane-gallery": {
+      "revision": 2,
+      "path": "cane-gallery/plan.json",
+      "sha256": "10a17f9241d8300098ad15dbfc9f356457df3c8a2db278a9c3ddd25004d32e4d"
     }
   },
   "attachments": {

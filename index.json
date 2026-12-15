@@ -12,16 +12,6 @@
       "blocks": 662
     },
     {
-      "id": "harvest-ceilings",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Reference",
-      "anchor": "the stone irrigation cap in the northern ceiling",
-      "plan": "harvest-ceilings/plan.json",
-      "structure": "harvest-ceilings/structure.nbt",
-      "blocks": 231
-    },
-    {
       "id": "pearl-house",
       "revision": 3,
       "status": "Built",
@@ -213,16 +203,6 @@
       "blocks": 161
     },
     {
-      "id": "harvest-station",
-      "revision": 3,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the crafting table at the field edge",
-      "plan": "harvest-station/plan.json",
-      "structure": "harvest-station/structure.nbt",
-      "blocks": 65
-    },
-    {
       "id": "harvest-lobby",
       "revision": 2,
       "status": "Built",
@@ -271,16 +251,6 @@
       "plan": "hemp-span/plan.json",
       "structure": "hemp-span/structure.nbt",
       "blocks": 55
-    },
-    {
-      "id": "cane-return",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the crafting table at the field edge",
-      "plan": "cane-return/plan.json",
-      "structure": "cane-return/structure.nbt",
-      "blocks": 6
     },
     {
       "id": "tackle-station",
@@ -391,16 +361,6 @@
       "plan": "sandbar/plan.json",
       "structure": "sandbar/structure.nbt",
       "blocks": 53
-    },
-    {
-      "id": "cane-gallery",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the ladder rung level with the middle gallery floor at foot height",
-      "plan": "cane-gallery/plan.json",
-      "structure": "cane-gallery/structure.nbt",
-      "blocks": 116
     },
     {
       "id": "harvest-unloader",
@@ -769,16 +729,6 @@
       "reservations": "west-practice-court/keep.json"
     },
     {
-      "id": "cactus-entry",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the westernmost lattice light on the upper bridge",
-      "plan": "cactus-entry/plan.json",
-      "structure": "cactus-entry/structure.nbt",
-      "blocks": 11
-    },
-    {
       "id": "cobble-spring",
       "revision": 2,
       "status": "Built",
@@ -799,12 +749,62 @@
       "structure": "relay-bay/structure.nbt",
       "blocks": 57,
       "reservations": "relay-bay/keep.json"
+    },
+    {
+      "id": "harvest-station",
+      "revision": 4,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the crafting table at the field edge",
+      "plan": "harvest-station/plan.json",
+      "structure": "harvest-station/structure.nbt",
+      "blocks": 65
+    },
+    {
+      "id": "cactus-entry",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "cactus-entry/plan.json",
+      "structure": "cactus-entry/structure.nbt",
+      "blocks": 21
+    },
+    {
+      "id": "cane-return",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the crafting table at the field edge",
+      "plan": "cane-return/plan.json",
+      "structure": "cane-return/structure.nbt",
+      "blocks": 9
+    },
+    {
+      "id": "cane-gallery",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "cane-gallery/plan.json",
+      "structure": "cane-gallery/structure.nbt",
+      "blocks": 116
+    },
+    {
+      "id": "harvest-ceilings",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Reference",
+      "anchor": "the stone irrigation cap in the northern ceiling",
+      "plan": "harvest-ceilings/plan.json",
+      "structure": "harvest-ceilings/structure.nbt",
+      "blocks": 231
     }
   ],
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",

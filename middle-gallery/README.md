@@ -1,6 +1,6 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -20,21 +20,21 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 
 1. **harvest-lobby** (48) See the [harvest lobby](../harvest-lobby/) for the work sequence and existing supports.
 2. **mill-soffit** (65) See the [mill soffit](../mill-soffit/) for the work sequence and existing supports.
-3. **cane-gallery** (116) See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.
-4. **turbine-vault** (46) See the [turbine vault](../turbine-vault/) for the work sequence and existing supports.
-5. **machine-gates** (71) See the [machine gates](../machine-gates/) for the work sequence and existing supports.
-6. **west-outlook** (86) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
-7. **turbine-west** (28) See the [west windows](../turbine-west/) for the work sequence and existing supports.
-8. **turbine-canopy** (42) See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.
-9. **relay-bay** (57) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
+3. **turbine-vault** (46) See the [turbine vault](../turbine-vault/) for the work sequence and existing supports.
+4. **machine-gates** (71) See the [machine gates](../machine-gates/) for the work sequence and existing supports.
+5. **west-outlook** (86) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
+6. **turbine-west** (28) See the [west windows](../turbine-west/) for the work sequence and existing supports.
+7. **turbine-canopy** (42) See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.
+8. **relay-bay** (57) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
+9. **cane-gallery** (116) See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `chisel:cobblestone` | 7 | variation=7 | 85 |
+| A | `chisel:cobblestone` | 7 | variation=7 | 84 |
 | B | `chisel:glowstone1` | 15 | variation=15 | 23 |
-| C | `chisel:tyrian` | 11 | variation=11 | 139 |
+| C | `chisel:tyrian` | 11 | variation=11 | 140 |
 | D | `chisel:tyrian` | 13 | variation=13 | 62 |
 | E | `chisel:tyrian` | 15 | variation=15 | 51 |
 | F | `chisel:glass` | 9 | variation=9 | 51 |

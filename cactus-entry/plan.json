@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cactus-entry",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the westernmost lattice light on the upper bridge",
@@ -19,13 +19,15 @@
     [
       15,
       3,
-      6
+      15
     ]
   ],
   "phases": {
     "frame": "Turn the blue rail into a silver corner post. Match the far jamb and retain the painting between the posts.",
     "light": "Stand a torch on the far jamb.",
-    "glass": "Wrap the torch on three sides and cap it. Leave the west side open for headroom."
+    "glass": "Wrap the torch on three sides and cap it. Leave the west side open for headroom.",
+    "bays": "Continue the silver jambs around two blue ribs. Keep all three openings clear and leave the blocks under the sand in place.",
+    "counter": "Cap the two east-facing drawers in blue. Keep the south passage open."
   },
   "palette": {
     "B": {
@@ -34,7 +36,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 1
+      "count": 6
     },
     "C": {
       "id": "chisel:glass",
@@ -58,20 +60,30 @@
       "properties": {
         "variation": "15"
       },
-      "count": 5
+      "count": 10
     }
   },
   "blocks": [
     [14, 0, 2, "V", "frame"],
     [14, 0, 5, "V", "frame"],
+    [14, 0, 7, "V", "bays"],
+    [14, 0, 8, "B", "bays"],
+    [14, 0, 9, "V", "bays"],
+    [14, 0, 11, "V", "bays"],
+    [14, 0, 12, "B", "bays"],
+    [14, 0, 13, "V", "bays"],
+    [14, 0, 15, "V", "bays"],
     [12, 1, 2, "B", "frame"],
     [13, 1, 2, "V", "frame"],
     [14, 1, 2, "V", "frame"],
     [14, 1, 5, "V", "frame"],
+    [14, 1, 8, "B", "bays"],
+    [14, 1, 12, "B", "bays"],
     [14, 2, 4, "C", "glass"],
     [14, 2, 5, "R", "light"],
     [15, 2, 5, "C", "glass"],
     [14, 2, 6, "C", "glass"],
+    [15, 2, 15, "B", "counter"],
     [14, 3, 5, "C", "glass"]
   ],
   "changes": [],
@@ -81,7 +93,7 @@
     "Cactus bed, sand and irrigation"
   ],
   "notes": [
-    "Enter from the south edge of the [upper crossing](../upper-crossing/). The lantern marks the first opening through the cactus wall.",
-    "Keep the four existing painting supports. The east lane measured light levels of 9 to 13 along the first five steps."
+    "Enter from the [upper crossing](../upper-crossing/). Keep the four painting supports, sand, crop lights and irrigation. The lantern marks the first opening through the cactus wall.",
+    "Follow the wall to the [return crossing](../cane-return/). The lower drawer receives cactus and the upper one receives sugar cane."
   ]
 }

@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the extended [harvest counter](cactus-entry/) | Recheck the intake and cabinet access | Extend the pendant lighting east of the [relay bay](relay-bay/) |
+| House lead | Inspect the [cane gallery](cane-gallery/) and the return crossing | Survey the east machine stairs for pendant lights | Review the lower stair entrance from the machine floor |
 | Frame builder | Build the gabbro trailhead and its lamp | Enclose the remaining lamps at the overlook and boardwalk | Check the walk at night from both directions |
 | Workshop | Unify the four waterwheel windows | Frame the wheel in bronze and dark Tyrian | Verify water flow, lighting and power connections |
-| Survey | Survey the lower entrance east of the [grand stair](grand-stair-frame/) | Frame the approach in silver and dark Tyrian | Test all working faces and both walks |
+| Survey | Extend the new arch into the lower hall | Keep the turn clear and align the light recesses | Check machine access and the walking lanes from both directions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

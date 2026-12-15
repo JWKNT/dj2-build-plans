@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cane-return",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the crafting table at the field edge",
@@ -13,21 +13,46 @@
   "bounds": [
     [
       -10,
-      -1,
+      -2,
       4
     ],
     [
-      -6,
+      -5,
       1,
       12
     ]
   ],
   "phases": {
     "insets": "Recess lights into the upper course of stone, level with each other and aligned with the north arcade lights.",
-    "crossing": "Retain the three existing oak blocks through the cane. The pier now stands one tile north of the crossing.",
-    "turn": "Keep the sand at the turn. Harvest the cane above it and keep the drawer fronts accessible from the east."
+    "crossing": "Inlay two flush steel glass blocks with two oak blocks between them.",
+    "turn": "Keep the sand at the turn. Harvest the cane above it and keep the drawer fronts accessible from the east.",
+    "recess": "Work from below. Attach the west torch to the east face of the blue beam, and the east torch to the west face of its support."
   },
   "palette": {
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 2
+    },
+    "I": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "J": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 1
+    },
     "L": {
       "id": "chisel:glowstone1",
       "meta": 15,
@@ -42,7 +67,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 3
+      "count": 2
     },
     "P": {
       "id": "minecraft:sand",
@@ -62,10 +87,13 @@
     }
   },
   "blocks": [
+    [-8, -2, 12, "I", "recess"],
+    [-5, -2, 12, "J", "recess"],
     [-8, -1, 11, "P", "turn"],
-    [-8, -1, 12, "O", "crossing"],
+    [-8, -1, 12, "G", "crossing"],
     [-7, -1, 12, "O", "crossing"],
     [-6, -1, 12, "O", "crossing"],
+    [-5, -1, 12, "G", "crossing"],
     [-10, 1, 4, "L", "insets"],
     [-10, 1, 10, "L", "insets"]
   ],
@@ -83,6 +111,13 @@
       10,
       "T",
       "insets"
+    ],
+    [
+      -8,
+      -1,
+      12,
+      "O",
+      "Replace during the crossing phase."
     ]
   ],
   "protect": [
@@ -91,6 +126,7 @@
     "Wall painting"
   ],
   "notes": [
-    "The two lights replace stone. The four floor tiles show the existing path and require no new material."
+    "The [cane gallery](../cane-gallery/) supports the west lamp. The [harvest ceiling](../harvest-ceilings/) includes the east lamp. Both plans show the same east torch. Count it once.",
+    "Light along the eight-block crossing measured 11 to 13. The builder reported the west torch facing east. Its mount hid it from the lower aisle."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "middle-gallery",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -25,13 +25,13 @@
   "phases": {
     "harvest-lobby": "See the [harvest lobby](../harvest-lobby/) for the work sequence and existing supports.",
     "mill-soffit": "See the [mill soffit](../mill-soffit/) for the work sequence and existing supports.",
-    "cane-gallery": "See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.",
     "turbine-vault": "See the [turbine vault](../turbine-vault/) for the work sequence and existing supports.",
     "machine-gates": "See the [machine gates](../machine-gates/) for the work sequence and existing supports.",
     "west-outlook": "See the [west outlook](../west-outlook/) for the work sequence and existing supports.",
     "turbine-west": "See the [turbine west](../turbine-west/) for the work sequence and existing supports.",
     "turbine-canopy": "See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.",
-    "relay-bay": "See the [relay bay](../relay-bay/) for the work sequence and existing supports."
+    "relay-bay": "See the [relay bay](../relay-bay/) for the work sequence and existing supports.",
+    "cane-gallery": "See the [cane gallery](../cane-gallery/) for the work sequence and existing supports."
   },
   "palette": {
     "A": {
@@ -40,7 +40,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 85
+      "count": 84
     },
     "B": {
       "id": "chisel:glowstone1",
@@ -56,7 +56,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 139
+      "count": 140
     },
     "D": {
       "id": "chisel:tyrian",
@@ -538,7 +538,7 @@
     [-19, 5, 11, "C", "cane-gallery"],
     [-18, 5, 11, "E", "cane-gallery"],
     [-17, 5, 11, "C", "cane-gallery"],
-    [-16, 5, 11, "A", "cane-gallery"],
+    [-16, 5, 11, "C", "cane-gallery"],
     [-20, 5, 16, "A", "cane-gallery"],
     [-19, 5, 16, "C", "cane-gallery"],
     [-18, 5, 16, "E", "cane-gallery"],

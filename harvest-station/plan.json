@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-station",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the crafting table at the field edge",
@@ -23,8 +23,8 @@
     ]
   ],
   "phases": {
-    "posts": "Retain both oak posts and their end blocks.",
-    "bench": "Retain the lit worktop, chest, table and four-compartment drawer.",
+    "posts": "Set silver Factory panels under the two oak sign caps. Replace one post at a time.",
+    "bench": "Inlay a blue panel on each side of the crafting table. Keep the chest, two lights and drawer accessible.",
     "labels": "Keep the south-facing signs on the posts. Crop intake is at the west end and field storage at the east.",
     "beam": "Remove both rows of oak slabs for reuse. Join the two end posts with a silver beam, blue ends and two black blocks below the lamps.",
     "windows": "Install three pairs of steel-framed windows, two amber lights and blue end frames.",
@@ -38,7 +38,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 10
+      "count": 12
     },
     "C": {
       "id": "minecraft:chest",
@@ -94,7 +94,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 4
+      "count": 2
     },
     "R": {
       "id": "minecraft:wooden_slab",
@@ -113,6 +113,14 @@
       },
       "count": 6
     },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
     "X": {
       "id": "minecraft:log",
       "meta": 0,
@@ -120,7 +128,7 @@
         "axis": "y",
         "variant": "oak"
       },
-      "count": 4
+      "count": 0
     },
     "Y": {
       "id": "minecraft:wall_sign",
@@ -132,17 +140,17 @@
     }
   },
   "blocks": [
-    [-4, 0, 0, "X", "posts"],
+    [-4, 0, 0, "V", "posts"],
     [-3, 0, 0, "C", "bench"],
     [-2, 0, 0, "L", "bench"],
-    [-1, 0, 0, "O", "bench"],
+    [-1, 0, 0, "B", "bench"],
     [0, 0, 0, "K", "bench"],
-    [1, 0, 0, "O", "bench"],
+    [1, 0, 0, "B", "bench"],
     [2, 0, 0, "L", "bench"],
     [3, 0, 0, "D", "bench"],
-    [5, 0, 0, "X", "posts"],
-    [-4, 1, 0, "X", "posts"],
-    [5, 1, 0, "X", "posts"],
+    [5, 0, 0, "V", "posts"],
+    [-4, 1, 0, "V", "posts"],
+    [5, 1, 0, "V", "posts"],
     [-4, 2, 0, "O", "posts"],
     [5, 2, 0, "O", "posts"],
     [-4, 2, 1, "Y", "labels"],
@@ -338,6 +346,48 @@
       1,
       "R",
       "Recover before building the beam. Reuse on the eaves."
+    ],
+    [
+      -4,
+      0,
+      0,
+      "X",
+      "Replace during the posts phase."
+    ],
+    [
+      -4,
+      1,
+      0,
+      "X",
+      "Replace during the posts phase."
+    ],
+    [
+      5,
+      0,
+      0,
+      "X",
+      "Replace during the posts phase."
+    ],
+    [
+      5,
+      1,
+      0,
+      "X",
+      "Replace during the posts phase."
+    ],
+    [
+      -1,
+      0,
+      0,
+      "O",
+      "Replace during the bench phase."
+    ],
+    [
+      1,
+      0,
+      0,
+      "O",
+      "Replace during the bench phase."
     ]
   ],
   "protect": [
@@ -347,6 +397,6 @@
     "Crop beds"
   ],
   "notes": [
-    "The lamps divide the clerestory into three bays. Both aisles and the passage beside the drawer stay open. Face north to read the labels. The structure omits sign lettering and container contents."
+    "The table divides the counter into a chest side and a drawer side. Leave the lid clear and the opening by the drawer free. Keep the sign text and container contents in place."
   ]
 }

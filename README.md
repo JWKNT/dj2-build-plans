@@ -18,13 +18,11 @@
 | [Press entry](press-entry/) | 1 | Built. Two low markers at the press hall entrance. | The third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing |
 | [Harvest walks](harvest-walks/) | 1 | Built. Two level field crossings with four recessed lamps. | The crafting table at the field edge |
 | [Boathouse](boathouse/) | 5 | Built. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
-| [Harvest station](harvest-station/) | 3 | Built. Glazed market roof and labeled harvest storage. | The crafting table at the field edge |
 | [Harvest lobby](harvest-lobby/) | 2 | Built. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [Lake bench](lake-bench/) | 1 | Built. Spruce bench with a framed view of the lake. | The center floor tile of pearl house |
 | [Garden link](garden-link/) | 2 | Built. Level garden crossing and plinth bridge. | The center floor tile of pearl house |
 | [South arcades](south-arcades/) | 2 | Built. Twin arcades along the hemp field. | The crafting table at the field edge |
 | [Hemp span](hemp-span/) | 1 | Built. Three open steel arches with nine pendants over the hemp bed. | The crafting table at the field edge |
-| [Cane return](cane-return/) | 1 | Built. West wall lights and open turn to the cane drawers. | The crafting table at the field edge |
 | [Tackle station](tackle-station/) | 1 | Built. Shaded bench and rod locker at the pier. | The center floor tile of pearl house |
 | [Channel lights](channel-lights/) | 2 | Built. Two pairs of illuminated channel markers. | The center floor tile of pearl house |
 | [Fishing pavilion](fishing-pavilion/) | 2 | Built. Covered fishing deck with twin lights and a charred skirt. | The center floor tile of pearl house |
@@ -36,7 +34,6 @@
 | [Lagoon walk](lagoon-walk/) | 1 | Built. A low bridge to a lakeside bench. | The center floor tile of pearl house |
 | [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Sandbar](sandbar/) | 2 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |
-| [Cane gallery](cane-gallery/) | 1 | Built. Four lantern beams supporting a two-wide gallery. | The ladder rung level with the middle gallery floor at foot height |
 | [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
 | [Bay teahouse](bay-teahouse/) | 2 | Built. Oak pavilion with a glazed ridge and a lakeside bench. | The center floor tile of pearl house |
 | [East bank lights](east-bank-lights/) | 1 | Built. Eight flush lamps and sixteen sunflowers. | The center floor tile of pearl house |
@@ -73,9 +70,13 @@
 | [Upper crossing](upper-crossing/) | 1 | Built. A forty-block stone runner from the court to the library. | The westernmost lattice light on the upper bridge |
 | [West arcade](west-arcade/) | 1 | Built. Paired blue and bronze arches framing the practice court. | The westernmost lattice light on the upper bridge |
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
-| [Cactus entry](cactus-entry/) | 1 | Built. Silver piers and a steel glass lantern at the upper cactus entrance. | The westernmost lattice light on the upper bridge |
 | [Cobble spring](cobble-spring/) | 2 | Built. Shielded cobblestone generator with an east-facing pickup drawer. | The collection hopper just behind the oak drawer |
 | [Relay bay](relay-bay/) | 2 | Built. Glazed relay cabinets and hanging Aqua Lamps above the machine stairs. | The ladder rung level with the middle gallery floor at foot height |
+| [Harvest station](harvest-station/) | 4 | Built. Silver posts and a blue worktop beneath the glazed market roof. | The crafting table at the field edge |
+| [Cactus entry](cactus-entry/) | 2 | Built. Three entrances and a blue cap over the harvest drawers. | The westernmost lattice light on the upper bridge |
+| [Cane return](cane-return/) | 2 | Built. Flush floor windows above two recessed wall torches. | The crafting table at the field edge |
+| [Cane gallery](cane-gallery/) | 2 | Built. A double gallery with a blue support for the recessed cane light. | The ladder rung level with the middle gallery floor at foot height |
+| [Harvest ceilings](harvest-ceilings/) | 2 | Built. Paired farm ceilings and the east recess under the cane crossing. | The stone irrigation cap in the northern ceiling |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
@@ -84,7 +85,6 @@
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |
 | [Shore link](shore-link/) | 3 | Built. Five-wide turn into the lamp walk. | Same as Pearl house |
 | [Harvest frame](harvest-frame/) | 1 | Built around the [drawer wall](grow-room/). | Lower center drawer |
-| [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
 ![Compass rose under the water](fishing-court/layer-0.svg)
 

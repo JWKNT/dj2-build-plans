@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cane-gallery",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -25,7 +25,7 @@
   "phases": {
     "roots": "Tie each stone end into the timber at the eave. Keep the glass skylights clear.",
     "walk": "Pave a continuous stone deck with a line of four blue keys above the lamps. Keep the old wall intact until its backing is solid.",
-    "ties": "Seat four five-block beams. The east foot of each sits under the existing cane walk.",
+    "ties": "Set four five-block beams. The one under the [return crossing](../cane-return/) ends in a blue torch mount.",
     "pendants": "Recess a light between the dark brackets at each rib. Test both lower lanes before recovering temporary lights.",
     "rail": "Join four outer lights with steel glass and silver inlays. Turn both ends inward with two blue tiles. Only then open the doors."
   },
@@ -36,7 +36,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 16
+      "count": 17
     },
     "E": {
       "id": "chisel:tyrian",
@@ -76,7 +76,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 68
+      "count": 67
     },
     "Z": {
       "id": "chisel:cobblestone2",
@@ -114,7 +114,7 @@
     [-19, 5, 11, "B", "ties"],
     [-18, 5, 11, "S", "ties"],
     [-17, 5, 11, "B", "ties"],
-    [-16, 5, 11, "T", "ties"],
+    [-16, 5, 11, "B", "ties"],
     [-20, 5, 16, "T", "roots"],
     [-19, 5, 16, "B", "ties"],
     [-18, 5, 16, "S", "ties"],
@@ -275,6 +275,13 @@
       14,
       "Z",
       "Open once the new walk is continuous and the rail is secure. Verify the top is clear of sand, cactus and wall hangings first."
+    ],
+    [
+      -16,
+      5,
+      11,
+      "T",
+      "Replace during the ties phase."
     ]
   ],
   "protect": [
@@ -284,6 +291,6 @@
     "Double lane below"
   ],
   "notes": [
-    "The west lane runs parallel to the raised planter. Keep the existing eastern path and both drawer fronts clear. All three tiers use the same stone ends."
+    "Keep the east and west lanes open, with all five passages, cactus beds and both drawer fronts clear."
   ]
 }

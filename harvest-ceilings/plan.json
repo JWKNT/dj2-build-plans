@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-ceilings",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Reference",
   "anchor": "the stone irrigation cap in the northern ceiling",
@@ -23,7 +23,8 @@
     ]
   ],
   "phases": {
-    "retain": "Reference only. Keep existing lamps, both irrigation caps and the farm above."
+    "retain": "Reference only. Keep existing lamps, both irrigation caps and the farm above.",
+    "recess": "At the west end of the shared border, recess a west-facing torch under the steel glass. Attach it to the blue block immediately east."
   },
   "palette": {
     "B": {
@@ -40,7 +41,15 @@
       "properties": {
         "variation": "13"
       },
-      "count": 40
+      "count": 39
+    },
+    "J": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 1
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -267,7 +276,7 @@
     [5, 1, 3, "M", "retain"],
     [-5, 1, 4, "B", "retain"],
     [5, 1, 4, "B", "retain"],
-    [-5, 1, 5, "E", "retain"],
+    [-5, 1, 5, "J", "recess"],
     [-4, 1, 5, "B", "retain"],
     [-3, 1, 5, "M", "retain"],
     [-2, 1, 5, "M", "retain"],
@@ -308,11 +317,19 @@
     [4, 1, 15, "B", "retain"],
     [5, 1, 15, "E", "retain"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -5,
+      1,
+      5,
+      "E",
+      "Replace during the recess phase."
+    ]
+  ],
   "protect": [
     "All crop beds, pipes, rails and water above or outside the decorative layers."
   ],
   "notes": [
-    "Two nine-block-square patterned ceilings with a shared border. The north and south center caps are ten blocks apart."
+    "The north and south irrigation caps are ten blocks apart. The [return crossing](../cane-return/) shares the recessed light. Count it once."
   ]
 }
