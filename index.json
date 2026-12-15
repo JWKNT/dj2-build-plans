@@ -340,6 +340,16 @@
       "plan": "fishing-pavilion/plan.json",
       "structure": "fishing-pavilion/structure.nbt",
       "blocks": 38
+    },
+    {
+      "id": "beach-landing",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "beach-landing/plan.json",
+      "structure": "beach-landing/structure.nbt",
+      "blocks": 6
     }
   ]
 }

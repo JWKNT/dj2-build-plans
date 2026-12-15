@@ -5,7 +5,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Supply the wheat span | Survey the machine aisle | Plan the next hall rebuild |
-| Frame builder | Survey the beach south of the slip | Design a low stone landing | Verify garden access |
+| Frame builder | Build the [beach landing](beach-landing/) | Light both routes to the garden | Design the hillside stair |
 | Workshop | Build the [wheat span](wheat-span/) | Test the two crossings and field paths | Check clearance at the market |
 | Survey | Survey the middle floor from the [lift lobby](harvest-lobby/) | Map the machine aisle and field entrance | Record light and headroom |
 

@@ -28,6 +28,7 @@
 | [Tackle station](tackle-station/) | 1 | Built. Shaded bench and rod locker at the pier. | The center floor tile of pearl house |
 | [Channel lights](channel-lights/) | 2 | Built. Two pairs of illuminated channel markers. | The center floor tile of pearl house |
 | [Fishing pavilion](fishing-pavilion/) | 2 | Built. Covered fishing deck with twin lights and a charred skirt. | The center floor tile of pearl house |
+| [Beach landing](beach-landing/) | 1 | In progress. Low stone landing on the south shore. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

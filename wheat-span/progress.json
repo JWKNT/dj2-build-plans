@@ -2,6 +2,8 @@
   "schema": 1,
   "revision": 1,
   "project": "wheat-span",
-  "completed_phases": [],
+  "completed_phases": [
+    "heels"
+  ],
   "checked": []
 }
