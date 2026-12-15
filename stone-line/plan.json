@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "stone-line",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
@@ -18,13 +18,13 @@
     ],
     [
       0,
-      3,
+      4,
       1
     ]
   ],
   "phases": {
     "pickup": "Seat an oak drawer facing east in the south recess. Recover the south grille. Install the outlet hopper pointing down from the furnace into the drawer.",
-    "feed": "From the trench, direct the top hopper down into the furnace. Feed it from the west through an east-facing hopper. Set the cobble drawer above that elbow with its front facing west."
+    "feed": "From the trench, direct the top hopper down into the furnace. Feed it from the west through an east-facing hopper. Place a down hopper above the elbow. Seat the buffer in the parapet with its face east toward the service walk."
   },
   "palette": {
     "B": {
@@ -32,7 +32,7 @@
       "meta": 0,
       "properties": {
         "block": "full1",
-        "facing": "west",
+        "facing": "east",
         "variant": "oak"
       },
       "count": 1
@@ -53,7 +53,7 @@
         "enabled": "true",
         "facing": "down"
       },
-      "count": 2
+      "count": 3
     },
     "J": {
       "id": "chisel:factory",
@@ -79,7 +79,8 @@
     [0, 0, 1, "H", "pickup"],
     [-1, 2, 1, "E", "feed"],
     [0, 2, 1, "H", "feed"],
-    [-1, 3, 1, "B", "feed"]
+    [-1, 3, 1, "H", "feed"],
+    [-1, 4, 1, "B", "feed"]
   ],
   "changes": [
     [
@@ -98,7 +99,7 @@
   ],
   "notes": [
     "This retrofit replaces the south grille of the [forge front](../forge-front/). The north grille and batch furnace stay in service. Keep the recovered grille and upper stone panel.",
-    "The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. The intake is behind the andesite return. Keep the aisle clear.",
-    "Use empty single drawers. Check both faces after loading. Test one batch of cobble and verify the same count of stone in the east drawer."
+    "The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. Refill from the roof. Mount a framed stone on the east face of the bronze block two south of the anchor and one down. The frame occupies the adjacent cell to the east. Keep the aisle clear.",
+    "Lock the upper drawer to cobblestone and the lower one to stone. The builder verified 128 stone from 128 cobblestone, then tested a 64-block refill and pickup."
   ]
 }

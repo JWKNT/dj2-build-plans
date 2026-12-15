@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "project": "stone-line",
   "completed_phases": [
     "pickup",

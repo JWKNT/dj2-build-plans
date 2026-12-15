@@ -6,7 +6,7 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt) · [Power route](../press-canopy/power.json)
 
-Two ceiling relays carry the press and mill supply across three spans. Keep their path clear when building. Use `python3 lookup.py crusher-walk X Y Z --reserved` with the stair anchor to locate every occupied cell.
+Two ceiling relays carry the press and mill supply across three overhead spans with two short insulated drops. Keep their path clear when building. Use `python3 lookup.py crusher-walk X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
 Align with the [mill stair](../mill-stair/). The two blue tiles mark the ends of the passage past the tank.
 Keep existing boards in place when changing their pattern. The six metal pieces are the only replacements.

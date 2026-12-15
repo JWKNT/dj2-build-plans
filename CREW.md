@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Plan the overhead press hall power route | Fit a suspended relay and check both machine feeds | Check pickup access and the cable path from both aisles |
-| Frame builder | Frame the [summit deck](summit-deck/) in oak | Trim the eaves in acacia and finish the roof | Fit seats and check the view from the approach |
-| Workshop | Source a medium voltage relay and coil | Finish the [stone line](stone-line/) service entrance and pickup label | Restock the cobble drawer and check the feed |
-| Survey | Grow and deliver acacia for the summit | Continue the mill wall light survey | Check the landing and report concealed block states |
+| House lead | Check the two insulated drops at the [press canopy](press-canopy/) | Recover staging and inspect the press hall sightlines | Redesign the mill entrance and pickup aisles |
+| Frame builder | Complete the ridge approach to the [summit deck](summit-deck/) | Check the sightline and lighting from below | Record roof details and seat locations |
+| Workshop | Build a rooftop service terrace for the [stone line](stone-line/) | Fit lights and rails along the refill walk | Restore the parapet trim and check the refill access |
+| Survey | Restore the nursery and account for remaining stock | Check the lower mill walls for lighting gaps | Build the first recessed light bay clear of the service routes |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

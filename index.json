@@ -822,16 +822,6 @@
       "reservations": "wheel-front/keep.json"
     },
     {
-      "id": "stone-line",
-      "revision": 3,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the Cincinnasite forge beneath the heater",
-      "plan": "stone-line/plan.json",
-      "structure": "stone-line/structure.nbt",
-      "blocks": 5
-    },
-    {
       "id": "harvest-switchback",
       "revision": 3,
       "status": "Built",
@@ -850,6 +840,16 @@
       "plan": "summit-deck/plan.json",
       "structure": "summit-deck/structure.nbt",
       "blocks": 29
+    },
+    {
+      "id": "stone-line",
+      "revision": 4,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "stone-line/plan.json",
+      "structure": "stone-line/structure.nbt",
+      "blocks": 6
     }
   ],
   "assemblies": [

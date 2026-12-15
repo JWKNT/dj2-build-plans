@@ -6,7 +6,7 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt) · [Power route](../press-canopy/power.json)
 
-Two ceiling relays carry the press and mill supply across three spans. Keep their path clear when building. Use `python3 lookup.py crusher-truss X Y Z --reserved` with the stair anchor to locate every occupied cell.
+Two ceiling relays carry the press and mill supply across three overhead spans with two short insulated drops. Keep their path clear when building. Use `python3 lookup.py crusher-truss X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
 Use the [mill stair](../mill-stair/) origin. The two light wells sit over the smooth south lane of the [crusher walk](../crusher-walk/).
 
