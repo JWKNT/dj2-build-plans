@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "project": "grand-stair-frame",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      4,
+      -2,
+      -1
+    ],
+    [
+      7,
+      1,
+      2
+    ]
+  ],
+  "phases": {
+    "retain": "Keep the blue side windows and the two pairs of blue transoms in place.",
+    "lamps": "Chisel the two north lights in place to match the forge.",
+    "base": "Lay three dark panels under each side window.",
+    "posts": "Face the returns with bronze and silver. Vent panels face the upper landing.",
+    "band": "Set blue panels over the sides and the south entrance. Fit the west one from the stair below the forge pendant."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "G": {
+      "id": "minecraft:stained_glass",
+      "meta": 11,
+      "properties": {
+        "color": "blue"
+      },
+      "count": 8
+    },
+    "H": {
+      "id": "minecraft:glowstone",
+      "meta": 0,
+      "properties": {},
+      "count": 0
+    },
+    "I": {
+      "id": "chisel:diorite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [4, -2, -1, "E", "base"],
+    [7, -2, -1, "E", "base"],
+    [4, -2, 0, "E", "base"],
+    [7, -2, 0, "E", "base"],
+    [4, -2, 1, "E", "base"],
+    [7, -2, 1, "E", "base"],
+    [4, -1, -1, "L", "lamps"],
+    [7, -1, -1, "L", "lamps"],
+    [4, -1, 0, "G", "retain"],
+    [7, -1, 0, "G", "retain"],
+    [4, -1, 1, "J", "posts"],
+    [7, -1, 1, "J", "posts"],
+    [4, 0, -1, "F", "posts"],
+    [7, 0, -1, "F", "posts"],
+    [4, 0, 0, "G", "retain"],
+    [7, 0, 0, "G", "retain"],
+    [4, 0, 1, "F", "posts"],
+    [7, 0, 1, "F", "posts"],
+    [4, 1, -1, "V", "posts"],
+    [5, 1, -1, "G", "retain"],
+    [6, 1, -1, "G", "retain"],
+    [7, 1, -1, "V", "posts"],
+    [4, 1, 0, "B", "band"],
+    [7, 1, 0, "B", "band"],
+    [4, 1, 1, "V", "posts"],
+    [5, 1, 1, "G", "retain"],
+    [6, 1, 1, "G", "retain"],
+    [7, 1, 1, "V", "posts"],
+    [5, 1, 2, "B", "band"],
+    [6, 1, 2, "B", "band"]
+  ],
+  "changes": [
+    [
+      4,
+      -1,
+      -1,
+      "H",
+      "Carve the lattice in place."
+    ],
+    [
+      7,
+      -1,
+      -1,
+      "H",
+      "Carve the lattice in place."
+    ],
+    [
+      4,
+      1,
+      -1,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      0,
+      -1,
+      "M",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      -2,
+      -1,
+      "M",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      1,
+      1,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      0,
+      1,
+      "I",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      -1,
+      1,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      -2,
+      1,
+      "M",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      -2,
+      0,
+      "T",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      4,
+      1,
+      0,
+      "I",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      1,
+      -1,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      0,
+      -1,
+      "M",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      -2,
+      -1,
+      "M",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      1,
+      1,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      0,
+      1,
+      "I",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      -1,
+      1,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      -2,
+      1,
+      "M",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      -2,
+      0,
+      "T",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      7,
+      1,
+      0,
+      "I",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      5,
+      1,
+      2,
+      "A",
+      "Swap the stone for the specified panel."
+    ],
+    [
+      6,
+      1,
+      2,
+      "A",
+      "Swap the stone for the specified panel."
+    ]
+  ],
+  "protect": [
+    "Stone canopy",
+    "Glass around the forge pendant",
+    "Treads and landings"
+  ],
+  "notes": [
+    "The two window frames echo the [forge](../forge-front/) across the aisle. The blue glass is existing work.",
+    "Both lanes passed a two-way walk test. Keep the landing open on the lower floor."
+  ]
+}

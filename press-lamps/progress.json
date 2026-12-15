@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "press-lamps",
+  "completed_phases": [
+    "recess",
+    "face",
+    "sides"
+  ],
+  "checked": []
+}

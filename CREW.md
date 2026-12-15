@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [forge front](forge-front/) and [aisle](forge-runner/) from both approaches | Plan a permanent home for the paired practice dummies | Extend the metalwork into the opposite gallery |
-| Frame builder | Continue the [ridge garden](ridge-garden/) stair to the crest | Build a lit overlook facing the base | Measure each landing on the descent and resolve dark spots |
-| Workshop | Build a four-sided steel glass lamp on the first press pillar | Verify the cable paths and repeat on the remaining three pillars | Check foot light and replenish the spares box |
-| Survey | Survey two locations for the practice terrace | Check the route to each site and identify their supports | Inspect stock of steel glass and Tyrian |
+| House lead | Inspect the press hall and [stair frame](grand-stair-frame/) | Lay out the permanent practice terrace | Improve the light at the foot of the grand stair |
+| Frame builder | Build the lit overlook above the [ridge garden](ridge-garden/) | Check the descent and improve each landing | Finish the guard rails and mark the route |
+| Workshop | Recess the north wall lights behind steel glass | Verify tread clearance and minimum light on the stair | Finish the remaining bays and stock the spares box |
+| Survey | Recover equipment and arrange the stone handoff | Compare two sites for the waterfront practice terrace | Inspect steel glass and Tyrian reserves |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

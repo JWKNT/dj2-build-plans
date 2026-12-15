@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "project": "press-lamps",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -14,
+      2,
+      1
+    ],
+    [
+      -13,
+      2,
+      11
+    ]
+  ],
+  "phases": {
+    "recess": "Move each wall torch onto the solid base inside its pillar. Work one pillar at a time.",
+    "face": "Place a steel glass block in each former torch position facing the press.",
+    "sides": "Join the three southern lanterns with glass. Omit both side panes at the north pillar. Keep the west side open throughout."
+  },
+  "palette": {
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 10
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 0
+    },
+    "W": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-14, 2, 1, "R", "recess"],
+    [-13, 2, 1, "S", "face"],
+    [-14, 2, 3, "S", "sides"],
+    [-14, 2, 4, "R", "recess"],
+    [-13, 2, 4, "S", "face"],
+    [-14, 2, 5, "S", "sides"],
+    [-14, 2, 6, "S", "sides"],
+    [-14, 2, 7, "R", "recess"],
+    [-13, 2, 7, "S", "face"],
+    [-14, 2, 8, "S", "sides"],
+    [-14, 2, 9, "S", "sides"],
+    [-14, 2, 10, "R", "recess"],
+    [-13, 2, 10, "S", "face"],
+    [-14, 2, 11, "S", "sides"]
+  ],
+  "changes": [
+    [
+      -14,
+      2,
+      1,
+      "V",
+      "Exchange the silver middle block for a standing torch."
+    ],
+    [
+      -13,
+      2,
+      1,
+      "W",
+      "Move the torch into the pillar before fitting the glass."
+    ],
+    [
+      -14,
+      2,
+      4,
+      "V",
+      "Exchange the silver middle block for a standing torch."
+    ],
+    [
+      -13,
+      2,
+      4,
+      "W",
+      "Move the torch into the pillar before fitting the glass."
+    ],
+    [
+      -14,
+      2,
+      7,
+      "V",
+      "Exchange the silver middle block for a standing torch."
+    ],
+    [
+      -13,
+      2,
+      7,
+      "W",
+      "Move the torch into the pillar before fitting the glass."
+    ],
+    [
+      -14,
+      2,
+      10,
+      "V",
+      "Exchange the silver middle block for a standing torch."
+    ],
+    [
+      -13,
+      2,
+      10,
+      "W",
+      "Move the torch into the pillar before fitting the glass."
+    ]
+  ],
+  "protect": [
+    "Charger and universal cable",
+    "Power route and production lines",
+    "Open view west"
+  ],
+  "notes": [
+    "The lamps face the [press canopy](../press-canopy/). The north lantern sits beside a live cable at offset (-14, 2, 2). Keep that space clear.",
+    "The builder confirmed four standing torches. A second inspection found all ten glass blocks and measured 9 to 12 light along the aisle."
+  ]
+}

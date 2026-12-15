@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "cells": [
+    [
+      -7,
+      5,
+      10,
+      "MV relay"
+    ],
+    [
+      -6,
+      5,
+      9,
+      "Overhead MV cable"
+    ],
+    [
+      -6,
+      5,
+      10,
+      "Overhead MV cable"
+    ],
+    [
+      -5,
+      5,
+      9,
+      "Overhead MV cable"
+    ],
+    [
+      -4,
+      5,
+      9,
+      "Overhead MV cable"
+    ],
+    [
+      -4,
+      6,
+      8,
+      "Overhead MV cable"
+    ],
+    [
+      -4,
+      6,
+      9,
+      "Overhead MV cable"
+    ],
+    [
+      -3,
+      6,
+      7,
+      "Overhead MV cable"
+    ],
+    [
+      -3,
+      6,
+      8,
+      "MV relay"
+    ],
+    [
+      -3,
+      7,
+      8,
+      "Relay support"
+    ],
+    [
+      -2,
+      5,
+      6,
+      "Overhead MV cable"
+    ],
+    [
+      -2,
+      5,
+      7,
+      "Overhead MV cable"
+    ],
+    [
+      -2,
+      6,
+      7,
+      "Overhead MV cable"
+    ],
+    [
+      -1,
+      5,
+      5,
+      "Overhead MV cable"
+    ],
+    [
+      -1,
+      5,
+      6,
+      "Overhead MV cable"
+    ],
+    [
+      0,
+      4,
+      4,
+      "Overhead MV cable"
+    ],
+    [
+      0,
+      5,
+      4,
+      "Overhead MV cable"
+    ],
+    [
+      0,
+      5,
+      5,
+      "Overhead MV cable"
+    ],
+    [
+      1,
+      4,
+      3,
+      "Overhead MV cable"
+    ],
+    [
+      1,
+      4,
+      4,
+      "Overhead MV cable"
+    ],
+    [
+      2,
+      4,
+      2,
+      "Overhead MV cable"
+    ],
+    [
+      2,
+      4,
+      3,
+      "Overhead MV cable"
+    ],
+    [
+      3,
+      4,
+      1,
+      "Overhead MV cable"
+    ],
+    [
+      3,
+      4,
+      2,
+      "Overhead MV cable"
+    ],
+    [
+      4,
+      4,
+      0,
+      "MV relay"
+    ],
+    [
+      4,
+      4,
+      1,
+      "Overhead MV cable"
+    ],
+    [
+      -14,
+      1,
+      2,
+      "AE2 charger"
+    ],
+    [
+      -14,
+      2,
+      2,
+      "Universal cable to charger"
+    ],
+    [
+      -14,
+      2,
+      0,
+      "Open end beside the north pillar"
+    ]
+  ]
+}

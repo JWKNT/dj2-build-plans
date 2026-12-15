@@ -1,0 +1,48 @@
+# Press Lamps
+
+**Built** · Workshop · Revision 1
+
+Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Cable and charger clearance](keep.json)
+
+The lamps face the [press canopy](../press-canopy/). The north lantern sits beside a live cable at offset (-14, 2, 2). Keep that space clear.
+The builder confirmed four standing torches. A second inspection found all ten glass blocks and measured 9 to 12 light along the aisle.
+
+## Construction order
+
+1. **recess** (4) Move each wall torch onto the solid base inside its pillar. Work one pillar at a time.
+2. **face** (4) Place a steel glass block in each former torch position facing the press.
+3. **sides** (6) Join the three southern lanterns with glass. Omit both side panes at the north pillar. Keep the west side open throughout.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| R | `minecraft:torch` | 5 | facing=up | 4 |
+| S | `chisel:glass` | 9 | variation=9 | 10 |
+| V | `chisel:factory` | 15 | variation=15 | 0 |
+| W | `minecraft:torch` | 1 | facing=east | 0 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -14, 2, 1 | V | Exchange the silver middle block for a standing torch. |
+| -13, 2, 1 | W | Move the torch into the pillar before fitting the glass. |
+| -14, 2, 4 | V | Exchange the silver middle block for a standing torch. |
+| -13, 2, 4 | W | Move the torch into the pillar before fitting the glass. |
+| -14, 2, 7 | V | Exchange the silver middle block for a standing torch. |
+| -13, 2, 7 | W | Move the torch into the pillar before fitting the glass. |
+| -14, 2, 10 | V | Exchange the silver middle block for a standing torch. |
+| -13, 2, 10 | W | Move the torch into the pillar before fitting the glass. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +2
+
+![Layer 2](layer-2.svg)

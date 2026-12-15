@@ -704,6 +704,27 @@
       "plan": "forge-front/plan.json",
       "structure": "forge-front/structure.nbt",
       "blocks": 18
+    },
+    {
+      "id": "grand-stair-frame",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "grand-stair-frame/plan.json",
+      "structure": "grand-stair-frame/structure.nbt",
+      "blocks": 30
+    },
+    {
+      "id": "press-lamps",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "press-lamps/plan.json",
+      "structure": "press-lamps/structure.nbt",
+      "blocks": 14,
+      "reservations": "press-lamps/keep.json"
     }
   ],
   "assemblies": [
