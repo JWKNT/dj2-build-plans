@@ -400,6 +400,26 @@
       "plan": "mill-soffit/plan.json",
       "structure": "mill-soffit/structure.nbt",
       "blocks": 65
+    },
+    {
+      "id": "cane-gallery",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "cane-gallery/plan.json",
+      "structure": "cane-gallery/structure.nbt",
+      "blocks": 116
+    },
+    {
+      "id": "sandbar",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "sandbar/plan.json",
+      "structure": "sandbar/structure.nbt",
+      "blocks": 44
     }
   ]
 }

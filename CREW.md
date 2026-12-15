@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Measure mixed cart unloading at the inspection shelf | Design the west cane gallery | Improve the cactus corner and passing clearance |
-| Frame builder | Extend the [lagoon walk](lagoon-walk/) along the sandbar | Widen the bay at the bend | Check light and lake views |
-| Workshop | Trace the full harvest cart loop | Confirm track continuity and lap time | Collect loose harvests and clear the paths |
-| Survey | Inventory metal, glass and storage upgrades | Map the upper landing | Plan a passing bay |
+| House lead | Build the [cane gallery](cane-gallery/) | Light both lanes below | Improve cart unloading |
+| Frame builder | Light the verge of the [sandbar](sandbar/) | Survey a south bay teahouse | Verify the bend is easy to walk |
+| Workshop | Move five cacti above the cane walk | Coordinate drawer access and recovery | Extend the path along the inner edge |
+| Survey | Recover equipment after the cactus move | Check upper storage and ladder space | Report on passing clearance |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
