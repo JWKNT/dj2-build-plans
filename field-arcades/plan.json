@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "field-arcades",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the crafting table at the field edge",
@@ -66,19 +66,19 @@
   },
   "blocks": [
     [-6, 0, 2, "X", "piers"],
-    [5, 0, 2, "X", "piers"],
+    [5, 0, 3, "X", "piers"],
     [-6, 0, 7, "X", "piers"],
     [5, 0, 7, "X", "piers"],
     [-6, 0, 11, "X", "piers"],
     [5, 0, 11, "X", "piers"],
     [-6, 1, 2, "X", "piers"],
-    [5, 1, 2, "X", "piers"],
+    [5, 1, 3, "X", "piers"],
     [-6, 1, 7, "X", "piers"],
     [5, 1, 7, "X", "piers"],
     [-6, 1, 11, "X", "piers"],
     [5, 1, 11, "X", "piers"],
     [-6, 2, 2, "B", "caps"],
-    [5, 2, 2, "B", "caps"],
+    [5, 2, 3, "B", "caps"],
     [-6, 2, 7, "B", "caps"],
     [5, 2, 7, "B", "caps"],
     [-6, 2, 11, "B", "caps"],
@@ -170,6 +170,27 @@
       12,
       "B",
       "piers"
+    ],
+    [
+      5,
+      0,
+      2,
+      "X",
+      "piers"
+    ],
+    [
+      5,
+      1,
+      2,
+      "X",
+      "piers"
+    ],
+    [
+      5,
+      2,
+      2,
+      "B",
+      "piers"
     ]
   ],
   "protect": [
@@ -178,6 +199,6 @@
     "Market roof"
   ],
   "notes": [
-    "Recess both final posts one tile. The crossing continues west to the drawers. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction."
+    "Recess both final posts one tile. Move the northeast post one tile south under the existing slab. The crossing continues west to the drawers. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction."
   ]
 }

@@ -1,12 +1,12 @@
 # Field Arcades
 
-**Built** · Workshop · Revision 3
+**Built** · Workshop · Revision 4
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Recess both final posts one tile. The crossing continues west to the drawers. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction.
+Recess both final posts one tile. Move the northeast post one tile south under the existing slab. The crossing continues west to the drawers. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction.
 
 ## Construction order
 
@@ -36,6 +36,9 @@ Check the expected key at every location. Pause on a mismatch.
 | 5, 0, 12 | X | piers |
 | 5, 1, 12 | X | piers |
 | 5, 2, 12 | B | piers |
+| 5, 0, 2 | X | piers |
+| 5, 1, 2 | X | piers |
+| 5, 2, 2 | B | piers |
 
 ## Layers
 

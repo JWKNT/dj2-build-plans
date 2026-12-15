@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Rebuild the ceiling below the [machine gates](machine-gates/) | Refit the service posts | Check duct and ladder access |
-| Frame builder | Build the three planted terraces on the south bank | Light the retaining walls | Check sightlines from Pearl House |
-| Workshop | Finish and test the [wheat span](wheat-span/) | Collect loose harvests on the middle floor | Trace the overflow of aubergine seeds |
+| House lead | Rebuild the [metal ceiling](mill-soffit/) under the machine gates | Refit the service posts | Check duct and ladder access |
+| Frame builder | Renew the hedges on the three planted terraces | Build the shore walk and sandbar overlook | Extend the path around the lagoon |
+| Workshop | Diagnose overflow at the middle farm | Check the rail loop, hoppers and storage | Collect loose harvests and clear the paths |
 | Survey | Survey the cane overlook | Mark open edges | Plan a balcony that keeps the crop paths clear |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
