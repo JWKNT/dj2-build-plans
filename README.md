@@ -5,7 +5,7 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
-| [Pearl house](pearl-house/) | 3 | Timber frame. Use `--handoff` for the next 85 floor tiles. | Center ground tile |
+| [Pearl house](pearl-house/) | 3 | Floor and low lamps complete. Timber frame in progress. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 2 | Walk built. House footings under review. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
@@ -66,3 +66,13 @@ python3 lookup.py nursery 100 64 100 --changes
 Use `--handoff` for the active assignment agreed by private message. A full phase can include reserved blocks. The helper only prints JSON lines. It does not connect to a game. Keep world coordinates, chat and account information outside this repository.
 
 Where a project includes a progress snapshot, add `--remaining` to omit targets that have already been verified. Run `python3 lookup.py fishing-court 100 64 100 --remaining` to list unchecked positions relative to a sample anchor. A remaining position still requires a handoff. A snapshot can lag the live build. Check each location before working. An unverified block may already be in place.
+
+## Material counts
+
+Run this from the plans directory to count the outstanding blocks for the lower hall.
+
+```sh
+python3 lookup.py pearl-house 0 0 0 --phase salon --remaining --materials
+```
+
+The anchor can stay at zero for counts. The report uses the same rows as the coordinate list. It returns one JSON line per palette key and omits coordinates. These are placed states. Check the item in hand before gathering supplies. For example, a north-facing ladder uses state metadata 2 and the item uses metadata 0.

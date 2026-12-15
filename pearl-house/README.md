@@ -10,7 +10,7 @@ Anchor at the center Big Tile of the ground floor. North is up. Count east from 
 
 The tea room opens onto the lamp walk. A marble band separates the lower windows from a smaller sleeping loft. At sunset the west terrace faces the water. The roof admits daylight through two offset glazed strips.
 
-Only the plinth is delegated. Confirm the commit before starting. Use `lookup.py pearl-house X Y Z --handoff` for the current floor assignment. The lead builder handles lamps and supports. Hold all upper work until assigned.
+The floor and low lamps are complete. Sixteen oak blocks start the frame. Run `lookup.py pearl-house X Y Z --remaining` for a progress check. Wait for a new assignment before placing blocks.
 
 The new timber frame replaces the former tower. The nine floor-level lamps become the bases of wall posts. Clay colors are muted in game. Gather the ladder as an ordinary ladder item and match its final facing after placement.
 
@@ -20,7 +20,7 @@ The [lamp walk and supporting piers](../pearl-piers/) share the floor anchor. Su
 
 ## Construction order
 
-1. **plinth** (131) The footprint and anchor match revision 2 exactly. Work south, one row at a time. Pause after offsets 0 and +3 for lighting.
+1. **plinth** (131) All 131 tiles match the plan. Leave the walk open.
 2. **footlights** (9) The lead builder installs the nine permanent low lamps. Two temporary torches at (±5, +1, −4) stay in place until the posts are ready.
 3. **salon** (236) Raise the corner posts, white panels and windows. Leave a three-wide entrance. Mount the ladder on the north face of the south wall at (+3, +1 through +5, +3). Leave both sides of the table clear.
 4. **loft** (133) The loft steps back three tiles from the west edge. Fit a glazed balcony rail. Leave the double opening on the west wall clear at offsets −2 and −1. Keep a full tile around the ladder exit.
