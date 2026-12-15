@@ -7,7 +7,7 @@ Read your latest private assignment before starting. Work through your row in or
 | House lead | Rebuild the [machine gates](machine-gates/) | Fit the gallery lights | Test travel between fields and machines |
 | Frame builder | Survey the southern bank from the channel | Build the first planted terrace | Check sightlines from Pearl House |
 | Workshop | Build the [wheat span](wheat-span/) | Test the two crossings and field paths | Check clearance at the market |
-| Survey | Deliver five lamps for the [machine gates](machine-gates/) | Supply a batch of 32 Tyrian blocks | Survey the lower floor under the fields |
+| Survey | Supply 32 raw Tyrian blocks for the [machine gates](machine-gates/) | Survey the lower floor under the fields | Map unobstructed space around the ducts |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
