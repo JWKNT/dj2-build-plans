@@ -12,16 +12,6 @@
       "blocks": 662
     },
     {
-      "id": "nursery",
-      "revision": 3,
-      "status": "Built",
-      "owner": "Lead builder",
-      "anchor": "the soil directly beneath the oak",
-      "plan": "nursery/plan.json",
-      "structure": "nursery/structure.nbt",
-      "blocks": 330
-    },
-    {
       "id": "harvest-ceilings",
       "revision": 1,
       "status": "Built",
@@ -422,16 +412,6 @@
       "blocks": 116
     },
     {
-      "id": "cactus-court",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Workshop",
-      "anchor": "the soil directly beneath the oak",
-      "plan": "cactus-court/plan.json",
-      "structure": "cactus-court/structure.nbt",
-      "blocks": 71
-    },
-    {
       "id": "harvest-unloader",
       "revision": 1,
       "status": "Built",
@@ -470,6 +450,46 @@
       "plan": "east-bank-lights/plan.json",
       "structure": "east-bank-lights/structure.nbt",
       "blocks": 48
+    },
+    {
+      "id": "nursery",
+      "revision": 4,
+      "status": "Built",
+      "owner": "Lead builder",
+      "anchor": "the soil directly beneath the oak",
+      "plan": "nursery/plan.json",
+      "structure": "nursery/structure.nbt",
+      "blocks": 328
+    },
+    {
+      "id": "forge-turn",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
+      "plan": "forge-turn/plan.json",
+      "structure": "forge-turn/structure.nbt",
+      "blocks": 10
+    },
+    {
+      "id": "cactus-court",
+      "revision": 2,
+      "status": "In progress",
+      "owner": "House lead and workshop",
+      "anchor": "the soil directly beneath the oak",
+      "plan": "cactus-court/plan.json",
+      "structure": "cactus-court/structure.nbt",
+      "blocks": 180
+    },
+    {
+      "id": "lily-pool",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "lily-pool/plan.json",
+      "structure": "lily-pool/structure.nbt",
+      "blocks": 27
     }
   ]
 }

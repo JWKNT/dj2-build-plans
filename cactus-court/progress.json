@@ -1,10 +1,14 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "cactus-court",
   "completed_phases": [
+    "border",
     "floor",
-    "border"
+    "rim",
+    "tray",
+    "pads",
+    "sill"
   ],
   "checked": []
 }

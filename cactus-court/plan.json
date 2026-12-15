@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "project": "cactus-court",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
-  "owner": "Workshop",
+  "owner": "House lead and workshop",
   "anchor": "the soil directly beneath the oak",
   "axes": [
     "east",
@@ -18,16 +18,106 @@
     ],
     [
       14,
-      1,
+      7,
       11
     ]
   ],
   "phases": {
-    "border": "Set the stone sill and four Factory grilles. Support the approach before opening the nursery rail.",
-    "floor": "Keep the center dry until the complete perimeter is safe.",
-    "rim": "Use full framed glass and keep the two north entry cells clear."
+    "border": "Set the four Factory corners and the stone perimeter.",
+    "floor": "Keep the oak deck continuous under the machine.",
+    "rim": "Frame the lower course with glass except for the two entry cells.",
+    "tray": "Bed the channel in white marble. Leave the center cell in the north row open for the hopper.",
+    "pads": "Place Tyrian on temporary supports above the channel. Remove all four supports.",
+    "sill": "Close the left opening beside the chest after leaving the tray.",
+    "pickup": "Face the chest north toward the nursery. Sneak against its south face to connect the hopper. Check the output direction.",
+    "glass": "Complete the upper ring in clear glass. Open the chest to verify lid clearance.",
+    "arch": "Rise from the middle of each side. Carry a marble arch between the two lights and run the blue ridge north to south.",
+    "breakers": "Hang two oak fence posts from the ends of the ridge, level with the second growth.",
+    "sand": "Seat one sand block on each pad.",
+    "stream": "Place sources only at (9,2,10) and (13,2,10). Numbers 1 through 6 are expected flow levels. Test pickup on each side.",
+    "plants": "Plant the four cacti last and check the chest after growth."
   },
   "palette": {
+    "0": {
+      "id": "minecraft:water",
+      "meta": 0,
+      "properties": {
+        "level": "0"
+      },
+      "count": 2
+    },
+    "1": {
+      "id": "minecraft:water",
+      "meta": 1,
+      "properties": {
+        "level": "1"
+      },
+      "count": 4
+    },
+    "2": {
+      "id": "minecraft:water",
+      "meta": 2,
+      "properties": {
+        "level": "2"
+      },
+      "count": 5
+    },
+    "3": {
+      "id": "minecraft:water",
+      "meta": 3,
+      "properties": {
+        "level": "3"
+      },
+      "count": 5
+    },
+    "4": {
+      "id": "minecraft:water",
+      "meta": 4,
+      "properties": {
+        "level": "4"
+      },
+      "count": 5
+    },
+    "5": {
+      "id": "minecraft:water",
+      "meta": 5,
+      "properties": {
+        "level": "5"
+      },
+      "count": 3
+    },
+    "6": {
+      "id": "minecraft:water",
+      "meta": 6,
+      "properties": {
+        "level": "6"
+      },
+      "count": 1
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 7
+    },
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 2,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 1
+    },
+    "D": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 8
+    },
     "F": {
       "id": "chisel:glass",
       "meta": 9,
@@ -35,6 +125,21 @@
         "variation": "9"
       },
       "count": 22
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 24
+    },
+    "H": {
+      "id": "minecraft:hopper",
+      "meta": 2,
+      "properties": {
+        "enabled": "true",
+        "facing": "north"
+      },
+      "count": 1
     },
     "J": {
       "id": "chisel:factory",
@@ -44,6 +149,30 @@
       },
       "count": 4
     },
+    "K": {
+      "id": "minecraft:cactus",
+      "meta": 0,
+      "properties": {
+        "age": "0"
+      },
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 30
+    },
     "O": {
       "id": "chisel:planks-oak",
       "meta": 0,
@@ -52,13 +181,32 @@
       },
       "count": 25
     },
+    "R": {
+      "id": "minecraft:fence",
+      "meta": 0,
+      "properties": {
+        "east": "false",
+        "west": "false",
+        "north": "false",
+        "south": "false"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "minecraft:sand",
+      "meta": 0,
+      "properties": {
+        "variant": "sand"
+      },
+      "count": 4
+    },
     "T": {
       "id": "chisel:cobblestone",
       "meta": 7,
       "properties": {
         "variation": "7"
       },
-      "count": 20
+      "count": 21
     }
   },
   "blocks": [
@@ -113,18 +261,45 @@
     [14, 0, 11, "J", "border"],
     [8, 1, 5, "F", "rim"],
     [9, 1, 5, "F", "rim"],
+    [10, 1, 5, "T", "sill"],
+    [11, 1, 5, "C", "pickup"],
     [12, 1, 5, "F", "rim"],
     [13, 1, 5, "F", "rim"],
     [14, 1, 5, "F", "rim"],
     [8, 1, 6, "F", "rim"],
+    [9, 1, 6, "M", "tray"],
+    [10, 1, 6, "M", "tray"],
+    [11, 1, 6, "H", "pickup"],
+    [12, 1, 6, "M", "tray"],
+    [13, 1, 6, "M", "tray"],
     [14, 1, 6, "F", "rim"],
     [8, 1, 7, "F", "rim"],
+    [9, 1, 7, "M", "tray"],
+    [10, 1, 7, "M", "tray"],
+    [11, 1, 7, "M", "tray"],
+    [12, 1, 7, "M", "tray"],
+    [13, 1, 7, "M", "tray"],
     [14, 1, 7, "F", "rim"],
     [8, 1, 8, "F", "rim"],
+    [9, 1, 8, "M", "tray"],
+    [10, 1, 8, "M", "tray"],
+    [11, 1, 8, "M", "tray"],
+    [12, 1, 8, "M", "tray"],
+    [13, 1, 8, "M", "tray"],
     [14, 1, 8, "F", "rim"],
     [8, 1, 9, "F", "rim"],
+    [9, 1, 9, "M", "tray"],
+    [10, 1, 9, "M", "tray"],
+    [11, 1, 9, "M", "tray"],
+    [12, 1, 9, "M", "tray"],
+    [13, 1, 9, "M", "tray"],
     [14, 1, 9, "F", "rim"],
     [8, 1, 10, "F", "rim"],
+    [9, 1, 10, "M", "tray"],
+    [10, 1, 10, "M", "tray"],
+    [11, 1, 10, "M", "tray"],
+    [12, 1, 10, "M", "tray"],
+    [13, 1, 10, "M", "tray"],
     [14, 1, 10, "F", "rim"],
     [8, 1, 11, "F", "rim"],
     [9, 1, 11, "F", "rim"],
@@ -132,15 +307,98 @@
     [11, 1, 11, "F", "rim"],
     [12, 1, 11, "F", "rim"],
     [13, 1, 11, "F", "rim"],
-    [14, 1, 11, "F", "rim"]
+    [14, 1, 11, "F", "rim"],
+    [8, 2, 5, "G", "glass"],
+    [9, 2, 5, "G", "glass"],
+    [10, 2, 5, "G", "glass"],
+    [11, 2, 5, "G", "glass"],
+    [12, 2, 5, "G", "glass"],
+    [13, 2, 5, "G", "glass"],
+    [14, 2, 5, "G", "glass"],
+    [8, 2, 6, "G", "glass"],
+    [9, 2, 6, "4", "stream"],
+    [10, 2, 6, "5", "stream"],
+    [11, 2, 6, "6", "stream"],
+    [12, 2, 6, "5", "stream"],
+    [13, 2, 6, "4", "stream"],
+    [14, 2, 6, "G", "glass"],
+    [8, 2, 7, "G", "glass"],
+    [9, 2, 7, "3", "stream"],
+    [10, 2, 7, "4", "stream"],
+    [11, 2, 7, "5", "stream"],
+    [12, 2, 7, "4", "stream"],
+    [13, 2, 7, "3", "stream"],
+    [14, 2, 7, "G", "glass"],
+    [8, 2, 8, "G", "glass"],
+    [9, 2, 8, "2", "stream"],
+    [10, 2, 8, "3", "stream"],
+    [11, 2, 8, "4", "stream"],
+    [12, 2, 8, "3", "stream"],
+    [13, 2, 8, "2", "stream"],
+    [14, 2, 8, "G", "glass"],
+    [8, 2, 9, "G", "glass"],
+    [9, 2, 9, "1", "stream"],
+    [10, 2, 9, "2", "stream"],
+    [11, 2, 9, "3", "stream"],
+    [12, 2, 9, "2", "stream"],
+    [13, 2, 9, "1", "stream"],
+    [14, 2, 9, "G", "glass"],
+    [8, 2, 10, "G", "glass"],
+    [9, 2, 10, "0", "stream"],
+    [10, 2, 10, "1", "stream"],
+    [11, 2, 10, "2", "stream"],
+    [12, 2, 10, "1", "stream"],
+    [13, 2, 10, "0", "stream"],
+    [14, 2, 10, "G", "glass"],
+    [8, 2, 11, "G", "glass"],
+    [9, 2, 11, "G", "glass"],
+    [10, 2, 11, "G", "glass"],
+    [11, 2, 11, "G", "glass"],
+    [12, 2, 11, "G", "glass"],
+    [13, 2, 11, "G", "glass"],
+    [14, 2, 11, "G", "glass"],
+    [10, 3, 7, "B", "pads"],
+    [12, 3, 7, "B", "pads"],
+    [8, 3, 8, "D", "arch"],
+    [14, 3, 8, "D", "arch"],
+    [10, 3, 9, "B", "pads"],
+    [12, 3, 9, "B", "pads"],
+    [10, 4, 7, "S", "sand"],
+    [12, 4, 7, "S", "sand"],
+    [8, 4, 8, "D", "arch"],
+    [14, 4, 8, "D", "arch"],
+    [10, 4, 9, "S", "sand"],
+    [12, 4, 9, "S", "sand"],
+    [10, 5, 7, "K", "plants"],
+    [12, 5, 7, "K", "plants"],
+    [8, 5, 8, "D", "arch"],
+    [14, 5, 8, "D", "arch"],
+    [10, 5, 9, "K", "plants"],
+    [12, 5, 9, "K", "plants"],
+    [11, 6, 7, "R", "breakers"],
+    [8, 6, 8, "L", "arch"],
+    [9, 6, 8, "M", "arch"],
+    [13, 6, 8, "M", "arch"],
+    [14, 6, 8, "L", "arch"],
+    [11, 6, 9, "R", "breakers"],
+    [11, 7, 7, "B", "arch"],
+    [8, 7, 8, "D", "arch"],
+    [9, 7, 8, "M", "arch"],
+    [10, 7, 8, "M", "arch"],
+    [11, 7, 8, "B", "arch"],
+    [12, 7, 8, "M", "arch"],
+    [13, 7, 8, "M", "arch"],
+    [14, 7, 8, "D", "arch"],
+    [11, 7, 9, "B", "arch"]
   ],
   "changes": [],
   "protect": [
     "Birch trunk and canopy",
-    "Nursery ring outside the entry",
-    "Footpath to the ladder"
+    "Oak deck underneath the tray",
+    "Two clear approach tiles north of the chest"
   ],
   "notes": [
-    "Join the south edge of the tree nursery. Preserve the lane around the birch. The planting and collection details follow the access check."
+    "The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.",
+    "The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting."
   ]
 }

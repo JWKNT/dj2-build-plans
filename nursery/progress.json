@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": 4,
+  "project": "nursery",
+  "completed_phases": [
+    "retain",
+    "extend",
+    "guard",
+    "plant",
+    "repost",
+    "relight"
+  ],
+  "checked": []
+}

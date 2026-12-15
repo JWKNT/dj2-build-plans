@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "nursery",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "Lead builder",
   "anchor": "the soil directly beneath the oak",
@@ -62,7 +62,7 @@
       "id": "minecraft:glass",
       "meta": 0,
       "properties": {},
-      "count": 61
+      "count": 59
     },
     "H": {
       "id": "minecraft:glowstone",
@@ -417,8 +417,6 @@
     [3, 1, 4, "G", "retain"],
     [4, 1, 4, "T", "retain"],
     [9, 1, 4, "T", "retain"],
-    [10, 1, 4, "G", "retain"],
-    [11, 1, 4, "G", "retain"],
     [12, 1, 4, "G", "retain"],
     [13, 1, 4, "H", "retain"],
     [14, 1, 4, "G", "retain"],
@@ -602,6 +600,20 @@
       0,
       "R",
       "Lift the torch, fit the end post and return the torch on top."
+    ],
+    [
+      10,
+      1,
+      4,
+      "G",
+      "Open the south approach after the cactus court deck and glass perimeter are secure."
+    ],
+    [
+      11,
+      1,
+      4,
+      "G",
+      "Open the south approach after the cactus court deck and glass perimeter are secure."
     ]
   ],
   "protect": [
@@ -611,9 +623,10 @@
   "notes": [
     "Built and inspected. The construction sequence and change list below are historical. Preserve the finished paths. All 39 lane cells measured at least 10 block light.",
     "For routine operation, trim natural leaves that block the two side lanes. Harvest the oak or birch on its own plot and replant the same species after each harvest. Reserve a sapling before cutting. Keep the raised acacia hedges intact.",
-    "The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z −1, 0 and +1. Use the side lanes to pass each trunk.",
-    "The glass lines at Z −2 and +2 frame a lit hedge on each side. Use acacia leaf items with metadata 0. The placed persistent leaf state uses metadata 4.",
-    "The garden access wall at X −11 lies outside this project. Keep the ladder and service lane clear. The chest at (−4, +1, −2) opens east. Preserve the inventory and lid clearance.",
-    "The changes below describe the transition from the original off-center paths. Skip completed changes. The trees are living features and are omitted from the structure."
+    "The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z \u22121, 0 and +1. Use the side lanes to pass each trunk.",
+    "The glass lines at Z \u22122 and +2 frame a lit hedge on each side. Use acacia leaf items with metadata 0. The placed persistent leaf state uses metadata 4.",
+    "The garden access wall at X \u221211 lies outside this project. Keep the ladder and service lane clear. The chest at (\u22124, +1, \u22122) opens east. Preserve the inventory and lid clearance.",
+    "The changes below describe the transition from the original off-center paths. Skip completed changes. The trees are living features and are omitted from the structure.",
+    "Keep both approach cells clear at X 10 and 11, Z 4. The collection chest is one step farther south."
   ]
 }

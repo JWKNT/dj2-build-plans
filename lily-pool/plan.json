@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "project": "lily-pool",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -11,
+      -3,
+      37
+    ],
+    [
+      -6,
+      0,
+      41
+    ]
+  ],
+  "phases": {
+    "chalk": "Wrap the west and south edges and turn one block east at the north end.",
+    "lamp": "Seal the wall light under clear glass.",
+    "pool": "Keep eight still water blocks.",
+    "lilies": "Leave the three gaps between lily pads open.",
+    "margin": "Frame the west corners with peony and tall grass."
+  },
+  "palette": {
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 1
+    },
+    "J": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 1
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 9
+    },
+    "N": {
+      "id": "minecraft:double_plant",
+      "meta": 5,
+      "properties": {
+        "half": "lower",
+        "variant": "paeonia",
+        "facing": "north"
+      },
+      "count": 1
+    },
+    "U": {
+      "id": "minecraft:double_plant",
+      "meta": 10,
+      "properties": {
+        "half": "upper",
+        "variant": "sunflower",
+        "facing": "north"
+      },
+      "count": 1
+    },
+    "V": {
+      "id": "minecraft:waterlily",
+      "meta": 0,
+      "properties": {},
+      "count": 5
+    },
+    "W": {
+      "id": "minecraft:water",
+      "meta": 0,
+      "properties": {
+        "level": "0"
+      },
+      "count": 8
+    },
+    "Y": {
+      "id": "minecraft:tallgrass",
+      "meta": 1,
+      "properties": {
+        "type": "tall_grass"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [-9, -3, 38, "J", "lamp"],
+    [-11, -2, 38, "K", "chalk"],
+    [-10, -2, 38, "K", "chalk"],
+    [-9, -2, 38, "G", "lamp"],
+    [-11, -2, 39, "K", "chalk"],
+    [-10, -2, 39, "W", "pool"],
+    [-9, -2, 39, "W", "pool"],
+    [-8, -2, 39, "W", "pool"],
+    [-11, -2, 40, "K", "chalk"],
+    [-10, -2, 40, "W", "pool"],
+    [-9, -2, 40, "W", "pool"],
+    [-8, -2, 40, "W", "pool"],
+    [-7, -2, 40, "W", "pool"],
+    [-6, -2, 40, "W", "pool"],
+    [-10, -2, 41, "K", "chalk"],
+    [-9, -2, 41, "K", "chalk"],
+    [-8, -2, 41, "K", "chalk"],
+    [-7, -2, 41, "K", "chalk"],
+    [-6, -2, 41, "K", "chalk"],
+    [-11, -1, 37, "N", "margin"],
+    [-10, -1, 39, "V", "lilies"],
+    [-8, -1, 39, "V", "lilies"],
+    [-10, -1, 40, "V", "lilies"],
+    [-9, -1, 40, "V", "lilies"],
+    [-7, -1, 40, "V", "lilies"],
+    [-11, -1, 41, "Y", "margin"],
+    [-11, 0, 37, "U", "margin"]
+  ],
+  "changes": [],
+  "protect": [
+    "Sandbar",
+    "Rice",
+    "Open shore"
+  ],
+  "notes": [
+    "The builder walked the finished edge and measured block light from 8 to 13."
+  ]
+}

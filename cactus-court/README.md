@@ -1,27 +1,55 @@
 # Cactus Court
 
-**In progress** · Workshop · Revision 1
+**In progress** · House lead and workshop · Revision 2
 
 Anchor at the soil directly beneath the oak. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Join the south edge of the tree nursery. Preserve the lane around the birch. The planting and collection details follow the access check.
+The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.
+The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting.
 
 ## Construction order
 
-1. **border** (24) Set the stone sill and four Factory grilles. Support the approach before opening the nursery rail.
-2. **floor** (25) Keep the center dry until the complete perimeter is safe.
-3. **rim** (22) Use full framed glass and keep the two north entry cells clear.
+1. **border** (24) Set the four Factory corners and the stone perimeter.
+2. **floor** (25) Keep the oak deck continuous under the machine.
+3. **rim** (22) Frame the lower course with glass except for the two entry cells.
+4. **tray** (24) Bed the channel in white marble. Leave the center cell in the north row open for the hopper.
+5. **pads** (4) Place Tyrian on temporary supports above the channel. Remove all four supports.
+6. **sill** (1) Close the left opening beside the chest after leaving the tray.
+7. **pickup** (2) Face the chest north toward the nursery. Sneak against its south face to connect the hopper. Check the output direction.
+8. **glass** (24) Complete the upper ring in clear glass. Open the chest to verify lid clearance.
+9. **arch** (19) Rise from the middle of each side. Carry a marble arch between the two lights and run the blue ridge north to south.
+10. **breakers** (2) Hang two oak fence posts from the ends of the ridge, level with the second growth.
+11. **sand** (4) Seat one sand block on each pad.
+12. **stream** (25) Place sources only at (9,2,10) and (13,2,10). Numbers 1 through 6 are expected flow levels. Test pickup on each side.
+13. **plants** (4) Plant the four cacti last and check the chest after growth.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
+| 0 | `minecraft:water` | 0 | level=0 | 2 |
+| 1 | `minecraft:water` | 1 | level=1 | 4 |
+| 2 | `minecraft:water` | 2 | level=2 | 5 |
+| 3 | `minecraft:water` | 3 | level=3 | 5 |
+| 4 | `minecraft:water` | 4 | level=4 | 5 |
+| 5 | `minecraft:water` | 5 | level=5 | 3 |
+| 6 | `minecraft:water` | 6 | level=6 | 1 |
+| B | `chisel:tyrian` | 11 | variation=11 | 7 |
+| C | `minecraft:chest` | 2 | facing=north | 1 |
+| D | `chisel:cobblestone2` | 0 | variation=0 | 8 |
 | F | `chisel:glass` | 9 | variation=9 | 22 |
+| G | `minecraft:glass` | 0 |  | 24 |
+| H | `minecraft:hopper` | 2 | enabled=true, facing=north | 1 |
 | J | `chisel:factory` | 13 | variation=13 | 4 |
+| K | `minecraft:cactus` | 0 | age=0 | 4 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
+| M | `chisel:marble2` | 7 | variation=7 | 30 |
 | O | `chisel:planks-oak` | 0 | variation=0 | 25 |
-| T | `chisel:cobblestone` | 7 | variation=7 | 20 |
+| R | `minecraft:fence` | 0 | east=false, west=false, north=false, south=false | 2 |
+| S | `minecraft:sand` | 0 | variant=sand | 4 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 21 |
 
 ## Layers
 
@@ -34,3 +62,27 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +1
 
 ![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)
+
+### Y +7
+
+![Layer 7](layer-7.svg)

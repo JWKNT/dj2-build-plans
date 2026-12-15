@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "lily-pool",
+  "completed_phases": [
+    "chalk",
+    "lamp",
+    "pool",
+    "lilies",
+    "margin"
+  ],
+  "checked": []
+}

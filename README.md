@@ -36,11 +36,14 @@
 | [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Sandbar](sandbar/) | 2 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |
 | [Cane gallery](cane-gallery/) | 1 | Built. Four lantern beams supporting a two-wide gallery. | The ladder rung level with the middle gallery floor at foot height |
-| [Cactus court](cactus-court/) | 1 | In progress. A seven by seven nursery extension with a two-wide threshold. | The soil directly beneath the oak |
 | [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
 | [Bay teahouse](bay-teahouse/) | 2 | Built. Oak pavilion with a glazed ridge and a lakeside bench. | The center floor tile of pearl house |
 | [Harvest switchback](harvest-switchback/) | 1 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [East bank lights](east-bank-lights/) | 1 | Built. Eight flush lamps and sixteen sunflowers. | The center floor tile of pearl house |
+| [Nursery](nursery/) | 4 | Built. The birch walk now serves the cactus court. | The soil directly beneath the oak |
+| [Forge turn](forge-turn/) | 1 | Built. Two marked lanes at the forge approach. | The flush lamp opposite the first open window east of the harvest ladder |
+| [Cactus court](cactus-court/) | 2 | In progress. A glazed cactus court with a lit arch and one collection chest. | The soil directly beneath the oak |
+| [Lily pool](lily-pool/) | 1 | Built. Five lilies inside a chalk border. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
@@ -48,7 +51,6 @@
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |
 | [Shore link](shore-link/) | 3 | Built. Five-wide turn into the lamp walk. | Same as Pearl house |
-| [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest frame](harvest-frame/) | 1 | Built around the [drawer wall](grow-room/). | Lower center drawer |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 

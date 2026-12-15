@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "project": "forge-turn",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      6,
+      0,
+      -9
+    ],
+    [
+      9,
+      0,
+      -3
+    ]
+  ],
+  "phases": {
+    "turn": "Keep the north diamond. Carve the nine adjoining pavers in place and walk both lanes."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 6
+    },
+    "D": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [9, 0, -9, "D", "turn"],
+    [9, 0, -8, "A", "turn"],
+    [9, 0, -7, "A", "turn"],
+    [9, 0, -6, "D", "turn"],
+    [9, 0, -5, "A", "turn"],
+    [9, 0, -4, "A", "turn"],
+    [6, 0, -3, "D", "turn"],
+    [7, 0, -3, "A", "turn"],
+    [8, 0, -3, "A", "turn"],
+    [9, 0, -3, "D", "turn"]
+  ],
+  "changes": [],
+  "protect": [
+    "Press access",
+    "Lights in the west lane"
+  ],
+  "notes": [
+    "Follow the eastern strip south from stores and turn west at the second new diamond. Pass on the adjacent lit strip."
+  ]
+}
