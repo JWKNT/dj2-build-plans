@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Install the [press pickup](press-pickup/) | Reshape the furnace bay | Check the footings at the lake |
-| Frame builder | Build the [sunset terrace](sunset-terrace/) | Survey inset pier depths | Check the [shore link](shore-link/) at night |
-| Workshop | Build a harvesting station near the [harvest frame](harvest-frame/) | Check worktop and tool storage supplies | Consolidate spare materials |
-| Survey | Design the casting annex windows | Verify glass stock | Review incoming materials |
+| House lead | Finish the [annex windows](annex-windows/) | Inspect the roof above the [beam](furnace-beam/) | Check the [press pickup](press-pickup/) |
+| Frame builder | Finish the [sunset terrace](sunset-terrace/) | Measure the water depth at all four inset piers | Check the [shore link](shore-link/) at night |
+| Workshop | Build the nine-wide harvest station by the field | Sort the first crop delivery | Deliver spare lamps to the terrace builder |
+| Survey | Trace the casting outputs | Verify that each hopper leads to the receiving chest | Check drain access and return surplus stone |
+
+Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

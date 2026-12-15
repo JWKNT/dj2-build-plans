@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "project": "annex-windows",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Survey",
+  "anchor": "the north end of the six-block east parapet beside the casting aisle",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      5
+    ]
+  ],
+  "phases": {
+    "pier": "Raise the two center columns together.",
+    "glass": "Set two square lights. Fit both lower rows before closing the upper row."
+  },
+  "palette": {
+    "C": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 4
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [0, 1, 0, "G", "glass"],
+    [0, 1, 1, "G", "glass"],
+    [0, 1, 2, "C", "pier"],
+    [0, 1, 3, "C", "pier"],
+    [0, 1, 4, "G", "glass"],
+    [0, 1, 5, "G", "glass"],
+    [0, 2, 0, "G", "glass"],
+    [0, 2, 1, "G", "glass"],
+    [0, 2, 2, "C", "pier"],
+    [0, 2, 3, "C", "pier"],
+    [0, 2, 4, "G", "glass"],
+    [0, 2, 5, "G", "glass"]
+  ],
+  "changes": [],
+  "protect": [
+    "Casting tables and channels",
+    "Existing parapet",
+    "Roof",
+    "Aisle"
+  ],
+  "notes": [
+    "From the aisle face east. The two blocks above each window remain open below the roof. Count south along the wall. Keep the metal frames aligned."
+  ]
+}

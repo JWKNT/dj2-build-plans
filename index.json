@@ -120,6 +120,26 @@
       "plan": "press-pickup/plan.json",
       "structure": "press-pickup/structure.nbt",
       "blocks": 10
+    },
+    {
+      "id": "annex-windows",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Survey",
+      "anchor": "the north end of the six-block east parapet beside the casting aisle",
+      "plan": "annex-windows/plan.json",
+      "structure": "annex-windows/structure.nbt",
+      "blocks": 12
+    },
+    {
+      "id": "furnace-beam",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the connector above the blast furnace on the service side",
+      "plan": "furnace-beam/plan.json",
+      "structure": "furnace-beam/structure.nbt",
+      "blocks": 7
     }
   ]
 }

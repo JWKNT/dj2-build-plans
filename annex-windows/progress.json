@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "annex-windows",
+  "completed_phases": [],
+  "checked": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      4
+    ]
+  ]
+}
