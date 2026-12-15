@@ -13,13 +13,15 @@
 
 ## Linux companion
 
-[Download the v4.1 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v4.1). Use the named release ZIP for the code and client. Keep local site settings private.
+[Download the v5 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v5). Use the named release ZIP for the code and client. Keep local site settings private.
+
+Version 5 bundles the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A live Linux test of the new nursery routine is pending.
 
 ### Lake staircase
 
 [Lake stair helper](lake_stair.py) · [Offline tests](test_lake_stair.py)
 
-This optional Python 3.8+ helper uses the existing Companion v4.1 bridge. Run it from the plans checkout. Supply the path to your own configured kit. The site settings and endpoints stay on your machine. The first two commands are offline.
+This optional Python 3.8+ helper works with Companion v4.1 and v5. Run it from the plans checkout. Supply the path to your own configured kit. The site settings and endpoints stay on your machine. The first two commands are offline.
 
 ```sh
 python3 -B test_lake_stair.py
