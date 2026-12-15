@@ -1,0 +1,48 @@
+{
+  "projects": {
+    "harvest-lobby": {
+      "revision": 2,
+      "path": "harvest-lobby/plan.json",
+      "sha256": "ee6d2170269c4d642ec395f060e072cf3efe5fa0630b7a0a2e43834d28edb645"
+    },
+    "mill-soffit": {
+      "revision": 1,
+      "path": "mill-soffit/plan.json",
+      "sha256": "552626c23efe8fb6baef260f1f1d4ff2b6256032fa6e9b4c2c3f7fdf72c6add7"
+    },
+    "cane-gallery": {
+      "revision": 1,
+      "path": "cane-gallery/plan.json",
+      "sha256": "a709ee6622ee2c9f952772242c3c602798bea9e65675afb7906cd30569b22462"
+    },
+    "turbine-vault": {
+      "revision": 2,
+      "path": "turbine-vault/plan.json",
+      "sha256": "af81660704dd47ca385122a68ec8ab5bf918665f82a34c0fb71de098c26224ba"
+    },
+    "machine-gates": {
+      "revision": 3,
+      "path": "machine-gates/plan.json",
+      "sha256": "b380141f33546b40e0ade26918c37cf71387c31abaa87488a9d2762dfdbfaccd"
+    },
+    "west-outlook": {
+      "revision": 3,
+      "path": "west-outlook/plan.json",
+      "sha256": "8e32b3147cc0fee1aaf3c83cf3cfb38ac9c238433709ec325050fe40d5b6bd88"
+    },
+    "turbine-west": {
+      "revision": 1,
+      "path": "turbine-west/plan.json",
+      "sha256": "011f0cbd974cf7c9e60c7a2acb2cedc16b31537b5136b2c5dfcec0b56606a54f"
+    },
+    "turbine-canopy": {
+      "revision": 1,
+      "path": "turbine-canopy/plan.json",
+      "sha256": "4d825bc6b95688eb7f8e550cd357b6e63f85e8431fb74b6110cb74684995d1ad"
+    }
+  },
+  "attachments": {
+    "west-outlook/seating.json": "804fd901841d8b211365081d4dc06db75fff751445b8d99b729460ff434202cb",
+    "middle-gallery/reservations.json": "963f04eecf8f3919530e3a0c6cc244e85aeb9506432988ac1dd5a1fae05a5caa"
+  }
+}

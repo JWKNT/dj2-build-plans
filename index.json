@@ -630,6 +630,30 @@
       "plan": "turbine-west/plan.json",
       "structure": "turbine-west/structure.nbt",
       "blocks": 28
+    },
+    {
+      "id": "turbine-canopy",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "turbine-canopy/plan.json",
+      "structure": "turbine-canopy/structure.nbt",
+      "blocks": 42
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "middle-gallery",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "middle-gallery/plan.json",
+      "structure": "middle-gallery/structure.nbt",
+      "blocks": 502,
+      "sources": "middle-gallery/sources.json",
+      "reservations": "middle-gallery/reservations.json"
     }
   ]
 }

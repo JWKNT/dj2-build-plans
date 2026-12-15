@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "project": "turbine-canopy",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -19,
+      4,
+      -16
+    ],
+    [
+      -14,
+      5,
+      -10
+    ]
+  ],
+  "phases": {
+    "vent": "Hang a row of four grille blocks across the middle of the existing oak soffit.",
+    "inlay": "Mark the four silver corners inside the rim. Connect them with dark Tyrian. Leave a pair of oak recesses on each side of the grille.",
+    "rim": "Frame the panel in blue Tyrian with a bronze cap at each of the four outer corners.",
+    "feet": "Drop a single silver block under each bronze corner. Leave the machine and its cables exposed for service."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 18
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 8
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "G": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 4
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-19, 4, -16, "V", "feet"],
+    [-14, 4, -16, "V", "feet"],
+    [-19, 4, -10, "V", "feet"],
+    [-14, 4, -10, "V", "feet"],
+    [-19, 5, -16, "F", "rim"],
+    [-18, 5, -16, "B", "rim"],
+    [-17, 5, -16, "B", "rim"],
+    [-16, 5, -16, "B", "rim"],
+    [-15, 5, -16, "B", "rim"],
+    [-14, 5, -16, "F", "rim"],
+    [-19, 5, -15, "B", "rim"],
+    [-18, 5, -15, "V", "inlay"],
+    [-17, 5, -15, "E", "inlay"],
+    [-16, 5, -15, "E", "inlay"],
+    [-15, 5, -15, "V", "inlay"],
+    [-14, 5, -15, "B", "rim"],
+    [-19, 5, -14, "B", "rim"],
+    [-18, 5, -14, "E", "inlay"],
+    [-15, 5, -14, "E", "inlay"],
+    [-14, 5, -14, "B", "rim"],
+    [-19, 5, -13, "B", "rim"],
+    [-18, 5, -13, "G", "vent"],
+    [-17, 5, -13, "G", "vent"],
+    [-16, 5, -13, "G", "vent"],
+    [-15, 5, -13, "G", "vent"],
+    [-14, 5, -13, "B", "rim"],
+    [-19, 5, -12, "B", "rim"],
+    [-18, 5, -12, "E", "inlay"],
+    [-15, 5, -12, "E", "inlay"],
+    [-14, 5, -12, "B", "rim"],
+    [-19, 5, -11, "B", "rim"],
+    [-18, 5, -11, "V", "inlay"],
+    [-17, 5, -11, "E", "inlay"],
+    [-16, 5, -11, "E", "inlay"],
+    [-15, 5, -11, "V", "inlay"],
+    [-14, 5, -11, "B", "rim"],
+    [-19, 5, -10, "F", "rim"],
+    [-18, 5, -10, "B", "rim"],
+    [-17, 5, -10, "B", "rim"],
+    [-16, 5, -10, "B", "rim"],
+    [-15, 5, -10, "B", "rim"],
+    [-14, 5, -10, "F", "rim"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing oak ceiling and the press aisle above",
+    "Generator and service switches",
+    "All power lines, relays and connectors",
+    "Cobblestone generator covers"
+  ],
+  "notes": [
+    "Use the [west window](../turbine-west/) anchor. The long sides of the panel run north and south.",
+    "Work from the far side of the ceiling back to the access ledge. Install the drops last. Leave the four recessed openings empty."
+  ]
+}

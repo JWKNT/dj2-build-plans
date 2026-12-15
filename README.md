@@ -2,6 +2,8 @@
 
 [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
+[Middle gallery assembly](middle-gallery/) combines eight plans using a single ladder anchor. The combined map has 502 structural positions and separate furniture and clearance records.
+
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Press pickup](press-pickup/) | 1 | Built. Metal press collection point. | The chest beside the furnace stair |
@@ -58,6 +60,7 @@
 | [Ridge garden](ridge-garden/) | 1 | Built. Three planted terraces with a shaded seat above the lake. | The center floor tile of pearl house |
 | [West outlook](west-outlook/) | 3 | Built. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Turbine west](turbine-west/) | 1 | Built. Three open windows with glass above the generator. | The ladder rung level with the middle gallery floor at foot height |
+| [Turbine canopy](turbine-canopy/) | 1 | Built. Recessed Tyrian panel with four brass grilles over the diesel bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

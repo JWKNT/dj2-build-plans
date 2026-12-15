@@ -1,0 +1,105 @@
+# Middle Gallery
+
+**Built** · House lead · Revision 1
+
+Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+Eight projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
+
+The [placement reservations](reservations.json) include the chair positions, the center aisle and the west openings. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
+
+Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.
+
+Use `python3 lookup.py middle-gallery 0 0 0` for relative positions. Replace the three zeros with the ladder coordinates locally. Use `--phase turbine-canopy` to select a single project.
+
+Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that should stay clear or already contain furniture.
+
+## Source plans
+
+1. **harvest-lobby** (48) See the [harvest lobby](../harvest-lobby/) for the work sequence and existing supports.
+2. **mill-soffit** (65) See the [mill soffit](../mill-soffit/) for the work sequence and existing supports.
+3. **cane-gallery** (116) See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.
+4. **turbine-vault** (46) See the [turbine vault](../turbine-vault/) for the work sequence and existing supports.
+5. **machine-gates** (71) See the [machine gates](../machine-gates/) for the work sequence and existing supports.
+6. **west-outlook** (86) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
+7. **turbine-west** (28) See the [west windows](../turbine-west/) for the work sequence and existing supports.
+8. **turbine-canopy** (42) See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| A | `chisel:cobblestone` | 7 | variation=7 | 85 |
+| B | `chisel:glowstone1` | 15 | variation=15 | 23 |
+| C | `chisel:tyrian` | 11 | variation=11 | 122 |
+| D | `chisel:tyrian` | 13 | variation=13 | 46 |
+| E | `chisel:tyrian` | 15 | variation=15 | 51 |
+| F | `chisel:glass` | 9 | variation=9 | 35 |
+| G | `chisel:factory` | 15 | variation=15 | 66 |
+| H | `chisel:factory1` | 3 | variation=3 | 12 |
+| I | `chisel:factory1` | 0 | variation=0 | 9 |
+| J | `minecraft:glowstone` | 0 |  | 3 |
+| K | `chisel:factory` | 14 | variation=14 | 46 |
+| L | `minecraft:torch` | 5 | facing=up | 4 |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -3
+
+![Layer -3](layer--3.svg)
+
+### Y -2
+
+![Layer -2](layer--2.svg)
+
+### Y -1
+
+![Layer -1](layer--1.svg)
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)
+
+### Y +7
+
+![Layer 7](layer-7.svg)
+
+### Y +8
+
+![Layer 8](layer-8.svg)
+
+### Y +9
+
+![Layer 9](layer-9.svg)
+
+### Y +10
+
+![Layer 10](layer-10.svg)

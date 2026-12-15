@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "middle-gallery",
+  "completed_phases": [
+    "harvest-lobby",
+    "mill-soffit",
+    "cane-gallery",
+    "turbine-vault",
+    "machine-gates",
+    "west-outlook",
+    "turbine-west",
+    "turbine-canopy"
+  ],
+  "checked": []
+}

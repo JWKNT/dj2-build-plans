@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "cells": [
+    [
+      -26,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -26,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -26,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -25,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -25,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -25,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -24,
+      1,
+      -5,
+      "west-outlook seating"
+    ],
+    [
+      -24,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -24,
+      1,
+      -3,
+      "west-outlook seating"
+    ],
+    [
+      -24,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -24,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -23,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -23,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -23,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -22,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -22,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -22,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -21,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -21,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -21,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -20,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -20,
+      2,
+      -15,
+      "west window"
+    ],
+    [
+      -20,
+      2,
+      -14,
+      "west window"
+    ],
+    [
+      -20,
+      2,
+      -12,
+      "west window"
+    ],
+    [
+      -20,
+      2,
+      -11,
+      "west window"
+    ],
+    [
+      -20,
+      2,
+      -9,
+      "west window"
+    ],
+    [
+      -20,
+      2,
+      -8,
+      "west window"
+    ],
+    [
+      -20,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -20,
+      3,
+      -15,
+      "west window"
+    ],
+    [
+      -20,
+      3,
+      -14,
+      "west window"
+    ],
+    [
+      -20,
+      3,
+      -12,
+      "west window"
+    ],
+    [
+      -20,
+      3,
+      -11,
+      "west window"
+    ],
+    [
+      -20,
+      3,
+      -9,
+      "west window"
+    ],
+    [
+      -20,
+      3,
+      -8,
+      "west window"
+    ],
+    [
+      -20,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -19,
+      1,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -19,
+      2,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -19,
+      3,
+      -4,
+      "west lookout center aisle"
+    ],
+    [
+      -17,
+      5,
+      -14,
+      "canopy recess"
+    ],
+    [
+      -17,
+      5,
+      -12,
+      "canopy recess"
+    ],
+    [
+      -16,
+      5,
+      -14,
+      "canopy recess"
+    ],
+    [
+      -16,
+      5,
+      -12,
+      "canopy recess"
+    ]
+  ]
+}

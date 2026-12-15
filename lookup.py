@@ -1,5 +1,6 @@
 """Print plan rows with an anchor supplied locally. Python 3, standard library only."""
 import argparse
+import hashlib
 from collections import Counter
 import json
 from pathlib import Path
@@ -7,12 +8,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 
 def main():
-    projects = {p["id"]: p for p in json.loads((ROOT/"index.json").read_text())["projects"]}
+    index = json.loads((ROOT/"index.json").read_text())
+    projects = {p["id"]: p for p in index["projects"] + index.get("assemblies", [])}
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("project", choices=projects)
     cli.add_argument("anchor", nargs=3, type=int, metavar="XYZ")
     group = cli.add_mutually_exclusive_group()
     group.add_argument("--phase")
+    group.add_argument("--reserved", action="store_true", help="Furniture and clearances in a combined plan")
     group.add_argument("--changes", action="store_true")
     group.add_argument("--handoff", action="store_true", help="Only the current delegated subset")
     cli.add_argument("--remaining", action="store_true", help="Omit targets verified in the latest progress snapshot")
@@ -21,6 +24,26 @@ def main():
     if args.changes and args.materials:
         cli.error("Materials are counted for targets only")
     entry = projects[args.project]
+    if "sources" in entry:
+        source = json.loads((ROOT/entry["sources"]).read_text())
+        fingerprints = dict(source["attachments"])
+        for slug, part in source["projects"].items():
+            if part["revision"] != projects[slug]["revision"] or part["path"] != projects[slug]["plan"]:
+                cli.error("Assembly needs rebuilding for " + slug)
+            fingerprints[part["path"]] = part["sha256"]
+        for path, digest in fingerprints.items():
+            if hashlib.sha256((ROOT/path).read_bytes().replace(b"\r\n", b"\n")).hexdigest() != digest:
+                cli.error("Assembly source changed in " + path)
+    if args.reserved:
+        if "reservations" not in entry or args.remaining or args.materials:
+            cli.error("Use --reserved alone with a combined plan")
+        reservations = json.loads((ROOT/entry["reservations"]).read_text())
+        if reservations["anchor"] != entry["anchor"] or reservations["axes"] != ["east", "up", "south"]:
+            cli.error("Reservation anchor or axes differ")
+        for x, y, z, reason in reservations["cells"]:
+            print(json.dumps(dict(project=args.project, kind="reserved", reason=reason,
+                                  xyz=[a + d for a, d in zip(args.anchor, (x,y,z))])))
+        return
     plan = json.loads((ROOT/entry["plan"]).read_text())
     if plan["revision"] != entry["revision"] or plan["project"] != entry["id"]:
         cli.error("Index and plan differ")

@@ -23,6 +23,35 @@ class Counts(unittest.TestCase):
             aggregate[state(row)]+=row['count']
         self.assertEqual(by_position,aggregate)
 
+    def test_assemblies(self):
+        index = json.loads((ROOT/"index.json").read_text())
+        for item in index["assemblies"]:
+            key = item["id"]
+            sources = json.loads((ROOT/item["sources"]).read_text())
+            expected = {}
+            def state(row):
+                return row["id"], row["meta"], row["properties"]
+            for slug in sources["projects"]:
+                for row in report(slug):
+                    xyz = tuple(row["xyz"])
+                    self.assertNotIn(xyz, expected)
+                    expected[xyz] = (slug, state(row))
+            actual = report(key)
+            self.assertEqual(len(actual), item["blocks"])
+            self.assertEqual(len(actual), len(expected))
+            self.assertEqual({tuple(r["xyz"]): (r["phase"], state(r)) for r in actual}, expected)
+            self.assertFalse(report(key, "--remaining"))
+            self.compare(key)
+            reserved = report(key, "--reserved")
+            points = {tuple(r["xyz"]) for r in reserved}
+            self.assertEqual(len(reserved), len(points))
+            self.assertFalse(points.intersection(expected))
+            for path in sources["attachments"]:
+                if path.endswith("/seating.json"):
+                    actions = json.loads((ROOT/path).read_text())["actions"]
+                    for action in actions:
+                        self.assertIn(tuple(action["target"]), points)
+
     def test_all(self):
         for project in json.loads((ROOT/'index.json').read_text())['projects']:
             key=project['id']
