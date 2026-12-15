@@ -4,7 +4,7 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Mill stair](mill-stair/) | 1 | Surveyed. Lead builder checking supports. | Center tread beside the waterwheel window |
+| [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |

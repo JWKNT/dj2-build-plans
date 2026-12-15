@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "mill-stair",
-  "revision": 1,
-  "status": "Surveyed",
+  "revision": 2,
+  "status": "Built",
   "owner": "Lead builder",
-  "anchor": "the bottom komatiite stair in the blind recess beside the waterwheel window",
+  "anchor": "the center komatiite tread beside the waterwheel window",
   "axes": [
     "east",
     "up",
@@ -13,13 +13,13 @@
   "bounds": [
     [
       -1,
-      0,
+      -2,
       -4
     ],
     [
       1,
       5,
-      0
+      1
     ]
   ],
   "phases": {
@@ -27,7 +27,8 @@
     "deck": "Fit five steel-framed glass panels over the open drop and a flush lamp at the north return. Verify hidden cells from below first.",
     "guard": "Close the open northwest corner against the existing glass partition with a dark Tyrian rail.",
     "lintel": "Set the center light and dark crown. Take down the column and reuse its two brass end caps on either side of the light.",
-    "stair": "Open the three-wide passage. Fit both outer treads facing north and clear the upper sill last. Test both directions and light levels."
+    "stair": "Open the three-wide passage. Fit both outer treads facing north and clear the upper sill last. Test both directions and light levels.",
+    "threshold": "Place the glass backing from the lower gallery. In the press hall, recess one light in the oak floor on the center line. Verify lighting before removing temporary torches."
   },
   "palette": {
     "E": {
@@ -71,7 +72,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 3
     },
     "N": {
       "id": "undergroundbiomes:igneous_stone_stairs_north",
@@ -83,6 +84,14 @@
         "type": "komatiite"
       },
       "count": 3
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
     },
     "Q": {
       "id": "chisel:cobblestone2",
@@ -122,10 +131,12 @@
       "properties": {
         "variation": "9"
       },
-      "count": 5
+      "count": 6
     }
   },
   "blocks": [
+    [0, -2, 1, "Z", "threshold"],
+    [0, -1, 1, "L", "threshold"],
     [-1, 0, -4, "L", "deck"],
     [-1, 0, -3, "Z", "deck"],
     [-1, 0, -2, "Z", "deck"],
@@ -288,6 +299,13 @@
       -3,
       "J",
       "Open the upper landing last"
+    ],
+    [
+      0,
+      -1,
+      1,
+      "O",
+      "Confirm the glass backing from the gallery before fitting the flush lamp"
     ]
   ],
   "protect": [
@@ -298,6 +316,6 @@
   ],
   "notes": [
     "The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.",
-    "The lead builder owns all cuts. This drawing is for coordination until the deck supports have been inspected. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements."
+    "The lamp at the foot of the stair lights both the oak approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements."
   ]
 }

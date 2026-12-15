@@ -1,13 +1,13 @@
 # Mill Stair
 
-**Surveyed** · Lead builder · Revision 1
+**Built** · Lead builder · Revision 2
 
-Anchor at the bottom komatiite stair in the blind recess beside the waterwheel window. North is up. Count east from the left and south from the top.
+Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.
-The lead builder owns all cuts. This drawing is for coordination until the deck supports have been inspected. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.
+The lamp at the foot of the stair lights both the oak approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.
 
 ## Construction order
 
@@ -16,6 +16,7 @@ The lead builder owns all cuts. This drawing is for coordination until the deck 
 3. **guard** (1) Close the open northwest corner against the existing glass partition with a dark Tyrian rail.
 4. **lintel** (4) Set the center light and dark crown. Take down the column and reuse its two brass end caps on either side of the light.
 5. **stair** (2) Open the three-wide passage. Fit both outer treads facing north and clear the upper sill last. Test both directions and light levels.
+6. **threshold** (2) Place the glass backing from the lower gallery. In the press hall, recess one light in the oak floor on the center line. Verify lighting before removing temporary torches.
 
 ## Target palette
 
@@ -25,13 +26,14 @@ The lead builder owns all cuts. This drawing is for coordination until the deck 
 | I | `undergroundbiomes:igneous_stone_stairs_north` | 14 | facing=north, half=top, shape=straight, type=komatiite | 0 |
 | J | `chisel:cobblestone2` | 0 | variation=0 | 0 |
 | K | `chisel:factory1` | 3 | variation=3 | 2 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 3 |
 | N | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 3 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 0 |
 | Q | `chisel:cobblestone2` | 9 | variation=9 | 0 |
 | U | `chisel:factory1` | 0 | variation=0 | 0 |
 | V | `chisel:factory` | 15 | variation=15 | 0 |
 | Y | `minecraft:torch` | 3 | facing=south | 0 |
-| Z | `chisel:glass` | 9 | variation=9 | 5 |
+| Z | `chisel:glass` | 9 | variation=9 | 6 |
 
 ## Changes to existing blocks
 
@@ -60,10 +62,19 @@ Check the expected key at every location. Pause on a mismatch.
 | 0, 1, -1 | Q | Remove only after confirming glass underneath |
 | 0, 1, -3 | J | Open the upper landing last |
 | 1, 1, -3 | J | Open the upper landing last |
+| 0, -1, 1 | O | Confirm the glass backing from the gallery before fitting the flush lamp |
 
 ## Layers
 
 Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -2
+
+![Layer -2](layer--2.svg)
+
+### Y -1
+
+![Layer -1](layer--1.svg)
 
 ### Y +0
 

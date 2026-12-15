@@ -53,13 +53,13 @@
     },
     {
       "id": "mill-stair",
-      "revision": 1,
-      "status": "Surveyed",
+      "revision": 2,
+      "status": "Built",
       "owner": "Lead builder",
-      "anchor": "the bottom komatiite stair in the blind recess beside the waterwheel window",
+      "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "mill-stair/plan.json",
       "structure": "mill-stair/structure.nbt",
-      "blocks": 14
+      "blocks": 16
     }
   ]
 }
