@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "ridge-bank",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -14,27 +14,46 @@
     [
       15,
       6,
-      -1
+      -2
     ],
     [
-      18,
-      8,
+      32,
+      22,
       2
     ]
   ],
   "phases": {
     "pier": "Run a three-block gabbro pier up to the floating rail.",
     "face": "Step the facing down by one block at its southern corner. Carry the stone around the return.",
-    "planting": "Retain the acacia shrubs and establish three grass blocks along the foot. Plant the strip with bone meal."
+    "planting": "Retain the acacia shrubs and establish three grass blocks along the foot. Plant the strip with bone meal.",
+    "flight": "Step twelve columns of black granite along the north bank. Fit gabbro at the two lower corners and a brick coping on the ten unplanted columns.",
+    "landing": "Wrap the five shorter columns above the landing with the same black granite and a brick coping.",
+    "pockets": "Keep the three grass pockets at the top of the wall. Preserve the vegetation above them."
   },
   "palette": {
+    "B": {
+      "id": "undergroundbiomes:igneous_brick",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 15
+    },
     "G": {
       "id": "undergroundbiomes:igneous_cobble",
       "meta": 4,
       "properties": {
         "type": "gabbro"
       },
-      "count": 16
+      "count": 18
+    },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 36
     },
     "P": {
       "id": "minecraft:grass",
@@ -42,7 +61,7 @@
       "properties": {
         "snowy": "false"
       },
-      "count": 3
+      "count": 6
     }
   },
   "blocks": [
@@ -64,7 +83,63 @@
     [16, 8, 1, "G", "face"],
     [17, 8, 1, "G", "face"],
     [18, 8, 1, "G", "face"],
-    [18, 8, 2, "G", "pier"]
+    [18, 8, 2, "G", "pier"],
+    [16, 9, -2, "K", "landing"],
+    [16, 10, -2, "B", "landing"],
+    [17, 10, -2, "K", "landing"],
+    [17, 11, -2, "K", "landing"],
+    [21, 11, 1, "G", "flight"],
+    [22, 11, 1, "K", "flight"],
+    [17, 12, -2, "B", "landing"],
+    [18, 12, -2, "K", "landing"],
+    [21, 12, 1, "K", "flight"],
+    [22, 12, 1, "K", "flight"],
+    [23, 12, 1, "K", "flight"],
+    [18, 13, -2, "B", "landing"],
+    [19, 13, -2, "K", "landing"],
+    [20, 13, -2, "K", "landing"],
+    [21, 13, 1, "B", "flight"],
+    [22, 13, 1, "K", "flight"],
+    [23, 13, 1, "K", "flight"],
+    [18, 14, -2, "P", "pockets"],
+    [19, 14, -2, "K", "landing"],
+    [20, 14, -2, "K", "landing"],
+    [22, 14, 1, "B", "flight"],
+    [23, 14, 1, "K", "flight"],
+    [24, 14, 1, "K", "flight"],
+    [19, 15, -2, "B", "landing"],
+    [20, 15, -2, "B", "landing"],
+    [23, 15, 1, "P", "pockets"],
+    [24, 15, 1, "K", "flight"],
+    [25, 15, 1, "K", "flight"],
+    [24, 16, 1, "K", "flight"],
+    [25, 16, 1, "K", "flight"],
+    [26, 16, 1, "K", "flight"],
+    [24, 17, 1, "B", "flight"],
+    [25, 17, 1, "K", "flight"],
+    [26, 17, 1, "K", "flight"],
+    [27, 17, 1, "K", "flight"],
+    [25, 18, 1, "B", "flight"],
+    [26, 18, 1, "K", "flight"],
+    [27, 18, 1, "K", "flight"],
+    [28, 18, 1, "K", "flight"],
+    [26, 19, 1, "B", "flight"],
+    [27, 19, 1, "K", "flight"],
+    [28, 19, 1, "K", "flight"],
+    [29, 19, 1, "K", "flight"],
+    [30, 19, 1, "K", "flight"],
+    [27, 20, 1, "P", "pockets"],
+    [28, 20, 1, "K", "flight"],
+    [29, 20, 1, "K", "flight"],
+    [30, 20, 1, "K", "flight"],
+    [28, 21, 1, "B", "flight"],
+    [29, 21, 1, "B", "flight"],
+    [30, 21, 1, "K", "flight"],
+    [31, 21, 1, "K", "flight"],
+    [32, 21, 1, "G", "flight"],
+    [30, 22, 1, "B", "flight"],
+    [31, 22, 1, "B", "flight"],
+    [32, 22, 1, "B", "flight"]
   ],
   "changes": [],
   "protect": [
@@ -73,6 +148,6 @@
     "Parapet and lamps"
   ],
   "notes": [
-    "This first section supports the landing above the lake. The builder used gabbro to match the parapets. The grass strip records its finished surface. Retain the soil beneath."
+    "Gabbro supports the lower landing. Two higher walls follow the rising stair in black granite. The builder supplied the heights of each column and the three planted exceptions."
   ]
 }

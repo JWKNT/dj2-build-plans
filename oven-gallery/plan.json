@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "oven-gallery",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center komatiite tread beside the waterwheel window",
@@ -12,7 +12,7 @@
   ],
   "bounds": [
     [
-      1,
+      -5,
       0,
       3
     ],
@@ -23,11 +23,12 @@
     ]
   ],
   "phases": {
-    "retained": "Keep the upper beam, the silver ends and the two bronze grille bases.",
+    "retained": "Keep the concealed grille behind the stone corner, the silver ends and the two bronze bases.",
     "ovens": "Center each granite sill on its oven door between graphite feet. Keep the middle of the wall clear for the tank, duct and fluid outlet. Fit the granite cheeks beside the duct.",
     "lights": "Set the two upright torches on the outer graphite feet. Preserve the open sightlines into both ovens.",
     "crown": "Seat the blue shoulders against the existing stone above the ovens. Hang the graphite blocks from them and extend the blue headers out to the granite ends. Close the center over the tank with silver.",
-    "arch": "Recess the two entrance lights into the posts. Use the salvaged panels to build the hoods and the stepped arch. Keep the three stair lanes clear."
+    "arch": "Recess the two entrance lights into the posts. Use the salvaged panels to build the hoods and the stepped arch. Keep the three stair lanes clear.",
+    "beam": "Unify both entrances with one continuous black beam. Refinish the exposed grilles and rusty panels in place. The solid stone corner hides the last grille."
   },
   "palette": {
     "B": {
@@ -46,14 +47,6 @@
       },
       "count": 6
     },
-    "F": {
-      "id": "chisel:factory",
-      "meta": 0,
-      "properties": {
-        "variation": "0"
-      },
-      "count": 2
-    },
     "G": {
       "id": "chisel:granite",
       "meta": 7,
@@ -68,7 +61,7 @@
       "properties": {
         "variation": "3"
       },
-      "count": 6
+      "count": 3
     },
     "N": {
       "id": "minecraft:torch",
@@ -100,7 +93,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 3
+      "count": 14
     },
     "V": {
       "id": "chisel:factory",
@@ -149,12 +142,18 @@
     [2, 3, 10, "V", "arch"],
     [4, 3, 10, "V", "arch"],
     [5, 3, 10, "V", "retained"],
-    [1, 4, 10, "K", "retained"],
-    [2, 4, 10, "F", "retained"],
-    [3, 4, 10, "U", "retained"],
-    [4, 4, 10, "F", "retained"],
-    [5, 4, 10, "K", "retained"],
-    [6, 4, 10, "K", "retained"],
+    [-5, 4, 10, "U", "beam"],
+    [-4, 4, 10, "U", "beam"],
+    [-3, 4, 10, "U", "beam"],
+    [-2, 4, 10, "U", "beam"],
+    [-1, 4, 10, "U", "beam"],
+    [0, 4, 10, "U", "beam"],
+    [1, 4, 10, "U", "beam"],
+    [2, 4, 10, "U", "beam"],
+    [3, 4, 10, "U", "beam"],
+    [4, 4, 10, "U", "beam"],
+    [5, 4, 10, "U", "beam"],
+    [6, 4, 10, "U", "beam"],
     [7, 4, 10, "K", "retained"]
   ],
   "changes": [

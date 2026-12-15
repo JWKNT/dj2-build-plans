@@ -851,16 +851,6 @@
       "blocks": 20
     },
     {
-      "id": "ridge-bank",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "ridge-bank/plan.json",
-      "structure": "ridge-bank/structure.nbt",
-      "blocks": 19
-    },
-    {
       "id": "loft-stair",
       "revision": 1,
       "status": "Built",
@@ -892,16 +882,6 @@
       "reservations": "press-canopy/power.json"
     },
     {
-      "id": "oven-gallery",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the center komatiite tread beside the waterwheel window",
-      "plan": "oven-gallery/plan.json",
-      "structure": "oven-gallery/structure.nbt",
-      "blocks": 36
-    },
-    {
       "id": "roof-walk",
       "revision": 2,
       "status": "Built",
@@ -910,6 +890,26 @@
       "plan": "roof-walk/plan.json",
       "structure": "roof-walk/structure.nbt",
       "blocks": 125
+    },
+    {
+      "id": "ridge-bank",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "ridge-bank/plan.json",
+      "structure": "ridge-bank/structure.nbt",
+      "blocks": 75
+    },
+    {
+      "id": "oven-gallery",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "oven-gallery/plan.json",
+      "structure": "oven-gallery/structure.nbt",
+      "blocks": 42
     }
   ],
   "assemblies": [

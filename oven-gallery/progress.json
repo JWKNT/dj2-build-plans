@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "oven-gallery",
   "completed_phases": [
     "retained",
     "ovens",
     "lights",
     "crown",
-    "arch"
+    "arch",
+    "beam"
   ],
   "checked": []
 }

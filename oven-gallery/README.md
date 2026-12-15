@@ -1,6 +1,6 @@
 # Oven Gallery
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
@@ -11,11 +11,12 @@ Both doors were opened from the aisle before and after fitting the surrounds. Th
 
 ## Construction order
 
-1. **retained** (11) Keep the upper beam, the silver ends and the two bronze grille bases.
+1. **retained** (5) Keep the concealed grille behind the stone corner, the silver ends and the two bronze bases.
 2. **ovens** (14) Center each granite sill on its oven door between graphite feet. Keep the middle of the wall clear for the tank, duct and fluid outlet. Fit the granite cheeks beside the duct.
 3. **lights** (2) Set the two upright torches on the outer graphite feet. Preserve the open sightlines into both ovens.
 4. **crown** (3) Seat the blue shoulders against the existing stone above the ovens. Hang the graphite blocks from them and extend the blue headers out to the granite ends. Close the center over the tank with silver.
 5. **arch** (6) Recess the two entrance lights into the posts. Use the salvaged panels to build the hoods and the stepped arch. Keep the three stair lanes clear.
+6. **beam** (12) Unify both entrances with one continuous black beam. Refinish the exposed grilles and rusty panels in place. The solid stone corner hides the last grille.
 
 ## Target palette
 
@@ -23,13 +24,12 @@ Both doors were opened from the aisle before and after fitting the surrounds. Th
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 4 |
 | E | `chisel:tyrian` | 13 | variation=13 | 6 |
-| F | `chisel:factory` | 0 | variation=0 | 2 |
 | G | `chisel:granite` | 7 | variation=7 | 6 |
-| K | `chisel:factory1` | 3 | variation=3 | 6 |
+| K | `chisel:factory1` | 3 | variation=3 | 3 |
 | N | `minecraft:torch` | 4 | facing=north | 0 |
 | S | `chisel:tyrian` | 15 | variation=15 | 1 |
 | T | `minecraft:torch` | 5 | facing=up | 4 |
-| U | `chisel:factory1` | 0 | variation=0 | 3 |
+| U | `chisel:factory1` | 0 | variation=0 | 14 |
 | V | `chisel:factory` | 15 | variation=15 | 4 |
 | W | `minecraft:torch` | 2 | facing=west | 0 |
 
