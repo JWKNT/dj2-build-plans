@@ -262,16 +262,6 @@
       "blocks": 11
     },
     {
-      "id": "fishing-pavilion",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "fishing-pavilion/plan.json",
-      "structure": "fishing-pavilion/structure.nbt",
-      "blocks": 21
-    },
-    {
       "id": "south-arcades",
       "revision": 2,
       "status": "Built",
@@ -312,16 +302,6 @@
       "blocks": 62
     },
     {
-      "id": "channel-lights",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "channel-lights/plan.json",
-      "structure": "channel-lights/structure.nbt",
-      "blocks": 8
-    },
-    {
       "id": "cane-return",
       "revision": 1,
       "status": "Built",
@@ -340,6 +320,26 @@
       "plan": "tackle-station/plan.json",
       "structure": "tackle-station/structure.nbt",
       "blocks": 23
+    },
+    {
+      "id": "channel-lights",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "channel-lights/plan.json",
+      "structure": "channel-lights/structure.nbt",
+      "blocks": 8
+    },
+    {
+      "id": "fishing-pavilion",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "fishing-pavilion/plan.json",
+      "structure": "fishing-pavilion/structure.nbt",
+      "blocks": 38
     }
   ]
 }

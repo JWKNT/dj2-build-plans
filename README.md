@@ -20,14 +20,14 @@
 | [Harvest lobby](harvest-lobby/) | 2 | Built. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [Lake bench](lake-bench/) | 1 | Built. Spruce bench with a framed view of the lake. | The center floor tile of pearl house |
 | [Garden link](garden-link/) | 2 | Built. Level garden crossing and plinth bridge. | The center floor tile of pearl house |
-| [Fishing pavilion](fishing-pavilion/) | 1 | Built. Floating deck and dark waterline trim. | The center floor tile of pearl house |
 | [South arcades](south-arcades/) | 2 | Built. Twin arcades along the hemp field. | The crafting table at the field edge |
 | [Wheat span](wheat-span/) | 1 | In progress. Steel and glass arches above the wheat. | The crafting table at the field edge |
 | [Hemp span](hemp-span/) | 1 | Built. Three open steel arches with nine pendants over the hemp bed. | The crafting table at the field edge |
 | [Field arcades](field-arcades/) | 3 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
-| [Channel lights](channel-lights/) | 1 | In progress. Two pairs of illuminated channel markers. | The center floor tile of pearl house |
 | [Cane return](cane-return/) | 1 | Built. West wall lights and open turn to the cane drawers. | The crafting table at the field edge |
 | [Tackle station](tackle-station/) | 1 | Built. Shaded bench and rod locker at the pier. | The center floor tile of pearl house |
+| [Channel lights](channel-lights/) | 2 | Built. Two pairs of illuminated channel markers. | The center floor tile of pearl house |
+| [Fishing pavilion](fishing-pavilion/) | 2 | Built. Covered fishing deck with twin lights and a charred skirt. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

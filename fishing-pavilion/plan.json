@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "fishing-pavilion",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -18,16 +18,38 @@
     ],
     [
       -9,
-      0,
+      3,
       -6
     ]
   ],
   "phases": {
     "pier": "Turn north from the terrace lamp onto the short oak pier.",
     "deck": "Lay a square oak platform with a single lamp flush in the center.",
-    "skirt": "Line the underside of the rim with charred planks. Leave clear water under the lamp."
+    "skirt": "Line the underside of the rim with charred planks. Leave clear water under the lamp.",
+    "posts": "Set a two-block vertical spruce post on each corner.",
+    "roof": "Slope the north and south rows inward. Turn both middle stairs toward the ceiling lamp. All eight stairs occupy the lower half."
   },
   "palette": {
+    "A": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 1,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 1
+    },
     "H": {
       "id": "mysticalworld:charred_planks",
       "meta": 0,
@@ -40,7 +62,17 @@
       "properties": {
         "variation": "15"
       },
-      "count": 1
+      "count": 2
+    },
+    "N": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 3,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 3
     },
     "O": {
       "id": "chisel:planks-oak",
@@ -49,6 +81,25 @@
         "variation": "0"
       },
       "count": 12
+    },
+    "S": {
+      "id": "minecraft:spruce_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 3
+    },
+    "Y": {
+      "id": "minecraft:log",
+      "meta": 1,
+      "properties": {
+        "axis": "y",
+        "variant": "spruce"
+      },
+      "count": 8
     }
   },
   "blocks": [
@@ -72,7 +123,24 @@
     [-11, 0, -7, "O", "deck"],
     [-10, 0, -7, "O", "pier"],
     [-9, 0, -7, "O", "pier"],
-    [-10, 0, -6, "O", "pier"]
+    [-10, 0, -6, "O", "pier"],
+    [-13, 1, -9, "Y", "posts"],
+    [-11, 1, -9, "Y", "posts"],
+    [-13, 1, -7, "Y", "posts"],
+    [-11, 1, -7, "Y", "posts"],
+    [-13, 2, -9, "Y", "posts"],
+    [-11, 2, -9, "Y", "posts"],
+    [-13, 2, -7, "Y", "posts"],
+    [-11, 2, -7, "Y", "posts"],
+    [-13, 3, -9, "S", "roof"],
+    [-12, 3, -9, "S", "roof"],
+    [-11, 3, -9, "S", "roof"],
+    [-13, 3, -8, "E", "roof"],
+    [-12, 3, -8, "L", "roof"],
+    [-11, 3, -8, "A", "roof"],
+    [-13, 3, -7, "N", "roof"],
+    [-12, 3, -7, "N", "roof"],
+    [-11, 3, -7, "N", "roof"]
   ],
   "changes": [],
   "protect": [
@@ -81,6 +149,7 @@
     "Terrace landing"
   ],
   "notes": [
-    "First stage of the floating pavilion. The approach is level. Light on the deck measured 12 to 14."
+    "The deck measured 12 to 14 block light. Both north and west casts reached open water.",
+    "The stairs store straight states. The four corners connect automatically. Northwest and southeast show outer left, northeast and southwest show outer right."
   ]
 }
