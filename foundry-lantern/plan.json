@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "project": "foundry-lantern",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Lead builder",
+  "anchor": "the hopper on the advanced blast furnace",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -5,
+      3,
+      -2
+    ],
+    [
+      6,
+      6,
+      1
+    ]
+  ],
+  "phases": {
+    "wings": "Span the opening with two pairs of steel-framed windows. Install the recessed lights and close off the ends. Keep the center well open.",
+    "returns": "Fit two short Tyrian rails at the exposed ends of the wings.",
+    "sill": "Ring the well in blue Tyrian, anchored with four charcoal corner blocks.",
+    "feet": "Seat the four brass shoulders on the masonry at the edge of the well.",
+    "windows": "Raise the four metal corner posts. Glaze the two central positions of each face.",
+    "crown": "Seat the luminous square inside a brass rim. Close the four dark corners and check all four faces."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 8
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 12
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 16
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "Z": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 16
+    }
+  },
+  "blocks": [
+    [-5, 3, -1, "F", "wings"],
+    [-4, 3, -1, "L", "wings"],
+    [-3, 3, -1, "Z", "wings"],
+    [-2, 3, -1, "Z", "wings"],
+    [-1, 3, -1, "J", "wings"],
+    [2, 3, -1, "J", "wings"],
+    [3, 3, -1, "Z", "wings"],
+    [4, 3, -1, "Z", "wings"],
+    [5, 3, -1, "L", "wings"],
+    [6, 3, -1, "F", "wings"],
+    [-5, 3, 0, "F", "wings"],
+    [-4, 3, 0, "L", "wings"],
+    [-3, 3, 0, "Z", "wings"],
+    [-2, 3, 0, "Z", "wings"],
+    [-1, 3, 0, "J", "wings"],
+    [2, 3, 0, "J", "wings"],
+    [3, 3, 0, "Z", "wings"],
+    [4, 3, 0, "Z", "wings"],
+    [5, 3, 0, "L", "wings"],
+    [6, 3, 0, "F", "wings"],
+    [-2, 4, -2, "F", "feet"],
+    [-1, 4, -2, "E", "sill"],
+    [0, 4, -2, "B", "sill"],
+    [1, 4, -2, "B", "sill"],
+    [2, 4, -2, "E", "sill"],
+    [3, 4, -2, "F", "feet"],
+    [-5, 4, -1, "E", "returns"],
+    [-1, 4, -1, "B", "sill"],
+    [2, 4, -1, "B", "sill"],
+    [6, 4, -1, "E", "returns"],
+    [-5, 4, 0, "E", "returns"],
+    [-1, 4, 0, "B", "sill"],
+    [2, 4, 0, "B", "sill"],
+    [6, 4, 0, "E", "returns"],
+    [-2, 4, 1, "F", "feet"],
+    [-1, 4, 1, "E", "sill"],
+    [0, 4, 1, "B", "sill"],
+    [1, 4, 1, "B", "sill"],
+    [2, 4, 1, "E", "sill"],
+    [3, 4, 1, "F", "feet"],
+    [-1, 5, -2, "V", "windows"],
+    [0, 5, -2, "Z", "windows"],
+    [1, 5, -2, "Z", "windows"],
+    [2, 5, -2, "V", "windows"],
+    [-1, 5, -1, "Z", "windows"],
+    [2, 5, -1, "Z", "windows"],
+    [-1, 5, 0, "Z", "windows"],
+    [2, 5, 0, "Z", "windows"],
+    [-1, 5, 1, "V", "windows"],
+    [0, 5, 1, "Z", "windows"],
+    [1, 5, 1, "Z", "windows"],
+    [2, 5, 1, "V", "windows"],
+    [-1, 6, -2, "E", "crown"],
+    [0, 6, -2, "F", "crown"],
+    [1, 6, -2, "F", "crown"],
+    [2, 6, -2, "E", "crown"],
+    [-1, 6, -1, "F", "crown"],
+    [0, 6, -1, "L", "crown"],
+    [1, 6, -1, "L", "crown"],
+    [2, 6, -1, "F", "crown"],
+    [-1, 6, 0, "F", "crown"],
+    [0, 6, 0, "L", "crown"],
+    [1, 6, 0, "L", "crown"],
+    [2, 6, 0, "F", "crown"],
+    [-1, 6, 1, "E", "crown"],
+    [0, 6, 1, "F", "crown"],
+    [1, 6, 1, "F", "crown"],
+    [2, 6, 1, "E", "crown"]
+  ],
+  "changes": [],
+  "protect": [
+    "Hopper and feed space",
+    "Both preheaters and all power connections",
+    "Waterwheel channels",
+    "Existing masonry at the long sides of the opening"
+  ],
+  "notes": [
+    "Four glass faces surround a light well above the furnace. The hopper is the anchor and stays in service. Leave the full two-by-two shaft below the luminous crown open inside.",
+    "The west and east windows admit daylight to the stair and the adjacent machinery. Two courses of air separate the new roof from the hopper. Access the machine from the shop floor."
+  ]
+}

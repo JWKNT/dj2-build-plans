@@ -60,6 +60,16 @@
       "plan": "mill-stair/plan.json",
       "structure": "mill-stair/structure.nbt",
       "blocks": 16
+    },
+    {
+      "id": "foundry-lantern",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Lead builder",
+      "anchor": "the hopper on the advanced blast furnace",
+      "plan": "foundry-lantern/plan.json",
+      "structure": "foundry-lantern/structure.nbt",
+      "blocks": 68
     }
   ]
 }
