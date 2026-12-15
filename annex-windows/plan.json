@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "annex-windows",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "Survey",
   "anchor": "the north end of the six-block east parapet beside the casting aisle",
   "axes": [
@@ -18,15 +18,24 @@
     ],
     [
       0,
-      2,
+      3,
       5
     ]
   ],
   "phases": {
     "pier": "Raise the two center columns together.",
-    "glass": "Set two square lights. Fit both lower rows before closing the upper row."
+    "glass": "Set two square lights. Fit both lower rows before closing the upper row.",
+    "header": "Bridge both windows in blue Tyrian. Center the two silver panels on the pier."
   },
   "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
     "C": {
       "id": "chisel:cobblestone2",
       "meta": 0,
@@ -42,6 +51,14 @@
         "variation": "9"
       },
       "count": 8
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
     }
   },
   "blocks": [
@@ -56,7 +73,13 @@
     [0, 2, 2, "C", "pier"],
     [0, 2, 3, "C", "pier"],
     [0, 2, 4, "G", "glass"],
-    [0, 2, 5, "G", "glass"]
+    [0, 2, 5, "G", "glass"],
+    [0, 3, 0, "B", "header"],
+    [0, 3, 1, "B", "header"],
+    [0, 3, 2, "S", "header"],
+    [0, 3, 3, "S", "header"],
+    [0, 3, 4, "B", "header"],
+    [0, 3, 5, "B", "header"]
   ],
   "changes": [],
   "protect": [
@@ -66,6 +89,6 @@
     "Aisle"
   ],
   "notes": [
-    "From the aisle face east. The two blocks above each window remain open below the roof. Count south along the wall. Keep the metal frames aligned."
+    "From the aisle face east. Keep the space above the metal band open. Count south along the wall. Keep the metal frames aligned."
   ]
 }

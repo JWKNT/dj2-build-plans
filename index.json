@@ -122,16 +122,6 @@
       "blocks": 10
     },
     {
-      "id": "annex-windows",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Survey",
-      "anchor": "the north end of the six-block east parapet beside the casting aisle",
-      "plan": "annex-windows/plan.json",
-      "structure": "annex-windows/structure.nbt",
-      "blocks": 12
-    },
-    {
       "id": "furnace-beam",
       "revision": 1,
       "status": "Built",
@@ -140,6 +130,26 @@
       "plan": "furnace-beam/plan.json",
       "structure": "furnace-beam/structure.nbt",
       "blocks": 7
+    },
+    {
+      "id": "harvest-station",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "harvest-station/plan.json",
+      "structure": "harvest-station/structure.nbt",
+      "blocks": 33
+    },
+    {
+      "id": "annex-windows",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Survey",
+      "anchor": "the north end of the six-block east parapet beside the casting aisle",
+      "plan": "annex-windows/plan.json",
+      "structure": "annex-windows/structure.nbt",
+      "blocks": 18
     }
   ]
 }

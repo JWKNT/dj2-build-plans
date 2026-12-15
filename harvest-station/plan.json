@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "project": "harvest-station",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      0,
+      0
+    ],
+    [
+      5,
+      3,
+      1
+    ]
+  ],
+  "phases": {
+    "posts": "Stand the two posts on the floor at the ends of the run. Leave a passage between the drawer and the east post. Cap each with chiseled oak.",
+    "bench": "Retain the central table. Face the chest and four-compartment drawer south. Leave both lids and fronts clear.",
+    "roof": "Use twenty lower oak slabs for the two-row canopy. Overhang the first aisle lane."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    },
+    "D": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 2,
+      "properties": {
+        "block": "full4",
+        "facing": "south",
+        "variant": "oak"
+      },
+      "count": 1
+    },
+    "K": {
+      "id": "minecraft:crafting_table",
+      "meta": 0,
+      "properties": {},
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:wooden_slab",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "variant": "oak"
+      },
+      "count": 20
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-4, 0, 0, "X", "posts"],
+    [-3, 0, 0, "C", "bench"],
+    [-2, 0, 0, "L", "bench"],
+    [-1, 0, 0, "O", "bench"],
+    [0, 0, 0, "K", "bench"],
+    [1, 0, 0, "O", "bench"],
+    [2, 0, 0, "L", "bench"],
+    [3, 0, 0, "D", "bench"],
+    [5, 0, 0, "X", "posts"],
+    [-4, 1, 0, "X", "posts"],
+    [5, 1, 0, "X", "posts"],
+    [-4, 2, 0, "O", "posts"],
+    [5, 2, 0, "O", "posts"],
+    [-4, 3, 0, "R", "roof"],
+    [-3, 3, 0, "R", "roof"],
+    [-2, 3, 0, "R", "roof"],
+    [-1, 3, 0, "R", "roof"],
+    [0, 3, 0, "R", "roof"],
+    [1, 3, 0, "R", "roof"],
+    [2, 3, 0, "R", "roof"],
+    [3, 3, 0, "R", "roof"],
+    [4, 3, 0, "R", "roof"],
+    [5, 3, 0, "R", "roof"],
+    [-4, 3, 1, "R", "roof"],
+    [-3, 3, 1, "R", "roof"],
+    [-2, 3, 1, "R", "roof"],
+    [-1, 3, 1, "R", "roof"],
+    [0, 3, 1, "R", "roof"],
+    [1, 3, 1, "R", "roof"],
+    [2, 3, 1, "R", "roof"],
+    [3, 3, 1, "R", "roof"],
+    [4, 3, 1, "R", "roof"],
+    [5, 3, 1, "R", "roof"]
+  ],
+  "changes": [],
+  "protect": [
+    "North path beside the drawer",
+    "Komatiite kerb behind the posts",
+    "Two clear lanes on the south side",
+    "Crops and irrigation"
+  ],
+  "notes": [
+    "Face north from the field aisle. Place a full-depth oak drawer by hand from the aisle. The structure describes blocks only. It omits drawer tile data and all contents."
+  ]
+}
