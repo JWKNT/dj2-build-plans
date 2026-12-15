@@ -1,12 +1,14 @@
 # Cane Gallery
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 1
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The west lane runs parallel to the raised planter. Keep the existing eastern path and both drawer fronts clear. All three tiers use the same stone ends.
+
+All five passages are open. Leave the two walking lanes clear. The 28 upper walking tiles measured block light 11–14. The 33 accessible tiles beneath measured 8–14 after the temporary torch came out. The seven raised cacti and the painting beside the northern entrance remain in place.
 
 ## Construction order
 

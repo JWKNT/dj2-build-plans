@@ -402,16 +402,6 @@
       "blocks": 65
     },
     {
-      "id": "cane-gallery",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "House lead",
-      "anchor": "the ladder rung level with the middle gallery floor at foot height",
-      "plan": "cane-gallery/plan.json",
-      "structure": "cane-gallery/structure.nbt",
-      "blocks": 116
-    },
-    {
       "id": "sandbar",
       "revision": 2,
       "status": "Built",
@@ -420,6 +410,16 @@
       "plan": "sandbar/plan.json",
       "structure": "sandbar/structure.nbt",
       "blocks": 53
+    },
+    {
+      "id": "cane-gallery",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "cane-gallery/plan.json",
+      "structure": "cane-gallery/structure.nbt",
+      "blocks": 116
     }
   ]
 }

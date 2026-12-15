@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [cane gallery](cane-gallery/) | Light both lanes below | Improve cart unloading |
+| House lead | Review cart unloading at the north counter | Test mixed crop transfer | Keep the counter clear |
 | Frame builder | Build the south bay teahouse beyond the [sandbar](sandbar/) | Join the entrance to the path | Check roof and sunset seating |
-| Workshop | Move five cacti above the cane walk | Coordinate drawer access and recovery | Extend the path along the inner edge |
-| Survey | Recover equipment after the cactus move | Check upper storage and ladder space | Report on passing clearance |
+| Workshop | Clear the remaining low cacti and bank surplus | Finish the oak path and light the bend | Scout a nursery and check seed unloading |
+| Survey | Recover equipment via the crosswalk | Check upper storage and ladder space | Report on passing clearance |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

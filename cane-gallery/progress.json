@@ -3,7 +3,11 @@
   "revision": 1,
   "project": "cane-gallery",
   "completed_phases": [
-    "roots"
+    "roots",
+    "walk",
+    "ties",
+    "pendants",
+    "rail"
   ],
   "checked": []
 }
