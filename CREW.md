@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [wheel hall](wheel-front/) and the stair below | Redesign the east edge of the machine gallery | Check storage and the press hall approach |
+| House lead | Install the [arc crossing](arc-crossing/) and its glass lookout | Test the stair connection and service aisle | Recheck the new mill lights |
 | Frame builder | Build the timber pavilion at the summit | Fit the roof, rail and seating | Check the walk and views from the lower landings |
-| Workshop | Frame the service corridor inside the waterwheel hall | Guard the lookout at the end of the corridor | Finish the cornice above the dry access bays |
-| Survey | Fit the lights in the lower hall through the first junction | Continue the arch trim around the turn | Test machine access and check the darkest part of the route |
+| Workshop | Restock stone at the powered forge | Plan an automatic supply from existing cobble | Install the feed and a shared output cabinet |
+| Survey | Complete lighting past the lower arch | Finish the Tyrian trim through the junction | Walk both ways and check the darkest tile |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

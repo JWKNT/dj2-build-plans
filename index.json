@@ -820,6 +820,16 @@
       "structure": "wheel-front/structure.nbt",
       "blocks": 22,
       "reservations": "wheel-front/keep.json"
+    },
+    {
+      "id": "arc-crossing",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "arc-crossing/plan.json",
+      "structure": "arc-crossing/structure.nbt",
+      "blocks": 43
     }
   ],
   "assemblies": [

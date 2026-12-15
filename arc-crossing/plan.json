@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "project": "arc-crossing",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      -1,
+      -16
+    ],
+    [
+      4,
+      4,
+      -7
+    ]
+  ],
+  "phases": {
+    "footings": "From the service level, fit three limestone supports below the south sill. Leave the duct and machine fittings clear.",
+    "lamps": "Light both arched openings with Aqua Lamps in the recessed keystones. Reclaim the sill torches.",
+    "deck": "Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass floor light over the valley.",
+    "guard": "Fit a three-wide steel-glass rail at the north end. Raise both corners one block higher.",
+    "steps": "Open the south lane through the stone wall. Replace the dark sill above the limestone with three komatiite stairs rising east."
+  },
+  "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 16
+    },
+    "C": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 0
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 6,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 3
+    },
+    "L": {
+      "id": "chisel:limestone2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 3
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 9
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [1, -1, -10, "L", "footings"],
+    [1, -1, -9, "L", "footings"],
+    [1, -1, -8, "L", "footings"],
+    [2, 0, -16, "F", "deck"],
+    [3, 0, -16, "B", "deck"],
+    [4, 0, -16, "F", "deck"],
+    [2, 0, -15, "B", "deck"],
+    [3, 0, -15, "M", "deck"],
+    [4, 0, -15, "B", "deck"],
+    [2, 0, -14, "M", "deck"],
+    [3, 0, -14, "G", "deck"],
+    [4, 0, -14, "M", "deck"],
+    [2, 0, -13, "B", "deck"],
+    [3, 0, -13, "M", "deck"],
+    [4, 0, -13, "B", "deck"],
+    [2, 0, -12, "B", "deck"],
+    [3, 0, -12, "B", "deck"],
+    [4, 0, -12, "B", "deck"],
+    [2, 0, -11, "B", "deck"],
+    [3, 0, -11, "B", "deck"],
+    [4, 0, -11, "B", "deck"],
+    [1, 0, -10, "K", "steps"],
+    [2, 0, -10, "B", "deck"],
+    [3, 0, -10, "M", "deck"],
+    [4, 0, -10, "B", "deck"],
+    [1, 0, -9, "K", "steps"],
+    [2, 0, -9, "M", "deck"],
+    [3, 0, -9, "M", "deck"],
+    [4, 0, -9, "M", "deck"],
+    [1, 0, -8, "K", "steps"],
+    [2, 0, -8, "B", "deck"],
+    [3, 0, -8, "M", "deck"],
+    [4, 0, -8, "B", "deck"],
+    [2, 0, -7, "F", "deck"],
+    [3, 0, -7, "B", "deck"],
+    [4, 0, -7, "F", "deck"],
+    [2, 1, -16, "G", "guard"],
+    [3, 1, -16, "G", "guard"],
+    [4, 1, -16, "G", "guard"],
+    [2, 2, -16, "G", "guard"],
+    [4, 2, -16, "G", "guard"],
+    [1, 4, -14, "A", "lamps"],
+    [1, 4, -9, "A", "lamps"]
+  ],
+  "changes": [
+    [
+      1,
+      1,
+      -9,
+      "T",
+      "Recover once the new lamp is lit."
+    ],
+    [
+      1,
+      1,
+      -14,
+      "T",
+      "Recover once the new lamp is lit."
+    ],
+    [
+      5,
+      1,
+      -10,
+      "C",
+      "Open only after the full deck and north guard are in place."
+    ],
+    [
+      5,
+      1,
+      -9,
+      "C",
+      "Open only after the full deck and north guard are in place."
+    ],
+    [
+      5,
+      1,
+      -8,
+      "C",
+      "Open only after the full deck and north guard are in place."
+    ],
+    [
+      1,
+      0,
+      -10,
+      "E",
+      "Keep the supports below. Replace each sill with its stair."
+    ],
+    [
+      1,
+      0,
+      -9,
+      "E",
+      "Keep the supports below. Replace each sill with its stair."
+    ],
+    [
+      1,
+      0,
+      -8,
+      "E",
+      "Keep the supports below. Replace each sill with its stair."
+    ]
+  ],
+  "protect": [
+    "Machine floor and wiring",
+    "Waterfall and valley sightline",
+    "Service duct beneath the span",
+    "Existing south guard"
+  ],
+  "notes": [
+    "This crossing links the [east machine bay](../east-machine-canopy/) with the main stair. Keep the three-wide passage clear and the north end open to the waterfall view.",
+    "The guard at the south end is the original bridge wall. Do not remove it. Both existing silver portal frames stay in place."
+  ]
+}
