@@ -490,6 +490,16 @@
       "plan": "cactus-court/plan.json",
       "structure": "cactus-court/structure.nbt",
       "blocks": 178
+    },
+    {
+      "id": "west-dispatch",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the chest beside the furnace stair",
+      "plan": "west-dispatch/plan.json",
+      "structure": "west-dispatch/structure.nbt",
+      "blocks": 7
     }
   ]
 }

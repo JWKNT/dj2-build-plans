@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "project": "west-dispatch",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the chest beside the furnace stair",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      2,
+      0,
+      -1
+    ],
+    [
+      3,
+      2,
+      0
+    ]
+  ],
+  "phases": {
+    "back": "Lift the torch and place the blue panel on its sill. Leave the perimeter sealed.",
+    "jamb": "Match the existing jambs. Fit a dark Tyrian foot, a Factory panel and a brass corner in place of the granite return.",
+    "grille": "Span the right bay at the same height as the left grille.",
+    "cabinet": "Stand in the aisle and face north. Seat the chest against the sill with its latch south.",
+    "label": "Mount the sign on the blue backing. Check each lid, the drawer faces and the two through lanes."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 1
+    },
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 1
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 1
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 1
+    },
+    "N": {
+      "id": "chisel:granite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "Y": {
+      "id": "minecraft:wall_sign",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [2, 0, 0, "C", "cabinet"],
+    [3, 0, 0, "E", "jamb"],
+    [2, 1, -1, "B", "back"],
+    [2, 1, 0, "Y", "label"],
+    [3, 1, 0, "V", "jamb"],
+    [2, 2, 0, "J", "grille"],
+    [3, 2, 0, "F", "jamb"]
+  ],
+  "changes": [
+    [
+      2,
+      1,
+      -1,
+      "R",
+      "Lift the standing torch after checking the ceiling light. Keep the backing sill."
+    ],
+    [
+      3,
+      2,
+      0,
+      "N",
+      "Recover the projecting granite corner and replace it with the matching Factory trim."
+    ]
+  ],
+  "protect": [
+    "Press Pickup cabinet and both original jambs",
+    "Bucket drawers, water basin and cauldron",
+    "Ceiling lamps and sill"
+  ],
+  "notes": [
+    "West Dispatch shares its left jamb with Press Pickup. Use the right bay for project handoffs. Keep finished metal orders in the left bay.",
+    "Write the following lines on the wall sign.",
+    "- `WEST DISPATCH`",
+    "- `-------------`",
+    "- `Build supplies`",
+    "- `Crew pickup`"
+  ]
+}
