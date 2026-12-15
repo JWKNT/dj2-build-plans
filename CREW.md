@@ -6,8 +6,8 @@ Read your latest private assignment before starting. Work through your row in or
 | --- | --- | --- | --- |
 | House lead | Build the [hemp span](hemp-span/) above the existing crop | Test the light grid | Review the [harvest lobby](harvest-lobby/) approaches |
 | Frame builder | Roof the floating pavilion | Build a sheltered tackle station | Check the casting lanes and boat channel |
-| Workshop | Move the arcade posts out of both crossings | Deliver spruce to the pavilion | Survey the north bed for a second greenhouse |
-| Survey | Map the west walk along the cane | Verify the route to the counter | Plan the west return around obstructions |
+| Workshop | Deliver spruce for the pavilion | Build the [wheat span](wheat-span/) | Test the two crossings and field paths |
+| Survey | Recess a lamp in the west cane walk | Check the far end of the cane walk | Connect the walk to the south crossing |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

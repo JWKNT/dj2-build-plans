@@ -300,6 +300,16 @@
       "plan": "south-arcades/plan.json",
       "structure": "south-arcades/structure.nbt",
       "blocks": 52
+    },
+    {
+      "id": "wheat-span",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "wheat-span/plan.json",
+      "structure": "wheat-span/structure.nbt",
+      "blocks": 55
     }
   ]
 }

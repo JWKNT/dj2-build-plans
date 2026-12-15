@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "project": "wheat-span",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      3,
+      4
+    ],
+    [
+      4,
+      5,
+      10
+    ]
+  ],
+  "phases": {
+    "heels": "Extend the four existing arcade lamps one tile toward the wheat with segmented metal.",
+    "lights": "Hang the outer pendants first. Fit the three center lights under their collars after raising the ridge.",
+    "ribs": "Build inward from both sides on the two end arches. Tie the middle arch into the ridge.",
+    "ridge": "Join the arches with a single seven-block ridge. Hang a segmented collar above each center lamp.",
+    "glazing": "Bridge the gaps in both side rails with ornate steel glass. Keep the sloping sides open."
+  },
+  "palette": {
+    "J": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 15
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 9
+    },
+    "U": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 23
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-4, 3, 4, "U", "heels"],
+    [-3, 3, 4, "L", "lights"],
+    [0, 3, 4, "L", "lights"],
+    [3, 3, 4, "L", "lights"],
+    [4, 3, 4, "U", "heels"],
+    [-3, 3, 7, "L", "lights"],
+    [0, 3, 7, "L", "lights"],
+    [3, 3, 7, "L", "lights"],
+    [-4, 3, 10, "U", "heels"],
+    [-3, 3, 10, "L", "lights"],
+    [0, 3, 10, "L", "lights"],
+    [3, 3, 10, "L", "lights"],
+    [4, 3, 10, "U", "heels"],
+    [-3, 4, 4, "J", "ribs"],
+    [-2, 4, 4, "U", "ribs"],
+    [0, 4, 4, "U", "ridge"],
+    [2, 4, 4, "U", "ribs"],
+    [3, 4, 4, "J", "ribs"],
+    [-3, 4, 5, "V", "glazing"],
+    [3, 4, 5, "V", "glazing"],
+    [-3, 4, 6, "V", "glazing"],
+    [3, 4, 6, "V", "glazing"],
+    [-3, 4, 7, "J", "ribs"],
+    [-2, 4, 7, "U", "ribs"],
+    [0, 4, 7, "U", "ridge"],
+    [2, 4, 7, "U", "ribs"],
+    [3, 4, 7, "J", "ribs"],
+    [-3, 4, 8, "V", "glazing"],
+    [3, 4, 8, "V", "glazing"],
+    [-3, 4, 9, "V", "glazing"],
+    [3, 4, 9, "V", "glazing"],
+    [-3, 4, 10, "J", "ribs"],
+    [-2, 4, 10, "U", "ribs"],
+    [0, 4, 10, "U", "ridge"],
+    [2, 4, 10, "U", "ribs"],
+    [3, 4, 10, "J", "ribs"],
+    [-2, 5, 4, "J", "ribs"],
+    [-1, 5, 4, "U", "ribs"],
+    [0, 5, 4, "J", "ridge"],
+    [1, 5, 4, "U", "ribs"],
+    [2, 5, 4, "J", "ribs"],
+    [0, 5, 5, "U", "ridge"],
+    [0, 5, 6, "U", "ridge"],
+    [-2, 5, 7, "J", "ribs"],
+    [-1, 5, 7, "U", "ribs"],
+    [0, 5, 7, "J", "ridge"],
+    [1, 5, 7, "U", "ribs"],
+    [2, 5, 7, "J", "ribs"],
+    [0, 5, 8, "U", "ridge"],
+    [0, 5, 9, "U", "ridge"],
+    [-2, 5, 10, "J", "ribs"],
+    [-1, 5, 10, "U", "ribs"],
+    [0, 5, 10, "J", "ridge"],
+    [1, 5, 10, "U", "ribs"],
+    [2, 5, 10, "J", "ribs"]
+  ],
+  "changes": [],
+  "protect": [
+    "Both planted strips and the water source",
+    "Market signs and roof",
+    "Arcade walks and cross aisles"
+  ],
+  "notes": [
+    "The same section as the hemp span, ten tiles north. Start on the two crossings. Remove all temporary stairs and test the field paths."
+  ]
+}
