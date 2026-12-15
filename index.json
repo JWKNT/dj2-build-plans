@@ -540,6 +540,16 @@
       "plan": "supply-coffers/plan.json",
       "structure": "supply-coffers/structure.nbt",
       "blocks": 27
+    },
+    {
+      "id": "engineer-niche",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the bench half beside the parts chest",
+      "plan": "engineer-niche/plan.json",
+      "structure": "engineer-niche/structure.nbt",
+      "blocks": 16
     }
   ]
 }

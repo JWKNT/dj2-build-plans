@@ -49,6 +49,7 @@
 | [South overlook](south-overlook/) | 1 | Built. Low chalk lookout and two inset lights along the east edge. | The center floor tile of pearl house |
 | [Basin cabinet](basin-cabinet/) | 1 | Built. Recessed water service cabinet and grille canopy. | The chest beside the furnace stair |
 | [Supply coffers](supply-coffers/) | 1 | Built. Two recessed ceiling bays across the supply aisle. | The chest beside the furnace stair |
+| [Engineer niche](engineer-niche/) | 1 | In progress. A fitted workbench overlooking the mill. | The bench half beside the parts chest |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

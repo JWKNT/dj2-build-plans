@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "project": "engineer-niche",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the bench half beside the parts chest",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -2
+    ],
+    [
+      0,
+      3,
+      2
+    ]
+  ],
+  "phases": {
+    "back": "Seat the blue panels on the old sill and rise one dark block at each end. Keep the center sightline to the mill open.",
+    "posts": "On each side of the bench and parts chest place a black foot, a silver column and a bronze cap.",
+    "head": "Set a bronze key between twin grilles over the worktop. Keep the lid, vise and blueprint surface clear."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 5
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 4
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 3
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [0, 0, -2, "E", "posts"],
+    [0, 0, 2, "E", "posts"],
+    [-1, 1, -2, "B", "back"],
+    [0, 1, -2, "V", "posts"],
+    [-1, 1, -1, "B", "back"],
+    [-1, 1, 0, "B", "back"],
+    [-1, 1, 1, "B", "back"],
+    [-1, 1, 2, "B", "back"],
+    [0, 1, 2, "V", "posts"],
+    [-1, 2, -2, "E", "back"],
+    [0, 2, -2, "F", "posts"],
+    [-1, 2, 2, "E", "back"],
+    [0, 2, 2, "F", "posts"],
+    [0, 3, -1, "J", "head"],
+    [0, 3, 0, "F", "head"],
+    [0, 3, 1, "J", "head"]
+  ],
+  "changes": [],
+  "protect": [
+    "Workbench and parts chest",
+    "Stone sill and marble returns",
+    "Twin lights and the mill feed"
+  ],
+  "notes": [
+    "Face west. The parts chest is on the right. Place the back panels first while there is space beside the workbench.",
+    "Keep the window open behind the vise. Do not attach anything to the mill wiring."
+  ]
+}
