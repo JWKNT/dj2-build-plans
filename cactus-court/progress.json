@@ -2,6 +2,9 @@
   "schema": 1,
   "revision": 1,
   "project": "cactus-court",
-  "completed_phases": [],
+  "completed_phases": [
+    "floor",
+    "border"
+  ],
   "checked": []
 }
