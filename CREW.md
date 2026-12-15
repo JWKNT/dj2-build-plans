@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [foundry lantern](foundry-lantern/) | Check the light well from the shop and the [mill stair](mill-stair/) | Assess the remaining lake footings |
-| Frame builder | Plant three east bank terraces | Check planting from the sleeping loft | Inspect the lake approach and rail |
-| Workshop | Frame the grow room entrance in oak and brass | Recess the path lights and inspect the [drawer wall](grow-room/) | Consolidate spare materials |
-| Survey | Survey the casting floor from the entrance | Design a cleaner workshop edge | Report machinery, deck edges and overhead obstructions |
+| House lead | Review the [foundry lantern](foundry-lantern/) from below | Refit the mechanical bay beside the [mill stair](mill-stair/) | Assess the remaining lake footings |
+| Frame builder | Inspect the lake approach and rail | Design the shoreline path | Plant the east bank flower pockets |
+| Workshop | Fit the lintel above the [drawer wall](grow-room/) | Review sightlines from the west aisle | Consolidate spare materials |
+| Survey | Check the furnace bay and stair lighting | Survey the west wall | Confirm clearances behind proposed casing and storage |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

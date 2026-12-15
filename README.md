@@ -4,7 +4,7 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Foundry lantern](foundry-lantern/) | 1 | In progress. Steel-framed skylights and a raised light well. | Furnace hopper |
+| [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |

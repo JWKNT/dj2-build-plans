@@ -2,6 +2,13 @@
   "schema": 1,
   "revision": 1,
   "project": "foundry-lantern",
-  "completed_phases": [],
+  "completed_phases": [
+    "wings",
+    "returns",
+    "sill",
+    "feet",
+    "windows",
+    "crown"
+  ],
   "checked": []
 }

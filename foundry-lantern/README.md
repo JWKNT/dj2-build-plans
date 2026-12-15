@@ -1,6 +1,6 @@
 # Foundry Lantern
 
-**In progress** · Lead builder · Revision 1
+**Built** · Lead builder · Revision 1
 
 Anchor at the hopper on the advanced blast furnace. North is up. Count east from the left and south from the top.
 

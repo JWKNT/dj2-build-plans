@@ -64,7 +64,7 @@
     {
       "id": "foundry-lantern",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "Lead builder",
       "anchor": "the hopper on the advanced blast furnace",
       "plan": "foundry-lantern/plan.json",
