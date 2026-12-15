@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "sandbar",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -18,13 +18,14 @@
     ],
     [
       -5,
-      -2,
+      0,
       40
     ]
   ],
   "phases": {
     "straight": "Extend the two lanes from the south edge of the overlook. Alternate the three lamps. Preserve the sand along the lake.",
-    "bend": "Widen the bend and turn towards the south bay. Place the final two lamps on the center of each wide landing."
+    "bend": "Widen the bend and turn towards the south bay. Place the final two lamps on the center of each wide landing.",
+    "verge": "Recess two lights in the grass and plant six poppies, leaving the edge of the lagoon clear."
   },
   "palette": {
     "L": {
@@ -33,7 +34,15 @@
       "properties": {
         "variation": "15"
       },
-      "count": 5
+      "count": 7
+    },
+    "R": {
+      "id": "minecraft:red_flower",
+      "meta": 0,
+      "properties": {
+        "type": "poppy"
+      },
+      "count": 6
     },
     "T": {
       "id": "chisel:cobblestone",
@@ -41,7 +50,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 39
+      "count": 40
     }
   },
   "blocks": [
@@ -77,6 +86,7 @@
     [-13, -2, 35, "T", "bend"],
     [-12, -2, 35, "T", "bend"],
     [-11, -2, 35, "T", "bend"],
+    [-10, -2, 35, "T", "bend"],
     [-11, -2, 36, "T", "bend"],
     [-10, -2, 36, "L", "bend"],
     [-9, -2, 36, "T", "bend"],
@@ -88,7 +98,15 @@
     [-7, -2, 39, "T", "bend"],
     [-6, -2, 39, "L", "bend"],
     [-5, -2, 39, "T", "bend"],
-    [-5, -2, 40, "T", "bend"]
+    [-5, -2, 40, "T", "bend"],
+    [-8, -1, 31, "L", "verge"],
+    [-6, -1, 34, "L", "verge"],
+    [-9, 0, 30, "R", "verge"],
+    [-7, 0, 30, "R", "verge"],
+    [-7, 0, 32, "R", "verge"],
+    [-6, 0, 32, "R", "verge"],
+    [-5, 0, 33, "R", "verge"],
+    [-7, 0, 35, "R", "verge"]
   ],
   "changes": [],
   "protect": [
@@ -96,6 +114,6 @@
     "Lake bench and pier lights"
   ],
   "notes": [
-    "The shore walk continues south from the bench. A small planted verge and the inside turn are being reviewed separately."
+    "The shore walk continues south from the bench. Keep the inside turn two blocks wide as it rounds the bay."
   ]
 }

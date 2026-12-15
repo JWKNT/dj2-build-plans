@@ -413,13 +413,13 @@
     },
     {
       "id": "sandbar",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "Frame builder",
       "anchor": "the center floor tile of Pearl House",
       "plan": "sandbar/plan.json",
       "structure": "sandbar/structure.nbt",
-      "blocks": 44
+      "blocks": 53
     }
   ]
 }

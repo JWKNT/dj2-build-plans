@@ -5,7 +5,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Build the [cane gallery](cane-gallery/) | Light both lanes below | Improve cart unloading |
-| Frame builder | Light the verge of the [sandbar](sandbar/) | Survey a south bay teahouse | Verify the bend is easy to walk |
+| Frame builder | Build the south bay teahouse beyond the [sandbar](sandbar/) | Join the entrance to the path | Check roof and sunset seating |
 | Workshop | Move five cacti above the cane walk | Coordinate drawer access and recovery | Extend the path along the inner edge |
 | Survey | Recover equipment after the cactus move | Check upper storage and ladder space | Report on passing clearance |
 

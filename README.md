@@ -35,7 +35,7 @@
 | [Lagoon walk](lagoon-walk/) | 1 | Built. A low bridge to a lakeside bench. | The center floor tile of pearl house |
 | [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Cane gallery](cane-gallery/) | 1 | In progress. Four lantern beams supporting a two-wide gallery. | The ladder rung level with the middle gallery floor at foot height |
-| [Sandbar](sandbar/) | 1 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |
+| [Sandbar](sandbar/) | 2 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
