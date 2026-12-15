@@ -6,16 +6,16 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt) · [Power route](../press-canopy/power.json)
 
-The suspended MV relay carries two cables between the press and the mill. Keep their path clear when building. Use `python3 lookup.py press-canopy X Y Z --reserved` with the stair anchor to locate every occupied cell.
+Two ceiling relays carry the press and mill supply across three spans. Keep their path clear when building. Use `python3 lookup.py press-canopy X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
 Align with the [mill stair](../mill-stair/). The [press spares](../press-spares/) label faces the aisle below the last light.
 Keep the center lane open. The metal press sends finished parts to the iron chest.
 
 ## Overhead feed
 
-Use the mill stair anchor and count east, up, south. The MV relay at `(-3, 6, 8)` hangs from a silver Factory panel. Two bare MV coils connect the post at `(-7, 5, 10)` through that relay to the mill at `(4, 4, 0)`. A direct connection would cut through the canopy and hanger. The structure file contains the trim only. The power file records the separate relay, both connections and the full clearance list.
+Use the mill stair anchor and count east, up, south. The MV relay at `(-3, 6, 8)` hangs from a silver Factory panel. Two bare MV coils connect the post at `(-7, 5, 10)` through that relay to the mill at `(4, 4, 0)`. A direct connection would cut through the canopy and hanger. The structure file contains the trim only. A third span runs from the mill junction to the second relay at `(1, 6, 4)` under a blue Tyrian beam. The power file lists both mounts and the cells occupied by all three spans. The two original machine leads remain in service.
 
-Check wire positions in game before scaffolding. Keep clear of the energized lines, including the lower cables by the hazard panels. After work overhead, check both spans and confirm the forge heats without fuel.
+Check wire positions in game before scaffolding. Keep clear of the energized lines, including the lower cables by the hazard panels. After work overhead, check all three spans and confirm the forge heats without fuel.
 
 ## Construction order
 

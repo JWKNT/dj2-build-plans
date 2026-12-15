@@ -57,7 +57,15 @@ class Counts(unittest.TestCase):
         route = json.loads((ROOT/'press-canopy/power.json').read_text())
         reserved = {tuple(row[:3]): row[3] for row in route['cells']}
         self.assertEqual(len(reserved), len(route['cells']))
-        self.assertEqual(len(route['spans']), 2)
+        self.assertEqual(len(route['spans']), 3)
+        self.assertEqual(len(route['mounts']), 2)
+        self.assertEqual(route['mounts'][0], route['mount'])
+        self.assertEqual(route['spans'][1]['end'], route['spans'][2]['start'])
+        self.assertEqual(route['spans'][2]['end'], route['mounts'][1]['at'])
+        for mount in route['mounts']:
+            x, y, z = mount['at']
+            self.assertEqual(reserved[x, y, z], 'MV relay')
+            self.assertEqual(reserved[x, y+1, z], 'Relay support')
         self.assertEqual(route['spans'][0]['end'], route['spans'][1]['start'])
         for link in route['spans']:
             for side in ('start', 'end'):

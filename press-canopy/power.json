@@ -42,6 +42,19 @@
         0
       ],
       "coil": "immersiveengineering:wirecoil@1"
+    },
+    {
+      "start": [
+        4,
+        4,
+        0
+      ],
+      "end": [
+        1,
+        6,
+        4
+      ],
+      "coil": "immersiveengineering:wirecoil@1"
     }
   ],
   "cells": [
@@ -166,6 +179,30 @@
       "Overhead MV cable"
     ],
     [
+      1,
+      5,
+      3,
+      "Overhead MV cable"
+    ],
+    [
+      1,
+      6,
+      3,
+      "Overhead MV cable"
+    ],
+    [
+      1,
+      6,
+      4,
+      "MV relay"
+    ],
+    [
+      1,
+      7,
+      4,
+      "Relay support"
+    ],
+    [
       2,
       4,
       2,
@@ -174,6 +211,18 @@
     [
       2,
       4,
+      3,
+      "Overhead MV cable"
+    ],
+    [
+      2,
+      5,
+      2,
+      "Overhead MV cable"
+    ],
+    [
+      2,
+      5,
       3,
       "Overhead MV cable"
     ],
@@ -186,6 +235,12 @@
     [
       3,
       4,
+      2,
+      "Overhead MV cable"
+    ],
+    [
+      3,
+      5,
       2,
       "Overhead MV cable"
     ],
@@ -201,5 +256,27 @@
       1,
       "Overhead MV cable"
     ]
+  ],
+  "mounts": [
+    {
+      "at": [
+        -3,
+        6,
+        8
+      ],
+      "item": "immersiveengineering:connector@3",
+      "face": "down",
+      "support": "chisel:factory@15"
+    },
+    {
+      "at": [
+        1,
+        6,
+        4
+      ],
+      "item": "immersiveengineering:connector@3",
+      "face": "down",
+      "support": "chisel:tyrian@11"
+    }
   ]
 }
