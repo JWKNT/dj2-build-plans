@@ -13,6 +13,7 @@ def main():
     group = cli.add_mutually_exclusive_group()
     group.add_argument("--phase")
     group.add_argument("--changes", action="store_true")
+    group.add_argument("--handoff", action="store_true", help="Only the current delegated subset")
     args = cli.parse_args()
     entry = projects[args.project]
     plan = json.loads((ROOT/entry["plan"]).read_text())
@@ -20,7 +21,15 @@ def main():
         cli.error("Index and plan differ")
     if args.phase and args.phase not in plan["phases"]:
         cli.error("Choose a phase from " + ", ".join(plan["phases"]))
-    for x, y, z, code, label in plan["changes" if args.changes else "blocks"]:
+    rows = plan["changes" if args.changes else "blocks"]
+    if args.handoff:
+        job = entry.get("handoff")
+        if not job or job["revision"] != plan["revision"] or plan["status"] != "In progress":
+            cli.error("No active handoff for this revision")
+        rows = [r for r in rows if r[-1] == job["phase"] and r[:3] not in job["exclude"]]
+        if len(rows) != job["count"] or len({tuple(r[:3]) for r in rows}) != len(rows):
+            cli.error("Handoff size or position conflict")
+    for x, y, z, code, label in rows:
         if args.phase and args.phase != label:
             continue
         block = plan["palette"][code]

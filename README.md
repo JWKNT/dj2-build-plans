@@ -4,7 +4,7 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Fishing court](fishing-court/) | 1 | Lead builder working on the enclosure. Bracket, mosaic and sill complete. | Center floor lamp |
+| [Fishing court](fishing-court/) | 1 | 94 foundation tiles assigned. Keep the return stair open. | Center floor lamp |
 | [Nursery](nursery/) | 2 | Lead builder centering paths and fitting the paired planters. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
@@ -30,8 +30,8 @@ Each project includes a labeled map per height, a palette, a complete target lis
 For a coordinate list, run the helper locally with the actual anchor. The example uses a fictional origin.
 
 ```sh
-python3 lookup.py fishing-court 100 64 100 --phase mosaic
+python3 lookup.py fishing-court 100 64 100 --handoff
 python3 lookup.py nursery 100 64 100 --changes
 ```
 
-The helper only prints JSON lines. It does not connect to a game. Keep world coordinates, chat and account information outside this repository.
+Use `--handoff` for the active assignment agreed by private message. A full phase can include reserved blocks. The helper only prints JSON lines. It does not connect to a game. Keep world coordinates, chat and account information outside this repository.
