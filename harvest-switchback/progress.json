@@ -5,23 +5,10 @@
   "completed_phases": [
     "bridge",
     "core",
-    "head"
+    "head",
+    "cheeks",
+    "light",
+    "treads"
   ],
-  "checked": [
-    [
-      1,
-      -5,
-      5
-    ],
-    [
-      0,
-      -4,
-      5
-    ],
-    [
-      -1,
-      -3,
-      5
-    ]
-  ]
+  "checked": []
 }

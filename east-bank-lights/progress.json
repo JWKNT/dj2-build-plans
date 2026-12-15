@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "east-bank-lights",
+  "completed_phases": [
+    "lamps",
+    "glass",
+    "flowers"
+  ],
+  "checked": []
+}

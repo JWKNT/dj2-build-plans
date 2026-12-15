@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "project": "east-bank-lights",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -5,
+      -2,
+      21
+    ],
+    [
+      4,
+      3,
+      33
+    ]
+  ],
+  "phases": {
+    "lamps": "Keep the soil on each support side. Mount the wall torches and stand the one upright light on the lower ledge.",
+    "glass": "Close each lamp with a full clear glass block level with the grass.",
+    "flowers": "Plant two sunflowers at each lamp. Rotate the pair by the upright light to follow the slope."
+  },
+  "palette": {
+    "E": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "F": {
+      "id": "minecraft:double_plant",
+      "meta": 0,
+      "properties": {
+        "half": "lower",
+        "variant": "sunflower",
+        "facing": "north"
+      },
+      "count": 16
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 8
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 6
+    },
+    "U": {
+      "id": "minecraft:double_plant",
+      "meta": 10,
+      "properties": {
+        "half": "upper",
+        "variant": "sunflower",
+        "facing": "north"
+      },
+      "count": 16
+    }
+  },
+  "blocks": [
+    [-5, -2, 25, "T", "lamps"],
+    [3, -2, 32, "T", "lamps"],
+    [-2, -1, 22, "E", "lamps"],
+    [-5, -1, 25, "G", "glass"],
+    [-2, -1, 26, "T", "lamps"],
+    [4, -1, 28, "T", "lamps"],
+    [1, -1, 30, "R", "lamps"],
+    [-3, -1, 31, "T", "lamps"],
+    [3, -1, 32, "G", "glass"],
+    [-2, 0, 22, "G", "glass"],
+    [-5, 0, 24, "F", "flowers"],
+    [1, 0, 25, "T", "lamps"],
+    [-5, 0, 26, "F", "flowers"],
+    [-2, 0, 26, "G", "glass"],
+    [4, 0, 28, "G", "glass"],
+    [1, 0, 30, "G", "glass"],
+    [2, 0, 30, "F", "flowers"],
+    [-3, 0, 31, "G", "glass"],
+    [3, 0, 31, "F", "flowers"],
+    [3, 0, 33, "F", "flowers"],
+    [-2, 1, 21, "F", "flowers"],
+    [-2, 1, 23, "F", "flowers"],
+    [-5, 1, 24, "U", "flowers"],
+    [-2, 1, 25, "F", "flowers"],
+    [1, 1, 25, "G", "glass"],
+    [-5, 1, 26, "U", "flowers"],
+    [-2, 1, 27, "F", "flowers"],
+    [4, 1, 27, "F", "flowers"],
+    [4, 1, 29, "F", "flowers"],
+    [-3, 1, 30, "F", "flowers"],
+    [0, 1, 30, "F", "flowers"],
+    [2, 1, 30, "U", "flowers"],
+    [3, 1, 31, "U", "flowers"],
+    [-3, 1, 32, "F", "flowers"],
+    [3, 1, 33, "U", "flowers"],
+    [-2, 2, 21, "U", "flowers"],
+    [-2, 2, 23, "U", "flowers"],
+    [1, 2, 24, "F", "flowers"],
+    [-2, 2, 25, "U", "flowers"],
+    [1, 2, 26, "F", "flowers"],
+    [-2, 2, 27, "U", "flowers"],
+    [4, 2, 27, "U", "flowers"],
+    [4, 2, 29, "U", "flowers"],
+    [-3, 2, 30, "U", "flowers"],
+    [0, 2, 30, "U", "flowers"],
+    [-3, 2, 32, "U", "flowers"],
+    [1, 3, 24, "U", "flowers"],
+    [1, 3, 26, "U", "flowers"]
+  ],
+  "changes": [],
+  "protect": [
+    "Lagoon edge",
+    "Glass lamp covers",
+    "Sunflower root blocks"
+  ],
+  "notes": [
+    "The builder checked 137 dry tiles after installation. Light levels ranged from 8 to 13. Preserve the natural grade around the glass."
+  ]
+}

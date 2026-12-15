@@ -454,12 +454,22 @@
     {
       "id": "harvest-switchback",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
       "plan": "harvest-switchback/plan.json",
       "structure": "harvest-switchback/structure.nbt",
       "blocks": 98
+    },
+    {
+      "id": "east-bank-lights",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "east-bank-lights/plan.json",
+      "structure": "east-bank-lights/structure.nbt",
+      "blocks": 48
     }
   ]
 }
