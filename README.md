@@ -5,7 +5,7 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
-| [Pearl house](pearl-house/) | 2 | North landing only. Use `--handoff` for 20 tiles. | Center ground tile |
+| [Pearl house](pearl-house/) | 2 | North landing lit. Use `--handoff` for 111 floor tiles. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 2 | Walk built. House footings under review. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
@@ -14,15 +14,17 @@
 
 ## Linux companion
 
-[Download the v5 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v5). Use the named release ZIP for the code and client. Keep local site settings private.
+[Download the v6 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v6). Use the named release ZIP for the code and client. Keep local site settings private.
 
-Version 5 bundles the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A Linux builder confirmed a one-tree trial with four logs harvested, the oak replanted and all four logs filed in the drawer.
+Version 6 adds grid previews, batch crafting, iron chisel conversions and ore drawers. Read WORKSHOP.md in the ZIP. Try a single established recipe first. Live workshop testing is pending.
+
+Version 5 introduced the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A Linux builder confirmed a one-tree trial with four logs harvested, the oak replanted and all four logs filed in the drawer.
 
 ### Lake staircase
 
 [Lake stair helper](lake_stair.py) · [Offline tests](test_lake_stair.py)
 
-This optional Python 3.8+ helper works with Companion v4.1 and v5. Run it from the plans checkout. Supply the path to your own configured kit. The site settings and endpoints stay on your machine. The first two commands are offline.
+This optional Python 3.8+ helper works with Companion v4.1 through v6. Run it from the plans checkout. Supply the path to your own configured kit. The site settings and endpoints stay on your machine. The first two commands are offline.
 
 ```sh
 python3 -B test_lake_stair.py

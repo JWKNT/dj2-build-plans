@@ -6,7 +6,7 @@ Anchor at the center Big Tile of the ground floor. North is up. Count east from 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Only the first two north rows of the plinth are released. Start from the lamp walk. The nine tiles at south offset −5 and eleven at −4 form a landing. Light both ends. All later rows and the old upper design are on hold for a new timber frame.
+The two north rows are built and lit. Continue south with the 111 remaining Big Tiles. Work from the center outward on each row. Pause for lights after south offsets −2, 0 and +3. Verify air, support and light before each extension. Leave everything above the floor to the next timber design.
 
 Use `lookup.py pearl-house X Y Z --handoff` for just the released positions. The elevation below shows the previous exterior proposal.
 
