@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "cactus-entry",
+  "completed_phases": [
+    "frame",
+    "light",
+    "glass"
+  ],
+  "checked": []
+}

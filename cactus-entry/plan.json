@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "project": "cactus-entry",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the westernmost lattice light on the upper bridge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      12,
+      0,
+      2
+    ],
+    [
+      15,
+      3,
+      6
+    ]
+  ],
+  "phases": {
+    "frame": "Turn the blue rail into a silver corner post. Match the far jamb and retain the painting between the posts.",
+    "light": "Stand a torch on the far jamb.",
+    "glass": "Wrap the torch on three sides and cap it. Leave the west side open for headroom."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 1
+    },
+    "C": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    }
+  },
+  "blocks": [
+    [14, 0, 2, "V", "frame"],
+    [14, 0, 5, "V", "frame"],
+    [12, 1, 2, "B", "frame"],
+    [13, 1, 2, "V", "frame"],
+    [14, 1, 2, "V", "frame"],
+    [14, 1, 5, "V", "frame"],
+    [14, 2, 4, "C", "glass"],
+    [14, 2, 5, "R", "light"],
+    [15, 2, 5, "C", "glass"],
+    [14, 2, 6, "C", "glass"],
+    [14, 3, 5, "C", "glass"]
+  ],
+  "changes": [],
+  "protect": [
+    "Both walking lanes",
+    "Painting and four backing blocks",
+    "Cactus bed, sand and irrigation"
+  ],
+  "notes": [
+    "Enter from the south edge of the [upper crossing](../upper-crossing/). The lantern marks the first opening through the cactus wall.",
+    "Keep the four existing painting supports. The east lane measured light levels of 9 to 13 along the first five steps."
+  ]
+}

@@ -778,6 +778,16 @@
       "structure": "cobble-spring/structure.nbt",
       "blocks": 33,
       "reservations": "cobble-spring/keep.json"
+    },
+    {
+      "id": "cactus-entry",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "cactus-entry/plan.json",
+      "structure": "cactus-entry/structure.nbt",
+      "blocks": 11
     }
   ],
   "assemblies": [
