@@ -1,35 +1,15 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "west-practice-court",
   "completed_phases": [
-    "bridge"
+    "bridge",
+    "north",
+    "south",
+    "posts",
+    "lights",
+    "rail",
+    "runner"
   ],
-  "checked": [
-    [
-      -4,
-      0,
-      -2
-    ],
-    [
-      -3,
-      0,
-      -2
-    ],
-    [
-      -2,
-      0,
-      -2
-    ],
-    [
-      -1,
-      0,
-      -2
-    ],
-    [
-      0,
-      0,
-      -2
-    ]
-  ]
+  "checked": []
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "west-practice-court",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the westernmost lattice light on the upper bridge",
   "axes": [
@@ -28,7 +28,8 @@
     "south": "Mirror the north side. Each silver panel nearest the west end marks a dummy position.",
     "posts": "Put a silver post at each shoulder. Light these before closing the last row.",
     "lights": "Set a standing torch on each silver post.",
-    "rail": "Alternate pink granite with andesite along the outside. Close the west end last. Leave the full three-wide route open to the east."
+    "rail": "Alternate pink granite with andesite along the outside. Close the west end last. Leave the full three-wide route open to the east.",
+    "runner": "Carve the center walk in place. Pair braids with the lattice lights and place small tiles halfway between them. Leave the fittings and both practice stations clear."
   },
   "palette": {
     "A": {
@@ -71,6 +72,22 @@
       },
       "count": 8
     },
+    "H": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 4
+    },
+    "K": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 12
+    },
     "L": {
       "id": "chisel:glowstone1",
       "meta": 15,
@@ -78,6 +95,14 @@
         "variation": "15"
       },
       "count": 2
+    },
+    "M": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 4
     },
     "R": {
       "id": "minecraft:torch",
@@ -93,7 +118,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 25
+      "count": 5
     },
     "V": {
       "id": "chisel:factory",
@@ -136,32 +161,32 @@
     [3, 0, -2, "F", "north"],
     [4, 0, -2, "E", "north"],
     [-4, 0, -1, "T", "bridge"],
-    [-3, 0, -1, "T", "bridge"],
-    [-2, 0, -1, "T", "bridge"],
-    [-1, 0, -1, "T", "bridge"],
-    [0, 0, -1, "T", "bridge"],
-    [1, 0, -1, "T", "bridge"],
-    [2, 0, -1, "T", "bridge"],
-    [3, 0, -1, "T", "bridge"],
-    [4, 0, -1, "T", "bridge"],
+    [-3, 0, -1, "K", "runner"],
+    [-2, 0, -1, "M", "runner"],
+    [-1, 0, -1, "K", "runner"],
+    [0, 0, -1, "H", "runner"],
+    [1, 0, -1, "K", "runner"],
+    [2, 0, -1, "M", "runner"],
+    [3, 0, -1, "K", "runner"],
+    [4, 0, -1, "H", "runner"],
     [-4, 0, 0, "T", "bridge"],
-    [-3, 0, 0, "T", "bridge"],
+    [-3, 0, 0, "K", "runner"],
     [-2, 0, 0, "T", "bridge"],
-    [-1, 0, 0, "T", "bridge"],
+    [-1, 0, 0, "K", "runner"],
     [0, 0, 0, "L", "bridge"],
-    [1, 0, 0, "T", "bridge"],
+    [1, 0, 0, "K", "runner"],
     [2, 0, 0, "T", "bridge"],
-    [3, 0, 0, "T", "bridge"],
+    [3, 0, 0, "K", "runner"],
     [4, 0, 0, "L", "bridge"],
     [-4, 0, 1, "T", "bridge"],
-    [-3, 0, 1, "T", "bridge"],
-    [-2, 0, 1, "T", "bridge"],
-    [-1, 0, 1, "T", "bridge"],
-    [0, 0, 1, "T", "bridge"],
-    [1, 0, 1, "T", "bridge"],
-    [2, 0, 1, "T", "bridge"],
-    [3, 0, 1, "T", "bridge"],
-    [4, 0, 1, "T", "bridge"],
+    [-3, 0, 1, "K", "runner"],
+    [-2, 0, 1, "M", "runner"],
+    [-1, 0, 1, "K", "runner"],
+    [0, 0, 1, "H", "runner"],
+    [1, 0, 1, "K", "runner"],
+    [2, 0, 1, "M", "runner"],
+    [3, 0, 1, "K", "runner"],
+    [4, 0, 1, "H", "runner"],
     [-4, 0, 2, "E", "south"],
     [-3, 0, 2, "F", "south"],
     [-2, 0, 2, "V", "south"],
@@ -222,7 +247,148 @@
     [-3, 2, 4, "R", "lights"],
     [3, 2, 4, "R", "lights"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -3,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -3,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -2,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -2,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -1,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -1,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      0,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      0,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      1,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      1,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      2,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      2,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      3,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      3,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      4,
+      0,
+      -1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      4,
+      0,
+      1,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -3,
+      0,
+      0,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      -1,
+      0,
+      0,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      1,
+      0,
+      0,
+      "T",
+      "Carve the pattern in place."
+    ],
+    [
+      3,
+      0,
+      0,
+      "T",
+      "Carve the pattern in place."
+    ]
+  ],
   "protect": [
     "Original bridge lights",
     "Central passage",

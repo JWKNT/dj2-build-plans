@@ -739,8 +739,8 @@
     },
     {
       "id": "west-practice-court",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the westernmost lattice light on the upper bridge",
       "plan": "west-practice-court/plan.json",
