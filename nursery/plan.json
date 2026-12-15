@@ -605,14 +605,15 @@
     ]
   ],
   "protect": [
-    "Both tree columns and canopies above the soil at (0,0,0) and (13,0,0).",
+    "Keep the soil at (0,0,0) and (13,0,0) and the species at each plot. Keep both hedge rows and the built paths intact.",
     "Existing chest at (-4,1,-2), including its inventory and east approach."
   ],
   "notes": [
     "Built and inspected. The construction sequence and change list below are historical. Preserve the finished paths. All 39 lane cells measured at least 10 block light.",
-    "The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z \u22121, 0 and +1. Use the side lanes to pass each trunk.",
-    "The glass lines at Z \u22122 and +2 frame a lit hedge on each side. Use acacia leaf items with metadata 0. The placed persistent leaf state uses metadata 4.",
-    "The garden access wall at X \u221211 lies outside this project. Keep the ladder and service lane clear. The chest at (\u22124, +1, \u22122) opens east. Preserve the inventory and lid clearance.",
+    "For routine operation, trim natural leaves that block the two side lanes. Harvest the oak or birch on its own plot and replant the same species after each harvest. Reserve a sapling before cutting. Keep the raised acacia hedges intact.",
+    "The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z −1, 0 and +1. Use the side lanes to pass each trunk.",
+    "The glass lines at Z −2 and +2 frame a lit hedge on each side. Use acacia leaf items with metadata 0. The placed persistent leaf state uses metadata 4.",
+    "The garden access wall at X −11 lies outside this project. Keep the ladder and service lane clear. The chest at (−4, +1, −2) opens east. Preserve the inventory and lid clearance.",
     "The changes below describe the transition from the original off-center paths. Skip completed changes. The trees are living features and are omitted from the structure."
   ]
 }

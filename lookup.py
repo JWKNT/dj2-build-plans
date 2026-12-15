@@ -31,9 +31,14 @@ def main():
         job = entry.get("handoff")
         if not job or job["revision"] != plan["revision"] or plan["status"] != "In progress":
             cli.error("No active handoff for this revision")
-        rows = [r for r in rows if r[-1] == job["phase"] and r[:3] not in job["exclude"]
-                and job.get("code", r[3]) == r[3] and r[1] <= job.get("max_dy", r[1])
-                and job.get("min_dx", r[0]) <= r[0] <= job.get("max_dx", r[0])]
+        if "positions" in job:
+            if len(job["positions"]) != job["count"]:
+                cli.error("Handoff target count differs")
+            rows = [r for r in rows if r[:3] in job["positions"] and job.get("code", r[3]) == r[3]]
+        else:
+            rows = [r for r in rows if r[-1] == job["phase"] and r[:3] not in job["exclude"]
+                    and job.get("code", r[3]) == r[3] and r[1] <= job.get("max_dy", r[1])
+                    and job.get("min_dx", r[0]) <= r[0] <= job.get("max_dx", r[0])]
         if len(rows) != job["count"] or len({tuple(r[:3]) for r in rows}) != len(rows):
             cli.error("Handoff size or position conflict")
     if args.remaining:

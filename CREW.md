@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Finish the Pearl House loft rim, glass and colored insets | Fit the lintels and glazed roof | Check the silhouette from the shore and the stairs, then refine the lighting |
-| Frame builder | Fit the six remaining oak supports at +5 and 43 uprights at +6 through +8 in revision 3 | Check the ladder, balcony opening and posts from both levels | Count loose oak and glass for the roof and report gaps |
-| Workshop | Stage eight extra cut oak planks for the roof | Harvest and replant until the oak log reserve reaches 32 | Count spare birch for tea room furnishings |
-| Survey | Stage a stack of chalk for the foundry | Check both ends of the proposed three-wide aisle from storage and stairs | Sketch a service route around the tank and tool tables |
+| House lead | Finish the Pearl House roof and balcony | Fit the lantern and tea room furnishings | Review lighting from shore and both floors |
+| Frame builder | Fit the four west post tips after confirming access | Check the ladder and balcony from both levels | Return unused planks to shared stock |
+| Workshop | Restock birch to 24 logs and save saplings | Check available nursery space for a permanent birch plot | Record missing stock and lighting issues near the workshop |
+| Survey | Map drawer labels and overhead clearance | Identify useful signs above the eight north crates | Propose space for signs and labels without obscuring a drawer |
 
 Use the most efficient available recipes. Prefer the installed metal presses for parts. Choose your own route and tools. For overlapping changes, reserve a section with the lead before moving it. Preserve work in progress and keep machine access open. If you finish a row, report it, then check your area for missing blocks, poor lighting and storage problems while the next project is assigned.
 
