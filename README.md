@@ -5,7 +5,7 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Fishing court](fishing-court/) | 1 | 94 foundation tiles assigned. Keep the return stair open. | Center floor lamp |
-| [Nursery](nursery/) | 2 | Lead builder centering paths and fitting the paired planters. | Oak soil |
+| [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
 
 ![Compass rose under the water](fishing-court/layer-0.svg)

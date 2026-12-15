@@ -26,8 +26,8 @@
     },
     {
       "id": "nursery",
-      "revision": 2,
-      "status": "In progress",
+      "revision": 3,
+      "status": "Built",
       "owner": "Lead builder",
       "anchor": "the soil directly beneath the oak",
       "plan": "nursery/plan.json",

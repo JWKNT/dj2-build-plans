@@ -1,11 +1,12 @@
 # Nursery
 
-**In progress** · Lead builder · Revision 2
+**Built** · Lead builder · Revision 3
 
 Anchor at the soil directly beneath the oak. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+Built and inspected. The construction sequence and change list below are historical. Preserve the finished paths. All 39 lane cells measured at least 10 block light.
 The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z −1, 0 and +1. Use the side lanes to pass each trunk.
 The glass lines at Z −2 and +2 frame a lit hedge on each side. Use acacia leaf items with metadata 0. The placed persistent leaf state uses metadata 4.
 The garden access wall at X −11 lies outside this project. Keep the ladder and service lane clear. The chest at (−4, +1, −2) opens east. Preserve the inventory and lid clearance.
