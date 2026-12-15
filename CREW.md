@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Raise the paired arches on the [upper crossing](upper-crossing/) | Enclose the court lamps and finish the viewing end | Plan the lower machine gallery |
-| Frame builder | Build the lit overlook above the [ridge garden](ridge-garden/) | Guard the descent and light both landings | Mark the route from below |
-| Workshop | Supply steel glass for the court and press hall | Finish the press lamps and inspect the wiring | Check the generator collection and label its buffer |
+| House lead | Test the [west arcade](west-arcade/) in all three lanes | Rebuild the four [court](west-practice-court/) lights with steel glass | Plan the lower machine gallery |
+| Frame builder | Finish guard rails on the descent from the overlook | Walk the route both ways and fix dark spots | Mark the route from below |
+| Workshop | Verify the press lights and wiring | Check the generator collection and label its buffer | Restock gabbro for the ridge team |
 | Survey | Finish dry access for equipment recovery | Recess a shielded light at the lower stair landing | Check both lanes and improve the lower approach |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.

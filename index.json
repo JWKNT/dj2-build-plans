@@ -757,6 +757,16 @@
       "plan": "upper-crossing/plan.json",
       "structure": "upper-crossing/structure.nbt",
       "blocks": 116
+    },
+    {
+      "id": "west-arcade",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "west-arcade/plan.json",
+      "structure": "west-arcade/structure.nbt",
+      "blocks": 64
     }
   ],
   "assemblies": [

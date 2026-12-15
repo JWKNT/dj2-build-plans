@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "west-arcade",
+  "completed_phases": [
+    "footing",
+    "rail",
+    "piers",
+    "roof"
+  ],
+  "checked": []
+}
