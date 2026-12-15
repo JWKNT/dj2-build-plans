@@ -5,6 +5,9 @@
   "completed_phases": [
     "landing",
     "crown",
+    "posts",
+    "frame",
+    "glass",
     "lower"
   ],
   "checked": []
