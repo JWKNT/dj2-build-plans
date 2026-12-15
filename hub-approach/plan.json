@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "project": "hub-approach",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      16
+    ],
+    [
+      13,
+      1,
+      18
+    ]
+  ],
+  "phases": {
+    "threshold": "Open one entrance beside the casting workshop and extend the floor flush with the old threshold.",
+    "lane": "Turn west against the outside of storage. Set the midway lamp flush with the silver deck.",
+    "guard": "Extend the graphite guard from the south wall of the hall. Light the turn underneath it.",
+    "ends": "Close the two ends and verify the walk in both directions."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 7
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 17
+    }
+  },
+  "blocks": [
+    [9, 0, 16, "S", "guard"],
+    [10, 0, 16, "S", "guard"],
+    [11, 0, 16, "S", "guard"],
+    [12, 0, 16, "L", "guard"],
+    [-1, 0, 17, "S", "ends"],
+    [0, 0, 17, "S", "lane"],
+    [1, 0, 17, "S", "lane"],
+    [2, 0, 17, "S", "lane"],
+    [3, 0, 17, "S", "lane"],
+    [4, 0, 17, "S", "lane"],
+    [5, 0, 17, "S", "lane"],
+    [6, 0, 17, "L", "lane"],
+    [7, 0, 17, "S", "lane"],
+    [8, 0, 17, "S", "lane"],
+    [9, 0, 17, "S", "lane"],
+    [10, 0, 17, "S", "lane"],
+    [11, 0, 17, "S", "lane"],
+    [12, 0, 17, "S", "lane"],
+    [13, 0, 17, "E", "ends"],
+    [12, 0, 18, "S", "threshold"],
+    [9, 1, 16, "E", "guard"],
+    [10, 1, 16, "E", "guard"],
+    [11, 1, 16, "E", "guard"],
+    [12, 1, 16, "E", "guard"],
+    [-1, 1, 17, "E", "ends"],
+    [13, 1, 17, "E", "ends"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing drawer fronts and water station",
+    "Casting station and ladder",
+    "Hall sill and center aperture"
+  ],
+  "notes": [
+    "Share the [hall](../me-hub/) origin. This is the first construction access. Give way to incoming builders at the casting entry. The three center tiles at the north end open onto an unfinished floor.",
+    "All positions touching the southern edge of the main hall are in its own plan. Keep the original wall where it protects the inner side of the walk."
+  ]
+}
