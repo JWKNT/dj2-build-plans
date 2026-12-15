@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [annex windows](annex-windows/) | Plan the north facade | Audit materials for the next section |
-| Frame builder | Finish the [sunset terrace](sunset-terrace/) | Review the approach lighting | Check the [shore link](shore-link/) at night |
-| Workshop | Deliver lamps, seats and rails to the terrace | Sort the first crop delivery | Plan the route between the [station](harvest-station/) and [drawers](harvest-frame/) |
-| Survey | Check stock for underwater work | Map the full north facade and its entrances | Prepare the window materials list |
+| House lead | Rebuild the [north stair](north-stair/) | Inspect the upper route | Coordinate the tool island redesign |
+| Frame builder | Widen the shore landing | Site a boathouse or covered stop | Keep sunset views from the [terrace](sunset-terrace/) clear |
+| Workshop | Test harvest and replanting | Plan field-level paths with integrated lighting | Leave room below for irrigation and pipes |
+| Survey | Map the tool island | Lay out a two-sided replacement | Find the clearest through route for the storage aisle |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

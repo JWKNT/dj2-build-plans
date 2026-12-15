@@ -1,0 +1,87 @@
+# North Stair
+
+**In progress** · House lead · Revision 1
+
+Anchor at the bottom center tread going up to the north roof. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+Face north from the workshop. The steps rise to a three-wide landing that turns east. The schematic includes the new side panels, lamps and treads. Keep the existing foundations.
+
+## Construction order
+
+1. **lights** (6) Fit four recessed lights along the edges of the stairs. Stand two matching lamps on the parapets at the top.
+2. **wings** (16) Fill both triangular openings with marble. Step the blue band up toward the roof.
+3. **stair** (18) Replace one tread at a time, working up one lane from the bottom. Keep clear of other players and verify the backing before each swap. Use golden corners at the top and bottom.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| B | `chisel:tyrian` | 11 | variation=11 | 4 |
+| D | `undergroundbiomes:sedimentary_stone_stairs_north` | 5 | facing=north, half=bottom, shape=straight, type=dolomite | 14 |
+| K | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 4 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 6 |
+| M | `chisel:marble2` | 7 | variation=7 | 12 |
+| Y | `minecraft:stone_stairs` | 3 | half=bottom, shape=straight, facing=north | 0 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -1, 0, 0 | Y | Replace with the stair shown at the same offset. |
+| 0, 0, 0 | Y | Replace with the stair shown at the same offset. |
+| 1, 0, 0 | Y | Replace with the stair shown at the same offset. |
+| -1, 1, -1 | Y | Replace with the stair shown at the same offset. |
+| 0, 1, -1 | Y | Replace with the stair shown at the same offset. |
+| 1, 1, -1 | Y | Replace with the stair shown at the same offset. |
+| -1, 2, -2 | Y | Replace with the stair shown at the same offset. |
+| 0, 2, -2 | Y | Replace with the stair shown at the same offset. |
+| 1, 2, -2 | Y | Replace with the stair shown at the same offset. |
+| -1, 3, -3 | Y | Replace with the stair shown at the same offset. |
+| 0, 3, -3 | Y | Replace with the stair shown at the same offset. |
+| 1, 3, -3 | Y | Replace with the stair shown at the same offset. |
+| -1, 4, -4 | Y | Replace with the stair shown at the same offset. |
+| 0, 4, -4 | Y | Replace with the stair shown at the same offset. |
+| 1, 4, -4 | Y | Replace with the stair shown at the same offset. |
+| -1, 5, -5 | Y | Replace with the stair shown at the same offset. |
+| 0, 5, -5 | Y | Replace with the stair shown at the same offset. |
+| 1, 5, -5 | Y | Replace with the stair shown at the same offset. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)
+
+### Y +7
+
+![Layer 7](layer-7.svg)

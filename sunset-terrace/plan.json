@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "sunset-terrace",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
   "axes": [
@@ -26,7 +26,8 @@
     "approach": "Wrap two rows of oak around the northwest corner. Retain the three stone tiles already on the route.",
     "deck": "Clip the four corners of the seven by nine deck. Fit four flush lights as the rows advance.",
     "seating": "Face the seats west. The raised backs of both stair benches sit on their east side.",
-    "rails": "Use oak fence along the north and south edges. Keep the entrance and the sunset view clear."
+    "rails": "Use oak fence along the north and south edges. Keep the entrance and the sunset view clear.",
+    "landing": "Extend both rows one block west. Recess the fifth lamp at the outer corner. Keep the line past the bench open."
   },
   "palette": {
     "L": {
@@ -35,7 +36,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 5
     },
     "N": {
       "id": "minecraft:oak_stairs",
@@ -53,7 +54,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 66
+      "count": 67
     },
     "R": {
       "id": "minecraft:fence",
@@ -68,6 +69,7 @@
     }
   },
   "blocks": [
+    [-9, 0, -6, "L", "landing"],
     [-8, 0, -6, "O", "approach"],
     [-7, 0, -6, "O", "approach"],
     [-6, 0, -6, "O", "approach"],
@@ -75,6 +77,7 @@
     [-4, 0, -6, "O", "approach"],
     [-3, 0, -6, "O", "approach"],
     [-2, 0, -6, "O", "approach"],
+    [-9, 0, -5, "O", "landing"],
     [-8, 0, -5, "O", "approach"],
     [-7, 0, -5, "O", "approach"],
     [-6, 0, -5, "O", "approach"],
@@ -160,6 +163,6 @@
     "Lake bed and water channels"
   ],
   "notes": [
-    "The water below is deep. Survey the bed before extending the four piers. They are outside this deck plan. Fence connections form on placement."
+    "The water below is deep. The bed survey puts the four pier lengths at 17, 11, 13 and 9 blocks, from northwest to southeast in row order. They are outside this deck plan. Fence connections form on placement."
   ]
 }

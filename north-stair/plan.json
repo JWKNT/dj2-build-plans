@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "project": "north-stair",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the bottom center tread going up to the north roof",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      0,
+      -5
+    ],
+    [
+      2,
+      7,
+      0
+    ]
+  ],
+  "phases": {
+    "lights": "Fit four recessed lights along the edges of the stairs. Stand two matching lamps on the parapets at the top.",
+    "wings": "Fill both triangular openings with marble. Step the blue band up toward the roof.",
+    "stair": "Replace one tread at a time, working up one lane from the bottom. Keep clear of other players and verify the backing before each swap. Use golden corners at the top and bottom."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "D": {
+      "id": "undergroundbiomes:sedimentary_stone_stairs_north",
+      "meta": 5,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "dolomite"
+      },
+      "count": 14
+    },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 6,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 12
+    },
+    "Y": {
+      "id": "minecraft:stone_stairs",
+      "meta": 3,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "facing": "north"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-1, 0, 0, "K", "stair"],
+    [0, 0, 0, "D", "stair"],
+    [1, 0, 0, "K", "stair"],
+    [-2, 1, -1, "M", "wings"],
+    [-1, 1, -1, "D", "stair"],
+    [0, 1, -1, "D", "stair"],
+    [1, 1, -1, "D", "stair"],
+    [2, 1, -1, "M", "wings"],
+    [-2, 2, -2, "M", "wings"],
+    [-1, 2, -2, "D", "stair"],
+    [0, 2, -2, "D", "stair"],
+    [1, 2, -2, "D", "stair"],
+    [2, 2, -2, "M", "wings"],
+    [-2, 2, -1, "L", "lights"],
+    [2, 2, -1, "L", "lights"],
+    [-2, 3, -3, "M", "wings"],
+    [-1, 3, -3, "D", "stair"],
+    [0, 3, -3, "D", "stair"],
+    [1, 3, -3, "D", "stair"],
+    [2, 3, -3, "M", "wings"],
+    [-2, 3, -2, "B", "wings"],
+    [2, 3, -2, "B", "wings"],
+    [-2, 3, -1, "M", "wings"],
+    [2, 3, -1, "M", "wings"],
+    [-2, 4, -4, "L", "lights"],
+    [-1, 4, -4, "D", "stair"],
+    [0, 4, -4, "D", "stair"],
+    [1, 4, -4, "D", "stair"],
+    [2, 4, -4, "L", "lights"],
+    [-2, 4, -3, "B", "wings"],
+    [2, 4, -3, "B", "wings"],
+    [-2, 4, -2, "M", "wings"],
+    [2, 4, -2, "M", "wings"],
+    [-2, 4, -1, "M", "wings"],
+    [2, 4, -1, "M", "wings"],
+    [-1, 5, -5, "K", "stair"],
+    [0, 5, -5, "D", "stair"],
+    [1, 5, -5, "K", "stair"],
+    [-2, 7, -5, "L", "lights"],
+    [2, 7, -5, "L", "lights"]
+  ],
+  "changes": [
+    [
+      -1,
+      0,
+      0,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      0,
+      0,
+      0,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      1,
+      0,
+      0,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      -1,
+      1,
+      -1,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      0,
+      1,
+      -1,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      1,
+      1,
+      -1,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      -1,
+      2,
+      -2,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      0,
+      2,
+      -2,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      1,
+      2,
+      -2,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      -1,
+      3,
+      -3,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      0,
+      3,
+      -3,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      1,
+      3,
+      -3,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      -1,
+      4,
+      -4,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      0,
+      4,
+      -4,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      1,
+      4,
+      -4,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      -1,
+      5,
+      -5,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      0,
+      5,
+      -5,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ],
+    [
+      1,
+      5,
+      -5,
+      "Y",
+      "Replace with the stair shown at the same offset."
+    ]
+  ],
+  "protect": [
+    "Backed stair bed",
+    "Top parapets",
+    "Aisle and side window"
+  ],
+  "notes": [
+    "Face north from the workshop. The steps rise to a three-wide landing that turns east. The schematic includes the new side panels, lamps and treads. Keep the existing foundations."
+  ]
+}

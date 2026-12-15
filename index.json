@@ -102,16 +102,6 @@
       "blocks": 21
     },
     {
-      "id": "sunset-terrace",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "sunset-terrace/plan.json",
-      "structure": "sunset-terrace/structure.nbt",
-      "blocks": 84
-    },
-    {
       "id": "press-pickup",
       "revision": 1,
       "status": "Built",
@@ -150,6 +140,26 @@
       "plan": "annex-windows/plan.json",
       "structure": "annex-windows/structure.nbt",
       "blocks": 18
+    },
+    {
+      "id": "sunset-terrace",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "sunset-terrace/plan.json",
+      "structure": "sunset-terrace/structure.nbt",
+      "blocks": 86
+    },
+    {
+      "id": "north-stair",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the bottom center tread going up to the north roof",
+      "plan": "north-stair/plan.json",
+      "structure": "north-stair/structure.nbt",
+      "blocks": 40
     }
   ]
 }

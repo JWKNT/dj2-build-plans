@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "north-stair",
+  "completed_phases": [
+    "lights",
+    "wings"
+  ],
+  "checked": []
+}

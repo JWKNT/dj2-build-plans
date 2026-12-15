@@ -4,11 +4,12 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Sunset terrace](sunset-terrace/) | 1 | In progress. West deck with two benches. | The center floor tile of pearl house |
 | [Press pickup](press-pickup/) | 1 | Built. Metal press collection point. | The chest beside the furnace stair |
 | [Furnace beam](furnace-beam/) | 1 | Built. Blue metal span over the service aisle. | The connector above the blast furnace on the service side |
 | [Harvest station](harvest-station/) | 1 | Built. Oak harvest counter with a shallow canopy. | The crafting table at the field edge |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
+| [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
+| [North stair](north-stair/) | 1 | In progress. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
