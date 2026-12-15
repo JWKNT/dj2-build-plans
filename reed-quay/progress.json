@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "reed-quay",
+  "completed_phases": [
+    "base",
+    "quay",
+    "lamps",
+    "glass",
+    "posts",
+    "roof",
+    "seats"
+  ],
+  "checked": []
+}

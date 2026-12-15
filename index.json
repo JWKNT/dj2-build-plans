@@ -580,6 +580,16 @@
       "plan": "harvest-switchback/plan.json",
       "structure": "harvest-switchback/structure.nbt",
       "blocks": 100
+    },
+    {
+      "id": "reed-quay",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "reed-quay/plan.json",
+      "structure": "reed-quay/structure.nbt",
+      "blocks": 35
     }
   ]
 }

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "project": "reed-quay",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      2,
+      -2,
+      50
+    ],
+    [
+      5,
+      2,
+      52
+    ]
+  ],
+  "phases": {
+    "base": "Seat seven chalk blocks at water level. Retain the two sand supports.",
+    "quay": "Use andesite along the west edge and six chalk blocks on the inland side.",
+    "lamps": "Attach both torches to the north faces of the southern supports.",
+    "glass": "Set glass level with the deck. Walk the center row from the bank.",
+    "posts": "Raise a pair of two-block oak posts just inside the bank.",
+    "roof": "Lay the reeds north to south. Check the ends along both short edges.",
+    "seats": "Use stone stairs with the backs on the east. Leave the center clear for landing."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 3
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 2
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 13
+    },
+    "R": {
+      "id": "betternether:reeds_block",
+      "meta": 8,
+      "properties": {
+        "axis": "z"
+      },
+      "count": 9
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 2
+    },
+    "V": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 4
+    },
+    "X": {
+      "id": "minecraft:stone_stairs",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "facing": "east",
+        "shape": "straight"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [2, -2, 50, "K", "base"],
+    [3, -2, 50, "K", "base"],
+    [2, -2, 51, "K", "base"],
+    [3, -2, 51, "T", "lamps"],
+    [4, -2, 51, "K", "base"],
+    [5, -2, 51, "T", "lamps"],
+    [2, -2, 52, "K", "base"],
+    [3, -2, 52, "K", "base"],
+    [4, -2, 52, "K", "base"],
+    [2, -1, 50, "A", "quay"],
+    [3, -1, 50, "K", "quay"],
+    [4, -1, 50, "K", "quay"],
+    [2, -1, 51, "A", "quay"],
+    [3, -1, 51, "G", "glass"],
+    [4, -1, 51, "K", "quay"],
+    [5, -1, 51, "G", "glass"],
+    [2, -1, 52, "A", "quay"],
+    [3, -1, 52, "K", "quay"],
+    [4, -1, 52, "K", "quay"],
+    [5, -1, 52, "K", "quay"],
+    [2, 0, 50, "X", "seats"],
+    [4, 0, 50, "V", "posts"],
+    [2, 0, 52, "X", "seats"],
+    [4, 0, 52, "V", "posts"],
+    [4, 1, 50, "V", "posts"],
+    [4, 1, 52, "V", "posts"],
+    [2, 2, 50, "R", "roof"],
+    [3, 2, 50, "R", "roof"],
+    [4, 2, 50, "R", "roof"],
+    [2, 2, 51, "R", "roof"],
+    [3, 2, 51, "R", "roof"],
+    [4, 2, 51, "R", "roof"],
+    [2, 2, 52, "R", "roof"],
+    [3, 2, 52, "R", "roof"],
+    [4, 2, 52, "R", "roof"]
+  ],
+  "changes": [],
+  "protect": [
+    "Sand supports",
+    "Boat channel",
+    "Overlook approach"
+  ],
+  "notes": [
+    "Approach from the west. The builder surveyed three clear rows, with water depths of three to eight blocks. The approach still awaits a boat trial.",
+    "The seats read light level 9 at night and the walking surface reads 11 to 12."
+  ]
+}

@@ -53,6 +53,7 @@
 | [Ridge return](ridge-return/) | 2 | Built. A two-wide hillside return with eight inset lights and a stone seat. | The center floor tile of pearl house |
 | [Forge ceiling](forge-ceiling/) | 2 | Built. Two light strips and a bronze band across the workshop aisle. | The cincinnasite forge beneath the heater |
 | [Harvest switchback](harvest-switchback/) | 2 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
+| [Reed quay](reed-quay/) | 1 | Built. A chalk landing with two seats under a reed roof. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
