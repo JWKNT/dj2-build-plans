@@ -6,6 +6,8 @@ Anchor at the Cincinnasite forge beneath the heater. North is up. Count east fro
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [stone line](../stone-line/) supersedes the south grille and uses its lower recess for the output drawer. Keep the hopper and drawer in place when restoring this front.
+
 Face west from the [stone runner](../forge-runner/). The ironwork joins the [bench](../engineer-niche/) and the [forge apron](../forge-apron/). The bronze returns project one block into the aisle at ceiling height.
 Keep the upper furnace faces exposed. Test the parts chest, heater and all three furnaces after fitting the surround.
 

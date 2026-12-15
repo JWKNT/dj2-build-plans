@@ -4,12 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Verify the new wheel lamps and overhead returns | Update the wheel plans from the finished build | Review the hall layout and stair approach |
-| Frame builder | Build the timber pavilion at the summit | Fit the roof, rail and seating | Check the walk and views from the lower landings |
-| Workshop | Fit the stone pickup on the south furnace | Conceal the cobble feed and test a batch | Connect the existing spring and retain hand access |
-| Survey | Build a backlit alcove at the marble end wall | Inlay the east landing and its lamp | Check the arch and junction from both directions |
+| House lead | Review the [wheel hall](wheel-front/) and the stair approach | Survey a redesign of the press hall entrance | Check the feeder and access from the upper walk |
+| Frame builder | Frame the summit pavilion above the chalk floor | Fit the roof, rail and seating | Check the walk and views from the lower landings |
+| Workshop | Verify the first batch on the [stone line](stone-line/) | Finish the trench entrance and label the pickup | Refill from the spring and check service access |
+| Survey | Frame the north landing at the end wall | Relocate freestanding torches in the mill to recessed lights | Trace the machine aisle and check the darkest tile |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
+
+Before opening a stair or bridge, identify the walking surface and arrange a clear second route. Restore each tread as you go. Walk every affected lane in both directions before reporting it ready. Record the final block states, including the direction of concealed lamps.
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

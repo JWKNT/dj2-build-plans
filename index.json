@@ -811,17 +811,6 @@
       "blocks": 49
     },
     {
-      "id": "wheel-front",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the center komatiite tread beside the waterwheel window",
-      "plan": "wheel-front/plan.json",
-      "structure": "wheel-front/structure.nbt",
-      "blocks": 22,
-      "reservations": "wheel-front/keep.json"
-    },
-    {
       "id": "arc-crossing",
       "revision": 3,
       "status": "Built",
@@ -830,6 +819,27 @@
       "plan": "arc-crossing/plan.json",
       "structure": "arc-crossing/structure.nbt",
       "blocks": 46
+    },
+    {
+      "id": "wheel-front",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "wheel-front/plan.json",
+      "structure": "wheel-front/structure.nbt",
+      "blocks": 43,
+      "reservations": "wheel-front/keep.json"
+    },
+    {
+      "id": "stone-line",
+      "revision": 3,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "stone-line/plan.json",
+      "structure": "stone-line/structure.nbt",
+      "blocks": 5
     }
   ],
   "assemblies": [

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 3,
+  "project": "stone-line",
+  "completed_phases": [
+    "pickup",
+    "feed"
+  ],
+  "checked": []
+}

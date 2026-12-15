@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "project": "stone-line",
+  "revision": 3,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      0,
+      3,
+      1
+    ]
+  ],
+  "phases": {
+    "pickup": "Seat an oak drawer facing east in the south recess. Recover the south grille. Install the outlet hopper pointing down from the furnace into the drawer.",
+    "feed": "From the trench, direct the top hopper down into the furnace. Feed it from the west through an east-facing hopper. Set the cobble drawer above that elbow with its front facing west."
+  },
+  "palette": {
+    "B": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 0,
+      "properties": {
+        "block": "full1",
+        "facing": "west",
+        "variant": "oak"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "minecraft:hopper",
+      "meta": 5,
+      "properties": {
+        "enabled": "true",
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "H": {
+      "id": "minecraft:hopper",
+      "meta": 0,
+      "properties": {
+        "enabled": "true",
+        "facing": "down"
+      },
+      "count": 2
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 0
+    },
+    "P": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 0,
+      "properties": {
+        "block": "full1",
+        "facing": "east",
+        "variant": "oak"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [0, -1, 1, "P", "pickup"],
+    [0, 0, 1, "H", "pickup"],
+    [-1, 2, 1, "E", "feed"],
+    [0, 2, 1, "H", "feed"],
+    [-1, 3, 1, "B", "feed"]
+  ],
+  "changes": [
+    [
+      0,
+      0,
+      1,
+      "J",
+      "Recover this grille from the previous forge front for reuse."
+    ]
+  ],
+  "protect": [
+    "Heater and power connector",
+    "North furnace and service access",
+    "Coke ovens",
+    "South furnace"
+  ],
+  "notes": [
+    "This retrofit replaces the south grille of the [forge front](../forge-front/). The north grille and batch furnace stay in service. Keep the recovered grille and upper stone panel.",
+    "The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. The intake is behind the andesite return. Keep the aisle clear.",
+    "Use empty single drawers. Check both faces after loading. Test one batch of cobble and verify the same count of stone in the east drawer."
+  ]
+}
