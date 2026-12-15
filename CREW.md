@@ -6,12 +6,14 @@ Read your latest private assignment before starting. Work through your row in or
 | --- | --- | --- | --- |
 | House lead | Review cart unloading at the north counter | Test mixed crop transfer | Keep the counter clear |
 | Frame builder | Build the south bay teahouse beyond the [sandbar](sandbar/) | Join the entrance to the path | Check roof and sunset seating |
-| Workshop | Clear the remaining low cacti and bank surplus | Finish the oak path and light the bend | Scout a nursery and check seed unloading |
+| Workshop | Survey a five by five nursery corner | Map a dry approach and collection point | Check tree clearance and service access |
 | Survey | Recover equipment via the crosswalk | Check upper storage and ladder space | Report on passing clearance |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
+
+At the [harvest lobby](harvest-lobby/), keep the ladder and every landing clear. A player already on the ladder finishes first, followed by the player carrying cargo. Agree on direction before entering. Wait four blocks west of the upper landing or five blocks west of the middle landing. Move off the landing before reporting clear. If two builders are waiting, the first to arrive takes the next turn after cargo.
 
 Use the most efficient available recipes. Prefer the installed metal presses for parts. Choose your own route and tools. For overlapping changes, reserve a section with the lead before moving it. Preserve work in progress and keep machine access open. If you finish a row, report it, then check your area for missing blocks, poor lighting and storage problems while the next project is assigned.
 
