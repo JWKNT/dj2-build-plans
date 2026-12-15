@@ -44,11 +44,16 @@
       "revision": 2,
       "path": "cane-gallery/plan.json",
       "sha256": "10a17f9241d8300098ad15dbfc9f356457df3c8a2db278a9c3ddd25004d32e4d"
+    },
+    "east-machine-canopy": {
+      "revision": 2,
+      "path": "east-machine-canopy/plan.json",
+      "sha256": "db51db8f896b4968920f74b01b3a3a0f7c58c8700d0cb5bd65761ba3a6b78061"
     }
   },
   "attachments": {
     "west-outlook/seating.json": "804fd901841d8b211365081d4dc06db75fff751445b8d99b729460ff434202cb",
     "relay-bay/keep.json": "a82fb68cb0babc8cc9b263dc70d20f7c04b019bd8200909c6cb44576fd247548",
-    "middle-gallery/reservations.json": "0a4ab1ae0e7510a4dde9cb589581967eb2e44a546cd666b561bcc5685cfab6d5"
+    "middle-gallery/reservations.json": "11edfd4b5150e9a44bd4cb35ded96ecbd413b8eb576b4832d0f26a83d8f56aab"
   }
 }

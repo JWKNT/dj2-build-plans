@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the [cane gallery](cane-gallery/) and the return crossing | Survey the east machine stairs for pendant lights | Review the lower stair entrance from the machine floor |
-| Frame builder | Build the gabbro trailhead and its lamp | Enclose the remaining lamps at the overlook and boardwalk | Check the walk at night from both directions |
-| Workshop | Unify the four waterwheel windows | Frame the wheel in bronze and dark Tyrian | Verify water flow, lighting and power connections |
-| Survey | Extend the new arch into the lower hall | Keep the turn clear and align the light recesses | Check machine access and the walking lanes from both directions |
+| House lead | Resupply the workshop and review the [east pendant](east-machine-canopy/) | Survey the lower stair entrance from the machine floor | Check the wheel frame against the press hall plans |
+| Frame builder | Enclose the two exposed lamps under the overlook with framed glass | Build the summit pavilion in stone and timber | Fit seating and check the route at night |
+| Workshop | Frame the service corridor inside the waterwheel hall | Guard the lookout at the end of the corridor | Finish the cornice above the dry access bays |
+| Survey | Fit the lights in the lower hall through the first junction | Continue the arch trim around the turn | Test machine access and check the darkest part of the route |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

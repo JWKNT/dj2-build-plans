@@ -802,25 +802,25 @@
     },
     {
       "id": "east-machine-canopy",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "east-machine-canopy/plan.json",
       "structure": "east-machine-canopy/structure.nbt",
-      "blocks": 48
+      "blocks": 49
     }
   ],
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 4,
+      "revision": 5,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "middle-gallery/plan.json",
       "structure": "middle-gallery/structure.nbt",
-      "blocks": 559,
+      "blocks": 608,
       "sources": "middle-gallery/sources.json",
       "reservations": "middle-gallery/reservations.json"
     }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "project": "middle-gallery",
   "completed_phases": [
     "harvest-lobby",
@@ -11,7 +11,8 @@
     "turbine-west",
     "turbine-canopy",
     "relay-bay",
-    "cane-gallery"
+    "cane-gallery",
+    "east-machine-canopy"
   ],
   "checked": []
 }
