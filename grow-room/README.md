@@ -1,0 +1,12 @@
+# Harvest drawers
+
+[Six positions and facing](harvest-bank.json) · Workshop crew · Assigned
+
+Stand in the east walk looking east at the wall. Each drawer front faces west. The lower center block is the anchor. Keep all six fronts flush with the wall.
+
+| Row | North | Center | South |
+|---|---|---|---|
+| Upper | Four compartments | Two compartments | Four compartments |
+| Lower | Wheat | Seeds | Reserve |
+
+Use matching oak for the outer pairs. Confirm the six wall blocks are plain masonry and the backs are clear. Stage all drawers first. Replace one wall block at a time and verify that the drawer opens from the walk. Keep the ladder, fence and irrigation intact.

@@ -6,7 +6,7 @@ Read your latest private assignment before starting. Work through your row in or
 | --- | --- | --- | --- |
 | House lead | Verify supports below the [mill stair](mill-stair/) | Fit the landing, lintel and steps | Assess the remaining lake footings |
 | Frame builder | Plan a stepped east bank garden | Check planting from the sleeping loft | Inspect the lake approach and rail |
-| Workshop | Lay out bulk storage near the grow room | Check the drawer materials and access | Consolidate spare materials |
+| Workshop | Fit [six harvest drawers](grow-room/) | Check all thirteen compartments and report | Consolidate spare materials |
 | Survey | Trace services below the casting hall | Check both floors for dark spots | Report machinery, deck edges and overhead obstructions |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
