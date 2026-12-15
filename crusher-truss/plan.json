@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "crusher-truss",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center komatiite tread beside the waterwheel window",
   "axes": [
@@ -43,7 +43,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 10
+      "count": 9
     },
     "F": {
       "id": "chisel:factory",
@@ -51,7 +51,7 @@
       "properties": {
         "variation": "14"
       },
-      "count": 7
+      "count": 8
     },
     "P": {
       "id": "minecraft:torch",
@@ -75,7 +75,7 @@
     [3, 4, 7, "E", "rail"],
     [4, 4, 7, "E", "rail"],
     [5, 4, 7, "F", "rail"],
-    [6, 4, 7, "E", "rail"],
+    [6, 4, 7, "F", "rail"],
     [-2, 4, 8, "E", "arms"],
     [-1, 4, 8, "P", "lights"],
     [0, 4, 8, "C", "lenses"],

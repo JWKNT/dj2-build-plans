@@ -1,6 +1,6 @@
 # Crusher Truss
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
@@ -20,8 +20,8 @@ Use the [mill stair](../mill-stair/) origin. The two light wells sit over the sm
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `chisel:glass` | 9 | variation=9 | 6 |
-| E | `chisel:tyrian` | 13 | variation=13 | 10 |
-| F | `chisel:factory` | 14 | variation=14 | 7 |
+| E | `chisel:tyrian` | 13 | variation=13 | 9 |
+| F | `chisel:factory` | 14 | variation=14 | 8 |
 | P | `minecraft:torch` | 1 | facing=east | 2 |
 
 ## Layers

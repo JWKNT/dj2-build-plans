@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build both lights on the [crusher truss](crusher-truss/) | Inspect headroom and light along the [crusher walk](crusher-walk/) | Review the press border and spares bin |
+| House lead | Check heater power and restore reliable smelting | Inspect the workshop power routes and lighting | Review the spares cabinet and press border |
 | Frame builder | Finish and light the first landing above the [ridge garden](ridge-garden/) | Build the next flight and continue toward the summit | Cut work shelves and check the return path |
-| Workshop | Install the three press lanterns and test the belt | Finish the dark floor border up to the hazard panels | Label the spares bin and test both lids |
-| Survey | Deliver stone to West Dispatch | Walk the upper press approach and report obstructions | Supply stone stairs and lighting for the ridge climb |
+| Workshop | Finish both press borders up to the hazard panels | Label the spares bin and verify lid clearance | Store the spare dark Tyrian in the building supplies crate |
+| Survey | Measure the forge heater charge | Light dark spots on the upper approach and verify light levels | Stock the ridge landing with lights |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
