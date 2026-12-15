@@ -380,6 +380,16 @@
       "plan": "mill-soffit/plan.json",
       "structure": "mill-soffit/structure.nbt",
       "blocks": 65
+    },
+    {
+      "id": "bank-garden",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "bank-garden/plan.json",
+      "structure": "bank-garden/structure.nbt",
+      "blocks": 118
     }
   ]
 }

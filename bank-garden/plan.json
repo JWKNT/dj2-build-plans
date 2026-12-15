@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "project": "bank-garden",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -1,
+      15
+    ],
+    [
+      6,
+      4,
+      20
+    ]
+  ],
+  "phases": {
+    "wall": "Keep the three lamps in line. Only the middle wall has a second course, an andesite cap over chalk.",
+    "beds": "Step the grass to meet the top of each wall. Leave the beds level along their full length.",
+    "hedges": "Use persistent oak leaves. The low hedge has two gaps so both lower lamps stay visible from the landing.",
+    "flowers": "Plant sixteen tall flowers. Each U marks the upper half of the flower directly below."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 16
+    },
+    "F": {
+      "id": "minecraft:double_plant",
+      "meta": 0,
+      "properties": {
+        "half": "lower",
+        "variant": "sunflower",
+        "facing": "north"
+      },
+      "count": 9
+    },
+    "H": {
+      "id": "minecraft:leaves",
+      "meta": 4,
+      "properties": {
+        "check_decay": "false",
+        "decayable": "false",
+        "variant": "oak"
+      },
+      "count": 14
+    },
+    "I": {
+      "id": "minecraft:double_plant",
+      "meta": 1,
+      "properties": {
+        "half": "lower",
+        "variant": "syringa",
+        "facing": "north"
+      },
+      "count": 3
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 5
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "N": {
+      "id": "minecraft:double_plant",
+      "meta": 5,
+      "properties": {
+        "half": "lower",
+        "variant": "paeonia",
+        "facing": "north"
+      },
+      "count": 4
+    },
+    "Q": {
+      "id": "minecraft:grass",
+      "meta": 0,
+      "properties": {
+        "snowy": "false"
+      },
+      "count": 48
+    },
+    "U": {
+      "id": "minecraft:double_plant",
+      "meta": 10,
+      "properties": {
+        "half": "upper",
+        "variant": "sunflower",
+        "facing": "north"
+      },
+      "count": 16
+    }
+  },
+  "blocks": [
+    [-4, -1, 15, "A", "wall"],
+    [-3, -1, 15, "Q", "beds"],
+    [-2, -1, 15, "Q", "beds"],
+    [-1, -1, 15, "Q", "beds"],
+    [-4, -1, 16, "A", "wall"],
+    [-3, -1, 16, "Q", "beds"],
+    [-2, -1, 16, "Q", "beds"],
+    [-1, -1, 16, "Q", "beds"],
+    [-4, -1, 17, "A", "wall"],
+    [-3, -1, 17, "Q", "beds"],
+    [-2, -1, 17, "Q", "beds"],
+    [-1, -1, 17, "Q", "beds"],
+    [-4, -1, 18, "L", "wall"],
+    [-3, -1, 18, "Q", "beds"],
+    [-2, -1, 18, "Q", "beds"],
+    [-1, -1, 18, "Q", "beds"],
+    [-4, -1, 19, "A", "wall"],
+    [-3, -1, 19, "Q", "beds"],
+    [-2, -1, 19, "Q", "beds"],
+    [-1, -1, 19, "Q", "beds"],
+    [-4, -1, 20, "A", "wall"],
+    [-3, -1, 20, "Q", "beds"],
+    [-2, -1, 20, "Q", "beds"],
+    [-1, -1, 20, "Q", "beds"],
+    [-3, 0, 15, "H", "hedges"],
+    [-1, 0, 15, "I", "flowers"],
+    [0, 0, 15, "K", "wall"],
+    [-1, 0, 16, "N", "flowers"],
+    [0, 0, 16, "K", "wall"],
+    [-3, 0, 17, "H", "hedges"],
+    [-1, 0, 17, "I", "flowers"],
+    [0, 0, 17, "K", "wall"],
+    [0, 0, 18, "L", "wall"],
+    [-3, 0, 19, "H", "hedges"],
+    [-1, 0, 19, "I", "flowers"],
+    [0, 0, 19, "K", "wall"],
+    [-3, 0, 20, "H", "hedges"],
+    [-1, 0, 20, "N", "flowers"],
+    [0, 0, 20, "K", "wall"],
+    [-1, 1, 15, "U", "flowers"],
+    [0, 1, 15, "A", "wall"],
+    [1, 1, 15, "Q", "beds"],
+    [2, 1, 15, "Q", "beds"],
+    [-1, 1, 16, "U", "flowers"],
+    [0, 1, 16, "A", "wall"],
+    [1, 1, 16, "Q", "beds"],
+    [2, 1, 16, "Q", "beds"],
+    [-1, 1, 17, "U", "flowers"],
+    [0, 1, 17, "A", "wall"],
+    [1, 1, 17, "Q", "beds"],
+    [2, 1, 17, "Q", "beds"],
+    [0, 1, 18, "A", "wall"],
+    [1, 1, 18, "Q", "beds"],
+    [2, 1, 18, "Q", "beds"],
+    [-1, 1, 19, "U", "flowers"],
+    [0, 1, 19, "A", "wall"],
+    [1, 1, 19, "Q", "beds"],
+    [2, 1, 19, "Q", "beds"],
+    [-1, 1, 20, "U", "flowers"],
+    [0, 1, 20, "A", "wall"],
+    [1, 1, 20, "Q", "beds"],
+    [2, 1, 20, "Q", "beds"],
+    [1, 2, 15, "H", "hedges"],
+    [2, 2, 15, "F", "flowers"],
+    [3, 2, 15, "A", "wall"],
+    [4, 2, 15, "Q", "beds"],
+    [5, 2, 15, "Q", "beds"],
+    [6, 2, 15, "Q", "beds"],
+    [1, 2, 16, "H", "hedges"],
+    [2, 2, 16, "N", "flowers"],
+    [3, 2, 16, "A", "wall"],
+    [4, 2, 16, "Q", "beds"],
+    [5, 2, 16, "Q", "beds"],
+    [6, 2, 16, "Q", "beds"],
+    [2, 2, 17, "F", "flowers"],
+    [3, 2, 17, "A", "wall"],
+    [4, 2, 17, "Q", "beds"],
+    [5, 2, 17, "Q", "beds"],
+    [6, 2, 17, "Q", "beds"],
+    [1, 2, 18, "H", "hedges"],
+    [3, 2, 18, "L", "wall"],
+    [4, 2, 18, "Q", "beds"],
+    [5, 2, 18, "Q", "beds"],
+    [6, 2, 18, "Q", "beds"],
+    [1, 2, 19, "H", "hedges"],
+    [2, 2, 19, "N", "flowers"],
+    [3, 2, 19, "A", "wall"],
+    [4, 2, 19, "Q", "beds"],
+    [5, 2, 19, "Q", "beds"],
+    [6, 2, 19, "Q", "beds"],
+    [1, 2, 20, "H", "hedges"],
+    [2, 2, 20, "F", "flowers"],
+    [3, 2, 20, "A", "wall"],
+    [4, 2, 20, "Q", "beds"],
+    [5, 2, 20, "Q", "beds"],
+    [6, 2, 20, "Q", "beds"],
+    [2, 3, 15, "U", "flowers"],
+    [4, 3, 15, "H", "hedges"],
+    [6, 3, 15, "F", "flowers"],
+    [2, 3, 16, "U", "flowers"],
+    [4, 3, 16, "H", "hedges"],
+    [6, 3, 16, "F", "flowers"],
+    [2, 3, 17, "U", "flowers"],
+    [4, 3, 17, "H", "hedges"],
+    [6, 3, 17, "F", "flowers"],
+    [6, 3, 18, "F", "flowers"],
+    [2, 3, 19, "U", "flowers"],
+    [4, 3, 19, "H", "hedges"],
+    [6, 3, 19, "F", "flowers"],
+    [2, 3, 20, "U", "flowers"],
+    [4, 3, 20, "H", "hedges"],
+    [6, 3, 20, "F", "flowers"],
+    [6, 4, 15, "U", "flowers"],
+    [6, 4, 16, "U", "flowers"],
+    [6, 4, 17, "U", "flowers"],
+    [6, 4, 18, "U", "flowers"],
+    [6, 4, 19, "U", "flowers"],
+    [6, 4, 20, "U", "flowers"]
+  ],
+  "changes": [],
+  "protect": [
+    "Beach landing and stair",
+    "Grass paths",
+    "Lagoon mouth"
+  ],
+  "notes": [
+    "The terraces lie immediately south of the garden climb. Leave the diagonal sightline and the two breaks in the flower rows clear."
+  ]
+}

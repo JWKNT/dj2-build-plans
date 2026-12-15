@@ -5,7 +5,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Rebuild the [metal ceiling](mill-soffit/) under the machine gates | Refit the service posts | Check duct and ladder access |
-| Frame builder | Renew the hedges on the three planted terraces | Build the shore walk and sandbar overlook | Extend the path around the lagoon |
+| Frame builder | Pave the shore walk below the [bank garden](bank-garden/) | Build the sandbar overlook | Extend the path around the lagoon |
 | Workshop | Diagnose overflow at the middle farm | Check the rail loop, hoppers and storage | Collect loose harvests and clear the paths |
 | Survey | Survey the cane overlook | Mark open edges | Plan a balcony that keeps the crop paths clear |
 
