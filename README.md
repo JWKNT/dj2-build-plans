@@ -54,7 +54,7 @@
 | [Harvest switchback](harvest-switchback/) | 2 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Reed quay](reed-quay/) | 1 | Built. A chalk landing with two seats under a reed roof. | The center floor tile of pearl house |
 | [Ridge return](ridge-return/) | 3 | Built. A two-wide hillside return with ten inset lights and a stone seat. | The center floor tile of pearl house |
-| [Turbine vault](turbine-vault/) | 1 | In progress. Double Tyrian beams with silver ties over the machine walk. | The ladder rung level with the middle gallery floor at foot height |
+| [Turbine vault](turbine-vault/) | 2 | Built. Double Tyrian beams with silver ties over the machine walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

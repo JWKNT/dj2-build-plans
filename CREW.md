@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [turbine vault](turbine-vault/) over the machine walk | Test lighting across all three lanes | Recheck the cart and farm drops |
+| House lead | Survey the west end of the [turbine vault](turbine-vault/) | Recheck the cart and farm drops | Redesign the machine hall overlook |
 | Frame builder | Build two planted terraces above the [lake bench](lake-bench/) | Fit a sheltered seat on the upper terrace | Light and walk the link to [ridge return](ridge-return/) |
 | Workshop | Survey the metal press output and gather stock | Build a covered output shelf beside the press | Check clearance at the belt and both service faces |
 | Survey | Finish the chest with shared stock | Inspect the press feed and report tight turns to Workshop | Check the route from [press pickup](press-pickup/) to storage |
