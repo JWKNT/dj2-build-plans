@@ -14,6 +14,8 @@
 | [Workshop aisle](workshop-aisle/) | 1 | Built. Two metal bands beside the tool island. | The northern flush lamp in the factory strip west of the tool island |
 | [Parts counter](parts-counter/) | 1 | Built. Four compartments, a pickup chest and an illuminated worktop. | The flush lamp between the tool island and casting annex |
 | [Boathouse](boathouse/) | 4 | In progress. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
+| [Workshop turns](workshop-turns/) | 1 | Built. Matching lamps above the two turns past the tool racks. | The northern flush lamp in the factory strip west of the tool island |
+| [Press entry](press-entry/) | 1 | Built. Two low markers at the press hall entrance. | The third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

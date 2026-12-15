@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "project": "press-entry",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Survey",
+  "anchor": "the third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      0,
+      -2
+    ],
+    [
+      1,
+      0,
+      -2
+    ]
+  ],
+  "phases": {
+    "posts": "Frame the entry with a low black Tyrian block on each outer edge. Leave the two middle lanes open."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-2, 0, -2, "E", "posts"],
+    [1, 0, -2, "E", "posts"]
+  ],
+  "changes": [],
+  "protect": [
+    "Four stairs",
+    "Existing torch",
+    "Wall machines"
+  ],
+  "notes": [
+    "Face north from the bottom of the stairs. Both posts stand on the landing, two blocks ahead."
+  ]
+}

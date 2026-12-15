@@ -200,6 +200,26 @@
       "plan": "boathouse/plan.json",
       "structure": "boathouse/structure.nbt",
       "blocks": 148
+    },
+    {
+      "id": "workshop-turns",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the northern flush lamp in the factory strip west of the tool island",
+      "plan": "workshop-turns/plan.json",
+      "structure": "workshop-turns/structure.nbt",
+      "blocks": 8
+    },
+    {
+      "id": "press-entry",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Survey",
+      "anchor": "the third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing",
+      "plan": "press-entry/plan.json",
+      "structure": "press-entry/structure.nbt",
+      "blocks": 2
     }
   ]
 }
