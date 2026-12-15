@@ -80,8 +80,8 @@
 | [Arc crossing](arc-crossing/) | 3 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 3 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
-| [Summit deck](summit-deck/) | 1 | Built. Chalk pavilion floor and glazed center lamp above the ridge. | The center floor tile of pearl house |
 | [Stone line](stone-line/) | 4 | Built. Concealed cobble feed and eye-level stone pickup for the south furnace. | The cincinnasite forge beneath the heater |
+| [Summit deck](summit-deck/) | 2 | In progress. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

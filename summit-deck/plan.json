@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "summit-deck",
-  "revision": 1,
-  "status": "Built",
+  "revision": 2,
+  "status": "In progress",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
   "axes": [
@@ -12,22 +12,35 @@
   ],
   "bounds": [
     [
-      28,
+      26,
       26,
       -13
     ],
     [
       32,
-      27,
+      32,
       -8
     ]
   ],
   "phases": {
     "floor": "Center a five-by-five chalk floor north of the upper turn. Leave its center open.",
     "lamp": "Fit a torch beneath the opening and cap it with steel glass level with the chalk.",
-    "step": "Run the three middle columns one block farther south to meet the boardwalk."
+    "step": "Run the three middle columns one block farther south to meet the boardwalk.",
+    "posts": "Raise the four oak corner posts three blocks.",
+    "ring": "Connect the posts across the top with a hollow square of chalk.",
+    "seats": "Fit two cobble seats along the east side with their high backs to the east.",
+    "eaves": "Extend the acacia edge two blocks west and one south over the entrance. Keep the east and north edges flush.",
+    "roof": "Alternate plain and chiseled oak across the five by four field. Use plain oak at both ends of the south row."
   },
   "palette": {
+    "A": {
+      "id": "minecraft:planks",
+      "meta": 4,
+      "properties": {
+        "variant": "acacia"
+      },
+      "count": 22
+    },
     "G": {
       "id": "chisel:glass",
       "meta": 9,
@@ -36,19 +49,54 @@
       },
       "count": 1
     },
+    "I": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "variant": "oak",
+        "axis": "y"
+      },
+      "count": 12
+    },
     "K": {
       "id": "undergroundbiomes:sedimentary_stone",
       "meta": 1,
       "properties": {
         "type": "chalk"
       },
-      "count": 27
+      "count": 43
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 10
+    },
+    "P": {
+      "id": "minecraft:planks",
+      "meta": 0,
+      "properties": {
+        "variant": "oak"
+      },
+      "count": 10
+    },
+    "S": {
+      "id": "minecraft:stone_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 2
     },
     "U": {
       "id": "minecraft:torch",
-      "meta": 5,
+      "meta": 3,
       "properties": {
-        "facing": "up"
+        "facing": "south"
       },
       "count": 1
     }
@@ -82,16 +130,96 @@
     [32, 27, -9, "K", "floor"],
     [29, 27, -8, "K", "step"],
     [30, 27, -8, "K", "step"],
-    [31, 27, -8, "K", "step"]
+    [31, 27, -8, "K", "step"],
+    [28, 28, -13, "I", "posts"],
+    [32, 28, -13, "I", "posts"],
+    [32, 28, -12, "S", "seats"],
+    [32, 28, -10, "S", "seats"],
+    [28, 28, -9, "I", "posts"],
+    [32, 28, -9, "I", "posts"],
+    [28, 29, -13, "I", "posts"],
+    [32, 29, -13, "I", "posts"],
+    [28, 29, -9, "I", "posts"],
+    [32, 29, -9, "I", "posts"],
+    [28, 30, -13, "I", "posts"],
+    [32, 30, -13, "I", "posts"],
+    [28, 30, -9, "I", "posts"],
+    [32, 30, -9, "I", "posts"],
+    [28, 31, -13, "K", "ring"],
+    [29, 31, -13, "K", "ring"],
+    [30, 31, -13, "K", "ring"],
+    [31, 31, -13, "K", "ring"],
+    [32, 31, -13, "K", "ring"],
+    [28, 31, -12, "K", "ring"],
+    [32, 31, -12, "K", "ring"],
+    [28, 31, -11, "K", "ring"],
+    [32, 31, -11, "K", "ring"],
+    [28, 31, -10, "K", "ring"],
+    [32, 31, -10, "K", "ring"],
+    [28, 31, -9, "K", "ring"],
+    [29, 31, -9, "K", "ring"],
+    [30, 31, -9, "K", "ring"],
+    [31, 31, -9, "K", "ring"],
+    [32, 31, -9, "K", "ring"],
+    [26, 32, -13, "A", "eaves"],
+    [27, 32, -13, "A", "eaves"],
+    [28, 32, -13, "A", "eaves"],
+    [29, 32, -13, "A", "eaves"],
+    [30, 32, -13, "A", "eaves"],
+    [31, 32, -13, "A", "eaves"],
+    [32, 32, -13, "A", "eaves"],
+    [26, 32, -12, "A", "eaves"],
+    [27, 32, -12, "O", "roof"],
+    [28, 32, -12, "P", "roof"],
+    [29, 32, -12, "O", "roof"],
+    [30, 32, -12, "P", "roof"],
+    [31, 32, -12, "O", "roof"],
+    [32, 32, -12, "A", "eaves"],
+    [26, 32, -11, "A", "eaves"],
+    [27, 32, -11, "P", "roof"],
+    [28, 32, -11, "O", "roof"],
+    [29, 32, -11, "P", "roof"],
+    [30, 32, -11, "O", "roof"],
+    [31, 32, -11, "P", "roof"],
+    [32, 32, -11, "A", "eaves"],
+    [26, 32, -10, "A", "eaves"],
+    [27, 32, -10, "O", "roof"],
+    [28, 32, -10, "P", "roof"],
+    [29, 32, -10, "O", "roof"],
+    [30, 32, -10, "P", "roof"],
+    [31, 32, -10, "O", "roof"],
+    [32, 32, -10, "A", "eaves"],
+    [26, 32, -9, "A", "eaves"],
+    [27, 32, -9, "P", "roof"],
+    [28, 32, -9, "O", "roof"],
+    [29, 32, -9, "P", "roof"],
+    [30, 32, -9, "O", "roof"],
+    [31, 32, -9, "P", "roof"],
+    [32, 32, -9, "A", "eaves"],
+    [26, 32, -8, "A", "eaves"],
+    [27, 32, -8, "A", "eaves"],
+    [28, 32, -8, "A", "eaves"],
+    [29, 32, -8, "A", "eaves"],
+    [30, 32, -8, "A", "eaves"],
+    [31, 32, -8, "A", "eaves"],
+    [32, 32, -8, "A", "eaves"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      27,
+      32,
+      -9,
+      "O",
+      "Replace this one temporary chiseled plank with plain oak."
+    ]
+  ],
   "protect": [
     "Upper boardwalk",
     "Sightline from the upper turn",
     "Center lamp"
   ],
   "notes": [
-    "This plan covers the floor of the summit pavilion. Keep the three central tiles of the entrance open through the timber frame.",
-    "The lamp drawing assumes an upright torch. Keep the existing mounting if its support differs."
+    "Leave the three-tile south entrance open through the frame. The roof shelters the entrance and the west lookout.",
+    "The center torch is mounted on the north wall of the cavity, facing south. The glass above it sits flush."
   ]
 }

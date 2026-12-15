@@ -832,16 +832,6 @@
       "blocks": 100
     },
     {
-      "id": "summit-deck",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "summit-deck/plan.json",
-      "structure": "summit-deck/structure.nbt",
-      "blocks": 29
-    },
-    {
       "id": "stone-line",
       "revision": 4,
       "status": "Built",
@@ -850,6 +840,16 @@
       "plan": "stone-line/plan.json",
       "structure": "stone-line/structure.nbt",
       "blocks": 6
+    },
+    {
+      "id": "summit-deck",
+      "revision": 2,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "summit-deck/plan.json",
+      "structure": "summit-deck/structure.nbt",
+      "blocks": 101
     }
   ],
   "assemblies": [
