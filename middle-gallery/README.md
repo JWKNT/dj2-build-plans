@@ -1,6 +1,6 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 6
+**Built** · House lead · Revision 7
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -28,7 +28,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 8. **relay-bay** (57) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
 9. **cane-gallery** (116) See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.
 10. **east-machine-canopy** (49) See the [east machine canopy](../east-machine-canopy/) for the work sequence and existing supports.
-11. **arc-crossing** (43) See the [arc crossing](../arc-crossing/) for the work sequence and existing supports.
+11. **arc-crossing** (46) See the [arc crossing](../arc-crossing/) for the work sequence and existing supports.
 
 ## Target palette
 
@@ -37,7 +37,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 | A | `chisel:cobblestone` | 7 | variation=7 | 84 |
 | B | `chisel:glowstone1` | 15 | variation=15 | 23 |
 | C | `chisel:tyrian` | 11 | variation=11 | 172 |
-| D | `chisel:tyrian` | 13 | variation=13 | 72 |
+| D | `chisel:tyrian` | 13 | variation=13 | 75 |
 | E | `chisel:tyrian` | 15 | variation=15 | 51 |
 | F | `chisel:glass` | 9 | variation=9 | 57 |
 | G | `chisel:factory` | 15 | variation=15 | 74 |

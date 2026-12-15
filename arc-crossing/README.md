@@ -1,6 +1,6 @@
 # Arc Crossing
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -16,6 +16,7 @@ The guard at the south end is the original bridge wall. Do not remove it. Both e
 3. **deck** (30) Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass viewing panel over the valley.
 4. **guard** (5) Fit a three-wide steel-glass rail at the north end. Raise both corners one block higher.
 5. **steps** (3) Open the south lane through the stone wall. Replace the dark sill above the limestone with three komatiite stairs rising east.
+6. **parapet** (3) Reuse the three dark Tyrian sill blocks between the marble posts beside the lookout. Leave the glass lamp opposite in place.
 
 ## Target palette
 
@@ -24,7 +25,7 @@ The guard at the south end is the original bridge wall. Do not remove it. Both e
 | A | `divinerpg:aqua_lamp` | 0 |  | 2 |
 | B | `chisel:tyrian` | 11 | variation=11 | 16 |
 | C | `chisel:cobblestone` | 7 | variation=7 | 0 |
-| E | `chisel:tyrian` | 13 | variation=13 | 0 |
+| E | `chisel:tyrian` | 13 | variation=13 | 3 |
 | F | `chisel:factory` | 14 | variation=14 | 4 |
 | G | `chisel:glass` | 9 | variation=9 | 6 |
 | K | `undergroundbiomes:igneous_stone_stairs_east` | 6 | facing=east, half=bottom, shape=straight, type=komatiite | 3 |
@@ -46,6 +47,9 @@ Check the expected key at every location. Pause on a mismatch.
 | 1, 0, -10 | E | Keep the supports below. Replace each sill with its stair. |
 | 1, 0, -9 | E | Keep the supports below. Replace each sill with its stair. |
 | 1, 0, -8 | E | Keep the supports below. Replace each sill with its stair. |
+| 5, 1, -14 | C | Replace one at a time with the recovered dark sill. |
+| 5, 1, -13 | C | Replace one at a time with the recovered dark sill. |
+| 5, 1, -12 | C | Replace one at a time with the recovered dark sill. |
 
 ## Layers
 

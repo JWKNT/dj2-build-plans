@@ -51,9 +51,9 @@
       "sha256": "db51db8f896b4968920f74b01b3a3a0f7c58c8700d0cb5bd65761ba3a6b78061"
     },
     "arc-crossing": {
-      "revision": 2,
+      "revision": 3,
       "path": "arc-crossing/plan.json",
-      "sha256": "d98968e11e73c1751559da7ed7b10789e2b5d69f714bdcb0acbe4e5bf4fbb60f"
+      "sha256": "f8d0e5270200c418a1e4e2e3338638031d36802876deefe4ccc398e445b6334e"
     }
   },
   "attachments": {

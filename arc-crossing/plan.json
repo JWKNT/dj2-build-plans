@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "arc-crossing",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -17,7 +17,7 @@
       -16
     ],
     [
-      4,
+      5,
       4,
       -7
     ]
@@ -27,7 +27,8 @@
     "lamps": "Light both arched openings with Aqua Lamps in the recessed keystones. Reclaim the sill torches.",
     "deck": "Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass viewing panel over the valley.",
     "guard": "Fit a three-wide steel-glass rail at the north end. Raise both corners one block higher.",
-    "steps": "Open the south lane through the stone wall. Replace the dark sill above the limestone with three komatiite stairs rising east."
+    "steps": "Open the south lane through the stone wall. Replace the dark sill above the limestone with three komatiite stairs rising east.",
+    "parapet": "Reuse the three dark Tyrian sill blocks between the marble posts beside the lookout. Leave the glass lamp opposite in place."
   },
   "palette": {
     "A": {
@@ -58,7 +59,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 0
+      "count": 3
     },
     "F": {
       "id": "chisel:factory",
@@ -152,6 +153,9 @@
     [2, 1, -16, "G", "guard"],
     [3, 1, -16, "G", "guard"],
     [4, 1, -16, "G", "guard"],
+    [5, 1, -14, "E", "parapet"],
+    [5, 1, -13, "E", "parapet"],
+    [5, 1, -12, "E", "parapet"],
     [2, 2, -16, "G", "guard"],
     [4, 2, -16, "G", "guard"],
     [1, 4, -14, "A", "lamps"],
@@ -213,6 +217,27 @@
       -8,
       "E",
       "Keep the supports below. Replace each sill with its stair."
+    ],
+    [
+      5,
+      1,
+      -14,
+      "C",
+      "Replace one at a time with the recovered dark sill."
+    ],
+    [
+      5,
+      1,
+      -13,
+      "C",
+      "Replace one at a time with the recovered dark sill."
+    ],
+    [
+      5,
+      1,
+      -12,
+      "C",
+      "Replace one at a time with the recovered dark sill."
     ]
   ],
   "protect": [
