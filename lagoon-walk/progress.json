@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "lagoon-walk",
   "completed_phases": [
     "walk",
@@ -8,7 +8,8 @@
     "lookout",
     "bench",
     "jetty",
-    "mooring"
+    "mooring",
+    "seat"
   ],
   "checked": []
 }

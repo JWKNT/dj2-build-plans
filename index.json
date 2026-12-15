@@ -942,14 +942,44 @@
       "blocks": 18
     },
     {
+      "id": "north-gallery",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "plan": "north-gallery/plan.json",
+      "structure": "north-gallery/structure.nbt",
+      "blocks": 20
+    },
+    {
+      "id": "press-floor-lights",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "press-floor-lights/plan.json",
+      "structure": "press-floor-lights/structure.nbt",
+      "blocks": 4
+    },
+    {
       "id": "lagoon-walk",
-      "revision": 2,
-      "status": "In progress",
+      "revision": 3,
+      "status": "Built",
       "owner": "Frame builder",
       "anchor": "the center floor tile of Pearl House",
       "plan": "lagoon-walk/plan.json",
       "structure": "lagoon-walk/structure.nbt",
       "blocks": 45
+    },
+    {
+      "id": "east-lights",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "plan": "east-lights/plan.json",
+      "structure": "east-lights/structure.nbt",
+      "blocks": 7
     }
   ],
   "assemblies": [

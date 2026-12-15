@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "north-gallery",
+  "completed_phases": [
+    "rail",
+    "corners",
+    "light"
+  ],
+  "checked": []
+}

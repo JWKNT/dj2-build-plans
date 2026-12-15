@@ -91,7 +91,10 @@
 | [Ridge bank](ridge-bank/) | 3 | Built. Stepped granite and planted gabbro returns along the climb. | The center floor tile of pearl house |
 | [Passage windows](passage-windows/) | 1 | Built. Two steel-framed windows beside the east passage. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Dawn corner](dawn-corner/) | 1 | Built. Wraparound steel glazing at the sunrise corner of the XP deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
-| [Lagoon walk](lagoon-walk/) | 2 | In progress. A two-wide jetty, a low bridge and twin seats by the water. | The center floor tile of pearl house |
+| [North gallery](north-gallery/) | 1 | Built. Level graphite rails and two recessed lights around the north turn. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [Press floor lights](press-floor-lights/) | 1 | Built. Two pairs of flush lamps at the ends of the press aisle. | The center komatiite tread beside the waterwheel window |
+| [Lagoon walk](lagoon-walk/) | 3 | Built. A two-wide jetty, a low bridge and twin seats by the water. | The center floor tile of pearl house |
+| [East lights](east-lights/) | 1 | Built. Four lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

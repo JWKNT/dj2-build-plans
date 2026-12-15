@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "project": "press-floor-lights",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -11,
+      -1,
+      8
+    ],
+    [
+      -6,
+      -1,
+      9
+    ]
+  ],
+  "phases": {
+    "lights": "Recess both pairs of lattice lamps at the ends of the press aisle. Retain the dark strip between them."
+  },
+  "palette": {
+    "C": {
+      "id": "chisel:factory",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 0
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-11, -1, 8, "L", "lights"],
+    [-6, -1, 8, "L", "lights"],
+    [-11, -1, 9, "L", "lights"],
+    [-6, -1, 9, "L", "lights"]
+  ],
+  "changes": [
+    [
+      -11,
+      -1,
+      8,
+      "C",
+      "Fit a flush lamp in the end cap. Keep the other lane intact."
+    ],
+    [
+      -11,
+      -1,
+      9,
+      "C",
+      "Fit a flush lamp in the end cap. Keep the other lane intact."
+    ],
+    [
+      -6,
+      -1,
+      8,
+      "C",
+      "Fit a flush lamp in the end cap. Keep the other lane intact."
+    ],
+    [
+      -6,
+      -1,
+      9,
+      "C",
+      "Fit a flush lamp in the end cap. Keep the other lane intact."
+    ],
+    [
+      -10,
+      0,
+      8,
+      "R",
+      "Recover this standing torch once both pairs are lit."
+    ],
+    [
+      -7,
+      0,
+      8,
+      "R",
+      "Recover this standing torch once both pairs are lit."
+    ]
+  ],
+  "protect": [
+    "Conveyors and output chests",
+    "Both access lanes",
+    "[Press canopy](../press-canopy/) and power drops"
+  ],
+  "notes": [
+    "The crew measured a minimum walking light level of 11. Leave the space under all three outputs open."
+  ]
+}

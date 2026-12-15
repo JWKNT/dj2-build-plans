@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "project": "north-gallery",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      1,
+      -9
+    ],
+    [
+      3,
+      1,
+      -1
+    ]
+  ],
+  "phases": {
+    "rail": "Level both graphite rails at the same height. Keep the two-wide opening and the turn into the north aisle clear.",
+    "corners": "Retain the three Factory posts at the east end.",
+    "light": "Recess two lattice lights, one at each end. Remove the eight old torches after checking the route."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 15
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-3, 1, -9, "E", "rail"],
+    [-2, 1, -9, "E", "rail"],
+    [-1, 1, -9, "E", "rail"],
+    [0, 1, -9, "E", "rail"],
+    [1, 1, -9, "E", "rail"],
+    [2, 1, -9, "E", "rail"],
+    [3, 1, -9, "L", "light"],
+    [-4, 1, -6, "E", "rail"],
+    [-1, 1, -6, "E", "rail"],
+    [0, 1, -6, "E", "rail"],
+    [1, 1, -6, "E", "rail"],
+    [2, 1, -6, "E", "rail"],
+    [3, 1, -6, "A", "corners"],
+    [-4, 1, -5, "L", "light"],
+    [-1, 1, -5, "E", "rail"],
+    [-1, 1, -4, "E", "rail"],
+    [-1, 1, -3, "E", "rail"],
+    [3, 1, -3, "A", "corners"],
+    [-1, 1, -2, "E", "rail"],
+    [3, 1, -1, "A", "corners"]
+  ],
+  "changes": [],
+  "protect": [
+    "Both walking lanes",
+    "Side turn",
+    "Adjacent machine controls"
+  ],
+  "notes": [
+    "Turn north before the second rise of the [east passage](../east-passage/). The crew measured a minimum of 10 at floor level after removing the torch posts."
+  ]
+}
