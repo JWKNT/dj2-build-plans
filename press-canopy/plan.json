@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "project": "press-canopy",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -6,
+      -1,
+      1
+    ],
+    [
+      -3,
+      6,
+      9
+    ]
+  ],
+  "phases": {
+    "canopy": "Run two dark Tyrian strips over the press aisle and cap each end in blue.",
+    "hangers": "Suspend the canopy with four two-block pairs of iron bars. Use the existing glass and clay roof above the bars.",
+    "lights": "Hang three lanterns from the inner row, spaced three blocks apart.",
+    "border": "Frame the stair landing in dark Tyrian. Run the longer strip to the hazard panels and end the short return at the crusher feet."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 26
+    },
+    "I": {
+      "id": "minecraft:iron_bars",
+      "meta": 0,
+      "properties": {
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false"
+      },
+      "count": 8
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "Q": {
+      "id": "immersiveengineering:metal_decoration2",
+      "meta": 4,
+      "properties": {
+        "_0multiblockslave": "false",
+        "facing": "north",
+        "int_4": "0",
+        "type": "lantern"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [-6, -1, 1, "E", "border"],
+    [-5, -1, 1, "E", "border"],
+    [-4, -1, 1, "E", "border"],
+    [-3, -1, 1, "E", "border"],
+    [-6, -1, 2, "E", "border"],
+    [-3, -1, 2, "E", "border"],
+    [-6, -1, 3, "E", "border"],
+    [-3, -1, 3, "E", "border"],
+    [-6, -1, 4, "E", "border"],
+    [-6, -1, 5, "E", "border"],
+    [-6, -1, 6, "E", "border"],
+    [-6, -1, 7, "E", "border"],
+    [-5, 3, 2, "Q", "lights"],
+    [-5, 3, 5, "Q", "lights"],
+    [-5, 3, 8, "Q", "lights"],
+    [-6, 4, 1, "B", "canopy"],
+    [-5, 4, 1, "B", "canopy"],
+    [-6, 4, 2, "E", "canopy"],
+    [-5, 4, 2, "E", "canopy"],
+    [-6, 4, 3, "E", "canopy"],
+    [-5, 4, 3, "E", "canopy"],
+    [-6, 4, 4, "E", "canopy"],
+    [-5, 4, 4, "E", "canopy"],
+    [-6, 4, 5, "E", "canopy"],
+    [-5, 4, 5, "E", "canopy"],
+    [-6, 4, 6, "E", "canopy"],
+    [-5, 4, 6, "E", "canopy"],
+    [-6, 4, 7, "E", "canopy"],
+    [-5, 4, 7, "E", "canopy"],
+    [-6, 4, 8, "E", "canopy"],
+    [-5, 4, 8, "E", "canopy"],
+    [-6, 4, 9, "B", "canopy"],
+    [-5, 4, 9, "B", "canopy"],
+    [-6, 5, 2, "I", "hangers"],
+    [-5, 5, 2, "I", "hangers"],
+    [-6, 5, 8, "I", "hangers"],
+    [-5, 5, 8, "I", "hangers"],
+    [-6, 6, 2, "I", "hangers"],
+    [-5, 6, 2, "I", "hangers"],
+    [-6, 6, 8, "I", "hangers"],
+    [-5, 6, 8, "I", "hangers"]
+  ],
+  "changes": [
+    [
+      -6,
+      -1,
+      6,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -3,
+      -1,
+      1,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -4,
+      -1,
+      1,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -6,
+      -1,
+      2,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -6,
+      -1,
+      5,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -5,
+      -1,
+      1,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -3,
+      -1,
+      3,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -6,
+      -1,
+      1,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -6,
+      -1,
+      4,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -6,
+      -1,
+      7,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -3,
+      -1,
+      2,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ],
+    [
+      -6,
+      -1,
+      3,
+      "O",
+      "Exchange the original oak for a dark tile."
+    ]
+  ],
+  "protect": [
+    "Hazard plates and floor relay",
+    "Power connections",
+    "Access to both chests"
+  ],
+  "notes": [
+    "Align with the [mill stair](../mill-stair/). The [press spares](../press-spares/) label faces the aisle below the last light.",
+    "Keep the center lane open. The metal press sends finished parts to the iron chest."
+  ]
+}

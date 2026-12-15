@@ -660,6 +660,26 @@
       "plan": "crusher-truss/plan.json",
       "structure": "crusher-truss/structure.nbt",
       "blocks": 25
+    },
+    {
+      "id": "press-spares",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the iron output chest of the metal press",
+      "plan": "press-spares/plan.json",
+      "structure": "press-spares/structure.nbt",
+      "blocks": 2
+    },
+    {
+      "id": "press-canopy",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "press-canopy/plan.json",
+      "structure": "press-canopy/structure.nbt",
+      "blocks": 41
     }
   ],
   "assemblies": [

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "press-canopy",
+  "completed_phases": [
+    "canopy",
+    "hangers",
+    "lights",
+    "border"
+  ],
+  "checked": []
+}

@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check heater power and restore reliable smelting | Inspect the workshop power routes and lighting | Review the spares cabinet and press border |
+| House lead | Route the replacement MV feed above the [press canopy](press-canopy/) | Verify power at the heater and smelt a test piece | Measure clearance above the [crusher truss](crusher-truss/) |
 | Frame builder | Finish and light the first landing above the [ridge garden](ridge-garden/) | Build the next flight and continue toward the summit | Cut work shelves and check the return path |
-| Workshop | Finish both press borders up to the hazard panels | Label the spares bin and verify lid clearance | Store the spare dark Tyrian in the building supplies crate |
-| Survey | Measure the forge heater charge | Light dark spots on the upper approach and verify light levels | Stock the ridge landing with lights |
+| Workshop | Stage one MV relay and two insulated MV coils | Survey generator fuel and capacitor charge | Confirm the belt still feeds the [press spares](press-spares/) area |
+| Survey | Coordinate the ridge torch delivery | Verify upper approach lighting | Keep the dispatch crate stocked with stone and glass |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

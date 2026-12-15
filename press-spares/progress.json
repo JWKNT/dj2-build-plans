@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "press-spares",
+  "completed_phases": [
+    "cabinet",
+    "label"
+  ],
+  "checked": []
+}

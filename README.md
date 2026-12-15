@@ -63,6 +63,8 @@
 | [Turbine canopy](turbine-canopy/) | 1 | Built. Recessed Tyrian panel with four brass grilles over the diesel bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Crusher walk](crusher-walk/) | 1 | Built. Framed oak around the crusher with bronze and blue metal turns. | The center komatiite tread beside the waterwheel window |
 | [Crusher truss](crusher-truss/) | 2 | Built. Two steel-glass lanterns on a bronze and Tyrian frame. | The center komatiite tread beside the waterwheel window |
+| [Press spares](press-spares/) | 1 | Built. A signed bin for spare molds under the metal press output. | The iron output chest of the metal press |
+| [Press canopy](press-canopy/) | 1 | Built. A three-lamp canopy and dark thresholds over the press aisle. | The center komatiite tread beside the waterwheel window |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

@@ -1,0 +1,82 @@
+# Press Canopy
+
+**Built** · Workshop · Revision 1
+
+Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+Align with the [mill stair](../mill-stair/). The [press spares](../press-spares/) label faces the aisle below the last light.
+Keep the center lane open. The metal press sends finished parts to the iron chest.
+
+## Construction order
+
+1. **canopy** (18) Run two dark Tyrian strips over the press aisle and cap each end in blue.
+2. **hangers** (8) Suspend the canopy with four two-block pairs of iron bars. Use the existing glass and clay roof above the bars.
+3. **lights** (3) Hang three lanterns from the inner row, spaced three blocks apart.
+4. **border** (12) Frame the stair landing in dark Tyrian. Run the longer strip to the hazard panels and end the short return at the crusher feet.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| B | `chisel:tyrian` | 11 | variation=11 | 4 |
+| E | `chisel:tyrian` | 13 | variation=13 | 26 |
+| I | `minecraft:iron_bars` | 0 | north=false, south=false, east=false, west=false | 8 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 0 |
+| Q | `immersiveengineering:metal_decoration2` | 4 | _0multiblockslave=false, facing=north, int_4=0, type=lantern | 3 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -6, -1, 6 | O | Exchange the original oak for a dark tile. |
+| -3, -1, 1 | O | Exchange the original oak for a dark tile. |
+| -4, -1, 1 | O | Exchange the original oak for a dark tile. |
+| -6, -1, 2 | O | Exchange the original oak for a dark tile. |
+| -6, -1, 5 | O | Exchange the original oak for a dark tile. |
+| -5, -1, 1 | O | Exchange the original oak for a dark tile. |
+| -3, -1, 3 | O | Exchange the original oak for a dark tile. |
+| -6, -1, 1 | O | Exchange the original oak for a dark tile. |
+| -6, -1, 4 | O | Exchange the original oak for a dark tile. |
+| -6, -1, 7 | O | Exchange the original oak for a dark tile. |
+| -3, -1, 2 | O | Exchange the original oak for a dark tile. |
+| -6, -1, 3 | O | Exchange the original oak for a dark tile. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -1
+
+![Layer -1](layer--1.svg)
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)

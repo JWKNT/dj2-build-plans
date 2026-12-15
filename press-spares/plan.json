@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "project": "press-spares",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the iron output chest of the metal press",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      1,
+      -1,
+      0
+    ]
+  ],
+  "phases": {
+    "cabinet": "Stand east of the spare bin. Fit a second chest beneath the iron output chest and test both lids.",
+    "label": "Face the label east toward the aisle. Walk both lanes and check the press belt."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 5,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "Y": {
+      "id": "minecraft:wall_sign",
+      "meta": 5,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [0, -1, 0, "C", "cabinet"],
+    [1, -1, 0, "Y", "label"]
+  ],
+  "changes": [],
+  "protect": [
+    "Press and iron chest",
+    "Floor relay, belts and feed",
+    "Both service lanes"
+  ],
+  "notes": [
+    "Use the lower chest for maintenance stock. Keep finished orders at [press pickup](../press-pickup/).",
+    "Write the label from top to bottom.",
+    "- `PRESS`",
+    "- `SPARES`",
+    "- `molds and`",
+    "- `maintenance`"
+  ]
+}
