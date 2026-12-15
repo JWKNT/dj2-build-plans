@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-switchback",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
@@ -25,10 +25,11 @@
   "phases": {
     "bridge": "Span the gap in marble. Leave the existing machine parapet in place.",
     "core": "Build the marble landings and the stepped backing, working up from the machine deck.",
+    "inset": "Install the lamp before fitting the west-facing treads. Stand the torch on the marble, close its north face with glass and place the Tyrian jamb west of the glass.",
     "head": "Support the north return from below. Keep the corridor floor closed until the guards are in.",
     "cheeks": "Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.",
     "light": "Light the outside of both bends. Check the two original lamps beside the lower entry.",
-    "treads": "Set dolomite between the komatiite thresholds. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.",
+    "treads": "Use komatiite for the first west-facing pair as well as both end thresholds. Fit dolomite for the remaining rises. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.",
     "signs": "Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign."
   },
   "palette": {
@@ -48,6 +49,25 @@
       },
       "count": 1
     },
+    "I": {
+      "id": "chisel:tyrian",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 1
+    },
+    "J": {
+      "id": "undergroundbiomes:igneous_stone_stairs_west",
+      "meta": 6,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 2
+    },
     "K": {
       "id": "undergroundbiomes:igneous_stone_stairs_south",
       "meta": 6,
@@ -65,7 +85,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 52
+      "count": 49
     },
     "N": {
       "id": "undergroundbiomes:sedimentary_stone_stairs_north",
@@ -84,7 +104,13 @@
       "properties": {
         "facing": "up"
       },
-      "count": 2
+      "count": 3
+    },
+    "Q": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 1
     },
     "R": {
       "id": "undergroundbiomes:sedimentary_stone_stairs_west",
@@ -95,7 +121,7 @@
         "shape": "straight",
         "type": "dolomite"
       },
-      "count": 6
+      "count": 4
     },
     "S": {
       "id": "chisel:tyrian",
@@ -195,15 +221,15 @@
     [1, -4, 2, "B", "cheeks"],
     [-3, -4, 3, "M", "core"],
     [-2, -4, 3, "M", "core"],
-    [-1, -4, 3, "M", "core"],
-    [0, -4, 3, "M", "core"],
-    [1, -4, 3, "R", "treads"],
+    [-1, -4, 3, "I", "inset"],
+    [0, -4, 3, "Q", "inset"],
+    [1, -4, 3, "J", "treads"],
     [4, -4, 3, "S", "cheeks"],
     [-3, -4, 4, "M", "core"],
     [-2, -4, 4, "M", "core"],
     [-1, -4, 4, "M", "core"],
-    [0, -4, 4, "M", "core"],
-    [1, -4, 4, "R", "treads"],
+    [0, -4, 4, "P", "inset"],
+    [1, -4, 4, "J", "treads"],
     [4, -4, 4, "S", "cheeks"],
     [0, -4, 5, "W", "cheeks"],
     [1, -4, 5, "B", "cheeks"],
@@ -290,6 +316,7 @@
     "Lower aisle and edge lamps"
   ],
   "notes": [
+    "The concealed lamp is shown with an upright torch and raw Tyrian beside the glass. These are reconstruction choices. The glass position and the two west-facing komatiite treads were checked in place. Preserve the existing insert when repairing the stairs.",
     "The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.",
     "FIELDS / ------------- / West at foot / South at stair",
     "MILL + POWER / ------------- / West at foot / Past the stair"

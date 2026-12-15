@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "project": "summit-deck",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      28,
+      26,
+      -13
+    ],
+    [
+      32,
+      27,
+      -8
+    ]
+  ],
+  "phases": {
+    "floor": "Center a five-by-five chalk floor north of the upper turn. Leave its center open.",
+    "lamp": "Fit a torch beneath the opening and cap it with steel glass level with the chalk.",
+    "step": "Run the three middle columns one block farther south to meet the boardwalk."
+  },
+  "palette": {
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 1
+    },
+    "K": {
+      "id": "undergroundbiomes:sedimentary_stone",
+      "meta": 1,
+      "properties": {
+        "type": "chalk"
+      },
+      "count": 27
+    },
+    "U": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [30, 26, -11, "U", "lamp"],
+    [28, 27, -13, "K", "floor"],
+    [29, 27, -13, "K", "floor"],
+    [30, 27, -13, "K", "floor"],
+    [31, 27, -13, "K", "floor"],
+    [32, 27, -13, "K", "floor"],
+    [28, 27, -12, "K", "floor"],
+    [29, 27, -12, "K", "floor"],
+    [30, 27, -12, "K", "floor"],
+    [31, 27, -12, "K", "floor"],
+    [32, 27, -12, "K", "floor"],
+    [28, 27, -11, "K", "floor"],
+    [29, 27, -11, "K", "floor"],
+    [30, 27, -11, "G", "lamp"],
+    [31, 27, -11, "K", "floor"],
+    [32, 27, -11, "K", "floor"],
+    [28, 27, -10, "K", "floor"],
+    [29, 27, -10, "K", "floor"],
+    [30, 27, -10, "K", "floor"],
+    [31, 27, -10, "K", "floor"],
+    [32, 27, -10, "K", "floor"],
+    [28, 27, -9, "K", "floor"],
+    [29, 27, -9, "K", "floor"],
+    [30, 27, -9, "K", "floor"],
+    [31, 27, -9, "K", "floor"],
+    [32, 27, -9, "K", "floor"],
+    [29, 27, -8, "K", "step"],
+    [30, 27, -8, "K", "step"],
+    [31, 27, -8, "K", "step"]
+  ],
+  "changes": [],
+  "protect": [
+    "Upper boardwalk",
+    "Sightline from the upper turn",
+    "Center lamp"
+  ],
+  "notes": [
+    "This plan covers the floor of the summit pavilion. Keep the three central tiles of the entrance open through the timber frame.",
+    "The lamp drawing assumes an upright torch. Keep the existing mounting if its support differs."
+  ]
+}

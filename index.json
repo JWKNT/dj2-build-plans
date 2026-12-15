@@ -513,16 +513,6 @@
       "blocks": 26
     },
     {
-      "id": "harvest-switchback",
-      "revision": 2,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
-      "plan": "harvest-switchback/plan.json",
-      "structure": "harvest-switchback/structure.nbt",
-      "blocks": 100
-    },
-    {
       "id": "reed-quay",
       "revision": 1,
       "status": "Built",
@@ -840,6 +830,26 @@
       "plan": "stone-line/plan.json",
       "structure": "stone-line/structure.nbt",
       "blocks": 5
+    },
+    {
+      "id": "harvest-switchback",
+      "revision": 3,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
+      "plan": "harvest-switchback/plan.json",
+      "structure": "harvest-switchback/structure.nbt",
+      "blocks": 100
+    },
+    {
+      "id": "summit-deck",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "summit-deck/plan.json",
+      "structure": "summit-deck/structure.nbt",
+      "blocks": 29
     }
   ],
   "assemblies": [

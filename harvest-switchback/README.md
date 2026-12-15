@@ -1,11 +1,12 @@
 # Harvest Switchback
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the flush lamp opposite the first open window east of the harvest ladder. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The concealed lamp is shown with an upright torch and raw Tyrian beside the glass. These are reconstruction choices. The glass position and the two west-facing komatiite treads were checked in place. Preserve the existing insert when repairing the stairs.
 The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.
 FIELDS / ------------- / West at foot / South at stair
 MILL + POWER / ------------- / West at foot / Past the stair
@@ -13,12 +14,13 @@ MILL + POWER / ------------- / West at foot / Past the stair
 ## Construction order
 
 1. **bridge** (16) Span the gap in marble. Leave the existing machine parapet in place.
-2. **core** (32) Build the marble landings and the stepped backing, working up from the machine deck.
-3. **head** (4) Support the north return from below. Keep the corridor floor closed until the guards are in.
-4. **cheeks** (30) Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.
-5. **light** (2) Light the outside of both bends. Check the two original lamps beside the lower entry.
-6. **treads** (14) Set dolomite between the komatiite thresholds. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.
-7. **signs** (2) Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign.
+2. **core** (29) Build the marble landings and the stepped backing, working up from the machine deck.
+3. **inset** (3) Install the lamp before fitting the west-facing treads. Stand the torch on the marble, close its north face with glass and place the Tyrian jamb west of the glass.
+4. **head** (4) Support the north return from below. Keep the corridor floor closed until the guards are in.
+5. **cheeks** (30) Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.
+6. **light** (2) Light the outside of both bends. Check the two original lamps beside the lower entry.
+7. **treads** (14) Use komatiite for the first west-facing pair as well as both end thresholds. Fit dolomite for the remaining rises. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.
+8. **signs** (2) Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign.
 
 ## Target palette
 
@@ -26,11 +28,14 @@ MILL + POWER / ------------- / West at foot / Past the stair
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 13 |
 | E | `chisel:tyrian` | 13 | variation=13 | 1 |
+| I | `chisel:tyrian` | 0 | variation=0 | 1 |
+| J | `undergroundbiomes:igneous_stone_stairs_west` | 6 | facing=west, half=bottom, shape=straight, type=komatiite | 2 |
 | K | `undergroundbiomes:igneous_stone_stairs_south` | 6 | facing=south, half=bottom, shape=straight, type=komatiite | 2 |
-| M | `chisel:marble2` | 7 | variation=7 | 52 |
+| M | `chisel:marble2` | 7 | variation=7 | 49 |
 | N | `undergroundbiomes:sedimentary_stone_stairs_north` | 5 | facing=north, half=bottom, shape=straight, type=dolomite | 2 |
-| P | `minecraft:torch` | 5 | facing=up | 2 |
-| R | `undergroundbiomes:sedimentary_stone_stairs_west` | 5 | facing=west, half=bottom, shape=straight, type=dolomite | 6 |
+| P | `minecraft:torch` | 5 | facing=up | 3 |
+| Q | `minecraft:glass` | 0 |  | 1 |
+| R | `undergroundbiomes:sedimentary_stone_stairs_west` | 5 | facing=west, half=bottom, shape=straight, type=dolomite | 4 |
 | S | `chisel:tyrian` | 15 | variation=15 | 13 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 0 |
 | U | `undergroundbiomes:sedimentary_stone_stairs_south` | 5 | facing=south, half=bottom, shape=straight, type=dolomite | 2 |

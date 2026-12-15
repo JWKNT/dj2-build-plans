@@ -34,9 +34,9 @@
 <rect x="48" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="122" fill="#fff">.</text>
 <rect x="80" y="102" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="95" y="122" fill="#102330">M</text>
 <rect x="112" y="102" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="127" y="122" fill="#102330">M</text>
-<rect x="144" y="102" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="159" y="122" fill="#102330">M</text>
-<rect x="176" y="102" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="191" y="122" fill="#102330">M</text>
-<rect x="208" y="102" width="30" height="30" rx="3" fill="#9f9d79"/><text x="223" y="122" fill="#102330">R</text>
+<rect x="144" y="102" width="30" height="30" rx="3" fill="#374351"/><text x="159" y="122" fill="#102330">I</text>
+<rect x="176" y="102" width="30" height="30" rx="3" fill="#b8e5eb"/><text x="191" y="122" fill="#102330">Q</text>
+<rect x="208" y="102" width="30" height="30" rx="3" fill="#d7ae6f"/><text x="223" y="122" fill="#102330">J</text>
 <rect x="240" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="122" fill="#fff">.</text>
 <rect x="272" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="122" fill="#fff">.</text>
 <rect x="304" y="102" width="30" height="30" rx="3" fill="#b7d6df"/><text x="319" y="122" fill="#102330">S</text>
@@ -45,8 +45,8 @@
 <rect x="80" y="134" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="95" y="154" fill="#102330">M</text>
 <rect x="112" y="134" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="127" y="154" fill="#102330">M</text>
 <rect x="144" y="134" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="159" y="154" fill="#102330">M</text>
-<rect x="176" y="134" width="30" height="30" rx="3" fill="#e3e0d8"/><text x="191" y="154" fill="#102330">M</text>
-<rect x="208" y="134" width="30" height="30" rx="3" fill="#9f9d79"/><text x="223" y="154" fill="#102330">R</text>
+<rect x="176" y="134" width="30" height="30" rx="3" fill="#f59d52"/><text x="191" y="154" fill="#102330">P</text>
+<rect x="208" y="134" width="30" height="30" rx="3" fill="#d7ae6f"/><text x="223" y="154" fill="#102330">J</text>
 <rect x="240" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="255" y="154" fill="#fff">.</text>
 <rect x="272" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="154" fill="#fff">.</text>
 <rect x="304" y="134" width="30" height="30" rx="3" fill="#b7d6df"/><text x="319" y="154" fill="#102330">S</text>
