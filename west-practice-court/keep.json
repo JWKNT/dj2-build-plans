@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "anchor": "the westernmost lattice light on the upper bridge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "cells": [
+    [
+      -3,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      -3,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      -2,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      -2,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      -1,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      -1,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      0,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      0,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      1,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      1,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      2,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      2,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      3,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      3,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      4,
+      1,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      4,
+      2,
+      0,
+      "Clear center aisle"
+    ],
+    [
+      -2,
+      1,
+      -2,
+      "Standing practice dummy facing east"
+    ],
+    [
+      -2,
+      1,
+      2,
+      "Standing practice dummy facing east"
+    ],
+    [
+      -2,
+      2,
+      -2,
+      "Standing practice dummy facing east"
+    ],
+    [
+      -2,
+      2,
+      2,
+      "Standing practice dummy facing east"
+    ]
+  ],
+  "furniture": [
+    {
+      "item": "testdummy:dummy",
+      "meta": 0,
+      "feet": [
+        -2,
+        1,
+        -2
+      ],
+      "facing": "east"
+    },
+    {
+      "item": "testdummy:dummy",
+      "meta": 0,
+      "feet": [
+        -2,
+        1,
+        2
+      ],
+      "facing": "east"
+    }
+  ]
+}

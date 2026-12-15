@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the press hall and [stair frame](grand-stair-frame/) | Lay out the permanent practice terrace | Improve the light at the foot of the grand stair |
+| House lead | Build the [west practice court](west-practice-court/) around the sunset axis | Move both practice dummies into the two side bays | Improve lighting on the lower stair landing |
 | Frame builder | Build the lit overlook above the [ridge garden](ridge-garden/) | Check the descent and improve each landing | Finish the guard rails and mark the route |
-| Workshop | Recess the north wall lights behind steel glass | Verify tread clearance and minimum light on the stair | Finish the remaining bays and stock the spares box |
-| Survey | Recover equipment and arrange the stone handoff | Compare two sites for the waterfront practice terrace | Inspect steel glass and Tyrian reserves |
+| Workshop | Measure output in the generator hall and replenish the cobblestone drawer | Stock the stone drawer from the powered forge | Improve collection and access to the generator |
+| Survey | Finish dry access for equipment recovery | Deliver stone and steel glass to [West Dispatch](west-dispatch/) | Check building reserves and label remaining stock |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

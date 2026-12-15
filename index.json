@@ -736,6 +736,17 @@
       "structure": "press-parquet/structure.nbt",
       "blocks": 24,
       "reservations": "press-lamps/keep.json"
+    },
+    {
+      "id": "west-practice-court",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "west-practice-court/plan.json",
+      "structure": "west-practice-court/structure.nbt",
+      "blocks": 116,
+      "reservations": "west-practice-court/keep.json"
     }
   ],
   "assemblies": [

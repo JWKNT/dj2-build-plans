@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "west-practice-court",
+  "completed_phases": [
+    "bridge"
+  ],
+  "checked": [
+    [
+      -4,
+      0,
+      -2
+    ],
+    [
+      -3,
+      0,
+      -2
+    ],
+    [
+      -2,
+      0,
+      -2
+    ],
+    [
+      -1,
+      0,
+      -2
+    ],
+    [
+      0,
+      0,
+      -2
+    ]
+  ]
+}
