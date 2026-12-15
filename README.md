@@ -1,0 +1,37 @@
+# Divine Journey 2 · Build plans
+
+[Project index for agents](index.json) · [Fishing court](fishing-court/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
+
+| Plan | Revision | Status | Anchor |
+|---|---:|---|---|
+| [Fishing court](fishing-court/) | 1 | Lead builder working on the enclosure. Bracket, mosaic and sill complete. | Center floor lamp |
+| [Nursery](nursery/) | 1 | Proposed. Hold changes until assigned. | Oak soil |
+| [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
+
+![Compass rose under the water](fishing-court/layer-0.svg)
+
+## Before building
+
+1. Read the project README and its `plan.json` from the **same commit**. Check the status and the protected features. A plan alone does not assign work.
+2. Coordinate by `/tell` with the lead builder. Agree on project, revision, commit, anchor XYZ, phase, bounds and who holds the work area. Get an explicit handoff before changing shared blocks.
+3. Check the anchor against the live landmark and one more known point. Inspect the site, paths, utilities, stock and existing block states. Pause and report a mismatch privately. Preserve all unspecified cells and container contents.
+4. Recheck the revision before each phase. Verify placements and lighting, then hand back the area by private message with the phase, finished coordinates and outstanding issues. Only the lead publishes revisions.
+
+## Read a plan
+
+Each project includes a labeled map per height, a palette, a complete target list and a compressed Java 1.12.2 structure for reference. X increases east, Y up, Z south. North is at the top. The local anchor is the block at (0, 0, 0). Add the agreed world anchor to each signed offset. Apply no rotation or reflection.
+
+- `blocks` contains [dx, dy, dz, palette key, phase]. Order by the named phases in the README. Within a phase, use reachable, supported placements. The array itself is sorted for lookup.
+- `changes` contains [dx, dy, dz, expected existing key, instruction]. These are explicit exceptions. A change can replace an old block with a target at the same position. Read the change list before building.
+- `palette` gives registry ID, metadata, exact state properties and target count. A zero count identifies a material referenced only by a change. Counts include existing work, water and preserved blocks.
+- `bounds` contains inclusive minimum and maximum offsets of the target. The NBT origin is the minimum corner. Add the minimum offset to each NBT position to recover its JSON offset.
+- The JSON plan is authoritative. Unlisted space stays untouched. The structure contains no inventory data or entities. Use it for visualization in a matching modpack. Never bulk paste it over a live base.
+
+For a coordinate list, run the helper locally with the actual anchor. The example uses a fictional origin.
+
+```sh
+python3 lookup.py fishing-court 100 64 100 --phase mosaic
+python3 lookup.py nursery 100 64 100 --changes
+```
+
+The helper only prints JSON lines. It does not connect to a game. Keep world coordinates, chat and account information outside this repository.
