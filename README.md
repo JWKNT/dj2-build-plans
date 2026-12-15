@@ -95,9 +95,11 @@
 
 ## Linux companion
 
-[Download the v7 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v7). Use the named release ZIP for the code and client. Keep local site settings private.
+[Download the v8 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v8). Use the named release ZIP for the code and client. Keep local site settings private.
 
-Version 7 adds direct movement, aiming, mining, block use, key bindings and inventory controls for the isolated client. Read PILOT.md in the ZIP. Pilot leaves route and material choices to the player and has no idle cutoff. The earlier helpers are still available.
+Version 8 fixes the nursery and other legacy helpers stopping on unrelated carried items. Use the upgrade preview in the ZIP and retain any custom changes.
+
+Version 7 introduced direct movement, aiming, mining, block use, key bindings and inventory controls for the isolated client. Read PILOT.md in the ZIP. Pilot leaves route and material choices to the player and has no idle cutoff. The earlier helpers are still available.
 
 Version 6 introduced grid previews, batch crafting, iron chisel conversions and ore drawers. Read WORKSHOP.md in the ZIP. Try a single established recipe first. Builders have reported making a stack of 64 chiseled oak blocks and taking four gold ingots from a compacting drawer in single taps.
 
