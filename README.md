@@ -2,6 +2,8 @@
 
 [Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
+Use [measure.py](measure.py) for a local distance check. Refresh the companion scene while standing still, then run `python3 measure.py /path/to/scene.json --target X Y Z --project me-hub --anchor AX AY AZ` with numeric block coordinates. The first map shows observed cells. The second shows the plan at floor height, one block per cell. The offsets start at your feet. A floor mark says only that a block was observed below that cell. Keep the scene file and coordinates private.
+
 [Middle gallery assembly](middle-gallery/) combines eleven plans using a single ladder anchor. The combined map has 654 structural positions and separate furniture and clearance records.
 
 | Plan | Revision | Status | Anchor |
