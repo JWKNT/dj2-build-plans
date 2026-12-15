@@ -1,6 +1,6 @@
 # Field Arcades
 
-**In progress** · Workshop · Revision 1
+**Built** · Workshop · Revision 1
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 

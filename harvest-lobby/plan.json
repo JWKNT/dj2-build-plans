@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "project": "harvest-lobby",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      -2,
+      -2
+    ],
+    [
+      1,
+      10,
+      5
+    ]
+  ],
+  "phases": {
+    "landing": "Build on top of the existing stone wall at the upper ladder. Center the silver block behind the shaft.",
+    "crown": "Turn two short blue ends toward the open walk, with one lamp facing down the aisle.",
+    "posts": "Frame the middle shaft and the far end of the window. Match both ladder lamps at the fourth block.",
+    "frame": "Fit the low stone curb and silver sill. Set a lit transom over the center pane. Close the top with a blue beam.",
+    "glass": "Glaze two rows between the sill and transom with six steel-framed windows.",
+    "lower": "Hang the two lights and stone end blocks from the underside of the walk, leaving three clear blocks over the lower floor."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 13
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 8
+    },
+    "F": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 10
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 5
+    }
+  },
+  "blocks": [
+    [0, -2, -2, "T", "lower"],
+    [0, -2, -1, "L", "lower"],
+    [0, -2, 1, "L", "lower"],
+    [0, -2, 2, "T", "lower"],
+    [0, 0, -1, "B", "posts"],
+    [0, 0, 1, "B", "posts"],
+    [0, 0, 2, "T", "frame"],
+    [0, 0, 3, "T", "frame"],
+    [0, 0, 4, "T", "frame"],
+    [0, 0, 5, "B", "posts"],
+    [0, 1, -1, "E", "posts"],
+    [0, 1, 1, "E", "posts"],
+    [0, 1, 2, "S", "frame"],
+    [0, 1, 3, "S", "frame"],
+    [0, 1, 4, "S", "frame"],
+    [0, 1, 5, "E", "posts"],
+    [0, 2, -1, "S", "posts"],
+    [0, 2, 1, "S", "posts"],
+    [0, 2, 2, "F", "glass"],
+    [0, 2, 3, "F", "glass"],
+    [0, 2, 4, "F", "glass"],
+    [0, 2, 5, "S", "posts"],
+    [0, 3, -1, "L", "posts"],
+    [0, 3, 1, "L", "posts"],
+    [0, 3, 2, "F", "glass"],
+    [0, 3, 3, "F", "glass"],
+    [0, 3, 4, "F", "glass"],
+    [0, 3, 5, "S", "posts"],
+    [0, 4, -1, "E", "posts"],
+    [0, 4, 1, "E", "posts"],
+    [0, 4, 2, "S", "frame"],
+    [0, 4, 3, "L", "frame"],
+    [0, 4, 4, "S", "frame"],
+    [0, 4, 5, "E", "posts"],
+    [0, 5, -1, "B", "posts"],
+    [0, 5, 1, "B", "posts"],
+    [0, 5, 2, "B", "frame"],
+    [0, 5, 3, "B", "frame"],
+    [0, 5, 4, "B", "frame"],
+    [0, 5, 5, "B", "posts"],
+    [1, 9, -1, "B", "landing"],
+    [1, 9, 0, "S", "landing"],
+    [1, 9, 1, "B", "landing"],
+    [0, 10, -1, "B", "crown"],
+    [1, 10, -1, "E", "crown"],
+    [1, 10, 0, "L", "crown"],
+    [0, 10, 1, "B", "crown"],
+    [1, 10, 1, "E", "crown"]
+  ],
+  "changes": [],
+  "protect": [
+    "All ladder rungs and their backing",
+    "Machine ducts, cart and service access",
+    "Planting beds and side aisles"
+  ],
+  "notes": [
+    "The window looks east toward the garden. The open ladder runs on the west face of the masonry. Keep the first two walking lanes west of the ladder open."
+  ]
+}

@@ -212,16 +212,6 @@
       "blocks": 18
     },
     {
-      "id": "field-arcades",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "field-arcades/plan.json",
-      "structure": "field-arcades/structure.nbt",
-      "blocks": 62
-    },
-    {
       "id": "boathouse",
       "revision": 5,
       "status": "Built",
@@ -240,6 +230,36 @@
       "plan": "harvest-station/plan.json",
       "structure": "harvest-station/structure.nbt",
       "blocks": 65
+    },
+    {
+      "id": "harvest-lobby",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "harvest-lobby/plan.json",
+      "structure": "harvest-lobby/structure.nbt",
+      "blocks": 48
+    },
+    {
+      "id": "field-arcades",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "field-arcades/plan.json",
+      "structure": "field-arcades/structure.nbt",
+      "blocks": 62
+    },
+    {
+      "id": "garden-link",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "garden-link/plan.json",
+      "structure": "garden-link/structure.nbt",
+      "blocks": 5
     }
   ]
 }

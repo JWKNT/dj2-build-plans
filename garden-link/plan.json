@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "project": "garden-link",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      5,
+      0,
+      -6
+    ],
+    [
+      6,
+      0,
+      6
+    ]
+  ],
+  "phases": {
+    "bridge": "Close the gap beside the plinth with two oak blocks. Keep the water below.",
+    "crossing": "Raise the three low blocks of the garden crossing to the level of the oak link."
+  },
+  "palette": {
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 5
+    }
+  },
+  "blocks": [
+    [6, 0, -6, "O", "crossing"],
+    [6, 0, -5, "O", "crossing"],
+    [6, 0, -4, "O", "crossing"],
+    [5, 0, 5, "O", "bridge"],
+    [5, 0, 6, "O", "bridge"]
+  ],
+  "changes": [],
+  "protect": [
+    "Water under the bridge",
+    "Boathouse channel",
+    "Porch and planting beds"
+  ],
+  "notes": [
+    "The route has been walked in both directions. Measured light ranged from 10 to 14."
+  ]
+}
