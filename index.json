@@ -352,16 +352,6 @@
       "blocks": 8
     },
     {
-      "id": "garden-climb",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "garden-climb/plan.json",
-      "structure": "garden-climb/structure.nbt",
-      "blocks": 20
-    },
-    {
       "id": "machine-gates",
       "revision": 1,
       "status": "In progress",
@@ -370,6 +360,16 @@
       "plan": "machine-gates/plan.json",
       "structure": "machine-gates/structure.nbt",
       "blocks": 68
+    },
+    {
+      "id": "garden-climb",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "garden-climb/plan.json",
+      "structure": "garden-climb/structure.nbt",
+      "blocks": 20
     }
   ]
 }

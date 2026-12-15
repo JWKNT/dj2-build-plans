@@ -5,7 +5,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Rebuild the [machine gates](machine-gates/) | Fit the gallery lights | Test travel between fields and machines |
-| Frame builder | Build the [garden climb](garden-climb/) | Test the climb and descent | Review the south shoreline from the channel |
+| Frame builder | Survey the southern bank from the channel | Build the first planted terrace | Check sightlines from Pearl House |
 | Workshop | Build the [wheat span](wheat-span/) | Test the two crossings and field paths | Check clearance at the market |
 | Survey | Deliver five lamps for the [machine gates](machine-gates/) | Supply a batch of 32 Tyrian blocks | Survey the lower floor under the fields |
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "garden-climb",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
   "axes": [
@@ -27,6 +27,14 @@
     "steps": "Install four paired eastbound steps. Walk each row up and down."
   },
   "palette": {
+    "Q": {
+      "id": "minecraft:grass",
+      "meta": 0,
+      "properties": {
+        "snowy": "false"
+      },
+      "count": 0
+    },
     "R": {
       "id": "minecraft:stone_stairs",
       "meta": 0,
@@ -68,7 +76,22 @@
     [7, 2, 14, "T", "walk"],
     [8, 2, 14, "T", "walk"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      1,
+      0,
+      14,
+      "Q",
+      "Remove grass for headroom above the south tread"
+    ],
+    [
+      5,
+      2,
+      14,
+      "Q",
+      "Remove grass for headroom above the south tread"
+    ]
+  ],
   "protect": [
     "Existing lights",
     "Eave walk",

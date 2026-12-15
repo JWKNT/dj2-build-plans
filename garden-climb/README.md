@@ -1,6 +1,6 @@
 # Garden Climb
 
-**In progress** · Frame builder · Revision 1
+**Built** · Frame builder · Revision 2
 
 Anchor at the center floor tile of Pearl House. North is up. Count east from the left and south from the top.
 
@@ -17,8 +17,18 @@ Two blocks wide. Keep the south eave route open. Clear the south row at offsets 
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
+| Q | `minecraft:grass` | 0 | snowy=false | 0 |
 | R | `minecraft:stone_stairs` | 0 | facing=east, half=bottom, shape=straight | 8 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 12 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 1, 0, 14 | Q | Remove grass for headroom above the south tread |
+| 5, 2, 14 | Q | Remove grass for headroom above the south tread |
 
 ## Layers
 
