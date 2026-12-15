@@ -12,6 +12,14 @@ This revision replaces the small tower. Check the revision, origin and phase wit
 Use the entrance at (0, +1, −4). The ladder is at (+3, +1…+5, +3) and the balcony door at (−2, +6, 0). Ladder items have metadata 0 in hand. The plan records their facing after installation.
 I is marble with Big Tile finish. Convert a full grid of Underground Biomes marble stone to Chisel marble before shaping.
 
+## The Half-Past Tea Room
+
+![Tea room furnishing study](tea-room.svg)
+
+Concept for the lower hall, viewed from the entrance. Keep a route around the low table to the ladder. A four-place tea setting, red and white flowers and a checker rug frame the clock. The [Tokyo dining room reference](https://cdn.gltjp.com/en/directory/item/11225/) inspired the oversized timepiece. Furnishings are still being planned and are outside the construction layers.
+
+The [lamp walk and supporting piers](../pearl-piers/) use the same origin.
+
 ## Construction order
 
 1. **plinth** (131) Stake out the 13 × 11 platform with three tiles omitted at each corner. The north and south edges are nine wide. Survey shoreline supports before starting. Leave the portal route open. Supplies by key are 131 T.
