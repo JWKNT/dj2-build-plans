@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "oven-gallery",
+  "completed_phases": [
+    "retained",
+    "ovens",
+    "lights",
+    "crown",
+    "arch"
+  ],
+  "checked": []
+}

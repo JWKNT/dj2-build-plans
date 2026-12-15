@@ -87,6 +87,7 @@
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
 | [Roof walk](roof-walk/) | 1 | Built. Two stone paths linking the loft stair to the skylight hall. | The cincinnasite forge beneath the heater |
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
+| [Oven gallery](oven-gallery/) | 1 | Built. Recessed twin ovens and a lit arch to the bridge. | The center komatiite tread beside the waterwheel window |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

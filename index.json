@@ -900,6 +900,16 @@
       "structure": "crusher-walk/structure.nbt",
       "blocks": 55,
       "reservations": "press-canopy/power.json"
+    },
+    {
+      "id": "oven-gallery",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center komatiite tread beside the waterwheel window",
+      "plan": "oven-gallery/plan.json",
+      "structure": "oven-gallery/structure.nbt",
+      "blocks": 36
     }
   ],
   "assemblies": [

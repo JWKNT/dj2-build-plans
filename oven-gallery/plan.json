@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "project": "oven-gallery",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      0,
+      3
+    ],
+    [
+      7,
+      4,
+      10
+    ]
+  ],
+  "phases": {
+    "retained": "Keep the upper beam, the silver ends and the two bronze grille bases.",
+    "ovens": "Center each granite sill on its oven door between graphite feet. Keep the middle of the wall clear for the tank, duct and fluid outlet. Fit the granite cheeks beside the duct.",
+    "lights": "Set the two upright torches on the outer graphite feet. Preserve the open sightlines into both ovens.",
+    "crown": "Seat the blue shoulders against the existing stone above the ovens. Hang the graphite blocks from them and extend the blue headers out to the granite ends. Close the center over the tank with silver.",
+    "arch": "Recess the two entrance lights into the posts. Use the salvaged panels to build the hoods and the stepped arch. Keep the three stair lanes clear."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 2
+    },
+    "G": {
+      "id": "chisel:granite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 6
+    },
+    "K": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 6
+    },
+    "N": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 4
+    },
+    "U": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 3
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "W": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [7, 0, 3, "E", "ovens"],
+    [7, 0, 4, "G", "ovens"],
+    [7, 0, 5, "E", "ovens"],
+    [7, 0, 7, "E", "ovens"],
+    [7, 0, 8, "G", "ovens"],
+    [7, 0, 9, "E", "ovens"],
+    [1, 0, 10, "K", "retained"],
+    [5, 0, 10, "K", "retained"],
+    [7, 1, 3, "T", "lights"],
+    [7, 1, 5, "G", "ovens"],
+    [7, 1, 7, "G", "ovens"],
+    [7, 1, 9, "T", "lights"],
+    [1, 1, 10, "T", "arch"],
+    [5, 1, 10, "T", "arch"],
+    [7, 2, 3, "G", "ovens"],
+    [7, 2, 4, "B", "ovens"],
+    [7, 2, 5, "E", "ovens"],
+    [7, 2, 7, "E", "ovens"],
+    [7, 2, 8, "B", "ovens"],
+    [7, 2, 9, "G", "ovens"],
+    [1, 2, 10, "U", "arch"],
+    [5, 2, 10, "U", "arch"],
+    [7, 3, 5, "B", "crown"],
+    [7, 3, 6, "S", "crown"],
+    [7, 3, 7, "B", "crown"],
+    [1, 3, 10, "V", "retained"],
+    [2, 3, 10, "V", "arch"],
+    [4, 3, 10, "V", "arch"],
+    [5, 3, 10, "V", "retained"],
+    [1, 4, 10, "K", "retained"],
+    [2, 4, 10, "F", "retained"],
+    [3, 4, 10, "U", "retained"],
+    [4, 4, 10, "F", "retained"],
+    [5, 4, 10, "K", "retained"],
+    [6, 4, 10, "K", "retained"],
+    [7, 4, 10, "K", "retained"]
+  ],
+  "changes": [
+    [
+      7,
+      1,
+      10,
+      "W",
+      "Recover the old wall torch once the recessed south light is in place."
+    ],
+    [
+      5,
+      1,
+      9,
+      "N",
+      "Move the projecting torch onto the grille base one block south."
+    ],
+    [
+      5,
+      1,
+      10,
+      "U",
+      "Raise the black panel one course to form a hood."
+    ],
+    [
+      5,
+      2,
+      10,
+      "V",
+      "Move the silver panel up and inward by one block to form the arch."
+    ],
+    [
+      1,
+      1,
+      9,
+      "N",
+      "Move the projecting torch onto the grille base one block south."
+    ],
+    [
+      1,
+      1,
+      10,
+      "U",
+      "Raise the black panel one course to form a hood."
+    ],
+    [
+      1,
+      2,
+      10,
+      "V",
+      "Move the silver panel up and inward by one block to form the arch."
+    ]
+  ],
+  "protect": [
+    "Oven doors and casings",
+    "Tank, duct and fluid outlet",
+    "Stair treads and bridge",
+    "Power feeds and ceiling mounts"
+  ],
+  "notes": [
+    "From the [steel walkway](../crusher-walk/) face east to use the ovens, then turn south to leave through the arch. The tank and the two complete ovens stay in place.",
+    "Both doors were opened from the aisle before and after fitting the surrounds. The arch lights read 14. Keep the overhead [wire paths](../press-canopy/power.json) clear."
+  ]
+}
