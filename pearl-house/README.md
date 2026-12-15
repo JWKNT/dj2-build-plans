@@ -1,48 +1,43 @@
 # Pearl House
 
-**In progress** · House builder · Revision 2
+**In progress** · House builder · Revision 3
 
 Anchor at the center Big Tile of the ground floor. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Download the 3D model](pearl-house.glb) · [Progress](progress.json)
 
-The two north rows are built and lit. Continue south with the 111 remaining Big Tiles. Work from the center outward on each row. Pause for lights after south offsets −2, 0 and +3. Verify air, support and light before each extension. Leave everything above the floor to the next timber design.
+![North entrance and west terrace](elevation.svg)
 
-Use `lookup.py pearl-house X Y Z --handoff` for just the released positions. The elevation below shows the previous exterior proposal.
+The tea room opens onto the lamp walk. A marble band separates the lower windows from a smaller sleeping loft. At sunset the west terrace faces the water. The roof admits daylight through two offset glazed strips.
 
-![Exterior from both approaches](elevation.svg)
-An open marble arch faces north. The upper room steps back to reveal a west terrace, with a glazed lantern rising over the opposite end. The footprint is 13 × 11 and the tip is 22 blocks above the floor tile.
-This revision replaces the small tower. Check the revision, origin and phase with the lead before working. Terrain supports are site specific and outside the blueprint. Preserve the shore and leave existing installations accessible.
-Use the entrance at (0, +1, −4). The ladder is at (+3, +1…+5, +3) and the balcony door at (−2, +6, 0). Ladder items have metadata 0 in hand. The plan records their facing after installation.
-I is marble with Big Tile finish. Convert a full grid of Underground Biomes marble stone to Chisel marble before shaping.
+Only the plinth is delegated. Confirm the commit before starting. Use `lookup.py pearl-house X Y Z --handoff` for the current floor assignment. The lead builder handles lamps and supports. Hold all upper work until assigned.
 
-## The Half-Past Tea Room
+The new timber frame replaces the former tower. The nine floor-level lamps become the bases of wall posts. Clay colors are muted in game. Gather the ladder as an ordinary ladder item and match its final facing after placement.
 
-![Tea room furnishing study](tea-room.svg)
+The [tea room study](tea-room.svg) shows the furnishing concept. The structure file contains the shell only. Reserve a long central table downstairs and a sleeping platform along the upper wall. Keep a path to the balcony.
 
-Concept for the lower hall, viewed from the entrance. Keep a route around the low table to the ladder. A four-place tea setting, red and white flowers and a checker rug frame the clock. The [Tokyo dining room reference](https://cdn.gltjp.com/en/directory/item/11225/) inspired the oversized timepiece. Furnishings are still being planned and are outside the construction layers.
-
-The [lamp walk and supporting piers](../pearl-piers/) use the same origin.
+The [lamp walk and supporting piers](../pearl-piers/) share the floor anchor. Survey each footing separately.
 
 ## Construction order
 
-1. **plinth** (131) Stake out the 13 × 11 platform with three tiles omitted at each corner. The north and south edges are nine wide. Survey shoreline supports before starting. Leave the portal route open. Supplies by key are 131 T.
-2. **hall** (242) Set the entrance ribs and glazed walls. Stack the south ladder on the north face of the wall at (+3, +1…+5, +4). Close the cedar-colored oak floor around it. Supplies by key are 14 B, 20 G, 126 I, 5 K, 13 L, 50 O, 14 S.
-3. **loggia** (230) Raise the west parapet, then the upstairs room. Leave the one-wide west balcony door open. Put in the luminous ceiling before working higher. Supplies by key are 14 B, 29 G, 114 I, 16 L, 57 S.
-4. **spire** (132) Raise the eastern lantern from its roof ring. Step each flying rib inward from the eaves. Complete the four prongs around the central light. Remove temporary access and check lighting and sight lines from shore. Supplies by key are 11 B, 20 G, 80 I, 12 L, 9 S.
+1. **plinth** (131) The footprint and anchor match revision 2 exactly. Work south, one row at a time. Pause after offsets 0 and +3 for lighting.
+2. **footlights** (9) The lead builder installs the nine permanent low lamps. Two temporary torches at (±5, +1, −4) stay in place until the posts are ready.
+3. **salon** (236) Raise the corner posts, white panels and windows. Leave a three-wide entrance. Mount the ladder on the north face of the south wall at (+3, +1 through +5, +3). Leave both sides of the table clear.
+4. **loft** (133) The loft steps back three tiles from the west edge. Fit a glazed balcony rail. Leave the double opening on the west wall clear at offsets −2 and −1. Keep a full tile around the ladder exit.
+5. **skylight** (105) Install the glazed roof strips and the raised light well. Check the roof and deck light levels before removing access blocks.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| B | `chisel:tyrian` | 11 | variation=11 | 39 |
-| G | `minecraft:glass` | 0 |  | 69 |
-| I | `chisel:marble2` | 7 | variation=7 | 320 |
+| F | `minecraft:stained_hardened_clay` | 6 | color=pink | 9 |
+| G | `minecraft:glass` | 0 |  | 68 |
+| I | `chisel:marble2` | 7 | variation=7 | 114 |
 | K | `minecraft:ladder` | 2 | facing=north | 5 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 41 |
-| O | `chisel:planks-oak` | 0 | variation=0 | 50 |
-| S | `chisel:tyrian` | 15 | variation=15 | 80 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 23 |
+| O | `chisel:planks-oak` | 0 | variation=0 | 254 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 131 |
+| U | `minecraft:stained_hardened_clay` | 3 | color=light_blue | 10 |
 
 ## Layers
 
@@ -99,43 +94,3 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +12
 
 ![Layer 12](layer-12.svg)
-
-### Y +13
-
-![Layer 13](layer-13.svg)
-
-### Y +14
-
-![Layer 14](layer-14.svg)
-
-### Y +15
-
-![Layer 15](layer-15.svg)
-
-### Y +16
-
-![Layer 16](layer-16.svg)
-
-### Y +17
-
-![Layer 17](layer-17.svg)
-
-### Y +18
-
-![Layer 18](layer-18.svg)
-
-### Y +19
-
-![Layer 19](layer-19.svg)
-
-### Y +20
-
-![Layer 20](layer-20.svg)
-
-### Y +21
-
-![Layer 21](layer-21.svg)
-
-### Y +22
-
-![Layer 22](layer-22.svg)
