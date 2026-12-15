@@ -1,6 +1,6 @@
 # West Practice Court
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the westernmost lattice light on the upper bridge. North is up. Count east from the left and south from the top.
 
@@ -18,14 +18,17 @@ Place two unarmored practice dummies facing east at offsets (-2, 1, -2) and (-2,
 5. **lights** (4) Set a standing torch on each silver post.
 6. **rail** (21) Alternate pink granite with andesite along the outside. Close the west end last. Leave the full three-wide route open to the east.
 7. **runner** (20) Carve the center walk in place. Pair braids with the lattice lights and place small tiles halfway between them. Leave the fittings and both practice stations clear.
+8. **windows** (28) Frame each silver post on both inward faces with a blue plinth, steel glass and a dark cap. Set the third glass block above the torch.
+9. **lintels** (16) Tie each pair of lamps together over the valley view. Center a dark projecting block above the opening on the inside.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | A | `chisel:andesite` | 7 | variation=7 | 13 |
-| B | `chisel:tyrian` | 11 | variation=11 | 12 |
-| E | `chisel:tyrian` | 13 | variation=13 | 20 |
+| B | `chisel:tyrian` | 11 | variation=11 | 28 |
+| C | `chisel:glass` | 9 | variation=9 | 12 |
+| E | `chisel:tyrian` | 13 | variation=13 | 36 |
 | F | `chisel:factory` | 14 | variation=14 | 18 |
 | G | `chisel:granite` | 7 | variation=7 | 8 |
 | H | `chisel:cobblestone` | 5 | variation=5 | 4 |
@@ -78,3 +81,11 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +2
 
 ![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)

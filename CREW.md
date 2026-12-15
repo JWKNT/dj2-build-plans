@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Test the [west arcade](west-arcade/) in all three lanes | Rebuild the four [court](west-practice-court/) lights with steel glass | Plan the lower machine gallery |
-| Frame builder | Finish guard rails on the descent from the overlook | Walk the route both ways and fix dark spots | Mark the route from below |
-| Workshop | Verify the press lights and wiring | Check the generator collection and label its buffer | Restock gabbro for the ridge team |
+| House lead | Inspect and restore collection in the generator hall | Integrate the hopper and buffer with the machine fronts | Rework the lower service gallery |
+| Frame builder | Fit gabbro parapets along the ridge and overlook | Walk both directions and check floor lighting | Mark the overlook route from below |
+| Workshop | Rebuild the [nursery](nursery/) corner beside the [upper crossing](upper-crossing/) | Carry the trim to the first entrance and light the turn | Restock the cobblestone drawer |
 | Survey | Finish dry access for equipment recovery | Recess a shielded light at the lower stair landing | Check both lanes and improve the lower approach |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "west-practice-court",
   "completed_phases": [
     "bridge",
@@ -9,7 +9,9 @@
     "posts",
     "lights",
     "rail",
-    "runner"
+    "runner",
+    "windows",
+    "lintels"
   ],
   "checked": []
 }

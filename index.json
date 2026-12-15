@@ -738,17 +738,6 @@
       "reservations": "press-lamps/keep.json"
     },
     {
-      "id": "west-practice-court",
-      "revision": 2,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the westernmost lattice light on the upper bridge",
-      "plan": "west-practice-court/plan.json",
-      "structure": "west-practice-court/structure.nbt",
-      "blocks": 116,
-      "reservations": "west-practice-court/keep.json"
-    },
-    {
       "id": "upper-crossing",
       "revision": 1,
       "status": "Built",
@@ -767,6 +756,17 @@
       "plan": "west-arcade/plan.json",
       "structure": "west-arcade/structure.nbt",
       "blocks": 64
+    },
+    {
+      "id": "west-practice-court",
+      "revision": 3,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "west-practice-court/plan.json",
+      "structure": "west-practice-court/structure.nbt",
+      "blocks": 160,
+      "reservations": "west-practice-court/keep.json"
     }
   ],
   "assemblies": [
