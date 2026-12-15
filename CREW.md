@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Complete the [west outlook](west-outlook/) and widen the entry | Test all three lanes from the [machine gates](machine-gates/) | Fit birch seats facing the sunset |
+| House lead | Fit seating at the [west outlook](west-outlook/) | Check the press canopy and output shelving | Align the machine hall west wall with the new hangers |
 | Frame builder | Add wildflowers to the [ridge garden](ridge-garden/) | Fit steps from the arbor to the crest | Light the climb and test the night route |
 | Workshop | Build the metal press canopy and three lanterns | Test the belt and both service aisles | Fit the press spares sign and verify both lids |
 | Survey | Supply birch seating materials to [West Dispatch](west-dispatch/) | Test the press canopy approach | Walk through the [machine gates](machine-gates/) to the new crossing |
