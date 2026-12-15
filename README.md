@@ -4,13 +4,13 @@
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Furnace stair](furnace-stair/) | 1 | In progress. Recessed rail lights and open stair head. | Furnace drawer |
+| [Furnace stair](furnace-stair/) | 2 | In progress. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
 | [Fishing court](fishing-court/) | 1 | Built and open. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |
-| [Shore link](shore-link/) | 1 | In progress. Widen the path to the plaza. | Same as Pearl house |
+| [Shore link](shore-link/) | 2 | Built. Widen the path to the plaza. | Same as Pearl house |
 | [Nursery](nursery/) | 3 | Built. Reference only. | Oak soil |
 | [Harvest frame](harvest-frame/) | 1 | Built around the [drawer wall](grow-room/). | Lower center drawer |
 | [Harvest ceilings](harvest-ceilings/) | 1 | Complete. Reference only. | North irrigation cap |
