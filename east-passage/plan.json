@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "project": "east-passage",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -1,
+      0
+    ],
+    [
+      7,
+      1,
+      1
+    ]
+  ],
+  "phases": {
+    "threshold": "Retain both masonry sill blocks under the old glass.",
+    "rise": "Face both komatiite steps east. Each spans an open drop.",
+    "span": "Preserve both rows of silver Tyrian and the north turn at the far end.",
+    "deck": "Keep the blue border. Fit both steps against it and walk both lanes each way."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 0
+    },
+    "F": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 0
+    },
+    "G": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 0
+    },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 6,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 4
+    },
+    "Q": {
+      "id": "chisel:tyrian",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
+    },
+    "V": {
+      "id": "chisel:tyrian",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 10
+    }
+  },
+  "blocks": [
+    [-1, -1, 0, "T", "threshold"],
+    [-1, -1, 1, "T", "threshold"],
+    [0, 0, 0, "K", "rise"],
+    [1, 0, 0, "V", "span"],
+    [2, 0, 0, "V", "span"],
+    [3, 0, 0, "V", "span"],
+    [4, 0, 0, "V", "span"],
+    [5, 0, 0, "V", "span"],
+    [0, 0, 1, "K", "rise"],
+    [1, 0, 1, "V", "span"],
+    [2, 0, 1, "V", "span"],
+    [3, 0, 1, "V", "span"],
+    [4, 0, 1, "V", "span"],
+    [5, 0, 1, "V", "span"],
+    [6, 1, 0, "K", "deck"],
+    [7, 1, 0, "B", "deck"],
+    [6, 1, 1, "K", "deck"],
+    [7, 1, 1, "B", "deck"]
+  ],
+  "changes": [
+    [
+      -1,
+      1,
+      0,
+      "Q",
+      "Recover the head block first."
+    ],
+    [
+      -1,
+      0,
+      0,
+      "G",
+      "Clear one pane at a time and verify the stone sill below."
+    ],
+    [
+      0,
+      0,
+      0,
+      "F",
+      "Clear the wall torch immediately before fitting this tread."
+    ],
+    [
+      6,
+      1,
+      0,
+      "E",
+      "Exchange the graphite rim for a tread from the west."
+    ],
+    [
+      -1,
+      1,
+      1,
+      "Q",
+      "Recover the head block first."
+    ],
+    [
+      -1,
+      0,
+      1,
+      "G",
+      "Clear one pane at a time and verify the stone sill below."
+    ],
+    [
+      0,
+      0,
+      1,
+      "F",
+      "Clear the wall torch immediately before fitting this tread."
+    ],
+    [
+      6,
+      1,
+      1,
+      "E",
+      "Exchange the graphite rim for a tread from the west."
+    ]
+  ],
+  "protect": [
+    "Main stair and north approach",
+    "XP controls and side aisle",
+    "Parapets and their lights"
+  ],
+  "notes": [
+    "The straight route connects the lower landing to the XP deck. Both lanes passed in both directions. Walk north before the second rise for the side aisle.",
+    "The sill, silver walk and blue border are existing surfaces. The four new stairs take komatiite stair items with metadata 6."
+  ]
+}

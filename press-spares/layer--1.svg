@@ -4,6 +4,6 @@
 <text x="64" y="24">0</text>
 <text x="96" y="24">1</text>
 <text x="23" y="58">0</text>
-<rect x="48" y="38" width="30" height="30" rx="3" fill="#be8042" stroke="#ffd463" stroke-width="3"/><text x="63" y="58" fill="#fff">C</text>
-<rect x="80" y="38" width="30" height="30" rx="3" fill="#ddbb8d"/><text x="95" y="58" fill="#102330">Y</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#c4e8f0" stroke="#ffd463" stroke-width="3"/><text x="63" y="58" fill="#102330">X</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#c4e8f0"/><text x="95" y="58" fill="#102330">X</text>
 </g></svg>

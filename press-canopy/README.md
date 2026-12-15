@@ -8,7 +8,7 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 
 Two ceiling relays carry the press and mill supply across three overhead spans with two short insulated drops. Keep their path clear when building. Use `python3 lookup.py press-canopy X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
-Align with the [mill stair](../mill-stair/). The [press spares](../press-spares/) label faces the aisle below the last light.
+Align with the [mill stair](../mill-stair/). Keep the [space beneath the output chest](../press-spares/) open.
 Keep the center lane open. The metal press sends finished parts to the iron chest.
 
 ## Overhead feed

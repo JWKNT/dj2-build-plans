@@ -55,7 +55,6 @@
 | [Turbine west](turbine-west/) | 1 | Built. Three open windows with glass above the generator. | The ladder rung level with the middle gallery floor at foot height |
 | [Turbine canopy](turbine-canopy/) | 1 | Built. Recessed Tyrian panel with four brass grilles over the diesel bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Crusher truss](crusher-truss/) | 2 | Built. Two steel-glass lanterns on a bronze and Tyrian frame. | The center komatiite tread beside the waterwheel window |
-| [Press spares](press-spares/) | 1 | Built. A signed bin for spare molds under the metal press output. | The iron output chest of the metal press |
 | [Press canopy](press-canopy/) | 1 | Built. A three-lamp canopy and dark thresholds over the press aisle. | The center komatiite tread beside the waterwheel window |
 | [Forge runner](forge-runner/) | 1 | Built. Two woven stone medallions and a turn toward the harvest stairs. | The cincinnasite forge beneath the heater |
 | [Forge front](forge-front/) | 1 | Built. Lattice lamps, vent panels and a continuous dark plinth. | The cincinnasite forge beneath the heater |
@@ -89,6 +88,8 @@
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
 | [Harvest station](harvest-station/) | 5 | Built. One harvest intake and an oak counter under the glazed roof. | The crafting table at the field edge |
 | [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |
+| [East passage](east-passage/) | 1 | Built. Two straight lanes from the grand stair to the XP deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [Press spares](press-spares/) | 2 | Built. Open clearance beneath the output row. | The iron output chest of the metal press |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

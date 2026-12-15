@@ -574,16 +574,6 @@
       "reservations": "press-canopy/power.json"
     },
     {
-      "id": "press-spares",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the iron output chest of the metal press",
-      "plan": "press-spares/plan.json",
-      "structure": "press-spares/structure.nbt",
-      "blocks": 2
-    },
-    {
       "id": "press-canopy",
       "revision": 1,
       "status": "Built",
@@ -920,6 +910,26 @@
       "plan": "press-bands/plan.json",
       "structure": "press-bands/structure.nbt",
       "blocks": 30
+    },
+    {
+      "id": "east-passage",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "plan": "east-passage/plan.json",
+      "structure": "east-passage/structure.nbt",
+      "blocks": 18
+    },
+    {
+      "id": "press-spares",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the iron output chest of the metal press",
+      "plan": "press-spares/plan.json",
+      "structure": "press-spares/structure.nbt",
+      "blocks": 2
     }
   ],
   "assemblies": [

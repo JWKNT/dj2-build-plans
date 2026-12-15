@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "press-spares",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the iron output chest of the metal press",
@@ -23,8 +23,7 @@
     ]
   ],
   "phases": {
-    "cabinet": "Stand east of the spare bin. Fit a second chest beneath the iron output chest and test both lids.",
-    "label": "Face the label east toward the aisle. Walk both lanes and check the press belt."
+    "clearance": "Remove the sign, confirm the spare chest is empty and recover it. Keep the space open under the output row."
   },
   "palette": {
     "C": {
@@ -33,7 +32,13 @@
       "properties": {
         "facing": "east"
       },
-      "count": 1
+      "count": 0
+    },
+    "X": {
+      "id": "minecraft:air",
+      "meta": 0,
+      "properties": {},
+      "count": 2
     },
     "Y": {
       "id": "minecraft:wall_sign",
@@ -41,25 +46,35 @@
       "properties": {
         "facing": "east"
       },
-      "count": 1
+      "count": 0
     }
   },
   "blocks": [
-    [0, -1, 0, "C", "cabinet"],
-    [1, -1, 0, "Y", "label"]
+    [0, -1, 0, "X", "clearance"],
+    [1, -1, 0, "X", "clearance"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      1,
+      -1,
+      0,
+      "Y",
+      "Recover the former label."
+    ],
+    [
+      0,
+      -1,
+      0,
+      "C",
+      "Recover the empty spare chest."
+    ]
+  ],
   "protect": [
-    "Press and iron chest",
-    "Floor relay, belts and feed",
-    "Both service lanes"
+    "Output chests",
+    "Aisle light",
+    "Press and power feed"
   ],
   "notes": [
-    "Use the lower chest for maintenance stock. Collect finished orders at [West Dispatch](../west-dispatch/).",
-    "Write the label from top to bottom.",
-    "- `PRESS`",
-    "- `SPARES`",
-    "- `molds and`",
-    "- `maintenance`"
+    "The spare cabinet has been retired. Both air cells mark required clearance. No materials are needed. Collect orders at [West Dispatch](../west-dispatch/)."
   ]
 }
