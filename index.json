@@ -242,16 +242,6 @@
       "blocks": 62
     },
     {
-      "id": "garden-link",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "garden-link/plan.json",
-      "structure": "garden-link/structure.nbt",
-      "blocks": 5
-    },
-    {
       "id": "harvest-lobby",
       "revision": 2,
       "status": "Built",
@@ -260,16 +250,6 @@
       "plan": "harvest-lobby/plan.json",
       "structure": "harvest-lobby/structure.nbt",
       "blocks": 48
-    },
-    {
-      "id": "south-arcades",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Workshop",
-      "anchor": "the crafting table at the field edge",
-      "plan": "south-arcades/plan.json",
-      "structure": "south-arcades/structure.nbt",
-      "blocks": 52
     },
     {
       "id": "hemp-span",
@@ -290,6 +270,26 @@
       "plan": "lake-bench/plan.json",
       "structure": "lake-bench/structure.nbt",
       "blocks": 25
+    },
+    {
+      "id": "south-arcades",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the crafting table at the field edge",
+      "plan": "south-arcades/plan.json",
+      "structure": "south-arcades/structure.nbt",
+      "blocks": 52
+    },
+    {
+      "id": "garden-link",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "garden-link/plan.json",
+      "structure": "garden-link/structure.nbt",
+      "blocks": 11
     }
   ]
 }

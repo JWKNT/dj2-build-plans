@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "garden-link",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -12,19 +12,20 @@
   ],
   "bounds": [
     [
-      5,
+      -7,
       0,
       -6
     ],
     [
-      6,
+      7,
       0,
       6
     ]
   ],
   "phases": {
     "bridge": "Close the gap beside the plinth with two oak blocks. Keep the water below.",
-    "crossing": "Raise the three low blocks of the garden crossing to the level of the oak link."
+    "crossing": "Raise the three low blocks of the garden crossing to the level of the oak link.",
+    "loop": "Close the southwest corner with a two-wide oak turn and bring the approach to the lake bench up one step."
   },
   "palette": {
     "O": {
@@ -33,15 +34,21 @@
       "properties": {
         "variation": "0"
       },
-      "count": 5
+      "count": 11
     }
   },
   "blocks": [
     [6, 0, -6, "O", "crossing"],
     [6, 0, -5, "O", "crossing"],
     [6, 0, -4, "O", "crossing"],
+    [-7, 0, 4, "O", "loop"],
+    [-6, 0, 4, "O", "loop"],
+    [-7, 0, 5, "O", "loop"],
+    [-6, 0, 5, "O", "loop"],
+    [-5, 0, 5, "O", "loop"],
     [5, 0, 5, "O", "bridge"],
-    [5, 0, 6, "O", "bridge"]
+    [5, 0, 6, "O", "bridge"],
+    [7, 0, 6, "O", "loop"]
   ],
   "changes": [],
   "protect": [
@@ -50,6 +57,6 @@
     "Porch and planting beds"
   ],
   "notes": [
-    "The route has been walked in both directions. Measured light ranged from 10 to 14."
+    "The full 54-tile route has been walked in both directions at one level. Measured light ranged from 10 to 14."
   ]
 }

@@ -2,6 +2,11 @@
   "schema": 1,
   "revision": 1,
   "project": "south-arcades",
-  "completed_phases": [],
+  "completed_phases": [
+    "piers",
+    "caps",
+    "roof",
+    "lamps"
+  ],
   "checked": []
 }
