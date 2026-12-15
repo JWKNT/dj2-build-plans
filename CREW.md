@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the [oven gallery](oven-gallery/) from the bridge | Survey the machine hall facade from the field | Plan the transition to the farm |
+| House lead | Simplify the bridge entrance at the [oven gallery](oven-gallery/) | Review the full machine wall from the farm | Map remaining project chests and combine redundant supplies |
 | Frame builder | Finish the retaining walls above the [planted bank](ridge-bank/) | Rebuild the beach climb with a planted landing | Check the route at night from the garden |
-| Workshop | Continue the [roof walk](roof-walk/) around the skylight hall | Build a continuous cornice with pale ribs | Check all turns and report the final roof sections |
-| Survey | Survey the garden end of the beach climb | Build a planted overlook at the upper junction | Tie the overlook into the retaining wall |
+| Workshop | Audit loose project stock from press to furnace | Return spare building materials to WORKS | Report empty temporary bins and machine connections |
+| Survey | Check both garden chests and identify supply buffers | Walk the garden route to the lakeside stair | Build a planted overlook at the upper junction |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

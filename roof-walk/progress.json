@@ -1,13 +1,15 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "roof-walk",
   "completed_phases": [
     "loft",
     "hall",
     "thresholds",
     "curbs",
-    "lights"
+    "lights",
+    "cornice",
+    "sconces"
   ],
   "checked": []
 }

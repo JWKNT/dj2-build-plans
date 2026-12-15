@@ -881,16 +881,6 @@
       "blocks": 16
     },
     {
-      "id": "roof-walk",
-      "revision": 1,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the Cincinnasite forge beneath the heater",
-      "plan": "roof-walk/plan.json",
-      "structure": "roof-walk/structure.nbt",
-      "blocks": 64
-    },
-    {
       "id": "crusher-walk",
       "revision": 4,
       "status": "Built",
@@ -910,6 +900,16 @@
       "plan": "oven-gallery/plan.json",
       "structure": "oven-gallery/structure.nbt",
       "blocks": 36
+    },
+    {
+      "id": "roof-walk",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "roof-walk/plan.json",
+      "structure": "roof-walk/structure.nbt",
+      "blocks": 125
     }
   ],
   "assemblies": [

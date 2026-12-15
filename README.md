@@ -85,9 +85,9 @@
 | [Ridge bank](ridge-bank/) | 1 | Built. A gabbro pier and planted return below the lower flight. | The center floor tile of pearl house |
 | [Loft stair](loft-stair/) | 1 | Built. A lit double stair to the loft and a three-wide crossing to the skylight roof. | The cincinnasite forge beneath the heater |
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
-| [Roof walk](roof-walk/) | 1 | Built. Two stone paths linking the loft stair to the skylight hall. | The cincinnasite forge beneath the heater |
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Oven gallery](oven-gallery/) | 1 | Built. Recessed twin ovens and a lit arch to the bridge. | The center komatiite tread beside the waterwheel window |
+| [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
