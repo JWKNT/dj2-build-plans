@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "project": "supply-coffers",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the chest beside the furnace stair",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      9,
+      3,
+      0
+    ],
+    [
+      19,
+      4,
+      4
+    ]
+  ],
+  "phases": {
+    "returns": "Replace the three projecting stone brackets with bronze panels and return each corner one block toward the aisle in blue.",
+    "ribs": "Cross the aisle in three silver and bronze ribs. Keep the silver panel already in place at the eastern end.",
+    "rail": "Join the west frame to the andesite rail above the tool wall. Run the blue band between silver ends.",
+    "corners": "Set grilles inside each of the eight corners. Leave the centers open and the sign faces clear."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 6
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 8
+    },
+    "N": {
+      "id": "chisel:limestone2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 7
+    }
+  },
+  "blocks": [
+    [9, 3, 0, "F", "returns"],
+    [14, 3, 0, "F", "returns"],
+    [19, 3, 0, "F", "returns"],
+    [9, 3, 1, "B", "returns"],
+    [14, 3, 1, "B", "returns"],
+    [19, 3, 1, "B", "returns"],
+    [9, 4, 1, "S", "ribs"],
+    [10, 4, 1, "J", "corners"],
+    [13, 4, 1, "J", "corners"],
+    [14, 4, 1, "S", "ribs"],
+    [15, 4, 1, "J", "corners"],
+    [18, 4, 1, "J", "corners"],
+    [9, 4, 2, "F", "ribs"],
+    [14, 4, 2, "F", "ribs"],
+    [19, 4, 2, "F", "ribs"],
+    [9, 4, 3, "S", "ribs"],
+    [10, 4, 3, "J", "corners"],
+    [13, 4, 3, "J", "corners"],
+    [14, 4, 3, "S", "ribs"],
+    [15, 4, 3, "J", "corners"],
+    [18, 4, 3, "J", "corners"],
+    [19, 4, 3, "S", "ribs"],
+    [9, 4, 4, "S", "rail"],
+    [10, 4, 4, "B", "rail"],
+    [11, 4, 4, "B", "rail"],
+    [12, 4, 4, "B", "rail"],
+    [13, 4, 4, "S", "rail"]
+  ],
+  "changes": [
+    [
+      9,
+      3,
+      0,
+      "N",
+      "Recover the projecting limestone block. Keep the basalt above and the light band behind it."
+    ],
+    [
+      14,
+      3,
+      0,
+      "N",
+      "Recover the projecting limestone block. Keep the basalt above and the light band behind it."
+    ],
+    [
+      19,
+      3,
+      0,
+      "N",
+      "Recover the projecting limestone block. Keep the basalt above and the light band behind it."
+    ]
+  ],
+  "protect": [
+    "Both hanging signs and the tool wall",
+    "Front and rear lamps",
+    "Silver tie at the east crossing"
+  ],
+  "notes": [
+    "The ribs align with both ends of the drawer bank and the change from drawers to crates. Each coffer leaves eight ceiling tiles visible.",
+    "Verify drawer access from the aisle, light levels in the two through lanes and the view toward the workshop."
+  ]
+}

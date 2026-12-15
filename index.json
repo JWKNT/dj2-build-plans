@@ -530,6 +530,16 @@
       "plan": "basin-cabinet/plan.json",
       "structure": "basin-cabinet/structure.nbt",
       "blocks": 9
+    },
+    {
+      "id": "supply-coffers",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the chest beside the furnace stair",
+      "plan": "supply-coffers/plan.json",
+      "structure": "supply-coffers/structure.nbt",
+      "blocks": 27
     }
   ]
 }
