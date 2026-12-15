@@ -1,9 +1,13 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "arc-crossing",
   "completed_phases": [
-    "footings"
+    "footings",
+    "lamps",
+    "deck",
+    "guard",
+    "steps"
   ],
   "checked": []
 }

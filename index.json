@@ -823,8 +823,8 @@
     },
     {
       "id": "arc-crossing",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "arc-crossing/plan.json",
@@ -835,13 +835,13 @@
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 5,
+      "revision": 6,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "middle-gallery/plan.json",
       "structure": "middle-gallery/structure.nbt",
-      "blocks": 608,
+      "blocks": 651,
       "sources": "middle-gallery/sources.json",
       "reservations": "middle-gallery/reservations.json"
     }

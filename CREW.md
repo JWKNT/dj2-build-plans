@@ -4,14 +4,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Install the [arc crossing](arc-crossing/) and its glass lookout | Test the stair connection and service aisle | Recheck the new mill lights |
+| House lead | Refit the rail beside the [arc crossing](arc-crossing/) | Verify the new mill lamps and upper returns | Update the wheel plans from the finished build |
 | Frame builder | Build the timber pavilion at the summit | Fit the roof, rail and seating | Check the walk and views from the lower landings |
-| Workshop | Restock stone at the powered forge | Plan an automatic supply from existing cobble | Install the feed and a shared output cabinet |
-| Survey | Complete lighting past the lower arch | Finish the Tyrian trim through the junction | Walk both ways and check the darkest tile |
+| Workshop | Fit the stone pickup on the south furnace | Conceal the cobble feed and test a batch | Connect the existing spring and retain hand access |
+| Survey | Build a backlit alcove at the marble end wall | Inlay the east landing and its lamp | Check the arch and junction from both directions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
+
+The [arc crossing](arc-crossing/) connects the main stair to the east machine bay. All three lanes have passed both ways. Keep the marble stripe and the lower aisle clear. The north end is a lookout.
 
 The [harvest switchback](harvest-switchback/) now connects the upper stores walk to the machine aisle. Both lanes have been tested in both directions. Take the stair when the field ladder is busy. Leave the two turns clear.
 

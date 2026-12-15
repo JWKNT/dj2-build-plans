@@ -49,11 +49,16 @@
       "revision": 2,
       "path": "east-machine-canopy/plan.json",
       "sha256": "db51db8f896b4968920f74b01b3a3a0f7c58c8700d0cb5bd65761ba3a6b78061"
+    },
+    "arc-crossing": {
+      "revision": 2,
+      "path": "arc-crossing/plan.json",
+      "sha256": "d98968e11e73c1751559da7ed7b10789e2b5d69f714bdcb0acbe4e5bf4fbb60f"
     }
   },
   "attachments": {
     "west-outlook/seating.json": "804fd901841d8b211365081d4dc06db75fff751445b8d99b729460ff434202cb",
     "relay-bay/keep.json": "a82fb68cb0babc8cc9b263dc70d20f7c04b019bd8200909c6cb44576fd247548",
-    "middle-gallery/reservations.json": "11edfd4b5150e9a44bd4cb35ded96ecbd413b8eb576b4832d0f26a83d8f56aab"
+    "middle-gallery/reservations.json": "f111cd05f5d6cb8ea45784d246497bb77d3d629fd5181e7711bac27874b9937a"
   }
 }

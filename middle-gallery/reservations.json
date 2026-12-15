@@ -732,6 +732,168 @@
       2,
       -8,
       "East pendant clearance"
+    ],
+    [
+      2,
+      1,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      1,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      1,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      2,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      2,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      2,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      3,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      3,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      2,
+      3,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      1,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      1,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      1,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      2,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      2,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      2,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      3,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      3,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      3,
+      3,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      1,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      1,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      1,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      2,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      2,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      2,
+      -8,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      3,
+      -10,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      3,
+      -9,
+      "arc crossing passage"
+    ],
+    [
+      4,
+      3,
+      -8,
+      "arc crossing passage"
     ]
   ]
 }

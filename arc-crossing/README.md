@@ -1,6 +1,6 @@
 # Arc Crossing
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -13,7 +13,7 @@ The guard at the south end is the original bridge wall. Do not remove it. Both e
 
 1. **footings** (3) From the service level, fit three limestone supports below the south sill. Leave the duct and machine fittings clear.
 2. **lamps** (2) Light both arched openings with Aqua Lamps in the recessed keystones. Reclaim the sill torches.
-3. **deck** (30) Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass floor light over the valley.
+3. **deck** (30) Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass viewing panel over the valley.
 4. **guard** (5) Fit a three-wide steel-glass rail at the north end. Raise both corners one block higher.
 5. **steps** (3) Open the south lane through the stone wall. Replace the dark sill above the limestone with three komatiite stairs rising east.
 

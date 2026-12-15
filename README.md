@@ -2,7 +2,7 @@
 
 [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
-[Middle gallery assembly](middle-gallery/) combines ten plans using a single ladder anchor. The combined map has 608 structural positions and separate furniture and clearance records.
+[Middle gallery assembly](middle-gallery/) combines eleven plans using a single ladder anchor. The combined map has 651 structural positions and separate furniture and clearance records.
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
@@ -79,7 +79,7 @@
 | [Harvest ceilings](harvest-ceilings/) | 2 | Built. Paired farm ceilings and the east recess under the cane crossing. | The stone irrigation cap in the northern ceiling |
 | [East machine canopy](east-machine-canopy/) | 2 | Built. A vented metal frame over the east machine. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheel front](wheel-front/) | 1 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
-| [Arc crossing](arc-crossing/) | 1 | In progress. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
+| [Arc crossing](arc-crossing/) | 2 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

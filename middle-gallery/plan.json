@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "middle-gallery",
-  "revision": 5,
+  "revision": 6,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -17,7 +17,7 @@
       -16
     ],
     [
-      1,
+      4,
       10,
       16
     ]
@@ -32,7 +32,8 @@
     "turbine-canopy": "See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.",
     "relay-bay": "See the [relay bay](../relay-bay/) for the work sequence and existing supports.",
     "cane-gallery": "See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.",
-    "east-machine-canopy": "See the [east machine canopy](../east-machine-canopy/) for the work sequence and existing supports."
+    "east-machine-canopy": "See the [east machine canopy](../east-machine-canopy/) for the work sequence and existing supports.",
+    "arc-crossing": "See the [arc crossing](../arc-crossing/) for the work sequence and existing supports."
   },
   "palette": {
     "A": {
@@ -57,7 +58,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 156
+      "count": 172
     },
     "D": {
       "id": "chisel:tyrian",
@@ -81,7 +82,7 @@
       "properties": {
         "variation": "9"
       },
-      "count": 51
+      "count": 57
     },
     "G": {
       "id": "chisel:factory",
@@ -119,7 +120,7 @@
       "properties": {
         "variation": "14"
       },
-      "count": 56
+      "count": 60
     },
     "L": {
       "id": "minecraft:torch",
@@ -133,7 +134,7 @@
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 3
+      "count": 5
     },
     "N": {
       "id": "chisel:marble2",
@@ -141,7 +142,26 @@
       "properties": {
         "variation": "7"
       },
-      "count": 2
+      "count": 11
+    },
+    "O": {
+      "id": "chisel:limestone2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 3
+    },
+    "P": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 6,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 3
     }
   },
   "blocks": [
@@ -159,6 +179,9 @@
     [0, -2, -1, "B", "harvest-lobby"],
     [-1, -2, 1, "A", "harvest-lobby"],
     [0, -2, 1, "B", "harvest-lobby"],
+    [1, -1, -10, "O", "arc-crossing"],
+    [1, -1, -9, "O", "arc-crossing"],
+    [1, -1, -8, "O", "arc-crossing"],
     [-15, -1, -5, "I", "mill-soffit"],
     [-12, -1, -5, "I", "mill-soffit"],
     [-8, -1, -5, "I", "mill-soffit"],
@@ -218,16 +241,49 @@
     [-12, -1, 0, "B", "machine-gates"],
     [-8, -1, 0, "B", "machine-gates"],
     [-4, -1, 0, "B", "machine-gates"],
+    [2, 0, -16, "K", "arc-crossing"],
+    [3, 0, -16, "C", "arc-crossing"],
+    [4, 0, -16, "K", "arc-crossing"],
+    [2, 0, -15, "C", "arc-crossing"],
+    [3, 0, -15, "N", "arc-crossing"],
+    [4, 0, -15, "C", "arc-crossing"],
+    [2, 0, -14, "N", "arc-crossing"],
+    [3, 0, -14, "F", "arc-crossing"],
+    [4, 0, -14, "N", "arc-crossing"],
+    [2, 0, -13, "C", "arc-crossing"],
+    [3, 0, -13, "N", "arc-crossing"],
+    [4, 0, -13, "C", "arc-crossing"],
+    [2, 0, -12, "C", "arc-crossing"],
+    [3, 0, -12, "C", "arc-crossing"],
+    [4, 0, -12, "C", "arc-crossing"],
+    [2, 0, -11, "C", "arc-crossing"],
+    [3, 0, -11, "C", "arc-crossing"],
+    [4, 0, -11, "C", "arc-crossing"],
+    [1, 0, -10, "P", "arc-crossing"],
+    [2, 0, -10, "C", "arc-crossing"],
+    [3, 0, -10, "N", "arc-crossing"],
+    [4, 0, -10, "C", "arc-crossing"],
     [-13, 0, -9, "D", "relay-bay"],
     [-12, 0, -9, "C", "relay-bay"],
     [-10, 0, -9, "C", "relay-bay"],
     [-9, 0, -9, "D", "relay-bay"],
+    [1, 0, -9, "P", "arc-crossing"],
+    [2, 0, -9, "N", "arc-crossing"],
+    [3, 0, -9, "N", "arc-crossing"],
+    [4, 0, -9, "N", "arc-crossing"],
     [-13, 0, -8, "D", "relay-bay"],
     [-12, 0, -8, "D", "relay-bay"],
     [-10, 0, -8, "D", "relay-bay"],
     [-9, 0, -8, "D", "relay-bay"],
+    [1, 0, -8, "P", "arc-crossing"],
+    [2, 0, -8, "C", "arc-crossing"],
+    [3, 0, -8, "N", "arc-crossing"],
+    [4, 0, -8, "C", "arc-crossing"],
     [-12, 0, -7, "C", "relay-bay"],
     [-10, 0, -7, "C", "relay-bay"],
+    [2, 0, -7, "K", "arc-crossing"],
+    [3, 0, -7, "C", "arc-crossing"],
+    [4, 0, -7, "K", "arc-crossing"],
     [-26, 0, -6, "C", "west-outlook"],
     [-25, 0, -6, "C", "west-outlook"],
     [-24, 0, -6, "C", "west-outlook"],
@@ -271,6 +327,9 @@
     [0, 0, 3, "A", "harvest-lobby"],
     [0, 0, 4, "A", "harvest-lobby"],
     [0, 0, 5, "C", "harvest-lobby"],
+    [2, 1, -16, "F", "arc-crossing"],
+    [3, 1, -16, "F", "arc-crossing"],
+    [4, 1, -16, "F", "arc-crossing"],
     [-13, 1, -9, "C", "relay-bay"],
     [-12, 1, -9, "F", "relay-bay"],
     [-10, 1, -9, "F", "relay-bay"],
@@ -307,6 +366,8 @@
     [0, 1, 4, "E", "harvest-lobby"],
     [0, 1, 5, "D", "harvest-lobby"],
     [-20, 2, -16, "G", "turbine-west"],
+    [2, 2, -16, "F", "arc-crossing"],
+    [4, 2, -16, "F", "arc-crossing"],
     [-20, 2, -13, "G", "turbine-west"],
     [-20, 2, -10, "G", "turbine-west"],
     [-13, 2, -9, "C", "relay-bay"],
@@ -383,6 +444,7 @@
     [-1, 4, -16, "K", "east-machine-canopy"],
     [-20, 4, -15, "F", "turbine-west"],
     [-20, 4, -14, "F", "turbine-west"],
+    [1, 4, -14, "M", "arc-crossing"],
     [-20, 4, -13, "G", "turbine-west"],
     [-20, 4, -12, "F", "turbine-west"],
     [-20, 4, -11, "F", "turbine-west"],
@@ -392,6 +454,7 @@
     [-20, 4, -9, "F", "turbine-west"],
     [-13, 4, -9, "C", "relay-bay"],
     [-9, 4, -9, "C", "relay-bay"],
+    [1, 4, -9, "M", "arc-crossing"],
     [-20, 4, -8, "F", "turbine-west"],
     [-15, 4, -8, "K", "relay-bay"],
     [-13, 4, -8, "D", "relay-bay"],
@@ -759,9 +822,9 @@
     "All existing equipment, access routes and utilities"
   ],
   "notes": [
-    "Ten projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.",
+    "Eleven projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.",
     "",
-    "The [placement reservations](reservations.json) include the chair positions, the center aisle, east and west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.",
+    "The [placement reservations](reservations.json) include the chair positions, the arc crossing, the center aisle, east and west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.",
     "",
     "Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.",
     "",

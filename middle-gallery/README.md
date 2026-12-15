@@ -1,14 +1,14 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 5
+**Built** · House lead · Revision 6
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Ten projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
+Eleven projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
 
-The [placement reservations](reservations.json) include the chair positions, the center aisle, east and west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
+The [placement reservations](reservations.json) include the chair positions, the arc crossing, the center aisle, east and west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
 
 Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.
 
@@ -28,6 +28,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 8. **relay-bay** (57) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
 9. **cane-gallery** (116) See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.
 10. **east-machine-canopy** (49) See the [east machine canopy](../east-machine-canopy/) for the work sequence and existing supports.
+11. **arc-crossing** (43) See the [arc crossing](../arc-crossing/) for the work sequence and existing supports.
 
 ## Target palette
 
@@ -35,18 +36,20 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 |---|---|---:|---|---:|
 | A | `chisel:cobblestone` | 7 | variation=7 | 84 |
 | B | `chisel:glowstone1` | 15 | variation=15 | 23 |
-| C | `chisel:tyrian` | 11 | variation=11 | 156 |
+| C | `chisel:tyrian` | 11 | variation=11 | 172 |
 | D | `chisel:tyrian` | 13 | variation=13 | 72 |
 | E | `chisel:tyrian` | 15 | variation=15 | 51 |
-| F | `chisel:glass` | 9 | variation=9 | 51 |
+| F | `chisel:glass` | 9 | variation=9 | 57 |
 | G | `chisel:factory` | 15 | variation=15 | 74 |
 | H | `chisel:factory1` | 3 | variation=3 | 18 |
 | I | `chisel:factory1` | 0 | variation=0 | 9 |
 | J | `minecraft:glowstone` | 0 |  | 3 |
-| K | `chisel:factory` | 14 | variation=14 | 56 |
+| K | `chisel:factory` | 14 | variation=14 | 60 |
 | L | `minecraft:torch` | 5 | facing=up | 6 |
-| M | `divinerpg:aqua_lamp` | 0 |  | 3 |
-| N | `chisel:marble2` | 7 | variation=7 | 2 |
+| M | `divinerpg:aqua_lamp` | 0 |  | 5 |
+| N | `chisel:marble2` | 7 | variation=7 | 11 |
+| O | `chisel:limestone2` | 7 | variation=7 | 3 |
+| P | `undergroundbiomes:igneous_stone_stairs_east` | 6 | facing=east, half=bottom, shape=straight, type=komatiite | 3 |
 
 ## Layers
 

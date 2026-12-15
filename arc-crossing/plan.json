@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "arc-crossing",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
   "axes": [
@@ -25,7 +25,7 @@
   "phases": {
     "footings": "From the service level, fit three limestone supports below the south sill. Leave the duct and machine fittings clear.",
     "lamps": "Light both arched openings with Aqua Lamps in the recessed keystones. Reclaim the sill torches.",
-    "deck": "Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass floor light over the valley.",
+    "deck": "Extend the blue and marble floor from the sill to the stair wall. Use bronze corners and a steel-glass viewing panel over the valley.",
     "guard": "Fit a three-wide steel-glass rail at the north end. Raise both corners one block higher.",
     "steps": "Open the south lane through the stone wall. Replace the dark sill above the limestone with three komatiite stairs rising east."
   },
