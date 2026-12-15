@@ -432,16 +432,6 @@
       "blocks": 112
     },
     {
-      "id": "harvest-switchback",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
-      "plan": "harvest-switchback/plan.json",
-      "structure": "harvest-switchback/structure.nbt",
-      "blocks": 98
-    },
-    {
       "id": "east-bank-lights",
       "revision": 1,
       "status": "Built",
@@ -580,6 +570,16 @@
       "plan": "forge-ceiling/plan.json",
       "structure": "forge-ceiling/structure.nbt",
       "blocks": 26
+    },
+    {
+      "id": "harvest-switchback",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
+      "plan": "harvest-switchback/plan.json",
+      "structure": "harvest-switchback/structure.nbt",
+      "blocks": 100
     }
   ]
 }

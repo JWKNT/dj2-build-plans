@@ -1,12 +1,14 @@
 # Harvest Switchback
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the flush lamp opposite the first open window east of the harvest ladder. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.
+FIELDS / ------------- / West at foot / South at stair
+MILL + POWER / ------------- / West at foot / Past the stair
 
 ## Construction order
 
@@ -16,6 +18,7 @@ The stair turns twice in the gap between the machine hall and the farm. Keep the
 4. **cheeks** (30) Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.
 5. **light** (2) Light the outside of both bends. Check the two original lamps beside the lower entry.
 6. **treads** (14) Set dolomite between the komatiite thresholds. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.
+7. **signs** (2) Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign.
 
 ## Target palette
 
@@ -33,6 +36,7 @@ The stair turns twice in the gap between the machine hall and the farm. Keep the
 | U | `undergroundbiomes:sedimentary_stone_stairs_south` | 5 | facing=south, half=bottom, shape=straight, type=dolomite | 2 |
 | W | `chisel:cobblestone2` | 0 | variation=0 | 3 |
 | Y | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 2 |
+| Z | `minecraft:wall_sign` | 2 | facing=north | 2 |
 
 ## Changes to existing blocks
 
@@ -76,3 +80,11 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +0
 
 ![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)

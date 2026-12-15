@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-switchback",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
@@ -18,7 +18,7 @@
     ],
     [
       4,
-      0,
+      2,
       5
     ]
   ],
@@ -28,7 +28,8 @@
     "head": "Support the north return from below. Keep the corridor floor closed until the guards are in.",
     "cheeks": "Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.",
     "light": "Light the outside of both bends. Check the two original lamps beside the lower entry.",
-    "treads": "Set dolomite between the komatiite thresholds. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions."
+    "treads": "Set dolomite between the komatiite thresholds. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.",
+    "signs": "Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign."
   },
   "palette": {
     "B": {
@@ -141,6 +142,14 @@
         "type": "komatiite"
       },
       "count": 2
+    },
+    "Z": {
+      "id": "minecraft:wall_sign",
+      "meta": 2,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 2
     }
   },
   "blocks": [
@@ -241,7 +250,9 @@
     [0, -1, 5, "P", "light"],
     [-3, 0, 1, "Y", "treads"],
     [-2, 0, 1, "Y", "treads"],
-    [-1, 0, 2, "E", "cheeks"]
+    [-1, 0, 2, "E", "cheeks"],
+    [-4, 2, 1, "Z", "signs"],
+    [-1, 2, 1, "Z", "signs"]
   ],
   "changes": [
     [
@@ -279,6 +290,8 @@
     "Lower aisle and edge lamps"
   ],
   "notes": [
-    "The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last."
+    "The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.",
+    "FIELDS / ------------- / West at foot / South at stair",
+    "MILL + POWER / ------------- / West at foot / Past the stair"
   ]
 }

@@ -38,7 +38,6 @@
 | [Cane gallery](cane-gallery/) | 1 | Built. Four lantern beams supporting a two-wide gallery. | The ladder rung level with the middle gallery floor at foot height |
 | [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
 | [Bay teahouse](bay-teahouse/) | 2 | Built. Oak pavilion with a glazed ridge and a lakeside bench. | The center floor tile of pearl house |
-| [Harvest switchback](harvest-switchback/) | 1 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [East bank lights](east-bank-lights/) | 1 | Built. Eight flush lamps and sixteen sunflowers. | The center floor tile of pearl house |
 | [Nursery](nursery/) | 4 | Built. The birch walk now serves the cactus court. | The soil directly beneath the oak |
 | [Forge turn](forge-turn/) | 1 | Built. Two marked lanes at the forge approach. | The flush lamp opposite the first open window east of the harvest ladder |
@@ -53,6 +52,7 @@
 | [Forge apron](forge-apron/) | 1 | Built. Bronze panels and a black plinth below the forge. | The cincinnasite forge beneath the heater |
 | [Ridge return](ridge-return/) | 2 | Built. A two-wide hillside return with eight inset lights and a stone seat. | The center floor tile of pearl house |
 | [Forge ceiling](forge-ceiling/) | 2 | Built. Two light strips and a bronze band across the workshop aisle. | The cincinnasite forge beneath the heater |
+| [Harvest switchback](harvest-switchback/) | 2 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
