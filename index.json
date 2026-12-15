@@ -980,6 +980,17 @@
       "plan": "east-lights/plan.json",
       "structure": "east-lights/structure.nbt",
       "blocks": 14
+    },
+    {
+      "id": "me-hub",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "me-hub/plan.json",
+      "structure": "me-hub/structure.nbt",
+      "blocks": 1864,
+      "reservations": "me-hub/services.json"
     }
   ],
   "assemblies": [

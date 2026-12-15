@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Walk the [north gallery](north-gallery/) and inspect the [new lighting](east-lights/) | Plan the next full-room refit | Reconcile material stock after the build |
-| Frame builder | Shape the exposed bank beside the [jetty](lagoon-walk/) | Extend the grass pockets beside the inlet | Check the shoreline after dark |
-| Workshop | Recess the remaining press floor lights | Map the complete oak floor beside the crusher | Verify lighting along the machine fronts |
-| Survey | Map the upper court and roof connections | Propose a new layout for the most disconnected room | Survey supplies and lighting for the refit |
+| House lead | Build the [ME hub](me-hub/) south entry and center aisle | Fit the controller plinth | Inspect both southern bays and coordinate the move |
+| Frame builder | Survey the approach below existing storage | Build the connector and lower service access with the lead | Fit the east floor and perimeter |
+| Workshop | Restore and test the workshop power supply | Prepare the west service route and casting layout | Fit the west floor from the shared centerline |
+| Survey | Produce cyan and magenta concrete for the [ME hub](me-hub/) | Stage the batches and reconcile quantities | Prepare the north expansion wing |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

@@ -1,0 +1,119 @@
+# Aster Hall · ME hub
+
+**In progress** · House lead · Revision 1
+
+Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+**Aster Hall** · 33 × 33 · 945 floor positions including the hatch · North up. The floor, gallery below and overhead frame use five architectural finishes. Equipment is a separate overlay.
+[Machine positions](equipment.json) · [Machine structure](equipment.nbt) · [Reserved volume](services.json) · [Crew assignments](../CREW.md)
+The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.
+## Circulation and fit-out
+Approach from existing storage in the south. Crafting and tool racks go southwest. Storage and terminals go southeast. Leave the northwest bay for casting and the smeltery with access through the west gate. Drives, interfaces and later expansion go northeast. Keep the inner corners open for users of the terminals. Each bay has 49 floor positions and six blocks of clear height. Preserve four five-wide aisles.
+Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 1, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.
+## Network layout
+Reserve a 5 × 5 × 5 envelope above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. Both sets are future equipment. Install only as parts become available. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.
+The service gallery at level −6 has a hatch at (4, 0, 3). Run parallel three-wide, two-high trunks at levels −2 and −1. West serves machines and casting, east serves crops and processing, north serves magic and future wings, south returns to the original base. Keep the lower shaft for mob farms and lower floors and the upper shaft for roof services. These paths reserve space for several independent lines. Keep the middle of the intersection clear for crossings. Feed the controller through removable plinth tiles directly below its lower edges. Use the center void for the upper backbone.
+Silver Tyrian provides the light field, graphite frames it, cyan traces the aisles, magenta marks the crown and bay thresholds, and lattice glowstone supplies light. Verify block light after equipment is installed.
+
+## Construction order
+
+1. **south** (148) Enter at the southwest pair of tiles. Lay the south apron from the existing hall toward the axis.
+2. **spine** (60) Carry the five-wide center aisle north to the first square.
+3. **core** (80) Install the controller plinth and its surrounding apron. Cover the service hatch temporarily until a ladder and hatch are fitted.
+4. **west** (224) Build the west wing out to the workshop gate.
+5. **east** (224) Build the storage and drive side out to the farm gate.
+6. **north** (208) Complete the future expansion side.
+7. **service** (240) Fit the lower service deck, edge protection and four corner ties. Cover the central drop until access is functional.
+8. **sill** (101) Fit the perimeter rail. Keep unused exits temporarily railed until their bridges are complete.
+9. **posts** (95) Raise the illuminated gateposts.
+10. **cornice** (244) Connect the post heads with a stepped double rim.
+11. **ribs** (164) Build inward from the rim along the eight axial half arches and four diagonals.
+12. **halo** (76) Close the illuminated octagonal crown. Keep the vertical trunk open.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| C | `minecraft:concrete` | 9 | color=cyan | 326 |
+| E | `chisel:tyrian` | 13 | variation=13 | 669 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 127 |
+| M | `minecraft:concrete` | 2 | color=magenta | 156 |
+| S | `chisel:tyrian` | 15 | variation=15 | 586 |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -6
+
+![Layer -6](layer--6.svg)
+
+### Y -5
+
+![Layer -5](layer--5.svg)
+
+### Y -4
+
+![Layer -4](layer--4.svg)
+
+### Y -3
+
+![Layer -3](layer--3.svg)
+
+### Y -2
+
+![Layer -2](layer--2.svg)
+
+### Y -1
+
+![Layer -1](layer--1.svg)
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)
+
+### Y +7
+
+![Layer 7](layer-7.svg)
+
+### Y +8
+
+![Layer 8](layer-8.svg)
+
+### Y +9
+
+![Layer 9](layer-9.svg)
+
+### Y +10
+
+![Layer 10](layer-10.svg)
+
+### Y +11
+
+![Layer 11](layer-11.svg)
