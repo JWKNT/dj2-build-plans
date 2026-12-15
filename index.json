@@ -44,7 +44,7 @@
     {
       "id": "pearl-piers",
       "revision": 3,
-      "status": "Walk built, east crossing assigned",
+      "status": "Walk and east crossing built",
       "owner": "Lead builder",
       "anchor": "the same center floor tile as Pearl House",
       "plan": "pearl-piers/plan.json",

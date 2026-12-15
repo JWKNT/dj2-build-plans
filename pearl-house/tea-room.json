@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "project": "pearl-house",
+  "shell_revision": 3,
+  "revision": 1,
+  "anchor": "center ground tile",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "actions": [
+    {
+      "target": [
+        -1,
+        1,
+        -1
+      ],
+      "stand": [
+        -1,
+        1,
+        0
+      ],
+      "face": "north",
+      "item": "bibliocraft:seat@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        -1,
+        1,
+        -1
+      ],
+      "stand": [
+        -1,
+        1,
+        0
+      ],
+      "face": "north",
+      "item": "bibliocraft:seatback1@2",
+      "action": "attach"
+    },
+    {
+      "target": [
+        -1,
+        1,
+        1
+      ],
+      "stand": [
+        -1,
+        1,
+        0
+      ],
+      "face": "south",
+      "item": "bibliocraft:seat@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        -1,
+        1,
+        1
+      ],
+      "stand": [
+        -1,
+        1,
+        0
+      ],
+      "face": "south",
+      "item": "bibliocraft:seatback1@2",
+      "action": "attach"
+    },
+    {
+      "target": [
+        1,
+        1,
+        -1
+      ],
+      "stand": [
+        1,
+        1,
+        0
+      ],
+      "face": "north",
+      "item": "bibliocraft:seat@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        1,
+        1,
+        -1
+      ],
+      "stand": [
+        1,
+        1,
+        0
+      ],
+      "face": "north",
+      "item": "bibliocraft:seatback1@2",
+      "action": "attach"
+    },
+    {
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "stand": [
+        1,
+        1,
+        0
+      ],
+      "face": "south",
+      "item": "bibliocraft:seat@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "stand": [
+        1,
+        1,
+        0
+      ],
+      "face": "south",
+      "item": "bibliocraft:seatback1@2",
+      "action": "attach"
+    },
+    {
+      "target": [
+        -1,
+        1,
+        0
+      ],
+      "stand": [
+        0,
+        1,
+        0
+      ],
+      "face": "west",
+      "item": "bibliocraft:table@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "stand": [
+        1,
+        1,
+        0
+      ],
+      "face": "west",
+      "item": "bibliocraft:table@2",
+      "action": "place"
+    },
+    {
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "stand": [
+        2,
+        1,
+        0
+      ],
+      "face": "west",
+      "item": "bibliocraft:table@2",
+      "action": "place"
+    }
+  ]
+}

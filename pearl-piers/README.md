@@ -1,12 +1,12 @@
 # Pearl Piers
 
-**Walk built, east crossing assigned** · Lead builder · Revision 3
+**Walk and east crossing built** · Lead builder · Revision 3
 
 Anchor at the same center floor tile as Pearl House. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The lamp walk and brackets are complete. The frame builder has the east crossing. The lead builder will verify footing depths from the water before placing the piers.
+The lamp walk and brackets are complete. The frame builder completed the east crossing and walked it both ways. Its three tiles measured 11, 11 and 12 for block light. The lead builder will verify footing depths from the water before placing the piers.
 
 ## Construction order
 

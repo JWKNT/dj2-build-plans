@@ -2,7 +2,8 @@
   "revision": 3,
   "completed_phases": [
     "walk",
-    "brackets"
+    "brackets",
+    "crossing"
   ],
   "checked": []
 }

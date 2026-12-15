@@ -14,7 +14,7 @@ The tea room opens onto the lamp walk. A marble band separates the lower windows
 
 The new timber frame replaces the former tower. The nine floor-level lamps become the bases of wall posts. Clay colors are muted in game. Gather the ladder as an ordinary ladder item and match its final facing after placement.
 
-The [tea room study](tea-room.svg) shows the furnishing concept. The structure file contains the shell only. Reserve a long central table downstairs and a sleeping platform along the upper wall. Keep a path to the balcony.
+The [tea room study](tea-room.svg) shows the furnishing concept. The structure file contains the shell only. The [tea room placement list](tea-room.json) gives all eleven BiblioCraft actions relative to the house anchor. Each entry includes where to stand, where to aim and the item to use. Fit each birch seat and attach its back from the table side. Join three table sections across the middle after fitting the chairs. Keep both side aisles open, with a clear path to the ladder and west terrace.
 
 The [lamp walk and supporting piers](../pearl-piers/) share the floor anchor. Survey each footing separately.
 

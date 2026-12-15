@@ -5,9 +5,9 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Fit the Pearl House tea room | Survey footings from the water | Review the foundry layout |
-| Frame builder | Build the three oak steps in the east crossing phase | Walk both ways and check light | Map planting pockets and views on the east shore |
-| Workshop | Finish the birch stock transfer | Refine the orchard entrance and lighting | Trim and light the oak approach |
-| Survey | Trace the metal press input, output and overhead lines | Check preheater access | Propose a wider route through the storage corridor |
+| Frame builder | Fit paired low planters in the east shore trench | Check the view from the path | Repair any gaps and inspect the bank |
+| Workshop | Inspect the aisle north of the nursery | Stage two flower pots and contrasting red and white blooms | Check birch and oak reserves |
+| Survey | Inspect clearance for the relay post | Check light north of the presses and crusher | Light dark tiles and report cable conflicts |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 
