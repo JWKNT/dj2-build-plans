@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "project": "fishing-pavilion",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      -1,
+      -9
+    ],
+    [
+      -9,
+      0,
+      -6
+    ]
+  ],
+  "phases": {
+    "pier": "Turn north from the terrace lamp onto the short oak pier.",
+    "deck": "Lay a square oak platform with a single lamp flush in the center.",
+    "skirt": "Line the underside of the rim with charred planks. Leave clear water under the lamp."
+  },
+  "palette": {
+    "H": {
+      "id": "mysticalworld:charred_planks",
+      "meta": 0,
+      "properties": {},
+      "count": 8
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-13, -1, -9, "H", "skirt"],
+    [-12, -1, -9, "H", "skirt"],
+    [-11, -1, -9, "H", "skirt"],
+    [-13, -1, -8, "H", "skirt"],
+    [-11, -1, -8, "H", "skirt"],
+    [-13, -1, -7, "H", "skirt"],
+    [-12, -1, -7, "H", "skirt"],
+    [-11, -1, -7, "H", "skirt"],
+    [-13, 0, -9, "O", "deck"],
+    [-12, 0, -9, "O", "deck"],
+    [-11, 0, -9, "O", "deck"],
+    [-13, 0, -8, "O", "deck"],
+    [-12, 0, -8, "L", "deck"],
+    [-11, 0, -8, "O", "deck"],
+    [-10, 0, -8, "O", "pier"],
+    [-13, 0, -7, "O", "deck"],
+    [-12, 0, -7, "O", "deck"],
+    [-11, 0, -7, "O", "deck"],
+    [-10, 0, -7, "O", "pier"],
+    [-9, 0, -7, "O", "pier"],
+    [-10, 0, -6, "O", "pier"]
+  ],
+  "changes": [],
+  "protect": [
+    "Open water to the west and north",
+    "Boat channel",
+    "Terrace landing"
+  ],
+  "notes": [
+    "First stage of the floating pavilion. The approach is level. Light on the deck measured 12 to 14."
+  ]
+}

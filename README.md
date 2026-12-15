@@ -23,6 +23,7 @@
 | [Lake bench](lake-bench/) | 1 | Built. Spruce bench with a framed view of the lake. | The center floor tile of pearl house |
 | [South arcades](south-arcades/) | 1 | Built. Twin arcades along the hemp field. | The crafting table at the field edge |
 | [Garden link](garden-link/) | 2 | Built. Level garden crossing and plinth bridge. | The center floor tile of pearl house |
+| [Fishing pavilion](fishing-pavilion/) | 1 | Built. Floating deck and dark waterline trim. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

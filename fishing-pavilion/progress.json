@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "fishing-pavilion",
+  "completed_phases": [
+    "pier",
+    "deck",
+    "skirt"
+  ],
+  "checked": []
+}

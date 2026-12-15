@@ -290,6 +290,16 @@
       "plan": "garden-link/plan.json",
       "structure": "garden-link/structure.nbt",
       "blocks": 11
+    },
+    {
+      "id": "fishing-pavilion",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "fishing-pavilion/plan.json",
+      "structure": "fishing-pavilion/structure.nbt",
+      "blocks": 21
     }
   ]
 }
