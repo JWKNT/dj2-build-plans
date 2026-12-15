@@ -52,6 +52,23 @@ class Counts(unittest.TestCase):
                     for action in actions:
                         self.assertIn(tuple(action["target"]), points)
 
+    def test_power(self):
+        projects = json.loads((ROOT/'index.json').read_text())['projects']
+        route = json.loads((ROOT/'press-canopy/power.json').read_text())
+        reserved = {tuple(row[:3]): row[3] for row in route['cells']}
+        self.assertEqual(len(reserved), len(route['cells']))
+        self.assertEqual(len(route['spans']), 2)
+        self.assertEqual(route['spans'][0]['end'], route['spans'][1]['start'])
+        for link in route['spans']:
+            for side in ('start', 'end'):
+                self.assertEqual(reserved[tuple(link[side])], 'MV relay')
+        for name in ('press-canopy', 'crusher-walk', 'crusher-truss', 'mill-stair'):
+            item, = [p for p in projects if p['id'] == name]
+            self.assertEqual(item['anchor'], route['anchor'])
+            cells = report(name, '--reserved')
+            self.assertEqual({tuple(r['xyz']): r['reason'] for r in cells}, reserved)
+            self.assertTrue(set(reserved).isdisjoint(tuple(b['xyz']) for b in report(name)))
+
     def test_all(self):
         for project in json.loads((ROOT/'index.json').read_text())['projects']:
             key=project['id']

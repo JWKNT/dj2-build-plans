@@ -49,7 +49,8 @@
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "mill-stair/plan.json",
       "structure": "mill-stair/structure.nbt",
-      "blocks": 16
+      "blocks": 16,
+      "reservations": "press-canopy/power.json"
     },
     {
       "id": "foundry-lantern",
@@ -649,7 +650,8 @@
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "crusher-walk/plan.json",
       "structure": "crusher-walk/structure.nbt",
-      "blocks": 45
+      "blocks": 45,
+      "reservations": "press-canopy/power.json"
     },
     {
       "id": "crusher-truss",
@@ -659,7 +661,8 @@
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "crusher-truss/plan.json",
       "structure": "crusher-truss/structure.nbt",
-      "blocks": 25
+      "blocks": 25,
+      "reservations": "press-canopy/power.json"
     },
     {
       "id": "press-spares",
@@ -679,7 +682,8 @@
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "press-canopy/plan.json",
       "structure": "press-canopy/structure.nbt",
-      "blocks": 41
+      "blocks": 41,
+      "reservations": "press-canopy/power.json"
     }
   ],
   "assemblies": [

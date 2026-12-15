@@ -4,7 +4,9 @@
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Power route](../press-canopy/power.json)
+
+The suspended MV relay carries two cables between the press and the mill. Keep their path clear when building. Use `python3 lookup.py crusher-walk X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
 Align with the [mill stair](../mill-stair/). The two blue tiles mark the ends of the passage past the tank.
 Keep existing boards in place when changing their pattern. The six metal pieces are the only replacements.

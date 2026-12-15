@@ -4,7 +4,9 @@
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Power route](../press-canopy/power.json)
+
+The suspended MV relay carries two cables between the press and the mill. Keep their path clear when building. Use `python3 lookup.py mill-stair X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
 The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.
 The lamp at the foot of the stair lights both the oak approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.

@@ -15,7 +15,7 @@ def main():
     cli.add_argument("anchor", nargs=3, type=int, metavar="XYZ")
     group = cli.add_mutually_exclusive_group()
     group.add_argument("--phase")
-    group.add_argument("--reserved", action="store_true", help="Furniture and clearances in a combined plan")
+    group.add_argument("--reserved", action="store_true", help="Show reserved cells for furniture, cables and access")
     group.add_argument("--changes", action="store_true")
     group.add_argument("--handoff", action="store_true", help="Only the current delegated subset")
     cli.add_argument("--remaining", action="store_true", help="Omit targets verified in the latest progress snapshot")
@@ -36,7 +36,7 @@ def main():
                 cli.error("Assembly source changed in " + path)
     if args.reserved:
         if "reservations" not in entry or args.remaining or args.materials:
-            cli.error("Use --reserved alone with a combined plan")
+            cli.error("Use --reserved alone with a plan that lists reservations")
         reservations = json.loads((ROOT/entry["reservations"]).read_text())
         if reservations["anchor"] != entry["anchor"] or reservations["axes"] != ["east", "up", "south"]:
             cli.error("Reservation anchor or axes differ")
