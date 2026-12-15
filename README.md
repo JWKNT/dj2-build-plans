@@ -97,6 +97,7 @@
 | [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Me hub](me-hub/) | 1 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 1 | Built. First access from the casting aisle. | The center floor tile under the future main controller |
+| [Hub east link](hub-east-link/) | 1 | In progress. Three clear lanes from the east gate to the plank bridge. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

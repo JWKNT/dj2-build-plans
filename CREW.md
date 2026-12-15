@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [ME hub](me-hub/) south entry and center aisle | Fit the controller plinth | Inspect both southern bays and coordinate the move |
-| Frame builder | Survey the approach below existing storage | Build the connector and lower service access with the lead | Fit the east floor and perimeter |
-| Workshop | Restore and test the workshop power supply | Prepare the west service route and casting layout | Fit the west floor from the shared centerline |
-| Survey | Produce cyan and magenta concrete for the [ME hub](me-hub/) | Stage the batches and reconcile quantities | Prepare the north expansion wing |
+| House lead | Widen the south aisle of the [ME hub](me-hub/) and lay the southeast storage bay | Connect the crafting bay and replace temporary floor tiles | Prepare the lower service gallery and storage move |
+| Frame builder | Finish the [east approach](hub-east-link/) from the plank bridge | Lay the east arm from the gate to the first core lamp | Start the northeast drive bay |
+| Workshop | Cure the first 24 magenta concrete and deliver to the build crate | Finish 160 magenta and restock both Tyrian finishes | Lay the southwest crafting bay and west arm |
+| Survey | Cure the first 32 cyan concrete and deliver to the build crate | Produce 328 cyan in batches and report stock | Prepare the north wing |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

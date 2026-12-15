@@ -1001,6 +1001,16 @@
       "plan": "hub-approach/plan.json",
       "structure": "hub-approach/structure.nbt",
       "blocks": 26
+    },
+    {
+      "id": "hub-east-link",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "hub-east-link/plan.json",
+      "structure": "hub-east-link/structure.nbt",
+      "blocks": 28
     }
   ],
   "assemblies": [
