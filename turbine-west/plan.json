@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "project": "turbine-west",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -20,
+      2,
+      -16
+    ],
+    [
+      -20,
+      5,
+      -7
+    ]
+  ],
+  "phases": {
+    "lintel": "Fit a bronze head under the oak above each stone base. Fill the intervals with pairs of blue Tyrian blocks.",
+    "columns": "Hang silver piers from the bronze heads. Reach around the generator from the north corner to fit the last silver block. Leave all covers in place.",
+    "glass": "Suspend a pair of steel-framed panes below each blue span. Keep the view below them open."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "C": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-20, 2, -16, "V", "columns"],
+    [-20, 2, -13, "V", "columns"],
+    [-20, 2, -10, "V", "columns"],
+    [-20, 2, -7, "V", "columns"],
+    [-20, 3, -16, "V", "columns"],
+    [-20, 3, -13, "V", "columns"],
+    [-20, 3, -10, "V", "columns"],
+    [-20, 3, -7, "V", "columns"],
+    [-20, 4, -16, "V", "columns"],
+    [-20, 4, -15, "C", "glass"],
+    [-20, 4, -14, "C", "glass"],
+    [-20, 4, -13, "V", "columns"],
+    [-20, 4, -12, "C", "glass"],
+    [-20, 4, -11, "C", "glass"],
+    [-20, 4, -10, "V", "columns"],
+    [-20, 4, -9, "C", "glass"],
+    [-20, 4, -8, "C", "glass"],
+    [-20, 4, -7, "V", "columns"],
+    [-20, 5, -16, "F", "lintel"],
+    [-20, 5, -15, "B", "lintel"],
+    [-20, 5, -14, "B", "lintel"],
+    [-20, 5, -13, "F", "lintel"],
+    [-20, 5, -12, "B", "lintel"],
+    [-20, 5, -11, "B", "lintel"],
+    [-20, 5, -10, "F", "lintel"],
+    [-20, 5, -9, "B", "lintel"],
+    [-20, 5, -8, "B", "lintel"],
+    [-20, 5, -7, "F", "lintel"]
+  ],
+  "changes": [],
+  "protect": [
+    "Cobblestone generator and hopper",
+    "Wall lights",
+    "Upper walkway"
+  ],
+  "notes": [
+    "Use the [west outlook](../west-outlook/) anchor. The row follows the existing four stone posts."
+  ]
+}

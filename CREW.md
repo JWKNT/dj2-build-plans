@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the machine hall west wall | Align the side windows with the [west outlook](west-outlook/) | Inspect the press canopy and spare parts bin |
-| Frame builder | Add wildflowers to the [ridge garden](ridge-garden/) | Fit steps from the arbor to the crest | Light the climb and test the night route |
-| Workshop | Build the metal press canopy and three lanterns | Test the belt and both service aisles | Fit the press spares sign and verify both lids |
-| Survey | Verify the south crossing into the [west outlook](west-outlook/) | Inspect views and access around both chairs | Check the upper approach to the press aisle |
+| House lead | Inspect the turbine hall from the [west windows](turbine-west/) | Redesign the ceiling over the generator | Check the press canopy and spares bin |
+| Frame builder | Climb from the [ridge garden](ridge-garden/) with a stone switchback | Light the turns and walk both ways | Reserve a summit view across the lake |
+| Workshop | Inlay the press floor with dark Tyrian and blue corners | Fit the canopy lamps and test the belt | Label the spares bin and test both lids |
+| Survey | Replenish West Dispatch with stone and glass | Check the upper approach to the press aisle | Supply the ridge stair builder |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

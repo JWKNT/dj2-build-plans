@@ -620,6 +620,16 @@
       "plan": "west-outlook/plan.json",
       "structure": "west-outlook/structure.nbt",
       "blocks": 86
+    },
+    {
+      "id": "turbine-west",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "turbine-west/plan.json",
+      "structure": "turbine-west/structure.nbt",
+      "blocks": 28
     }
   ]
 }
