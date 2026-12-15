@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "supply-coffers",
   "revision": 1,
-  "status": "In progress",
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the chest beside the furnace stair",
   "axes": [
@@ -23,8 +23,8 @@
     ]
   ],
   "phases": {
-    "returns": "Replace the three projecting stone brackets with bronze panels and return each corner one block toward the aisle in blue.",
     "ribs": "Cross the aisle in three silver and bronze ribs. Keep the silver panel already in place at the eastern end.",
+    "returns": "Replace the three projecting stone brackets with bronze panels and return each corner one block toward the aisle in blue.",
     "rail": "Join the west frame to the andesite rail above the tool wall. Run the blue band between silver ends.",
     "corners": "Set grilles inside each of the eight corners. Leave the centers open and the sign faces clear."
   },
@@ -129,6 +129,6 @@
   ],
   "notes": [
     "The ribs align with both ends of the drawer bank and the change from drawers to crates. Each coffer leaves eight ceiling tiles visible.",
-    "Verify drawer access from the aisle, light levels in the two through lanes and the view toward the workshop."
+    "Read all four signs and the cobble drawer from the aisle. The finished lanes have three blocks of clearance and block light 10 to 13 at foot level."
   ]
 }

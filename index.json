@@ -534,7 +534,7 @@
     {
       "id": "supply-coffers",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the chest beside the furnace stair",
       "plan": "supply-coffers/plan.json",

@@ -1,18 +1,18 @@
 # Supply Coffers
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 1
 
 Anchor at the chest beside the furnace stair. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The ribs align with both ends of the drawer bank and the change from drawers to crates. Each coffer leaves eight ceiling tiles visible.
-Verify drawer access from the aisle, light levels in the two through lanes and the view toward the workshop.
+Read all four signs and the cobble drawer from the aisle. The finished lanes have three blocks of clearance and block light 10 to 13 at foot level.
 
 ## Construction order
 
-1. **returns** (6) Replace the three projecting stone brackets with bronze panels and return each corner one block toward the aisle in blue.
-2. **ribs** (8) Cross the aisle in three silver and bronze ribs. Keep the silver panel already in place at the eastern end.
+1. **ribs** (8) Cross the aisle in three silver and bronze ribs. Keep the silver panel already in place at the eastern end.
+2. **returns** (6) Replace the three projecting stone brackets with bronze panels and return each corner one block toward the aisle in blue.
 3. **rail** (5) Join the west frame to the andesite rail above the tool wall. Run the blue band between silver ends.
 4. **corners** (8) Set grilles inside each of the eight corners. Leave the centers open and the sign faces clear.
 
