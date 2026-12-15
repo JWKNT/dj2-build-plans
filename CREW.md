@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the new [practice court](west-practice-court/) at dusk | Detail the bridge approach and enclose the court lamps | Improve the lower stair landing |
-| Frame builder | Build the lit overlook above the [ridge garden](ridge-garden/) | Check the descent and improve each landing | Finish the guard rails and mark the route |
-| Workshop | Give the generator hopper a collection chest and label | Stock the stone drawer from the powered forge | Supply steel glass for the west court and press lights |
-| Survey | Finish dry access for equipment recovery | Restock plain stone if needed and inspect the supply wall | Survey the route between the ridge and lake |
+| House lead | Raise the paired arches on the [upper crossing](upper-crossing/) | Enclose the court lamps and finish the viewing end | Plan the lower machine gallery |
+| Frame builder | Build the lit overlook above the [ridge garden](ridge-garden/) | Guard the descent and light both landings | Mark the route from below |
+| Workshop | Supply steel glass for the court and press hall | Finish the press lamps and inspect the wiring | Check the generator collection and label its buffer |
+| Survey | Finish dry access for equipment recovery | Recess a shielded light at the lower stair landing | Check both lanes and improve the lower approach |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

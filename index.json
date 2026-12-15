@@ -747,6 +747,16 @@
       "structure": "west-practice-court/structure.nbt",
       "blocks": 116,
       "reservations": "west-practice-court/keep.json"
+    },
+    {
+      "id": "upper-crossing",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the westernmost lattice light on the upper bridge",
+      "plan": "upper-crossing/plan.json",
+      "structure": "upper-crossing/structure.nbt",
+      "blocks": 116
     }
   ],
   "assemblies": [
