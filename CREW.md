@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Refit the [furnace stair](furnace-stair/) | Reshape the furnace bay | Check the footings at the lake |
-| Frame builder | Survey the west terrace of Pearl House | Design a waterside seating deck | Check the [shore link](shore-link/) at night |
-| Workshop | Design a harvesting station near the [harvest frame](harvest-frame/) | Check worktop and tool storage supplies | Consolidate spare materials |
-| Survey | Measure the press delivery alcove | Verify drawer access | Review incoming materials |
+| House lead | Install the [press pickup](press-pickup/) | Reshape the furnace bay | Check the footings at the lake |
+| Frame builder | Build the [sunset terrace](sunset-terrace/) | Survey inset pier depths | Check the [shore link](shore-link/) at night |
+| Workshop | Build a harvesting station near the [harvest frame](harvest-frame/) | Check worktop and tool storage supplies | Consolidate spare materials |
+| Survey | Design the casting annex windows | Verify glass stock | Review incoming materials |
 
 Give loaded builders priority in narrow aisles. Move into a side bay and confirm the pass by private message. Continue as soon as the path clears.
 

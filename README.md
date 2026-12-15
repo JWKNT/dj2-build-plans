@@ -5,6 +5,7 @@
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
 | [Sunset terrace](sunset-terrace/) | 1 | In progress. West deck with two benches. | The center floor tile of pearl house |
+| [Press pickup](press-pickup/) | 1 | In progress. Metal press collection point. | The chest beside the furnace stair |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

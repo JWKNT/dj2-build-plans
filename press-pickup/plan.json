@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "project": "press-pickup",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the chest beside the furnace stair",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -1
+    ],
+    [
+      1,
+      2,
+      0
+    ]
+  ],
+  "phases": {
+    "back": "Seat the blue backplate on the existing sill.",
+    "cabinet": "Stand south of the cabinet. Place the chest with its latch toward the aisle.",
+    "frame": "Raise two metal jambs and join the brass corners with the grille.",
+    "label": "Mount the pickup sign flat against the backplate and verify chest access."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 1
+    },
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 1
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "Y": {
+      "id": "minecraft:wall_sign",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [-1, 0, 0, "E", "frame"],
+    [0, 0, 0, "C", "cabinet"],
+    [1, 0, 0, "E", "frame"],
+    [0, 1, -1, "B", "back"],
+    [-1, 1, 0, "V", "frame"],
+    [0, 1, 0, "Y", "label"],
+    [1, 1, 0, "V", "frame"],
+    [-1, 2, 0, "F", "frame"],
+    [0, 2, 0, "J", "frame"],
+    [1, 2, 0, "F", "frame"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing sill",
+    "Both lights on the sill",
+    "Clearance above chest"
+  ],
+  "notes": [
+    "Face north from the aisle. Leave both through lanes and the view above the grille clear. The cabinet holds finished press orders.",
+    "Write these four lines on the sign, top to bottom.",
+    "\u2022 PRESS PICKUP",
+    "\u2022 -------------",
+    "\u2022 Finished parts",
+    "\u2022 Plates + rods"
+  ]
+}

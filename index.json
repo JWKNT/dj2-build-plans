@@ -110,6 +110,16 @@
       "plan": "sunset-terrace/plan.json",
       "structure": "sunset-terrace/structure.nbt",
       "blocks": 84
+    },
+    {
+      "id": "press-pickup",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the chest beside the furnace stair",
+      "plan": "press-pickup/plan.json",
+      "structure": "press-pickup/structure.nbt",
+      "blocks": 10
     }
   ]
 }
