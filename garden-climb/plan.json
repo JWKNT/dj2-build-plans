@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "project": "garden-climb",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      -2,
+      13
+    ],
+    [
+      8,
+      2,
+      14
+    ]
+  ],
+  "phases": {
+    "walk": "Prepare both rows. Leave the two lamps from the beach landing flush with the path.",
+    "steps": "Install four paired eastbound steps. Walk each row up and down."
+  },
+  "palette": {
+    "R": {
+      "id": "minecraft:stone_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 8
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-2, -2, 13, "T", "walk"],
+    [-2, -2, 14, "T", "walk"],
+    [-1, -1, 13, "R", "steps"],
+    [0, -1, 13, "T", "walk"],
+    [1, -1, 13, "T", "walk"],
+    [-1, -1, 14, "R", "steps"],
+    [0, -1, 14, "T", "walk"],
+    [1, -1, 14, "T", "walk"],
+    [2, 0, 13, "R", "steps"],
+    [2, 0, 14, "R", "steps"],
+    [3, 0, 14, "T", "walk"],
+    [4, 1, 13, "R", "steps"],
+    [5, 1, 13, "T", "walk"],
+    [4, 1, 14, "R", "steps"],
+    [5, 1, 14, "T", "walk"],
+    [6, 2, 13, "R", "steps"],
+    [8, 2, 13, "T", "walk"],
+    [6, 2, 14, "R", "steps"],
+    [7, 2, 14, "T", "walk"],
+    [8, 2, 14, "T", "walk"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing lights",
+    "Eave walk",
+    "Garden bypass"
+  ],
+  "notes": [
+    "Two blocks wide. Keep the south eave route open. Clear the south row at offsets (1, 0, 14) and (5, 2, 14) before fitting the steps."
+  ]
+}

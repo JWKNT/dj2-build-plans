@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "project": "machine-gates",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -19,
+      0,
+      -2
+    ],
+    [
+      -1,
+      6,
+      -2
+    ]
+  ],
+  "phases": {
+    "piers": "Work one pier at a time. Replace the marked stair with a stone foot. Fit the lower band, then work down from the stone cap.",
+    "beam": "Bridge all five bays in blue Tyrian at the upper stair line.",
+    "keys": "Center a lamp over each three-wide opening. Fit silver panels to either side.",
+    "shoulders": "Put a dark shoulder beneath each silver panel. Keep three full blocks above the steps clear."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 15
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 10
+    },
+    "J": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 12
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "N": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 6,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 10
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
+    },
+    "U": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-16, 0, -2, "T", "piers"],
+    [-12, 0, -2, "T", "piers"],
+    [-8, 0, -2, "T", "piers"],
+    [-4, 0, -2, "T", "piers"],
+    [-16, 1, -2, "U", "piers"],
+    [-12, 1, -2, "U", "piers"],
+    [-8, 1, -2, "U", "piers"],
+    [-4, 1, -2, "U", "piers"],
+    [-16, 2, -2, "J", "piers"],
+    [-12, 2, -2, "J", "piers"],
+    [-8, 2, -2, "J", "piers"],
+    [-4, 2, -2, "J", "piers"],
+    [-16, 3, -2, "J", "piers"],
+    [-12, 3, -2, "J", "piers"],
+    [-8, 3, -2, "J", "piers"],
+    [-4, 3, -2, "J", "piers"],
+    [-19, 4, -2, "E", "shoulders"],
+    [-17, 4, -2, "E", "shoulders"],
+    [-16, 4, -2, "U", "piers"],
+    [-15, 4, -2, "E", "shoulders"],
+    [-13, 4, -2, "E", "shoulders"],
+    [-12, 4, -2, "U", "piers"],
+    [-11, 4, -2, "E", "shoulders"],
+    [-9, 4, -2, "E", "shoulders"],
+    [-8, 4, -2, "U", "piers"],
+    [-7, 4, -2, "E", "shoulders"],
+    [-5, 4, -2, "E", "shoulders"],
+    [-4, 4, -2, "U", "piers"],
+    [-3, 4, -2, "E", "shoulders"],
+    [-1, 4, -2, "E", "shoulders"],
+    [-19, 5, -2, "S", "keys"],
+    [-18, 5, -2, "L", "keys"],
+    [-17, 5, -2, "S", "keys"],
+    [-16, 5, -2, "J", "piers"],
+    [-15, 5, -2, "S", "keys"],
+    [-14, 5, -2, "L", "keys"],
+    [-13, 5, -2, "S", "keys"],
+    [-12, 5, -2, "J", "piers"],
+    [-11, 5, -2, "S", "keys"],
+    [-10, 5, -2, "L", "keys"],
+    [-9, 5, -2, "S", "keys"],
+    [-8, 5, -2, "J", "piers"],
+    [-7, 5, -2, "S", "keys"],
+    [-6, 5, -2, "L", "keys"],
+    [-5, 5, -2, "S", "keys"],
+    [-4, 5, -2, "J", "piers"],
+    [-3, 5, -2, "S", "keys"],
+    [-2, 5, -2, "L", "keys"],
+    [-1, 5, -2, "S", "keys"],
+    [-19, 6, -2, "B", "beam"],
+    [-18, 6, -2, "B", "beam"],
+    [-17, 6, -2, "B", "beam"],
+    [-16, 6, -2, "T", "piers"],
+    [-15, 6, -2, "B", "beam"],
+    [-14, 6, -2, "B", "beam"],
+    [-13, 6, -2, "B", "beam"],
+    [-12, 6, -2, "T", "piers"],
+    [-11, 6, -2, "B", "beam"],
+    [-10, 6, -2, "B", "beam"],
+    [-9, 6, -2, "B", "beam"],
+    [-8, 6, -2, "T", "piers"],
+    [-7, 6, -2, "B", "beam"],
+    [-6, 6, -2, "B", "beam"],
+    [-5, 6, -2, "B", "beam"],
+    [-4, 6, -2, "T", "piers"],
+    [-3, 6, -2, "B", "beam"],
+    [-2, 6, -2, "B", "beam"],
+    [-1, 6, -2, "B", "beam"]
+  ],
+  "changes": [
+    [
+      -16,
+      0,
+      -2,
+      "N",
+      "Replace with stone footing"
+    ],
+    [
+      -12,
+      0,
+      -2,
+      "N",
+      "Replace with stone footing"
+    ],
+    [
+      -8,
+      0,
+      -2,
+      "N",
+      "Replace with stone footing"
+    ],
+    [
+      -4,
+      0,
+      -2,
+      "N",
+      "Replace with stone footing"
+    ]
+  ],
+  "protect": [
+    "Full field walk",
+    "Ladder and landing",
+    "Machine floor inlays and overhead power lines"
+  ],
+  "notes": [
+    "Use the same anchor as the lift lobby. The machine floor lies north and crops lie south. Test each entrance in both directions."
+  ]
+}
