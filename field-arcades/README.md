@@ -1,0 +1,45 @@
+# Field Arcades
+
+**In progress** · Workshop · Revision 1
+
+Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+First section only. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction.
+
+## Construction order
+
+1. **piers** (12) Set three two-block oak posts on each side of the north bed. Recover any displaced reeds.
+2. **caps** (6) Top the six posts with blue Tyrian.
+3. **roof** (40) Use lower oak slabs across both two-wide aisles. End the roof just before the market overhang.
+4. **lamps** (4) Recess lights on the inner lanes directly in line with the field crossings.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| B | `chisel:tyrian` | 11 | variation=11 | 6 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 4 |
+| R | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 40 |
+| X | `minecraft:log` | 0 | axis=y, variant=oak | 12 |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "project": "field-arcades",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -6,
+      0,
+      2
+    ],
+    [
+      6,
+      3,
+      12
+    ]
+  ],
+  "phases": {
+    "piers": "Set three two-block oak posts on each side of the north bed. Recover any displaced reeds.",
+    "caps": "Top the six posts with blue Tyrian.",
+    "roof": "Use lower oak slabs across both two-wide aisles. End the roof just before the market overhang.",
+    "lamps": "Recess lights on the inner lanes directly in line with the field crossings."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:wooden_slab",
+      "meta": 0,
+      "properties": {
+        "half": "bottom",
+        "variant": "oak"
+      },
+      "count": 40
+    },
+    "X": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-6, 0, 2, "X", "piers"],
+    [5, 0, 2, "X", "piers"],
+    [-6, 0, 7, "X", "piers"],
+    [5, 0, 7, "X", "piers"],
+    [-6, 0, 12, "X", "piers"],
+    [5, 0, 12, "X", "piers"],
+    [-6, 1, 2, "X", "piers"],
+    [5, 1, 2, "X", "piers"],
+    [-6, 1, 7, "X", "piers"],
+    [5, 1, 7, "X", "piers"],
+    [-6, 1, 12, "X", "piers"],
+    [5, 1, 12, "X", "piers"],
+    [-6, 2, 2, "B", "caps"],
+    [5, 2, 2, "B", "caps"],
+    [-6, 2, 7, "B", "caps"],
+    [5, 2, 7, "B", "caps"],
+    [-6, 2, 12, "B", "caps"],
+    [5, 2, 12, "B", "caps"],
+    [-6, 3, 2, "R", "roof"],
+    [-5, 3, 2, "R", "roof"],
+    [5, 3, 2, "R", "roof"],
+    [6, 3, 2, "R", "roof"],
+    [-6, 3, 3, "R", "roof"],
+    [-5, 3, 3, "R", "roof"],
+    [5, 3, 3, "R", "roof"],
+    [6, 3, 3, "R", "roof"],
+    [-6, 3, 4, "R", "roof"],
+    [-5, 3, 4, "L", "lamps"],
+    [5, 3, 4, "L", "lamps"],
+    [6, 3, 4, "R", "roof"],
+    [-6, 3, 5, "R", "roof"],
+    [-5, 3, 5, "R", "roof"],
+    [5, 3, 5, "R", "roof"],
+    [6, 3, 5, "R", "roof"],
+    [-6, 3, 6, "R", "roof"],
+    [-5, 3, 6, "R", "roof"],
+    [5, 3, 6, "R", "roof"],
+    [6, 3, 6, "R", "roof"],
+    [-6, 3, 7, "R", "roof"],
+    [-5, 3, 7, "R", "roof"],
+    [5, 3, 7, "R", "roof"],
+    [6, 3, 7, "R", "roof"],
+    [-6, 3, 8, "R", "roof"],
+    [-5, 3, 8, "R", "roof"],
+    [5, 3, 8, "R", "roof"],
+    [6, 3, 8, "R", "roof"],
+    [-6, 3, 9, "R", "roof"],
+    [-5, 3, 9, "R", "roof"],
+    [5, 3, 9, "R", "roof"],
+    [6, 3, 9, "R", "roof"],
+    [-6, 3, 10, "R", "roof"],
+    [-5, 3, 10, "L", "lamps"],
+    [5, 3, 10, "L", "lamps"],
+    [6, 3, 10, "R", "roof"],
+    [-6, 3, 11, "R", "roof"],
+    [-5, 3, 11, "R", "roof"],
+    [5, 3, 11, "R", "roof"],
+    [6, 3, 11, "R", "roof"],
+    [-6, 3, 12, "R", "roof"],
+    [-5, 3, 12, "R", "roof"],
+    [5, 3, 12, "R", "roof"],
+    [6, 3, 12, "R", "roof"]
+  ],
+  "changes": [],
+  "protect": [
+    "Water and tilled plots",
+    "Harvest intake and signs",
+    "Market roof"
+  ],
+  "notes": [
+    "First section only. Verify each planted strip before placing supports. Test the two lanes and irrigation after construction."
+  ]
+}

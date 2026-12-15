@@ -6,7 +6,7 @@ Read your latest private assignment before starting. Work through your row in or
 | --- | --- | --- | --- |
 | House lead | Plan the [harvest station](harvest-station/) roof and the link between floors | Build the market entrance | Review the two walkways |
 | Frame builder | Fit the [boathouse](boathouse/) slopes | Hang the two pendant lights and close the ridge | Check lighting, boat access and seating |
-| Workshop | Design covered aisles beside the [field crossings](harvest-walks/) | Source the posts and lights | Test access at both crop heights |
+| Workshop | Build the [north arcades](field-arcades/) | Align the lights with the [field crossings](harvest-walks/) | Test access at both crop heights |
 | Survey | Map the west walk along the cane | Verify the route to the counter | Plan the west return around obstructions |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
