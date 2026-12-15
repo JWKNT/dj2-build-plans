@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "project": "cane-return",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the crafting table at the field edge",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -10,
+      -1,
+      4
+    ],
+    [
+      -6,
+      1,
+      12
+    ]
+  ],
+  "phases": {
+    "insets": "Recess lights into the upper course of stone, level with each other and aligned with the north arcade lights.",
+    "crossing": "Retain the three existing oak blocks through the cane. The pier now stands one tile north of the crossing.",
+    "turn": "Keep the sand at the turn. Harvest the cane above it and keep the drawer fronts accessible from the east."
+  },
+  "palette": {
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 3
+    },
+    "P": {
+      "id": "minecraft:sand",
+      "meta": 0,
+      "properties": {
+        "variant": "sand"
+      },
+      "count": 1
+    },
+    "T": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-8, -1, 11, "P", "turn"],
+    [-8, -1, 12, "O", "crossing"],
+    [-7, -1, 12, "O", "crossing"],
+    [-6, -1, 12, "O", "crossing"],
+    [-10, 1, 4, "L", "insets"],
+    [-10, 1, 10, "L", "insets"]
+  ],
+  "changes": [
+    [
+      -10,
+      1,
+      4,
+      "T",
+      "insets"
+    ],
+    [
+      -10,
+      1,
+      10,
+      "T",
+      "insets"
+    ]
+  ],
+  "protect": [
+    "Cane irrigation",
+    "Both drawer fronts",
+    "Wall painting"
+  ],
+  "notes": [
+    "The two lights replace stone. The four floor tiles show the existing path and require no new material."
+  ]
+}

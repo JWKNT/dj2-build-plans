@@ -320,6 +320,26 @@
       "plan": "field-arcades/plan.json",
       "structure": "field-arcades/structure.nbt",
       "blocks": 62
+    },
+    {
+      "id": "channel-lights",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "channel-lights/plan.json",
+      "structure": "channel-lights/structure.nbt",
+      "blocks": 8
+    },
+    {
+      "id": "cane-return",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the crafting table at the field edge",
+      "plan": "cane-return/plan.json",
+      "structure": "cane-return/structure.nbt",
+      "blocks": 6
     }
   ]
 }

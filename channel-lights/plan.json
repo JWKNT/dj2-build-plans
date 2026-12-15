@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "project": "channel-lights",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -17,
+      -1,
+      6
+    ],
+    [
+      -11,
+      0,
+      12
+    ]
+  ],
+  "phases": {
+    "floats": "Place two pairs of charred planks on the lake surface, six tiles apart along the channel.",
+    "lamps": "Place one light on each float, flush with the height of the house floor. Clear the temporary walk."
+  },
+  "palette": {
+    "H": {
+      "id": "mysticalworld:charred_planks",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-17, -1, 6, "H", "floats"],
+    [-11, -1, 6, "H", "floats"],
+    [-17, -1, 12, "H", "floats"],
+    [-11, -1, 12, "H", "floats"],
+    [-17, 0, 6, "L", "lamps"],
+    [-11, 0, 6, "L", "lamps"],
+    [-17, 0, 12, "L", "lamps"],
+    [-11, 0, 12, "L", "lamps"]
+  ],
+  "changes": [],
+  "protect": [
+    "Three-wide boat lane",
+    "Shallows south of the slip",
+    "West terrace"
+  ],
+  "notes": [
+    "Approach from the west along the center of the slip. The two pairs frame five clear tiles across the lake."
+  ]
+}

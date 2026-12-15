@@ -26,6 +26,8 @@
 | [Hemp span](hemp-span/) | 1 | Built. Three open steel arches with nine pendants over the hemp bed. | The crafting table at the field edge |
 | [Tackle station](tackle-station/) | 1 | In progress. Shaded bench and rod locker at the pier. | The center floor tile of pearl house |
 | [Field arcades](field-arcades/) | 3 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
+| [Channel lights](channel-lights/) | 1 | In progress. Two pairs of illuminated channel markers. | The center floor tile of pearl house |
+| [Cane return](cane-return/) | 1 | Built. West wall lights and open turn to the cane drawers. | The crafting table at the field edge |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the completed [hemp span](hemp-span/) | Supply trim and lighting | Plan the west return and storage access |
-| Frame builder | Mark the boat approach with four floating lamps | Finish the [tackle station](tackle-station/) and pavilion | Test the channel and casting lanes |
+| House lead | Review the [cane return](cane-return/) | Test the boathouse approach | Supply materials for the north greenhouse |
+| Frame builder | Build the [channel lights](channel-lights/) | Finish the [tackle station](tackle-station/) and pavilion | Test the channel and casting lanes |
 | Workshop | Deliver spruce for the pavilion | Build the [wheat span](wheat-span/) | Test the two crossings and field paths |
 | Survey | Walk the new cane return from the market | Check both drawer fronts | Report gaps on the outer walk |
 
