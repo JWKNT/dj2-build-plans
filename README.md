@@ -22,6 +22,7 @@
 | [Harvest lobby](harvest-lobby/) | 2 | Built. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [South arcades](south-arcades/) | 1 | In progress. Twin arcades along the hemp field. | The crafting table at the field edge |
 | [Hemp span](hemp-span/) | 1 | In progress. Three open steel arches with nine pendants over the hemp bed. | The crafting table at the field edge |
+| [Lake bench](lake-bench/) | 1 | Built. Spruce bench with a framed view of the lake. | The center floor tile of pearl house |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

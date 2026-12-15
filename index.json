@@ -280,6 +280,16 @@
       "plan": "hemp-span/plan.json",
       "structure": "hemp-span/structure.nbt",
       "blocks": 55
+    },
+    {
+      "id": "lake-bench",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "lake-bench/plan.json",
+      "structure": "lake-bench/structure.nbt",
+      "blocks": 25
     }
   ]
 }

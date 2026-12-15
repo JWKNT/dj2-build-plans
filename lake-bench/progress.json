@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "lake-bench",
+  "completed_phases": [
+    "deck",
+    "posts",
+    "beam",
+    "seat"
+  ],
+  "checked": []
+}
