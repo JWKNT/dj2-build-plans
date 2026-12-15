@@ -70,6 +70,16 @@
       "plan": "foundry-lantern/plan.json",
       "structure": "foundry-lantern/structure.nbt",
       "blocks": 68
+    },
+    {
+      "id": "furnace-stair",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Lead builder",
+      "anchor": "the single oak drawer below the furnace-side rail",
+      "plan": "furnace-stair/plan.json",
+      "structure": "furnace-stair/structure.nbt",
+      "blocks": 15
     }
   ]
 }

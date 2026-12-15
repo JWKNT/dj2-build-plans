@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "project": "furnace-stair",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Lead builder",
+  "anchor": "the single oak drawer below the furnace-side rail",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      1,
+      -4
+    ],
+    [
+      6,
+      1,
+      0
+    ]
+  ],
+  "phases": {
+    "furnace": "Salvage the five low panels over the stair head. Use the brass center and pale collars on the new handrails. Center the west light over the drawer.",
+    "aisle": "Mirror the palette on the short side. Keep the wide aisle open and check the light on the stairs below."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 3
+    },
+    "C": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 3
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "Y": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [0, 1, -4, "L", "aisle"],
+    [1, 1, -4, "V", "aisle"],
+    [2, 1, -4, "B", "aisle"],
+    [3, 1, -4, "L", "aisle"],
+    [4, 1, -4, "V", "aisle"],
+    [5, 1, -4, "E", "aisle"],
+    [-2, 1, 0, "E", "furnace"],
+    [-1, 1, 0, "V", "furnace"],
+    [0, 1, 0, "L", "furnace"],
+    [1, 1, 0, "B", "furnace"],
+    [2, 1, 0, "F", "furnace"],
+    [3, 1, 0, "B", "furnace"],
+    [4, 1, 0, "L", "furnace"],
+    [5, 1, 0, "V", "furnace"],
+    [6, 1, 0, "E", "furnace"]
+  ],
+  "changes": [
+    [
+      -1,
+      4,
+      -1,
+      "V",
+      "Lower into the stair rails. Keep the ceiling above."
+    ],
+    [
+      -1,
+      4,
+      -2,
+      "F",
+      "Lower into the stair rails. Keep the ceiling above."
+    ],
+    [
+      -1,
+      4,
+      -3,
+      "V",
+      "Lower into the stair rails. Keep the ceiling above."
+    ],
+    [
+      -3,
+      4,
+      -3,
+      "V",
+      "Lower into the stair rails. Keep the ceiling above."
+    ],
+    [
+      -3,
+      4,
+      -1,
+      "V",
+      "Lower into the stair rails. Keep the ceiling above."
+    ],
+    [
+      -2,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      -1,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      0,
+      2,
+      0,
+      "Y",
+      "Recover when the replacement lamp is ready."
+    ],
+    [
+      0,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      1,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      2,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      3,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      4,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      5,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      6,
+      1,
+      0,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      0,
+      2,
+      -4,
+      "Y",
+      "Recover when the replacement lamp is ready."
+    ],
+    [
+      0,
+      1,
+      -4,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      1,
+      1,
+      -4,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      2,
+      1,
+      -4,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      3,
+      2,
+      -4,
+      "Y",
+      "Recover when the replacement lamp is ready."
+    ],
+    [
+      3,
+      1,
+      -4,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      4,
+      1,
+      -4,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ],
+    [
+      5,
+      1,
+      -4,
+      "C",
+      "Replace one at a time. Restore the guard before opening another space."
+    ]
+  ],
+  "protect": [
+    "Drawer and contents",
+    "Three stair lanes",
+    "Blast furnace, hopper, preheaters and all electrical connections"
+  ],
+  "notes": [
+    "This connects the foundry with the descending stone stair. Light the two rails from within and keep the view to the furnace open. The changes above the rail are listed separately from the final structure."
+  ]
+}
