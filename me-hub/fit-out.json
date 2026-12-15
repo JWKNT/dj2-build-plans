@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "revision": 1,
+  "units": "inclusive block bounds",
+  "status": "Proposed equipment space only",
+  "zones": {
+    "Smeltery": {
+      "allowance": [
+        [
+          -10,
+          1,
+          -9
+        ],
+        [
+          -5,
+          5,
+          -5
+        ]
+      ],
+      "front": "south",
+      "ports": {
+        "controller": [
+          -7,
+          2,
+          -5
+        ],
+        "basin": [
+          -9,
+          2,
+          -5
+        ],
+        "casting table": [
+          -5,
+          2,
+          -9
+        ]
+      }
+    },
+    "Crafting island": {
+      "allowance": [
+        [
+          -10,
+          1,
+          5
+        ],
+        [
+          -5,
+          2,
+          6
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "crafting": [
+          -6,
+          1,
+          5
+        ],
+        "repair": [
+          -9,
+          1,
+          5
+        ]
+      }
+    },
+    "Tool rack": {
+      "allowance": [
+        [
+          -9,
+          1,
+          10
+        ],
+        [
+          -5,
+          3,
+          10
+        ]
+      ],
+      "front": "north",
+      "ports": {}
+    },
+    "Storage intake": {
+      "allowance": [
+        [
+          5,
+          1,
+          5
+        ],
+        [
+          10,
+          2,
+          5
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "terminal": [
+          5,
+          2,
+          5
+        ],
+        "manual drop-off": [
+          8,
+          1,
+          5
+        ],
+        "fallback chest": [
+          10,
+          1,
+          5
+        ]
+      }
+    },
+    "Drawers": {
+      "allowance": [
+        [
+          5,
+          1,
+          9
+        ],
+        [
+          10,
+          3,
+          9
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "drawer controller": [
+          7,
+          1,
+          9
+        ]
+      }
+    },
+    "Drives": {
+      "allowance": [
+        [
+          5,
+          1,
+          -9
+        ],
+        [
+          5,
+          3,
+          -5
+        ]
+      ],
+      "front": "west",
+      "ports": {
+        "first drive": [
+          5,
+          1,
+          -5
+        ]
+      }
+    },
+    "Expansion": {
+      "allowance": [
+        [
+          9,
+          1,
+          -9
+        ],
+        [
+          10,
+          4,
+          -5
+        ]
+      ],
+      "front": "west",
+      "ports": {}
+    }
+  }
+}
