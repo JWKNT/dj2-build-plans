@@ -182,16 +182,6 @@
       "blocks": 16
     },
     {
-      "id": "boathouse",
-      "revision": 3,
-      "status": "In progress",
-      "owner": "Frame builder",
-      "anchor": "the center floor tile of Pearl House",
-      "plan": "boathouse/plan.json",
-      "structure": "boathouse/structure.nbt",
-      "blocks": 134
-    },
-    {
       "id": "parts-counter",
       "revision": 1,
       "status": "Built",
@@ -200,6 +190,16 @@
       "plan": "parts-counter/plan.json",
       "structure": "parts-counter/structure.nbt",
       "blocks": 7
+    },
+    {
+      "id": "boathouse",
+      "revision": 4,
+      "status": "In progress",
+      "owner": "Frame builder",
+      "anchor": "the center floor tile of Pearl House",
+      "plan": "boathouse/plan.json",
+      "structure": "boathouse/structure.nbt",
+      "blocks": 148
     }
   ]
 }

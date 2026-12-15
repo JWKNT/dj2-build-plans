@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Finish the submerged center post | Inspect the shoreline and roof | Coordinate work in the harvest hall |
-| Frame builder | Build the [boathouse](boathouse/) | Connect the slip to Pearl House | Check the landing and approach by boat |
-| Workshop | Supply fifteen spruce logs for the slip | Test harvest and replanting | Lay out the field walk with access for irrigation |
-| Survey | Trace the route from press pickup to the [parts counter](parts-counter/) | Mark any bottlenecks | Design wayfinding along the [workshop aisle](workshop-aisle/) |
+| House lead | Make four lamps for the slip and workshop | Fit lights over the workshop turns | Plan the harvest hall rebuild |
+| Frame builder | Restore the water and test the [boathouse](boathouse/) | Set the spruce caps and roof | Verify boat and seating access after roofing |
+| Workshop | Supply fifteen spruce logs for the slip | Repeat the harvest walk on the second row | Extend concealed irrigation access and inset lighting |
+| Survey | Frame the press hall entrance with matching Tyrian markers | Verify wall machine access | Map the press wall for lighting |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "boathouse",
-  "revision": 3,
+  "revision": 4,
   "status": "In progress",
   "owner": "Frame builder",
   "anchor": "the center floor tile of Pearl House",
@@ -14,19 +14,23 @@
     [
       -4,
       -4,
-      6
+      -6
     ],
     [
-      4,
+      6,
       6,
       12
     ]
   ],
   "phases": {
     "piles": "Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.",
+    "bed": "Close the access hole beside the center north post with the recovered black granite.",
+    "boarding": "Set a stone support under the north tread. Fit matching marble steps at the waterline below the seats.",
     "deck": "Join the posts with chiseled oak. Sink a lamp on either side of the entrance.",
-    "walk": "Wrap a level oak walk around the north and east sides. Join the southern beach at the southeast post.",
+    "walk": "Wrap a level oak walk around the north and east sides. Join the southern beach at the southeast post. Recess a lamp behind the chest.",
     "seats": "Set the chest between two west-facing seats. Keep the lid clear.",
+    "passing": "Extend the north edge of the house approach to two lanes. Finish the oak strip with a stone return.",
+    "bridge": "Connect the house to the garden landing with a straight oak walk.",
     "caps": "Top each oak post with a vertical spruce log.",
     "roof": "Build the two slopes from the eaves up. The raised sides face the ridge. Use oak for both end rows.",
     "ridge": "Cap the ridge with a single row of lower oak slabs.",
@@ -71,13 +75,29 @@
       },
       "count": 2
     },
+    "K": {
+      "id": "undergroundbiomes:igneous_cobble",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 1
+    },
     "L": {
       "id": "chisel:glowstone1",
       "meta": 15,
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 5
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
     },
     "N": {
       "id": "minecraft:spruce_stairs",
@@ -95,7 +115,7 @@
       "properties": {
         "variation": "0"
       },
-      "count": 24
+      "count": 32
     },
     "S": {
       "id": "minecraft:spruce_stairs",
@@ -106,6 +126,14 @@
         "facing": "south"
       },
       "count": 21
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
     },
     "V": {
       "id": "minecraft:wooden_slab",
@@ -137,13 +165,17 @@
   },
   "blocks": [
     [0, -4, 7, "X", "piles"],
+    [0, -4, 8, "K", "bed"],
     [-3, -3, 7, "X", "piles"],
     [0, -3, 7, "X", "piles"],
     [3, -3, 7, "X", "piles"],
+    [2, -3, 8, "T", "boarding"],
     [0, -3, 11, "X", "piles"],
     [-3, -2, 7, "X", "piles"],
     [0, -2, 7, "X", "piles"],
     [3, -2, 7, "X", "piles"],
+    [2, -2, 8, "M", "boarding"],
+    [2, -2, 10, "M", "boarding"],
     [-3, -2, 11, "X", "piles"],
     [0, -2, 11, "X", "piles"],
     [-3, -1, 6, "O", "walk"],
@@ -165,7 +197,7 @@
     [3, -1, 8, "O", "deck"],
     [4, -1, 8, "O", "walk"],
     [3, -1, 9, "O", "deck"],
-    [4, -1, 9, "O", "walk"],
+    [4, -1, 9, "L", "walk"],
     [3, -1, 10, "O", "deck"],
     [4, -1, 10, "O", "walk"],
     [-3, -1, 11, "X", "piles"],
@@ -178,11 +210,21 @@
     [4, -1, 11, "O", "walk"],
     [3, -1, 12, "O", "walk"],
     [4, -1, 12, "O", "walk"],
+    [2, 0, -6, "O", "passing"],
+    [3, 0, -6, "O", "passing"],
+    [4, 0, -6, "O", "passing"],
+    [5, 0, -6, "T", "passing"],
+    [6, 0, 4, "O", "bridge"],
+    [6, 0, 5, "O", "bridge"],
+    [6, 0, 6, "O", "bridge"],
     [-3, 0, 7, "X", "piles"],
     [0, 0, 7, "X", "piles"],
     [3, 0, 7, "X", "piles"],
+    [6, 0, 7, "O", "bridge"],
     [3, 0, 8, "E", "seats"],
+    [6, 0, 8, "O", "bridge"],
     [3, 0, 9, "C", "seats"],
+    [6, 0, 9, "O", "bridge"],
     [3, 0, 10, "E", "seats"],
     [-3, 0, 11, "X", "piles"],
     [0, 0, 11, "X", "piles"],
