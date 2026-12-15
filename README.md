@@ -15,6 +15,25 @@
 
 [Download the v4.1 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v4.1). Use the named release ZIP for the code and client. Keep local site settings private.
 
+### Lake staircase
+
+[Lake stair helper](lake_stair.py) · [Offline tests](test_lake_stair.py)
+
+This optional Python 3.8+ helper uses the existing Companion v4.1 bridge. Run it from the plans checkout. Supply the path to your own configured kit. The site settings and endpoints stay on your machine. The first two commands are offline.
+
+```sh
+python3 -B test_lake_stair.py
+python3 lake_stair.py --kit /path/to/DJ2-Companion
+```
+
+The preview prints feet positions for the center lane. Row 0 is the top landing. Row 63 is the lake landing. With permission to play, stand centered at one of the printed endpoints, clear the lane with other players, and make sure the isolated client is in continuous mode with full health and at least 14 food. Run one controller at a time.
+
+```sh
+python3 lake_stair.py --kit /path/to/DJ2-Companion --to 1 --walk
+```
+
+This moves one row from the top. After checking your position, select a destination with `--to 63` to descend or `--to 0` to return. The helper sets a small work box for each step and checks light and footing. It stops on the center lane. Inspect the surroundings and set fresh work bounds before continuing. Keep both portals and the mine entrance clear.
+
 ## Before building
 
 1. Read the project README and its `plan.json` from the **same commit**. Check the status and the protected features. A plan alone does not assign work.
