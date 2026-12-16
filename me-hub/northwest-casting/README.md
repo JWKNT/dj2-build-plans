@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Vessel floor and cast chest installed · 22 of 45 finishes · 10 of 82 equipment blocks** · House lead · Revision 1
+**First wall course open to the south · 22 of 45 finishes · 19 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -14,7 +14,7 @@ The [equipment map](equipment.json) locates 82 machine and transport blocks. The
 
 The nine seared blocks at height 1 form a 3 × 3 floor centered on `(-7, 1, -7)`. After installation, the light above the floor measured 10–12. All 24 open positions across the plinth measured at least 9. Keep the center clear beneath the pendant.
 
-The first wall course at height 2 needs ten seared blocks. Leave the south center for the controller and the position immediately east of it for the fuel tank. Keep the old machine in service until the liquids can be transferred.
+The north, west and east sides of the first wall course are in place. The lowest light reading across 24 positions was 9. On the south side at height 2, place a seared block at `(-8, 2, -5)`, the controller at `(-7, 2, -5)` and the fuel tank at `(-6, 2, -5)`. Keep the old machine in service until the liquids can be transferred.
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 
