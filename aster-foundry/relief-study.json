@@ -1,5 +1,5 @@
 {
-  "status": "Proposed. All three bit materials passed the client compatibility check. Physical test pending.",
+  "status": "Graphite outlines installed and checked on both panels. Cyan and gold inlays pending.",
   "anchor": "the center floor tile under the future main controller",
   "unit": "1/16 block",
   "depth": 1,
@@ -398,5 +398,8 @@
         ]
       }
     ]
-  }
+  },
+  "installed_colors": [
+    "E"
+  ]
 }

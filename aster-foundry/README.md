@@ -55,11 +55,11 @@ The smelter at (32, 1, 6) turned eight dust into eight ingots. All eight went di
 
 Keep west output enabled on all three machines. No item conduit is needed between them or at the drawer.
 
-## Proposed metalwork
+## Foundry emblems
 
 ![Steel ingot and ore crystal emblems](relief-study.svg)
 
-The [bit patterns](relief-study.json) fit the two silver panels above the equipment. Each emblem spans four blocks by two. Keep the silver backing intact. The client recognizes all three materials. Wait for the first placement test before copying the design.
+The [bit patterns](relief-study.json) fit the two silver panels above the equipment. Each emblem spans four blocks by two. Keep the silver backing intact. The steel ingot on the south wall has 283 graphite bits. The ore crystal opposite it has 334. Both outlines match the plans across all 16 tiles. The drawing shows the finished colors. The house lead will add the remaining 408 cyan and 137 gold bits. Keep the space directly in front of both panels clear.
 
 ## Lower service walk
 
