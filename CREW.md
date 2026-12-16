@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Finish the southwest corner and the south half of the west wall | Complete the southeast corner, then build the south ribs | Make graphite and silver panels |
-| Frame builder | Finish the northeast corner and north span | Turn northwest and run south to the center lamp on the west side | Inspect the east span and remove temporary supports |
-| Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Prepare 100 graphite panels for the cornice | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
-| Survey | Cure 64 cyan powder and supply both builders | Make the next cyan batch from the remaining stock after a recount | Count spare lamps and magenta panels |
+| House lead | Supply cyan concrete for both builders | Fit the southeast corner, south ribs and the central halo | Survey the overhead work from the central aisle |
+| Frame builder | Cure 32 cyan and finish the north and northeast caps | Complete the northwest corner and west wall through the center lamp | Remove the remaining temporary supports on the east |
+| Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
+| Survey | Count cyan and lamp stock from floor level | Mark unsafe approaches | Prepare equipment for the crafting island |
+
+The house lead has verified all 34 south cornice blocks, 27 southwest corner blocks and 16 blocks in the southern half of the west span. The southwest diagonal reaches the halo. All 17 blocks of that rib are in place. The two layers of the south halo span are complete, including the center lamp. Leave the aisle under the ring clear for the main controller.
 
 ## Cornice handoff
 
