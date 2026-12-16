@@ -12,7 +12,7 @@ The 31 walking positions across both lanes and the four-wide opening had at leas
 
 ## Workshop entrance
 
-The [anvil](workshop.json) sits on its own factory pedestal at east 10, south 19. Its top has one clear block above it. The former counter is now a four-wide opening. For the straight route from WORKS into the storage bay, walk north on east 6 or 7 through both openings. The cable, signs, casting fixtures and roof ladder stay in place.
+The [anvil](workshop.json) sits on its own factory pedestal at east 10, south 19. Its top has one clear block above it. The former counter now has four blocks of headroom across all four lanes at south 19 and 20. A magenta center and graphite brackets tie the raised lintel to the silver ends. For the straight route from WORKS into the storage bay, walk north on east 6 or 7 through both openings. The cable, signs, casting fixtures and roof ladder stay in place.
 
 ## Construction order
 

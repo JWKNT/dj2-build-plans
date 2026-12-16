@@ -11,6 +11,10 @@ Atum limestone frames black granite piers. Cyan outlines the floor diamonds and 
 The [equipment overlay](storage.json) keeps all 128 drawer positions and the original eight controller and bus locations. Start with one pair of opposing panels. Each takes sixteen framed drawers in four rows. Match the sample with a black granite face and pale trim. Preserve filters, locks, upgrades and contents.
 Face the west bank east and the east bank west. Reserve the block behind each second column for its controller. The eight limestone tiles below the bus positions stay in place until the network builder is ready. Test each bank separately before opening the next section.
 
+## North service walk
+
+The [proposed service walk](north-service/) puts a guarded route under both banks. The [shared controller proposal](north-service/link.json) would replace the separate rear connections for west 1 and east 1. Hold those two hookups until the test. All drawer positions stay the same.
+
 ## Drawer assignments
 
 For the first two banks, put the most frequently used materials closest to the hall. Number the rows from the bottom. A framed block holds four compartments.
