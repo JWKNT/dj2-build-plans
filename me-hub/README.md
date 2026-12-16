@@ -66,7 +66,7 @@ Place the first terminal at the northwest corner of the storage bay opposite the
 
 ### Storage capacity
 
-The [drawer branch](drawer-link.json) runs south above the service walkway. All 14 transport cables are in place. The tunnel and drawer bus remain to be fitted. Fit a second output on the current input frequency before fitting its downstream run. Turn west under storage. Verify the underside and power before cutting the single floor tile. Keep the south-facing drawer wall in use.
+The [drawer branch](drawer-link.json) runs south above the service walkway and turns west under storage. All 21 glass cables, the second tunnel output and the storage bus are fitted. Removing one item at the drawer reduced the terminal total by one. Keep the connected drawers in place through migration. Confirm the new banks at the terminal before retiring this branch.
 
 The [north gallery](../hub-drawer-gallery/) reserves 128 additional framed drawer positions beyond the gate for bulk storage. Keep the wall by the terminals for frequently used items.
 

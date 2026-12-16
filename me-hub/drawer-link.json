@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "All 14 transport cables installed. Keep the output and downstream run separate until the south-facing tunnel is mounted. The storage bus is pending.",
+  "status": "Installed for migration. The powered terminal tracked one item removed directly from a connected drawer. Keep the link until the permanent gallery takes over.",
   "branch_from": [
     4,
     -1,
@@ -168,7 +168,19 @@
       4,
       0,
       18
-    ]
+    ],
+    "downstream_cables": 7,
+    "output_tunnel": 1,
+    "storage_bus": 1
   },
-  "site_check": "All 20 cable cells were clear. The controller has a Big Tile floor block underneath. The shortest measured clearance from the cable run to the existing insulated spans was about 1.68 blocks."
+  "site_check": "Replaced the single tile directly under the framed controller with the bus and its cable core. All eight neighboring floor tiles were intact before the cut. The service walkway is clear.",
+  "verification": {
+    "drawer_before": 1560,
+    "drawer_after": 1559,
+    "terminal_before": 2397,
+    "terminal_after": 2396,
+    "drawer_restored": 1560,
+    "terminal_restored": null,
+    "material": "minecraft:dirt@0"
+  }
 }
