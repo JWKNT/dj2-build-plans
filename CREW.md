@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Keep the [charged runs](foundry-service-walk/power-study.json) intact | Test one machine on each bank | Verify input faces and a complete batch |
-| Frame builder | Clear the nursery canopy and replant | Trace the workshop intake | Review the oak drawer labels |
-| Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
-| Survey | Check relay and cable clearance | Compare the [planned connections](aster-foundry/routing-study.json) with the machine faces | Check rear aisle clearance |
+| House lead | Extend the [north service walk](hub-drawer-gallery/north-service/) | Test the drawer link with a sample in each bank | Check tunnel capacity |
+| Frame builder | Supply four iron rods using the rod press | Check trim stock for both banks | Review drawer labels |
+| Workshop | Press six steel plates after the first output check | Confirm the steel line input faces | Stage spare components by type |
+| Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east road and both foundry platforms are open. Keep the [next three pairs of bays](aster-foundry/expansion.svg) clear for expansion. Check the [foundry cutaway](aster-foundry/cutaway.svg) for the two banks and rear access. Leave edge protection in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.
 

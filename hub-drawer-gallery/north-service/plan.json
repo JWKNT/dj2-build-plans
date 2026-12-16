@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "north-service",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -27,7 +27,7 @@
     "edge": "Extend each row with graphite on both sides before moving on.",
     "rail": "Guard both edges. Use magenta at north 10 and 16. Keep the unfinished end closed between shifts.",
     "landing": "Extend the deck to both banks. Recess the three crosswalk lamps at north 22.",
-    "landing rail": "Close the outer rim and mark both ends with magenta. Keep the junction open at east 1, north 21."
+    "landing rail": "Keep the junction open at east 1, north 21. Mark both ends in magenta. On the north rail, align three magenta panels with the lamps below the drawer banks and controller."
   },
   "palette": {
     "E": {
@@ -36,7 +36,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 96
+      "count": 93
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -52,7 +52,7 @@
       "properties": {
         "color": "magenta"
       },
-      "count": 6
+      "count": 9
     },
     "S": {
       "id": "chisel:tyrian",
@@ -140,15 +140,15 @@
     [1, -6, -7, "S", "spine"],
     [2, -6, -7, "E", "edge"],
     [-5, -5, -23, "E", "landing rail"],
-    [-4, -5, -23, "E", "landing rail"],
+    [-4, -5, -23, "M", "landing rail"],
     [-3, -5, -23, "E", "landing rail"],
     [-2, -5, -23, "E", "landing rail"],
     [-1, -5, -23, "E", "landing rail"],
-    [0, -5, -23, "E", "landing rail"],
+    [0, -5, -23, "M", "landing rail"],
     [1, -5, -23, "E", "landing rail"],
     [2, -5, -23, "E", "landing rail"],
     [3, -5, -23, "E", "landing rail"],
-    [4, -5, -23, "E", "landing rail"],
+    [4, -5, -23, "M", "landing rail"],
     [5, -5, -23, "E", "landing rail"],
     [-5, -5, -22, "M", "landing rail"],
     [5, -5, -22, "M", "landing rail"],
@@ -197,12 +197,12 @@
       -5,
       -6,
       "E",
-      "Open only when the first floor and rails are in place."
+      "Keep this opening clear once the first section is secure."
     ]
   ],
   "protect": [],
   "notes": [
-    "Enter from the [lower gallery](../../me-hub/). The [first five rows](progress.json) are built. The doorway at east 1, north 6 is open. A temporary graphite rail closes the working end at north 11. Move that rail forward with the floor. Keep two clear blocks of headroom.",
+    "Enter from the [lower gallery](../../me-hub/) at east 1, north 6. Read the [installation record](progress.json) before extending the walk. Keep the unfinished end guarded and the passage two blocks high.",
     "The [cable proposal](link.json) uses one controller for the first two banks. Keep both rear lanes clear. The other six banks retain their individual reservations.",
     "Continue the north trunk from east 1, north 4 at height \u22122. Put a west-facing tunnel output on its last core. Use two cable cores on the output side, one above the other. The upper core carries the north-facing storage bus. Check spare channels and verify the tunnel pair before connecting the bus.",
     "Run trim under the floor at north 22 from west 4 through east 4 with a controller at the midpoint. Replace only the two concealed black granite blocks directly under the bottom drawers with trim. Confirm the live controller sees both banks. Put a sample in each bank and verify that the terminal counts each once and reverses the count on withdrawal. Keep the original storage network running."
