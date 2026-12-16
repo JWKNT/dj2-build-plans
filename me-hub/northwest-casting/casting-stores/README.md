@@ -14,6 +14,10 @@ Both sides opened after installation. The 12 standing positions immediately sout
 
 Four empty basic tanks and one empty reinforced tank are back in the upper row, left to right. The [smeltery](../) received the full 3,008 mB. The reinforced tank returned 1,000 mB and then 440 mB of aluminum through the east drain. Check the current gauge before any future transfer.
 
+## Recovered parts
+
+The second row holds the parts recovered from the [studio entrance](../../../studio-entrance/). From left to right, look for the Obsidian Tool Rod, five hoppers, one chest and the brass grille. The new casting line has its own collection equipment.
+
 ## Construction order
 
 1. **back** (10) Use the graphite sill at north 16. Place the silver ends first. The two magenta tiles sit one block behind the open lid space.

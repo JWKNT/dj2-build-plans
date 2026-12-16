@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "project": "studio-entrance",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center of the nine seared floor tiles in the former casting bay",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -3,
+      -1,
+      -2
+    ],
+    [
+      -2,
+      0,
+      2
+    ]
+  ],
+  "phases": {
+    "soffit": "Fit the supports from the gallery below. Keep the rail, tank access, cable run and light sources clear.",
+    "paving": "Work from the bend toward the former catch chest. Empty each container and replace one tile at a time."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 3
+    },
+    "F": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 0
+    },
+    "H": {
+      "id": "minecraft:chest",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 0
+    },
+    "N": {
+      "id": "minecraft:hopper",
+      "meta": 2,
+      "properties": {
+        "enabled": "true",
+        "facing": "north"
+      },
+      "count": 0
+    },
+    "R": {
+      "id": "minecraft:ladder",
+      "meta": 2,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 6
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 3
+    },
+    "W": {
+      "id": "minecraft:hopper",
+      "meta": 4,
+      "properties": {
+        "enabled": "true",
+        "facing": "west"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-3, -1, -2, "E", "soffit"],
+    [-3, -1, -1, "V", "soffit"],
+    [-3, -1, 0, "E", "soffit"],
+    [-3, -1, 1, "V", "soffit"],
+    [-3, -1, 2, "E", "soffit"],
+    [-2, -1, 2, "V", "soffit"],
+    [-3, 0, -2, "T", "paving"],
+    [-3, 0, -1, "T", "paving"],
+    [-3, 0, 0, "T", "paving"],
+    [-3, 0, 1, "T", "paving"],
+    [-3, 0, 2, "T", "paving"],
+    [-2, 0, 2, "T", "paving"]
+  ],
+  "changes": [
+    [
+      1,
+      4,
+      -3,
+      "R",
+      "Recover the unused ladder. Keep its backing pier."
+    ],
+    [
+      1,
+      3,
+      -3,
+      "R",
+      "Recover the unused ladder. Keep its backing pier."
+    ],
+    [
+      1,
+      2,
+      -3,
+      "R",
+      "Recover the unused ladder. Keep its backing pier."
+    ],
+    [
+      -3,
+      1,
+      2,
+      "F",
+      "Recover the old cover. Check the catch chest for any pieces."
+    ],
+    [
+      -2,
+      0,
+      2,
+      "W",
+      "Recover the empty hopper after the backing is in place."
+    ],
+    [
+      -3,
+      0,
+      2,
+      "N",
+      "Recover the empty hopper after the backing is in place."
+    ],
+    [
+      -3,
+      0,
+      1,
+      "N",
+      "Recover the empty hopper after the backing is in place."
+    ],
+    [
+      -3,
+      0,
+      0,
+      "N",
+      "Recover the empty hopper after the backing is in place."
+    ],
+    [
+      -3,
+      0,
+      -1,
+      "N",
+      "Recover the empty hopper after the backing is in place."
+    ],
+    [
+      -3,
+      0,
+      -2,
+      "H",
+      "Move the original rod to Casting Stores and recover the empty chest."
+    ]
+  ],
+  "protect": [
+    "Seared floor inset and both paintings",
+    "Potted eucalyptus and Aqua Lamp",
+    "Lower gallery equipment and walk rail"
+  ],
+  "notes": [
+    "The [studio](../foundry-studio/) now opens onto the west aisle at floor level. This retrofit supersedes the earlier instruction to leave the old hopper run and ladder in place. Dark Tyrian and Factory vents alternate along the gallery ceiling below. All six paving tiles passed a walk test with block light levels from 8 to 10.",
+    "Leave the northwest casting line in service. The recovery list refers only to the former bay. The layer files show the final floor and its supports. Use the change list for the parts removed above it."
+  ]
+}

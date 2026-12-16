@@ -1073,16 +1073,6 @@
       "blocks": 306
     },
     {
-      "id": "foundry-studio",
-      "revision": 2,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the center of the nine seared floor tiles, one step west of the middle worktop",
-      "plan": "foundry-studio/plan.json",
-      "structure": "foundry-studio/structure.nbt",
-      "blocks": 8
-    },
-    {
       "id": "studio-skylight",
       "revision": 2,
       "status": "Built",
@@ -1091,6 +1081,26 @@
       "plan": "studio-skylight/plan.json",
       "structure": "studio-skylight/structure.nbt",
       "blocks": 27
+    },
+    {
+      "id": "foundry-studio",
+      "revision": 3,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center of the nine seared floor tiles, one step west of the middle worktop",
+      "plan": "foundry-studio/plan.json",
+      "structure": "foundry-studio/structure.nbt",
+      "blocks": 8
+    },
+    {
+      "id": "studio-entrance",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center of the nine seared floor tiles in the former casting bay",
+      "plan": "studio-entrance/plan.json",
+      "structure": "studio-entrance/structure.nbt",
+      "blocks": 12
     }
   ],
   "assemblies": [

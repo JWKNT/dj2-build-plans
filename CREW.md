@@ -4,10 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the [northwest casting bay](me-hub/northwest-casting/) | Rebuild and test the smeltery | Finish the [vault](me-hub/petal-vault/) lighting |
+| House lead | Review the [studio entrance](studio-entrance/) and main hall connection | Design the east arcade | Check access below the hall |
 | Frame builder | Find existing materials for six lattice lamps | Check the upper gallery for dark spots | Review drawer labels |
 | Workshop | Stage the west collection parts | Check spare fuel capacity | Sort spare components by type |
-| Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
+| Survey | Measure the east approach from Aster Hall | Identify two landmarks for the arcade | Compare ore processing yields |
+
+## Aster Hall wayfinding
+
+The two signs at the southeast station use only the second line. Relative to the [hall](me-hub/) anchor, ME TERMINAL faces north at (+5, +3, +4) and CRAFTING faces west at (+4, +3, +5). Both interfaces opened after installation. Keep both approaches clear.
 
 ## Casting handoff
 

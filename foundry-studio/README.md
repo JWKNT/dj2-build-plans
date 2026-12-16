@@ -1,6 +1,6 @@
 # Foundry Studio
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center of the nine seared floor tiles, one step west of the middle worktop. North is up. Count east from the left and south from the top.
 
@@ -8,11 +8,11 @@ Anchor at the center of the nine seared floor tiles, one step west of the middle
 
 Night inspection after torch removal measured block light 13, 14 and 13 across the desk and 8 to 12 on the nine approach tiles.
 The old casting bay now faces the west aisle. These layers add the supports and task lighting to the existing desk and gallery walls.
-The [skylight](../studio-skylight/) has a separate plan. The north ladder has no upper landing.
+The [skylight](../studio-skylight/) has a separate plan. The [west entrance](../studio-entrance/) replaces the old hopper line with a level aisle. The unused ladder is gone.
 
 ## Construction order
 
-1. **feet** (5) Seat the ladder pier on a rust plate. Carry the same finish to both ends of the south art wall. The two metal columns step up toward its east corner.
+1. **feet** (5) Seat the north pier on a rust plate. Carry the same finish to both ends of the south art wall. The two metal columns step up toward its east corner.
 2. **hood** (2) Set the blue circuit blocks over the ends of the desk. Keep the worktop clear.
 3. **light** (1) Fit an Aqua Lamp between the blue blocks. Confirm the lamp lights, recover the torch, then check the worktop and the walk behind the chair after dark.
 
@@ -24,7 +24,7 @@ The [skylight](../studio-skylight/) has a separate plan. The north ladder has no
 | C | `chisel:factory` | 15 | variation=15 | 2 |
 | L | `divinerpg:aqua_lamp` | 0 |  | 1 |
 | P | `chisel:factory` | 14 | variation=14 | 3 |
-| R | `undergroundbiomes:sedimentary_stone_stairs_west` | 5 | facing=west, half=bottom, shape=straight, type=dolomite | 0 |
+| R | `minecraft:torch` | 5 | facing=up | 0 |
 
 ## Changes to existing blocks
 

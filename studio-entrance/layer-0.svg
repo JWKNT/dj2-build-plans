@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="220" viewBox="0 0 136 220">
+<rect width="136" height="220" rx="10" fill="#11212e"/>
+<g text-anchor="middle" font-family="monospace" font-size="13" fill="#bbd7df">
+<text x="64" y="24">-3</text>
+<text x="96" y="24">-2</text>
+<text x="23" y="58">-2</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#8a8487"/><text x="63" y="58" fill="#fff">T</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
+<text x="23" y="90">-1</text>
+<rect x="48" y="70" width="30" height="30" rx="3" fill="#8a8487"/><text x="63" y="90" fill="#fff">T</text>
+<rect x="80" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="90" fill="#fff">.</text>
+<text x="23" y="122">0</text>
+<rect x="48" y="102" width="30" height="30" rx="3" fill="#8a8487"/><text x="63" y="122" fill="#fff">T</text>
+<rect x="80" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="122" fill="#fff">.</text>
+<text x="23" y="154">1</text>
+<rect x="48" y="134" width="30" height="30" rx="3" fill="#8a8487"/><text x="63" y="154" fill="#fff">T</text>
+<rect x="80" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="154" fill="#fff">.</text>
+<text x="23" y="186">2</text>
+<rect x="48" y="166" width="30" height="30" rx="3" fill="#8a8487"/><text x="63" y="186" fill="#fff">T</text>
+<rect x="80" y="166" width="30" height="30" rx="3" fill="#8a8487"/><text x="95" y="186" fill="#fff">T</text>
+</g></svg>
