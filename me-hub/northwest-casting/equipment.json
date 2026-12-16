@@ -1127,6 +1127,12 @@
     [
       -5,
       2,
+      -9,
+      "tconstruct:casting@0"
+    ],
+    [
+      -5,
+      2,
       -8,
       "tconstruct:seared@3"
     ],

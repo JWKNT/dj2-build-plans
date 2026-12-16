@@ -1310,5 +1310,25 @@
         ]
       ]
     }
+  },
+  "eastTable": {
+    "location": [
+      -5,
+      2,
+      -9
+    ],
+    "originalCast": [
+      "tconstruct:cast_custom@0",
+      1,
+      "Ingot Cast"
+    ],
+    "restoredCast": [
+      "tconstruct:cast_custom@0",
+      1,
+      "Ingot Cast"
+    ],
+    "liquid": 0,
+    "powered": false,
+    "output": null
   }
 }

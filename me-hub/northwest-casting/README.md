@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Third course and three corner posts · 31 of 45 finishes · 63 of 82 equipment blocks** · House lead · Revision 1
+**Third course and three corner posts · 31 of 45 finishes · 64 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -30,7 +30,7 @@ The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Ke
 
 The new west collection line passed its first test. A graphite block entered under the southwest basin, turned north beneath the worklight and reached the lower chest through all five hoppers. Both chests opened. The seven west aisle positions measured 11–13 block light. With both tables and basins in place, the aisle measured 11–13. Both chests still open. Test a pour once the vessel is commissioned.
 
-The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. Three drains serve five faucets. The north and south drains each serve two faces. All eight fittings match the plan. The five liquid layers from the original vessel remain in separate tanks. The northeast table, clock and output still need to move. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. Three drains serve five faucets. The north and south drains each serve two faces. All eight fittings match the plan. The five liquid layers from the original vessel remain in separate tanks. The original ingot table and cast sit under the northeast faucet. The table is dry and unpowered. The clock and collection line still need to move. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
 
 The original feed hopper is disconnected. The controller moved empty. All 12,650 mB of lava arrived. The lower tank holds 2,150 mB and the upper tank holds 3,500 mB. After the second course formed the controller showed 5,650 mB. The separate portable reserve holds 7,000 mB with output off. Keep the east clock off and protect both paintings before moving their supports.
 
