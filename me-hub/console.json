@@ -7,7 +7,7 @@
     "south"
   ],
   "front": "north",
-  "status": "All 14 trim blocks installed and verified. Both lids open. Cable covers pending.",
+  "status": "All 14 trim blocks and six graphite facades fitted. Leave the terminal face and drive accessible. The east side of the power tap abuts the chest.",
   "palette": {
     "E": "chisel:tyrian@13",
     "S": "chisel:tyrian@15",
@@ -142,12 +142,12 @@
       5
     ]
   ],
-  "revision": 2,
+  "revision": 3,
   "rear_lane": {
     "clear_cells": 36,
     "lowest_floor_light": 11
   },
-  "proposed_facades": [
+  "installed_facades": [
     {
       "cell": [
         5,
@@ -178,8 +178,7 @@
       ],
       "faces": [
         "north",
-        "south",
-        "east"
+        "south"
       ]
     }
   ]

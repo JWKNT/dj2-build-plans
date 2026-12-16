@@ -4,12 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Power and test the [first link](me-hub/first-link.json) with its ten installed cells | Cover the exposed cables on the [console](me-hub/console.json) and plan the drawer connection | Survey the overhead work from the central aisle |
-| Frame builder | Finish the northeast diagonal, last north rib and halo | Clear staging and inspect ceiling gaps | Check the west sill and floor marks |
+| House lead | Stage supplies through the powered [console](me-hub/console.json) | Plan the drawer connection from the [first link](me-hub/first-link.json) | Inspect the shell from the aisle |
+| Frame builder | Remove staging and inspect ceiling gaps | Recheck north floor | Check four entrances for trip hazards |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
-| Survey | Press electrum for the last eight insulated MV coils | Restore press molds and deliver the coils | Prepare equipment for the crafting island |
+| Survey | Recover gear with help from the crew | Check drawer access after recovery | Prepare equipment for the crafting island |
 
-The house lead has verified all 34 south cornice blocks, all 27 blocks in each southern corner and 16 blocks in the southern half of the west span. Both southern diagonals reach the halo. Each has all 17 blocks in place. The south and east halo spans have both layers and their center lamps. The south and east entrances each have two completed silver branches. Each pair uses 12 silver blocks, six cyan blocks and six lamps. All posts and the north straight span are verified. See the [live build record](me-hub/progress.json) before placing blocks. The [north drawer gallery](hub-drawer-gallery/) is a proposal for after the hall. Leave the north gate and trunk open. Leave the aisle under the ring clear for the main controller.
+The frame builder reports all 164 rib blocks, 76 halo blocks, 244 cornice blocks, 95 posts and 101 sill blocks in place. Verify after removing staging. See the [live build record](me-hub/progress.json) before placing blocks. Keep the north gate and trunk open for the [drawer gallery](hub-drawer-gallery/). Leave the aisle under the ring clear for the main controller.
 
 ## Cornice handoff
 

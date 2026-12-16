@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -8,7 +8,7 @@
     "south"
   ],
   "stage": "Starter network",
-  "status": "Tunnels paired. The first terminal, drive, ten 1K cells, two quartz fiber taps, energy acceptor and MV connector are installed. The final insulated span and live transfer test are pending.",
+  "status": "Tunnels paired and main controller online. All four insulated spans are connected. A cable anchor went into the powered terminal and back into inventory. The drive holds ten 1K cells.",
   "front": "north",
   "ports": {
     "terminal mount": [

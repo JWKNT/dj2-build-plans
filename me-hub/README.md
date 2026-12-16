@@ -36,7 +36,7 @@ The [six-wide fascia](console.json) is installed. All 14 trim blocks passed insp
 
 Reserve a three-wide, two-high console facing north at east 5–7, heights 2–3, south 5. The six faces share a cable backing over the drive. Keep the central approach at south 4 clear and leave both chest lids free. Start with one terminal at east 5, height 2.
 
-Keep existing storage available. Before moving stock, verify power, put one common item into the network, retrieve it, and make sure the original count is restored. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
+Keep existing storage available. The first powered deposit and retrieval passed. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
 
 ### First three controllers
 
@@ -50,13 +50,13 @@ After the shell, follow the [first storage link](first-link.json). All coordinat
 
 The first 18 positions run from the lower controller to the drive. At (0, −1, 2), branch upward through the two final cable positions at levels 0 and 1. Mount the input at (0, 2, 2) facing up into the controller. The output at (6, 0, 5) faces up into the drive. Count 20 cable blocks along the route and two cable cores sharing the tunnel blocks, for 22 cables total. The mounted input needed its own core to bridge the visible gap. Keep the direct fallback disconnected during the tunnel test.
 
-Tunnels paired. The first terminal, drive, ten 1K cells, two quartz fiber taps, energy acceptor and MV connector are installed. The final insulated span and live transfer test are pending. The extra smart core under the east controller takes the total to 23. Three glass cores serve the drive and terminal. At each quartz fiber tap, retain the fiber between the cable core and the neighboring device. Confirm channel use and a deposit and retrieval before transferring stock. Keep both chests accessible.
+Tunnels paired and main controller online. All four insulated spans are connected. A cable anchor went into the powered terminal and back into inventory. The drive holds ten 1K cells. The extra smart core under the east controller takes the total to 23. Three glass cores serve the drive and terminal. At each quartz fiber tap, retain the fiber between the cable core and the neighboring device. Six graphite facades cover the exposed console cables. Check spare channels before adding devices. Keep both chests accessible.
 
 ### Power from the workshop
 
-The [workshop feed](power.json) runs below the deck. Three insulated MV spans reach the storage side. The measured curves use the same anchor as the shell. The third cable dips to 1.82 blocks above the edge of the west walking lane. Check the last relay for a higher mounting point before connecting the starter row. Leave the workshop junction in service.
+The [workshop feed](power.json) runs below the deck. Four insulated MV spans reach the storage side. The measured curves use the same anchor as the shell. The third cable dips to 1.82 blocks above the edge of the west walking lane. Keep the low edge clear and check for a higher mounting point before expanding the walk. Leave the workshop junction in service.
 
-The acceptor replaces graphite at (7, 0, 5). The MV connector mounts below at (7, −1, 5). The glass cable above shares its block with quartz fiber. Confirm power at the terminal and test the workshop before transferring stock.
+The acceptor replaces graphite at (7, 0, 5). The MV connector mounts below at (7, −1, 5). The glass cable above shares its block with quartz fiber. The terminal has power. Recheck the workshop under load.
 
 ### Workstation clearances
 

@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Tunnels paired. The first terminal, drive, ten 1K cells, two quartz fiber taps, energy acceptor and MV connector are installed. The final insulated span and live transfer test are pending.",
+  "status": "Tunnels paired and main controller online. All four insulated spans are connected. A cable anchor went into the powered terminal and back into inventory. The drive holds ten 1K cells.",
   "max_span": 16,
   "source": [
     -27,
@@ -311,7 +311,99 @@
         5
       ],
       "length": 7.28,
-      "state": "pending"
+      "state": "observed",
+      "observed_path": [
+        [
+          7.5,
+          -2.54688,
+          12.5
+        ],
+        [
+          7.5,
+          -2.50101,
+          12.08824
+        ],
+        [
+          7.5,
+          -2.4464,
+          11.67647
+        ],
+        [
+          7.5,
+          -2.38297,
+          11.26471
+        ],
+        [
+          7.5,
+          -2.31071,
+          10.85294
+        ],
+        [
+          7.5,
+          -2.22957,
+          10.44118
+        ],
+        [
+          7.5,
+          -2.13954,
+          10.02941
+        ],
+        [
+          7.5,
+          -2.04055,
+          9.61765
+        ],
+        [
+          7.5,
+          -1.93257,
+          9.20588
+        ],
+        [
+          7.5,
+          -1.81556,
+          8.79412
+        ],
+        [
+          7.5,
+          -1.68945,
+          8.38235
+        ],
+        [
+          7.5,
+          -1.55419,
+          7.97059
+        ],
+        [
+          7.5,
+          -1.40972,
+          7.55882
+        ],
+        [
+          7.5,
+          -1.25598,
+          7.14706
+        ],
+        [
+          7.5,
+          -1.0929,
+          6.73529
+        ],
+        [
+          7.5,
+          -0.9204,
+          6.32353
+        ],
+        [
+          7.5,
+          -0.73841,
+          5.91176
+        ],
+        [
+          7.5,
+          -0.54688,
+          5.5
+        ]
+      ]
     }
   ],
   "couplers": [
