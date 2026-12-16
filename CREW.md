@@ -4,10 +4,24 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Prepare south rim and access platforms | Verify overhead clearances and prepare the south cornice | Make graphite and silver panels |
-| Frame builder | Build both east cornice layers from the north post to the south post | Inspect the lamp positions and remove temporary supports | Inspect the corners and mark missing trim |
+| House lead | Finish the southwest corner and the south half of the west wall | Complete the southeast corner, then build the south ribs | Make graphite and silver panels |
+| Frame builder | Finish the northeast corner and north span | Turn northwest and run south to the center lamp on the west side | Inspect the east span and remove temporary supports |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Prepare 100 graphite panels for the cornice | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
-| Survey | Replenish food and building materials | Stage 64 cyan for the upper rim | Check cyan and magenta stock against the overhead bill |
+| Survey | Cure 64 cyan powder and supply both builders | Make the next cyan batch from the remaining stock after a recount | Count spare lamps and magenta panels |
+
+## Cornice handoff
+
+Use [layer 7](me-hub/layer-7.svg) and [layer 8](me-hub/layer-8.svg). Each straight span includes both end posts. Corners exclude both posts. On the west line at east offset −16, the frame builder owns south offsets −8 through 0 inclusive. The house lead owns +1 through +8. Inspect existing work first. Quantities below cover whole sections, including installed blocks.
+
+| Section | Graphite | Cyan | Magenta | Lamps | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| North, east or south, each | 14 | 11 | 6 | 3 | 34 |
+| Each of four corners | 11 | 14 | 0 | 2 | 27 |
+| West through center lamp | 7 | 6 | 3 | 2 | 18 |
+| West south of center | 7 | 5 | 3 | 1 | 16 |
+| Entire cornice | 100 | 100 | 24 | 20 | 244 |
+
+The diagonal ribs share the corners. The graphite block at absolute east offset 12 and absolute south offset 11 on layer 7 belongs to the ribs. Seat it before placing its cyan cap. Count it once in the rib bill. Keep all construction platforms clear of the controller and remove them after inspection.
 
 The north floor and lower [gallery](me-hub/gallery.json) are complete. Leave the workshop doorway open. The ladder has passed a round trip. Close the hatch after use. Check the [progress record](me-hub/progress.json) and inspect each position in person. A missing entry can mean an installed block is hidden by trim.
 
