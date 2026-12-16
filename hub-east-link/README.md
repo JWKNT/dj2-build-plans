@@ -6,15 +6,15 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Share the [hall](../me-hub/) origin. The existing plank route runs north and south at east offset 21. It stays open in both directions. The gate lamp at (16, 0, 0) belongs to the hall. A three-wide crossing enters the five-wide east aisle.
-Keep the space below the bridge open for farm and processing lines. This section ends on the west face of the plank route.
+Share the [hall](../me-hub/) origin. The old plank route at east offset 21 is gone. This is a balcony. Three graphite guards close the end at east 20, up 1 and south −1 through 1. See the [gate overlay](../me-hub/gates.json). The gate lamp at (16, 0, 0) belongs to the hall. A three-wide crossing enters the five-wide east aisle.
+Keep the space below the bridge open for farm and processing lines. Leave the end closed until a new landing is ready.
 
 ## Construction order
 
-1. **center** (4) Walk west from the plank crossing. Place the four silver center tiles from east to west. Set the hall gate lamp from the hall plan.
+1. **center** (4) Work outward from the hall. Place the four silver center tiles from west to east. Set the hall gate lamp from the hall plan.
 2. **width** (8) Complete the two silver lanes beside the center.
 3. **edge** (8) Extend a strip of graphite on both edges.
-4. **rail** (8) Raise the two rails and set a pair of lights at the plank end. Walk back over all three lanes and check the junction.
+4. **rail** (8) Raise the two rails and set a pair of lights at the outer end. Fit the three graphite guards before opening the balcony.
 
 ## Target palette
 

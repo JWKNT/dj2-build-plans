@@ -1031,6 +1031,16 @@
       "plan": "hub-drawer-gallery/plan.json",
       "structure": "hub-drawer-gallery/structure.nbt",
       "blocks": 669
+    },
+    {
+      "id": "hub-vault",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "hub-vault/plan.json",
+      "structure": "hub-vault/structure.nbt",
+      "blocks": 1173
     }
   ],
   "assemblies": [
