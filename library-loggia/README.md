@@ -14,6 +14,8 @@ Face south between the library and the fields stair. The window at left looks ou
 
 All 46 blocks were observed in place. Light on the eighteen border tiles ranged from 10 to 12 at foot height.
 
+See the [library vault](../library-vault/) for the two ceiling panels above the book.
+
 ## The open book
 
 ![North face of the limestone bracket](open-book.svg)

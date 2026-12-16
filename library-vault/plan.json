@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "project": "library-vault",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the floor block directly beneath the enchanting table by the upper bookshelves",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -12,
+      5,
+      -1
+    ],
+    [
+      -4,
+      5,
+      2
+    ]
+  ],
+  "phases": {
+    "corners": "Set Celtic terracotta at each corner of the two frames. Leave the limestone rib untouched.",
+    "frame": "Fit pairs of Ornate terracotta along the four sides of each square.",
+    "panels": "Fill both centers with smooth limestone. Add the sun on the east and moon on the west using the underside drawing."
+  },
+  "palette": {
+    "K": {
+      "id": "chisel:hardenedclay1",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
+    },
+    "O": {
+      "id": "chisel:hardenedclay1",
+      "meta": 1,
+      "properties": {
+        "variation": "1"
+      },
+      "count": 16
+    },
+    "P": {
+      "id": "chisel:limestone2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-12, 5, -1, "K", "corners"],
+    [-11, 5, -1, "O", "frame"],
+    [-10, 5, -1, "O", "frame"],
+    [-9, 5, -1, "K", "corners"],
+    [-7, 5, -1, "K", "corners"],
+    [-6, 5, -1, "O", "frame"],
+    [-5, 5, -1, "O", "frame"],
+    [-4, 5, -1, "K", "corners"],
+    [-12, 5, 0, "O", "frame"],
+    [-11, 5, 0, "P", "panels"],
+    [-10, 5, 0, "P", "panels"],
+    [-9, 5, 0, "O", "frame"],
+    [-7, 5, 0, "O", "frame"],
+    [-6, 5, 0, "P", "panels"],
+    [-5, 5, 0, "P", "panels"],
+    [-4, 5, 0, "O", "frame"],
+    [-12, 5, 1, "O", "frame"],
+    [-11, 5, 1, "P", "panels"],
+    [-10, 5, 1, "P", "panels"],
+    [-9, 5, 1, "O", "frame"],
+    [-7, 5, 1, "O", "frame"],
+    [-6, 5, 1, "P", "panels"],
+    [-5, 5, 1, "P", "panels"],
+    [-4, 5, 1, "O", "frame"],
+    [-12, 5, 2, "K", "corners"],
+    [-11, 5, 2, "O", "frame"],
+    [-10, 5, 2, "O", "frame"],
+    [-9, 5, 2, "K", "corners"],
+    [-7, 5, 2, "K", "corners"],
+    [-6, 5, 2, "O", "frame"],
+    [-5, 5, 2, "O", "frame"],
+    [-4, 5, 2, "K", "corners"]
+  ],
+  "changes": [],
+  "protect": [
+    "Open book on the north face of the arch",
+    "Limestone rib and oak slab",
+    "Lights in the aisle",
+    "Overhead machine feeds"
+  ],
+  "notes": [
+    "![Sun and moon looking up from the workshop](sun-moon.svg)",
+    "",
+    "Start at the [library loggia](../library-loggia/). The rib above the book separates the frames. Both panels sit flush with that rib. The sun marks the library end. The moon marks the stair toward the fields.",
+    "",
+    "The structure contains 32 full blocks. For the eight relief tiles use the [bit patterns](sun-moon.json). The relief occupies the top sixteenth of the air below the limestone. Keep the other fifteen layers clear.",
+    "",
+    "Facing south, look straight up. The top edge is north and the left edge is east. Place 272 graphite Tyrian bits first, then 198 cyan concrete bits. All 2,048 positions were checked against the installed ceiling."
+  ]
+}

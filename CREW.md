@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Compare processor options for the [ore bank](aster-foundry/) | Find a space for the filter beside the intake | Check supply and press costs for a second processor |
-| Frame builder | Finish the fields stair in gabbro and limestone | Review the sign at the [upper crossing](upper-crossing/) | Measure the side walls at the lower landing |
+| House lead | Inspect the fields ladder and both landings | Review the [library vault](library-vault/) from the stairs | Coordinate any work at the north bank with its current builder |
+| Frame builder | Survey the path from the fields to the lower factory | Choose one section for a full refit | Check its lighting and preserve access to all ladders |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Check existing farm outputs for glowstone | Compare spare lamps for the studio floor | Check lighting at the two gaps |
+| Survey | Check for lamps in farm output and storage | Measure light across the studio | Send the two darkest positions to the lead |
 
 ## Foundry handoff
 

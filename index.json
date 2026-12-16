@@ -1121,6 +1121,16 @@
       "plan": "library-loggia/plan.json",
       "structure": "library-loggia/structure.nbt",
       "blocks": 46
+    },
+    {
+      "id": "library-vault",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the floor block directly beneath the enchanting table by the upper bookshelves",
+      "plan": "library-vault/plan.json",
+      "structure": "library-vault/structure.nbt",
+      "blocks": 32
     }
   ],
   "assemblies": [

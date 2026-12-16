@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "library-vault",
+  "completed_phases": [
+    "corners",
+    "frame",
+    "panels"
+  ],
+  "checked": []
+}
