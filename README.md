@@ -106,8 +106,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Hub drawer gallery](hub-drawer-gallery/) | 2 | In progress. Stone arches, eight drawer panels and a seven-wide aisle. | The center floor tile under the future main controller |
 | [Aster foundry](aster-foundry/) | 3 | Built. Twin lantern arches, two charged power runs and the first steel smelter. | The center floor tile under the future main controller |
 | [Foundry service walk](foundry-service-walk/) | 1 | Built. Guarded lower walk with access beneath both machine banks. | The center floor tile under the future main controller |
-| [Studio skylight](studio-skylight/) | 1 | In progress. Steel-framed glass with blue circuit corners. | The center of the five by five opening over the former casting bay, six blocks above the center seared floor tile |
 | [Foundry studio](foundry-studio/) | 2 | Built. Desk and picture wall in the former casting bay. | The center of the nine seared floor tiles, one step west of the middle worktop |
+| [Studio skylight](studio-skylight/) | 2 | Built. Steel-framed glass with blue circuit corners. | The center of the five by five opening over the former casting bay, six blocks above the center seared floor tile |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
