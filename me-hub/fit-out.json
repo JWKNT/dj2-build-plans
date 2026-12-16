@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 2,
+  "revision": 3,
   "units": "inclusive block bounds",
   "status": "Proposed equipment space only",
   "zones": {
@@ -94,7 +94,7 @@
         ],
         [
           10,
-          2,
+          3,
           5
         ]
       ],

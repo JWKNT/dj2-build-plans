@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "axes": [
     "east",
     "up",
     "south"
   ],
   "anchor": "the center floor tile under the future main controller",
-  "status": "Three controllers and one drive placed. Check power and pair the tunnels before loading storage.",
+  "status": "Both tunnel housings and 22 smart cables installed. The drive contains ten 1K cells. Input saved. Awaiting output, power and end-to-end tests.",
   "controllers": {
     "main": [
       [

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -8,8 +8,8 @@
     "south"
   ],
   "stage": "Starter network",
-  "status": "Manual storage commissioned. Network equipment positions reserved.",
-  "front": "south",
+  "status": "Both tunnel housings and 22 smart cables installed. The drive contains ten 1K cells. Input saved. Awaiting output, power and end-to-end tests.",
+  "front": "north",
   "ports": {
     "terminal mount": [
       5,
@@ -62,7 +62,7 @@
     ]
   ],
   "reserve_for_later": "equipment.json",
-  "controller_blocks": 0,
+  "controller_blocks": 3,
   "installed": [
     {
       "at": [
@@ -118,6 +118,92 @@
         "RIGHT",
         "Drop items"
       ]
+    },
+    {
+      "at": [
+        6,
+        1,
+        5
+      ],
+      "role": "starter drive",
+      "block": "appliedenergistics2:drive",
+      "front": "north",
+      "verified_cells": {
+        "appliedenergistics2:storage_cell_1k": 10
+      }
     }
-  ]
+  ],
+  "console": {
+    "facing": "north",
+    "mounts": [
+      [
+        5,
+        2,
+        5
+      ],
+      [
+        6,
+        2,
+        5
+      ],
+      [
+        7,
+        2,
+        5
+      ],
+      [
+        5,
+        3,
+        5
+      ],
+      [
+        6,
+        3,
+        5
+      ],
+      [
+        7,
+        3,
+        5
+      ]
+    ],
+    "access": [
+      [
+        5,
+        1,
+        4
+      ],
+      [
+        6,
+        1,
+        4
+      ],
+      [
+        7,
+        1,
+        4
+      ],
+      [
+        5,
+        2,
+        4
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        7,
+        2,
+        4
+      ]
+    ],
+    "first": [
+      5,
+      2,
+      5
+    ],
+    "stage": "Reserve all six. Fit the first terminal at east 5 on the lower row. Access it from the central aisle."
+  }
 }

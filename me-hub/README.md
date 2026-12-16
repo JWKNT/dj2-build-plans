@@ -26,11 +26,13 @@ Two iron chests are ready for use. From the central aisle, face south toward the
 
 | Position | Use |
 | --- | --- |
-| (5, 2, 5) | First terminal, reached from (5, 1, 6) |
+| (5, 2, 5) | First terminal, reached from (5, 1, 4) |
 | (6, 1, 5) | Starter drive |
 | (7, 1, 5) | Power input |
 | (6–7, 2, 5) | Connection space above drive and power |
 | (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
+
+Reserve a three-wide, two-high console facing north at east 5–7, heights 2–3, south 5. The six faces share a cable backing over the drive. Keep the central approach at south 4 clear and leave both chest lids free. Start with one terminal at east 5, height 2.
 
 Keep existing storage available. Before moving stock, verify power, put one common item into the network, retrieve it, and make sure the original count is restored. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
 
@@ -46,7 +48,7 @@ After the shell, follow the [first storage link](first-link.json). All coordinat
 
 The first 18 positions run from the lower controller to the drive. At (0, −1, 2), branch upward through the two final cable positions at levels 0 and 1. Mount the input at (0, 2, 2) facing up into the controller. The output at (6, 0, 5) faces up into the drive. Count 20 cable blocks along the route and two cable cores sharing the tunnel blocks, for 22 cables total. The mounted input needed its own core to bridge the visible gap. Keep the direct fallback disconnected during the tunnel test.
 
-These positions have passed a geometric check only. Verify that both faces fit, isolate the two networks, provide power to both, then pair and test the endpoints. Confirm channel use and a deposit and retrieval before transferring stock. Keep both chests accessible.
+Both tunnel housings and 22 smart cables installed. The drive contains ten 1K cells. Input saved. Awaiting output, power and end-to-end tests. Confirm channel use and a deposit and retrieval before transferring stock. Keep both chests accessible.
 
 ### Power from the workshop
 
