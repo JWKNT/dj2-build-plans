@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "project": "studio-skylight",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center of the five by five opening over the former casting bay, six blocks above the center seared floor tile",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      0,
+      -2
+    ],
+    [
+      2,
+      0,
+      2
+    ]
+  ],
+  "phases": {
+    "rim": "Place the four blue circuit corners and a metal column at the midpoint of each edge. Fit steel-framed glass into each remaining gap.",
+    "center": "Join the four sides with a three by three square of steel-framed glass around a single metal column. Check all 25 positions from above and below."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 4
+    },
+    "C": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 16
+    }
+  },
+  "blocks": [
+    [-2, 0, -2, "B", "rim"],
+    [-1, 0, -2, "G", "rim"],
+    [0, 0, -2, "C", "rim"],
+    [1, 0, -2, "G", "rim"],
+    [2, 0, -2, "B", "rim"],
+    [-2, 0, -1, "G", "rim"],
+    [-1, 0, -1, "G", "center"],
+    [0, 0, -1, "G", "center"],
+    [1, 0, -1, "G", "center"],
+    [2, 0, -1, "G", "rim"],
+    [-2, 0, 0, "C", "rim"],
+    [-1, 0, 0, "G", "center"],
+    [0, 0, 0, "C", "center"],
+    [1, 0, 0, "G", "center"],
+    [2, 0, 0, "C", "rim"],
+    [-2, 0, 1, "G", "rim"],
+    [-1, 0, 1, "G", "center"],
+    [0, 0, 1, "G", "center"],
+    [1, 0, 1, "G", "center"],
+    [2, 0, 1, "G", "rim"],
+    [-2, 0, 2, "B", "rim"],
+    [-1, 0, 2, "G", "rim"],
+    [0, 0, 2, "C", "rim"],
+    [1, 0, 2, "G", "rim"],
+    [2, 0, 2, "B", "rim"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing cobble curb and paving",
+    "Ladder and its supporting pier",
+    "Both gallery walls, paintings, desk and lighting"
+  ],
+  "notes": [
+    "The new surface sits flush with the upper walk. Count from the center of the opening, one block west of the downlight.",
+    "Blue corners echo the desk hood. Sixteen glass blocks carry daylight through the metalwork. Keep the entire surface clear of storage and machines."
+  ]
+}

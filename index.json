@@ -1081,6 +1081,16 @@
       "plan": "foundry-studio/plan.json",
       "structure": "foundry-studio/structure.nbt",
       "blocks": 8
+    },
+    {
+      "id": "studio-skylight",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center of the five by five opening over the former casting bay, six blocks above the center seared floor tile",
+      "plan": "studio-skylight/plan.json",
+      "structure": "studio-skylight/structure.nbt",
+      "blocks": 25
     }
   ],
   "assemblies": [
