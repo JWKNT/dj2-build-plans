@@ -13,6 +13,10 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ![Cutaway of the two machine banks, service aisle and lantern arch](cutaway.svg)
 
+## Site status
+
+The flared entrance and all 144 road tiles are in place. A night lighting check can use the 112 open floor positions between east 28 and 43 and south −3 through 3. The lowest measured block light was 11 with the temporary rails fitted. Eleven permanent rail blocks finish the east end. Two temporary cyan caps mark the future gold positions. The temporary side rails are listed in the [gate register](../me-hub/gates.json). Keep the unbuilt platforms closed. Move each section of edge protection outward as the new deck becomes usable.
+
 ## Construction order
 
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.

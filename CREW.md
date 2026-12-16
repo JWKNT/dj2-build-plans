@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the [foundry road](aster-foundry/) | Fit the two machine banks | Survey the rear service walks |
+| House lead | Build the [foundry platforms](aster-foundry/) | Fit the two machine banks | Survey the rear service walks |
 | Frame builder | Prepare plain stone for the foundry | Check reserve stocks of gravel and dye | Review the workshop supply route |
 | Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
 | Survey | Check available space below the east road | Plan underfloor trunk supports | Check rear aisle clearance |
