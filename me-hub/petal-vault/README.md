@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 ![Vault viewed from the hall](ceiling.svg)
 Match the [hall](../) origin. Build only the infill. The drawing includes the existing ribs to show how the panels meet. The structure omits existing work. Leave the 105 open positions inside the magenta ring clear all the way up.
-The [inspection](inspection.json) separates observed light during construction from the prediction for the finished roof. The model propagates block light from the lattice lamps one step at a time through air. It ignores sunlight and other light sources. Walk and measure each tier before opening it.
+Use the [roof progress map](progress.svg) to locate open panels and check measured light. The [inspection](inspection.json) separates observed light during construction from the prediction for the finished roof. The model propagates block light from the lattice lamps one step at a time through air. It ignores sunlight and other light sources. Walk and measure each tier before opening it.
 
 ## Construction order
 
