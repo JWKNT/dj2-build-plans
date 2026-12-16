@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "West tables and basins installed. Faucets, drains and controller pending.",
+  "status": "West drains, faucets, casting stations and collection line fitted. Controller and fuel transfer pending.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1129,6 +1129,54 @@
       2,
       -6,
       "tconstruct:seared@3"
+    ],
+    [
+      -10,
+      3,
+      -8,
+      "tconstruct:faucet@5"
+    ],
+    [
+      -10,
+      3,
+      -7,
+      "tconstruct:faucet@5"
+    ],
+    [
+      -10,
+      3,
+      -6,
+      "tconstruct:faucet@5"
+    ],
+    [
+      -9,
+      3,
+      -9,
+      "tconstruct:faucet@3"
+    ],
+    [
+      -9,
+      3,
+      -8,
+      "tconstruct:smeltery_io@8"
+    ],
+    [
+      -9,
+      3,
+      -7,
+      "tconstruct:smeltery_io@4"
+    ],
+    [
+      -9,
+      3,
+      -6,
+      "tconstruct:smeltery_io@4"
+    ],
+    [
+      -9,
+      3,
+      -5,
+      "tconstruct:faucet@2"
     ]
   ],
   "castChest": {

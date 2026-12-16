@@ -71,7 +71,7 @@ The acceptor replaces graphite at (7, 0, 5). The last measured MV wire now ends 
 
 ### Workstation clearances
 
-The [equipment allowances](fit-out.json) use the shell floor anchor. The [northwest casting bay](northwest-casting/) occupies 7 × 6 × 6 blocks, plus two pendant blocks under the diagonal rib. The vessel floor, first course masonry, west collection line, both west tables and basins, cast chest, lights and recessed supply cabinet are in place. Keep the south controller at `(-7, 2, -5)` accessible from the aisle. The feed hopper shifts west. Test the short conduit, both outputs and the dry vessel lighting before transferring stock.
+The [equipment allowances](fit-out.json) use the shell floor anchor. The [northwest casting bay](northwest-casting/) occupies 7 × 6 × 6 blocks, plus two pendant blocks under the diagonal rib. The vessel floor, first course masonry, west collection line, west tables, basins, faucets, drains, cast chest, lights and recessed supply cabinet are in place. Keep the south controller at `(-7, 2, -5)` accessible from the aisle. The feed hopper shifts west. Test the short conduit, both outputs and the dry vessel lighting before transferring stock.
 
 Place the first terminal at the northwest corner of the storage bay opposite the crafting island. Face the drive bank west. Three clear blocks separate the two storage rows and the tool benches. The fitted equipment sits above the finished deck. The allowances indicate reserved space and port positions only.
 
