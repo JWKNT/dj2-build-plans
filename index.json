@@ -1011,6 +1011,16 @@
       "plan": "hub-east-link/plan.json",
       "structure": "hub-east-link/structure.nbt",
       "blocks": 28
+    },
+    {
+      "id": "hub-service-walk",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "hub-service-walk/plan.json",
+      "structure": "hub-service-walk/structure.nbt",
+      "blocks": 75
     }
   ],
   "assemblies": [

@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Supply cactus and close the south inlays | Prepare storage and crafting | Build the service gallery |
-| Frame builder | Widen the east aisle to three blocks | Fit the northeast drive bay | Complete the outer inlays |
-| Workshop | Stage and survey the [MV branch](me-hub/power.json) | Cure 48 cyan and finish the west wing | Fit the northwest casting bay |
-| Survey | Cure cyan for the [hall](me-hub/) | Maintain the supply for 328 cyan | Prepare the north wing |
+| House lead | Fit the [service walk](hub-service-walk/) and relay supports | Build the underfloor gallery and ladder | Prepare starter storage and the crafting island |
+| Frame builder | Finish the east edge and inlays | Build the north aisle from the core | Extend the north floor and fit light wells |
+| Workshop | Restore the west inlays and build the northwest casting bay | Survey and fit the [MV branch](me-hub/power.json) | Extend the west perimeter |
+| Survey | Restore any missing crops and check drainage | Cure cyan in a separate basin | Stage the next concrete delivery for the north wing |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 

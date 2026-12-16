@@ -44,6 +44,8 @@ Place the first terminal at the northwest corner of the storage bay opposite the
 
 ## Network layout
 Reserve a 5 × 5 × 5 envelope above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. Both sets are future equipment. Install only as parts become available. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.
+The [lower access bridge](../hub-service-walk/) connects the existing gallery to the south edge. Once the path and handrails are ready, open the single rail at (4, −5, 6) to form its doorway.
+
 The service gallery at level −6 has a hatch at (4, 0, 3). Run parallel three-wide, two-high trunks at levels −2 and −1. West serves machines and casting, east serves crops and processing, north serves magic and future wings, south returns to the original base. Keep the lower shaft for mob farms and lower floors and the upper shaft for roof services. These paths reserve space for several independent lines. Keep the middle of the intersection clear for crossings. Feed the controller through removable plinth tiles directly below its lower edges. Use the center void for the upper backbone.
 Silver Tyrian provides the light field, graphite frames it, cyan traces the aisles, magenta marks the crown and bay thresholds, and lattice glowstone supplies light. Verify block light after equipment is installed.
 
