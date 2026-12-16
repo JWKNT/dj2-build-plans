@@ -29,7 +29,15 @@ The second revision gives the cyan chevrons a silver background. On an older flo
 
 The entrance, 144 road tiles, 165 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 721 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, three hoppers, double chest and drawer occupy nine of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 721 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, three hoppers, double chest, drawer and two crates occupy eleven of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+
+## North bank
+
+![Ore intake and return beneath the crystal, looking north](north-bank.svg)
+
+Stand on the road facing the crystal. The wooden crate on the left at east 31 is the intake. The other at east 35 is the return. Both open under the graphite beam. Each held four graphite blocks through closing and reopening, and both were empty after recovery.
+
+**Leave both crates empty.** The filter, processor and smelter between them are still planned. Keep the east 36 buffer available for byproducts. Route transport behind the row and keep both rear lanes clear. Use the existing workshop for ore until the complete route passes a batch test.
 
 ## Steel bank
 

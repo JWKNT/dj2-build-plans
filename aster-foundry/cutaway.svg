@@ -3,7 +3,7 @@
 <text x="46" y="105" fill="#f6fbff" font-family="Helvetica,Arial,sans-serif" font-size="48" font-weight="700" text-anchor="start">The foundry</text>
 <text x="48" y="139" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">View from the southwest</text>
 <text x="48" y="163" fill="#96aec0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Near hood and west span cut away</text>
-<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">STEEL BANK   /   REV 08</text>
+<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">FOUNDRY   /   REV 08</text>
 <polygon points="592.0,239.6 592.0,214.6 568.0,204.4 568.0,229.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,239.6 616.0,229.4 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,204.4 592.0,194.2 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -1957,7 +1957,7 @@
 <polyline points="556.0,290.25 298,265 270,265" fill="none" stroke="#8cd7ef" stroke-width="1.5"/>
 <circle cx="556.0" cy="290.25" r="4" fill="#8cd7ef" stroke="#112331"/>
 <text x="286" y="255" fill="#8cd7ef" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" text-anchor="end">Ore bank</text>
-<text x="286" y="286" fill="#bccdd4" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">Intake at the west end</text>
+<text x="286" y="286" fill="#bccdd4" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">Crates at 31 and 35</text>
 <polyline points="400,490.0 256,535 228,535" fill="none" stroke="#55dfd9" stroke-width="1.5"/>
 <circle cx="400" cy="490.0" r="4" fill="#55dfd9" stroke="#112331"/>
 <text x="244" y="525" fill="#55dfd9" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" text-anchor="end">Hall approach</text>
@@ -1979,7 +1979,7 @@
 <text x="1272" y="650" fill="#abc4d4" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="end">EAST OFFSET  +31 TO +38     /     WEST AT LEFT</text>
 <text x="48" y="707" fill="#8ea7b9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">NORTH</text>
 <rect x="146" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M146 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="212" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31</text>
+<text x="212" y="697" fill="#ffc674" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31  ·  CRATE</text>
 <text x="212" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ore intake</text>
 <rect x="287" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M287 677h133" stroke="#60d4d3" stroke-width="3"/>
 <text x="353" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32</text>
@@ -1991,7 +1991,7 @@
 <text x="635" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34</text>
 <text x="635" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
 <rect x="710" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M710 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="776" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35</text>
+<text x="776" y="697" fill="#ffc674" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35  ·  CRATE</text>
 <text x="776" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ore return</text>
 <rect x="851" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M851 677h133" stroke="#60d4d3" stroke-width="3"/>
 <text x="917" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">36</text>
@@ -2027,6 +2027,6 @@
 <rect x="1133" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M1133 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="1199" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">38</text>
 <text x="1199" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Coal intake</text>
-<text x="48" y="854" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Ore moves east. Steel moves west. Load two compressed carbon together in the rear chest.</text>
+<text x="48" y="854" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Planned ore flow runs east. Steel moves west. Load two compressed carbon together in the rear chest.</text>
 <text x="48" y="880" fill="#a2b7c5" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Orange marks a future feed to the chest. Keep the lane behind it open at both ends.</text>
 </svg>

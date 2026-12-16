@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic.",
+  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. Both ore crates passed manual tests. Keep them empty until the processing line is connected.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -619,6 +619,52 @@
         3,
         7
       ]
+    },
+    {
+      "position": [
+        31,
+        1,
+        -6
+      ],
+      "name": "Wooden Storage Crate",
+      "item": "immersiveengineering:wooden_device0@0",
+      "purpose": "ore intake",
+      "access": [
+        31,
+        1,
+        -4
+      ],
+      "slots": 27,
+      "connected": false,
+      "test": {
+        "item": "chisel:tyrian@13",
+        "stored": 4,
+        "recovered": 4,
+        "empty_at_end": true
+      }
+    },
+    {
+      "position": [
+        35,
+        1,
+        -6
+      ],
+      "name": "Wooden Storage Crate",
+      "item": "immersiveengineering:wooden_device0@0",
+      "purpose": "ore return",
+      "access": [
+        35,
+        1,
+        -4
+      ],
+      "slots": 27,
+      "connected": false,
+      "test": {
+        "item": "chisel:tyrian@13",
+        "stored": 4,
+        "recovered": 4,
+        "empty_at_end": true
+      }
     }
   ]
 }

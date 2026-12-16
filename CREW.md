@@ -4,14 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Design the [foundry](aster-foundry/) ore bank | Verify the power and access plan | Check access below the hall |
-| Frame builder | Finish the desk beside the [studio arcade](studio-arcade/) | Check the far wall and opposite rail | Review drawer labels |
+| House lead | Compare processing routes for the [north bank](aster-foundry/#north-bank) | Fit the processor and test the return | Check access below the hall |
+| Frame builder | Survey the west side of the [studio arcade](studio-arcade/) | Check stone stock and door clearances | Review drawer labels |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Locate the operating ore machines | Compare yields and byproducts | Verify service access along the rear lanes |
 
 ## Foundry handoff
 
-Use [revision 8](aster-foundry/). The [anvil](aster-foundry/#foundry-emblems) marks the entrance. Facing east, turn left for ore or right for steel. The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and two compressed carbon together in the rear double chest. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
+Use [revision 8](aster-foundry/). Keep the two [ore crates](aster-foundry/#north-bank) empty until the line is connected. The [anvil](aster-foundry/#foundry-emblems) marks the entrance. Facing east, turn left for ore or right for steel. The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and two compressed carbon together in the rear double chest. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
 
 ## Aster Hall wayfinding
 
