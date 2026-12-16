@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Steel batch passed with manual feeds and automatic delivery from the smelter to the locked drawer.",
+  "status": "Load iron and compressed carbon by hand. All three transfers through to the steel drawer are automatic.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -433,7 +433,11 @@
         "smelter_empty_at_end": true,
         "transfer": "direct west ejection"
       },
-      "item_eject": "west"
+      "item_eject": "west",
+      "item_input": [
+        "east",
+        "up"
+      ]
     },
     {
       "position": [
@@ -465,7 +469,9 @@
         "carbon_after": 0,
         "empty_after_collection": true,
         "recharged": true
-      }
+      },
+      "item_eject": "west",
+      "item_input": "east"
     },
     {
       "position": [
@@ -497,7 +503,9 @@
         "carbon_after": 0,
         "empty_after_collection": true,
         "recharged": true
-      }
+      },
+      "item_eject": "west",
+      "item_input": "east"
     },
     {
       "position": [

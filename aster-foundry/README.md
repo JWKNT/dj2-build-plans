@@ -33,6 +33,12 @@ Both lantern arches span the road. The machine rows have graphite and silver fra
 
 Stand on the main road facing south. The coal intake is on your left and the steel return is on your right. The drawing uses the same offsets as the [machine list](equipment.json). Each batch of eight uses two compressed carbon, one for each infusion stage. Make them from two coal at the west enrichment chamber until the local one is running.
 
+### Run a batch
+
+1. Check both infusers are empty. Put one compressed carbon in each infuser, starting with the one beside the smelter.
+2. Put eight iron ingots in the other infuser at east 34. Keep the west outputs on.
+3. Collect eight steel ingots from the drawer at east 31. The line takes about two minutes. A full test batch passed through all three machines without moving any intermediates by hand. Both carbon tanks ended empty.
+
 ### First infusion batch
 
 The first infuser at (34, 1, 6) passed a manual batch test. The west enrichment chamber made one compressed carbon from one coal. That supplied 80 units for eight iron ingots. Each cycle used 10 units and produced one enriched iron. After the eighth cycle the tank was empty and power had returned to full. All four slots were empty after collection.
@@ -41,13 +47,19 @@ The first infuser at (34, 1, 6) passed a manual batch test. The west enrichment 
 
 At (33, 1, 6), the second infuser turned all eight enriched iron into eight steel dust using one more compressed carbon. Its tank emptied exactly as the eighth dust appeared. Power returned to full after collection.
 
-Both infusers accept material from the east and send output west. The smelter currently takes input from above. Leave both infusers on manual transfer until the smelter can receive dust from the east. Keep all three power connections below the floor.
+Both infusers accept material from the east and send output west. The smelter now takes input from the east as well as from above. Keep all three power connections below the floor.
 
 ### Steel return
 
 The smelter at (32, 1, 6) turned eight dust into eight ingots. All eight went directly west into the compacting drawer at (31, 1, 6). The drawer is locked to steel. Its block, ingot and nugget counts are three views of the same stock. Anyone can take steel from the front.
 
-For now, carry each intermediate to the next machine. Keep the west output enabled on the smelter. No item conduit is needed between it and the drawer.
+Keep west output enabled on all three machines. No item conduit is needed between them or at the drawer.
+
+## Proposed metalwork
+
+![Steel ingot and ore crystal emblems](relief-study.svg)
+
+The [bit patterns](relief-study.json) fit the two silver panels above the equipment. Each emblem spans four blocks by two. Keep the silver backing intact. The client recognizes all three materials. Wait for the first placement test before copying the design.
 
 ## Lower service walk
 
