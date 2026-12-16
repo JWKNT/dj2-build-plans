@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Third course and three corner posts · 31 of 45 finishes · 64 of 82 equipment blocks** · House lead · Revision 1
+**Full height and three corner posts · 43 of 45 finishes · 76 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -18,9 +18,9 @@ The north, west and east sides of the first wall course are in place. The lowest
 
 Seven more bricks and the east drain completed the second course. The east faucet now faces the table position. The empty controller opened from the south aisle with 18 slots. At this height all nine interior floor positions measured 9–13 block light. The twelve wall tops measured 9–12.
 
-The third course uses twelve bricks recovered from the old vessel. The controller opened with 27 empty slots and still showed 5,650 mB of lava. Keep the intake clear until the fourth course and both collection lines are ready.
+The third course uses twelve bricks recovered from the old vessel. The controller opened with 27 empty slots and still showed 5,650 mB of lava. The fourth course adds twelve new bricks for 36 empty slots. The controller still holds 5,650 mB of lava and the separate reserve holds 7,000 mB. Keep the intake clear until the east output is tested.
 
-Both south corners and the northwest corner now have a cyan block, a graphite band and a silver cap. The twelve positions on top of the third course measured 10–11 block light. Leave the northeast corner open to fit the clock and test the switch before extending the cornice over it.
+Both south corners and the northwest corner now have a cyan block, a graphite band and a silver cap. The twelve positions on top of the third course measured 10–11 block light. The fourth course measured 11–12 before the trim went on. Four magenta centers alternate with graphite panels. Fit the northeast clock and test the switch before closing its corner with graphite and silver.
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 
