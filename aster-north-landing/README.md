@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-These three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). They were part of the first gallery drawing. Both projects keep the same anchor. Leave the temporary hall guard in place between shifts. The long north edge still opens onto a drop.
+These three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). They were part of the first gallery drawing. Both projects keep the same anchor. The five-wide hall entrance is open. The gallery rail at north 24 is the current boundary. Restore the hall guard before extending the gallery.
 
 ## Construction order
 

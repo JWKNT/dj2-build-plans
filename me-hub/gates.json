@@ -8,36 +8,6 @@
   ],
   "installed": [
     [
-      2,
-      1,
-      -16,
-      "E"
-    ],
-    [
-      -2,
-      1,
-      -16,
-      "E"
-    ],
-    [
-      1,
-      1,
-      -16,
-      "E"
-    ],
-    [
-      -1,
-      1,
-      -16,
-      "E"
-    ],
-    [
-      0,
-      1,
-      -16,
-      "L"
-    ],
-    [
       -16,
       1,
       2,
@@ -145,8 +115,34 @@
       28,
       1,
       3
+    ],
+    [
+      -2,
+      1,
+      -16
+    ],
+    [
+      -1,
+      1,
+      -16
+    ],
+    [
+      0,
+      1,
+      -16
+    ],
+    [
+      1,
+      1,
+      -16
+    ],
+    [
+      2,
+      1,
+      -16
     ]
   ],
   "remove_when": "Inspect the destination, landing and edge protection on each route first.",
-  "east_route": "The east end rail at offset 44 is complete, including both hazard panels. Both platforms are open. Keep the rear lanes clear."
+  "east_route": "The east end rail at offset 44 is complete, including both hazard panels. Both platforms are open. Keep the rear lanes clear.",
+  "north_route": "The five-wide north gate opens into the drawer gallery. The end rail at north 24 spans all three lanes. Close the gate again before moving the end rail."
 }
