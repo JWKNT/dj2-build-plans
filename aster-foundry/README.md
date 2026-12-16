@@ -23,6 +23,19 @@ Both lantern arches span the road. The machine rows have graphite and silver fra
 
 The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Verify the proposed power connections on site.
 
+## Proposed machine connections
+
+The [routing study](routing-study.json) shows a way to keep the aisle clear. Run the item conduit behind each row. Bring power in from below. The proposed buffer sits directly above its [MV connector](../foundry-service-walk/power-study.json) at east 31. Test the buffer on a single load before fitting a second feed.
+
+| Bank | Rear conduit | Cable under the row | Bottom inputs | Total cable |
+| --- | ---: | ---: | --- | ---: |
+| Ore | 5 | 4 | Enrichment and smelting | 6 |
+| Steel | 8 | 7 | Smelting, both infusers and carbon enrichment | 11 |
+
+These counts assume the machines accept power from below. Keep the graphite floor intact until the machine is in position and its input face is confirmed. Work from the lower walk. Exchange only the tile directly beneath each load. Save the six displaced tiles for covers. Keep the main east network route clear.
+
+On the steel side, try a dedicated carbon channel from the splitter to both infusers. Use round robin on the extraction face and the same color on both insertion faces. Test with two units of compressed carbon and check for one in each infuser. Test iron separately before combining the feeds. Keep the existing workshop online through both tests and a complete batch.
+
 ## Room to expand
 
 ![Four paired platforms and a continuous east road](expansion.svg)

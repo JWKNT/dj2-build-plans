@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "foundry-service-walk",
   "revision": 1,
-  "status": "In progress",
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
@@ -370,7 +370,7 @@
       -5,
       4,
       "E",
-      "Move the rail temporarily to (5, -5, 4) while fitting the first lamp and side guards. Keep the graphite floor below it."
+      "The east rail is open. Preserve the graphite floor below it and the two side guards."
     ]
   ],
   "protect": [
@@ -379,7 +379,7 @@
     "Both operating machine rows and their floor supports"
   ],
   "notes": [
-    "Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, \u22125, 4). The floor continues at level \u22126. This is a plan for a guarded maintenance walk. During construction move the entry rail one block west behind the builder. Restore it before leaving until the path has an end guard.",
+    "Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, \u22125, 4). The floor continues at level \u22126. The opening is clear. Leave the floor in place and close the ladder hatch after use.",
     "The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.",
     "Keep the three-wide east cable route clear. The [power study](power-study.json) shows candidate endpoints only. The structure contains no live wires or equipment. Check the site and test both new feeds separately before moving working machines."
   ]

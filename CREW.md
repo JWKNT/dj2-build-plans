@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the [lower service walk](foundry-service-walk/) junction | Build the steel and ore branches | Review machine access from below |
-| Frame builder | Prepare plain stone for the foundry | Check reserve stocks of gravel and dye | Review the workshop supply route |
+| House lead | Check the [power route](foundry-service-walk/power-study.json) | Test the feed outside the live line | Verify both machine inputs |
+| Frame builder | Clear the nursery canopy and replant | Trace the workshop intake | Review the oak drawer labels |
 | Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
-| Survey | Survey the [lower walk](foundry-service-walk/) | Check relay and cable clearance | Check rear aisle clearance |
+| Survey | Check relay and cable clearance | Compare the [planned connections](aster-foundry/routing-study.json) with the machine faces | Check rear aisle clearance |
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east road and both foundry platforms are open. Keep the [next three pairs of bays](aster-foundry/expansion.svg) clear for expansion. Check the [foundry cutaway](aster-foundry/cutaway.svg) for the two banks and rear access. Leave edge protection in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.
 

@@ -1065,7 +1065,7 @@
     {
       "id": "foundry-service-walk",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "foundry-service-walk/plan.json",

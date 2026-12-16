@@ -95,6 +95,8 @@ Use the [ordered cable positions](cable-paths.json) as a placement guide. Each t
 
 These are proposed cable paths. The count excludes terminals, controllers, tunnel parts, covers and power equipment. Inspect every occupied face before installation. Validate power and channel use as each load comes online.
 
+The [foundry service walk](../foundry-service-walk/) opens through the lower gallery at (6, −5, 4). Keep this rail position clear. The graphite floor tile remains in place.
+
 ## Construction order
 
 1. **south** (148) Enter at the southwest pair of tiles. Lay the south apron from the existing hall toward the axis.
