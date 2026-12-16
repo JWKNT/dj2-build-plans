@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Second course formed · 22 of 45 finishes · 51 of 82 equipment blocks** · House lead · Revision 1
+**Third course formed · 22 of 45 finishes · 63 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -16,7 +16,9 @@ The nine seared blocks at height 1 form a 3 × 3 floor centered on `(-7, 1, -7)`
 
 The north, west and east sides of the first wall course are in place. The lowest light reading across 24 positions was 9. The south brick is installed at `(-8, 2, -5)`. The south-facing controller at `(-7, 2, -5)` and lower fuel tank at `(-6, 2, -5)` complete the first course. The controller opened from `(-7, 1, -3)` with nine empty slots.
 
-Seven more bricks and the east drain completed the second course. The east faucet now faces the table position. The empty controller opened from the south aisle with 18 slots. At this height all nine interior floor positions measured 9–13 block light. The twelve wall tops measured 9–12. Leave the intake clear until the two remaining wall courses and collection lines are ready.
+Seven more bricks and the east drain completed the second course. The east faucet now faces the table position. The empty controller opened from the south aisle with 18 slots. At this height all nine interior floor positions measured 9–13 block light. The twelve wall tops measured 9–12.
+
+The third course uses twelve bricks recovered from the old vessel. The controller opened with 27 empty slots and still showed 5,650 mB of lava. Keep the intake clear until the fourth course and both collection lines are ready.
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Second course formed. Keep the controller idle while the upper walls, intake and east output are fitted and tested.",
+  "status": "Third course formed. One course, the intake and the east output remain. Leave the controller idle.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1253,6 +1253,78 @@
     [
       -5,
       3,
+      -6,
+      "tconstruct:seared@3"
+    ],
+    [
+      -9,
+      4,
+      -8,
+      "tconstruct:seared@3"
+    ],
+    [
+      -9,
+      4,
+      -7,
+      "tconstruct:seared@3"
+    ],
+    [
+      -9,
+      4,
+      -6,
+      "tconstruct:seared@3"
+    ],
+    [
+      -8,
+      4,
+      -9,
+      "tconstruct:seared@3"
+    ],
+    [
+      -8,
+      4,
+      -5,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      4,
+      -9,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      4,
+      -5,
+      "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      4,
+      -9,
+      "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      4,
+      -5,
+      "tconstruct:seared@3"
+    ],
+    [
+      -5,
+      4,
+      -8,
+      "tconstruct:seared@3"
+    ],
+    [
+      -5,
+      4,
+      -7,
+      "tconstruct:seared@3"
+    ],
+    [
+      -5,
+      4,
       -6,
       "tconstruct:seared@3"
     ]

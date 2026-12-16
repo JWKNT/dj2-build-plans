@@ -1151,5 +1151,28 @@
         ]
       ]
     }
+  },
+  "thirdCourse": {
+    "formed": true,
+    "front": "south",
+    "access": [
+      -7,
+      1,
+      -3
+    ],
+    "emptyInputs": 27,
+    "gauge": {
+      "fuel": 0,
+      "temp": 0,
+      "tank": "lava 5650",
+      "layers": []
+    },
+    "lavaMillibuckets": {
+      "lower": 2150,
+      "upper": 3500,
+      "reserve": 7000,
+      "total": 12650
+    },
+    "reserveOutput": false
   }
 }
