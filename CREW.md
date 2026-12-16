@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the [north landing](hub-drawer-gallery/progress.json) | Fit the first two recessed drawer banks | Plan the east machine road |
-| Frame builder | Count reusable drawers with the crew | Test a single framed drawer with timber and dark trim | Stage stock for 32 drawer blocks |
+| House lead | Build the first [stone arches](hub-drawer-gallery/) | Fit the first two recessed drawer banks | Plan the east machine road |
+| Frame builder | Check the granite sample and pale trim | Stage 32 framed drawer blocks | Record existing labels and locks |
 | Workshop | Check shares of plain stone, iron and framing materials | Stage the [vault](hub-vault/) supplies separately | Compare available stone finishes |
-| Survey | Survey the east landing and hill | Map obstacles along a nine-wide approach | Report measurements only |
+| Survey | Record the east approach and hill profile | Check room for a nine-wide route | Report measurements only |
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east balcony ends above open air. Use the south route. Preserve all working network ports and the service doorway under the hall.
 

@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "project": "aster-north-landing",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      0,
+      -19
+    ],
+    [
+      8,
+      1,
+      -17
+    ]
+  ],
+  "phases": {
+    "floor": "Carry the five hall finishes across all seventeen columns. Seat five lamps in the north row.",
+    "guard": "Return the two end rails south and set a lamp in each short rail. Keep the central passage five wide."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 36
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 7
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 3
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 17
+    }
+  },
+  "blocks": [
+    [-8, 0, -19, "E", "floor"],
+    [-7, 0, -19, "L", "floor"],
+    [-6, 0, -19, "S", "floor"],
+    [-5, 0, -19, "S", "floor"],
+    [-4, 0, -19, "E", "floor"],
+    [-3, 0, -19, "L", "floor"],
+    [-2, 0, -19, "E", "floor"],
+    [-1, 0, -19, "S", "floor"],
+    [0, 0, -19, "L", "floor"],
+    [1, 0, -19, "S", "floor"],
+    [2, 0, -19, "E", "floor"],
+    [3, 0, -19, "L", "floor"],
+    [4, 0, -19, "E", "floor"],
+    [5, 0, -19, "S", "floor"],
+    [6, 0, -19, "S", "floor"],
+    [7, 0, -19, "L", "floor"],
+    [8, 0, -19, "E", "floor"],
+    [-8, 0, -18, "E", "floor"],
+    [-7, 0, -18, "E", "floor"],
+    [-6, 0, -18, "S", "floor"],
+    [-5, 0, -18, "S", "floor"],
+    [-4, 0, -18, "E", "floor"],
+    [-3, 0, -18, "C", "floor"],
+    [-2, 0, -18, "E", "floor"],
+    [-1, 0, -18, "M", "floor"],
+    [0, 0, -18, "S", "floor"],
+    [1, 0, -18, "M", "floor"],
+    [2, 0, -18, "E", "floor"],
+    [3, 0, -18, "C", "floor"],
+    [4, 0, -18, "E", "floor"],
+    [5, 0, -18, "S", "floor"],
+    [6, 0, -18, "S", "floor"],
+    [7, 0, -18, "E", "floor"],
+    [8, 0, -18, "E", "floor"],
+    [-8, 0, -17, "E", "floor"],
+    [-7, 0, -17, "E", "floor"],
+    [-6, 0, -17, "S", "floor"],
+    [-5, 0, -17, "S", "floor"],
+    [-4, 0, -17, "E", "floor"],
+    [-3, 0, -17, "C", "floor"],
+    [-2, 0, -17, "E", "floor"],
+    [-1, 0, -17, "S", "floor"],
+    [0, 0, -17, "M", "floor"],
+    [1, 0, -17, "S", "floor"],
+    [2, 0, -17, "E", "floor"],
+    [3, 0, -17, "C", "floor"],
+    [4, 0, -17, "E", "floor"],
+    [5, 0, -17, "S", "floor"],
+    [6, 0, -17, "S", "floor"],
+    [7, 0, -17, "E", "floor"],
+    [8, 0, -17, "E", "floor"],
+    [-8, 1, -19, "E", "guard"],
+    [8, 1, -19, "E", "guard"],
+    [-8, 1, -18, "E", "guard"],
+    [8, 1, -18, "E", "guard"],
+    [-8, 1, -17, "E", "guard"],
+    [-7, 1, -17, "E", "guard"],
+    [-6, 1, -17, "L", "guard"],
+    [-5, 1, -17, "E", "guard"],
+    [-4, 1, -17, "E", "guard"],
+    [-3, 1, -17, "E", "guard"],
+    [3, 1, -17, "E", "guard"],
+    [4, 1, -17, "E", "guard"],
+    [5, 1, -17, "E", "guard"],
+    [6, 1, -17, "L", "guard"],
+    [7, 1, -17, "E", "guard"],
+    [8, 1, -17, "E", "guard"]
+  ],
+  "changes": [],
+  "protect": [
+    "Temporary hall gate",
+    "Two outer maintenance paths"
+  ],
+  "notes": [
+    "These three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). They were part of the first gallery drawing. Both projects keep the same anchor. Leave the temporary hall guard in place between shifts. The long north edge still opens onto a drop."
+  ]
+}

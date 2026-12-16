@@ -1023,16 +1023,6 @@
       "blocks": 126
     },
     {
-      "id": "hub-drawer-gallery",
-      "revision": 1,
-      "status": "Proposed",
-      "owner": "House lead",
-      "anchor": "the center floor tile under the future main controller",
-      "plan": "hub-drawer-gallery/plan.json",
-      "structure": "hub-drawer-gallery/structure.nbt",
-      "blocks": 669
-    },
-    {
       "id": "hub-vault",
       "revision": 1,
       "status": "In progress",
@@ -1041,6 +1031,26 @@
       "plan": "hub-vault/plan.json",
       "structure": "hub-vault/structure.nbt",
       "blocks": 1173
+    },
+    {
+      "id": "aster-north-landing",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "aster-north-landing/plan.json",
+      "structure": "aster-north-landing/structure.nbt",
+      "blocks": 67
+    },
+    {
+      "id": "hub-drawer-gallery",
+      "revision": 2,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "hub-drawer-gallery/plan.json",
+      "structure": "hub-drawer-gallery/structure.nbt",
+      "blocks": 769
     }
   ],
   "assemblies": [

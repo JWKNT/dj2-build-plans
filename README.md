@@ -8,7 +8,6 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Hub drawer gallery](hub-drawer-gallery/) | 1 | Entrance started. Eight recessed panels and a service lane on each side. | The center floor tile under the future main controller |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
@@ -103,6 +102,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Hub east link](hub-east-link/) | 1 | In progress. Three lanes from the east gate to a guarded balcony. | The center floor tile under the future main controller |
 | [Hub service walk](hub-service-walk/) | 2 | Built. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |
 | [Hub vault](hub-vault/) | 1 | In progress. Six stepped roof panels over Aster Hall with a removable center. | The center floor tile under the future main controller |
+| [Aster north landing](aster-north-landing/) | 1 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
+| [Hub drawer gallery](hub-drawer-gallery/) | 2 | In progress. Stone arches, eight drawer panels and a seven-wide aisle. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
