@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 820" width="1040" height="820"><title>Aster Foundry north bank, looking north from the aisle</title><rect width="1040" height="820" fill="#111e2b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 906" width="1040" height="906"><title>Aster Foundry north bank, looking north from the aisle</title><rect width="1040" height="906" fill="#111e2b"/>
 <text x="40" y="42" text-anchor="start" font-size="16" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#6aedda">ASTER FOUNDRY     /     NORTH BANK</text>
 <text x="1000" y="42" text-anchor="end" font-size="15" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">VIEW FROM THE ROAD</text>
-<text x="38" y="96" text-anchor="start" font-size="42" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">Ore intake and return</text>
+<text x="38" y="96" text-anchor="start" font-size="42" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">Ore bank and power feed</text>
 <text x="40" y="128" text-anchor="start" font-size="19" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">Look north under the crystal. East is on the right.</text>
 <rect x="120" y="562" width="80" height="80" fill="#344254" stroke="#192a38" stroke-width="2"/>
 <rect x="126" y="571" width="68" height="9" fill="#2a3546" stroke="none" stroke-width="1"/>
@@ -358,9 +358,19 @@
 <rect x="364" y="486" width="72" height="72" fill="#1a2a3c" stroke="#456174" stroke-width="1"/>
 <text x="400" y="528" text-anchor="middle" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">33</text>
 <text x="400" y="674" text-anchor="middle" font-size="16" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">Process</text>
-<rect x="444" y="486" width="72" height="72" fill="#1a2a3c" stroke="#456174" stroke-width="1"/>
-<text x="480" y="528" text-anchor="middle" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">34</text>
-<text x="480" y="674" text-anchor="middle" font-size="16" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">Smelt</text>
+<rect x="441" y="483" width="78" height="78" fill="#869caa" stroke="#111e2b" stroke-width="2"/>
+<rect x="449" y="491" width="62" height="62" fill="#425361" stroke="none" stroke-width="1"/>
+<rect x="457" y="498" width="46" height="29" fill="#131922" stroke="none" stroke-width="1"/>
+<rect x="459" y="535" width="8" height="10" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="470" y="535" width="8" height="10" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="481" y="535" width="8" height="10" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="492" y="535" width="8" height="10" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="469" y="562" width="22" height="80" fill="#19232a" stroke="none" stroke-width="1"/>
+<rect x="476" y="562" width="8" height="80" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="466" y="567" width="28" height="10" fill="#728994" stroke="none" stroke-width="1"/>
+<rect x="466" y="627" width="28" height="10" fill="#728994" stroke="none" stroke-width="1"/>
+<text x="480" y="468" text-anchor="middle" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#6aedda">34</text>
+<text x="480" y="674" text-anchor="middle" font-size="16" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#6aedda">Smelt</text>
 <rect x="520" y="482" width="80" height="80" fill="#613829" stroke="#121f2b" stroke-width="2"/>
 <rect x="530" y="491" width="60" height="62" fill="#8c4a2d" stroke="none" stroke-width="1"/>
 <rect x="523" y="484" width="10" height="76" fill="#c73e3c" stroke="none" stroke-width="1"/>
@@ -381,9 +391,31 @@
 <rect x="764" y="486" width="72" height="72" fill="#1a2a3c" stroke="#456174" stroke-width="1"/>
 <text x="800" y="528" text-anchor="middle" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">38</text>
 <text x="800" y="674" text-anchor="middle" font-size="16" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">Spare</text>
-<rect x="40" y="712" width="960" height="1" fill="#395265" stroke="none" stroke-width="1"/>
-<text x="40" y="753" text-anchor="start" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#ffc674">31  +  35</text>
-<text x="158" y="753" text-anchor="start" font-size="18" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">Two 27-slot crates. Leave both empty until the line is tested.</text>
-<text x="40" y="788" text-anchor="start" font-size="15" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">RESERVED</text>
-<text x="158" y="788" text-anchor="start" font-size="18" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">Keep the three center bays clear. Route items behind the row.</text>
+<rect x="40" y="706" width="960" height="1" fill="#395265" stroke="none" stroke-width="1"/>
+<rect x="200" y="730" width="80" height="17" fill="#3c4e5c" stroke="none" stroke-width="1"/>
+<rect x="200" y="735" width="80" height="6" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="230" y="728" width="20" height="21" fill="#667d8a" stroke="none" stroke-width="1"/>
+<rect x="233" y="731" width="14" height="15" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="280" y="730" width="80" height="17" fill="#3c4e5c" stroke="none" stroke-width="1"/>
+<rect x="280" y="735" width="80" height="6" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="310" y="728" width="20" height="21" fill="#667d8a" stroke="none" stroke-width="1"/>
+<rect x="313" y="731" width="14" height="15" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="360" y="730" width="80" height="17" fill="#3c4e5c" stroke="none" stroke-width="1"/>
+<rect x="360" y="735" width="80" height="6" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="390" y="728" width="20" height="21" fill="#667d8a" stroke="none" stroke-width="1"/>
+<rect x="393" y="731" width="14" height="15" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="440" y="730" width="80" height="17" fill="#3c4e5c" stroke="none" stroke-width="1"/>
+<rect x="470" y="708" width="20" height="29" fill="#3c4e5c" stroke="none" stroke-width="1"/>
+<rect x="477" y="708" width="6" height="31" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="440" y="735" width="40" height="6" fill="#6aedda" stroke="none" stroke-width="1"/>
+<rect x="470" y="728" width="20" height="21" fill="#667d8a" stroke="none" stroke-width="1"/>
+<rect x="473" y="731" width="14" height="15" fill="#6aedda" stroke="none" stroke-width="1"/>
+<text x="186" y="744" text-anchor="end" font-size="15" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">From inlet</text>
+<text x="528" y="744" text-anchor="start" font-size="16" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#6aedda">Concealed cable at height −1</text>
+<text x="40" y="794" text-anchor="start" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#6aedda">34</text>
+<text x="158" y="794" text-anchor="start" font-size="18" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">South-facing smelter. The vertical cable replaces the graphite tile below it.</text>
+<text x="40" y="835" text-anchor="start" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#ffc674">31  +  35</text>
+<text x="158" y="835" text-anchor="start" font-size="18" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">Leave both crates empty until the whole route passes a batch test.</text>
+<text x="40" y="876" text-anchor="start" font-size="17" font-weight="700" font-family="Helvetica,Arial,sans-serif" fill="#a1bccb">32  +  33</text>
+<text x="158" y="876" text-anchor="start" font-size="18" font-weight="500" font-family="Helvetica,Arial,sans-serif" fill="#ecf3ff">Reserved for the filter and processor. Keep the rear lanes open.</text>
 </svg>

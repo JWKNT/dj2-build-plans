@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 8,
+  "revision": 9,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -51,7 +51,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 303
+      "count": 302
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -141,7 +141,6 @@
     [31, 0, -6, "E", "bays"],
     [32, 0, -6, "E", "bays"],
     [33, 0, -6, "E", "bays"],
-    [34, 0, -6, "E", "bays"],
     [35, 0, -6, "E", "bays"],
     [36, 0, -6, "E", "bays"],
     [37, 0, -6, "E", "bays"],
@@ -908,10 +907,11 @@
     "Equipment access and machine faces",
     "Steel bank cable and smelter at east 32, south 6",
     "Steel bank cable and infuser at east 34, south 6",
-    "Middle steel bank cable at east 33, south 6"
+    "Middle steel bank cable at east 33, south 6",
+    "Ore bank cable and smelter at east 34, north 6"
   ],
   "notes": [
-    "**Powered** \u00b7 The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access.",
+    "**Powered** \u00b7 The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the fourth bottom connection under the south-facing ore smelter at east 34, north 6.",
     "Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.",
     "The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.",
     "The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.",

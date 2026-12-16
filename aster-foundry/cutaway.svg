@@ -3,7 +3,7 @@
 <text x="46" y="105" fill="#f6fbff" font-family="Helvetica,Arial,sans-serif" font-size="48" font-weight="700" text-anchor="start">The foundry</text>
 <text x="48" y="139" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">View from the southwest</text>
 <text x="48" y="163" fill="#96aec0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Near hood and west span cut away</text>
-<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">FOUNDRY   /   REV 08</text>
+<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">FOUNDRY   /   REV 09</text>
 <polygon points="592.0,239.6 592.0,214.6 568.0,204.4 568.0,229.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,239.6 616.0,229.4 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,204.4 592.0,194.2 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -405,9 +405,6 @@
 <polygon points="472.0,351.8 472.0,326.8 448.0,316.6 448.0,341.6" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="472.0,351.8 496.0,341.6 496.0,316.6 472.0,326.8" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="448.0,316.6 472.0,306.4 496.0,316.6 472.0,326.8" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
-<polygon points="520.0,351.8 520.0,326.8 496.0,316.6 496.0,341.6" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
-<polygon points="520.0,351.8 544.0,341.6 544.0,316.6 520.0,326.8" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
-<polygon points="496.0,316.6 520.0,306.4 544.0,316.6 520.0,326.8" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="568.0,351.8 568.0,326.8 544.0,316.6 544.0,341.6" stroke="#182535" stroke-width="0.9" fill="#d1a868"/>
 <polygon points="568.0,351.8 592.0,341.6 592.0,316.6 568.0,326.8" stroke="#182535" stroke-width="0.9" fill="#b28f58"/>
 <polygon points="544.0,316.6 568.0,306.4 592.0,316.6 568.0,326.8" stroke="#182535" stroke-width="0.9" fill="#ffe78f"/>
@@ -1988,7 +1985,7 @@
 <text x="494" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33</text>
 <text x="494" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Enrichment</text>
 <rect x="569" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M569 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="635" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34</text>
+<text x="635" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  LIVE</text>
 <text x="635" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
 <rect x="710" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M710 677h133" stroke="#60d4d3" stroke-width="3"/>
 <text x="776" y="697" fill="#ffc674" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35  ·  CRATE</text>

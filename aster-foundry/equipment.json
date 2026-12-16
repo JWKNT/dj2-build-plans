@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 8,
+  "revision": 9,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. Both ore crates passed manual tests. Keep them empty until the processing line is connected.",
+  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. Both ore crates passed manual tests. Keep them empty until the processing line is connected. The north smelter has power. Its output must be collected by hand.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -665,6 +665,34 @@
         "recovered": 4,
         "empty_at_end": true
       }
+    },
+    {
+      "position": [
+        34,
+        1,
+        -6
+      ],
+      "name": "Energized Smelter",
+      "item": "mekanism:machineblock@10",
+      "facing": "south",
+      "power_from": "down",
+      "access": [
+        34,
+        1,
+        -4
+      ],
+      "load_test": {
+        "input": "minecraft:cobblestone x4",
+        "output": "minecraft:stone x4",
+        "empty_at_end": true
+      },
+      "item_eject": false,
+      "item_input": [
+        "up"
+      ],
+      "item_output": [
+        "east"
+      ]
     }
   ]
 }
