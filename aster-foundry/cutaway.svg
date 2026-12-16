@@ -3,7 +3,7 @@
 <text x="46" y="105" fill="#f6fbff" font-family="Helvetica,Arial,sans-serif" font-size="48" font-weight="700" text-anchor="start">The foundry</text>
 <text x="48" y="139" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">View from the southwest</text>
 <text x="48" y="163" fill="#96aec0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Near hood and west span cut away</text>
-<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">SHELL BUILT   /   REV 02</text>
+<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">FIRST MACHINE   /   REV 03</text>
 <polygon points="592.0,239.6 592.0,214.6 568.0,204.4 568.0,229.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,239.6 616.0,229.4 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,204.4 592.0,194.2 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -1538,9 +1538,6 @@
 <polygon points="688.0,459.4 712.0,449.2 736.0,459.4 712.0,469.6" stroke="#182535" stroke-width="0.9" fill="#ffbe27"/>
 <polygon points="691.12,459.71 695.68,457.77 722.8,463.38 718.24,465.32" stroke="#182535" stroke-width="0.9" fill="#29232c"/>
 <polygon points="700.0,455.93 704.56,453.99 731.68,459.6 727.12,461.54" stroke="#182535" stroke-width="0.9" fill="#29232c"/>
-<polygon points="760.0,494.6 760.0,469.6 736.0,459.4 736.0,484.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
-<polygon points="760.0,494.6 784.0,484.4 784.0,459.4 760.0,469.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
-<polygon points="736.0,459.4 760.0,449.2 784.0,459.4 760.0,469.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="808.0,494.6 808.0,469.6 784.0,459.4 784.0,484.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="808.0,494.6 832.0,484.4 832.0,459.4 808.0,469.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="784.0,459.4 808.0,449.2 832.0,459.4 808.0,469.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>

@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Both underfloor cable runs charged without machines attached. The six vertical inputs, item conduits and machines are still proposals. Keep all graphite supports until the relevant equipment is ready.",
+  "status": "Both cable runs are charged. The steel smelter draws power from below. Preserve the five remaining graphite supports until fitting those machines. Item conduits are planned.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -175,11 +175,6 @@
       ],
       "replace_under_machine": [
         [
-          32,
-          0,
-          6
-        ],
-        [
           33,
           0,
           6
@@ -291,11 +286,41 @@
             37,
             -1,
             6
+          ],
+          [
+            32,
+            0,
+            6
           ]
         ],
-        "unloaded_FE": 10240,
-        "capacity_FE": 10240,
-        "connection_check": "Confirmed each cable joint and the downward connector. Read the energy display at the far end."
+        "connection_check": "Confirmed each cable joint and the downward connector. Read the energy display at the far end.",
+        "initial_test_FE": {
+          "unloaded_FE": 10240,
+          "capacity_FE": 10240
+        },
+        "bottom_input": [
+          32,
+          0,
+          6
+        ],
+        "machine": {
+          "position": [
+            32,
+            1,
+            6
+          ],
+          "name": "Energized Smelter",
+          "item": "mekanism:machineblock@10",
+          "facing": "north",
+          "power_from": "down",
+          "charge_FE": 8000,
+          "capacity_FE": 8000,
+          "access": [
+            32,
+            1,
+            4
+          ]
+        }
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 2,
+  "revision": 3,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Proposed",
+  "status": "Steel smelter powered. Other positions reserved.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -399,5 +399,25 @@
       7,
       "service cover"
     ]
+  ],
+  "installed": [
+    {
+      "position": [
+        32,
+        1,
+        6
+      ],
+      "name": "Energized Smelter",
+      "item": "mekanism:machineblock@10",
+      "facing": "north",
+      "power_from": "down",
+      "charge_FE": 8000,
+      "capacity_FE": 8000,
+      "access": [
+        32,
+        1,
+        4
+      ]
+    }
   ]
 }
