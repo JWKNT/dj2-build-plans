@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "First course formed. Keep the controller idle while the upper walls, intake and east line are fitted and tested.",
+  "status": "Second course formed. Keep the controller idle while the upper walls, intake and east output are fitted and tested.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1197,10 +1197,64 @@
       "tconstruct:faucet@2"
     ],
     [
+      -8,
+      3,
+      -9,
+      "tconstruct:seared@3"
+    ],
+    [
+      -8,
+      3,
+      -5,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      3,
+      -9,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      3,
+      -5,
+      "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      3,
+      -9,
+      "tconstruct:seared@3"
+    ],
+    [
       -6,
       3,
       -5,
       "tconstruct:seared_tank@0"
+    ],
+    [
+      -5,
+      3,
+      -9,
+      "tconstruct:faucet@3"
+    ],
+    [
+      -5,
+      3,
+      -8,
+      "tconstruct:smeltery_io@12"
+    ],
+    [
+      -5,
+      3,
+      -7,
+      "tconstruct:seared@3"
+    ],
+    [
+      -5,
+      3,
+      -6,
+      "tconstruct:seared@3"
     ]
   ],
   "castChest": {
