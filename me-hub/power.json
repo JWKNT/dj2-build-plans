@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Proposed branch. Check intervening blocks and cable sag on site before connecting.",
+  "max_span": 16,
+  "source": [
+    -27,
+    -3,
+    39
+  ],
+  "hanging_relays": [
+    [
+      -21,
+      -3,
+      25
+    ],
+    [
+      -8,
+      -3,
+      16
+    ],
+    [
+      7,
+      -3,
+      12
+    ]
+  ],
+  "graphite_supports": [
+    [
+      -21,
+      -2,
+      25
+    ],
+    [
+      -21,
+      -1,
+      25
+    ],
+    [
+      -8,
+      -2,
+      16
+    ],
+    [
+      -8,
+      -1,
+      16
+    ],
+    [
+      7,
+      -2,
+      12
+    ],
+    [
+      7,
+      -1,
+      12
+    ]
+  ],
+  "downward_MV_connector": [
+    7,
+    -1,
+    5
+  ],
+  "power_feedthrough": [
+    7,
+    0,
+    5
+  ],
+  "insulated_MV_spans": [
+    {
+      "start": [
+        -27,
+        -3,
+        39
+      ],
+      "end": [
+        -21,
+        -3,
+        25
+      ],
+      "length": 15.232
+    },
+    {
+      "start": [
+        -21,
+        -3,
+        25
+      ],
+      "end": [
+        -8,
+        -3,
+        16
+      ],
+      "length": 15.811
+    },
+    {
+      "start": [
+        -8,
+        -3,
+        16
+      ],
+      "end": [
+        7,
+        -3,
+        12
+      ],
+      "length": 15.524
+    },
+    {
+      "start": [
+        7,
+        -3,
+        12
+      ],
+      "end": [
+        7,
+        -1,
+        5
+      ],
+      "length": 7.28
+    }
+  ]
+}

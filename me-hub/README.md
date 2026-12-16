@@ -30,6 +30,12 @@ The [starter layout](starter.json) fits in the southeast storage row while the e
 
 Keep existing storage available. Before moving stock, verify power, put one common item into the network, retrieve it, and make sure the original count is restored. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
 
+### Power from the workshop
+
+The [proposed MV branch](power.json) hangs below the deck. Mount three downward MV relays on two graphite blocks each. Connect the existing workshop junction to the relays in order using insulated MV coils. The longest span is 15.81 blocks. Run below the southern ME ducts and leave the shaft clear. Check the actual curves and nearby wiring before finishing the mounts.
+
+Keep the graphite floor tile at (7, 0, 5) until equipment is ready. Replace it with a power connection to the starter row, with the MV connector on the underside at (7, −1, 5). If the energy acceptor itself fills that tile, use the position above for ME cable. Confirm power at the terminal and test the workshop before transferring stock.
+
 ### Workstation clearances
 
 The [equipment allowances](fit-out.json) have the same floor anchor as the shell. The 6 × 5 × 5 casting assembly fits the northwest bay without rotating it. The controller at `(-7, 2, -5)` and basin at `(-9, 2, -5)` face the central cross aisle. Keep access from the north to the casting table at `(-5, 2, -9)`. Check both covered floor lights and add matching task lighting before shifting the tank. Drain or transfer liquids and inventory, record every connection, then test a complete casting cycle after the move.
