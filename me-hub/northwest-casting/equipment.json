@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Both collection lines installed. Leave the clock off. Front intake pending.",
+  "status": "All equipment in place. Controller accessible from the aisle. Keep the clock off and the hopper empty pending a live transfer test.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1101,6 +1101,12 @@
       "tconstruct:seared@3"
     ],
     [
+      -8,
+      2,
+      -4,
+      "minecraft:hopper@0"
+    ],
+    [
       -7,
       2,
       -9,
@@ -1111,6 +1117,12 @@
       2,
       -5,
       "tconstruct:smeltery_controller@3"
+    ],
+    [
+      -7,
+      2,
+      -4,
+      "enderio:block_conduit_bundle@0"
     ],
     [
       -6,

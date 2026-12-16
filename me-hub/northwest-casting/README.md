@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Cornice complete · 45 of 45 finishes · 80 of 82 equipment blocks** · House lead · Revision 1
+**Cornice complete · 45 of 45 finishes · 82 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -22,7 +22,7 @@ The third course uses twelve bricks recovered from the old vessel. The controlle
 
 Both south corners and the northwest corner now have a cyan block, a graphite band and a silver cap. The twelve positions on top of the third course measured 10–11 block light. The fourth course measured 11–12 before the trim went on. Four magenta centers alternate with graphite panels. Graphite and silver close the northeast corner over the clock.
 
-The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
+The front faces south. The hopper sits one block west on its silver plinth. The short conduit draws from the west and inserts north on channel 2. Both settings were rechecked after closing the panels. From the aisle, aim at the upper left corner of the controller. It opened with 36 empty slots. Keep the hopper clear until the first transfer test.
 
 The [casting stores](casting-stores/) stand against the north sill. Use the upper row of the double chest for portable tanks and the bottom row for trim. Keep the two approach lanes clear.
 
@@ -32,7 +32,7 @@ The new west collection line passed its first test. A graphite block entered und
 
 The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. Three drains serve five faucets. The north and south drains each serve two faces. All eight fittings match the plan. The five liquid layers from the original vessel remain in separate tanks. The original ingot table and cast sit under the northeast faucet. The table is dry and unpowered. The original east-facing lever disabled the relocated clock in a dry test. The east chest opens toward the aisle and holds its original contents in the same slot. Both Ender IO panels saved channel 2. The west face extracts regardless of redstone and the south face inserts into the chest. A live pour is still pending. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
 
-The original feed hopper is disconnected. The controller moved empty. All 12,650 mB of lava arrived. The lower tank holds 2,150 mB and the upper tank holds 3,500 mB. After the second course formed the controller showed 5,650 mB. The separate portable reserve holds 7,000 mB with output off. Keep the east clock off and protect both paintings before moving their supports.
+The original feed hopper is connected to the intake conduit. The controller moved empty. All 12,650 mB of lava arrived. The lower tank holds 2,150 mB and the upper tank holds 3,500 mB. After the second course formed the controller showed 5,650 mB. The separate portable reserve holds 7,000 mB with output off. Keep the east clock off and protect both paintings before moving their supports.
 
 Rebuild the wall and test the empty controller before restoring contents. Test one familiar cast through each collection route and verify the cast chest opens. Restore the previous layout if a route cannot be made functional. Reconnect the feed last.
 
