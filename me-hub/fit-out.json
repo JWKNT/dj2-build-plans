@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 1,
+  "revision": 2,
   "units": "inclusive block bounds",
   "status": "Proposed equipment space only",
   "zones": {
@@ -117,7 +117,7 @@
         ]
       }
     },
-    "Drawers": {
+    "West drawers": {
       "allowance": [
         [
           5,
@@ -125,30 +125,167 @@
           9
         ],
         [
-          10,
-          3,
+          6,
+          4,
           9
         ]
       ],
       "front": "north",
       "ports": {
         "drawer controller": [
-          7,
+          5,
           1,
           9
         ]
       }
     },
-    "Drives": {
+    "East drawers": {
+      "allowance": [
+        [
+          9,
+          1,
+          9
+        ],
+        [
+          10,
+          4,
+          9
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "drawer controller": [
+          9,
+          1,
+          9
+        ]
+      }
+    },
+    "Early crates": {
+      "allowance": [
+        [
+          7,
+          1,
+          9
+        ],
+        [
+          8,
+          1,
+          9
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "left": [
+          7,
+          1,
+          9
+        ],
+        "right": [
+          8,
+          1,
+          9
+        ]
+      }
+    },
+    "West drawer bus": {
       "allowance": [
         [
           5,
           1,
-          -9
+          10
         ],
         [
           5,
-          3,
+          1,
+          10
+        ]
+      ],
+      "front": "south",
+      "ports": {
+        "bus": [
+          5,
+          1,
+          10
+        ]
+      }
+    },
+    "West crate bus": {
+      "allowance": [
+        [
+          7,
+          1,
+          10
+        ],
+        [
+          7,
+          1,
+          10
+        ]
+      ],
+      "front": "south",
+      "ports": {
+        "bus": [
+          7,
+          1,
+          10
+        ]
+      }
+    },
+    "East crate bus": {
+      "allowance": [
+        [
+          8,
+          1,
+          10
+        ],
+        [
+          8,
+          1,
+          10
+        ]
+      ],
+      "front": "south",
+      "ports": {
+        "bus": [
+          8,
+          1,
+          10
+        ]
+      }
+    },
+    "East drawer bus": {
+      "allowance": [
+        [
+          9,
+          1,
+          10
+        ],
+        [
+          9,
+          1,
+          10
+        ]
+      ],
+      "front": "south",
+      "ports": {
+        "bus": [
+          9,
+          1,
+          10
+        ]
+      }
+    },
+    "South drives": {
+      "allowance": [
+        [
+          5,
+          1,
+          -6
+        ],
+        [
+          5,
+          4,
           -5
         ]
       ],
@@ -160,6 +297,60 @@
           -5
         ]
       }
+    },
+    "South drive service": {
+      "allowance": [
+        [
+          6,
+          1,
+          -6
+        ],
+        [
+          6,
+          4,
+          -5
+        ]
+      ],
+      "front": "east",
+      "ports": {}
+    },
+    "North drives": {
+      "allowance": [
+        [
+          5,
+          1,
+          -9
+        ],
+        [
+          5,
+          4,
+          -8
+        ]
+      ],
+      "front": "west",
+      "ports": {
+        "first drive": [
+          5,
+          1,
+          -8
+        ]
+      }
+    },
+    "North drive service": {
+      "allowance": [
+        [
+          6,
+          1,
+          -9
+        ],
+        [
+          6,
+          4,
+          -8
+        ]
+      ],
+      "front": "east",
+      "ports": {}
     },
     "Expansion": {
       "allowance": [

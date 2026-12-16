@@ -60,6 +60,12 @@ The [equipment allowances](fit-out.json) have the same floor anchor as the shell
 
 Place the first terminal at the northwest corner of the storage bay opposite the crafting island. Face the drive bank west. Three clear blocks separate the two storage rows and the tool benches. The fitted equipment sits above the finished deck. The allowances indicate reserved space and port positions only.
 
+### Storage capacity
+
+The [equipment plan](fit-out.json) reserves two banks of eight drives. They face the west aisle at east offset 5. Use four rows at heights 1 through 4. Split the columns across south offsets −9 and −8 in the north bank and −6 and −5 in the south bank. Leave −7 for a graphite divider and reserve separate cable space behind each bank at east offset 6. Keep east offset 7 clear for maintenance. Start from the south bank nearest the terminal. Plan one eight-channel branch per bank and check actual network use as drives come online.
+
+Facing south from the storage aisle, the rear wall at south offset 9 holds two 2 × 4 drawer banks at east offsets 5–6 and 9–10. Each includes a drawer controller in its bottom row. Two early bulk crates fill the gap at 7–8, height 1. Reserve four storage buses facing north at south offset 10, height 1. Offsets 5 and 9 serve the drawer controllers and 7 and 8 serve the crates. Keep the floor light at offset 6 clear. Check that one test stack in each bank appears exactly once at the terminal before importing bulk stock. Remove the crate buses when those crates retire.
+
 ## Network layout
 Reserve a 5 × 5 × 5 envelope above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. Both sets are future equipment. Install only as parts become available. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.
 The [lower access bridge](../hub-service-walk/) connects the existing gallery to the south edge. The [gallery survey](gallery.json) covers all 95 walking positions around the shaft. Each had two clear blocks above the floor and at least 10 block light at foot level. The remaining deck position carries the ladder support. Five concealed cells were checked before the posts went up.
