@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "All 19 cables installed. The west-facing output accepted the saved configuration. Controller, trim, bus and end-to-end tests pending.",
+  "status": "Installed under the west 1 and east 1 banks. Test both banks before migrating stock.",
   "trunk_from": [
     1,
     -2,
@@ -202,10 +202,6 @@
       -22
     ]
   ],
-  "supersedes_if_approved": [
-    "west 1",
-    "east 1"
-  ],
   "bill": {
     "glass_cable": 19,
     "storage_bus": 1,
@@ -217,9 +213,77 @@
     "new_transport_cores": 17,
     "downstream_cores": 2,
     "tunnel": 1,
-    "controller": 0,
-    "trim": 0,
-    "storage_bus": 0
+    "controller": 1,
+    "trim": 10,
+    "storage_bus": 1
   },
-  "tested_transfer": false
+  "tested_transfer": false,
+  "as_built_trim": [
+    [
+      -4,
+      -1,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      -4,
+      0,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      -3,
+      -1,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      -2,
+      -1,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      -1,
+      -1,
+      -22,
+      "storagedrawers:trim@4"
+    ],
+    [
+      1,
+      -1,
+      -22,
+      "storagedrawers:trim@4"
+    ],
+    [
+      2,
+      -1,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      3,
+      -1,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      4,
+      -1,
+      -22,
+      "storagedrawers:trim@0"
+    ],
+    [
+      4,
+      0,
+      -22,
+      "storagedrawers:trim@0"
+    ]
+  ],
+  "controller_type": "framedcompactdrawers:framed_drawer_controller@0",
+  "bus_type": "appliedenergistics2:part@220",
+  "supersedes": [
+    "west 1",
+    "east 1"
+  ]
 }

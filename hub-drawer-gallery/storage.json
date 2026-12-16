@@ -7,7 +7,7 @@
     "up",
     "south"
   ],
-  "status": "32 of 128 drawer blocks installed. Rear controllers and buses reserved.",
+  "status": "32 of 128 drawer blocks installed. The first pair uses a shared controller. Omit its two rear hookups.",
   "banks": [
     {
       "bay": "west 1",
@@ -108,7 +108,13 @@
         -6,
         0,
         -21
-      ]
+      ],
+      "omit": [
+        "controller",
+        "bus",
+        "cable_drop"
+      ],
+      "shared_link": "north-service/link.json"
     },
     {
       "bay": "west 2",
@@ -512,7 +518,13 @@
         6,
         0,
         -21
-      ]
+      ],
+      "omit": [
+        "controller",
+        "bus",
+        "cable_drop"
+      ],
+      "shared_link": "north-service/link.json"
     },
     {
       "bay": "east 2",
@@ -986,5 +998,6 @@
     "side": "undergroundbiomes:igneous_stone@1",
     "trim": "minecraft:bone_block@0",
     "front": "inherit side"
-  }
+  },
+  "active_overlay": "north-service/link.json"
 }

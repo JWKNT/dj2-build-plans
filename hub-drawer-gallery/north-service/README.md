@@ -6,10 +6,10 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Enter from the [lower gallery](../../me-hub/) at east 1, north 6. The guarded walk reaches both drawer banks. Three magenta panels mark the banks and the proposed controller. Keep the passage two blocks high. See the [installation and lighting checks](progress.json).
+Enter from the [lower gallery](../../me-hub/) at east 1, north 6. The guarded walk reaches both drawer banks. Three magenta panels mark the banks and the shared controller. Keep the passage two blocks high. See the [installation and lighting checks](progress.json).
 The [cable plan and installation record](link.json) uses one controller for the first two banks. Keep both rear lanes clear. The other six banks retain their individual reservations.
-All 17 trunk cables and both output cables are in place. The west-facing tunnel at east 1, north 21 accepted its saved configuration. Leave the tunnel paired. The upper output cable still needs a north-facing storage bus. Check spare channels before connecting it.
-Run trim under the floor at north 22 from west 4 through east 4 with a controller at the midpoint. Replace only the two concealed black granite blocks directly under the bottom drawers with trim. Confirm the live controller sees both banks. Put a sample in each bank and verify that the terminal counts each once and reverses the count on withdrawal. Keep the original storage network running.
+The 17 trunk cables feed a west-facing tunnel at east 1, north 21. Leave the tunnel paired. Of the two output cables, the upper one carries the north-facing storage bus.
+The controller sits beneath the central magenta tile at north 22. Two acacia trim blocks flank it. Eight oak trim blocks complete the connections to both banks, replacing the two black granite tiles directly below the drawers. Preserve this overlay when reading the gallery floor plan. Test each bank by adding a sample and checking the terminal count before and after withdrawal.
 
 ## Construction order
 
