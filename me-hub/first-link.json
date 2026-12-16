@@ -165,6 +165,19 @@
     ]
   ],
   "main_run_count": 18,
+  "tunnel_cable_cores": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      6,
+      0,
+      5
+    ]
+  ],
+  "smart_cable_total": 22,
   "input_branch_from": [
     0,
     -1,

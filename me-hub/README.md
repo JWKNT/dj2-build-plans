@@ -44,7 +44,7 @@ After the shell, follow the [first storage link](first-link.json). All coordinat
 | Main extension | (1, 3, 2) | Touches the first controller on its east face |
 | Transport subnet | (1, −3, −4) | Top east corner of the lower ring, facing the overhead cable |
 
-The first 18 positions run from the lower controller to the drive. At (0, −1, 2), branch upward through the two final cable positions at levels 0 and 1. Mount the input at (0, 2, 2) facing up into the controller. The output at (6, 0, 5) faces up into the drive. Keep the direct fallback disconnected during the tunnel test.
+The first 18 positions run from the lower controller to the drive. At (0, −1, 2), branch upward through the two final cable positions at levels 0 and 1. Mount the input at (0, 2, 2) facing up into the controller. The output at (6, 0, 5) faces up into the drive. Count 20 cable blocks along the route and two cable cores sharing the tunnel blocks, for 22 cables total. The mounted input needed its own core to bridge the visible gap. Keep the direct fallback disconnected during the tunnel test.
 
 These positions have passed a geometric check only. Verify that both faces fit, isolate the two networks, provide power to both, then pair and test the endpoints. Confirm channel use and a deposit and retrieval before transferring stock. Keep both chests accessible.
 
