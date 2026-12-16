@@ -1015,7 +1015,7 @@
     {
       "id": "hub-service-walk",
       "revision": 2,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "hub-service-walk/plan.json",

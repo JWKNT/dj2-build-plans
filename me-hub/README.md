@@ -32,7 +32,7 @@ Keep existing storage available. Before moving stock, verify power, put one comm
 
 ### Power from the workshop
 
-The [proposed MV branch](power.json) hangs below the deck. Mount three downward MV relays on two graphite blocks each. Connect the existing workshop junction to the relays in order using insulated MV coils. The longest span is 15.81 blocks. Run below the southern ME ducts and leave the shaft clear. Check the actual curves and nearby wiring before finishing the mounts.
+The [workshop feed](power.json) runs below the deck. Three insulated MV spans reach the storage side. The measured curves use the same anchor as the shell. The third cable dips to 1.82 blocks above the edge of the west walking lane. Check the last relay for a higher mounting point before connecting the starter row. Leave the workshop junction in service.
 
 Keep the graphite floor tile at (7, 0, 5) until equipment is ready. Replace it with a power connection to the starter row, with the MV connector on the underside at (7, −1, 5). If the energy acceptor itself fills that tile, use the position above for ME cable. Confirm power at the terminal and test the workshop before transferring stock.
 

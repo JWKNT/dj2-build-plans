@@ -1,6 +1,6 @@
 # Hub Service Walk
 
-**In progress** · House lead · Revision 2
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
