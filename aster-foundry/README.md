@@ -19,6 +19,8 @@ The entrance, 144 road tiles, 168 platform tiles and all 61 rail blocks are in p
 
 We checked 240 positions per bank before fitting the machine frames. Across the 72 walking positions on each bank, block light reached a minimum of 11 on the ore side and 11 on the steel side. Check the rear aisles again once the hoods and equipment are in place.
 
+Both machine rows now have graphite and silver frames with cyan corners. After fitting the frames we checked all 64 equipment and utility positions. All were clear. The front and rear aisles and end returns measured at least 12 block light across 40 walking positions per side.
+
 ## Room to expand
 
 ![Four paired platforms and a continuous east road](expansion.svg)
