@@ -13,6 +13,10 @@ Anchor at the center floor tile under the future main controller. North is up. C
 The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.
 [Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. The working hatch replaces the last temporary cover. All 1,870 structural positions have been checked during construction. Keep the permanent gallery doorway and three installed network ports as shown below. The [stepped roof](../hub-vault/) uses the same center and five materials. Check the floor in person before walking or replacing temporary blocks.
 
+## Roof
+
+The [petal vault](petal-vault/) adds 552 blocks between the existing ribs. Use its [ceiling plan](petal-vault/ceiling.svg) to line up the colored bands. The aperture above the controller stays open.
+
 ## Circulation and fit-out
 
 The [casting walk](../hub-approach/) now has two lanes. Enter the four-wide arch between the south pillars at east 3 and 8. Leave the graphite bases of both pillars intact. Use the central south gate for the controller and the new arch for the storage bay.

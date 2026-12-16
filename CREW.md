@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit out the [southwest workshop](me-hub/southwest-workshop/) | Review the storage frontage and overhead access | Review drawer assignments |
-| Frame builder | Reserve cyan and magenta powder for the hall | Check trim stock for both banks | Review drawer labels |
+| House lead | Build the [petal vault](me-hub/petal-vault/) | Verify rooftop lighting and clear the access steps | Review drawer assignments |
+| Frame builder | Cure cyan and magenta for the [vault](me-hub/petal-vault/) | Check dye and glowstone supplies | Review drawer labels |
 | Workshop | Test the [rear feed](me-hub/southwest-workshop/rear-feed.md) and check facade stock | Confirm the steel line input faces | Stage spare components by type |
 | Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
 
