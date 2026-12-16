@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Steel smelter and first infuser powered. Other positions reserved.",
+  "status": "Both infusers and the smelter have power. The return drawer is installed. Transfers are manual.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -450,6 +450,53 @@
         "empty_after_collection": true,
         "recharged": true
       }
+    },
+    {
+      "position": [
+        33,
+        1,
+        6
+      ],
+      "name": "Metallurgic Infuser",
+      "item": "mekanism:machineblock@8",
+      "facing": "north",
+      "power_from": "down",
+      "stored_energy_internal": 20000,
+      "access": [
+        33,
+        1,
+        4
+      ],
+      "security": "PUBLIC",
+      "owner_preserved": true,
+      "load_test": {
+        "input": {
+          "mekanism:enrichediron@0": 8,
+          "mekanism:compressedcarbon@0": 1
+        },
+        "output": {
+          "thermalfoundation:material@96": 8
+        },
+        "carbon_before": 80,
+        "carbon_after": 0,
+        "empty_after_collection": true,
+        "recharged": true
+      }
+    },
+    {
+      "position": [
+        31,
+        1,
+        6
+      ],
+      "name": "Compacting Drawer",
+      "item": "storagedrawers:compdrawers@0",
+      "facing": "north",
+      "access": [
+        31,
+        1,
+        4
+      ]
     }
   ]
 }

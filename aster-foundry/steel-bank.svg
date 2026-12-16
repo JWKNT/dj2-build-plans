@@ -36,8 +36,8 @@
 <path d="M816 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
 <path d="M737 401V481" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
 <rect x="731" y="434" width="12" height="12" fill="#101e2c" stroke="#67ede1" stroke-width="3"/>
-<rect x="830" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
-<text x="891" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+33</text>
+<rect x="830" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
+<text x="891" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+33</text>
 <text x="891" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Second</text>
 <text x="891" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">infusion</text>
 <path d="M957 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
@@ -52,8 +52,8 @@
 <path d="M1124 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
 <path d="M1045 401V481" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
 <rect x="1039" y="434" width="12" height="12" fill="#101e2c" stroke="#67ede1" stroke-width="3"/>
-<rect x="1138" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
-<text x="1199" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+31</text>
+<rect x="1138" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
+<text x="1199" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+31</text>
 <text x="1199" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Steel</text>
 <text x="1199" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">return</text>
 <path d="M429 274V208H891V267" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />

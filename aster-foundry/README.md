@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The smelter at 32 and first infuser at 34 face north. The powered middle position is reserved for a second infuser. Stand at south offset 4 for access.
+**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.
 The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.
@@ -17,7 +17,7 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ## Site status
 
-The western infuser now occupies the first infusion bay. Its public interface showed full charge and four empty slots. Leave the space between it and the smelter for the second infusion step. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
+Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
 
 The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.
 
@@ -25,7 +25,7 @@ The second revision gives the cyan chevrons a silver background. On an older flo
 
 The entrance, 144 road tiles, 165 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The two machines occupy two of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines and one drawer occupy four of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
 ## Steel bank
 
@@ -37,7 +37,11 @@ Stand on the main road facing south. The coal intake is on your left and the ste
 
 The first infuser at (34, 1, 6) passed a manual batch test. The west enrichment chamber made one compressed carbon from one coal. That supplied 80 units for eight iron ingots. Each cycle used 10 units and produced one enriched iron. After the eighth cycle the tank was empty and power had returned to full. All four slots were empty after collection.
 
-The extra infusion and smelting steps still need an end-to-end steel test. Leave the gap at (33, 1, 6) for the second infuser. Keep enriched iron separate from finished steel. Transport behind the machines is still planned.
+### Second infusion batch
+
+At (33, 1, 6), the second infuser turned all eight enriched iron into eight steel dust using one more compressed carbon. Its tank emptied exactly as the eighth dust appeared. Power returned to full after collection.
+
+Both infusers accept material from the east and send output west. The smelter currently takes input from above. Leave automatic transfer off until the receiving side has been tested. Keep all three power connections below the floor.
 
 ## Lower service walk
 

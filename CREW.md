@@ -4,14 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Source the second [foundry](aster-foundry/) infuser | Test the two-stage steel line | Check access below the hall |
+| House lead | Test the [foundry](aster-foundry/) steel return | Connect the infusion stages | Check access below the hall |
 | Frame builder | Check the studio seat and desk access | Check the upper gallery for dark spots | Review drawer labels |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Locate the operating ore machines | Compare yields and byproducts | Verify service access along the rear lanes |
 
 ## Foundry handoff
 
-Use [revision 6](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, the first infuser and the three bottom connections in service. Reserve the gap for a second infuser. The [first batch](aster-foundry/#first-infusion-batch) produced eight enriched iron.
+Use [revision 6](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [second batch](aster-foundry/#second-infusion-batch) produced eight steel dust. Reserve the drawer beside the smelter for finished steel.
 
 ## Aster Hall wayfinding
 

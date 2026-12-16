@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Both banks have power. The south row has three wired positions. The middle one awaits a second infuser. Keep the three remaining graphite supports until fitting the other machines.",
+  "status": "Both banks have power. The three wired machines on the south row face north. Keep the three remaining graphite supports until fitting the other machines.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -293,7 +293,7 @@
             6
           ]
         ],
-        "connection_check": "The center tap joins the run beneath it and both adjacent taps. Both existing machines remain connected.",
+        "connection_check": "Three bottom taps supply the smelter and both infusers. Both infusion stages passed an eight-item batch.",
         "initial_test_FE": {
           "unloaded_FE": 10240,
           "capacity_FE": 10240
@@ -400,8 +400,93 @@
               "empty_after_collection": true,
               "recharged": true
             }
+          },
+          {
+            "position": [
+              33,
+              1,
+              6
+            ],
+            "name": "Metallurgic Infuser",
+            "item": "mekanism:machineblock@8",
+            "facing": "north",
+            "power_from": "down",
+            "stored_energy_internal": 20000,
+            "access": [
+              33,
+              1,
+              4
+            ],
+            "security": "PUBLIC",
+            "owner_preserved": true,
+            "load_test": {
+              "input": {
+                "mekanism:enrichediron@0": 8,
+                "mekanism:compressedcarbon@0": 1
+              },
+              "output": {
+                "thermalfoundation:material@96": 8
+              },
+              "carbon_before": 80,
+              "carbon_after": 0,
+              "empty_after_collection": true,
+              "recharged": true
+            }
           }
-        ]
+        ],
+        "return_drawer": {
+          "position": [
+            31,
+            1,
+            6
+          ],
+          "name": "Compacting Drawer",
+          "item": "storagedrawers:compdrawers@0",
+          "facing": "north",
+          "access": [
+            31,
+            1,
+            4
+          ]
+        },
+        "item_flow": {
+          "order_east_offsets": [
+            35,
+            34,
+            33,
+            32,
+            31
+          ],
+          "carbon_route": [
+            38,
+            37,
+            36
+          ],
+          "split_to": [
+            34,
+            33
+          ],
+          "status": "planned",
+          "observed_ports": {
+            "32": {
+              "down": "Energy",
+              "up": "Input",
+              "west": "Output"
+            },
+            "33": {
+              "down": "Infuse",
+              "south": "Energy",
+              "west": "Output",
+              "east": "Input"
+            },
+            "34": {
+              "down": "Infuse",
+              "south": "Energy",
+              "west": "Output",
+              "east": "Input"
+            }
+          }
+        }
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     }

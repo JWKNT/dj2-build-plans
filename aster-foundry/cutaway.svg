@@ -2015,13 +2015,13 @@
 <text x="1199" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Spare</text>
 <text x="48" y="785" fill="#8ea7b9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">SOUTH</text>
 <rect x="146" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M146 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="212" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31</text>
+<text x="212" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31  ·  LIVE</text>
 <text x="212" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Steel return</text>
 <rect x="287" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M287 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="353" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32  ·  LIVE</text>
 <text x="353" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
 <rect x="428" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M428 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="494" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33  ·  POWER</text>
+<text x="494" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33  ·  LIVE</text>
 <text x="494" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Second infusion</text>
 <rect x="569" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M569 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="635" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  LIVE</text>
