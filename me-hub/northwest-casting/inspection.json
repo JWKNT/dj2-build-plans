@@ -1419,6 +1419,16 @@
       "clock": "disabled",
       "dryTest": true,
       "liquidTest": false
+    },
+    "collection": {
+      "chestFacing": "east",
+      "contentsRestored": true,
+      "slotPreserved": true,
+      "channel": 2,
+      "west": "extract, ignore redstone",
+      "south": "insert only",
+      "verified": "reopened both panels, chest and cast checked dry",
+      "transferTest": false
     }
   },
   "fourthCourse": {

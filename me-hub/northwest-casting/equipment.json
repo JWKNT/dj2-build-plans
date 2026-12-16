@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Four courses formed. Clock disabled. Install and test the east output before the intake.",
+  "status": "Both collection lines installed. Leave the clock off. Front intake pending.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1153,6 +1153,18 @@
       2,
       -5,
       "thermalexpansion:tank@0"
+    ],
+    [
+      -4,
+      2,
+      -9,
+      "enderio:block_conduit_bundle@0"
+    ],
+    [
+      -4,
+      2,
+      -8,
+      "minecraft:chest@5"
     ],
     [
       -10,
