@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "project": "crafting-island",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -16,
+      1,
+      6
+    ],
+    [
+      -4,
+      3,
+      6
+    ]
+  ],
+  "phases": {
+    "east": "Frame the station at west 5 and the chest at west 6. Join the shoulder to the lamp at west 7. Keep the lid space empty.",
+    "west": "Reflect the three upper blocks over the two-wide passage. Stand the silver end on the original rail at west 16."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 3
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-4, 1, 6, "E", "east"],
+    [-16, 2, 6, "S", "west"],
+    [-4, 2, 6, "S", "east"],
+    [-16, 3, 6, "E", "west"],
+    [-15, 3, 6, "L", "west"],
+    [-14, 3, 6, "S", "west"],
+    [-6, 3, 6, "S", "east"],
+    [-5, 3, 6, "L", "east"],
+    [-4, 3, 6, "E", "east"]
+  ],
+  "changes": [],
+  "protect": [
+    "The iron chest lid",
+    "Both cells of the west passage",
+    "The five inscribers",
+    "Both press chests"
+  ],
+  "notes": [
+    "Count from the [hall](../../) center. The two wings share the press row at south 6. The structure contains the nine new decorative blocks. Leave the existing frame and west rail in place.",
+    "The [crafting station and chest](equipment.json) face the north aisle. The iron chest opens on its own. Its 54 slots also appear beside the persistent grid. The first two crafts here were iron pickaxes for the repair racks.",
+    "At the other end, walk between the press pier and outer rail at west 14 and 15. Leave both blocks of headroom through to the rear aisle."
+  ]
+}

@@ -1,6 +1,6 @@
 # Repair Counter
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 Use the [workshop](../) anchor. The wall, lights, anvil and both racks are installed. The tool forge stands under the western rack, immediately beside the anvil. Keep the pattern chest with the part builder in the original workshop.
 The [equipment list](equipment.json) uses the same offsets. The structure contains the thirteen new wall and lighting blocks. Place equipment by hand.
-Stand on the north side. Both racks face north. Each has four hooks. The east rack sits over the anvil. Both walking tiles at south 8 measured block light 11.
+Stand on the north side. Both racks face north. The two outer upper hooks hold iron pickaxes. The inner lower hooks hold a diamond axe over the forge and an iron shovel over the anvil. Leave the other four free for returns. The east rack sits over the anvil. Both walking tiles at south 8 measured block light 11.
 
 ## Construction order
 

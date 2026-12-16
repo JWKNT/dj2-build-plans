@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit out the [southwest workshop](me-hub/southwest-workshop/) | Review the crafting island and both workshop aisles | Review drawer assignments |
-| Frame builder | Stage spare tools for the [repair counter](me-hub/southwest-workshop/repair-counter/) | Check trim stock for both banks | Review drawer labels |
-| Workshop | Fit matching chests for the [rear feed](me-hub/southwest-workshop/rear-feed.md) | Confirm the steel line input faces | Stage spare components by type |
+| House lead | Fit out the [southwest workshop](me-hub/southwest-workshop/) | Review the storage frontage and overhead access | Review drawer assignments |
+| Frame builder | Reserve cyan and magenta powder for the hall | Check trim stock for both banks | Review drawer labels |
+| Workshop | Test the [rear feed](me-hub/southwest-workshop/rear-feed.md) and check facade stock | Confirm the steel line input faces | Stage spare components by type |
 | Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east road and both foundry platforms are open. Keep the [next three pairs of bays](aster-foundry/expansion.svg) clear for expansion. Check the [foundry cutaway](aster-foundry/cutaway.svg) for the two banks and rear access. Leave edge protection in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.

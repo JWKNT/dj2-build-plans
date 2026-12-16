@@ -21,7 +21,13 @@
       "item": "bibliocraft:toolrack@0",
       "facing": "north",
       "hooks": 4,
-      "status": "Installed"
+      "status": "Installed",
+      "initial_contents_by_slot": [
+        "-",
+        "minecraft:iron_pickaxe@0",
+        "minecraft:diamond_axe@30",
+        "-"
+      ]
     },
     {
       "at": [
@@ -32,7 +38,13 @@
       "item": "bibliocraft:toolrack@0",
       "facing": "north",
       "hooks": 4,
-      "status": "Installed"
+      "status": "Installed",
+      "initial_contents_by_slot": [
+        "minecraft:iron_pickaxe@0",
+        "-",
+        "-",
+        "minecraft:iron_shovel@12"
+      ]
     }
   ],
   "anvil": {
