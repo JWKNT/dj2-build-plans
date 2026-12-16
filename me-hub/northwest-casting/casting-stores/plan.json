@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "project": "casting-stores",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -7,
+      1,
+      -16
+    ],
+    [
+      -4,
+      4,
+      -15
+    ]
+  ],
+  "phases": {
+    "back": "Use the graphite sill at north 16. Place the silver ends first. The two magenta tiles sit one block behind the open lid space.",
+    "foot": "Center the silver pair between the graphite feet. Fit the two chest halves on silver before adding the top.",
+    "posts": "Raise cyan shoulders and silver caps beside the chest. Leave air over both lids.",
+    "top": "Join the two upper graphite ends with cyan. Check the lid again."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 10
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [-7, 1, -15, "E", "foot"],
+    [-6, 1, -15, "S", "foot"],
+    [-5, 1, -15, "S", "foot"],
+    [-4, 1, -15, "E", "foot"],
+    [-7, 2, -16, "S", "back"],
+    [-6, 2, -16, "E", "back"],
+    [-5, 2, -16, "E", "back"],
+    [-4, 2, -16, "S", "back"],
+    [-7, 2, -15, "C", "posts"],
+    [-4, 2, -15, "C", "posts"],
+    [-7, 3, -16, "E", "back"],
+    [-6, 3, -16, "M", "back"],
+    [-5, 3, -16, "M", "back"],
+    [-4, 3, -16, "E", "back"],
+    [-7, 3, -15, "S", "posts"],
+    [-4, 3, -15, "S", "posts"],
+    [-7, 4, -16, "E", "back"],
+    [-4, 4, -16, "E", "back"],
+    [-7, 4, -15, "E", "top"],
+    [-6, 4, -15, "C", "top"],
+    [-5, 4, -15, "C", "top"],
+    [-4, 4, -15, "E", "top"]
+  ],
+  "changes": [],
+  "protect": [
+    "Keep two air blocks above the chest, one above each half.",
+    "Preserve the graphite sill and the five-wide aisle."
+  ],
+  "notes": [
+    "Stand south of the cabinet, looking north. Both halves of the double chest face south. The structure includes 22 trim blocks. Fit the two [chest blocks](equipment.json) by hand at offsets `(-6, 2, -15)` and `(-5, 2, -15)`.\n\nBoth sides opened after installation. The 12 standing positions immediately south of the cabinet measured 11 to 14 block light. The upper row holds transfer vessels and the lower row holds spare trim. Leave the casting tables and their output chests independent."
+  ]
+}

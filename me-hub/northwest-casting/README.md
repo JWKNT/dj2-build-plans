@@ -14,6 +14,8 @@ The [equipment map](equipment.json) locates 82 machine and transport blocks. The
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 
+The [casting stores](casting-stores/) stand against the north sill. Use the upper row of the double chest for portable tanks and the bottom row for trim. Keep the two approach lanes clear.
+
 The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Keep the gap above the low output chest clear for access. The loose casts remain at the working smeltery until the move. In the new chest, group the pickaxe, shovel and axe head casts in the first row. Place the binding, wide guard and sharpening kit below them. Recheck the lid after installing the spare faucet.
 
 The existing west line has two tables, two basins and a spare faucet. An empty portable tank fitted beneath that faucet and was recovered without opening the valve. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
