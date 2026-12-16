@@ -1,12 +1,12 @@
 # Hub Drawer Gallery
 
-**Proposed** · House lead · Revision 1
+**In progress** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Continue north from the [hall](../me-hub/). This proposal shares the main floor origin. Check terrain and new construction on site before extending beyond the north gate. Finish the hub first.
+Continue north from the [hall](../me-hub/). The [first fifteen tiles](progress.json) form a five-wide landing with a central lamp. The north guard is back in place until the side lanes and edge rails are ready. Build only the entrance through north offset 19 in these finishes for now. The house lead is reviewing materials for the drawer banks.
 
 Eight recessed panels flank a seven-wide passage. Each panel reserves sixteen framed drawer blocks, a drawer controller and a storage bus. The two rear lanes give access from either end. The four drawers per column run from floor level to one block below the lit trim.
 

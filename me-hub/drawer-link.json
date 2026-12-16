@@ -180,7 +180,12 @@
     "terminal_before": 2397,
     "terminal_after": 2396,
     "drawer_restored": 1560,
-    "terminal_restored": null,
-    "material": "minecraft:dirt@0"
+    "terminal_restored": 2397,
+    "material": "minecraft:dirt@0",
+    "terminal_round_trip": [
+      2397,
+      2333,
+      2397
+    ]
   }
 }

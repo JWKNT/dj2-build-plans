@@ -8,7 +8,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
-| [Hub drawer gallery](hub-drawer-gallery/) | 1 | Proposed. Eight panels and concealed storage buses beyond the north gate. | The center floor tile under the future main controller |
+| [Hub drawer gallery](hub-drawer-gallery/) | 1 | Entrance started. Eight recessed panels and a service lane on each side. | The center floor tile under the future main controller |
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |

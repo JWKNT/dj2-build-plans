@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Stage supplies through the powered console | Verify the [drawer branch](me-hub/drawer-link.json) from below | Fit the [stepped roof](hub-vault/) |
-| Frame builder | Reserve 37 lamps for the roof | Prepare 128 silver and 128 graphite | Check cyan and magenta for the inner roof |
-| Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
-| Survey | Recover gear with help from the crew | Check drawer access after recovery | Prepare equipment for the crafting island |
+| House lead | Extend the [north landing](hub-drawer-gallery/progress.json) | Fit the first two recessed drawer banks | Plan the east machine road |
+| Frame builder | Count reusable drawers with the crew | Test a single framed drawer with timber and dark trim | Stage stock for 32 drawer blocks |
+| Workshop | Check shares of plain stone, iron and framing materials | Stage the [vault](hub-vault/) supplies separately | Compare available stone finishes |
+| Survey | Survey the east landing and hill | Map obstacles along a nine-wide approach | Report measurements only |
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east balcony ends above open air. Use the south route. Preserve all working network ports and the service doorway under the hall.
 
