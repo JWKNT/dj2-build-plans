@@ -21,7 +21,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest lobby](harvest-lobby/) | 2 | Built. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [Lake bench](lake-bench/) | 1 | Built. Spruce bench with a framed view of the lake. | The center floor tile of pearl house |
 | [Garden link](garden-link/) | 2 | Built. Level garden crossing and plinth bridge. | The center floor tile of pearl house |
-| [South arcades](south-arcades/) | 2 | Built. Twin arcades along the hemp field. | The crafting table at the field edge |
+| [South arcades](south-arcades/) | 3 | Built. Twin arcades along the hemp field. | The crafting table at the field edge |
 | [Hemp span](hemp-span/) | 1 | Built. Three open steel arches with nine pendants over the hemp bed. | The crafting table at the field edge |
 | [Tackle station](tackle-station/) | 1 | Built. Shaded bench and rod locker at the pier. | The center floor tile of pearl house |
 | [Channel lights](channel-lights/) | 2 | Built. Two pairs of illuminated channel markers. | The center floor tile of pearl house |
@@ -29,7 +29,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Beach landing](beach-landing/) | 2 | Built. Low stone landing on the south shore. | The center floor tile of pearl house |
 | [Garden climb](garden-climb/) | 2 | Built. Twin paths up the hill from the beach. | The center floor tile of pearl house |
 | [Wheat span](wheat-span/) | 1 | Built. Steel and glass arches above the wheat. | The crafting table at the field edge |
-| [Field arcades](field-arcades/) | 4 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
+| [Field arcades](field-arcades/) | 5 | Built. Two blue-capped oak walks around the north bed. | The crafting table at the field edge |
 | [Bank garden](bank-garden/) | 1 | Built. Three ascending beds of lilacs, peonies and sunflowers. | The center floor tile of pearl house |
 | [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Sandbar](sandbar/) | 2 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |

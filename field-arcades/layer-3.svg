@@ -44,7 +44,7 @@
 <rect x="432" y="70" width="30" height="30" rx="3" fill="#d1a058"/><text x="447" y="90" fill="#102330">R</text>
 <text x="23" y="122">4</text>
 <rect x="48" y="102" width="30" height="30" rx="3" fill="#d1a058"/><text x="63" y="122" fill="#102330">R</text>
-<rect x="80" y="102" width="30" height="30" rx="3" fill="#ffac32"/><text x="95" y="122" fill="#102330">L</text>
+<rect x="80" y="102" width="30" height="30" rx="3" fill="#3ed4ed"/><text x="95" y="122" fill="#102330">Q</text>
 <rect x="112" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="122" fill="#fff">.</text>
 <rect x="144" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="122" fill="#fff">.</text>
 <rect x="176" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="191" y="122" fill="#fff">.</text>
@@ -54,7 +54,7 @@
 <rect x="304" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="122" fill="#fff">.</text>
 <rect x="336" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="122" fill="#fff">.</text>
 <rect x="368" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="383" y="122" fill="#fff">.</text>
-<rect x="400" y="102" width="30" height="30" rx="3" fill="#ffac32"/><text x="415" y="122" fill="#102330">L</text>
+<rect x="400" y="102" width="30" height="30" rx="3" fill="#3ed4ed"/><text x="415" y="122" fill="#102330">Q</text>
 <rect x="432" y="102" width="30" height="30" rx="3" fill="#d1a058"/><text x="447" y="122" fill="#102330">R</text>
 <text x="23" y="154">5</text>
 <rect x="48" y="134" width="30" height="30" rx="3" fill="#d1a058"/><text x="63" y="154" fill="#102330">R</text>

@@ -1,6 +1,6 @@
 # South Arcades
 
-**Built** · Workshop · Revision 2
+**Built** · Workshop · Revision 3
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
@@ -13,14 +13,15 @@ Move the end posts one tile inward and leave the full south walk open. The roof 
 1. **piers** (8) Continue the two existing post lines. Relocate displaced cactus columns to clear sand first.
 2. **caps** (4) Fit the four blue caps at the same height as the northern caps.
 3. **roof** (36) Extend both pairs of slab lanes to the south crossing. Use lower slabs.
-4. **lamps** (4) Recess two lights per side on the inner lane, three blocks on each side of the central water source.
+4. **lamps** (4) Fit the two aqua lamps at the south end. Keep both gold lattice lamps at the center crossing.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 4 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 4 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
+| Q | `divinerpg:aqua_lamp` | 0 |  | 2 |
 | R | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 36 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 8 |
 
@@ -36,6 +37,8 @@ Check the expected key at every location. Pause on a mismatch.
 | 5, 0, 22 | X | piers |
 | 5, 1, 22 | X | piers |
 | 5, 2, 22 | B | piers |
+| -5, 3, 20 | L | Recover the lattice lamp with Silk Touch before fitting aqua. |
+| 5, 3, 20 | L | Recover the lattice lamp with Silk Touch before fitting aqua. |
 
 ## Layers
 
