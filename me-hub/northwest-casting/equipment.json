@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Cast chest, vessel floor and three sides of the first wall course installed",
+  "status": "Vessel floor, first course masonry, cast chest and west collection line installed",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -951,6 +951,42 @@
   },
   "installed": [
     [
+      -10,
+      1,
+      -9,
+      "minecraft:chest@3"
+    ],
+    [
+      -10,
+      1,
+      -8,
+      "minecraft:hopper@2"
+    ],
+    [
+      -10,
+      1,
+      -7,
+      "minecraft:hopper@2"
+    ],
+    [
+      -10,
+      1,
+      -6,
+      "minecraft:hopper@2"
+    ],
+    [
+      -10,
+      1,
+      -5,
+      "minecraft:hopper@2"
+    ],
+    [
+      -9,
+      1,
+      -5,
+      "minecraft:hopper@4"
+    ],
+    [
       -8,
       1,
       -8,
@@ -1032,6 +1068,12 @@
       -8,
       2,
       -9,
+      "tconstruct:seared@3"
+    ],
+    [
+      -8,
+      2,
+      -5,
       "tconstruct:seared@3"
     ],
     [

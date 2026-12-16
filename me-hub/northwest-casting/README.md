@@ -1,12 +1,12 @@
 # Northwest Casting
 
-**First wall course open to the south · 22 of 45 finishes · 19 of 82 equipment blocks** · House lead · Revision 1
+**West collection tested · 22 of 45 finishes · 26 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The [field inspection](inspection.json) confirmed clearance for all 82 equipment blocks before lighting. The pendant raised four readings above the vessel walls from 7 to 10. The aisle measured 11–14 and the plinth 9–12 before lighting. Replace the temporary graphite foot under the west worklight at `(-10, 1, -5)` with a north-facing hopper when the west output is ready. Recheck light after each wall course.
+The [field inspection](inspection.json) confirmed clearance for all 82 equipment blocks before lighting. The pendant raised four readings above the vessel walls from 7 to 10. The aisle measured 11–14 and the plinth 9–12 before lighting. The north-facing corner hopper now sits directly under the west worklight. Recheck light after each wall course.
 
 ![Casting bay by layer](assembly.svg)
 
@@ -14,7 +14,7 @@ The [equipment map](equipment.json) locates 82 machine and transport blocks. The
 
 The nine seared blocks at height 1 form a 3 × 3 floor centered on `(-7, 1, -7)`. After installation, the light above the floor measured 10–12. All 24 open positions across the plinth measured at least 9. Keep the center clear beneath the pendant.
 
-The north, west and east sides of the first wall course are in place. The lowest light reading across 24 positions was 9. On the south side at height 2, place a seared block at `(-8, 2, -5)`, the controller at `(-7, 2, -5)` and the fuel tank at `(-6, 2, -5)`. Keep the old machine in service until the liquids can be transferred.
+The north, west and east sides of the first wall course are in place. The lowest light reading across 24 positions was 9. The south brick is installed at `(-8, 2, -5)`. Leave the two openings for the controller at `(-7, 2, -5)` and the fuel tank at `(-6, 2, -5)`.
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 
@@ -22,7 +22,9 @@ The [casting stores](casting-stores/) stand against the north sill. Use the uppe
 
 The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Keep the gap above the low output chest clear for access. The loose casts remain at the working smeltery until the move. In the new chest, group the pickaxe, shovel and axe head casts in the first row. Place the binding, wide guard and sharpening kit below them. Recheck the lid after installing the spare faucet.
 
-The existing west line has two tables, two basins and a spare faucet. An empty portable tank fitted beneath that faucet and was recovered without opening the valve. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+The new west collection line passed its first test. A graphite block entered under the southwest basin, turned north beneath the worklight and reached the lower chest through all five hoppers. Both chests opened. The seven west aisle positions measured 11–13 block light. Repeat the test with a cast after fitting the tables and basins.
+
+The existing west line has two tables, two basins and a spare faucet. All five liquid layers were moved through that faucet to separate tanks and verified before storage. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
 
 Before dismantling, pause feeding and isolate the clock. Record every cast, connection, filter, tank and liquid layer. Provide a separate compatible container for each liquid and verify the transferred amounts. Leave the original installation working until the transfer is ready.
 

@@ -446,15 +446,7 @@
       12
     ]
   ],
-  "temporary": [
-    [
-      -10,
-      1,
-      -5,
-      "E",
-      "Replace with north-facing hopper when the output line is ready"
-    ]
-  ],
+  "temporary": [],
   "lightingNotes": "Aisle and base readings precede the lamp installation. Four overhead samples rose from 7 to 10.",
   "afterLighting": [
     [
@@ -802,6 +794,71 @@
         3,
         -6,
         9
+      ]
+    ]
+  },
+  "westCollection": {
+    "stage": "Before installing tables and basins",
+    "input": [
+      -9,
+      1,
+      -5
+    ],
+    "output": [
+      -10,
+      1,
+      -9
+    ],
+    "hoppers": 5,
+    "test": "One graphite block traveled to the empty chest and was recovered. Both chests opened.",
+    "aisleFormat": [
+      "east",
+      "up",
+      "south",
+      "blockLight"
+    ],
+    "aisle": [
+      [
+        -11,
+        1,
+        -10,
+        13
+      ],
+      [
+        -11,
+        1,
+        -9,
+        12
+      ],
+      [
+        -11,
+        1,
+        -8,
+        11
+      ],
+      [
+        -11,
+        1,
+        -7,
+        12
+      ],
+      [
+        -11,
+        1,
+        -6,
+        13
+      ],
+      [
+        -11,
+        1,
+        -5,
+        13
+      ],
+      [
+        -11,
+        1,
+        -4,
+        12
       ]
     ]
   }
