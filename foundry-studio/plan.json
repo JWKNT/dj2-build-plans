@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "project": "foundry-studio",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center of the nine seared floor tiles, one step west of the middle worktop",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      1,
+      -2
+    ],
+    [
+      1,
+      4,
+      2
+    ]
+  ],
+  "phases": {
+    "feet": "Seat the ladder pier on a rust plate. Carry the same finish to both ends of the south art wall. The two metal columns step up toward its east corner.",
+    "hood": "Set the blue circuit blocks over the ends of the desk. Keep the worktop clear.",
+    "light": "Fit a warm downlight between the blue blocks. Confirm the lamp lights, recover the torch, then check the worktop and the walk behind the chair after dark."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 2
+    },
+    "C": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "P": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 3
+    },
+    "R": {
+      "id": "undergroundbiomes:sedimentary_stone_stairs_west",
+      "meta": 5,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "dolomite"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [1, 1, -2, "P", "feet"],
+    [-1, 1, 2, "P", "feet"],
+    [0, 1, 2, "C", "feet"],
+    [1, 1, 2, "P", "feet"],
+    [1, 2, 2, "C", "feet"],
+    [1, 4, -1, "B", "hood"],
+    [1, 4, 0, "L", "light"],
+    [1, 4, 1, "B", "hood"]
+  ],
+  "changes": [
+    [
+      1,
+      3,
+      1,
+      "R",
+      "Recover the worktop torch after verifying the downlight."
+    ]
+  ],
+  "protect": [
+    "Both paintings and their backing blocks",
+    "Potted eucalyptus and desk",
+    "Ladder and access from the north",
+    "Seared floor, intake chest and hopper run"
+  ],
+  "notes": [
+    "The old casting bay now faces the west aisle. These layers add the supports and task lighting to the existing desk and gallery walls.",
+    "Leave the skylight open for now. The north ladder has no upper landing."
+  ]
+}

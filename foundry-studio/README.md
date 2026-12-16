@@ -1,0 +1,54 @@
+# Foundry Studio
+
+**In progress** · House lead · Revision 1
+
+Anchor at the center of the nine seared floor tiles, one step west of the middle worktop. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+The old casting bay now faces the west aisle. These layers add the supports and task lighting to the existing desk and gallery walls.
+Leave the skylight open for now. The north ladder has no upper landing.
+
+## Construction order
+
+1. **feet** (5) Seat the ladder pier on a rust plate. Carry the same finish to both ends of the south art wall. The two metal columns step up toward its east corner.
+2. **hood** (2) Set the blue circuit blocks over the ends of the desk. Keep the worktop clear.
+3. **light** (1) Fit a warm downlight between the blue blocks. Confirm the lamp lights, recover the torch, then check the worktop and the walk behind the chair after dark.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| B | `chisel:factory1` | 0 | variation=0 | 2 |
+| C | `chisel:factory` | 15 | variation=15 | 2 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 1 |
+| P | `chisel:factory` | 14 | variation=14 | 3 |
+| R | `undergroundbiomes:sedimentary_stone_stairs_west` | 5 | facing=west, half=bottom, shape=straight, type=dolomite | 0 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 1, 3, 1 | R | Recover the worktop torch after verifying the downlight. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)

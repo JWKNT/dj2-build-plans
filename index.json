@@ -1071,6 +1071,16 @@
       "plan": "foundry-service-walk/plan.json",
       "structure": "foundry-service-walk/structure.nbt",
       "blocks": 306
+    },
+    {
+      "id": "foundry-studio",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center of the nine seared floor tiles, one step west of the middle worktop",
+      "plan": "foundry-studio/plan.json",
+      "structure": "foundry-studio/structure.nbt",
+      "blocks": 8
     }
   ],
   "assemblies": [
