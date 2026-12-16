@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="710" viewBox="0 0 1320 710" role="img"><title>Steel bank from the central road</title><desc>East is on the left. Iron passes two infusion stages before smelting. Each infuser gets compressed carbon from a separate feed. Power runs below the machines.</desc><rect width="1320" height="710" fill="#101e2c"/>
+<text x="48" y="46" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">ASTER HALL     /     FOUNDRY                                         STEEL BANK</text>
+<text x="48" y="101" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="43" font-weight="700" text-anchor="start">From coal and iron to steel</text>
+<text x="1272" y="49" fill="#abd5f5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">SOUTH  +6      /      HEIGHT  +1</text>
+<text x="1272" y="98" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="end">Looking south from the main road</text>
+<path d="M48 130H1272" stroke="#395062" stroke-width="2" stroke-linejoin="round" fill="none" />
+<text x="48" y="163" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start">EAST</text>
+<text x="1272" y="163" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="end">WEST</text>
+<rect x="60" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="121" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+38</text>
+<text x="121" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Coal</text>
+<text x="121" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">intake</text>
+<path d="M187 342h21" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M200 336l8 6-8 6" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<rect x="214" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="275" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+37</text>
+<text x="275" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Carbon</text>
+<text x="275" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">enrichment</text>
+<path d="M341 342h21" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M354 336l8 6-8 6" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<rect x="368" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="429" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+36</text>
+<text x="429" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Carbon</text>
+<text x="429" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">split</text>
+<rect x="522" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="583" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+35</text>
+<text x="583" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Iron</text>
+<text x="583" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">intake</text>
+<path d="M649 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M662 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<rect x="676" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
+<text x="737" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+34</text>
+<text x="737" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">First</text>
+<text x="737" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">infusion</text>
+<path d="M803 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M816 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M737 401V481" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
+<rect x="731" y="434" width="12" height="12" fill="#101e2c" stroke="#67ede1" stroke-width="3"/>
+<rect x="830" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="891" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+33</text>
+<text x="891" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Second</text>
+<text x="891" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">infusion</text>
+<path d="M957 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M970 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M891 401V481" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
+<rect x="885" y="434" width="12" height="12" fill="#101e2c" stroke="#67ede1" stroke-width="3"/>
+<rect x="984" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
+<text x="1045" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+32</text>
+<text x="1045" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Energized</text>
+<text x="1045" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">smelter</text>
+<path d="M1111 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M1124 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M1045 401V481" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
+<rect x="1039" y="434" width="12" height="12" fill="#101e2c" stroke="#67ede1" stroke-width="3"/>
+<rect x="1138" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="1199" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+31</text>
+<text x="1199" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Steel</text>
+<text x="1199" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">return</text>
+<path d="M429 274V208H891V267" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M737 208V267" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M885 259l6 8 6-8" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M731 259l6 8 6-8" stroke="#ffcf75" stroke-width="3" stroke-linejoin="round" fill="none" />
+<text x="441" y="191" fill="#ffcf75" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">One compressed carbon per infuser</text>
+<text x="583" y="254" fill="#abd5f5" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">8 iron ingots</text>
+<text x="121" y="254" fill="#ffcf75" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">2 coal</text>
+<text x="1199" y="254" fill="#abd5f5" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">8 steel ingots</text>
+<path d="M275 481H1199" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
+<circle cx="1199" cy="481" r="6" fill="#67ede1"/>
+<circle cx="1045" cy="481" r="6" fill="#67ede1"/>
+<circle cx="891" cy="481" r="6" fill="#67ede1"/>
+<circle cx="737" cy="481" r="6" fill="#67ede1"/>
+<circle cx="583" cy="481" r="6" fill="#67ede1"/>
+<circle cx="429" cy="481" r="6" fill="#67ede1"/>
+<circle cx="275" cy="481" r="6" fill="#67ede1"/>
+<text x="58" y="487" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="start">Underfloor power</text>
+<text x="1272" y="522" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="end">Leave the connection under +37 covered until the enrichment chamber goes in.</text>
+<path d="M48 550H1272" stroke="#395062" stroke-width="2" stroke-linejoin="round" fill="none" />
+<text x="48" y="589" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">01   /   FIRST INFUSION</text>
+<text x="48" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Iron becomes enriched iron.</text>
+<text x="471" y="589" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">02   /   SECOND INFUSION</text>
+<text x="471" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Enriched iron becomes steel dust.</text>
+<text x="916" y="589" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">03   /   SMELTING</text>
+<text x="916" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Steel dust becomes steel ingots.</text>
+<text x="48" y="677" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Solid frames mark installed machines. Dashed frames mark reserved bays. Arrows show intended flow. Transfer items manually until transport is tested.</text>
+</svg>
