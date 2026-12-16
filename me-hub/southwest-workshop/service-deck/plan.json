@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "service-deck",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
@@ -122,13 +122,13 @@
       -5,
       5,
       "E",
-      "Move this rail to the outer edge when starting work."
+      "Already removed. Keep this entrance open."
     ]
   ],
   "protect": [],
   "notes": [
     "Use the [workshop](../) floor anchor. Reach this landing through the hatch by the terminal. The two layers sit below the main floor.",
-    "Guard the approach during construction. Open one block in the west rail at south 5 when ready to extend the deck. Keep the corner pillar at south 6 intact. Close the entrance between shifts until the outer guard is complete.",
-    "All five inscribers face north. The two remaining cable positions are above the tile between the two eastern lamps. Recover the silver tile beneath the eastern machine before installing the last two connections. Keep the access lanes clear."
+    "Enter through the opening at west 6, south 5. The southwest corner pillar supports the main deck. Leave that pillar in place. All 61 blocks were checked during installation. The final walkthrough confirmed two blocks of headroom and light levels of 11 to 14 on all 19 walking tiles. See the [inspection record](inspection.json).",
+    "All five inscribers face north. The last two cable segments run above the tile between the eastern lamps. The bottom of the eastern machine now connects to the cable through the floor. Keep this access clear."
   ]
 }

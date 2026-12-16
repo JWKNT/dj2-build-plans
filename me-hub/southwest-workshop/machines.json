@@ -61,7 +61,18 @@
         6
       ]
     ],
-    "status": "Installed. Facing north. Power test pending."
+    "status": "Installed facing north. Logic press and assembly station passed a combined print and assembly cycle.",
+    "roles_west_to_east": [
+      "silicon",
+      "logic",
+      "calculation",
+      "engineering",
+      "assembly"
+    ],
+    "tested": [
+      "logic",
+      "assembly"
+    ]
   },
   "power_trial": {
     "from_cell": [
@@ -121,12 +132,7 @@
         6
       ]
     ],
-    "replace_silver_only_after_seating": [
-      -8,
-      0,
-      6
-    ],
-    "status": "Eight of ten cables fitted. Finish the lower deck before opening the last floor position.",
+    "status": "All ten cables fitted. Storage accepted three separate deposits after connection. The service deck reaches the feed from below.",
     "installed": [
       [
         -1,
@@ -167,7 +173,22 @@
         -8,
         -1,
         5
+      ],
+      [
+        -8,
+        -1,
+        6
+      ],
+      [
+        -8,
+        0,
+        6
       ]
+    ],
+    "recovered_silver": [
+      -8,
+      0,
+      6
     ]
   },
   "clear_walks": [
