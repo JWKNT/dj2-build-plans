@@ -59,7 +59,16 @@ Keep west output enabled on all three machines. No item conduit is needed betwee
 
 ![Steel ingot and ore crystal emblems](relief-study.svg)
 
-The [bit patterns](relief-study.json) fit the two silver panels above the equipment. Each emblem spans four blocks by two. Keep the silver backing intact. The steel ingot on the south wall has 283 graphite bits. The ore crystal opposite it has 334. Both outlines match the plans across all 16 tiles. The drawing shows the finished colors. The house lead will add the remaining 408 cyan and 137 gold bits. Keep the space directly in front of both panels clear.
+The ingot marks the steel bank and the crystal marks the ore bank. Both emblems are installed. The [bit patterns](relief-study.json) record all 16 tiles as seen from the road, including the seven gold bits on the top facet of the crystal.
+
+| Panel | Graphite Tyrian | Cyan concrete | Lattice glowstone |
+| --- | ---: | ---: | ---: |
+| South · steel | 283 | 196 | 76 |
+| North · ore | 334 | 212 | 68 |
+
+To build a copy, keep the silver panels intact. Add each design one bit deep on the road side of the silver. Work from left to right while facing each wall. The structure file supplies the plain walls and lamps. Apply the detail layer by hand after placing the shell.
+
+Each of the four lamps framing the panels has a small star cut one bit deep into its front face. Use the mask in the pattern file. The 36 bits from each lamp supply exactly 144 gold bits for the two emblems. All four lamps still read 15 block light.
 
 ## Lower service walk
 

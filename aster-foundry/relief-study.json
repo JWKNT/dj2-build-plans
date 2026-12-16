@@ -1,5 +1,5 @@
 {
-  "status": "Graphite outlines installed and checked on both panels. Cyan and gold inlays pending.",
+  "status": "Installed and checked against both panels. All four engraved lamps read 15 block light.",
   "anchor": "the center floor tile under the future main controller",
   "unit": "1/16 block",
   "depth": 1,
@@ -13,9 +13,9 @@
     "view": "looking south",
     "order": "Read each tile from top left as seen from the road. Place against the wall.",
     "bits": {
+      "C": 196,
       "E": 283,
-      "L": 76,
-      "C": 196
+      "L": 76
     },
     "tiles": [
       {
@@ -208,9 +208,9 @@
     "view": "looking north",
     "order": "Read each tile from top left as seen from the road. Place against the wall.",
     "bits": {
-      "E": 334,
-      "L": 61,
-      "C": 212
+      "C": 212,
+      "L": 68,
+      "E": 334
     },
     "tiles": [
       {
@@ -248,10 +248,10 @@
           "...LL..........E",
           "...LL........EEE",
           "............EEEE",
-          "...........EEEE.",
-          "E.........EEEE..",
-          "EEEE......EEE...",
-          "EEEEEEE..EEEE...",
+          "...........EEEEL",
+          "E.........EEEELL",
+          "EEEE......EEELLL",
+          "EEEEEEE..EEEE.L.",
           "EECEEEEEEEEEEEEE",
           "EECCCCEEEEELEEEE",
           "EECCCCCCEEELLLLE",
@@ -400,6 +400,58 @@
     ]
   },
   "installed_colors": [
-    "E"
-  ]
+    "E",
+    "L",
+    "C"
+  ],
+  "lamps": {
+    "operation": "Cut one bit deep into the road face of each lattice lamp. Remove each X and leave the dots intact. Reuse all four sets of cuttings for the gold inlay.",
+    "axes": [
+      "east",
+      "up",
+      "south"
+    ],
+    "positions": [
+      [
+        32,
+        4,
+        -6
+      ],
+      [
+        32,
+        4,
+        6
+      ],
+      [
+        37,
+        4,
+        -6
+      ],
+      [
+        37,
+        4,
+        6
+      ]
+    ],
+    "opening": [
+      "................",
+      "................",
+      "................",
+      ".......XX.......",
+      ".......XX.......",
+      ".......XX.......",
+      "......XXXX......",
+      "....XXXXXXXX....",
+      "....XXXXXXXX....",
+      "......XXXX......",
+      ".......XX.......",
+      ".......XX.......",
+      ".......XX.......",
+      "................",
+      "................",
+      "................"
+    ],
+    "bits_per_lamp": 36,
+    "block_light_after": 15
+  }
 }
