@@ -21,16 +21,16 @@ Both lantern arches span the road. The machine rows have graphite and silver fra
 
 ## Lower service walk
 
-The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Verify the proposed power connections on site.
+The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Preserve the three insulated spans below the road and both charged cable runs. See the [power and access map](../foundry-service-walk/power.svg).
 
-## Proposed machine connections
+## Underfloor power and planned machine connections
 
-The [routing study](routing-study.json) shows a way to keep the aisle clear. Run the item conduit behind each row. Bring power in from below. The proposed buffer sits directly above its [MV connector](../foundry-service-walk/power-study.json) at east 31. Test the buffer on a single load before fitting a second feed.
+Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. All 13 cables are in place. With no machines attached, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
 
-| Bank | Rear conduit | Cable under the row | Bottom inputs | Total cable |
+| Bank | Planned rear conduit | Installed including inlet | Planned bottom inputs | Cable including inputs |
 | --- | ---: | ---: | --- | ---: |
-| Ore | 5 | 4 | Enrichment and smelting | 6 |
-| Steel | 8 | 7 | Smelting, both infusers and carbon enrichment | 11 |
+| Ore | 5 | 5 | Enrichment and smelting | 7 |
+| Steel | 8 | 8 | Smelting, both infusers and carbon enrichment | 12 |
 
 These counts assume the machines accept power from below. Keep the graphite floor intact until the machine is in position and its input face is confirmed. Work from the lower walk. Exchange only the tile directly beneath each load. Save the six displaced tiles for covers. Keep the main east network route clear.
 

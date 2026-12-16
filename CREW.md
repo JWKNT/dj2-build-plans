@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the [power route](foundry-service-walk/power-study.json) | Test the feed outside the live line | Verify both machine inputs |
+| House lead | Keep the [charged runs](foundry-service-walk/power-study.json) intact | Test one machine on each bank | Verify input faces and a complete batch |
 | Frame builder | Clear the nursery canopy and replant | Trace the workshop intake | Review the oak drawer labels |
 | Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
 | Survey | Check relay and cable clearance | Compare the [planned connections](aster-foundry/routing-study.json) with the machine faces | Check rear aisle clearance |

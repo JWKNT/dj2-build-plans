@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Study only. Keep the six graphite supports until each machine has been fitted and its bottom power input checked.",
+  "status": "Both underfloor cable runs charged without machines attached. The six vertical inputs, item conduits and machines are still proposals. Keep all graphite supports until the relevant equipment is ready.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -83,7 +83,47 @@
       "loads": [
         "enrichment",
         "smelting"
-      ]
+      ],
+      "installed": {
+        "connector": "MV Wire Connector",
+        "inlet": [
+          31,
+          -2,
+          -7
+        ],
+        "cable": "Basic Universal Cable",
+        "cable_cells": [
+          [
+            31,
+            -1,
+            -7
+          ],
+          [
+            31,
+            -1,
+            -6
+          ],
+          [
+            32,
+            -1,
+            -6
+          ],
+          [
+            33,
+            -1,
+            -6
+          ],
+          [
+            34,
+            -1,
+            -6
+          ]
+        ],
+        "unloaded_FE": 6400,
+        "capacity_FE": 6400,
+        "connection_check": "Confirmed each cable joint and the downward connector. Read the energy display at the far end."
+      },
+      "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     },
     "steel": {
       "mv_connector": [
@@ -202,7 +242,62 @@
         "second infusion",
         "first infusion",
         "carbon enrichment"
-      ]
+      ],
+      "installed": {
+        "connector": "MV Wire Connector",
+        "inlet": [
+          31,
+          -2,
+          7
+        ],
+        "cable": "Basic Universal Cable",
+        "cable_cells": [
+          [
+            31,
+            -1,
+            7
+          ],
+          [
+            31,
+            -1,
+            6
+          ],
+          [
+            32,
+            -1,
+            6
+          ],
+          [
+            33,
+            -1,
+            6
+          ],
+          [
+            34,
+            -1,
+            6
+          ],
+          [
+            35,
+            -1,
+            6
+          ],
+          [
+            36,
+            -1,
+            6
+          ],
+          [
+            37,
+            -1,
+            6
+          ]
+        ],
+        "unloaded_FE": 10240,
+        "capacity_FE": 10240,
+        "connection_check": "Confirmed each cable joint and the downward connector. Read the energy display at the far end."
+      },
+      "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     }
   }
 }
