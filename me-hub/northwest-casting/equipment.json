@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Cast chest installed",
+  "status": "Cast chest and vessel floor installed",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -950,6 +950,60 @@
     ]
   },
   "installed": [
+    [
+      -8,
+      1,
+      -8,
+      "tconstruct:seared@3"
+    ],
+    [
+      -8,
+      1,
+      -7,
+      "tconstruct:seared@3"
+    ],
+    [
+      -8,
+      1,
+      -6,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      1,
+      -8,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      1,
+      -7,
+      "tconstruct:seared@3"
+    ],
+    [
+      -7,
+      1,
+      -6,
+      "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      1,
+      -8,
+      "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      1,
+      -7,
+      "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      1,
+      -6,
+      "tconstruct:seared@3"
+    ],
     [
       -9,
       2,
