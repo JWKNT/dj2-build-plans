@@ -11,6 +11,14 @@ Atum limestone frames black granite piers. Cyan outlines the floor diamonds and 
 The [equipment overlay](storage.json) keeps all 128 drawer positions and the original eight controller and bus locations. Start with one pair of opposing panels. Each takes sixteen framed drawers in four rows. Match the sample with a black granite face and pale trim. Preserve filters, locks, upgrades and contents.
 Face the west bank east and the east bank west. Reserve the block behind each second column for its controller. The eight limestone tiles below the bus positions stay in place until the network builder is ready. Test each bank separately before opening the next section.
 
+## First pair of bays
+
+![Cross section at the second arch and front view of the first west drawer bank](sections.svg)
+
+The [checked positions](progress.json) include five rows of floor, both side rails and the two illuminated frames. Both openings are ready for drawers. The roof in the drawing is planned. Keep the hall guard closed between work sessions while the far end is open.
+
+Read the arch from the hall, looking north. Face west for the smaller drawing. Its first drawer column is nearest the hall. The east bank reverses that view, with the first column on the right. The dark four-part squares are drawer blocks. The graphite tile marked E belongs to the [landing](../aster-north-landing/).
+
 ## Construction order
 
 1. **floor** (374) Build one pair of banks at a time from south to north. Set the flush lamps as each section advances.
