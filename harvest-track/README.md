@@ -2,6 +2,10 @@
 
 Start at the northwest outer bend at rail height. Count east across the columns and south down the rows. The [complete loop](loop.json) records all 496 positions, including four east–west wooden dropper rails above the north hoppers. The target layout forms one closed circuit.
 
+**Repaired.** All 496 rail positions now connect, including all 53 powered rails with power on. In columns 0 and 4, two powered rails moved from row 21 to row 19. Both lanes still run north–south. The JSON reflects the repaired loop. After the repair, the hopper cart passed the same east inspection point twice, 60.35 seconds apart.
+
+## Original damage
+
 The initial survey found 103 missing ordinary rails (R) and 24 missing powered rails (P). Two surviving powered rails (!) were dark. A dot marks an intact position. All gaps run north–south. The rest of the loop matched.
 
 ```text
