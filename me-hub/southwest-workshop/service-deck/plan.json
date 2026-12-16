@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "project": "service-deck",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -14,
+      -6,
+      4
+    ],
+    [
+      -7,
+      -5,
+      8
+    ]
+  ],
+  "phases": {
+    "border": "Begin at west 7, south 5. Extend the border along south 4, then around the other three edges as the floor advances.",
+    "floor": "Leave three open walking lanes under the row of machines. Set four lattice lamps at west 8 and 12, south 5 and 7.",
+    "guard": "Close the perimeter as each edge goes in. Keep one entrance at west 7, south 5. Check all nineteen walking positions for headroom and light."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 43
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 14
+    }
+  },
+  "blocks": [
+    [-14, -6, 4, "E", "border"],
+    [-13, -6, 4, "E", "border"],
+    [-12, -6, 4, "E", "border"],
+    [-11, -6, 4, "E", "border"],
+    [-10, -6, 4, "E", "border"],
+    [-9, -6, 4, "E", "border"],
+    [-8, -6, 4, "E", "border"],
+    [-7, -6, 4, "E", "border"],
+    [-14, -6, 5, "E", "border"],
+    [-13, -6, 5, "S", "floor"],
+    [-12, -6, 5, "L", "floor"],
+    [-11, -6, 5, "S", "floor"],
+    [-10, -6, 5, "S", "floor"],
+    [-9, -6, 5, "S", "floor"],
+    [-8, -6, 5, "L", "floor"],
+    [-7, -6, 5, "E", "border"],
+    [-14, -6, 6, "E", "border"],
+    [-13, -6, 6, "S", "floor"],
+    [-12, -6, 6, "S", "floor"],
+    [-11, -6, 6, "S", "floor"],
+    [-10, -6, 6, "S", "floor"],
+    [-9, -6, 6, "S", "floor"],
+    [-8, -6, 6, "S", "floor"],
+    [-7, -6, 6, "E", "border"],
+    [-14, -6, 7, "E", "border"],
+    [-13, -6, 7, "S", "floor"],
+    [-12, -6, 7, "L", "floor"],
+    [-11, -6, 7, "S", "floor"],
+    [-10, -6, 7, "S", "floor"],
+    [-9, -6, 7, "S", "floor"],
+    [-8, -6, 7, "L", "floor"],
+    [-7, -6, 7, "E", "border"],
+    [-14, -6, 8, "E", "border"],
+    [-13, -6, 8, "E", "border"],
+    [-12, -6, 8, "E", "border"],
+    [-11, -6, 8, "E", "border"],
+    [-10, -6, 8, "E", "border"],
+    [-9, -6, 8, "E", "border"],
+    [-8, -6, 8, "E", "border"],
+    [-7, -6, 8, "E", "border"],
+    [-14, -5, 4, "E", "guard"],
+    [-13, -5, 4, "E", "guard"],
+    [-12, -5, 4, "E", "guard"],
+    [-11, -5, 4, "E", "guard"],
+    [-10, -5, 4, "E", "guard"],
+    [-9, -5, 4, "E", "guard"],
+    [-8, -5, 4, "E", "guard"],
+    [-7, -5, 4, "E", "guard"],
+    [-14, -5, 5, "E", "guard"],
+    [-14, -5, 6, "E", "guard"],
+    [-7, -5, 6, "E", "guard"],
+    [-14, -5, 7, "E", "guard"],
+    [-7, -5, 7, "E", "guard"],
+    [-14, -5, 8, "E", "guard"],
+    [-13, -5, 8, "E", "guard"],
+    [-12, -5, 8, "E", "guard"],
+    [-11, -5, 8, "E", "guard"],
+    [-10, -5, 8, "E", "guard"],
+    [-9, -5, 8, "E", "guard"],
+    [-8, -5, 8, "E", "guard"],
+    [-7, -5, 8, "E", "guard"]
+  ],
+  "changes": [
+    [
+      -6,
+      -5,
+      5,
+      "E",
+      "Move this rail to the outer edge when starting work."
+    ]
+  ],
+  "protect": [],
+  "notes": [
+    "Use the [workshop](../) floor anchor. Reach this landing through the hatch by the terminal. The two layers sit below the main floor.",
+    "Guard the approach during construction. Open one block in the west rail at south 5 when ready to extend the deck. Keep the corner pillar at south 6 intact. Close the entrance between shifts until the outer guard is complete.",
+    "All five inscribers face north. The two remaining cable positions are above the tile between the two eastern lamps. Recover the silver tile beneath the eastern machine before installing the last two connections. Keep the access lanes clear."
+  ]
+}

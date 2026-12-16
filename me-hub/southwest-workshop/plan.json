@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "southwest-workshop",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -148,7 +148,7 @@
   ],
   "protect": [],
   "notes": [
-    "The curing bath is working. The stepped frame is installed. The five machines and their power feed are planned. [Machine and water positions](machines.json) use the [hall](../) origin. The structure contains only the twenty-four decorative blocks.",
+    "The curing bath is working. The stepped frame is installed. Five machines face north. Eight of ten cable segments are in place. The [service deck](service-deck/) gives access to the final two connections. [Machine and water positions](machines.json) use the [hall](../) origin. The structure contains only the twenty-four decorative blocks.",
     "Stand on the north side for the machines. Leave south 5 and 8 open at walking height. The rear strip at south 7 gives access for later automation. Keep both silver ends of the bath accessible.",
     "The old rim has already moved. Its eight blocks are reused here. The change list records the finished relocation. Do not dismantle the new bath.",
     "Test the proposed ten-cable run from below. Seat the eastern machine before replacing the single silver floor tile beneath it. Confirm all five machines receive power and recheck the storage terminal and both drawer banks."
