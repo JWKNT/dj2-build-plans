@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -17,13 +17,15 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ## Site status
 
+The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.
+
 Revision 3 moves one socket out of the architectural plan. If you use an older blueprint, skip the graphite block beneath the steel smelter. The power connection now fills that space.
 
 The second revision gives the cyan chevrons a silver background. On an older floor, change the 22 exposed graphite road tiles at east offsets 29 through 43, between south offsets −3 and 3 to silver Tyrian. Leave the graphite edge strips and machine supports in place.
 
 The entrance, 144 road tiles, 167 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 682 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The smelter occupies one of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 720 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The smelter occupies one of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
 ## Lower service walk
 
@@ -61,16 +63,30 @@ Keep five layers beneath the road available for utilities and access. Separate t
 7. **fascia** (32) Frame the eight machine faces on each side, leaving the bottom opening free for equipment.
 8. **hood** (112) Fold the cyan bands up into the overhead cowls. Keep the rear conduit slots accessible.
 9. **truss** (28) Meet over the road with two stepped silver and graphite spans. Hang a short lantern at each crown.
+10. **edges** (16) Bridge the arches with two eight-block beams. Inset silver where each beam meets the rims of the opening.
+11. **step** (4) Place one cyan block under each of the four corners.
+12. **rim** (18) Fit the raised rim on the cyan steps. Center the paired lamps on its long sides. Keep the opening at east 33 to 36 and south −1 to +1 empty.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| C | `minecraft:concrete` | 9 | color=cyan | 124 |
-| E | `chisel:tyrian` | 13 | variation=13 | 271 |
+| C | `minecraft:concrete` | 9 | color=cyan | 128 |
+| E | `chisel:tyrian` | 13 | variation=13 | 295 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 81 |
-| S | `chisel:tyrian` | 15 | variation=15 | 192 |
+| S | `chisel:tyrian` | 15 | variation=15 | 202 |
 | Y | `chisel:factory` | 6 | variation=6 | 14 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 34, 6, -8 | L | Move this lamp to the upper rim and fit graphite in its place. |
+| 34, 6, 8 | L | Move this lamp to the upper rim and fit graphite in its place. |
+| 35, 6, -8 | L | Move this lamp to the upper rim and fit graphite in its place. |
+| 35, 6, 8 | L | Move this lamp to the upper rim and fit graphite in its place. |
 
 ## Layers
 

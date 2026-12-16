@@ -4,10 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [studio entrance](studio-entrance/) and main hall connection | Design the east arcade | Check access below the hall |
-| Frame builder | Find existing materials for six lattice lamps | Check the upper gallery for dark spots | Review drawer labels |
-| Workshop | Stage the west collection parts | Check spare fuel capacity | Sort spare components by type |
-| Survey | Measure the east approach from Aster Hall | Identify two landmarks for the arcade | Compare ore processing yields |
+| House lead | Check equipment for the [foundry](aster-foundry/) | Plan the first working ore and steel lines | Check access below the hall |
+| Frame builder | Check the studio seat and desk access | Check the upper gallery for dark spots | Review drawer labels |
+| Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
+| Survey | Locate the operating ore machines | Compare yields and byproducts | Verify service access along the rear lanes |
+
+## Foundry handoff
+
+Use [revision 4](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. The smelter and the cable below it remain in service.
 
 ## Aster Hall wayfinding
 

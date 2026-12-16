@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 3,
+  "revision": 4,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
