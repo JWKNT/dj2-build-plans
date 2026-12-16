@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Proposed. Verify the four connections with one item each before continuous use.",
+  "containers": [
+    {
+      "position": [
+        -13,
+        1,
+        7
+      ],
+      "role": "input",
+      "front": "south",
+      "extract": "red"
+    },
+    {
+      "position": [
+        -7,
+        1,
+        7
+      ],
+      "role": "output",
+      "front": "south",
+      "insert": "blue"
+    }
+  ],
+  "line": [
+    {
+      "position": [
+        -12,
+        1,
+        7
+      ],
+      "id": "enderio:item_item_conduit",
+      "north": {
+        "insert": "red",
+        "extract": "blue",
+        "accept": "itemSilicon"
+      },
+      "south": "graphite facade if available"
+    },
+    {
+      "position": [
+        -11,
+        1,
+        7
+      ],
+      "id": "enderio:item_item_conduit",
+      "north": {
+        "insert": "red",
+        "extract": "blue",
+        "accept": "ingotGold"
+      },
+      "south": "graphite facade if available"
+    },
+    {
+      "position": [
+        -10,
+        1,
+        7
+      ],
+      "id": "enderio:item_item_conduit",
+      "north": {
+        "insert": "red",
+        "extract": "blue",
+        "accept": "pure Certus Quartz crystal"
+      },
+      "south": "graphite facade if available"
+    },
+    {
+      "position": [
+        -9,
+        1,
+        7
+      ],
+      "id": "enderio:item_item_conduit",
+      "north": {
+        "insert": "red",
+        "extract": "blue",
+        "accept": "gemDiamond"
+      },
+      "south": "graphite facade if available"
+    },
+    {
+      "position": [
+        -8,
+        1,
+        7
+      ],
+      "id": "enderio:item_item_conduit",
+      "north": "disabled",
+      "south": "graphite facade if available"
+    }
+  ],
+  "keep_clear": [
+    [
+      -13,
+      1,
+      8
+    ],
+    [
+      -7,
+      2,
+      8
+    ]
+  ],
+  "chest_lids": [
+    [
+      -13,
+      2,
+      7
+    ],
+    [
+      -7,
+      2,
+      7
+    ]
+  ]
+}

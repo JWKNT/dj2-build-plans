@@ -1,13 +1,13 @@
 # Southwest Workshop
 
-**In progress** · House lead · Revision 4
+**In progress** · House lead · Revision 5
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The curing bath is working. The stepped frame is installed. Five machines face north. All ten cable segments are connected below the floor. Use the [service deck](service-deck/) to reach the feed. [Machine and water positions](machines.json) use the [hall](../) origin. The structure contains only the twenty-four decorative blocks.
-Stand on the north side for the machines. Leave south 5 and 8 open at walking height. The rear strip at south 7 gives access for later automation. Keep both silver ends of the bath accessible.
+Stand on the north side for the machines. Leave south 5 and 8 open at walking height. Use the [rear feed plan](rear-feed.md) for the proposed two chests and five conduits. See the [repair counter](repair-counter/) for the anvil and eight tool hooks. Keep both silver ends of the bath accessible.
 The old rim has already moved. Its eight blocks are reused here. The change list records the finished relocation. Do not dismantle the new bath.
 Use the machines from west to east for silicon, logic, calculation, engineering and assembly. Leave the four presses in place. The workshop produced a logic processor from a fresh gold print, printed silicon and redstone. The next two presses printed a calculation circuit from pure Certus Quartz and an engineering circuit from a diamond. Only the silicon station still needs a test with raw silicon.
 

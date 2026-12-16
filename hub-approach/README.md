@@ -1,18 +1,18 @@
 # Hub Approach
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Share the [hall](../me-hub/) origin. From casting, enter on the three silver tiles at east 11 through 13 and south 18. Turn west on the two parallel paths. The cyan strip marks the anvil. Turn north under the new arch at east 4 through 7 for storage or continue to the main south gate.
+Share the [hall](../me-hub/) origin. From casting, enter on the three silver tiles at east 11 through 13 and south 18. Turn west on the two parallel paths. The cyan strip marks the old anvil pedestal. Turn north under the new arch at east 4 through 7 for storage or continue to the main south gate.
 The original curb hung over a drop. Keep a continuous floor under the entire crossing. Both end guards and the north rail beside the turn protect open edges. Keep the service cable under east 4 and the casting ladder clear.
 The 31 walking positions across both lanes and the four-wide opening had at least two clear blocks overhead and block light of 11 or higher when checked.
 
 ## Workshop entrance
 
-The [anvil](workshop.json) sits on its own factory pedestal at east 10, south 19. Its top has one clear block above it. The former counter now has four blocks of headroom across all four lanes at south 19 and 20. A magenta center and graphite brackets tie the raised lintel to the silver ends. For the straight route from WORKS into the storage bay, walk north on east 6 or 7 through both openings. The cable, signs, casting fixtures and roof ladder stay in place.
+The anvil moved to the [repair counter](../me-hub/southwest-workshop/repair-counter/). The [old pedestal](workshop.json) remains at east 10, south 19. The former counter now has four blocks of headroom across all four lanes at south 19 and 20. A magenta center and graphite brackets tie the raised lintel to the silver ends. For the straight route from WORKS into the storage bay, walk north on east 6 or 7 through both openings. The cable, signs, casting fixtures and roof ladder stay in place.
 
 ## Construction order
 

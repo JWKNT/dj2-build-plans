@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 5,
+  "revision": 6,
   "units": "inclusive block bounds",
   "status": "Equipment reservations. See southwest-workshop for installation status.",
   "zones": {
@@ -61,29 +61,35 @@
           -5,
           1,
           6
-        ],
-        "repair": [
-          -6,
-          1,
-          6
         ]
       }
     },
     "Tool rack": {
       "allowance": [
         [
-          -11,
+          -12,
           1,
           10
         ],
         [
-          -10,
+          -9,
           3,
-          10
+          11
         ]
       ],
       "front": "north",
-      "ports": {}
+      "ports": {
+        "anvil": [
+          -10,
+          1,
+          10
+        ],
+        "tool_forge": [
+          -11,
+          1,
+          10
+        ]
+      }
     },
     "Storage intake": {
       "allowance": [
@@ -409,6 +415,33 @@
           -6,
           1,
           10
+        ]
+      }
+    },
+    "Rear feed": {
+      "allowance": [
+        [
+          -13,
+          1,
+          7
+        ],
+        [
+          -7,
+          2,
+          7
+        ]
+      ],
+      "front": "south",
+      "ports": {
+        "input": [
+          -13,
+          1,
+          7
+        ],
+        "output": [
+          -7,
+          1,
+          7
         ]
       }
     }

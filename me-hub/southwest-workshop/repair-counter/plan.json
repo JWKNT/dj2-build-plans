@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "project": "repair-counter",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -12,
+      1,
+      10
+    ],
+    [
+      -9,
+      3,
+      11
+    ]
+  ],
+  "phases": {
+    "wall": "Build from the rail at west 12. Retain that corner. Center the two magenta backing tiles between silver ends.",
+    "hood": "Put two lattice lamps one block forward of the upper silver pair. Leave the gap at west 9 open to the bath."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 5
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-11, 1, 11, "E", "wall"],
+    [-10, 1, 11, "E", "wall"],
+    [-9, 1, 11, "E", "wall"],
+    [-12, 2, 11, "S", "wall"],
+    [-11, 2, 11, "M", "wall"],
+    [-10, 2, 11, "M", "wall"],
+    [-9, 2, 11, "S", "wall"],
+    [-11, 3, 10, "L", "hood"],
+    [-10, 3, 10, "L", "hood"],
+    [-12, 3, 11, "E", "wall"],
+    [-11, 3, 11, "S", "wall"],
+    [-10, 3, 11, "S", "wall"],
+    [-9, 3, 11, "E", "wall"]
+  ],
+  "changes": [],
+  "protect": [
+    "The original rail at west 12, up 1, south 11",
+    "Both ends of the curing bath",
+    "The aisle at south 8"
+  ],
+  "notes": [
+    "Use the [workshop](../) anchor. The wall, lights, anvil and both racks are installed. The tool forge is reserved under the western rack.",
+    "The [equipment list](equipment.json) uses the same offsets. The structure contains the thirteen new wall and lighting blocks. Place equipment by hand.",
+    "Stand on the north side. Both racks face north. Each has four hooks. The east rack sits over the anvil. Both walking tiles at south 8 measured block light 11."
+  ]
+}

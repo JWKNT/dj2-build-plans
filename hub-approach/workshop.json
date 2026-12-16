@@ -7,26 +7,6 @@
     "south"
   ],
   "status": "In place",
-  "anvil": {
-    "position": [
-      10,
-      2,
-      19
-    ],
-    "facing": "east",
-    "damage": 1,
-    "plinth": [
-      10,
-      1,
-      19
-    ],
-    "plinth_block": "chisel:factory1@3",
-    "keep_clear_above": [
-      10,
-      3,
-      19
-    ]
-  },
   "passage": {
     "floor": [
       [
@@ -391,5 +371,28 @@
       ],
       "block": "chisel:tyrian@15"
     }
-  ]
+  ],
+  "former_anvil_site": {
+    "plinth": [
+      10,
+      1,
+      19
+    ],
+    "plinth_block": "chisel:factory1@3",
+    "vacated": [
+      10,
+      2,
+      19
+    ]
+  },
+  "anvil": {
+    "position": [
+      -10,
+      1,
+      10
+    ],
+    "damage": 1,
+    "facing": "west",
+    "status": "Relocated"
+  }
 }

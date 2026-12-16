@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "rail": [
+    -12,
+    1,
+    11
+  ],
+  "racks": [
+    {
+      "at": [
+        -11,
+        2,
+        10
+      ],
+      "item": "bibliocraft:toolrack@0",
+      "facing": "north",
+      "hooks": 4,
+      "status": "Installed"
+    },
+    {
+      "at": [
+        -10,
+        2,
+        10
+      ],
+      "item": "bibliocraft:toolrack@0",
+      "facing": "north",
+      "hooks": 4,
+      "status": "Installed"
+    }
+  ],
+  "anvil": {
+    "position": [
+      -10,
+      1,
+      10
+    ],
+    "damage": 1,
+    "facing": "west",
+    "status": "Relocated"
+  },
+  "tool_forge": {
+    "position": [
+      -11,
+      1,
+      10
+    ],
+    "status": "Reserved"
+  },
+  "bath_access": [
+    -9,
+    1,
+    10
+  ]
+}
