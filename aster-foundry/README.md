@@ -71,18 +71,21 @@ Keep west output enabled on all three machines. No item conduit is needed betwee
 
 ## Foundry emblems
 
-![Steel ingot and ore crystal emblems](relief-study.svg)
+![Anvil over the entrance, ingot over steel and crystal over ore](relief-study.svg)
 
-The ingot marks the steel bank and the crystal marks the ore bank. Both emblems are installed. The [bit patterns](relief-study.json) record all 16 tiles as seen from the road, including the seven gold bits on the top facet of the crystal.
+Look east from the hub for the anvil. The ingot marks the steel bank on the right and the crystal marks the ore bank on the left. The [bit patterns](relief-study.json) record all 19 tiles in viewing order.
+
+The anvil spans the three silver plates at east 30, up 6. Place the bits at east 29 against the silver, starting on the north tile and working south. The passage below stays five blocks high.
 
 | Panel | Graphite Tyrian | Cyan concrete | Lattice glowstone |
 | --- | ---: | ---: | ---: |
+| West entrance · anvil | 157 | 93 | 0 |
 | South · steel | 283 | 196 | 76 |
 | North · ore | 334 | 212 | 68 |
 
 To build a copy, keep the silver panels intact. Add each design one bit deep on the road side of the silver. Work from left to right while facing each wall. The structure file supplies the plain walls and lamps. Apply the detail layer by hand after placing the shell.
 
-Each of the four lamps framing the panels has a small star cut one bit deep into its front face. Use the mask in the pattern file. The 36 bits from each lamp supply exactly 144 gold bits for the two emblems. All four lamps still read 15 block light.
+Each of the four lamps framing the panels has a small star cut one bit deep into its front face. Use the mask in the pattern file. The 36 bits from each lamp supply exactly 144 gold bits for the two machine banks. All four lamps still read 15 block light.
 
 ## Lower service walk
 

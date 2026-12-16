@@ -1,6 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="420" viewBox="0 0 1060 420"><rect width="1060" height="420" fill="#101e2c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="659" viewBox="0 0 1060 659"><rect width="1060" height="659" fill="#101e2c"/>
 <text x="30" y="38" fill="#67ede1" font-family="Arial,sans-serif" font-weight="bold" font-size="17">ASTER FOUNDRY     /     EMBLEMS</text>
-<text x="815" y="38" fill="#eaf2ff" font-family="Arial,sans-serif" font-weight="bold" font-size="17">64 × 32 bits per panel</text>
+<text x="815" y="38" fill="#eaf2ff" font-family="Arial,sans-serif" font-weight="bold" font-size="17">One bit deep</text>
+<text x="30" y="83" fill="#eaf2ff" font-family="Arial,sans-serif" font-weight="bold" font-size="22">Anvil    /    Looking east from the hub</text>
+<rect x="242" y="103" width="576" height="192" fill="#dae0e2"/>
+<path d="M434 103v192" stroke="#a2a7b0" stroke-width="2"/>
+<path d="M626 103v192" stroke="#a2a7b0" stroke-width="2"/>
+<rect x="374" y="127" width="228" height="12" fill="#242634"/>
+<rect x="374" y="139" width="24" height="12" fill="#242634"/>
+<rect x="398" y="139" width="180" height="12" fill="#067981"/>
+<rect x="578" y="139" width="120" height="12" fill="#242634"/>
+<rect x="374" y="151" width="228" height="12" fill="#242634"/>
+<rect x="602" y="151" width="48" height="12" fill="#067981"/>
+<rect x="650" y="151" width="36" height="12" fill="#242634"/>
+<rect x="278" y="163" width="24" height="12" fill="#067981"/>
+<rect x="314" y="163" width="24" height="12" fill="#067981"/>
+<rect x="386" y="163" width="276" height="12" fill="#242634"/>
+<rect x="722" y="163" width="24" height="12" fill="#067981"/>
+<rect x="758" y="163" width="24" height="12" fill="#067981"/>
+<rect x="290" y="175" width="24" height="12" fill="#067981"/>
+<rect x="326" y="175" width="24" height="12" fill="#067981"/>
+<rect x="398" y="175" width="36" height="12" fill="#242634"/>
+<rect x="434" y="175" width="96" height="12" fill="#067981"/>
+<rect x="530" y="175" width="108" height="12" fill="#242634"/>
+<rect x="710" y="175" width="24" height="12" fill="#067981"/>
+<rect x="746" y="175" width="24" height="12" fill="#067981"/>
+<rect x="302" y="187" width="24" height="12" fill="#067981"/>
+<rect x="338" y="187" width="24" height="12" fill="#067981"/>
+<rect x="434" y="187" width="36" height="12" fill="#242634"/>
+<rect x="470" y="187" width="48" height="12" fill="#067981"/>
+<rect x="518" y="187" width="72" height="12" fill="#242634"/>
+<rect x="698" y="187" width="24" height="12" fill="#067981"/>
+<rect x="734" y="187" width="24" height="12" fill="#067981"/>
+<rect x="302" y="199" width="24" height="12" fill="#067981"/>
+<rect x="338" y="199" width="24" height="12" fill="#067981"/>
+<rect x="458" y="199" width="36" height="12" fill="#242634"/>
+<rect x="494" y="199" width="24" height="12" fill="#067981"/>
+<rect x="518" y="199" width="60" height="12" fill="#242634"/>
+<rect x="698" y="199" width="24" height="12" fill="#067981"/>
+<rect x="734" y="199" width="24" height="12" fill="#067981"/>
+<rect x="290" y="211" width="24" height="12" fill="#067981"/>
+<rect x="326" y="211" width="24" height="12" fill="#067981"/>
+<rect x="470" y="211" width="24" height="12" fill="#242634"/>
+<rect x="494" y="211" width="12" height="12" fill="#067981"/>
+<rect x="506" y="211" width="60" height="12" fill="#242634"/>
+<rect x="710" y="211" width="24" height="12" fill="#067981"/>
+<rect x="746" y="211" width="24" height="12" fill="#067981"/>
+<rect x="278" y="223" width="24" height="12" fill="#067981"/>
+<rect x="314" y="223" width="24" height="12" fill="#067981"/>
+<rect x="458" y="223" width="24" height="12" fill="#242634"/>
+<rect x="482" y="223" width="24" height="12" fill="#067981"/>
+<rect x="506" y="223" width="72" height="12" fill="#242634"/>
+<rect x="722" y="223" width="24" height="12" fill="#067981"/>
+<rect x="758" y="223" width="24" height="12" fill="#067981"/>
+<rect x="446" y="235" width="144" height="12" fill="#242634"/>
+<rect x="422" y="247" width="36" height="12" fill="#242634"/>
+<rect x="458" y="247" width="108" height="12" fill="#067981"/>
+<rect x="566" y="247" width="48" height="12" fill="#242634"/>
+<rect x="410" y="259" width="216" height="12" fill="#242634"/>
+<g transform="translate(0 239)">
 <text x="30" y="82" fill="#eaf2ff" font-family="Arial,sans-serif" font-weight="bold" font-size="22">Steel    /    Looking south</text>
 <rect x="30" y="102" width="480" height="240" fill="#dae0e2"/>
 <rect shape-rendering="crispEdges" x="180.0" y="132.0" width="15.0" height="7.5" fill="#242634"/>
@@ -268,4 +325,5 @@
 <rect shape-rendering="crispEdges" x="722.5" y="289.5" width="127.5" height="7.5" fill="#242634"/>
 <rect shape-rendering="crispEdges" x="730.0" y="297.0" width="112.5" height="7.5" fill="#242634"/>
 <text x="30" y="386" fill="#eaf2ff" font-family="Arial,sans-serif" font-weight="bold" font-size="18">Mount each relief one bit deep against the silver panel. Leave the machine faces and both walkways clear.</text>
+</g>
 </svg>

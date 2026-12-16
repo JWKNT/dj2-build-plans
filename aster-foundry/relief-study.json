@@ -1,5 +1,5 @@
 {
-  "status": "Installed and checked against both panels. All four engraved lamps read 15 block light.",
+  "status": "All three emblems installed and checked. All four engraved lamps read 15 block light.",
   "anchor": "the center floor tile under the future main controller",
   "unit": "1/16 block",
   "depth": 1,
@@ -453,5 +453,84 @@
     ],
     "bits_per_lamp": 36,
     "block_light_after": 15
+  },
+  "anvil": {
+    "view": "looking east",
+    "order": "Read from top left facing east. Each tile is in front of the silver block at east 30. Place in the easternmost bit layer of east 29, with north at left.",
+    "bits": {
+      "E": 157,
+      "C": 93
+    },
+    "tiles": [
+      {
+        "east": 29,
+        "up": 6,
+        "south": -1,
+        "rows": [
+          "................",
+          "................",
+          "...........EEEEE",
+          "...........EECCC",
+          "...........EEEEE",
+          "...CC.CC....EEEE",
+          "....CC.CC....EEE",
+          ".....CC.CC......",
+          ".....CC.CC......",
+          "....CC.CC.......",
+          "...CC.CC........",
+          "................",
+          "...............E",
+          "..............EE",
+          "................",
+          "................"
+        ]
+      },
+      {
+        "east": 29,
+        "up": 6,
+        "south": 0,
+        "rows": [
+          "................",
+          "................",
+          "EEEEEEEEEEEEEE..",
+          "CCCCCCCCCCCCEEEE",
+          "EEEEEEEEEEEEEECC",
+          "EEEEEEEEEEEEEEEE",
+          "CCCCCCCCEEEEEEEE",
+          "EEECCCCEEEEEE...",
+          "..EEECCEEEEE....",
+          "...EECEEEEE.....",
+          "..EECCEEEEEE....",
+          ".EEEEEEEEEEEE...",
+          "EECCCCCCCCCEEEE.",
+          "EEEEEEEEEEEEEEEE",
+          "................",
+          "................"
+        ]
+      },
+      {
+        "east": 29,
+        "up": 6,
+        "south": 1,
+        "rows": [
+          "................",
+          "................",
+          "................",
+          "EEEEEE..........",
+          "CCEEE...........",
+          "EEE.....CC.CC...",
+          "E......CC.CC....",
+          "......CC.CC.....",
+          "......CC.CC.....",
+          ".......CC.CC....",
+          "........CC.CC...",
+          "................",
+          "................",
+          "................",
+          "................",
+          "................"
+        ]
+      }
+    ]
   }
 }
