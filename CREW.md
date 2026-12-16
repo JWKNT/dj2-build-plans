@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the [library loggia](library-loggia/) from both approaches | Design a small relief for the center pier | Compare processor options for the [ore bank](aster-foundry/) |
+| House lead | Compare processor options for the [ore bank](aster-foundry/) | Find a space for the filter beside the intake | Check supply and press costs for a second processor |
 | Frame builder | Finish the fields stair in gabbro and limestone | Review the sign at the [upper crossing](upper-crossing/) | Measure the side walls at the lower landing |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Check existing farm outputs for glowstone | Compare spare lamps for the studio floor | Check lighting at the two gaps |

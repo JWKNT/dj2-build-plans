@@ -7,9 +7,18 @@ Anchor at the floor block directly beneath the enchanting table by the upper boo
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 ![Elevation looking south, with the threshold below](elevation.svg)
+
 The north border of the [upper crossing](../upper-crossing/) stays level with the shops. The enchanting table sits behind the central braid, between two existing lamp pillars.
+
 Face south between the library and the fields stair. The window at left looks out past the library. The one at right frames the farm. The arch rests on the existing railing. The oak slab at the stair is part of the old trim.
+
 All 46 blocks were observed in place. Light on the eighteen border tiles ranged from 10 to 12 at foot height.
+
+## The open book
+
+![North face of the limestone bracket](open-book.svg)
+
+Use the [exact relief pattern](open-book.json) after fitting the rib. The Java structure contains the full blocks. Add the 84 bits by hand against the limestone. The first row is the top edge. Read each row from east to west while facing south. The installed pattern was checked against all 256 cells, including the spaces between strokes.
 
 ## Construction order
 

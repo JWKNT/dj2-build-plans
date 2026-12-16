@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the floor block directly beneath the enchanting table by the upper bookshelves",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "backing": [
+    -8,
+    4,
+    2
+  ],
+  "face": "north",
+  "cell": [
+    -8,
+    4,
+    1
+  ],
+  "local_z": 15,
+  "rows": "Top to bottom, east to west, looking south",
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "C": "minecraft:concrete@9",
+    ".": "air"
+  },
+  "bits": {
+    "E": 54,
+    "C": 30
+  },
+  "pattern": [
+    "................",
+    ".......CC.......",
+    "......CCCC......",
+    ".......CC.......",
+    ".EEEE......EEEE.",
+    ".E...EE..EE...E.",
+    ".E.CC..EE..CC.E.",
+    ".E...C.EE.C...E.",
+    ".E.CC..EE..CC.E.",
+    ".E...C.EE.C...E.",
+    ".E.....EE.....E.",
+    ".EEEE..EE..EEEE.",
+    "..CC.EEEEEE.CC..",
+    "....CCCEECCC....",
+    ".......EE.......",
+    "................"
+  ]
+}
