@@ -2,6 +2,21 @@
   "schema": 1,
   "revision": 1,
   "project": "hub-east-link",
-  "completed_phases": [],
-  "checked": []
+  "completed_phases": [
+    "center",
+    "rail",
+    "width"
+  ],
+  "checked": [
+    [
+      17,
+      0,
+      -2
+    ],
+    [
+      17,
+      0,
+      2
+    ]
+  ]
 }
