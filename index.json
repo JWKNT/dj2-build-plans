@@ -1054,13 +1054,13 @@
     },
     {
       "id": "aster-foundry",
-      "revision": 4,
+      "revision": 5,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "aster-foundry/plan.json",
       "structure": "aster-foundry/structure.nbt",
-      "blocks": 720
+      "blocks": 719
     },
     {
       "id": "foundry-service-walk",

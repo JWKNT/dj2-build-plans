@@ -11,7 +11,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 ## Foundry handoff
 
-Use [revision 4](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. The smelter and the cable below it remain in service.
+Use [revision 5](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, the first infuser and their two bottom connections in service. Reserve the gap for a second infuser.
 
 ## Aster Hall wayfinding
 

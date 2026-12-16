@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Both cable runs are charged. The steel smelter draws power from below. Preserve the five remaining graphite supports until fitting those machines. Item conduits are planned.",
+  "status": "Both cable runs are charged. The steel smelter and first infuser draw power from below. Preserve the four remaining graphite supports until fitting those machines. Item conduits are planned.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -180,11 +180,6 @@
           6
         ],
         [
-          34,
-          0,
-          6
-        ],
-        [
           37,
           0,
           6
@@ -291,6 +286,11 @@
             32,
             0,
             6
+          ],
+          [
+            34,
+            0,
+            6
           ]
         ],
         "connection_check": "Confirmed each cable joint and the downward connector. Read the energy display at the far end.",
@@ -326,7 +326,64 @@
             "recharged": true,
             "source": "builder report"
           }
-        }
+        },
+        "bottom_inputs": [
+          [
+            32,
+            0,
+            6
+          ],
+          [
+            34,
+            0,
+            6
+          ]
+        ],
+        "machines": [
+          {
+            "position": [
+              32,
+              1,
+              6
+            ],
+            "name": "Energized Smelter",
+            "item": "mekanism:machineblock@10",
+            "facing": "north",
+            "power_from": "down",
+            "charge_FE": 8000,
+            "capacity_FE": 8000,
+            "access": [
+              32,
+              1,
+              4
+            ],
+            "load_test": {
+              "input": "minecraft:cobblestone x1",
+              "output": "minecraft:stone x1",
+              "recharged": true,
+              "source": "builder report"
+            }
+          },
+          {
+            "position": [
+              34,
+              1,
+              6
+            ],
+            "name": "Metallurgic Infuser",
+            "item": "mekanism:machineblock@8",
+            "facing": "north",
+            "power_from": "down",
+            "stored_energy_internal": 20000,
+            "access": [
+              34,
+              1,
+              4
+            ],
+            "security": "PUBLIC",
+            "owner_preserved": true
+          }
+        ]
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     }

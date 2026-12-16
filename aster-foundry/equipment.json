@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 4,
+  "revision": 5,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Steel smelter powered. Other positions reserved.",
+  "status": "Steel smelter and first infuser powered. Other positions reserved.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -418,6 +418,25 @@
         1,
         4
       ]
+    },
+    {
+      "position": [
+        34,
+        1,
+        6
+      ],
+      "name": "Metallurgic Infuser",
+      "item": "mekanism:machineblock@8",
+      "facing": "north",
+      "power_from": "down",
+      "stored_energy_internal": 20000,
+      "access": [
+        34,
+        1,
+        4
+      ],
+      "security": "PUBLIC",
+      "owner_preserved": true
     }
   ]
 }

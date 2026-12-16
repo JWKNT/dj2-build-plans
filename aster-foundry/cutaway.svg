@@ -3,7 +3,7 @@
 <text x="46" y="105" fill="#f6fbff" font-family="Helvetica,Arial,sans-serif" font-size="48" font-weight="700" text-anchor="start">The foundry</text>
 <text x="48" y="139" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">View from the southwest</text>
 <text x="48" y="163" fill="#96aec0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Near hood and west span cut away</text>
-<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">OPEN SKYLIGHT   /   REV 04</text>
+<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">STEEL BANK   /   REV 05</text>
 <polygon points="592.0,239.6 592.0,214.6 568.0,204.4 568.0,229.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,239.6 616.0,229.4 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,204.4 592.0,194.2 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -1431,9 +1431,6 @@
 <polygon points="760.0,474.2 760.0,449.2 736.0,439.0 736.0,464.0" stroke="#182535" stroke-width="0.9" fill="#a6b0ba"/>
 <polygon points="760.0,474.2 784.0,464.0 784.0,439.0 760.0,449.2" stroke="#182535" stroke-width="0.9" fill="#8e969e"/>
 <polygon points="736.0,439.0 760.0,428.8 784.0,439.0 760.0,449.2" stroke="#182535" stroke-width="0.9" fill="#e5f2ff"/>
-<polygon points="808.0,474.2 808.0,449.2 784.0,439.0 784.0,464.0" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
-<polygon points="808.0,474.2 832.0,464.0 832.0,439.0 808.0,449.2" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
-<polygon points="784.0,439.0 808.0,428.8 832.0,439.0 808.0,449.2" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="856.0,474.2 856.0,449.2 832.0,439.0 832.0,464.0" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="856.0,474.2 880.0,464.0 880.0,439.0 856.0,449.2" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="832.0,439.0 856.0,428.8 880.0,439.0 856.0,449.2" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -2024,13 +2021,13 @@
 <text x="212" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31</text>
 <text x="212" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Steel return</text>
 <rect x="287" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M287 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="353" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32</text>
+<text x="353" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32  ·  LIVE</text>
 <text x="353" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
 <rect x="428" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M428 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="494" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33</text>
 <text x="494" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Second infusion</text>
 <rect x="569" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M569 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="635" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34</text>
+<text x="635" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  LIVE</text>
 <text x="635" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">First infusion</text>
 <rect x="710" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M710 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="776" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35</text>

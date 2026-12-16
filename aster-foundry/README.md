@@ -1,12 +1,12 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 4
+**Built** · House lead · Revision 5
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-**Powered** · Keep the Basic Universal Cable at (32, 0, 6) and the north-facing Energized Smelter at (32, 1, 6). The shell omits both. Stand two blocks north of the machine to open its front.
+**Powered** · Keep the north-facing Energized Smelter at (32, 1, 6) and the Metallurgic Infuser at (34, 1, 6). The shell omits both machines and the Basic Universal Cable directly beneath each one. Access them from south offset 4.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.
 The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.
@@ -17,15 +17,17 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ## Site status
 
+The western infuser now occupies the first infusion bay. Its public interface showed full charge and four empty slots. Leave the space between it and the smelter for the second infusion step. Skip the graphite block beneath each machine when using an older plan.
+
 The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.
 
 Revision 3 moves one socket out of the architectural plan. If you use an older blueprint, skip the graphite block beneath the steel smelter. The power connection now fills that space.
 
 The second revision gives the cyan chevrons a silver background. On an older floor, change the 22 exposed graphite road tiles at east offsets 29 through 43, between south offsets −3 and 3 to silver Tyrian. Leave the graphite edge strips and machine supports in place.
 
-The entrance, 144 road tiles, 167 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
+The entrance, 144 road tiles, 166 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 720 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The smelter occupies one of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 719 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The two machines occupy two of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
 ## Lower service walk
 
@@ -33,7 +35,7 @@ The two illuminated overhangs and their silver front edges are installed. Keep t
 
 ## Underfloor power and planned machine connections
 
-Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and the first vertical input are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. The full steel line still needs a batch test. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
+Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and two vertical inputs are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. The full steel line still needs a batch test. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
 
 | Bank | Planned rear conduit | Installed including inlet | Planned bottom inputs | Cable including inputs |
 | --- | ---: | ---: | --- | ---: |
@@ -57,7 +59,7 @@ Keep five layers beneath the road available for utilities and access. Separate t
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.
 2. **cheeks** (16) Cap both flared edges with short runs of cyan, lamps and silver.
 3. **road** (144) Lay the center and two adjacent lanes first. Widen in pairs. Keep a temporary rail at each exposed end.
-4. **bays** (167) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
+4. **bays** (166) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
 5. **rail** (61) Close the full perimeter before opening the side routes. Retain the end stop until the next extension is ready.
 6. **portal** (56) Build the four side frames. Pass behind either end post to reach the service aisle.
 7. **fascia** (32) Frame the eight machine faces on each side, leaving the bottom opening free for equipment.
@@ -72,7 +74,7 @@ Keep five layers beneath the road available for utilities and access. Separate t
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `minecraft:concrete` | 9 | color=cyan | 128 |
-| E | `chisel:tyrian` | 13 | variation=13 | 295 |
+| E | `chisel:tyrian` | 13 | variation=13 | 294 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 81 |
 | S | `chisel:tyrian` | 15 | variation=15 | 202 |
 | Y | `chisel:factory` | 6 | variation=6 | 14 |
