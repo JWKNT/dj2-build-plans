@@ -53,6 +53,18 @@ The [lower access bridge](../hub-service-walk/) connects the existing gallery to
 The service gallery at level −6 has a hatch at (4, 0, 3). Run parallel three-wide, two-high trunks at levels −2 and −1. West serves machines and casting, east serves crops and processing, north serves magic and future wings, south returns to the original base. Keep the lower shaft for mob farms and lower floors and the upper shaft for roof services. These paths reserve space for several independent lines. Keep the middle of the intersection clear for crossings. Feed the controller through removable plinth tiles directly below its lower edges. Use the center void for the upper backbone.
 Silver Tyrian provides the light field, graphite frames it, cyan traces the aisles, magenta marks the crown and bay thresholds, and lattice glowstone supplies light. Verify block light after equipment is installed.
 
+### Cable routes by layer
+
+![Underfloor routes and risers](cable-paths.svg)
+
+Use the [ordered cable positions](cable-paths.json) as a placement guide. Each triple is east, up and south relative to the center floor tile. The drawing shows two vertically separated layers from above. Diagram colors identify networks. Keep the five existing finishes on exposed faces.
+
+1. **First controller.** Place it at (0, 1, 2). The starter link takes 12 cable positions including the two floor ports. Run down through (0, 0, 2), south at level −1 to (0, −1, 5), east to (6, −1, 5), then up through (6, 0, 5) to the drive. Keep the drive connected to the terminal above. Leave the adjacent power column at east 7 clear. Fit matching graphite covers over the exposed ports when available. Keep the floor intact until each replacement is in hand.
+2. **Expansion.** Keep the starter run when the drive moves. Extend its riser through the vacated drive position to retain the terminal feed. The northeast branch can serve the new drive bank. The western branches end below the floor. Add a suitable interface before connecting a workstation. The four paths together reserve 45 positions, including the first 12.
+3. **P2P transport.** The second layer has 68 cable positions, with each arm ending at the edge of the hall. Its only planned controller contact is the top east corner of the lower ring at (1, −3, −4). The central column remains open. The two sets of routes share no faces. Test each tunnel pair separately and keep the transport network electrically isolated from the direct branches.
+
+These are proposed cable paths. The count excludes terminals, controllers, tunnel parts, covers and power equipment. Inspect every occupied face before installation. Validate power and channel use as each load comes online.
+
 ## Construction order
 
 1. **south** (148) Enter at the southwest pair of tiles. Lay the south apron from the existing hall toward the axis.
