@@ -861,5 +861,110 @@
         12
       ]
     ]
+  },
+  "westStations": {
+    "tablesWithOriginalCasts": [
+      [
+        -10,
+        2,
+        -8,
+        "Tool Rod Cast"
+      ],
+      [
+        -10,
+        2,
+        -7,
+        "Sword Blade Cast"
+      ]
+    ],
+    "emptyBasins": [
+      [
+        -10,
+        2,
+        -6
+      ],
+      [
+        -9,
+        2,
+        -5
+      ]
+    ],
+    "spareCastSlotsFromZero": [
+      [
+        0,
+        "Pickaxe Head Cast"
+      ],
+      [
+        1,
+        "Shovel Head Cast"
+      ],
+      [
+        2,
+        "Axe Head Cast"
+      ],
+      [
+        9,
+        "Binding Cast"
+      ],
+      [
+        10,
+        "Wide Guard Cast"
+      ],
+      [
+        11,
+        "Sharpening Kit Cast"
+      ]
+    ],
+    "checks": "Both chests opened. Original casts matched. All four stations dry above enabled hoppers. Pour test pending.",
+    "aisleFormat": [
+      "east",
+      "up",
+      "south",
+      "blockLight"
+    ],
+    "aisle": [
+      [
+        -11,
+        1,
+        -10,
+        13
+      ],
+      [
+        -11,
+        1,
+        -9,
+        12
+      ],
+      [
+        -11,
+        1,
+        -8,
+        11
+      ],
+      [
+        -11,
+        1,
+        -7,
+        12
+      ],
+      [
+        -11,
+        1,
+        -6,
+        13
+      ],
+      [
+        -11,
+        1,
+        -5,
+        13
+      ],
+      [
+        -11,
+        1,
+        -4,
+        12
+      ]
+    ]
   }
 }

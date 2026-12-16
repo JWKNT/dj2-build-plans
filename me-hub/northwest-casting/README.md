@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**West collection tested · 22 of 45 finishes · 26 of 82 equipment blocks** · House lead · Revision 1
+**West tables and basins in place · 22 of 45 finishes · 30 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -20,11 +20,11 @@ The front faces south. The intake moves one block west onto a silver plinth. A s
 
 The [casting stores](casting-stores/) stand against the north sill. Use the upper row of the double chest for portable tanks and the bottom row for trim. Keep the two approach lanes clear.
 
-The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Keep the gap above the low output chest clear for access. The loose casts remain at the working smeltery until the move. In the new chest, group the pickaxe, shovel and axe head casts in the first row. Place the binding, wide guard and sharpening kit below them. Recheck the lid after installing the spare faucet.
+The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Keep the gap above the low output chest clear for access. The first row holds the pickaxe, shovel and axe head casts. The binding, wide guard and sharpening kit sit directly below them. Recheck the lid after installing the spare faucet.
 
-The new west collection line passed its first test. A graphite block entered under the southwest basin, turned north beneath the worklight and reached the lower chest through all five hoppers. Both chests opened. The seven west aisle positions measured 11–13 block light. Repeat the test with a cast after fitting the tables and basins.
+The new west collection line passed its first test. A graphite block entered under the southwest basin, turned north beneath the worklight and reached the lower chest through all five hoppers. Both chests opened. The seven west aisle positions measured 11–13 block light. With both tables and basins in place, the aisle measured 11–13. Both chests still open. Test a pour once the vessel is commissioned.
 
-The existing west line has two tables, two basins and a spare faucet. All five liquid layers were moved through that faucet to separate tanks and verified before storage. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. The faucets and drains remain at the old machine. Its five liquid layers are in separate tanks. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
 
 Before dismantling, pause feeding and isolate the clock. Record every cast, connection, filter, tank and liquid layer. Provide a separate compatible container for each liquid and verify the transferred amounts. Leave the original installation working until the transfer is ready.
 

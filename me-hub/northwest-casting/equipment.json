@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Vessel floor, first course masonry, cast chest and west collection line installed",
+  "status": "West tables and basins installed. Faucets, drains and controller pending.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1041,6 +1041,24 @@
       "tconstruct:seared@3"
     ],
     [
+      -10,
+      2,
+      -8,
+      "tconstruct:casting@0"
+    ],
+    [
+      -10,
+      2,
+      -7,
+      "tconstruct:casting@0"
+    ],
+    [
+      -10,
+      2,
+      -6,
+      "tconstruct:casting@1"
+    ],
+    [
       -9,
       2,
       -9,
@@ -1063,6 +1081,12 @@
       2,
       -6,
       "tconstruct:seared@3"
+    ],
+    [
+      -9,
+      2,
+      -5,
+      "tconstruct:casting@1"
     ],
     [
       -8,
