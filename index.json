@@ -1111,6 +1111,16 @@
       "plan": "studio-arcade/plan.json",
       "structure": "studio-arcade/structure.nbt",
       "blocks": 80
+    },
+    {
+      "id": "library-loggia",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the floor block directly beneath the enchanting table by the upper bookshelves",
+      "plan": "library-loggia/plan.json",
+      "structure": "library-loggia/structure.nbt",
+      "blocks": 46
     }
   ],
   "assemblies": [

@@ -110,6 +110,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Foundry studio](foundry-studio/) | 3 | Built. Desk and picture wall in the former casting bay. | The center of the nine seared floor tiles, one step west of the middle worktop |
 | [Studio entrance](studio-entrance/) | 1 | Built. Flush western approach with a ventilated ceiling below. | The center of the nine seared floor tiles in the former casting bay |
 | [Studio arcade](studio-arcade/) | 1 | Built. Gabbro rail, paired silver trim and four recessed lamps. | The center of the nine seared floor tiles in the former casting bay |
+| [Library loggia](library-loggia/) | 1 | Built. Two limestone arches and a level border beside the enchanting table. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

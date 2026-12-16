@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "project": "library-loggia",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the floor block directly beneath the enchanting table by the upper bookshelves",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      0,
+      -2
+    ],
+    [
+      6,
+      5,
+      3
+    ]
+  ],
+  "phases": {
+    "runner": "Chisel the level strip north of the existing path. Align the braid with the lamps. Leave both piers in place.",
+    "threshold": "Center one braid in front of the enchanting table. Mirror the brick and tile pairs on either side.",
+    "arches": "Work down from the ceiling. Fit both lintels, then their stepped ends and the center pier. Leave the existing oak and stone above the western foot.",
+    "rib": "Carry the center pier north along the ceiling. Add one block below each end of the rib. Keep three air blocks above the walking surface."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 5
+    },
+    "H": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 4
+    },
+    "K": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 9
+    },
+    "M": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 5
+    },
+    "P": {
+      "id": "chisel:limestone2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 23
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-13, 0, -1, "H", "runner"],
+    [-12, 0, -1, "K", "runner"],
+    [-11, 0, -1, "M", "runner"],
+    [-10, 0, -1, "K", "runner"],
+    [-9, 0, -1, "H", "runner"],
+    [-8, 0, -1, "K", "runner"],
+    [-7, 0, -1, "M", "runner"],
+    [-6, 0, -1, "K", "runner"],
+    [-5, 0, -1, "H", "runner"],
+    [-4, 0, -1, "K", "runner"],
+    [-2, 0, -1, "M", "threshold"],
+    [-1, 0, -1, "K", "threshold"],
+    [0, 0, -1, "H", "threshold"],
+    [1, 0, -1, "K", "threshold"],
+    [2, 0, -1, "M", "threshold"],
+    [4, 0, -1, "K", "runner"],
+    [5, 0, -1, "M", "runner"],
+    [6, 0, -1, "K", "runner"],
+    [-13, 2, 3, "E", "arches"],
+    [-8, 2, 3, "E", "arches"],
+    [-3, 2, 3, "E", "arches"],
+    [-8, 3, 3, "P", "arches"],
+    [-3, 3, 3, "P", "arches"],
+    [-8, 4, -2, "P", "rib"],
+    [-8, 4, 2, "P", "rib"],
+    [-12, 4, 3, "P", "arches"],
+    [-9, 4, 3, "P", "arches"],
+    [-8, 4, 3, "P", "arches"],
+    [-7, 4, 3, "P", "arches"],
+    [-4, 4, 3, "P", "arches"],
+    [-3, 4, 3, "P", "arches"],
+    [-8, 5, -2, "P", "rib"],
+    [-8, 5, -1, "P", "rib"],
+    [-8, 5, 0, "P", "rib"],
+    [-8, 5, 1, "P", "rib"],
+    [-8, 5, 2, "P", "rib"],
+    [-12, 5, 3, "P", "arches"],
+    [-11, 5, 3, "P", "arches"],
+    [-10, 5, 3, "P", "arches"],
+    [-9, 5, 3, "P", "arches"],
+    [-8, 5, 3, "E", "arches"],
+    [-7, 5, 3, "P", "arches"],
+    [-6, 5, 3, "P", "arches"],
+    [-5, 5, 3, "P", "arches"],
+    [-4, 5, 3, "P", "arches"],
+    [-3, 5, 3, "E", "arches"]
+  ],
+  "changes": [
+    [
+      -13,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -12,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -11,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -10,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -9,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -8,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -7,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -6,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -5,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -4,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -2,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      -1,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      0,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      1,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      2,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      4,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      5,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ],
+    [
+      6,
+      0,
+      -1,
+      "T",
+      "Carve this tile in place."
+    ]
+  ],
+  "protect": [
+    "Enchanting table, bookshelves and both paintings",
+    "Original fields stair sign and its backing",
+    "Rail, side pillars and oak slab",
+    "Drawing desk and chairs"
+  ],
+  "notes": [
+    "![Elevation looking south, with the threshold below](elevation.svg)",
+    "The north border of the [upper crossing](../upper-crossing/) stays level with the shops. The enchanting table sits behind the central braid, between two existing lamp pillars.",
+    "Face south between the library and the fields stair. The window at left looks out past the library. The one at right frames the farm. The arch rests on the existing railing. The oak slab at the stair is part of the old trim.",
+    "All 46 blocks were observed in place. Light on the eighteen border tiles ranged from 10 to 12 at foot height."
+  ]
+}

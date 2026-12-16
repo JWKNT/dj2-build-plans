@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Plan the [studio arcade](studio-arcade/) perimeter | Check material stock for the stair border | Compare processor options for the [ore bank](aster-foundry/) |
-| Frame builder | Frame the lower landing by the [studio arcade](studio-arcade/) | Check light and headroom at the stair | Survey the lower corridor for the next paving run |
+| House lead | Inspect the [library loggia](library-loggia/) from both approaches | Design a small relief for the center pier | Compare processor options for the [ore bank](aster-foundry/) |
+| Frame builder | Finish the fields stair in gabbro and limestone | Review the sign at the [upper crossing](upper-crossing/) | Measure the side walls at the lower landing |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Locate two spare lamps for studio paving | Inspect light levels before proposing a move | Compare sources of glowstone for future work |
+| Survey | Check existing farm outputs for glowstone | Compare spare lamps for the studio floor | Check lighting at the two gaps |
 
 ## Foundry handoff
 

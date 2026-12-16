@@ -1,0 +1,83 @@
+# Library Loggia
+
+**Built** · House lead · Revision 1
+
+Anchor at the floor block directly beneath the enchanting table by the upper bookshelves. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+![Elevation looking south, with the threshold below](elevation.svg)
+The north border of the [upper crossing](../upper-crossing/) stays level with the shops. The enchanting table sits behind the central braid, between two existing lamp pillars.
+Face south between the library and the fields stair. The window at left looks out past the library. The one at right frames the farm. The arch rests on the existing railing. The oak slab at the stair is part of the old trim.
+All 46 blocks were observed in place. Light on the eighteen border tiles ranged from 10 to 12 at foot height.
+
+## Construction order
+
+1. **runner** (13) Chisel the level strip north of the existing path. Align the braid with the lamps. Leave both piers in place.
+2. **threshold** (5) Center one braid in front of the enchanting table. Mirror the brick and tile pairs on either side.
+3. **arches** (21) Work down from the ceiling. Fit both lintels, then their stepped ends and the center pier. Leave the existing oak and stone above the western foot.
+4. **rib** (7) Carry the center pier north along the ceiling. Add one block below each end of the rib. Keep three air blocks above the walking surface.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| E | `chisel:tyrian` | 13 | variation=13 | 5 |
+| H | `chisel:cobblestone` | 5 | variation=5 | 4 |
+| K | `chisel:cobblestone` | 6 | variation=6 | 9 |
+| M | `chisel:cobblestone` | 8 | variation=8 | 5 |
+| P | `chisel:limestone2` | 7 | variation=7 | 23 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 0 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| -13, 0, -1 | T | Carve this tile in place. |
+| -12, 0, -1 | T | Carve this tile in place. |
+| -11, 0, -1 | T | Carve this tile in place. |
+| -10, 0, -1 | T | Carve this tile in place. |
+| -9, 0, -1 | T | Carve this tile in place. |
+| -8, 0, -1 | T | Carve this tile in place. |
+| -7, 0, -1 | T | Carve this tile in place. |
+| -6, 0, -1 | T | Carve this tile in place. |
+| -5, 0, -1 | T | Carve this tile in place. |
+| -4, 0, -1 | T | Carve this tile in place. |
+| -2, 0, -1 | T | Carve this tile in place. |
+| -1, 0, -1 | T | Carve this tile in place. |
+| 0, 0, -1 | T | Carve this tile in place. |
+| 1, 0, -1 | T | Carve this tile in place. |
+| 2, 0, -1 | T | Carve this tile in place. |
+| 4, 0, -1 | T | Carve this tile in place. |
+| 5, 0, -1 | T | Carve this tile in place. |
+| 6, 0, -1 | T | Carve this tile in place. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
