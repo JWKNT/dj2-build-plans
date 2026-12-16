@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -8,7 +8,7 @@
     "south"
   ],
   "stage": "Starter network",
-  "status": "Proposed equipment positions only",
+  "status": "Manual storage commissioned. Network equipment positions reserved.",
   "front": "south",
   "ports": {
     "terminal mount": [
@@ -62,5 +62,62 @@
     ]
   ],
   "reserve_for_later": "equipment.json",
-  "controller_blocks": 0
+  "controller_blocks": 0,
+  "installed": [
+    {
+      "at": [
+        8,
+        1,
+        5
+      ],
+      "role": "manual drop-off",
+      "block": "ironchest:iron_chest",
+      "meta": 0,
+      "front": "north",
+      "tested_slots": 54
+    },
+    {
+      "at": [
+        10,
+        1,
+        5
+      ],
+      "role": "fallback chest",
+      "block": "ironchest:iron_chest",
+      "meta": 0,
+      "front": "north",
+      "tested_slots": 54
+    },
+    {
+      "at": [
+        9,
+        1,
+        5
+      ],
+      "finish": "L"
+    },
+    {
+      "at": [
+        9,
+        2,
+        5
+      ],
+      "finish": "E"
+    },
+    {
+      "at": [
+        9,
+        2,
+        4
+      ],
+      "front": "north",
+      "block": "minecraft:wall_sign",
+      "text": [
+        "ASTER HALL",
+        "+----------+",
+        "LEFT     RIGHT",
+        "Backup   Intake"
+      ]
+    }
+  ]
 }

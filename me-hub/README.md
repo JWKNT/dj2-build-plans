@@ -20,6 +20,8 @@ Commission in stages. Start with the south entrance, spine and core, then open b
 
 The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. The [controller structures](equipment.nbt) belong to a later stage.
 
+Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The left chest is the physical backup. The right chest takes manual deposits. Both opened with 54 slots. Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
+
 | Position | Use |
 | --- | --- |
 | (5, 2, 5) | First terminal, reached from (5, 1, 6) |
