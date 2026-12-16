@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "south-arcades",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the crafting table at the field edge",
@@ -26,7 +26,7 @@
     "piers": "Continue the two existing post lines. Relocate displaced cactus columns to clear sand first.",
     "caps": "Fit the four blue caps at the same height as the northern caps.",
     "roof": "Extend both pairs of slab lanes to the south crossing. Use lower slabs.",
-    "lamps": "Fit the two aqua lamps at the south end. Keep both gold lattice lamps at the center crossing."
+    "lamps": "Fit four Aqua Lamps flush with the inner slab rows. Match the pair at the crossing to the pair at the outer end."
   },
   "palette": {
     "B": {
@@ -43,13 +43,13 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 0
     },
     "Q": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 2
+      "count": 4
     },
     "R": {
       "id": "minecraft:wooden_slab",
@@ -88,8 +88,8 @@
     [5, 3, 13, "R", "roof"],
     [6, 3, 13, "R", "roof"],
     [-6, 3, 14, "R", "roof"],
-    [-5, 3, 14, "L", "lamps"],
-    [5, 3, 14, "L", "lamps"],
+    [-5, 3, 14, "Q", "lamps"],
+    [5, 3, 14, "Q", "lamps"],
     [6, 3, 14, "R", "roof"],
     [-6, 3, 15, "R", "roof"],
     [-5, 3, 15, "R", "roof"],
@@ -178,6 +178,20 @@
       5,
       3,
       20,
+      "L",
+      "Recover the lattice lamp with Silk Touch before fitting aqua."
+    ],
+    [
+      -5,
+      3,
+      14,
+      "L",
+      "Recover the lattice lamp with Silk Touch before fitting aqua."
+    ],
+    [
+      5,
+      3,
+      14,
       "L",
       "Recover the lattice lamp with Silk Touch before fitting aqua."
     ]

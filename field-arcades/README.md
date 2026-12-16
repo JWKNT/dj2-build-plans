@@ -1,6 +1,6 @@
 # Field Arcades
 
-**Built** · Workshop · Revision 5
+**Built** · Workshop · Revision 6
 
 Anchor at the crafting table at the field edge. North is up. Count east from the left and south from the top.
 
@@ -13,15 +13,15 @@ Recess both final posts one tile. Move the northeast post one tile south under t
 1. **piers** (12) Set three two-block oak posts on each side of the north bed. Recover any displaced reeds.
 2. **caps** (6) Top the six posts with blue Tyrian.
 3. **roof** (40) Use lower oak slabs across both two-wide aisles. End the roof just before the market overhang.
-4. **lamps** (4) Fit the two aqua lamps at the north end. Keep both gold lattice lamps at the center crossing.
+4. **lamps** (4) Fit four Aqua Lamps flush with the inner slab rows. Match the pair at the crossing to the pair at the outer end.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 6 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
-| Q | `divinerpg:aqua_lamp` | 0 |  | 2 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 0 |
+| Q | `divinerpg:aqua_lamp` | 0 |  | 4 |
 | R | `minecraft:wooden_slab` | 0 | half=bottom, variant=oak | 40 |
 | X | `minecraft:log` | 0 | axis=y, variant=oak | 12 |
 
@@ -42,6 +42,8 @@ Check the expected key at every location. Pause on a mismatch.
 | 5, 2, 2 | B | piers |
 | -5, 3, 4 | L | Recover the lattice lamp with Silk Touch before fitting aqua. |
 | 5, 3, 4 | L | Recover the lattice lamp with Silk Touch before fitting aqua. |
+| -5, 3, 10 | L | Recover the lattice lamp with Silk Touch before fitting aqua. |
+| 5, 3, 10 | L | Recover the lattice lamp with Silk Touch before fitting aqua. |
 
 ## Layers
 

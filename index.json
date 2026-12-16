@@ -214,7 +214,7 @@
     },
     {
       "id": "south-arcades",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "Workshop",
       "anchor": "the crafting table at the field edge",
@@ -294,7 +294,7 @@
     },
     {
       "id": "field-arcades",
-      "revision": 5,
+      "revision": 6,
       "status": "Built",
       "owner": "Workshop",
       "anchor": "the crafting table at the field edge",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "field-arcades",
-  "revision": 5,
+  "revision": 6,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the crafting table at the field edge",
@@ -26,7 +26,7 @@
     "piers": "Set three two-block oak posts on each side of the north bed. Recover any displaced reeds.",
     "caps": "Top the six posts with blue Tyrian.",
     "roof": "Use lower oak slabs across both two-wide aisles. End the roof just before the market overhang.",
-    "lamps": "Fit the two aqua lamps at the north end. Keep both gold lattice lamps at the center crossing."
+    "lamps": "Fit four Aqua Lamps flush with the inner slab rows. Match the pair at the crossing to the pair at the outer end."
   },
   "palette": {
     "B": {
@@ -43,13 +43,13 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 0
     },
     "Q": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 2
+      "count": 4
     },
     "R": {
       "id": "minecraft:wooden_slab",
@@ -122,8 +122,8 @@
     [5, 3, 9, "R", "roof"],
     [6, 3, 9, "R", "roof"],
     [-6, 3, 10, "R", "roof"],
-    [-5, 3, 10, "L", "lamps"],
-    [5, 3, 10, "L", "lamps"],
+    [-5, 3, 10, "Q", "lamps"],
+    [5, 3, 10, "Q", "lamps"],
     [6, 3, 10, "R", "roof"],
     [-6, 3, 11, "R", "roof"],
     [-5, 3, 11, "R", "roof"],
@@ -209,6 +209,20 @@
       5,
       3,
       4,
+      "L",
+      "Recover the lattice lamp with Silk Touch before fitting aqua."
+    ],
+    [
+      -5,
+      3,
+      10,
+      "L",
+      "Recover the lattice lamp with Silk Touch before fitting aqua."
+    ],
+    [
+      5,
+      3,
+      10,
       "L",
       "Recover the lattice lamp with Silk Touch before fitting aqua."
     ]
