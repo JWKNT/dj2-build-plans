@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "stage": "Open floor before equipment",
+  "floor": 0,
+  "width": 5,
+  "clear_levels": [
+    1,
+    2
+  ],
+  "unique_tiles": 305,
+  "minimum_block_light": 9,
+  "measurements": "Each span lists first and last inclusive axis offsets and minimum measured block light at feet. The perpendicular offsets run from -2 to 2.",
+  "spans": {
+    "north_south": [
+      [
+        -16,
+        -7,
+        9
+      ],
+      [
+        -6,
+        3,
+        10
+      ],
+      [
+        4,
+        12,
+        9
+      ],
+      [
+        13,
+        16,
+        11
+      ]
+    ],
+    "west_east": [
+      [
+        -16,
+        -6,
+        9
+      ],
+      [
+        -5,
+        5,
+        10
+      ],
+      [
+        6,
+        16,
+        9
+      ]
+    ]
+  }
+}
