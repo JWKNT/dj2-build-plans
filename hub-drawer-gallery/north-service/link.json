@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Proposed for the first opposing banks only. Field checks pending.",
+  "status": "All 19 cables installed. The west-facing output accepted the saved configuration. Controller, trim, bus and end-to-end tests pending.",
   "trunk_from": [
     1,
     -2,
@@ -212,5 +212,14 @@
     "me_tunnel": 1,
     "drawer_controller": 1,
     "trim": 10
-  }
+  },
+  "installed": {
+    "new_transport_cores": 17,
+    "downstream_cores": 2,
+    "tunnel": 1,
+    "controller": 0,
+    "trim": 0,
+    "storage_bus": 0
+  },
+  "tested_transfer": false
 }
