@@ -6,23 +6,11 @@
     "up",
     "south"
   ],
-  "status": "Study only. Verify relay capacity, insulation, sag, attachments and clearances in game before placement.",
+  "status": "Both graphite supports installed. The relay and three spans are proposed. Verify actual wire sag and electrical compatibility before connecting equipment.",
   "existing_relay": [
     7,
     -3,
     12
-  ],
-  "candidate_supports": [
-    [
-      19,
-      -1,
-      2
-    ],
-    [
-      19,
-      -2,
-      2
-    ]
   ],
   "candidate_relay": [
     19,
@@ -156,5 +144,18 @@
         7
       ]
     ]
-  ]
+  ],
+  "installed_supports": [
+    [
+      19,
+      -1,
+      2
+    ],
+    [
+      19,
+      -2,
+      2
+    ]
+  ],
+  "sight_check": "60 distinct positions on straight lines between endpoints. One existing MV relay and 59 air blocks. Repeat the check along actual curves."
 }
