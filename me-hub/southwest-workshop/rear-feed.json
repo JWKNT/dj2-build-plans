@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Two chests and four conduits installed. Channel assignments are targets. The first test left one ingot in the input chest. It was recovered.",
+  "status": "Gold trial passed with the logic press alone. Other routes pending. Keep the two chests reserved for the presses.",
   "containers": [
     {
       "position": [
@@ -18,7 +18,8 @@
       "front": "south",
       "extract": "red",
       "block": "minecraft:chest",
-      "status": "Installed"
+      "status": "Tested with one gold ingot",
+      "redstone": "always active"
     },
     {
       "position": [
@@ -30,7 +31,7 @@
       "front": "south",
       "insert": "blue",
       "block": "minecraft:chest",
-      "status": "Installed"
+      "status": "Tested with one gold ingot"
     }
   ],
   "line": [
@@ -46,7 +47,8 @@
         "extract": "blue",
         "accept": "itemSilicon"
       },
-      "south": "graphite facade if available"
+      "south": "graphite facade if available",
+      "status": "Planned settings"
     },
     {
       "position": [
@@ -58,9 +60,11 @@
       "north": {
         "insert": "red",
         "extract": "blue",
-        "accept": "ingotGold"
+        "accept": "ingotGold",
+        "redstone": "always active"
       },
-      "south": "graphite facade if available"
+      "south": "graphite facade if available",
+      "status": "Tested"
     },
     {
       "position": [
@@ -74,7 +78,8 @@
         "extract": "blue",
         "accept": "pure Certus Quartz crystal"
       },
-      "south": "graphite facade if available"
+      "south": "graphite facade if available",
+      "status": "Planned settings"
     },
     {
       "position": [
@@ -88,7 +93,8 @@
         "extract": "blue",
         "accept": "gemDiamond"
       },
-      "south": "graphite facade if available"
+      "south": "graphite facade if available",
+      "status": "Planned settings"
     }
   ],
   "keep_clear": [
@@ -115,5 +121,33 @@
       7
     ]
   ],
-  "revision": 2
+  "revision": 3,
+  "trials": [
+    {
+      "input": "minecraft:gold_ingot@0",
+      "quantity": 1,
+      "output": "appliedenergistics2:material@18",
+      "received": 1,
+      "plate": "appliedenergistics2:material@15",
+      "plate_retained": true,
+      "press_cleared": true,
+      "route": [
+        [
+          -13,
+          1,
+          7
+        ],
+        [
+          -11,
+          1,
+          6
+        ],
+        [
+          -8,
+          1,
+          7
+        ]
+      ]
+    }
+  ]
 }
