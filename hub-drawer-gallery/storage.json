@@ -7,7 +7,7 @@
     "up",
     "south"
   ],
-  "status": "Reserved only",
+  "status": "12 of 128 drawer blocks installed. Rear controllers and buses reserved.",
   "banks": [
     {
       "bay": "west 1",
@@ -817,5 +817,74 @@
         -36
       ]
     }
-  ]
+  ],
+  "installed_drawers": [
+    [
+      -4,
+      1,
+      -23
+    ],
+    [
+      -4,
+      1,
+      -22
+    ],
+    [
+      -4,
+      1,
+      -21
+    ],
+    [
+      -4,
+      1,
+      -20
+    ],
+    [
+      -4,
+      2,
+      -23
+    ],
+    [
+      -4,
+      2,
+      -22
+    ],
+    [
+      -4,
+      2,
+      -21
+    ],
+    [
+      -4,
+      2,
+      -20
+    ],
+    [
+      4,
+      1,
+      -23
+    ],
+    [
+      4,
+      1,
+      -22
+    ],
+    [
+      4,
+      1,
+      -21
+    ],
+    [
+      4,
+      1,
+      -20
+    ]
+  ],
+  "drawer_finish": {
+    "block": "storagedrawers:customdrawers",
+    "meta": 2,
+    "side": "undergroundbiomes:igneous_stone@1",
+    "trim": "minecraft:bone_block@0",
+    "front": "inherit side"
+  }
 }

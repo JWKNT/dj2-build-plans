@@ -15,7 +15,8 @@ Face the west bank east and the east bank west. Reserve the block behind each se
 
 ![Cross section at the second arch and front view of the first west drawer bank](sections.svg)
 
-The [checked positions](progress.json) include five rows of floor, both side rails and the two illuminated frames. Both openings are ready for drawers. The roof in the drawing is planned. Keep the hall guard closed between work sessions while the far end is open.
+The [checked positions](progress.json) include five rows of floor, both side rails and the two illuminated frames. The roof in the drawing is planned. Keep the hall guard closed between work sessions while the far end is open.
+The [equipment register](storage.json) marks 12 installed drawer blocks. Each has four compartments and faces the center aisle. Keep the rear service lanes clear for the network builder.
 
 Read the arch from the hall, looking north. Face west for the smaller drawing. Its first drawer column is nearest the hall. The east bank reverses that view, with the first column on the right. The dark four-part squares are drawer blocks. The graphite tile marked E belongs to the [landing](../aster-north-landing/).
 
