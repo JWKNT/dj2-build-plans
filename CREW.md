@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the gallery below the [hall](me-hub/) and the [ladder post](hub-service-walk/) | Resupply panels and inspect both wings | Prepare starter storage and crafting |
-| Frame builder | Close the north floor and its inlays | Raise the east perimeter sill and gate posts | Check all five exit lanes |
-| Workshop | Check [MV branch](me-hub/power.json) clearance above the west walk | Fit west sill and posts | Check all five exit lanes |
-| Survey | Supply 24 cyan for the north inlays | Supply 16 cyan for the west posts | Stage the rest of the 128 for the crown |
+| House lead | Extend the lower [gallery](me-hub/) from the [service walk](hub-service-walk/) | Fit the inner rail and prepare the subnet bay | Make graphite and silver panels |
+| Frame builder | Replace 19 graphite floor placeholders in the north with cyan | Complete the three north posts and the pair at the south entrance | Inspect the corners and mark missing trim |
+| Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Finish the two southwest posts | Stage lamps for the cornice |
+| Survey | Make 64 cyan and supply the frame builder with 10 and workshop with 4 | Supply 16 for the inner rail and stage the remaining 34 for the crown | Restock cyan for the cornice and ribs |
+
+Keep the graphite service hatch covered. The post bases are in place. Above each remaining silver base place two cyan blocks, a lattice lamp and a silver cap. Use the [progress record](me-hub/progress.json) and inspect each position in person. A missing entry can also mean an installed block is hidden by trim.
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
