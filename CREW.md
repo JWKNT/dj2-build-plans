@@ -4,10 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [petal vault](me-hub/petal-vault/) | Verify rooftop lighting and clear the access steps | Review drawer assignments |
-| Frame builder | Cure cyan and magenta for the [vault](me-hub/petal-vault/) | Check dye and glowstone supplies | Review drawer labels |
-| Workshop | Stage raw Tyrian for the roof and check facade stock | Confirm the steel line input faces | Stage spare components by type |
+| House lead | Fit the [northwest casting bay](me-hub/northwest-casting/) | Rebuild and test the smeltery | Finish the [vault](me-hub/petal-vault/) lighting |
+| Frame builder | Find existing materials for six lattice lamps | Check the upper gallery for dark spots | Review drawer labels |
+| Workshop | Stage the west collection parts | Check spare fuel capacity | Sort spare components by type |
 | Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
+
+## Casting handoff
+
+The house lead is moving the smeltery. Keep the transfer tanks in their assigned order in [Casting Stores](me-hub/northwest-casting/casting-stores/). Leave both clock controls and the old machine's feed alone during a transfer. Check the [live build record](me-hub/northwest-casting/equipment.json) before staging parts so that installed equipment is counted once. Confirm the original machine is empty again before lifting the controller.
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east road and both foundry platforms are open. Keep the [next three pairs of bays](aster-foundry/expansion.svg) clear for expansion. Check the [foundry cutaway](aster-foundry/cutaway.svg) for the two banks and rear access. Leave edge protection in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.
 
@@ -15,7 +19,7 @@ All structural phases of the [hall](me-hub/progress.json) have been checked. Kee
 
 The [rear feed](me-hub/southwest-workshop/rear-feed.md) has passed four single-material trials. Set the west connector before loading. Use black for silicon, red for gold, green for pure Certus and brown for diamond. Leave the selector on red.
 
-## Cornice handoff
+## Cornice reference
 
 Use [layer 7](me-hub/layer-7.svg) and [layer 8](me-hub/layer-8.svg). Each straight span includes both end posts. Corners exclude both posts. On the west line at east offset −16, the frame builder owns south offsets −8 through 0 inclusive. The house lead owns +1 through +8. Inspect existing work first. Quantities below cover whole sections, including installed blocks.
 

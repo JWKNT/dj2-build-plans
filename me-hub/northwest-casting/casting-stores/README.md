@@ -10,6 +10,10 @@ Stand south of the cabinet, looking north. Both halves of the double chest face 
 
 Both sides opened after installation. The 12 standing positions immediately south of the cabinet measured 11 to 14 block light. The upper row holds transfer vessels and the lower row holds spare trim. Leave the casting tables and their output chests independent.
 
+## Transfer order
+
+The five portable tanks in the upper row preserve the original liquid order. Starting at the left, return obsidian, blood, stone, gold and aluminum. Check the rebuilt vessel and its fuel supply first. Leave the automatic casting clock disabled while filling. Verify each addition on the controller before connecting the next tank.
+
 ## Construction order
 
 1. **back** (10) Use the graphite sill at north 16. Place the silver ends first. The two magenta tiles sit one block behind the open lid space.
