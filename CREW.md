@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit out the [southwest workshop](me-hub/southwest-workshop/) | Test the silicon station and check aisle access | Review drawer assignments |
-| Frame builder | Fit the tool forge at the [repair counter](me-hub/southwest-workshop/repair-counter/) | Check trim stock for both banks | Review drawer labels |
+| House lead | Fit out the [southwest workshop](me-hub/southwest-workshop/) | Review the crafting island and both workshop aisles | Review drawer assignments |
+| Frame builder | Stage spare tools for the [repair counter](me-hub/southwest-workshop/repair-counter/) | Check trim stock for both banks | Review drawer labels |
 | Workshop | Fit matching chests for the [rear feed](me-hub/southwest-workshop/rear-feed.md) | Confirm the steel line input faces | Stage spare components by type |
 | Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
 

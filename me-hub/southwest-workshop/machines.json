@@ -61,7 +61,7 @@
         6
       ]
     ],
-    "status": "All five face north. Four passed production tests. The silicon press is installed and awaits raw silicon.",
+    "status": "Five north-facing inscribers. All five processed one item successfully through the manual controls. Rear automation is a separate project.",
     "roles_west_to_east": [
       "silicon",
       "logic",
@@ -70,12 +70,20 @@
       "assembly"
     ],
     "tested": [
+      "silicon",
       "logic",
       "calculation",
       "engineering",
       "assembly"
     ],
     "production_tests": [
+      {
+        "machine": "silicon",
+        "inputs": [
+          "silicon"
+        ],
+        "output": "printed silicon"
+      },
       {
         "machine": "logic",
         "inputs": [
@@ -106,7 +114,14 @@
         ],
         "output": "logic processor"
       }
-    ]
+    ],
+    "silicon_source": {
+      "input": "Certus Quartz dust",
+      "amount": 1,
+      "machine": "Energized Smelter",
+      "output": "silicon",
+      "yield_count": 1
+    }
   },
   "power_trial": {
     "from_cell": [

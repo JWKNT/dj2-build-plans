@@ -51,7 +51,8 @@
       1,
       10
     ],
-    "status": "Reserved"
+    "status": "Installed",
+    "block": "tconstruct:toolforge"
   },
   "bath_access": [
     -9,

@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Proposed. Verify the four connections with one item each before continuous use.",
+  "status": "The two chests are installed. Conduits and automation tests are pending.",
   "containers": [
     {
       "position": [
@@ -16,7 +16,9 @@
       ],
       "role": "input",
       "front": "south",
-      "extract": "red"
+      "extract": "red",
+      "block": "minecraft:chest",
+      "status": "Installed"
     },
     {
       "position": [
@@ -26,7 +28,9 @@
       ],
       "role": "output",
       "front": "south",
-      "insert": "blue"
+      "insert": "blue",
+      "block": "minecraft:chest",
+      "status": "Installed"
     }
   ],
   "line": [
