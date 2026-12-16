@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Power and test the [first link](me-hub/first-link.json) with its ten installed cells | Finish the [console](me-hub/console.json) and plan the drawer connection | Survey the overhead work from the central aisle |
-| Frame builder | Finish the west ribs and halo | Close the northeast diagonal and final north rib and remove staging | Check the west sill and floor marks |
+| House lead | Power and test the [first link](me-hub/first-link.json) with its ten installed cells | Cover the exposed cables on the [console](me-hub/console.json) and plan the drawer connection | Survey the overhead work from the central aisle |
+| Frame builder | Finish the northeast diagonal, last north rib and halo | Clear staging and inspect ceiling gaps | Check the west sill and floor marks |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
-| Survey | Count cyan and lamp stock from floor level | Mark unsafe approaches | Prepare equipment for the crafting island |
+| Survey | Press electrum for the last eight insulated MV coils | Restore press molds and deliver the coils | Prepare equipment for the crafting island |
 
 The house lead has verified all 34 south cornice blocks, all 27 blocks in each southern corner and 16 blocks in the southern half of the west span. Both southern diagonals reach the halo. Each has all 17 blocks in place. The south and east halo spans have both layers and their center lamps. The south and east entrances each have two completed silver branches. Each pair uses 12 silver blocks, six cyan blocks and six lamps. All posts and the north straight span are verified. See the [live build record](me-hub/progress.json) before placing blocks. The [north drawer gallery](hub-drawer-gallery/) is a proposal for after the hall. Leave the north gate and trunk open. Leave the aisle under the ring clear for the main controller.
 

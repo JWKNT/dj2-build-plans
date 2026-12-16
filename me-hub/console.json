@@ -7,7 +7,7 @@
     "south"
   ],
   "front": "north",
-  "status": "Proposed trim around the installed electronics",
+  "status": "All 14 trim blocks installed and verified. Both lids open. Cable covers pending.",
   "palette": {
     "E": "chisel:tyrian@13",
     "S": "chisel:tyrian@15",
@@ -141,5 +141,46 @@
       3,
       5
     ]
+  ],
+  "revision": 2,
+  "rear_lane": {
+    "clear_cells": 36,
+    "lowest_floor_light": 11
+  },
+  "proposed_facades": [
+    {
+      "cell": [
+        5,
+        2,
+        5
+      ],
+      "faces": [
+        "south",
+        "west"
+      ]
+    },
+    {
+      "cell": [
+        6,
+        2,
+        5
+      ],
+      "faces": [
+        "north",
+        "south"
+      ]
+    },
+    {
+      "cell": [
+        7,
+        1,
+        5
+      ],
+      "faces": [
+        "north",
+        "south",
+        "east"
+      ]
+    }
   ]
 }

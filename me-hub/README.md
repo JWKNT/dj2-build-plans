@@ -32,7 +32,7 @@ Two iron chests are ready for use. From the central aisle, face south toward the
 | (6–7, 2, 5) | Connection space above drive and power |
 | (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
 
-Use the [console trim plan](console.json) for the six-wide fascia. Leave the lids at east 8 and 10 clear. Remove the marked panels one at a time as terminals arrive.
+The [six-wide fascia](console.json) is installed. All 14 trim blocks passed inspection. The three rear lanes are clear at both walking heights. The listed cable covers are still pending. Leave the lids at east 8 and 10 clear. Remove the marked panels one at a time as terminals arrive.
 
 Reserve a three-wide, two-high console facing north at east 5–7, heights 2–3, south 5. The six faces share a cable backing over the drive. Keep the central approach at south 4 clear and leave both chest lids free. Start with one terminal at east 5, height 2.
 
