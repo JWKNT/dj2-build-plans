@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the lower turbine aisle after the [spring hood](spring-hood/) refit | Review water access by the storage hub | Coordinate the north ore bank with its current builder |
-| Frame builder | Fit the north guard and four torch niches | Verify the floor lighting across the span | Recover and store spare posts |
+| House lead | Inspect the [Fluix mixer](fluix-mixer/) from the press row | Supply stone for the upper stair | Review a small crystal inlay for the mixer |
+| Frame builder | Fit gabbro stairs as far as the first landing | Keep a lane open throughout | Review the sill and preserve lighting |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Find space for a small Fluix basin near storage | Check for nearby item collectors | Verify working space around the basin |
+| Survey | Locate spare gabbro | Inspect the cyan mast from the press row | Check the sightline to the storage terminals |
 
 ## Foundry handoff
 

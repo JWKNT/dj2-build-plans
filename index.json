@@ -1141,6 +1141,16 @@
       "plan": "spring-hood/plan.json",
       "structure": "spring-hood/structure.nbt",
       "blocks": 20
+    },
+    {
+      "id": "fluix-mixer",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the water source above the recessed lamp beside the inscribers",
+      "plan": "fluix-mixer/plan.json",
+      "structure": "fluix-mixer/structure.nbt",
+      "blocks": 19
     }
   ],
   "assemblies": [
