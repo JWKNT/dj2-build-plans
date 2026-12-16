@@ -4,12 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the lower [gallery](me-hub/) from the [service walk](hub-service-walk/) | Fit the inner rail and prepare the subnet bay | Make graphite and silver panels |
-| Frame builder | Replace 19 graphite floor placeholders in the north with cyan | Complete the three north posts and the pair at the south entrance | Inspect the corners and mark missing trim |
-| Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Finish the two southwest posts | Stage lamps for the cornice |
-| Survey | Make 64 cyan and supply the frame builder with 10 and workshop with 4 | Supply 16 for the inner rail and stage the remaining 34 for the crown | Restock cyan for the cornice and ribs |
+| House lead | Connect the hatch to the [service walk](hub-service-walk/) | Verify overhead clearances and prepare the south cornice | Make graphite and silver panels |
+| Frame builder | Check lamp and silver caps on the last north posts | Prepare 48 lattice lamps for cornice and ribs | Inspect the corners and mark missing trim |
+| Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Prepare 100 graphite panels for the cornice | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
+| Survey | Replenish food and building materials | Stage 64 cyan for the upper rim | Check cyan and magenta stock against the overhead bill |
 
-Keep the graphite service hatch covered. The post bases are in place. Above each remaining silver base place two cyan blocks, a lattice lamp and a silver cap. Use the [progress record](me-hub/progress.json) and inspect each position in person. A missing entry can also mean an installed block is hidden by trim.
+The north floor and lower [gallery](me-hub/gallery.json) are complete. Leave the workshop doorway open. Keep the hatch covered until the ladder works. Check the [progress record](me-hub/progress.json) and inspect each position in person. A missing entry can mean an installed block is hidden by trim.
+
+The three overhead phases need 184 graphite, 124 cyan, 76 magenta, 48 silver and 52 lattice lamps in total. The last four lamps sit on the central halo. Preserve five clear lanes under each gateway and keep the vertical cable shaft open. Coordinate temporary platforms before building over an active aisle.
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
