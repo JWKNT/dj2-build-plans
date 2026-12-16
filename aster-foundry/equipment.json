@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Supply compressed carbon at both infusers. Feed iron at the hopper. The four transfers through to the return drawer are automatic.",
+  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -133,7 +133,7 @@
       33,
       1,
       7,
-      "rear power and distribution"
+      "carbon hopper"
     ],
     [
       33,
@@ -145,7 +145,7 @@
       33,
       2,
       7,
-      "upper conduit"
+      "carbon chest half"
     ],
     [
       33,
@@ -181,7 +181,7 @@
       34,
       1,
       7,
-      "rear power and distribution"
+      "carbon hopper"
     ],
     [
       34,
@@ -193,7 +193,7 @@
       34,
       2,
       7,
-      "upper conduit"
+      "carbon chest half"
     ],
     [
       34,
@@ -271,7 +271,7 @@
       36,
       1,
       6,
-      "carbon split"
+      "carbon buffer"
     ],
     [
       36,
@@ -471,7 +471,8 @@
         "recharged": true
       },
       "item_eject": "west",
-      "item_input": "east"
+      "item_input": "east",
+      "infusion_input": "south"
     },
     {
       "position": [
@@ -505,7 +506,8 @@
         "recharged": true
       },
       "item_eject": "west",
-      "item_input": "east"
+      "item_input": "east",
+      "infusion_input": "south"
     },
     {
       "position": [
@@ -547,6 +549,76 @@
         ],
         "hopper_empty_after": true
       }
+    },
+    {
+      "position": [
+        33,
+        1,
+        7
+      ],
+      "name": "Carbon hopper",
+      "item": "minecraft:hopper@0",
+      "facing": "north",
+      "destination": [
+        33,
+        1,
+        6
+      ]
+    },
+    {
+      "position": [
+        33,
+        2,
+        7
+      ],
+      "name": "Carbon chest half",
+      "item": "minecraft:chest@0",
+      "facing": "south",
+      "access": [
+        33,
+        1,
+        9
+      ],
+      "keep_clear": [
+        33,
+        3,
+        7
+      ]
+    },
+    {
+      "position": [
+        34,
+        1,
+        7
+      ],
+      "name": "Carbon hopper",
+      "item": "minecraft:hopper@0",
+      "facing": "north",
+      "destination": [
+        34,
+        1,
+        6
+      ]
+    },
+    {
+      "position": [
+        34,
+        2,
+        7
+      ],
+      "name": "Carbon chest half",
+      "item": "minecraft:chest@0",
+      "facing": "south",
+      "access": [
+        34,
+        1,
+        9
+      ],
+      "keep_clear": [
+        34,
+        3,
+        7
+      ]
     }
   ]
 }

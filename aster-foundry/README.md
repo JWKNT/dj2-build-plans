@@ -27,7 +27,7 @@ The second revision gives the cyan chevrons a silver background. On an older flo
 
 The entrance, 144 road tiles, 165 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, hopper and drawer occupy five of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, three hoppers, double chest and drawer occupy nine of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
 ## Steel bank
 
@@ -37,9 +37,15 @@ Stand on the main road facing south. The iron hopper is on your left and the ste
 
 ### Run a batch
 
-1. Check both infusers are empty. Put one compressed carbon in each infuser, starting with the one beside the smelter.
+1. Check both infusers are empty. Walk around either end of the steel bank. Put **two compressed carbon in a single stack** in the double chest at the back. Wait for the pair to drain.
 2. Put eight iron ingots in the west-facing hopper at east 35, immediately left of the first infuser. Keep the west outputs on.
 3. Collect eight steel ingots from the drawer at east 31. The line takes about two minutes. A full test batch traveled from the hopper through all three machines and into the drawer. Both carbon tanks ended empty.
+
+### Carbon feed
+
+The chest straddles two north-facing hoppers at east 33 and 34, south 7. Each hopper feeds the rear **Infuse** port of one machine. Leave the two blocks above the lid clear. The chest faces south toward the maintenance walk.
+
+In the test, both hoppers drew from the same stack. Each infuser received 80 units, enough for eight iron. If the machines already contain carbon, check both gauges before refilling. A single item can go to either machine.
 
 ### Iron intake
 
@@ -87,11 +93,11 @@ Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a B
 | Bank | Planned rear conduit | Installed including inlet | Planned bottom inputs | Cable including inputs |
 | --- | ---: | ---: | --- | ---: |
 | Ore | 5 | 5 | Enrichment and smelting | 7 |
-| Steel | 8 | 11 | Carbon enrichment | 12 |
+| Steel | 3 | 11 | Carbon enrichment | 12 |
 
 These counts assume the machines accept power from below. Keep the graphite floor intact until the machine is in position and its input face is confirmed. Work from the lower walk. Exchange only the tile directly beneath each load. Three graphite supports remain. Reuse them as covers when those machines go in. Keep the main east network route clear.
 
-On the steel side, try a dedicated carbon channel from the splitter to both infusers. Use round robin on the extraction face and the same color on both insertion faces. Test with two units of compressed carbon and check for one in each infuser. Test iron separately before combining the feeds. Keep the existing workshop online through both tests and a complete batch.
+The three planned conduit positions connect the future carbon buffer to the chest. Keep that path separate from the iron hopper. Test with a full pair arriving together before connecting an automatic coal supply. The west chamber still serves the whole workshop.
 
 ## Room to expand
 

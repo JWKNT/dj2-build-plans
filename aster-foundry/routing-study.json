@@ -182,43 +182,18 @@
       ],
       "item_conduit": [
         [
-          31,
-          1,
-          7
-        ],
-        [
-          32,
-          1,
-          7
-        ],
-        [
-          33,
-          1,
-          7
-        ],
-        [
-          34,
-          1,
-          7
-        ],
-        [
-          35,
-          1,
-          7
-        ],
-        [
           36,
           1,
           7
         ],
         [
-          37,
-          1,
+          36,
+          2,
           7
         ],
         [
-          38,
-          1,
+          35,
+          2,
           7
         ]
       ],
@@ -499,16 +474,11 @@
             32,
             31
           ],
-          "carbon_route": [
-            38,
-            37,
-            36
-          ],
           "split_to": [
             34,
             33
           ],
-          "status": "Supply compressed carbon at both infusers. Feed iron at the hopper. The four transfers through to the return drawer are automatic.",
+          "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic.",
           "observed_ports": {
             "32": {
               "down": "Energy",
@@ -518,13 +488,13 @@
             },
             "33": {
               "down": "Infuse",
-              "south": "Energy",
+              "south": "Infuse",
               "west": "Output",
               "east": "Input"
             },
             "34": {
               "down": "Infuse",
-              "south": "Energy",
+              "south": "Infuse",
               "west": "Output",
               "east": "Input"
             }
@@ -568,6 +538,26 @@
             "output": "8 steel ingots in the return drawer",
             "hopper_empty": true,
             "machines_empty": true
+          },
+          "future_coal_route": [
+            38,
+            37,
+            36
+          ],
+          "shared_chest_test": {
+            "simultaneous_compressed_carbon": 2,
+            "iron": 8,
+            "steel": 8,
+            "units_each_before": [
+              80,
+              80
+            ],
+            "units_each_after": [
+              0,
+              0
+            ],
+            "chest_empty": true,
+            "infusers_recharged": true
           }
         },
         "iron_hopper": {
@@ -593,9 +583,82 @@
             ],
             "hopper_empty_after": true
           }
-        }
+        },
+        "carbon_feed": [
+          {
+            "position": [
+              33,
+              1,
+              7
+            ],
+            "name": "Carbon hopper",
+            "item": "minecraft:hopper@0",
+            "facing": "north",
+            "destination": [
+              33,
+              1,
+              6
+            ]
+          },
+          {
+            "position": [
+              33,
+              2,
+              7
+            ],
+            "name": "Carbon chest half",
+            "item": "minecraft:chest@0",
+            "facing": "south",
+            "access": [
+              33,
+              1,
+              9
+            ],
+            "keep_clear": [
+              33,
+              3,
+              7
+            ]
+          },
+          {
+            "position": [
+              34,
+              1,
+              7
+            ],
+            "name": "Carbon hopper",
+            "item": "minecraft:hopper@0",
+            "facing": "north",
+            "destination": [
+              34,
+              1,
+              6
+            ]
+          },
+          {
+            "position": [
+              34,
+              2,
+              7
+            ],
+            "name": "Carbon chest half",
+            "item": "minecraft:chest@0",
+            "facing": "south",
+            "access": [
+              34,
+              1,
+              9
+            ],
+            "keep_clear": [
+              34,
+              3,
+              7
+            ]
+          }
+        ]
       },
-      "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
+      "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor.",
+      "future_feed": "Reserve a path to the double chest. Deliver carbon as pairs. Test the transfer before using a continuous source."
     }
   }
 }
