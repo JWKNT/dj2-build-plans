@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "stage": "Starter network",
+  "status": "Proposed equipment positions only",
+  "front": "south",
+  "ports": {
+    "terminal mount": [
+      5,
+      2,
+      5
+    ],
+    "starter drive": [
+      6,
+      1,
+      5
+    ],
+    "power input": [
+      7,
+      1,
+      5
+    ],
+    "manual drop-off": [
+      8,
+      1,
+      5
+    ],
+    "fallback chest": [
+      10,
+      1,
+      5
+    ]
+  },
+  "connection_space": [
+    [
+      6,
+      2,
+      5
+    ],
+    [
+      7,
+      2,
+      5
+    ]
+  ],
+  "keep_clear": [
+    [
+      5,
+      1,
+      6
+    ],
+    [
+      10,
+      2,
+      8
+    ]
+  ],
+  "reserve_for_later": "equipment.json",
+  "controller_blocks": 0
+}

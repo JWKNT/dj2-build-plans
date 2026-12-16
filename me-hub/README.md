@@ -16,6 +16,20 @@ The [plan](plan.json) uses one shared origin for every team. For example, run `p
 ## Circulation and fit-out
 Approach from existing storage in the south. Crafting and tool racks go southwest. Storage and terminals go southeast. Leave the northwest bay for casting and the smeltery with access through the west gate. Drives, interfaces and later expansion go northeast. Keep the inner corners open for users of the terminals. Each bay has 49 floor positions and six blocks of clear height. Preserve four five-wide aisles.
 Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 1, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.
+### Starter network
+
+The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. The [controller structures](equipment.nbt) belong to a later stage.
+
+| Position | Use |
+| --- | --- |
+| (5, 2, 5) | First terminal, reached from (5, 1, 6) |
+| (6, 1, 5) | Starter drive |
+| (7, 1, 5) | Power input |
+| (6–7, 2, 5) | Connection space above drive and power |
+| (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
+
+Keep existing storage available. Before moving stock, verify power, put one common item into the network, retrieve it, and make sure the original count is restored. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
+
 ### Workstation clearances
 
 The [equipment allowances](fit-out.json) have the same floor anchor as the shell. The 6 × 5 × 5 casting assembly fits the northwest bay without rotating it. The controller at `(-7, 2, -5)` and basin at `(-9, 2, -5)` face the central cross aisle. Keep access from the north to the casting table at `(-5, 2, -9)`. Check both covered floor lights and add matching task lighting before shifting the tank. Drain or transfer liquids and inventory, record every connection, then test a complete casting cycle after the move.

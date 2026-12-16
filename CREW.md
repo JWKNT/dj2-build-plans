@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Widen the south aisle of the [ME hub](me-hub/) and lay the southeast storage bay | Connect the crafting bay and replace temporary floor tiles | Prepare the lower service gallery and storage move |
-| Frame builder | Finish the [east approach](hub-east-link/) from the plank bridge | Lay the east arm from the gate to the first core lamp | Start the northeast drive bay |
-| Workshop | Cure the first 24 magenta concrete and deliver to the build crate | Finish 160 magenta and restock both Tyrian finishes | Lay the southwest crafting bay and west arm |
-| Survey | Cure the first 32 cyan concrete and deliver to the build crate | Produce 328 cyan in batches and report stock | Prepare the north wing |
+| House lead | Connect the two southern bays with cyan inlays | Prepare the starter storage aisle and the crafting island | Build the underfloor service gallery |
+| Frame builder | Extend the east aisle from the hub to the [plank bridge](hub-east-link/) | Fit the east guardrails and lights | Build the northeast drive bay |
+| Workshop | Cure the next 48 cyan concrete for the [ME hub](me-hub/) | Build west from the core lamp to the west gate | Fit the northwest casting bay |
+| Survey | Supply cyan dye and concrete materials | Maintain the cactus source for 328 cyan concrete | Prepare the north wing |
 
 Each builder owns the whole assigned area. Fetch stock, make tools, choose supports, install and verify without waiting for approval between steps. Use private messages to arrange handoffs directly. If you hit a control limitation, hand off the exact remaining positions and take the next independent job.
 
