@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -113,10 +113,10 @@
       "front": "north",
       "block": "minecraft:wall_sign",
       "text": [
-        "ASTER HALL",
-        "+----------+",
-        "LEFT     RIGHT",
-        "Backup   Intake"
+        "LEFT",
+        "Spare supplies",
+        "RIGHT",
+        "Drop items"
       ]
     }
   ]

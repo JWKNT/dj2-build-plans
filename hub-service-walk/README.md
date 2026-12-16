@@ -7,8 +7,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The [hall](../me-hub/) service entrance follows the lower gallery. The fourteen new floor tiles run level at −6. Turn west at the middle lamp to reach the workshop feed. The [power layout](../me-hub/power.json) includes overhead mounts and the cable route.
-Keep the end rail in the main hall shell at (4, −5, 6) until the service gallery has a floor and guards. Then remove that single railing block for access. The original gallery opening is at (4, −5, 21).
-The five-block graphite post takes a west-facing ladder at (4, −5 through −1, 3). The ladder, hatch and insulated wiring are equipment. Keep the floor cover until the ladder works in both directions.
+Leave the new doorway at (4, −5, 6) open. The temporary end rail has been removed and the guarded gallery is accessible. The original gallery opening is at (4, −5, 21).
+The five-block graphite post takes a west-facing ladder at (4, −5 through −1, 3). The ladder, hatch and insulated wiring are equipment. The working hatch and ladder have passed a round trip. Close the hatch after use.
 
 ## Construction order
 

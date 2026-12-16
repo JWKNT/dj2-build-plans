@@ -534,5 +534,81 @@
       ]
     ],
     "explanation": "The single temporary rail was removed after the inspection. The bridge doorway is open. Keep the graphite tread below it."
+  },
+  "access": {
+    "status": "Installed after survey. Descended and climbed back. Hatch closed.",
+    "rungs": [
+      {
+        "at": [
+          4,
+          -5,
+          3
+        ],
+        "block": "minecraft:ladder",
+        "facing": "west"
+      },
+      {
+        "at": [
+          4,
+          -4,
+          3
+        ],
+        "block": "minecraft:ladder",
+        "facing": "west"
+      },
+      {
+        "at": [
+          4,
+          -3,
+          3
+        ],
+        "block": "minecraft:ladder",
+        "facing": "west"
+      },
+      {
+        "at": [
+          4,
+          -2,
+          3
+        ],
+        "block": "minecraft:ladder",
+        "facing": "west"
+      },
+      {
+        "at": [
+          4,
+          -1,
+          3
+        ],
+        "block": "minecraft:ladder",
+        "facing": "west"
+      }
+    ],
+    "hatch": {
+      "at": [
+        4,
+        0,
+        3
+      ],
+      "block": "minecraft:trapdoor",
+      "facing": "west",
+      "half": "top",
+      "open": false
+    },
+    "entry": [
+      3,
+      1,
+      3
+    ],
+    "bottom": [
+      3,
+      -5,
+      3
+    ],
+    "exit": [
+      5,
+      1,
+      3
+    ]
   }
 }

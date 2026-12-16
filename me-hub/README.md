@@ -11,7 +11,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 **Aster Hall** · 33 × 33 · 945 floor positions including the hatch · North up. The floor, gallery below and overhead frame use five architectural finishes. Equipment is a separate overlay.
 [Machine positions](equipment.json) · [Machine structure](equipment.nbt) · [Reserved volume](services.json) · [Crew assignments](../CREW.md)
 The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.
-[Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. Keep the hatch covered until a ladder and working hatch are ready. Check the floor in person before walking or replacing temporary blocks.
+[Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. The working hatch replaces the last temporary cover. Check the floor in person before walking or replacing temporary blocks.
 
 ## Circulation and fit-out
 Both five-wide main aisles passed the [opening survey](aisles.json). All 305 distinct floor positions had two blocks of clear headroom. The lowest block light was 9. Recheck lighting after equipment and controller installation. Gate openings lead to unfinished edges until bridges are fitted.
@@ -22,7 +22,7 @@ Commission in stages. Start with the south entrance, spine and core, then open b
 
 The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. The [controller structures](equipment.nbt) belong to a later stage.
 
-Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The left chest is the physical backup. The right chest takes manual deposits. Both opened with 54 slots. Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
+Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The sign marks the left chest “Spare supplies” for use during outages. Use the right chest marked “Drop items” for manual deposits. Both opened with 54 slots. Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
 
 | Position | Use |
 | --- | --- |
@@ -50,7 +50,7 @@ Place the first terminal at the northwest corner of the storage bay opposite the
 Reserve a 5 × 5 × 5 envelope above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. Both sets are future equipment. Install only as parts become available. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.
 The [lower access bridge](../hub-service-walk/) connects the existing gallery to the south edge. The [gallery survey](gallery.json) covers all 95 walking positions around the shaft. Each had two clear blocks above the floor and at least 10 block light at foot level. The remaining deck position carries the ladder support. Five concealed cells were checked before the posts went up.
 
-**Leave the bridge doorway open.** After completing the 240-block construction stage, we removed the temporary graphite rail at (4, −5, 6) and walked through. The structure file includes that rail for construction. Keep the tread below it. Leave the floor cover above the ladder support area until the ladder is ready.
+**Leave the bridge doorway open.** After completing the 240-block construction stage, we removed the temporary graphite rail at (4, −5, 6) and walked through. The structure file includes that rail for construction. Keep the tread below it. The five west-facing ladder blocks and flush hatch are installed and tested in both directions. Enter from the west, climb out to the east and close the hatch afterward. Keep the two landing tiles clear. The ladder occupies one of the original walking positions.
 
 The service gallery at level −6 has a hatch at (4, 0, 3). Run parallel three-wide, two-high trunks at levels −2 and −1. West serves machines and casting, east serves crops and processing, north serves magic and future wings, south returns to the original base. Keep the lower shaft for mob farms and lower floors and the upper shaft for roof services. These paths reserve space for several independent lines. Keep the middle of the intersection clear for crossings. Feed the controller through removable plinth tiles directly below its lower edges. Use the center void for the upper backbone.
 Silver Tyrian provides the light field, graphite frames it, cyan traces the aisles, magenta marks the crown and bay thresholds, and lattice glowstone supplies light. Verify block light after equipment is installed.

@@ -4,12 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Connect the hatch to the [service walk](hub-service-walk/) | Verify overhead clearances and prepare the south cornice | Make graphite and silver panels |
-| Frame builder | Check lamp and silver caps on the last north posts | Prepare 48 lattice lamps for cornice and ribs | Inspect the corners and mark missing trim |
+| House lead | Prepare south rim and access platforms | Verify overhead clearances and prepare the south cornice | Make graphite and silver panels |
+| Frame builder | Build both east cornice layers from the north post to the south post | Inspect the lamp positions and remove temporary supports | Inspect the corners and mark missing trim |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Prepare 100 graphite panels for the cornice | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
 | Survey | Replenish food and building materials | Stage 64 cyan for the upper rim | Check cyan and magenta stock against the overhead bill |
 
-The north floor and lower [gallery](me-hub/gallery.json) are complete. Leave the workshop doorway open. Keep the hatch covered until the ladder works. Check the [progress record](me-hub/progress.json) and inspect each position in person. A missing entry can mean an installed block is hidden by trim.
+The north floor and lower [gallery](me-hub/gallery.json) are complete. Leave the workshop doorway open. The ladder has passed a round trip. Close the hatch after use. Check the [progress record](me-hub/progress.json) and inspect each position in person. A missing entry can mean an installed block is hidden by trim.
 
 The three overhead phases need 184 graphite, 124 cyan, 76 magenta, 48 silver and 52 lattice lamps in total. The last four lamps sit on the central halo. Preserve five clear lanes under each gateway and keep the vertical cable shaft open. Coordinate temporary platforms before building over an active aisle.
 
