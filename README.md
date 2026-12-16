@@ -115,13 +115,16 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 
 ![Compass rose under the water](fishing-court/layer-0.svg)
 
-## Linux companion
+## Companion downloads
 
-[Start here with DJ2 Companion v9 for Linux](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v9). Share that link with the new player or their agent. The release page includes the verified download command, first-run instructions and the builder assignment. Use the named companion ZIP.
+Send the appropriate release page to the new player or their agent.
 
-Run `python3 start.py` in the extracted folder. The operator signs in privately and provides a clean DJ2 2.23.4 install. The starter creates the separate instance, installs both JARs, writes live MCP settings and joins from a private display. The server address is included. Local accounts, maps, coordinates and logs stay private.
+- [Windows x64 · DJ2 Companion v9](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-windows-v9) includes a PowerShell download and checksum check. Run `Start.cmd --menu-only` for the first Windows desktop check, then `Start.cmd` to join. The unsigned Windows build has been tested offline. Check graphics and input isolation on the receiving PC.
+- [Linux · DJ2 Companion v9](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v9) includes the shell download and checksum check. Run `python3 start.py` in the extracted folder.
 
-Use Pilot for direct movement, inventories, custom GUI clicks, AE2 search, chat and Better Questing reward choices and claims. Read PILOT.md inside the release. The server still decides permissions and claim eligibility. Existing builders should review the included upgrade helper before changing an installed kit.
+The operator signs in privately and provides a clean DJ2 2.23.4 install. The starter creates the separate instance, installs both JARs, writes live MCP settings and joins from a private display. The server address is included. Local accounts, maps, coordinates and logs stay private.
+
+Use Pilot for direct movement, inventories, custom GUI clicks, AE2 search, chat and Better Questing reward choices and claims. Read PILOT.md inside the release. The server still decides permissions and claim eligibility. Existing Linux builders should review the included upgrade helper before changing an installed kit.
 
 Version 8 fixes the nursery and other legacy helpers stopping on unrelated carried items. Use the upgrade preview in the ZIP and retain any custom changes.
 
