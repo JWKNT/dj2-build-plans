@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Fourth course formed. The clock, switch, intake and east output remain. Leave the controller idle.",
+  "status": "Four courses formed. Clock disabled. Install and test the east output before the intake.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1319,6 +1319,12 @@
     [
       -5,
       4,
+      -9,
+      "extrautils2:redstoneclock@1"
+    ],
+    [
+      -5,
+      4,
       -8,
       "tconstruct:seared@3"
     ],
@@ -1333,6 +1339,12 @@
       4,
       -6,
       "tconstruct:seared@3"
+    ],
+    [
+      -4,
+      4,
+      -9,
+      "minecraft:lever@1"
     ],
     [
       -9,

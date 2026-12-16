@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Full height and three corner posts · 43 of 45 finishes · 76 of 82 equipment blocks** · House lead · Revision 1
+**Cornice complete · 45 of 45 finishes · 78 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -20,7 +20,7 @@ Seven more bricks and the east drain completed the second course. The east fauce
 
 The third course uses twelve bricks recovered from the old vessel. The controller opened with 27 empty slots and still showed 5,650 mB of lava. The fourth course adds twelve new bricks for 36 empty slots. The controller still holds 5,650 mB of lava and the separate reserve holds 7,000 mB. Keep the intake clear until the east output is tested.
 
-Both south corners and the northwest corner now have a cyan block, a graphite band and a silver cap. The twelve positions on top of the third course measured 10–11 block light. The fourth course measured 11–12 before the trim went on. Four magenta centers alternate with graphite panels. Fit the northeast clock and test the switch before closing its corner with graphite and silver.
+Both south corners and the northwest corner now have a cyan block, a graphite band and a silver cap. The twelve positions on top of the third course measured 10–11 block light. The fourth course measured 11–12 before the trim went on. Four magenta centers alternate with graphite panels. Graphite and silver close the northeast corner over the clock.
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 
@@ -30,7 +30,7 @@ The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Ke
 
 The new west collection line passed its first test. A graphite block entered under the southwest basin, turned north beneath the worklight and reached the lower chest through all five hoppers. Both chests opened. The seven west aisle positions measured 11–13 block light. With both tables and basins in place, the aisle measured 11–13. Both chests still open. Test a pour once the vessel is commissioned.
 
-The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. Three drains serve five faucets. The north and south drains each serve two faces. All eight fittings match the plan. The five liquid layers from the original vessel remain in separate tanks. The original ingot table and cast sit under the northeast faucet. The table is dry and unpowered. The clock and collection line still need to move. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. Three drains serve five faucets. The north and south drains each serve two faces. All eight fittings match the plan. The five liquid layers from the original vessel remain in separate tanks. The original ingot table and cast sit under the northeast faucet. The table is dry and unpowered. The original east-facing lever disabled the relocated clock in a dry test. The east collection line still needs to move. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
 
 The original feed hopper is disconnected. The controller moved empty. All 12,650 mB of lava arrived. The lower tank holds 2,150 mB and the upper tank holds 3,500 mB. After the second course formed the controller showed 5,650 mB. The separate portable reserve holds 7,000 mB with output off. Keep the east clock off and protect both paintings before moving their supports.
 
