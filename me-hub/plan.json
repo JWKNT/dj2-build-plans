@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "me-hub",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -33,7 +33,7 @@
     "sill": "Fit the perimeter rail. Keep unused exits temporarily railed until their bridges are complete.",
     "posts": "Raise the illuminated gateposts.",
     "cornice": "Connect the post heads with a stepped double rim.",
-    "ribs": "Build inward from the rim along the eight axial half arches and four diagonals.",
+    "ribs": "Build inward from the rim along the eight axial half arches and four diagonals. At height +8, set a lattice lamp at all four (\u00b110, \u00b110) diagonal shoulders. These four lamps replace graphite in revision 2.",
     "halo": "Close the illuminated octagonal crown. Keep the vertical trunk open."
   },
   "palette": {
@@ -51,7 +51,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 669
+      "count": 665
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -59,7 +59,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 127
+      "count": 131
     },
     "M": {
       "id": "minecraft:concrete",
@@ -1643,8 +1643,8 @@
     [-14, 8, -10, "C", "cornice"],
     [-13, 8, -10, "C", "cornice"],
     [-11, 8, -10, "E", "ribs"],
-    [-10, 8, -10, "E", "ribs"],
-    [10, 8, -10, "E", "ribs"],
+    [-10, 8, -10, "L", "ribs"],
+    [10, 8, -10, "L", "ribs"],
     [11, 8, -10, "E", "ribs"],
     [13, 8, -10, "C", "cornice"],
     [14, 8, -10, "C", "cornice"],
@@ -1721,8 +1721,8 @@
     [-14, 8, 10, "C", "cornice"],
     [-13, 8, 10, "C", "cornice"],
     [-11, 8, 10, "E", "ribs"],
-    [-10, 8, 10, "E", "ribs"],
-    [10, 8, 10, "E", "ribs"],
+    [-10, 8, 10, "L", "ribs"],
+    [10, 8, 10, "L", "ribs"],
     [11, 8, 10, "E", "ribs"],
     [13, 8, 10, "C", "cornice"],
     [14, 8, 10, "C", "cornice"],

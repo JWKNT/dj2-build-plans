@@ -2,7 +2,7 @@
 
 ![Aster Hall, floor plan and both controller frames](overview.png)
 
-**In progress** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -61,7 +61,7 @@ Silver Tyrian provides the light field, graphite frames it, cyan traces the aisl
 8. **sill** (101) Fit the perimeter rail. Keep unused exits temporarily railed until their bridges are complete.
 9. **posts** (95) Raise the illuminated gateposts.
 10. **cornice** (244) Connect the post heads with a stepped double rim.
-11. **ribs** (164) Build inward from the rim along the eight axial half arches and four diagonals.
+11. **ribs** (164) Build inward from the rim along the eight axial half arches and four diagonals. At height +8, set a lattice lamp at all four (±10, ±10) diagonal shoulders. These four lamps replace graphite in revision 2.
 12. **halo** (76) Close the illuminated octagonal crown. Keep the vertical trunk open.
 
 ## Target palette
@@ -69,8 +69,8 @@ Silver Tyrian provides the light field, graphite frames it, cyan traces the aisl
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `minecraft:concrete` | 9 | color=cyan | 326 |
-| E | `chisel:tyrian` | 13 | variation=13 | 669 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 127 |
+| E | `chisel:tyrian` | 13 | variation=13 | 665 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 131 |
 | M | `minecraft:concrete` | 2 | color=magenta | 156 |
 | S | `chisel:tyrian` | 15 | variation=15 | 586 |
 

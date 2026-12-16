@@ -97,7 +97,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Press floor lights](press-floor-lights/) | 1 | Built. Two pairs of flush lamps at the ends of the press aisle. | The center komatiite tread beside the waterwheel window |
 | [Lagoon walk](lagoon-walk/) | 3 | Built. A two-wide jetty, a low bridge and twin seats by the water. | The center floor tile of pearl house |
 | [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
-| [Me hub](me-hub/) | 1 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
+| [Me hub](me-hub/) | 2 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 1 | Built. First access from the casting aisle. | The center floor tile under the future main controller |
 | [Hub east link](hub-east-link/) | 1 | In progress. Three clear lanes from the east gate to the plank bridge. | The center floor tile under the future main controller |
 | [Hub service walk](hub-service-walk/) | 2 | Built. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |
