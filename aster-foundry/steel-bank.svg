@@ -48,8 +48,8 @@
 <text x="1045" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+32</text>
 <text x="1045" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Energized</text>
 <text x="1045" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">smelter</text>
-<path d="M1111 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
-<path d="M1124 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M1111 342h21" stroke="#67ede1" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M1124 336l8 6-8 6" stroke="#67ede1" stroke-width="3" stroke-linejoin="round" fill="none" />
 <path d="M1045 401V481" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
 <rect x="1039" y="434" width="12" height="12" fill="#101e2c" stroke="#67ede1" stroke-width="3"/>
 <rect x="1138" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
@@ -63,7 +63,8 @@
 <text x="441" y="191" fill="#ffcf75" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">One compressed carbon per infuser</text>
 <text x="583" y="254" fill="#abd5f5" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">8 iron ingots</text>
 <text x="121" y="254" fill="#ffcf75" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">2 coal</text>
-<text x="1199" y="254" fill="#abd5f5" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">8 steel ingots</text>
+<text x="1199" y="254" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">8 steel ingots</text>
+<text x="1199" y="229" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">Automatic return</text>
 <path d="M275 481H1199" stroke="#67ede1" stroke-width="5" stroke-linejoin="round" fill="none" />
 <circle cx="1199" cy="481" r="6" fill="#67ede1"/>
 <circle cx="1045" cy="481" r="6" fill="#67ede1"/>
@@ -81,5 +82,5 @@
 <text x="471" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Enriched iron becomes steel dust.</text>
 <text x="916" y="589" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">03   /   SMELTING</text>
 <text x="916" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Steel dust becomes steel ingots.</text>
-<text x="48" y="677" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Solid frames mark installed machines. Dashed frames mark reserved bays. Arrows show intended flow. Transfer items manually until transport is tested.</text>
+<text x="48" y="677" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Solid frames mark installed equipment. Dashed frames mark reserved bays. Move items by hand until the smelter sends the steel to the drawer.</text>
 </svg>

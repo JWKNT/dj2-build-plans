@@ -325,7 +325,23 @@
             "output": "minecraft:stone x1",
             "recharged": true,
             "source": "builder report"
-          }
+          },
+          "steel_test": {
+            "input": {
+              "thermalfoundation:material@96": 8
+            },
+            "output": {
+              "thermalfoundation:material@160": 8
+            },
+            "destination": [
+              31,
+              1,
+              6
+            ],
+            "smelter_empty_at_end": true,
+            "transfer": "direct west ejection"
+          },
+          "item_eject": "west"
         },
         "bottom_inputs": [
           [
@@ -367,7 +383,23 @@
               "output": "minecraft:stone x1",
               "recharged": true,
               "source": "builder report"
-            }
+            },
+            "steel_test": {
+              "input": {
+                "thermalfoundation:material@96": 8
+              },
+              "output": {
+                "thermalfoundation:material@160": 8
+              },
+              "destination": [
+                31,
+                1,
+                6
+              ],
+              "smelter_empty_at_end": true,
+              "transfer": "direct west ejection"
+            },
+            "item_eject": "west"
           },
           {
             "position": [
@@ -447,7 +479,9 @@
             31,
             1,
             4
-          ]
+          ],
+          "item_locked": true,
+          "reserved_for": "thermalfoundation:material@160"
         },
         "item_flow": {
           "order_east_offsets": [
@@ -466,7 +500,7 @@
             34,
             33
           ],
-          "status": "planned",
+          "status": "Final transfer live. Upstream feeds manual.",
           "observed_ports": {
             "32": {
               "down": "Energy",
@@ -485,7 +519,13 @@
               "west": "Output",
               "east": "Input"
             }
-          }
+          },
+          "tested_direct": [
+            [
+              32,
+              31
+            ]
+          ]
         }
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."

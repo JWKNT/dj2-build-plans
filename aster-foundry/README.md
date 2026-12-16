@@ -41,7 +41,13 @@ The first infuser at (34, 1, 6) passed a manual batch test. The west enrichment 
 
 At (33, 1, 6), the second infuser turned all eight enriched iron into eight steel dust using one more compressed carbon. Its tank emptied exactly as the eighth dust appeared. Power returned to full after collection.
 
-Both infusers accept material from the east and send output west. The smelter currently takes input from above. Leave automatic transfer off until the receiving side has been tested. Keep all three power connections below the floor.
+Both infusers accept material from the east and send output west. The smelter currently takes input from above. Leave both infusers on manual transfer until the smelter can receive dust from the east. Keep all three power connections below the floor.
+
+### Steel return
+
+The smelter at (32, 1, 6) turned eight dust into eight ingots. All eight went directly west into the compacting drawer at (31, 1, 6). The drawer is locked to steel. Its block, ingot and nugget counts are three views of the same stock. Anyone can take steel from the front.
+
+For now, carry each intermediate to the next machine. Keep the west output enabled on the smelter. No item conduit is needed between it and the drawer.
 
 ## Lower service walk
 
@@ -49,7 +55,7 @@ The two illuminated overhangs and their silver front edges are installed. Keep t
 
 ## Underfloor power and planned machine connections
 
-Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and three vertical inputs are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. The full steel line still needs a batch test. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
+Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and three vertical inputs are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. A second test sent eight steel ingots directly to the return drawer. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
 
 | Bank | Planned rear conduit | Installed including inlet | Planned bottom inputs | Cable including inputs |
 | --- | ---: | ---: | --- | ---: |

@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Both infusers and the smelter have power. The return drawer is installed. Transfers are manual.",
+  "status": "Steel batch passed with manual feeds and automatic delivery from the smelter to the locked drawer.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -417,7 +417,23 @@
         32,
         1,
         4
-      ]
+      ],
+      "steel_test": {
+        "input": {
+          "thermalfoundation:material@96": 8
+        },
+        "output": {
+          "thermalfoundation:material@160": 8
+        },
+        "destination": [
+          31,
+          1,
+          6
+        ],
+        "smelter_empty_at_end": true,
+        "transfer": "direct west ejection"
+      },
+      "item_eject": "west"
     },
     {
       "position": [
@@ -496,7 +512,9 @@
         31,
         1,
         4
-      ]
+      ],
+      "item_locked": true,
+      "reserved_for": "thermalfoundation:material@160"
     }
   ]
 }
