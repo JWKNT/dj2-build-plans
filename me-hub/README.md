@@ -66,6 +66,8 @@ Place the first terminal at the northwest corner of the storage bay opposite the
 
 ### Storage capacity
 
+The [proposed drawer connection](drawer-link.json) reaches the current framed controller from below. Follow the gallery ceiling south from the existing transport cable. Fit a second output on the current input frequency before fitting its downstream run. Turn west under storage. Verify the underside and power before cutting the single floor tile. Keep the south-facing drawer wall in use.
+
 The [north gallery](../hub-drawer-gallery/) reserves 128 additional framed drawer positions beyond the gate for bulk storage. Keep the wall by the terminals for frequently used items.
 
 The [equipment plan](fit-out.json) reserves two banks of eight drives. They face the west aisle at east offset 5. Use four rows at heights 1 through 4. Split the columns across south offsets −9 and −8 in the north bank and −6 and −5 in the south bank. Leave −7 for a graphite divider and reserve separate cable space behind each bank at east offset 6. Keep east offset 7 clear for maintenance. Start from the south bank nearest the terminal. Plan one eight-channel branch per bank and check actual network use as drives come online.

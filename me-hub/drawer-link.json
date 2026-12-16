@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Proposed. Survey from below and verify drawer controller, access and power before any change.",
+  "branch_from": [
+    4,
+    -1,
+    5
+  ],
+  "transport_extension": [
+    [
+      4,
+      -1,
+      6
+    ],
+    [
+      4,
+      -1,
+      7
+    ],
+    [
+      4,
+      -1,
+      8
+    ],
+    [
+      4,
+      -1,
+      9
+    ],
+    [
+      4,
+      -1,
+      10
+    ],
+    [
+      4,
+      -1,
+      11
+    ],
+    [
+      4,
+      -1,
+      12
+    ],
+    [
+      4,
+      -1,
+      13
+    ],
+    [
+      4,
+      -1,
+      14
+    ],
+    [
+      4,
+      -1,
+      15
+    ],
+    [
+      4,
+      -1,
+      16
+    ],
+    [
+      4,
+      -1,
+      17
+    ],
+    [
+      4,
+      -1,
+      18
+    ],
+    [
+      4,
+      -1,
+      19
+    ]
+  ],
+  "tunnel": {
+    "at": [
+      4,
+      -1,
+      19
+    ],
+    "face": "south",
+    "role": "additional output on the existing input frequency"
+  },
+  "downstream": [
+    [
+      4,
+      -1,
+      20
+    ],
+    [
+      3,
+      -1,
+      20
+    ],
+    [
+      2,
+      -1,
+      20
+    ],
+    [
+      1,
+      -1,
+      20
+    ],
+    [
+      0,
+      -1,
+      20
+    ],
+    [
+      -1,
+      -1,
+      20
+    ],
+    [
+      -1,
+      0,
+      20
+    ]
+  ],
+  "storage_bus": {
+    "at": [
+      -1,
+      0,
+      20
+    ],
+    "face": "up",
+    "toward": [
+      -1,
+      1,
+      20
+    ]
+  },
+  "bill": {
+    "fluix_glass_cable": 21,
+    "ME_P2P_tunnel": 1,
+    "ME_storage_bus": 1
+  },
+  "checks": [
+    "Fit the output before joining the final cable. Keep transport and main-network channels separate.",
+    "Verify a continuous floor around the drawer controller before opening the tile beneath it. Replace only the tile directly under the machine.",
+    "Compare one stocked drawer with the terminal and verify a small deposit and return. Verify drive and terminal power again."
+  ],
+  "controller_observed": {
+    "at": [
+      -1,
+      1,
+      20
+    ],
+    "front": "south",
+    "type": "framed drawer controller"
+  }
+}

@@ -4,12 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Stage supplies through the powered [console](me-hub/console.json) | Plan the drawer connection from the [first link](me-hub/first-link.json) | Inspect the shell from the aisle |
-| Frame builder | Remove staging and inspect ceiling gaps | Recheck north floor | Check four entrances for trip hazards |
+| House lead | Stage supplies through the powered console | Verify the [drawer branch](me-hub/drawer-link.json) from below | Fit the [stepped roof](hub-vault/) |
+| Frame builder | Reserve 37 lamps for the roof | Prepare 128 silver and 128 graphite | Check cyan and magenta for the inner roof |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
 | Survey | Recover gear with help from the crew | Check drawer access after recovery | Prepare equipment for the crafting island |
 
-The frame builder reports all 164 rib blocks, 76 halo blocks, 244 cornice blocks, 95 posts and 101 sill blocks in place. Verify after removing staging. See the [live build record](me-hub/progress.json) before placing blocks. Keep the north gate and trunk open for the [drawer gallery](hub-drawer-gallery/). Leave the aisle under the ring clear for the main controller.
+All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east balcony ends above open air. Use the south route. Preserve all working network ports and the service doorway under the hall.
 
 ## Cornice handoff
 
