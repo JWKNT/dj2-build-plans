@@ -17,7 +17,7 @@ The [plan](plan.json) uses one shared origin for every team. For example, run `p
 Both five-wide main aisles passed the [opening survey](aisles.json). All 305 distinct floor positions had two blocks of clear headroom. The lowest block light was 9. Recheck lighting after equipment and controller installation. Gate openings lead to unfinished edges until bridges are fitted.
 
 Approach from existing storage in the south. Crafting and tool racks go southwest. Storage and terminals go southeast. Leave the northwest bay for casting and the smeltery with access through the west gate. Drives, interfaces and later expansion go northeast. Keep the inner corners open for users of the terminals. Each bay has 49 floor positions and six blocks of clear height. Preserve four five-wide aisles.
-Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 1, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.
+Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 3, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.
 ### Starter network
 
 The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. Use the [controller structures](equipment.nbt) for the final equipment envelope.
@@ -40,11 +40,11 @@ After the shell, follow the [first storage link](first-link.json). All coordinat
 
 | Role | Relative position | Connection |
 | --- | --- | --- |
-| Main | (0, 1, 2) | Above the front floor port |
-| Main extension | (1, 1, 2) | Touches the first controller on its east face |
+| Main | (0, 3, 2) | Two clear levels above the front floor port |
+| Main extension | (1, 3, 2) | Touches the first controller on its east face |
 | Transport subnet | (1, −3, −4) | Top east corner of the lower ring, facing the overhead cable |
 
-For the first P2P test, reserve the two graphite ports at (0, 0, 2) and (6, 0, 5) for tunnel faces pointing up toward the main controller and storage drive. Follow the 18 ordered cable positions in the file from the lower controller to the drive side. The input branches off beneath the first floor port. This option takes over the ten horizontal cable positions from the direct starter route. Keep that direct connection disconnected while testing tunnels. Use the direct route below as a fallback if the tunnels are unavailable.
+The first 18 positions run from the lower controller to the drive. At (0, −1, 2), branch upward through the two final cable positions at levels 0 and 1. Mount the input at (0, 2, 2) facing up into the controller. The output at (6, 0, 5) faces up into the drive. Keep the direct fallback disconnected during the tunnel test.
 
 These positions have passed a geometric check only. Verify that both faces fit, isolate the two networks, provide power to both, then pair and test the endpoints. Confirm channel use and a deposit and retrieval before transferring stock. Keep both chests accessible.
 
@@ -69,7 +69,7 @@ The [equipment plan](fit-out.json) reserves two banks of eight drives. They face
 Facing south from the storage aisle, the rear wall at south offset 9 holds two 2 × 4 drawer banks at east offsets 5–6 and 9–10. Each includes a drawer controller in its bottom row. Two early bulk crates fill the gap at 7–8, height 1. Reserve four storage buses facing north at south offset 10, height 1. Offsets 5 and 9 serve the drawer controllers and 7 and 8 serve the crates. Keep the floor light at offset 6 clear. Check that one test stack in each bank appears exactly once at the terminal before importing bulk stock. Remove the crate buses when those crates retire.
 
 ## Network layout
-Reserve a 5 × 5 × 5 envelope above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. Both sets are future equipment. Install only as parts become available. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.
+Reserve a 5 × 5 × 5 envelope at levels 3 through 7 above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. The first two main blocks and the first subnet block are installed. Keep the other positions clear. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.
 The [lower access bridge](../hub-service-walk/) connects the existing gallery to the south edge. The [gallery survey](gallery.json) covers all 95 walking positions around the shaft. Each had two clear blocks above the floor and at least 10 block light at foot level. The remaining deck position carries the ladder support. Five concealed cells were checked before the posts went up.
 
 **Leave the bridge doorway open.** After completing the 240-block construction stage, we removed the temporary graphite rail at (4, −5, 6) and walked through. The structure file includes that rail for construction. Keep the tread below it. The five west-facing ladder blocks and flush hatch are installed and tested in both directions. Enter from the west, climb out to the east and close the hatch afterward. Keep the two landing tiles clear. The ladder occupies one of the original walking positions.
@@ -83,8 +83,8 @@ Silver Tyrian provides the light field, graphite frames it, cyan traces the aisl
 
 Use the [ordered cable positions](cable-paths.json) as a placement guide. Each triple is east, up and south relative to the center floor tile. The drawing shows two vertically separated layers from above. Diagram colors identify networks. Keep the five existing finishes on exposed faces.
 
-1. **First controller.** Place it at (0, 1, 2). The starter link takes 12 cable positions including the two floor ports. Run down through (0, 0, 2), south at level −1 to (0, −1, 5), east to (6, −1, 5), then up through (6, 0, 5) to the drive. Keep the drive connected to the terminal above. Leave the adjacent power column at east 7 clear. Fit matching graphite covers over the exposed ports when available. Keep the floor intact until each replacement is in hand.
-2. **Expansion.** Keep the starter run when the drive moves. Extend its riser through the vacated drive position to retain the terminal feed. The northeast branch can serve the new drive bank. The western branches end below the floor. Add a suitable interface before connecting a workstation. The four paths together reserve 45 positions, including the first 12.
+1. **First controller.** Place it at (0, 3, 2). The starter link takes 14 cable positions including the two floor ports. Run down through (0, 0, 2), south at level −1 to (0, −1, 5), east to (6, −1, 5), then up through (6, 0, 5) to the drive. Keep the drive connected to the terminal above. Leave the adjacent power column at east 7 clear. Fit matching graphite covers over the exposed ports when available. Keep the floor intact until each replacement is in hand.
+2. **Expansion.** Keep the starter run when the drive moves. Extend its riser through the vacated drive position to retain the terminal feed. The northeast branch can serve the new drive bank. The western branches end below the floor. Add a suitable interface before connecting a workstation. The four paths together reserve 53 positions, including the first 14.
 3. **P2P transport.** The second layer has 68 cable positions, with each arm ending at the edge of the hall. Its only planned controller contact is the top east corner of the lower ring at (1, −3, −4). The central column remains open. The two sets of routes share no faces. Test each tunnel pair separately and keep the transport network electrically isolated from the direct branches.
 
 These are proposed cable paths. The count excludes terminals, controllers, tunnel parts, covers and power equipment. Inspect every occupied face before installation. Validate power and channel use as each load comes online.

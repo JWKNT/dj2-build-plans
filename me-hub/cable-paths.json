@@ -1,16 +1,26 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
     "up",
     "south"
   ],
-  "status": "Proposed clearances only. No ME components or cables installed by this plan.",
+  "status": "Direct connections are fallback routes only. Use first-link.json for tunnel transport.",
   "units": "One cable position per triple. Each list starts nearest the core. Controller and machine blocks are excluded.",
   "direct": {
     "Starter drive": [
+      [
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ],
       [
         0,
         0,
@@ -75,6 +85,16 @@
     "Drive bank": [
       [
         2,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
         0,
         0
       ],
@@ -132,6 +152,16 @@
     "Crafting reserve": [
       [
         -2,
+        2,
+        0
+      ],
+      [
+        -2,
+        1,
+        0
+      ],
+      [
+        -2,
         0,
         0
       ],
@@ -187,6 +217,16 @@
       ]
     ],
     "Casting reserve": [
+      [
+        0,
+        2,
+        -2
+      ],
+      [
+        0,
+        1,
+        -2
+      ],
       [
         0,
         0,
@@ -640,8 +680,8 @@
     ]
   ],
   "counts": {
-    "starter_only": 12,
-    "direct_with_reserves": 45,
+    "starter_only": 14,
+    "direct_with_reserves": 53,
     "transport_with_junction": 68
   }
 }

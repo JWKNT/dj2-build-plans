@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the first storage route and finish the north entrance | Close the central halo and the silver branches on the west | Survey the overhead work from the central aisle |
-| Frame builder | Complete the northwest corner and west wall through the center lamp | Check the northern diagonal ribs and remove staging | Check the west sill and floor marks |
+| House lead | Connect the [raised controller pair](me-hub/first-link.json) and test the first drive | Close the central halo and the silver branches on the west | Survey the overhead work from the central aisle |
+| Frame builder | Complete both northern diagonals | Finish the north silver pair and remove staging | Check the west sill and floor marks |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
 | Survey | Count cyan and lamp stock from floor level | Mark unsafe approaches | Prepare equipment for the crafting island |
 

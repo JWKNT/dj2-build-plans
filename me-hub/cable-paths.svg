@@ -1036,6 +1036,8 @@
 <rect x="458.0" y="435.0" width="14" height="14" rx="2" fill="#ff70bb"/>
 <rect x="363.0" y="454.0" width="14" height="14" rx="2" fill="#22e1db"/>
 <rect x="363.0" y="454.0" width="14" height="14" rx="2" fill="#22e1db"/>
+<rect x="363.0" y="454.0" width="14" height="14" rx="2" fill="#22e1db"/>
+<rect x="363.0" y="454.0" width="14" height="14" rx="2" fill="#22e1db"/>
 <rect x="363.0" y="473.0" width="14" height="14" rx="2" fill="#22e1db"/>
 <rect x="363.0" y="492.0" width="14" height="14" rx="2" fill="#22e1db"/>
 <rect x="363.0" y="511.0" width="14" height="14" rx="2" fill="#22e1db"/>
@@ -1048,6 +1050,8 @@
 <rect x="477.0" y="511.0" width="14" height="14" rx="2" fill="#22e1db"/>
 <circle cx="370" cy="461" r="6" stroke="#f0f7fc" stroke-width="3" fill="#0d1524"/>
 <circle cx="484" cy="518" r="6" stroke="#f0f7fc" stroke-width="3" fill="#0d1524"/>
+<rect x="401.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
+<rect x="401.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="401.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="401.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="420.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
@@ -1063,6 +1067,8 @@
 <circle cx="465" cy="328" r="6" stroke="#f0f7fc" stroke-width="3" fill="#0d1524"/>
 <rect x="325.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="325.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
+<rect x="325.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
+<rect x="325.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="306.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="287.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="268.0" y="416.0" width="14" height="14" rx="2" fill="#adc7e0"/>
@@ -1073,6 +1079,8 @@
 <rect x="249.0" y="492.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="249.0" y="511.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <circle cx="332" cy="423" r="6" stroke="#f0f7fc" stroke-width="3" fill="#0d1524"/>
+<rect x="363.0" y="378.0" width="14" height="14" rx="2" fill="#adc7e0"/>
+<rect x="363.0" y="378.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="363.0" y="378.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="363.0" y="378.0" width="14" height="14" rx="2" fill="#adc7e0"/>
 <rect x="363.0" y="359.0" width="14" height="14" rx="2" fill="#adc7e0"/>
@@ -1097,7 +1105,7 @@
 <text x="756" y="76" text-anchor="start" font-size="28" fill="#f0f7fc" font-family="Helvetica Neue, Helvetica, sans-serif" font-weight="700">Routing order</text>
 <rect x="756" y="122" width="17" height="17" rx="2" fill="#22e1db"/>
 <text x="787" y="138" text-anchor="start" font-size="21" fill="#22e1db" font-family="Helvetica Neue, Helvetica, sans-serif" font-weight="700">01    Starter link</text>
-<text x="756" y="171" text-anchor="start" font-size="17" fill="#f0f7fc" font-family="Helvetica Neue, Helvetica, sans-serif" font-weight="400">12 cable positions with both risers.</text>
+<text x="756" y="171" text-anchor="start" font-size="17" fill="#f0f7fc" font-family="Helvetica Neue, Helvetica, sans-serif" font-weight="400">14 cable positions with both risers.</text>
 <text x="756" y="196" text-anchor="start" font-size="17" fill="#f0f7fc" font-family="Helvetica Neue, Helvetica, sans-serif" font-weight="400">Run south at level −1. Turn east</text>
 <text x="756" y="221" text-anchor="start" font-size="17" fill="#f0f7fc" font-family="Helvetica Neue, Helvetica, sans-serif" font-weight="400">at (0, −1, 5) under the drive row.</text>
 <rect x="756" y="273" width="17" height="17" rx="2" fill="#adc7e0"/>
