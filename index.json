@@ -1051,6 +1051,16 @@
       "plan": "hub-drawer-gallery/plan.json",
       "structure": "hub-drawer-gallery/structure.nbt",
       "blocks": 769
+    },
+    {
+      "id": "aster-foundry",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "aster-foundry/plan.json",
+      "structure": "aster-foundry/structure.nbt",
+      "blocks": 683
     }
   ],
   "assemblies": [

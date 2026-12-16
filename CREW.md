@@ -4,12 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the first [stone arches](hub-drawer-gallery/) | Fit the first two recessed drawer banks | Plan the east machine road |
-| Frame builder | Check the granite sample and pale trim | Stage 32 framed drawer blocks | Record existing labels and locks |
-| Workshop | Check shares of plain stone, iron and framing materials | Stage the [vault](hub-vault/) supplies separately | Compare available stone finishes |
-| Survey | Record the east approach and hill profile | Check room for a nine-wide route | Report measurements only |
+| House lead | Extend the [foundry road](aster-foundry/) | Fit the two machine banks | Survey the rear service walks |
+| Frame builder | Record drawer locks, connections and automated feeds | Stage one stack of cyan concrete | Count gravel and green dye |
+| Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
+| Survey | Check available space below the east road | Plan underfloor trunk supports | Check rear aisle clearance |
 
-All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east balcony ends above open air. Use the south route. Preserve all working network ports and the service doorway under the hall.
+All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east crossing opens onto the first eight rows of the foundry. Keep the far guard in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.
 
 ## Cornice handoff
 

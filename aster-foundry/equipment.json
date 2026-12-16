@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "project": "aster-foundry",
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south",
+    "reservation"
+  ],
+  "status": "Proposed",
+  "faces": {
+    "north_bank": "south",
+    "south_bank": "north"
+  },
+  "reservations": [
+    [
+      31,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      31,
+      1,
+      -6,
+      "ore intake"
+    ],
+    [
+      31,
+      1,
+      6,
+      "steel return"
+    ],
+    [
+      31,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      31,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      31,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      31,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      31,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      32,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      32,
+      1,
+      -6,
+      "ore filter"
+    ],
+    [
+      32,
+      1,
+      6,
+      "smelting"
+    ],
+    [
+      32,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      32,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      32,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      32,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      32,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      33,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      33,
+      1,
+      -6,
+      "enrichment"
+    ],
+    [
+      33,
+      1,
+      6,
+      "second infusion"
+    ],
+    [
+      33,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      33,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      33,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      33,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      33,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      34,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      34,
+      1,
+      -6,
+      "smelting"
+    ],
+    [
+      34,
+      1,
+      6,
+      "first infusion"
+    ],
+    [
+      34,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      34,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      34,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      34,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      34,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      35,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      35,
+      1,
+      -6,
+      "ore return"
+    ],
+    [
+      35,
+      1,
+      6,
+      "iron feed"
+    ],
+    [
+      35,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      35,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      35,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      35,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      35,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      36,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      36,
+      1,
+      -6,
+      "buffer"
+    ],
+    [
+      36,
+      1,
+      6,
+      "carbon split"
+    ],
+    [
+      36,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      36,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      36,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      36,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      36,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      37,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      37,
+      1,
+      -6,
+      "spare"
+    ],
+    [
+      37,
+      1,
+      6,
+      "carbon enrichment"
+    ],
+    [
+      37,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      37,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      37,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      37,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      37,
+      3,
+      7,
+      "service cover"
+    ],
+    [
+      38,
+      1,
+      -7,
+      "rear power and distribution"
+    ],
+    [
+      38,
+      1,
+      -6,
+      "spare"
+    ],
+    [
+      38,
+      1,
+      6,
+      "coal intake"
+    ],
+    [
+      38,
+      1,
+      7,
+      "rear power and distribution"
+    ],
+    [
+      38,
+      2,
+      -7,
+      "upper conduit"
+    ],
+    [
+      38,
+      2,
+      7,
+      "upper conduit"
+    ],
+    [
+      38,
+      3,
+      -7,
+      "service cover"
+    ],
+    [
+      38,
+      3,
+      7,
+      "service cover"
+    ]
+  ]
+}
