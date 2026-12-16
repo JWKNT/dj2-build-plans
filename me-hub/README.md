@@ -20,7 +20,7 @@ Approach from existing storage in the south. Crafting and tool racks go southwes
 Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 1, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.
 ### Starter network
 
-The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. The [controller structures](equipment.nbt) belong to a later stage.
+The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. Use the [controller structures](equipment.nbt) for the final equipment envelope.
 
 Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The sign marks the left chest “Spare supplies” for use during outages. Use the right chest marked “Drop items” for manual deposits. Both opened with 54 slots. Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
 
@@ -33,6 +33,20 @@ Two iron chests are ready for use. From the central aisle, face south toward the
 | (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
 
 Keep existing storage available. Before moving stock, verify power, put one common item into the network, retrieve it, and make sure the original count is restored. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
+
+### First three controllers
+
+After the shell, follow the [first storage link](first-link.json). All coordinates use the hall floor center. The three positions fall within the final equipment frames.
+
+| Role | Relative position | Connection |
+| --- | --- | --- |
+| Main | (0, 1, 2) | Above the front floor port |
+| Main extension | (1, 1, 2) | Touches the first controller on its east face |
+| Transport subnet | (1, −3, −4) | Top east corner of the lower ring, facing the overhead cable |
+
+For the first P2P test, reserve the two graphite ports at (0, 0, 2) and (6, 0, 5) for tunnel faces pointing up toward the main controller and storage drive. Follow the 18 ordered cable positions in the file from the lower controller to the drive side. The input branches off beneath the first floor port. This option takes over the ten horizontal cable positions from the direct starter route. Keep that direct connection disconnected while testing tunnels. Use the direct route below as a fallback if the tunnels are unavailable.
+
+These positions have passed a geometric check only. Verify that both faces fit, isolate the two networks, provide power to both, then pair and test the endpoints. Confirm channel use and a deposit and retrieval before transferring stock. Keep both chests accessible.
 
 ### Power from the workshop
 

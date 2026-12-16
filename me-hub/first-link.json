@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the center floor tile under the future main controller",
+  "status": "Reserved after the shell. Inspect clearance, power and tunnel orientation in game before installation.",
+  "controllers": {
+    "main": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "subnet": [
+      [
+        1,
+        -3,
+        -4
+      ]
+    ]
+  },
+  "storage": [
+    6,
+    1,
+    5
+  ],
+  "tunnel_faces": [
+    {
+      "role": "input",
+      "cell": [
+        0,
+        0,
+        2
+      ],
+      "toward": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "role": "output",
+      "cell": [
+        6,
+        0,
+        5
+      ],
+      "toward": [
+        6,
+        1,
+        5
+      ]
+    }
+  ],
+  "transport_cable": [
+    [
+      1,
+      -2,
+      -4
+    ],
+    [
+      1,
+      -2,
+      -3
+    ],
+    [
+      1,
+      -2,
+      -2
+    ],
+    [
+      1,
+      -2,
+      -1
+    ],
+    [
+      1,
+      -2,
+      0
+    ],
+    [
+      1,
+      -2,
+      1
+    ],
+    [
+      0,
+      -2,
+      1
+    ],
+    [
+      0,
+      -2,
+      2
+    ],
+    [
+      0,
+      -1,
+      2
+    ],
+    [
+      0,
+      -1,
+      3
+    ],
+    [
+      0,
+      -1,
+      4
+    ],
+    [
+      0,
+      -1,
+      5
+    ],
+    [
+      1,
+      -1,
+      5
+    ],
+    [
+      2,
+      -1,
+      5
+    ],
+    [
+      3,
+      -1,
+      5
+    ],
+    [
+      4,
+      -1,
+      5
+    ],
+    [
+      5,
+      -1,
+      5
+    ],
+    [
+      6,
+      -1,
+      5
+    ]
+  ],
+  "excludes": "Direct starter link. Use the same ten interior positions for transport only. No continuous direct connection across the tunnels.",
+  "floor_finish": "Both ports replace graphite tiles. Fit covers wherever exposed."
+}
