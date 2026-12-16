@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "The two chests are installed. Conduits and automation tests are pending.",
+  "status": "Two chests and four conduits installed. Channel assignments are targets. The first test left one ingot in the input chest. It was recovered.",
   "containers": [
     {
       "position": [
@@ -22,7 +22,7 @@
     },
     {
       "position": [
-        -7,
+        -8,
         1,
         7
       ],
@@ -89,16 +89,6 @@
         "accept": "gemDiamond"
       },
       "south": "graphite facade if available"
-    },
-    {
-      "position": [
-        -8,
-        1,
-        7
-      ],
-      "id": "enderio:item_item_conduit",
-      "north": "disabled",
-      "south": "graphite facade if available"
     }
   ],
   "keep_clear": [
@@ -120,9 +110,10 @@
       7
     ],
     [
-      -7,
+      -8,
       2,
       7
     ]
-  ]
+  ],
+  "revision": 2
 }
