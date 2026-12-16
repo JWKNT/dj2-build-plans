@@ -5,13 +5,13 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Set up [foundry](aster-foundry/) carbon distribution | Review gate markings | Check access below the hall |
-| Frame builder | Survey and refit the bridge rails | Check sight lines from the hall | Review drawer labels |
+| Frame builder | Survey the studio rail and its landing | Check sight lines from the hall | Review drawer labels |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Locate the operating ore machines | Compare yields and byproducts | Verify service access along the rear lanes |
 
 ## Foundry handoff
 
-Use [revision 6](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and one compressed carbon in each infuser. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
+Use [revision 7](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and one compressed carbon in each infuser. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
 
 ## Aster Hall wayfinding
 

@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 6
+**Built** · House lead · Revision 7
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -16,6 +16,8 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 ![Cutaway of the two machine banks, service aisle and lantern arch](cutaway.svg)
 
 ## Site status
+
+The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the cyan marker at 26 on each side. The silver center of the road stays clear.
 
 Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
 
@@ -119,9 +121,9 @@ Keep five layers beneath the road available for utilities and access. Separate t
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `minecraft:concrete` | 9 | color=cyan | 128 |
-| E | `chisel:tyrian` | 13 | variation=13 | 293 |
+| E | `chisel:tyrian` | 13 | variation=13 | 299 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 81 |
-| S | `chisel:tyrian` | 15 | variation=15 | 202 |
+| S | `chisel:tyrian` | 15 | variation=15 | 196 |
 | Y | `chisel:factory` | 6 | variation=6 | 14 |
 
 ## Changes to existing blocks
@@ -134,6 +136,12 @@ Check the expected key at every location. Pause on a mismatch.
 | 34, 6, 8 | L | Move this lamp to the upper rim and fit graphite in its place. |
 | 35, 6, -8 | L | Move this lamp to the upper rim and fit graphite in its place. |
 | 35, 6, 8 | L | Move this lamp to the upper rim and fit graphite in its place. |
+| 24, 1, -4 | S | Change the rail to graphite while preserving the lamps. |
+| 24, 1, 4 | S | Change the rail to graphite while preserving the lamps. |
+| 25, 1, -4 | S | Change the rail to graphite while preserving the lamps. |
+| 25, 1, 4 | S | Change the rail to graphite while preserving the lamps. |
+| 28, 1, -4 | S | Change the rail to graphite while preserving the lamps. |
+| 28, 1, 4 | S | Change the rail to graphite while preserving the lamps. |
 
 ## Layers
 
