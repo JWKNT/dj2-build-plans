@@ -119,7 +119,7 @@
             -6
           ]
         ],
-        "connection_check": "The east end joins the tap below the smelter. Four stone came through the manual trial.",
+        "connection_check": "The cable powers the smelter from below. Four stone reached the adjacent crate by automatic ejection. The west input is configured but has no processor yet.",
         "bottom_inputs": [
           [
             34,
@@ -147,13 +147,26 @@
             "output": "minecraft:stone x4",
             "empty_at_end": true
           },
-          "item_eject": false,
+          "item_eject": "east",
           "item_input": [
-            "up"
+            "up",
+            "west"
           ],
           "item_output": [
             "east"
-          ]
+          ],
+          "return_test": {
+            "input": "minecraft:cobblestone x4",
+            "output": "minecraft:stone x4",
+            "destination": [
+              35,
+              1,
+              -6
+            ],
+            "automatic": true,
+            "smelter_empty_at_end": true,
+            "crate_empty_after_collection": true
+          }
         },
         "initial_test_FE": {
           "unloaded_FE": 6400,

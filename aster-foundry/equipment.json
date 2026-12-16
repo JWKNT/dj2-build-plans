@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. Both ore crates passed manual tests. Keep them empty until the processing line is connected. The north smelter has power. Its output must be collected by hand.",
+  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. Load the north smelter by hand. Take finished blocks from the crate to its east. Keep the western intake empty until the filter and processor are ready.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -658,7 +658,7 @@
         -4
       ],
       "slots": 27,
-      "connected": false,
+      "connected": true,
       "test": {
         "item": "chisel:tyrian@13",
         "stored": 4,
@@ -686,13 +686,26 @@
         "output": "minecraft:stone x4",
         "empty_at_end": true
       },
-      "item_eject": false,
+      "item_eject": "east",
       "item_input": [
-        "up"
+        "up",
+        "west"
       ],
       "item_output": [
         "east"
-      ]
+      ],
+      "return_test": {
+        "input": "minecraft:cobblestone x4",
+        "output": "minecraft:stone x4",
+        "destination": [
+          35,
+          1,
+          -6
+        ],
+        "automatic": true,
+        "smelter_empty_at_end": true,
+        "crate_empty_after_collection": true
+      }
     }
   ]
 }

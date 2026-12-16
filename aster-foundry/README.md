@@ -33,11 +33,13 @@ Both lantern arches span the road. The machine rows have graphite and silver fra
 
 ## North bank
 
-![North bank smelter, test crates and bottom power feed](north-bank.svg)
+![North bank smelter with automatic return to the right crate and power from below](north-bank.svg)
 
 Stand on the road facing the crystal. The wooden crate on the left at east 31 is the intake. The other at east 35 is the return. Both open under the graphite beam. Each held four graphite blocks through closing and reopening, and both were empty after recovery.
 
-**Leave both crates empty.** The filter and processor are still planned. The smelter at east 34 passed a manual test with four cobblestone. It returned four stone. Power enters from below. The input is on top, under the beam. The output faces the crate to the east. Automatic ejection is off. Use the front interface until a side input is configured. Keep the east 36 buffer available for byproducts. Route transport behind the row and keep both rear lanes clear. Use the existing workshop for ore until the complete route passes a batch test.
+**Load the smelter at east 34 by hand.** Take finished blocks from the right crate at east 35. Four cobblestone produced four stone there in the automatic return test. The smelter and crate were empty after collection. Leave east ejection on and the power cable underneath in place.
+
+**Keep the left crate empty.** The west input on the smelter is ready. The filter and processor at east 32 and 33 are still planned. Keep the east 36 buffer available for byproducts. Route transport behind the row and keep both rear lanes clear. Use the existing workshop for ore until the complete route passes a batch test.
 
 ## Steel bank
 
