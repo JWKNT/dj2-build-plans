@@ -25,19 +25,23 @@ The second revision gives the cyan chevrons a silver background. On an older flo
 
 The entrance, 144 road tiles, 165 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines and one drawer occupy four of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, hopper and drawer occupy five of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
 ## Steel bank
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)
 
-Stand on the main road facing south. The coal intake is on your left and the steel return is on your right. The drawing uses the same offsets as the [machine list](equipment.json). Each batch of eight uses two compressed carbon, one for each infusion stage. Make them from two coal at the west enrichment chamber until the local one is running.
+Stand on the main road facing south. The iron hopper is on your left and the steel return is on your right. The coal intake shown farther left is planned. The drawing uses the same offsets as the [machine list](equipment.json). Each batch of eight uses two compressed carbon, one for each infusion stage. Make them from two coal at the west enrichment chamber until the local one is running.
 
 ### Run a batch
 
 1. Check both infusers are empty. Put one compressed carbon in each infuser, starting with the one beside the smelter.
-2. Put eight iron ingots in the other infuser at east 34. Keep the west outputs on.
-3. Collect eight steel ingots from the drawer at east 31. The line takes about two minutes. A full test batch passed through all three machines without moving any intermediates by hand. Both carbon tanks ended empty.
+2. Put eight iron ingots in the west-facing hopper at east 35, immediately left of the first infuser. Keep the west outputs on.
+3. Collect eight steel ingots from the drawer at east 31. The line takes about two minutes. A full test batch traveled from the hopper through all three machines and into the drawer. Both carbon tanks ended empty.
+
+### Iron intake
+
+Use the hopper from the front aisle. Its outlet faces west into the east input of the first infuser. The hopper emptied all eight ingots in the test run. Load iron only and leave the graphite lintel above it intact.
 
 ### First infusion batch
 

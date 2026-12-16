@@ -508,7 +508,7 @@
             34,
             33
           ],
-          "status": "Load iron and compressed carbon by hand. All three transfers through to the steel drawer are automatic.",
+          "status": "Supply compressed carbon at both infusers. Feed iron at the hopper. The four transfers through to the return drawer are automatic.",
           "observed_ports": {
             "32": {
               "down": "Energy",
@@ -530,6 +530,10 @@
             }
           },
           "tested_direct": [
+            [
+              35,
+              34
+            ],
             [
               34,
               33
@@ -558,6 +562,36 @@
               "steel ingots"
             ],
             "infusers_empty_and_recharged": true
+          },
+          "hopper_test": {
+            "input": "8 iron ingots in the hopper, 1 compressed carbon in each infuser",
+            "output": "8 steel ingots in the return drawer",
+            "hopper_empty": true,
+            "machines_empty": true
+          }
+        },
+        "iron_hopper": {
+          "position": [
+            35,
+            1,
+            6
+          ],
+          "name": "Iron hopper",
+          "item": "minecraft:hopper@0",
+          "facing": "west",
+          "access": [
+            35,
+            1,
+            4
+          ],
+          "load_test": {
+            "minecraft:iron_ingot@0": 8,
+            "destination": [
+              34,
+              1,
+              6
+            ],
+            "hopper_empty_after": true
           }
         }
       },

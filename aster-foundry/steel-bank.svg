@@ -22,12 +22,12 @@
 <text x="429" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+36</text>
 <text x="429" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Carbon</text>
 <text x="429" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">split</text>
-<rect x="522" y="276" width="122" height="124" rx="5" fill="#182b3b" stroke="#9eb3c7" stroke-width="2" stroke-dasharray="5 5"/>
-<text x="583" y="303" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+35</text>
+<rect x="522" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
+<text x="583" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+35</text>
 <text x="583" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Iron</text>
-<text x="583" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">intake</text>
-<path d="M649 342h21" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
-<path d="M662 336l8 6-8 6" stroke="#abd5f5" stroke-width="3" stroke-linejoin="round" fill="none" />
+<text x="583" y="364" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">hopper</text>
+<path d="M649 342h21" stroke="#67ede1" stroke-width="3" stroke-linejoin="round" fill="none" />
+<path d="M662 336l8 6-8 6" stroke="#67ede1" stroke-width="3" stroke-linejoin="round" fill="none" />
 <rect x="676" y="276" width="122" height="124" rx="5" fill="#18414a" stroke="#67ede1" stroke-width="2" />
 <text x="737" y="303" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">+34</text>
 <text x="737" y="340" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">First</text>
@@ -82,5 +82,5 @@
 <text x="471" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Enriched iron becomes steel dust.</text>
 <text x="916" y="589" fill="#67ede1" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">03   /   SMELTING</text>
 <text x="916" y="621" fill="#eef6ff" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start">Steel dust becomes steel ingots.</text>
-<text x="48" y="677" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Solid frames mark installed equipment. Dashed frames mark reserved bays. Load both carbon slots and the iron by hand. The three green arrows show automatic transfers.</text>
+<text x="48" y="677" fill="#9eb3c7" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Solid frames mark installed equipment. Dashed frames mark reserved bays. Load both carbon slots and put iron in the hopper. The four green arrows show automatic transfers.</text>
 </svg>

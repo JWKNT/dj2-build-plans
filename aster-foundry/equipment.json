@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Load iron and compressed carbon by hand. All three transfers through to the steel drawer are automatic.",
+  "status": "Supply compressed carbon at both infusers. Feed iron at the hopper. The four transfers through to the return drawer are automatic.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -523,6 +523,30 @@
       ],
       "item_locked": true,
       "reserved_for": "thermalfoundation:material@160"
+    },
+    {
+      "position": [
+        35,
+        1,
+        6
+      ],
+      "name": "Iron hopper",
+      "item": "minecraft:hopper@0",
+      "facing": "west",
+      "access": [
+        35,
+        1,
+        4
+      ],
+      "load_test": {
+        "minecraft:iron_ingot@0": 8,
+        "destination": [
+          34,
+          1,
+          6
+        ],
+        "hopper_empty_after": true
+      }
     }
   ]
 }
