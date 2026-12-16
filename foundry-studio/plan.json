@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "foundry-studio",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center of the nine seared floor tiles, one step west of the middle worktop",
   "axes": [
@@ -25,7 +25,7 @@
   "phases": {
     "feet": "Seat the ladder pier on a rust plate. Carry the same finish to both ends of the south art wall. The two metal columns step up toward its east corner.",
     "hood": "Set the blue circuit blocks over the ends of the desk. Keep the worktop clear.",
-    "light": "Fit a warm downlight between the blue blocks. Confirm the lamp lights, recover the torch, then check the worktop and the walk behind the chair after dark."
+    "light": "Fit an Aqua Lamp between the blue blocks. Confirm the lamp lights, recover the torch, then check the worktop and the walk behind the chair after dark."
   },
   "palette": {
     "B": {
@@ -45,11 +45,9 @@
       "count": 2
     },
     "L": {
-      "id": "chisel:glowstone1",
-      "meta": 15,
-      "properties": {
-        "variation": "15"
-      },
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
       "count": 1
     },
     "P": {
@@ -98,7 +96,8 @@
     "Seared floor, intake chest and hopper run"
   ],
   "notes": [
+    "Night inspection after torch removal measured block light 13, 14 and 13 across the desk and 8 to 12 on the nine approach tiles.",
     "The old casting bay now faces the west aisle. These layers add the supports and task lighting to the existing desk and gallery walls.",
-    "Leave the skylight open for now. The north ladder has no upper landing."
+    "The [skylight](../studio-skylight/) has a separate plan. The north ladder has no upper landing."
   ]
 }
