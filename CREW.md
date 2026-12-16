@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Power and test the [first link](me-hub/first-link.json) with its ten installed cells | Fit the [first terminal](me-hub/starter.json) and plan the drawer connection | Survey the overhead work from the central aisle |
+| House lead | Power and test the [first link](me-hub/first-link.json) with its ten installed cells | Finish the [console](me-hub/console.json) and plan the drawer connection | Survey the overhead work from the central aisle |
 | Frame builder | Finish the west ribs and halo | Close the northeast diagonal and final north rib and remove staging | Check the west sill and floor marks |
 | Workshop | Check the [MV branch](me-hub/power.json) above the west walk | Check the graphite supply against the remaining work | Check the starter power path against [cable routes](me-hub/cable-paths.json) |
 | Survey | Count cyan and lamp stock from floor level | Mark unsafe approaches | Prepare equipment for the crafting island |

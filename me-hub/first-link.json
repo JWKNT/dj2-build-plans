@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "axes": [
     "east",
     "up",
     "south"
   ],
   "anchor": "the center floor tile under the future main controller",
-  "status": "Both tunnel housings and 22 smart cables installed. The drive contains ten 1K cells. Input saved. Awaiting output, power and end-to-end tests.",
+  "status": "Tunnels paired. The first terminal, drive, ten 1K cells, two quartz fiber taps, energy acceptor and MV connector are installed. The final insulated span and live transfer test are pending.",
   "controllers": {
     "main": [
       [
@@ -177,12 +177,156 @@
       5
     ]
   ],
-  "smart_cable_total": 22,
+  "smart_cable_total": 23,
   "input_branch_from": [
     0,
     -1,
     2
   ],
   "excludes": "Direct starter link. Use the same ten interior positions for transport only. No continuous direct connection across the tunnels.",
-  "floor_finish": "The input cable crosses graphite at (0, 0, 2). The output tunnel crosses graphite at (6, 0, 5). Cover exposed edges."
+  "floor_finish": "The input cable crosses graphite at (0, 0, 2). The output tunnel crosses graphite at (6, 0, 5). Cover exposed edges.",
+  "extensions": [
+    {
+      "at": [
+        7,
+        1,
+        5
+      ],
+      "item": "appliedenergistics2:part@140",
+      "clicked_face": "up",
+      "anchor": [
+        7,
+        0,
+        5
+      ]
+    },
+    {
+      "at": [
+        7,
+        1,
+        5
+      ],
+      "item": "appliedenergistics2:part@16",
+      "clicked_face": "up",
+      "anchor": [
+        7,
+        1,
+        5
+      ]
+    },
+    {
+      "at": [
+        6,
+        2,
+        5
+      ],
+      "item": "appliedenergistics2:part@16",
+      "clicked_face": "up",
+      "anchor": [
+        6,
+        1,
+        5
+      ]
+    },
+    {
+      "at": [
+        5,
+        2,
+        5
+      ],
+      "item": "appliedenergistics2:part@16",
+      "clicked_face": "west",
+      "anchor": [
+        6,
+        2,
+        5
+      ]
+    },
+    {
+      "at": [
+        5,
+        2,
+        5
+      ],
+      "item": "appliedenergistics2:part@380",
+      "clicked_face": "north",
+      "anchor": [
+        5,
+        2,
+        5
+      ]
+    },
+    {
+      "at": [
+        1,
+        2,
+        2
+      ],
+      "item": "appliedenergistics2:part@140",
+      "clicked_face": "down",
+      "anchor": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "at": [
+        1,
+        2,
+        2
+      ],
+      "item": "appliedenergistics2:part@56",
+      "clicked_face": "down",
+      "anchor": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "at": [
+        7,
+        -1,
+        5
+      ],
+      "item": "immersiveengineering:connector@2",
+      "clicked_face": "down",
+      "anchor": [
+        7,
+        0,
+        5
+      ]
+    }
+  ],
+  "route_smart_cables": 22,
+  "glass_cable_total": 3,
+  "power_only": [
+    {
+      "fiber": [
+        1,
+        2,
+        2
+      ],
+      "attached_to": [
+        1,
+        3,
+        2
+      ],
+      "core": "smart"
+    },
+    {
+      "fiber": [
+        7,
+        1,
+        5
+      ],
+      "attached_to": [
+        7,
+        0,
+        5
+      ],
+      "core": "glass"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "First three spans installed. Last span and power test pending. Recheck overhead clearance at the west walk after any relay adjustment.",
+  "status": "Tunnels paired. The first terminal, drive, ten 1K cells, two quartz fiber taps, energy acceptor and MV connector are installed. The final insulated span and live transfer test are pending.",
   "max_span": 16,
   "source": [
     -27,
@@ -312,6 +312,34 @@
       ],
       "length": 7.28,
       "state": "pending"
+    }
+  ],
+  "couplers": [
+    {
+      "fiber": [
+        1,
+        2,
+        2
+      ],
+      "attached_to": [
+        1,
+        3,
+        2
+      ],
+      "core": "smart"
+    },
+    {
+      "fiber": [
+        7,
+        1,
+        5
+      ],
+      "attached_to": [
+        7,
+        0,
+        5
+      ],
+      "core": "glass"
     }
   ]
 }

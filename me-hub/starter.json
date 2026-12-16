@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -8,7 +8,7 @@
     "south"
   ],
   "stage": "Starter network",
-  "status": "Both tunnel housings and 22 smart cables installed. The drive contains ten 1K cells. Input saved. Awaiting output, power and end-to-end tests.",
+  "status": "Tunnels paired. The first terminal, drive, ten 1K cells, two quartz fiber taps, energy acceptor and MV connector are installed. The final insulated span and live transfer test are pending.",
   "front": "north",
   "ports": {
     "terminal mount": [
@@ -23,7 +23,7 @@
     ],
     "power input": [
       7,
-      1,
+      0,
       5
     ],
     "manual drop-off": [
@@ -131,6 +131,36 @@
       "verified_cells": {
         "appliedenergistics2:storage_cell_1k": 10
       }
+    },
+    {
+      "at": [
+        7,
+        0,
+        5
+      ],
+      "block": "appliedenergistics2:energy_acceptor",
+      "role": "power input"
+    },
+    {
+      "at": [
+        7,
+        -1,
+        5
+      ],
+      "block": "immersiveengineering:connector",
+      "role": "MV connector",
+      "meta": 2
+    },
+    {
+      "at": [
+        5,
+        2,
+        5
+      ],
+      "block": "appliedenergistics2:part",
+      "role": "terminal",
+      "meta": 380,
+      "front": "north"
     }
   ],
   "console": {
@@ -204,6 +234,6 @@
       2,
       5
     ],
-    "stage": "Reserve all six. Fit the first terminal at east 5 on the lower row. Access it from the central aisle."
+    "stage": "North face at (5,2,5) fitted. Four removable panels and one exposed cable position are reserved for the other five terminals."
   }
 }

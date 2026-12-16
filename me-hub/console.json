@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "front": "north",
+  "status": "Proposed trim around the installed electronics",
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15",
+    "C": "minecraft:concrete@9",
+    "M": "minecraft:concrete@2"
+  },
+  "blocks": [
+    [
+      5,
+      1,
+      5,
+      "E"
+    ],
+    [
+      7,
+      2,
+      5,
+      "E"
+    ],
+    [
+      5,
+      3,
+      5,
+      "M"
+    ],
+    [
+      6,
+      3,
+      5,
+      "E"
+    ],
+    [
+      7,
+      3,
+      5,
+      "S"
+    ],
+    [
+      8,
+      3,
+      5,
+      "C"
+    ],
+    [
+      9,
+      3,
+      5,
+      "E"
+    ],
+    [
+      10,
+      3,
+      5,
+      "S"
+    ],
+    [
+      5,
+      4,
+      5,
+      "E"
+    ],
+    [
+      6,
+      4,
+      5,
+      "L"
+    ],
+    [
+      7,
+      4,
+      5,
+      "E"
+    ],
+    [
+      8,
+      4,
+      5,
+      "E"
+    ],
+    [
+      9,
+      4,
+      5,
+      "L"
+    ],
+    [
+      10,
+      4,
+      5,
+      "E"
+    ]
+  ],
+  "totals": {
+    "E": 8,
+    "M": 1,
+    "S": 2,
+    "C": 1,
+    "L": 2
+  },
+  "keep_open": [
+    [
+      8,
+      2,
+      5
+    ],
+    [
+      10,
+      2,
+      5
+    ]
+  ],
+  "removable": [
+    [
+      7,
+      2,
+      5
+    ],
+    [
+      5,
+      3,
+      5
+    ],
+    [
+      6,
+      3,
+      5
+    ],
+    [
+      7,
+      3,
+      5
+    ]
+  ]
+}
