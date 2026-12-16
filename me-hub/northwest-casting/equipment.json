@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "All equipment in place. Controller accessible from the aisle. Keep the clock off and the hopper empty pending a live transfer test.",
+  "status": "All blocks installed. Intake and east ingot route passed a live test. West hopper route passed a block test. Five liquids restored. Clock disabled.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",

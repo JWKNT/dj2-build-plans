@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Cornice complete · 45 of 45 finishes · 82 of 82 equipment blocks** · House lead · Revision 1
+**Installed and filled · 45 of 45 finishes · 82 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -12,29 +12,37 @@ The [field inspection](inspection.json) confirmed clearance for all 82 equipment
 
 The [equipment map](equipment.json) locates 82 machine and transport blocks. The structure and numbered layers below contain the 45 architectural blocks only. Both maps use the [hall](../) floor origin.
 
-The nine seared blocks at height 1 form a 3 × 3 floor centered on `(-7, 1, -7)`. After installation, the light above the floor measured 10–12. All 24 open positions across the plinth measured at least 9. Keep the center clear beneath the pendant.
+## Using the bay
 
-The north, west and east sides of the first wall course are in place. The lowest light reading across 24 positions was 9. The south brick is installed at `(-8, 2, -5)`. The south-facing controller at `(-7, 2, -5)` and lower fuel tank at `(-6, 2, -5)` complete the first course. The controller opened from `(-7, 1, -3)` with nine empty slots.
+Stand in the south aisle at `(-7, 1, -3)`. Aim at the upper left corner of the controller above the conduit to open all 36 slots. Feed items through the hopper on the silver plinth to the left. Its conduit extracts from the west and inserts north on channel 2.
 
-Seven more bricks and the east drain completed the second course. The east faucet now faces the table position. The empty controller opened from the south aisle with 18 slots. At this height all nine interior floor positions measured 9–13 block light. The twelve wall tops measured 9–12.
+For ingots, use the northeast table. Check the bottom liquid in the controller first. The east lever is powered to keep the clock **off**. One manual pour puts the finished ingot in the east chest. The conduit extracts from the west and inserts south on channel 2. The clock was left disabled throughout the live test.
 
-The third course uses twelve bricks recovered from the old vessel. The controller opened with 27 empty slots and still showed 5,650 mB of lava. The fourth course adds twelve new bricks for 36 empty slots. The controller still holds 5,650 mB of lava and the separate reserve holds 7,000 mB. Keep the intake clear until the east output is tested.
+The west tables hold the original casts. The tool rod is north of the other table. Two basins wrap around the worklight. Five hoppers feed the low chest. A graphite block passed through the full hopper run. Check the first liquid pour on this side before a batch.
 
-Both south corners and the northwest corner now have a cyan block, a graphite band and a silver cap. The twelve positions on top of the third course measured 10–11 block light. The fourth course measured 11–12 before the trim went on. Four magenta centers alternate with graphite panels. Graphite and silver close the northeast corner over the clock.
+The cast chest at `(-9, 2, -9)` opens west. The first row holds the pickaxe, shovel and axe head casts. The binding, wide guard and sharpening kit sit directly below them. Leave the lid and the gap above the low chest clear.
 
-The front faces south. The hopper sits one block west on its silver plinth. The short conduit draws from the west and inserts north on channel 2. Both settings were rechecked after closing the panels. From the aisle, aim at the upper left corner of the controller. It opened with 36 empty slots. Keep the hopper clear until the first transfer test.
+## Commissioning record
 
-The [casting stores](casting-stores/) stand against the north sill. Use the upper row of the double chest for portable tanks and the bottom row for trim. Keep the two approach lanes clear.
+One iron ingot traveled from the hopper into the controller. It melted into 144 mB and cast back into one ingot, which reached the east chest. The original ingot cast stayed in the table. The test used 100 mB of lava and the ingot went back to storage.
 
-The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Keep the gap above the low output chest clear for access. The first row holds the pickaxe, shovel and axe head casts. The binding, wide guard and sharpening kit sit directly below them. The lid clears the spare faucet above it.
+The five liquids were then returned through the east drain. The controller matched the original order and total of **3,008 mB**. These are the readings at handover.
 
-The new west collection line passed its first test. A graphite block entered under the southwest basin, turned north beneath the worklight and reached the lower chest through all five hoppers. Both chests opened. The seven west aisle positions measured 11–13 block light. With both tables and basins in place, the aisle measured 11–13. Both chests still open. Test a pour once the vessel is commissioned.
+| Bottom to top | Volume |
+| --- | ---: |
+| Obsidian | 864 mB |
+| Blood | 200 mB |
+| Stone | 72 mB |
+| Gold | 432 mB |
+| Aluminum | 1,440 mB |
 
-The two west tables retain their original casts in north-to-south order. The empty basins wrap around the corner light. All four stations sit on enabled hoppers. Three drains serve five faucets. The north and south drains each serve two faces. All eight fittings match the plan. The five liquid layers from the original vessel remain in separate tanks. The original ingot table and cast sit under the northeast faucet. The table is dry and unpowered. The original east-facing lever disabled the relocated clock in a dry test. The east chest opens toward the aisle and holds its original contents in the same slot. Both Ender IO panels saved channel 2. The west face extracts regardless of redstone and the south face inserts into the chest. A live pour is still pending. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+The two fuel tanks held 2,050 and 3,500 mB. The separate reserve held 7,000 mB with output off. Five empty transfer tanks are in the upper row of [Casting Stores](casting-stores/). Spare trim goes in the bottom row. Keep both approach lanes clear.
 
-The original feed hopper is connected to the intake conduit. The controller moved empty. All 12,650 mB of lava arrived. The lower tank holds 2,150 mB and the upper tank holds 3,500 mB. After the second course formed the controller showed 5,650 mB. The separate portable reserve holds 7,000 mB with output off. Keep the east clock off and protect both paintings before moving their supports.
+## Vessel and finish
 
-Rebuild the wall and test the empty controller before restoring contents. Test one familiar cast through each collection route and verify the cast chest opens. Restore the previous layout if a route cannot be made functional. Reconnect the feed last.
+The nine seared floor blocks form a 3 × 3 square centered on `(-7, 1, -7)`. Four wall courses opened 9, 18, 27 and finally 36 slots. Four drains serve six faucets. The third course reuses twelve bricks from the old vessel. The fourth uses twelve new bricks. The upper wall measured 11–12 block light before the cornice went on.
+
+Three cyan corners sit under graphite bands and silver caps. The fourth corner fits over the casting clock. Four magenta centers line up with the hall ribs.
 
 ## Construction order
 

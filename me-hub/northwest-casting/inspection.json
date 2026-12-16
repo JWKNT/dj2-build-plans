@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "phase": "Full installation. Dry checks passed. Liquid return and live tests pending.",
+  "phase": "Vessel filled. South intake and east casting line tested with iron. West hopper path tested with a block.",
   "installed": [
     [
       -9,
@@ -1418,7 +1418,8 @@
       "lever": "east, powered",
       "clock": "disabled",
       "dryTest": true,
-      "liquidTest": false
+      "liquidTest": false,
+      "manualPour": true
     },
     "collection": {
       "chestFacing": "east",
@@ -1427,8 +1428,8 @@
       "channel": 2,
       "west": "extract, ignore redstone",
       "south": "insert only",
-      "verified": "reopened both panels, chest and cast checked dry",
-      "transferTest": false
+      "verified": "One iron ingot reached the chest through the conduit. Existing contents remained in place.",
+      "transferTest": true
     }
   },
   "fourthCourse": {
@@ -1547,6 +1548,49 @@
       -3
     ],
     "slots": 36,
-    "transferTest": false
+    "transferTest": true
+  },
+  "commissioning": {
+    "iron": {
+      "input": 1,
+      "meltMillibuckets": 144,
+      "recovered": 1,
+      "returnedToStorage": true,
+      "castRetained": true,
+      "lavaUsedMillibuckets": 100
+    },
+    "layersFromBottomMillibuckets": [
+      [
+        "obsidian",
+        864
+      ],
+      [
+        "blood",
+        200
+      ],
+      [
+        "stone",
+        72
+      ],
+      [
+        "gold",
+        432
+      ],
+      [
+        "aluminum",
+        1440
+      ]
+    ],
+    "restoredTotalMillibuckets": 3008,
+    "emptyTanksStored": 5,
+    "fuelMillibuckets": {
+      "lower": 2050,
+      "upper": 3500,
+      "reserve": 7000
+    },
+    "reserveOutput": false,
+    "clock": "disabled",
+    "manualPour": "east",
+    "westPourTest": false
   }
 }

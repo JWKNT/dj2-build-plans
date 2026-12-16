@@ -11,7 +11,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 ## Casting handoff
 
-The house lead is moving the smeltery. Keep the transfer tanks in their assigned order in [Casting Stores](me-hub/northwest-casting/casting-stores/). Leave both clock controls and the old machine's feed alone during a transfer. Check the [live build record](me-hub/northwest-casting/equipment.json) before staging parts so that installed equipment is counted once. All four courses formed with 36 empty slots. All six faucets are mounted. Keep the controller idle and the reserve tank output off until the upper walls and both collection routes have been checked.
+The [northwest casting bay](me-hub/northwest-casting/) is open. The intake and east ingot route passed a live test. Check the selected liquid and use the faucet by hand. Leave the automatic clock disabled when idle. Watch the first pour on the west side. The low chest passed the hopper test. The five empty tanks are back in [Casting Stores](me-hub/northwest-casting/casting-stores/).
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east road and both foundry platforms are open. Keep the [next three pairs of bays](aster-foundry/expansion.svg) clear for expansion. Check the [foundry cutaway](aster-foundry/cutaway.svg) for the two banks and rear access. Leave edge protection in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.
 

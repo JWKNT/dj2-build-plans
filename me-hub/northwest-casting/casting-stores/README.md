@@ -10,9 +10,9 @@ Stand south of the cabinet, looking north. Both halves of the double chest face 
 
 Both sides opened after installation. The 12 standing positions immediately south of the cabinet measured 11 to 14 block light. The upper row holds transfer vessels and the lower row holds spare trim. Leave the casting tables and their output chests independent.
 
-## Transfer order
+## Transfer vessels
 
-The five portable tanks in the upper row preserve the original liquid order. Starting at the left, return obsidian, blood, stone, gold and aluminum. Check the rebuilt vessel and its fuel supply first. Leave the automatic casting clock disabled while filling. Verify each addition on the controller before connecting the next tank.
+Four empty basic tanks and one empty reinforced tank are back in the upper row, left to right. The [smeltery](../) received the full 3,008 mB. The reinforced tank returned 1,000 mB and then 440 mB of aluminum through the east drain. Check the current gauge before any future transfer.
 
 ## Construction order
 
