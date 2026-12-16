@@ -1,12 +1,12 @@
 # North Service
 
-**Proposed** · House lead · Revision 1
+**In progress** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Enter from the [lower gallery](../../me-hub/). The existing guard at east 1, north 6 stays in place until the first landing is secure. Survey beneath the floor before placing any blocks. Keep two clear blocks of headroom.
+Enter from the [lower gallery](../../me-hub/). The [first five rows](progress.json) are built. The doorway at east 1, north 6 is open. A temporary graphite rail closes the working end at north 11. Move that rail forward with the floor. Keep two clear blocks of headroom.
 The [cable proposal](link.json) uses one controller for the first two banks. Keep both rear lanes clear. The other six banks retain their individual reservations.
 Continue the north trunk from east 1, north 4 at height −2. Put a west-facing tunnel output on its last core. Use two cable cores on the output side, one above the other. The upper core carries the north-facing storage bus. Check spare channels and verify the tunnel pair before connecting the bus.
 Run trim under the floor at north 22 from west 4 through east 4 with a controller at the midpoint. Replace only the two concealed black granite blocks directly under the bottom drawers with trim. Confirm the live controller sees both banks. Put a sample in each bank and verify that the terminal counts each once and reverses the count on withdrawal. Keep the original storage network running.
