@@ -5,7 +5,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Design the [foundry](aster-foundry/) ore bank | Verify the power and access plan | Check access below the hall |
-| Frame builder | Open the studio frame and recess four lamps | Check sight lines from the hall | Review drawer labels |
+| Frame builder | Finish the desk beside the [studio arcade](studio-arcade/) | Check the far wall and opposite rail | Review drawer labels |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Locate the operating ore machines | Compare yields and byproducts | Verify service access along the rear lanes |
 

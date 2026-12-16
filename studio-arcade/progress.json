@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "studio-arcade",
+  "completed_phases": [
+    "sills",
+    "north",
+    "rail",
+    "niches",
+    "headers",
+    "cap",
+    "band"
+  ],
+  "checked": []
+}

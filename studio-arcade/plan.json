@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "project": "studio-arcade",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder and house lead",
+  "anchor": "the center of the nine seared floor tiles in the former casting bay",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      0,
+      -5
+    ],
+    [
+      7,
+      6,
+      13
+    ]
+  ],
+  "phases": {
+    "sills": "Fill the floor at each recess with the same cobblestone as the aisle. Leave the space one block farther east beneath each lamp empty.",
+    "north": "Start at the six-block corner pier. Carry the gabbro west for five blocks, capping each with a bottom slab.",
+    "rail": "Follow the east edge toward camp. Step the sill up at the posts. Keep the four low openings clear.",
+    "niches": "Set the four lamps one block east of the openings. Leave the floor tiles in front of them visible.",
+    "headers": "Retain the two pairs of blue Tyrian headers. Leave both windows open.",
+    "cap": "Close the seam beneath the upper walkway with a single course of graphite.",
+    "band": "Work under the cap. Frame the two pairs of silver blocks with graphite."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "D": {
+      "id": "undergroundbiomes:igneous_stone_halfslab",
+      "meta": 4,
+      "properties": {
+        "type": "gabbro",
+        "half": "bottom"
+      },
+      "count": 17
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 12
+    },
+    "G": {
+      "id": "undergroundbiomes:igneous_brick",
+      "meta": 4,
+      "properties": {
+        "type": "gabbro"
+      },
+      "count": 35
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [6, 0, -3, "T", "sills"],
+    [6, 0, 1, "T", "sills"],
+    [6, 0, 5, "T", "sills"],
+    [6, 0, 9, "T", "sills"],
+    [1, 1, -5, "G", "north"],
+    [2, 1, -5, "G", "north"],
+    [3, 1, -5, "G", "north"],
+    [4, 1, -5, "G", "north"],
+    [5, 1, -5, "G", "north"],
+    [6, 1, -5, "G", "north"],
+    [6, 1, -4, "G", "rail"],
+    [7, 1, -3, "L", "niches"],
+    [6, 1, -2, "G", "rail"],
+    [6, 1, -1, "G", "rail"],
+    [6, 1, 0, "G", "rail"],
+    [7, 1, 1, "L", "niches"],
+    [6, 1, 2, "G", "rail"],
+    [6, 1, 3, "G", "rail"],
+    [6, 1, 4, "G", "rail"],
+    [7, 1, 5, "L", "niches"],
+    [6, 1, 6, "G", "rail"],
+    [6, 1, 7, "G", "rail"],
+    [6, 1, 8, "G", "rail"],
+    [7, 1, 9, "L", "niches"],
+    [6, 1, 10, "G", "rail"],
+    [6, 1, 11, "G", "rail"],
+    [6, 1, 12, "G", "rail"],
+    [6, 1, 13, "G", "rail"],
+    [1, 2, -5, "D", "north"],
+    [2, 2, -5, "D", "north"],
+    [3, 2, -5, "D", "north"],
+    [4, 2, -5, "D", "north"],
+    [5, 2, -5, "D", "north"],
+    [6, 2, -5, "G", "north"],
+    [6, 2, -4, "G", "rail"],
+    [6, 2, -3, "G", "rail"],
+    [6, 2, -2, "D", "rail"],
+    [6, 2, -1, "D", "rail"],
+    [6, 2, 0, "G", "rail"],
+    [6, 2, 1, "G", "rail"],
+    [6, 2, 2, "D", "rail"],
+    [6, 2, 3, "D", "rail"],
+    [6, 2, 4, "G", "rail"],
+    [6, 2, 5, "G", "rail"],
+    [6, 2, 6, "D", "rail"],
+    [6, 2, 7, "D", "rail"],
+    [6, 2, 8, "D", "rail"],
+    [6, 2, 9, "D", "rail"],
+    [6, 2, 10, "D", "rail"],
+    [6, 2, 11, "D", "rail"],
+    [6, 2, 12, "D", "rail"],
+    [6, 2, 13, "D", "rail"],
+    [6, 3, -5, "G", "north"],
+    [6, 3, 0, "G", "rail"],
+    [6, 3, 1, "G", "rail"],
+    [6, 4, -5, "G", "north"],
+    [6, 4, -2, "B", "headers"],
+    [6, 4, -1, "B", "headers"],
+    [6, 4, 0, "G", "rail"],
+    [6, 4, 1, "G", "rail"],
+    [6, 4, 2, "B", "headers"],
+    [6, 4, 3, "B", "headers"],
+    [6, 5, -5, "G", "north"],
+    [6, 5, -4, "E", "band"],
+    [6, 5, -3, "S", "band"],
+    [6, 5, -2, "S", "band"],
+    [6, 5, -1, "E", "band"],
+    [6, 5, 0, "E", "band"],
+    [6, 5, 1, "S", "band"],
+    [6, 5, 2, "S", "band"],
+    [6, 5, 3, "E", "band"],
+    [6, 6, -5, "G", "north"],
+    [6, 6, -4, "E", "cap"],
+    [6, 6, -3, "E", "cap"],
+    [6, 6, -2, "E", "cap"],
+    [6, 6, -1, "E", "cap"],
+    [6, 6, 0, "E", "cap"],
+    [6, 6, 1, "E", "cap"],
+    [6, 6, 2, "E", "cap"],
+    [6, 6, 3, "E", "cap"]
+  ],
+  "changes": [],
+  "protect": [
+    "Trophy display and its timber post",
+    "Paintings, desk and skylight",
+    "Camp entrance and grey rail beyond the south end"
+  ],
+  "notes": [
+    "![Elevation of the studio rail looking east](elevation.svg)",
+    "The [studio](../foundry-studio/) opens toward the foundry. The north return stays low to preserve the view of the hall. The plan includes the existing blue headers. The four lamps came from the rear aisles of the [foundry](../aster-foundry/).",
+    "The frame builder surveyed the full run. The lead confirmed the upper band and measured block light from 11 to 14 at [23 positions](light.json) near the studio. The two studio recesses both read 14. The measurements stop before the trophy display.",
+    "Install over the existing walkway. Keep stone beneath the four openings and leave the level above the cap intact. The grey camp rail starts at south 14. The trophy display and camp furniture are outside the plan."
+  ]
+}

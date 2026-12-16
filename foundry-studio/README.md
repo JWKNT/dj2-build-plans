@@ -8,7 +8,7 @@ Anchor at the center of the nine seared floor tiles, one step west of the middle
 
 Night inspection after torch removal measured block light 13, 14 and 13 across the desk and 8 to 12 on the nine approach tiles.
 The old casting bay now faces the west aisle. These layers add the supports and task lighting to the existing desk and gallery walls.
-The [skylight](../studio-skylight/) has a separate plan. The [west entrance](../studio-entrance/) replaces the old hopper line with a level aisle. The unused ladder is gone.
+The [skylight](../studio-skylight/) has a separate plan. The [west entrance](../studio-entrance/) replaces the old hopper line with a level aisle. The [east arcade](../studio-arcade/) frames the open windows and the rail toward camp.
 
 ## Construction order
 

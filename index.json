@@ -1101,6 +1101,16 @@
       "plan": "studio-entrance/plan.json",
       "structure": "studio-entrance/structure.nbt",
       "blocks": 12
+    },
+    {
+      "id": "studio-arcade",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Frame builder and house lead",
+      "anchor": "the center of the nine seared floor tiles in the former casting bay",
+      "plan": "studio-arcade/plan.json",
+      "structure": "studio-arcade/structure.nbt",
+      "blocks": 80
     }
   ],
   "assemblies": [
