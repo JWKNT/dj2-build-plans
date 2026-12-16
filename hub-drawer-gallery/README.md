@@ -13,7 +13,7 @@ Face the west bank east and the east bank west. Reserve the block behind each se
 
 ## North service walk
 
-The [proposed service walk](north-service/) puts a guarded route under both banks. The [shared controller proposal](north-service/link.json) would replace the separate rear connections for west 1 and east 1. Hold those two hookups until the test. All drawer positions stay the same.
+The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [shared controller proposal](north-service/link.json) would replace the separate rear connections for west 1 and east 1. Hold those two hookups until the test. All drawer positions stay the same.
 
 ## Drawer assignments
 
