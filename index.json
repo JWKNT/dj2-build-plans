@@ -983,24 +983,24 @@
     },
     {
       "id": "me-hub",
-      "revision": 2,
+      "revision": 3,
       "status": "In progress",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "me-hub/plan.json",
       "structure": "me-hub/structure.nbt",
-      "blocks": 1864,
+      "blocks": 1870,
       "reservations": "me-hub/services.json"
     },
     {
       "id": "hub-approach",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "hub-approach/plan.json",
       "structure": "hub-approach/structure.nbt",
-      "blocks": 26
+      "blocks": 39
     },
     {
       "id": "hub-east-link",

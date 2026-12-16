@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "me-hub",
-  "revision": 2,
+  "revision": 3,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -34,7 +34,8 @@
     "posts": "Raise the illuminated gateposts.",
     "cornice": "Connect the post heads with a stepped double rim.",
     "ribs": "Build inward from the rim along the eight axial half arches and four diagonals. At height +8, set a lattice lamp at all four (\u00b110, \u00b110) diagonal shoulders. These four lamps replace graphite in revision 2.",
-    "halo": "Close the illuminated octagonal crown. Keep the vertical trunk open."
+    "halo": "Close the illuminated octagonal crown. Keep the vertical trunk open.",
+    "arch": "Bridge the posts above the anvil with silver Tyrian. Add the cyan center and stepped graphite brackets. Keep east 4 through 7 clear at south 16 for the first three blocks above the floor."
   },
   "palette": {
     "C": {
@@ -43,7 +44,7 @@
       "properties": {
         "color": "cyan"
       },
-      "count": 326
+      "count": 328
     },
     "E": {
       "id": "chisel:tyrian",
@@ -75,7 +76,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 586
+      "count": 590
     }
   },
   "blocks": [
@@ -1359,10 +1360,6 @@
     [-4, 1, 16, "E", "sill"],
     [-3, 1, 16, "E", "sill"],
     [3, 1, 16, "E", "sill"],
-    [4, 1, 16, "E", "sill"],
-    [5, 1, 16, "E", "sill"],
-    [6, 1, 16, "E", "sill"],
-    [7, 1, 16, "E", "sill"],
     [8, 1, 16, "E", "sill"],
     [-8, 2, -16, "S", "posts"],
     [-3, 2, -16, "S", "posts"],
@@ -1420,6 +1417,8 @@
     [12, 4, 12, "C", "posts"],
     [-3, 4, 16, "C", "posts"],
     [3, 4, 16, "C", "posts"],
+    [4, 4, 16, "E", "arch"],
+    [7, 4, 16, "E", "arch"],
     [8, 4, 16, "C", "posts"],
     [-8, 5, -16, "L", "posts"],
     [-3, 5, -16, "L", "posts"],
@@ -1439,6 +1438,10 @@
     [12, 5, 12, "L", "posts"],
     [-3, 5, 16, "L", "posts"],
     [3, 5, 16, "L", "posts"],
+    [4, 5, 16, "E", "arch"],
+    [5, 5, 16, "C", "arch"],
+    [6, 5, 16, "C", "arch"],
+    [7, 5, 16, "E", "arch"],
     [8, 5, 16, "L", "posts"],
     [-8, 6, -16, "S", "posts"],
     [-3, 6, -16, "S", "posts"],
@@ -1458,6 +1461,10 @@
     [12, 6, 12, "S", "posts"],
     [-3, 6, 16, "S", "posts"],
     [3, 6, 16, "S", "posts"],
+    [4, 6, 16, "S", "arch"],
+    [5, 6, 16, "S", "arch"],
+    [6, 6, 16, "S", "arch"],
+    [7, 6, 16, "S", "arch"],
     [8, 6, 16, "S", "posts"],
     [-8, 7, -16, "E", "cornice"],
     [-7, 7, -16, "E", "cornice"],
@@ -1955,6 +1962,7 @@
     "[Machine positions](equipment.json) \u00b7 [Machine structure](equipment.nbt) \u00b7 [Reserved volume](services.json) \u00b7 [Crew assignments](../CREW.md)",
     "The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.",
     "## Circulation and fit-out",
+    "The [casting walk](../hub-approach/) now has two lanes. Enter the four-wide arch between the south pillars at east 3 and 8. Leave the graphite bases of both pillars intact. Use the central south gate for the controller and the new arch for the storage bay.",
     "Approach from existing storage in the south. Crafting and tool racks go southwest. Storage and terminals go southeast. Leave the northwest bay for casting and the smeltery with access through the west gate. Drives, interfaces and later expansion go northeast. Keep the inner corners open for users of the terminals. Each bay has 49 floor positions and six blocks of clear height. Preserve four five-wide aisles.",
     "Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 3, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.",
     "## Network layout",

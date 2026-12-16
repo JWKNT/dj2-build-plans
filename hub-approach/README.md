@@ -1,28 +1,30 @@
 # Hub Approach
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Share the [hall](../me-hub/) origin. This is the first construction access. Give way to incoming builders at the casting entry. The three center tiles at the north end open onto an unfinished floor.
-All positions touching the southern edge of the main hall are in its own plan. Keep the original wall where it protects the inner side of the walk.
+Share the [hall](../me-hub/) origin. From casting, enter on the three silver tiles at east 11 through 13 and south 18. Turn west on the two parallel paths. The cyan strip marks the anvil. Turn north under the new arch at east 4 through 7 for storage or continue to the main south gate.
+The original curb hung over a drop. Keep a continuous floor under the entire crossing. Both end guards and the north rail beside the turn protect open edges. Keep the service cable under east 4 and the casting ladder clear.
+The 31 walking positions across both lanes and the four-wide opening had at least two clear blocks overhead and block light of 11 or higher when checked.
 
 ## Construction order
 
-1. **threshold** (1) Open one entrance beside the casting workshop and extend the floor flush with the old threshold.
+1. **threshold** (14) Build the second lane from the existing crossing. Retain the support at east 4 above the network cable. Fit the four cyan tiles between the flush lamps.
 2. **lane** (13) Turn west against the outside of storage. Set the midway lamp flush with the silver deck.
-3. **guard** (8) Extend the graphite guard from the south wall of the hall. Light the turn underneath it.
+3. **guard** (8) Keep the graphite rail at south 16, east 9 through 12. The outer corner has a flush lamp.
 4. **ends** (4) Close the two ends and verify the walk in both directions.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| E | `chisel:tyrian` | 13 | variation=13 | 7 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
-| S | `chisel:tyrian` | 15 | variation=15 | 17 |
+| C | `minecraft:concrete` | 9 | color=cyan | 4 |
+| E | `chisel:tyrian` | 13 | variation=13 | 9 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 4 |
+| S | `chisel:tyrian` | 15 | variation=15 | 22 |
 
 ## Layers
 

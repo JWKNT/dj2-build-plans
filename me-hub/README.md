@@ -2,7 +2,7 @@
 
 ![Aster Hall, floor plan and both controller frames](overview.png)
 
-**In progress** · House lead · Revision 2
+**In progress** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -11,9 +11,12 @@ Anchor at the center floor tile under the future main controller. North is up. C
 **Aster Hall** · 33 × 33 · 945 floor positions including the hatch · North up. The floor, gallery below and overhead frame use five architectural finishes. Equipment is a separate overlay.
 [Machine positions](equipment.json) · [Machine structure](equipment.nbt) · [Reserved volume](services.json) · [Crew assignments](../CREW.md)
 The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.
-[Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. The working hatch replaces the last temporary cover. All 1,864 structural positions have been checked during construction. Keep the permanent gallery doorway and three installed network ports as shown below. The [stepped roof](../hub-vault/) uses the same center and five materials. Check the floor in person before walking or replacing temporary blocks.
+[Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. The working hatch replaces the last temporary cover. All 1,870 structural positions have been checked during construction. Keep the permanent gallery doorway and three installed network ports as shown below. The [stepped roof](../hub-vault/) uses the same center and five materials. Check the floor in person before walking or replacing temporary blocks.
 
 ## Circulation and fit-out
+
+The [casting walk](../hub-approach/) now has two lanes. Enter the four-wide arch between the south pillars at east 3 and 8. Leave the graphite bases of both pillars intact. Use the central south gate for the controller and the new arch for the storage bay.
+
 Both five-wide main aisles passed the [opening survey](aisles.json). All 305 distinct floor positions had two blocks of clear headroom. The lowest block light was 9. Recheck lighting after equipment and controller installation. The [gate guards](gates.json) close north and west, the outer end of the east balcony and the west corner of the south opening. Use the three remaining lanes at the south gate, then turn east. Keep the guards until each new landing has continuous flooring and edge protection.
 
 Approach from existing storage in the south. Crafting and tool racks go southwest. Storage and terminals go southeast. Leave the northwest bay for casting and the smeltery with access through the west gate. Drives, interfaces and later expansion go northeast. Keep the inner corners open for users of the terminals. Each bay has 49 floor positions and six blocks of clear height. Preserve four five-wide aisles.
@@ -106,21 +109,22 @@ The [foundry service walk](../foundry-service-walk/) opens through the lower gal
 5. **east** (224) Build the storage and drive side out to the farm gate.
 6. **north** (208) Complete the future expansion side.
 7. **service** (240) Fit the lower service deck, edge protection and four corner ties. Cover the central drop until access is functional.
-8. **sill** (101) Fit the perimeter rail. Keep unused exits temporarily railed until their bridges are complete.
+8. **sill** (97) Fit the perimeter rail. Keep unused exits temporarily railed until their bridges are complete.
 9. **posts** (95) Raise the illuminated gateposts.
 10. **cornice** (244) Connect the post heads with a stepped double rim.
 11. **ribs** (164) Build inward from the rim along the eight axial half arches and four diagonals. At height +8, set a lattice lamp at all four (±10, ±10) diagonal shoulders. These four lamps replace graphite in revision 2.
 12. **halo** (76) Close the illuminated octagonal crown. Keep the vertical trunk open.
+13. **arch** (10) Bridge the posts above the anvil with silver Tyrian. Add the cyan center and stepped graphite brackets. Keep east 4 through 7 clear at south 16 for the first three blocks above the floor.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| C | `minecraft:concrete` | 9 | color=cyan | 326 |
+| C | `minecraft:concrete` | 9 | color=cyan | 328 |
 | E | `chisel:tyrian` | 13 | variation=13 | 665 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 131 |
 | M | `minecraft:concrete` | 2 | color=magenta | 156 |
-| S | `chisel:tyrian` | 15 | variation=15 | 586 |
+| S | `chisel:tyrian` | 15 | variation=15 | 590 |
 
 ## Layers
 

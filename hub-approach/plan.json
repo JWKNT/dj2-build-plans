@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "hub-approach",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -23,19 +23,27 @@
     ]
   ],
   "phases": {
-    "threshold": "Open one entrance beside the casting workshop and extend the floor flush with the old threshold.",
+    "threshold": "Build the second lane from the existing crossing. Retain the support at east 4 above the network cable. Fit the four cyan tiles between the flush lamps.",
     "lane": "Turn west against the outside of storage. Set the midway lamp flush with the silver deck.",
-    "guard": "Extend the graphite guard from the south wall of the hall. Light the turn underneath it.",
+    "guard": "Keep the graphite rail at south 16, east 9 through 12. The outer corner has a flush lamp.",
     "ends": "Close the two ends and verify the walk in both directions."
   },
   "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 4
+    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 7
+      "count": 9
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -43,7 +51,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 4
     },
     "S": {
       "id": "chisel:tyrian",
@@ -51,7 +59,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 17
+      "count": 22
     }
   },
   "blocks": [
@@ -74,7 +82,20 @@
     [11, 0, 17, "S", "lane"],
     [12, 0, 17, "S", "lane"],
     [13, 0, 17, "E", "ends"],
+    [0, 0, 18, "S", "threshold"],
+    [1, 0, 18, "S", "threshold"],
+    [2, 0, 18, "S", "threshold"],
+    [3, 0, 18, "E", "threshold"],
+    [4, 0, 18, "E", "threshold"],
+    [5, 0, 18, "L", "threshold"],
+    [6, 0, 18, "C", "threshold"],
+    [7, 0, 18, "C", "threshold"],
+    [8, 0, 18, "C", "threshold"],
+    [9, 0, 18, "C", "threshold"],
+    [10, 0, 18, "L", "threshold"],
+    [11, 0, 18, "S", "threshold"],
     [12, 0, 18, "S", "threshold"],
+    [13, 0, 18, "S", "threshold"],
     [9, 1, 16, "E", "guard"],
     [10, 1, 16, "E", "guard"],
     [11, 1, 16, "E", "guard"],
@@ -89,7 +110,8 @@
     "Hall sill and center aperture"
   ],
   "notes": [
-    "Share the [hall](../me-hub/) origin. This is the first construction access. Give way to incoming builders at the casting entry. The three center tiles at the north end open onto an unfinished floor.",
-    "All positions touching the southern edge of the main hall are in its own plan. Keep the original wall where it protects the inner side of the walk."
+    "Share the [hall](../me-hub/) origin. From casting, enter on the three silver tiles at east 11 through 13 and south 18. Turn west on the two parallel paths. The cyan strip marks the anvil. Turn north under the new arch at east 4 through 7 for storage or continue to the main south gate.",
+    "The original curb hung over a drop. Keep a continuous floor under the entire crossing. Both end guards and the north rail beside the turn protect open edges. Keep the service cable under east 4 and the casting ladder clear.",
+    "The 31 walking positions across both lanes and the four-wide opening had at least two clear blocks overhead and block light of 11 or higher when checked."
   ]
 }
