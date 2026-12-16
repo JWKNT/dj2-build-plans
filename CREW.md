@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the [lower service walk](foundry-service-walk/) from the first landing | Guard the crossing and both machine branches | Review machine access from below |
+| House lead | Fit the [lower service walk](foundry-service-walk/) junction | Build the steel and ore branches | Review machine access from below |
 | Frame builder | Prepare plain stone for the foundry | Check reserve stocks of gravel and dye | Review the workshop supply route |
 | Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
 | Survey | Survey the [lower walk](foundry-service-walk/) | Check relay and cable clearance | Check rear aisle clearance |

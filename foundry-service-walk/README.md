@@ -10,9 +10,11 @@ Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east
 The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.
 Keep the three-wide east cable route clear. The [power study](power-study.json) shows candidate endpoints only. The structure contains no live wires or equipment. Check the site and test both new feeds separately before moving working machines.
 
-## Landing
+## East approach
 
-The first four sections from east 7 through 10 are in place. The lamp, three silver treads and both graphite rails account for the first [20 checked blocks](progress.json). The four light readings were 14, 13, 12 and 11 from west to east. The gallery entrance is closed while the far end is unfinished.
+The guarded walk runs from east 7 through east 32. The five lamps, 21 silver treads and two graphite borders with rails account for [130 checked blocks](progress.json). Light levels measured 9 to 14 during construction. Keep the gallery closed while the far end is unfinished.
+
+Continue straight for two treads. The illuminated stop opposite the junction marks the future extension. Turn right for the shorter steel route or left for the longer ore route. Each branch ends at the back of a machine row with a walk to both sides.
 
 ## Construction order
 
