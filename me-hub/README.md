@@ -62,6 +62,8 @@ Place the first terminal at the northwest corner of the storage bay opposite the
 
 ### Storage capacity
 
+The [north gallery](../hub-drawer-gallery/) reserves 128 additional framed drawer positions beyond the gate for bulk storage. Keep the wall by the terminals for frequently used items.
+
 The [equipment plan](fit-out.json) reserves two banks of eight drives. They face the west aisle at east offset 5. Use four rows at heights 1 through 4. Split the columns across south offsets −9 and −8 in the north bank and −6 and −5 in the south bank. Leave −7 for a graphite divider and reserve separate cable space behind each bank at east offset 6. Keep east offset 7 clear for maintenance. Start from the south bank nearest the terminal. Plan one eight-channel branch per bank and check actual network use as drives come online.
 
 Facing south from the storage aisle, the rear wall at south offset 9 holds two 2 × 4 drawer banks at east offsets 5–6 and 9–10. Each includes a drawer controller in its bottom row. Two early bulk crates fill the gap at 7–8, height 1. Reserve four storage buses facing north at south offset 10, height 1. Offsets 5 and 9 serve the drawer controllers and 7 and 8 serve the crates. Keep the floor light at offset 6 clear. Check that one test stack in each bank appears exactly once at the terminal before importing bulk stock. Remove the crate buses when those crates retire.
