@@ -114,7 +114,7 @@ The [foundry service walk](../foundry-service-walk/) opens through the lower gal
 10. **cornice** (244) Connect the post heads with a stepped double rim.
 11. **ribs** (164) Build inward from the rim along the eight axial half arches and four diagonals. At height +8, set a lattice lamp at all four (±10, ±10) diagonal shoulders. These four lamps replace graphite in revision 2.
 12. **halo** (76) Close the illuminated octagonal crown. Keep the vertical trunk open.
-13. **arch** (10) Bridge the posts above the anvil with silver Tyrian. Add the cyan center and stepped graphite brackets. Keep east 4 through 7 clear at south 16 for the first three blocks above the floor.
+13. **arch** (10) Bridge the posts facing the workshop with silver Tyrian. Add the cyan center and stepped graphite brackets. Keep east 4 through 7 clear at south 16 for the first three blocks above the floor.
 
 ## Target palette
 

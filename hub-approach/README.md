@@ -10,6 +10,10 @@ Share the [hall](../me-hub/) origin. From casting, enter on the three silver til
 The original curb hung over a drop. Keep a continuous floor under the entire crossing. Both end guards and the north rail beside the turn protect open edges. Keep the service cable under east 4 and the casting ladder clear.
 The 31 walking positions across both lanes and the four-wide opening had at least two clear blocks overhead and block light of 11 or higher when checked.
 
+## Workshop entrance
+
+The [anvil](workshop.json) sits on its own factory pedestal at east 10, south 19. Its top has one clear block above it. The former counter is now a four-wide opening. For the straight route from WORKS into the storage bay, walk north on east 6 or 7 through both openings. The cable, signs, casting fixtures and roof ladder stay in place.
+
 ## Construction order
 
 1. **threshold** (14) Build the second lane from the existing crossing. Retain the support at east 4 above the network cable. Fit the four cyan tiles between the flush lamps.

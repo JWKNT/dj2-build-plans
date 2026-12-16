@@ -319,7 +319,13 @@
             32,
             1,
             4
-          ]
+          ],
+          "load_test": {
+            "input": "minecraft:cobblestone x1",
+            "output": "minecraft:stone x1",
+            "recharged": true,
+            "source": "builder report"
+          }
         }
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."

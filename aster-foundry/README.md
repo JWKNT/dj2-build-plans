@@ -31,7 +31,7 @@ The two illuminated overhangs and their silver front edges are installed. Keep t
 
 ## Underfloor power and planned machine connections
 
-Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and the first vertical input are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
+Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and the first vertical input are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. The full steel line still needs a batch test. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
 
 | Bank | Planned rear conduit | Installed including inlet | Planned bottom inputs | Cable including inputs |
 | --- | ---: | ---: | --- | ---: |
