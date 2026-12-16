@@ -117,7 +117,11 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 
 ## Linux companion
 
-[Download the v8 kit and checksums](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v8). Use the named release ZIP for the code and client. Keep local site settings private.
+[Start here with DJ2 Companion v9 for Linux](https://github.com/JWKNT/dj2-build-plans/releases/tag/companion-v9). Share that link with the new player or their agent. The release page includes the verified download command, first-run instructions and the builder assignment. Use the named companion ZIP.
+
+Run `python3 start.py` in the extracted folder. The operator signs in privately and provides a clean DJ2 2.23.4 install. The starter creates the separate instance, installs both JARs, writes live MCP settings and joins from a private display. The server address is included. Local accounts, maps, coordinates and logs stay private.
+
+Use Pilot for direct movement, inventories, custom GUI clicks, AE2 search, chat and Better Questing reward choices and claims. Read PILOT.md inside the release. The server still decides permissions and claim eligibility. Existing builders should review the included upgrade helper before changing an installed kit.
 
 Version 8 fixes the nursery and other legacy helpers stopping on unrelated carried items. Use the upgrade preview in the ZIP and retain any custom changes.
 
@@ -132,7 +136,7 @@ python3 nursery.py stock "$X" "$Y" "$Z" --index 1 --item minecraft:gold_ingot@0
 python3 nursery.py take "$X" "$Y" "$Z" --index 1 --item minecraft:gold_ingot@0 --amount 1
 ```
 
-If the tool says “check connection, position and readiness”, inspect `python3 atelier.py state`. The nursery helper expects an isolated client in continuous mode in the overworld, 20 health, at least 12 food, and a stationary player on the ground with no open screen, ladder or stop reason.
+If the tool says “check connection, position and readiness”, inspect `python3 atelier.py state`. For the nursery helper, check that the player is standing still on a solid floor, with the screen closed and no ladder underfoot.
 
 Version 5 introduced the lake staircase helper and a nursery tool for oak harvesting, replanting and drawer transfers. Start with one tree. See NURSERY.md in the ZIP for approach tiles and stock checks. The kit has passed offline tests. A Linux builder confirmed a one-tree trial with four logs harvested, the oak replanted and all four logs filed in the drawer.
 
