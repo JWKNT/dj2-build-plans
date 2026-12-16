@@ -1,0 +1,73 @@
+# Northwest Casting
+
+**Proposed** · House lead · Revision 1
+
+Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+![Casting bay by layer](assembly.svg)
+
+The [equipment map](equipment.json) locates 82 machine and transport blocks. The structure and numbered layers below contain the 45 architectural blocks only. Both maps use the [hall](../) floor origin.
+
+The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
+
+The existing west line has two tables, two basins and a cast chest beneath the spare faucet. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+
+Before dismantling, pause feeding and isolate the clock. Record every cast, connection, filter, tank and liquid layer. Provide a separate compatible container for each liquid and verify the transferred amounts. Leave the original installation working until the transfer is ready.
+
+Rebuild the wall and test the empty controller before restoring contents. Test one familiar cast through each collection route and verify the cast chest opens. Restore the previous layout if a route cannot be made functional. Reconnect the feed last.
+
+## Construction order
+
+1. **pendant** (2) Hang the graphite support from the magenta diagonal. Add the lattice below it before the vessel goes in.
+2. **base** (19) Set the feet around the nine seared floor blocks. Keep the hopper channel and both output chests clear.
+3. **worklight** (1) Set the west lamp over the corner hopper next to the basin. Test item flow to the north.
+4. **tips** (7) Add the short corner posts after checking all six faucets for clearance.
+5. **rim** (16) Close the cornice around the open three by three mouth. Verify both the dry vessel and the outer walkway with block light alone.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| C | `minecraft:concrete` | 9 | color=cyan | 7 |
+| E | `chisel:tyrian` | 13 | variation=13 | 17 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
+| M | `minecraft:concrete` | 2 | color=magenta | 4 |
+| S | `chisel:tyrian` | 15 | variation=15 | 15 |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)
+
+### Y +7
+
+![Layer 7](layer-7.svg)
+
+### Y +8
+
+![Layer 8](layer-8.svg)

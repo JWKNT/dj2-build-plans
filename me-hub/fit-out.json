@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 8,
+  "revision": 9,
   "units": "inclusive block bounds",
   "status": "Equipment reservations. See southwest-workshop for installation status.",
   "zones": {
@@ -18,9 +18,9 @@
           -9
         ],
         [
-          -5,
-          5,
-          -5
+          -4,
+          6,
+          -4
         ]
       ],
       "front": "south",
@@ -39,8 +39,45 @@
           -5,
           2,
           -9
+        ],
+        "feed hopper": [
+          -8,
+          2,
+          -4
+        ],
+        "cast chest": [
+          -9,
+          2,
+          -9
+        ],
+        "west output": [
+          -10,
+          1,
+          -9
+        ],
+        "east output": [
+          -4,
+          2,
+          -8
+        ],
+        "lever": [
+          -4,
+          4,
+          -9
         ]
-      }
+      },
+      "pendant": [
+        [
+          -7,
+          7,
+          -7
+        ],
+        [
+          -7,
+          8,
+          -7
+        ]
+      ]
     },
     "Crafting island": {
       "allowance": [

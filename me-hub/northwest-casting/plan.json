@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "project": "northwest-casting",
+  "revision": 1,
+  "status": "Proposed",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -10,
+      1,
+      -9
+    ],
+    [
+      -4,
+      8,
+      -4
+    ]
+  ],
+  "phases": {
+    "pendant": "Hang the graphite support from the magenta diagonal. Add the lattice below it before the vessel goes in.",
+    "base": "Set the feet around the nine seared floor blocks. Keep the hopper channel and both output chests clear.",
+    "worklight": "Set the west lamp over the corner hopper next to the basin. Test item flow to the north.",
+    "tips": "Add the short corner posts after checking all six faucets for clearance.",
+    "rim": "Close the cornice around the open three by three mouth. Verify both the dry vessel and the outer walkway with block light alone."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 7
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 17
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 15
+    }
+  },
+  "blocks": [
+    [-9, 1, -9, "E", "base"],
+    [-8, 1, -9, "S", "base"],
+    [-7, 1, -9, "C", "base"],
+    [-6, 1, -9, "S", "base"],
+    [-5, 1, -9, "E", "base"],
+    [-4, 1, -9, "E", "base"],
+    [-9, 1, -8, "S", "base"],
+    [-5, 1, -8, "S", "base"],
+    [-4, 1, -8, "S", "base"],
+    [-9, 1, -7, "C", "base"],
+    [-5, 1, -7, "C", "base"],
+    [-9, 1, -6, "S", "base"],
+    [-5, 1, -6, "S", "base"],
+    [-8, 1, -5, "S", "base"],
+    [-7, 1, -5, "C", "base"],
+    [-6, 1, -5, "S", "base"],
+    [-5, 1, -5, "E", "base"],
+    [-8, 1, -4, "S", "base"],
+    [-7, 1, -4, "S", "base"],
+    [-10, 2, -5, "L", "worklight"],
+    [-9, 4, -9, "C", "tips"],
+    [-9, 4, -5, "C", "tips"],
+    [-5, 4, -5, "C", "tips"],
+    [-9, 5, -9, "E", "tips"],
+    [-5, 5, -9, "E", "tips"],
+    [-9, 5, -5, "E", "tips"],
+    [-5, 5, -5, "E", "tips"],
+    [-9, 6, -9, "S", "rim"],
+    [-8, 6, -9, "E", "rim"],
+    [-7, 6, -9, "M", "rim"],
+    [-6, 6, -9, "E", "rim"],
+    [-5, 6, -9, "S", "rim"],
+    [-9, 6, -8, "E", "rim"],
+    [-5, 6, -8, "E", "rim"],
+    [-9, 6, -7, "M", "rim"],
+    [-5, 6, -7, "M", "rim"],
+    [-9, 6, -6, "E", "rim"],
+    [-5, 6, -6, "E", "rim"],
+    [-9, 6, -5, "S", "rim"],
+    [-8, 6, -5, "E", "rim"],
+    [-7, 6, -5, "M", "rim"],
+    [-6, 6, -5, "E", "rim"],
+    [-5, 6, -5, "S", "rim"],
+    [-7, 7, -7, "L", "pendant"],
+    [-7, 8, -7, "E", "pendant"]
+  ],
+  "changes": [],
+  "protect": [
+    "Protect both floor lamps, all five-wide aisles, the roof rib and the service routes under the deck.",
+    "Keep nine cells clear inside every wall course. Leave the cast chest and both output lids accessible."
+  ],
+  "notes": [
+    "![Casting bay by layer](assembly.svg)\n\nThe [equipment map](equipment.json) locates 82 machine and transport blocks. The structure and numbered layers below contain the 45 architectural blocks only. Both maps use the [hall](../) floor origin.\n\nThe front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.\n\nThe existing west line has two tables, two basins and a cast chest beneath the spare faucet. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.\n\nBefore dismantling, pause feeding and isolate the clock. Record every cast, connection, filter, tank and liquid layer. Provide a separate compatible container for each liquid and verify the transferred amounts. Leave the original installation working until the transfer is ready.\n\nRebuild the wall and test the empty controller before restoring contents. Test one familiar cast through each collection route and verify the cast chest opens. Restore the previous layout if a route cannot be made functional. Reconnect the feed last."
+  ]
+}
