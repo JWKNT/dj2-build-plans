@@ -15,7 +15,7 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ## Site status
 
-The flared entrance and all 144 road tiles are in place. A night lighting check can use the 112 open floor positions between east 28 and 43 and south −3 through 3. The lowest measured block light was 11 with the temporary rails fitted. Eleven permanent rail blocks finish the east end. Two temporary cyan caps mark the future gold positions. The temporary side rails are listed in the [gate register](../me-hub/gates.json). Keep the unbuilt platforms closed. Move each section of edge protection outward as the new deck becomes usable.
+The flared entrance and all 144 road tiles are in place. A night lighting check can use the 112 open floor positions between east 28 and 43 and south −3 through 3. The lowest measured block light was 11 with the temporary rails fitted. Thirteen permanent rail blocks finish the east end, including two gold hazard panels. The temporary side rails are listed in the [gate register](../me-hub/gates.json). Keep the unbuilt platforms closed. Move each section of edge protection outward as the new deck becomes usable.
 
 ## Construction order
 

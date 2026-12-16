@@ -80,18 +80,6 @@
       "E"
     ],
     [
-      44,
-      1,
-      -2,
-      "C"
-    ],
-    [
-      44,
-      1,
-      2,
-      "C"
-    ],
-    [
       29,
       1,
       -4,
@@ -316,5 +304,5 @@
     ]
   ],
   "remove_when": "Inspect the destination, landing and edge protection on each route first.",
-  "east_route": "The foundry end rail at east 44 is in place. Two cyan tiles temporarily occupy the future gold positions. See aster-foundry/progress.json for the permanent rail."
+  "east_route": "The east end rail at offset 44 is complete, including both hazard panels. Check the foundry progress map before approaching unfinished side platforms."
 }
