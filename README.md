@@ -100,7 +100,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Me hub](me-hub/) | 1 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 1 | Built. First access from the casting aisle. | The center floor tile under the future main controller |
 | [Hub east link](hub-east-link/) | 1 | In progress. Three clear lanes from the east gate to the plank bridge. | The center floor tile under the future main controller |
-| [Hub service walk](hub-service-walk/) | 1 | In progress. Lower access to the service gallery and ladder. | The center floor tile under the future main controller |
+| [Hub service walk](hub-service-walk/) | 2 | In progress. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
