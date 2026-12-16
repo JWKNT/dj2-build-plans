@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Share the [hall](../me-hub/) origin. The old plank route at east offset 21 is gone. The crossing now opens into the [foundry landing](../aster-foundry/). Seven graphite guards close the new end at east 28, up 1 and south −3 through 3. See the [gate overlay](../me-hub/gates.json). The gate lamp at (16, 0, 0) belongs to the hall. A three-wide crossing enters the five-wide east aisle.
+Share the [hall](../me-hub/) origin. The old plank route at east offset 21 is gone. The crossing now opens into the [foundry landing](../aster-foundry/). The end rail is at east 44. Two temporary cyan tiles occupy the future gold positions. See the [gate overlay](../me-hub/gates.json). The gate lamp at (16, 0, 0) belongs to the hall. A three-wide crossing enters the five-wide east aisle.
 Keep the space below the bridge open for farm and processing lines. Keep the central three tiles clear at the crossing.
 
 ## Construction order

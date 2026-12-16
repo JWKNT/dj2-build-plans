@@ -11,6 +11,8 @@ The [equipment layout](equipment.json) reserves the north bank for ore and the s
 The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.
 See the [temporary guards](../me-hub/gates.json) and [completed work](progress.json). The structure contains the architectural shell. Equipment and temporary edge protection are separate.
 
+![Cutaway of the two machine banks, service aisle and lantern arch](cutaway.svg)
+
 ## Construction order
 
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.
