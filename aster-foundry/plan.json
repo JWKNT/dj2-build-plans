@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 7,
+  "revision": 8,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -24,14 +24,14 @@
   ],
   "phases": {
     "landing": "Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.",
-    "cheeks": "Cap both flared edges with short runs of cyan, lamps and silver.",
+    "cheeks": "Cap both flared edges with short runs of cyan, lamps and graphite.",
     "road": "Lay the center and two adjacent lanes first. Widen in pairs. Keep a temporary rail at each exposed end.",
     "bays": "Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.",
     "rail": "Close the full perimeter before opening the side routes. Retain the end stop until the next extension is ready.",
     "portal": "Build the four side frames. Pass behind either end post to reach the service aisle.",
     "fascia": "Frame the eight machine faces on each side, leaving the bottom opening free for equipment.",
     "hood": "Fold the cyan bands up into the overhead cowls. Keep the rear conduit slots accessible.",
-    "truss": "Meet over the road with two stepped silver and graphite spans. Hang a short lantern at each crown.",
+    "truss": "Meet over the road with two stepped silver and graphite spans. Hang a short lantern at each crown. Fit three silver plates below the west crown.",
     "edges": "Bridge the arches with two eight-block beams. Inset silver where each beam meets the rims of the opening.",
     "step": "Place one cyan block under each of the four corners.",
     "rim": "Fit the raised rim on the cyan steps. Center the paired lamps on its long sides. Keep the opening at east 33 to 36 and south \u22121 to +1 empty."
@@ -51,7 +51,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 299
+      "count": 303
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -59,7 +59,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 81
+      "count": 77
     },
     "S": {
       "id": "chisel:tyrian",
@@ -67,7 +67,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 196
+      "count": 199
     },
     "Y": {
       "id": "chisel:factory",
@@ -653,12 +653,12 @@
     [37, 6, -9, "C", "hood"],
     [38, 6, -9, "C", "hood"],
     [39, 6, -9, "E", "portal"],
-    [30, 6, -8, "L", "portal"],
+    [30, 6, -8, "E", "portal"],
     [31, 6, -8, "L", "hood"],
     [34, 6, -8, "E", "hood"],
     [35, 6, -8, "E", "hood"],
     [38, 6, -8, "L", "hood"],
-    [39, 6, -8, "L", "portal"],
+    [39, 6, -8, "E", "portal"],
     [30, 6, -7, "E", "portal"],
     [31, 6, -7, "E", "hood"],
     [34, 6, -7, "E", "hood"],
@@ -687,6 +687,9 @@
     [37, 6, -4, "S", "hood"],
     [38, 6, -4, "S", "hood"],
     [39, 6, -4, "E", "portal"],
+    [30, 6, -1, "S", "truss"],
+    [30, 6, 0, "S", "truss"],
+    [30, 6, 1, "S", "truss"],
     [30, 6, 4, "E", "portal"],
     [31, 6, 4, "S", "hood"],
     [32, 6, 4, "S", "hood"],
@@ -715,12 +718,12 @@
     [35, 6, 7, "E", "hood"],
     [38, 6, 7, "E", "hood"],
     [39, 6, 7, "E", "portal"],
-    [30, 6, 8, "L", "portal"],
+    [30, 6, 8, "E", "portal"],
     [31, 6, 8, "L", "hood"],
     [34, 6, 8, "E", "hood"],
     [35, 6, 8, "E", "hood"],
     [38, 6, 8, "L", "hood"],
-    [39, 6, 8, "L", "portal"],
+    [39, 6, 8, "E", "portal"],
     [30, 6, 9, "E", "portal"],
     [31, 6, 9, "C", "hood"],
     [32, 6, 9, "C", "hood"],
@@ -868,6 +871,34 @@
       4,
       "S",
       "Change the rail to graphite while preserving the lamps."
+    ],
+    [
+      30,
+      6,
+      -8,
+      "L",
+      "Relocate the outer light to the studio. Leave the lamp beside it in place."
+    ],
+    [
+      30,
+      6,
+      8,
+      "L",
+      "Relocate the outer light to the studio. Leave the lamp beside it in place."
+    ],
+    [
+      39,
+      6,
+      -8,
+      "L",
+      "Relocate the outer light to the studio. Leave the lamp beside it in place."
+    ],
+    [
+      39,
+      6,
+      8,
+      "L",
+      "Relocate the outer light to the studio. Leave the lamp beside it in place."
     ]
   ],
   "protect": [
@@ -886,6 +917,7 @@
     "The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.",
     "See the [temporary guards](../me-hub/gates.json) and [completed work](progress.json). The structure contains the architectural shell. Equipment and temporary edge protection are separate.",
     "The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.",
-    "The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the cyan marker at 26 on each side. The silver center of the road stays clear."
+    "The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the cyan marker at 26 on each side. The silver center of the road stays clear.",
+    "Three silver plates hang below the first lantern at east 30. They leave five clear blocks over the road. The rear walks have one overhead lamp at each end, at east 31 and 38. The four spare lamps are for the studio."
   ]
 }

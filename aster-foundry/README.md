@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 7
+**Built** · House lead · Revision 8
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -17,6 +17,8 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ## Site status
 
+Three silver plates hang below the first lantern at east 30. They leave five clear blocks over the road. The rear walks have one overhead lamp at each end, at east 31 and 38. The four spare lamps are for the studio.
+
 The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the cyan marker at 26 on each side. The silver center of the road stays clear.
 
 Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
@@ -27,7 +29,7 @@ The second revision gives the cyan chevrons a silver background. On an older flo
 
 The entrance, 144 road tiles, 165 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 718 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, three hoppers, double chest and drawer occupy nine of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 721 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The three machines, three hoppers, double chest and drawer occupy nine of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
 ## Steel bank
 
@@ -110,14 +112,14 @@ Keep five layers beneath the road available for utilities and access. Separate t
 ## Construction order
 
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.
-2. **cheeks** (16) Cap both flared edges with short runs of cyan, lamps and silver.
+2. **cheeks** (16) Cap both flared edges with short runs of cyan, lamps and graphite.
 3. **road** (144) Lay the center and two adjacent lanes first. Widen in pairs. Keep a temporary rail at each exposed end.
 4. **bays** (165) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
 5. **rail** (61) Close the full perimeter before opening the side routes. Retain the end stop until the next extension is ready.
 6. **portal** (56) Build the four side frames. Pass behind either end post to reach the service aisle.
 7. **fascia** (32) Frame the eight machine faces on each side, leaving the bottom opening free for equipment.
 8. **hood** (112) Fold the cyan bands up into the overhead cowls. Keep the rear conduit slots accessible.
-9. **truss** (28) Meet over the road with two stepped silver and graphite spans. Hang a short lantern at each crown.
+9. **truss** (31) Meet over the road with two stepped silver and graphite spans. Hang a short lantern at each crown. Fit three silver plates below the west crown.
 10. **edges** (16) Bridge the arches with two eight-block beams. Inset silver where each beam meets the rims of the opening.
 11. **step** (4) Place one cyan block under each of the four corners.
 12. **rim** (18) Fit the raised rim on the cyan steps. Center the paired lamps on its long sides. Keep the opening at east 33 to 36 and south −1 to +1 empty.
@@ -127,9 +129,9 @@ Keep five layers beneath the road available for utilities and access. Separate t
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `minecraft:concrete` | 9 | color=cyan | 128 |
-| E | `chisel:tyrian` | 13 | variation=13 | 299 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 81 |
-| S | `chisel:tyrian` | 15 | variation=15 | 196 |
+| E | `chisel:tyrian` | 13 | variation=13 | 303 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 77 |
+| S | `chisel:tyrian` | 15 | variation=15 | 199 |
 | Y | `chisel:factory` | 6 | variation=6 | 14 |
 
 ## Changes to existing blocks
@@ -148,6 +150,10 @@ Check the expected key at every location. Pause on a mismatch.
 | 25, 1, 4 | S | Change the rail to graphite while preserving the lamps. |
 | 28, 1, -4 | S | Change the rail to graphite while preserving the lamps. |
 | 28, 1, 4 | S | Change the rail to graphite while preserving the lamps. |
+| 30, 6, -8 | L | Relocate the outer light to the studio. Leave the lamp beside it in place. |
+| 30, 6, 8 | L | Relocate the outer light to the studio. Leave the lamp beside it in place. |
+| 39, 6, -8 | L | Relocate the outer light to the studio. Leave the lamp beside it in place. |
+| 39, 6, 8 | L | Relocate the outer light to the studio. Leave the lamp beside it in place. |
 
 ## Layers
 

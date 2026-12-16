@@ -11,7 +11,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 ## Foundry handoff
 
-Use [revision 7](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and two compressed carbon together in the rear double chest. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
+Use [revision 8](aster-foundry/). The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. Keep the smelter, both infusers and all three bottom connections in service. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and two compressed carbon together in the rear double chest. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
 
 ## Aster Hall wayfinding
 

@@ -3,7 +3,7 @@
 <text x="46" y="105" fill="#f6fbff" font-family="Helvetica,Arial,sans-serif" font-size="48" font-weight="700" text-anchor="start">The foundry</text>
 <text x="48" y="139" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">View from the southwest</text>
 <text x="48" y="163" fill="#96aec0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Near hood and west span cut away</text>
-<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">STEEL BANK   /   REV 07</text>
+<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">STEEL BANK   /   REV 08</text>
 <polygon points="592.0,239.6 592.0,214.6 568.0,204.4 568.0,229.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,239.6 616.0,229.4 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,204.4 592.0,194.2 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -390,10 +390,9 @@
 <polygon points="544.0,130.4 544.0,105.4 520.0,95.2 520.0,120.2" stroke="#182535" stroke-width="0.9" fill="#12959a"/>
 <polygon points="544.0,130.4 568.0,120.2 568.0,95.2 544.0,105.4" stroke="#182535" stroke-width="0.9" fill="#0f7f83"/>
 <polygon points="520.0,95.2 544.0,85.0 568.0,95.2 544.0,105.4" stroke="#182535" stroke-width="0.9" fill="#18cdd4"/>
-<polygon points="592.0,130.4 592.0,105.4 568.0,95.2 568.0,120.2" stroke="#182535" stroke-width="0.9" fill="#d1a868"/>
-<polygon points="592.0,130.4 616.0,120.2 616.0,95.2 592.0,105.4" stroke="#182535" stroke-width="0.9" fill="#b28f58"/>
-<polygon points="568.0,95.2 592.0,85.0 616.0,95.2 592.0,105.4" stroke="#182535" stroke-width="0.9" fill="#ffe78f"/>
-<polygon points="575.68,95.2 592.0,88.26 608.32,95.2 592.0,102.14" stroke="#182535" stroke-width="0.9" fill="#fff1ae"/>
+<polygon points="592.0,130.4 592.0,105.4 568.0,95.2 568.0,120.2" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
+<polygon points="592.0,130.4 616.0,120.2 616.0,95.2 592.0,105.4" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
+<polygon points="568.0,95.2 592.0,85.0 616.0,95.2 592.0,105.4" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="328.0,351.8 328.0,326.8 304.0,316.6 304.0,341.6" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="328.0,351.8 352.0,341.6 352.0,316.6 328.0,326.8" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="304.0,316.6 328.0,306.4 352.0,316.6 328.0,326.8" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -1673,10 +1672,9 @@
 <polygon points="808.0,399.2 832.0,389.0 856.0,399.2 832.0,409.4" stroke="#182535" stroke-width="0.9" fill="#ffc25b"/>
 <polygon points="832.48,419.7 855.52,409.9 855.52,407.65 832.48,417.45" stroke="#182535" stroke-width="0.9" fill="#5d351f"/>
 <polygon points="832.48,424.45 835.6,423.12 835.6,413.87 832.48,415.2" stroke="#182535" stroke-width="0.9" fill="#f5dfc2"/>
-<polygon points="976.0,293.6 976.0,268.6 952.0,258.4 952.0,283.4" stroke="#182535" stroke-width="0.9" fill="#d1a868"/>
-<polygon points="976.0,293.6 1000.0,283.4 1000.0,258.4 976.0,268.6" stroke="#182535" stroke-width="0.9" fill="#b28f58"/>
-<polygon points="952.0,258.4 976.0,248.2 1000.0,258.4 976.0,268.6" stroke="#182535" stroke-width="0.9" fill="#ffe78f"/>
-<polygon points="959.68,258.4 976.0,251.46 992.32,258.4 976.0,265.34" stroke="#182535" stroke-width="0.9" fill="#fff1ae"/>
+<polygon points="976.0,293.6 976.0,268.6 952.0,258.4 952.0,283.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
+<polygon points="976.0,293.6 1000.0,283.4 1000.0,258.4 976.0,268.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
+<polygon points="952.0,258.4 976.0,248.2 1000.0,258.4 976.0,268.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="592.0,223.2 592.0,198.2 568.0,188.0 568.0,213.0" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,223.2 616.0,213.0 616.0,188.0 592.0,198.2" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,188.0 592.0,177.8 616.0,188.0 592.0,198.2" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
