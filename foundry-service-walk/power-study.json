@@ -6,16 +6,11 @@
     "up",
     "south"
   ],
-  "status": "Graphite and silver bracket installed. The relay and three proposed insulated branches still need installation. Keep the current power line in service.",
+  "status": "The graphite and silver bracket, MV relay and first insulated span are installed. Both previous connections at the existing relay were preserved. The two outgoing feeds are proposals awaiting tests at each bank.",
   "existing_relay": [
     7,
     -3,
     12
-  ],
-  "candidate_relay": [
-    20,
-    -2,
-    3
   ],
   "spans": [
     {
@@ -30,7 +25,116 @@
         3
       ],
       "straight_length": 15.843,
-      "modeled_clearance": 0.678
+      "modeled_clearance": 0.678,
+      "status": "installed",
+      "observed_clearance": 0.702,
+      "occupied_between_endpoints": [
+        [
+          8,
+          -3,
+          11
+        ],
+        [
+          8,
+          -3,
+          12
+        ],
+        [
+          9,
+          -3,
+          10
+        ],
+        [
+          9,
+          -3,
+          11
+        ],
+        [
+          10,
+          -3,
+          10
+        ],
+        [
+          11,
+          -3,
+          9
+        ],
+        [
+          11,
+          -3,
+          10
+        ],
+        [
+          12,
+          -3,
+          8
+        ],
+        [
+          12,
+          -3,
+          9
+        ],
+        [
+          13,
+          -3,
+          8
+        ],
+        [
+          14,
+          -3,
+          7
+        ],
+        [
+          15,
+          -3,
+          6
+        ],
+        [
+          15,
+          -3,
+          7
+        ],
+        [
+          16,
+          -3,
+          5
+        ],
+        [
+          16,
+          -3,
+          6
+        ],
+        [
+          17,
+          -3,
+          5
+        ],
+        [
+          18,
+          -3,
+          4
+        ],
+        [
+          18,
+          -3,
+          5
+        ],
+        [
+          18,
+          -2,
+          4
+        ],
+        [
+          19,
+          -2,
+          3
+        ],
+        [
+          19,
+          -2,
+          4
+        ]
+      ]
     },
     {
       "start": [
@@ -44,7 +148,8 @@
         -7
       ],
       "straight_length": 14.866,
-      "modeled_clearance": 1.094
+      "modeled_clearance": 1.094,
+      "status": "proposed"
     },
     {
       "start": [
@@ -58,7 +163,8 @@
         7
       ],
       "straight_length": 11.705,
-      "modeled_clearance": 0.909
+      "modeled_clearance": 0.909,
+      "status": "proposed"
     }
   ],
   "end_use": "One feed per bank. Check a compatible buffer, connector and riser in place before opening any floor. Leave the hall and existing workshop circuits intact.",
@@ -177,5 +283,10 @@
     "S",
     "S"
   ],
-  "model": "Scale a measured insulated span to each new length. Check the centerline with sag adjusted by ±6%. Clearance is the minimum gap on a separating axis from the two blocks of headroom, with 6% extra sag. Confirm the actual curves after installation."
+  "model": "Scale a measured insulated span to each new length. Check the centerline with sag adjusted by ±6%. Clearance is the minimum gap on a separating axis from the two blocks of headroom, with 6% extra sag. Confirm the actual curves after installation.",
+  "installed_relay": [
+    20,
+    -2,
+    3
+  ]
 }

@@ -56,7 +56,7 @@ Tunnels paired and main controller online. All four insulated spans are connecte
 
 The [workshop feed](power.json) runs below the deck. Four insulated MV spans reach the storage side. The measured curves use the same anchor as the shell. The third cable dips to 1.82 blocks above the edge of the west walking lane. Keep the low edge clear and check for a higher mounting point before expanding the walk. Leave the workshop junction in service.
 
-The acceptor replaces graphite at (7, 0, 5). The MV connector mounts below at (7, −1, 5). The glass cable above shares its block with quartz fiber. The terminal has power. Recheck the workshop under load.
+The acceptor replaces graphite at (7, 0, 5). The last measured MV wire now ends at (7, −1, 6), one block south of the original connector position. Verify its attachment before changing the feedthrough. The [foundry branch](../foundry-service-walk/power-study.json) leaves the last relay. The glass cable above shares its block with quartz fiber. The terminal has power. Recheck the workshop under load.
 
 ### Workstation clearances
 
