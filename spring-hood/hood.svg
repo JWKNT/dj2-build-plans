@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560"><title>Spring hood from the east aisle</title>
+<rect x="0" y="0" width="980" height="560" fill="#101e2a"/>
+<text x="40" y="43" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#86dace" font-weight="700">TURBINE HALL   /   WEST WALL</text>
+<text x="39" y="97" font-family="Helvetica,Arial,sans-serif" font-size="42" fill="#f6eee2" font-weight="700">Cobble spring</text>
+<text x="40" y="134" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#b0c6d5" font-weight="500">Look west from the service aisle. The blue and gold panels line up with the two fluids.</text>
+<rect x="40" y="167" width="85" height="67" fill="#905e43"/>
+<rect x="45" y="172" width="75" height="57" fill="#101e2a"/>
+<rect x="49" y="176" width="67" height="49" fill="#905e43"/>
+<rect x="128" y="167" width="85" height="67" fill="#c4c0a6"/>
+<rect x="133" y="172" width="75" height="57" fill="#101e2a"/>
+<rect x="137" y="176" width="67" height="49" fill="#c4c0a6"/>
+<rect x="216" y="167" width="85" height="67" fill="#626e7b"/>
+<rect x="224" y="174" width="69" height="6" fill="#101e2a"/>
+<rect x="224" y="186" width="69" height="6" fill="#101e2a"/>
+<rect x="224" y="198" width="69" height="6" fill="#101e2a"/>
+<rect x="224" y="210" width="69" height="6" fill="#101e2a"/>
+<rect x="224" y="222" width="69" height="6" fill="#101e2a"/>
+<rect x="304" y="167" width="85" height="67" fill="#626e7b"/>
+<rect x="312" y="174" width="69" height="6" fill="#101e2a"/>
+<rect x="312" y="186" width="69" height="6" fill="#101e2a"/>
+<rect x="312" y="198" width="69" height="6" fill="#101e2a"/>
+<rect x="312" y="210" width="69" height="6" fill="#101e2a"/>
+<rect x="312" y="222" width="69" height="6" fill="#101e2a"/>
+<rect x="392" y="167" width="85" height="67" fill="#c4c0a6"/>
+<rect x="397" y="172" width="75" height="57" fill="#101e2a"/>
+<rect x="401" y="176" width="67" height="49" fill="#c4c0a6"/>
+<rect x="480" y="167" width="85" height="67" fill="#905e43"/>
+<rect x="485" y="172" width="75" height="57" fill="#101e2a"/>
+<rect x="489" y="176" width="67" height="49" fill="#905e43"/>
+<rect x="40" y="237" width="85" height="67" fill="#233749"/>
+<rect x="128" y="237" width="85" height="67" fill="#448bb7"/>
+<rect x="133" y="242" width="75" height="57" fill="#101e2a"/>
+<rect x="137" y="246" width="67" height="49" fill="#448bb7"/>
+<text x="148" y="277" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fff5e6" font-weight="700">Cold</text>
+<rect x="216" y="237" width="85" height="67" fill="#7a978e"/>
+<circle cx="258" cy="270" r="25" fill="#101e2a"/>
+<circle cx="258" cy="270" r="20" fill="#7a978e"/>
+<circle cx="258" cy="270" r="9" fill="#101e2a"/>
+<rect x="304" y="237" width="85" height="67" fill="#7a978e"/>
+<circle cx="346" cy="270" r="25" fill="#101e2a"/>
+<circle cx="346" cy="270" r="20" fill="#7a978e"/>
+<circle cx="346" cy="270" r="9" fill="#101e2a"/>
+<rect x="392" y="237" width="85" height="67" fill="#e79b3d"/>
+<rect x="397" y="242" width="75" height="57" fill="#101e2a"/>
+<rect x="401" y="246" width="67" height="49" fill="#e79b3d"/>
+<text x="412" y="277" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fff5e6" font-weight="700">Hot</text>
+<rect x="480" y="237" width="85" height="67" fill="#233749"/>
+<rect x="40" y="307" width="85" height="67" fill="#233749"/>
+<rect x="128" y="307" width="85" height="67" fill="#448bb7"/>
+<rect x="133" y="312" width="75" height="57" fill="#101e2a"/>
+<rect x="137" y="316" width="67" height="49" fill="#448bb7"/>
+<text x="148" y="347" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fff5e6" font-weight="700">Cold</text>
+<rect x="216" y="307" width="85" height="67" fill="#233749"/>
+<rect x="304" y="307" width="85" height="67" fill="#233749"/>
+<rect x="392" y="307" width="85" height="67" fill="#e79b3d"/>
+<rect x="397" y="312" width="75" height="57" fill="#101e2a"/>
+<rect x="401" y="316" width="67" height="49" fill="#e79b3d"/>
+<text x="412" y="347" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fff5e6" font-weight="700">Hot</text>
+<rect x="480" y="307" width="85" height="67" fill="#233749"/>
+<rect x="40" y="377" width="85" height="67" fill="#233749"/>
+<rect x="128" y="377" width="85" height="67" fill="#286da1"/>
+<text x="148" y="417" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fff5e6" font-weight="700">Water</text>
+<rect x="216" y="377" width="85" height="67" fill="#777985"/>
+<rect x="304" y="377" width="85" height="67" fill="#b8b6a8"/>
+<rect x="304" y="377" width="85" height="33" fill="#101e2a"/>
+<rect x="392" y="377" width="85" height="67" fill="#d56023"/>
+<text x="412" y="417" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fff5e6" font-weight="700">Lava</text>
+<rect x="480" y="377" width="85" height="67" fill="#233749"/>
+<rect x="40" y="447" width="85" height="67" fill="#8c916e"/>
+<rect x="128" y="447" width="85" height="67" fill="#777985"/>
+<rect x="216" y="447" width="85" height="67" fill="#777985"/>
+<rect x="304" y="447" width="85" height="67" fill="#975f37"/>
+<rect x="308" y="451" width="37" height="28" fill="#64452f"/>
+<rect x="320" y="458" width="13" height="4" fill="#dabb83"/>
+<rect x="308" y="482" width="37" height="28" fill="#64452f"/>
+<rect x="320" y="489" width="13" height="4" fill="#dabb83"/>
+<rect x="348" y="451" width="37" height="28" fill="#64452f"/>
+<rect x="360" y="458" width="13" height="4" fill="#dabb83"/>
+<rect x="348" y="482" width="37" height="28" fill="#64452f"/>
+<rect x="360" y="489" width="13" height="4" fill="#dabb83"/>
+<rect x="392" y="447" width="85" height="67" fill="#777985"/>
+<rect x="480" y="447" width="85" height="67" fill="#8c916e"/>
+<text x="610" y="188" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#86dace" font-weight="700">Vented beam</text>
+<text x="610" y="213" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#f6eee2" font-weight="500">Start under the ceiling.</text>
+<text x="610" y="258" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#86dace" font-weight="700">Paired grinders</text>
+<text x="610" y="283" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#f6eee2" font-weight="500">Keep the middle opening clear.</text>
+<text x="610" y="328" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#86dace" font-weight="700">Two crossbars</text>
+<text x="610" y="353" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#f6eee2" font-weight="500">Extend east over the aisle.</text>
+<text x="610" y="398" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#86dace" font-weight="700">Light from above</text>
+<text x="610" y="423" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#f6eee2" font-weight="500">Mount a torch inside each tie.</text>
+<text x="610" y="468" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#86dace" font-weight="700">Existing return</text>
+<text x="610" y="493" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#f6eee2" font-weight="500">Keep all four drawers accessible.</text>
+<text x="40" y="544" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#b0c6d5" font-weight="700">SOUTH</text>
+<text x="507" y="544" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#b0c6d5" font-weight="700">NORTH</text>
+</svg>

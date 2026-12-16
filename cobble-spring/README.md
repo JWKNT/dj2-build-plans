@@ -9,6 +9,8 @@ Anchor at the collection hopper just behind the oak drawer. North is up. Count e
 The east aisle serves both the mining opening and the four-compartment drawer. The frame on the left marks cobblestone.
 The structure contains the dry shell and empty storage. Set the drawer facing east by hand if the loader resets the facing. [Working cells and label](keep.json) are listed separately.
 
+See the [spring hood](../spring-hood/) for the overhead trim and lighting above this machine.
+
 ## Construction order
 
 1. **collection** (2) Place the oak drawer facing east. Attach the hopper to its back so the spout points east. Confirm transfer before closing the side.

@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the fields ladder and both landings | Review the [library vault](library-vault/) from the stairs | Coordinate any work at the north bank with its current builder |
-| Frame builder | Survey the path from the fields to the lower factory | Choose one section for a full refit | Check its lighting and preserve access to all ladders |
+| House lead | Check the lower turbine aisle after the [spring hood](spring-hood/) refit | Review water access by the storage hub | Coordinate the north ore bank with its current builder |
+| Frame builder | Fit the north guard and four torch niches | Verify the floor lighting across the span | Recover and store spare posts |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Check for lamps in farm output and storage | Measure light across the studio | Send the two darkest positions to the lead |
+| Survey | Find space for a small Fluix basin near storage | Check for nearby item collectors | Verify working space around the basin |
 
 ## Foundry handoff
 

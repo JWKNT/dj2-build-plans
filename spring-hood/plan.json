@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "project": "spring-hood",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the collection hopper just behind the oak drawer",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      2,
+      -2
+    ],
+    [
+      3,
+      4,
+      3
+    ]
+  ],
+  "phases": {
+    "beam": "Fit the two bronze ends and two pale columns, then the vent pair under the existing ceiling.",
+    "hood": "Place the two grinder faces below the vents. Drop the gold circuit pair above the lava window and the blue pair above water.",
+    "ties": "Bridge two blocks east at both ends. Fit the matching circuit below each outer end. Leave three blocks clear over the walkway.",
+    "lighting": "Attach the torches facing west under the crossbars. Check the light before lifting the old floor torch."
+  },
+  "palette": {
+    "D": {
+      "id": "chisel:factory",
+      "meta": 12,
+      "properties": {
+        "variation": "12"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 4
+    },
+    "H": {
+      "id": "chisel:factory",
+      "meta": 10,
+      "properties": {
+        "variation": "10"
+      },
+      "count": 3
+    },
+    "J": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 2
+    },
+    "Q": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 3
+    },
+    "R": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 2
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [1, 2, -1, "H", "hood"],
+    [1, 2, 2, "Q", "hood"],
+    [2, 3, -2, "J", "lighting"],
+    [3, 3, -2, "H", "ties"],
+    [1, 3, -1, "H", "hood"],
+    [1, 3, 0, "D", "hood"],
+    [1, 3, 1, "D", "hood"],
+    [1, 3, 2, "Q", "hood"],
+    [2, 3, 3, "J", "lighting"],
+    [3, 3, 3, "Q", "ties"],
+    [1, 4, -2, "F", "beam"],
+    [2, 4, -2, "V", "ties"],
+    [3, 4, -2, "F", "ties"],
+    [1, 4, -1, "V", "beam"],
+    [1, 4, 0, "R", "beam"],
+    [1, 4, 1, "R", "beam"],
+    [1, 4, 2, "V", "beam"],
+    [1, 4, 3, "F", "beam"],
+    [2, 4, 3, "V", "ties"],
+    [3, 4, 3, "F", "ties"]
+  ],
+  "changes": [
+    [
+      3,
+      0,
+      -2,
+      "T",
+      "Lift after the two overhead lights are on."
+    ]
+  ],
+  "protect": [
+    "Glass covers and side windows",
+    "Item frame, slab, drawer and mining opening",
+    "Both dolomite steps",
+    "Diesel generator and electrical connections",
+    "Torch beyond the east end of the survey"
+  ],
+  "notes": [
+    "![Spring hood from the machine aisle](hood.svg)",
+    "",
+    "The hood fits above the existing [cobble spring](../cobble-spring/). Its two end steps remain open for service. The metalwork uses 18 reclaimed Factory Blocks. The two circuits over the aisle repeat the colors of the fluid windows.",
+    "",
+    "Both fixtures measured 14 block light. The former torch position measured 10 after removal. The [floor survey](light.json) covers 58 clear locations with a minimum reading of 8. Leave the separate torch farther along the diesel aisle in place until that section has its own lighting."
+  ]
+}

@@ -1131,6 +1131,16 @@
       "plan": "library-vault/plan.json",
       "structure": "library-vault/structure.nbt",
       "blocks": 32
+    },
+    {
+      "id": "spring-hood",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the collection hopper just behind the oak drawer",
+      "plan": "spring-hood/plan.json",
+      "structure": "spring-hood/structure.nbt",
+      "blocks": 20
     }
   ],
   "assemblies": [

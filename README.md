@@ -112,6 +112,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Studio arcade](studio-arcade/) | 1 | Built. Gabbro rail, paired silver trim and four recessed lamps. | The center of the nine seared floor tiles in the former casting bay |
 | [Library loggia](library-loggia/) | 1 | Built. Two limestone arches and a level border beside the enchanting table. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Library vault](library-vault/) | 1 | Built. Twin terracotta frames with a sun and crescent moon. | The floor block directly beneath the enchanting table by the upper bookshelves |
+| [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the cobble spring with two recessed lights. | The collection hopper just behind the oak drawer |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
