@@ -1,12 +1,12 @@
 # Northwest Casting
 
-**Base installed · 19 of 45** · House lead · Revision 1
+**Base and lights installed · 22 of 45** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The [field inspection](inspection.json) confirmed the full base and all 82 equipment positions clear. Block light measured 9–12 above the base and 11–14 along the aisle. Keep the southwest hopper gap open. Install the pendant and west worklight before moving equipment. Recheck lighting after each wall course.
+The [field inspection](inspection.json) confirmed clearance for all 82 equipment blocks before lighting. The pendant raised four readings above the vessel walls from 7 to 10. The aisle measured 11–14 and the plinth 9–12 before lighting. Replace the temporary graphite foot under the west worklight at `(-10, 1, -5)` with a north-facing hopper when the west output is ready. Recheck light after each wall course.
 
 ![Casting bay by layer](assembly.svg)
 

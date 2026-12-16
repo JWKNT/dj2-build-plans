@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "northwest-casting",
   "revision": 1,
-  "status": "Base installed",
+  "status": "Base and lights installed",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
