@@ -1,6 +1,6 @@
 # Northwest Casting
 
-**Base and lights installed · 22 of 45** · House lead · Revision 1
+**Base and lights installed · 22 of 45 finishes · 1 of 82 equipment blocks** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -14,7 +14,9 @@ The [equipment map](equipment.json) locates 82 machine and transport blocks. The
 
 The front faces south. The intake moves one block west onto a silver plinth. A short item conduit replaces the hopper in front of the controller. Check that players can open the controller around the conduit and that the hopper feeds it. If either test fails, keep the port open for manual loading until the connection is revised.
 
-The existing west line has two tables, two basins and a cast chest beneath the spare faucet. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
+The original cast chest now opens west at `(-9, 2, -9)` on its graphite foot. Keep the gap above the low output chest clear for access. The loose casts remain at the working smeltery until the move. In the new chest, group the pickaxe, shovel and axe head casts in the first row. Place the binding, wide guard and sharpening kit below them. Recheck the lid after installing the spare faucet.
+
+The existing west line has two tables, two basins and a spare faucet. An empty portable tank fitted beneath that faucet and was recovered without opening the valve. The northeast table has its own clock and output. Keep the lever reachable from the east. Preserve the two paintings by the old machine and keep the nearby roof ladder accessible.
 
 Before dismantling, pause feeding and isolate the clock. Record every cast, connection, filter, tank and liquid layer. Provide a separate compatible container for each liquid and verify the transferred amounts. Leave the original installation working until the transfer is ready.
 

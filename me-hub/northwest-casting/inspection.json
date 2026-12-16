@@ -481,5 +481,18 @@
       -6,
       10
     ]
+  ],
+  "equipmentChecks": [
+    {
+      "offset": [
+        -9,
+        2,
+        -9
+      ],
+      "block": "minecraft:chest@4",
+      "opens": true,
+      "light": 10,
+      "stage": "Before spare faucet"
+    }
   ]
 }

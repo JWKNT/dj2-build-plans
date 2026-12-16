@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "Proposed",
+  "status": "Cast chest installed",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -946,6 +946,35 @@
         5,
         -9,
         9
+      ]
+    ]
+  },
+  "installed": [
+    [
+      -9,
+      2,
+      -9,
+      "minecraft:chest@4"
+    ]
+  ],
+  "castChest": {
+    "front": "west",
+    "access": [
+      -11,
+      1,
+      -9
+    ],
+    "lidTest": "Passed before installing the spare faucet. Repeat after fitting it.",
+    "targetRows": [
+      [
+        "Pickaxe head",
+        "Shovel head",
+        "Axe head"
+      ],
+      [
+        "Binding",
+        "Wide guard",
+        "Sharpening kit"
       ]
     ]
   }
