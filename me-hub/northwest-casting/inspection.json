@@ -967,5 +967,29 @@
       ]
     ],
     "connections": "Three drains and five faucets matched the planned orientation. Both chests opened after fitting the spare faucet. All temporary steps removed."
+  },
+  "firstCourse": {
+    "formed": true,
+    "front": "south",
+    "access": [
+      -7,
+      1,
+      -3
+    ],
+    "emptyInputs": 9,
+    "gauge": {
+      "fuel": 0,
+      "temp": 0,
+      "tank": "lava 2150",
+      "layers": []
+    },
+    "lavaMillibuckets": {
+      "lower": 2150,
+      "upper": 3500,
+      "reserve": 7000,
+      "total": 12650
+    },
+    "reserveOutput": false,
+    "followUp": "Check the upper tank on the controller gauge after the second course forms."
   }
 }

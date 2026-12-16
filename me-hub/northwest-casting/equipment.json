@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "revision": 1,
-  "status": "West drains, faucets, casting stations and collection line fitted. Controller and fuel transfer pending.",
+  "status": "First course formed. Keep the controller idle while the upper walls, intake and east line are fitted and tested.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1107,10 +1107,22 @@
       "tconstruct:seared@3"
     ],
     [
+      -7,
+      2,
+      -5,
+      "tconstruct:smeltery_controller@3"
+    ],
+    [
       -6,
       2,
       -9,
       "tconstruct:seared@3"
+    ],
+    [
+      -6,
+      2,
+      -5,
+      "tconstruct:seared_tank@0"
     ],
     [
       -5,
@@ -1129,6 +1141,12 @@
       2,
       -6,
       "tconstruct:seared@3"
+    ],
+    [
+      -5,
+      2,
+      -5,
+      "thermalexpansion:tank@0"
     ],
     [
       -10,
@@ -1177,6 +1195,12 @@
       3,
       -5,
       "tconstruct:faucet@2"
+    ],
+    [
+      -6,
+      3,
+      -5,
+      "tconstruct:seared_tank@0"
     ]
   ],
   "castChest": {
