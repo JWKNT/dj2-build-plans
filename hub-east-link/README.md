@@ -1,6 +1,6 @@
 # Hub East Link
 
-**In progress** · Frame builder · Revision 1
+**Built** · Frame builder · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 Share the [hall](../me-hub/) origin. The old plank route at east offset 21 is gone. The crossing now opens into the [foundry landing](../aster-foundry/). The end rail is at east 44. Two hazard panels mark the center of the end rail. See the [gate overlay](../me-hub/gates.json). The gate lamp at (16, 0, 0) belongs to the hall. A three-wide crossing enters the five-wide east aisle.
 Keep the space below the bridge open for farm and processing lines. Keep the central three tiles clear at the crossing.
+
+The region snapshot matches all 28 blocks. A second check from the bridge confirmed the 20 exposed blocks. The eight edge blocks sit under the rails. All twelve walking tiles were clear, with block light of at least 12.
 
 ## Construction order
 

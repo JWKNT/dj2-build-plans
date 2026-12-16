@@ -1005,7 +1005,7 @@
     {
       "id": "hub-east-link",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "Frame builder",
       "anchor": "the center floor tile under the future main controller",
       "plan": "hub-east-link/plan.json",

@@ -4,19 +4,9 @@
   "project": "hub-east-link",
   "completed_phases": [
     "center",
-    "rail",
-    "width"
+    "width",
+    "edge",
+    "rail"
   ],
-  "checked": [
-    [
-      17,
-      0,
-      -2
-    ],
-    [
-      17,
-      0,
-      2
-    ]
-  ]
+  "checked": []
 }

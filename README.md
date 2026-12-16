@@ -99,7 +99,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
 | [Me hub](me-hub/) | 3 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 3 | Built. Two lanes from casting and a four-wide entrance to storage. | The center floor tile under the future main controller |
-| [Hub east link](hub-east-link/) | 1 | In progress. Three lanes from the east gate to a guarded balcony. | The center floor tile under the future main controller |
+| [Hub east link](hub-east-link/) | 1 | Built. Three lanes from the east gate to the foundry landing. | The center floor tile under the future main controller |
 | [Hub service walk](hub-service-walk/) | 2 | Built. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |
 | [Hub vault](hub-vault/) | 1 | In progress. Six stepped roof panels over Aster Hall with a removable center. | The center floor tile under the future main controller |
 | [Aster north landing](aster-north-landing/) | 1 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
