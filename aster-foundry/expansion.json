@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "project": "aster-foundry",
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "ranges": "inclusive",
+  "road_south": [
+    -4,
+    4
+  ],
+  "platform_south": [
+    [
+      -10,
+      -5
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "face_south": [
+    -6,
+    6
+  ],
+  "utility_south": [
+    -7,
+    7
+  ],
+  "service_south": [
+    [
+      -9,
+      -8
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "reserve_depth": [
+    -5,
+    -1
+  ],
+  "zones": [
+    {
+      "zone": 1,
+      "status": "in construction",
+      "platform_east": [
+        28,
+        41
+      ],
+      "machine_east": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "end_rail_east": 44
+    },
+    {
+      "zone": 2,
+      "status": "reserve only",
+      "platform_east": [
+        46,
+        59
+      ],
+      "machine_east": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "end_rail_east": 62
+    },
+    {
+      "zone": 3,
+      "status": "reserve only",
+      "platform_east": [
+        64,
+        77
+      ],
+      "machine_east": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "end_rail_east": 80
+    },
+    {
+      "zone": 4,
+      "status": "reserve only",
+      "platform_east": [
+        82,
+        95
+      ],
+      "machine_east": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "end_rail_east": 98
+    }
+  ]
+}

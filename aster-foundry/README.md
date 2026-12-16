@@ -15,7 +15,17 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 ## Site status
 
-The flared entrance and all 144 road tiles are in place. A night lighting check can use the 112 open floor positions between east 28 and 43 and south −3 through 3. The lowest measured block light was 11 with the temporary rails fitted. Thirteen permanent rail blocks finish the east end, including two gold hazard panels. The temporary side rails are listed in the [gate register](../me-hub/gates.json). Keep the unbuilt platforms closed. Move each section of edge protection outward as the new deck becomes usable.
+The entrance, 144 road tiles, 168 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
+
+We checked 240 positions per bank before fitting the machine frames. Across the 72 walking positions on each bank, block light reached a minimum of 11 on the ore side and 11 on the steel side. Check the rear aisles again once the hoods and equipment are in place.
+
+## Room to expand
+
+![Four paired platforms and a continuous east road](expansion.svg)
+
+The first pair has 16 front positions. Reserve the next three pairs for 48 more machines, buffers or ports. Each pair has two rear service lanes per bank. The [relative offsets](expansion.json) describe space to keep available. Only the first pair is part of this build.
+
+Keep five layers beneath the road available for utilities and access. Separate the cable runs from material transport and rise behind each machine row. Keep the four blocks between platform pairs clear for future branch connections. Before extending the road, survey the live site, fit a landing and new edge protection, then move the end stop.
 
 ## Construction order
 
