@@ -61,7 +61,7 @@
         6
       ]
     ],
-    "status": "Installed facing north. Logic press and assembly station passed a combined print and assembly cycle.",
+    "status": "All five face north. Four passed production tests. The silicon press is installed and awaits raw silicon.",
     "roles_west_to_east": [
       "silicon",
       "logic",
@@ -71,7 +71,41 @@
     ],
     "tested": [
       "logic",
+      "calculation",
+      "engineering",
       "assembly"
+    ],
+    "production_tests": [
+      {
+        "machine": "logic",
+        "inputs": [
+          "gold ingot"
+        ],
+        "output": "printed logic circuit"
+      },
+      {
+        "machine": "calculation",
+        "inputs": [
+          "pure Certus Quartz crystal"
+        ],
+        "output": "printed calculation circuit"
+      },
+      {
+        "machine": "engineering",
+        "inputs": [
+          "diamond"
+        ],
+        "output": "printed engineering circuit"
+      },
+      {
+        "machine": "assembly",
+        "inputs": [
+          "printed logic circuit",
+          "redstone",
+          "printed silicon"
+        ],
+        "output": "logic processor"
+      }
     ]
   },
   "power_trial": {
