@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -17,7 +17,7 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 The entrance, 144 road tiles, 168 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. Before closing the rear roof we measured at least 10 block light and two blocks of headroom at all 297 walking positions. All 64 equipment and utility positions were clear. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 683 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. All 64 equipment and utility positions are clear for installation. Check the aisles again after fitting the machines.
 
 ## Lower service walk
 

@@ -1055,7 +1055,7 @@
     {
       "id": "aster-foundry",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "aster-foundry/plan.json",

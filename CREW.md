@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the [foundry trusses](aster-foundry/) | Finish the rear roof ribs | Recheck both rear aisles |
+| House lead | Prepare the [lower service walk](foundry-service-walk/) | Build the east landing and guarded crossing | Review machine access from below |
 | Frame builder | Prepare plain stone for the foundry | Check reserve stocks of gravel and dye | Review the workshop supply route |
 | Workshop | Confirm power and item routing for the steel line | Check spare cables and machines | List available components by type |
 | Survey | Survey the [lower walk](foundry-service-walk/) | Check relay and cable clearance | Check rear aisle clearance |

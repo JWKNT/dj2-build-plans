@@ -6,13 +6,13 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. This is a plan for a guarded maintenance walk. The entry rail stays in place until the first landing is ready.
+Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. This is a plan for a guarded maintenance walk. During construction move the entry rail one block west behind the builder. Restore it before leaving until the path has an end guard.
 The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.
 Keep the three-wide east cable route clear. The [power study](power-study.json) shows candidate endpoints only. The structure contains no live wires or equipment. Check the site and test both new feeds separately before moving working machines.
 
 ## Construction order
 
-1. **east** (28) Start at the east rail of the lower gallery. Place the first lamp from the guarded side. Continue on the silver line to the junction.
+1. **east** (28) Start at the east rail of the lower gallery. Extend the first lamp from the graphite floor with the gallery closed behind you. Continue on the silver line to the junction.
 2. **crossing** (12) Turn north and south beneath the road. Keep the center of the crossing clear.
 3. **ore** (10) Run under all eight rear utility positions of the north bank.
 4. **steel** (10) Mirror the walk under the south bank. Leave one working position beyond each end.
@@ -33,7 +33,7 @@ Check the expected key at every location. Pause on a mismatch.
 
 | Offset (east, up, south) | Expected | Instruction |
 |---|---|---|
-| 6, -5, 4 | E | Open after the first lamp and side guards are secure. Keep the graphite floor below it. |
+| 6, -5, 4 | E | Move the rail temporarily to (5, -5, 4) while fitting the first lamp and side guards. Keep the graphite floor below it. |
 
 ## Layers
 
