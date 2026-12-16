@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "project": "southwest-workshop",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      1,
+      6
+    ],
+    [
+      -4,
+      5,
+      11
+    ]
+  ],
+  "phases": {
+    "bath": "Complete. The recovered rim surrounds the lamp at west 6, south 10. Cast at the two ends and keep the middle source intact.",
+    "piers": "Build up from graphite through magenta to the matching lamps. Keep five openings along the deck.",
+    "beam": "Work in from each side. The dark center aligns with the lamp in the floor.",
+    "crown": "Set the third lamp in the middle with silver shoulders. Check the silhouette from the cross aisle."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 9
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 6
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [-13, 1, 6, "E", "piers"],
+    [-7, 1, 6, "E", "piers"],
+    [-7, 1, 9, "E", "bath"],
+    [-6, 1, 9, "M", "bath"],
+    [-5, 1, 9, "E", "bath"],
+    [-8, 1, 10, "S", "bath"],
+    [-4, 1, 10, "S", "bath"],
+    [-7, 1, 11, "E", "bath"],
+    [-6, 1, 11, "M", "bath"],
+    [-5, 1, 11, "E", "bath"],
+    [-13, 2, 6, "M", "piers"],
+    [-7, 2, 6, "M", "piers"],
+    [-13, 3, 6, "L", "piers"],
+    [-7, 3, 6, "L", "piers"],
+    [-13, 4, 6, "E", "beam"],
+    [-12, 4, 6, "S", "beam"],
+    [-11, 4, 6, "M", "beam"],
+    [-10, 4, 6, "E", "beam"],
+    [-9, 4, 6, "M", "beam"],
+    [-8, 4, 6, "S", "beam"],
+    [-7, 4, 6, "E", "beam"],
+    [-11, 5, 6, "S", "crown"],
+    [-10, 5, 6, "L", "crown"],
+    [-9, 5, 6, "S", "crown"]
+  ],
+  "changes": [
+    [
+      -9,
+      1,
+      7,
+      "M",
+      "Already moved to the new rim."
+    ],
+    [
+      -10,
+      1,
+      7,
+      "E",
+      "Already moved to the new rim."
+    ],
+    [
+      -8,
+      1,
+      7,
+      "E",
+      "Already moved to the new rim."
+    ],
+    [
+      -9,
+      1,
+      9,
+      "M",
+      "Already moved to the new rim."
+    ],
+    [
+      -10,
+      1,
+      9,
+      "E",
+      "Already moved to the new rim."
+    ],
+    [
+      -8,
+      1,
+      9,
+      "E",
+      "Already moved to the new rim."
+    ],
+    [
+      -11,
+      1,
+      8,
+      "S",
+      "Already moved to the new rim."
+    ],
+    [
+      -7,
+      1,
+      8,
+      "S",
+      "Already moved to the new rim."
+    ]
+  ],
+  "protect": [],
+  "notes": [
+    "The curing bath is working. The stepped frame is installed. The five machines and their power feed are planned. [Machine and water positions](machines.json) use the [hall](../) origin. The structure contains only the twenty-four decorative blocks.",
+    "Stand on the north side for the machines. Leave south 5 and 8 open at walking height. The rear strip at south 7 gives access for later automation. Keep both silver ends of the bath accessible.",
+    "The old rim has already moved. Its eight blocks are reused here. The change list records the finished relocation. Do not dismantle the new bath.",
+    "Test the proposed ten-cable run from below. Seat the eastern machine before replacing the single silver floor tile beneath it. Confirm all five machines receive power and recheck the storage terminal and both drawer banks."
+  ]
+}

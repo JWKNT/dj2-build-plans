@@ -6,9 +6,9 @@
     "up",
     "south"
   ],
-  "revision": 4,
+  "revision": 5,
   "units": "inclusive block bounds",
-  "status": "Proposed equipment space only",
+  "status": "Equipment reservations. See southwest-workshop for installation status.",
   "zones": {
     "Smeltery": {
       "allowance": [
@@ -45,9 +45,9 @@
     "Crafting island": {
       "allowance": [
         [
-          -10,
+          -6,
           1,
-          5
+          6
         ],
         [
           -5,
@@ -58,26 +58,26 @@
       "front": "north",
       "ports": {
         "crafting": [
-          -6,
+          -5,
           1,
-          5
+          6
         ],
         "repair": [
-          -9,
+          -6,
           1,
-          5
+          6
         ]
       }
     },
     "Tool rack": {
       "allowance": [
         [
-          -9,
+          -11,
           1,
           10
         ],
         [
-          -5,
+          -10,
           3,
           10
         ]
@@ -367,6 +367,50 @@
       ],
       "front": "west",
       "ports": {}
+    },
+    "Inscriber frame": {
+      "allowance": [
+        [
+          -13,
+          1,
+          6
+        ],
+        [
+          -7,
+          5,
+          6
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "power": [
+          -8,
+          1,
+          6
+        ]
+      }
+    },
+    "Curing bath": {
+      "allowance": [
+        [
+          -8,
+          1,
+          9
+        ],
+        [
+          -4,
+          1,
+          11
+        ]
+      ],
+      "front": "north",
+      "ports": {
+        "source": [
+          -6,
+          1,
+          10
+        ]
+      }
     }
   }
 }

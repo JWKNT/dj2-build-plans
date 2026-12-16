@@ -21,6 +21,10 @@ Both five-wide main aisles passed the [opening survey](aisles.json). All 305 dis
 
 Approach from existing storage in the south. Crafting and tool racks go southwest. Storage and terminals go southeast. Leave the northwest bay for casting and the smeltery with access through the west gate. Drives, interfaces and later expansion go northeast. Keep the inner corners open for users of the terminals. Each bay has 49 floor positions and six blocks of clear height. Preserve four five-wide aisles.
 Commission in stages. Start with the south entrance, spine and core, then open both southern bays. Keep the drawers and crafting stations working through the transition. Run the first controller on the front edge at (0, 3, 2). Test the first terminal and a sample item in both directions before moving bulk storage. Keep a physical fallback chest accessible. Move the smeltery only once casting, drainage and tank access are ready.
+### Southwest workshop
+
+The [five-machine workshop](southwest-workshop/) faces the cross aisle. Its curing bath has moved onto the floor lamp at west 6, south 10. Use the two ends and leave the source in the middle. A compact crafting and repair bench fits east of the frame. Leave south 8 open between the workshop and bath.
+
 ### Starter network
 
 The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. Use the [controller structures](equipment.nbt) for the final equipment envelope.
