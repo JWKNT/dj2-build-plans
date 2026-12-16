@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Gold trial passed with the logic press alone. Other routes pending. Keep the two chests reserved for the presses.",
+  "status": "Each route passed separately. Select one material at the west chest before loading it. No mixed input.",
   "containers": [
     {
       "position": [
@@ -18,8 +18,9 @@
       "front": "south",
       "extract": "red",
       "block": "minecraft:chest",
-      "status": "Tested with one gold ingot",
-      "redstone": "always active"
+      "status": "Tested individually with all four materials",
+      "redstone": "always active",
+      "selector": "Change the extract color at the west chest while the line is empty. Return it to red after use."
     },
     {
       "position": [
@@ -31,7 +32,7 @@
       "front": "south",
       "insert": "blue",
       "block": "minecraft:chest",
-      "status": "Tested with one gold ingot"
+      "status": "Tested individually with all four materials"
     }
   ],
   "line": [
@@ -43,12 +44,14 @@
       ],
       "id": "enderio:item_item_conduit",
       "north": {
-        "insert": "red",
+        "insert": "black",
         "extract": "blue",
-        "accept": "itemSilicon"
+        "redstone": "always active",
+        "material": "appliedenergistics2:material@5",
+        "filter": false
       },
       "south": "graphite facade if available",
-      "status": "Planned settings"
+      "status": "Tested separately"
     },
     {
       "position": [
@@ -60,11 +63,12 @@
       "north": {
         "insert": "red",
         "extract": "blue",
-        "accept": "ingotGold",
-        "redstone": "always active"
+        "redstone": "always active",
+        "material": "minecraft:gold_ingot@0",
+        "filter": false
       },
       "south": "graphite facade if available",
-      "status": "Tested"
+      "status": "Tested separately"
     },
     {
       "position": [
@@ -74,12 +78,14 @@
       ],
       "id": "enderio:item_item_conduit",
       "north": {
-        "insert": "red",
+        "insert": "green",
         "extract": "blue",
-        "accept": "pure Certus Quartz crystal"
+        "redstone": "always active",
+        "material": "appliedenergistics2:material@10",
+        "filter": false
       },
       "south": "graphite facade if available",
-      "status": "Planned settings"
+      "status": "Tested separately"
     },
     {
       "position": [
@@ -89,12 +95,14 @@
       ],
       "id": "enderio:item_item_conduit",
       "north": {
-        "insert": "red",
+        "insert": "brown",
         "extract": "blue",
-        "accept": "gemDiamond"
+        "redstone": "always active",
+        "material": "minecraft:diamond@0",
+        "filter": false
       },
       "south": "graphite facade if available",
-      "status": "Planned settings"
+      "status": "Tested separately"
     }
   ],
   "keep_clear": [
@@ -121,11 +129,39 @@
       7
     ]
   ],
-  "revision": 3,
+  "revision": 4,
   "trials": [
+    {
+      "input": "appliedenergistics2:material@5",
+      "quantity": 1,
+      "channel": "black",
+      "output": "appliedenergistics2:material@20",
+      "received": 1,
+      "plate": "appliedenergistics2:material@19",
+      "plate_retained": true,
+      "press_cleared": true,
+      "route": [
+        [
+          -13,
+          1,
+          7
+        ],
+        [
+          -12,
+          1,
+          6
+        ],
+        [
+          -8,
+          1,
+          7
+        ]
+      ]
+    },
     {
       "input": "minecraft:gold_ingot@0",
       "quantity": 1,
+      "channel": "red",
       "output": "appliedenergistics2:material@18",
       "received": 1,
       "plate": "appliedenergistics2:material@15",
@@ -139,6 +175,60 @@
         ],
         [
           -11,
+          1,
+          6
+        ],
+        [
+          -8,
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "input": "appliedenergistics2:material@10",
+      "quantity": 1,
+      "channel": "green",
+      "output": "appliedenergistics2:material@16",
+      "received": 1,
+      "plate": "appliedenergistics2:material@13",
+      "plate_retained": true,
+      "press_cleared": true,
+      "route": [
+        [
+          -13,
+          1,
+          7
+        ],
+        [
+          -10,
+          1,
+          6
+        ],
+        [
+          -8,
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "input": "minecraft:diamond@0",
+      "quantity": 1,
+      "channel": "brown",
+      "output": "appliedenergistics2:material@17",
+      "received": 1,
+      "plate": "appliedenergistics2:material@14",
+      "plate_retained": true,
+      "press_cleared": true,
+      "route": [
+        [
+          -13,
+          1,
+          7
+        ],
+        [
+          -9,
           1,
           6
         ],

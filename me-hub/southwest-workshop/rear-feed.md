@@ -2,7 +2,24 @@
 
 [Exact ports](rear-feed.json) · [Machine positions](machines.json)
 
-Both chests are installed and face south. The four conduits are in place. Only the logic press has passed an automatic test. Feed gold ingots one at a time. Use the front panels for other materials until their routes are ready. The origin is the hall center. Both rows are one block above the floor.
+**Select one recipe at a time.** The west chest feeds one press. The east chest collects all four kinds of prints. Use the front panels for assembly or when another player has the rear line in use.
+
+1. Wait for the input chest and press work slots to clear. Check that the last print arrived.
+2. Open the connector against the west chest. Set its **extract** color to match the material in the table. Leave the press settings alone.
+3. Load one matching blank. Collect its print from the east chest. Return the selector to **red** when finished.
+
+| Select | Insert | Expect |
+| --- | --- | --- |
+| Black | Silicon | Printed Silicon |
+| Red | Gold ingot | Printed Logic Circuit |
+| Green | Pure Certus Quartz Crystal | Printed Calculation Circuit |
+| Brown | Diamond | Printed Engineering Circuit |
+
+The chests have no filters. A wrong selection can jam a press. Empty the input chest first, then remove the misplaced blank from the center slot of the selected machine. Leave its top plate seated.
+
+## Layout
+
+Offsets start at the hall center. Both rows sit one block above the floor. The chest lids and the south walk stay clear.
 
 | South offset | West 13 | West 12 | West 11 | West 10 | West 9 | West 8 | West 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,10 +27,8 @@ Both chests are installed and face south. The four conduits are in place. Only t
 | 7 | Input | Conduit | Conduit | Conduit | Conduit | Output | Clear |
 | 8 | Walk | Walk | Walk | Walk | Walk | Walk | Walk |
 
-Keep the lids clear. The west chest extracts on red. The logic press accepts red and returns the print on blue. The east chest accepts blue. Both extractors are set to Always Active. Connect only to the backs of the first four machines. The output chest sits directly behind assembly to isolate it from the conduit line. Keep the upper and lower press slots out of the line.
+Each press accepts its own color and extracts on blue. The east chest accepts blue. Set all extractors to Always Active. The output chest sits behind assembly, which has no conduit connection. Keep the upper and lower press slots off the line.
 
-## Commissioning
+## Test record
 
-The first attempt stalled because extraction was disabled. After configuration, the west chest emptied, one Printed Logic Circuit arrived in the east chest, and the logic plate stayed seated. The lower plate slot, input and output were all empty.
-
-Test the silicon, calculation and engineering routes separately. Check that the correct material reaches its station, the press stays seated and one print reaches the output. Add input filters if the machines accept each other's blanks. During testing keep only the selected blank in the supply chest. Finish the exposed south side in graphite if a matching facade is available.
+Each blank produced one matching print in the east chest. All four plates stayed in place and the lower, center and output slots cleared. The gold test ran with the logic press alone. A shared channel sent the first Certus crystal to the logic press. The crystal was recovered and printed on green. Each subsequent trial used its own channel. Mixed loads and bulk operation remain untested.

@@ -6,10 +6,14 @@ Read your latest private assignment before starting. Work through your row in or
 | --- | --- | --- | --- |
 | House lead | Build the [petal vault](me-hub/petal-vault/) | Verify rooftop lighting and clear the access steps | Review drawer assignments |
 | Frame builder | Cure cyan and magenta for the [vault](me-hub/petal-vault/) | Check dye and glowstone supplies | Review drawer labels |
-| Workshop | Test the [rear feed](me-hub/southwest-workshop/rear-feed.md) and check facade stock | Confirm the steel line input faces | Stage spare components by type |
+| Workshop | Stage raw Tyrian for the roof and check facade stock | Confirm the steel line input faces | Stage spare components by type |
 | Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |
 
 All structural phases of the [hall](me-hub/progress.json) have been checked. Keep the [temporary guards](me-hub/gates.json) in place until each landing is ready. The east road and both foundry platforms are open. Keep the [next three pairs of bays](aster-foundry/expansion.svg) clear for expansion. Check the [foundry cutaway](aster-foundry/cutaway.svg) for the two banks and rear access. Leave edge protection in place. Use the south route for supplies. Preserve all working network ports and the service doorway under the hall.
+
+## Workshop handoff
+
+The [rear feed](me-hub/southwest-workshop/rear-feed.md) has passed four single-material trials. Set the west connector before loading. Use black for silicon, red for gold, green for pure Certus and brown for diamond. Leave the selector on red.
 
 ## Cornice handoff
 
