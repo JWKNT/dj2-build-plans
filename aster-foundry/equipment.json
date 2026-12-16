@@ -436,7 +436,20 @@
         4
       ],
       "security": "PUBLIC",
-      "owner_preserved": true
+      "owner_preserved": true,
+      "load_test": {
+        "input": {
+          "minecraft:iron_ingot@0": 8,
+          "mekanism:compressedcarbon@0": 1
+        },
+        "output": {
+          "mekanism:enrichediron@0": 8
+        },
+        "carbon_before": 80,
+        "carbon_after": 0,
+        "empty_after_collection": true,
+        "recharged": true
+      }
     }
   ]
 }

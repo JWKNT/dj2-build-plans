@@ -29,6 +29,12 @@ The entrance, 144 road tiles, 166 platform tiles and all 61 rail blocks are in p
 
 Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 719 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The two machines occupy two of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
 
+### First infusion batch
+
+The first infuser at (34, 1, 6) passed a manual batch test. The west enrichment chamber made one compressed carbon from one coal. That supplied 80 units for eight iron ingots. Each cycle used 10 units and produced one enriched iron. After the eighth cycle the tank was empty and power had returned to full. All four slots were empty after collection.
+
+The extra infusion and smelting steps still need an end-to-end steel test. Leave the gap at (33, 1, 6) for the second infuser. Keep enriched iron separate from finished steel. Transport behind the machines is still planned.
+
 ## Lower service walk
 
 The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Preserve the three insulated spans below the road and both charged cable runs. See the [power and access map](../foundry-service-walk/power.svg).
