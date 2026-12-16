@@ -17,9 +17,7 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 The entrance, 144 road tiles, 168 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-We checked 240 positions per bank before fitting the machine frames. Across the 72 walking positions on each bank, block light reached a minimum of 11 on the ore side and 11 on the steel side. Check the rear aisles again once the hoods and equipment are in place.
-
-Both machine rows now have graphite and silver frames with cyan corners. After fitting the frames we checked all 64 equipment and utility positions. All were clear. The front and rear aisles and end returns measured at least 12 block light across 40 walking positions per side.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. Before closing the rear roof we measured at least 10 block light and two blocks of headroom at all 297 walking positions. All 64 equipment and utility positions were clear. Check the aisles again after fitting the machines.
 
 ## Lower service walk
 
