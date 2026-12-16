@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Both cable runs are charged. The steel smelter and first infuser draw power from below. Preserve the four remaining graphite supports until fitting those machines. Item conduits are planned.",
+  "status": "Both banks have power. The south row has three wired positions. The middle one awaits a second infuser. Keep the three remaining graphite supports until fitting the other machines.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -175,11 +175,6 @@
       ],
       "replace_under_machine": [
         [
-          33,
-          0,
-          6
-        ],
-        [
           37,
           0,
           6
@@ -288,12 +283,17 @@
             6
           ],
           [
+            33,
+            0,
+            6
+          ],
+          [
             34,
             0,
             6
           ]
         ],
-        "connection_check": "Confirmed each cable joint and the downward connector. Read the energy display at the far end.",
+        "connection_check": "The center tap joins the run beneath it and both adjacent taps. Both existing machines remain connected.",
         "initial_test_FE": {
           "unloaded_FE": 10240,
           "capacity_FE": 10240
@@ -330,6 +330,11 @@
         "bottom_inputs": [
           [
             32,
+            0,
+            6
+          ],
+          [
+            33,
             0,
             6
           ],
