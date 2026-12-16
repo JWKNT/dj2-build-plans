@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Proposed. Survey from below and verify drawer controller, access and power before any change.",
+  "status": "All 14 transport cables installed. Keep the output and downstream run separate until the south-facing tunnel is mounted. The storage bus is pending.",
   "branch_from": [
     4,
     -1,
@@ -161,5 +161,14 @@
     ],
     "front": "south",
     "type": "framed drawer controller"
-  }
+  },
+  "installed": {
+    "transport_cables": 14,
+    "graphite_support": [
+      4,
+      0,
+      18
+    ]
+  },
+  "site_check": "All 20 cable cells were clear. The controller has a Big Tile floor block underneath. The shortest measured clearance from the cable run to the existing insulated spans was about 1.68 blocks."
 }
