@@ -7,7 +7,7 @@
     "up",
     "south"
   ],
-  "status": "32 of 128 drawer blocks installed. The first pair uses a shared controller. Omit its two rear hookups.",
+  "status": "32 of 128 drawer blocks installed. The first pair passed transfer tests through the shared controller. Omit both rear hookups.",
   "banks": [
     {
       "bay": "west 1",

@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Commission the [north service walk](hub-drawer-gallery/north-service/) | Test the drawer link with a sample in each bank | Check tunnel capacity |
+| House lead | Plan the southwest inscriber workshop | Verify power access and maintenance space | Review drawer assignments |
 | Frame builder | Locate a drawer key and confirm the lock recipe | Check trim stock for both banks | Review drawer labels |
 | Workshop | Survey the southwest inscriber row and hidden power access | Confirm the steel line input faces | Stage spare components by type |
 | Survey | Check the [shared drawer route](hub-drawer-gallery/north-service/link.json) | Check access beneath both banks | Review rear aisle clearance |

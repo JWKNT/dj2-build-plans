@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Installed under the west 1 and east 1 banks. Test both banks before migrating stock.",
+  "status": "Working. One sample verified in each first bank. Both samples recovered.",
   "trunk_from": [
     1,
     -2,
@@ -217,7 +217,7 @@
     "trim": 10,
     "storage_bus": 1
   },
-  "tested_transfer": false,
+  "tested_transfer": true,
   "as_built_trim": [
     [
       -4,
@@ -285,5 +285,39 @@
   "supersedes": [
     "west 1",
     "east 1"
+  ],
+  "checks": [
+    {
+      "bank": "west 1",
+      "at": [
+        -4,
+        4,
+        -22
+      ],
+      "slot": 0,
+      "sample": "minecraft:log@0",
+      "counter_delta": [
+        0,
+        1,
+        0
+      ],
+      "withdrawal": "drawer"
+    },
+    {
+      "bank": "east 1",
+      "at": [
+        4,
+        4,
+        -22
+      ],
+      "slot": 2,
+      "sample": "minecraft:fence@0",
+      "counter_delta": [
+        0,
+        1,
+        0
+      ],
+      "withdrawal": "terminal"
+    }
   ]
 }

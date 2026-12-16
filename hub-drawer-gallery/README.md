@@ -13,7 +13,7 @@ Face the west bank east and the east bank west. Reserve the block behind each se
 
 ## North service walk
 
-The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [installed shared controller](north-service/link.json) replaces the separate rear hookups for west 1 and east 1. Skip their rear controllers, buses and cable drops. The two granite tiles at east offsets −4 and +4, height 0, north 22 are now oak trim. Apply this change over the architectural structure. Leave the drawer faces and rear service lanes clear.
+The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [installed shared controller](north-service/link.json) replaces the separate rear hookups for west 1 and east 1. Skip their rear controllers, buses and cable drops. The two granite tiles at east offsets −4 and +4, height 0, north 22 are now oak trim. Apply this change over the architectural structure. Leave the drawer faces and rear service lanes clear. Both banks passed [individual transfer tests](north-service/link.json). Check labels and locks before migrating bulk stock.
 
 ## Drawer assignments
 
