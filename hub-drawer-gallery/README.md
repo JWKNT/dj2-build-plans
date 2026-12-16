@@ -28,7 +28,7 @@ Begin with four surplus wood types in one block. Check each label against its co
 
 ![Cross section at the second arch and front view of the first west drawer bank](sections.svg)
 
-The [checked positions](progress.json) include five rows of floor, both side rails and the two illuminated frames. Both arches over the first pair are complete, including the linked ridge and its magenta inlays. Keep the hall guard closed between work sessions while the far end is open.
+The [checked positions](progress.json) include five rows of floor, both side rails and the two illuminated frames. Both arches over the first pair are complete, including the linked ridge and its magenta inlays. The [temporary end rail](end-rail.json) closes the center aisle and both service lanes at north 24. Its two lamps flank the cyan center. Keep the four black granite posts when extending the gallery. Move the 13 infill blocks to the next edge as the floor advances. Keep the hall guard closed during extensions.
 The [equipment register](storage.json) marks 32 installed drawer blocks. Each has four compartments and faces the center aisle. Keep the rear service lanes clear for the network builder.
 
 Read the arch from the hall, looking north. Face west for the smaller drawing. Its first drawer column is nearest the hall. The east bank reverses that view, with the first column on the right. The dark four-part squares are drawer blocks. The graphite tile marked E belongs to the [landing](../aster-north-landing/).

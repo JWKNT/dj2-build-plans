@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "temporary": true,
+  "as_built": [
+    {
+      "position": [
+        -7,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        -6,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@13"
+    },
+    {
+      "position": [
+        -5,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        -3,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        -2,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        -1,
+        1,
+        -24
+      ],
+      "block": "chisel:glowstone1@15"
+    },
+    {
+      "position": [
+        0,
+        1,
+        -24
+      ],
+      "block": "minecraft:concrete@9"
+    },
+    {
+      "position": [
+        1,
+        1,
+        -24
+      ],
+      "block": "chisel:glowstone1@15"
+    },
+    {
+      "position": [
+        2,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        3,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        5,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    {
+      "position": [
+        6,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@13"
+    },
+    {
+      "position": [
+        7,
+        1,
+        -24
+      ],
+      "block": "chisel:tyrian@15"
+    }
+  ],
+  "retain": [
+    [
+      -8,
+      1,
+      -24
+    ],
+    [
+      -4,
+      1,
+      -24
+    ],
+    [
+      4,
+      1,
+      -24
+    ],
+    [
+      8,
+      1,
+      -24
+    ]
+  ]
+}
