@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -14,6 +14,8 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 ![Cutaway of the two machine banks, service aisle and lantern arch](cutaway.svg)
 
 ## Site status
+
+The second revision gives the cyan chevrons a silver background. On an older floor, change the 22 exposed graphite road tiles at east offsets 29 through 43, between south offsets −3 and 3 to silver Tyrian. Leave the graphite edge strips and machine supports in place.
 
 The entrance, 144 road tiles, 168 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
@@ -61,9 +63,9 @@ Keep five layers beneath the road available for utilities and access. Separate t
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `minecraft:concrete` | 9 | color=cyan | 124 |
-| E | `chisel:tyrian` | 13 | variation=13 | 294 |
+| E | `chisel:tyrian` | 13 | variation=13 | 272 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 81 |
-| S | `chisel:tyrian` | 15 | variation=15 | 170 |
+| S | `chisel:tyrian` | 15 | variation=15 | 192 |
 | Y | `chisel:factory` | 6 | variation=6 | 14 |
 
 ## Layers
