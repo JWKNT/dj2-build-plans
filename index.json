@@ -1061,6 +1061,16 @@
       "plan": "aster-foundry/plan.json",
       "structure": "aster-foundry/structure.nbt",
       "blocks": 683
+    },
+    {
+      "id": "foundry-service-walk",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "foundry-service-walk/plan.json",
+      "structure": "foundry-service-walk/structure.nbt",
+      "blocks": 306
     }
   ],
   "assemblies": [

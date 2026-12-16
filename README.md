@@ -105,6 +105,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster north landing](aster-north-landing/) | 1 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
 | [Hub drawer gallery](hub-drawer-gallery/) | 2 | In progress. Stone arches, eight drawer panels and a seven-wide aisle. | The center floor tile under the future main controller |
 | [Aster foundry](aster-foundry/) | 1 | In progress. A nine-wide road with twin ore and steel banks. | The center floor tile under the future main controller |
+| [Foundry service walk](foundry-service-walk/) | 1 | In progress. Guarded lower walk with access beneath both machine banks. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

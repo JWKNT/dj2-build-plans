@@ -21,6 +21,10 @@ We checked 240 positions per bank before fitting the machine frames. Across the 
 
 Both machine rows now have graphite and silver frames with cyan corners. After fitting the frames we checked all 64 equipment and utility positions. All were clear. The front and rear aisles and end returns measured at least 12 block light across 40 walking positions per side.
 
+## Lower service walk
+
+The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Verify the proposed power connections on site.
+
 ## Room to expand
 
 ![Four paired platforms and a continuous east road](expansion.svg)

@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Study only. Verify relay capacity, insulation, sag, attachments and clearances in game before placement.",
+  "existing_relay": [
+    7,
+    -3,
+    12
+  ],
+  "candidate_supports": [
+    [
+      19,
+      -1,
+      2
+    ],
+    [
+      19,
+      -2,
+      2
+    ]
+  ],
+  "candidate_relay": [
+    19,
+    -3,
+    2
+  ],
+  "spans": [
+    {
+      "start": [
+        7,
+        -3,
+        12
+      ],
+      "end": [
+        19,
+        -3,
+        2
+      ],
+      "straight_length": 15.62
+    },
+    {
+      "start": [
+        19,
+        -3,
+        2
+      ],
+      "end": [
+        31,
+        -2,
+        -7
+      ],
+      "straight_length": 15.033
+    },
+    {
+      "start": [
+        19,
+        -3,
+        2
+      ],
+      "end": [
+        31,
+        -2,
+        7
+      ],
+      "straight_length": 13.038
+    }
+  ],
+  "end_use": "One feed per bank. Check a compatible buffer, connector and riser in place before opening any floor. Leave the hall and existing workshop circuits intact.",
+  "machine_feeds": [
+    [
+      [
+        31,
+        1,
+        -7
+      ],
+      [
+        32,
+        1,
+        -7
+      ],
+      [
+        33,
+        1,
+        -7
+      ],
+      [
+        34,
+        1,
+        -7
+      ],
+      [
+        35,
+        1,
+        -7
+      ],
+      [
+        36,
+        1,
+        -7
+      ],
+      [
+        37,
+        1,
+        -7
+      ],
+      [
+        38,
+        1,
+        -7
+      ]
+    ],
+    [
+      [
+        31,
+        1,
+        7
+      ],
+      [
+        32,
+        1,
+        7
+      ],
+      [
+        33,
+        1,
+        7
+      ],
+      [
+        34,
+        1,
+        7
+      ],
+      [
+        35,
+        1,
+        7
+      ],
+      [
+        36,
+        1,
+        7
+      ],
+      [
+        37,
+        1,
+        7
+      ],
+      [
+        38,
+        1,
+        7
+      ]
+    ]
+  ]
+}
