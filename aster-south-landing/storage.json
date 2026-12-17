@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -17,14 +17,14 @@
         1,
         20
       ],
-      "upper": [
-        2,
-        2,
-        20
-      ],
       "label": [
         2,
         3,
+        20
+      ],
+      "inlay": [
+        2,
+        2,
         20
       ]
     },
@@ -71,14 +71,14 @@
         1,
         20
       ],
-      "upper": [
-        5,
-        2,
-        20
-      ],
       "label": [
         5,
         3,
+        20
+      ],
+      "inlay": [
+        5,
+        2,
         20
       ]
     }
@@ -179,5 +179,6 @@
       3,
       21
     ]
-  ]
+  ],
+  "signs": "../me-hub/crate-signs.json"
 }

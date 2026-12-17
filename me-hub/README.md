@@ -118,7 +118,15 @@ The [north gallery](../hub-drawer-gallery/) reserves 128 additional framed drawe
 
 The [equipment plan](fit-out.json) reserves two banks of eight drives. They face the west aisle at east offset 5. Use four rows at heights 1 through 4. Split the columns across south offsets −9 and −8 in the north bank and −6 and −5 in the south bank. Leave −7 for a graphite divider and reserve separate cable space behind each bank at east offset 6. Keep east offset 7 clear for maintenance. Start from the south bank nearest the terminal. Plan one eight-channel branch per bank and check actual network use as drives come online.
 
-Facing south from the storage aisle, the rear wall at south offset 9 holds two 2 × 4 drawer banks at east offsets 5–6 and 9–10. Each includes a drawer controller in its bottom row. Two early bulk crates fill the gap at 7–8, height 1. Reserve four storage buses facing north at south offset 10, height 1. Offsets 5 and 9 serve the drawer controllers and 7 and 8 serve the crates. Keep the floor light at offset 6 clear. Check that one test stack in each bank appears exactly once at the terminal before importing bulk stock. Remove the crate buses when those crates retire.
+### Behind the crafting tables
+
+![Storage signs on the landing and behind the crafting tables](crate-signs.svg)
+
+Stand between the tables and the crates, facing south. Use the left crate under the bricks for building blocks and the right crate under the gear for parts. Both hold 117 stacks. These are manual stores. The two aisles at south 7 and 8 stay open.
+
+The [four grids](crate-signs.json) show the new panels and the two on the [south landing](../aster-south-landing/). Keep each panel a full block thick. Exchange the outermost bits in single-bit mode. Each symbol uses 64 bits of the opposite color. The upper crates from Study and Vault are now at east 7 and 8, south 9. Preserve the lower crates and signs on the landing.
+
+Reserve east 5–6 and 9–10 at south 9 for two banks of drawers, each two wide and four high. Plan a drawer controller in each bottom row. Leave space for four north-facing storage buses at south 10, height 1. East 5 and 9 serve the drawer controllers and 7 and 8 serve the crates. Keep the floor light at east 6 clear. Check that a test stack in each bank appears exactly once at the terminal before importing bulk stock. Remove the crate buses when the crates retire.
 
 ## Network layout
 Reserve a 5 × 5 × 5 envelope at levels 3 through 7 above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. The first two main blocks and the first subnet block are installed. Keep the other positions clear. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.

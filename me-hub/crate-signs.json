@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "L": "chisel:glowstone1@15"
+  },
+  "crate": "actuallyadditions:block_giant_chest@0",
+  "panels": [
+    {
+      "name": "Study",
+      "symbol": "Book",
+      "at": [
+        2,
+        2,
+        20
+      ],
+      "face": "south",
+      "depth": 15,
+      "blank": "L",
+      "ink": "E",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLEEELLLLLLEEELL",
+        "LELLLEELLEELLLEL",
+        "LELLLLLEELLLLLEL",
+        "LELEELLEELLEELEL",
+        "LELLLLLEELLLLLEL",
+        "LELEELLEELLEELEL",
+        "LELLLLLEELLLLLEL",
+        "LELLLLLEELLLLLEL",
+        "LELLLLLEELLLLLEL",
+        "LELLLLLEELLLLLEL",
+        "LLEEEEELLEEEEELL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    },
+    {
+      "name": "Vault",
+      "symbol": "Gem",
+      "at": [
+        5,
+        2,
+        20
+      ],
+      "face": "south",
+      "depth": 15,
+      "blank": "L",
+      "ink": "E",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLEEEEEEEELLLL",
+        "LLLEELLEELLEELLL",
+        "LLELELLEELLELELL",
+        "LELELLLEELLLELEL",
+        "LEEEEEEEEEEEEEEL",
+        "LLELELLLLLLELELL",
+        "LLLEELLLLLLEELLL",
+        "LLLLEELLLLEELLLL",
+        "LLLLLEELLEELLLLL",
+        "LLLLLLEEEELLLLLL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    },
+    {
+      "name": "Blocks",
+      "symbol": "Bricks",
+      "at": [
+        8,
+        2,
+        9
+      ],
+      "face": "north",
+      "depth": 0,
+      "blank": "E",
+      "ink": "L",
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EELLLLLEELLLLLEE",
+        "EELLLLLEELLLLLEE",
+        "EEEEEEEEEEEEEEEE",
+        "ELLELLLLLLLLELLE",
+        "ELLELLLLLLLLELLE",
+        "EEEEEEEEEEEEEEEE",
+        "EELLLLLEELLLLLEE",
+        "EELLLLLEELLLLLEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "name": "Parts",
+      "symbol": "Gear",
+      "at": [
+        7,
+        2,
+        9
+      ],
+      "face": "north",
+      "depth": 0,
+      "blank": "E",
+      "ink": "L",
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEELLEEEEEEE",
+        "EEELEELLLLEELEEE",
+        "EELELLEEEELLELEE",
+        "EEELEEEEEEEELEEE",
+        "EEELEELLLLEELEEE",
+        "EELEELEEEELEELEE",
+        "ELLEELEEEELEELLE",
+        "ELLEELEEEELEELLE",
+        "EELEELEEEELEELEE",
+        "EEELEELLLLEELEEE",
+        "EEELEEEEEEEELEEE",
+        "EELELLEEEELLELEE",
+        "EEELEELLLLEELEEE",
+        "EEEEEEELLEEEEEEE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    }
+  ],
+  "orientation": "Stand in front of each crate. Read from the top left. Face north on the landing and south in the hub. Change only the face nearest you.",
+  "crate_slots": 117,
+  "relocate": [
+    {
+      "source": [
+        2,
+        2,
+        20
+      ],
+      "target": [
+        7,
+        1,
+        9
+      ]
+    },
+    {
+      "source": [
+        5,
+        2,
+        20
+      ],
+      "target": [
+        8,
+        1,
+        9
+      ]
+    }
+  ],
+  "verified": {
+    "filled_panels": 4,
+    "fitted_bits": 256,
+    "landing_crates": 6,
+    "hub_crates": 2,
+    "slots_per_crate": 117,
+    "walk": [
+      [
+        4,
+        1,
+        7,
+        11
+      ],
+      [
+        4,
+        1,
+        8,
+        12
+      ],
+      [
+        5,
+        1,
+        7,
+        12
+      ],
+      [
+        5,
+        1,
+        8,
+        11
+      ],
+      [
+        6,
+        1,
+        7,
+        13
+      ],
+      [
+        6,
+        1,
+        8,
+        12
+      ],
+      [
+        7,
+        1,
+        7,
+        14
+      ],
+      [
+        7,
+        1,
+        8,
+        13
+      ],
+      [
+        8,
+        1,
+        7,
+        13
+      ],
+      [
+        8,
+        1,
+        8,
+        12
+      ],
+      [
+        9,
+        1,
+        7,
+        12
+      ],
+      [
+        9,
+        1,
+        8,
+        11
+      ],
+      [
+        10,
+        1,
+        7,
+        13
+      ],
+      [
+        10,
+        1,
+        8,
+        12
+      ],
+      [
+        11,
+        1,
+        7,
+        12
+      ],
+      [
+        11,
+        1,
+        8,
+        11
+      ]
+    ]
+  }
+}

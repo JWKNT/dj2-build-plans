@@ -7,7 +7,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The [hall](../me-hub/) and landing share an origin. These eighteen tiles meet the south edge of the hall at south 19. The two walking lanes at east 0 and 1 run through the storage row. Keep three full blocks clear above them.
-The [storage layout](storage.json) records the working crates separately from the floor. Vault moved to the east end beside Works. Approach all four stacks from the south. Keep the existing drawer controller and its cable connected.
+The [storage layout](storage.json) records the working crates separately from the floor. Vault moved to the east end beside Works. Approach all four sections from the south. Open the lower crates under the book and gem. Field and Works each have two crates. The other two crates moved to the hub workbench. See the [inlay grids](../me-hub/crate-signs.json). Keep the existing drawer controller and its cable connected.
 Both lanes passed the walk test. The lowest block light measured at foot level across the eighteen tiles was 11.
 
 ## Construction order

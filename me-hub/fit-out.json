@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 11,
+  "revision": 12,
   "units": "inclusive block bounds",
   "status": "Equipment reservations. See southwest-workshop for installation status.",
   "zones": {
@@ -254,23 +254,25 @@
         ],
         [
           8,
-          1,
+          2,
           9
         ]
       ],
       "front": "north",
       "ports": {
-        "left": [
+        "parts": [
           7,
           1,
           9
         ],
-        "right": [
+        "blocks": [
           8,
           1,
           9
         ]
-      }
+      },
+      "status": "Physical storage",
+      "signs": "crate-signs.json"
     },
     "West drawer bus": {
       "allowance": [
