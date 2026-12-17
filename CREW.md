@@ -4,16 +4,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the last section of the south rail | Widen the beach turn | Test the sightlines and lighting |
-| Pier crew | Check the blue cap at west 54 on the south guard | Survey the proposed stair lights | Inspect the north side landing |
-| North | Trace the food supply from harvest to storage | Measure the space behind the galley | Keep the chest accessible |
-| Supply | Reserve thirty lamps for the stair | Locate spare ducts and filters | Stage supplies for the galley |
+| House lead | Widen the beach turn to three lanes | Check the galley feed from storage | Fit a pair of trial lamps on the grand stair |
+| Pier crew | Survey the stair rails and side paths | Locate torches attached to the proposed lamp positions | Check sightlines below the flight |
+| North | Survey the galley and shared equipment | Trace the aubergine harvest | Mark clear access to the drawer room |
+| Supply | Reserve thirty lattice lamps for the stair | Count spare ducts and filters | Keep one sign for the galley |
 
 ## West harbour
 
-The Aether portal is active at N1. S1 is reserved for Iceika. The [directory](harbour-of-doors/directory.md), [map](harbour-of-doors/berths.svg) and [seventeen signs](harbour-of-doors/signs.json) reflect these assignments. Preserve the live Aether and Erebus gates. All three crossings are open. Leave the waterfall and the inlet clear.
+All fifteen bay signs and both stair directories are in place. Use the [directory](harbour-of-doors/directory.md) and [bay map](harbour-of-doors/berths.svg) for travel. All three crossings are open. Follow the four lanterns to the beach or continue west to Mortum and Arcana. Keep the active Aether gate at N1 and Erebus gate at N2 clear. S1 is reserved for Iceika. Preserve the waterfall and the inlet.
 
-Check the [work orders](harbour-of-doors/orders.md) against the [verified positions](harbour-of-doors/checked.svg) before repairing the rail. Keep all three lanes on each crossing open. The [stair lamps](harbour-stair/rail-lamps.md) are proposed. Keep the torches in place until lighting has been checked.
+The [work orders](harbour-of-doors/orders.md) and [checked columns](harbour-of-doors/checked.svg) document the finished shell. Use them for repairs. The [stair lamps](harbour-stair/rail-lamps.md) are still proposed. Leave the side walkway and all three stair lanes clear.
 
 ## Lantern Pier
 

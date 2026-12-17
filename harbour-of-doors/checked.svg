@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="1240" height="734" rx="0" fill="#101925"/>
 <text x="44" y="42" font-family="Inter, Arial, sans-serif" font-size="15" fill="#5bd9c4" font-weight="700" text-anchor="start">HARBOUR OF DOORS   /   REVISION 3</text>
 <text x="44" y="88" font-family="Inter, Arial, sans-serif" font-size="36" fill="#eff4ff" font-weight="700" text-anchor="start">Construction by bay</text>
-<text x="1190" y="61" font-family="Inter, Arial, sans-serif" font-size="26" fill="#eff4ff" font-weight="700" text-anchor="end">1,994 of 1,995 blocks checked</text>
+<text x="1190" y="61" font-family="Inter, Arial, sans-serif" font-size="26" fill="#eff4ff" font-weight="700" text-anchor="end">1,995 of 1,995 blocks checked</text>
 <text x="1190" y="91" font-family="Inter, Arial, sans-serif" font-size="16" fill="#afc5d9" font-weight="500" text-anchor="end">Each square represents one vertical column. North is up.</text>
 <rect x="46" y="150" width="14" height="14" rx="2" fill="#5bd9c4"/>
 <rect x="62" y="150" width="14" height="14" rx="2" fill="#5bd9c4"/>
@@ -749,7 +749,7 @@
 <rect x="270" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
 <rect x="286" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
 <rect x="302" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
-<rect x="318" y="390" width="14" height="14" rx="2" fill="#ffca70"/>
+<rect x="318" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
 <rect x="334" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
 <rect x="350" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
 <rect x="366" y="390" width="14" height="14" rx="2" fill="#5bd9c4"/>
@@ -1342,9 +1342,9 @@
 <rect x="653" y="644" width="243" height="6" rx="2" fill="#34475b"/>
 <rect x="653" y="644" width="243.0" height="6" rx="2" fill="#5bd9c4"/>
 <text x="940" y="633" font-family="Inter, Arial, sans-serif" font-size="16" fill="#eff4ff" font-weight="500" text-anchor="start">South pier</text>
-<text x="1183" y="633" font-family="Inter, Arial, sans-serif" font-size="16" fill="#afc5d9" font-weight="600" text-anchor="end">884 / 885</text>
+<text x="1183" y="633" font-family="Inter, Arial, sans-serif" font-size="16" fill="#afc5d9" font-weight="600" text-anchor="end">885 / 885</text>
 <rect x="940" y="644" width="243" height="6" rx="2" fill="#34475b"/>
-<rect x="940" y="644" width="242.72542372881355" height="6" rx="2" fill="#5bd9c4"/>
+<rect x="940" y="644" width="243.0" height="6" rx="2" fill="#5bd9c4"/>
 <text x="653" y="689" font-family="Inter, Arial, sans-serif" font-size="16" fill="#eff4ff" font-weight="500" text-anchor="start">Crossings</text>
 <text x="896" y="689" font-family="Inter, Arial, sans-serif" font-size="16" fill="#afc5d9" font-weight="600" text-anchor="end">63 / 63</text>
 <rect x="653" y="700" width="243" height="6" rx="2" fill="#34475b"/>
