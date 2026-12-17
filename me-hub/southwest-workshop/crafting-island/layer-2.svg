@@ -27,5 +27,5 @@
 <rect x="336" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="58" fill="#fff">.</text>
 <rect x="368" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="383" y="58" fill="#fff">.</text>
 <rect x="400" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="415" y="58" fill="#fff">.</text>
-<rect x="432" y="38" width="30" height="30" rx="3" fill="#c5d4e1"/><text x="447" y="58" fill="#102330">S</text>
+<rect x="432" y="38" width="30" height="30" rx="3" fill="#ff8974"/><text x="447" y="58" fill="#102330">×</text>
 </g></svg>
