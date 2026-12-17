@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      2,
+      8,
+      -8
+    ],
+    [
+      12,
+      9,
+      -5
+    ]
+  ],
+  "palette": {
+    "Z": {
+      "id": "minecraft:wall_sign",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [
+      9,
+      9,
+      -8,
+      "Z",
+      "signs"
+    ],
+    [
+      12,
+      9,
+      -8,
+      "Z",
+      "signs"
+    ],
+    [
+      2,
+      8,
+      -5,
+      "Z",
+      "signs"
+    ],
+    [
+      3,
+      8,
+      -5,
+      "Z",
+      "signs"
+    ]
+  ],
+  "signs": [
+    {
+      "offset": [
+        9,
+        9,
+        -8
+      ],
+      "lines": [
+        "MIDDLE HALL",
+        "- - - + - - -",
+        "Down 7 steps",
+        "Machines west"
+      ]
+    },
+    {
+      "offset": [
+        12,
+        9,
+        -8
+      ],
+      "lines": [
+        "UPPER HALL",
+        "- - - + - - -",
+        "Galley north",
+        "ME hub north"
+      ]
+    },
+    {
+      "offset": [
+        2,
+        8,
+        -5
+      ],
+      "lines": [
+        "HARVEST",
+        "- - - + - - -",
+        "Wheat field SW",
+        "Machines NW"
+      ]
+    },
+    {
+      "offset": [
+        3,
+        8,
+        -5
+      ],
+      "lines": [
+        "HUB",
+        "- - - + - - -",
+        "Galley NE",
+        "Spare chest NE"
+      ]
+    }
+  ]
+}

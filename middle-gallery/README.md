@@ -16,6 +16,17 @@ Use `python3 lookup.py middle-gallery 0 0 0` for relative positions. Replace the
 
 Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that should stay clear or already contain furniture.
 
+## Upper landings
+
+[Four sign locations and text](directions.json) · [Java sign structure](directions.nbt)
+
+Face north at both entrances. The signs face south. Their supports sit one block north of each marked cell. The signs use the same ladder anchor as the main plan and are a separate layer.
+
+| Stair | West sign | East sign |
+|---|---|---|
+| Middle hall | MIDDLE HALL<br>- - - + - - -<br>Down 7 steps<br>Machines west | UPPER HALL<br>- - - + - - -<br>Galley north<br>ME hub north |
+| Harvest switchback | HARVEST<br>- - - + - - -<br>Wheat field SW<br>Machines NW | HUB<br>- - - + - - -<br>Galley NE<br>Spare chest NE |
+
 ## Source plans
 
 1. **harvest-lobby** (48) See the [harvest lobby](../harvest-lobby/) for the work sequence and existing supports.
