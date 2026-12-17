@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "project": "harvest-wings",
+  "completed_phases": [
+    "foot",
+    "approach",
+    "turn",
+    "shoulder",
+    "gate",
+    "bridge",
+    "signs"
+  ],
+  "checked": []
+}
