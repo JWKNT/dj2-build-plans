@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -8,7 +8,7 @@
     "south"
   ],
   "front": "west",
-  "status": "In progress",
+  "status": "Built",
   "palette": {
     "W": "minecraft:crafting_table@0",
     "B": "minecraft:chest@4",
@@ -884,7 +884,24 @@
     ],
     "cover_faces_at_screen": [
       "north",
-      "south"
-    ]
+      "south",
+      "west"
+    ],
+    "terminal": {
+      "at": [
+        15,
+        2,
+        4
+      ],
+      "face": "west",
+      "channels": 1,
+      "powered": true,
+      "storage_search": true,
+      "access": [
+        13,
+        1,
+        4
+      ]
+    }
   }
 }

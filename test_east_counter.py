@@ -108,4 +108,16 @@ class EastCounter(unittest.TestCase):
         self.assertTrue(all((x,y,z) in space for x in (13,14,15)
                             for y in (1,2) for z in range(-2,3)))
         self.assertGreaterEqual(min(l for (x,y,z),l in space.items() if y==1),8)
-        self.assertEqual(v['cover_faces_at_screen'],['north','south'])
+        self.assertEqual(v['cover_faces_at_screen'],['north','south','west'])
+
+    def test_installed_screen(self):
+        d = load('east-counter')
+        screen = d['verified']['terminal']
+        self.assertEqual(d['status'], 'Built')
+        for key in ('at', 'face'):
+            self.assertEqual(screen[key], d['feed']['terminal'][key])
+        self.assertEqual(screen['access'], d['access'])
+        self.assertLess(dist(screen['access'], screen['at']), 4)
+        self.assertTrue(screen['powered'] and screen['storage_search'])
+        self.assertEqual(screen['channels'], 1)
+        self.assertIn(screen['face'], d['verified']['cover_faces_at_screen'])
