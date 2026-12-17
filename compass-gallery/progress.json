@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "project": "compass-gallery",
+  "revision": 2,
+  "completed_phases": [
+    "north",
+    "west",
+    "south",
+    "east"
+  ],
+  "checked": []
+}

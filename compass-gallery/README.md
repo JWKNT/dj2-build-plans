@@ -1,6 +1,6 @@
 # Compass Gallery
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Use the [hub](../me-hub/) origin and the existing graphite sill six blocks from the center. North and south are magenta. East and west are cyan.
 Stand inside the gallery facing a wall. Count three blocks either way from the center line. Starting at the top of the rail, stack silver, the direction color, a lamp and graphite. Step the graphite one block toward the center of the wall. Hang silver under this last block. Repeat at the opposite end.
 The opening between the two piers is five blocks wide at eye level and three at its head. Keep all three central lanes free of trim for future trunks. The cable routes along the corners remain exposed for maintenance.
+
+The [inspection](inspection.json) confirmed all 48 blocks and all 48 original positions in the central three lanes of the four openings. Light at foot level ranged from 12 to 14 along the route around the dais. On the east side, step inward one block to pass the ladder.
 
 ## Construction order
 

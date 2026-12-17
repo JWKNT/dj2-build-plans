@@ -1314,8 +1314,8 @@
     },
     {
       "id": "compass-gallery",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "compass-gallery/plan.json",
