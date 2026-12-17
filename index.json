@@ -1321,6 +1321,16 @@
       "plan": "compass-gallery/plan.json",
       "structure": "compass-gallery/structure.nbt",
       "blocks": 48
+    },
+    {
+      "id": "harvest-basins",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Garden crew",
+      "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
+      "plan": "harvest-basins/plan.json",
+      "structure": "harvest-basins/structure.nbt",
+      "blocks": 58
     }
   ],
   "assemblies": [

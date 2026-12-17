@@ -122,6 +122,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest flumes](harvest-flumes/) | 2 | Built. Twin overhead itemducts and illuminated beams. | The controller of the crop drawer bank |
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
 | [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
+| [Harvest basins](harvest-basins/) | 1 | In progress. Paired irrigated beds over the cart loop. | East lamp on the central glass strip |
 | [Amber gateway](amber-gateway/) | 1 | In progress. Amber skylights and a fired clay crown over the route to the court. | Center plank between the flowerpots |
 | [Compass gallery](compass-gallery/) | 1 | In progress. Eight color-coded piers under the controller. | Aster Hall floor center |
 | [Harbour of doors](harbour-of-doors/) | 4 | Built. Two piers, fifteen bays and three crossings. | The middle stair block level with the sandstone court, facing the nether gate |
