@@ -37,31 +37,24 @@ Two iron chests are ready for use. From the central aisle, face south toward the
 
 | Position | Use |
 | --- | --- |
-| (5, 2, 5) | First terminal, reached from (5, 1, 4) |
-| (6, 1, 5) | Starter drive |
+| (5, 2, 5) and (6, 2, 5) | North-facing ME terminals |
+| (6, 1, 5) | Glass riser from the output tunnel |
 | (7, 0, 5) | Power input |
-| (6–7, 2, 5) | Connection space above drive and power |
 | (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
+| (5, 1, −6) and (5, 2, −6) | [Two west-facing drives](../aster-drive-bank/), three cells below and ten above |
 
-The [six-wide fascia](console.json) is installed. All 14 trim blocks passed inspection. The three rear lanes are clear at both walking heights. The listed cable covers are still pending. Leave the lids at east 8 and 10 clear. Remove the marked panels one at a time as terminals arrive.
+The [six-wide fascia](console.json) has fourteen trim blocks and eight graphite facades. Face south from south 3 for access to the terminals. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
 
-Reserve a three-wide, two-high console facing north at east 5–7, heights 2–3, south 5. The six faces share a cable backing over the drive. Keep the central approach at south 4 clear and leave both chest lids free. Start with one terminal at east 5, height 2.
+### Live controllers
 
-Keep existing storage available. The first powered deposit and retrieval passed. Once the north side has a continuous approach, turn the terminal toward the central aisle and transfer the drive to the northeast bank. Keep the same terminal position.
-
-### First three controllers
-
-After the shell, follow the [first storage link](first-link.json). All coordinates use the hall floor center. The three positions fall within the final equipment frames.
+The [first storage link](first-link.json) now feeds both terminals. The [controller plinth](../aster-plinth/) has a lit well below the planned cube. The drives use a separate branch from the second main controller.
 
 | Role | Relative position | Connection |
 | --- | --- | --- |
-| Main | (0, 3, 2) | Two clear levels above the front floor port |
-| Main extension | (1, 3, 2) | Touches the first controller on its east face |
-| Transport subnet | (1, −3, −4) | Top east corner of the lower ring, facing the overhead cable |
+| Main | (−2 through 2, 3, 2) | Five connected controllers, with the input at the center and a drive branch at east 1 |
+| Transport subnet | (1, −3, −4) | Top east corner of the lower ring |
 
-The first 18 positions run from the lower controller to the drive. At (0, −1, 2), branch upward through the two final cable positions at levels 0 and 1. Mount the input at (0, 2, 2) facing up into the controller. The output at (6, 0, 5) faces up into the drive. Count 20 cable blocks along the route and two cable cores sharing the tunnel blocks, for 22 cables total. The mounted input needed its own core to bridge the visible gap. Keep the direct fallback disconnected during the tunnel test.
-
-Tunnels paired and main controller online. All four insulated spans are connected. A cable anchor went into the powered terminal and back into inventory. The drive holds ten 1K cells. The extra smart core under the east controller takes the total to 23. Three glass cores serve the drive and terminal. At each quartz fiber tap, retain the fiber between the cable core and the neighboring device. Six graphite facades cover the exposed console cables. Check spare channels before adding devices. Keep both chests accessible.
+The input at (0, 2, 2) faces up into the main controller. The output at (6, 0, 5) faces up into the glass riser. The paired tunnel route uses 22 smart cable cores including both tunnel positions. A separate smart core supports the fiber under the east controller. The four glass cores in the console link both terminals to the output and the power tap. Keep each quartz fiber between its own core and its neighboring device.
 
 ### Power from the workshop
 

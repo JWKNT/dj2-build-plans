@@ -16,7 +16,7 @@
 <rect x="48" y="134" width="30" height="30" rx="3" fill="#c3479b"/><text x="63" y="154" fill="#102330">M</text>
 <rect x="80" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="154" fill="#fff">.</text>
 <text x="23" y="186">-6</text>
-<rect x="48" y="166" width="30" height="30" rx="3" fill="#303249"/><text x="63" y="186" fill="#fff">E</text>
+<rect x="48" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="186" fill="#fff">.</text>
 <rect x="80" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="186" fill="#fff">.</text>
 <text x="23" y="218">-5</text>
 <rect x="48" y="198" width="30" height="30" rx="3" fill="#303249"/><text x="63" y="218" fill="#fff">E</text>

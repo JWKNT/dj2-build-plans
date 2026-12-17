@@ -1213,16 +1213,6 @@
       "blocks": 30
     },
     {
-      "id": "aster-drive-bank",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the center floor tile under the future main controller",
-      "plan": "aster-drive-bank/plan.json",
-      "structure": "aster-drive-bank/structure.nbt",
-      "blocks": 54
-    },
-    {
       "id": "aster-plinth",
       "revision": 1,
       "status": "Built",
@@ -1231,6 +1221,16 @@
       "plan": "aster-plinth/plan.json",
       "structure": "aster-plinth/structure.nbt",
       "blocks": 36
+    },
+    {
+      "id": "aster-drive-bank",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "aster-drive-bank/plan.json",
+      "structure": "aster-drive-bank/structure.nbt",
+      "blocks": 53
     }
   ],
   "assemblies": [

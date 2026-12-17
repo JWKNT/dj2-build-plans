@@ -1,15 +1,25 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "axes": [
     "east",
     "up",
     "south"
   ],
   "anchor": "the center floor tile under the future main controller",
-  "status": "Tunnels paired and main controller online. All four insulated spans are connected. A cable anchor went into the powered terminal and back into inventory. The drive holds ten 1K cells.",
+  "status": "Both terminals face north. The paired drives in the northeast rack have thirteen installed 1K cells. All five controllers on the south edge and the transport subnet are in service.",
   "controllers": {
     "main": [
+      [
+        -2,
+        3,
+        2
+      ],
+      [
+        -1,
+        3,
+        2
+      ],
       [
         0,
         3,
@@ -17,6 +27,11 @@
       ],
       [
         1,
+        3,
+        2
+      ],
+      [
+        2,
         3,
         2
       ]
@@ -30,9 +45,9 @@
     ]
   },
   "storage": [
-    6,
-    1,
-    5
+    5,
+    2,
+    -6
   ],
   "tunnel_faces": [
     {
@@ -217,6 +232,20 @@
     {
       "at": [
         6,
+        1,
+        5
+      ],
+      "item": "appliedenergistics2:part@16",
+      "clicked_face": "up",
+      "anchor": [
+        6,
+        0,
+        5
+      ]
+    },
+    {
+      "at": [
+        6,
         2,
         5
       ],
@@ -235,10 +264,10 @@
         5
       ],
       "item": "appliedenergistics2:part@16",
-      "clicked_face": "west",
+      "clicked_face": "up",
       "anchor": [
-        6,
-        2,
+        5,
+        1,
         5
       ]
     },
@@ -252,6 +281,20 @@
       "clicked_face": "north",
       "anchor": [
         5,
+        2,
+        5
+      ]
+    },
+    {
+      "at": [
+        6,
+        2,
+        5
+      ],
+      "item": "appliedenergistics2:part@380",
+      "clicked_face": "north",
+      "anchor": [
+        6,
         2,
         5
       ]
@@ -300,7 +343,7 @@
     }
   ],
   "route_smart_cables": 22,
-  "glass_cable_total": 3,
+  "glass_cable_total": 4,
   "power_only": [
     {
       "fiber": [
@@ -328,5 +371,30 @@
       ],
       "core": "glass"
     }
+  ],
+  "drives": [
+    [
+      5,
+      2,
+      -6
+    ],
+    [
+      5,
+      1,
+      -6
+    ]
+  ],
+  "drive_feed": "../aster-drive-bank/network.json",
+  "terminals": [
+    [
+      5,
+      2,
+      5
+    ],
+    [
+      6,
+      2,
+      5
+    ]
   ]
 }

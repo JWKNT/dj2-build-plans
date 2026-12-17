@@ -7,7 +7,7 @@
     "south"
   ],
   "front": "north",
-  "status": "All 14 trim blocks and six graphite facades fitted. Leave the terminal face and drive accessible. The east side of the power tap abuts the chest.",
+  "status": "Eight graphite covers in place. Two terminals face north. Leave both chest lids clear.",
   "palette": {
     "E": "chisel:tyrian@13",
     "S": "chisel:tyrian@15",
@@ -142,10 +142,10 @@
       5
     ]
   ],
-  "revision": 3,
+  "revision": 4,
   "rear_lane": {
-    "clear_cells": 36,
-    "lowest_floor_light": 11
+    "south": 7,
+    "clearance": "Keep south 7 and 8 open for circulation. South 6 has a chest and a workbench."
   },
   "installed_facades": [
     {
@@ -173,6 +173,17 @@
     {
       "cell": [
         7,
+        1,
+        5
+      ],
+      "faces": [
+        "north",
+        "south"
+      ]
+    },
+    {
+      "cell": [
+        6,
         1,
         5
       ],
