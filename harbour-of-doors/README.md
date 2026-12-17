@@ -32,6 +32,10 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **N4 and N5 are ready for the Wildwood and Apalachia frames.** Both openings remain empty. Continue west from Eden and count the lit arches in order. Keep the space opposite Apalachia free for the second crossing.
 
+**N6 is ready for the Skythern frame.** Turn north before the beach walk. The last pair of lamps marks the entrance. Keep the five central lanes of the landing clear. The four tall lamps beyond it mark the three-wide route to shore.
+
+**The north guard now reaches the beach turn.** Leave the gap between west 37 and 41 for the second crossing. The matching limestone deck will run beneath the stair once the south walk reaches that point.
+
 **S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
 
 The three blue rails at the north walk entrance are now lantern posts. Leave the south walk rails at west 23 in place until that deck extends. Keep the west rail of the first crossing.
