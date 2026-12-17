@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "studio-skylight",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center of the five by five opening over the former casting bay, six blocks above the center seared floor tile",
@@ -18,15 +18,15 @@
     ],
     [
       3,
-      2,
+      1,
       3
     ]
   ],
   "phases": {
     "rim": "Place the four blue circuit corners and a metal column at the midpoint of each edge. Fit steel-framed glass into each remaining gap.",
     "center": "Join the four sides with a three by three square of steel-framed glass around a single metal column. Check all 25 positions from above and below.",
-    "corners": "Keep two short stone ends at each corner. Open the central three blocks on every side. Keep the paving under the old curb.",
-    "lighting": "Keep two upright torches on the south ends, in line with the blue corners."
+    "lighting": "Place one carved glowstone at each outside corner. Recover the two torches on the south side after the lamps are lit.",
+    "corners": "Replace the two stone ends that touch each lamp with prismarine bricks. Leave the three tiles in the middle of each side clear."
   },
   "palette": {
     "B": {
@@ -53,13 +53,29 @@
       },
       "count": 16
     },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "P": {
+      "id": "minecraft:prismarine",
+      "meta": 1,
+      "properties": {
+        "variant": "prismarine_bricks"
+      },
+      "count": 8
+    },
     "R": {
       "id": "minecraft:torch",
       "meta": 5,
       "properties": {
         "facing": "up"
       },
-      "count": 2
+      "count": 0
     },
     "S": {
       "id": "chisel:cobblestone",
@@ -67,7 +83,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 8
+      "count": 0
     }
   },
   "blocks": [
@@ -96,16 +112,18 @@
     [0, 0, 2, "C", "rim"],
     [1, 0, 2, "G", "rim"],
     [2, 0, 2, "B", "rim"],
-    [-2, 1, -3, "S", "corners"],
-    [2, 1, -3, "S", "corners"],
-    [-3, 1, -2, "S", "corners"],
-    [3, 1, -2, "S", "corners"],
-    [-3, 1, 2, "S", "corners"],
-    [3, 1, 2, "S", "corners"],
-    [-2, 1, 3, "S", "corners"],
-    [2, 1, 3, "S", "corners"],
-    [-2, 2, 3, "R", "lighting"],
-    [2, 2, 3, "R", "lighting"]
+    [-3, 1, -3, "L", "lighting"],
+    [-2, 1, -3, "P", "corners"],
+    [2, 1, -3, "P", "corners"],
+    [3, 1, -3, "L", "lighting"],
+    [-3, 1, -2, "P", "corners"],
+    [3, 1, -2, "P", "corners"],
+    [-3, 1, 2, "P", "corners"],
+    [3, 1, 2, "P", "corners"],
+    [-3, 1, 3, "L", "lighting"],
+    [-2, 1, 3, "P", "corners"],
+    [2, 1, 3, "P", "corners"],
+    [3, 1, 3, "L", "lighting"]
   ],
   "changes": [
     [
@@ -191,6 +209,76 @@
       1,
       "S",
       "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      -2,
+      2,
+      3,
+      "R",
+      "Recover the torch once its corner lamp is lit."
+    ],
+    [
+      -3,
+      1,
+      2,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      -2,
+      1,
+      3,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      2,
+      2,
+      3,
+      "R",
+      "Recover the torch once its corner lamp is lit."
+    ],
+    [
+      3,
+      1,
+      2,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      2,
+      1,
+      3,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      3,
+      1,
+      -2,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      2,
+      1,
+      -3,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      -3,
+      1,
+      -2,
+      "S",
+      "Replace this short stone end with prismarine brick."
+    ],
+    [
+      -2,
+      1,
+      -3,
+      "S",
+      "Replace this short stone end with prismarine brick."
     ]
   ],
   "protect": [
@@ -198,7 +286,8 @@
     "Blue corners and framed glass"
   ],
   "notes": [
-    "Cross the workshop skylight at floor level from any of the four sides. The stone ends mark the blue corners. The middle three lanes stay clear through each entrance.",
+    "The studio skylight has four level entrances. From the dining room, walk between the blue-green corners to cross the glass. The corner lights sit level with the brickwork.",
+    "The change list starts from the original curb. If the four entrances are already open, skip the twelve center cuts. Keep the paving beneath them.",
     "The sixteen glass blocks and nine metal tiles remain in place. The survey of the glazing, entrances and approaches covered 49 walking tiles with block light from 9 to 13."
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "project": "studio-skylight",
   "completed_phases": [
     "rim",
     "center",
-    "corners",
-    "lighting"
+    "lighting",
+    "corners"
   ],
   "checked": []
 }
