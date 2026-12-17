@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit and lock 28 drawers in the [metals aisle](hub-drawer-gallery/#metals-aisle) | Test each rear link separately | Sort the first two locked banks |
-| Frame builder | Confirm delivery of the last 17 drawers | Count spare lighting and wall blocks | Check frame materials for the press bay |
-| Workshop | Survey the press bay and access lanes | Check lighting and headroom | Verify storage access |
-| Survey | Supply four solid cyan corners | Check press outputs | Count spare parts |
+| House lead | Check the bulk storage assignments | Review sightlines at the [metals aisle](hub-drawer-gallery/#metals-aisle) | Design the next workshop crossing |
+| Frame builder | Verify spare finishes for the workshop | Keep the existing press treads | Count available lighting |
+| Workshop | Survey the route from the press landing to WORKS | Identify unfinished walls and ceilings | Check press labels |
+| Survey | Inspect the [north service walk](hub-drawer-gallery/north-service/) | Report dim patches | Check access to both banks |
+
+The second pair of drawer banks is connected. Keep all six oak links. Assign each empty drawer according to the [two elevations](hub-drawer-gallery/metals.svg). Preserve the existing labels and locks.
 
 ## Foundry handoff
 

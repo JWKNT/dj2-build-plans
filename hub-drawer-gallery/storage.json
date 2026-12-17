@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
     "up",
     "south"
   ],
-  "status": "Use the shared controller on the first pair of locked banks. Fit the second pair according to metals.json.",
+  "status": "Four banks share one controller. Use metals.json for the second pair, including four solid corners.",
   "banks": [
     {
       "bay": "west 1",
@@ -217,7 +217,7 @@
         -26
       ],
       "proposal": "metals.json",
-      "status": "See metals.json for the 14 drawers and two cyan corners. Keep the rear path clear."
+      "status": "Installed. Use metals.json for the 14 drawers and two solid cyan corners. Keep the rear path clear."
     },
     {
       "bay": "west 3",
@@ -629,7 +629,7 @@
         -26
       ],
       "proposal": "metals.json",
-      "status": "See metals.json for the 14 drawers and two cyan corners. Keep the rear path clear."
+      "status": "Installed. Use metals.json for the 14 drawers and two solid cyan corners. Keep the rear path clear."
     },
     {
       "bay": "east 3",
@@ -1011,6 +1011,17 @@
     ],
     "blocks": 32,
     "compartments": 128,
+    "attributes": [
+      "LOCK_EMPTY",
+      "LOCK_POPULATED"
+    ]
+  },
+  "compacting_locks": {
+    "banks": [
+      "west 2",
+      "east 2"
+    ],
+    "blocks": 28,
     "attributes": [
       "LOCK_EMPTY",
       "LOCK_POPULATED"

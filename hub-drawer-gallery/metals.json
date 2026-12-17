@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "Fit 28 compacting drawers. Preserve the transferred supplies. Test the links separately before loading.",
+  "status": "Connected to the shared controller. Both banks are locked. Positions describe the intended contents.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -452,5 +452,11 @@
   "keep_digital": [
     "HOP graphite",
     "Red alloy"
+  ],
+  "verified_ingots": [
+    "Yellorium",
+    "Realmite",
+    "Ironwood",
+    "Relic"
   ]
 }

@@ -17,13 +17,15 @@ The [north service walk](north-service/) is open under both banks. All 25 walkin
 
 ## Metals aisle
 
-**Second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Copper and steel are nearest the hall. The outer columns stop one drawer lower than the center. Fill the four upper corners with solid cyan concrete to match the ribs of the vault.
+**Second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Copper and steel are nearest the hall. The outer columns stop one drawer lower than the center. Four solid cyan corners echo the ribs of the vault. The map shows assignments, including drawers waiting for their first sample.
 
 ![Two metal elevations viewed from the center aisle](metals.svg)
 
 The shell is complete through north 29. Its 171 blocks include 85 floor tiles and 11 lamps. Cyan bands connect the new vault to the first arch, with magenta inlays along the ridge. All 60 walking positions measured at least 9 block light after the temporary lights came down.
 
-Keep two blocks clear above the rear paths. Three oak trim pieces behind row three on each side can bridge the gap to the first banks. The geometry has been checked. Test both extensions separately with one sample before loading either wall. Use one network connection per drawer group. Leave the second set of bus and controller positions unused if both tests pass.
+All 28 cabinets face the center and have both locks set. Three oak links run behind row three on each side. The two rear paths retain two blocks of headroom. Both walls share the first controller and its single storage bus. Leave the second controller and bus positions unused.
+
+The west link added exactly the iron, gold, coal and bone meal shown on the drawers. The east link matched the live glowstone count. Yellorium, Realmite, Ironwood and Relic passed a separate test. After one ingot of each moved from ME into its drawer, all four terminal counts returned to their starting values.
 
 The installed Storage Drawers recipe helper found 19 metals with both block and nugget conversions. Ironwood, Yellorium, Relic and Energized Osmium convert between blocks and ingots only. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion. The remaining five drawers hold bone meal, lapis, redstone, coal and glowstone. Preserve those assignments and lock all 28 drawers.
 
@@ -40,14 +42,14 @@ For the first two banks, put the most frequently used materials closest to the h
 | 2 | Tyrian finishes | Metals |
 | 1 | Concrete | Stone, cobble, sand and gravel |
 
-Begin with four surplus wood types in one block. Check each label against its contents and confirm withdrawal before expanding. Leave the existing live drawer network intact.
+The table gives the sorting plan. Check the live label and contents before moving any supplies. Keep the existing network connected and lock every empty compartment.
 
 ## First pair of bays
 
 ![Cross section at the second arch and front view of the first west drawer bank](sections.svg)
 
 The [checked positions](progress.json) cover ten new floor rows and both finished vaults. The [temporary end rail](end-rail.json) closes all three lanes at north 29. The 13 silver panels fit between four permanent black granite posts. The old rail at north 24 is gone. All 60 clear floor positions in the second bay measured at least 9 block light after removal. Enclose the next end before moving this rail.
-The [equipment register](storage.json) marks 32 installed drawer blocks. Each has four compartments and faces the center aisle. Keep the rear service lanes clear for the network builder.
+The [equipment register](storage.json) covers 32 framed drawers in the first pair and 28 compacting drawers in the second. The framed drawers have four compartments each. Keep the rear service lanes clear.
 
 Read the arch from the hall, looking north. Face west for the smaller drawing. Its first drawer column is nearest the hall. The east bank reverses that view, with the first column on the right. The dark four-part squares are drawer blocks. The graphite tile marked E belongs to the [landing](../aster-north-landing/).
 

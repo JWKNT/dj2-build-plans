@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Both banks passed transfer tests. The shared storage bus was reopened at priority 1. The hall drive read 0.",
+  "status": "One controller and one storage bus serve four banks. Gallery priority is 1 and the hall drive is 0.",
   "trunk_from": [
     1,
     -2,
@@ -320,5 +320,51 @@
       ],
       "withdrawal": "terminal"
     }
-  ]
+  ],
+  "extensions": {
+    "layout": "../metals.json",
+    "banks": [
+      "west 2",
+      "east 2"
+    ],
+    "links": [
+      [
+        -5,
+        3,
+        -23
+      ],
+      [
+        -5,
+        3,
+        -24
+      ],
+      [
+        -5,
+        3,
+        -25
+      ],
+      [
+        5,
+        3,
+        -23
+      ],
+      [
+        5,
+        3,
+        -24
+      ],
+      [
+        5,
+        3,
+        -25
+      ]
+    ],
+    "item": "storagedrawers:trim@0",
+    "verified_ingots": [
+      "Yellorium",
+      "Realmite",
+      "Ironwood",
+      "Relic"
+    ]
+  }
 }
