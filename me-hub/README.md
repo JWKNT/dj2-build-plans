@@ -15,7 +15,7 @@ The [plan](plan.json) uses one shared origin for every team. For example, run `p
 
 ## Drawer cable covers
 
-[Facade positions and progress](drawer-facades.json) · 3 of 56 graphite Tyrian panels fitted to the [drawer branch](drawer-link.json). Each position names the faces of an existing cable. Leave the smart junction, P2P tunnel and storage bus accessible. The last two south faces meet the existing frame. Fit the side covers first, then work from below. Check the channel and endpoint connections after each section.
+[Facade positions and progress](drawer-facades.json) · 56 of 56 graphite Tyrian panels fitted to the [drawer branch](drawer-link.json). Each position names the faces of an existing cable. Leave the smart junction, P2P tunnel and storage bus accessible. The last two south faces meet the existing frame. For repairs, fit side covers before the underside. The final inspection confirmed that all 21 cable positions retained the same connections, devices and channel counts.
 
 ## Roof
 

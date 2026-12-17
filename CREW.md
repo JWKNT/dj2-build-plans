@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the underside of the southern hall and its workshop edge | Map the service runs and exposed joints | Check the pantry approach from the galley |
-| Pier crew | Map open seams below the south rim | Report any unlit stretches in the galley | Inspect the back of the pantry |
-| North | Inspect the raised [harvest flumes](harvest-flumes/) from both stair landings | Report any blocked tool faces | Mark clear access to the drawer room |
+| House lead | Verify pantry service from the workshop | Inspect the two gallery guards | Review the transition from the machine hall to the stairs |
+| Pier crew | Check the finished [drawer cable covers](me-hub/drawer-facades.json) from below | Map any open seams by the workshop | Check the galley light levels |
+| North | Fit the east glass guard along the ladder ledge | Inspect both runs from the aisle | Record any remaining open edges |
 | Supply | Keep two spare rail lamps | Count spare ducts and filters | Keep one sign for the galley |
 
 ## Harvest pantry

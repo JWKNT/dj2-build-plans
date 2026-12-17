@@ -9,7 +9,7 @@
   "texture": "chisel:tyrian@13",
   "part": "appliedenergistics2:facade@0",
   "panels": 56,
-  "fitted": 3,
+  "fitted": 56,
   "leave_open": [
     [
       4,
@@ -39,7 +39,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -52,7 +56,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -65,7 +73,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -78,7 +90,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -91,7 +107,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -104,7 +124,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -117,7 +141,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -130,7 +158,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -143,7 +175,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -156,7 +192,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -169,7 +209,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -182,7 +226,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -195,7 +243,11 @@
         "west",
         "down"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -209,7 +261,12 @@
         "south",
         "west"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "north",
+        "south",
+        "west"
+      ]
     },
     {
       "offset": [
@@ -222,7 +279,11 @@
         "north",
         "south"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "north",
+        "south"
+      ]
     },
     {
       "offset": [
@@ -236,7 +297,9 @@
         "south"
       ],
       "fitted": [
-        "north"
+        "down",
+        "north",
+        "south"
       ]
     },
     {
@@ -251,7 +314,9 @@
         "south"
       ],
       "fitted": [
-        "north"
+        "down",
+        "north",
+        "south"
       ]
     },
     {
@@ -265,6 +330,7 @@
         "north"
       ],
       "fitted": [
+        "down",
         "north"
       ]
     },
@@ -278,7 +344,10 @@
         "down",
         "east"
       ],
-      "fitted": []
+      "fitted": [
+        "down",
+        "east"
+      ]
     }
   ]
 }
