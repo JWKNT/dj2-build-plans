@@ -4,7 +4,9 @@
 
 Anchor at the deck below the middle blue rail on the west end of the south harbour walk. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Verified positions](progress.json)
+
+![Three lanes of limestone and black granite with a four-lamp lookout at the bend](view.svg)
 
 This walk connects the portal harbour to the beach below the hall. Walk west along the pale stripe and turn north at the lookout. Lamps mark every fifth block.
 Build each section from completed decking. Keep the landing clear until all three lanes connect.

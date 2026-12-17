@@ -4,10 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the two south corner accents | Check the removable cap and all four seams | Close the stair gap after access ends |
-| Frame builder | East tiers 11 and 12 | Check that the center shaft stays clear | Inspect the eastern roof lights |
-| West | West tier 9, excluding both diagonals | Bridge the two open edges from the lit side | Verify light on the finished panels |
-| South | South tier 9 including both diagonals | Leave the two magenta corners and the blocks above them for the house lead | Prepare tier 10 |
+| House lead | Extend the lit path to the beach | Set four beacons at the bend | Audit roof lighting and retire the temporary stair |
+| Pier crew | Fit the two side lanes of the west walk | Verify the shore connection | Check the harbour rail ends |
+| Frame builder | Fit south tier 10 including diagonals | Check the diagonal seams | Verify the two shoulder lamps |
+| South | Supply the frame builder for south tier 10 | Prepare the next two tiers | Remove the work lights once the permanent lamps are in |
+
+## Lantern Pier
+
+Follow the [pier drawing and exact blocks](lantern-pier/). The middle stripe runs west for 30 blocks, then north for 20. The pier crew fills the side lanes beside the first 28 blocks, one block north and south of the stripe. Put limestone on both sides of each lamp and black granite beside the remaining panels. Keep three clear blocks between crews. The house lead builds the bend and the northern span.
 
 ## Hall roof
 
