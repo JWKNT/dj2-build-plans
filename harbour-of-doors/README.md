@@ -11,9 +11,11 @@ Two walks leave the court on either side of the Grand Stairs. Follow the marble 
 [Gate directory](directory.md) · [Bay coordinates](bays.json)
 This structure contains the deck, lights, rails and arch surrounds. Leave all future gates empty. The stair, existing portals and temporary end barriers are excluded. Verify the waterline and clear space for each new section before extending the walk.
 
-## First bay
+## First crossing
 
-**N1 is ready for the Iceika frame.** From the stair turn north toward Erebus, then west along the blue rail. The first ten rows, deck and arch are in place. The 136 checked positions are in [progress.json](progress.json). The outer edge west of the first bay and the crossing entrance are still open over water.
+**N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
+
+The arches surround empty frame spaces. Install each portal separately when the team is ready. Ten temporary blue Tyrian blocks close the western edges. They sit 17 blocks west of the anchor and one above the floor, at offsets 2 through 6 on both sides. Move them forward as you extend the piers. Leave the three permanent blue blocks between them to protect the crossing. The [construction record](progress.json) covers 317 permanent positions.
 
 ## Construction order
 
