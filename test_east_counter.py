@@ -81,3 +81,19 @@ class EastCounter(unittest.TestCase):
                 if x == 15:
                     expected.add('east')
             self.assertEqual(set(p['faces']),expected)
+
+    def test_elevation(self):
+        from xml.etree import ElementTree
+        drawing = ElementTree.parse(home / 'east-counter.svg').getroot()
+        labels = [node.text for node in drawing.findall('{http://www.w3.org/2000/svg}text')]
+        plan = load('east-counter')
+        wire = plan['feed']['transport']
+        for x, y, z in wire:
+            self.assertIn(f'E{x}', labels)
+            self.assertIn(f'S{z}', labels)
+        self.assertIn(f'{len(wire)} glass cables',labels)
+        count = sum(len(p['faces']) for p in plan['verified']['panels'])
+        self.assertIn(f'{count} graphite covers',labels)
+        self.assertIn('West-facing screen',labels)
+        self.assertIn('Upward P2P output',labels)
+        self.assertIn('east-counter.svg',(home/'README.md').read_text())
