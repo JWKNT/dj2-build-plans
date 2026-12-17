@@ -4,10 +4,10 @@
 <text x="40" y="109" font-family="Helvetica,Arial,sans-serif" fill="#f9f5e8" font-size="52" font-weight="700">North Star</text>
 <text x="680" y="61" font-family="Helvetica,Arial,sans-serif" fill="#f9f5e8" font-size="25" font-weight="600">Face north from the metals aisle.</text>
 <text x="680" y="99" font-family="Helvetica,Arial,sans-serif" fill="#a7c2cf" font-size="19" font-weight="500">The raised pattern is one bit deep.</text>
-<rect x="284" y="144" width="120" height="120" fill="#b44298" stroke="none"/>
-<rect x="524" y="384" width="120" height="120" fill="#b44298" stroke="none"/>
-<rect x="44" y="384" width="120" height="120" fill="#b44298" stroke="none"/>
-<rect x="284" y="624" width="120" height="120" fill="#b44298" stroke="none"/>
+<rect x="284" y="144" width="120" height="120" fill="#ebcd96" stroke="none"/>
+<rect x="524" y="384" width="120" height="120" fill="#ebcd96" stroke="none"/>
+<rect x="44" y="384" width="120" height="120" fill="#ebcd96" stroke="none"/>
+<rect x="284" y="624" width="120" height="120" fill="#ebcd96" stroke="none"/>
 <rect x="164" y="264" width="360" height="360" fill="#262e38" stroke="none"/>
 <rect x="336.5" y="279.0" width="7.5" height="7.5" fill="#45decf" stroke="none"/>
 <rect x="344.0" y="279.0" width="7.5" height="7.5" fill="#45decf" stroke="none"/>
@@ -402,8 +402,8 @@
 <text x="680" y="182" font-family="Helvetica,Arial,sans-serif" fill="#a7c2cf" font-size="16" font-weight="700">BACKING    /    NORTH 29</text>
 <rect x="680" y="208" width="23" height="23" fill="#262e38" stroke="#8999aa"/>
 <text x="722" y="227" font-family="Helvetica,Arial,sans-serif" fill="#f9f5e8" font-size="20" font-weight="500">9 black granite blocks</text>
-<rect x="680" y="250" width="23" height="23" fill="#b44298" stroke="#8999aa"/>
-<text x="722" y="269" font-family="Helvetica,Arial,sans-serif" fill="#f9f5e8" font-size="20" font-weight="500">4 magenta concrete tips</text>
+<rect x="680" y="250" width="23" height="23" fill="#ebcd96" stroke="#8999aa"/>
+<text x="722" y="269" font-family="Helvetica,Arial,sans-serif" fill="#f9f5e8" font-size="20" font-weight="500">4 limestone tips</text>
 <text x="680" y="338" font-family="Helvetica,Arial,sans-serif" fill="#a7c2cf" font-size="16" font-weight="700">RELIEF    /    NORTH 28</text>
 <rect x="680" y="364" width="23" height="23" fill="#45decf" stroke="none"/>
 <text x="722" y="383" font-family="Helvetica,Arial,sans-serif" fill="#f9f5e8" font-size="20" font-weight="500">260 cyan concrete bits</text>

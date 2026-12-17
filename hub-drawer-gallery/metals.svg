@@ -10,8 +10,8 @@
 <text x="110" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Tin</text>
 <rect x="42" y="325" width="136" height="66" rx="5" fill="#233347"/><rect x="49" y="332" width="122" height="3" fill="#7ad6d0"/>
 <text x="110" y="367" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Silver</text>
-<rect x="42" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="49" y="259" width="122" height="3" fill="#13cad8"/>
-<text x="110" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6ad8ed" font-weight="600">Cyan</text>
+<rect x="42" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="49" y="259" width="122" height="3" fill="#ebcd96"/>
+<text x="110" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#f9dfae" font-weight="600">Limestone</text>
 <text x="252" y="240" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#b2bfd0" font-weight="600">26</text>
 <rect x="184" y="471" width="136" height="66" rx="5" fill="#233347"/><rect x="191" y="478" width="122" height="3" fill="#7ad6d0"/>
 <text x="252" y="513" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Gold</text>
@@ -37,8 +37,8 @@
 <text x="536" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Coal</text>
 <rect x="468" y="325" width="136" height="66" rx="5" fill="#233347"/><rect x="475" y="332" width="122" height="3" fill="#7ad6d0"/>
 <text x="536" y="367" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Aluminum</text>
-<rect x="468" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="475" y="259" width="122" height="3" fill="#13cad8"/>
-<text x="536" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6ad8ed" font-weight="600">Cyan</text>
+<rect x="468" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="475" y="259" width="122" height="3" fill="#ebcd96"/>
+<text x="536" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#f9dfae" font-weight="600">Limestone</text>
 <text x="650" y="202" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#ffc86c" font-weight="600">EAST   /   ALLOYS AND SPECIALTIES</text>
 <text x="718" y="240" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#b2bfd0" font-weight="600">28</text>
 <rect x="650" y="471" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="478" width="122" height="3" fill="#ffc86c"/>
@@ -47,8 +47,8 @@
 <text x="718" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Yellorium</text>
 <rect x="650" y="325" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="332" width="122" height="3" fill="#ffc86c"/>
 <text x="718" y="367" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Realmite</text>
-<rect x="650" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="259" width="122" height="3" fill="#13cad8"/>
-<text x="718" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6ad8ed" font-weight="600">Cyan</text>
+<rect x="650" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="259" width="122" height="3" fill="#ebcd96"/>
+<text x="718" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#f9dfae" font-weight="600">Limestone</text>
 <text x="860" y="240" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#b2bfd0" font-weight="600">27</text>
 <rect x="792" y="471" width="136" height="66" rx="5" fill="#233347"/><rect x="799" y="478" width="122" height="3" fill="#ffc86c"/>
 <text x="860" y="513" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Bronze</text>
@@ -74,8 +74,8 @@
 <text x="1144" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Electrum</text>
 <rect x="1076" y="325" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="332" width="122" height="3" fill="#ffc86c"/>
 <text x="1144" y="367" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fbfbf4" font-weight="600">Conductive iron</text>
-<rect x="1076" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="259" width="122" height="3" fill="#13cad8"/>
-<text x="1144" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#6ad8ed" font-weight="600">Cyan</text>
-<text x="42" y="593" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#f7f3e9" font-weight="600">32 positions   /   23 metals   /   5 supplies   /   4 cyan corners</text>
+<rect x="1076" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="259" width="122" height="3" fill="#ebcd96"/>
+<text x="1144" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#f9dfae" font-weight="600">Limestone</text>
+<text x="42" y="593" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#f7f3e9" font-weight="600">32 positions   /   23 metals   /   5 supplies   /   4 limestone corners</text>
 <text x="42" y="634" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#b6c7d4" font-weight="400">Both banks share one controller. Six oak links run behind row three. Keep the rear paths open.</text>
 </svg>

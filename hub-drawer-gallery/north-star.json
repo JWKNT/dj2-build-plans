@@ -13,7 +13,7 @@
       -2,
       4,
       -29,
-      "M"
+      "A"
     ],
     [
       -1,
@@ -37,7 +37,7 @@
       0,
       2,
       -29,
-      "M"
+      "A"
     ],
     [
       0,
@@ -61,7 +61,7 @@
       0,
       6,
       -29,
-      "M"
+      "A"
     ],
     [
       1,
@@ -85,14 +85,14 @@
       2,
       4,
       -29,
-      "M"
+      "A"
     ]
   ],
   "palette": {
-    "M": "minecraft:concrete@2",
     "K": "undergroundbiomes:igneous_stone@1",
     "L": "chisel:glowstone1@15",
-    "C": "minecraft:concrete@9"
+    "C": "minecraft:concrete@9",
+    "A": "atum:limestone@0"
   },
   "panel": {
     "upper_left": [

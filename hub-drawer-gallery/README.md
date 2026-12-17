@@ -1,13 +1,13 @@
 # Hub Drawer Gallery
 
-**In progress** · House lead · Revision 2
+**In progress** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Start at the finished [north landing](../aster-north-landing/). Its 51 floor tiles and 16 rail blocks belong to the hall palette and have moved to that drawing. The first arch rises on its north row. The new floor starts one row farther north.
-Atum limestone frames black granite piers. Cyan outlines the floor diamonds and magenta marks the center of each bay. Follow the overhead lamps along the ridge. Keep the central passage seven blocks wide at floor level and both rear paths open.
+Start at the finished [north landing](../aster-north-landing/). Its 51 floor tiles and 16 rail blocks appear in the landing drawing. The first arch rises on its north row. The new floor starts one row farther north.
+Atum limestone frames black granite piers. Black granite traces a pair of pale paths around each lamp. Continue the pattern through the future bays. Follow the overhead lamps along the ridge. Keep the central passage seven blocks wide at floor level and both rear paths open.
 The [equipment overlay](storage.json) keeps all 128 drawer positions and the original eight controller and bus locations. Start with one pair of opposing panels. Each takes sixteen framed drawers in four rows. Match the sample with a black granite face and pale trim. Preserve filters, locks, upgrades and contents.
 Face the west bank east and the east bank west. Reserve the block behind each second column for its controller. The eight limestone tiles below the bus positions stay in place until the network builder is ready. Test each bank separately before opening the next section.
 
@@ -17,11 +17,11 @@ The [north service walk](north-service/) is open under both banks. All 25 walkin
 
 ## Metals aisle
 
-**Second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Copper and steel are nearest the hall. The outer columns stop one drawer lower than the center. Four solid cyan corners echo the ribs of the vault. The map shows assignments, including drawers waiting for their first sample.
+**Second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Copper and steel are nearest the hall. The outer columns stop one drawer lower than the center. Four limestone corners meet the lintels. The map shows assignments, including drawers waiting for their first sample.
 
 ![Two metal elevations viewed from the center aisle](metals.svg)
 
-The shell is complete through north 29. Its 171 blocks include 85 floor tiles and 11 lamps. Cyan bands connect the new vault to the first arch, with magenta inlays along the ridge. All 60 walking positions measured at least 9 block light after the temporary lights came down.
+The shell is complete through north 29. Its 171 blocks include 85 floor tiles and 11 lamps. Black granite marks each lintel and the two ends of the ridge. All 60 walking positions measured at least 9 block light after the temporary lights came down.
 
 All 28 cabinets face the center and have both locks set. Three oak links run behind row three on each side. The two rear paths retain two blocks of headroom. Both walls share the first controller and its single storage bus. Leave the second controller and bus positions unused.
 
@@ -33,13 +33,13 @@ Each listed conversion returned the original item in reverse. Test one ingot and
 
 ## North Star
 
-The [compass rose](north-star.json) hangs over the silver rail at north 29. Face north toward the end of the aisle. The magenta tips align with the center stripe and the two illuminated piers.
+The [compass rose](north-star.json) hangs over the silver rail at north 29. Face north toward the end of the aisle. The limestone tips align with the center stripe and the two illuminated piers.
 
 ![North Star and its two lamp patterns](north-star.svg)
 
 The nine granite blocks fill rows 3 through 5. The drawing shows the south face. Apply the pattern to the northmost sixteenth of the air at north 28. Each dark cut in the smaller drawing removes one bit from the inward face of a lamp at north 24. Both lamps still give block light 15. All 2,304 cells of the relief were checked.
 
-When the gallery grows, keep the rail in place while moving the nine relief tiles, then the granite and magenta frame. Leave the carved lamps in the pier. Reassemble the rose at the new end with its four tips on the axes.
+When the gallery grows, keep the rail in place while moving the nine relief tiles, then the granite and limestone frame. Leave the carved lamps in the pier. Reassemble the rose at the new end with its four tips on the axes.
 
 ## Drawer assignments
 
@@ -74,11 +74,9 @@ Read the arch from the hall, looking north. Face west for the smaller drawing. I
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `atum:limestone` | 0 |  | 343 |
-| C | `minecraft:concrete` | 9 | color=cyan | 68 |
-| K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 289 |
+| A | `atum:limestone` | 0 |  | 353 |
+| K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 364 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 52 |
-| M | `minecraft:concrete` | 2 | color=magenta | 17 |
 
 ## Layers
 

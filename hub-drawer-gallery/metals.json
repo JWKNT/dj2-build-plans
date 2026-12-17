@@ -8,10 +8,8 @@
     "south"
   ],
   "shell_counts": {
-    "K": 64,
-    "A": 76,
-    "C": 16,
-    "M": 4,
+    "K": 82,
+    "A": 78,
     "L": 11
   },
   "shell_plan": "plan.json",
@@ -216,7 +214,7 @@
         -25
       ],
       "metal": null,
-      "cap": "minecraft:concrete@9"
+      "cap": "atum:limestone@0"
     },
     {
       "at": [
@@ -251,7 +249,7 @@
         -28
       ],
       "metal": null,
-      "cap": "minecraft:concrete@9"
+      "cap": "atum:limestone@0"
     },
     {
       "at": [
@@ -413,7 +411,7 @@
         -25
       ],
       "metal": null,
-      "cap": "minecraft:concrete@9"
+      "cap": "atum:limestone@0"
     },
     {
       "at": [
@@ -446,7 +444,7 @@
         -28
       ],
       "metal": null,
-      "cap": "minecraft:concrete@9"
+      "cap": "atum:limestone@0"
     }
   ],
   "keep_digital": [

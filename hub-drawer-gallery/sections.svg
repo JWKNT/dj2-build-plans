@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650"><title>Stone archive cross section and first west drawer wall</title><rect width="1200" height="650" fill="#101a25"/>
-<text x="48" y="42" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="start" fill="#80d9d5" font-weight="700">ASTER HALL    /    NORTH GALLERY                                      BUILDING SECTIONS     02</text>
+<text x="48" y="42" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="start" fill="#80d9d5" font-weight="700">ASTER HALL    /    NORTH GALLERY                                      BUILDING SECTIONS     03</text>
 <text x="48" y="88" font-family="Helvetica,Arial,sans-serif" font-size="34" text-anchor="start" fill="#efead8" font-weight="700">Stone archive</text>
 <text x="1150" y="84" font-family="Helvetica,Arial,sans-serif" font-size="16" text-anchor="end" fill="#c3d2d9" font-weight="400">One square per block    •    Floor at level 0</text>
 <path d="M48 110 L1152 110" stroke="#365061"/>
@@ -54,8 +54,8 @@
 <rect x="276" y="497" width="36" height="36" rx="2" fill="#ffbb40" stroke="none"/>
 <text x="294" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">L</text>
 <text x="294" y="555" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#adc5d0" font-weight="400">-3</text>
-<rect x="314" y="497" width="36" height="36" rx="2" fill="#198c99" stroke="none"/>
-<text x="332" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">C</text>
+<rect x="314" y="497" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
+<text x="332" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
 <text x="332" y="555" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#adc5d0" font-weight="400">-2</text>
 <rect x="352" y="497" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
 <text x="370" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
@@ -66,8 +66,8 @@
 <rect x="428" y="497" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
 <text x="446" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
 <text x="446" y="555" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#adc5d0" font-weight="400">1</text>
-<rect x="466" y="497" width="36" height="36" rx="2" fill="#198c99" stroke="none"/>
-<text x="484" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">C</text>
+<rect x="466" y="497" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
+<text x="484" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
 <text x="484" y="555" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#adc5d0" font-weight="400">2</text>
 <rect x="504" y="497" width="36" height="36" rx="2" fill="#ffbb40" stroke="none"/>
 <text x="522" y="520" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">L</text>
@@ -129,14 +129,14 @@
 <text x="218" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
 <rect x="238" y="269" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
 <text x="256" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
-<rect x="276" y="269" width="36" height="36" rx="2" fill="#198c99" stroke="none"/>
-<text x="294" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">C</text>
+<rect x="276" y="269" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
+<text x="294" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
 <rect x="314" y="269" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
 <text x="332" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
 <rect x="466" y="269" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
 <text x="484" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
-<rect x="504" y="269" width="36" height="36" rx="2" fill="#198c99" stroke="none"/>
-<text x="522" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">C</text>
+<rect x="504" y="269" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
+<text x="522" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
 <rect x="542" y="269" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
 <text x="560" y="292" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
 <rect x="580" y="269" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
@@ -368,10 +368,10 @@
 <text x="875" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
 <rect x="895" y="307" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
 <text x="913" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
-<rect x="933" y="307" width="36" height="36" rx="2" fill="#198c99" stroke="none"/>
-<text x="951" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">C</text>
-<rect x="971" y="307" width="36" height="36" rx="2" fill="#198c99" stroke="none"/>
-<text x="989" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">C</text>
+<rect x="933" y="307" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
+<text x="951" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
+<rect x="971" y="307" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
+<text x="989" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#f5f8fa" font-weight="700">K</text>
 <rect x="1009" y="307" width="36" height="36" rx="2" fill="#f1d7a9" stroke="none"/>
 <text x="1027" y="330" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
 <rect x="1047" y="307" width="36" height="36" rx="2" fill="#464344" stroke="none"/>
@@ -400,19 +400,13 @@
 <rect x="48" y="605" width="23" height="23" rx="2" fill="#f1d7a9" stroke="#7a8a95"/>
 <text x="59.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#2a241f" font-weight="700">A</text>
 <text x="82" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Atum limestone</text>
-<rect x="261" y="605" width="23" height="23" rx="2" fill="#464344" stroke="#7a8a95"/>
-<text x="272.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">K</text>
-<text x="295" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Black granite</text>
-<rect x="449" y="605" width="23" height="23" rx="2" fill="#198c99" stroke="#7a8a95"/>
-<text x="460.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">C</text>
-<text x="483" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Cyan</text>
-<rect x="590" y="605" width="23" height="23" rx="2" fill="#c34d9e" stroke="#7a8a95"/>
-<text x="601.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">M</text>
-<text x="624" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Magenta</text>
-<rect x="756" y="605" width="23" height="23" rx="2" fill="#ffbb40" stroke="#7a8a95"/>
-<text x="767.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#2a241f" font-weight="700">L</text>
-<text x="790" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Glowstone</text>
-<rect x="932" y="605" width="23" height="23" rx="2" fill="#1a2736" stroke="#7a8a95"/>
-<text x="943.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">E</text>
-<text x="966" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Hall threshold</text>
+<rect x="343" y="605" width="23" height="23" rx="2" fill="#464344" stroke="#7a8a95"/>
+<text x="354.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">K</text>
+<text x="377" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Black granite</text>
+<rect x="635" y="605" width="23" height="23" rx="2" fill="#ffbb40" stroke="#7a8a95"/>
+<text x="646.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#2a241f" font-weight="700">L</text>
+<text x="669" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Glowstone</text>
+<rect x="925" y="605" width="23" height="23" rx="2" fill="#1a2736" stroke="#7a8a95"/>
+<text x="936.5" y="621" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">E</text>
+<text x="959" y="622" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" fill="#efead8" font-weight="400">Hall threshold</text>
 </svg>
