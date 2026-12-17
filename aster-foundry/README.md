@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 10
+**Built** · House lead · Revision 11
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 **Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the [ore line](#north-bank) powered through the floor at east 32 and 33, north 6. The return at east 34 sits on graphite.
 
-Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.
+Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Gold plates mark the machine doors.
 The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.
 The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.
 See the [temporary guards](../me-hub/gates.json) and [completed work](progress.json). The structure contains the architectural shell. Equipment and temporary edge protection are separate.
@@ -19,17 +19,17 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 Three silver plates hang below the first lantern at east 30. They leave five clear blocks over the road. The rear walks have one overhead lamp at each end, at east 31 and 38. The four spare lamps are for the studio.
 
-The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the cyan marker at 26 on each side. The silver center of the road stays clear.
+The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the silver marker at 26 on each side. The silver center of the road stays clear.
 
 Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
 
 The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.
 
-The second revision gives the cyan chevrons a silver background. On an older floor, change the 22 exposed graphite road tiles at east offsets 29 through 43, between south offsets −3 and 3 to silver Tyrian. Leave the graphite edge strips and machine supports in place.
+**Live power** · Keep the [press feed](../heavy-machinery/press-power.json) at east 41, south 7. The column carries Universal Cable from height −1 through 2 and the MV connector at 3. Never fill it when restoring an older layer.
 
-The entrance, 144 road tiles, 163 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
+The silver surface continues from the landing to the [press and furnace hall](../heavy-machinery/). All 128 former cyan shell positions use silver Tyrian. Keep both lamps at east 44 and the road between them clear. The seven temporary rail blocks there moved when the new hall opened.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. The original 720-block shell and 265 permanent walking positions were checked before the north machine row moved. Protect all machine supports when applying older layers. The [equipment list](equipment.json) records the 16 installed positions across both banks.
+Both lantern arches span the road. The [equipment list](equipment.json) records 16 installed positions across both banks. Preserve the machine supports, floor connections and bit details.
 
 ## North bank
 
@@ -129,34 +129,33 @@ The steel bank retains eleven cables including its inlet and three floor connect
 
 ![Four paired platforms and a continuous east road](expansion.svg)
 
-The first pair has 16 front positions. Reserve the next three pairs for 48 more machines, buffers or ports. Each pair has two rear service lanes per bank. The [relative offsets](expansion.json) describe space to keep available. Only the first pair is part of this build.
+The first pair has 16 front positions. The second pair now extends beyond the [original study](expansion.json). Use the [machinery plan](../heavy-machinery/plan.json) for its exact footprint. Reserve two more pairs farther east.
 
 Keep five layers beneath the road available for utilities and access. Separate the cable runs from material transport and rise behind each machine row. Keep the four blocks between platform pairs clear for future branch connections. Before extending the road, survey the live site, fit a landing and new edge protection, then move the end stop.
 
 ## Construction order
 
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.
-2. **cheeks** (16) Cap both flared edges with short runs of cyan, lamps and graphite.
+2. **cheeks** (16) Cap both flared edges with short runs of silver, lamps and graphite.
 3. **road** (144) Lay the center and two adjacent lanes first. Widen in pairs. Keep a temporary rail at each exposed end.
-4. **bays** (163) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
-5. **rail** (61) Close the full perimeter before opening the side routes. Retain the end stop until the next extension is ready.
+4. **bays** (162) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
+5. **rail** (53) Keep the end lamps at east 44. Leave the seven lanes between them open to Heavy Machinery.
 6. **portal** (56) Build the four side frames. Pass behind either end post to reach the service aisle.
 7. **fascia** (32) Frame the eight machine faces on each side, leaving the bottom opening free for equipment.
-8. **hood** (112) Fold the cyan bands up into the overhead cowls. Keep the rear conduit slots accessible.
+8. **hood** (112) Fold the silver bands up into the overhead cowls. Keep the rear conduit slots accessible.
 9. **truss** (31) Meet over the road with two stepped silver and graphite spans. Hang a short lantern at each crown. Fit three silver plates below the west crown.
 10. **edges** (16) Bridge the arches with two eight-block beams. Inset silver where each beam meets the rims of the opening.
-11. **step** (4) Place one cyan block under each of the four corners.
-12. **rim** (18) Fit the raised rim on the cyan steps. Center the paired lamps on its long sides. Keep the opening at east 33 to 36 and south −1 to +1 empty.
+11. **step** (4) Place one silver block under each of the four corners.
+12. **rim** (18) Fit the raised rim on the silver steps. Center the paired lamps on its long sides. Keep the opening at east 33 to 36 and south −1 to +1 empty.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| C | `minecraft:concrete` | 9 | color=cyan | 128 |
-| E | `chisel:tyrian` | 13 | variation=13 | 301 |
+| E | `chisel:tyrian` | 13 | variation=13 | 294 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 77 |
-| S | `chisel:tyrian` | 15 | variation=15 | 199 |
-| Y | `chisel:factory` | 6 | variation=6 | 14 |
+| S | `chisel:tyrian` | 15 | variation=15 | 327 |
+| Y | `chisel:factory` | 6 | variation=6 | 12 |
 
 ## Changes to existing blocks
 

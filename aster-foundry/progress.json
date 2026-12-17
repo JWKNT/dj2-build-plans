@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 10,
+  "revision": 11,
   "project": "aster-foundry",
   "completed_phases": [
     "landing",
