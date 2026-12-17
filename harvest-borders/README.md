@@ -1,6 +1,6 @@
 # Harvest Borders
 
-**Planned** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the flush lamp on the east side of the central blue glass strip, level with the east service ladder. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,8 @@ Anchor at the flush lamp on the east side of the central blue glass strip, level
 
 Use the [basins](../harvest-basins/) anchor. Work one level above the rails. Only add blocks to empty spaces, with the cart well clear.
 Keep a two-by-two opening at the southwest corner and a one-by-two opening beside the east ladder. The clay and blue Tyrian should finish level with the existing glass.
+
+All 42 positions were [checked](inspection.json) and walked. Both ladder wells are open. The rails below the border still match the track plan. The hopper cart passed all 16 lanes and returned in about 60 seconds.
 
 ## Construction order
 

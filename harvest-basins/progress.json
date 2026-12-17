@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "project": "harvest-basins",
+  "revision": 3,
+  "completed_phases": [
+    "base",
+    "rim",
+    "soil",
+    "fill"
+  ],
+  "checked": []
+}

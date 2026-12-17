@@ -122,8 +122,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest flumes](harvest-flumes/) | 2 | Built. Twin overhead itemducts and illuminated beams. | The controller of the crop drawer bank |
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
 | [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
-| [Harvest basins](harvest-basins/) | 2 | In progress. Paired irrigated beds over the cart loop. | East lamp on the central glass strip |
-| [Harvest borders](harvest-borders/) | 1 | Planned. Reuse the blue arch glass beside the beds. | East lamp on the central glass strip |
+| [Harvest basins](harvest-basins/) | 3 | Built. Paired irrigated beds over the cart loop. | East lamp on the central glass strip |
+| [Harvest borders](harvest-borders/) | 2 | Built. Reused the blue arch glass beside the beds. | East lamp on the central glass strip |
 | [Amber gateway](amber-gateway/) | 2 | Built. Amber skylights and a fired clay crown over the route to the court. | Center plank between the flowerpots |
 | [Amber steps](amber-steps/) | 2 | Built. Five stairs from the beds to the pavilion. | Center plank between the flowerpots |
 | [Compass gallery](compass-gallery/) | 2 | Built. Eight color-coded piers under the controller. | Aster Hall floor center |

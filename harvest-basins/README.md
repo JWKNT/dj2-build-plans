@@ -1,6 +1,6 @@
 # Harvest Basins
 
-**In progress** · Garden crew · Revision 2
+**Built** · Garden crew · Revision 3
 
 Anchor at the flush lamp on the east side of the central blue glass strip, level with the east service ladder. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,8 @@ Anchor at the flush lamp on the east side of the central blue glass strip, level
 Use revision 2 or later. The first download assigned incorrect block IDs to the dirt and water symbols.
 Use the [Harvest Overlook](../harvest-overlook/) anchor. The two beds begin one row south of the glazed crossing. Both lamps face away from the central path.
 The layers show the beds before tilling. Dirt is the construction material. The crops can rotate. Keep water one level above the deck and empty the bowls before moving any of the five blocks that hold each source.
+
+The [garden inspection](inspection.json) confirmed both water sources, 19 wheat plants on the west and 19 aubergines on the east. All 38 farmland blocks were fully hydrated. Light at crop level ranged from 11 to 14. The 128 rail positions under the garden and its paths matched the original track.
 
 ## Construction order
 

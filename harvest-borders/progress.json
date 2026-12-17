@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "project": "harvest-borders",
+  "revision": 2,
+  "completed_phases": [
+    "edge",
+    "glass",
+    "end"
+  ],
+  "checked": []
+}

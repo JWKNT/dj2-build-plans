@@ -25,3 +25,20 @@ class HarvestBorders(unittest.TestCase):
         self.assertEqual(original['id'], 'minecraft:stained_glass')
         for k in ('id', 'meta', 'properties'):
             self.assertEqual(plan['palette']['A'][k], original[k])
+
+    def test_installed_border(self):
+        root = Path(__file__).parent
+        plan, proof = (json.loads((root / 'harvest-borders' / f'{name}.json').read_text())
+                       for name in ('plan', 'inspection'))
+        self.assertEqual(plan['revision'], proof['revision'])
+        self.assertEqual(plan['anchor'], proof['anchor'])
+        self.assertEqual(sorted(r[:4] for r in plan['blocks']),
+                         sorted(r[:4] for r in proof['positions']))
+        self.assertEqual(proof['walked'], len(plan['blocks']))
+        self.assertTrue(all(8 <= r[4] <= 15 for r in proof['positions']))
+        self.assertTrue(40 < proof['cartReturnSeconds'] < 85)
+        self.assertGreater(proof['cartTrackPositionsSampled'], 160)
+        loop = json.loads((root / 'harvest-track/loop.json').read_text())
+        rails = {(x-9, z-24): f'{k}@{meta}' for x, z, k, meta, *_ in loop['cells']}
+        for x, y, z, finish, light, rail in proof['positions']:
+            self.assertEqual(rail, rails[x, z])

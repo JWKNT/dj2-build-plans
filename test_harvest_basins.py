@@ -44,3 +44,18 @@ class HarvestBasins(unittest.TestCase):
             self.assertIn(block.encode(), raw)
         self.assertNotIn(b'storagedrawers:', raw)
         self.assertNotIn(b'chisel:cobblestone2', raw)
+
+    def test_planting(self):
+        folder = Path(__file__).parent / 'harvest-basins'
+        plan, proof = [json.loads((folder / f'{name}.json').read_text())
+                       for name in ('plan', 'inspection')]
+        self.assertEqual(plan['revision'], proof['revision'])
+        self.assertEqual(plan['anchor'], proof['anchor'])
+        self.assertEqual(len(proof['positions']), 58)
+        self.assertEqual(len(proof['rails']), 128)
+        hydrated = {(x, z) for x, y, z, k in proof['positions'] if k == 'minecraft:farmland@7'}
+        self.assertEqual(len(hydrated), 38)
+        self.assertEqual(hydrated, {(x, z) for x, z, crop, light in proof['crops']})
+        for x, z, crop, light in proof['crops']:
+            self.assertEqual(crop, 'minecraft:wheat' if x < -3 else 'mysticalworld:aubergine_crop')
+            self.assertGreaterEqual(light, 9)

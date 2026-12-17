@@ -1334,8 +1334,8 @@
     },
     {
       "id": "harvest-basins",
-      "revision": 2,
-      "status": "In progress",
+      "revision": 3,
+      "status": "Built",
       "owner": "Garden crew",
       "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
       "plan": "harvest-basins/plan.json",
@@ -1344,8 +1344,8 @@
     },
     {
       "id": "harvest-borders",
-      "revision": 1,
-      "status": "Planned",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
       "plan": "harvest-borders/plan.json",
