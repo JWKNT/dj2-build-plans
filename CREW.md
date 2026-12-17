@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the shore route and the final roof seams | Check the removable cap | Retire the temporary stair |
-| Pier crew | Check the harbour and beach connection | Inspect the rails at both entrances | Check the night lighting |
-| Frame builder | Fit south tiers 12 and 13 around the three lamps | Finish the three south cap blocks | Verify the pole clearance |
-| South | Fit south tier 11 and the three shoulder lamps | Pass supplies for the upper tiers | Recover work lights after checking the corners |
+| House lead | Check the roof and close the stair | Fit the N4 and N5 arches | Inspect the harbour lights |
+| Pier crew | Lay the N4 deck | Lay the N5 deck | Check light and clearance on the finished approaches |
+| Frame builder | Check gabbro stair stock and recipes | Survey the Grand Stair lights | Check the stock of blue Tyrian |
+| South | Finish the east half of south tier 11 | Check all walking surfaces | Confirm the stair is clear |
+
+Use the [north landing rows](harbour-of-doors/north-rows.md) for the next three bays. Each landing uses 47 deck blocks. The upper kit is counted separately.
 
 ## Lantern Pier
 

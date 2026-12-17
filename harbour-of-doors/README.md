@@ -8,7 +8,7 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 
 ![Portal assignments and through routes](berths.svg)
 Two walks leave the court on either side of the Grand Stairs. Take the north walk west to [Lantern Pier](../lantern-pier/) and follow the limestone stripe to the beach. The South walk and three service crossings retain their original routes.
-[Gate directory](directory.md) · [Bay coordinates](bays.json)
+[Gate directory](directory.md) · [Bay coordinates](bays.json) · [N3–N5 rows and supplies](north-rows.md)
 The live Erebus gate occupies N2. Preserve its [keystone, leaves and stone frame](erebus.json).
 Eden through Mortum now use N3 through N7. At the last crossing, step one block north to follow the three lanes to the flat Arcana ring. Preserve the waterfall just south of this platform.
 The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 131 blocks only once. Follow the pier file beyond north 13.
@@ -18,7 +18,9 @@ Revision 3 moves Wildwood, Apalachia and Skythern one, two and three blocks east
 
 **N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
 
-**N2 is active.** The second arch stands just west of the first crossing on the north side. The clear landing and the arch are part of the 539 permanent positions in the [construction record](progress.json).
+**N2 is active.** The second arch stands just west of the first crossing on the north side. Keep the keystone and its supporting blocks intact.
+
+**N3 is ready for the Eden frame.** Follow the pale stripe west past the Erebus gate. Turn north at the next pair of lamps. Keep the five by five floor inside the blue rails clear. The [construction record](progress.json) includes the arch and landing.
 
 **S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
 
