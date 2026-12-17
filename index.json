@@ -1201,6 +1201,16 @@
       "plan": "east-machine-gallery/plan.json",
       "structure": "east-machine-gallery/structure.nbt",
       "blocks": 614
+    },
+    {
+      "id": "aster-south-landing",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "aster-south-landing/plan.json",
+      "structure": "aster-south-landing/structure.nbt",
+      "blocks": 18
     }
   ],
   "assemblies": [

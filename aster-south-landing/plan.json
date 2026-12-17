@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "project": "aster-south-landing",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -3,
+      0,
+      19
+    ],
+    [
+      4,
+      0,
+      21
+    ]
+  ],
+  "phases": {
+    "passage": "Follow the two silver stripes out of Aster Hall. Magenta marks the turn toward the storage fronts.",
+    "ends": "The two crossbars mirror one another. Work outward from cyan to a flush lamp and a graphite end on each side."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-3, 0, 19, "E", "ends"],
+    [-2, 0, 19, "L", "ends"],
+    [-1, 0, 19, "C", "ends"],
+    [0, 0, 19, "S", "passage"],
+    [1, 0, 19, "S", "passage"],
+    [2, 0, 19, "C", "ends"],
+    [3, 0, 19, "L", "ends"],
+    [4, 0, 19, "E", "ends"],
+    [0, 0, 20, "S", "passage"],
+    [1, 0, 20, "S", "passage"],
+    [-3, 0, 21, "E", "ends"],
+    [-2, 0, 21, "L", "ends"],
+    [-1, 0, 21, "C", "ends"],
+    [0, 0, 21, "M", "passage"],
+    [1, 0, 21, "M", "passage"],
+    [2, 0, 21, "C", "ends"],
+    [3, 0, 21, "L", "ends"],
+    [4, 0, 21, "E", "ends"]
+  ],
+  "changes": [],
+  "protect": [
+    "Storage wall and headers",
+    "Drawer controller and network cable",
+    "Walking lanes above the two center columns"
+  ],
+  "notes": [
+    "The [hall](../me-hub/) and landing share an origin. These eighteen tiles meet the south edge of the hall at south 19. The two walking lanes at east 0 and 1 run through the storage row. Keep three full blocks clear above them.",
+    "The [storage layout](storage.json) records the working crates separately from the floor. Vault moved to the east end beside Works. Approach all four stacks from the south. Keep the existing drawer controller and its cable connected.",
+    "Both lanes passed the walk test. The lowest block light measured at foot level across the eighteen tiles was 11."
+  ]
+}

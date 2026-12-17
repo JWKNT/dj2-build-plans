@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "aster-south-landing",
+  "completed_phases": [
+    "passage",
+    "ends"
+  ],
+  "checked": []
+}
