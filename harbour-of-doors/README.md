@@ -50,6 +50,10 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 The inner rail on the south walk reaches the east edge of the second crossing. A lamp marks west 31. On the north walk the limestone lane now continues between the beach posts to west 63. Follow it to the Mortum site. Leave the space beyond clear for the Arcana ring.
 
+**S6 is reserved for Draconic Evolution.** From the second crossing, go west past the Ender Utilities arch. Turn south at the next marble stripe. The landing has room for the dislocator receptacle and frame. The entrance and return path are clear.
+
+**N7 has a deck for Mortum.** Follow the north walk through the beach posts. The crew verified 47 blocks and a minimum light of eight on the open landing. Leave the edges clear for its rails and arch.
+
 The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
 
 ## Construction order
