@@ -456,21 +456,23 @@
 <text x="40" y="689" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#ceddeb">12</text>
 <rect x="171" y="167" width="114" height="114" fill="#bf664a"/>
 <text x="228" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="white">ARC</text>
-<rect x="125" y="535" width="206" height="22" fill="#385768"/>
-<rect x="194" y="535" width="68" height="22" fill="#cf7933"/>
-<text x="228" y="552" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="white">PRESS</text>
-<rect x="125" y="627" width="206" height="22" fill="#385768"/>
-<rect x="194" y="627" width="68" height="22" fill="#cf7933"/>
-<text x="228" y="644" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="white">PRESS</text>
+<rect x="125" y="535" width="206" height="45" fill="#385768"/>
+<rect x="194" y="535" width="68" height="45" fill="#cf7933"/>
+<text x="228" y="552" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white">PLATE</text>
+<text x="228" y="575" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white">GEAR</text>
+<rect x="125" y="627" width="206" height="45" fill="#385768"/>
+<rect x="194" y="627" width="68" height="45" fill="#cf7933"/>
+<text x="228" y="644" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white">WIRE</text>
+<text x="228" y="667" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white">ROD</text>
 <text x="510" y="136" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">01    Furnace</text>
 <text x="510" y="164" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Five wide, five deep, five high</text>
 <text x="510" y="212" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">02    Feed and power</text>
 <text x="510" y="240" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Load from above. Connect at the back.</text>
 <text x="510" y="378" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">03    Through road</text>
 <text x="510" y="406" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Seven clear lanes lead back to the hub.</text>
-<text x="510" y="536" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">04    Plate press</text>
+<text x="510" y="536" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">04    Plates and gears</text>
 <text x="510" y="564" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Input on the west. Collect at the east.</text>
-<text x="510" y="628" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">05    Second line</text>
+<text x="510" y="628" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">05    Wire and rods</text>
 <text x="510" y="656" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Leave room to exchange molds.</text>
 <text x="510" y="748" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#b0bcca">Offsets from the controller floor center</text>
 </svg>

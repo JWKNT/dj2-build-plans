@@ -1184,7 +1184,7 @@
     },
     {
       "id": "heavy-machinery",
-      "revision": 1,
+      "revision": 2,
       "status": "In progress",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",

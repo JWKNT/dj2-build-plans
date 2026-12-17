@@ -1,6 +1,6 @@
 # Heavy Machinery
 
-**In progress** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -10,19 +10,19 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
-**South bank** · Run the plate press east along south 6, with the second mold at south 10. The three central blocks are the press, with three spaces at each end for chests and conveyors. Rise through a service column at the side and feed power above each head. Keep the crossing between rows clear.
+**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Feed each line from the west and collect on the east. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
 Leave the original lines operating while the deck and utilities go in. Transfer one machine at a time. Preserve molds, inventories and electrodes. Run a known plate order and check the return before moving the next machine.
 
 ## On site
 
-The full road and striped end stop are in place. All 119 walking spaces registered light levels 11–14. Move the temporary graphite rails at east 46–59 out to the two banks as the floors advance. Keep the original machines running during construction.
+The road, end stop and north deck are complete. The 119 road spaces registered light levels 11–14. The 104 open north deck spaces measured 8–14 before equipment. Check the rear lanes again after installing the Arc Furnace. The crew has finished the west half of the press deck through east 52. The east half is under construction.
 
 ## Construction order
 
 1. **road** (162) Continue the silver road east with a graphite edge. Keep the middle seven lanes clear.
 2. **guard** (79) Install perimeter protection as you go. Carry the existing two striped plates to the far end.
 3. **arc** (140) Build the wider north bank with a solid graphite foundation. Keep two rear lanes free for service.
-4. **presses** (140) Align both press lines with the yellow floor markers. Leave access at both ends of each conveyor.
+4. **presses** (140) Align each pair with the yellow floor markers. Keep both ends of each conveyor accessible.
 5. **piers** (64) Start at the black feet and build the matching lamp posts. Set the yellow collar below the silver shoulder.
 6. **beams** (100) Bridge across the road and link both equipment banks above the intake and power routes.
 

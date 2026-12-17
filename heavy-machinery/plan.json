@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "heavy-machinery",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -26,7 +26,7 @@
     "road": "Continue the silver road east with a graphite edge. Keep the middle seven lanes clear.",
     "guard": "Install perimeter protection as you go. Carry the existing two striped plates to the far end.",
     "arc": "Build the wider north bank with a solid graphite foundation. Keep two rear lanes free for service.",
-    "presses": "Align both press lines with the yellow floor markers. Leave access at both ends of each conveyor.",
+    "presses": "Align each pair with the yellow floor markers. Keep both ends of each conveyor accessible.",
     "piers": "Start at the black feet and build the matching lamp posts. Set the yellow collar below the silver shoulder.",
     "beams": "Bridge across the road and link both equipment banks above the intake and power routes."
   },
@@ -812,7 +812,7 @@
     "Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.",
     "[Reserved equipment volumes](equipment.json) \u00b7 Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer\u2019s Manual.",
     "**North bank** \u00b7 Put the five by five by five Arc Furnace at east 50\u201354, north 6\u201310, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12\u201313 open for maintenance. The recessed center output faces the road.",
-    "**South bank** \u00b7 Run the plate press east along south 6, with the second mold at south 10. The three central blocks are the press, with three spaces at each end for chests and conveyors. Rise through a service column at the side and feed power above each head. Keep the crossing between rows clear.",
+    "**South bank** \u00b7 Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Feed each line from the west and collect on the east. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.",
     "Leave the original lines operating while the deck and utilities go in. Transfer one machine at a time. Preserve molds, inventories and electrodes. Run a known plate order and check the return before moving the next machine."
   ]
 }

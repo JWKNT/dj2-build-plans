@@ -68,7 +68,19 @@
         6
       ]
     ],
-    "Metal Press, second mold": [
+    "Metal Press, gear": [
+      [
+        51,
+        1,
+        7
+      ],
+      [
+        53,
+        3,
+        7
+      ]
+    ],
+    "Metal Press, wire": [
       [
         51,
         1,
@@ -78,6 +90,18 @@
         53,
         3,
         10
+      ]
+    ],
+    "Metal Press, rod": [
+      [
+        51,
+        1,
+        11
+      ],
+      [
+        53,
+        3,
+        11
       ]
     ],
     "Press 6 input": [
@@ -116,6 +140,42 @@
         6
       ]
     ],
+    "Press 7 input": [
+      [
+        48,
+        1,
+        7
+      ],
+      [
+        50,
+        2,
+        7
+      ]
+    ],
+    "Press 7 return": [
+      [
+        54,
+        1,
+        7
+      ],
+      [
+        56,
+        2,
+        7
+      ]
+    ],
+    "Press 7 overhead power": [
+      [
+        51,
+        4,
+        7
+      ],
+      [
+        53,
+        5,
+        7
+      ]
+    ],
     "Press 10 input": [
       [
         48,
@@ -151,6 +211,72 @@
         5,
         10
       ]
+    ],
+    "Press 11 input": [
+      [
+        48,
+        1,
+        11
+      ],
+      [
+        50,
+        2,
+        11
+      ]
+    ],
+    "Press 11 return": [
+      [
+        54,
+        1,
+        11
+      ],
+      [
+        56,
+        2,
+        11
+      ]
+    ],
+    "Press 11 overhead power": [
+      [
+        51,
+        4,
+        11
+      ],
+      [
+        53,
+        5,
+        11
+      ]
     ]
-  }
+  },
+  "lines": [
+    {
+      "south": 6,
+      "product": "plate",
+      "mold": "immersiveengineering:mold@0",
+      "feed": "west",
+      "output": "east"
+    },
+    {
+      "south": 7,
+      "product": "gear",
+      "mold": "immersiveengineering:mold@1",
+      "feed": "west",
+      "output": "east"
+    },
+    {
+      "south": 10,
+      "product": "wire",
+      "mold": "immersiveengineering:mold@4",
+      "feed": "west",
+      "output": "east"
+    },
+    {
+      "south": 11,
+      "product": "rod",
+      "mold": "immersiveengineering:mold@2",
+      "feed": "west",
+      "output": "east"
+    }
+  ]
 }
