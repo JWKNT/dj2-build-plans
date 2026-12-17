@@ -25,7 +25,9 @@ Extend the stone shell through the pier at north 29. The five new rows take 76 A
 
 Keep two blocks clear above the rear paths. Three oak trim pieces behind row three on each side can bridge the gap to the first banks. The geometry has been checked. Test both extensions separately with one sample before loading either wall. Use one network connection per drawer group. Leave the second set of bus and controller positions unused if both tests pass.
 
-Use a dedicated compacting drawer for each metal with a compatible recipe. Test one ingot and confirm its conversions and return count before moving stock. A block, nine ingots and 81 nuggets can describe the same material. Count it once. Leave incompatible items in digital storage and keep the seven reserves locked and empty.
+The installed Storage Drawers recipe helper found 19 metals with both block and nugget conversions. Ironwood, Yellorium, Relic and Energized Osmium convert between blocks and ingots only. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion. Keep their marked positions and the seven reserves empty and locked.
+
+Each listed conversion returned the original item in reverse. Test one ingot and confirm its return count in the actual drawer before moving shared stock. A block, nine ingots and 81 nuggets can describe the same material. Count it once.
 
 ## Drawer assignments
 

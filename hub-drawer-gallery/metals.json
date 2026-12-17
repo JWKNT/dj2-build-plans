@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "Planned. Test the bridge and conversion for each metal before loading stock.",
+  "status": "Recipe preview only. Test both bridges and drawer counts before loading stock. Each conversion between adjacent tiers uses nine of the smaller unit.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -64,7 +64,11 @@
         -25
       ],
       "metal": "Iron",
-      "face": "east"
+      "face": "east",
+      "ingot": "minecraft:iron_ingot@0",
+      "block": "minecraft:iron_block@0",
+      "nugget": "minecraft:iron_nugget@0",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -73,7 +77,11 @@
         -26
       ],
       "metal": "Gold",
-      "face": "east"
+      "face": "east",
+      "ingot": "minecraft:gold_ingot@0",
+      "block": "minecraft:gold_block@0",
+      "nugget": "minecraft:gold_nugget@0",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -82,7 +90,11 @@
         -27
       ],
       "metal": "Copper",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@128",
+      "block": "thermalfoundation:storage@0",
+      "nugget": "thermalfoundation:material@192",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -91,7 +103,11 @@
         -28
       ],
       "metal": "Tin",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@129",
+      "block": "thermalfoundation:storage@1",
+      "nugget": "thermalfoundation:material@193",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -100,7 +116,11 @@
         -25
       ],
       "metal": "Silver",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@130",
+      "block": "thermalfoundation:storage@2",
+      "nugget": "thermalfoundation:material@194",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -109,7 +129,11 @@
         -26
       ],
       "metal": "Lead",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@131",
+      "block": "thermalfoundation:storage@3",
+      "nugget": "thermalfoundation:material@195",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -118,7 +142,11 @@
         -27
       ],
       "metal": "Nickel",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@133",
+      "block": "thermalfoundation:storage@5",
+      "nugget": "thermalfoundation:material@197",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -127,7 +155,11 @@
         -28
       ],
       "metal": "Aluminum",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@132",
+      "block": "thermalfoundation:storage@4",
+      "nugget": "thermalfoundation:material@196",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -136,7 +168,11 @@
         -25
       ],
       "metal": "Osmium",
-      "face": "east"
+      "face": "east",
+      "ingot": "mekanism:ingot@1",
+      "block": "mekanism:basicblock@0",
+      "nugget": "mekanism:nugget@1",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -145,7 +181,11 @@
         -26
       ],
       "metal": "Platinum",
-      "face": "east"
+      "face": "east",
+      "ingot": "thermalfoundation:material@134",
+      "block": "thermalfoundation:storage@6",
+      "nugget": "thermalfoundation:material@198",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -154,7 +194,10 @@
         -27
       ],
       "metal": "Yellorium",
-      "face": "east"
+      "face": "east",
+      "ingot": "bigreactors:ingotyellorium@0",
+      "block": "bigreactors:blockyellorium@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [
@@ -172,7 +215,11 @@
         -25
       ],
       "metal": "Realmite",
-      "face": "east"
+      "face": "east",
+      "ingot": "divinerpg:realmite_ingot@0",
+      "block": "divinerpg:realmite_block@0",
+      "nugget": "divinerpg:realmite_nugget@0",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -181,7 +228,10 @@
         -26
       ],
       "metal": "Ironwood",
-      "face": "east"
+      "face": "east",
+      "ingot": "twilightforest:ironwood_ingot@0",
+      "block": "twilightforest:block_storage@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [
@@ -190,7 +240,10 @@
         -27
       ],
       "metal": "Relic",
-      "face": "east"
+      "face": "east",
+      "ingot": "contenttweaker:relic_ingot@0",
+      "block": "contenttweaker:relic_block@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [
@@ -208,7 +261,11 @@
         -25
       ],
       "metal": "Steel",
-      "face": "west"
+      "face": "west",
+      "ingot": "thermalfoundation:material@160",
+      "block": "thermalfoundation:storage_alloy@0",
+      "nugget": "thermalfoundation:material@224",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -217,7 +274,11 @@
         -26
       ],
       "metal": "Bronze",
-      "face": "west"
+      "face": "west",
+      "ingot": "thermalfoundation:material@163",
+      "block": "thermalfoundation:storage_alloy@3",
+      "nugget": "thermalfoundation:material@227",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -226,7 +287,11 @@
         -27
       ],
       "metal": "Invar",
-      "face": "west"
+      "face": "west",
+      "ingot": "thermalfoundation:material@162",
+      "block": "thermalfoundation:storage_alloy@2",
+      "nugget": "thermalfoundation:material@226",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -235,7 +300,11 @@
         -28
       ],
       "metal": "Electrum",
-      "face": "west"
+      "face": "west",
+      "ingot": "thermalfoundation:material@161",
+      "block": "thermalfoundation:storage_alloy@1",
+      "nugget": "thermalfoundation:material@225",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -244,7 +313,9 @@
         -25
       ],
       "metal": "Red alloy",
-      "face": "west"
+      "face": "west",
+      "ingot": "projectred-core:resource_item@103",
+      "recipe_preview": "keep digital"
     },
     {
       "at": [
@@ -253,7 +324,11 @@
         -26
       ],
       "metal": "Constantan",
-      "face": "west"
+      "face": "west",
+      "ingot": "thermalfoundation:material@164",
+      "block": "thermalfoundation:storage_alloy@4",
+      "nugget": "thermalfoundation:material@228",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -262,7 +337,11 @@
         -27
       ],
       "metal": "Aluminum brass",
-      "face": "west"
+      "face": "west",
+      "ingot": "tconstruct:ingots@5",
+      "block": "tconstruct:metal@5",
+      "nugget": "tconstruct:nuggets@5",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -271,7 +350,9 @@
         -28
       ],
       "metal": "HOP graphite",
-      "face": "west"
+      "face": "west",
+      "ingot": "immersiveengineering:material@19",
+      "recipe_preview": "keep digital"
     },
     {
       "at": [
@@ -280,7 +361,11 @@
         -25
       ],
       "metal": "Conductive iron",
-      "face": "west"
+      "face": "west",
+      "ingot": "enderio:item_alloy_ingot@4",
+      "block": "enderio:block_alloy@4",
+      "nugget": "enderio:item_alloy_nugget@4",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -289,7 +374,11 @@
         -26
       ],
       "metal": "Energetic alloy",
-      "face": "west"
+      "face": "west",
+      "ingot": "enderio:item_alloy_ingot@1",
+      "block": "enderio:block_alloy@1",
+      "nugget": "enderio:item_alloy_nugget@1",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -298,7 +387,10 @@
         -27
       ],
       "metal": "Energized osmium",
-      "face": "west"
+      "face": "west",
+      "ingot": "contenttweaker:energized_osmium_ingot@0",
+      "block": "contenttweaker:energized_osmium_block@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [

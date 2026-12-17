@@ -44,7 +44,7 @@
 <rect x="650" y="471" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="478" width="122" height="3" fill="#ffc86c"/>
 <text x="718" y="513" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Electrum</text>
 <rect x="650" y="398" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="405" width="122" height="3" fill="#ffc86c"/>
-<text x="718" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">HOP graphite</text>
+<text x="718" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#fbfbf4" font-weight="600">ME · HOP graphite</text>
 <rect x="650" y="325" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="332" width="122" height="3" fill="#4b5e73"/>
 <text x="718" y="367" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#96a8ba" font-weight="600">Reserve</text>
 <rect x="650" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="657" y="259" width="122" height="3" fill="#4b5e73"/>
@@ -71,11 +71,11 @@
 <rect x="1076" y="471" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="478" width="122" height="3" fill="#ffc86c"/>
 <text x="1144" y="513" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Steel</text>
 <rect x="1076" y="398" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="405" width="122" height="3" fill="#ffc86c"/>
-<text x="1144" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#fbfbf4" font-weight="600">Red alloy</text>
+<text x="1144" y="440" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#fbfbf4" font-weight="600">ME · Red alloy</text>
 <rect x="1076" y="325" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="332" width="122" height="3" fill="#ffc86c"/>
 <text x="1144" y="367" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#fbfbf4" font-weight="600">Conductive iron</text>
 <rect x="1076" y="252" width="136" height="66" rx="5" fill="#233347"/><rect x="1083" y="259" width="122" height="3" fill="#4b5e73"/>
 <text x="1144" y="294" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#96a8ba" font-weight="600">Reserve</text>
-<text x="42" y="593" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#f7f3e9" font-weight="600">32 positions   /   25 proposed metals   /   7 reserves</text>
-<text x="42" y="634" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#b6c7d4" font-weight="400">Check each recipe and lock every drawer. Leave reserves empty. The six trim pieces sit behind row three.</text>
+<text x="42" y="593" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#f7f3e9" font-weight="600">32 positions   /   23 candidates   /   2 stay in ME   /   7 reserves</text>
+<text x="42" y="634" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#b6c7d4" font-weight="400">Keep the two ME positions and seven reserves locked and empty. Test one ingot before loading each other position.</text>
 </svg>
