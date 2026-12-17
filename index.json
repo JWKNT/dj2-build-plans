@@ -1231,6 +1231,16 @@
       "plan": "aster-drive-bank/plan.json",
       "structure": "aster-drive-bank/structure.nbt",
       "blocks": 53
+    },
+    {
+      "id": "lantern-pier",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the deck below the middle blue rail on the west end of the south harbour walk",
+      "plan": "lantern-pier/plan.json",
+      "structure": "lantern-pier/structure.nbt",
+      "blocks": 163
     }
   ],
   "assemblies": [

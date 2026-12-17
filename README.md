@@ -122,6 +122,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster south landing](aster-south-landing/) | 2 | Built. Two lanes through the storage wall with paired lamp bands. | The center floor tile under the future main controller |
 | [Aster plinth](aster-plinth/) | 1 | Built. A five-wide illuminated base under the main ME controller. | The center floor tile under the future main controller |
 | [Aster drive bank](aster-drive-bank/) | 2 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
+| [Lantern pier](lantern-pier/) | 1 | In progress. Three lanes to the beach and a lantern lookout at the bend. | The deck below the middle blue rail on the west end of the south harbour walk |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
