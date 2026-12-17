@@ -16,7 +16,11 @@ Preserve the furnace inventory, molds and electrodes. Leave the existing Arc Fur
 
 ## On site
 
-Both decks, the road, the perimeter and the four south piers are in place. The south roof has its two crossbeams and side rails. The first north pier stands at east 47 and north 6. The spans over the road are still open. Count the six extra silver blocks in the middle of the south roof as part of this revision.
+Both decks, the road, the perimeter and the south roof are in place. A single silver beam carries the relay above the presses. The first north pier stands at east 47 and north 6. The spans over the road are still open.
+
+Feed the **west hoppers** from the outer aisle and collect from the **east iron chests**. From the road, the first pair makes plates and gears. Cross the two open lanes to reach wire and rods. The [port details](equipment.json) include the labels on the graphite plinths. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
+
+The [Arc Furnace layout](arc-layout.json) maps the 77 parts to the north bay. Keep the cauldron facing the road. Leave the two rear lanes clear for access to the connector and slag outlet.
 
 Before installation, the 119 open road spaces registered light levels 11–14. Both decks had 104 open spaces each. The north deck measured 8–14 and the south deck 11–14. Check the rear lanes again after fitting the equipment.
 

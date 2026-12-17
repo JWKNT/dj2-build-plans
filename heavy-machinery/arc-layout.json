@@ -1,0 +1,584 @@
+{
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the center floor tile under the future main controller",
+  "status": "Proposed relocation. Leave the operating furnace and its contents in place until the new supply and access are confirmed.",
+  "layout": "Mouth toward the south road. Route the power connector over the service lane at the north rear. Leave all omitted spaces clear.",
+  "mouth": [
+    52,
+    1,
+    -6
+  ],
+  "control": [
+    54,
+    2,
+    -6
+  ],
+  "rear_connector": [
+    52,
+    2,
+    -11
+  ],
+  "counts": {
+    "Steel Scaffolding": 5,
+    "Steel Sheetmetal Slab": 14,
+    "Cauldron": 1,
+    "Block of Steel": 6,
+    "Steel Sheetmetal": 8,
+    "Heavy Engineering Block": 5,
+    "Redstone Engineering Block": 1,
+    "Reinforced Blast Brick": 27,
+    "Light Engineering Block": 10
+  },
+  "columns": [
+    "east",
+    "up",
+    "south",
+    "item",
+    "name"
+  ],
+  "parts": [
+    [
+      54,
+      1,
+      -6,
+      "immersiveengineering:metal_decoration1@1",
+      "Steel Scaffolding"
+    ],
+    [
+      53,
+      1,
+      -6,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      52,
+      1,
+      -6,
+      "minecraft:cauldron@0",
+      "Cauldron"
+    ],
+    [
+      51,
+      1,
+      -6,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      50,
+      1,
+      -6,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      54,
+      1,
+      -7,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      53,
+      1,
+      -7,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      52,
+      1,
+      -7,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      51,
+      1,
+      -7,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      50,
+      1,
+      -7,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      54,
+      1,
+      -8,
+      "immersiveengineering:storage@8",
+      "Block of Steel"
+    ],
+    [
+      53,
+      1,
+      -8,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      52,
+      1,
+      -8,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      51,
+      1,
+      -8,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      50,
+      1,
+      -8,
+      "immersiveengineering:storage@8",
+      "Block of Steel"
+    ],
+    [
+      54,
+      1,
+      -9,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      53,
+      1,
+      -9,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      52,
+      1,
+      -9,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      51,
+      1,
+      -9,
+      "immersiveengineering:sheetmetal_slab@8",
+      "Steel Sheetmetal Slab"
+    ],
+    [
+      50,
+      1,
+      -9,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      54,
+      1,
+      -10,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      53,
+      1,
+      -10,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      52,
+      1,
+      -10,
+      "immersiveengineering:metal_decoration0@5",
+      "Heavy Engineering Block"
+    ],
+    [
+      51,
+      1,
+      -10,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      50,
+      1,
+      -10,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      54,
+      2,
+      -6,
+      "immersiveengineering:metal_decoration0@3",
+      "Redstone Engineering Block"
+    ],
+    [
+      54,
+      2,
+      -8,
+      "immersiveengineering:storage@8",
+      "Block of Steel"
+    ],
+    [
+      53,
+      2,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      2,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      2,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      50,
+      2,
+      -8,
+      "immersiveengineering:storage@8",
+      "Block of Steel"
+    ],
+    [
+      54,
+      2,
+      -9,
+      "immersiveengineering:metal_decoration0@5",
+      "Heavy Engineering Block"
+    ],
+    [
+      53,
+      2,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      2,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      2,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      50,
+      2,
+      -9,
+      "immersiveengineering:metal_decoration0@5",
+      "Heavy Engineering Block"
+    ],
+    [
+      54,
+      2,
+      -10,
+      "immersiveengineering:metal_decoration0@5",
+      "Heavy Engineering Block"
+    ],
+    [
+      53,
+      2,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      52,
+      2,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      51,
+      2,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      50,
+      2,
+      -10,
+      "immersiveengineering:metal_decoration0@5",
+      "Heavy Engineering Block"
+    ],
+    [
+      53,
+      3,
+      -6,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      3,
+      -6,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      3,
+      -6,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      53,
+      3,
+      -7,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      3,
+      -7,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      3,
+      -7,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      54,
+      3,
+      -8,
+      "immersiveengineering:storage@8",
+      "Block of Steel"
+    ],
+    [
+      53,
+      3,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      3,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      3,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      50,
+      3,
+      -8,
+      "immersiveengineering:storage@8",
+      "Block of Steel"
+    ],
+    [
+      53,
+      3,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      3,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      3,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      54,
+      3,
+      -10,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      53,
+      3,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      52,
+      3,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      51,
+      3,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      50,
+      3,
+      -10,
+      "immersiveengineering:sheetmetal@8",
+      "Steel Sheetmetal"
+    ],
+    [
+      53,
+      4,
+      -7,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      4,
+      -7,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      4,
+      -7,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      53,
+      4,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      4,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      4,
+      -8,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      53,
+      4,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      52,
+      4,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      51,
+      4,
+      -9,
+      "immersiveengineering:stone_decoration@2",
+      "Reinforced Blast Brick"
+    ],
+    [
+      53,
+      4,
+      -10,
+      "immersiveengineering:metal_decoration1@1",
+      "Steel Scaffolding"
+    ],
+    [
+      52,
+      4,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      51,
+      4,
+      -10,
+      "immersiveengineering:metal_decoration1@1",
+      "Steel Scaffolding"
+    ],
+    [
+      52,
+      5,
+      -8,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      52,
+      5,
+      -9,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      53,
+      5,
+      -10,
+      "immersiveengineering:metal_decoration1@1",
+      "Steel Scaffolding"
+    ],
+    [
+      52,
+      5,
+      -10,
+      "immersiveengineering:metal_decoration0@4",
+      "Light Engineering Block"
+    ],
+    [
+      51,
+      5,
+      -10,
+      "immersiveengineering:metal_decoration1@1",
+      "Steel Scaffolding"
+    ]
+  ]
+}

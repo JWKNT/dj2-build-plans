@@ -6,7 +6,7 @@
     "south"
   ],
   "ranges": "inclusive",
-  "status": "reserved",
+  "status": "Press bodies and ports installed. Arc bay reserved.",
   "volumes": {
     "Arc Furnace, front south": [
       [
@@ -255,28 +255,302 @@
       "product": "plate",
       "mold": "immersiveengineering:mold@0",
       "feed": "west",
-      "output": "east"
+      "output": "east",
+      "ports": [
+        {
+          "position": [
+            50,
+            2,
+            6
+          ],
+          "item": "minecraft:hopper@0",
+          "facing": "east"
+        },
+        {
+          "position": [
+            54,
+            2,
+            6
+          ],
+          "item": "ironchest:iron_chest@0",
+          "facing": "east"
+        }
+      ],
+      "plinths": [
+        {
+          "position": [
+            50,
+            1,
+            6
+          ],
+          "item": "chisel:tyrian@13"
+        },
+        {
+          "position": [
+            54,
+            1,
+            6
+          ],
+          "item": "chisel:tyrian@13"
+        }
+      ],
+      "signs": [
+        {
+          "position": [
+            49,
+            1,
+            6
+          ],
+          "facing": "west",
+          "lines": [
+            "PRESS  /  01",
+            "PLATES",
+            "---------",
+            "Ingots in"
+          ]
+        },
+        {
+          "position": [
+            55,
+            1,
+            6
+          ],
+          "facing": "east",
+          "lines": [
+            "PRESS  /  01",
+            "PLATES",
+            "---------",
+            "Collect here"
+          ]
+        }
+      ]
     },
     {
       "south": 7,
       "product": "gear",
       "mold": "immersiveengineering:mold@1",
       "feed": "west",
-      "output": "east"
+      "output": "east",
+      "ports": [
+        {
+          "position": [
+            50,
+            2,
+            7
+          ],
+          "item": "minecraft:hopper@0",
+          "facing": "east"
+        },
+        {
+          "position": [
+            54,
+            2,
+            7
+          ],
+          "item": "ironchest:iron_chest@0",
+          "facing": "east"
+        }
+      ],
+      "plinths": [
+        {
+          "position": [
+            50,
+            1,
+            7
+          ],
+          "item": "chisel:tyrian@13"
+        },
+        {
+          "position": [
+            54,
+            1,
+            7
+          ],
+          "item": "chisel:tyrian@13"
+        }
+      ],
+      "signs": [
+        {
+          "position": [
+            49,
+            1,
+            7
+          ],
+          "facing": "west",
+          "lines": [
+            "PRESS  /  02",
+            "GEARS",
+            "---------",
+            "Ingots in"
+          ]
+        },
+        {
+          "position": [
+            55,
+            1,
+            7
+          ],
+          "facing": "east",
+          "lines": [
+            "PRESS  /  02",
+            "GEARS",
+            "---------",
+            "Collect here"
+          ]
+        }
+      ]
     },
     {
       "south": 10,
       "product": "wire",
       "mold": "immersiveengineering:mold@4",
       "feed": "west",
-      "output": "east"
+      "output": "east",
+      "ports": [
+        {
+          "position": [
+            50,
+            2,
+            10
+          ],
+          "item": "minecraft:hopper@0",
+          "facing": "east"
+        },
+        {
+          "position": [
+            54,
+            2,
+            10
+          ],
+          "item": "ironchest:iron_chest@0",
+          "facing": "east"
+        }
+      ],
+      "plinths": [
+        {
+          "position": [
+            50,
+            1,
+            10
+          ],
+          "item": "chisel:tyrian@13"
+        },
+        {
+          "position": [
+            54,
+            1,
+            10
+          ],
+          "item": "chisel:tyrian@13"
+        }
+      ],
+      "signs": [
+        {
+          "position": [
+            49,
+            1,
+            10
+          ],
+          "facing": "west",
+          "lines": [
+            "PRESS  /  03",
+            "WIRE",
+            "---------",
+            "Plates in"
+          ]
+        },
+        {
+          "position": [
+            55,
+            1,
+            10
+          ],
+          "facing": "east",
+          "lines": [
+            "PRESS  /  03",
+            "WIRE",
+            "---------",
+            "Collect here"
+          ]
+        }
+      ]
     },
     {
       "south": 11,
       "product": "rod",
       "mold": "immersiveengineering:mold@2",
       "feed": "west",
-      "output": "east"
+      "output": "east",
+      "ports": [
+        {
+          "position": [
+            50,
+            2,
+            11
+          ],
+          "item": "minecraft:hopper@0",
+          "facing": "east"
+        },
+        {
+          "position": [
+            54,
+            2,
+            11
+          ],
+          "item": "ironchest:iron_chest@0",
+          "facing": "east"
+        }
+      ],
+      "plinths": [
+        {
+          "position": [
+            50,
+            1,
+            11
+          ],
+          "item": "chisel:tyrian@13"
+        },
+        {
+          "position": [
+            54,
+            1,
+            11
+          ],
+          "item": "chisel:tyrian@13"
+        }
+      ],
+      "signs": [
+        {
+          "position": [
+            49,
+            1,
+            11
+          ],
+          "facing": "west",
+          "lines": [
+            "PRESS  /  04",
+            "RODS",
+            "---------",
+            "Ingots in"
+          ]
+        },
+        {
+          "position": [
+            55,
+            1,
+            11
+          ],
+          "facing": "east",
+          "lines": [
+            "PRESS  /  04",
+            "RODS",
+            "---------",
+            "Collect here"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "arc": "arc-layout.json",
+  "power": "press-power.json"
 }
