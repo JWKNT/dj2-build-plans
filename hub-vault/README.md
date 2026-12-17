@@ -1,5 +1,9 @@
 # Hub Vault
 
+![Planned exterior and diagonal cutaway of Aster Hall](section.png)
+
+The two views combine the [hall](../me-hub/), its [inner ceiling](../me-hub/petal-vault/) and the outer vault. They show the planned structure without equipment. The section cuts diagonally across the center above the main floor.
+
 **In progress** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
