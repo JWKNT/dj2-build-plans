@@ -31,6 +31,16 @@ The installed Storage Drawers recipe helper found 19 metals with both block and 
 
 Each listed conversion returned the original item in reverse. Test one ingot and confirm its return count in the actual drawer before moving shared stock. A block, nine ingots and 81 nuggets can describe the same material. Count it once.
 
+## North Star
+
+The [compass rose](north-star.json) hangs over the silver rail at north 29. Face north toward the end of the aisle. The magenta tips align with the center stripe and the two illuminated piers.
+
+![North Star and its two lamp patterns](north-star.svg)
+
+The nine granite blocks fill rows 3 through 5. The drawing shows the south face. Apply the pattern to the northmost sixteenth of the air at north 28. Each dark cut in the smaller drawing removes one bit from the inward face of a lamp at north 24. Both lamps still give block light 15. All 2,304 cells of the relief were checked.
+
+When the gallery grows, keep the rail in place while moving the nine relief tiles, then the granite and magenta frame. Leave the carved lamps in the pier. Reassemble the rose at the new end with its four tips on the axes.
+
 ## Drawer assignments
 
 For the first two banks, put the most frequently used materials closest to the hall. Number the rows from the bottom. A framed block holds four compartments.
