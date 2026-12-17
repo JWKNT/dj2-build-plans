@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -58,14 +58,14 @@
     ],
     [
       1,
-      -4,
+      -3,
       16,
       "B",
       "minecraft:air@0"
     ],
     [
       1,
-      -4,
+      -3,
       21,
       "B",
       "minecraft:air@0"
@@ -137,20 +137,6 @@
       3,
       -4,
       17,
-      "B",
-      "minecraft:air@0"
-    ],
-    [
-      3,
-      -4,
-      18,
-      "B",
-      "minecraft:air@0"
-    ],
-    [
-      3,
-      -4,
-      19,
       "B",
       "minecraft:air@0"
     ],
@@ -173,6 +159,20 @@
       -3,
       17,
       "L",
+      "minecraft:air@0"
+    ],
+    [
+      3,
+      -3,
+      18,
+      "B",
+      "minecraft:air@0"
+    ],
+    [
+      3,
+      -3,
+      19,
+      "B",
       "minecraft:air@0"
     ],
     [
@@ -238,5 +238,56 @@
     21,
     "minecraft:torch@5"
   ],
-  "status": "Reserved for house lead"
+  "checked": 103,
+  "walking": [
+    [
+      4,
+      -5,
+      15,
+      14
+    ],
+    [
+      4,
+      -5,
+      16,
+      13
+    ],
+    [
+      4,
+      -5,
+      17,
+      12
+    ],
+    [
+      4,
+      -5,
+      18,
+      12
+    ],
+    [
+      4,
+      -5,
+      19,
+      13
+    ],
+    [
+      4,
+      -5,
+      20,
+      14
+    ],
+    [
+      4,
+      -5,
+      21,
+      13
+    ],
+    [
+      4,
+      -5,
+      22,
+      12
+    ]
+  ],
+  "status": "Built"
 }

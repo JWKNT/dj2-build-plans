@@ -20,8 +20,10 @@
 <text x="69" y="323" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">E</text>
 <rect x="98" y="291" width="51" height="51" rx="3" fill="#faba56"/>
 <text x="123" y="323" font-size="18" fill="#142536" font-weight="700" text-anchor="middle">L</text>
-<rect x="152" y="291" width="51" height="51" rx="3" fill="#1a3142"/>
-<rect x="206" y="291" width="51" height="51" rx="3" fill="#1a3142"/>
+<rect x="152" y="291" width="51" height="51" rx="3" fill="#205787"/>
+<text x="177" y="323" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
+<rect x="206" y="291" width="51" height="51" rx="3" fill="#205787"/>
+<text x="231" y="323" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
 <rect x="260" y="291" width="51" height="51" rx="3" fill="#faba56"/>
 <text x="285" y="323" font-size="18" fill="#142536" font-weight="700" text-anchor="middle">L</text>
 <rect x="314" y="291" width="51" height="51" rx="3" fill="#384e61"/>
@@ -30,10 +32,8 @@
 <text x="69" y="377" font-size="18" fill="#142536" font-weight="700" text-anchor="middle">S</text>
 <rect x="98" y="345" width="51" height="51" rx="3" fill="#205787"/>
 <text x="123" y="377" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
-<rect x="152" y="345" width="51" height="51" rx="3" fill="#205787"/>
-<text x="177" y="377" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
-<rect x="206" y="345" width="51" height="51" rx="3" fill="#205787"/>
-<text x="231" y="377" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
+<rect x="152" y="345" width="51" height="51" rx="3" fill="#1a3142"/>
+<rect x="206" y="345" width="51" height="51" rx="3" fill="#1a3142"/>
 <rect x="260" y="345" width="51" height="51" rx="3" fill="#b2c4d2"/>
 <text x="285" y="377" font-size="18" fill="#142536" font-weight="700" text-anchor="middle">S</text>
 <rect x="314" y="345" width="51" height="51" rx="3" fill="#d59240"/>
@@ -52,13 +52,13 @@
 <text x="700" y="269" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">E</text>
 <rect x="567" y="291" width="51" height="51" rx="3" fill="#205787"/>
 <text x="592" y="323" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
-<rect x="621" y="291" width="51" height="51" rx="3" fill="#1a3142"/>
+<rect x="621" y="291" width="51" height="51" rx="3" fill="#205787"/>
+<text x="646" y="323" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
 <rect x="675" y="291" width="51" height="51" rx="3" fill="#faba56"/>
 <text x="700" y="323" font-size="18" fill="#142536" font-weight="700" text-anchor="middle">L</text>
 <rect x="567" y="345" width="51" height="51" rx="3" fill="#205787"/>
 <text x="592" y="377" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
-<rect x="621" y="345" width="51" height="51" rx="3" fill="#205787"/>
-<text x="646" y="377" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">B</text>
+<rect x="621" y="345" width="51" height="51" rx="3" fill="#1a3142"/>
 <rect x="675" y="345" width="51" height="51" rx="3" fill="#b2c4d2"/>
 <text x="700" y="377" font-size="18" fill="#142536" font-weight="700" text-anchor="middle">S</text>
 <text x="567" y="436" font-size="16" fill="#89eadb" font-weight="650" text-anchor="start">EAST   →   WEST</text>

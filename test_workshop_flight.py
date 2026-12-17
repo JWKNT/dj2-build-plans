@@ -43,10 +43,12 @@ class Workshop(unittest.TestCase):
         self.assertTrue(all(k == 'minecraft:air@0' for x, y, z, c, k in data['blocks']))
         for z in [16, 21]:
             for x in range(0, 3):
-                self.assertIn((x, -4, z), blocks)
+                self.assertIn((x, -3, z), blocks)
+                self.assertEqual((x, -4, z) in blocks, x != 1)
                 self.assertIn((x, -2, z), blocks)
         for z in range(16, 22):
             self.assertIn((3, -2, z), blocks)
-            self.assertTrue((3, -4, z) in blocks or (3, -3, z) in blocks)
+            self.assertIn((3, -3, z), blocks)
+            self.assertEqual((3, -4, z) in blocks, z not in (18, 19, 21))
             self.assertTrue(all((4, y, z) not in blocks for y in range(-5, 0)))
         self.assertNotIn(tuple(data['torch'][:3]), blocks)

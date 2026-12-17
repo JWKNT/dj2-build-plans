@@ -65,3 +65,11 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y -1
 
 ![Layer -1](layer--1.svg)
+
+## The lake window
+
+![Side and return elevations](guard.svg)
+
+The [31-block guard](guard.json) encloses three sides of the drop at the junction. Keep the graphite rail under the windows. The blue crossbar runs above eye level. Two open cells face west and one faces each branch. The torch below the south corner stays in place.
+
+The center of the lane is four east, five down and eighteen south of the hub anchor. Leave this position clear for arrivals. All 103 positions around the screen were checked in place, including the cable route above. The eight walking tiles measured 12 to 14 block light.
