@@ -4,7 +4,7 @@
 
 The two views combine the [hall](../me-hub/), its [inner ceiling](../me-hub/petal-vault/) and the outer vault. They show the planned structure without equipment. The section cuts diagonally across the center above the main floor.
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 1
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -12,7 +12,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 ![Top view of the planned vault with verified positions by sector](vault.svg)
 
-The chart shows the intended top surface. The bars count positions that builders have checked in the world. Unreported work might already be in place. The crew file uses the same coordinates and keys as the plan, grouped by section and tier.
+The chart shows the intended top surface. The bars count positions that builders have checked in the world. Builders verified all 1,173 positions, including the upright edges. The crew file uses the same coordinates and keys as the plan, grouped by section and tier.
 
 Fit the three lamps along each north and south shoulder and the single midline lamp on each east and west shoulder as you work on tier 11. Those tier 12 lights keep the lower panels lit during construction. Keep the center pole clear, including the air block below the cap lamp.
 
@@ -20,6 +20,12 @@ The six steps share the [Aster Hall](../me-hub/) origin and all five finishes. T
 Each phase includes its raised edge on the next layer. Check the phase in the block list before placing a layer. Leave the existing arches and crown in place.
 The 37 lamps give at least eight predicted block light on every top surface in an empty sky model. Check actual light, including under nearby overhangs. Keep temporary work lit overnight.
 The central 3 × 3 cap at level 14 lifts out for future services. The shaft below it stays open through level 13.
+
+## Lighting survey
+
+![Block light measured above the 945 roof tiles](light.svg)
+
+The crew checked the roof in sections during construction. The chart uses the latest reading for each tile. The lowest reading was 8. The north access gap is sealed and the temporary stair has been removed.
 
 ## Construction order
 

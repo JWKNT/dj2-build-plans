@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the roof and close the stair | Fit the N4 and N5 arches | Inspect the harbour lights |
+| House lead | Fit the N4 and N5 arches | Inspect the harbour lights | Mark the upper stair lanes |
 | Pier crew | Lay the N4 deck | Lay the N5 deck | Check light and clearance on the finished approaches |
-| Frame builder | Check gabbro stair stock and recipes | Survey the Grand Stair lights | Check the stock of blue Tyrian |
-| South | Finish the east half of south tier 11 | Check all walking surfaces | Confirm the stair is clear |
+| Frame builder | Craft gabbro and black granite stairs | Survey the Grand Stair lights | Check the stock of blue Tyrian |
+| South | Supply picks | Check the stock of spare tools | Inspect the south entry |
 
 Use the [north landing rows](harbour-of-doors/north-rows.md) for the next three bays. Each landing uses 47 deck blocks. The upper kit is counted separately.
 
@@ -19,7 +19,7 @@ The [new walk](lantern-pier/) starts at west 23, north 4 from the middle stair. 
 
 Use the [roof map and material counts](hub-vault/) and [lists by section](hub-vault/sections.json) from revision 1 above the existing [petal vault](me-hub/petal-vault/). Keep the center totem intact. Count east as positive x and south as positive z. The north and south crews own the diagonal seams. East and west stop one block short of each seam. Follow the phase column in the [block list](hub-vault/plan.json) to include the upright edge of each step.
 
-Leave the gap at (6, 9, −16) open for the temporary stair until the last builder descends. The [progress file](hub-vault/progress.json) lists verified positions. Check each work area in person before placing anything. Confirm each working surface has at least eight block light.
+The north stair is gone and the roof is sealed. Use the [light survey](hub-vault/light.svg) when changing lamps or raised edges. The [progress file](hub-vault/progress.json) lists verified positions. Check each work area in person before placing anything. Confirm each working surface has at least eight block light.
 
 The [east machine gallery](east-machine-gallery/) is open. Use the left crate for input and the right for output. Keep all four duct pairs separate and leave the access walk behind the machines clear.
 
