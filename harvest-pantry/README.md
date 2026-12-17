@@ -1,6 +1,6 @@
 # Harvest Pantry
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile of Aster Hall under the main controller. North is up. Count east from the left and south from the top.
 
@@ -15,8 +15,8 @@ The Java structure has the 18 new full blocks before carving. The two graphite f
 
 1. **counter** (3) Extend the two existing graphite feet westward by three blocks. The railing stays intact.
 2. **serving** (5) Aim south from the north aisle. Set the full four-compartment oak drawer between the two magenta squares, with silver outside.
-3. **frieze** (5) Place three graphite panels between two lamps. Make the gold relief after fitting the upper trim.
-4. **cornice** (5) Finish with two silver blocks on each side of the graphite keystone.
+3. **frieze** (5) Start at the cyan column on the east and work west. Place three graphite panels between two lamps. Make the gold relief after fitting the upper trim.
+4. **cornice** (5) Work west from the same column. Place two silver blocks on each side of the graphite keystone.
 
 ## Target palette
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "harvest-pantry",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile of Aster Hall under the main controller",
   "axes": [
@@ -25,8 +25,8 @@
   "phases": {
     "counter": "Extend the two existing graphite feet westward by three blocks. The railing stays intact.",
     "serving": "Aim south from the north aisle. Set the full four-compartment oak drawer between the two magenta squares, with silver outside.",
-    "frieze": "Place three graphite panels between two lamps. Make the gold relief after fitting the upper trim.",
-    "cornice": "Finish with two silver blocks on each side of the graphite keystone."
+    "frieze": "Start at the cyan column on the east and work west. Place three graphite panels between two lamps. Make the gold relief after fitting the upper trim.",
+    "cornice": "Work west from the same column. Place two silver blocks on each side of the graphite keystone."
   },
   "palette": {
     "D": {

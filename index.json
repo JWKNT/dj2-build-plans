@@ -1284,8 +1284,8 @@
     },
     {
       "id": "harvest-pantry",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile of Aster Hall under the main controller",
       "plan": "harvest-pantry/plan.json",
