@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-south-landing",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -18,13 +18,14 @@
     ],
     [
       4,
-      0,
+      4,
       21
     ]
   ],
   "phases": {
     "passage": "Follow the two silver stripes out of Aster Hall. Magenta marks the turn toward the storage fronts.",
-    "ends": "The two crossbars mirror one another. Work outward from cyan to a flush lamp and a graphite end on each side."
+    "ends": "The two crossbars mirror one another. Work outward from cyan to a flush lamp and a graphite end on each side.",
+    "beam": "Match the eight tiles of the north band overhead. Seat the magenta panel between graphite blocks above the backs of the crates. Keep the controller side open under the graphite cap."
   },
   "palette": {
     "C": {
@@ -33,7 +34,7 @@
       "properties": {
         "color": "cyan"
       },
-      "count": 4
+      "count": 6
     },
     "E": {
       "id": "chisel:tyrian",
@@ -41,7 +42,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 4
+      "count": 9
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -49,7 +50,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 6
     },
     "M": {
       "id": "minecraft:concrete",
@@ -57,7 +58,7 @@
       "properties": {
         "color": "magenta"
       },
-      "count": 2
+      "count": 3
     },
     "S": {
       "id": "chisel:tyrian",
@@ -65,7 +66,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 6
     }
   },
   "blocks": [
@@ -86,7 +87,19 @@
     [1, 0, 21, "M", "passage"],
     [2, 0, 21, "C", "ends"],
     [3, 0, 21, "L", "ends"],
-    [4, 0, 21, "E", "ends"]
+    [4, 0, 21, "E", "ends"],
+    [2, 3, 19, "E", "beam"],
+    [3, 3, 19, "M", "beam"],
+    [4, 3, 19, "E", "beam"],
+    [-3, 4, 19, "E", "beam"],
+    [-2, 4, 19, "L", "beam"],
+    [-1, 4, 19, "C", "beam"],
+    [0, 4, 19, "S", "beam"],
+    [1, 4, 19, "S", "beam"],
+    [2, 4, 19, "C", "beam"],
+    [3, 4, 19, "L", "beam"],
+    [4, 4, 19, "E", "beam"],
+    [-1, 4, 20, "E", "beam"]
   ],
   "changes": [],
   "protect": [
