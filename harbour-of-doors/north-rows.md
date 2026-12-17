@@ -7,6 +7,7 @@ Start at the middle stair block level with the court. Each row reads from east t
 | N3 · Eden | 24–30 | 27 | 10 A · 5 B · 29 K · 1 L · 2 M |
 | N4 · Wildwood | 31–37 | 34 | 9 A · 7 B · 28 K · 1 L · 2 M |
 | N5 · Apalachia | 38–44 | 41 | 9 A · 7 B · 28 K · 1 L · 2 M |
+| N6 · Skythern | 45–51 | 48 | 9 A · 7 B · 28 K · 1 L · 2 M |
 
 **K** black granite · **A** Atum limestone · **B** blue Tyrian · **M** marble · **L** lattice lamp. See the [palette](README.md#target-palette) for block variants.
 
@@ -14,7 +15,7 @@ Start at the middle stair block level with the court. Each row reads from east t
 
 Build out from the three lanes of Lantern Pier. Place the lamp in the center stripe once it has support. Leave both clipped corners open. Check light on the deck before adding the rails.
 
-| North | N3 floor | N4 floor | N5 floor | Rail at +1 in each bay |
+| North | N3 floor | N4 floor | N5 and N6 floor | Rail at +1 in each bay |
 | ---: | --- | --- | --- | --- |
 | 6 | `ABBBBBK` | `BBBBBBB` | `BBBBBBB` | `L.....L` |
 | 7 | `KKAMAKK` | `KKAMAKK` | `KKAMAKK` | `B.....B` |
@@ -28,7 +29,7 @@ Build out from the three lanes of Lantern Pier. Place the lamp in the center str
 
 The two uprights stand on the rails. Keep the five central positions open through height +6. The lintel lamp sits above the deck lamp and one block farther north. Preserve the clear landing on both sides. The arch is architectural trim. Portal blocks and activation are separate jobs.
 
-| Height | All three arches |
+| Height | All four arches |
 | ---: | --- |
 | +8 | `KBMLMBK` |
 | +7 | `BK...KB` |
@@ -39,3 +40,8 @@ The two uprights stand on the rails. Keep the five central positions open throug
 | +2 | `K.....K` |
 
 Each upper kit covers 17 rail blocks and 21 arch blocks. Bring **20 B · 6 K · 8 L · 4 M**. Leave the approach clear after taking down all temporary supports.
+
+
+## Skythern corner
+
+The 47 landing blocks and 38 upper blocks at N6 match N5 shifted seven blocks west. At west 51, north 12, the beach walk adds a black granite floor block with a blue Tyrian rail above it. Count this pair under the north walk. The landing crew leaves both back corners clear.

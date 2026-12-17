@@ -1241,6 +1241,16 @@
       "plan": "lantern-pier/plan.json",
       "structure": "lantern-pier/structure.nbt",
       "blocks": 163
+    },
+    {
+      "id": "harbour-stair",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+      "plan": "harbour-stair/plan.json",
+      "structure": "harbour-stair/structure.nbt",
+      "blocks": 186
     }
   ],
   "assemblies": [

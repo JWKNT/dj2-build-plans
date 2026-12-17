@@ -8,11 +8,13 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 
 ![Portal assignments and through routes](berths.svg)
 Two walks leave the court on either side of the Grand Stairs. Take the north walk west to [Lantern Pier](../lantern-pier/) and follow the limestone stripe to the beach. The South walk and three service crossings retain their original routes.
-[Gate directory](directory.md) · [Bay coordinates](bays.json) · [N3–N5 rows and supplies](north-rows.md)
+[Gate directory](directory.md) · [Bay coordinates](bays.json) · [N3–N6 rows and supplies](north-rows.md)
 The live Erebus gate occupies N2. Preserve its [keystone, leaves and stone frame](erebus.json).
 Eden through Mortum now use N3 through N7. At the last crossing, step one block north to follow the three lanes to the flat Arcana ring. Preserve the waterfall just south of this platform.
 The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 131 blocks only once. Follow the pier file beyond north 13.
 Revision 3 moves Wildwood, Apalachia and Skythern one, two and three blocks east respectively. Their centers now sit 34, 41 and 48 blocks west of the stair. Each opening still has a clear five by five floor with six blocks of height.
+
+The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes descend from the upper landing.
 
 ## First crossing
 

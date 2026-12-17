@@ -4,12 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the N4 and N5 arches | Inspect the harbour lights | Mark the upper stair lanes |
-| Pier crew | Lay the N4 deck | Lay the N5 deck | Check light and clearance on the finished approaches |
-| Frame builder | Craft gabbro and black granite stairs | Survey the Grand Stair lights | Check the stock of blue Tyrian |
-| South | Supply picks | Check the stock of spare tools | Inspect the south entry |
+| House lead | Finish N4 and N5 | Fit the N6 arch | Test a row of [harbour stairs](harbour-stair/) |
+| Pier crew | Transfer the N5 balance to the N6 builder | Check the next approach | Review the N6 handoff |
+| Frame builder | Stage the N6 upper kit | Inspect the S3 footprint | Check the stock of blue Tyrian |
+| North | Lay the N6 deck | Verify the light and clearance | Help supply the arch |
 
-Use the [north landing rows](harbour-of-doors/north-rows.md) for the next three bays. Each landing uses 47 deck blocks. The upper kit is counted separately.
+Use the [north landing rows](harbour-of-doors/north-rows.md) for N3 through N6. Each landing uses 47 deck blocks. The upper kit is counted separately. The corner where N6 meets the beach walk belongs to the walk.
 
 ## Lantern Pier
 
