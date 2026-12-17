@@ -4,8 +4,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check machine supports from the service walk | Review the workshop canopy | Plan the next storage moves |
-| Frame builder | Refit the six limestone tiles on the workshop canopy | Map its lighting and storage access | Verify the gabbro sill from both ends |
+| House lead | Check storage priorities and sort the locked banks | Review the constrained workshop crossing | Plan the next storage moves |
+| Frame builder | Find temporary storage for sorting | Check access under the [new canopy](works-canopy/) | Verify the gabbro sill from both ends |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Check sightlines at the [hub approach](hub-approach/) | Report any blocked access near the drawers | Check the new mixer from the presses |
 

@@ -1151,6 +1151,16 @@
       "plan": "fluix-mixer/plan.json",
       "structure": "fluix-mixer/structure.nbt",
       "blocks": 19
+    },
+    {
+      "id": "works-canopy",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "works-canopy/plan.json",
+      "structure": "works-canopy/structure.nbt",
+      "blocks": 33
     }
   ],
   "assemblies": [
