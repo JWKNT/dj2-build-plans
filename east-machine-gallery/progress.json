@@ -1,7 +1,10 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "east-machine-gallery",
-  "completed_phases": [],
+  "completed_phases": [
+    "road",
+    "rail"
+  ],
   "checked": []
 }

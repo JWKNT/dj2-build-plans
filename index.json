@@ -1194,13 +1194,13 @@
     },
     {
       "id": "east-machine-gallery",
-      "revision": 1,
+      "revision": 2,
       "status": "In progress",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "east-machine-gallery/plan.json",
       "structure": "east-machine-gallery/structure.nbt",
-      "blocks": 486
+      "blocks": 581
     }
   ],
   "assemblies": [

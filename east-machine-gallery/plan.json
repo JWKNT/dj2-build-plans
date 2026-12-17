@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "east-machine-gallery",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -19,7 +19,7 @@
     [
       84,
       6,
-      4
+      12
     ]
   ],
   "phases": {
@@ -29,7 +29,9 @@
     "edge": "Enclose the rear walk. Keep the two service lanes open.",
     "piers": "Separate the four counters with blue steel and gold uprights.",
     "hood": "Leave space for the machines at the bottom. Label each counter from the road.",
-    "canopy": "Connect the five ribs above the rear lanes. Hang one light above each station."
+    "canopy": "Connect the five ribs above the rear lanes. Hang one light above each station.",
+    "landing": "Cover the entire south platform before cutting into the stairwell. Keep the center removable.",
+    "balustrade": "Close three sides of the landing with graphite and lamps. Open the five guard positions along the road once the floor is secure."
   },
   "palette": {
     "B": {
@@ -38,7 +40,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 22
+      "count": 28
     },
     "E": {
       "id": "chisel:tyrian",
@@ -46,7 +48,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 190
+      "count": 237
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -54,7 +56,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 56
+      "count": 72
     },
     "S": {
       "id": "chisel:tyrian",
@@ -62,7 +64,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 216
+      "count": 242
     },
     "Y": {
       "id": "chisel:factory",
@@ -373,6 +375,78 @@
     [82, 0, 4, "E", "road"],
     [83, 0, 4, "E", "road"],
     [84, 0, 4, "E", "road"],
+    [76, 0, 5, "E", "landing"],
+    [77, 0, 5, "E", "landing"],
+    [78, 0, 5, "S", "landing"],
+    [79, 0, 5, "L", "landing"],
+    [80, 0, 5, "L", "landing"],
+    [81, 0, 5, "L", "landing"],
+    [82, 0, 5, "S", "landing"],
+    [83, 0, 5, "E", "landing"],
+    [84, 0, 5, "E", "landing"],
+    [76, 0, 6, "E", "landing"],
+    [77, 0, 6, "S", "landing"],
+    [78, 0, 6, "S", "landing"],
+    [79, 0, 6, "E", "landing"],
+    [80, 0, 6, "B", "landing"],
+    [81, 0, 6, "E", "landing"],
+    [82, 0, 6, "S", "landing"],
+    [83, 0, 6, "S", "landing"],
+    [84, 0, 6, "E", "landing"],
+    [76, 0, 7, "E", "landing"],
+    [77, 0, 7, "S", "landing"],
+    [78, 0, 7, "B", "landing"],
+    [79, 0, 7, "S", "landing"],
+    [80, 0, 7, "S", "landing"],
+    [81, 0, 7, "S", "landing"],
+    [82, 0, 7, "B", "landing"],
+    [83, 0, 7, "S", "landing"],
+    [84, 0, 7, "E", "landing"],
+    [76, 0, 8, "E", "landing"],
+    [77, 0, 8, "L", "landing"],
+    [78, 0, 8, "S", "landing"],
+    [79, 0, 8, "S", "landing"],
+    [80, 0, 8, "L", "landing"],
+    [81, 0, 8, "S", "landing"],
+    [82, 0, 8, "S", "landing"],
+    [83, 0, 8, "L", "landing"],
+    [84, 0, 8, "E", "landing"],
+    [76, 0, 9, "E", "landing"],
+    [77, 0, 9, "S", "landing"],
+    [78, 0, 9, "B", "landing"],
+    [79, 0, 9, "S", "landing"],
+    [80, 0, 9, "S", "landing"],
+    [81, 0, 9, "S", "landing"],
+    [82, 0, 9, "B", "landing"],
+    [83, 0, 9, "S", "landing"],
+    [84, 0, 9, "E", "landing"],
+    [76, 0, 10, "E", "landing"],
+    [77, 0, 10, "S", "landing"],
+    [78, 0, 10, "S", "landing"],
+    [79, 0, 10, "E", "landing"],
+    [80, 0, 10, "B", "landing"],
+    [81, 0, 10, "E", "landing"],
+    [82, 0, 10, "S", "landing"],
+    [83, 0, 10, "S", "landing"],
+    [84, 0, 10, "E", "landing"],
+    [76, 0, 11, "E", "landing"],
+    [77, 0, 11, "E", "landing"],
+    [78, 0, 11, "S", "landing"],
+    [79, 0, 11, "L", "landing"],
+    [80, 0, 11, "L", "landing"],
+    [81, 0, 11, "L", "landing"],
+    [82, 0, 11, "S", "landing"],
+    [83, 0, 11, "E", "landing"],
+    [84, 0, 11, "E", "landing"],
+    [76, 0, 12, "E", "landing"],
+    [77, 0, 12, "E", "landing"],
+    [78, 0, 12, "E", "landing"],
+    [79, 0, 12, "E", "landing"],
+    [80, 0, 12, "E", "landing"],
+    [81, 0, 12, "E", "landing"],
+    [82, 0, 12, "E", "landing"],
+    [83, 0, 12, "E", "landing"],
+    [84, 0, 12, "E", "landing"],
     [64, 1, -11, "E", "edge"],
     [65, 1, -11, "E", "edge"],
     [66, 1, -11, "L", "edge"],
@@ -435,6 +509,29 @@
     [77, 1, 4, "E", "rail"],
     [83, 1, 4, "E", "rail"],
     [84, 1, 4, "L", "rail"],
+    [76, 1, 5, "L", "balustrade"],
+    [84, 1, 5, "L", "balustrade"],
+    [76, 1, 6, "E", "balustrade"],
+    [84, 1, 6, "E", "balustrade"],
+    [76, 1, 7, "E", "balustrade"],
+    [84, 1, 7, "E", "balustrade"],
+    [76, 1, 8, "L", "balustrade"],
+    [84, 1, 8, "L", "balustrade"],
+    [76, 1, 9, "E", "balustrade"],
+    [84, 1, 9, "E", "balustrade"],
+    [76, 1, 10, "E", "balustrade"],
+    [84, 1, 10, "E", "balustrade"],
+    [76, 1, 11, "E", "balustrade"],
+    [84, 1, 11, "E", "balustrade"],
+    [76, 1, 12, "L", "balustrade"],
+    [77, 1, 12, "E", "balustrade"],
+    [78, 1, 12, "E", "balustrade"],
+    [79, 1, 12, "E", "balustrade"],
+    [80, 1, 12, "L", "balustrade"],
+    [81, 1, 12, "E", "balustrade"],
+    [82, 1, 12, "E", "balustrade"],
+    [83, 1, 12, "E", "balustrade"],
+    [84, 1, 12, "L", "balustrade"],
     [64, 2, -10, "B", "piers"],
     [80, 2, -10, "B", "piers"],
     [64, 2, -6, "B", "piers"],
@@ -621,6 +718,7 @@
     "![Road, machine counters, and future stair](gallery.svg)",
     "Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.",
     "[Equipment and cable positions](equipment.json) \u00b7 Install a separate pair of itemducts behind each station. Put a servo at the input crate and set the machine to eject east. Keep both service lanes clear. Test each return before moving the next machine.",
-    "The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until a landing is in place. Keep the room lit and inactive."
+    "The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until the landing below it is enclosed. Keep the room lit and inactive.",
+    "The 22-block extension has replaced the former end stop at east 62. The seven middle lanes are open. All 147 new walking positions measured 11\u201314 block light after installation. Remove the temporary graphite barriers one row at a time as the landing and counters go in."
   ]
 }

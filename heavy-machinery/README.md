@@ -16,6 +16,8 @@ Preserve the furnace inventory, molds and electrodes. Leave the existing Arc Fur
 
 ## On site
 
+**Open road** · The [machine gallery](../east-machine-gallery/) continues east. Omit the seven rail blocks at east 62, up 1, south −3 to +3 from the original shell. Leave the two lamps at −4 and +4 in place. The new end stop is at east 84.
+
 The shell is complete. Both road arches connect the press room to the empty furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches. The gear and rod presses still need their first orders.
 
 After the scaffolding came down, all 119 road positions were open with block light 11–14. Keep the seven lanes through the arches open.

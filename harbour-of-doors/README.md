@@ -16,9 +16,11 @@ Eden through Mortum now use N3 through N7. At the last crossing, step one block 
 
 **N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
 
-**N2 is active.** The second arch stands just west of the first crossing on the north side. The clear landing and the arch are part of the 428 permanent positions in the [construction record](progress.json).
+**N2 is active.** The second arch stands just west of the first crossing on the north side. The clear landing and the arch are part of the 539 permanent positions in the [construction record](progress.json).
 
-Eight temporary blue Tyrian blocks guard the ends of the piers one block above the floor. On the north side, move the three at west 23, north 3–5. On the south side, move the five at west 17, south 2–6. Leave the three permanent blue blocks along the west end of the crossing in place.
+**S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
+
+There are three temporary blue Tyrian blocks between the end lamps on each pier at west 23, north or south 3–5. Move these as the next bays open. Leave the three permanent blue blocks along the west end of the crossing in place.
 
 ## Construction order
 

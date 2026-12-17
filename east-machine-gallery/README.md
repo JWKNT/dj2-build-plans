@@ -1,6 +1,6 @@
 # East Machine Gallery
 
-**In progress** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -9,7 +9,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 ![Road, machine counters, and future stair](gallery.svg)
 Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.
 [Equipment and cable positions](equipment.json) · Install a separate pair of itemducts behind each station. Put a servo at the input crate and set the machine to eject east. Keep both service lanes clear. Test each return before moving the next machine.
-The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until a landing is in place. Keep the room lit and inactive.
+The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until the landing below it is enclosed. Keep the room lit and inactive.
+The 22-block extension has replaced the former end stop at east 62. The seven middle lanes are open. All 147 new walking positions measured 11–14 block light after installation. Remove the temporary graphite barriers one row at a time as the landing and counters go in.
 
 ## Construction order
 
@@ -20,15 +21,17 @@ The [lower level study](depths.json) reserves a spiral under the south landing. 
 5. **piers** (38) Separate the four counters with blue steel and gold uprights.
 6. **hood** (60) Leave space for the machines at the bottom. Label each counter from the road.
 7. **canopy** (30) Connect the five ribs above the rear lanes. Hang one light above each station.
+8. **landing** (72) Cover the entire south platform before cutting into the stairwell. Keep the center removable.
+9. **balustrade** (23) Close three sides of the landing with graphite and lamps. Open the five guard positions along the road once the floor is secure.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| B | `chisel:tyrian` | 11 | variation=11 | 22 |
-| E | `chisel:tyrian` | 13 | variation=13 | 190 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 56 |
-| S | `chisel:tyrian` | 15 | variation=15 | 216 |
+| B | `chisel:tyrian` | 11 | variation=11 | 28 |
+| E | `chisel:tyrian` | 13 | variation=13 | 237 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 72 |
+| S | `chisel:tyrian` | 15 | variation=15 | 242 |
 | Y | `chisel:factory` | 6 | variation=6 | 2 |
 
 ## Changes to existing blocks
