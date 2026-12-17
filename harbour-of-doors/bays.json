@@ -33,10 +33,10 @@
     },
     {
       "bay": "N2",
-      "name": "Eden",
-      "quest": 1515,
-      "material": "Divine Rock",
-      "shape": "4x5",
+      "name": "Erebus",
+      "quest": 1051,
+      "material": "stone bricks, leaves and Gaean Keystone",
+      "shape": "5x5",
       "center": [
         -19,
         1,
@@ -57,9 +57,9 @@
     },
     {
       "bay": "N3",
-      "name": "Wildwood",
-      "quest": 1478,
-      "material": "Eden blocks",
+      "name": "Eden",
+      "quest": 1515,
+      "material": "Divine Rock",
       "shape": "4x5",
       "center": [
         -27,
@@ -81,9 +81,9 @@
     },
     {
       "bay": "N4",
-      "name": "Apalachia",
-      "quest": 1681,
-      "material": "Wildwood blocks",
+      "name": "Wildwood",
+      "quest": 1478,
+      "material": "Eden blocks",
       "shape": "4x5",
       "center": [
         -35,
@@ -105,9 +105,9 @@
     },
     {
       "bay": "N5",
-      "name": "Skythern",
-      "quest": 83,
-      "material": "Apalachia blocks",
+      "name": "Apalachia",
+      "quest": 1681,
+      "material": "Wildwood blocks",
       "shape": "4x5",
       "center": [
         -43,
@@ -129,9 +129,9 @@
     },
     {
       "bay": "N6",
-      "name": "Mortum",
-      "quest": 90,
-      "material": "Skythern blocks",
+      "name": "Skythern",
+      "quest": 83,
+      "material": "Apalachia blocks",
       "shape": "4x5",
       "center": [
         -51,
@@ -153,10 +153,10 @@
     },
     {
       "bay": "N7",
-      "name": "Arcana",
-      "quest": 230,
-      "material": "12 frames, facing inward",
-      "shape": "5x5 flat",
+      "name": "Mortum",
+      "quest": 90,
+      "material": "Skythern blocks",
+      "shape": "4x5",
       "center": [
         -59,
         1,
@@ -172,6 +172,30 @@
           -57,
           6,
           -7
+        ]
+      ]
+    },
+    {
+      "bay": "N8",
+      "name": "Arcana",
+      "quest": 230,
+      "material": "12 frames, facing inward",
+      "shape": "5x5 flat",
+      "center": [
+        -67,
+        1,
+        -10
+      ],
+      "keep_free": [
+        [
+          -69,
+          1,
+          -12
+        ],
+        [
+          -65,
+          6,
+          -8
         ]
       ]
     },

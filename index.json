@@ -1174,13 +1174,13 @@
     },
     {
       "id": "harbour-of-doors",
-      "revision": 1,
+      "revision": 2,
       "status": "In progress",
       "owner": "House lead",
       "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
       "plan": "harbour-of-doors/plan.json",
       "structure": "harbour-of-doors/structure.nbt",
-      "blocks": 1833
+      "blocks": 1944
     },
     {
       "id": "heavy-machinery",

@@ -1,6 +1,6 @@
 # Harbour Of Doors
 
-**In progress** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the middle stair block level with the sandstone court, facing the Nether gate. North is up. Count east from the left and south from the top.
 
@@ -9,7 +9,8 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 ![Portal assignments and through routes](berths.svg)
 Two walks leave the court on either side of the Grand Stairs. Follow the marble diamonds west to the bays. Three bridges link the two walks beneath the stairs. The existing portals stay open.
 [Gate directory](directory.md) · [Bay coordinates](bays.json)
-This structure contains the deck, lights, rails and arch surrounds. Leave all future gates empty. The stair, existing portals and temporary end barriers are excluded. Verify the waterline and clear space for each new section before extending the walk.
+The second north arch is for Erebus. Move the live keystone only once the replacement frame and both landings are ready and the dimension is clear. Use the [separate gate plan](erebus.json) for the sixteen stone bricks, nine leaves and keystone. The other bays remain empty until commissioned.
+Eden through Mortum now use N3 through N7. At the last crossing, step one block north to follow the three lanes to the flat Arcana ring. Preserve the waterfall just south of this platform.
 
 ## First crossing
 
@@ -19,8 +20,8 @@ The arches surround empty frame spaces. Install each portal separately when the 
 
 ## Construction order
 
-1. **north-walk** (353) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
-2. **north-bays** (385) Fan out from the aisle in order from the stair. Fit the two rear lanes and clipped corners before opening any gate.
+1. **north-walk** (398) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
+2. **north-bays** (451) Fan out from the aisle in order from the stair. Fit the two rear lanes and clipped corners before opening any gate.
 3. **north-arches** (147) Build the two blue piers on the edge rails. Join them above the installation area and light the center.
 4. **south-walk** (353) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
 5. **south-bays** (385) Fan out from the aisle in order from the stair. Fit the two rear lanes and clipped corners before opening any gate.
@@ -31,11 +32,11 @@ The arches surround empty frame spaces. Install each portal separately when the 
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `atum:limestone` | 0 |  | 452 |
-| B | `chisel:tyrian` | 11 | variation=11 | 511 |
-| K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 610 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 145 |
-| M | `chisel:marble2` | 7 | variation=7 | 115 |
+| A | `atum:limestone` | 0 |  | 489 |
+| B | `chisel:tyrian` | 11 | variation=11 | 546 |
+| K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 637 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 152 |
+| M | `chisel:marble2` | 7 | variation=7 | 120 |
 
 ## Layers
 
