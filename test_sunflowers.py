@@ -29,6 +29,11 @@ class Garden(unittest.TestCase):
             self.assertNotIn((x,y+1,z),blocks)
         if plan['status']=='Built':
             self.assertEqual(plan['positions'],495)
+            self.assertEqual(plan['drawer'],[-7,1,0,'east'])
+            self.assertEqual(plan['drawerPositionsChecked'],60)
+            cap = {(x,y,z): c for x,y,z,c,old in plan['drawerCap']}
+            self.assertEqual(cap,{(-7,3,0):'W',(-7,2,-1):'W',(-7,2,0):'W',(-7,2,1):'W'})
+            self.assertEqual(len(plan['floorLight']),58)
             self.assertTrue(all(8<=l<=15 for x,y,z,l in plan['floorLight']))
             lit = {(x,y,z) for x,y,z,l in plan['floorLight']}
             self.assertTrue(all(tuple(q) in lit for q in plan['feedAccess']))

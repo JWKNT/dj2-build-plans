@@ -130,3 +130,13 @@ Each cell shows the target block. A dot means to leave the position alone unless
 The [workshop stair](flight.json) climbs south to the terrace. The two stone posts under the top landing are gone. All three lanes between the workshop and the compass cross under the flight.
 
 Keep the twelve oak steps. The silver edges follow the rise, with blue panels beneath and a graphite underside. Two lamps mark the first step. Four more light the crossing. The 168 checked positions include the original steps, floor, headroom and ceiling. The twelve walking tiles measured 11 to 14 block light.
+
+## Sunflower court
+
+![Paired sunflower beds on the workshop terrace](sunflowers.svg)
+
+The [as-built plan](sunflowers.json) starts at the eastern Aqua Lamp. Follow the two blue lights west between the beds to reach the furnace feed drawer. Keep that lane clear for deliveries.
+
+The beds use 16 marble blocks. Four more form a white crown above the drawer. Replace the old cobblestone marker with marble, add a shoulder to each side and center the fourth block on top. Leave the drawer facing east and the hoppers in place.
+
+The terrace survey covered 495 positions. The 58 open floor tiles measured 10 to 14 block light. A separate check covered 60 positions around the drawer and its feed.
