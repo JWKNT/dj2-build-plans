@@ -42,6 +42,16 @@ Keep the limestone petals and the northeast lamp. Recover 24 diorite blocks, fil
 
 Checked 411 positions in the finished hall. Light across the nine by nine walking area ranged from 10 to 14 at foot height.
 
+## The stone compass
+
+![Ceiling trim, stone floor and lower ceiling](compass.svg)
+
+Use [the compass plan](compass.json) with the same origin as Four lanterns. Each row gives east, up, south, the new finish and the previous block. The center of the floor pattern follows the lamp one block west of the ceiling origin.
+
+The ceiling wings are installed. The 24 foot positions below them measured 10 to 14 in block light. Keep the existing bookcases, glass, step supports and all four corner lamps.
+
+The lower ceiling and paving are reserved for the house lead. Verify the lower passage first. Fit all 15 supports from below, then change one paving block at a time. Keep the middle lamp visible from both levels.
+
 ## Construction order
 
 1. **runner** (13) Chisel the level strip north of the existing path. Align the braid with the lamps. Leave both piers in place.
