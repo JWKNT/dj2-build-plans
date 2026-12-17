@@ -1,6 +1,6 @@
 # East Machine Gallery
 
-**In progress** · House lead · Revision 4
+**Built** · House lead · Revision 4
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -8,11 +8,28 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 ![Road, machine counters, and future stair](gallery.svg)
 Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.
-[Equipment and cable positions](equipment.json) · Install a separate pair of itemducts behind each station. Put a servo at the input crate and set the machine to eject east. Keep both service lanes clear. Test each return before moving the next machine.
-The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until the landing below it is enclosed. Keep the room lit and inactive.
+[Equipment and cable positions](equipment.json) · The four machines face south. Keep both access lanes around the east end clear.
+
+The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The landing is complete. Keep the stair opening covered until excavation starts.
+
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
-The intake crates and return crates are installed. Each of the four isolated pairs of itemducts has a south-facing servo at the intake. All four redstone tabs were checked again after selecting Ignore. Test power and item movement before releasing a machine for general use.
+
+All four machines, eight crates and four pairs of ducts are installed. Refill osmium in the supply slot of the compressor. Reserve the left crate for the ingredient to process.
+
 **Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The 18 tiles on the return and all 45 behind the stations measured 11–14 block light. The five roof ribs leave the top open for service. The four signs number the stations from west to east.
+
+## Using the counters
+
+Stand on the road facing the signs. Put one recipe at a time in the left crate. Collect the result on the right. Allow a few seconds for the intake servo to cycle. If the item stays in the crate, check the recipe and the output space before adding more.
+
+| Station | Live trial | Result |
+|---|---|---|
+| 01 · Enrichment | Redstone dust | Compressed redstone |
+| 02 · Crusher | Wheat | Flour |
+| 03 · Smelter | Igneous cobblestone | Igneous stone |
+| 04 · Compressor | Supply and gas checked | Ready for an order |
+
+All three test items passed through the full route. Each machine returned to 20,000 energy after the output left its slot. For service, take the east turn and follow the two blue tiles to the rear walk. The four duct pairs stay separate. The servos face south toward the intake crates with redstone set to Ignore. Machines take items from the north, receive power from below and eject east.
 
 ## Construction order
 

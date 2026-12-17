@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the bulk storage assignments | Review sightlines at the [metals aisle](hub-drawer-gallery/#metals-aisle) | Design the next workshop crossing |
-| Frame builder | Verify spare finishes for the workshop | Keep the existing press treads | Count available lighting |
-| Workshop | Survey the route from the press landing to WORKS | Identify unfinished walls and ceilings | Check press labels |
-| Survey | Inspect the [north service walk](hub-drawer-gallery/north-service/) | Report dim patches | Check access to both banks |
+| House lead | Review the south entrance | Widen the link between storage and the main hall | Plan the next workshop crossing |
+| Frame builder | Check the controller and old oak drawer connections | Identify full and empty drawers | Check packing supplies |
+| Workshop | Check the old power line for remaining loads | Map the rear service access | Check press labels |
+| Survey | Audit the giant chest columns beside the south gate | Mark the approach to the west stair | Confirm both routes remain clear |
+
+The [east machine gallery](east-machine-gallery/) is open. Use the left crate for input and the right for output. Keep all four duct pairs separate and leave the access walk behind the machines clear.
 
 The second pair of drawer banks is connected. Keep all six oak links. Assign each empty drawer according to the [two elevations](hub-drawer-gallery/metals.svg). Preserve the existing labels and locks.
 

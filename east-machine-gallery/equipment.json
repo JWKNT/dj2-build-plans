@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Crates, itemducts, servos, cable and insulated feed installed. Load test pending. Keep existing machines in service during commissioning.",
+  "status": "Stations 01 to 03 tested under load. Station 04 moved and configured. Osmium and gas verified.",
   "stations": [
     {
       "name": "Enrichment Chamber",
@@ -58,7 +58,18 @@
         "ENRICHMENT",
         "------------",
         "IN          OUT"
-      ]
+      ],
+      "item_input": "north",
+      "auto_eject": true,
+      "power_input": "down",
+      "machine_id": "mekanism:machineblock@0",
+      "trial": {
+        "input": "minecraft:redstone@0",
+        "output": "mekanism:compressedredstone@0",
+        "charge_during": 19950.0,
+        "charge_after": 20000.0,
+        "output_recovered": true
+      }
     },
     {
       "name": "Crusher",
@@ -111,7 +122,18 @@
         "CRUSHER",
         "------------",
         "IN          OUT"
-      ]
+      ],
+      "item_input": "north",
+      "auto_eject": true,
+      "power_input": "down",
+      "machine_id": "mekanism:machineblock@3",
+      "trial": {
+        "input": "minecraft:wheat@0",
+        "output": "natura:materials@2",
+        "charge_during": 19950.0,
+        "charge_after": 20000.0,
+        "output_recovered": true
+      }
     },
     {
       "name": "Energized Smelter",
@@ -164,7 +186,18 @@
         "SMELTER",
         "------------",
         "IN          OUT"
-      ]
+      ],
+      "item_input": "north",
+      "auto_eject": true,
+      "power_input": "down",
+      "machine_id": "mekanism:machineblock@10",
+      "trial": {
+        "input": "undergroundbiomes:igneous_cobble@1",
+        "output": "undergroundbiomes:igneous_stone@1",
+        "charge_during": 19950.0,
+        "charge_after": 20000.0,
+        "output_recovered": true
+      }
     },
     {
       "name": "Osmium Compressor",
@@ -217,7 +250,11 @@
         "COMPRESSOR",
         "------------",
         "IN          OUT"
-      ]
+      ],
+      "item_input": "north",
+      "auto_eject": true,
+      "power_input": "down",
+      "machine_id": "mekanism:machineblock@1"
     }
   ],
   "power": {
