@@ -16,6 +16,12 @@ Revision 3 moves Wildwood, Apalachia and Skythern one, two and three blocks east
 
 The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes descend from the upper landing.
 
+## Construction progress
+
+![Verified positions by column](checked.svg)
+
+Use the [construction record](progress.json) for individual blocks. A full column includes the deck, any railing and all arch blocks above it. Check the site before building in a column that has no report yet.
+
 ## First crossing
 
 **N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
@@ -23,6 +29,8 @@ The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes desce
 **N2 is active.** The second arch stands just west of the first crossing on the north side. Keep the keystone and its supporting blocks intact.
 
 **N3 is ready for the Eden frame.** Follow the pale stripe west past the Erebus gate. Turn north at the next pair of lamps. Keep the five by five floor inside the blue rails clear. The [construction record](progress.json) includes the arch and landing.
+
+**N4 and N5 are ready for the Wildwood and Apalachia frames.** Both openings remain empty. Continue west from Eden and count the lit arches in order. Keep the space opposite Apalachia free for the second crossing.
 
 **S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
 
