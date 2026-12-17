@@ -120,6 +120,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
 | [East machine gallery](east-machine-gallery/) | 4 | Built. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |
 | [Aster south landing](aster-south-landing/) | 2 | Built. Two lanes through the storage wall with paired lamp bands. | The center floor tile under the future main controller |
+| [Aster drive bank](aster-drive-bank/) | 1 | Built. A west-facing rack with space for sixteen drives. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

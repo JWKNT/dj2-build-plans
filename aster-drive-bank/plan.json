@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "project": "aster-drive-bank",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      5,
+      1,
+      -10
+    ],
+    [
+      6,
+      6,
+      -4
+    ]
+  ],
+  "phases": {
+    "cheeks": "Keep the two ends solid. Leave east 7 open for rear maintenance and retain the entire cable path at east 6.",
+    "face": "The divider sits at south \u22127. Two lamps on the outer uprights and two in the lintel light the front. The magenta center faces the aisle.",
+    "blanks": "Each graphite blank marks one spare drive position. Replace one at a time from the west aisle. Preserve the live drive and the frame."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 6
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 24
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 16
+    }
+  },
+  "blocks": [
+    [5, 1, -10, "S", "face"],
+    [6, 1, -10, "S", "cheeks"],
+    [5, 1, -9, "E", "blanks"],
+    [5, 1, -8, "E", "blanks"],
+    [5, 1, -7, "S", "face"],
+    [5, 1, -5, "E", "blanks"],
+    [5, 1, -4, "S", "face"],
+    [6, 1, -4, "S", "cheeks"],
+    [5, 2, -10, "C", "face"],
+    [6, 2, -10, "E", "cheeks"],
+    [5, 2, -9, "E", "blanks"],
+    [5, 2, -8, "E", "blanks"],
+    [5, 2, -7, "M", "face"],
+    [5, 2, -6, "E", "blanks"],
+    [5, 2, -5, "E", "blanks"],
+    [5, 2, -4, "C", "face"],
+    [6, 2, -4, "E", "cheeks"],
+    [5, 3, -10, "L", "face"],
+    [6, 3, -10, "E", "cheeks"],
+    [5, 3, -9, "E", "blanks"],
+    [5, 3, -8, "E", "blanks"],
+    [5, 3, -7, "M", "face"],
+    [5, 3, -6, "E", "blanks"],
+    [5, 3, -5, "E", "blanks"],
+    [5, 3, -4, "L", "face"],
+    [6, 3, -4, "E", "cheeks"],
+    [5, 4, -10, "C", "face"],
+    [6, 4, -10, "S", "cheeks"],
+    [5, 4, -9, "E", "blanks"],
+    [5, 4, -8, "E", "blanks"],
+    [5, 4, -7, "S", "face"],
+    [5, 4, -6, "E", "blanks"],
+    [5, 4, -5, "E", "blanks"],
+    [5, 4, -4, "C", "face"],
+    [6, 4, -4, "S", "cheeks"],
+    [5, 5, -10, "S", "face"],
+    [6, 5, -10, "S", "cheeks"],
+    [5, 5, -9, "L", "face"],
+    [6, 5, -9, "S", "cheeks"],
+    [5, 5, -8, "S", "face"],
+    [6, 5, -8, "E", "cheeks"],
+    [5, 5, -7, "E", "face"],
+    [6, 5, -7, "M", "cheeks"],
+    [5, 5, -6, "S", "face"],
+    [6, 5, -6, "E", "cheeks"],
+    [5, 5, -5, "L", "face"],
+    [6, 5, -5, "S", "cheeks"],
+    [5, 5, -4, "S", "face"],
+    [6, 5, -4, "S", "cheeks"],
+    [5, 6, -9, "E", "face"],
+    [5, 6, -8, "C", "face"],
+    [5, 6, -7, "M", "face"],
+    [5, 6, -6, "C", "face"],
+    [5, 6, -5, "E", "face"]
+  ],
+  "changes": [],
+  "protect": [
+    "Powered drive at east 5, height 1, south \u22126",
+    "West aisle at east 4",
+    "Rear service aisle at east 7",
+    "Cable space behind the sixteen positions"
+  ],
+  "notes": [
+    "The northeast bay in [Aster Hall](../me-hub/) has two 2 \u00d7 4 banks. Face east from the center aisle. North is on your left. The first drive is in the lower left of the right bank. It holds three 1K cells. The starter drive at the original terminal still holds ten.",
+    "See [equipment and wiring](network.json) for the active drive, all fifteen removable blanks, the nineteen Fluix cables and the two floor openings. The Java structure contains the frame and blanks only. Keep the cabling and drive in place.",
+    "The new branch runs from the north face of the second main controller. It passes under the floor at east 2, rises behind the drive and enters its back. Keep the transport network separate. Recheck channels before each expansion. Give the other bank its own eight-channel branch.",
+    "The first three cells provide 3,072 nominal bytes and up to 189 type slots. Both drives reported power and all thirteen installed cells had live status lights at commissioning."
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="284" viewBox="0 0 136 284">
+<rect width="136" height="284" rx="10" fill="#11212e"/>
+<g text-anchor="middle" font-family="monospace" font-size="13" fill="#bbd7df">
+<text x="64" y="24">5</text>
+<text x="96" y="24">6</text>
+<text x="23" y="58">-10</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#1496a9"/><text x="63" y="58" fill="#fff">C</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#c5d4e1"/><text x="95" y="58" fill="#102330">S</text>
+<text x="23" y="90">-9</text>
+<rect x="48" y="70" width="30" height="30" rx="3" fill="#303249"/><text x="63" y="90" fill="#fff">E</text>
+<rect x="80" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="90" fill="#fff">.</text>
+<text x="23" y="122">-8</text>
+<rect x="48" y="102" width="30" height="30" rx="3" fill="#303249"/><text x="63" y="122" fill="#fff">E</text>
+<rect x="80" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="122" fill="#fff">.</text>
+<text x="23" y="154">-7</text>
+<rect x="48" y="134" width="30" height="30" rx="3" fill="#c5d4e1"/><text x="63" y="154" fill="#102330">S</text>
+<rect x="80" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="154" fill="#fff">.</text>
+<text x="23" y="186">-6</text>
+<rect x="48" y="166" width="30" height="30" rx="3" fill="#303249"/><text x="63" y="186" fill="#fff">E</text>
+<rect x="80" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="186" fill="#fff">.</text>
+<text x="23" y="218">-5</text>
+<rect x="48" y="198" width="30" height="30" rx="3" fill="#303249"/><text x="63" y="218" fill="#fff">E</text>
+<rect x="80" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="218" fill="#fff">.</text>
+<text x="23" y="250">-4</text>
+<rect x="48" y="230" width="30" height="30" rx="3" fill="#1496a9"/><text x="63" y="250" fill="#fff">C</text>
+<rect x="80" y="230" width="30" height="30" rx="3" fill="#c5d4e1"/><text x="95" y="250" fill="#102330">S</text>
+</g></svg>

@@ -1211,6 +1211,16 @@
       "plan": "aster-south-landing/plan.json",
       "structure": "aster-south-landing/structure.nbt",
       "blocks": 30
+    },
+    {
+      "id": "aster-drive-bank",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "aster-drive-bank/plan.json",
+      "structure": "aster-drive-bank/structure.nbt",
+      "blocks": 54
     }
   ],
   "assemblies": [
