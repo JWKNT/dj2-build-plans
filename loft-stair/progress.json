@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "loft-stair",
   "completed_phases": [
     "retained",
@@ -9,7 +9,8 @@
     "flight",
     "caps",
     "landing",
-    "bridge"
+    "bridge",
+    "guard"
   ],
   "checked": []
 }

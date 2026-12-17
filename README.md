@@ -79,7 +79,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |
 | [Beach gateway](beach-gateway/) | 1 | Built. A chalk and acacia gateway and two matching trail markers. | The center floor tile of pearl house |
 | [East machine canopy](east-machine-canopy/) | 3 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
-| [Loft stair](loft-stair/) | 2 | Built. Two-lane turn and paired stair markers. | The cincinnasite forge beneath the heater |
+| [Loft stair](loft-stair/) | 3 | Built. Paired stair markers and a lit roof guardrail. | The cincinnasite forge beneath the heater |
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |

@@ -12,7 +12,15 @@ class LoftTurn(unittest.TestCase):
         ElementTree.parse(root / 'waymarks.svg')
         self.assertEqual(plan['anchor'],markers['anchor'])
         grid = {(x,y,z): c for x,y,z,c,p in plan['blocks']}
-        self.assertEqual(len(grid),125)
+        guard = {(x,y,z): c for x,y,z,c,p in plan['blocks'] if p=='guard'}
+        self.assertEqual(len(guard),28)
+        self.assertEqual(len(grid),153)
+        for x in range(3,17):
+            self.assertEqual(guard[x,9,-11],'B')
+            self.assertEqual(guard[x,10,-11],'G' if x in (4,8,11,15) else 'P')
+            self.assertNotIn((x,10,-12),grid)
+        self.assertEqual(grid[2,10,-11],'D')
+        self.assertEqual(grid[17,9,-11],'D')
         self.assertEqual(sum(c=='N' for c in grid.values()),12)
         cleared = {(x,y,z): c for x,y,z,c,p in plan['changes']}
         self.assertEqual(cleared,{(2,4,-4):'D',(2,4,-5):'B',(2,5,-5):'A'})

@@ -1,6 +1,6 @@
 # Loft Stair
 
-**Built** · Workshop · Revision 2
+**Built** · Workshop · Revision 3
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,7 @@ Anchor at the Cincinnasite forge beneath the heater. North is up. Count east fro
 
 Walk west from the oak stair between the sunflowers and the loft flight. Two rows of level paving now reach the first step. The west rail guards the edge.
 Inlay the [two chevrons](waymarks.json) after placing the full blocks. The [stair markers](waymarks.svg) show the outermost layer of each face. The Java structure provides the base stone.
+On the roof, follow the lit rail east to the glass canopy. The 18 walking tiles beside it read 12 to 14 block light. Keep the rail continuous above the workshop stairwell.
 
 ## Construction order
 
@@ -18,18 +19,21 @@ Inlay the [two chevrons](waymarks.json) after placing the full blocks. The [stai
 5. **caps** (14) Keep the west foot and the two pale heads. Begin the east rail at the second step. Flank the west lamp in bronze.
 6. **landing** (3) Set a light beside the small tiles. Widen the west corner with diorite where the landing meets the loft.
 7. **bridge** (3) Cross the gap east of the stair with three blocks. Frame the central cut stone in pale diorite.
+8. **guard** (28) Run fourteen stone tiles from the east side of the stair to the bridge. Cap each one in turn. The four lamps break up the prismarine handrail.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | A | `chisel:andesite` | 7 | variation=7 | 7 |
-| B | `chisel:cobblestone` | 7 | variation=7 | 47 |
+| B | `chisel:cobblestone` | 7 | variation=7 | 61 |
 | C | `minecraft:cobblestone` | 0 |  | 40 |
 | D | `chisel:diorite` | 7 | variation=7 | 6 |
 | F | `chisel:factory` | 14 | variation=14 | 2 |
+| G | `chisel:glowstone1` | 15 | variation=15 | 4 |
 | L | `divinerpg:aqua_lamp` | 0 |  | 3 |
 | N | `minecraft:stone_stairs` | 3 | facing=north, half=bottom, shape=straight | 12 |
+| P | `minecraft:prismarine` | 1 | variant=prismarine_bricks | 10 |
 | R | `chisel:cobblestone` | 1 | variation=1 | 2 |
 | S | `chisel:cobblestone` | 6 | variation=6 | 1 |
 | T | `chisel:cobblestone` | 8 | variation=8 | 1 |
