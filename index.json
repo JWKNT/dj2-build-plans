@@ -1261,6 +1261,16 @@
       "plan": "harvest-wings/plan.json",
       "structure": "harvest-wings/structure.nbt",
       "blocks": 36
+    },
+    {
+      "id": "harvest-counter",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks",
+      "plan": "harvest-counter/plan.json",
+      "structure": "harvest-counter/structure.nbt",
+      "blocks": 23
     }
   ],
   "assemblies": [

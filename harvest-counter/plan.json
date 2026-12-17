@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "project": "harvest-counter",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -1,
+      -2
+    ],
+    [
+      4,
+      1,
+      0
+    ]
+  ],
+  "phases": {
+    "hatches": "Hinge the covers along the top of the north faces. Crouch while attaching them to the hoppers. Check that each hatch swings without disturbing the rail above.",
+    "inlay": "Exchange one clay block at a time. Frame the controller in blue and the outer drawers in marble.",
+    "ends": "Place a marble foot and a blue block beyond each end of the drawer bank. Fit a lamp above the walkway in line with each foot.",
+    "posts": "Replace the two dark posts behind the stair bases with marble feet, illuminated centers and blue caps. Preserve the wood lintel."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "C": {
+      "id": "chisel:hardenedclay1",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "D": {
+      "id": "minecraft:log2",
+      "meta": 1,
+      "properties": {
+        "axis": "y",
+        "variant": "dark_oak"
+      },
+      "count": 0
+    },
+    "G": {
+      "id": "chisel:hardenedclay1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 6
+    },
+    "O": {
+      "id": "minecraft:trapdoor",
+      "meta": 12,
+      "properties": {
+        "facing": "north",
+        "half": "top",
+        "open": "true"
+      },
+      "count": 1
+    },
+    "S": {
+      "id": "quark:birch_trapdoor",
+      "meta": 12,
+      "properties": {
+        "facing": "north",
+        "half": "top",
+        "open": "true"
+      },
+      "count": 6
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-3, -1, -2, "M", "posts"],
+    [3, -1, -2, "M", "posts"],
+    [-4, -1, 0, "M", "ends"],
+    [4, -1, 0, "M", "ends"],
+    [-3, 0, -2, "L", "posts"],
+    [3, 0, -2, "L", "posts"],
+    [-4, 0, 0, "B", "ends"],
+    [-3, 0, 0, "M", "inlay"],
+    [-1, 0, 0, "B", "inlay"],
+    [1, 0, 0, "B", "inlay"],
+    [3, 0, 0, "M", "inlay"],
+    [4, 0, 0, "B", "ends"],
+    [-3, 1, -2, "B", "posts"],
+    [3, 1, -2, "B", "posts"],
+    [-4, 1, -1, "L", "ends"],
+    [-3, 1, -1, "S", "hatches"],
+    [-2, 1, -1, "S", "hatches"],
+    [-1, 1, -1, "S", "hatches"],
+    [0, 1, -1, "O", "hatches"],
+    [1, 1, -1, "S", "hatches"],
+    [2, 1, -1, "S", "hatches"],
+    [3, 1, -1, "S", "hatches"],
+    [4, 1, -1, "L", "ends"]
+  ],
+  "changes": [
+    [
+      -3,
+      -1,
+      -2,
+      "T",
+      "Replace with M during posts"
+    ],
+    [
+      -3,
+      0,
+      -2,
+      "D",
+      "Replace with L during posts"
+    ],
+    [
+      -3,
+      0,
+      0,
+      "G",
+      "Replace with M during inlay"
+    ],
+    [
+      -3,
+      1,
+      -2,
+      "D",
+      "Replace with B during posts"
+    ],
+    [
+      -1,
+      0,
+      0,
+      "C",
+      "Replace with B during inlay"
+    ],
+    [
+      1,
+      0,
+      0,
+      "C",
+      "Replace with B during inlay"
+    ],
+    [
+      3,
+      -1,
+      -2,
+      "T",
+      "Replace with M during posts"
+    ],
+    [
+      3,
+      0,
+      -2,
+      "D",
+      "Replace with L during posts"
+    ],
+    [
+      3,
+      0,
+      0,
+      "G",
+      "Replace with M during inlay"
+    ],
+    [
+      3,
+      1,
+      -2,
+      "D",
+      "Replace with B during posts"
+    ]
+  ],
+  "protect": [
+    "seven drawers and their contents",
+    "controller and rear ducts",
+    "hoppers and rail bed",
+    "foliage",
+    "two blocks of headroom along the full drawer aisle"
+  ],
+  "notes": [
+    "The [twin stairs](../harvest-wings/) frame a seven-drawer crop counter. The oak hatch marks the controller. The three birch panels on either side line up with the drawers below.",
+    "Flip a panel up against the ceiling for service. The four hoppers run from the west end to the center. Return each cover to vertical after use. In the block data, vertical means open.",
+    "Bring six marble blocks, six blue Tyrian blocks, four lamps, six Quark birch trapdoors and one oak trapdoor. The two existing lamps in the drawer wall stay in place. The structure file includes only the new trim."
+  ]
+}
