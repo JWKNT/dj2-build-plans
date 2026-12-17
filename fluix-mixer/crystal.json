@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the water source above the recessed lamp beside the inscribers",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "relief": {
+    "face": "north",
+    "view": "Look south. Read each row from east to west, top row first.",
+    "palette": {
+      "E": "chisel:tyrian@13",
+      "L": "chisel:glowstone1@15",
+      ".": "air"
+    },
+    "panels": [
+      {
+        "backing": [
+          1,
+          2,
+          -1
+        ],
+        "tile": [
+          1,
+          2,
+          -2
+        ],
+        "local_z": 15,
+        "rows": [
+          "................",
+          "................",
+          "..EEEEEEEEEEEEEE",
+          ".E..............",
+          ".E......EE......",
+          ".E.....ELLE.....",
+          ".E....ELLLLE....",
+          ".E...ELLLLLLEEEE",
+          ".E...ELLLLLLEEEE",
+          ".E....ELLLLE....",
+          ".E.....ELLE.....",
+          ".E......EE......",
+          ".E..............",
+          "..EEEEEEEEEEEEEE",
+          "................",
+          "................"
+        ]
+      },
+      {
+        "backing": [
+          0,
+          2,
+          -1
+        ],
+        "tile": [
+          0,
+          2,
+          -2
+        ],
+        "local_z": 15,
+        "rows": [
+          ".......EE.......",
+          "......E..E......",
+          ".....E.LL.E.....",
+          "....E..LL..E....",
+          "...E..L..L..E...",
+          "..EEE.L..L.EEE..",
+          ".E....L..L....E.",
+          "EE....L..L....EE",
+          "EE....L..L....EE",
+          ".E....L..L....E.",
+          "..EEE.L..L.EEE..",
+          "...E..L..L..E...",
+          "....E..LL..E....",
+          ".....E.LL.E.....",
+          "......E..E......",
+          ".......EE......."
+        ]
+      },
+      {
+        "backing": [
+          -1,
+          2,
+          -1
+        ],
+        "tile": [
+          -1,
+          2,
+          -2
+        ],
+        "local_z": 15,
+        "rows": [
+          "................",
+          "................",
+          "EEEEEEEEEEEEEE..",
+          "..............E.",
+          "......EE......E.",
+          ".....ELLE.....E.",
+          "....ELLLLE....E.",
+          "EEEELLLLLLE...E.",
+          "EEEELLLLLLE...E.",
+          "....ELLLLE....E.",
+          ".....ELLE.....E.",
+          "......EE......E.",
+          "..............E.",
+          "EEEEEEEEEEEEEE..",
+          "................",
+          "................"
+        ]
+      }
+    ]
+  },
+  "press_lamps": {
+    "face": "south",
+    "view": "Look north. Read west to east, top row first.",
+    "key": {
+      "x": "remove one bit",
+      ".": "keep"
+    },
+    "lamps": [
+      {
+        "tile": [
+          1,
+          2,
+          -4
+        ],
+        "local_z": 15,
+        "source": "chisel:glowstone1@15",
+        "cut": 36,
+        "block_light": 15
+      },
+      {
+        "tile": [
+          -1,
+          2,
+          -4
+        ],
+        "local_z": 15,
+        "source": "chisel:glowstone1@15",
+        "cut": 36,
+        "block_light": 15
+      }
+    ],
+    "pattern": [
+      "................",
+      "................",
+      "................",
+      ".......xx.......",
+      ".......xx.......",
+      ".......xx.......",
+      "......xxxx......",
+      "....xxxxxxxx....",
+      "....xxxxxxxx....",
+      "......xxxx......",
+      ".......xx.......",
+      ".......xx.......",
+      ".......xx.......",
+      "................",
+      "................",
+      "................"
+    ]
+  }
+}

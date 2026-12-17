@@ -12,6 +12,14 @@ The test batch produced two Fluix Crystals. Both were collected and the hopper e
 
 The diagram includes the existing lit basin. A retrofit adds only five cyan blocks, one chute and one hopper.
 
+## Press side
+
+![Graphite and glowstone relief and paired lamp cuts](crystal.svg)
+
+The [bit pattern](crystal.json) supplements the full blocks in the Java structure. Center the crystal on the north face of the cyan mast, two blocks above the source level. The panel projects one sixteenth of a block into the upper part of the aisle. Keep both walking levels below it empty.
+
+Two lamps face the mixer from the opposite counter. Each has a 36-bit star cut into its south face. Both retained block light 15. Together the cuts supplied the 72 gold bits in the panel.
+
 ## Construction order
 
 1. **basin** (9) Keep the flush lamp and eight existing rim blocks. The two silver ends mark the long axis.

@@ -14,6 +14,10 @@ The 31 walking positions across both lanes and the four-wide opening had at leas
 
 The anvil moved to the [repair counter](../me-hub/southwest-workshop/repair-counter/). The [old pedestal](workshop.json) remains at east 10, south 19. The former counter now has four blocks of headroom across all four lanes at south 19 and 20. A magenta center and graphite brackets tie the raised lintel to the silver ends. For the straight route from WORKS into the storage bay, walk north on east 6 or 7 through both openings. The cable, signs, casting fixtures and roof ladder stay in place.
 
+## Direct route to the terminal
+
+Start beside the workshop crates at east 4, south 21. Walk east two blocks, then turn north. Cross the cyan stripe at south 18 and continue to south 8. Turn west three blocks, then walk north four blocks along the end of the counter. Turn east two blocks and walk one block north to reach the terminal. Reverse these steps on the way back. Leave the open maintenance hatch on the other side of the turn.
+
 ## Construction order
 
 1. **threshold** (14) Build the second lane from the existing crossing. Retain the support at east 4 above the network cable. Fit the four cyan tiles between the flush lamps.

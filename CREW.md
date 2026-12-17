@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the [Fluix mixer](fluix-mixer/) from the press row | Supply stone for the upper stair | Review a small crystal inlay for the mixer |
-| Frame builder | Fit gabbro stairs as far as the first landing | Keep a lane open throughout | Review the sill and preserve lighting |
+| House lead | Review the [press side relief](fluix-mixer/) from the aisle | Inspect the ore bank for the new machine line | Plan the next storage moves |
+| Frame builder | Survey the workshop canopy | Map its lighting and storage access | Verify the gabbro sill from both ends |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Locate spare gabbro | Inspect the cyan mast from the press row | Check the sightline to the storage terminals |
+| Survey | Check sightlines at the [hub approach](hub-approach/) | Report any blocked access near the drawers | Check the new mixer from the presses |
 
 ## Foundry handoff
 
