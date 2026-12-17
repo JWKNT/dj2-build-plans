@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "project": "compass-gallery",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -6,
+      -4,
+      -6
+    ],
+    [
+      6,
+      -1,
+      6
+    ]
+  ],
+  "phases": {
+    "north": "Use the two magenta piers to mark the outgoing service walk. Leave the offset entrance clear.",
+    "west": "Fit cyan bands against the sunset. Preserve the branch at the south corner.",
+    "south": "Mirror the north wall. Keep the ladder approach and cable elbow unobstructed.",
+    "east": "Fit the cyan pair on either side of the view toward the foundry. Reach behind the ladder post from the east path."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 16
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 16
+    }
+  },
+  "blocks": [
+    [-3, -4, -6, "S", "north"],
+    [3, -4, -6, "S", "north"],
+    [-6, -4, -3, "S", "west"],
+    [6, -4, -3, "S", "east"],
+    [-6, -4, 3, "S", "west"],
+    [6, -4, 3, "S", "east"],
+    [-3, -4, 6, "S", "south"],
+    [3, -4, 6, "S", "south"],
+    [-3, -3, -6, "M", "north"],
+    [3, -3, -6, "M", "north"],
+    [-6, -3, -3, "C", "west"],
+    [6, -3, -3, "C", "east"],
+    [-6, -3, 3, "C", "west"],
+    [6, -3, 3, "C", "east"],
+    [-3, -3, 6, "M", "south"],
+    [3, -3, 6, "M", "south"],
+    [-3, -2, -6, "L", "north"],
+    [-2, -2, -6, "S", "north"],
+    [2, -2, -6, "S", "north"],
+    [3, -2, -6, "L", "north"],
+    [-6, -2, -3, "L", "west"],
+    [6, -2, -3, "L", "east"],
+    [-6, -2, -2, "S", "west"],
+    [6, -2, -2, "S", "east"],
+    [-6, -2, 2, "S", "west"],
+    [6, -2, 2, "S", "east"],
+    [-6, -2, 3, "L", "west"],
+    [6, -2, 3, "L", "east"],
+    [-3, -2, 6, "L", "south"],
+    [-2, -2, 6, "S", "south"],
+    [2, -2, 6, "S", "south"],
+    [3, -2, 6, "L", "south"],
+    [-3, -1, -6, "E", "north"],
+    [-2, -1, -6, "E", "north"],
+    [2, -1, -6, "E", "north"],
+    [3, -1, -6, "E", "north"],
+    [-6, -1, -3, "E", "west"],
+    [6, -1, -3, "E", "east"],
+    [-6, -1, -2, "E", "west"],
+    [6, -1, -2, "E", "east"],
+    [-6, -1, 2, "E", "west"],
+    [6, -1, 2, "E", "east"],
+    [-6, -1, 3, "E", "west"],
+    [6, -1, 3, "E", "east"],
+    [-3, -1, 6, "E", "south"],
+    [-2, -1, 6, "E", "south"],
+    [2, -1, 6, "E", "south"],
+    [3, -1, 6, "E", "south"]
+  ],
+  "changes": [],
+  "protect": [
+    "power and P2P routes",
+    "four corner posts",
+    "ladder and landings",
+    "three-wide service trunks",
+    "walkways and existing open gates"
+  ],
+  "notes": [
+    "Use the [hub](../me-hub/) origin and the existing graphite sill six blocks from the center. North and south are magenta. East and west are cyan.",
+    "Stand inside the gallery facing a wall. Count three blocks either way from the center line. Starting at the top of the rail, stack silver, the direction color, a lamp and graphite. Step the graphite one block toward the center of the wall. Hang silver under this last block. Repeat at the opposite end.",
+    "The opening between the two piers is five blocks wide at eye level and three at its head. Keep all three central lanes free of trim for future trunks. The cable routes along the corners remain exposed for maintenance."
+  ]
+}

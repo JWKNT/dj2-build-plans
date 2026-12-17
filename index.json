@@ -1311,6 +1311,16 @@
       "plan": "amber-gateway/plan.json",
       "structure": "amber-gateway/structure.nbt",
       "blocks": 68
+    },
+    {
+      "id": "compass-gallery",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "compass-gallery/plan.json",
+      "structure": "compass-gallery/structure.nbt",
+      "blocks": 48
     }
   ],
   "assemblies": [
