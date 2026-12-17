@@ -4,11 +4,11 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Finish the north roof and both north diagonals | Continue up the north steps | Verify roof lighting and stair access |
-| Frame builder | Repair two eastern graphite gaps | Build the east roof between diagonals | Check both ends of the ring |
-| Workshop | Clear stackable items from the intake | Prepare cyan and magenta panels | Check the space above both chest lids |
-| Survey | Supply the east frame builder | Check the outer aisles | Check the wayfinding signs |
-| Materials | Replenish raw Tyrian | Stage the second batch | Check remaining stone and iron |
+| House lead | Build north through tier 12, including both diagonals | Bring the three lamps forward | Inspect the west route |
+| Frame builder | Fit the east tier 10 panels | Check the east raised edge | Report lights and gaps |
+| Workshop | Confirm access and footing before resuming on the west | West tier 9, excluding both diagonals | Check supplies |
+| Survey | Cast magenta concrete for all four sections | Stage the next colors | Check both ends of the curing bath |
+| Materials | South tier 9, including both diagonals | Check the stair route | Check south lighting |
 
 ## Hall roof
 
