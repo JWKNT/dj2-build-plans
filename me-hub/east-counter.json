@@ -1,0 +1,375 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "front": "west",
+  "status": "In progress",
+  "palette": {
+    "W": "minecraft:crafting_table@0",
+    "B": "minecraft:chest@4",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15",
+    "E": "chisel:tyrian@13",
+    "C": "minecraft:concrete@9"
+  },
+  "blocks": [
+    [
+      15,
+      1,
+      3,
+      "W"
+    ],
+    [
+      15,
+      1,
+      5,
+      "B"
+    ],
+    [
+      16,
+      2,
+      4,
+      "S"
+    ],
+    [
+      16,
+      2,
+      5,
+      "S"
+    ],
+    [
+      16,
+      3,
+      4,
+      "C"
+    ],
+    [
+      16,
+      3,
+      5,
+      "C"
+    ],
+    [
+      15,
+      3,
+      3,
+      "C"
+    ],
+    [
+      15,
+      3,
+      4,
+      "L"
+    ],
+    [
+      15,
+      3,
+      5,
+      "C"
+    ],
+    [
+      15,
+      4,
+      3,
+      "E"
+    ],
+    [
+      15,
+      4,
+      4,
+      "S"
+    ],
+    [
+      15,
+      4,
+      5,
+      "E"
+    ]
+  ],
+  "access": [
+    13,
+    1,
+    4
+  ],
+  "keep_clear": [
+    [
+      12,
+      1,
+      3
+    ],
+    [
+      12,
+      1,
+      4
+    ],
+    [
+      12,
+      1,
+      5
+    ],
+    [
+      12,
+      2,
+      3
+    ],
+    [
+      12,
+      2,
+      4
+    ],
+    [
+      12,
+      2,
+      5
+    ],
+    [
+      13,
+      1,
+      3
+    ],
+    [
+      13,
+      1,
+      4
+    ],
+    [
+      13,
+      1,
+      5
+    ],
+    [
+      13,
+      2,
+      3
+    ],
+    [
+      13,
+      2,
+      4
+    ],
+    [
+      13,
+      2,
+      5
+    ],
+    [
+      14,
+      1,
+      3
+    ],
+    [
+      14,
+      1,
+      4
+    ],
+    [
+      14,
+      1,
+      5
+    ],
+    [
+      14,
+      2,
+      3
+    ],
+    [
+      14,
+      2,
+      4
+    ],
+    [
+      14,
+      2,
+      5
+    ],
+    [
+      15,
+      2,
+      3
+    ],
+    [
+      15,
+      2,
+      5
+    ]
+  ],
+  "feed": {
+    "branch_from": [
+      6,
+      -1,
+      5
+    ],
+    "transport": [
+      [
+        6,
+        -1,
+        4
+      ],
+      [
+        7,
+        -1,
+        4
+      ],
+      [
+        8,
+        -1,
+        4
+      ],
+      [
+        9,
+        -1,
+        4
+      ],
+      [
+        10,
+        -1,
+        4
+      ],
+      [
+        11,
+        -1,
+        4
+      ],
+      [
+        12,
+        -1,
+        4
+      ],
+      [
+        13,
+        -1,
+        4
+      ],
+      [
+        14,
+        -1,
+        4
+      ],
+      [
+        15,
+        -1,
+        4
+      ]
+    ],
+    "output": {
+      "at": [
+        15,
+        -1,
+        4
+      ],
+      "face": "up",
+      "part": "appliedenergistics2:part@460"
+    },
+    "downstream": [
+      [
+        15,
+        0,
+        4
+      ],
+      [
+        15,
+        1,
+        4
+      ],
+      [
+        15,
+        2,
+        4
+      ]
+    ],
+    "terminal": {
+      "at": [
+        15,
+        2,
+        4
+      ],
+      "face": "west",
+      "part": "appliedenergistics2:part@380"
+    },
+    "cable": "appliedenergistics2:part@16",
+    "remove": [
+      [
+        15,
+        0,
+        4,
+        "C"
+      ]
+    ],
+    "steps": [
+      "From the service walk extend the transport line north one block, then east nine. Leave the original junction and power feed intact.",
+      "Recover the center cyan floor tile from the west. Fit an upward ME P2P output to the end of the transport line and link it to the existing input. Confirm a channel before attaching the riser.",
+      "Raise the three glass cables through the counter. Face the screen west. Fit graphite covers and confirm access to shared storage before setting the hood."
+    ]
+  },
+  "verified": {
+    "transport": [
+      [
+        6,
+        -1,
+        4
+      ],
+      [
+        7,
+        -1,
+        4
+      ],
+      [
+        8,
+        -1,
+        4
+      ],
+      [
+        9,
+        -1,
+        4
+      ],
+      [
+        10,
+        -1,
+        4
+      ],
+      [
+        11,
+        -1,
+        4
+      ],
+      [
+        12,
+        -1,
+        4
+      ],
+      [
+        13,
+        -1,
+        4
+      ],
+      [
+        14,
+        -1,
+        4
+      ],
+      [
+        15,
+        -1,
+        4
+      ]
+    ],
+    "opened_from_access_tile": [
+      [
+        15,
+        1,
+        3
+      ],
+      [
+        15,
+        1,
+        5
+      ]
+    ]
+  }
+}
