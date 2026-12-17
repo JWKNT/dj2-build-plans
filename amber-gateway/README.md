@@ -1,6 +1,6 @@
 # Amber Gateway
 
-**In progress** · Gallery crew · Revision 1
+**Built** · Gallery crew · Revision 2
 
 Anchor at the center oak plank between the two flowerpots, directly below the amber keystone. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,8 @@ Anchor at the center oak plank between the two flowerpots, directly below the am
 
 The arch links the [farm overlook](../harvest-overlook/) to the [fishing court](../fishing-court/). Count from the walking surface at the center of the opening, one block below foot height.
 This plan covers the 68 changes only. The two small blue windows beside the pots remain in place. Leave both approaches open during work.
+
+The [inspection](inspection.json) matched 68 changes and 16 retained details, including both poppies, two blue windows, six seats and six lamps. The five-block-wide walk has two blocks of clear headroom throughout. Block light at foot level measured 8 to 14.
 
 ## Construction order
 

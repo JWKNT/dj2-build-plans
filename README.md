@@ -123,7 +123,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
 | [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
 | [Harvest basins](harvest-basins/) | 1 | In progress. Paired irrigated beds over the cart loop. | East lamp on the central glass strip |
-| [Amber gateway](amber-gateway/) | 1 | In progress. Amber skylights and a fired clay crown over the route to the court. | Center plank between the flowerpots |
+| [Amber gateway](amber-gateway/) | 2 | Built. Amber skylights and a fired clay crown over the route to the court. | Center plank between the flowerpots |
+| [Amber steps](amber-steps/) | 1 | In progress. Five stairs from the beds to the pavilion. | Center plank between the flowerpots |
 | [Compass gallery](compass-gallery/) | 2 | Built. Eight color-coded piers under the controller. | Aster Hall floor center |
 | [Harbour of doors](harbour-of-doors/) | 4 | Built. Two piers, fifteen bays and three crossings. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |

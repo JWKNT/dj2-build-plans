@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "project": "amber-steps",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center oak plank between the two flowerpots, directly below the amber keystone",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      0,
+      -5
+    ],
+    [
+      4,
+      1,
+      -5
+    ]
+  ],
+  "phases": {
+    "lights": "Set blue Tyrian under the line of the piers. Move one block toward the center on each side and set a lamp at the same height.",
+    "caps": "Place one fired clay cap over each blue block. Keep the lamps uncovered.",
+    "treads": "Face the pavilion from the fields. Set gabbro at both edges, then dolomite. Fit a single quartz tread directly below the keystone line. The high side of each step meets the existing landing."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "D": {
+      "id": "undergroundbiomes:sedimentary_stone_stairs_south",
+      "meta": 5,
+      "properties": {
+        "type": "dolomite",
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 2
+    },
+    "G": {
+      "id": "undergroundbiomes:igneous_stone_stairs_south",
+      "meta": 4,
+      "properties": {
+        "type": "gabbro",
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "chisel:hardenedclay1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 2
+    },
+    "Q": {
+      "id": "minecraft:quartz_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [-4, 0, -5, "B", "lights"],
+    [-3, 0, -5, "L", "lights"],
+    [-2, 0, -5, "G", "treads"],
+    [-1, 0, -5, "D", "treads"],
+    [0, 0, -5, "Q", "treads"],
+    [1, 0, -5, "D", "treads"],
+    [2, 0, -5, "G", "treads"],
+    [3, 0, -5, "L", "lights"],
+    [4, 0, -5, "B", "lights"],
+    [-4, 1, -5, "M", "caps"],
+    [4, 1, -5, "M", "caps"]
+  ],
+  "changes": [],
+  "protect": [
+    "oak deck",
+    "cross aisle",
+    "upper landing",
+    "ladder access",
+    "existing lights"
+  ],
+  "notes": [
+    "Use the [Amber Gateway](../amber-gateway/) anchor. The new steps rise south to the center of the arch. They sit on the lower oak walk, one row north of the cobblestone ledge.",
+    "Keep the cross aisle immediately north of the stairs open from one end to the other. The two southern access rows beside the [basins](../harvest-basins/) stay empty."
+  ]
+}

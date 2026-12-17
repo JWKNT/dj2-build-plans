@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "project": "amber-gateway",
+  "revision": 2,
+  "completed_phases": [
+    "caps",
+    "columns",
+    "frame",
+    "windows",
+    "crown"
+  ],
+  "checked": []
+}
