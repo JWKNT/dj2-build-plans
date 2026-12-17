@@ -117,6 +117,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the cobble spring with two recessed lights. | The collection hopper just behind the oak drawer |
 | [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
 | [Harbour of doors](harbour-of-doors/) | 1 | In progress. Twin portal piers with fourteen reserved bays. | The middle stair block level with the sandstone court, facing the nether gate |
+| [Heavy machinery](heavy-machinery/) | 1 | In progress. Silver east extension for the arc furnace and two metal presses. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

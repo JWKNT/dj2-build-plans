@@ -1,0 +1,156 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "ranges": "inclusive",
+  "status": "reserved",
+  "volumes": {
+    "Arc Furnace, front south": [
+      [
+        50,
+        1,
+        -10
+      ],
+      [
+        54,
+        5,
+        -6
+      ]
+    ],
+    "Arc top feeds": [
+      [
+        50,
+        6,
+        -10
+      ],
+      [
+        54,
+        7,
+        -6
+      ]
+    ],
+    "Arc rear power and service": [
+      [
+        50,
+        1,
+        -11
+      ],
+      [
+        54,
+        5,
+        -11
+      ]
+    ],
+    "Arc front return": [
+      [
+        52,
+        1,
+        -5
+      ],
+      [
+        52,
+        1,
+        -5
+      ]
+    ],
+    "Metal Press, plate": [
+      [
+        51,
+        1,
+        6
+      ],
+      [
+        53,
+        3,
+        6
+      ]
+    ],
+    "Metal Press, second mold": [
+      [
+        51,
+        1,
+        10
+      ],
+      [
+        53,
+        3,
+        10
+      ]
+    ],
+    "Press 6 input": [
+      [
+        48,
+        1,
+        6
+      ],
+      [
+        50,
+        2,
+        6
+      ]
+    ],
+    "Press 6 return": [
+      [
+        54,
+        1,
+        6
+      ],
+      [
+        56,
+        2,
+        6
+      ]
+    ],
+    "Press 6 overhead power": [
+      [
+        51,
+        4,
+        6
+      ],
+      [
+        53,
+        5,
+        6
+      ]
+    ],
+    "Press 10 input": [
+      [
+        48,
+        1,
+        10
+      ],
+      [
+        50,
+        2,
+        10
+      ]
+    ],
+    "Press 10 return": [
+      [
+        54,
+        1,
+        10
+      ],
+      [
+        56,
+        2,
+        10
+      ]
+    ],
+    "Press 10 overhead power": [
+      [
+        51,
+        4,
+        10
+      ],
+      [
+        53,
+        5,
+        10
+      ]
+    ]
+  }
+}
