@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "aster-plinth",
+  "completed_phases": [
+    "inlay",
+    "foot",
+    "rim"
+  ],
+  "checked": []
+}

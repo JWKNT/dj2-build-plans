@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "project": "aster-plinth",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      1,
+      -2
+    ],
+    [
+      2,
+      2,
+      2
+    ]
+  ],
+  "phases": {
+    "inlay": "The central lamp lights the open well. The east cyan tile fits under the drive feed.",
+    "foot": "Start with the four lamps. Pair silver panels across each side. Keep both floor feeds intact.",
+    "rim": "Set cyan caps above the lamps. The magenta key faces north. The other three midpoints are graphite, including cable facades."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:concrete",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      },
+      "count": 12
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 10
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 1
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-2, 1, -2, "L", "foot"],
+    [-1, 1, -2, "S", "foot"],
+    [0, 1, -2, "E", "foot"],
+    [1, 1, -2, "S", "foot"],
+    [2, 1, -2, "L", "foot"],
+    [-2, 1, -1, "S", "foot"],
+    [-1, 1, -1, "C", "inlay"],
+    [0, 1, -1, "C", "inlay"],
+    [1, 1, -1, "C", "inlay"],
+    [2, 1, -1, "S", "foot"],
+    [-2, 1, 0, "E", "foot"],
+    [-1, 1, 0, "C", "inlay"],
+    [0, 1, 0, "L", "inlay"],
+    [1, 1, 0, "C", "inlay"],
+    [-2, 1, 1, "S", "foot"],
+    [-1, 1, 1, "C", "inlay"],
+    [0, 1, 1, "C", "inlay"],
+    [1, 1, 1, "C", "inlay"],
+    [2, 1, 1, "S", "foot"],
+    [-2, 1, 2, "L", "foot"],
+    [-1, 1, 2, "S", "foot"],
+    [1, 1, 2, "S", "foot"],
+    [2, 1, 2, "L", "foot"],
+    [-2, 2, -2, "C", "rim"],
+    [-1, 2, -2, "E", "rim"],
+    [0, 2, -2, "M", "rim"],
+    [1, 2, -2, "E", "rim"],
+    [2, 2, -2, "C", "rim"],
+    [-2, 2, -1, "E", "rim"],
+    [2, 2, -1, "E", "rim"],
+    [-2, 2, 0, "E", "rim"],
+    [-2, 2, 1, "E", "rim"],
+    [2, 2, 1, "E", "rim"],
+    [-2, 2, 2, "C", "rim"],
+    [-1, 2, 2, "E", "rim"],
+    [2, 2, 2, "C", "rim"]
+  ],
+  "changes": [],
+  "protect": [
+    "Six live cable positions",
+    "South controller row at height 3",
+    "Central well at height 2",
+    "Floor feeds at east 2 and south 2"
+  ],
+  "notes": [
+    "This five-by-five plinth supports the 44-block main frame in [Aster Hall](../me-hub/). The lower south edge has five live controllers. The other 39 positions remain available for expansion. Keep the subnet separate.",
+    "See [access and connections](ports.json) for the six occupied cable positions and eight open spaces at the top of the well. The structure file contains finishes only. Preserve the live equipment. The three south panels are Tyrian facades on the transport line. The east panels hide the [drive branch](../aster-drive-bank/).",
+    "For future connections from below, remove individual trim blocks under the relevant controller. Start at the magenta key for access from the north. Keep the four approaches clear."
+  ]
+}
