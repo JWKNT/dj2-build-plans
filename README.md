@@ -116,13 +116,13 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Library vault](library-vault/) | 1 | Built. Twin terracotta frames with a sun and crescent moon. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the cobble spring with two recessed lights. | The collection hopper just behind the oak drawer |
 | [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
-| [Harbour of doors](harbour-of-doors/) | 2 | In progress. Twin portal piers with fifteen reserved bays. | The middle stair block level with the sandstone court, facing the nether gate |
+| [Harbour of doors](harbour-of-doors/) | 3 | In progress. Twin portal piers with fifteen reserved bays. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
 | [East machine gallery](east-machine-gallery/) | 4 | Built. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |
 | [Aster south landing](aster-south-landing/) | 2 | Built. Two lanes through the storage wall with paired lamp bands. | The center floor tile under the future main controller |
 | [Aster plinth](aster-plinth/) | 1 | Built. A five-wide illuminated base under the main ME controller. | The center floor tile under the future main controller |
 | [Aster drive bank](aster-drive-bank/) | 2 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
-| [Lantern pier](lantern-pier/) | 1 | In progress. Three lanes to the beach and a lantern lookout at the bend. | The deck below the middle blue rail on the west end of the south harbour walk |
+| [Lantern pier](lantern-pier/) | 2 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

@@ -1,15 +1,15 @@
 # Lantern Pier
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
-Anchor at the deck below the middle blue rail on the west end of the south harbour walk. North is up. Count east from the left and south from the top.
+Anchor at the deck midway between the two harbour lamps at west 23, north 4 from the middle stair. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Verified positions](progress.json)
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-![Three lanes of limestone and black granite with a four-lamp lookout at the bend](view.svg)
-
+[Verified positions](progress.json) · [Harbour layout](../harbour-of-doors/)
+![Route and materials](view.svg)
 This walk connects the portal harbour to the beach below the hall. Walk west along the pale stripe and turn north at the lookout. Lamps mark every fifth block.
-Build each section from completed decking. Keep the landing clear until all three lanes connect.
+The three old blue rails now support lanterns at the bend. Preserve the two entrance lamps. The turn is shared with the revised north walk.
 
 ## Construction order
 

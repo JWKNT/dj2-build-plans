@@ -4,14 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the lit path to the beach | Set four beacons at the bend | Audit roof lighting and retire the temporary stair |
-| Pier crew | Fit the two side lanes of the west walk | Verify the shore connection | Check the harbour rail ends |
-| Frame builder | Fit south tier 10 including diagonals | Check the diagonal seams | Verify the two shoulder lamps |
-| South | Supply the frame builder for south tier 10 | Prepare the next two tiers | Remove the work lights once the permanent lamps are in |
+| House lead | Check the shore route and the final roof seams | Check the removable cap | Retire the temporary stair |
+| Pier crew | Check the harbour and beach connection | Inspect the rails at both entrances | Check the night lighting |
+| Frame builder | Fit south tiers 12 and 13 around the three lamps | Finish the three south cap blocks | Verify the pole clearance |
+| South | Fit south tier 11 and the three shoulder lamps | Pass supplies for the upper tiers | Recover work lights after checking the corners |
 
 ## Lantern Pier
 
-Follow the [pier drawing and exact blocks](lantern-pier/). The middle stripe runs west for 30 blocks, then north for 20. The pier crew fills the side lanes beside the first 28 blocks, one block north and south of the stripe. Put limestone on both sides of each lamp and black granite beside the remaining panels. Keep three clear blocks between crews. The house lead builds the bend and the northern span.
+The [new walk](lantern-pier/) starts at west 23, north 4 from the middle stair. Follow the pale stripe to the four lanterns and turn north. The shared deck is included in [Harbour of Doors revision 3](harbour-of-doors/). Leave the deck and lookout intact as the harbour expands. Use the revised [bay centers](harbour-of-doors/bays.json) for Wildwood, Apalachia and Skythern.
 
 ## Hall roof
 

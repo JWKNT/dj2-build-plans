@@ -11,6 +11,8 @@ Stand on the middle stair level with the sandstone court. Turn back toward the l
 | Erebus | N2 on the north pier, just past the crossing | Both landing areas and the Gaean Keystone on the left |
 | Twilight Forest | South | Two by two pool, soil and flower ring |
 
+The [beach walk](../lantern-pier/) runs north between Skythern and Mortum. Follow the lamps at the turn.
+
 ## Reserved bays
 
 The center in [bays.json](bays.json) is one block above the deck. Each bay reserves five by five blocks with six blocks of height. For a four-wide frame use the two blocks west of center, the center and one east. Keep two blocks of landing on each face. Approach from the aisle, never down the length of the pier. The last bays take a horizontal frame and an enclosed room.

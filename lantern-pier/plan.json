@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "lantern-pier",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
-  "anchor": "the deck below the middle blue rail on the west end of the south harbour walk",
+  "anchor": "the deck midway between the two harbour lamps at west 23, north 4 from the middle stair",
   "axes": [
     "east",
     "up",
@@ -254,7 +254,9 @@
     "Water under the deck"
   ],
   "notes": [
+    "[Verified positions](progress.json) \u00b7 [Harbour layout](../harbour-of-doors/)",
+    "![Route and materials](view.svg)",
     "This walk connects the portal harbour to the beach below the hall. Walk west along the pale stripe and turn north at the lookout. Lamps mark every fifth block.",
-    "Build each section from completed decking. Keep the landing clear until all three lanes connect."
+    "The three old blue rails now support lanterns at the bend. Preserve the two entrance lamps. The turn is shared with the revised north walk."
   ]
 }

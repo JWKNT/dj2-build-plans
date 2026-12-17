@@ -86,18 +86,18 @@
       "material": "Eden blocks",
       "shape": "4x5",
       "center": [
-        -35,
+        -34,
         1,
         -9
       ],
       "keep_free": [
         [
-          -37,
+          -36,
           1,
           -11
         ],
         [
-          -33,
+          -32,
           6,
           -7
         ]
@@ -110,18 +110,18 @@
       "material": "Wildwood blocks",
       "shape": "4x5",
       "center": [
-        -43,
+        -41,
         1,
         -9
       ],
       "keep_free": [
         [
-          -45,
+          -43,
           1,
           -11
         ],
         [
-          -41,
+          -39,
           6,
           -7
         ]
@@ -134,18 +134,18 @@
       "material": "Apalachia blocks",
       "shape": "4x5",
       "center": [
-        -51,
+        -48,
         1,
         -9
       ],
       "keep_free": [
         [
-          -53,
+          -50,
           1,
           -11
         ],
         [
-          -49,
+          -46,
           6,
           -7
         ]
