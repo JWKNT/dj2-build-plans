@@ -1341,6 +1341,16 @@
       "plan": "harvest-basins/plan.json",
       "structure": "harvest-basins/structure.nbt",
       "blocks": 58
+    },
+    {
+      "id": "harvest-borders",
+      "revision": 1,
+      "status": "Planned",
+      "owner": "House lead",
+      "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
+      "plan": "harvest-borders/plan.json",
+      "structure": "harvest-borders/structure.nbt",
+      "blocks": 42
     }
   ],
   "assemblies": [

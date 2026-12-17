@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "project": "harvest-borders",
+  "revision": 1,
+  "status": "Planned",
+  "owner": "House lead",
+  "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -9,
+      0,
+      -1
+    ],
+    [
+      6,
+      0,
+      6
+    ]
+  ],
+  "phases": {
+    "edge": "Fit the two blue strips beside the center path. Align the two lamps with the pair in the existing border.",
+    "glass": "Fit the blue glass from the [Amber Gateway](../amber-gateway/) between the beds and the outer oak walk. Keep two spaces open beside the east ladder.",
+    "end": "Close the south ends from the cross aisle. Stop short of the west ladder and its three adjacent service spaces. Check the cart on both sides and walk the new borders."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:stained_glass",
+      "meta": 11,
+      "properties": {
+        "color": "blue"
+      },
+      "count": 14
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 13
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "M": {
+      "id": "chisel:hardenedclay1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 10
+    }
+  },
+  "blocks": [
+    [-9, 0, -1, "A", "glass"],
+    [-4, 0, -1, "B", "edge"],
+    [1, 0, -1, "B", "edge"],
+    [6, 0, -1, "A", "glass"],
+    [-9, 0, 0, "A", "glass"],
+    [-4, 0, 0, "L", "edge"],
+    [1, 0, 0, "L", "edge"],
+    [-9, 0, 1, "A", "glass"],
+    [-4, 0, 1, "B", "edge"],
+    [1, 0, 1, "B", "edge"],
+    [-9, 0, 2, "A", "glass"],
+    [-4, 0, 2, "B", "edge"],
+    [1, 0, 2, "B", "edge"],
+    [6, 0, 2, "A", "glass"],
+    [-9, 0, 3, "A", "glass"],
+    [-4, 0, 3, "B", "edge"],
+    [1, 0, 3, "B", "edge"],
+    [6, 0, 3, "A", "glass"],
+    [-9, 0, 4, "A", "glass"],
+    [-4, 0, 4, "B", "edge"],
+    [1, 0, 4, "B", "edge"],
+    [6, 0, 4, "A", "glass"],
+    [-7, 0, 5, "M", "end"],
+    [-6, 0, 5, "M", "end"],
+    [-5, 0, 5, "M", "end"],
+    [-4, 0, 5, "L", "end"],
+    [1, 0, 5, "L", "end"],
+    [2, 0, 5, "M", "end"],
+    [3, 0, 5, "M", "end"],
+    [4, 0, 5, "M", "end"],
+    [5, 0, 5, "M", "end"],
+    [6, 0, 5, "L", "end"],
+    [-7, 0, 6, "A", "end"],
+    [-6, 0, 6, "A", "end"],
+    [-5, 0, 6, "M", "end"],
+    [-4, 0, 6, "B", "end"],
+    [1, 0, 6, "B", "end"],
+    [2, 0, 6, "M", "end"],
+    [3, 0, 6, "A", "end"],
+    [4, 0, 6, "A", "end"],
+    [5, 0, 6, "M", "end"],
+    [6, 0, 6, "B", "end"]
+  ],
+  "changes": [],
+  "protect": [
+    "both ladder wells",
+    "rail bed",
+    "all crops and irrigation",
+    "oak walks",
+    "central glass strip"
+  ],
+  "notes": [
+    "Use the [basins](../harvest-basins/) anchor. Work one level above the rails. Only add blocks to empty spaces, with the cart well clear.",
+    "Keep a two-by-two opening at the southwest corner and a one-by-two opening beside the east ladder. The clay and blue Tyrian should finish level with the existing glass."
+  ]
+}
