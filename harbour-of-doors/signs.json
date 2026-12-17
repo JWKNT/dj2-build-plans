@@ -26,7 +26,7 @@
       "facing": "south",
       "text": [
         "NORTH / N1-N8",
-        "N2 Erebus",
+        "N1 Aether",
         "N6 Skythern",
         "N8 Arcana"
       ]
@@ -45,7 +45,7 @@
       "facing": "north",
       "text": [
         "SOUTH / S1-S7",
-        "S1 Aether",
+        "S1 Iceika",
         "S4 Deep Dark",
         "S7 Vethea"
       ]
@@ -73,8 +73,8 @@
       "facing": "south",
       "text": [
         "",
-        "-  N1  -",
-        "ICEIKA",
+        "- N1 -",
+        "AETHER",
         ""
       ]
     },
@@ -99,7 +99,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N2  -",
+        "- N2 -",
         "EREBUS",
         ""
       ]
@@ -125,7 +125,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N3  -",
+        "- N3 -",
         "EDEN",
         ""
       ]
@@ -151,7 +151,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N4  -",
+        "- N4 -",
         "WILDWOOD",
         ""
       ]
@@ -177,7 +177,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N5  -",
+        "- N5 -",
         "APALACHIA",
         ""
       ]
@@ -203,7 +203,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N6  -",
+        "- N6 -",
         "SKYTHERN",
         ""
       ]
@@ -229,7 +229,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N7  -",
+        "- N7 -",
         "MORTUM",
         ""
       ]
@@ -255,7 +255,7 @@
       "facing": "south",
       "text": [
         "",
-        "-  N8  -",
+        "- N8 -",
         "ARCANA",
         ""
       ]
@@ -282,7 +282,7 @@
       "text": [
         "",
         "-  S1  -",
-        "AETHER",
+        "ICEIKA",
         ""
       ]
     },
@@ -442,5 +442,6 @@
         ""
       ]
     }
-  ]
+  ],
+  "status": "Built"
 }

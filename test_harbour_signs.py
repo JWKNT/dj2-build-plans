@@ -57,3 +57,14 @@ class HarbourSigns(unittest.TestCase):
             self.assertNotIn((u, v + 1, w), self.shell)
             self.assertIn(r["bay"], " ".join(r["text"]))
             self.assertEqual(r["facing"], "south" if w < 0 else "north")
+
+    def test_active_gate_and_directory(self):
+        names = {r["bay"]: r["name"] for r in self.bays}
+        self.assertEqual((names["N1"], names["S1"]), ("Aether", "Iceika"))
+        for stair in self.signs["stair"]:
+            for line in stair["text"][1:]:
+                key, name = line.split(" ", 1)
+                self.assertIn(name, names[key])
+        for r in self.signs["bays"]:
+            if r["bay"] in ("N1", "S1"):
+                self.assertIn(names[r["bay"]].upper(), r["text"])

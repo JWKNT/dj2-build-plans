@@ -4,16 +4,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the south walk through Vethea | Join the two walks at the third crossing | Fit the destination signs |
-| Pier crew | Finish S-rail-42 through west 55 | Inspect the Vethea site and wait for the floor before extending the guard to west 59 | Check both lamps along the inner rail |
-| North | Stage fifteen signs for the harbour | Walk the approach from the stair and pick a spot for a directory | Check that all three lanes stay clear |
-| Supply | Prepare the S7 and X3 kits | Reserve one granite block for the Arcana sign | Return surplus material to storage |
+| House lead | Check the last section of the south rail | Widen the beach turn | Test the sightlines and lighting |
+| Pier crew | Check the blue cap at west 54 on the south guard | Survey the proposed stair lights | Inspect the north side landing |
+| North | Trace the food supply from harvest to storage | Measure the space behind the galley | Keep the chest accessible |
+| Supply | Reserve thirty lamps for the stair | Locate spare ducts and filters | Stage supplies for the galley |
 
 ## West harbour
 
-Use the [work orders](harbour-of-doors/orders.md) for materials and the [block list](harbour-of-doors/orders.json) for exact placement. Compare with the [checked columns](harbour-of-doors/checked.svg) before collecting supplies. Report any mismatch before replacing a block. Keep the beach posts at west 55 and the three walking lanes across each bridge clear. Extend the inside guard only as far as the finished deck. Stop at west 59 for the last crossing.
+The Aether portal is active at N1. S1 is reserved for Iceika. The [directory](harbour-of-doors/directory.md), [map](harbour-of-doors/berths.svg) and [seventeen signs](harbour-of-doors/signs.json) reflect these assignments. Preserve the live Aether and Erebus gates. All three crossings are open. Leave the waterfall and the inlet clear.
 
-The [north landing rows](harbour-of-doors/north-rows.md) cover N3 through N6. Each landing uses 47 deck blocks. The upper kit is counted separately. The corner where N6 meets the beach walk belongs to the walk.
+Check the [work orders](harbour-of-doors/orders.md) against the [verified positions](harbour-of-doors/checked.svg) before repairing the rail. Keep all three lanes on each crossing open. The [stair lamps](harbour-stair/rail-lamps.md) are proposed. Keep the torches in place until lighting has been checked.
 
 ## Lantern Pier
 

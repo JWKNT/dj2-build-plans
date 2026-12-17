@@ -24,7 +24,7 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 ## First crossing
 
-**N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
+**N1 is the active Aether gate.** From the stair, turn north for the glowstone frame. S1 on the south walk is reserved for Iceika. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
 
 **N2 is active.** The second arch stands just west of the first crossing on the north side. Keep the keystone and its supporting blocks intact.
 
@@ -36,7 +36,7 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **The north guard now reaches the beach turn.** Keep both ends of the crossing open between west 37 and 41.
 
-**S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
+**S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The first crossing leads to the active Aether gate.
 
 **S3 has a clear landing for the Abyssal Wasteland.** Follow the limestone walk west beyond the Underworld bay. Turn south at the third marble stripe. Check the Gateway Key footprint separately before use. The arch is decorative and the opening remains empty.
 
@@ -48,7 +48,7 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **The second crossing is open.** Follow the center lamp between Apalachia and the south pier. The three limestone lanes connect the two walks between the fourth and fifth south arches.
 
-On the south walk, look for the lamps at west 31 and west 47 on either side of the crossing. The inner rail continues west in sections as the deck grows.
+On the south walk, look for the lamps at west 31 and west 47 on either side of the crossing. Follow the inner rail to its last lamp at west 55, just before the waterfall crossing.
 
 **S6 is reserved for Draconic Evolution.** From the second crossing, go west past the Ender Utilities arch. Turn south at the next marble stripe. The landing has room for the dislocator receptacle and frame. The entrance and return path are clear.
 
@@ -57,6 +57,12 @@ On the south walk, look for the lamps at west 31 and west 47 on either side of t
 **N7 is reserved for Mortum.** Pass between the beach lanterns and turn north at the next marble stripe. The arch is in place. All 32 open tiles have at least two blocks of headroom and light level 12 or higher.
 
 **N8 is reserved for Arcana.** Continue west past Mortum to the waterfall. Enter through the three-block opening and turn north. All 57 open tiles have light level 11 or higher. The low blue rail leaves a view of the falls from the back of the landing. Keep the five by five space clear for the horizontal ring. Both destinations remain inactive.
+
+**S7 is reserved for Vethea.** Follow the last marble stripe south. The lamps sit in the rails and arch to leave space for a lightproof room and a return path.
+
+## Third crossing
+
+The last crossing at the waterfall is open. From Vethea, walk west and take the three lanes north. Turn left on the far side for Arcana. Turn right for Mortum and the beach.
 
 The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
 
