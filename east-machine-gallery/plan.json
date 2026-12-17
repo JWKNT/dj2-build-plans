@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "east-machine-gallery",
-  "revision": 3,
+  "revision": 4,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -32,7 +32,7 @@
     "canopy": "Connect the five ribs above the rear lanes. Hang one light above each station.",
     "landing": "Cover the entire south platform before cutting into the stairwell. Keep the center removable.",
     "balustrade": "Close three sides of the landing with graphite and lamps. Open the five guard positions along the road once the floor is secure.",
-    "return": "Extend the deck around the east end. Protect the north and east edges before taking down the five temporary rail sections at the turns."
+    "return": "Keep both turns open. The outer rail includes lamps at north 6 and north 10."
   },
   "palette": {
     "B": {
@@ -49,7 +49,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 252
+      "count": 250
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -57,7 +57,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 72
+      "count": 74
     },
     "S": {
       "id": "chisel:tyrian",
@@ -499,7 +499,7 @@
     [84, 1, -11, "E", "return"],
     [64, 1, -10, "E", "edge"],
     [80, 1, -10, "E", "edge"],
-    [84, 1, -10, "E", "return"],
+    [84, 1, -10, "L", "return"],
     [84, 1, -9, "E", "return"],
     [64, 1, -8, "E", "edge"],
     [84, 1, -8, "E", "return"],
@@ -511,7 +511,7 @@
     [72, 1, -6, "E", "piers"],
     [76, 1, -6, "E", "piers"],
     [80, 1, -6, "E", "edge"],
-    [84, 1, -6, "E", "return"],
+    [84, 1, -6, "L", "return"],
     [64, 1, -5, "L", "edge"],
     [80, 1, -5, "L", "edge"],
     [84, 1, -5, "E", "return"],
@@ -789,6 +789,7 @@
     "[Equipment and cable positions](equipment.json) \u00b7 Install a separate pair of itemducts behind each station. Put a servo at the input crate and set the machine to eject east. Keep both service lanes clear. Test each return before moving the next machine.",
     "The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until the landing below it is enclosed. Keep the room lit and inactive.",
     "The new road measured 11\u201314 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12\u201314. The east return leads to the ducts behind the counters.",
-    "The intake crates and return crates are installed. Each of the four isolated pairs of itemducts has a south-facing servo at the intake. All four redstone tabs were checked again after selecting Ignore. Test power and item movement before releasing a machine for general use."
+    "The intake crates and return crates are installed. Each of the four isolated pairs of itemducts has a south-facing servo at the intake. All four redstone tabs were checked again after selecting Ignore. Test power and item movement before releasing a machine for general use.",
+    "**Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The 18 tiles on the return and all 45 behind the stations measured 11\u201314 block light. The five roof ribs leave the top open for service. The four signs number the stations from west to east."
   ]
 }

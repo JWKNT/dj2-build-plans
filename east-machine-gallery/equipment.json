@@ -52,7 +52,13 @@
         ],
         "face": "south",
         "redstone": "ignore"
-      }
+      },
+      "text": [
+        "MEK  /  01",
+        "ENRICHMENT",
+        "------------",
+        "IN          OUT"
+      ]
     },
     {
       "name": "Crusher",
@@ -99,7 +105,13 @@
         ],
         "face": "south",
         "redstone": "ignore"
-      }
+      },
+      "text": [
+        "MEK  /  02",
+        "CRUSHER",
+        "------------",
+        "IN          OUT"
+      ]
     },
     {
       "name": "Energized Smelter",
@@ -146,7 +158,13 @@
         ],
         "face": "south",
         "redstone": "ignore"
-      }
+      },
+      "text": [
+        "MEK  /  03",
+        "SMELTER",
+        "------------",
+        "IN          OUT"
+      ]
     },
     {
       "name": "Osmium Compressor",
@@ -193,7 +211,13 @@
         ],
         "face": "south",
         "redstone": "ignore"
-      }
+      },
+      "text": [
+        "MEK  /  04",
+        "COMPRESSOR",
+        "------------",
+        "IN          OUT"
+      ]
     }
   ],
   "power": {
@@ -315,7 +339,12 @@
       -13
     ],
     "wire": "ELECTRUM_INS",
-    "mount": "Attach the connector to the west face of the riser. Check for a clear span before energizing."
+    "mount": "Attach the connector to the west face of the riser. Check for a clear span before energizing.",
+    "observed": {
+      "connector_rf": 8192,
+      "capacity_rf": 8192,
+      "test": "Before machine installation. Check recharge at the machine after a trial operation."
+    }
   },
   "utility": "The cable occupies the floor beneath the four workstations. Install it before closing the counter. Do not stand on cable or cover it with structural blocks."
 }
