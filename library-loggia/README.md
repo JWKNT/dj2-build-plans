@@ -32,6 +32,16 @@ The [exact grids](offering.json) show the finished surfaces. Face south and use 
 
 The four walking lanes in front of the altar have two blocks of clear headroom. The 36 floor positions measured 10 to 14 block light at foot level.
 
+## Four lanterns
+
+![Plan looking down through the upper hall ceiling](lanterns.svg)
+
+Use the [ceiling plan](lanterns.json) at the plain glowstone between the tool racks and the library. Each change lists east, up, south, the new palette key and the previous block. The center light is the origin. Viewed from the floor, east and west appear reversed when facing north and looking up.
+
+Keep the limestone petals and the northeast lamp. Recover 24 diorite blocks, fill 38 open positions in the band and suspend three lanterns from the new graphite mounts. The south band ends at the library arch. The floor of the room above stays intact.
+
+Checked 411 positions in the finished hall. Light across the nine by nine walking area ranged from 10 to 14 at foot height.
+
 ## Construction order
 
 1. **runner** (13) Chisel the level strip north of the existing path. Align the braid with the lamps. Leave both piers in place.
