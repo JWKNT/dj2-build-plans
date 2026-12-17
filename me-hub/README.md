@@ -33,6 +33,16 @@ The [structure](northeast-arches.nbt) adds 36 blocks. Align its lowest corner at
 
 After installation the crew checked 64 open spaces and both levels of the walking route. Light at foot level ranged from 11 to 14 across the 19 steps.
 
+### Southeast arches
+
+![The frames at the south gate, the stepped corner and the east counter](southeast-arches.svg)
+
+From the south gate, follow the silver sills toward the east counter. A single lamp marks each bend. Two adjacent lamps mark the east counter. The [layout](southeast-arches.json) keeps 49 spaces open and preserves the four backing blocks shared with the counter.
+
+Align the [27-block structure](southeast-arches.nbt) at east 9, up 2, south 4. The drawing marks the counter backing in pink. Leave those four blocks in place. The terminal, chest and crafting table remain accessible from east 13, south 4.
+
+The route passes west of the offering altar and turns east to the counter. The 18 floor positions had two blocks of headroom and light levels of 11 to 14.
+
 ## Circulation and fit-out
 
 The [casting walk](../hub-approach/) now has two lanes. Enter the four-wide arch between the south pillars at east 3 and 8. Leave the graphite bases of both pillars intact. Use the central south gate for the controller and the new arch for the storage bay.
