@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Vault the [metals aisle](hub-drawer-gallery/#metals-aisle) | Assign and test compacting drawers | Sort the first two locked banks |
-| Frame builder | Prepare 100 stone for compacting drawers | Hand off the 20 half drawers | Count matching trim |
+| House lead | Fit the first compacting drawers in the [metals aisle](hub-drawer-gallery/#metals-aisle) | Test both drawer links | Sort the first two locked banks |
+| Frame builder | Verify six oak trim for the links | Test one compacting drawer recipe | Finish the batch of 20 |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Recount pistons and press the missing iron rods | Assemble the missing pistons | Check the new mixer from the presses |
+| Survey | Assemble the missing pistons from existing rods and plates | Hand off 40 pistons | Check the new mixer from the presses |
 
 ## Foundry handoff
 
