@@ -61,6 +61,10 @@ The [starter layout](starter.json) fits in the southeast storage row while the e
 
 Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The sign marks the left chest “Spare supplies” for use during outages. Use the right chest marked “Drop items” for manual deposits. Both opened with 54 slots. Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
 
+![A crate for supplies and an arrow into a tray for deposits](intake.svg)
+
+Each symbol stands one bit proud of the wall. The [four exact grids](intake.json) include the vents above the signs. Cut the two recesses in each vent first. Fit those graphite bits to the north face of the silver or cyan panel below it. The original wall blocks stay in place. Both 54-slot chests opened after installation.
+
 | Position | Use |
 | --- | --- |
 | (5, 2, 5) and (6, 2, 5) | North-facing ME terminals |

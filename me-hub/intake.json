@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15",
+    "C": "minecraft:concrete@9"
+  },
+  "face": "north",
+  "guide": "Face south. Rows run from top to bottom, east to west. E marks graphite after carving. Dots indicate empty space in the specified layer. At each chest move 68 bits from the vents onto the backing below.",
+  "panels": [
+    {
+      "at": [
+        10,
+        4,
+        5
+      ],
+      "operation": "chip",
+      "base": "E",
+      "depth": 0,
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEE..........EEE",
+        "EE............EE",
+        "EE............EE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EE............EE",
+        "EE............EE",
+        "EEE..........EEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "at": [
+        10,
+        3,
+        4
+      ],
+      "operation": "fit",
+      "backing": [
+        10,
+        3,
+        5,
+        "S"
+      ],
+      "depth": 15,
+      "rows": [
+        "................",
+        ".......EE.......",
+        ".....EEEEEE.....",
+        "...EE......EE...",
+        ".EE..EE..EE..EE.",
+        ".E.EE......EE.E.",
+        ".E...EE..EE...E.",
+        ".E.....EE.....E.",
+        ".E.....EE.....E.",
+        ".E.....EE.....E.",
+        ".E.....EE.....E.",
+        ".EE....EE....EE.",
+        "...EE..EE..EE...",
+        ".....EEEEEE.....",
+        ".......EE.......",
+        "................"
+      ]
+    },
+    {
+      "at": [
+        8,
+        4,
+        5
+      ],
+      "operation": "chip",
+      "base": "E",
+      "depth": 0,
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEE..........EEE",
+        "EE............EE",
+        "EE............EE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EE............EE",
+        "EE............EE",
+        "EEE..........EEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "at": [
+        8,
+        3,
+        4
+      ],
+      "operation": "fit",
+      "backing": [
+        8,
+        3,
+        5,
+        "C"
+      ],
+      "depth": 15,
+      "rows": [
+        "................",
+        ".......EE.......",
+        ".......EE.......",
+        ".......EE.......",
+        ".......EE.......",
+        "...EE..EE..EE...",
+        "....EE.EE.EE....",
+        ".....EEEEEE.....",
+        "......EEEE......",
+        ".......EE.......",
+        "................",
+        ".EE..........EE.",
+        ".EE..........EE.",
+        ".EEEEEEEEEEEEEE.",
+        ".EEEEEEEEEEEEEE.",
+        "................"
+      ]
+    }
+  ],
+  "keep_air": [
+    [
+      8,
+      2,
+      5
+    ],
+    [
+      10,
+      2,
+      5
+    ]
+  ]
+}
