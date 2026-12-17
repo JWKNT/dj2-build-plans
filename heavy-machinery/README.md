@@ -15,7 +15,7 @@ Leave the original lines operating while the deck and utilities go in. Transfer 
 
 ## On site
 
-The road, end stop and north deck are complete. The 119 road spaces registered light levels 11–14. The 104 open north deck spaces measured 8–14 before equipment. Check the rear lanes again after installing the Arc Furnace. The crew has finished the west half of the press deck through east 52. The east half is under construction.
+The road, end stop and north deck are complete. The 119 road spaces registered light levels 11–14. The 104 open north deck spaces measured 8–14 before equipment. Check the rear lanes again after installing the Arc Furnace. The full south deck is in place. The press crew measured light levels 11–14 across all 104 open spaces. The temporary rails are down. Eight post bases are ready for the overhead frames.
 
 ## Construction order
 

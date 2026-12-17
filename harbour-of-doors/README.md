@@ -16,7 +16,9 @@ Eden through Mortum now use N3 through N7. At the last crossing, step one block 
 
 **N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
 
-The arches surround empty frame spaces. Install each portal separately when the team is ready. Ten temporary blue Tyrian blocks close the western edges. They sit 17 blocks west of the anchor and one above the floor, at offsets 2 through 6 on both sides. Move them forward as you extend the piers. Leave the three permanent blue blocks between them to protect the crossing. The [construction record](progress.json) covers 317 permanent positions.
+**N2 is ready for the Erebus insert.** The second arch stands just west of the first crossing on the north side. The clear landing and the arch are part of the 428 permanent positions in the [construction record](progress.json).
+
+Eight temporary blue Tyrian blocks guard the ends of the piers one block above the floor. On the north side, move the three at west 23, north 3–5. On the south side, move the five at west 17, south 2–6. Leave the three permanent blue blocks along the west end of the crossing in place.
 
 ## Construction order
 
