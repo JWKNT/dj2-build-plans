@@ -40,6 +40,8 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **S3 has a clear landing for the Abyssal Wasteland.** Follow the limestone walk west beyond the Underworld bay. Turn south at the third marble stripe. Check the Gateway Key footprint separately before use. The arch is decorative and the opening remains empty.
 
+**S4 has a shared landing for the Deep Dark and Void.** Turn south at the next light beyond the Wasteland bay. Keep the marble stripe clear for two-way traffic. The landing reserves a space on either side for the future portal blocks. Neither portal is installed.
+
 The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
 
 ## Construction order
