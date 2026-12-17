@@ -113,16 +113,6 @@
       "blocks": 40
     },
     {
-      "id": "tool-wall",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the stencil table in the six-station workshop island",
-      "plan": "tool-wall/plan.json",
-      "structure": "tool-wall/structure.nbt",
-      "blocks": 4
-    },
-    {
       "id": "workshop-aisle",
       "revision": 1,
       "status": "Built",
@@ -1351,6 +1341,16 @@
       "plan": "harvest-borders/plan.json",
       "structure": "harvest-borders/structure.nbt",
       "blocks": 42
+    },
+    {
+      "id": "tool-wall",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the stencil table between the crafting station and part builder",
+      "plan": "tool-wall/plan.json",
+      "structure": "tool-wall/structure.nbt",
+      "blocks": 12
     }
   ],
   "assemblies": [

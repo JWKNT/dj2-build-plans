@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "tool-wall",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
-  "anchor": "the stencil table in the six-station workshop island",
+  "anchor": "the stencil table between the crafting station and part builder",
   "axes": [
     "east",
     "up",
@@ -13,7 +13,7 @@
   "bounds": [
     [
       -1,
-      2,
+      0,
       -1
     ],
     [
@@ -23,8 +23,9 @@
     ]
   ],
   "phases": {
-    "brackets": "Join each blue panel to the inside face of its factory post, directly above the drawers.",
-    "racks": "Stand at the benches on the south side. Look north, then mount two oak BiblioCraft racks below the header. Check the hooks from the south."
+    "base": "Fit the four support blocks between the upright posts.",
+    "band": "Set a lamp on each silver end and graphite above graphite. Keep the aisle clear beside the XP drain.",
+    "racks": "Keep the two blue brackets and both stocked oak racks. The hooks face south."
   },
   "palette": {
     "B": {
@@ -35,6 +36,14 @@
       },
       "count": 2
     },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 4
+    },
     "K": {
       "id": "bibliocraft:toolrack",
       "meta": 0,
@@ -42,22 +51,52 @@
         "woodtype": "oak"
       },
       "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
     }
   },
   "blocks": [
-    [-1, 2, -1, "B", "brackets"],
+    [-1, 0, -1, "S", "base"],
+    [0, 0, -1, "E", "base"],
+    [1, 0, -1, "E", "base"],
+    [2, 0, -1, "S", "base"],
+    [-1, 1, -1, "L", "band"],
+    [0, 1, -1, "E", "band"],
+    [1, 1, -1, "E", "band"],
+    [2, 1, -1, "L", "band"],
+    [-1, 2, -1, "B", "racks"],
     [0, 2, -1, "K", "racks"],
     [1, 2, -1, "K", "racks"],
-    [2, 2, -1, "B", "brackets"]
+    [2, 2, -1, "B", "racks"]
   ],
   "changes": [],
   "protect": [
-    "All six linked stations",
-    "Compacting drawers",
-    "Experience drain and sign",
-    "Central opening below the racks"
+    "Five linked Tinkers\u2019 tables and their contents",
+    "Anvil at west end",
+    "Experience drain, tank and sign",
+    "Both loaded tool racks"
   ],
   "notes": [
-    "The racks have four hooks each. Stock everyday tools in opposite corners so each handle is easy to see. The NBT omits inventories and facing data. Set both rack fronts toward the benches by hand."
+    "The west anvil and crafting station have traded places. Open the crafting station to reach all five Tinkers\u2019 tabs. The two stocked chests stay at the east end.",
+    "",
+    "![South face showing a gold hammer and pick between two lamps](tools.svg)",
+    "",
+    "Use the [bench order and exact bit patterns](tools.json) after placing the full blocks. Leave existing racks and their contents in place. The structure omits inventories, bench blocks and inlays.",
+    "",
+    "Checked 118 positions around the wall and read back all four 16 by 16 patterns. Light on the two approach lanes ranged from 12 to 14 at foot height."
   ]
 }

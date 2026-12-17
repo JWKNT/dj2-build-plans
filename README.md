@@ -11,7 +11,6 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Annex windows](annex-windows/) | 2 | Built. Steel-framed windows flanking a stone pier. | The north end of the six-block east parapet beside the casting aisle |
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
-| [Tool wall](tool-wall/) | 1 | Built. Eight tool hooks over the workbenches. | The stencil table in the six-station workshop island |
 | [Workshop aisle](workshop-aisle/) | 1 | Built. Two metal bands beside the tool island. | The northern flush lamp in the factory strip west of the tool island |
 | [Parts counter](parts-counter/) | 1 | Built. Four compartments, a pickup chest and an illuminated worktop. | The flush lamp between the tool island and casting annex |
 | [Workshop turns](workshop-turns/) | 1 | Built. Matching lamps above the two turns past the tool racks. | The northern flush lamp in the factory strip west of the tool island |
@@ -134,6 +133,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster plinth](aster-plinth/) | 1 | Built. A five-wide illuminated base under the main ME controller. | The center floor tile under the future main controller |
 | [Aster drive bank](aster-drive-bank/) | 2 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
 | [Lantern pier](lantern-pier/) | 3 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
+| [Tool wall](tool-wall/) | 2 | Built. Five linked tables beneath the hammer and pick. | The stencil table between the crafting station and part builder |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

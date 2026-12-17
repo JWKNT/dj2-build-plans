@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "tool-wall",
   "completed_phases": [
-    "brackets",
+    "base",
+    "band",
     "racks"
   ],
   "checked": []

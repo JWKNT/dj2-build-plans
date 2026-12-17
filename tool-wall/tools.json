@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "anchor": "the stencil table between the crafting station and part builder",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "benches": [
+    {
+      "at": [
+        -2,
+        0,
+        0
+      ],
+      "name": "Anvil"
+    },
+    {
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "name": "Crafting Station"
+    },
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "name": "Stencil Table"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "name": "Part Builder"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "name": "Pattern Chest"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "name": "Part Chest"
+    }
+  ],
+  "tabs": 5,
+  "palette": {
+    "L": "chisel:glowstone1@15",
+    "E": "chisel:tyrian@13"
+  },
+  "face": "south",
+  "orientation": "Stand south of the tables and look north. Read from the upper left. Replace just the outermost bit layer.",
+  "panels": [
+    {
+      "at": [
+        -1,
+        1,
+        -1
+      ],
+      "base": "L",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLEEEELLLLLLLLLL",
+        "LLEELLLLLLLLLLLL",
+        "LLEELLLLLLEELLLL",
+        "LLLEELLLLEEELLLL",
+        "LLLLEELLEEELLLLL",
+        "LLLLLEEEELLLLLLL",
+        "LLLLLLEEEEEEEELL",
+        "LLLLLLEEEEEEEELL",
+        "LLLLLEEEELLLLLLL",
+        "LLLLEELLEEELLLLL",
+        "LLLEELLLLEEELLLL",
+        "LLEELLLLLLEELLLL",
+        "LLEELLLLLLLLLLLL",
+        "LLEEEELLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    },
+    {
+      "at": [
+        0,
+        1,
+        -1
+      ],
+      "base": "E",
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEELLLEEEEE",
+        "EEEEEEELLLLLEEEE",
+        "EEEEEEELLLLLLEEE",
+        "EEEEEELLLLLLLLEE",
+        "EEEEEEELLLLLLLLE",
+        "EEEEEEELLLLLLLLE",
+        "EEEEEELLLELLLLEE",
+        "EEEEELLLEEELLEEE",
+        "EEEELLLEEEEEEEEE",
+        "EEELLLEEEEEEEEEE",
+        "EELLLEEEEEEEEEEE",
+        "ELLLEEEEEEEEEEEE",
+        "ELLEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "at": [
+        1,
+        1,
+        -1
+      ],
+      "base": "E",
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEELLLLLEEEEEE",
+        "EELELLLLLEEEEEEE",
+        "EELLLLLLEEEEEEEE",
+        "EEELLLLEEEEEEEEE",
+        "EELLLLLEEEEEEEEE",
+        "EELLLLLLEEEEEEEE",
+        "ELLLEELLLEEEEEEE",
+        "ELLEEEELLLEEEEEE",
+        "ELLEEEEELLLEEEEE",
+        "ELEEEEEEELLLEEEE",
+        "ELEEEEEEEELLLEEE",
+        "EEEEEEEEEEELLLEE",
+        "EEEEEEEEEEEELLLE",
+        "EEEEEEEEEEEEELLE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "at": [
+        2,
+        1,
+        -1
+      ],
+      "base": "L",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLEEEELL",
+        "LLLLLLLLLLLLEELL",
+        "LLLLEELLLLLLEELL",
+        "LLLLEEELLLLEELLL",
+        "LLLLLEEELLEELLLL",
+        "LLLLLLLEEEELLLLL",
+        "LLEEEEEEEELLLLLL",
+        "LLEEEEEEEELLLLLL",
+        "LLLLLLLEEEELLLLL",
+        "LLLLLEEELLEELLLL",
+        "LLLLEEELLLLEELLL",
+        "LLLLEELLLLLLEELL",
+        "LLLLLLLLLLLLEELL",
+        "LLLLLLLLLLEEEELL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    }
+  ],
+  "walk": [
+    [
+      -3,
+      -3,
+      13
+    ],
+    [
+      -3,
+      1,
+      13
+    ],
+    [
+      -2,
+      -3,
+      12
+    ],
+    [
+      -2,
+      1,
+      12
+    ],
+    [
+      -1,
+      -3,
+      13
+    ],
+    [
+      -1,
+      1,
+      13
+    ],
+    [
+      0,
+      -3,
+      14
+    ],
+    [
+      0,
+      1,
+      14
+    ],
+    [
+      1,
+      -3,
+      13
+    ],
+    [
+      1,
+      1,
+      13
+    ],
+    [
+      2,
+      -3,
+      12
+    ],
+    [
+      2,
+      1,
+      12
+    ],
+    [
+      3,
+      -3,
+      13
+    ],
+    [
+      3,
+      1,
+      13
+    ],
+    [
+      4,
+      -3,
+      14
+    ],
+    [
+      4,
+      1,
+      14
+    ]
+  ]
+}
