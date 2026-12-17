@@ -1,8 +1,8 @@
 # West harbour work orders
 
-Use the same [anchor and palette](README.md) as the main plan. Start at deck height and count west from the court. Each job owns its listed blocks, including any lamp or corner shared with the next bay. The 29 jobs cover 1,070 positions. The first 925 positions, including the beach pier, are recorded separately in [progress.json](progress.json).
+Use the same [anchor and palette](README.md) as the main plan. Start at deck height and count west from the court. Each job owns its listed blocks, including any lamp or corner shared with the next bay. The 29 jobs cover 1,074 positions. The other 919 positions are also recorded in [progress.json](progress.json).
 
-Check [progress](checked.svg) and agree on one job ID before starting. Use [orders.json](orders.json) to get the exact positions. Each row gives east, up, south and material. Negative east means west. Subtract checked positions before fetching stock. Keep all entrances clear and leave the portals inactive.
+Check [progress](checked.svg) and agree on one job ID before starting. Use [orders.json](orders.json) to get the exact positions. Each row gives east, up, south and material. Negative east means west. Subtract checked positions before fetching stock. Keep both active gates clear. Leave unbuilt portals to the progression team.
 
 ## Materials by job
 
@@ -13,8 +13,8 @@ A denotes limestone, B blue Tyrian, K black granite, L lattice glowstone and M m
 | `N-rail-24` | 24–36 | · | 12 | 13 | 1 | · | 26 |
 | `N-rail-42` | 42–51 | · | 9 | 10 | 1 | · | 20 |
 | `N6-deck` | 45–51 | 9 | 7 | 28 | 1 | 2 | 47 |
-| `N6-upper` | 45–51 | · | 20 | 6 | 8 | 4 | 38 |
-| `N-turn` | 51–55 | · | 7 | 12 | 5 | · | 24 |
+| `N6-upper` | 45–51 | · | 21 | 6 | 7 | 4 | 38 |
+| `N-turn` | 51–55 | · | 9 | 12 | 7 | · | 28 |
 | `N-route` | 56–63 | 17 | 8 | 5 | 2 | 2 | 34 |
 | `N7-deck` | 56–62 | 11 | 5 | 28 | 1 | 2 | 47 |
 | `N7-upper` | 56–62 | · | 20 | 6 | 6 | 4 | 36 |
@@ -42,8 +42,8 @@ A denotes limestone, B blue Tyrian, K black granite, L lattice glowstone and M m
 
 ## Where the jobs meet
 
-- **Skythern and the beach** · Finish the [Skythern deck](north-rows.md) before fitting its rails. The guard at west 51, north 12 belongs to N-turn. The three open beach lanes at west 52–54 continue north. Keep the four existing lantern posts at the turn.
-- **Mortum and Arcana** · Extend the center lane through the opening between the posts. Follow N-route to Mortum. Leave the Arcana platform open above the horizontal ring. Its upper kit contains only rails and lamps.
+- **Skythern and the beach** · Finish the [Skythern deck](north-rows.md) before fitting its rails. The guard at west 51, north 12 belongs to N-turn. The three open beach lanes at west 52–54 continue north. N-turn includes the four lamps at height +2. Preserve the blue bases and all three lanes through the turn.
+- **Mortum and Arcana** · Continue west on the three open lanes between the posts. Follow N-route to Mortum. Leave the Arcana platform open above the horizontal ring. Its upper kit contains only rails and lamps.
 - **South walk** · Start at west 23. Keep the corner lamps. Open the middle of the temporary blue end rail to extend the three walking lanes. Recover the other two blue blocks once the first row is secure. Each route section supplies the lamp between adjacent landings. The upper kits at S3–S7 therefore use six lamps apiece.
 - **Second crossing** · Connect the walks between west 37 and 41 when both are ready. Keep the center three lanes clear. The lamp lies flush with the floor at west 39 on the stair axis.
 - **Last crossing** · At west 60–64 take the center three lanes under the stair. The floor lamp sits at west 62. The other lamp belongs in the west guard at west 64.

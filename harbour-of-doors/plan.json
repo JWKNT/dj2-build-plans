@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harbour-of-doors",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
@@ -23,7 +23,7 @@
     ]
   ],
   "phases": {
-    "lantern": "Already built. Preserve the beach walk and four posts. Use the existing deck when fitting the future bays.",
+    "lantern": "Preserve the beach path. The four corner posts and their supports are listed under the north walk.",
     "north-walk": "Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.",
     "north-bays": "Fan out from the aisle in order from the stair. Fit the two rear lanes and clipped corners before opening any gate.",
     "north-arches": "Build the two blue piers on the edge rails. Join them above the installation area and light the center.",
@@ -45,7 +45,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 544
+      "count": 545
     },
     "K": {
       "id": "undergroundbiomes:igneous_stone",
@@ -61,7 +61,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 167
+      "count": 164
     },
     "M": {
       "id": "chisel:marble2",
@@ -1519,8 +1519,8 @@
     [-8, 1, -7, "B", "north-bays"],
     [-71, 1, -6, "L", "north-walk"],
     [-63, 1, -6, "L", "north-walk"],
-    [-55, 1, -6, "L", "north-walk"],
-    [-51, 1, -6, "L", "north-walk"],
+    [-55, 1, -6, "B", "north-walk"],
+    [-51, 1, -6, "B", "north-walk"],
     [-45, 1, -6, "L", "north-walk"],
     [-44, 1, -6, "L", "north-walk"],
     [-38, 1, -6, "L", "north-walk"],
@@ -1533,7 +1533,6 @@
     [-7, 1, -6, "L", "north-walk"],
     [-6, 1, -6, "B", "north-walk"],
     [-71, 1, -5, "B", "north-walk"],
-    [-55, 1, -5, "B", "lantern"],
     [-71, 1, -4, "B", "north-walk"],
     [-71, 1, -3, "B", "north-walk"],
     [-70, 1, -3, "B", "north-walk"],
@@ -1543,13 +1542,12 @@
     [-66, 1, -3, "B", "north-walk"],
     [-65, 1, -3, "B", "north-walk"],
     [-64, 1, -3, "B", "north-walk"],
-    [-55, 1, -3, "B", "lantern"],
     [-64, 1, -2, "B", "north-walk"],
     [-59, 1, -2, "B", "north-walk"],
     [-58, 1, -2, "B", "north-walk"],
     [-57, 1, -2, "B", "north-walk"],
     [-56, 1, -2, "B", "north-walk"],
-    [-55, 1, -2, "L", "north-walk"],
+    [-55, 1, -2, "B", "north-walk"],
     [-54, 1, -2, "B", "lantern"],
     [-52, 1, -2, "B", "lantern"],
     [-51, 1, -2, "B", "north-walk"],
@@ -1784,10 +1782,10 @@
     [-16, 2, -9, "K", "north-arches"],
     [-14, 2, -9, "K", "north-arches"],
     [-8, 2, -9, "K", "north-arches"],
-    [-55, 2, -5, "L", "lantern"],
-    [-55, 2, -3, "L", "lantern"],
-    [-54, 2, -2, "L", "lantern"],
-    [-52, 2, -2, "L", "lantern"],
+    [-55, 2, -6, "L", "north-walk"],
+    [-51, 2, -6, "L", "north-walk"],
+    [-55, 2, -2, "L", "north-walk"],
+    [-51, 2, -2, "L", "north-walk"],
     [-62, 2, 9, "K", "south-arches"],
     [-56, 2, 9, "K", "south-arches"],
     [-54, 2, 9, "K", "south-arches"],
@@ -2075,15 +2073,17 @@
     "Spruce trim and sandstone court",
     "Nether, Atum, Erebus and Twilight gates",
     "Boardwalk, glass house and shore",
-    "Lantern Pier deck and beacons"
+    "Lantern Pier deck and beacons",
+    "Active Aether gate"
   ],
   "notes": [
     "![Portal assignments and through routes](berths.svg)",
     "Two walks leave the court on either side of the Grand Stairs. Take the north walk west to [Lantern Pier](../lantern-pier/) and follow the limestone stripe to the beach. The South walk and three service crossings retain their original routes.",
-    "[Gate directory](directory.md) \u00b7 [Bay coordinates](bays.json)",
-    "The live Erebus gate occupies N2. Preserve its [keystone, leaves and stone frame](erebus.json).",
+    "[Gate directory](directory.md) \u00b7 [Bay coordinates](bays.json) \u00b7 [N3\u2013N6 rows and supplies](north-rows.md) \u00b7 [West harbour work orders](orders.md)",
+    "The active gates are Aether at N1 and Erebus at N2. Preserve the glowstone frame and the [Erebus keystone, leaves and stone frame](erebus.json).",
     "Eden through Mortum now use N3 through N7. At the last crossing, step one block north to follow the three lanes to the flat Arcana ring. Preserve the waterfall just south of this platform.",
-    "The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 131 blocks only once. Follow the pier file beyond north 13.",
-    "Revision 3 moves Wildwood, Apalachia and Skythern one, two and three blocks east respectively. Their centers now sit 34, 41 and 48 blocks west of the stair. Each opening still has a clear five by five floor with six blocks of height."
+    "The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 137 blocks only once. Follow the pier file beyond north 13.",
+    "The four corner lights mark the beach turn. The north pier now has three clear lanes through the bend. The beach path between Skythern and Mortum is also three blocks wide.",
+    "The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes descend from the upper landing."
   ]
 }

@@ -4,7 +4,7 @@ Stand on the middle stair level with the sandstone court. Turn back toward the l
 
 ## Installed signs
 
-Both stair directories and all fifteen bay names have been read back in place. Use [the sign positions and text](signs.json) for the two stair directories and fifteen bay names. These are separate from the 1,995 blocks of the harbour. Bring 17 oak signs and one block of black granite.
+Both stair directories and all fifteen bay names have been read back in place. Use [the sign positions and text](signs.json) for the two stair directories and fifteen bay names. These are separate from the 1,993 blocks of the harbour. Bring 17 oak signs and one block of black granite.
 
 - Mount the directories on the inside faces of the two existing posts at the foot of the stair. Leave the middle lane open. The first line gives the range of bays on that side. The following lines list three landmarks.
 - Follow each walk from east to west. Fit each bay name to the granite upright nearest the stair, facing the aisle. At Arcana, add the granite above the blue rail before mounting the sign.

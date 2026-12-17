@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "lantern-pier",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the deck midway between the two harbour lamps at west 23, north 4 from the middle stair",
@@ -24,9 +24,9 @@
   ],
   "phases": {
     "link": "Lay the three-wide span west from the harbour. Keep the corner lights on the existing rail. Place each center lamp before continuing to the next bay.",
-    "turn": "Widen the elbow to a five-wide lookout with clipped corners. Leave the path open to the north.",
+    "turn": "Follow the limestone stripe to the five-wide lookout. All four corners support the lamps.",
     "shore": "Follow the inlaid path north to the sand. The final row meets the natural bank on the left.",
-    "beacons": "Return the blue rails as posts. Add a fourth and fit their light caps."
+    "beacons": "Fit four blue posts with lattice caps and leave the two low blue rails on the south edge."
   },
   "palette": {
     "A": {
@@ -41,7 +41,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 4
+      "count": 7
     },
     "K": {
       "id": "undergroundbiomes:igneous_stone",
@@ -49,7 +49,7 @@
       "properties": {
         "type": "black_granite"
       },
-      "count": 86
+      "count": 89
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -114,9 +114,11 @@
     [-31, 0, -3, "K", "shore"],
     [-30, 0, -3, "A", "shore"],
     [-29, 0, -3, "K", "shore"],
+    [-32, 0, -2, "K", "turn"],
     [-31, 0, -2, "K", "turn"],
     [-30, 0, -2, "A", "turn"],
     [-29, 0, -2, "K", "turn"],
+    [-28, 0, -2, "B", "turn"],
     [-32, 0, -1, "K", "turn"],
     [-31, 0, -1, "K", "turn"],
     [-30, 0, -1, "A", "turn"],
@@ -213,41 +215,23 @@
     [-3, 0, 1, "K", "link"],
     [-2, 0, 1, "K", "link"],
     [-1, 0, 1, "K", "link"],
+    [-32, 0, 2, "K", "turn"],
     [-31, 0, 2, "K", "turn"],
     [-30, 0, 2, "K", "turn"],
     [-29, 0, 2, "K", "turn"],
-    [-32, 1, -1, "B", "beacons"],
-    [-32, 1, 1, "B", "beacons"],
+    [-28, 0, 2, "K", "turn"],
+    [-32, 1, -2, "B", "beacons"],
+    [-28, 1, -2, "B", "beacons"],
+    [-32, 1, 2, "B", "beacons"],
     [-31, 1, 2, "B", "beacons"],
     [-29, 1, 2, "B", "beacons"],
-    [-32, 2, -1, "L", "beacons"],
-    [-32, 2, 1, "L", "beacons"],
-    [-31, 2, 2, "L", "beacons"],
-    [-29, 2, 2, "L", "beacons"]
+    [-28, 1, 2, "B", "beacons"],
+    [-32, 2, -2, "L", "beacons"],
+    [-28, 2, -2, "L", "beacons"],
+    [-32, 2, 2, "L", "beacons"],
+    [-28, 2, 2, "L", "beacons"]
   ],
-  "changes": [
-    [
-      0,
-      1,
-      -1,
-      "B",
-      "Open the middle first from inside, then extend the deck. Lift the side rails after the first row is secure. Reuse on the lookout."
-    ],
-    [
-      0,
-      1,
-      0,
-      "B",
-      "Open the middle first from inside, then extend the deck. Lift the side rails after the first row is secure. Reuse on the lookout."
-    ],
-    [
-      0,
-      1,
-      1,
-      "B",
-      "Open the middle first from inside, then extend the deck. Lift the side rails after the first row is secure. Reuse on the lookout."
-    ]
-  ],
+  "changes": [],
   "protect": [
     "Harbour portal frames and corner lamps",
     "Natural sand bank",
@@ -257,6 +241,6 @@
     "[Verified positions](progress.json) \u00b7 [Harbour layout](../harbour-of-doors/)",
     "![Route and materials](view.svg)",
     "This walk connects the portal harbour to the beach below the hall. Walk west along the pale stripe and turn north at the lookout. Lamps mark every fifth block.",
-    "The three old blue rails now support lanterns at the bend. Preserve the two entrance lamps. The turn is shared with the revised north walk."
+    "All four lights stand on the corners. The lookout shares 137 blocks with the harbour. Count them once. Leave all three lanes open to the west and north."
   ]
 }

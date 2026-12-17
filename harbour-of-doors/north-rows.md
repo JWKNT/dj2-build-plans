@@ -1,4 +1,4 @@
-# North landing rows · revision 3
+# North landing rows · revision 4
 
 Start at the middle stair block level with the court. Each row reads from east to west, in order of **increasing distance west**. The first row is six blocks north of the stair. Use a dot for a position to leave alone. All distances are relative to the [harbour anchor](README.md).
 
@@ -15,7 +15,7 @@ Start at the middle stair block level with the court. Each row reads from east t
 
 Build out from the three lanes of Lantern Pier. Place the lamp in the center stripe once it has support. Leave both clipped corners open. Check light on the deck before adding the rails.
 
-| North | N3 floor | N4 floor | N5 and N6 floor | Rail at +1 in each bay |
+| North | N3 floor | N4 floor | N5 and N6 floor | Rail at +1 except the N6 corner |
 | ---: | --- | --- | --- | --- |
 | 6 | `ABBBBBK` | `BBBBBBB` | `BBBBBBB` | `L.....L` |
 | 7 | `KKAMAKK` | `KKAMAKK` | `KKAMAKK` | `B.....B` |
@@ -39,9 +39,9 @@ The two uprights stand on the rails. Keep the five central positions open throug
 | +3 | `B.....B` |
 | +2 | `K.....K` |
 
-Each upper kit covers 17 rail blocks and 21 arch blocks. Bring **20 B · 6 K · 8 L · 4 M**. Leave the approach clear after taking down all temporary supports.
+Each upper kit covers 17 rail blocks and 21 arch blocks. Bring **20 B · 6 K · 8 L · 4 M** for N3 through N5. For N6 use **21 B · 6 K · 7 L · 4 M**. Leave the approach clear after taking down all temporary supports.
 
 
 ## Skythern corner
 
-The 47 landing blocks and 38 upper blocks at N6 match N5 shifted seven blocks west. At west 51, north 12, the beach walk adds a black granite floor block with a blue Tyrian rail above it. Count this pair under the north walk. The landing crew leaves both back corners clear.
+N6 follows N5 seven blocks farther west with one change. At north 6 the rail reads `L.....B`. The lamp at west 51 sits one block higher and belongs to N-turn. At west 51, north 12, the beach walk adds a black granite floor block with a blue Tyrian rail above it. Count this pair under the north walk. The landing crew leaves both back corners clear.

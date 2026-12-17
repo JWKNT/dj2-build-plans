@@ -1,6 +1,6 @@
 # Harbour Of Doors
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the middle stair block level with the sandstone court, facing the Nether gate. North is up. Count east from the left and south from the top.
 
@@ -9,11 +9,10 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 ![Portal assignments and through routes](berths.svg)
 Two walks leave the court on either side of the Grand Stairs. Take the north walk west to [Lantern Pier](../lantern-pier/) and follow the limestone stripe to the beach. The South walk and three service crossings retain their original routes.
 [Gate directory](directory.md) · [Bay coordinates](bays.json) · [N3–N6 rows and supplies](north-rows.md) · [West harbour work orders](orders.md)
-The live Erebus gate occupies N2. Preserve its [keystone, leaves and stone frame](erebus.json).
+The active gates are Aether at N1 and Erebus at N2. Preserve the glowstone frame and the [Erebus keystone, leaves and stone frame](erebus.json).
 Eden through Mortum now use N3 through N7. At the last crossing, step one block north to follow the three lanes to the flat Arcana ring. Preserve the waterfall just south of this platform.
-The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 131 blocks only once. Follow the pier file beyond north 13.
-Revision 3 moves Wildwood, Apalachia and Skythern one, two and three blocks east respectively. Their centers now sit 34, 41 and 48 blocks west of the stair. Each opening still has a clear five by five floor with six blocks of height.
-
+The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 137 blocks only once. Follow the pier file beyond north 13.
+The four corner lights mark the beach turn. The north pier now has three clear lanes through the bend. The beach path between Skythern and Mortum is also three blocks wide.
 The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes descend from the upper landing.
 
 ## Construction progress
@@ -64,12 +63,14 @@ On the south walk, look for the lamps at west 31 and west 47 on either side of t
 
 The last crossing at the waterfall is open. From Vethea, walk west and take the three lanes north. Turn left on the far side for Arcana. Turn right for Mortum and the beach.
 
-The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
+## Beach turn
+
+Four two-block posts mark the corners at west 51 and 55, north 2 and 6. The crossing stripe points north to shore. Continue straight west for Mortum and Arcana. All 30 walking tiles at the junction have two clear blocks above the deck and a minimum block light of 11.
 
 ## Construction order
 
-1. **lantern** (131) Already built. Preserve the beach walk and four posts. Use the existing deck when fitting the future bays.
-2. **north-walk** (318) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
+1. **lantern** (125) Preserve the beach path. The four corner posts and their supports are listed under the north walk.
+2. **north-walk** (322) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
 3. **north-bays** (451) Fan out from the aisle in order from the stair. Fit the two rear lanes and clipped corners before opening any gate.
 4. **north-arches** (147) Build the two blue piers on the edge rails. Join them above the installation area and light the center.
 5. **south-walk** (353) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
@@ -82,9 +83,9 @@ The three blue rails at the north walk entrance are now lantern posts. The south
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | A | `atum:limestone` | 0 |  | 460 |
-| B | `chisel:tyrian` | 11 | variation=11 | 544 |
+| B | `chisel:tyrian` | 11 | variation=11 | 545 |
 | K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 712 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 167 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 164 |
 | M | `chisel:marble2` | 7 | variation=7 | 112 |
 
 ## Layers

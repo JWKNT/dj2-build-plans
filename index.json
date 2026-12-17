@@ -1174,13 +1174,13 @@
     },
     {
       "id": "harbour-of-doors",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
       "plan": "harbour-of-doors/plan.json",
       "structure": "harbour-of-doors/structure.nbt",
-      "blocks": 1995
+      "blocks": 1993
     },
     {
       "id": "heavy-machinery",
@@ -1234,13 +1234,13 @@
     },
     {
       "id": "lantern-pier",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the deck midway between the two harbour lamps at west 23, north 4 from the middle stair",
       "plan": "lantern-pier/plan.json",
       "structure": "lantern-pier/structure.nbt",
-      "blocks": 163
+      "blocks": 169
     },
     {
       "id": "harbour-stair",

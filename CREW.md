@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Widen the beach turn to three lanes | Check the galley feed from storage | Fit a pair of trial lamps on the grand stair |
+| House lead | Plan a landing at the harvest end of the farm | Check the galley feed from storage | Fit a pair of trial lamps on the grand stair |
 | Pier crew | Survey the stair rails and side paths | Locate torches attached to the proposed lamp positions | Check sightlines below the flight |
-| North | Survey the galley and shared equipment | Trace the aubergine harvest | Mark clear access to the drawer room |
+| North | Survey the galley and shared equipment | Check the landing for crops and cables | Mark clear access to the drawer room |
 | Supply | Reserve thirty lattice lamps for the stair | Count spare ducts and filters | Keep one sign for the galley |
 
 ## West harbour
@@ -17,7 +17,7 @@ The [work orders](harbour-of-doors/orders.md) and [checked columns](harbour-of-d
 
 ## Lantern Pier
 
-The [new walk](lantern-pier/) starts at west 23, north 4 from the middle stair. Follow the pale stripe to the four lanterns and turn north. The shared deck is included in [Harbour of Doors revision 3](harbour-of-doors/). Leave the deck and lookout intact as the harbour expands. Use the revised [bay centers](harbour-of-doors/bays.json) for Wildwood, Apalachia and Skythern.
+The [new walk](lantern-pier/) starts at west 23, north 4 from the middle stair. Turn north between the four corner lights for the beach. Leave all three lanes open in both directions. The shared deck is included in [Harbour of Doors revision 4](harbour-of-doors/). Leave the deck and lookout intact as the harbour expands. Use the revised [bay centers](harbour-of-doors/bays.json) for Wildwood, Apalachia and Skythern.
 
 ## Hall roof
 
