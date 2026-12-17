@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "east-machine-gallery",
-  "revision": 2,
+  "revision": 3,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -31,7 +31,8 @@
     "hood": "Leave space for the machines at the bottom. Label each counter from the road.",
     "canopy": "Connect the five ribs above the rear lanes. Hang one light above each station.",
     "landing": "Cover the entire south platform before cutting into the stairwell. Keep the center removable.",
-    "balustrade": "Close three sides of the landing with graphite and lamps. Open the five guard positions along the road once the floor is secure."
+    "balustrade": "Close three sides of the landing with graphite and lamps. Open the five guard positions along the road once the floor is secure.",
+    "return": "Extend the deck around the east end. Protect the north and east edges before taking down the five temporary rail sections at the turns."
   },
   "palette": {
     "B": {
@@ -40,7 +41,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 28
+      "count": 30
     },
     "E": {
       "id": "chisel:tyrian",
@@ -48,7 +49,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 237
+      "count": 252
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -64,7 +65,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 242
+      "count": 258
     },
     "Y": {
       "id": "chisel:factory",
@@ -93,6 +94,10 @@
     [78, 0, -11, "E", "deck"],
     [79, 0, -11, "E", "deck"],
     [80, 0, -11, "E", "deck"],
+    [81, 0, -11, "E", "return"],
+    [82, 0, -11, "E", "return"],
+    [83, 0, -11, "E", "return"],
+    [84, 0, -11, "E", "return"],
     [64, 0, -10, "E", "deck"],
     [65, 0, -10, "S", "deck"],
     [66, 0, -10, "S", "deck"],
@@ -110,6 +115,10 @@
     [78, 0, -10, "S", "deck"],
     [79, 0, -10, "S", "deck"],
     [80, 0, -10, "E", "deck"],
+    [81, 0, -10, "S", "return"],
+    [82, 0, -10, "S", "return"],
+    [83, 0, -10, "S", "return"],
+    [84, 0, -10, "E", "return"],
     [65, 0, -9, "S", "deck"],
     [66, 0, -9, "L", "deck"],
     [67, 0, -9, "S", "deck"],
@@ -126,6 +135,10 @@
     [78, 0, -9, "L", "deck"],
     [79, 0, -9, "S", "deck"],
     [80, 0, -9, "E", "deck"],
+    [81, 0, -9, "S", "return"],
+    [82, 0, -9, "B", "return"],
+    [83, 0, -9, "S", "return"],
+    [84, 0, -9, "E", "return"],
     [65, 0, -8, "S", "deck"],
     [66, 0, -8, "S", "deck"],
     [67, 0, -8, "S", "deck"],
@@ -142,6 +155,10 @@
     [78, 0, -8, "S", "deck"],
     [79, 0, -8, "S", "deck"],
     [80, 0, -8, "E", "deck"],
+    [81, 0, -8, "S", "return"],
+    [82, 0, -8, "S", "return"],
+    [83, 0, -8, "S", "return"],
+    [84, 0, -8, "E", "return"],
     [65, 0, -7, "S", "deck"],
     [66, 0, -7, "B", "deck"],
     [67, 0, -7, "S", "deck"],
@@ -158,8 +175,16 @@
     [78, 0, -7, "B", "deck"],
     [79, 0, -7, "S", "deck"],
     [80, 0, -7, "E", "deck"],
+    [81, 0, -7, "S", "return"],
+    [82, 0, -7, "S", "return"],
+    [83, 0, -7, "S", "return"],
+    [84, 0, -7, "E", "return"],
     [79, 0, -6, "E", "deck"],
     [80, 0, -6, "E", "deck"],
+    [81, 0, -6, "S", "return"],
+    [82, 0, -6, "B", "return"],
+    [83, 0, -6, "S", "return"],
+    [84, 0, -6, "E", "return"],
     [64, 0, -5, "E", "deck"],
     [65, 0, -5, "S", "deck"],
     [66, 0, -5, "L", "deck"],
@@ -177,6 +202,10 @@
     [78, 0, -5, "L", "deck"],
     [79, 0, -5, "S", "deck"],
     [80, 0, -5, "E", "deck"],
+    [81, 0, -5, "S", "return"],
+    [82, 0, -5, "S", "return"],
+    [83, 0, -5, "S", "return"],
+    [84, 0, -5, "E", "return"],
     [63, 0, -4, "E", "road"],
     [64, 0, -4, "E", "road"],
     [65, 0, -4, "E", "road"],
@@ -464,26 +493,31 @@
     [78, 1, -11, "L", "edge"],
     [79, 1, -11, "E", "edge"],
     [80, 1, -11, "E", "edge"],
+    [81, 1, -11, "E", "return"],
+    [82, 1, -11, "E", "return"],
+    [83, 1, -11, "E", "return"],
+    [84, 1, -11, "E", "return"],
     [64, 1, -10, "E", "edge"],
     [80, 1, -10, "E", "edge"],
-    [80, 1, -9, "E", "edge"],
+    [84, 1, -10, "E", "return"],
+    [84, 1, -9, "E", "return"],
     [64, 1, -8, "E", "edge"],
-    [80, 1, -8, "E", "edge"],
+    [84, 1, -8, "E", "return"],
     [64, 1, -7, "E", "edge"],
     [80, 1, -7, "E", "edge"],
+    [84, 1, -7, "E", "return"],
     [64, 1, -6, "E", "edge"],
     [68, 1, -6, "E", "piers"],
     [72, 1, -6, "E", "piers"],
     [76, 1, -6, "E", "piers"],
     [80, 1, -6, "E", "edge"],
+    [84, 1, -6, "E", "return"],
     [64, 1, -5, "L", "edge"],
     [80, 1, -5, "L", "edge"],
+    [84, 1, -5, "E", "return"],
     [63, 1, -4, "E", "rail"],
     [64, 1, -4, "L", "rail"],
     [80, 1, -4, "L", "rail"],
-    [81, 1, -4, "E", "rail"],
-    [82, 1, -4, "E", "rail"],
-    [83, 1, -4, "E", "rail"],
     [84, 1, -4, "L", "rail"],
     [84, 1, -3, "E", "rail"],
     [84, 1, -2, "Y", "rail"],
@@ -707,6 +741,41 @@
       3,
       "E",
       "Remove only as the next lane opens. Protect both ends until the deck is complete."
+    ],
+    [
+      81,
+      1,
+      -4,
+      "E",
+      "Open the passage after the outer rail is in place."
+    ],
+    [
+      82,
+      1,
+      -4,
+      "E",
+      "Open the passage after the outer rail is in place."
+    ],
+    [
+      83,
+      1,
+      -4,
+      "E",
+      "Open the passage after the outer rail is in place."
+    ],
+    [
+      80,
+      1,
+      -8,
+      "E",
+      "Open the passage after the outer rail is in place."
+    ],
+    [
+      80,
+      1,
+      -9,
+      "E",
+      "Open the passage after the outer rail is in place."
     ]
   ],
   "protect": [
@@ -719,6 +788,7 @@
     "Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.",
     "[Equipment and cable positions](equipment.json) \u00b7 Install a separate pair of itemducts behind each station. Put a servo at the input crate and set the machine to eject east. Keep both service lanes clear. Test each return before moving the next machine.",
     "The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until the landing below it is enclosed. Keep the room lit and inactive.",
-    "The 22-block extension has replaced the former end stop at east 62. The seven middle lanes are open. All 147 new walking positions measured 11\u201314 block light after installation. Remove the temporary graphite barriers one row at a time as the landing and counters go in."
+    "The new road measured 11\u201314 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12\u201314. The east return leads to the ducts behind the counters.",
+    "The intake crates and return crates are installed. Each of the four isolated pairs of itemducts has a south-facing servo at the intake. All four redstone tabs were checked again after selecting Ignore. Test power and item movement before releasing a machine for general use."
   ]
 }

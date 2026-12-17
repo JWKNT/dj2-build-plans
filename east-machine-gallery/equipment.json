@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Reserved. Keep current machines online until the replacement deck has power and enclosed edges.",
+  "status": "Crates, itemducts, servos, cable and insulated feed installed. Load test pending. Keep existing machines in service during commissioning.",
   "stations": [
     {
       "name": "Enrichment Chamber",
@@ -43,7 +43,16 @@
         66,
         2,
         -5
-      ]
+      ],
+      "servo": {
+        "position": [
+          65,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore"
+      }
     },
     {
       "name": "Crusher",
@@ -81,7 +90,16 @@
         70,
         2,
         -5
-      ]
+      ],
+      "servo": {
+        "position": [
+          69,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore"
+      }
     },
     {
       "name": "Energized Smelter",
@@ -119,7 +137,16 @@
         74,
         2,
         -5
-      ]
+      ],
+      "servo": {
+        "position": [
+          73,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore"
+      }
     },
     {
       "name": "Osmium Compressor",
@@ -157,7 +184,16 @@
         78,
         2,
         -5
-      ]
+      ],
+      "servo": {
+        "position": [
+          77,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore"
+      }
     }
   ],
   "power": {
