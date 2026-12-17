@@ -16,11 +16,13 @@ Preserve the furnace inventory, molds and electrodes. Leave the existing Arc Fur
 
 ## On site
 
-The shell is complete. Both road arches connect the press room to the empty furnace bay. The silver beam carries the central relay above the presses. All five insulated MV spans are connected. The plate and wire presses have run production batches. The gear and rod presses still need their first orders.
+The shell is complete. Both road arches connect the press room to the empty furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches. The gear and rod presses still need their first orders.
 
 After the scaffolding came down, all 119 road positions were open with block light 11–14. Keep the seven lanes through the arches open.
 
 Feed the **west hoppers** from the outer aisle and collect from the **east iron chests**. From the road, the first pair makes plates and gears. Cross the two open lanes to reach wire and rods. The [port details](equipment.json) include the labels on the graphite plinths. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
+
+Two more [insulated spans](arc-power.json) cross above the road and run along the west side of the north bay. The final relay hangs from the rear beam. Keep the two service lanes below it clear.
 
 The [Arc Furnace layout](arc-layout.json) maps the 77 parts to the north bay. Keep the cauldron facing the road. Leave the two rear lanes clear for access to the connector and slag outlet.
 

@@ -1,0 +1,78 @@
+# East Machine Gallery
+
+**In progress** · House lead · Revision 1
+
+Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
+
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
+
+![Road, machine counters, and future stair](gallery.svg)
+Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.
+[Equipment and cable positions](equipment.json) · Install a separate pair of itemducts behind each station. Put a servo at the input crate and set the machine to eject east. Keep both service lanes clear. Test each return before moving the next machine.
+The [lower level study](depths.json) reserves a spiral under the south landing. It descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. Leave the temporary rail at south 4 until a landing is in place. Keep the room lit and inactive.
+
+## Construction order
+
+1. **road** (198) Extend the silver road east by 22 blocks. Fit each center light before moving beyond it.
+2. **rail** (31) Move the two stripes to the new stop. Keep temporary graphite guards at both future entrances until each bank is ready.
+3. **deck** (101) Lay the outer access lanes around the cable channel. Feed the machines from below.
+4. **edge** (28) Enclose the rear walk. Keep the two service lanes open.
+5. **piers** (38) Separate the four counters with blue steel and gold uprights.
+6. **hood** (60) Leave space for the machines at the bottom. Label each counter from the road.
+7. **canopy** (30) Connect the five ribs above the rear lanes. Hang one light above each station.
+
+## Target palette
+
+| Key | Block | Meta | State | Total |
+|---|---|---:|---|---:|
+| B | `chisel:tyrian` | 11 | variation=11 | 22 |
+| E | `chisel:tyrian` | 13 | variation=13 | 190 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 56 |
+| S | `chisel:tyrian` | 15 | variation=15 | 216 |
+| Y | `chisel:factory` | 6 | variation=6 | 2 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 62, 1, -3 | E | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+| 62, 1, -2 | Y | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+| 62, 1, -1 | E | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+| 62, 1, 0 | E | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+| 62, 1, 1 | E | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+| 62, 1, 2 | Y | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+| 62, 1, 3 | E | Remove only as the next lane opens. Protect both ends until the deck is complete. |
+
+## Layers
+
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y +0
+
+![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)
+
+### Y +5
+
+![Layer 5](layer-5.svg)
+
+### Y +6
+
+![Layer 6](layer-6.svg)

@@ -1,0 +1,285 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Reserved. Keep current machines online until the replacement deck has power and enclosed edges.",
+  "stations": [
+    {
+      "name": "Enrichment Chamber",
+      "front": "south",
+      "intake": [
+        65,
+        1,
+        -6
+      ],
+      "machine": [
+        66,
+        1,
+        -6
+      ],
+      "output": [
+        67,
+        1,
+        -6
+      ],
+      "ducts": [
+        [
+          65,
+          1,
+          -7
+        ],
+        [
+          66,
+          1,
+          -7
+        ]
+      ],
+      "extraction": "servo on rear face of intake",
+      "eject": "east",
+      "label": [
+        66,
+        2,
+        -5
+      ]
+    },
+    {
+      "name": "Crusher",
+      "front": "south",
+      "intake": [
+        69,
+        1,
+        -6
+      ],
+      "machine": [
+        70,
+        1,
+        -6
+      ],
+      "output": [
+        71,
+        1,
+        -6
+      ],
+      "ducts": [
+        [
+          69,
+          1,
+          -7
+        ],
+        [
+          70,
+          1,
+          -7
+        ]
+      ],
+      "extraction": "servo on rear face of intake",
+      "eject": "east",
+      "label": [
+        70,
+        2,
+        -5
+      ]
+    },
+    {
+      "name": "Energized Smelter",
+      "front": "south",
+      "intake": [
+        73,
+        1,
+        -6
+      ],
+      "machine": [
+        74,
+        1,
+        -6
+      ],
+      "output": [
+        75,
+        1,
+        -6
+      ],
+      "ducts": [
+        [
+          73,
+          1,
+          -7
+        ],
+        [
+          74,
+          1,
+          -7
+        ]
+      ],
+      "extraction": "servo on rear face of intake",
+      "eject": "east",
+      "label": [
+        74,
+        2,
+        -5
+      ]
+    },
+    {
+      "name": "Osmium Compressor",
+      "front": "south",
+      "intake": [
+        77,
+        1,
+        -6
+      ],
+      "machine": [
+        78,
+        1,
+        -6
+      ],
+      "output": [
+        79,
+        1,
+        -6
+      ],
+      "ducts": [
+        [
+          77,
+          1,
+          -7
+        ],
+        [
+          78,
+          1,
+          -7
+        ]
+      ],
+      "extraction": "servo on rear face of intake",
+      "eject": "east",
+      "label": [
+        78,
+        2,
+        -5
+      ]
+    }
+  ],
+  "power": {
+    "cables": [
+      [
+        64,
+        3,
+        -9
+      ],
+      [
+        64,
+        2,
+        -9
+      ],
+      [
+        64,
+        1,
+        -9
+      ],
+      [
+        64,
+        0,
+        -9
+      ],
+      [
+        64,
+        0,
+        -8
+      ],
+      [
+        64,
+        0,
+        -7
+      ],
+      [
+        64,
+        0,
+        -6
+      ],
+      [
+        65,
+        0,
+        -6
+      ],
+      [
+        66,
+        0,
+        -6
+      ],
+      [
+        67,
+        0,
+        -6
+      ],
+      [
+        68,
+        0,
+        -6
+      ],
+      [
+        69,
+        0,
+        -6
+      ],
+      [
+        70,
+        0,
+        -6
+      ],
+      [
+        71,
+        0,
+        -6
+      ],
+      [
+        72,
+        0,
+        -6
+      ],
+      [
+        73,
+        0,
+        -6
+      ],
+      [
+        74,
+        0,
+        -6
+      ],
+      [
+        75,
+        0,
+        -6
+      ],
+      [
+        76,
+        0,
+        -6
+      ],
+      [
+        77,
+        0,
+        -6
+      ],
+      [
+        78,
+        0,
+        -6
+      ]
+    ],
+    "connector": [
+      63,
+      3,
+      -9
+    ],
+    "from_relay": [
+      49,
+      7,
+      -13
+    ],
+    "wire": "ELECTRUM_INS",
+    "mount": "Attach the connector to the west face of the riser. Check for a clear span before energizing."
+  },
+  "utility": "The cable occupies the floor beneath the four workstations. Install it before closing the counter. Do not stand on cable or cover it with structural blocks."
+}

@@ -1191,6 +1191,16 @@
       "plan": "heavy-machinery/plan.json",
       "structure": "heavy-machinery/structure.nbt",
       "blocks": 691
+    },
+    {
+      "id": "east-machine-gallery",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "east-machine-gallery/plan.json",
+      "structure": "east-machine-gallery/structure.nbt",
+      "blocks": 486
     }
   ],
   "assemblies": [

@@ -118,6 +118,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
 | [Harbour of doors](harbour-of-doors/) | 2 | In progress. Twin portal piers with fifteen reserved bays. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
+| [East machine gallery](east-machine-gallery/) | 1 | In progress. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

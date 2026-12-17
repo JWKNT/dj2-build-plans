@@ -1,0 +1,64 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "wire_type": "ELECTRUM_INS",
+  "source": "South press relay",
+  "status": "Connected through rear relay. The machine drop is pending.",
+  "ceiling_relays": [
+    [
+      49,
+      7,
+      -6
+    ],
+    [
+      49,
+      7,
+      -13
+    ]
+  ],
+  "installed": [
+    {
+      "start": [
+        51,
+        7,
+        9
+      ],
+      "end": [
+        49,
+        7,
+        -6
+      ],
+      "minimum_sample_height": 6.79
+    },
+    {
+      "start": [
+        49,
+        7,
+        -6
+      ],
+      "end": [
+        49,
+        7,
+        -13
+      ],
+      "minimum_sample_height": 7.146
+    }
+  ],
+  "pending": {
+    "start": [
+      49,
+      7,
+      -13
+    ],
+    "end": [
+      52,
+      2,
+      -11
+    ],
+    "attach": "North face of the assembled furnace. Leave the rear connector off until the furnace is installed."
+  }
+}

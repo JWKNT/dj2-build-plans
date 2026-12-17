@@ -5,7 +5,7 @@
     "south"
   ],
   "anchor": "the center floor tile under the future main controller",
-  "status": "Proposed relocation. Leave the operating furnace and its contents in place until the new supply and access are confirmed.",
+  "status": "The north bay and both overhead relays are in place. The furnace and its contents remain at the original site. Verify the rear power drop and test the machine after relocation.",
   "layout": "Mouth toward the south road. Route the power connector over the service lane at the north rear. Leave all omitted spaces clear.",
   "mouth": [
     52,
@@ -580,5 +580,6 @@
       "immersiveengineering:metal_decoration1@1",
       "Steel Scaffolding"
     ]
-  ]
+  ],
+  "power": "arc-power.json"
 }
