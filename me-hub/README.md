@@ -35,7 +35,7 @@ Commission in stages. Start with the south entrance, spine and core, then open b
 
 ![Front view, section and transport branch of the planned east counter](east-counter.svg)
 
-The [east counter](east-counter.json) faces west beside the foundry gate. Stand at east 13, south 4. The crafting table is on the left and the project chest is on the right. Both opened from that tile. All ten sections of the new transport line are connected beneath the floor. The new P2P output uses one channel. The three riser cables are connected. The 29 graphite covers below follow the service walk and leave the existing power connection clear. The terminal and lighted hood are pending.
+The [east counter](east-counter.json) faces west beside the foundry gate. Stand at east 13, south 4. The crafting table is on the left and the project chest is on the right. Both opened from that tile. All ten sections of the new transport line are connected beneath the floor. The new P2P output uses one channel. The three riser cables are connected. The 29 graphite covers below follow the service walk and leave the existing power connection clear. The lighted hood is installed. Both work surfaces opened from the same position after installation. The final pass checked 50 clear positions, including the gate approach. Foot-level light ranged from 11 to 14. The terminal screen is pending.
 
 Use the [structure](east-counter.nbt) for the shell only. Its lowest corner is east 15, up 1, south 3. Use the JSON for the cable route and the single floor change. Leave the space above the chest clear and keep the five-wide east gate open.
 

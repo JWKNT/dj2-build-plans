@@ -97,3 +97,15 @@ class EastCounter(unittest.TestCase):
         self.assertIn('West-facing screen',labels)
         self.assertIn('Upward P2P output',labels)
         self.assertIn('east-counter.svg',(home/'README.md').read_text())
+
+    def test_built_shell(self):
+        d = load('east-counter')
+        v = d['verified']
+        self.assertEqual(sorted(b[:3] for b in d['blocks']),v['shell_positions'])
+        space = {tuple(row[:3]):row[3] for row in v['clearance_and_light']}
+        self.assertEqual(len(space),50)
+        self.assertTrue(set(map(tuple,d['keep_clear'])) <= space.keys())
+        self.assertTrue(all((x,y,z) in space for x in (13,14,15)
+                            for y in (1,2) for z in range(-2,3)))
+        self.assertGreaterEqual(min(l for (x,y,z),l in space.items() if y==1),8)
+        self.assertEqual(v['cover_faces_at_screen'],['north','south'])
