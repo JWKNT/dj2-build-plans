@@ -48,11 +48,15 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **The second crossing is open.** Follow the center lamp between Apalachia and the south pier. The three limestone lanes connect the two walks between the fourth and fifth south arches.
 
-The inner rail on the south walk reaches the east edge of the second crossing. A lamp marks west 31. On the north walk the limestone lane now continues between the beach posts to west 63. Follow it to the Mortum site. Leave the space beyond clear for the Arcana ring.
+On the south walk, look for the lamps at west 31 and west 47 on either side of the crossing. The inner rail continues west in sections as the deck grows.
 
 **S6 is reserved for Draconic Evolution.** From the second crossing, go west past the Ender Utilities arch. Turn south at the next marble stripe. The landing has room for the dislocator receptacle and frame. The entrance and return path are clear.
 
-**N7 has a deck for Mortum.** Follow the north walk through the beach posts. The crew verified 47 blocks and a minimum light of eight on the open landing. Leave the edges clear for its rails and arch.
+## West end
+
+**N7 is reserved for Mortum.** Pass between the beach lanterns and turn north at the next marble stripe. The arch is in place. All 32 open tiles have at least two blocks of headroom and light level 12 or higher.
+
+**N8 is reserved for Arcana.** Continue west past Mortum to the waterfall. Enter through the three-block opening and turn north. All 57 open tiles have light level 11 or higher. The low blue rail leaves a view of the falls from the back of the landing. Keep the five by five space clear for the horizontal ring. Both destinations remain inactive.
 
 The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
 

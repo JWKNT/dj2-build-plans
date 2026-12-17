@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the Mortum arch on the N7 deck | Extend the south walk through Vethea | Finish the third crossing after both approaches are open |
-| Pier crew | Build S-rail-42 through west 55 | Extend the guard to west 59 once the floor reaches it | Check both lamps along the inner rail |
-| North | Lay the Arcana deck at N8 | Check the clear five by five area above the landing | Inspect the waterfall from the rim |
-| Supply | Stage blue Tyrian for Mortum and Arcana | Prepare the S7 and X3 kits | Count lamps for the last guard |
+| House lead | Extend the south walk through Vethea | Join the two walks at the third crossing | Fit the destination signs |
+| Pier crew | Finish S-rail-42 through west 55 | Inspect the Vethea site and wait for the floor before extending the guard to west 59 | Check both lamps along the inner rail |
+| North | Stage fifteen signs for the harbour | Walk the approach from the stair and pick a spot for a directory | Check that all three lanes stay clear |
+| Supply | Prepare the S7 and X3 kits | Reserve one granite block for the Arcana sign | Return surplus material to storage |
 
 ## West harbour
 
