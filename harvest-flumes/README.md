@@ -1,6 +1,6 @@
 # Harvest Flumes
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the central drawer controller of the lower harvest counter. North is up. Count east from the left and south from the top.
 

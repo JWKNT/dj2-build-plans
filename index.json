@@ -1274,8 +1274,8 @@
     },
     {
       "id": "harvest-flumes",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the central drawer controller of the lower harvest counter",
       "plan": "harvest-flumes/plan.json",
