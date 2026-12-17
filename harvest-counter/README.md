@@ -1,6 +1,6 @@
 # Harvest Counter
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks. North is up. Count east from the left and south from the top.
 

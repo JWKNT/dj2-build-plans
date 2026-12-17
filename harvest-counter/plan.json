@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "harvest-counter",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks",
   "axes": [
