@@ -36,3 +36,15 @@ class AmberWalk(unittest.TestCase):
             props = plan['palette'][c]['properties']
             self.assertEqual((props['facing'], props['half'], props['shape']),
                              ('south', 'bottom', 'straight'))
+
+    def test_crossings(self):
+        plan = load('amber-steps/plan.json')
+        check = load('amber-steps/inspection.json')
+        for name in ('revision', 'axes', 'anchor'):
+            self.assertEqual(plan[name], check[name])
+        self.assertEqual(sorted(check['positions']), sorted(p[:4] for p in plan['blocks']))
+        self.assertEqual(check['walkedBothWays'], list(range(-2, 3)))
+        clear = {(x, y, z) for x, y, z, light in check['clear'] if light >= 8}
+        expected = {(x, 0, -6) for x in range(-4, 5)}
+        expected.update((x, y, z) for x in range(-2, 3) for y in (1, 2) for z in (-6, -5, -4))
+        self.assertEqual(clear, expected)

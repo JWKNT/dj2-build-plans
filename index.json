@@ -1334,8 +1334,8 @@
     },
     {
       "id": "amber-steps",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center oak plank between the two flowerpots, directly below the amber keystone",
       "plan": "amber-steps/plan.json",

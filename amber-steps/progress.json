@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "project": "amber-steps",
+  "revision": 2,
+  "completed_phases": [
+    "lights",
+    "caps",
+    "treads"
+  ],
+  "checked": []
+}

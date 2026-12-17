@@ -1,6 +1,6 @@
 # Amber Steps
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center oak plank between the two flowerpots, directly below the amber keystone. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,8 @@ Anchor at the center oak plank between the two flowerpots, directly below the am
 
 Use the [Amber Gateway](../amber-gateway/) anchor. The new steps rise south to the center of the arch. They sit on the lower oak walk, one row north of the cobblestone ledge.
 Keep the cross aisle immediately north of the stairs open from one end to the other. The two southern access rows beside the [basins](../harvest-basins/) stay empty.
+
+The [inspection](inspection.json) covers all 11 blocks. Each of the five lanes was walked uphill and downhill. All 39 clearance checks passed, with block light ranging from 10 to 14. The cross aisle stays open beside the crops.
 
 ## Construction order
 
