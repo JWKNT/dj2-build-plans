@@ -4,15 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build north through tier 12, including both diagonals | Bring the three lamps forward | Inspect the west route |
-| Frame builder | Fit the east tier 10 panels | Check the east raised edge | Report lights and gaps |
-| Workshop | Confirm access and footing before resuming on the west | West tier 9, excluding both diagonals | Check supplies |
-| Survey | Cast magenta concrete for all four sections | Stage the next colors | Check both ends of the curing bath |
-| Materials | South tier 9, including both diagonals | Check the stair route | Check south lighting |
+| House lead | Fit the two south corner accents | Check the removable cap and all four seams | Close the stair gap after access ends |
+| Frame builder | East tiers 11 and 12 | Check that the center shaft stays clear | Inspect the eastern roof lights |
+| West | West tier 9, excluding both diagonals | Bridge the two open edges from the lit side | Verify light on the finished panels |
+| South | South tier 9 including both diagonals | Leave the two magenta corners and the blocks above them for the house lead | Prepare tier 10 |
 
 ## Hall roof
 
-Use [Hub Vault](hub-vault/) revision 1 above the existing [petal vault](me-hub/petal-vault/). Keep the center totem intact. Count east as positive x and south as positive z. The north and south crews own the diagonal seams. East and west stop one block short of each seam. Follow the phase column in the [block list](hub-vault/plan.json) to include the upright edge of each step.
+Use the [roof map and material counts](hub-vault/) and [lists by section](hub-vault/sections.json) from revision 1 above the existing [petal vault](me-hub/petal-vault/). Keep the center totem intact. Count east as positive x and south as positive z. The north and south crews own the diagonal seams. East and west stop one block short of each seam. Follow the phase column in the [block list](hub-vault/plan.json) to include the upright edge of each step.
 
 Leave the gap at (6, 9, −16) open for the temporary stair until the last builder descends. The [progress file](hub-vault/progress.json) lists verified positions. Check each work area in person before placing anything. Confirm each working surface has at least eight block light.
 

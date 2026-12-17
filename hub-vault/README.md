@@ -4,7 +4,13 @@
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Crew sections](sections.json) · [Verified positions](progress.json)
+
+![Top view of the planned vault with verified positions by sector](vault.svg)
+
+The chart shows the intended top surface. The bars count positions that builders have checked in the world. Unreported work might already be in place. The crew file uses the same coordinates and keys as the plan, grouped by section and tier.
+
+Fit the three lamps along each north and south shoulder and the single midline lamp on each east and west shoulder as you work on tier 11. Those tier 12 lights keep the lower panels lit during construction. Keep the center pole clear, including the air block below the cap lamp.
 
 The six steps share the [Aster Hall](../me-hub/) origin and all five finishes. The roof covers 945 columns. Its graphite edges join adjacent levels. Silver panels frame cyan lines and magenta diamonds.
 Each phase includes its raised edge on the next layer. Check the phase in the block list before placing a layer. Leave the existing arches and crown in place.
