@@ -27,6 +27,17 @@ Face north at both entrances. The signs face south. Their supports sit one block
 | Middle hall | MIDDLE HALL<br>- - - + - - -<br>Down 7 steps<br>Machines west | UPPER HALL<br>- - - + - - -<br>Galley north<br>ME hub north |
 | Harvest switchback | HARVEST<br>- - - + - - -<br>Wheat field SW<br>Machines NW | HUB<br>- - - + - - -<br>Galley NE<br>Spare chest NE |
 
+## Window rails
+
+[Rail locations](sills.json) · [Java structure](sills.nbt)
+
+Use the ladder anchor for this separate layer. All 26 panes sit one block above foot level. Keep the existing stonework, torches and the open strip above the glass.
+
+| Side | East offset | South offsets | Detail |
+|---|---:|---|---|
+| Turbine windows | −20 | −15 to −14, −12 to −11, −9 to −8 | Fit three pairs of steel-framed panes between the piers. Leave the generator casing in place. |
+| Field walk | +2 | +4 to +24 | Start with one marble end post at +4. Run twenty panes from +5 through +24 along the outer edge of the sill. |
+
 ## Source plans
 
 1. **harvest-lobby** (48) See the [harvest lobby](../harvest-lobby/) for the work sequence and existing supports.

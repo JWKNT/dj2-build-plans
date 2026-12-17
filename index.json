@@ -1291,6 +1291,16 @@
       "plan": "harvest-pantry/plan.json",
       "structure": "harvest-pantry/structure.nbt",
       "blocks": 18
+    },
+    {
+      "id": "harvest-overlook",
+      "revision": 1,
+      "status": "Planned",
+      "owner": "House lead",
+      "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
+      "plan": "harvest-overlook/plan.json",
+      "structure": "harvest-overlook/structure.nbt",
+      "blocks": 48
     }
   ],
   "assemblies": [

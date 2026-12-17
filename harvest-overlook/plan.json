@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "project": "harvest-overlook",
+  "revision": 1,
+  "status": "Planned",
+  "owner": "House lead",
+  "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -9,
+      0,
+      -5
+    ],
+    [
+      6,
+      0,
+      -2
+    ]
+  ],
+  "phases": {
+    "lights": "Fit the two long edges of each panel flush with the walkway. Pair the amber lights at the center of each edge. Build from the deck with the cart clear of the work area.",
+    "windows": "Set blue Tyrian against the center path and fired clay against the oak rim. Glaze each opening with eight full blocks of steel-framed glass. Check the cart on both sides after the first pair of blocks and again after closing each opening."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 12
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 16
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    },
+    "M": {
+      "id": "chisel:hardenedclay1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-9, 0, -5, "B", "lights"],
+    [-8, 0, -5, "M", "lights"],
+    [-7, 0, -5, "L", "lights"],
+    [-6, 0, -5, "L", "lights"],
+    [-5, 0, -5, "M", "lights"],
+    [-4, 0, -5, "B", "lights"],
+    [1, 0, -5, "B", "lights"],
+    [2, 0, -5, "M", "lights"],
+    [3, 0, -5, "L", "lights"],
+    [4, 0, -5, "L", "lights"],
+    [5, 0, -5, "M", "lights"],
+    [6, 0, -5, "B", "lights"],
+    [-9, 0, -4, "M", "windows"],
+    [-8, 0, -4, "G", "windows"],
+    [-7, 0, -4, "G", "windows"],
+    [-6, 0, -4, "G", "windows"],
+    [-5, 0, -4, "G", "windows"],
+    [-4, 0, -4, "B", "windows"],
+    [1, 0, -4, "B", "windows"],
+    [2, 0, -4, "G", "windows"],
+    [3, 0, -4, "G", "windows"],
+    [4, 0, -4, "G", "windows"],
+    [5, 0, -4, "G", "windows"],
+    [6, 0, -4, "M", "windows"],
+    [-9, 0, -3, "M", "windows"],
+    [-8, 0, -3, "G", "windows"],
+    [-7, 0, -3, "G", "windows"],
+    [-6, 0, -3, "G", "windows"],
+    [-5, 0, -3, "G", "windows"],
+    [-4, 0, -3, "B", "windows"],
+    [1, 0, -3, "B", "windows"],
+    [2, 0, -3, "G", "windows"],
+    [3, 0, -3, "G", "windows"],
+    [4, 0, -3, "G", "windows"],
+    [5, 0, -3, "G", "windows"],
+    [6, 0, -3, "M", "windows"],
+    [-9, 0, -2, "B", "lights"],
+    [-8, 0, -2, "M", "lights"],
+    [-7, 0, -2, "L", "lights"],
+    [-6, 0, -2, "L", "lights"],
+    [-5, 0, -2, "M", "lights"],
+    [-4, 0, -2, "B", "lights"],
+    [1, 0, -2, "B", "lights"],
+    [2, 0, -2, "M", "lights"],
+    [3, 0, -2, "L", "lights"],
+    [4, 0, -2, "L", "lights"],
+    [5, 0, -2, "M", "lights"],
+    [6, 0, -2, "B", "lights"]
+  ],
+  "changes": [],
+  "protect": [
+    "center path",
+    "east service ladder",
+    "south ladder",
+    "all tracks below the deck",
+    "existing crop beds"
+  ],
+  "notes": [
+    "The two windows look onto the [collection loop](../harvest-track/). The middle four columns already form a blue glass path between clay borders. Leave those columns intact.",
+    "Both wings sit at deck height. The ordinary and powered rails run one level below. Keep the track, its power and both ladder entrances clear. Leave the remaining bays open for service and future growing beds."
+  ]
+}

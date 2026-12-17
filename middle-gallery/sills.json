@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -20,
+      1,
+      -15
+    ],
+    [
+      2,
+      1,
+      24
+    ]
+  ],
+  "palette": {
+    "G": {
+      "id": "chisel:glasspane",
+      "meta": 9,
+      "properties": {
+        "variation": "9",
+        "north": "true",
+        "east": "true",
+        "south": "true",
+        "west": "true"
+      },
+      "count": 26
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [
+      -20,
+      1,
+      -15,
+      "G",
+      "west"
+    ],
+    [
+      -20,
+      1,
+      -14,
+      "G",
+      "west"
+    ],
+    [
+      -20,
+      1,
+      -12,
+      "G",
+      "west"
+    ],
+    [
+      -20,
+      1,
+      -11,
+      "G",
+      "west"
+    ],
+    [
+      -20,
+      1,
+      -9,
+      "G",
+      "west"
+    ],
+    [
+      -20,
+      1,
+      -8,
+      "G",
+      "west"
+    ],
+    [
+      2,
+      1,
+      4,
+      "M",
+      "east"
+    ],
+    [
+      2,
+      1,
+      5,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      6,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      7,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      8,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      9,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      10,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      11,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      12,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      13,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      14,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      15,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      16,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      17,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      18,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      19,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      20,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      21,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      22,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      23,
+      "G",
+      "east"
+    ],
+    [
+      2,
+      1,
+      24,
+      "G",
+      "east"
+    ]
+  ]
+}
