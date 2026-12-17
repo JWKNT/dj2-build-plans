@@ -792,13 +792,13 @@
     },
     {
       "id": "loft-stair",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "Workshop",
       "anchor": "the Cincinnasite forge beneath the heater",
       "plan": "loft-stair/plan.json",
       "structure": "loft-stair/structure.nbt",
-      "blocks": 128
+      "blocks": 125
     },
     {
       "id": "furnace-beam",

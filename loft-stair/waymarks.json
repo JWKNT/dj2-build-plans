@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "B": "chisel:cobblestone@7",
+    "D": "chisel:diorite@7"
+  },
+  "instructions": "Each row runs left to right as you face the panel. Start at the top and replace only the outermost bits. Exchange the 64 cut bits between panels.",
+  "panels": [
+    {
+      "at": [
+        2,
+        5,
+        -6
+      ],
+      "side": "east",
+      "base": "B",
+      "rows": [
+        "BBBBBBBBBBBBBBBB",
+        "BBBBBBBDDBBBBBBB",
+        "BBBBBBDDDDBBBBBB",
+        "BBBBBDDDDDDBBBBB",
+        "BBBBDDDBBDDDBBBB",
+        "BBBDDDBBBBDDDBBB",
+        "BBDDDBBBBBBDDDBB",
+        "BBDBBBBBBBBBBDBB",
+        "BBBBBBBDDBBBBBBB",
+        "BBBBBBDDDDBBBBBB",
+        "BBBBBDDDDDDBBBBB",
+        "BBBBDDDBBDDDBBBB",
+        "BBBDDDBBBBDDDBBB",
+        "BBDDDBBBBBBDDDBB",
+        "BBDBBBBBBBBBBDBB",
+        "BBBBBBBBBBBBBBBB"
+      ]
+    },
+    {
+      "at": [
+        6,
+        4,
+        -8
+      ],
+      "side": "south",
+      "base": "D",
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "DDBDDDDDDDDDDBDD",
+        "DDBBBDDDDDDBBBDD",
+        "DDDBBBDDDDBBBDDD",
+        "DDDDBBBDDBBBDDDD",
+        "DDDDDBBBBBBDDDDD",
+        "DDDDDDBBBBDDDDDD",
+        "DDDDDDDBBDDDDDDD",
+        "DDBDDDDDDDDDDBDD",
+        "DDBBBDDDDDDBBBDD",
+        "DDDBBBDDDDBBBDDD",
+        "DDDDBBBDDBBBDDDD",
+        "DDDDDBBBBBBDDDDD",
+        "DDDDDDBBBBDDDDDD",
+        "DDDDDDDBBDDDDDDD",
+        "DDDDDDDDDDDDDDDD"
+      ]
+    }
+  ]
+}

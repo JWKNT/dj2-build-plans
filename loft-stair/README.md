@@ -1,21 +1,21 @@
 # Loft Stair
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-From the [forge terrace](../forge-terrace/) take the west side of the court. Both lanes climb north, clear of the hatch and its glowstone curb.
-The builder walked the route in both directions. Reported light levels were 8 to 14 along the stairs, 13 to 14 on the landing and 10 to 12 on the roof bridge.
+Walk west from the oak stair between the sunflowers and the loft flight. Two rows of level paving now reach the first step. The west rail guards the edge.
+Inlay the [two chevrons](waymarks.json) after placing the full blocks. The [stair markers](waymarks.svg) show the outermost layer of each face. The Java structure provides the base stone.
 
 ## Construction order
 
 1. **retained** (6) Keep the six original west rail blocks below the flight.
 2. **core** (40) Step the cobble foundation up to the landing. Fill the space between the two sides.
-3. **sides** (48) Build the stringers in large stone tiles, raising the west side directly on the old rail.
+3. **sides** (47) Build the stringers in large stone tiles, raising the west side directly on the old rail.
 4. **flight** (12) Run two lanes of north-facing cobblestone stairs up six courses.
-5. **caps** (16) Fit pale diorite feet and heads. Set a lamp on each side of the third step and flank the west lamp with bronze.
+5. **caps** (14) Keep the west foot and the two pale heads. Begin the east rail at the second step. Flank the west lamp in bronze.
 6. **landing** (3) Set a light beside the small tiles. Widen the west corner with diorite where the landing meets the loft.
 7. **bridge** (3) Cross the gap east of the stair with three blocks. Frame the central cut stone in pale diorite.
 
@@ -23,10 +23,10 @@ The builder walked the route in both directions. Reported light levels were 8 to
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `chisel:andesite` | 7 | variation=7 | 8 |
-| B | `chisel:cobblestone` | 7 | variation=7 | 48 |
+| A | `chisel:andesite` | 7 | variation=7 | 7 |
+| B | `chisel:cobblestone` | 7 | variation=7 | 47 |
 | C | `minecraft:cobblestone` | 0 |  | 40 |
-| D | `chisel:diorite` | 7 | variation=7 | 7 |
+| D | `chisel:diorite` | 7 | variation=7 | 6 |
 | F | `chisel:factory` | 14 | variation=14 | 2 |
 | L | `divinerpg:aqua_lamp` | 0 |  | 3 |
 | N | `minecraft:stone_stairs` | 3 | facing=north, half=bottom, shape=straight | 12 |
@@ -34,6 +34,16 @@ The builder walked the route in both directions. Reported light levels were 8 to
 | S | `chisel:cobblestone` | 6 | variation=6 | 1 |
 | T | `chisel:cobblestone` | 8 | variation=8 | 1 |
 | W | `chisel:cobblestone2` | 0 | variation=0 | 4 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 2, 4, -4 | D | Remove the projecting east foot and recover the stone. |
+| 2, 5, -5 | A | Lift the top stone first. Keep the first oak and cobble steps clear. |
+| 2, 4, -5 | B | Lift the top stone first. Keep the first oak and cobble steps clear. |
 
 ## Layers
 
