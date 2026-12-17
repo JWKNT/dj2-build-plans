@@ -1,0 +1,605 @@
+{
+  "schema": 1,
+  "project": "amber-gateway",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Gallery crew",
+  "anchor": "the center oak plank between the two flowerpots, directly below the amber keystone",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      1,
+      -2
+    ],
+    [
+      4,
+      7,
+      2
+    ]
+  ],
+  "phases": {
+    "caps": "Use graphite Tyrian for the two northern feet and all four capitals. Keep the southern lamp bases.",
+    "columns": "Fit three blue Tyrian blocks between each foot and capital. Preserve the two planted alcoves.",
+    "frame": "Replace the twelve sandstone shoulders and seventeen roof blocks with fired clay. Keep the four roof lights.",
+    "windows": "With Silk Touch, recover the two seven-block roof strips. Glaze with amber. The connected edges update from neighboring blocks.",
+    "crown": "Run a seven-block ridge along the middle roof row. Place the last amber block directly above the anchor, between two three-block clay strips."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:stained_glass",
+      "meta": 11,
+      "properties": {
+        "color": "blue"
+      },
+      "count": 0
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 12
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 6
+    },
+    "K": {
+      "id": "minecraft:log2",
+      "meta": 1,
+      "properties": {
+        "axis": "y",
+        "variant": "dark_oak"
+      },
+      "count": 0
+    },
+    "M": {
+      "id": "chisel:hardenedclay1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 35
+    },
+    "N": {
+      "id": "minecraft:sandstone",
+      "meta": 0,
+      "properties": {
+        "type": "sandstone"
+      },
+      "count": 0
+    },
+    "Y": {
+      "id": "erebus:amber_glass",
+      "meta": 0,
+      "properties": {
+        "connected_down": "false",
+        "connected_east": "false",
+        "connected_north": "false",
+        "connected_south": "false",
+        "connected_up": "false",
+        "connected_west": "false"
+      },
+      "count": 15
+    }
+  },
+  "blocks": [
+    [-4, 1, -1, "E", "caps"],
+    [4, 1, -1, "E", "caps"],
+    [-4, 2, -1, "B", "columns"],
+    [4, 2, -1, "B", "columns"],
+    [-4, 2, 1, "B", "columns"],
+    [4, 2, 1, "B", "columns"],
+    [-4, 3, -1, "B", "columns"],
+    [4, 3, -1, "B", "columns"],
+    [-4, 3, 1, "B", "columns"],
+    [4, 3, 1, "B", "columns"],
+    [-4, 4, -1, "B", "columns"],
+    [4, 4, -1, "B", "columns"],
+    [-4, 4, 1, "B", "columns"],
+    [4, 4, 1, "B", "columns"],
+    [-4, 5, -2, "M", "frame"],
+    [-3, 5, -2, "M", "frame"],
+    [3, 5, -2, "M", "frame"],
+    [4, 5, -2, "M", "frame"],
+    [-4, 5, -1, "E", "caps"],
+    [4, 5, -1, "E", "caps"],
+    [-4, 5, 0, "M", "frame"],
+    [-3, 5, 0, "M", "frame"],
+    [3, 5, 0, "M", "frame"],
+    [4, 5, 0, "M", "frame"],
+    [-4, 5, 1, "E", "caps"],
+    [4, 5, 1, "E", "caps"],
+    [-4, 5, 2, "M", "frame"],
+    [-3, 5, 2, "M", "frame"],
+    [3, 5, 2, "M", "frame"],
+    [4, 5, 2, "M", "frame"],
+    [-3, 6, -2, "M", "frame"],
+    [-2, 6, -2, "M", "frame"],
+    [-1, 6, -2, "M", "frame"],
+    [1, 6, -2, "M", "frame"],
+    [2, 6, -2, "M", "frame"],
+    [3, 6, -2, "M", "frame"],
+    [-3, 6, -1, "Y", "windows"],
+    [-2, 6, -1, "Y", "windows"],
+    [-1, 6, -1, "Y", "windows"],
+    [0, 6, -1, "Y", "windows"],
+    [1, 6, -1, "Y", "windows"],
+    [2, 6, -1, "Y", "windows"],
+    [3, 6, -1, "Y", "windows"],
+    [-3, 6, 0, "M", "frame"],
+    [-1, 6, 0, "M", "frame"],
+    [0, 6, 0, "M", "frame"],
+    [1, 6, 0, "M", "frame"],
+    [3, 6, 0, "M", "frame"],
+    [-3, 6, 1, "Y", "windows"],
+    [-2, 6, 1, "Y", "windows"],
+    [-1, 6, 1, "Y", "windows"],
+    [0, 6, 1, "Y", "windows"],
+    [1, 6, 1, "Y", "windows"],
+    [2, 6, 1, "Y", "windows"],
+    [3, 6, 1, "Y", "windows"],
+    [-3, 6, 2, "M", "frame"],
+    [-2, 6, 2, "M", "frame"],
+    [-1, 6, 2, "M", "frame"],
+    [1, 6, 2, "M", "frame"],
+    [2, 6, 2, "M", "frame"],
+    [3, 6, 2, "M", "frame"],
+    [-3, 7, 0, "M", "crown"],
+    [-2, 7, 0, "M", "crown"],
+    [-1, 7, 0, "M", "crown"],
+    [0, 7, 0, "Y", "crown"],
+    [1, 7, 0, "M", "crown"],
+    [2, 7, 0, "M", "crown"],
+    [3, 7, 0, "M", "crown"]
+  ],
+  "changes": [
+    [
+      -4,
+      5,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      1,
+      -1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      2,
+      -1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      3,
+      -1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      4,
+      -1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      5,
+      -1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      5,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      2,
+      1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      3,
+      1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      4,
+      1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      5,
+      1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -4,
+      5,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -3,
+      5,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -3,
+      6,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -3,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      -3,
+      5,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -3,
+      6,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -3,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      -3,
+      5,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -3,
+      6,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -2,
+      6,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -2,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      -2,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      -2,
+      6,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -1,
+      6,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -1,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      -1,
+      6,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      -1,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      -1,
+      6,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      0,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      0,
+      6,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      0,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      1,
+      6,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      1,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      1,
+      6,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      1,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      1,
+      6,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      2,
+      6,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      2,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      2,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      2,
+      6,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      3,
+      5,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      3,
+      6,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      3,
+      6,
+      -1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      3,
+      5,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      3,
+      6,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      3,
+      6,
+      1,
+      "A",
+      "Use Silk Touch and collect the blue glass for reuse."
+    ],
+    [
+      3,
+      5,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      3,
+      6,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      5,
+      -2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      1,
+      -1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      2,
+      -1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      3,
+      -1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      4,
+      -1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      5,
+      -1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      5,
+      0,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      2,
+      1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      3,
+      1,
+      "K",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      4,
+      1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      5,
+      1,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ],
+    [
+      4,
+      5,
+      2,
+      "N",
+      "Recover and fit the replacement before opening the next position."
+    ]
+  ],
+  "protect": [
+    "all six lamps",
+    "both flowerpots and their supports",
+    "blue inserts between each pair of columns",
+    "oak seats and deck"
+  ],
+  "notes": [
+    "The arch links the [farm overlook](../harvest-overlook/) to the [fishing court](../fishing-court/). Count from the walking surface at the center of the opening, one block below foot height.",
+    "This plan covers the 68 changes only. The two small blue windows beside the pots remain in place. Leave both approaches open during work."
+  ]
+}

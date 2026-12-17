@@ -1301,6 +1301,16 @@
       "plan": "harvest-overlook/plan.json",
       "structure": "harvest-overlook/structure.nbt",
       "blocks": 48
+    },
+    {
+      "id": "amber-gateway",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Gallery crew",
+      "anchor": "the center oak plank between the two flowerpots, directly below the amber keystone",
+      "plan": "amber-gateway/plan.json",
+      "structure": "amber-gateway/structure.nbt",
+      "blocks": 68
     }
   ],
   "assemblies": [
