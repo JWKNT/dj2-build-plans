@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15",
+    "C": "minecraft:concrete@9",
+    "M": "minecraft:concrete@2"
+  },
+  "blocks": [
+    [
+      -13,
+      5,
+      5,
+      "S"
+    ],
+    [
+      -12,
+      5,
+      5,
+      "E"
+    ],
+    [
+      -11,
+      5,
+      5,
+      "C"
+    ],
+    [
+      -10,
+      5,
+      5,
+      "E"
+    ],
+    [
+      -9,
+      5,
+      5,
+      "C"
+    ],
+    [
+      -8,
+      5,
+      5,
+      "E"
+    ],
+    [
+      -7,
+      5,
+      5,
+      "S"
+    ],
+    [
+      -13,
+      4,
+      5,
+      "C"
+    ],
+    [
+      -7,
+      4,
+      5,
+      "C"
+    ],
+    [
+      -13,
+      3,
+      5,
+      "L"
+    ],
+    [
+      -7,
+      3,
+      5,
+      "L"
+    ]
+  ],
+  "face": "north",
+  "signs": [
+    {
+      "at": [
+        -15,
+        3,
+        5
+      ],
+      "lines": [
+        "",
+        "Press",
+        "Library",
+        ""
+      ]
+    },
+    {
+      "at": [
+        -12,
+        4,
+        5
+      ],
+      "lines": [
+        "",
+        "INSCRIBER / 01",
+        "Silicon",
+        ""
+      ]
+    },
+    {
+      "at": [
+        -11,
+        4,
+        5
+      ],
+      "lines": [
+        "",
+        "INSCRIBER / 02",
+        "Logic",
+        ""
+      ]
+    },
+    {
+      "at": [
+        -10,
+        4,
+        5
+      ],
+      "lines": [
+        "",
+        "INSCRIBER / 03",
+        "Calculation",
+        ""
+      ]
+    },
+    {
+      "at": [
+        -9,
+        4,
+        5
+      ],
+      "lines": [
+        "",
+        "INSCRIBER / 04",
+        "Engineering",
+        ""
+      ]
+    },
+    {
+      "at": [
+        -8,
+        4,
+        5
+      ],
+      "lines": [
+        "",
+        "INSCRIBER / 05",
+        "Assembly",
+        ""
+      ]
+    }
+  ],
+  "press_library": {
+    "at": [
+      -15,
+      1,
+      6
+    ],
+    "block": "ironchest:iron_chest@1"
+  },
+  "clearance": "Keep south 5 open at heights 1 and 2. Preserve the rear feed at south 7."
+}

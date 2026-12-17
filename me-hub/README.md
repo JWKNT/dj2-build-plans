@@ -45,6 +45,8 @@ Two iron chests are ready for use. From the central aisle, face south toward the
 
 The [six-wide fascia](console.json) has fourteen trim blocks and eight graphite facades. Face south from south 3 for access to the terminals. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
 
+The [rear workbench](workbench.json) puts two crafting tables at east 6 and 7, south 6. Approach from the south. The two openings on the right when facing north give access to the iron chests. Both lids open under the cyan and magenta lintel.
+
 ### Live controllers
 
 The [first storage link](first-link.json) now feeds both terminals. The [controller plinth](../aster-plinth/) has a lit well below the planned cube. The drives use a separate branch from the second main controller.

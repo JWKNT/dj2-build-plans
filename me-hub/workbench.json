@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15",
+    "C": "minecraft:concrete@9",
+    "M": "minecraft:concrete@2"
+  },
+  "blocks": [
+    [
+      5,
+      4,
+      6,
+      "S"
+    ],
+    [
+      6,
+      4,
+      6,
+      "L"
+    ],
+    [
+      7,
+      4,
+      6,
+      "E"
+    ],
+    [
+      8,
+      4,
+      6,
+      "E"
+    ],
+    [
+      9,
+      4,
+      6,
+      "L"
+    ],
+    [
+      10,
+      4,
+      6,
+      "S"
+    ],
+    [
+      5,
+      3,
+      6,
+      "C"
+    ],
+    [
+      6,
+      3,
+      6,
+      "E"
+    ],
+    [
+      7,
+      3,
+      6,
+      "M"
+    ],
+    [
+      8,
+      3,
+      6,
+      "M"
+    ],
+    [
+      9,
+      3,
+      6,
+      "E"
+    ],
+    [
+      10,
+      3,
+      6,
+      "C"
+    ],
+    [
+      5,
+      1,
+      6,
+      "S"
+    ],
+    [
+      9,
+      1,
+      6,
+      "S"
+    ]
+  ],
+  "face": "south",
+  "crafting_tables": [
+    [
+      6,
+      1,
+      6
+    ],
+    [
+      7,
+      1,
+      6
+    ]
+  ],
+  "block": "minecraft:crafting_table@0",
+  "clear": [
+    [
+      5,
+      2,
+      6
+    ],
+    [
+      6,
+      2,
+      6
+    ],
+    [
+      7,
+      2,
+      6
+    ],
+    [
+      8,
+      2,
+      6
+    ],
+    [
+      9,
+      2,
+      6
+    ],
+    [
+      10,
+      2,
+      6
+    ],
+    [
+      8,
+      1,
+      6
+    ],
+    [
+      10,
+      1,
+      6
+    ]
+  ],
+  "aisles": [
+    7,
+    8
+  ]
+}

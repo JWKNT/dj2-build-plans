@@ -11,6 +11,8 @@ Stand on the north side for the machines. The [crafting island](crafting-island/
 The old rim has already moved. Its eight blocks are reused here. The change list records the finished relocation. Do not dismantle the new bath.
 Use the machines from west to east for silicon, logic, calculation, engineering and assembly. Leave the four presses in place. The workshop produced a logic processor from a fresh gold print, printed silicon and redstone. The next two presses printed a calculation circuit from pure Certus Quartz and an engineering circuit from a diamond. The west station printed one silicon from a single smelted Certus Quartz dust. All five manual cycles passed. All four rear routes passed individual tests. Select the matching extract color at the west chest before loading one blank. Return the selector to red for gold.
 
+The [numbered signs](labels.json) above the machines show each station’s role. From the north aisle, read from right to left for silicon through assembly. The gold chest two steps west of the first upright holds the Press Library. Keep the space above its lid clear.
+
 ## Construction order
 
 1. **bath** (8) Complete. The recovered rim surrounds the lamp at west 6, south 10. Cast at the two ends and keep the middle source intact.
