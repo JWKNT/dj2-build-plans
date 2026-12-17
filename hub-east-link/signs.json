@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "block": "minecraft:wall_sign@2",
+  "facing": "north",
+  "material": "minecraft:sign@0",
+  "support": "chisel:tyrian@13",
+  "signs": [
+    {
+      "at": [
+        25,
+        1,
+        3
+      ],
+      "backing": [
+        25,
+        1,
+        4
+      ],
+      "text": [
+        "ASTER FOUNDRY",
+        "- - - + - - -",
+        "East",
+        "Ore and Steel"
+      ]
+    },
+    {
+      "at": [
+        42,
+        1,
+        3
+      ],
+      "backing": [
+        42,
+        1,
+        4
+      ],
+      "text": [
+        "ME HUB",
+        "- - - + - - -",
+        "West",
+        "Storage"
+      ]
+    }
+  ]
+}

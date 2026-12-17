@@ -37,3 +37,14 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +1
 
 ![Layer 1](layer-1.svg)
+
+## Foundry road signs
+
+The [two signs](signs.json) face north from the graphite rail on the south side of the road. The sign near the hub points east to the foundry. The sign at the far end points west to storage. Both are mounted outside the central three lanes.
+
+| East 25 | East 42 |
+|---|---|
+| `ASTER FOUNDRY` | `ME HUB` |
+| `- - - + - - -` | `- - - + - - -` |
+| `East` | `West` |
+| `Ore and Steel` | `Storage` |
