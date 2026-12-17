@@ -107,7 +107,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Hub drawer gallery](hub-drawer-gallery/) | 3 | In progress. Stone arches, eight drawer panels and a seven-wide aisle. | The center floor tile under the future main controller |
 | [Aster foundry](aster-foundry/) | 11 | Built. A stepped skylight spans the powered banks. An iron hopper feeds the two infusers, smelter and steel drawer. | The center floor tile under the future main controller |
 | [Foundry service walk](foundry-service-walk/) | 1 | Built. Guarded lower walk with access beneath both machine banks. | The center floor tile under the future main controller |
-| [Studio skylight](studio-skylight/) | 2 | Built. Steel-framed glass with blue circuit corners. | The center of the five by five opening over the former casting bay, six blocks above the center seared floor tile |
+| [Studio skylight](studio-skylight/) | 3 | Built. Four level entrances onto steel-framed glass. | The center of the five by five opening over the former casting bay, six blocks above the center seared floor tile |
 | [Foundry studio](foundry-studio/) | 3 | Built. Desk and picture wall in the former casting bay. | The center of the nine seared floor tiles, one step west of the middle worktop |
 | [Studio entrance](studio-entrance/) | 1 | Built. Flush western approach with a ventilated ceiling below. | The center of the nine seared floor tiles in the former casting bay |
 | [Studio arcade](studio-arcade/) | 1 | Built. Gabbro rail, paired silver trim and four recessed lamps. | The center of the nine seared floor tiles in the former casting bay |

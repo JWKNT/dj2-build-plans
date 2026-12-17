@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "studio-skylight",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center of the five by five opening over the former casting bay, six blocks above the center seared floor tile",
@@ -12,12 +12,12 @@
   ],
   "bounds": [
     [
-      -2,
+      -3,
       0,
-      -2
+      -3
     ],
     [
-      2,
+      3,
       2,
       3
     ]
@@ -25,7 +25,8 @@
   "phases": {
     "rim": "Place the four blue circuit corners and a metal column at the midpoint of each edge. Fit steel-framed glass into each remaining gap.",
     "center": "Join the four sides with a three by three square of steel-framed glass around a single metal column. Check all 25 positions from above and below.",
-    "lighting": "Set two upright torches on the existing south curb, aligned with the blue corner blocks. Keep the center clear for access."
+    "corners": "Keep two short stone ends at each corner. Open the central three blocks on every side. Keep the paving under the old curb.",
+    "lighting": "Keep two upright torches on the south ends, in line with the blue corners."
   },
   "palette": {
     "B": {
@@ -53,15 +54,20 @@
       "count": 16
     },
     "R": {
-      "id": "undergroundbiomes:sedimentary_stone_stairs_west",
+      "id": "minecraft:torch",
       "meta": 5,
       "properties": {
-        "facing": "west",
-        "half": "bottom",
-        "shape": "straight",
-        "type": "dolomite"
+        "facing": "up"
       },
       "count": 2
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 8
     }
   },
   "blocks": [
@@ -90,18 +96,109 @@
     [0, 0, 2, "C", "rim"],
     [1, 0, 2, "G", "rim"],
     [2, 0, 2, "B", "rim"],
+    [-2, 1, -3, "S", "corners"],
+    [2, 1, -3, "S", "corners"],
+    [-3, 1, -2, "S", "corners"],
+    [3, 1, -2, "S", "corners"],
+    [-3, 1, 2, "S", "corners"],
+    [3, 1, 2, "S", "corners"],
+    [-2, 1, 3, "S", "corners"],
+    [2, 1, 3, "S", "corners"],
     [-2, 2, 3, "R", "lighting"],
     [2, 2, 3, "R", "lighting"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -3,
+      1,
+      -1,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      -3,
+      1,
+      0,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      -3,
+      1,
+      1,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      -1,
+      1,
+      -3,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      -1,
+      1,
+      3,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      0,
+      1,
+      -3,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      0,
+      1,
+      3,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      1,
+      1,
+      -3,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      1,
+      1,
+      3,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      3,
+      1,
+      -1,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      3,
+      1,
+      0,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ],
+    [
+      3,
+      1,
+      1,
+      "S",
+      "Recover this curb tile after checking the floor below it."
+    ]
+  ],
   "protect": [
-    "Existing cobble curb and paving",
-    "Ladder and its supporting pier",
-    "Both gallery walls, paintings, desk and lighting"
+    "The gallery lighting and desk below",
+    "Blue corners and framed glass"
   ],
   "notes": [
-    "The new surface sits flush with the upper walk. Count from the center of the opening, one block west of the downlight.",
-    "Blue corners echo the desk hood. Sixteen glass blocks carry daylight through the metalwork. Keep the entire surface clear of storage and machines.",
-    "The 25 positions above the glazing read block light levels of 8 to 12. The southwest corner rose from 7 to 12."
+    "Cross the workshop skylight at floor level from any of the four sides. The stone ends mark the blue corners. The middle three lanes stay clear through each entrance.",
+    "The sixteen glass blocks and nine metal tiles remain in place. The survey of the glazing, entrances and approaches covered 49 walking tiles with block light from 9 to 13."
   ]
 }
