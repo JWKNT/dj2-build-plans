@@ -1,0 +1,896 @@
+{
+  "schema": 1,
+  "project": "harbour-stair-rails",
+  "revision": 1,
+  "status": "Proposed",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -59,
+      4,
+      -2
+    ],
+    [
+      -3,
+      60,
+      2
+    ]
+  ],
+  "palette": {
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 30
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [
+      -3,
+      4,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -3,
+      4,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -7,
+      8,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -7,
+      8,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -11,
+      12,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -11,
+      12,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -15,
+      16,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -15,
+      16,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -19,
+      20,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -19,
+      20,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -23,
+      24,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -23,
+      24,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -27,
+      28,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -27,
+      28,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -31,
+      32,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -31,
+      32,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -35,
+      36,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -35,
+      36,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -39,
+      40,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -39,
+      40,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -43,
+      44,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -43,
+      44,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -47,
+      48,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -47,
+      48,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -51,
+      52,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -51,
+      52,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -55,
+      56,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -55,
+      56,
+      2,
+      "L",
+      "rail"
+    ],
+    [
+      -59,
+      60,
+      -2,
+      "L",
+      "rail"
+    ],
+    [
+      -59,
+      60,
+      2,
+      "L",
+      "rail"
+    ]
+  ],
+  "changes": [
+    [
+      -3,
+      4,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -3,
+      4,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -7,
+      8,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -7,
+      8,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -11,
+      12,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -11,
+      12,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -15,
+      16,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -15,
+      16,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -19,
+      20,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -19,
+      20,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -23,
+      24,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -23,
+      24,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -27,
+      28,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -27,
+      28,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -31,
+      32,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -31,
+      32,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -35,
+      36,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -35,
+      36,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -39,
+      40,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -39,
+      40,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -43,
+      44,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -43,
+      44,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -47,
+      48,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -47,
+      48,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -51,
+      52,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -51,
+      52,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -55,
+      56,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -55,
+      56,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -59,
+      60,
+      -2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -59,
+      60,
+      2,
+      "B",
+      "Fit one lattice lamp on the existing dark rail base."
+    ],
+    [
+      -2,
+      4,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -3,
+      5,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -4,
+      6,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -5,
+      7,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -6,
+      8,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -7,
+      9,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -8,
+      10,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -9,
+      11,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -10,
+      12,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -11,
+      13,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -12,
+      14,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -13,
+      15,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -14,
+      16,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -15,
+      17,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -16,
+      18,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -17,
+      19,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -18,
+      20,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -19,
+      21,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -20,
+      22,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -21,
+      23,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -22,
+      24,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -23,
+      25,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -24,
+      26,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -25,
+      27,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -26,
+      28,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -27,
+      29,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -28,
+      30,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -29,
+      31,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -30,
+      32,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -31,
+      33,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -32,
+      34,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -33,
+      35,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -34,
+      36,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -35,
+      37,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -36,
+      38,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -37,
+      39,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -38,
+      40,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -39,
+      41,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -40,
+      42,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -41,
+      43,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -42,
+      44,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -43,
+      45,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -44,
+      46,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -45,
+      47,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -46,
+      48,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -47,
+      49,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -48,
+      50,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -49,
+      51,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -50,
+      52,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -51,
+      53,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -52,
+      54,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -53,
+      55,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -54,
+      56,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -55,
+      57,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -56,
+      58,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -57,
+      59,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -58,
+      60,
+      -2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ],
+    [
+      -59,
+      61,
+      2,
+      "T",
+      "Clear before replacing the next higher supporting rail block, or after testing the lamps."
+    ]
+  ],
+  "protect": [
+    "North walkway at west 34",
+    "Standing court torches",
+    "Rail bases and factory posts",
+    "All stair blocks"
+  ],
+  "phases": {
+    "rail": "Fit the fifteen lamp pairs from the lower landing up."
+  },
+  "notes": [
+    "Use the harbour stair anchor. Keep all three lanes open and leave the north walkway at west 34 clear.",
+    "Fit a pair of lamps at west 3, then every four rows through west 59. Each lamp replaces the blue top block above the dark rail base. Keep the two existing lamps at west 62.",
+    "Before changing a support, collect the wall torch attached to its east face. Replace a single rail block and confirm the lamp before opening the other side. Work from the stair.",
+    "Remove the remaining side torches only after testing the new lighting along every lane and at all side paths. Keep both standing court torches. Relight any dim positions immediately."
+  ]
+}
