@@ -11,6 +11,10 @@ Two walks leave the court on either side of the Grand Stairs. Follow the marble 
 [Gate directory](directory.md) · [Bay coordinates](bays.json)
 This structure contains the deck, lights, rails and arch surrounds. Leave all future gates empty. The stair, existing portals and temporary end barriers are excluded. Verify the waterline and clear space for each new section before extending the walk.
 
+## First bay
+
+**N1 is ready for the Iceika frame.** From the stair turn north toward Erebus, then west along the blue rail. The first ten rows, deck and arch are in place. The 136 checked positions are in [progress.json](progress.json). The outer edge west of the first bay and the crossing entrance are still open over water.
+
 ## Construction order
 
 1. **north-walk** (353) Follow the spruce edge west with a three-wide aisle. Fit the first lamp in the middle. Guard the unfinished end.
