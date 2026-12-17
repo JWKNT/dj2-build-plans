@@ -122,3 +122,11 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +5
 
 ![Layer 5](layer-5.svg)
+
+## The floating stair
+
+![Oak steps with a silver handrail and blue Tyrian panels](flight.svg)
+
+The [workshop stair](flight.json) climbs south to the terrace. The two stone posts under the top landing are gone. All three lanes between the workshop and the compass cross under the flight.
+
+Keep the twelve oak steps. The silver edges follow the rise, with blue panels beneath and a graphite underside. Two lamps mark the first step. Four more light the crossing. The 168 checked positions include the original steps, floor, headroom and ceiling. The twelve walking tiles measured 11 to 14 block light.
