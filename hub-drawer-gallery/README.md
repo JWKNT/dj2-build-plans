@@ -17,7 +17,7 @@ The [north service walk](north-service/) is open under both banks. All 25 walkin
 
 ## Metals aisle
 
-**Planned for the second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Iron and steel are nearest the hall.
+**Second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Copper and steel are nearest the hall. The outer columns stop one drawer lower than the center. Fill the four upper corners with solid cyan concrete to match the ribs of the vault.
 
 ![Two metal elevations viewed from the center aisle](metals.svg)
 
@@ -25,7 +25,7 @@ The shell is complete through north 29. Its 171 blocks include 85 floor tiles an
 
 Keep two blocks clear above the rear paths. Three oak trim pieces behind row three on each side can bridge the gap to the first banks. The geometry has been checked. Test both extensions separately with one sample before loading either wall. Use one network connection per drawer group. Leave the second set of bus and controller positions unused if both tests pass.
 
-The installed Storage Drawers recipe helper found 19 metals with both block and nugget conversions. Ironwood, Yellorium, Relic and Energized Osmium convert between blocks and ingots only. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion. Keep their marked positions and the seven reserves empty and locked.
+The installed Storage Drawers recipe helper found 19 metals with both block and nugget conversions. Ironwood, Yellorium, Relic and Energized Osmium convert between blocks and ingots only. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion. The remaining five drawers hold bone meal, lapis, redstone, coal and glowstone. Preserve those assignments and lock all 28 drawers.
 
 Each listed conversion returned the original item in reverse. Test one ingot and confirm its return count in the actual drawer before moving shared stock. A block, nine ingots and 81 nuggets can describe the same material. Count it once.
 

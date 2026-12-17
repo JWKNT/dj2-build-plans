@@ -7,7 +7,7 @@
     "up",
     "south"
   ],
-  "status": "The first two banks are installed and locked. Use the shared controller. Reserve both second banks for compacting drawers.",
+  "status": "Use the shared controller on the first pair of locked banks. Fit the second pair according to metals.json.",
   "banks": [
     {
       "bay": "west 1",
@@ -217,7 +217,7 @@
         -26
       ],
       "proposal": "metals.json",
-      "status": "Reserve for compacting drawers. Skip the independent controller and bus if the shared trim bridge passes."
+      "status": "See metals.json for the 14 drawers and two cyan corners. Keep the rear path clear."
     },
     {
       "bay": "west 3",
@@ -629,7 +629,7 @@
         -26
       ],
       "proposal": "metals.json",
-      "status": "Reserve for compacting drawers. Skip the independent controller and bus if the shared trim bridge passes."
+      "status": "See metals.json for the 14 drawers and two cyan corners. Keep the rear path clear."
     },
     {
       "bay": "east 3",

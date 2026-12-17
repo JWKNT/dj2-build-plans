@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "Recipe preview only. Test both bridges and drawer counts before loading stock. Each conversion between adjacent tiers uses nine of the smaller unit.",
+  "status": "Fit 28 compacting drawers. Preserve the transferred supplies. Test the links separately before loading.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -63,11 +63,11 @@
         1,
         -25
       ],
-      "metal": "Iron",
+      "metal": "Copper",
       "face": "east",
-      "ingot": "minecraft:iron_ingot@0",
-      "block": "minecraft:iron_block@0",
-      "nugget": "minecraft:iron_nugget@0",
+      "ingot": "thermalfoundation:material@128",
+      "block": "thermalfoundation:storage@0",
+      "nugget": "thermalfoundation:material@192",
       "recipe_preview": "three tiers"
     },
     {
@@ -89,18 +89,29 @@
         1,
         -27
       ],
-      "metal": "Copper",
+      "metal": null,
       "face": "east",
-      "ingot": "thermalfoundation:material@128",
-      "block": "thermalfoundation:storage@0",
-      "nugget": "thermalfoundation:material@192",
-      "recipe_preview": "three tiers"
+      "supply": "Bone meal",
+      "block": "minecraft:bone_block@0",
+      "item": "minecraft:dye@15"
     },
     {
       "at": [
         -4,
         1,
         -28
+      ],
+      "metal": null,
+      "face": "east",
+      "supply": "Redstone",
+      "block": "minecraft:redstone_block@0",
+      "item": "minecraft:redstone@0"
+    },
+    {
+      "at": [
+        -4,
+        2,
+        -25
       ],
       "metal": "Tin",
       "face": "east",
@@ -113,6 +124,43 @@
       "at": [
         -4,
         2,
+        -26
+      ],
+      "metal": "Iron",
+      "face": "east",
+      "ingot": "minecraft:iron_ingot@0",
+      "block": "minecraft:iron_block@0",
+      "nugget": "minecraft:iron_nugget@0",
+      "recipe_preview": "three tiers"
+    },
+    {
+      "at": [
+        -4,
+        2,
+        -27
+      ],
+      "metal": null,
+      "face": "east",
+      "supply": "Lapis",
+      "block": "minecraft:lapis_block@0",
+      "item": "minecraft:dye@4"
+    },
+    {
+      "at": [
+        -4,
+        2,
+        -28
+      ],
+      "metal": null,
+      "face": "east",
+      "supply": "Coal",
+      "block": "minecraft:coal_block@0",
+      "item": "minecraft:coal@0"
+    },
+    {
+      "at": [
+        -4,
+        3,
         -25
       ],
       "metal": "Silver",
@@ -125,7 +173,7 @@
     {
       "at": [
         -4,
-        2,
+        3,
         -26
       ],
       "metal": "Lead",
@@ -138,7 +186,7 @@
     {
       "at": [
         -4,
-        2,
+        3,
         -27
       ],
       "metal": "Nickel",
@@ -151,7 +199,7 @@
     {
       "at": [
         -4,
-        2,
+        3,
         -28
       ],
       "metal": "Aluminum",
@@ -164,8 +212,17 @@
     {
       "at": [
         -4,
-        3,
+        4,
         -25
+      ],
+      "metal": null,
+      "cap": "minecraft:concrete@9"
+    },
+    {
+      "at": [
+        -4,
+        4,
+        -26
       ],
       "metal": "Osmium",
       "face": "east",
@@ -177,8 +234,8 @@
     {
       "at": [
         -4,
-        3,
-        -26
+        4,
+        -27
       ],
       "metal": "Platinum",
       "face": "east",
@@ -190,69 +247,11 @@
     {
       "at": [
         -4,
-        3,
-        -27
-      ],
-      "metal": "Yellorium",
-      "face": "east",
-      "ingot": "bigreactors:ingotyellorium@0",
-      "block": "bigreactors:blockyellorium@0",
-      "recipe_preview": "two tiers"
-    },
-    {
-      "at": [
-        -4,
-        3,
-        -28
-      ],
-      "metal": null,
-      "face": "east"
-    },
-    {
-      "at": [
-        -4,
-        4,
-        -25
-      ],
-      "metal": "Realmite",
-      "face": "east",
-      "ingot": "divinerpg:realmite_ingot@0",
-      "block": "divinerpg:realmite_block@0",
-      "nugget": "divinerpg:realmite_nugget@0",
-      "recipe_preview": "three tiers"
-    },
-    {
-      "at": [
-        -4,
-        4,
-        -26
-      ],
-      "metal": "Ironwood",
-      "face": "east",
-      "ingot": "twilightforest:ironwood_ingot@0",
-      "block": "twilightforest:block_storage@0",
-      "recipe_preview": "two tiers"
-    },
-    {
-      "at": [
-        -4,
-        4,
-        -27
-      ],
-      "metal": "Relic",
-      "face": "east",
-      "ingot": "contenttweaker:relic_ingot@0",
-      "block": "contenttweaker:relic_block@0",
-      "recipe_preview": "two tiers"
-    },
-    {
-      "at": [
-        -4,
         4,
         -28
       ],
       "metal": null,
-      "face": "east"
+      "cap": "minecraft:concrete@9"
     },
     {
       "at": [
@@ -273,6 +272,18 @@
         1,
         -26
       ],
+      "metal": null,
+      "face": "west",
+      "supply": "Glowstone",
+      "block": "minecraft:glowstone@0",
+      "item": "minecraft:glowstone_dust@0"
+    },
+    {
+      "at": [
+        4,
+        1,
+        -27
+      ],
       "metal": "Bronze",
       "face": "west",
       "ingot": "thermalfoundation:material@163",
@@ -284,7 +295,7 @@
       "at": [
         4,
         1,
-        -27
+        -28
       ],
       "metal": "Invar",
       "face": "west",
@@ -296,8 +307,8 @@
     {
       "at": [
         4,
-        1,
-        -28
+        2,
+        -25
       ],
       "metal": "Electrum",
       "face": "west",
@@ -305,17 +316,6 @@
       "block": "thermalfoundation:storage_alloy@1",
       "nugget": "thermalfoundation:material@225",
       "recipe_preview": "three tiers"
-    },
-    {
-      "at": [
-        4,
-        2,
-        -25
-      ],
-      "metal": "Red alloy",
-      "face": "west",
-      "ingot": "projectred-core:resource_item@103",
-      "recipe_preview": "keep digital"
     },
     {
       "at": [
@@ -349,10 +349,11 @@
         2,
         -28
       ],
-      "metal": "HOP graphite",
+      "metal": "Yellorium",
       "face": "west",
-      "ingot": "immersiveengineering:material@19",
-      "recipe_preview": "keep digital"
+      "ingot": "bigreactors:ingotyellorium@0",
+      "block": "bigreactors:blockyellorium@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [
@@ -398,8 +399,12 @@
         3,
         -28
       ],
-      "metal": null,
-      "face": "west"
+      "metal": "Realmite",
+      "face": "west",
+      "ingot": "divinerpg:realmite_ingot@0",
+      "block": "divinerpg:realmite_block@0",
+      "nugget": "divinerpg:realmite_nugget@0",
+      "recipe_preview": "three tiers"
     },
     {
       "at": [
@@ -408,7 +413,7 @@
         -25
       ],
       "metal": null,
-      "face": "west"
+      "cap": "minecraft:concrete@9"
     },
     {
       "at": [
@@ -416,8 +421,11 @@
         4,
         -26
       ],
-      "metal": null,
-      "face": "west"
+      "metal": "Ironwood",
+      "face": "west",
+      "ingot": "twilightforest:ironwood_ingot@0",
+      "block": "twilightforest:block_storage@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [
@@ -425,8 +433,11 @@
         4,
         -27
       ],
-      "metal": null,
-      "face": "west"
+      "metal": "Relic",
+      "face": "west",
+      "ingot": "contenttweaker:relic_ingot@0",
+      "block": "contenttweaker:relic_block@0",
+      "recipe_preview": "two tiers"
     },
     {
       "at": [
@@ -435,7 +446,11 @@
         -28
       ],
       "metal": null,
-      "face": "west"
+      "cap": "minecraft:concrete@9"
     }
+  ],
+  "keep_digital": [
+    "HOP graphite",
+    "Red alloy"
   ]
 }
