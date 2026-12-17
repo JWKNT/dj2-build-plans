@@ -22,6 +22,16 @@ The west tables hold the original casts. The tool rod is north of the other tabl
 
 The cast chest at `(-9, 2, -9)` opens west. The first row holds the pickaxe, shovel and axe head casts. The binding, wide guard and sharpening kit sit directly below them. Leave the lid and the gap above the low chest clear.
 
+## West collection counter
+
+![Gold ingot and arrows pointing left to the output chest](counter.svg)
+
+Face east from west 12. The arrows point north to the low output chest. The higher chest holds the casts. The counter covers the four northbound hoppers and leaves the westbound hopper accessible from the south. Approach the tables from the west aisle.
+
+For repairs, the [structure](counter.nbt) gives the four plain blocks before carving. Its lowest corner is west 11, up 1, north 8. Follow the [inlay grid](counter.json) for the finished faces. From the aisle, each row runs left to right. Use single-bit mode on the west surface. Keep the other fifteen layers intact. Transfer the 160 glowstone bits from the arrows to the ingot and the 160 graphite bits in the opposite direction.
+
+The finished counter passed a transfer test. One graphite block entered the hopper under the south basin and arrived in the low chest through all five hoppers. Both chests opened. The inspection matched 356 surrounding positions and measured block light of 12 to 14 along the eight aisle tiles.
+
 ## Commissioning record
 
 One iron ingot traveled from the hopper into the controller. It melted into 144 mB and cast back into one ingot, which reached the east chest. The original ingot cast stayed in the table. The test used 100 mB of lava and the ingot went back to storage.

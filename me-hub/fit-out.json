@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 10,
+  "revision": 11,
   "units": "inclusive block bounds",
   "status": "Equipment reservations. See southwest-workshop for installation status.",
   "zones": {
@@ -76,6 +76,30 @@
           -7,
           8,
           -7
+        ]
+      ],
+      "counter": [
+        [
+          -11,
+          1,
+          -8
+        ],
+        [
+          -11,
+          1,
+          -5
+        ]
+      ],
+      "counter_walk": [
+        [
+          -12,
+          1,
+          -10
+        ],
+        [
+          -12,
+          2,
+          -3
         ]
       ]
     },
