@@ -1251,6 +1251,16 @@
       "plan": "harbour-stair/plan.json",
       "structure": "harbour-stair/structure.nbt",
       "blocks": 186
+    },
+    {
+      "id": "harvest-wings",
+      "revision": 1,
+      "status": "Planned",
+      "owner": "House lead",
+      "anchor": "the uncut center oak tile between the two new stairs, one block south of the middle machine hall step and directly north of the center light above the harvest drawers",
+      "plan": "harvest-wings/plan.json",
+      "structure": "harvest-wings/structure.nbt",
+      "blocks": 34
     }
   ],
   "assemblies": [

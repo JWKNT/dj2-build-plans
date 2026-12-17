@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "project": "harvest-wings",
+  "revision": 1,
+  "status": "Planned",
+  "owner": "House lead",
+  "anchor": "the uncut center oak tile between the two new stairs, one block south of the middle machine hall step and directly north of the center light above the harvest drawers",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -4,
+      -2
+    ],
+    [
+      4,
+      2,
+      0
+    ]
+  ],
+  "phases": {
+    "foot": "Mirror the two Tyrian bases. Set the pale marble landing at the outside of each turn.",
+    "approach": "Face south and climb two komatiite steps to each landing.",
+    "turn": "Face the middle of the span. Fit two black granite steps and the backing for the final step. Keep the middle five columns open at ground level.",
+    "shoulder": "Work on one side at a time. Recover the two northern steps. Fit the marble and blue stone, then project a lamp south from the blue shoulder.",
+    "gate": "Fit a north-facing stair against the marble. Lift the oak tile directly beneath it to clear the turn. Preserve the continuous farm walk one block farther south.",
+    "bridge": "Lift the remaining three oak tiles on this side. Face the center when setting the last stair. Check both directions and the side gate before repeating on the other wing."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 16
+    },
+    "F": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 1,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 2
+    },
+    "G": {
+      "id": "undergroundbiomes:igneous_stone_stairs_west",
+      "meta": 1,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 2
+    },
+    "J": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 6,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 1
+    },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone_stairs_west",
+      "meta": 6,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 4
+    },
+    "N": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 6,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 2
+    },
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "undergroundbiomes:igneous_stone_stairs_south",
+      "meta": 6,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "komatiite"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-4, -4, -2, "S", "approach"],
+    [4, -4, -2, "S", "approach"],
+    [-4, -4, -1, "B", "foot"],
+    [4, -4, -1, "B", "foot"],
+    [-4, -4, 0, "B", "foot"],
+    [-3, -4, 0, "B", "foot"],
+    [3, -4, 0, "B", "foot"],
+    [4, -4, 0, "B", "foot"],
+    [-4, -3, -1, "S", "approach"],
+    [4, -3, -1, "S", "approach"],
+    [-4, -3, 0, "M", "foot"],
+    [-3, -3, 0, "B", "foot"],
+    [3, -3, 0, "B", "foot"],
+    [4, -3, 0, "M", "foot"],
+    [-3, -2, 0, "F", "turn"],
+    [-2, -2, 0, "B", "turn"],
+    [2, -2, 0, "B", "turn"],
+    [3, -2, 0, "G", "turn"],
+    [-2, -1, 0, "F", "turn"],
+    [-1, -1, 0, "B", "turn"],
+    [1, -1, 0, "B", "turn"],
+    [2, -1, 0, "G", "turn"],
+    [-1, 0, 0, "J", "bridge"],
+    [1, 0, 0, "K", "bridge"],
+    [-4, 1, -1, "M", "shoulder"],
+    [-3, 1, -1, "B", "shoulder"],
+    [3, 1, -1, "B", "shoulder"],
+    [4, 1, -1, "M", "shoulder"],
+    [-4, 1, 0, "N", "gate"],
+    [4, 1, 0, "N", "gate"],
+    [-3, 2, -1, "B", "shoulder"],
+    [3, 2, -1, "B", "shoulder"],
+    [-3, 2, 0, "L", "shoulder"],
+    [3, 2, 0, "L", "shoulder"]
+  ],
+  "changes": [
+    [
+      -4,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      -4,
+      1,
+      -1,
+      "N",
+      "Recover for the wing and gate"
+    ],
+    [
+      -3,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      -3,
+      1,
+      -1,
+      "N",
+      "Recover for the wing and gate"
+    ],
+    [
+      -2,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      -1,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      1,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      2,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      3,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      3,
+      1,
+      -1,
+      "N",
+      "Recover for the wing and gate"
+    ],
+    [
+      4,
+      0,
+      0,
+      "O",
+      "Remove after fitting the lower supports"
+    ],
+    [
+      4,
+      1,
+      -1,
+      "N",
+      "Recover for the wing and gate"
+    ]
+  ],
+  "protect": [
+    "center oak tile",
+    "farm walk",
+    "lower drawer bank",
+    "farm ladder",
+    "cables and crops"
+  ],
+  "notes": [
+    "A pair of stairs frames the crop drawers. From the lower hall, climb toward the fields, turn in toward the middle and cross the oak bridge to the machine hall. The original ladder stays open.",
+    "Bring 16 blue Tyrian blocks, four marble blocks, two lamps, four black granite stairs and four komatiite stairs. Recover the other four komatiite stairs from the two side gates. Keep the eight oak tiles for reuse.",
+    "The two northern steps overhang the lower landings. A full block or top slab under either one would obstruct the turn. The light above each dark stair marks the low side of the opening.",
+    "The plan includes the new blocks only. Use the change table to identify the eight oak tiles and four existing stairs. Check the live gallery before opening the deck."
+  ]
+}

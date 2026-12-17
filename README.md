@@ -117,6 +117,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the cobble spring with two recessed lights. | The collection hopper just behind the oak drawer |
 | [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
 | [Harbour stair](harbour-stair/) | 1 | Built. One gabbro lane between black granite treads. | The middle stair block level with the sandstone court, facing the nether gate |
+| [Harvest wings](harvest-wings/) | 1 | Planned. Two turning stairs above the crop drawers. | The oak tile south of the middle machine hall step |
 | [Harbour of doors](harbour-of-doors/) | 4 | Built. Two piers, fifteen bays and three crossings. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
 | [East machine gallery](east-machine-gallery/) | 4 | Built. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |
