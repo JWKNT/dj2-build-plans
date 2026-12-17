@@ -1,0 +1,146 @@
+{
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the center floor tile under the future main controller",
+  "connection": "Extend the steel bank at [37, -1, 6]. The cable replaces the two graphite blocks at [41, 0, 7] and [41, 1, 7]. Keep this column intact when working on Aster Foundry.",
+  "universal_cable": [
+    [
+      38,
+      -1,
+      6
+    ],
+    [
+      39,
+      -1,
+      6
+    ],
+    [
+      40,
+      -1,
+      6
+    ],
+    [
+      41,
+      -1,
+      6
+    ],
+    [
+      41,
+      -1,
+      7
+    ],
+    [
+      41,
+      0,
+      7
+    ],
+    [
+      41,
+      1,
+      7
+    ],
+    [
+      41,
+      2,
+      7
+    ]
+  ],
+  "connector": [
+    41,
+    3,
+    7
+  ],
+  "relay": [
+    51,
+    7,
+    9
+  ],
+  "press_connectors": [
+    [
+      52,
+      4,
+      6
+    ],
+    [
+      52,
+      4,
+      7
+    ],
+    [
+      52,
+      4,
+      10
+    ],
+    [
+      52,
+      4,
+      11
+    ]
+  ],
+  "wires": [
+    {
+      "start": [
+        41,
+        3,
+        7
+      ],
+      "end": [
+        51,
+        7,
+        9
+      ]
+    },
+    {
+      "start": [
+        52,
+        4,
+        6
+      ],
+      "end": [
+        51,
+        7,
+        9
+      ]
+    },
+    {
+      "start": [
+        52,
+        4,
+        7
+      ],
+      "end": [
+        51,
+        7,
+        9
+      ]
+    },
+    {
+      "start": [
+        52,
+        4,
+        10
+      ],
+      "end": [
+        51,
+        7,
+        9
+      ]
+    },
+    {
+      "start": [
+        52,
+        4,
+        11
+      ],
+      "end": [
+        51,
+        7,
+        9
+      ]
+    }
+  ],
+  "procedure": "Fit the unpowered drops first. Keep every span above the walking level. Energize the common line last. Confirm a full input and output cycle before opening the line."
+}

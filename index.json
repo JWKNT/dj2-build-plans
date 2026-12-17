@@ -1184,13 +1184,13 @@
     },
     {
       "id": "heavy-machinery",
-      "revision": 2,
+      "revision": 3,
       "status": "In progress",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "heavy-machinery/plan.json",
       "structure": "heavy-machinery/structure.nbt",
-      "blocks": 685
+      "blocks": 691
     }
   ],
   "assemblies": [

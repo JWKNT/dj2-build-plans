@@ -1,6 +1,6 @@
 # Heavy Machinery
 
-**In progress** · House lead · Revision 2
+**In progress** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -11,11 +11,14 @@ Use the east road from [Aster Foundry](../aster-foundry/). This second section e
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
 **South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Feed each line from the west and collect on the east. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
-Leave the original lines operating while the deck and utilities go in. Transfer one machine at a time. Preserve molds, inventories and electrodes. Run a known plate order and check the return before moving the next machine.
+The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.
+Preserve the furnace inventory, molds and electrodes. Leave the existing Arc Furnace running while the north shell and its utilities go in.
 
 ## On site
 
-The road, end stop and north deck are complete. The 119 road spaces registered light levels 11–14. The 104 open north deck spaces measured 8–14 before equipment. Check the rear lanes again after installing the Arc Furnace. The full south deck is in place. The press crew measured light levels 11–14 across all 104 open spaces. The temporary rails are down. Eight post bases are ready for the overhead frames.
+Both decks, the road, the perimeter and the four south piers are in place. The south roof has its two crossbeams and side rails. The first north pier stands at east 47 and north 6. The spans over the road are still open. Count the six extra silver blocks in the middle of the south roof as part of this revision.
+
+Before installation, the 119 open road spaces registered light levels 11–14. Both decks had 104 open spaces each. The north deck measured 8–14 and the south deck 11–14. Check the rear lanes again after fitting the equipment.
 
 ## Construction order
 
@@ -24,7 +27,7 @@ The road, end stop and north deck are complete. The 119 road spaces registered l
 3. **arc** (140) Build the wider north bank with a solid graphite foundation. Keep two rear lanes free for service.
 4. **presses** (140) Align each pair with the yellow floor markers. Keep both ends of each conveyor accessible.
 5. **piers** (64) Start at the black feet and build the matching lamp posts. Set the yellow collar below the silver shoulder.
-6. **beams** (100) Bridge across the road and link both equipment banks above the intake and power routes.
+6. **beams** (106) Bridge across the road and link both equipment banks above the intake and power routes.
 
 ## Target palette
 
@@ -32,7 +35,7 @@ The road, end stop and north deck are complete. The 119 road spaces registered l
 |---|---|---:|---|---:|
 | E | `chisel:tyrian` | 13 | variation=13 | 323 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 78 |
-| S | `chisel:tyrian` | 15 | variation=15 | 264 |
+| S | `chisel:tyrian` | 15 | variation=15 | 270 |
 | Y | `chisel:factory` | 6 | variation=6 | 20 |
 
 ## Changes to existing blocks
