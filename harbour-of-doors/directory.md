@@ -8,7 +8,7 @@ Stand on the middle stair level with the sandstone court. Turn back toward the l
 |---|---|---|
 | Nether | Straight ahead | Five by five obsidian frame in the cliff |
 | Atum | North of the court | Five by five sandstone pool, four pillars and the scarab activation |
-| Erebus | North, beside Atum | Five by five stone frame and the live Gaean Keystone in front |
+| Erebus | N2 on the north pier, just past the crossing | Both landing areas and the Gaean Keystone on the left |
 | Twilight Forest | South | Two by two pool, soil and flower ring |
 
 ## Reserved bays
@@ -35,7 +35,7 @@ The center in [bays.json](bays.json) is one block above the deck. Each bay reser
 
 ## Installation notes
 
-- **Erebus** · Build the [N2 insert](erebus.json) facing south. Keep the old frame available until return travel works. The keystone sits in front of the west foot.
+- **Erebus** · The [N2 insert](erebus.json) faces south. Keep the old frame available until return travel works. The keystone sits in front of the west foot.
 - **North** · Iceika uses a Snow Globe. Eden through Mortum use the Twilight Clock. Place the twelve Arcana frames from the middle with the circles facing inward. Leave the corners out.
 - **South** · Keep the Aether water and Crown of Skies access separate from the Underworld Charge. Check the key-generated footprint at S3 before activation. Keep the Void and Deep Dark blocks individually labeled.
 - **Vethea** · Enclose the bed against light, including the floor. Leave a two by two return space beside it and a place for gear outside.

@@ -7,16 +7,16 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 ![Portal assignments and through routes](berths.svg)
-Two walks leave the court on either side of the Grand Stairs. Follow the marble diamonds west to the bays. Three bridges link the two walks beneath the stairs. The existing portals stay open.
+Two walks leave the court on either side of the Grand Stairs. Follow the marble diamonds west to the bays. Three bridges link the two walks beneath the stairs. Erebus is now in the second north arch.
 [Gate directory](directory.md) · [Bay coordinates](bays.json)
-The second north arch is for Erebus. Move the live keystone only once the replacement frame and both landings are ready and the dimension is clear. Use the [separate gate plan](erebus.json) for the sixteen stone bricks, nine leaves and keystone. The other bays remain empty until commissioned.
+The [Erebus insert](erebus.json) shows the initial placement of sixteen stone bricks, nine leaves and the keystone. In the live gate the leaves have become portal blocks. The other bays remain empty until commissioned.
 Eden through Mortum now use N3 through N7. At the last crossing, step one block north to follow the three lanes to the flat Arcana ring. Preserve the waterfall just south of this platform.
 
 ## First crossing
 
 **N1 and S1 are ready for their frames.** From the stair, turn north for Iceika or south for the Aether. Take the blue pier west to the first arch. The three-wide crossing just beyond the arches links the two piers. A lamp marks its center.
 
-**N2 is ready for the Erebus insert.** The second arch stands just west of the first crossing on the north side. The clear landing and the arch are part of the 428 permanent positions in the [construction record](progress.json).
+**N2 is active.** The second arch stands just west of the first crossing on the north side. The clear landing and the arch are part of the 428 permanent positions in the [construction record](progress.json).
 
 Eight temporary blue Tyrian blocks guard the ends of the piers one block above the floor. On the north side, move the three at west 23, north 3–5. On the south side, move the five at west 17, south 2–6. Leave the three permanent blue blocks along the west end of the crossing in place.
 
