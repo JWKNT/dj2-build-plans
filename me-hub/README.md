@@ -41,7 +41,7 @@ From the south gate, follow the silver sills toward the east counter. A single l
 
 Align the [27-block structure](southeast-arches.nbt) at east 9, up 2, south 4. The drawing marks the counter backing in pink. Leave those four blocks in place. The terminal, chest and crafting table remain accessible from east 13, south 4.
 
-The route passes west of the offering altar and turns east to the counter. The 18 floor positions had two blocks of headroom and light levels of 11 to 14.
+The offering altar moved to the [library loggia](../library-loggia/#offering-altar). Both lanes behind the crafting tables now run through to east 13. All 18 positions along south 7 and 8 from east 5 to east 13 had two blocks of headroom and light levels of 11 to 14.
 
 ## Circulation and fit-out
 

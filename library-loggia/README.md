@@ -22,6 +22,16 @@ See the [library vault](../library-vault/) for the two ceiling panels above the 
 
 Use the [exact relief pattern](open-book.json) after fitting the rib. The Java structure contains the full blocks. Add the 84 bits by hand against the limestone. The first row is the top edge. Read each row from east to west while facing south. The installed pattern was checked against all 256 cells, including the spaces between strokes.
 
+## Offering altar
+
+![A glowstone star over two graphite braziers](offering.svg)
+
+From the central stairs look south under the open book. The Erebus offering altar sits against the stone railing, eight blocks west and two south of the enchanting table. Use it from the north. Leave two clear blocks above it for offerings.
+
+The [exact grids](offering.json) show the finished surfaces. Face south and use single-bit mode. Cut the 64 star cells in the graphite post and replace them with glowstone. Use the 64 graphite bits for the two bowls on the railing and 16 glowstone bits per flame. The star is flush. Both bowls stand one bit proud of the railing.
+
+The four walking lanes in front of the altar have two blocks of clear headroom. The 36 floor positions measured 10 to 14 block light at foot level.
+
 ## Construction order
 
 1. **runner** (13) Chisel the level strip north of the existing path. Align the braid with the lamps. Leave both piers in place.
