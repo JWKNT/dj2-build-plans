@@ -33,3 +33,18 @@ class HarvestOverlook(unittest.TestCase):
         self.assertEqual(len(rails['blocks']), len(expected))
         for row in plan['blocks'] + reserve['cells']:
             self.assertNotIn(tuple(row[:3]), cells)
+
+    def test_inspection(self):
+        folder = ROOT / 'harvest-overlook'
+        plan, inspection = (json.loads((folder / f'{p}.json').read_text())
+                            for p in ('plan', 'inspection'))
+        for key in ('revision', 'anchor', 'axes'):
+            self.assertEqual(inspection[key], plan[key])
+        self.assertEqual(len(inspection['positions']), 48)
+        self.assertEqual(sorted(row[:4] for row in inspection['positions']),
+                         sorted(row[:4] for row in plan['blocks']))
+        self.assertEqual(Counter(row[-1] for row in inspection['positions']),
+                         {'minecraft:rail@0': 24, 'minecraft:golden_rail@8': 24})
+        self.assertTrue(all(8 <= row[4] <= 15 for row in inspection['positions']))
+        self.assertEqual(inspection['walkedRows'], [-4, -3])
+        self.assertEqual(inspection['trackHeight'], -1)

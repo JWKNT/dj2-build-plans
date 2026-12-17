@@ -121,7 +121,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest counter](harvest-counter/) | 2 | Built. Seven hinged panels and a lit stone frame. | The controller of the crop drawer bank |
 | [Harvest flumes](harvest-flumes/) | 2 | Built. Twin overhead itemducts and illuminated beams. | The controller of the crop drawer bank |
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
-| [Harvest overlook](harvest-overlook/) | 1 | Planned. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
+| [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
 | [Harbour of doors](harbour-of-doors/) | 4 | Built. Two piers, fifteen bays and three crossings. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
 | [East machine gallery](east-machine-gallery/) | 4 | Built. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |

@@ -1,6 +1,6 @@
 # Harvest Overlook
 
-**Planned** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the flush lamp on the east side of the central blue glass strip, level with the east service ladder. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,8 @@ Anchor at the flush lamp on the east side of the central blue glass strip, level
 
 The two windows look onto the [collection loop](../harvest-track/). The middle four columns already form a blue glass path between clay borders. Leave those columns intact.
 Both wings sit at deck height. The ordinary and powered rails run one level below. Keep the track, its power and both ladder entrances clear. Leave the remaining bays open for service and future growing beds.
+
+The [commissioning check](inspection.json) covers both panels. All 24 ordinary rails and 24 powered rails matched their original states. The two glass rows were walked in opposite directions. Light at foot level ranged from 11 to 14. The cart passed both sides and returned to the same lane after about 60 seconds.
 
 ## Construction order
 

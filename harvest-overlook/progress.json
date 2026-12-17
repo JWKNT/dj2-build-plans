@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "project": "harvest-overlook",
+  "revision": 2,
+  "completed_phases": [
+    "lights",
+    "windows"
+  ],
+  "checked": []
+}
