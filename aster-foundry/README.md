@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the fourth bottom connection under the south-facing ore smelter at east 34, north 6.
+**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Preserve the north power run below the new [ore line](#north-bank). Check the tap locations from the service walk before any floor work.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.
 The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.
@@ -29,17 +29,27 @@ The second revision gives the cyan chevrons a silver background. On an older flo
 
 The entrance, 144 road tiles, 164 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
-Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. All 720 shell blocks are installed, including the rear roof ribs. Each of the 265 permanent walking positions has two blocks of headroom and at least 10 block light. The other 32 floor positions are reserved for machine faces and rear utilities. The four machines, three hoppers, double chest, drawer and two crates occupy twelve of the 64 equipment and utility positions. Check the aisles again after fitting the machines.
+Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. The original 720-block shell and 265 permanent walking positions were checked before the north machine row moved. Protect all machine supports when applying older layers. The [equipment list](equipment.json) records the 16 installed positions across both banks.
 
 ## North bank
 
-![North bank smelter with automatic return to the right crate and power from below](north-bank.svg)
+![Ore intake, two itemducts, chamber, smelter, return and spare](north-bank.svg)
 
-Stand on the road facing the crystal. The wooden crate on the left at east 31 is the intake. The other at east 35 is the return. Both open under the graphite beam. Each held four graphite blocks through closing and reopening, and both were empty after recovery.
+Face the crystal from the center road. The four blocks on the left are the **intake at 31, enrichment chamber at 32, smelter at 33 and return crate at 34**. Two itemducts run behind the first pair. Leave the spare smelter at 38 separate. Keep the three spaces between it and the return clear for service.
 
-**Load the smelter at east 34 by hand.** Take finished blocks from the right crate at east 35. Four cobblestone produced four stone there in the automatic return test. The smelter and crate were empty after collection. Leave east ejection on and the power cable underneath in place.
+**Sort by hand at the intake.** The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
 
-**Keep the left crate empty.** The west input on the smelter is ready. The filter and processor at east 32 and 33 are still planned. Keep the east 36 buffer available for byproducts. Route transport behind the row and keep both rear lanes clear. Use the existing workshop for ore until the complete route passes a batch test.
+| Source | Accepted ores |
+| --- | --- |
+| Overworld and Thermal | Iron, gold, copper, tin, silver, lead, aluminum, nickel |
+| Other metals | Osmium, yellorite, nether draconium |
+| DivineRPG | Realmite, rupee, arlemite, netherite |
+
+Keep nether quartz out unless you want quartz glass. Redstone, lapis, emerald, bloodgem and cincinnasite lack a second step. Cobalt, ardite and cinnabar lack the first step. Check any new ore against both recipes before including it.
+
+A basic servo holds three filter entries. The five tiers hold 3, 6, 9, 12 and 15 respectively. Match metadata on Thermal ores. For six entries, make a Hardened Servo with three pressed Invar plates, one red alloy ingot and two glass. Arrange the top row as plate, alloy, plate and the bottom row as glass, plate, glass.
+
+The survey confirms the positions above the floor. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The shell, cutaway and power study predate this change. Leave the supports beneath the north bank untouched.
 
 ## Steel bank
 
@@ -101,7 +111,9 @@ Each of the four lamps framing the panels has a small star cut one bit deep into
 
 The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Preserve the three insulated spans below the road and both charged cable runs. See the [power and access map](../foundry-service-walk/power.svg).
 
-## Underfloor power and planned machine connections
+## Original power layout
+
+The following counts record the earlier installation. The north row has since moved. Check every connection from below before work.
 
 Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and four vertical inputs are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. A second test sent eight steel ingots directly to the return drawer. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
 

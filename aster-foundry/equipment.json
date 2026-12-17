@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. Load the north smelter by hand. Take finished blocks from the crate to its east. Keep the western intake empty until the filter and processor are ready.",
+  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. North machine survey supersedes the former manual smelter layout. Use ore-recipes.json for intake. Underfloor connections and automatic transfer settings require a new check. Reservations describe the original design. For current occupancy always read installed first.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -633,79 +633,97 @@
         31,
         1,
         -4
-      ],
-      "slots": 27,
-      "connected": false,
-      "test": {
-        "item": "chisel:tyrian@13",
-        "stored": 4,
-        "recovered": 4,
-        "empty_at_end": true
-      }
+      ]
     },
     {
       "position": [
-        35,
+        32,
         1,
         -6
       ],
-      "name": "Wooden Storage Crate",
-      "item": "immersiveengineering:wooden_device0@0",
-      "purpose": "ore return",
+      "name": "Enrichment Chamber",
+      "item": "mekanism:machineblock@0",
+      "purpose": "enrichment chamber",
       "access": [
-        35,
+        32,
         1,
         -4
-      ],
-      "slots": 27,
-      "connected": true,
-      "test": {
-        "item": "chisel:tyrian@13",
-        "stored": 4,
-        "recovered": 4,
-        "empty_at_end": true
-      }
+      ]
     },
     {
       "position": [
-        34,
+        33,
         1,
         -6
       ],
       "name": "Energized Smelter",
       "item": "mekanism:machineblock@10",
-      "facing": "south",
-      "power_from": "down",
+      "purpose": "energized smelter",
+      "access": [
+        33,
+        1,
+        -4
+      ]
+    },
+    {
+      "position": [
+        34,
+        1,
+        -6
+      ],
+      "name": "Wooden Storage Crate",
+      "item": "immersiveengineering:wooden_device0@0",
+      "purpose": "ingot return",
       "access": [
         34,
         1,
         -4
+      ]
+    },
+    {
+      "position": [
+        38,
+        1,
+        -6
       ],
-      "load_test": {
-        "input": "minecraft:cobblestone x4",
-        "output": "minecraft:stone x4",
-        "empty_at_end": true
-      },
-      "item_eject": "east",
-      "item_input": [
-        "up",
-        "west"
+      "name": "Spare Energized Smelter",
+      "item": "mekanism:machineblock@10",
+      "purpose": "spare energized smelter",
+      "access": [
+        38,
+        1,
+        -4
+      ]
+    },
+    {
+      "position": [
+        31,
+        1,
+        -7
       ],
-      "item_output": [
-        "east"
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "purpose": "itemduct",
+      "access": [
+        31,
+        1,
+        -8
+      ]
+    },
+    {
+      "position": [
+        32,
+        1,
+        -7
       ],
-      "return_test": {
-        "input": "minecraft:cobblestone x4",
-        "output": "minecraft:stone x4",
-        "destination": [
-          35,
-          1,
-          -6
-        ],
-        "automatic": true,
-        "smelter_empty_at_end": true,
-        "crate_empty_after_collection": true
-      }
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "purpose": "itemduct",
+      "access": [
+        32,
+        1,
+        -8
+      ]
     }
   ]
 }

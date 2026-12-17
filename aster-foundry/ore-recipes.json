@@ -1,0 +1,303 @@
+{
+  "machines": [
+    "Enrichment Chamber",
+    "Energized Smelter"
+  ],
+  "scope": "Recipe reference only. Match registry name and metadata at the ore intake. Each smelting yield is for one enriched item.",
+  "allow": [
+    {
+      "ore": "Aluminum Ore",
+      "item": "thermalfoundation:ore@4",
+      "enrichment": {
+        "name": "Pulverized Aluminum",
+        "item": "thermalfoundation:material@68",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Aluminum Ingot",
+        "item": "thermalfoundation:material@132",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Arlemite Ore",
+      "item": "divinerpg:arlemite_ore@0",
+      "enrichment": {
+        "name": "Arlemite Dust",
+        "item": "contenttweaker:arlemite_dust@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Arlemite Ingot",
+        "item": "divinerpg:arlemite_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Copper Ore",
+      "item": "thermalfoundation:ore@0",
+      "enrichment": {
+        "name": "Pulverized Copper",
+        "item": "thermalfoundation:material@64",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Copper Ingot",
+        "item": "thermalfoundation:material@128",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Gold Ore",
+      "item": "minecraft:gold_ore@0",
+      "enrichment": {
+        "name": "Pulverized Gold",
+        "item": "thermalfoundation:material@1",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Gold Ingot",
+        "item": "minecraft:gold_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Iron Ore",
+      "item": "minecraft:iron_ore@0",
+      "enrichment": {
+        "name": "Pulverized Iron",
+        "item": "thermalfoundation:material@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Iron Ingot",
+        "item": "minecraft:iron_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Lead Ore",
+      "item": "thermalfoundation:ore@3",
+      "enrichment": {
+        "name": "Pulverized Lead",
+        "item": "thermalfoundation:material@67",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Lead Ingot",
+        "item": "thermalfoundation:material@131",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Nether Draconium Ore",
+      "item": "draconicevolution:draconium_ore@1",
+      "enrichment": {
+        "name": "Draconium Dust",
+        "item": "draconicevolution:draconium_dust@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Draconium Ingot",
+        "item": "draconicevolution:draconium_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Netherite Ore",
+      "item": "divinerpg:netherite_ore@0",
+      "enrichment": {
+        "name": "Netherite Dust",
+        "item": "contenttweaker:netherite_dust@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Netherite Ingot",
+        "item": "divinerpg:netherite_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Nickel Ore",
+      "item": "thermalfoundation:ore@5",
+      "enrichment": {
+        "name": "Pulverized Nickel",
+        "item": "thermalfoundation:material@69",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Nickel Ingot",
+        "item": "thermalfoundation:material@133",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Osmium Ore",
+      "item": "mekanism:oreblock@0",
+      "enrichment": {
+        "name": "Osmium Dust",
+        "item": "mekanism:dust@2",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Osmium Ingot",
+        "item": "mekanism:ingot@1",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Realmite Ore",
+      "item": "divinerpg:realmite_ore@0",
+      "enrichment": {
+        "name": "Realmite Dust",
+        "item": "contenttweaker:realmite_dust@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Realmite Ingot",
+        "item": "divinerpg:realmite_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Rupee Ore",
+      "item": "divinerpg:rupee_ore@0",
+      "enrichment": {
+        "name": "Rupee Dust",
+        "item": "contenttweaker:rupee_dust@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Rupee Ingot",
+        "item": "divinerpg:rupee_ingot@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Silver Ore",
+      "item": "thermalfoundation:ore@2",
+      "enrichment": {
+        "name": "Pulverized Silver",
+        "item": "thermalfoundation:material@66",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Silver Ingot",
+        "item": "thermalfoundation:material@130",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Tin Ore",
+      "item": "thermalfoundation:ore@1",
+      "enrichment": {
+        "name": "Pulverized Tin",
+        "item": "thermalfoundation:material@65",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Tin Ingot",
+        "item": "thermalfoundation:material@129",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Yellorite Ore",
+      "item": "bigreactors:oreyellorite@0",
+      "enrichment": {
+        "name": "Yellorium Dust",
+        "item": "bigreactors:dustyellorium@0",
+        "yield_per_input": 2
+      },
+      "smelting": {
+        "name": "Yellorium Ingot",
+        "item": "bigreactors:ingotyellorium@0",
+        "yield_per_input": 1
+      }
+    }
+  ],
+  "exclude_examples": [
+    {
+      "ore": "Ardite Ore",
+      "item": "tconstruct:ore@1",
+      "enrichment": null,
+      "smelting": null
+    },
+    {
+      "ore": "Bloodgem Ore",
+      "item": "divinerpg:bloodgem_ore@0",
+      "enrichment": {
+        "name": "Bloodgem",
+        "item": "divinerpg:bloodgem@0",
+        "yield_per_input": 2
+      },
+      "smelting": null
+    },
+    {
+      "ore": "Cincinnasite Ore",
+      "item": "betternether:cincinnasite_ore@0",
+      "enrichment": {
+        "name": "Cincinnasite",
+        "item": "betternether:cincinnasite@0",
+        "yield_per_input": 2
+      },
+      "smelting": null
+    },
+    {
+      "ore": "Cinnabar Ore",
+      "item": "thaumcraft:ore_cinnabar@0",
+      "enrichment": null,
+      "smelting": null
+    },
+    {
+      "ore": "Cobalt Ore",
+      "item": "tconstruct:ore@0",
+      "enrichment": null,
+      "smelting": null
+    },
+    {
+      "ore": "Emerald Ore",
+      "item": "minecraft:emerald_ore@0",
+      "enrichment": {
+        "name": "Emerald",
+        "item": "minecraft:emerald@0",
+        "yield_per_input": 2
+      },
+      "smelting": null
+    },
+    {
+      "ore": "Lapis Lazuli Ore",
+      "item": "minecraft:lapis_ore@0",
+      "enrichment": {
+        "name": "Lapis Lazuli",
+        "item": "minecraft:dye@4",
+        "yield_per_input": 12
+      },
+      "smelting": null
+    },
+    {
+      "ore": "Nether Quartz Ore",
+      "item": "minecraft:quartz_ore@0",
+      "enrichment": {
+        "name": "Nether Quartz",
+        "item": "minecraft:quartz@0",
+        "yield_per_input": 6
+      },
+      "smelting": {
+        "name": "Quartz Glass",
+        "item": "betternether:quartz_glass@0",
+        "yield_per_input": 1
+      }
+    },
+    {
+      "ore": "Redstone Ore",
+      "item": "minecraft:redstone_ore@0",
+      "enrichment": {
+        "name": "Redstone",
+        "item": "minecraft:redstone@0",
+        "yield_per_input": 12
+      },
+      "smelting": null
+    }
+  ]
+}

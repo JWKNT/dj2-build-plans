@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Both banks have power. Keep the four vertical cables below the machines. The remaining two supports are still graphite.",
+  "status": "Historical cable layout before the north row moved. See equipment.json and verify all feeds below the ore bank before changes.",
   "banks": {
     "ore": {
       "mv_connector": [

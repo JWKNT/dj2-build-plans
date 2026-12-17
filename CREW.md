@@ -4,14 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [press side relief](fluix-mixer/) from the aisle | Inspect the ore bank for the new machine line | Plan the next storage moves |
-| Frame builder | Survey the workshop canopy | Map its lighting and storage access | Verify the gabbro sill from both ends |
+| House lead | Check machine supports from the service walk | Review the workshop canopy | Plan the next storage moves |
+| Frame builder | Refit the six limestone tiles on the workshop canopy | Map its lighting and storage access | Verify the gabbro sill from both ends |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
 | Survey | Check sightlines at the [hub approach](hub-approach/) | Report any blocked access near the drawers | Check the new mixer from the presses |
 
 ## Foundry handoff
 
-Use [revision 9](aster-foundry/). Load the [north smelter](aster-foundry/#north-bank) at east 34 by hand. Finished blocks go to the right crate at 35. Leave the left crate at 31 empty. Keep all four power feeds in place. The [anvil](aster-foundry/#foundry-emblems) marks the entrance. Facing east, turn left for ore or right for steel. The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and two compressed carbon together in the rear double chest. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
+Use the [new ore layout](aster-foundry/#north-bank) over the revision 9 shell. Intake 31, enrichment 32, smelting 33, return 34. Keep the spare at 38 separate. Use the [approved ores](aster-foundry/ore-recipes.json) only. Protect both rear ducts and the entire underfloor run. The [anvil](aster-foundry/#foundry-emblems) marks the entrance. Facing east, turn left for ore or right for steel. The skylight is finished. The center aisle is open and all four lamps are in the upper rim. Keep both rows of machine faces accessible. The [steel line](aster-foundry/#run-a-batch) takes eight iron in the hopper at east 35 and two compressed carbon together in the rear double chest. All three west outputs are on. Leave them enabled. The [ingot and crystal panels](aster-foundry/#foundry-emblems) are finished. Leave the four engraved lamps and the one-bit reliefs in place when working on either bank.
 
 ## Aster Hall wayfinding
 

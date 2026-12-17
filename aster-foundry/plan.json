@@ -908,10 +908,10 @@
     "Steel bank cable and smelter at east 32, south 6",
     "Steel bank cable and infuser at east 34, south 6",
     "Middle steel bank cable at east 33, south 6",
-    "Ore bank cable and smelter at east 34, north 6"
+    "Entire north row and its underfloor feeds. Use equipment.json for the later machine positions."
   ],
   "notes": [
-    "**Powered** \u00b7 The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the fourth bottom connection under the south-facing ore smelter at east 34, north 6.",
+    "**Powered** \u00b7 The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Preserve the north power run below the new [ore line](#north-bank). Check the tap locations from the service walk before any floor work.",
     "Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.",
     "The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.",
     "The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.",
