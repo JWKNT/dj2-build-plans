@@ -1161,6 +1161,16 @@
       "plan": "works-canopy/plan.json",
       "structure": "works-canopy/structure.nbt",
       "blocks": 33
+    },
+    {
+      "id": "press-skylight",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the west oak joint above the press approach, directly south of the first silver rib",
+      "plan": "press-skylight/plan.json",
+      "structure": "press-skylight/structure.nbt",
+      "blocks": 16
     }
   ],
   "assemblies": [

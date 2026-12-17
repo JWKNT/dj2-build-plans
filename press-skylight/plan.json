@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "project": "press-skylight",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the west oak joint above the press approach, directly south of the first silver rib",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      0,
+      -2
+    ],
+    [
+      9,
+      0,
+      0
+    ]
+  ],
+  "phases": {
+    "ribs": "Extend two silver Tyrian blocks south from each support. Keep the relay and wires clear.",
+    "joints": "Place oak at the three tips and at the east join to the arch.",
+    "glass": "Set three blue stained glass blocks between each pair of oak tips. Verify both stair approaches and the light on the field edge."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:stained_glass",
+      "meta": 11,
+      "properties": {
+        "color": "blue"
+      },
+      "count": 6
+    },
+    "P": {
+      "id": "minecraft:planks",
+      "meta": 0,
+      "properties": {
+        "variant": "oak"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [0, 0, -2, "S", "ribs"],
+    [4, 0, -2, "S", "ribs"],
+    [8, 0, -2, "S", "ribs"],
+    [0, 0, -1, "S", "ribs"],
+    [4, 0, -1, "S", "ribs"],
+    [8, 0, -1, "S", "ribs"],
+    [0, 0, 0, "P", "joints"],
+    [1, 0, 0, "A", "glass"],
+    [2, 0, 0, "A", "glass"],
+    [3, 0, 0, "A", "glass"],
+    [4, 0, 0, "P", "joints"],
+    [5, 0, 0, "A", "glass"],
+    [6, 0, 0, "A", "glass"],
+    [7, 0, 0, "A", "glass"],
+    [8, 0, 0, "P", "joints"],
+    [9, 0, 0, "P", "joints"]
+  ],
+  "changes": [],
+  "protect": [
+    "Press power relay and all connected wires",
+    "Komatiite anchor blocks",
+    "Open farm edge and field stair"
+  ],
+  "notes": [
+    "Stand in the press passage and face east toward the library. Two three-block strips of blue glass follow the walkway. The ribs attach to the existing komatiite on the left. Leave the side facing the farm open. All 16 blocks were checked in place. Four blocks remain clear below and the lowest aisle reading was 12.",
+    "To find the anchor from the arch, follow its line west for ten blocks at the same height. Before placing anything, confirm three solid supports three blocks north of the joint line at east offsets 0, 4 and 8. The structure file starts two blocks north of the anchor."
+  ]
+}
