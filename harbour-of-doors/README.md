@@ -30,17 +30,25 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **N3 is ready for the Eden frame.** Follow the pale stripe west past the Erebus gate. Turn north at the next pair of lamps. Keep the five by five floor inside the blue rails clear. The [construction record](progress.json) includes the arch and landing.
 
-**N4 and N5 are ready for the Wildwood and Apalachia frames.** Both openings remain empty. Continue west from Eden and count the lit arches in order. Keep the space opposite Apalachia free for the second crossing.
+**N4 and N5 are ready for the Wildwood and Apalachia frames.** Both openings remain empty. Continue west from Eden and count the lit arches in order. Turn toward the south pier for the second crossing.
 
 **N6 is ready for the Skythern frame.** Turn north before the beach walk. The last pair of lamps marks the entrance. Keep the five central lanes of the landing clear. The four tall lamps beyond it mark the three-wide route to shore.
 
-**The north guard now reaches the beach turn.** Leave the gap between west 37 and 41 for the second crossing. The matching limestone deck will run beneath the stair once the south walk reaches that point.
+**The north guard now reaches the beach turn.** Keep both ends of the crossing open between west 37 and 41.
 
 **S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
 
 **S3 has a clear landing for the Abyssal Wasteland.** Follow the limestone walk west beyond the Underworld bay. Turn south at the third marble stripe. Check the Gateway Key footprint separately before use. The arch is decorative and the opening remains empty.
 
 **S4 has a shared landing for the Deep Dark and Void.** Turn south at the next light beyond the Wasteland bay. Keep the marble stripe clear for two-way traffic. The landing reserves a space on either side for the future portal blocks. Neither portal is installed.
+
+**S5 is reserved for Ender Utilities.** The next lit arch west of the Deep Dark and Void landing leaves space for the linked frame and panel. Keep both sides clear for return travel.
+
+## Second crossing
+
+**The second crossing is open.** Follow the center lamp between Apalachia and the south pier. The three limestone lanes connect the two walks between the fourth and fifth south arches.
+
+The inner rail on the south walk reaches the east edge of the second crossing. A lamp marks west 31. On the north walk the limestone lane now continues between the beach posts to west 63. Follow it to the Mortum site. Leave the space beyond clear for the Arcana ring.
 
 The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
 

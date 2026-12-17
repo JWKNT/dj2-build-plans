@@ -4,12 +4,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Finish N4 and N5 | Fit the N6 arch | Test a row of [harbour stairs](harbour-stair/) |
-| Pier crew | Transfer the N5 balance to the N6 builder | Check the next approach | Review the N6 handoff |
-| Frame builder | Stage the N6 upper kit | Inspect the S3 footprint | Check the stock of blue Tyrian |
-| North | Lay the N6 deck | Verify the light and clearance | Help supply the arch |
+| House lead | Extend the south walk to S6 | Build the Mortum landing at N7 | Check the Arcana and Vethea footprints |
+| Pier crew | Finish S-rail-24 | Fit S-rail-42 alongside completed stretches of the south walk | Stage black granite for the west end |
+| North | Extend N-route through the middle of the beach posts | Check all three lanes and the Mortum approach | Check islands and waterfalls beside the Arcana site |
+| Supply | Check the N7 deck and upper kit against stock | Stage the S7 deck kit | Count blue Tyrian and plain stone separately |
 
-Use the [north landing rows](harbour-of-doors/north-rows.md) for N3 through N6. Each landing uses 47 deck blocks. The upper kit is counted separately. The corner where N6 meets the beach walk belongs to the walk.
+## West harbour
+
+Use the [work orders](harbour-of-doors/orders.md) for materials and the [block list](harbour-of-doors/orders.json) for exact placement. Compare with the [checked columns](harbour-of-doors/checked.svg) before collecting supplies. Report any mismatch before replacing a block. Keep the beach posts at west 55 and the three walking lanes across each bridge clear. Extend the inside guard only as far as the finished deck. Stop at west 59 for the last crossing.
+
+The [north landing rows](harbour-of-doors/north-rows.md) cover N3 through N6. Each landing uses 47 deck blocks. The upper kit is counted separately. The corner where N6 meets the beach walk belongs to the walk.
 
 ## Lantern Pier
 
