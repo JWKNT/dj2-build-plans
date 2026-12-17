@@ -23,6 +23,16 @@ The [plan](plan.json) uses one shared origin for every team. For example, run `p
 
 The [petal vault](petal-vault/) adds 552 blocks between the existing ribs. Use its [ceiling plan](petal-vault/ceiling.svg) to line up the colored bands. The aperture above the controller stays open.
 
+### Northeast arches
+
+![The four openings unfolded from north to east](northeast-arches.svg)
+
+The [four arches](northeast-arches.json) behind the drives follow the stepped corner from the north aisle to the foundry gate. The straight bays have paired lamps. Each diagonal bay has one lamp set between graphite blocks. The two open rows at levels 3 and 4 keep the view through all four bays.
+
+The [structure](northeast-arches.nbt) adds 36 blocks. Align its lowest corner at east 4, up 2, north 16. The elevation shows every step of the diagonal separately. Use the plan view to locate the turns. The existing piers, sill and roof stay in place.
+
+After installation the crew checked 64 open spaces and both levels of the walking route. Light at foot level ranged from 11 to 14 across the 19 steps.
+
 ## Circulation and fit-out
 
 The [casting walk](../hub-approach/) now has two lanes. Enter the four-wide arch between the south pillars at east 3 and 8. Leave the graphite bases of both pillars intact. Use the central south gate for the controller and the new arch for the storage bay.
