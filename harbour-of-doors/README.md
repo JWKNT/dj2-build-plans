@@ -38,7 +38,9 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **S2 is ready for the Underworld frame.** The arch and landing are complete. Leave the opening empty until activation. The Aether portal and the first crossing stay accessible.
 
-The three blue rails at the north walk entrance are now lantern posts. Leave the south walk rails at west 23 in place until that deck extends. Keep the west rail of the first crossing.
+**S3 has a clear landing for the Abyssal Wasteland.** Follow the limestone walk west beyond the Underworld bay. Turn south at the third marble stripe. Check the Gateway Key footprint separately before use. The arch is decorative and the opening remains empty.
+
+The three blue rails at the north walk entrance are now lantern posts. The south extension reuses its three blue rails in the new deck. Keep the lamps at both sides of the old end and the west rail of the first crossing.
 
 ## Construction order
 
