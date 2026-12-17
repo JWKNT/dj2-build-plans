@@ -17,7 +17,7 @@ The [north service walk](north-service/) is open under both banks. All 25 walkin
 
 ## Metals aisle
 
-**Second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Copper and steel are nearest the hall. The outer columns stop one drawer lower than the center. Four limestone corners meet the lintels. The map shows assignments, including drawers waiting for their first sample.
+**Second pair of banks.** The [position list](metals.json) records 27 assigned drawers and 1 open position. Face each bank from the center aisle. North 25 is nearest the hall. At that end, osmium sits at floor level in the west bank and copper faces it across the aisle. Each limestone corner caps a three-drawer column.
 
 ![Two metal elevations viewed from the center aisle](metals.svg)
 
@@ -27,9 +27,7 @@ All 28 cabinets face the center and have both locks set. Three oak links run beh
 
 The west link added exactly the iron, gold, coal and bone meal shown on the drawers. The east link matched the live glowstone count. Yellorium, Realmite, Ironwood and Relic passed a separate test. After one ingot of each moved from ME into its drawer, all four terminal counts returned to their starting values.
 
-The installed Storage Drawers recipe helper found 19 metals with both block and nugget conversions. Ironwood, Yellorium, Relic and Energized Osmium convert between blocks and ingots only. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion. The remaining five drawers hold bone meal, lapis, redstone, coal and glowstone. Preserve those assignments and lock all 28 drawers.
-
-Each listed conversion returned the original item in reverse. Test one ingot and confirm its return count in the actual drawer before moving shared stock. A block, nine ingots and 81 nuggets can describe the same material. Count it once.
+Read the stored item in each drawer before inserting a new material. The displayed block, ingot and nugget counts refer to the same stock. A single ingot can show as nine nuggets. Keep unassigned positions locked until a new sample is ready. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion in the recipe test. Check both directions with one sample before moving shared stock.
 
 ## North Star
 

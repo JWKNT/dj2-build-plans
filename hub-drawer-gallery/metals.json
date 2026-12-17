@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "status": "Connected to the shared controller. Both banks are locked. Positions describe the intended contents.",
+  "status": "27 verified assignments in 28 locked compacting drawers. Only unassigned slots are available for new materials.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -61,12 +61,11 @@
         1,
         -25
       ],
-      "metal": "Copper",
+      "metal": "Osmium",
       "face": "east",
-      "ingot": "thermalfoundation:material@128",
-      "block": "thermalfoundation:storage@0",
-      "nugget": "thermalfoundation:material@192",
-      "recipe_preview": "three tiers"
+      "ingot": "mekanism:ingot@1",
+      "block": "mekanism:basicblock@0",
+      "nugget": "mekanism:nugget@1"
     },
     {
       "at": [
@@ -78,8 +77,7 @@
       "face": "east",
       "ingot": "minecraft:gold_ingot@0",
       "block": "minecraft:gold_block@0",
-      "nugget": "minecraft:gold_nugget@0",
-      "recipe_preview": "three tiers"
+      "nugget": "minecraft:gold_nugget@0"
     },
     {
       "at": [
@@ -90,8 +88,8 @@
       "metal": null,
       "face": "east",
       "supply": "Bone meal",
-      "block": "minecraft:bone_block@0",
-      "item": "minecraft:dye@15"
+      "item": "minecraft:dye@15",
+      "block": "minecraft:bone_block@0"
     },
     {
       "at": [
@@ -102,8 +100,8 @@
       "metal": null,
       "face": "east",
       "supply": "Redstone",
-      "block": "minecraft:redstone_block@0",
-      "item": "minecraft:redstone@0"
+      "item": "minecraft:redstone@0",
+      "block": "minecraft:redstone_block@0"
     },
     {
       "at": [
@@ -111,12 +109,11 @@
         2,
         -25
       ],
-      "metal": "Tin",
+      "metal": "Nickel",
       "face": "east",
-      "ingot": "thermalfoundation:material@129",
-      "block": "thermalfoundation:storage@1",
-      "nugget": "thermalfoundation:material@193",
-      "recipe_preview": "three tiers"
+      "ingot": "thermalfoundation:material@133",
+      "block": "thermalfoundation:storage@5",
+      "nugget": "thermalfoundation:material@197"
     },
     {
       "at": [
@@ -128,8 +125,7 @@
       "face": "east",
       "ingot": "minecraft:iron_ingot@0",
       "block": "minecraft:iron_block@0",
-      "nugget": "minecraft:iron_nugget@0",
-      "recipe_preview": "three tiers"
+      "nugget": "minecraft:iron_nugget@0"
     },
     {
       "at": [
@@ -140,8 +136,8 @@
       "metal": null,
       "face": "east",
       "supply": "Lapis",
-      "block": "minecraft:lapis_block@0",
-      "item": "minecraft:dye@4"
+      "item": "minecraft:dye@4",
+      "block": "minecraft:lapis_block@0"
     },
     {
       "at": [
@@ -152,8 +148,8 @@
       "metal": null,
       "face": "east",
       "supply": "Coal",
-      "block": "minecraft:coal_block@0",
-      "item": "minecraft:coal@0"
+      "item": "minecraft:coal@0",
+      "block": "minecraft:coal_block@0"
     },
     {
       "at": [
@@ -161,12 +157,11 @@
         3,
         -25
       ],
-      "metal": "Silver",
+      "metal": "Tin",
       "face": "east",
-      "ingot": "thermalfoundation:material@130",
-      "block": "thermalfoundation:storage@2",
-      "nugget": "thermalfoundation:material@194",
-      "recipe_preview": "three tiers"
+      "ingot": "thermalfoundation:material@129",
+      "block": "thermalfoundation:storage@1",
+      "nugget": "thermalfoundation:material@193"
     },
     {
       "at": [
@@ -174,12 +169,11 @@
         3,
         -26
       ],
-      "metal": "Lead",
+      "metal": null,
       "face": "east",
-      "ingot": "thermalfoundation:material@131",
-      "block": "thermalfoundation:storage@3",
-      "nugget": "thermalfoundation:material@195",
-      "recipe_preview": "three tiers"
+      "supply": "Nether quartz",
+      "item": "minecraft:quartz@0",
+      "block": "minecraft:quartz_block@0"
     },
     {
       "at": [
@@ -187,12 +181,12 @@
         3,
         -27
       ],
-      "metal": "Nickel",
+      "metal": null,
       "face": "east",
-      "ingot": "thermalfoundation:material@133",
-      "block": "thermalfoundation:storage@5",
-      "nugget": "thermalfoundation:material@197",
-      "recipe_preview": "three tiers"
+      "supply": "Diamond",
+      "item": "minecraft:diamond@0",
+      "block": "minecraft:diamond_block@0",
+      "nugget": "thermalfoundation:material@16"
     },
     {
       "at": [
@@ -200,12 +194,12 @@
         3,
         -28
       ],
-      "metal": "Aluminum",
+      "metal": null,
       "face": "east",
-      "ingot": "thermalfoundation:material@132",
-      "block": "thermalfoundation:storage@4",
-      "nugget": "thermalfoundation:material@196",
-      "recipe_preview": "three tiers"
+      "supply": "Emerald",
+      "item": "minecraft:emerald@0",
+      "block": "minecraft:emerald_block@0",
+      "nugget": "extendedcrafting:material@129"
     },
     {
       "at": [
@@ -222,12 +216,11 @@
         4,
         -26
       ],
-      "metal": "Osmium",
+      "metal": "Lead",
       "face": "east",
-      "ingot": "mekanism:ingot@1",
-      "block": "mekanism:basicblock@0",
-      "nugget": "mekanism:nugget@1",
-      "recipe_preview": "three tiers"
+      "ingot": "thermalfoundation:material@131",
+      "block": "thermalfoundation:storage@3",
+      "nugget": "thermalfoundation:material@195"
     },
     {
       "at": [
@@ -235,12 +228,11 @@
         4,
         -27
       ],
-      "metal": "Platinum",
+      "metal": "Silver",
       "face": "east",
-      "ingot": "thermalfoundation:material@134",
-      "block": "thermalfoundation:storage@6",
-      "nugget": "thermalfoundation:material@198",
-      "recipe_preview": "three tiers"
+      "ingot": "thermalfoundation:material@130",
+      "block": "thermalfoundation:storage@2",
+      "nugget": "thermalfoundation:material@194"
     },
     {
       "at": [
@@ -257,12 +249,11 @@
         1,
         -25
       ],
-      "metal": "Steel",
+      "metal": "Copper",
       "face": "west",
-      "ingot": "thermalfoundation:material@160",
-      "block": "thermalfoundation:storage_alloy@0",
-      "nugget": "thermalfoundation:material@224",
-      "recipe_preview": "three tiers"
+      "ingot": "thermalfoundation:material@128",
+      "block": "thermalfoundation:storage@0",
+      "nugget": "thermalfoundation:material@192"
     },
     {
       "at": [
@@ -273,8 +264,8 @@
       "metal": null,
       "face": "west",
       "supply": "Glowstone",
-      "block": "minecraft:glowstone@0",
-      "item": "minecraft:glowstone_dust@0"
+      "item": "minecraft:glowstone_dust@0",
+      "block": "minecraft:glowstone@0"
     },
     {
       "at": [
@@ -286,8 +277,7 @@
       "face": "west",
       "ingot": "thermalfoundation:material@163",
       "block": "thermalfoundation:storage_alloy@3",
-      "nugget": "thermalfoundation:material@227",
-      "recipe_preview": "three tiers"
+      "nugget": "thermalfoundation:material@227"
     },
     {
       "at": [
@@ -295,12 +285,9 @@
         1,
         -28
       ],
-      "metal": "Invar",
+      "metal": null,
       "face": "west",
-      "ingot": "thermalfoundation:material@162",
-      "block": "thermalfoundation:storage_alloy@2",
-      "nugget": "thermalfoundation:material@226",
-      "recipe_preview": "three tiers"
+      "reserved": true
     },
     {
       "at": [
@@ -312,8 +299,7 @@
       "face": "west",
       "ingot": "thermalfoundation:material@161",
       "block": "thermalfoundation:storage_alloy@1",
-      "nugget": "thermalfoundation:material@225",
-      "recipe_preview": "three tiers"
+      "nugget": "thermalfoundation:material@225"
     },
     {
       "at": [
@@ -325,8 +311,7 @@
       "face": "west",
       "ingot": "thermalfoundation:material@164",
       "block": "thermalfoundation:storage_alloy@4",
-      "nugget": "thermalfoundation:material@228",
-      "recipe_preview": "three tiers"
+      "nugget": "thermalfoundation:material@228"
     },
     {
       "at": [
@@ -338,8 +323,7 @@
       "face": "west",
       "ingot": "tconstruct:ingots@5",
       "block": "tconstruct:metal@5",
-      "nugget": "tconstruct:nuggets@5",
-      "recipe_preview": "three tiers"
+      "nugget": "tconstruct:nuggets@5"
     },
     {
       "at": [
@@ -350,8 +334,7 @@
       "metal": "Yellorium",
       "face": "west",
       "ingot": "bigreactors:ingotyellorium@0",
-      "block": "bigreactors:blockyellorium@0",
-      "recipe_preview": "two tiers"
+      "block": "bigreactors:blockyellorium@0"
     },
     {
       "at": [
@@ -359,12 +342,11 @@
         3,
         -25
       ],
-      "metal": "Conductive iron",
+      "metal": "Aluminum",
       "face": "west",
-      "ingot": "enderio:item_alloy_ingot@4",
-      "block": "enderio:block_alloy@4",
-      "nugget": "enderio:item_alloy_nugget@4",
-      "recipe_preview": "three tiers"
+      "ingot": "thermalfoundation:material@132",
+      "block": "thermalfoundation:storage@4",
+      "nugget": "thermalfoundation:material@196"
     },
     {
       "at": [
@@ -372,12 +354,11 @@
         3,
         -26
       ],
-      "metal": "Energetic alloy",
+      "metal": "Arlemite",
       "face": "west",
-      "ingot": "enderio:item_alloy_ingot@1",
-      "block": "enderio:block_alloy@1",
-      "nugget": "enderio:item_alloy_nugget@1",
-      "recipe_preview": "three tiers"
+      "ingot": "divinerpg:arlemite_ingot@0",
+      "block": "divinerpg:arlemite_block@0",
+      "nugget": "divinerpg:arlemite_nugget@0"
     },
     {
       "at": [
@@ -385,11 +366,11 @@
         3,
         -27
       ],
-      "metal": "Energized osmium",
+      "metal": "Rupee",
       "face": "west",
-      "ingot": "contenttweaker:energized_osmium_ingot@0",
-      "block": "contenttweaker:energized_osmium_block@0",
-      "recipe_preview": "two tiers"
+      "ingot": "divinerpg:rupee_ingot@0",
+      "block": "divinerpg:rupee_block@0",
+      "nugget": "divinerpg:rupee_nugget@0"
     },
     {
       "at": [
@@ -401,8 +382,7 @@
       "face": "west",
       "ingot": "divinerpg:realmite_ingot@0",
       "block": "divinerpg:realmite_block@0",
-      "nugget": "divinerpg:realmite_nugget@0",
-      "recipe_preview": "three tiers"
+      "nugget": "divinerpg:realmite_nugget@0"
     },
     {
       "at": [
@@ -422,8 +402,7 @@
       "metal": "Ironwood",
       "face": "west",
       "ingot": "twilightforest:ironwood_ingot@0",
-      "block": "twilightforest:block_storage@0",
-      "recipe_preview": "two tiers"
+      "block": "twilightforest:block_storage@0"
     },
     {
       "at": [
@@ -434,8 +413,7 @@
       "metal": "Relic",
       "face": "west",
       "ingot": "contenttweaker:relic_ingot@0",
-      "block": "contenttweaker:relic_block@0",
-      "recipe_preview": "two tiers"
+      "block": "contenttweaker:relic_block@0"
     },
     {
       "at": [
@@ -452,9 +430,25 @@
     "Red alloy"
   ],
   "verified_ingots": [
-    "Yellorium",
-    "Realmite",
+    "Aluminum",
+    "Aluminum brass",
+    "Arlemite",
+    "Bronze",
+    "Constantan",
+    "Copper",
+    "Electrum",
+    "Gold",
+    "Iron",
     "Ironwood",
-    "Relic"
-  ]
+    "Lead",
+    "Nickel",
+    "Osmium",
+    "Realmite",
+    "Relic",
+    "Rupee",
+    "Silver",
+    "Tin",
+    "Yellorium"
+  ],
+  "revision": 3
 }
