@@ -30,3 +30,17 @@ class HarvestBasins(unittest.TestCase):
                 self.assertNotIn((x, y+1, z), grid)
                 self.assertTrue(any(v == 'W' and max(abs(x-a), abs(z-b)) <= 4
                                     for (a, _, b), v in grid.items()))
+
+    def test_materials(self):
+        import gzip
+        folder = Path(__file__).parent / 'harvest-basins'
+        plan = json.loads((folder / 'plan.json').read_text())
+        ids = {'D': ('minecraft:dirt', 0), 'W': ('minecraft:water', 0),
+               'M': ('chisel:hardenedclay1', 0), 'B': ('chisel:tyrian', 11),
+               'L': ('chisel:glowstone1', 15)}
+        self.assertEqual({c: (p['id'], p['meta']) for c, p in plan['palette'].items()}, ids)
+        raw = gzip.decompress((folder / 'structure.nbt').read_bytes())
+        for block, _ in ids.values():
+            self.assertIn(block.encode(), raw)
+        self.assertNotIn(b'storagedrawers:', raw)
+        self.assertNotIn(b'chisel:cobblestone2', raw)

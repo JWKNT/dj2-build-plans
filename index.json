@@ -1323,16 +1323,6 @@
       "blocks": 48
     },
     {
-      "id": "harvest-basins",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Garden crew",
-      "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
-      "plan": "harvest-basins/plan.json",
-      "structure": "harvest-basins/structure.nbt",
-      "blocks": 58
-    },
-    {
       "id": "amber-steps",
       "revision": 2,
       "status": "Built",
@@ -1341,6 +1331,16 @@
       "plan": "amber-steps/plan.json",
       "structure": "amber-steps/structure.nbt",
       "blocks": 11
+    },
+    {
+      "id": "harvest-basins",
+      "revision": 2,
+      "status": "In progress",
+      "owner": "Garden crew",
+      "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
+      "plan": "harvest-basins/plan.json",
+      "structure": "harvest-basins/structure.nbt",
+      "blocks": 58
     }
   ],
   "assemblies": [

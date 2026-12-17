@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-basins",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "Garden crew",
   "anchor": "the flush lamp on the east side of the central blue glass strip, level with the east service ladder",
@@ -38,12 +38,11 @@
       "count": 10
     },
     "D": {
-      "id": "storagedrawers:basicdrawers",
-      "meta": 2,
+      "id": "minecraft:dirt",
+      "meta": 0,
       "properties": {
-        "block": "full4",
-        "facing": "north",
-        "variant": "oak"
+        "variant": "dirt",
+        "snowy": "false"
       },
       "count": 38
     },
@@ -64,10 +63,10 @@
       "count": 6
     },
     "W": {
-      "id": "chisel:cobblestone2",
+      "id": "minecraft:water",
       "meta": 0,
       "properties": {
-        "variation": "0"
+        "level": "0"
       },
       "count": 2
     }
@@ -140,6 +139,7 @@
     "overlook windows"
   ],
   "notes": [
+    "Use revision 2 or later. The first download assigned incorrect block IDs to the dirt and water symbols.",
     "Use the [Harvest Overlook](../harvest-overlook/) anchor. The two beds begin one row south of the glazed crossing. Both lamps face away from the central path.",
     "The layers show the beds before tilling. Dirt is the construction material. The crops can rotate. Keep water one level above the deck and empty the bowls before moving any of the five blocks that hold each source."
   ]

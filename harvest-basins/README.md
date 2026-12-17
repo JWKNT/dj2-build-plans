@@ -1,11 +1,12 @@
 # Harvest Basins
 
-**In progress** · Garden crew · Revision 1
+**In progress** · Garden crew · Revision 2
 
 Anchor at the flush lamp on the east side of the central blue glass strip, level with the east service ladder. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+Use revision 2 or later. The first download assigned incorrect block IDs to the dirt and water symbols.
 Use the [Harvest Overlook](../harvest-overlook/) anchor. The two beds begin one row south of the glazed crossing. Both lamps face away from the central path.
 The layers show the beds before tilling. Dirt is the construction material. The crops can rotate. Keep water one level above the deck and empty the bowls before moving any of the five blocks that hold each source.
 
@@ -21,10 +22,10 @@ The layers show the beds before tilling. Dirt is the construction material. The 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 10 |
-| D | `storagedrawers:basicdrawers` | 2 | block=full4, facing=north, variant=oak | 38 |
+| D | `minecraft:dirt` | 0 | variant=dirt, snowy=false | 38 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 2 |
 | M | `chisel:hardenedclay1` | 0 | variation=0 | 6 |
-| W | `chisel:cobblestone2` | 0 | variation=0 | 2 |
+| W | `minecraft:water` | 0 | level=0 | 2 |
 
 ## Layers
 
