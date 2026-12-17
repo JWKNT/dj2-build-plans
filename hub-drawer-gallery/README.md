@@ -21,7 +21,7 @@ The [north service walk](north-service/) is open under both banks. All 25 walkin
 
 ![Two metal elevations viewed from the center aisle](metals.svg)
 
-Extend the stone shell through the pier at north 29. The five new rows take 76 Atum limestone, 64 black granite, 16 cyan concrete, 11 lamps and 4 magenta concrete. Move the [temporary rail](end-rail.json) to 29 once the new floor is safe. Leave the permanent piers in place.
+The 85 floor tiles and both side rails are in place through north 29. Both inner piers have lamps at height 3. The new vault will continue the cyan bands and the line of ridge lights. Keep the middle of the aisle free for the temporary stairs during construction.
 
 Keep two blocks clear above the rear paths. Three oak trim pieces behind row three on each side can bridge the gap to the first banks. The geometry has been checked. Test both extensions separately with one sample before loading either wall. Use one network connection per drawer group. Leave the second set of bus and controller positions unused if both tests pass.
 
@@ -46,7 +46,7 @@ Begin with four surplus wood types in one block. Check each label against its co
 
 ![Cross section at the second arch and front view of the first west drawer bank](sections.svg)
 
-The [checked positions](progress.json) include five rows of floor, both side rails and the two illuminated frames. Both arches over the first pair are complete, including the linked ridge and its magenta inlays. The [temporary end rail](end-rail.json) closes the center aisle and both service lanes at north 24. Its two lamps flank the cyan center. Keep the four black granite posts when extending the gallery. Move the 13 infill blocks to the next edge as the floor advances. The five-wide entrance from the hall is open. Restore its guard before moving the end rail.
+The [checked positions](progress.json) cover ten new floor rows and the finished first vault. The [temporary end rail](end-rail.json) closes all three lanes at north 29. The 13 silver panels fit between four permanent black granite posts. The old rail at north 24 is gone. All 60 clear floor positions in the second bay measured at least 9 block light after removal. Enclose the next end before moving this rail.
 The [equipment register](storage.json) marks 32 installed drawer blocks. Each has four compartments and faces the center aisle. Keep the rear service lanes clear for the network builder.
 
 Read the arch from the hall, looking north. Face west for the smaller drawing. Its first drawer column is nearest the hall. The east bank reverses that view, with the first column on the right. The dark four-part squares are drawer blocks. The graphite tile marked E belongs to the [landing](../aster-north-landing/).

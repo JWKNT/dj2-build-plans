@@ -12,7 +12,7 @@
       "position": [
         -7,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -20,15 +20,15 @@
       "position": [
         -6,
         1,
-        -24
+        -29
       ],
-      "block": "chisel:tyrian@13"
+      "block": "chisel:tyrian@15"
     },
     {
       "position": [
         -5,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -36,7 +36,7 @@
       "position": [
         -3,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -44,7 +44,7 @@
       "position": [
         -2,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -52,31 +52,31 @@
       "position": [
         -1,
         1,
-        -24
+        -29
       ],
-      "block": "chisel:glowstone1@15"
+      "block": "chisel:tyrian@15"
     },
     {
       "position": [
         0,
         1,
-        -24
+        -29
       ],
-      "block": "minecraft:concrete@9"
+      "block": "chisel:tyrian@15"
     },
     {
       "position": [
         1,
         1,
-        -24
+        -29
       ],
-      "block": "chisel:glowstone1@15"
+      "block": "chisel:tyrian@15"
     },
     {
       "position": [
         2,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -84,7 +84,7 @@
       "position": [
         3,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -92,7 +92,7 @@
       "position": [
         5,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     },
@@ -100,15 +100,15 @@
       "position": [
         6,
         1,
-        -24
+        -29
       ],
-      "block": "chisel:tyrian@13"
+      "block": "chisel:tyrian@15"
     },
     {
       "position": [
         7,
         1,
-        -24
+        -29
       ],
       "block": "chisel:tyrian@15"
     }
@@ -117,22 +117,22 @@
     [
       -8,
       1,
-      -24
+      -29
     ],
     [
       -4,
       1,
-      -24
+      -29
     ],
     [
       4,
       1,
-      -24
+      -29
     ],
     [
       8,
       1,
-      -24
+      -29
     ]
   ]
 }

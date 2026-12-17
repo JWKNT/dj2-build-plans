@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Extend the [metals aisle](hub-drawer-gallery/#metals-aisle) | Assign and test compacting drawers | Sort the first two locked banks |
-| Frame builder | Stage 64 black granite | Source four magenta concrete | Verify the gabbro sill from both ends |
+| House lead | Vault the [metals aisle](hub-drawer-gallery/#metals-aisle) | Assign and test compacting drawers | Sort the first two locked banks |
+| Frame builder | Prepare 100 stone for compacting drawers | Hand off the 20 half drawers | Count matching trim |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Stage 76 Atum limestone | Source 16 cyan concrete | Check the new mixer from the presses |
+| Survey | Recount pistons and press the missing iron rods | Assemble the missing pistons | Check the new mixer from the presses |
 
 ## Foundry handoff
 
