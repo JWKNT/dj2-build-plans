@@ -6,7 +6,7 @@
     "south"
   ],
   "ranges": "inclusive",
-  "status": "Press bodies and ports installed. Arc bay reserved.",
+  "status": "Four presses connected and labelled. Arc bay reserved.",
   "volumes": {
     "Arc Furnace, front south": [
       [
@@ -323,6 +323,28 @@
             "Collect here"
           ]
         }
+      ],
+      "tested_batches": [
+        {
+          "input": [
+            1,
+            "iron ingot"
+          ],
+          "output": [
+            1,
+            "iron plate"
+          ]
+        },
+        {
+          "input": [
+            1,
+            "electrum ingot"
+          ],
+          "output": [
+            1,
+            "electrum plate"
+          ]
+        }
       ]
     },
     {
@@ -398,7 +420,8 @@
             "Collect here"
           ]
         }
-      ]
+      ],
+      "tested_batches": []
     },
     {
       "south": 10,
@@ -471,6 +494,18 @@
             "WIRE",
             "---------",
             "Collect here"
+          ]
+        }
+      ],
+      "tested_batches": [
+        {
+          "input": [
+            7,
+            "electrum plate"
+          ],
+          "output": [
+            14,
+            "electrum wire"
           ]
         }
       ]
@@ -548,7 +583,8 @@
             "Collect here"
           ]
         }
-      ]
+      ],
+      "tested_batches": []
     }
   ],
   "arc": "arc-layout.json",

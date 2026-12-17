@@ -142,5 +142,8 @@
       ]
     }
   ],
-  "procedure": "Fit the unpowered drops first. Keep every span above the walking level. Energize the common line last. Confirm a full input and output cycle before opening the line."
+  "procedure": "Fit the unpowered drops first. Keep every span above the walking level. Energize the common line last. Confirm a full input and output cycle before opening the line.",
+  "status": "Connected",
+  "wire_type": "ELECTRUM_INS",
+  "verified_spans": 5
 }
