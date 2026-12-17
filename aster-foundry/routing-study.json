@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Historical cable layout before the north row moved. See equipment.json and verify all feeds below the ore bank before changes.",
+  "status": "North power and rear ducts surveyed from above and below. Keep all five cable positions clear of shell blocks.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -29,25 +29,9 @@
           32,
           -1,
           -6
-        ],
-        [
-          33,
-          -1,
-          -6
-        ],
-        [
-          34,
-          -1,
-          -6
         ]
       ],
-      "replace_under_machine": [
-        [
-          33,
-          0,
-          -6
-        ]
-      ],
+      "replace_under_machine": [],
       "item_conduit": [
         [
           31,
@@ -56,21 +40,6 @@
         ],
         [
           32,
-          1,
-          -7
-        ],
-        [
-          33,
-          1,
-          -7
-        ],
-        [
-          34,
-          1,
-          -7
-        ],
-        [
-          35,
           1,
           -7
         ]
@@ -104,74 +73,61 @@
             -6
           ],
           [
+            32,
+            0,
+            -6
+          ],
+          [
             33,
-            -1,
-            -6
-          ],
-          [
-            34,
-            -1,
-            -6
-          ],
-          [
-            34,
             0,
             -6
           ]
         ],
-        "connection_check": "The cable powers the smelter from below. Four stone reached the adjacent crate by automatic ejection. The west input is configured but has no processor yet.",
         "bottom_inputs": [
           [
-            34,
+            32,
+            0,
+            -6
+          ],
+          [
+            33,
             0,
             -6
           ]
         ],
-        "machine": {
-          "position": [
-            34,
-            1,
-            -6
-          ],
-          "name": "Energized Smelter",
-          "item": "mekanism:machineblock@10",
-          "facing": "south",
-          "power_from": "down",
-          "access": [
-            34,
-            1,
-            -4
-          ],
-          "load_test": {
-            "input": "minecraft:cobblestone x4",
-            "output": "minecraft:stone x4",
-            "empty_at_end": true
-          },
-          "item_eject": "east",
-          "item_input": [
-            "up",
-            "west"
-          ],
-          "item_output": [
-            "east"
-          ],
-          "return_test": {
-            "input": "minecraft:cobblestone x4",
-            "output": "minecraft:stone x4",
-            "destination": [
-              35,
+        "connection_check": "The feed turns up under the chamber and east through floor level to the smelter. The return sits on graphite.",
+        "machines": [
+          {
+            "position": [
+              32,
               1,
               -6
             ],
-            "automatic": true,
-            "smelter_empty_at_end": true,
-            "crate_empty_after_collection": true
+            "name": "Enrichment Chamber",
+            "item": "mekanism:machineblock@0",
+            "purpose": "enrichment chamber",
+            "access": [
+              32,
+              1,
+              -4
+            ]
+          },
+          {
+            "position": [
+              33,
+              1,
+              -6
+            ],
+            "name": "Energized Smelter",
+            "item": "mekanism:machineblock@10",
+            "purpose": "energized smelter",
+            "access": [
+              33,
+              1,
+              -4
+            ]
           }
-        },
-        "initial_test_FE": {
-          "unloaded_FE": 6400,
-          "capacity_FE": 6400
-        }
+        ]
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     },

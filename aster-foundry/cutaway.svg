@@ -3,7 +3,7 @@
 <text x="46" y="105" fill="#f6fbff" font-family="Helvetica,Arial,sans-serif" font-size="48" font-weight="700" text-anchor="start">The foundry</text>
 <text x="48" y="139" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start">View from the southwest</text>
 <text x="48" y="163" fill="#96aec0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start">Near hood and west span cut away</text>
-<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">FOUNDRY   /   REV 09</text>
+<text x="1272" y="50" fill="#b1c6d6" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="end">FOUNDRY   /   REV 10</text>
 <polygon points="592.0,239.6 592.0,214.6 568.0,204.4 568.0,229.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="592.0,239.6 616.0,229.4 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="568.0,204.4 592.0,194.2 616.0,204.4 592.0,214.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -258,6 +258,11 @@
 <polygon points="424.0,286.0 448.0,275.8 448.0,250.8 424.0,261.0" stroke="#182535" stroke-width="0.9" fill="#b28f58"/>
 <polygon points="400.0,250.8 424.0,240.6 448.0,250.8 424.0,261.0" stroke="#182535" stroke-width="0.9" fill="#ffe78f"/>
 <polygon points="407.68,250.8 424.0,243.86 440.32,250.8 424.0,257.74" stroke="#182535" stroke-width="0.9" fill="#fff1ae"/>
+<polygon points="616.0,286.0 616.0,261.0 592.0,250.8 592.0,275.8" stroke="#182535" stroke-width="0.9" fill="#5788a0"/>
+<polygon points="616.0,286.0 640.0,275.8 640.0,250.8 616.0,261.0" stroke="#182535" stroke-width="0.9" fill="#4a7489"/>
+<polygon points="592.0,250.8 616.0,240.6 640.0,250.8 616.0,261.0" stroke="#182535" stroke-width="0.9" fill="#78bbdd"/>
+<polygon points="618.88,281.78 637.12,274.02 637.12,255.27 618.88,263.03" stroke="#182535" stroke-width="0.9" fill="#142835"/>
+<polygon points="620.8,268.96 634.24,263.25 634.24,260.0 620.8,265.71" stroke="#182535" stroke-width="0.9" fill="#7bbee1"/>
 <polygon points="904.0,286.0 904.0,261.0 880.0,250.8 880.0,275.8" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="904.0,286.0 928.0,275.8 928.0,250.8 904.0,261.0" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="880.0,250.8 904.0,240.6 928.0,250.8 904.0,261.0" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -367,11 +372,6 @@
 <polygon points="376.0,306.4 376.0,281.4 352.0,271.2 352.0,296.2" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="376.0,306.4 400.0,296.2 400.0,271.2 376.0,281.4" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="352.0,271.2 376.0,261.0 400.0,271.2 376.0,281.4" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
-<polygon points="568.0,306.4 568.0,281.4 544.0,271.2 544.0,296.2" stroke="#182535" stroke-width="0.9" fill="#5788a0"/>
-<polygon points="568.0,306.4 592.0,296.2 592.0,271.2 568.0,281.4" stroke="#182535" stroke-width="0.9" fill="#4a7489"/>
-<polygon points="544.0,271.2 568.0,261.0 592.0,271.2 568.0,281.4" stroke="#182535" stroke-width="0.9" fill="#78bbdd"/>
-<polygon points="570.88,302.18 589.12,294.42 589.12,275.67 570.88,283.43" stroke="#182535" stroke-width="0.9" fill="#142835"/>
-<polygon points="572.8,289.36 586.24,283.65 586.24,280.4 572.8,286.11" stroke="#182535" stroke-width="0.9" fill="#7bbee1"/>
 <polygon points="952.0,306.4 952.0,281.4 928.0,271.2 928.0,296.2" stroke="#182535" stroke-width="0.9" fill="#c38a1c"/>
 <polygon points="952.0,306.4 976.0,296.2 976.0,271.2 952.0,281.4" stroke="#182535" stroke-width="0.9" fill="#a77618"/>
 <polygon points="928.0,271.2 952.0,261.0 976.0,271.2 952.0,281.4" stroke="#182535" stroke-width="0.9" fill="#ffbe27"/>
@@ -405,6 +405,9 @@
 <polygon points="472.0,351.8 472.0,326.8 448.0,316.6 448.0,341.6" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="472.0,351.8 496.0,341.6 496.0,316.6 472.0,326.8" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="448.0,316.6 472.0,306.4 496.0,316.6 472.0,326.8" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
+<polygon points="520.0,351.8 520.0,326.8 496.0,316.6 496.0,341.6" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
+<polygon points="520.0,351.8 544.0,341.6 544.0,316.6 520.0,326.8" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
+<polygon points="496.0,316.6 520.0,306.4 544.0,316.6 520.0,326.8" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="568.0,351.8 568.0,326.8 544.0,316.6 544.0,341.6" stroke="#182535" stroke-width="0.9" fill="#d1a868"/>
 <polygon points="568.0,351.8 592.0,341.6 592.0,316.6 568.0,326.8" stroke="#182535" stroke-width="0.9" fill="#b28f58"/>
 <polygon points="544.0,316.6 568.0,306.4 592.0,316.6 568.0,326.8" stroke="#182535" stroke-width="0.9" fill="#ffe78f"/>
@@ -439,11 +442,6 @@
 <polygon points="352.0,316.6 352.0,291.6 328.0,281.4 328.0,306.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="352.0,316.6 376.0,306.4 376.0,281.4 352.0,291.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="328.0,281.4 352.0,271.2 376.0,281.4 352.0,291.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
-<polygon points="544.0,316.6 544.0,291.6 520.0,281.4 520.0,306.4" stroke="#182535" stroke-width="0.9" fill="#5788a0"/>
-<polygon points="544.0,316.6 568.0,306.4 568.0,281.4 544.0,291.6" stroke="#182535" stroke-width="0.9" fill="#4a7489"/>
-<polygon points="520.0,281.4 544.0,271.2 568.0,281.4 544.0,291.6" stroke="#182535" stroke-width="0.9" fill="#78bbdd"/>
-<polygon points="546.88,312.38 565.12,304.62 565.12,285.87 546.88,293.63" stroke="#182535" stroke-width="0.9" fill="#142835"/>
-<polygon points="548.8,299.56 562.24,293.85 562.24,290.6 548.8,296.31" stroke="#182535" stroke-width="0.9" fill="#7bbee1"/>
 <polygon points="976.0,316.6 976.0,291.6 952.0,281.4 952.0,306.4" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="976.0,316.6 1000.0,306.4 1000.0,281.4 976.0,291.6" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="952.0,281.4 976.0,271.2 1000.0,281.4 976.0,291.6" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
@@ -484,9 +482,6 @@
 <polygon points="448.0,362.0 448.0,337.0 424.0,326.8 424.0,351.8" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="448.0,362.0 472.0,351.8 472.0,326.8 448.0,337.0" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="424.0,326.8 448.0,316.6 472.0,326.8 448.0,337.0" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
-<polygon points="496.0,362.0 496.0,337.0 472.0,326.8 472.0,351.8" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
-<polygon points="496.0,362.0 520.0,351.8 520.0,326.8 496.0,337.0" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
-<polygon points="472.0,326.8 496.0,316.6 520.0,326.8 496.0,337.0" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="544.0,362.0 544.0,337.0 520.0,326.8 520.0,351.8" stroke="#182535" stroke-width="0.9" fill="#d1a868"/>
 <polygon points="544.0,362.0 568.0,351.8 568.0,326.8 544.0,337.0" stroke="#182535" stroke-width="0.9" fill="#b28f58"/>
 <polygon points="520.0,326.8 544.0,316.6 568.0,326.8 544.0,337.0" stroke="#182535" stroke-width="0.9" fill="#ffe78f"/>
@@ -568,9 +563,6 @@
 <polygon points="424.0,372.2 424.0,347.2 400.0,337.0 400.0,362.0" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
 <polygon points="424.0,372.2 448.0,362.0 448.0,337.0 424.0,347.2" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
 <polygon points="400.0,337.0 424.0,326.8 448.0,337.0 424.0,347.2" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
-<polygon points="472.0,372.2 472.0,347.2 448.0,337.0 448.0,362.0" stroke="#182535" stroke-width="0.9" fill="#363a4b"/>
-<polygon points="472.0,372.2 496.0,362.0 496.0,337.0 472.0,347.2" stroke="#182535" stroke-width="0.9" fill="#2e3140"/>
-<polygon points="448.0,337.0 472.0,326.8 496.0,337.0 472.0,347.2" stroke="#182535" stroke-width="0.9" fill="#4a5067"/>
 <polygon points="520.0,372.2 520.0,347.2 496.0,337.0 496.0,362.0" stroke="#182535" stroke-width="0.9" fill="#a6b0ba"/>
 <polygon points="520.0,372.2 544.0,362.0 544.0,337.0 520.0,347.2" stroke="#182535" stroke-width="0.9" fill="#8e969e"/>
 <polygon points="496.0,337.0 520.0,326.8 544.0,337.0 520.0,347.2" stroke="#182535" stroke-width="0.9" fill="#e5f2ff"/>
@@ -1954,7 +1946,7 @@
 <polyline points="556.0,290.25 298,265 270,265" fill="none" stroke="#8cd7ef" stroke-width="1.5"/>
 <circle cx="556.0" cy="290.25" r="4" fill="#8cd7ef" stroke="#112331"/>
 <text x="286" y="255" fill="#8cd7ef" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" text-anchor="end">Ore bank</text>
-<text x="286" y="286" fill="#bccdd4" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">Crates at 31 and 35</text>
+<text x="286" y="286" fill="#bccdd4" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="end">Crates at 31 and 34</text>
 <polyline points="400,490.0 256,535 228,535" fill="none" stroke="#55dfd9" stroke-width="1.5"/>
 <circle cx="400" cy="490.0" r="4" fill="#55dfd9" stroke="#112331"/>
 <text x="244" y="525" fill="#55dfd9" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" text-anchor="end">Hall approach</text>
@@ -1972,48 +1964,48 @@
 <text x="1034" y="544" fill="#7ee1d7" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" text-anchor="start">Maintenance walk</text>
 <text x="1034" y="575" fill="#bccdd4" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Two tiles wide, both ends open</text>
 <polyline points="48,618 1272,618" fill="none" stroke="#557288" stroke-width="1"/>
-<text x="48" y="651" fill="#edf8fc" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Equipment reservations</text>
+<text x="48" y="651" fill="#edf8fc" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start">Machine positions</text>
 <text x="1272" y="650" fill="#abc4d4" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="end">EAST OFFSET  +31 TO +38     /     WEST AT LEFT</text>
 <text x="48" y="707" fill="#8ea7b9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">NORTH</text>
 <rect x="146" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M146 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="212" y="697" fill="#ffc674" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31  ·  CRATE</text>
-<text x="212" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ore intake</text>
+<text x="212" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31  ·  FITTED</text>
+<text x="212" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Intake</text>
 <rect x="287" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M287 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="353" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32</text>
-<text x="353" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ore filter</text>
+<text x="353" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32  ·  FITTED</text>
+<text x="353" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Enrichment</text>
 <rect x="428" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M428 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="494" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33</text>
-<text x="494" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Enrichment</text>
+<text x="494" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33  ·  FITTED</text>
+<text x="494" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
 <rect x="569" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M569 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="635" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  LIVE</text>
-<text x="635" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
+<text x="635" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  FITTED</text>
+<text x="635" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ore return</text>
 <rect x="710" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M710 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="776" y="697" fill="#ffc674" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35  ·  CRATE</text>
-<text x="776" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Ore return</text>
+<text x="776" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35</text>
+<text x="776" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Spare</text>
 <rect x="851" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M851 677h133" stroke="#60d4d3" stroke-width="3"/>
 <text x="917" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">36</text>
-<text x="917" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Buffer</text>
+<text x="917" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Spare</text>
 <rect x="992" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M992 677h133" stroke="#60d4d3" stroke-width="3"/>
 <text x="1058" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">37</text>
 <text x="1058" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Spare</text>
 <rect x="1133" y="677" width="133" height="51" rx="4" fill="#20313f"/><path d="M1133 677h133" stroke="#60d4d3" stroke-width="3"/>
-<text x="1199" y="697" fill="#60d4d3" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">38</text>
-<text x="1199" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Spare</text>
+<text x="1199" y="697" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">38  ·  FITTED</text>
+<text x="1199" y="716" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Reserve oven</text>
 <text x="48" y="785" fill="#8ea7b9" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="start">SOUTH</text>
 <rect x="146" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M146 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="212" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31  ·  LIVE</text>
+<text x="212" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">31  ·  FITTED</text>
 <text x="212" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Steel return</text>
 <rect x="287" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M287 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="353" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32  ·  LIVE</text>
+<text x="353" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">32  ·  FITTED</text>
 <text x="353" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Smelting</text>
 <rect x="428" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M428 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="494" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33  ·  LIVE</text>
+<text x="494" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">33  ·  FITTED</text>
 <text x="494" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Second infusion</text>
 <rect x="569" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M569 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="635" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  LIVE</text>
+<text x="635" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">34  ·  FITTED</text>
 <text x="635" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">First infusion</text>
 <rect x="710" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M710 755h133" stroke="#f4ba6c" stroke-width="3"/>
-<text x="776" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35  ·  LIVE</text>
+<text x="776" y="775" fill="#83efd1" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">35  ·  FITTED</text>
 <text x="776" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Iron feed</text>
 <rect x="851" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M851 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="917" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">36</text>
@@ -2024,6 +2016,6 @@
 <rect x="1133" y="755" width="133" height="51" rx="4" fill="#20313f"/><path d="M1133 755h133" stroke="#f4ba6c" stroke-width="3"/>
 <text x="1199" y="775" fill="#f4ba6c" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">38</text>
 <text x="1199" y="794" fill="#e3edf5" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle">Coal intake</text>
-<text x="48" y="854" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Planned ore flow runs east. Steel moves west. Load two compressed carbon together in the rear chest.</text>
+<text x="48" y="854" fill="#d4e6ec" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Ore moves east. Steel moves west. Load two compressed carbon together in the rear chest.</text>
 <text x="48" y="880" fill="#a2b7c5" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Orange marks a future feed to the chest. Keep the lane behind it open at both ends.</text>
 </svg>

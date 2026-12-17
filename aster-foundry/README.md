@@ -1,12 +1,12 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 9
+**Built** · House lead · Revision 10
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Preserve the north power run below the new [ore line](#north-bank). Check the tap locations from the service walk before any floor work.
+**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the [ore line](#north-bank) powered through the floor at east 32 and 33, north 6. The return at east 34 sits on graphite.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Cyan chevrons point out from the hall. Gold plates mark the machine doors.
 The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.
@@ -27,7 +27,7 @@ The two lantern arches now share a stepped frame. Leave the four by three openin
 
 The second revision gives the cyan chevrons a silver background. On an older floor, change the 22 exposed graphite road tiles at east offsets 29 through 43, between south offsets −3 and 3 to silver Tyrian. Leave the graphite edge strips and machine supports in place.
 
-The entrance, 144 road tiles, 164 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
+The entrance, 144 road tiles, 163 platform tiles and all 61 rail blocks are in place. Both platforms open onto the road. Keep the hazard panels and end rail at east 44 intact.
 
 Both lantern arches span the road. The machine rows have graphite and silver frames with cyan corners. The original 720-block shell and 265 permanent walking positions were checked before the north machine row moved. Protect all machine supports when applying older layers. The [equipment list](equipment.json) records the 16 installed positions across both banks.
 
@@ -49,7 +49,7 @@ Keep nether quartz out unless you want quartz glass. Redstone, lapis, emerald, b
 
 A basic servo holds three filter entries. The five tiers hold 3, 6, 9, 12 and 15 respectively. Match metadata on Thermal ores. For six entries, make a Hardened Servo with three pressed Invar plates, one red alloy ingot and two glass. Arrange the top row as plate, alloy, plate and the bottom row as glass, plate, glass.
 
-The survey confirms the positions above the floor. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The shell, cutaway and power study predate this change. Leave the supports beneath the north bank untouched.
+The survey confirms the positions above the floor. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The [power map](routing-study.json) and shell include the new cable route. Leave the supports beneath the north bank untouched.
 
 ## Steel bank
 
@@ -111,20 +111,19 @@ Each of the four lamps framing the panels has a small star cut one bit deep into
 
 The two illuminated overhangs and their silver front edges are installed. Keep the spaces behind the machine faces clear. The [service walk plan](../foundry-service-walk/) reaches the back of each bank from below. Follow its drawing for the access route. Preserve the three insulated spans below the road and both charged cable runs. See the [power and access map](../foundry-service-walk/power.svg).
 
-## Original power layout
+## Underfloor power
 
-The following counts record the earlier installation. The north row has since moved. Check every connection from below before work.
+Follow the [service walk](../foundry-service-walk/) to the north branch. The MV connector at east 31, north 7 sits two blocks below floor level. The five Basic Universal Cables form one continuous line.
 
-Each [MV connector](../foundry-service-walk/power-study.json) mounts beneath a Basic Universal Cable at east 31. That first cable turns into a straight run under the row. The 13 original cables and four vertical inputs are in place. Before installing the smelter, the far ends read 6,400 of 6,400 FE for ore and 10,240 of 10,240 FE for steel. The smelter charged to 8,000 of 8,000 FE from below. The first load test turned one cobblestone into one stone and the power bar refilled. A second test sent eight steel ingots directly to the return drawer. The [routing study](routing-study.json) lists the installed positions separately from the planned bottom inputs and rear conduits. Test each bank under load before moving production.
+| Height from floor | North offset | East offsets | Function |
+| --- | --- | --- | --- |
+| −1 | 7 | 31 | Inlet above the connector |
+| −1 | 6 | 31, 32 | Turn south and run east |
+| 0 | 6 | 32, 33 | Feed the chamber and smelter from below |
 
-| Bank | Planned rear conduit | Installed including inlet | Planned bottom inputs | Cable including inputs |
-| --- | ---: | ---: | --- | ---: |
-| Ore | 5 | 6 | Ore processing | 7 |
-| Steel | 3 | 11 | Carbon enrichment | 12 |
+Keep the cable at 33 connected sideways to 32. There is air below 33. Leave the graphite tile under the return crate at 34 and under the spare at 38. Preserve the two itemducts one block behind the intake and chamber.
 
-These counts assume the machines accept power from below. Keep the graphite floor intact until the machine is in position and its input face is confirmed. Work from the lower walk. Exchange only the tile directly beneath each load. Two graphite supports remain. Reuse them as covers when those machines go in. Keep the main east network route clear.
-
-The three planned conduit positions connect the future carbon buffer to the chest. Keep that path separate from the iron hopper. Test with a full pair arriving together before connecting an automatic coal supply. The west chamber still serves the whole workshop.
+The steel bank retains eleven cables including its inlet and three floor connections. Leave the rear carbon chest and hoppers accessible. Keep the future carbon feed separate from the iron hopper.
 
 ## Room to expand
 
@@ -139,7 +138,7 @@ Keep five layers beneath the road available for utilities and access. Separate t
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.
 2. **cheeks** (16) Cap both flared edges with short runs of cyan, lamps and graphite.
 3. **road** (144) Lay the center and two adjacent lanes first. Widen in pairs. Keep a temporary rail at each exposed end.
-4. **bays** (164) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
+4. **bays** (163) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
 5. **rail** (61) Close the full perimeter before opening the side routes. Retain the end stop until the next extension is ready.
 6. **portal** (56) Build the four side frames. Pass behind either end post to reach the service aisle.
 7. **fascia** (32) Frame the eight machine faces on each side, leaving the bottom opening free for equipment.
@@ -154,7 +153,7 @@ Keep five layers beneath the road available for utilities and access. Separate t
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | C | `minecraft:concrete` | 9 | color=cyan | 128 |
-| E | `chisel:tyrian` | 13 | variation=13 | 302 |
+| E | `chisel:tyrian` | 13 | variation=13 | 301 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 77 |
 | S | `chisel:tyrian` | 15 | variation=15 | 199 |
 | Y | `chisel:factory` | 6 | variation=6 | 14 |

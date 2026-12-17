@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 9,
+  "revision": 10,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. North machine survey supersedes the former manual smelter layout. Use ore-recipes.json for intake. Underfloor connections and automatic transfer settings require a new check. Reservations describe the original design. For current occupancy always read installed first.",
+  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. North machine survey supersedes the former manual smelter layout. Use ore-recipes.json for intake. Keep both bottom feeds clear. Confirm item transfer settings before batch loading.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -19,7 +19,7 @@
       31,
       1,
       -7,
-      "rear power and distribution"
+      "itemduct"
     ],
     [
       31,
@@ -67,13 +67,13 @@
       32,
       1,
       -7,
-      "rear power and distribution"
+      "itemduct"
     ],
     [
       32,
       1,
       -6,
-      "ore filter"
+      "enrichment"
     ],
     [
       32,
@@ -121,7 +121,7 @@
       33,
       1,
       -6,
-      "enrichment"
+      "smelting"
     ],
     [
       33,
@@ -169,7 +169,7 @@
       34,
       1,
       -6,
-      "smelting"
+      "ore return"
     ],
     [
       34,
@@ -217,7 +217,7 @@
       35,
       1,
       -6,
-      "ore return"
+      "clear"
     ],
     [
       35,
@@ -265,7 +265,7 @@
       36,
       1,
       -6,
-      "buffer"
+      "clear"
     ],
     [
       36,
@@ -313,7 +313,7 @@
       37,
       1,
       -6,
-      "spare"
+      "clear"
     ],
     [
       37,
@@ -361,7 +361,7 @@
       38,
       1,
       -6,
-      "spare"
+      "spare smelter"
     ],
     [
       38,
