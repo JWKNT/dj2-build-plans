@@ -13,7 +13,19 @@ Face the west bank east and the east bank west. Reserve the block behind each se
 
 ## North service walk
 
-The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [installed shared controller](north-service/link.json) replaces the separate rear hookups for west 1 and east 1. Skip their rear controllers, buses and cable drops. The two granite tiles at east offsets −4 and +4, height 0, north 22 are now oak trim. Apply this change over the architectural structure. Leave the drawer faces and rear service lanes clear. Both banks passed [individual transfer tests](north-service/link.json). All 32 drawer blocks in the first pair now have both locks set. Keep unused slots locked. Sort the mixed stock before assigning new bulk items and verify the network priority after any changes.
+The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [installed shared controller](north-service/link.json) replaces the separate rear hookups for west 1 and east 1. Skip their rear controllers, buses and cable drops. The two granite tiles at east offsets −4 and +4, height 0, north 22 are now oak trim. Apply this change over the architectural structure. Leave the drawer faces and rear service lanes clear. Both banks passed [individual transfer tests](north-service/link.json). All 32 drawer blocks in the first pair now have both locks set. Keep unused slots locked. Sort the mixed stock before assigning new bulk items and keep the shared storage bus at priority 1, above the hall drive at 0.
+
+## Metals aisle
+
+**Planned for the second pair of banks.** Use the [position list](metals.json) in place of the standard four-compartment drawers at north offsets 25 through 28. The image shows the order you see while standing between the banks. Iron and steel are nearest the hall.
+
+![Two metal elevations viewed from the center aisle](metals.svg)
+
+Extend the stone shell through the pier at north 29. The five new rows take 76 Atum limestone, 64 black granite, 16 cyan concrete, 11 lamps and 4 magenta concrete. Move the [temporary rail](end-rail.json) to 29 once the new floor is safe. Leave the permanent piers in place.
+
+Keep two blocks clear above the rear paths. Three oak trim pieces behind row three on each side can bridge the gap to the first banks. The geometry has been checked. Test both extensions separately with one sample before loading either wall. Use one network connection per drawer group. Leave the second set of bus and controller positions unused if both tests pass.
+
+Use a dedicated compacting drawer for each metal with a compatible recipe. Test one ingot and confirm its conversions and return count before moving stock. A block, nine ingots and 81 nuggets can describe the same material. Count it once. Leave incompatible items in digital storage and keep the seven reserves locked and empty.
 
 ## Drawer assignments
 

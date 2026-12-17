@@ -4,10 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check storage priorities and sort the locked banks | Review the constrained workshop crossing | Plan the next storage moves |
-| Frame builder | Find temporary storage for sorting | Check access under the [new canopy](works-canopy/) | Verify the gabbro sill from both ends |
+| House lead | Extend the [metals aisle](hub-drawer-gallery/#metals-aisle) | Assign and test compacting drawers | Sort the first two locked banks |
+| Frame builder | Stage 64 black granite | Source four magenta concrete | Verify the gabbro sill from both ends |
 | Workshop | Check supplies for the machine banks | Check spare fuel capacity | Sort spare components by type |
-| Survey | Check sightlines at the [hub approach](hub-approach/) | Report any blocked access near the drawers | Check the new mixer from the presses |
+| Survey | Stage 76 Atum limestone | Source 16 cyan concrete | Check the new mixer from the presses |
 
 ## Foundry handoff
 
