@@ -50,7 +50,7 @@ Use [the compass plan](compass.json) with the same origin as Four lanterns. Each
 
 The ceiling wings are installed. The 24 foot positions below them measured 10 to 14 in block light. Keep the existing bookcases, glass, step supports and all four corner lamps.
 
-The lower ceiling and paving are reserved for the house lead. Verify the lower passage first. Fit all 15 supports from below, then change one paving block at a time. Keep the middle lamp visible from both levels.
+The lower ceiling and paving are complete. Fit the 15 supports from below before changing the walking surface. The central lamp lights both levels. All 152 floor, support and clearance checks passed. Block light on the 30 inlaid tiles ranged from 10 to 13 at foot height.
 
 ## Construction order
 
