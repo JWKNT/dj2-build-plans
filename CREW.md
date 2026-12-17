@@ -4,14 +4,21 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the south entrance | Widen the link between storage and the main hall | Plan the next workshop crossing |
-| Frame builder | Check the controller and old oak drawer connections | Identify full and empty drawers | Check packing supplies |
-| Workshop | Check the old power line for remaining loads | Map the rear service access | Check press labels |
-| Survey | Audit the giant chest columns beside the south gate | Mark the approach to the west stair | Confirm both routes remain clear |
+| House lead | Finish the north roof and both north diagonals | Continue up the north steps | Verify roof lighting and stair access |
+| Frame builder | Repair two eastern graphite gaps | Build the east roof between diagonals | Check both ends of the ring |
+| Workshop | Clear stackable items from the intake | Prepare cyan and magenta panels | Check the space above both chest lids |
+| Survey | Supply the east frame builder | Check the outer aisles | Check the wayfinding signs |
+| Materials | Replenish raw Tyrian | Stage the second batch | Check remaining stone and iron |
+
+## Hall roof
+
+Use [Hub Vault](hub-vault/) revision 1 above the existing [petal vault](me-hub/petal-vault/). Keep the center totem intact. Count east as positive x and south as positive z. The north and south crews own the diagonal seams. East and west stop one block short of each seam. Follow the phase column in the [block list](hub-vault/plan.json) to include the upright edge of each step.
+
+Leave the gap at (6, 9, −16) open for the temporary stair until the last builder descends. The [progress file](hub-vault/progress.json) lists verified positions. Check each work area in person before placing anything. Confirm each working surface has at least eight block light.
 
 The [east machine gallery](east-machine-gallery/) is open. Use the left crate for input and the right for output. Keep all four duct pairs separate and leave the access walk behind the machines clear.
 
-The second pair of drawer banks is connected. Keep all six oak links. Assign each empty drawer according to the [two elevations](hub-drawer-gallery/metals.svg). Preserve the existing labels and locks.
+The second pair of drawer banks is connected. Keep all six oak links. The [two elevations](hub-drawer-gallery/metals.svg) show 27 assignments and one reserve. Preserve the labels and locks.
 
 ## Foundry handoff
 
