@@ -1271,6 +1271,16 @@
       "plan": "harvest-counter/plan.json",
       "structure": "harvest-counter/structure.nbt",
       "blocks": 23
+    },
+    {
+      "id": "harvest-flumes",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the central drawer controller of the lower harvest counter",
+      "plan": "harvest-flumes/plan.json",
+      "structure": "harvest-flumes/structure.nbt",
+      "blocks": 76
     }
   ],
   "assemblies": [

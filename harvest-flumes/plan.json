@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "project": "harvest-flumes",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the central drawer controller of the lower harvest counter",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -9,
+      0,
+      -10
+    ],
+    [
+      9,
+      2,
+      2
+    ]
+  ],
+  "phases": {
+    "bridge": "Work on one side at a time. Join the two existing elbows with seventeen clear itemducts overhead. Check both arms of each joint. Recover the eleven straight floor sections only when the upper path is connected and the old path is empty.",
+    "soffit": "Line the underside of each run in blue with paired marble bands and three recessed lights. Keep both end risers accessible.",
+    "fascia": "Frame the inside face with three blue bays. Stop at the fourth marble block, before the rail curve."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 24
+    },
+    "I": {
+      "id": "thermaldynamics:duct_32",
+      "meta": 0,
+      "properties": {
+        "meta": "0"
+      },
+      "count": 34
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 12
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-9, 0, -10, "I", "bridge"],
+    [9, 0, -10, "I", "bridge"],
+    [-9, 0, 2, "I", "bridge"],
+    [9, 0, 2, "I", "bridge"],
+    [-9, 1, -10, "I", "bridge"],
+    [9, 1, -10, "I", "bridge"],
+    [-9, 1, -9, "B", "soffit"],
+    [9, 1, -9, "B", "soffit"],
+    [-9, 1, -8, "L", "soffit"],
+    [9, 1, -8, "L", "soffit"],
+    [-9, 1, -7, "M", "soffit"],
+    [9, 1, -7, "M", "soffit"],
+    [-9, 1, -6, "B", "soffit"],
+    [9, 1, -6, "B", "soffit"],
+    [-9, 1, -5, "B", "soffit"],
+    [9, 1, -5, "B", "soffit"],
+    [-9, 1, -4, "L", "soffit"],
+    [9, 1, -4, "L", "soffit"],
+    [-9, 1, -3, "B", "soffit"],
+    [9, 1, -3, "B", "soffit"],
+    [-9, 1, -2, "B", "soffit"],
+    [9, 1, -2, "B", "soffit"],
+    [-9, 1, -1, "M", "soffit"],
+    [9, 1, -1, "M", "soffit"],
+    [-9, 1, 0, "L", "soffit"],
+    [9, 1, 0, "L", "soffit"],
+    [-9, 1, 1, "B", "soffit"],
+    [9, 1, 1, "B", "soffit"],
+    [-9, 1, 2, "I", "bridge"],
+    [9, 1, 2, "I", "bridge"],
+    [-9, 2, -10, "I", "bridge"],
+    [-8, 2, -10, "M", "fascia"],
+    [8, 2, -10, "M", "fascia"],
+    [9, 2, -10, "I", "bridge"],
+    [-9, 2, -9, "I", "bridge"],
+    [-8, 2, -9, "B", "fascia"],
+    [8, 2, -9, "B", "fascia"],
+    [9, 2, -9, "I", "bridge"],
+    [-9, 2, -8, "I", "bridge"],
+    [-8, 2, -8, "B", "fascia"],
+    [8, 2, -8, "B", "fascia"],
+    [9, 2, -8, "I", "bridge"],
+    [-9, 2, -7, "I", "bridge"],
+    [-8, 2, -7, "M", "fascia"],
+    [8, 2, -7, "M", "fascia"],
+    [9, 2, -7, "I", "bridge"],
+    [-9, 2, -6, "I", "bridge"],
+    [-8, 2, -6, "B", "fascia"],
+    [8, 2, -6, "B", "fascia"],
+    [9, 2, -6, "I", "bridge"],
+    [-9, 2, -5, "I", "bridge"],
+    [-8, 2, -5, "B", "fascia"],
+    [8, 2, -5, "B", "fascia"],
+    [9, 2, -5, "I", "bridge"],
+    [-9, 2, -4, "I", "bridge"],
+    [-8, 2, -4, "M", "fascia"],
+    [8, 2, -4, "M", "fascia"],
+    [9, 2, -4, "I", "bridge"],
+    [-9, 2, -3, "I", "bridge"],
+    [-8, 2, -3, "B", "fascia"],
+    [8, 2, -3, "B", "fascia"],
+    [9, 2, -3, "I", "bridge"],
+    [-9, 2, -2, "I", "bridge"],
+    [-8, 2, -2, "B", "fascia"],
+    [8, 2, -2, "B", "fascia"],
+    [9, 2, -2, "I", "bridge"],
+    [-9, 2, -1, "I", "bridge"],
+    [-8, 2, -1, "M", "fascia"],
+    [8, 2, -1, "M", "fascia"],
+    [9, 2, -1, "I", "bridge"],
+    [-9, 2, 0, "I", "bridge"],
+    [9, 2, 0, "I", "bridge"],
+    [-9, 2, 1, "I", "bridge"],
+    [9, 2, 1, "I", "bridge"],
+    [-9, 2, 2, "I", "bridge"],
+    [9, 2, 2, "I", "bridge"]
+  ],
+  "changes": [
+    [
+      -9,
+      -1,
+      -9,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -8,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -7,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -6,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -5,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -4,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -3,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -2,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      -1,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      0,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      -9,
+      -1,
+      1,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -9,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -8,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -7,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -6,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -5,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -4,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -3,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -2,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      -1,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      0,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      -1,
+      1,
+      "I",
+      "Recover after verifying the overhead route on this side"
+    ],
+    [
+      9,
+      2,
+      -3,
+      "T",
+      "Remove before installing the east span"
+    ],
+    [
+      9,
+      2,
+      -1,
+      "T",
+      "Remove before installing the east span"
+    ]
+  ],
+  "protect": [
+    "both ladder landings",
+    "press connections and service access",
+    "outer guardrails",
+    "existing end ducts and rear collector",
+    "rails and redstone",
+    "two blocks of clear headroom"
+  ],
+  "notes": [
+    "Walk from the ladder to the [crop drawers](../harvest-counter/) on flat hempcrete. The clear service side of each beam faces the outer wall. Look up from that strip to check for items.",
+    "Bring 23 itemducts to start. Reuse 11 from the first aisle on the second and return the last 11 to stores. Both aisles together use 12 extra ducts, 24 blue Tyrian, 12 marble and 6 lamps.",
+    "The Java structure shows the added blocks only. It omits the existing equipment and floor. Place the ducts by hand for automatic connections."
+  ]
+}
