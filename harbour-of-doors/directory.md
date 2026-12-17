@@ -2,6 +2,14 @@
 
 Stand on the middle stair level with the sandstone court. Turn back toward the lake. The north walk is on your right. The brass and blue posts beside the stairs mark the existing court.
 
+## Sign plan
+
+Use [the sign positions and text](signs.json) for the two stair directories and fifteen bay names. These are separate from the 1,995 blocks of the harbour. Bring 17 oak signs and one block of black granite.
+
+- Mount the directories on the inside faces of the two existing posts at the foot of the stair. Leave the middle lane open. The first line gives the range of bays on that side. The following lines list three landmarks.
+- Follow each walk from east to west. Fit each bay name to the granite upright nearest the stair, facing the aisle. At Arcana, add the granite above the blue rail before mounting the sign.
+- Read each position as east, up, south from the harbour anchor. The sign occupies the cell next to its backing. The four lines of text include blank lines. Check the lettering from the indicated standing position and keep all portal openings clear.
+
 ## Existing entrances
 
 | Destination | Approach | Keep clear |

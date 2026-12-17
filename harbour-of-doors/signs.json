@@ -1,0 +1,446 @@
+{
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "revision": 1,
+  "harbourRevision": 3,
+  "materials": {
+    "minecraft:sign": 17,
+    "K": 1
+  },
+  "stair": [
+    {
+      "backing": [
+        -1,
+        2,
+        -2
+      ],
+      "sign": [
+        -1,
+        2,
+        -1
+      ],
+      "facing": "south",
+      "text": [
+        "NORTH / N1-N8",
+        "N2 Erebus",
+        "N6 Skythern",
+        "N8 Arcana"
+      ]
+    },
+    {
+      "backing": [
+        -1,
+        2,
+        2
+      ],
+      "sign": [
+        -1,
+        2,
+        1
+      ],
+      "facing": "north",
+      "text": [
+        "SOUTH / S1-S7",
+        "S1 Aether",
+        "S4 Deep Dark",
+        "S7 Vethea"
+      ]
+    }
+  ],
+  "bays": [
+    {
+      "bay": "N1",
+      "stand": [
+        -9,
+        1,
+        -5
+      ],
+      "backing": [
+        -8,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -8,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N1  -",
+        "ICEIKA",
+        ""
+      ]
+    },
+    {
+      "bay": "N2",
+      "stand": [
+        -17,
+        1,
+        -5
+      ],
+      "backing": [
+        -16,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -16,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N2  -",
+        "EREBUS",
+        ""
+      ]
+    },
+    {
+      "bay": "N3",
+      "stand": [
+        -25,
+        1,
+        -5
+      ],
+      "backing": [
+        -24,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -24,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N3  -",
+        "EDEN",
+        ""
+      ]
+    },
+    {
+      "bay": "N4",
+      "stand": [
+        -32,
+        1,
+        -5
+      ],
+      "backing": [
+        -31,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -31,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N4  -",
+        "WILDWOOD",
+        ""
+      ]
+    },
+    {
+      "bay": "N5",
+      "stand": [
+        -39,
+        1,
+        -5
+      ],
+      "backing": [
+        -38,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -38,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N5  -",
+        "APALACHIA",
+        ""
+      ]
+    },
+    {
+      "bay": "N6",
+      "stand": [
+        -46,
+        1,
+        -5
+      ],
+      "backing": [
+        -45,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -45,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N6  -",
+        "SKYTHERN",
+        ""
+      ]
+    },
+    {
+      "bay": "N7",
+      "stand": [
+        -57,
+        1,
+        -5
+      ],
+      "backing": [
+        -56,
+        2,
+        -9
+      ],
+      "addGranite": false,
+      "sign": [
+        -56,
+        2,
+        -8
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N7  -",
+        "MORTUM",
+        ""
+      ]
+    },
+    {
+      "bay": "N8",
+      "stand": [
+        -65,
+        1,
+        -5
+      ],
+      "backing": [
+        -64,
+        2,
+        -8
+      ],
+      "addGranite": true,
+      "sign": [
+        -64,
+        2,
+        -7
+      ],
+      "facing": "south",
+      "text": [
+        "",
+        "-  N8  -",
+        "ARCANA",
+        ""
+      ]
+    },
+    {
+      "bay": "S1",
+      "stand": [
+        -9,
+        1,
+        5
+      ],
+      "backing": [
+        -8,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -8,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "",
+        "-  S1  -",
+        "AETHER",
+        ""
+      ]
+    },
+    {
+      "bay": "S2",
+      "stand": [
+        -17,
+        1,
+        5
+      ],
+      "backing": [
+        -16,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -16,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "",
+        "-  S2  -",
+        "UNDERWORLD",
+        ""
+      ]
+    },
+    {
+      "bay": "S3",
+      "stand": [
+        -25,
+        1,
+        5
+      ],
+      "backing": [
+        -24,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -24,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "-  S3  -",
+        "",
+        "ABYSSAL",
+        "WASTELAND"
+      ]
+    },
+    {
+      "bay": "S4",
+      "stand": [
+        -33,
+        1,
+        5
+      ],
+      "backing": [
+        -32,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -32,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "-  S4  -",
+        "",
+        "DEEP DARK",
+        "& VOID"
+      ]
+    },
+    {
+      "bay": "S5",
+      "stand": [
+        -41,
+        1,
+        5
+      ],
+      "backing": [
+        -40,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -40,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "-  S5  -",
+        "",
+        "ENDER",
+        "UTILITIES"
+      ]
+    },
+    {
+      "bay": "S6",
+      "stand": [
+        -49,
+        1,
+        5
+      ],
+      "backing": [
+        -48,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -48,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "-  S6  -",
+        "",
+        "DRACONIC",
+        "EVOLUTION"
+      ]
+    },
+    {
+      "bay": "S7",
+      "stand": [
+        -57,
+        1,
+        5
+      ],
+      "backing": [
+        -56,
+        2,
+        9
+      ],
+      "addGranite": false,
+      "sign": [
+        -56,
+        2,
+        8
+      ],
+      "facing": "north",
+      "text": [
+        "",
+        "-  S7  -",
+        "VETHEA",
+        ""
+      ]
+    }
+  ]
+}
