@@ -13,6 +13,10 @@ Use the east road from [Aster Foundry](../aster-foundry/). This second section e
 **South bank** · Run the plate press east along south 6, with the second mold at south 10. The three central blocks are the press, with three spaces at each end for chests and conveyors. Rise through a service column at the side and feed power above each head. Keep the crossing between rows clear.
 Leave the original lines operating while the deck and utilities go in. Transfer one machine at a time. Preserve molds, inventories and electrodes. Run a known plate order and check the return before moving the next machine.
 
+## On site
+
+The full road and striped end stop are in place. All 119 walking spaces registered light levels 11–14. Move the temporary graphite rails at east 46–59 out to the two banks as the floors advance. Keep the original machines running during construction.
+
 ## Construction order
 
 1. **road** (162) Continue the silver road east with a graphite edge. Keep the middle seven lanes clear.
