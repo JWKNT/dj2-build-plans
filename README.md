@@ -116,6 +116,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Library vault](library-vault/) | 1 | Built. Twin terracotta frames with a sun and crescent moon. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the cobble spring with two recessed lights. | The collection hopper just behind the oak drawer |
 | [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
+| [Harbour of doors](harbour-of-doors/) | 1 | In progress. Twin portal piers with fourteen reserved bays. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
