@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "project": "harvest-pantry",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center floor tile of Aster Hall under the main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      1,
+      16
+    ],
+    [
+      -4,
+      4,
+      16
+    ]
+  ],
+  "phases": {
+    "counter": "Extend the two existing graphite feet westward by three blocks. The railing stays intact.",
+    "serving": "Aim south from the north aisle. Set the full four-compartment oak drawer between the two magenta squares, with silver outside.",
+    "frieze": "Place three graphite panels between two lamps. Make the gold relief after fitting the upper trim.",
+    "cornice": "Finish with two silver blocks on each side of the graphite keystone."
+  },
+  "palette": {
+    "D": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 2,
+      "properties": {
+        "block": "full4",
+        "facing": "north",
+        "variant": "oak"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 7
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [-8, 1, 16, "E", "counter"],
+    [-7, 1, 16, "E", "counter"],
+    [-6, 1, 16, "E", "counter"],
+    [-8, 2, 16, "S", "serving"],
+    [-7, 2, 16, "M", "serving"],
+    [-6, 2, 16, "D", "serving"],
+    [-5, 2, 16, "M", "serving"],
+    [-4, 2, 16, "S", "serving"],
+    [-8, 3, 16, "L", "frieze"],
+    [-7, 3, 16, "E", "frieze"],
+    [-6, 3, 16, "E", "frieze"],
+    [-5, 3, 16, "E", "frieze"],
+    [-4, 3, 16, "L", "frieze"],
+    [-8, 4, 16, "S", "cornice"],
+    [-7, 4, 16, "S", "cornice"],
+    [-6, 4, 16, "E", "cornice"],
+    [-5, 4, 16, "S", "cornice"],
+    [-4, 4, 16, "S", "cornice"]
+  ],
+  "changes": [],
+  "protect": [
+    "south door and five-wide main aisle",
+    "workshop curing bath",
+    "two graphite feet at west four and five",
+    "existing lamp above the counter",
+    "continuous walkway in front of the drawer"
+  ],
+  "notes": [
+    "![North elevation](north.svg)",
+    "The bread drawer faces the workshop. Collect a meal by left-clicking a food icon. Right-click the same square with food to refill it. Keep the space in front of the drawer open.",
+    "The [bit pattern](relief.json) is the finishing pass after the full blocks. A dot marks air. Look south and read from the left. Take 84 bits from the front of each lamp in a diamond. Fit those 168 bits to the faces of the three graphite panels, one bit deep. The grain heads mirror each other.",
+    "The Java structure has the 18 new full blocks before carving. The two graphite feet already in the hall, the relief and the food are separate. The oak drawer is equipment. The four finishes come from the existing hall palette."
+  ]
+}

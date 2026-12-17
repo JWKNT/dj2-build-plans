@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Plan a landing at the harvest end of the farm | Check the galley feed from storage | Review the underside of the upper hall from the stair |
-| Pier crew | Collect loose Tyrian and torches | Check storage for spare trim | Inspect the lookout from the harbour |
-| North | Survey the galley and shared equipment | Check the landing for crops and cables | Mark clear access to the drawer room |
+| House lead | Build the [harvest pantry](harvest-pantry/) and fit the gold relief | Test drawer access from the workshop | Review the underside of the upper hall from the stair |
+| Pier crew | Check the pantry sight line from the south door | Locate surplus crops for the last drawer | Inspect the lookout from the harbour |
+| North | Inspect the raised [harvest flumes](harvest-flumes/) from both stair landings | Report any blocked tool faces | Mark clear access to the drawer room |
 | Supply | Keep two spare rail lamps | Count spare ducts and filters | Keep one sign for the galley |
 
 ## West harbour

@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile of Aster Hall under the main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "view": "Look south. Row zero is at the top. Column zero is on the east (left) edge. Local bit (x,y,z) equals (15 minus column, 15 minus row, depth).",
+  "key": {
+    "L": "chisel:glowstone1@15",
+    ".": "air"
+  },
+  "panels": [
+    {
+      "position": [
+        -8,
+        3,
+        16
+      ],
+      "depth": 0,
+      "operation": "chip",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLL..LLLLLLL",
+        "LLLLLL....LLLLLL",
+        "LLLLL......LLLLL",
+        "LLLL........LLLL",
+        "LLL..........LLL",
+        "LL............LL",
+        "LL............LL",
+        "LLL..........LLL",
+        "LLLL........LLLL",
+        "LLLLL......LLLLL",
+        "LLLLLL....LLLLLL",
+        "LLLLLLL..LLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    },
+    {
+      "position": [
+        -7,
+        3,
+        15
+      ],
+      "depth": 15,
+      "operation": "place",
+      "rows": [
+        "................",
+        ".........L......",
+        ".........LL.....",
+        "........LL......",
+        ".....L..L..LL...",
+        ".....LL.L.LL....",
+        "......LL.LL.....",
+        "........LL......",
+        "...LL..L...L....",
+        "....LLLL..LL....",
+        ".....LL..LL.....",
+        ".......LL.......",
+        "......LL........",
+        "....LL..........",
+        "...L............",
+        "................"
+      ]
+    },
+    {
+      "position": [
+        -6,
+        3,
+        15
+      ],
+      "depth": 15,
+      "operation": "place",
+      "rows": [
+        "................",
+        "................",
+        "................",
+        "................",
+        ".....LLLLLL.....",
+        "...LLL.LLL.LL...",
+        "..LLL.LLL.LLLL..",
+        ".LLL.LLL.LLLLLL.",
+        ".LLLLLLLLLLLLLL.",
+        ".LLLLLLLLLLLLLL.",
+        "..LLLLLLLLLLLL..",
+        "...LLLLLLLLLL...",
+        "................",
+        "................",
+        "................",
+        "................"
+      ]
+    },
+    {
+      "position": [
+        -5,
+        3,
+        15
+      ],
+      "depth": 15,
+      "operation": "place",
+      "rows": [
+        "................",
+        "......L.........",
+        ".....LL.........",
+        "......LL........",
+        "...LL..L..L.....",
+        "....LL.L.LL.....",
+        ".....LL.LL......",
+        "......LL........",
+        "....L...L..LL...",
+        "....LL..LLLL....",
+        ".....LL..LL.....",
+        ".......LL.......",
+        "........LL......",
+        "..........LL....",
+        "............L...",
+        "................"
+      ]
+    },
+    {
+      "position": [
+        -4,
+        3,
+        16
+      ],
+      "depth": 0,
+      "operation": "chip",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLL..LLLLLLL",
+        "LLLLLL....LLLLLL",
+        "LLLLL......LLLLL",
+        "LLLL........LLLL",
+        "LLL..........LLL",
+        "LL............LL",
+        "LL............LL",
+        "LLL..........LLL",
+        "LLLL........LLLL",
+        "LLLLL......LLLLL",
+        "LLLLLL....LLLLLL",
+        "LLLLLLL..LLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    }
+  ]
+}
