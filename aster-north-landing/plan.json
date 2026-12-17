@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-north-landing",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -23,17 +23,15 @@
     ]
   ],
   "phases": {
-    "floor": "Carry the five hall finishes across all seventeen columns. Seat five lamps in the north row.",
+    "floor": "Set the five flush lamps along the north row. Continue the granite lines beneath the two short rails.",
     "guard": "Return the two end rails south and set a lamp in each short rail. Keep the central passage five wide."
   },
   "palette": {
-    "C": {
-      "id": "minecraft:concrete",
-      "meta": 9,
-      "properties": {
-        "color": "cyan"
-      },
-      "count": 4
+    "A": {
+      "id": "atum:limestone",
+      "meta": 0,
+      "properties": {},
+      "count": 2
     },
     "E": {
       "id": "chisel:tyrian",
@@ -43,6 +41,14 @@
       },
       "count": 36
     },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 5
+    },
     "L": {
       "id": "chisel:glowstone1",
       "meta": 15,
@@ -50,14 +56,6 @@
         "variation": "15"
       },
       "count": 7
-    },
-    "M": {
-      "id": "minecraft:concrete",
-      "meta": 2,
-      "properties": {
-        "color": "magenta"
-      },
-      "count": 3
     },
     "S": {
       "id": "chisel:tyrian",
@@ -91,13 +89,13 @@
     [-6, 0, -18, "S", "floor"],
     [-5, 0, -18, "S", "floor"],
     [-4, 0, -18, "E", "floor"],
-    [-3, 0, -18, "C", "floor"],
+    [-3, 0, -18, "K", "floor"],
     [-2, 0, -18, "E", "floor"],
-    [-1, 0, -18, "M", "floor"],
+    [-1, 0, -18, "A", "floor"],
     [0, 0, -18, "S", "floor"],
-    [1, 0, -18, "M", "floor"],
+    [1, 0, -18, "A", "floor"],
     [2, 0, -18, "E", "floor"],
-    [3, 0, -18, "C", "floor"],
+    [3, 0, -18, "K", "floor"],
     [4, 0, -18, "E", "floor"],
     [5, 0, -18, "S", "floor"],
     [6, 0, -18, "S", "floor"],
@@ -108,13 +106,13 @@
     [-6, 0, -17, "S", "floor"],
     [-5, 0, -17, "S", "floor"],
     [-4, 0, -17, "E", "floor"],
-    [-3, 0, -17, "C", "floor"],
+    [-3, 0, -17, "K", "floor"],
     [-2, 0, -17, "E", "floor"],
     [-1, 0, -17, "S", "floor"],
-    [0, 0, -17, "M", "floor"],
+    [0, 0, -17, "K", "floor"],
     [1, 0, -17, "S", "floor"],
     [2, 0, -17, "E", "floor"],
-    [3, 0, -17, "C", "floor"],
+    [3, 0, -17, "K", "floor"],
     [4, 0, -17, "E", "floor"],
     [5, 0, -17, "S", "floor"],
     [6, 0, -17, "S", "floor"],
@@ -143,6 +141,7 @@
     "Two outer maintenance paths"
   ],
   "notes": [
-    "These three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). They were part of the first gallery drawing. Both projects keep the same anchor. The five-wide hall entrance is open. The gallery rail at north 24 is the current boundary. Restore the hall guard before extending the gallery."
+    "The three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). Two limestone squares pick up the pale paths in the gallery. A black granite tile marks the center between the steel plates. Keep all five lanes through the entrance open.",
+    "The temporary end rail now stands at north 29. Keep the two short rails here in place when extending the gallery."
   ]
 }

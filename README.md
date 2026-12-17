@@ -104,7 +104,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Hub east link](hub-east-link/) | 1 | Built. Three lanes from the east gate to the foundry landing. | The center floor tile under the future main controller |
 | [Hub service walk](hub-service-walk/) | 2 | Built. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |
 | [Hub vault](hub-vault/) | 1 | In progress. Six stepped roof panels over Aster Hall with a removable center. | The center floor tile under the future main controller |
-| [Aster north landing](aster-north-landing/) | 1 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
+| [Aster north landing](aster-north-landing/) | 2 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
 | [Hub drawer gallery](hub-drawer-gallery/) | 2 | In progress. Stone arches, eight drawer panels and a seven-wide aisle. | The center floor tile under the future main controller |
 | [Aster foundry](aster-foundry/) | 10 | Built. A stepped skylight spans the powered banks. An iron hopper feeds the two infusers, smelter and steel drawer. | The center floor tile under the future main controller |
 | [Foundry service walk](foundry-service-walk/) | 1 | Built. Guarded lower walk with access beneath both machine banks. | The center floor tile under the future main controller |

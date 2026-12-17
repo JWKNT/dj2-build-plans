@@ -1,26 +1,27 @@
 # Aster North Landing
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-These three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). They were part of the first gallery drawing. Both projects keep the same anchor. The five-wide hall entrance is open. The gallery rail at north 24 is the current boundary. Restore the hall guard before extending the gallery.
+The three rows connect [Aster Hall](../me-hub/) to the [drawer gallery](../hub-drawer-gallery/). Two limestone squares pick up the pale paths in the gallery. A black granite tile marks the center between the steel plates. Keep all five lanes through the entrance open.
+The temporary end rail now stands at north 29. Keep the two short rails here in place when extending the gallery.
 
 ## Construction order
 
-1. **floor** (51) Carry the five hall finishes across all seventeen columns. Seat five lamps in the north row.
+1. **floor** (51) Set the five flush lamps along the north row. Continue the granite lines beneath the two short rails.
 2. **guard** (16) Return the two end rails south and set a lamp in each short rail. Keep the central passage five wide.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| C | `minecraft:concrete` | 9 | color=cyan | 4 |
+| A | `atum:limestone` | 0 |  | 2 |
 | E | `chisel:tyrian` | 13 | variation=13 | 36 |
+| K | `undergroundbiomes:igneous_stone` | 1 | type=black_granite | 5 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 7 |
-| M | `minecraft:concrete` | 2 | color=magenta | 3 |
 | S | `chisel:tyrian` | 15 | variation=15 | 17 |
 
 ## Layers
