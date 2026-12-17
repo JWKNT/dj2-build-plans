@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -370,6 +370,153 @@
         1,
         5
       ]
-    ]
+    ],
+    "finish": "chisel:tyrian@13",
+    "panels": [
+      {
+        "at": [
+          6,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "west"
+        ]
+      },
+      {
+        "at": [
+          7,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north"
+        ]
+      },
+      {
+        "at": [
+          8,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          9,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          10,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          11,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          12,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          13,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          14,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "north",
+          "south"
+        ]
+      },
+      {
+        "at": [
+          15,
+          -1,
+          4
+        ],
+        "faces": [
+          "down",
+          "east",
+          "north",
+          "south"
+        ]
+      }
+    ],
+    "channels": 1,
+    "transport_branch": {
+      "before_split": 2,
+      "original_terminal_feed": 1,
+      "east_counter_feed": 1
+    },
+    "paired_output": true,
+    "downstream": [
+      [
+        15,
+        0,
+        4
+      ],
+      [
+        15,
+        1,
+        4
+      ],
+      [
+        15,
+        2,
+        4
+      ]
+    ],
+    "floor_tile_recovered": true
   }
 }

@@ -55,3 +55,29 @@ class EastCounter(unittest.TestCase):
         raw = gzip.decompress((home/'east-counter.nbt').read_bytes())
         for v in plan['palette'].values():
             self.assertIn(v.split('@')[0].encode(),raw)
+
+    def test_transport_covers(self):
+        kiosk = load('east-counter')
+        v = kiosk['verified']
+        self.assertTrue(v['paired_output'])
+        self.assertTrue(v['floor_tile_recovered'])
+        self.assertEqual(v['downstream'],kiosk['feed']['downstream'])
+        self.assertEqual(v['channels'],1)
+        split = v['transport_branch']
+        self.assertEqual(split['before_split'],split['original_terminal_feed']+split['east_counter_feed'])
+        self.assertEqual(split['east_counter_feed'],1)
+        self.assertEqual(v['finish'],kiosk['palette']['E'])
+        self.assertEqual([p['at'] for p in v['panels']], v['transport'])
+        self.assertEqual(sum(len(p['faces']) for p in v['panels']),29)
+        for p in v['panels']:
+            x, y, z = p['at']
+            expected = {'down'}
+            if x == 6:
+                expected.add('west')
+            else:
+                expected.add('north')
+                if x != 7:
+                    expected.add('south')
+                if x == 15:
+                    expected.add('east')
+            self.assertEqual(set(p['faces']),expected)
