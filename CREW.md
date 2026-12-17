@@ -4,16 +4,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Plan a landing at the harvest end of the farm | Check the galley feed from storage | Fit a pair of trial lamps on the grand stair |
-| Pier crew | Survey the stair rails and side paths | Locate torches attached to the proposed lamp positions | Check sightlines below the flight |
+| House lead | Plan a landing at the harvest end of the farm | Check the galley feed from storage | Review the underside of the upper hall from the stair |
+| Pier crew | Collect loose Tyrian and torches | Check storage for spare trim | Inspect the lookout from the harbour |
 | North | Survey the galley and shared equipment | Check the landing for crops and cables | Mark clear access to the drawer room |
-| Supply | Reserve thirty lattice lamps for the stair | Count spare ducts and filters | Keep one sign for the galley |
+| Supply | Keep two spare rail lamps | Count spare ducts and filters | Keep one sign for the galley |
 
 ## West harbour
 
 All fifteen bay signs and both stair directories are in place. Use the [directory](harbour-of-doors/directory.md) and [bay map](harbour-of-doors/berths.svg) for travel. All three crossings are open. Follow the four lanterns to the beach or continue west to Mortum and Arcana. Keep the active Aether gate at N1 and Erebus gate at N2 clear. S1 is reserved for Iceika. Preserve the waterfall and the inlet.
 
-The [work orders](harbour-of-doors/orders.md) and [checked columns](harbour-of-doors/checked.svg) document the finished shell. Use them for repairs. The [stair lamps](harbour-stair/rail-lamps.md) are still proposed. Leave the side walkway and all three stair lanes clear.
+The [work orders](harbour-of-doors/orders.md) and [checked columns](harbour-of-doors/checked.svg) document the finished shell. Use them for repairs. The [stair lamps](harbour-stair/rail-lamps.md) are in place. Keep the lookout opening and all three stair lanes clear.
 
 ## Lantern Pier
 

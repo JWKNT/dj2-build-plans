@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "harbour-stair-rails",
   "revision": 1,
-  "status": "Proposed",
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
   "axes": [
@@ -885,12 +885,11 @@
     "All stair blocks"
   ],
   "phases": {
-    "rail": "Fit the fifteen lamp pairs from the lower landing up."
+    "rail": "Restore paired lattice lamps above the dark Tyrian bases. Keep all three stair lanes clear."
   },
   "notes": [
-    "Use the harbour stair anchor. Keep all three lanes open and leave the north walkway at west 34 clear.",
-    "Fit a pair of lamps at west 3, then every four rows through west 59. Each lamp replaces the blue top block above the dark rail base. Keep the two existing lamps at west 62.",
-    "Before changing a support, collect the wall torch attached to its east face. Replace a single rail block and confirm the lamp before opening the other side. Work from the stair.",
-    "Remove the remaining side torches only after testing the new lighting along every lane and at all side paths. Keep both standing court torches. Relight any dim positions immediately."
+    "The lamps sit at west 3 and every fourth row through west 59. The original pair at west 62 remains in place.",
+    "Leave the two standing court torches, the directory signs and the lookout lights in place. Preserve the open north side at west 34.",
+    "The change list records the old rail blocks and wall torches. All of those changes are complete. Use the block list for repairs."
   ]
 }

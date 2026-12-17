@@ -2,7 +2,7 @@
 
 **Built** · House lead · Revision 1
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Verified positions](progress.json) · [Proposed rail lighting](rail-lamps.md)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Verified positions](progress.json) · [Installed rail lighting](rail-lamps.md)
 
 ![Plan and west-facing profile of all 62 rows](lanes.svg)
 
@@ -20,6 +20,8 @@ Carry the gabbro center down to the court. Fit black granite on either side. Che
 
 ## Surface check
 
-All 162 new treads face west and form straight bottom stairs. Block light above these treads measured 10–12 on installation. The top eight rows remain gabbro across all three lanes.
+All 162 new treads face west and form straight bottom stairs. The [final lamp survey](rail-lamps.md) measured 9–14 block light across all 186 stair positions after the wall torches came down. The top eight rows remain gabbro across all three lanes.
 
 Keep the north opening at west 34 clear. It leads to a side walkway. Maintain the uninterrupted center lane between the court and the upper landing.
+
+![Block light along the three lanes](rail-light.svg)

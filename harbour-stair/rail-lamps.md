@@ -1,37 +1,84 @@
-# Harbour Stair · rail lighting
+# Grand Stair · rail lighting
 
-**Proposed** · Check live conditions before building.
+**Built** · 15 new pairs and one original pair
 
-[Exact positions](rail-lamps.json) · [Java structure](rail-lamps.nbt)
+[Exact positions](rail-lamps.json) · [Java structure](rail-lamps.nbt) · [Measured light and verified positions](rail-check.json)
 
-Use the harbour stair anchor. Keep all three lanes open and leave the north walkway at west 34 clear.
+![Three lanes and the north lookout](rail-light.svg)
 
-Fit a pair of lamps at west 3, then every four rows through west 59. Each lamp replaces the blue top block above the dark rail base. Keep the two existing lamps at west 62.
+## Reading the stair
 
-Before changing a support, collect the wall torch attached to its east face. Replace a single rail block and confirm the lamp before opening the other side. Work from the stair.
+From the court, follow the pale gabbro lane uphill. The first pair of lattice lamps sits three blocks west of the court. The remaining pairs repeat every fourth block through west 59. The original lights at west 62 mark the upper landing.
 
-Remove the remaining side torches only after testing the new lighting along every lane and at all side paths. Keep both standing court torches. Relight any dim positions immediately.
+At west 34 turn north between the posts for the lookout. The center path through the opening and along the lookout measured at least **10** block light. Keep the entrance open, including both blocks of headroom. The two directory signs sit beside the first step.
 
-## Light estimate
+## Lighting check
 
-A model of the 30 proposed lamps and two existing lamps predicts a minimum of 9 across the 186 tread tops. It counts only paths through open air in the stair corridor. Other light sources, the side walkway and nearby platforms require separate checks.
+The 30 new lamps replace blue Tyrian caps. The dark rail bases and adjoining factory supports remain. All 32 rail lamps read 15 at the source. The 58 old wall torches are gone. Both standing court torches and the separate lookout lighting remain.
 
-## Lamp pairs
+The final survey measured **9–14 block light** on all 186 tread tops. Each row below lists the north side, center stripe and south side. West offsets count uphill from the [Harbour of Doors anchor](../harbour-of-doors/). The [stair plan](README.md) uses the same origin.
 
-| West | Height above court | North and south | Lowest modeled light in this row |
-|---:|---:|---:|---:|
-| 3 | 4 | 2 | 13 |
-| 7 | 8 | 2 | 13 |
-| 11 | 12 | 2 | 13 |
-| 15 | 16 | 2 | 13 |
-| 19 | 20 | 2 | 13 |
-| 23 | 24 | 2 | 13 |
-| 27 | 28 | 2 | 13 |
-| 31 | 32 | 2 | 13 |
-| 35 | 36 | 2 | 13 |
-| 39 | 40 | 2 | 13 |
-| 43 | 44 | 2 | 13 |
-| 47 | 48 | 2 | 13 |
-| 51 | 52 | 2 | 13 |
-| 55 | 56 | 2 | 13 |
-| 59 | 60 | 2 | 13 |
+| West | North | Center | South | Rail lights |
+|---:|---:|---:|---:|:---|
+| 1 | 12 | 11 | 12 |  |
+| 2 | 12 | 11 | 12 |  |
+| 3 | 14 | 13 | 14 | Pair |
+| 4 | 12 | 11 | 12 |  |
+| 5 | 10 | 9 | 10 |  |
+| 6 | 12 | 11 | 12 |  |
+| 7 | 14 | 13 | 14 | Pair |
+| 8 | 12 | 11 | 12 |  |
+| 9 | 10 | 9 | 10 |  |
+| 10 | 12 | 11 | 12 |  |
+| 11 | 14 | 13 | 14 | Pair |
+| 12 | 12 | 11 | 12 |  |
+| 13 | 10 | 9 | 10 |  |
+| 14 | 12 | 11 | 12 |  |
+| 15 | 14 | 13 | 14 | Pair |
+| 16 | 12 | 11 | 12 |  |
+| 17 | 10 | 9 | 10 |  |
+| 18 | 12 | 11 | 12 |  |
+| 19 | 14 | 13 | 14 | Pair |
+| 20 | 12 | 11 | 12 |  |
+| 21 | 10 | 9 | 10 |  |
+| 22 | 12 | 11 | 12 |  |
+| 23 | 14 | 13 | 14 | Pair |
+| 24 | 12 | 11 | 12 |  |
+| 25 | 10 | 9 | 10 |  |
+| 26 | 12 | 11 | 12 |  |
+| 27 | 14 | 13 | 14 | Pair |
+| 28 | 12 | 11 | 12 |  |
+| 29 | 10 | 9 | 10 |  |
+| 30 | 12 | 11 | 12 |  |
+| 31 | 14 | 13 | 14 | Pair |
+| 32 | 12 | 11 | 12 |  |
+| 33 | 10 | 9 | 10 |  |
+| 34 | 12 | 11 | 12 | Lookout |
+| 35 | 14 | 13 | 14 | Pair |
+| 36 | 12 | 11 | 12 |  |
+| 37 | 10 | 9 | 10 |  |
+| 38 | 12 | 11 | 12 |  |
+| 39 | 14 | 13 | 14 | Pair |
+| 40 | 12 | 11 | 12 |  |
+| 41 | 10 | 9 | 10 |  |
+| 42 | 12 | 11 | 12 |  |
+| 43 | 14 | 13 | 14 | Pair |
+| 44 | 12 | 11 | 12 |  |
+| 45 | 10 | 9 | 10 |  |
+| 46 | 12 | 11 | 12 |  |
+| 47 | 14 | 13 | 14 | Pair |
+| 48 | 12 | 11 | 12 |  |
+| 49 | 10 | 9 | 10 |  |
+| 50 | 12 | 11 | 12 |  |
+| 51 | 14 | 13 | 14 | Pair |
+| 52 | 12 | 11 | 12 |  |
+| 53 | 10 | 9 | 10 |  |
+| 54 | 12 | 11 | 12 |  |
+| 55 | 14 | 13 | 14 | Pair |
+| 56 | 12 | 11 | 12 |  |
+| 57 | 10 | 9 | 10 |  |
+| 58 | 12 | 11 | 12 |  |
+| 59 | 14 | 13 | 14 | Pair |
+| 60 | 12 | 11 | 12 |  |
+| 61 | 12 | 11 | 12 |  |
+| 62 | 14 | 13 | 14 | Original pair |
