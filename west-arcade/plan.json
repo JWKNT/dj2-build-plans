@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "west-arcade",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the westernmost lattice light on the upper bridge",
@@ -24,7 +24,7 @@
   ],
   "phases": {
     "footing": "Retain the graphite footing on both sides of the crossing.",
-    "rail": "Continue the graphite between the column bases except at the south stair entrance.",
+    "rail": "Continue the graphite between columns. Leave both two-wide entrances clear.",
     "piers": "Chisel the bronze and vented panels into solid silver. Carry that finish around the returns and along both lintels.",
     "roof": "Unify the blue roof strips in graphite. Keep the two silver center panels, the four outer vents and both openings to the sky."
   },
@@ -35,7 +35,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 30
+      "count": 28
     },
     "J": {
       "id": "chisel:factory",
@@ -70,8 +70,6 @@
     [11, 0, 2, "E", "footing"],
     [5, 1, -2, "E", "rail"],
     [6, 1, -2, "V", "rail"],
-    [7, 1, -2, "E", "rail"],
-    [8, 1, -2, "E", "rail"],
     [9, 1, -2, "V", "rail"],
     [10, 1, -2, "V", "rail"],
     [5, 1, 2, "E", "rail"],
@@ -132,6 +130,20 @@
       2,
       "E",
       "Open once the adjoining landing and guards are complete."
+    ],
+    [
+      7,
+      1,
+      -2,
+      "E",
+      "Leave the north entrance open once the balcony and its guards are in place."
+    ],
+    [
+      8,
+      1,
+      -2,
+      "E",
+      "Leave the north entrance open once the balcony and its guards are in place."
     ]
   ],
   "protect": [
@@ -142,6 +154,7 @@
   "notes": [
     "Frame the sunset along the [upper crossing](../upper-crossing/). The arch legs sit beyond the three lanes. Keep at least three clear blocks above the full path.",
     "The arches were refinished in place. Minimum measured block light along the three lanes was 11. Keep the press lamps clear.",
-    "Leave the two blocks at the south stair entrance open to the [Lookout Stair](../lookout-stair/)."
+    "Leave the two blocks at the south stair entrance open to the [Lookout Stair](../lookout-stair/).",
+    "Opposite the stair, enter the [Press Balcony](../press-balcony/) through the north arch. The glass follows the line of the old machine wall."
   ]
 }

@@ -545,5 +545,41 @@
       -5,
       5
     ]
-  ]
+  ],
+  "charger": {
+    "id": "appliedenergistics2:charger",
+    "cell": [
+      -3,
+      1,
+      5
+    ],
+    "orientation": "upright",
+    "power": "from below",
+    "fluix_smart_cable": [
+      -3,
+      0,
+      5
+    ],
+    "tap_on_existing_glass_cable": [
+      -3,
+      -1,
+      5
+    ],
+    "test": "One Certus Quartz Crystal charged on ME power and returned to storage.",
+    "label": {
+      "id": "minecraft:wall_sign",
+      "cell": [
+        -4,
+        3,
+        5
+      ],
+      "facing": "north",
+      "lines": [
+        "",
+        "CHARGER",
+        "Charged Certus",
+        ""
+      ]
+    }
+  }
 }

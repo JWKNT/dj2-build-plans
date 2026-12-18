@@ -1,6 +1,6 @@
 # Press Balcony
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair. North is up. Count east from the left and south from the top.
 
@@ -48,3 +48,7 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +2
 
 ![Layer 2](layer-2.svg)
+
+## Access
+
+Walk through the north opening opposite the stair. Both lanes are clear from the arch to the amber glass. Block light at the 20 walking positions ranges from 11 to 14.

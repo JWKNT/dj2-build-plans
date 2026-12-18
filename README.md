@@ -75,7 +75,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Arc crossing](arc-crossing/) | 3 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Power room](power-room/) | 2 | Built. A circuit bolt and two pairs of Aqua Lamps above the former furnace bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Lookout stair](lookout-stair/) | 2 | Built. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
-| [Press balcony](press-balcony/) | 1 | In progress. Amber glass along the back of the press wall. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
+| [Press balcony](press-balcony/) | 2 | Built. Amber glass along the back of the press wall. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
 | [Winter gallery](winter-gallery/) | 3 | Built. Five lit bays and four granite steps to the crop deck. | The western floor tile under the first oak arch south of the West Outlook |
 | [Garden roof walk](garden-roof-walk/) | 2 | Built. A second approach to the cactus farm from the fields. | The western floor tile under the first oak arch south of the West Outlook |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
@@ -91,7 +91,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
 | [Oven gallery](oven-gallery/) | 2 | Built. Twin coke ovens and a single dark beam above both mill entrances. | The center komatiite tread beside the waterwheel window |
-| [West arcade](west-arcade/) | 3 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
+| [West arcade](west-arcade/) | 4 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
 | [Harvest station](harvest-station/) | 6 | Built. A relocated post guards the ladder entrance beside two open lanes. | The crafting table at the field edge |
 | [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |

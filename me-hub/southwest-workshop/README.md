@@ -13,6 +13,10 @@ Use the machines from west to east for silicon, logic, calculation, engineering 
 
 The [numbered signs](labels.json) above the machines show each station’s role. From the north aisle, read from right to left for silicon through assembly. The gold chest two steps west of the first upright holds the Press Library. Keep the space above its lid clear.
 
+## Charger
+
+The upright charger stands three blocks west and five south of the hall center, beside the crafting island. Look for the Charged Certus sign at the end of the inscriber row. Use an empty hand to collect the charged crystal. The [machine plan](machines.json) shows the smart cable directly below the charger. It joins the existing east–west Fluix line. Keep the crafting position immediately south clear.
+
 ## Construction order
 
 1. **bath** (8) Complete. The recovered rim surrounds the lamp at west 6, south 10. Cast at the two ends and keep the middle source intact.

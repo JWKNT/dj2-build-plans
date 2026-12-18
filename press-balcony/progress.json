@@ -1,7 +1,10 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "press-balcony",
-  "completed_phases": [],
+  "completed_phases": [
+    "deck",
+    "edge"
+  ],
   "checked": []
 }

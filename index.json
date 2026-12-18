@@ -833,13 +833,13 @@
     },
     {
       "id": "west-arcade",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the westernmost lattice light on the upper bridge",
       "plan": "west-arcade/plan.json",
       "structure": "west-arcade/structure.nbt",
-      "blocks": 62
+      "blocks": 60
     },
     {
       "id": "press-pickup",
@@ -1615,8 +1615,8 @@
     },
     {
       "id": "press-balcony",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
       "plan": "press-balcony/plan.json",
