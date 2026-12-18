@@ -16,6 +16,25 @@ class NortheastArches(unittest.TestCase):
         self.plan = source('northeast-arches')
         self.tiles = {(x,y,z):k for x,y,z,k,name in self.plan['blocks']}
 
+    def test_storage_emblem(self):
+        data = source('storage-emblem')
+        base_tiles = {(x,y,z): c for x,y,z,c,_ in data['blocks']}
+        self.assertEqual(set(base_tiles), {(x,y,-15) for x in range(4,8) for y in range(1,5)})
+        self.assertFalse(set(base_tiles) & (set(self.tiles) | set(map(tuple, self.plan['keep_clear']))))
+        self.assertEqual(Counter(base_tiles.values()), {'E':8, 'S':4, 'C':4})
+        self.assertEqual(base_tiles, {(11-x,y,z):c for (x,y,z),c in base_tiles.items()})
+        drawing = data['inlay']
+        self.assertEqual(drawing['lamps'], [[-4,3,-19],[4,3,-19]])
+        for grid, size, fill, count in [(drawing['screen'],32,'L',128),(drawing['lamp'],16,'E',64)]:
+            self.assertEqual(len(grid),size)
+            self.assertTrue(all(len(r)==size and set(r)<=set('EL') and r==r[::-1] for r in grid))
+            self.assertEqual(''.join(grid).count(fill),count)
+        light = data['verified']['aisle']['foot_light']
+        self.assertEqual(list(map(len,light)),[6,6,6])
+        self.assertGreaterEqual(min(map(min,light)),8)
+        self.assertTrue((base / 'storage-emblem.nbt').is_file())
+        self.assertTrue((base / 'storage-emblem.svg').is_file())
+
     def test_reflection(self):
         self.assertEqual(len(self.tiles),36)
         self.assertEqual(Counter(self.tiles.values()),self.plan['counts'])

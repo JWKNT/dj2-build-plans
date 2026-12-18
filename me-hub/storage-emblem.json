@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Built",
+  "bounds": [
+    [
+      4,
+      1,
+      -15
+    ],
+    [
+      7,
+      4,
+      -15
+    ]
+  ],
+  "blocks": [
+    [
+      4,
+      1,
+      -15,
+      "E",
+      "trim"
+    ],
+    [
+      4,
+      2,
+      -15,
+      "C",
+      "trim"
+    ],
+    [
+      4,
+      3,
+      -15,
+      "S",
+      "trim"
+    ],
+    [
+      4,
+      4,
+      -15,
+      "E",
+      "trim"
+    ],
+    [
+      5,
+      1,
+      -15,
+      "S",
+      "trim"
+    ],
+    [
+      5,
+      2,
+      -15,
+      "E",
+      "screen"
+    ],
+    [
+      5,
+      3,
+      -15,
+      "E",
+      "screen"
+    ],
+    [
+      5,
+      4,
+      -15,
+      "C",
+      "trim"
+    ],
+    [
+      6,
+      1,
+      -15,
+      "S",
+      "trim"
+    ],
+    [
+      6,
+      2,
+      -15,
+      "E",
+      "screen"
+    ],
+    [
+      6,
+      3,
+      -15,
+      "E",
+      "screen"
+    ],
+    [
+      6,
+      4,
+      -15,
+      "C",
+      "trim"
+    ],
+    [
+      7,
+      1,
+      -15,
+      "E",
+      "trim"
+    ],
+    [
+      7,
+      2,
+      -15,
+      "C",
+      "trim"
+    ],
+    [
+      7,
+      3,
+      -15,
+      "S",
+      "trim"
+    ],
+    [
+      7,
+      4,
+      -15,
+      "E",
+      "trim"
+    ]
+  ],
+  "counts": {
+    "E": 8,
+    "C": 4,
+    "S": 4
+  },
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "C": "minecraft:concrete@9",
+    "S": "chisel:tyrian@15"
+  },
+  "orientation": "Face north. Read rows from top to bottom and west to east. Exchange only the south surface, bit z 15.",
+  "inlay": {
+    "materials": {
+      "E": "chisel:tyrian@13",
+      "L": "chisel:glowstone1@15"
+    },
+    "upper_left": [
+      5,
+      3,
+      -15
+    ],
+    "screen": [
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEELLLLEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEELLEEEELLEEEEEEEEEEEE",
+      "EEEEEEEEEELLEEEEEEEELLEEEEEEEEEE",
+      "EEEEEEEELLEEEEELLEEEEELLEEEEEEEE",
+      "EEEEEELLEEEEEELLLLEEEEEELLEEEEEE",
+      "EEEELLEEEEEELLLLLLLLEEEEEELLEEEE",
+      "EEEELLEEEEEEEELLLLEEEEEEEELLEEEE",
+      "EEEELELLEEEEEEELLEEEEEEELLELEEEE",
+      "EEEELEEELLEEEEEEEEEEEELLEEELEEEE",
+      "EEEEEEEEEELLEEEEEEEELLEEEEEEEEEE",
+      "EEEEEEEEEEEELLEEEELLEEEEEEEEEEEE",
+      "EEEELEEEEEEEEELLLLEEEEEEEEELEEEE",
+      "EEEELLEEEEEEEEEEEEEEEEEEEELLEEEE",
+      "EEEELELLEEEEEEEEEEEEEEEELLELEEEE",
+      "EEEELEEELLEEEEEEEEEEEELLEEELEEEE",
+      "EEEEEEEEEELLEEEEEEEELLEEEEEEEEEE",
+      "EEEEEEEEEEEELLEEEELLEEEEEEEEEEEE",
+      "EEEELEEEEEEEEELLLLEEEEEEEEELEEEE",
+      "EEEELLEEEEEEEEEEEEEEEEEEEELLEEEE",
+      "EEEEEELLEEEEEEEEEEEEEEEELLEEEEEE",
+      "EEEEEEEELLEEEEEEEEEEEELLEEEEEEEE",
+      "EEEEEEEEEELLEEEEEEEELLEEEEEEEEEE",
+      "EEEEEEEEEEEELLEEEELLEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEELLLLEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+    ],
+    "lamps": [
+      [
+        -4,
+        3,
+        -19
+      ],
+      [
+        4,
+        3,
+        -19
+      ]
+    ],
+    "lamp": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLEELLLLLLL",
+      "LLLLLLLEELLLLLLL",
+      "LLLLLLLEELLLLLLL",
+      "LLLLLLEEEELLLLLL",
+      "LLLLLLEEEELLLLLL",
+      "LLLLLEEEEEELLLLL",
+      "LLEEEEEEEEEEEELL",
+      "LLEEEEEEEEEEEELL",
+      "LLLLLEEEEEELLLLL",
+      "LLLLLLEEEELLLLLL",
+      "LLLLLLEEEELLLLLL",
+      "LLLLLLLEELLLLLLL",
+      "LLLLLLLEELLLLLLL",
+      "LLLLLLLEELLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ]
+  },
+  "verified": {
+    "aisle": {
+      "east": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "north": [
+        12,
+        13,
+        14
+      ],
+      "foot_light": [
+        [
+          13,
+          12,
+          11,
+          10,
+          11,
+          12
+        ],
+        [
+          14,
+          13,
+          12,
+          11,
+          12,
+          13
+        ],
+        [
+          13,
+          12,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "minimum_headroom": 2
+    },
+    "cells_per_panel": 4096
+  }
+}

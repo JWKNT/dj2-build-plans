@@ -27,11 +27,19 @@ The [petal vault](petal-vault/) adds 552 blocks between the existing ribs. Use i
 
 ![The four openings unfolded from north to east](northeast-arches.svg)
 
-The [four arches](northeast-arches.json) behind the drives follow the stepped corner from the north aisle to the foundry gate. The straight bays have paired lamps. Each diagonal bay has one lamp set between graphite blocks. The two open rows at levels 3 and 4 keep the view through all four bays.
+The [four arches](northeast-arches.json) behind the drives follow the stepped corner from the north aisle to the foundry gate. The straight bays have paired lamps. Each diagonal bay has one lamp set between graphite blocks. Keep the two open rows at levels 3 and 4 in the original arches. A storage emblem now stands one block in front of the north opening.
 
 The [structure](northeast-arches.nbt) adds 36 blocks. Align its lowest corner at east 4, up 2, north 16. The elevation shows every step of the diagonal separately. Use the plan view to locate the turns. The existing piers, sill and roof stay in place.
 
 After installation the crew checked 64 open spaces and both levels of the walking route. Light at foot level ranged from 11 to 14 across the 19 steps.
+
+### Storage emblem
+
+![Storage emblem and the two lamp faces](storage-emblem.svg)
+
+The stacked gold layers mark the storage gallery. The frame mirrors the west casting cabinet. From the hub it screens the backs of the drawers and the oak links. The three rows of floor in front and the service lane behind remain clear.
+
+Face north and align the [plain structure](storage-emblem.nbt) at east 4, up 1, north 15. The [inlay grids](storage-emblem.json) show the finished surface. Cut the four-point stars into the two existing lamps at north 19. Move the 128 recovered Neon bits into the matching recesses in the four graphite panels. Put 64 graphite bits back into each lamp. All six decorated blocks should be full, with no raised layer.
 
 ### Southeast arches
 
