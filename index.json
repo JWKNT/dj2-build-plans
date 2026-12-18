@@ -1444,13 +1444,13 @@
     },
     {
       "id": "house-front",
-      "revision": 1,
+      "revision": 2,
       "status": "In progress",
       "owner": "Workshop",
       "anchor": "the Cincinnasite forge beneath the heater",
       "plan": "house-front/plan.json",
       "structure": "house-front/structure.nbt",
-      "blocks": 43
+      "blocks": 62
     }
   ],
   "assemblies": [

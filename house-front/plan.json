@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "house-front",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
@@ -14,17 +14,18 @@
     [
       1,
       4,
-      -18
+      -19
     ],
     [
       19,
-      7,
+      8,
       -18
     ]
   ],
   "phases": {
     "piers": "Replace each vertical oak post between the existing sills and lintel. Use graphite at the base and cap, with two courses of bronze alongside the glass.",
-    "case": "Work from the gallery. Replace the plain clay with blue and Neon at the ends, then glaze the solid mosaic. Leave the projecting slabs behind opaque blocks. Keep the design flush with the wall."
+    "case": "Work from the gallery. Replace the plain clay with blue and silver Tyrian at the ends, then glaze the solid mosaic. Leave the projecting slabs behind opaque blocks. Keep the design flush with the wall.",
+    "cornice": "Extend a single row out from the top of the wall. Align bronze caps with the piers and center the three highlights over the two windows and the mural. Leave four blocks clear above the pavement."
   },
   "palette": {
     "B": {
@@ -33,7 +34,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 6
+      "count": 18
     },
     "E": {
       "id": "chisel:tyrian",
@@ -49,7 +50,7 @@
       "properties": {
         "variation": "14"
       },
-      "count": 8
+      "count": 12
     },
     "G": {
       "id": "chisel:glass",
@@ -59,13 +60,13 @@
       },
       "count": 19
     },
-    "L": {
-      "id": "chisel:glowstone1",
+    "V": {
+      "id": "chisel:tyrian",
       "meta": 15,
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 5
     }
   },
   "blocks": [
@@ -89,7 +90,7 @@
     [1, 6, -18, "F", "piers"],
     [5, 6, -18, "F", "piers"],
     [9, 6, -18, "F", "piers"],
-    [10, 6, -18, "L", "case"],
+    [10, 6, -18, "V", "case"],
     [11, 6, -18, "G", "case"],
     [12, 6, -18, "G", "case"],
     [13, 6, -18, "G", "case"],
@@ -97,7 +98,7 @@
     [15, 6, -18, "G", "case"],
     [16, 6, -18, "G", "case"],
     [17, 6, -18, "G", "case"],
-    [18, 6, -18, "L", "case"],
+    [18, 6, -18, "V", "case"],
     [19, 6, -18, "F", "piers"],
     [1, 7, -18, "E", "piers"],
     [5, 7, -18, "E", "piers"],
@@ -111,7 +112,26 @@
     [16, 7, -18, "G", "case"],
     [17, 7, -18, "B", "case"],
     [18, 7, -18, "B", "case"],
-    [19, 7, -18, "E", "piers"]
+    [19, 7, -18, "E", "piers"],
+    [1, 8, -19, "F", "cornice"],
+    [2, 8, -19, "B", "cornice"],
+    [3, 8, -19, "V", "cornice"],
+    [4, 8, -19, "B", "cornice"],
+    [5, 8, -19, "F", "cornice"],
+    [6, 8, -19, "B", "cornice"],
+    [7, 8, -19, "V", "cornice"],
+    [8, 8, -19, "B", "cornice"],
+    [9, 8, -19, "F", "cornice"],
+    [10, 8, -19, "B", "cornice"],
+    [11, 8, -19, "B", "cornice"],
+    [12, 8, -19, "B", "cornice"],
+    [13, 8, -19, "B", "cornice"],
+    [14, 8, -19, "V", "cornice"],
+    [15, 8, -19, "B", "cornice"],
+    [16, 8, -19, "B", "cornice"],
+    [17, 8, -19, "B", "cornice"],
+    [18, 8, -19, "B", "cornice"],
+    [19, 8, -19, "F", "cornice"]
   ],
   "changes": [],
   "protect": [
@@ -120,8 +140,9 @@
     "Walkway and rail"
   ],
   "notes": [
+    "![Front elevation](elevation.svg)\n",
     "The [glass passage](../glass-passage/) runs along two windows and a broad clay panel. The reverse of the pink and bone mosaic behind the panel makes a second face for the artwork.",
-    "Use eight graphite Tyrian, eight bronze Factory, six blue Tyrian, two Neon glowstone and 19 Light glass. Preserve the two seven-block windows. Fit the lamps facing the gallery at the middle height.",
+    "Use eight graphite Tyrian, 12 bronze Factory, 18 blue Tyrian, five silver Tyrian and 19 Light glass. Preserve the two seven-block windows. Center the silver highlights between the blue ends of each upright. The gallery already has lighting.",
     "Check the [backing map](backing.json) before removing clay. Each transparent cell must have solid bone or pink clay directly behind it. Keep all other cells opaque."
   ]
 }

@@ -10,7 +10,7 @@ class TestHouseFront(unittest.TestCase):
         self.cells = {tuple(r[:3]): r[3] for r in self.plan['blocks']}
 
     def test_piers_and_original_windows(self):
-        self.assertEqual(len(self.cells), 43)
+        self.assertEqual(len(self.cells), 62)
         for x in (1,5,9,19):
             self.assertEqual(''.join(self.cells[x,y,-18] for y in range(4,8)), 'EFFE')
         windows = set(map(tuple,self.back['windows']))
@@ -26,6 +26,11 @@ class TestHouseFront(unittest.TestCase):
                 self.assertIn(material, ['minecraft:bone_block@0','minecraft:bone_block@8',
                                          'minecraft:stained_hardened_clay@6'])
             else:
-                self.assertIn(c, 'BL')
-        for y,row in enumerate(['BGGGGGGGB','LGGGGGGGL','BBGGGGGBB'],5):
+                self.assertIn(c, 'BV')
+        for y,row in enumerate(['BGGGGGGGB','VGGGGGGGV','BBGGGGGBB'],5):
             self.assertEqual(''.join(self.cells[x,y,-18] for x in range(10,19)), row)
+
+    def test_cornice(self):
+        row = ''.join(self.cells[x,8,-19] for x in range(1,20))
+        self.assertEqual(row, 'FBVBFBVBFBBBBVBBBBF')
+        self.assertFalse(any(z == -19 and 4 <= y < 8 for x,y,z in self.cells))
