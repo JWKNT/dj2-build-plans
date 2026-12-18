@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "Walked from the hillside crossing up two full turns to the blue landing at (82, \u22124, 10) and back. The deck above the final flight remains closed. The lower flights and guards are unfinished.",
+  "status": "Two turns are built and guarded. The walk from the hillside crossing to (82, \u22124, 10) has been tested both ways. The deck is closed above the final flight. The lower flights remain unfinished.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",

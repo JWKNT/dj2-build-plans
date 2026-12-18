@@ -32,7 +32,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-The hillside crossing now connects to two complete turns. The 35 positions from (80, −29, 10) to (82, −4, 10) were walked both ways. Each had three clear blocks overhead. Light measured 10–14 on the way down. Use the ladders for travel while the last flight and the guards remain unfinished.
+The hillside crossing now connects to two complete turns. The 35 positions from (80, −29, 10) to (82, −4, 10) were walked both ways. Each had three clear blocks overhead. Light measured 10–14 on the way down. Use the ladders for travel while the last flight remains unfinished.
 
 The planned descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -52,9 +52,17 @@ The two granite steps at the hillside crossing already have supports. Leave thes
 
 [Guard positions](upper-guards.json) · [Java structure](upper-guards.nbt)
 
-Planned for the two upper turns and the approach to the deck. Align at (79, −30, 7). A clear central column of 30 Light glass blocks separates the ladders. Another 50 blocks follow the inside of the flights. The glass ends at the existing gold posts over the hillside arch. The four intermediate ladder openings are listed in the plan.
+Installed along both upper turns and the approach to the deck. Align at (79, −30, 7). A clear central column of 30 Light glass blocks separates the ladders. Another 50 blocks follow the inside of the flights. The glass ends at the existing gold posts over the hillside arch. The four intermediate ladder openings are listed in the plan.
 
-Leave both ropes and hatches usable throughout. Check the climb, the return and the light above every step after installation. Keep the five deck tiles over the final flight in place until the edges are protected.
+Both ropes and hatches were tested. After the side rails went in, all 35 walking positions still had three clear blocks overhead and block light 10–14. Keep the five deck tiles in place until the last flight is ready.
+
+### Deck screen
+
+[Glass screen](deck-screen.json) · [Java structure](deck-screen.nbt)
+
+The installed screen rises three blocks above the deck. Align at (81, 1, 5). Two Tyrian uprights flank the inner lamp and take the place of glass. From the road, turn south at east 78 and follow the west aisle to the south hatch. The blue tile at (80, 0, 6) keeps the north hatch and stair entrance side by side.
+
+All 24 glass blocks are in place. We walked the west aisle between hatches in both directions. The deck remains closed over the last flight.
 
 ### Stair crossing
 
@@ -204,6 +212,14 @@ The new road measured 11–14 block light across all 147 walking positions. The 
 All four machines, eight crates and four pairs of ducts are installed. Refill osmium in the supply slot of the compressor. Reserve the left crate for the ingredient to process.
 
 **Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The 18 tiles on the return and all 45 behind the stations measured 11–14 block light. The five roof ribs leave the top open for service. The four signs number the stations from west to east.
+
+## Power riser
+
+[Seven-block casing](riser.json) · [Java structure](riser.nbt)
+
+Align the lower northwest corner of the structure at (64, 1, −9). The silver panel marks the cable inside. The matching band under the canopy caps the riser. Reach the connector from the west and take the rear walk around the east side at 66. Keep the insulated span clear.
+
+The installer checked all four machines at full power. Light along the front, rear and west routes held at 11–14.
 
 ## Using the counters
 

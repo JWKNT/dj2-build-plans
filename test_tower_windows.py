@@ -52,9 +52,11 @@ class TowerWindows(unittest.TestCase):
                       for k in ('north', 'east', 'south', 'west', 'tower')}
 
     def test_structures(self):
-        for name, plan in self.plans.items():
+        for name, plan in {**self.plans, "riser": read("riser.json"),
+                           "deck-screen": read("deck-screen.json")}.items():
             with self.subTest(name):
-                template = structure((SITE / self.depths[name + '_windows']).with_suffix('.nbt'))
+                path = self.depths.get(name + '_windows', name + '.json')
+                template = structure((SITE / path).with_suffix('.nbt'))
                 lower, upper = plan['bounds']
                 self.assertEqual(template['size'], [b-a+1 for a, b in zip(lower, upper)])
                 self.assertEqual(template['entities'], [])
@@ -70,6 +72,43 @@ class TowerWindows(unittest.TestCase):
                         'Name': plan['palette'][c].split('@')[0],
                         'Properties': plan['properties'][c]})
                 self.assertFalse(cells)
+
+    def test_screen_access(self):
+        screen = read("deck-screen.json")
+        stair = read("spiral.json")
+        opened = {(x, z) for x, h, z, c in stair["remove_from_deck"]}
+        edges = {(x+dx, z+dz) for x, z in opened
+                 for dx, dz in [(0, 1), (1, 0), (0, -1), (-1, 0)]} - opened
+        edges.remove((80, 6))
+        posts = set(map(tuple, screen["existing_posts"]))
+        frame = {tuple(v[:3]) for v in read("hatch.json")["blocks"]}
+        glass = {tuple(v[:3]) for v in screen["blocks"]}
+        self.assertEqual(len(glass), 24)
+        self.assertEqual(glass, {(x, h, z) for h in (1, 2, 3) for x, z in edges - posts})
+        self.assertTrue(all((x, h, z) in frame for x, z in posts for h in (1, 2, 3)))
+        for x, h, z, *_ in stair["blocks"]:
+            self.assertTrue(all((x, h+i, z) not in glass for i in range(4)))
+        deck = {tuple(row[:3]) for row in read("plan.json")["blocks"]}
+        path = [screen["entry"]] + screen["access"]
+        self.assertEqual(path[-1], [80, 1, 10])
+        for (x, h, z), (u, y, v) in zip(path, path[1:]):
+            self.assertEqual(h, y)
+            self.assertTrue(x == u or z == v)
+            for a in range(min(x, u), max(x, u) + 1):
+                for b in range(min(z, v), max(z, v) + 1):
+                    self.assertNotIn((a, b), opened)
+                    self.assertIn((a, h - 1, b), deck)
+                    for height in range(h, h + 3):
+                        self.assertNotIn((a, height, b), glass | frame | deck)
+
+    def test_riser_service(self):
+        power = read("equipment.json")["power"]
+        occupied = set(map(tuple, power["cables"])) | {tuple(power["connector"])}
+        occupied.update(tuple(v[:3]) for v in read("plan.json")["blocks"])
+        sleeve = {tuple(v[:3]) for v in read("riser.json")["blocks"]}
+        self.assertEqual(len(sleeve), 7)
+        self.assertFalse(sleeve & occupied)
+        self.assertTrue(all(x < 66 for x, h, z in sleeve))
 
     def test_shell(self):
         shell = self.plans['tower']

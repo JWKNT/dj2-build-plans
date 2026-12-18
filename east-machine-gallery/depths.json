@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Two upper turns are built. The deck is closed for work on the last flight and inner guards. The lower gallery and vestibule are built. Keep the chamber wall at south 24 sealed.",
+  "status": "Two upper turns and their glass guards are built. The deck is closed for work on the last flight. The lower gallery and vestibule are built. Keep the chamber wall at south 24 sealed.",
   "shaft": [
     [
       77,
@@ -1206,5 +1206,6 @@
   "tower_windows": "tower-windows.json",
   "north_access": "north-hatch.json",
   "upper_supports": "upper-supports.json",
-  "upper_guards": "upper-guards.json"
+  "upper_guards": "upper-guards.json",
+  "deck_screen": "deck-screen.json"
 }

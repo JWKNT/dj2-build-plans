@@ -1,0 +1,91 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "S": "chisel:tyrian@15"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "S": {
+      "variation": "15"
+    }
+  },
+  "bounds": [
+    [
+      64,
+      1,
+      -9
+    ],
+    [
+      65,
+      5,
+      -8
+    ]
+  ],
+  "inventory": {
+    "chisel:tyrian@11": 5,
+    "chisel:tyrian@15": 2
+  },
+  "blocks": [
+    [
+      65,
+      1,
+      -9,
+      "B",
+      "rear"
+    ],
+    [
+      65,
+      2,
+      -9,
+      "S",
+      "rear"
+    ],
+    [
+      65,
+      3,
+      -9,
+      "B",
+      "rear"
+    ],
+    [
+      64,
+      2,
+      -8,
+      "B",
+      "front"
+    ],
+    [
+      64,
+      3,
+      -8,
+      "B",
+      "front"
+    ],
+    [
+      64,
+      4,
+      -9,
+      "S",
+      "cap"
+    ],
+    [
+      64,
+      5,
+      -9,
+      "B",
+      "cap"
+    ]
+  ],
+  "status": "Installed. The builder confirmed full energy at all four stations, a clear east bypass and block light 11\u201314 on the front, rear and west paths.",
+  "notes": [
+    "Keep the west face accessible for the connector. Approach the rear walk at east 66. Leave the insulated span clear."
+  ]
+}
