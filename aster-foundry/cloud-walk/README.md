@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Take the [Lantern Crossing](../../hub-east-link/lantern-crossing/) to the [Foundry](../). Turn north at east 23. The brick lines frame the three lanes toward Cloud Court.
+Take the [Lantern Crossing](../../hub-east-link/lantern-crossing/) to the [Foundry](../). Turn north at east 23. The brick lines frame the three lanes toward [Cloud Court](../cloud-court/).
 This plan supersedes the three rail pieces listed below. Keep the floor beneath them.
 All 27 walking positions measured block light 11 to 14.
 
