@@ -38,6 +38,23 @@ The first five walking blocks sit on the hillside arch. Align this structure at 
 
 The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are unfinished. Continue to use the ladder for travel and keep the upper deck intact.
 
+### Tower enclosure
+
+[All four walls](tower-windows.json) · [Combined Java structure](tower-windows.nbt) · [Northwest view](tower-windows.svg)
+
+Align the lowest northwest block at (77, −30, 5). The combined file shows the finished exterior. Use either the combined file or the four individual walls. Both contain the same 720 blocks. The interior stair is a separate structure.
+
+![The spiral stair visible through the north and west windows](tower-windows.svg)
+
+### West and north windows
+
+| Wall | Lowest corner | Width | Light glass | Blue Tyrian | Silver Tyrian | Lamps | Java structure |
+|---|---|---:|---:|---:|---:|---:|---|
+| [West](west-windows.json) | (77, −30, 5) | 6 | 108 | 39 | 27 | 6 | [West](west-windows.nbt) |
+| [North](north-windows.json) | (78, −30, 5) | 5 | 108 | 20 | 19 | 3 | [North](north-windows.nbt) |
+
+Both walls are planned. Fit the west wall from the deck down, then close the north side between the two piers. The north survey found six acacia leaf blocks in the wall. Check the positions in `inspect_acacia` again before pruning. Keep the landing closed while fitting the glass.
+
 ### South windows
 
 [Window and materials](windows.json) · [Java structure](windows.nbt) · [Temporary exterior steps](perch.json) · [Steps structure](perch.nbt)

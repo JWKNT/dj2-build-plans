@@ -1200,5 +1200,8 @@
   "stair_crossing": "crossing.json",
   "south_windows": "windows.json",
   "perch": "perch.json",
-  "east_windows": "east-windows.json"
+  "east_windows": "east-windows.json",
+  "north_windows": "north-windows.json",
+  "west_windows": "west-windows.json",
+  "tower_windows": "tower-windows.json"
 }

@@ -1,0 +1,96 @@
+"""Compare every block in the five tower window structures with the plan."""
+from collections import Counter
+import gzip
+from io import BytesIO
+import unittest
+import xml.etree.ElementTree as xml
+
+from test_service_hatch import SITE, read
+
+
+def structure(path):
+    """Read the int, string, list and compound tags used by these templates."""
+    stream = BytesIO(gzip.decompress(path.read_bytes()))
+
+    def number(n):
+        data = stream.read(n)
+        if len(data) != n:
+            raise ValueError("Truncated NBT")
+        return int.from_bytes(data, 'big')
+
+    def string():
+        return stream.read(number(2)).decode()
+
+    def value(tag):
+        if tag == 3:
+            return number(4)
+        if tag == 8:
+            return string()
+        if tag == 9:
+            kind = number(1)
+            return [value(kind) for _ in range(number(4))]
+        if tag == 10:
+            result = {}
+            while (kind := number(1)):
+                name = string()
+                result[name] = value(kind)
+            return result
+        raise ValueError(tag)
+
+    if number(1) != 10 or string():
+        raise ValueError("Expected the unnamed structure compound")
+    root = value(10)
+    if stream.read(1):
+        raise ValueError("Extra data")
+    return root
+
+
+class TowerWindows(unittest.TestCase):
+    def setUp(self):
+        self.depths = read("depths.json")
+        self.plans = {k: read(self.depths[k + '_windows'])
+                      for k in ('north', 'east', 'south', 'west', 'tower')}
+
+    def test_structures(self):
+        for name, plan in self.plans.items():
+            with self.subTest(name):
+                template = structure((SITE / self.depths[name + '_windows']).with_suffix('.nbt'))
+                lower, upper = plan['bounds']
+                self.assertEqual(template['size'], [b-a+1 for a, b in zip(lower, upper)])
+                self.assertEqual(template['entities'], [])
+                cells = {tuple(row[:3]): row[3] for row in plan['blocks']}
+                self.assertEqual(len(cells), len(plan['blocks']))
+                self.assertEqual(len(cells), len(template['blocks']))
+                self.assertEqual(plan['inventory'], Counter(plan['palette'][c] for c in cells.values()))
+                for b in template['blocks']:
+                    self.assertEqual(set(b), {'pos', 'state'})
+                    pos = tuple(i+j for i, j in zip(lower, b['pos']))
+                    c = cells.pop(pos)
+                    self.assertEqual(template['palette'][b['state']], {
+                        'Name': plan['palette'][c].split('@')[0],
+                        'Properties': plan['properties'][c]})
+                self.assertFalse(cells)
+
+    def test_shell(self):
+        shell = self.plans['tower']
+        self.assertEqual(shell['bounds'], [[77, -30, 5], [83, -1, 11]])
+        cells = {tuple(row[:3]): row[3] for row in shell['blocks']}
+        self.assertEqual(Counter(cells.values()), dict(G=432, B=156, S=108, L=24))
+        self.assertEqual(set(cells), {(x, h, z) for x in range(77, 84)
+                                      for h in range(-30, 0) for z in range(5, 12)
+                                      if x in (77, 83) or z in (5, 11)})
+        stair = read(self.depths['stair'])
+        for x, y, z, *_ in stair['blocks']:
+            for h in range(4):
+                self.assertNotIn((x, y+h, z), cells)
+        for (x, h, z), c in cells.items():
+            self.assertEqual(cells[88-z, h, x-72], c)
+        for name, width in [('south', 7), ('east', 6), ('west', 6), ('north', 5)]:
+            wall = self.plans[name]
+            for k in ('anchor', 'axes', 'palette', 'properties'):
+                self.assertEqual(shell[k], wall[k])
+            self.assertEqual(len(wall['blocks']), 30 * width)
+            for x, y, z, c, _ in wall['blocks']:
+                self.assertEqual(cells.pop((x, y, z)), c)
+        self.assertFalse(cells)
+        self.assertTrue(xml.parse(SITE / 'tower-windows.svg').getroot().findall('.//{*}polygon'))
