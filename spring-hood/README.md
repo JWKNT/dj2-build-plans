@@ -2,13 +2,13 @@
 
 **Built** · House lead · Revision 1
 
-Anchor at the collection hopper just behind the oak drawer. North is up. Count east from the left and south from the top.
+Anchor at the andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 ![Spring hood from the machine aisle](hood.svg)
 
-The hood fits above the existing [cobble spring](../cobble-spring/). Its two end steps remain open for service. The metalwork uses 18 reclaimed Factory Blocks. The two circuits over the aisle repeat the colors of the fluid windows.
+The hood fits above the former [cobble spring](../cobble-spring/). Its two end steps remain open for service. The metalwork uses 18 reclaimed Factory Blocks. The two circuits over the aisle repeat the colors of the lamp windows.
 
 Both fixtures measured 14 block light. The former torch position measured 10 after removal. The [floor survey](light.json) covers 58 clear locations with a minimum reading of 8. Leave the separate torch farther along the diesel aisle in place until that section has its own lighting.
 

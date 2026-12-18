@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "cobble-spring",
   "completed_phases": [
-    "collection",
     "base",
     "rim",
+    "lights",
     "trim",
     "cap"
   ],
-  "checked": []
+  "checked": [],
+  "source": "Builder report after conversion"
 }

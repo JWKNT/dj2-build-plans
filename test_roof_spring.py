@@ -49,3 +49,21 @@ class RoofSpring(unittest.TestCase):
         free = [self.cells[k] for k in ("generated_cobble", "flow", "drain", "lava", "east_window")]
         for position in free + self.cells["pool_sources"]:
             self.assertNotIn(tuple(position), self.body)
+
+
+class FormerSpring(unittest.TestCase):
+    def test_dry_display(self):
+        old = ROOT / 'cobble-spring'
+        body = blocks(old)
+        legend = read(old / 'keep.json')
+        self.assertEqual(len(body), 38)
+        self.assertEqual(legend['anchor'], read(ROOT / 'spring-hood' / 'plan.json')['anchor'])
+        self.assertEqual(legend['anchor'], read(old / 'plan.json')['anchor'])
+        self.assertFalse(legend['furniture'])
+        self.assertTrue(set(body.values()).isdisjoint({'H', 'R', 'S'}))
+        self.assertEqual(len(legend['conversions']), 8)
+        for x, y, z, k in legend['conversions']:
+            self.assertEqual(body[x, y, z], k)
+        for z in (-1, 0, 1, 2):
+            self.assertEqual(body[0, 2, z], 'C')
+            self.assertEqual(body[0, 1, z], 'L' if z in (-1, 2) else 'A')

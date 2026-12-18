@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "cobble-spring",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
-  "anchor": "the collection hopper just behind the oak drawer",
+  "anchor": "the andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp",
   "axes": [
     "east",
     "up",
@@ -23,11 +23,11 @@
     ]
   ],
   "phases": {
-    "collection": "Place the oak drawer facing east. Attach the hopper to its back so the spout points east. Confirm transfer before closing the side.",
-    "base": "Build the andesite base and dolomite ends over the solid floor. Keep the drain position open inside.",
-    "rim": "Close the sides. Set a bottom slab over the drawer, leaving the upper half of the opening free.",
-    "trim": "Frame the back with black metal and gold end caps.",
-    "cap": "Cover the trough with four steel glass blocks after commissioning."
+    "base": "Keep the hempcrete floor. Fill the old hopper, drawer and drain positions with andesite.",
+    "rim": "Set full andesite in the slab position and both middle cells under the glass. Preserve the end windows and dolomite.",
+    "lights": "Seat an Aqua Lamp at each end under the glass.",
+    "trim": "Keep the metal strip and gold ends.",
+    "cap": "Maintain the four steel glass panels over the lamps."
   },
   "palette": {
     "A": {
@@ -36,7 +36,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 12
+      "count": 18
     },
     "C": {
       "id": "chisel:glass",
@@ -62,15 +62,6 @@
       },
       "count": 2
     },
-    "H": {
-      "id": "minecraft:hopper",
-      "meta": 5,
-      "properties": {
-        "enabled": "true",
-        "facing": "east"
-      },
-      "count": 1
-    },
     "J": {
       "id": "chisel:factory",
       "meta": 6,
@@ -79,24 +70,11 @@
       },
       "count": 2
     },
-    "R": {
-      "id": "storagedrawers:basicdrawers",
-      "meta": 2,
-      "properties": {
-        "block": "full4",
-        "facing": "east",
-        "variant": "oak"
-      },
-      "count": 1
-    },
-    "S": {
-      "id": "minecraft:stone_slab",
-      "meta": 3,
-      "properties": {
-        "variant": "cobblestone",
-        "half": "bottom"
-      },
-      "count": 1
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
     }
   },
   "blocks": [
@@ -106,9 +84,10 @@
     [0, 0, -1, "A", "base"],
     [1, 0, -1, "A", "base"],
     [-1, 0, 0, "A", "base"],
-    [0, 0, 0, "H", "collection"],
-    [1, 0, 0, "R", "collection"],
+    [0, 0, 0, "A", "base"],
+    [1, 0, 0, "A", "base"],
     [-1, 0, 1, "A", "base"],
+    [0, 0, 1, "A", "base"],
     [1, 0, 1, "A", "base"],
     [-1, 0, 2, "A", "base"],
     [0, 0, 2, "A", "base"],
@@ -117,12 +96,16 @@
     [1, 0, 3, "D", "base"],
     [0, 1, -2, "D", "rim"],
     [-1, 1, -1, "D", "rim"],
+    [0, 1, -1, "L", "lights"],
     [1, 1, -1, "C", "rim"],
     [-1, 1, 0, "D", "rim"],
-    [1, 1, 0, "S", "rim"],
+    [0, 1, 0, "A", "rim"],
+    [1, 1, 0, "A", "rim"],
     [-1, 1, 1, "D", "rim"],
+    [0, 1, 1, "A", "rim"],
     [1, 1, 1, "A", "rim"],
     [-1, 1, 2, "D", "rim"],
+    [0, 1, 2, "L", "lights"],
     [1, 1, 2, "C", "rim"],
     [0, 1, 3, "D", "rim"],
     [-1, 2, -1, "J", "trim"],
@@ -136,13 +119,12 @@
   ],
   "changes": [],
   "protect": [
-    "Bottom guard slab",
-    "Hempcrete floor below the drain",
-    "Front service aisle",
-    "Glass cover"
+    "The hempcrete below the base",
+    "The spring hood above the cap"
   ],
   "notes": [
-    "The east aisle serves both the mining opening and the four-compartment drawer. The frame on the left marks cobblestone.",
-    "The structure contains the dry shell and empty storage. Set the drawer facing east by hand if the loader resets the facing. [Working cells and label](keep.json) are listed separately."
+    "**The old generator is retired.** Mine through the window at the [Roof Spring](../forge-terrace/roof-spring/) to feed the Stone Line.",
+    "The glass now encloses two lamps and a solid andesite center. Leave this display dry. Its original [hood](../spring-hood/) remains above the glass.",
+    "The [conversion record](keep.json) marks the six andesite replacements, both lamps and the clear aisle."
   ]
 }

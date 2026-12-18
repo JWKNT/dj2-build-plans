@@ -5,67 +5,84 @@
     "up",
     "south"
   ],
-  "anchor": "the collection hopper just behind the oak drawer",
+  "anchor": "the andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp",
   "cells": [
     [
       0,
       -1,
       1,
-      "Solid hempcrete under the drain"
-    ],
-    [
-      0,
-      0,
-      1,
-      "Water drain"
-    ],
-    [
-      0,
-      1,
-      1,
-      "Flowing water"
-    ],
-    [
-      0,
-      1,
-      2,
-      "Water source"
-    ],
-    [
-      0,
-      1,
-      -1,
-      "Lava source"
-    ],
-    [
-      0,
-      1,
-      0,
-      "Regenerating cobblestone"
+      "Hempcrete below the former drain"
     ],
     [
       2,
       0,
       0,
-      "Mining position"
+      "Keep aisle clear"
     ],
     [
       3,
       0,
       0,
-      "Drawer pickup"
+      "Keep aisle clear"
     ]
   ],
-  "furniture": [
-    {
-      "item": "minecraft:item_frame",
-      "at": [
-        2,
-        1,
-        1
-      ],
-      "facing": "east",
-      "display": "minecraft:cobblestone"
-    }
+  "furniture": [],
+  "conversions": [
+    [
+      0,
+      0,
+      0,
+      "A"
+    ],
+    [
+      1,
+      0,
+      0,
+      "A"
+    ],
+    [
+      0,
+      0,
+      1,
+      "A"
+    ],
+    [
+      1,
+      1,
+      0,
+      "A"
+    ],
+    [
+      0,
+      1,
+      0,
+      "A"
+    ],
+    [
+      0,
+      1,
+      1,
+      "A"
+    ],
+    [
+      0,
+      1,
+      -1,
+      "L"
+    ],
+    [
+      0,
+      1,
+      2,
+      "L"
+    ]
+  ],
+  "retired": [
+    "Hopper",
+    "Drawer",
+    "Bottom slab",
+    "Water",
+    "Lava",
+    "Item frame and marker"
   ]
 }

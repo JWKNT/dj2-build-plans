@@ -639,13 +639,13 @@
     },
     {
       "id": "cobble-spring",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the collection hopper just behind the oak drawer",
+      "anchor": "the andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp",
       "plan": "cobble-spring/plan.json",
       "structure": "cobble-spring/structure.nbt",
-      "blocks": 33,
+      "blocks": 38,
       "reservations": "cobble-spring/keep.json"
     },
     {
@@ -1117,7 +1117,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the collection hopper just behind the oak drawer",
+      "anchor": "the andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp",
       "plan": "spring-hood/plan.json",
       "structure": "spring-hood/structure.nbt",
       "blocks": 20

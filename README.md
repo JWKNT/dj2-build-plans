@@ -67,7 +67,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Press parquet](press-parquet/) | 1 | Built. Paired oak borders and four panels aligned to the pillar lamps. | The center komatiite tread beside the waterwheel window |
 | [Upper crossing](upper-crossing/) | 1 | Built. A forty-block stone runner from the court to the library. | The westernmost lattice light on the upper bridge |
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
-| [Cobble spring](cobble-spring/) | 2 | Retired. The [Roof Spring](forge-terrace/roof-spring/) now feeds the Stone Line. | The collection hopper just behind the oak drawer |
+| [Cobble spring](cobble-spring/) | 3 | Lit display. The [Roof Spring](forge-terrace/roof-spring/) now feeds the Stone Line. | The andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp |
 | [Relay bay](relay-bay/) | 2 | Built. Glazed relay cabinets and hanging Aqua Lamps above the machine stairs. | The ladder rung level with the middle gallery floor at foot height |
 | [Cactus entry](cactus-entry/) | 2 | Built. Three entrances and a blue cap over the harvest drawers. | The westernmost lattice light on the upper bridge |
 | [Cactus arcade](cactus-arcade/) | 2 | Built. Three illuminated arches above the west rail. | The northernmost glowstone block on the west rail of the upper cactus farm |
@@ -129,7 +129,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Studio arcade](studio-arcade/) | 1 | Built. Gabbro rail, paired silver trim and four recessed lamps. | The center of the nine seared floor tiles in the former casting bay |
 | [Library loggia](library-loggia/) | 1 | Built. Two limestone arches and a level border beside the enchanting table. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Library vault](library-vault/) | 1 | Built. Twin terracotta frames with a sun and crescent moon. | The floor block directly beneath the enchanting table by the upper bookshelves |
-| [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the cobble spring with two recessed lights. | The collection hopper just behind the oak drawer |
+| [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the former spring with two recessed lights. | The andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp |
 | [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
 | [Harbour stair](harbour-stair/) | 1 | Built. One gabbro lane between black granite treads. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Harvest wings](harvest-wings/) | 2 | Built. Two turning stairs above the crop drawers. | The oak tile south of the middle machine hall step |
