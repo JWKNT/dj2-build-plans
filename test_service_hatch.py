@@ -322,3 +322,49 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'doors.nbt').read_bytes())
         for value in (b'minecraft:dark_oak_door', b'south', b'left', b'lower', b'upper'):
             self.assertIn(value, raw)
+
+    def test_spiral_surface(self):
+        deep = read('depths.json')
+        stair = read(deep['stair'])
+        route = deep['treads']
+        self.assertEqual(route[0], [80, 0, 6, None])
+        self.assertEqual(route[-1], [80, -123, 10, None])
+        self.assertEqual(len(route), 169)
+        self.assertEqual(len(stair['blocks']), len(route))
+        height = 0
+        offset = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}
+        for i, (x, y, z, facing) in enumerate(route):
+            self.assertEqual(y, height)
+            if i:
+                a, _, b, _ = route[i-1]
+                self.assertEqual(abs(x-a) + abs(z-b), 1)
+            row = stair['blocks'][i]
+            self.assertEqual(row[:3], [x, y, z])
+            if facing:
+                # The high edge meets the incoming step. The next block starts one lower.
+                self.assertEqual((a-x, b-z), offset[facing])
+                nx, _, nz, _ = route[i+1]
+                self.assertEqual((x-nx, z-nz), offset[facing])
+                self.assertEqual(stair['properties'][row[3]], dict(
+                    type='black_granite', half='bottom', facing=facing, shape='straight'))
+                height -= 1
+            else:
+                self.assertIn(row[3], 'BLG')
+        self.assertEqual(height, -123)
+        space = {(x, h+j, z) for x, h, z, _ in route for j in range(4)}
+        self.assertEqual(len(space), len(route)*4)
+        self.assertEqual(stair['keep_clear'],
+                         [[x, h+j, z] for x, h, z, _ in route for j in range(1, 4)])
+        cuts = [r[:4] for r in read('plan.json')['blocks']
+                if tuple(r[:3]) in space and r[:3] != route[0][:3]]
+        self.assertEqual(len(cuts), 5)
+        self.assertEqual(cuts, stair['remove_from_deck'])
+        self.assertEqual(stair['replace_after_enclosing'], deep['replace_after_enclosing'])
+        self.assertTrue(space.isdisjoint(tuple(r[:3]) for r in read(deep['access'])['blocks']))
+        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'G'])
+        for code, n in [('B', 23), ('L', 21)]:
+            self.assertEqual(sum(r[3] == code and r[4] == 'landing' for r in stair['blocks']), n)
+            self.assertEqual(stair['inventory'][stair['palette'][code]], n)
+        raw = gzip.decompress((SITE / 'spiral.nbt').read_bytes())
+        for name in stair['palette'].values():
+            self.assertIn(name.split('@')[0].encode(), raw)

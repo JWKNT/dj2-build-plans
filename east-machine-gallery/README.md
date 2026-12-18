@@ -20,6 +20,16 @@ Four temporary torches mark the foot of the rope. The 49 readings one block abov
 
 Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
 
+### Spiral stair · proposed
+
+[Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
+
+The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
+
+Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners all the way down. Measure each flight in the world and supplement the corners with wall lights wherever needed.
+
+Keep the deck intact while fitting supports, enclosure and guards below. The five deck tiles listed in the JSON are the final opening. Leave the ladder route usable throughout. Replace the single lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
+
 ### Hillside arch
 
 [15 blocks and clearance](hillside.json) · [Java structure](hillside.nbt)
@@ -40,7 +50,7 @@ Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps a
 
 [Floor, clearance and lighting](passage.json) · [Java structure](passage.nbt)
 
-At the bottom, turn south. The first tile at south 10 is reserved for the last step. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 22. With both doors closed, the fourteen walking positions measured 12–14 block light.
+At the bottom, turn south. The original granite at south 10 is the level landing between the last stair and the ladder. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 22. With both doors closed, the fourteen walking positions measured 12–14 block light.
 
 The floor schematic starts at (80, −123, 11). It places only the strip. Leave three blocks clear above it except at the two doors. Follow the landing overlay for the wider entrance.
 
