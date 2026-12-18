@@ -1454,8 +1454,8 @@
     },
     {
       "id": "east-balcony",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "Workshop",
       "anchor": "the Cincinnasite forge beneath the heater",
       "plan": "east-balcony/plan.json",

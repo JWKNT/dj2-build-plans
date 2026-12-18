@@ -1,14 +1,15 @@
 # East Balcony
 
-**In progress** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-This balcony carries the dining walk around the outside of an open tipi well. The blue stripe in the silver floor lines up with the middle of the well.
-Bring 19 silver Tyrian, nine blue Tyrian, three torches and seven temporary stone blocks. Keep a spare block for access from below.
-Use the [work sequence](sequence.json) to distinguish the temporary blocks from the existing rail. Leave the old corner returns in place. Keep the opening clear all the way up.
+The dining walk passes around the open tipi well. The blue stripe in the silver floor lines up with the middle post.
+Use 19 silver Tyrian blocks, nine blue Tyrian blocks and three torches. Allow seven temporary stone blocks and one spare block for access below.
+The [work sequence](sequence.json) identifies both rows of stone removed after fitting the deck. All 14 blocks were recovered. The original corner returns remain in place.
+Both lanes were walked through to the south landing and back. Block light on the deck was 10 to 12. See the [lighting survey](lighting.json) for the seven comparison points below.
 
 ## Construction order
 

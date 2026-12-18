@@ -38,3 +38,17 @@ class EastBalcony(unittest.TestCase):
         self.assertEqual(b, {(30,4,z) for z in range(-3,4)})
         self.assertFalse((a|b) & set(self.g))
         self.assertEqual(a|b, set(map(tuple,self.seq['walk_after_install'])))
+
+    def test_finished_light_and_access(self):
+        report = json.loads((Path(__file__).parent / 'east-balcony' / 'lighting.json').read_text())
+        self.assertEqual(self.plan['revision'], 2)
+        self.assertEqual(report['anchor'], self.plan['anchor'])
+        self.assertEqual(len(report['upper']), 14)
+        self.assertEqual({tuple(r[:3]) for r in report['upper']}, set(map(tuple, self.seq['walk_after_install'])))
+        self.assertEqual(len(report['lower']), 7)
+        self.assertEqual({tuple(r[:3]) for r in report['lower']}, {(29, -2, z) for z in range(-3, 4)})
+        for x, y, z, light in report['upper']:
+            self.assertTrue(8 <= light <= 15)
+        for x, y, z, before, after in report['lower']:
+            self.assertTrue(8 <= before <= 15)
+            self.assertTrue(8 <= after <= 15)
