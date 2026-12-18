@@ -1,6 +1,6 @@
 # Cactus Arcade
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the northernmost glowstone block on the west rail of the upper cactus farm. North is up. Count east from the left and south from the top.
 
@@ -14,6 +14,8 @@ BS..SBS..SBS..SB
 G....G....G....G
 G....G....G....G
 ```
+
+The [lighting survey](light.json) records 24 aisle positions and 16 positions above the arches. Readings were 11 to 14 after the temporary steps came down.
 
 ## Construction order
 

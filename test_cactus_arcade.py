@@ -19,3 +19,14 @@ class CactusArcade(unittest.TestCase):
             self.assertEqual(phase,'posts' if z%5==0 else 'arches')
         self.assertEqual(plan['palette']['L']['id'],'divinerpg:aqua_lamp')
         self.assertEqual(plan['palette']['G']['meta'],9)
+
+    def test_clear_aisles_and_crown(self):
+        root = Path(__file__).resolve().parent / 'cactus-arcade'
+        plan = json.loads((root/'plan.json').read_text())
+        survey = json.loads((root/'light.json').read_text())
+        self.assertEqual(plan['anchor'],survey['anchor'])
+        samples = {tuple(r[:3]):r[3] for r in survey['samples']}
+        walk = {(x,0,z) for x in [1,2] for z in range(16) if z%5}
+        top = {(0,5 if z%5 else 4,z) for z in range(16)}
+        self.assertEqual(set(samples),walk|top)
+        self.assertEqual((min(samples.values()),max(samples.values())),(11,14))

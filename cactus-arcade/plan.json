@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "cactus-arcade",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the northernmost glowstone block on the west rail of the upper cactus farm",
   "axes": [
