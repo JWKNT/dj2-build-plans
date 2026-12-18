@@ -51,3 +51,13 @@ class WestApproach(unittest.TestCase):
         for _ in range(5):
             lit |= set().union(*(neighbors(q) for q in lit)) & self.walk
         self.assertFalse(self.walk - lit)
+
+    def test_west_arch_connects_to_all_five_lanes(self):
+        gates = json.loads((Path(__file__).parent / 'me-hub/gates.json').read_text())
+        kept = {tuple(row) for row in gates['keep_open']}
+        guards = {tuple(row[:3]) for row in gates['installed']}
+        for z in range(-2, 3):
+            self.assertIn((-16, 1, z), kept)
+            self.assertNotIn((-16, 1, z), guards)
+            self.assertIn((-17, z), self.walk)
+        self.assertTrue(guards.isdisjoint(kept))

@@ -8,36 +8,6 @@
   ],
   "installed": [
     [
-      -16,
-      1,
-      2,
-      "E"
-    ],
-    [
-      -16,
-      1,
-      -2,
-      "E"
-    ],
-    [
-      -16,
-      1,
-      1,
-      "E"
-    ],
-    [
-      -16,
-      1,
-      -1,
-      "E"
-    ],
-    [
-      -16,
-      1,
-      0,
-      "L"
-    ],
-    [
       -2,
       1,
       16,
@@ -140,9 +110,35 @@
       2,
       1,
       -16
+    ],
+    [
+      -16,
+      1,
+      -2
+    ],
+    [
+      -16,
+      1,
+      -1
+    ],
+    [
+      -16,
+      1,
+      0
+    ],
+    [
+      -16,
+      1,
+      1
+    ],
+    [
+      -16,
+      1,
+      2
     ]
   ],
   "remove_when": "Inspect the destination, landing and edge protection on each route first.",
   "east_route": "The east end rail at offset 44 is complete, including both hazard panels. Both platforms are open. Keep the rear lanes clear.",
-  "north_route": "The five-wide north gate opens into the drawer gallery. The end rail at north 24 spans all three lanes. Close the gate again before moving the end rail."
+  "north_route": "The five-wide north gate opens into the drawer gallery. The end rail at north 24 spans all three lanes. Close the gate again before moving the end rail.",
+  "west_route": "The five west lanes open to Aster Iris. Keep the lamp in the floor. Turn south at the far end for Wheel Narrows."
 }

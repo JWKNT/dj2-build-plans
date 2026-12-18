@@ -1645,7 +1645,7 @@
     },
     {
       "id": "wheel-narrows",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "North",
       "anchor": "the center floor tile under the future main controller in Aster Hall",
@@ -1655,8 +1655,8 @@
     },
     {
       "id": "aster-iris",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller in Aster Hall",
       "plan": "aster-iris/plan.json",

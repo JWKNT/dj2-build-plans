@@ -1,6 +1,6 @@
 # Aster Iris
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
@@ -11,6 +11,8 @@ Anchor at the center floor tile under the future main controller in Aster Hall. 
 The five lanes at the west gate of [Aster Hall](../me-hub/) open onto an eleven-block-wide overlook. The floor echoes the petals in the hall vault. Stand on the central light and look north toward the ridge or south to the mill.
 Turn south at the three lights to reach [Wheel Narrows](../wheel-narrows/). The two silver lanes continue to [Wheel Walk](../wheel-walk/) and the presses. The outer bend looks back along the whole crossing.
 The mountain path will start at the middle of the north rail. Leave the rail in place until the next landing is ready.
+
+All five west lanes are open. The final survey checked 149 walking positions with three blocks of clear headroom. The lowest block light was 10. The gold light in the floor marks the threshold.
 
 ## Construction order
 
