@@ -24,7 +24,7 @@ class GraniteDescent(unittest.TestCase):
             self.assertEqual(self.tiles[x,0,-23],"S")
 
     def test_stairs(self):
-        self.assertEqual(len(self.tiles),69)
+        self.assertEqual(len(self.tiles),66)
         self.assertEqual(len(set(self.tiles.values())),5)
         self.assertEqual(self.plan["palette"]["S"]["properties"]["facing"],"south")
         for n in range(6):
@@ -40,8 +40,10 @@ class GraniteDescent(unittest.TestCase):
                     self.assertNotIn((x,y+h,z),self.tiles)
             for x in (-28,-24):
                 self.assertIn((x,y+1,z),self.tiles)
-        for x in range(-28,-23):
+        for x in (-28,-24):
             self.assertIn((x,-2,-29),self.tiles)
+        for x in (-27,-26,-25):
+            self.assertNotIn((x,-2,-29),self.tiles)
 
     def test_piers(self):
         for n,h in enumerate((-2,-5,-5,-5)):

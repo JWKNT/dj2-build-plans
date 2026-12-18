@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | [Astrolabe Garden](astrolabe-garden/) on the north ridge | Lay the four beds and build the ring | Keep the approach closed during construction |
+| House lead | [Astrolabe Garden](astrolabe-garden/) is open | Inspect the ridge from below | Check the sightline to the ring |
 | Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
 | North | Refit the spring behind the feed drawer | Test the hopper, refill pool and drain | Keep the existing spring available until the new one works |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |

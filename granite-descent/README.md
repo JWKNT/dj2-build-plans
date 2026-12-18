@@ -1,13 +1,13 @@
 # Granite Descent
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 Three shallow steps descend north from [Cedar Span](../cedar-span/) to a landing between the two outcrops. The paired white strips continue the marble of the bridge.
-Close the approach one row behind the end of the bridge before removing the three marble blocks. Leave both prismarine corners intact. Reuse the marble along the lower landing.
+Three lanes lead into [Astrolabe Garden](../astrolabe-garden/). The blue diamond, ring and center of the steps share an axis.
 
 ## Construction order
 
@@ -15,17 +15,17 @@ Close the approach one row behind the end of the bridge before removing the thre
 2. **stringer** (12) Run graphite Tyrian down both sides. Seat the outside treads on the graphite blocks flanking the sand.
 3. **flight** (9) Fit nine black granite stairs from below. Each tread faces uphill toward the south. The top step sits level with the end of Cedar Span.
 4. **deck** (20) Set a light at the foot of the stair. Lay the marble strips to either side and add a second light on the center line.
-5. **rail** (17) Pair the lights at the first and last steps. Keep the full end rail across the lower landing until the garden is ready.
+5. **rail** (14) Pair the lights at the first and last steps. Leave the middle three lanes open into the garden.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | A | `atum:sand` | 0 |  | 11 |
-| E | `chisel:tyrian` | 13 | variation=13 | 32 |
+| E | `chisel:tyrian` | 13 | variation=13 | 30 |
 | L | `divinerpg:aqua_lamp` | 0 |  | 8 |
 | S | `undergroundbiomes:igneous_stone_stairs_south` | 1 | type=black_granite, facing=south, half=bottom, shape=straight | 9 |
-| W | `chisel:marble2` | 7 | variation=7 | 9 |
+| W | `chisel:marble2` | 7 | variation=7 | 8 |
 
 ## Changes to existing blocks
 

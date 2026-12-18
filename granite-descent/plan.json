@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "granite-descent",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller in Aster Hall",
@@ -27,7 +27,7 @@
     "stringer": "Run graphite Tyrian down both sides. Seat the outside treads on the graphite blocks flanking the sand.",
     "flight": "Fit nine black granite stairs from below. Each tread faces uphill toward the south. The top step sits level with the end of Cedar Span.",
     "deck": "Set a light at the foot of the stair. Lay the marble strips to either side and add a second light on the center line.",
-    "rail": "Pair the lights at the first and last steps. Keep the full end rail across the lower landing until the garden is ready."
+    "rail": "Pair the lights at the first and last steps. Leave the middle three lanes open into the garden."
   },
   "palette": {
     "A": {
@@ -42,7 +42,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 32
+      "count": 30
     },
     "L": {
       "id": "divinerpg:aqua_lamp",
@@ -67,7 +67,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 9
+      "count": 8
     }
   },
   "blocks": [
@@ -102,9 +102,6 @@
     [-25, -3, -25, "E", "stringer"],
     [-26, -3, -24, "A", "core"],
     [-28, -2, -29, "E", "rail"],
-    [-27, -2, -29, "E", "rail"],
-    [-26, -2, -29, "W", "rail"],
-    [-25, -2, -29, "E", "rail"],
     [-24, -2, -29, "E", "rail"],
     [-28, -2, -28, "E", "rail"],
     [-24, -2, -28, "E", "rail"],
@@ -171,6 +168,6 @@
   ],
   "notes": [
     "Three shallow steps descend north from [Cedar Span](../cedar-span/) to a landing between the two outcrops. The paired white strips continue the marble of the bridge.",
-    "Close the approach one row behind the end of the bridge before removing the three marble blocks. Leave both prismarine corners intact. Reuse the marble along the lower landing."
+    "Three lanes lead into [Astrolabe Garden](../astrolabe-garden/). The blue diamond, ring and center of the steps share an axis."
   ]
 }

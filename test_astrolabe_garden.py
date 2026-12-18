@@ -26,7 +26,7 @@ class Astrolabe(unittest.TestCase):
                 self.assertIn((x,j,0),g)
                 for y in range(1,4):
                     self.assertNotIn((x,j,y),g)
-        lamps = [(x,j) for (x,j,h),c in g.items() if c=='L']
+        lamps = [(x,j) for (x,j,h),c in g.items() if h==0 and c=='L']
         self.assertEqual(len(lamps),8)
         for x,j,y in g:
             if y or (x,j,1) in g: continue
@@ -47,6 +47,9 @@ class Astrolabe(unittest.TestCase):
         for (x,j,y),k in g.items():
             self.assertEqual(g[-x,j,y],k)
         self.assertEqual(g[0,13,9],'P')
+        self.assertEqual(sum(1 for c in g.values() if c=='L'),10)
+        for u in (-4,4):
+            self.assertEqual(g[u,13,7],'L')
         path = {(x,y)for x,j,y in g if j==13 and y>=1 and abs(x)<5+(y>1)}
         seen = {(-2,1)}
         while True:

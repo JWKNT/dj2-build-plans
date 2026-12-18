@@ -490,10 +490,14 @@
 <rect x="739" y="268" width="32" height="32" rx="3" fill="#58b5a7"/>
 <rect x="1011" y="268" width="32" height="32" rx="3" fill="#58b5a7"/>
 <rect x="1045" y="268" width="32" height="32" rx="3" fill="#f5e1b8"/>
-<rect x="739" y="234" width="32" height="32" rx="3" fill="#f5e1b8"/>
+<rect x="739" y="234" width="32" height="32" rx="3" fill="#94f7f3"/>
+<rect x="744" y="239" width="22" height="22" rx="2" fill="#198087"/>
+<rect x="746" y="241" width="18" height="18" rx="2" fill="#f5ffff"/>
 <rect x="773" y="234" width="32" height="32" rx="3" fill="#58b5a7"/>
 <rect x="977" y="234" width="32" height="32" rx="3" fill="#58b5a7"/>
-<rect x="1011" y="234" width="32" height="32" rx="3" fill="#f5e1b8"/>
+<rect x="1011" y="234" width="32" height="32" rx="3" fill="#94f7f3"/>
+<rect x="1016" y="239" width="22" height="22" rx="2" fill="#198087"/>
+<rect x="1018" y="241" width="18" height="18" rx="2" fill="#f5ffff"/>
 <rect x="773" y="200" width="32" height="32" rx="3" fill="#f5e1b8"/>
 <rect x="807" y="200" width="32" height="32" rx="3" fill="#58b5a7"/>
 <rect x="841" y="200" width="32" height="32" rx="3" fill="#58b5a7"/>

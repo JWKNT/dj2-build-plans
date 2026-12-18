@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "astrolabe-garden",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller in Aster Hall",
   "axes": [
@@ -25,7 +25,7 @@
   "phases": {
     "paving": "Build out from Granite Descent along the middle lane. Set the soil flush with the limestone and fit the lights in pairs.",
     "edge": "Close both sides as the court widens. Keep a line of sight over the low rail.",
-    "ring": "Build the two feet on the north prismarine arcs. Step out to the sides of the circle. Join both halves over the middle lane.",
+    "ring": "Build the two feet on the north prismarine arcs. Set an Aqua Lamp on each shoulder, then close the circle over the middle lane.",
     "planting": "Plant seven sunflowers in each bed. Each flower makes both halves shown on the drawings."
   },
   "palette": {
@@ -68,13 +68,13 @@
       "id": "atum:limestone",
       "meta": 0,
       "properties": {},
-      "count": 125
+      "count": 123
     },
     "L": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 8
+      "count": 10
     },
     "P": {
       "id": "minecraft:prismarine",
@@ -394,10 +394,10 @@
     [-30, 3, -42, "P", "ring"],
     [-22, 3, -42, "P", "ring"],
     [-21, 3, -42, "K", "ring"],
-    [-30, 4, -42, "K", "ring"],
+    [-30, 4, -42, "L", "ring"],
     [-29, 4, -42, "P", "ring"],
     [-23, 4, -42, "P", "ring"],
-    [-22, 4, -42, "K", "ring"],
+    [-22, 4, -42, "L", "ring"],
     [-29, 5, -42, "K", "ring"],
     [-28, 5, -42, "P", "ring"],
     [-27, 5, -42, "P", "ring"],
@@ -436,7 +436,7 @@
     "The granite and quartzite ledges below the rim"
   ],
   "notes": [
-    "A blue diamond marks the middle of the court. Four beds frame the three paths through the diamond. The three center lanes line up with the opening in the ring.",
+    "A blue diamond marks the middle of the court. Four beds leave two paths across the court. The three center lanes line up with the opening in the ring.",
     "The ring stands on the third row from the north. From [Granite Descent](../granite-descent/) the valley shows through the middle."
   ]
 }

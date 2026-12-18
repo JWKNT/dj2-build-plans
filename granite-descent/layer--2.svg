@@ -8,9 +8,9 @@
 <text x="192" y="24">-24</text>
 <text x="23" y="58">-29</text>
 <rect x="48" y="38" width="30" height="30" rx="3" fill="#242939"/><text x="63" y="58" fill="#fff">E</text>
-<rect x="80" y="38" width="30" height="30" rx="3" fill="#242939"/><text x="95" y="58" fill="#fff">E</text>
-<rect x="112" y="38" width="30" height="30" rx="3" fill="#ebece3"/><text x="127" y="58" fill="#102330">W</text>
-<rect x="144" y="38" width="30" height="30" rx="3" fill="#242939"/><text x="159" y="58" fill="#fff">E</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
+<rect x="112" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="58" fill="#fff">.</text>
+<rect x="144" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="58" fill="#fff">.</text>
 <rect x="176" y="38" width="30" height="30" rx="3" fill="#242939"/><text x="191" y="58" fill="#fff">E</text>
 <text x="23" y="90">-28</text>
 <rect x="48" y="70" width="30" height="30" rx="3" fill="#242939"/><text x="63" y="90" fill="#fff">E</text>
