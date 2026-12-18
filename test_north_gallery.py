@@ -150,3 +150,34 @@ class NorthCrosswalk(unittest.TestCase):
         self.assertEqual([b[:3] for b in blocks if b[3] == 'L'], [[0, -6, -29]])
         self.assertEqual({tuple(b[:3]) for b in blocks if b[3] == 'M'},
                          {(0, -5, -34), (-5, -5, -29), (5, -5, -29)})
+
+
+class RidgeArcade(unittest.TestCase):
+    def setUp(self):
+        plan = read(GALLERY / 'ridge-arcade' / 'plan.json')
+        self.stones = {tuple(r[:3]): r[3] for r in plan['blocks']}
+        self.assertEqual(len(self.stones), len(plan['blocks']))
+        self.assertEqual(Counter(self.stones.values()), dict(A=44, D=4, K=33, L=4))
+
+    def test_continuous_supports(self):
+        levels = {(-8, 26): -10, (-8, 30): -7, (-8, 34): -8,
+                  (8, 26): -8, (8, 30): -8, (8, 34): -10}
+        deck = {tuple(r[:3]): r[3] for r in read(GALLERY / 'plan.json')['blocks']}
+        for (x, n), ground in levels.items():
+            self.assertNotIn((x, ground, -n), self.stones)
+            for y in range(ground+1, 0):
+                self.assertIn((x, y, -n), self.stones)
+                if y < -7:
+                    self.assertEqual(self.stones[x, y, -n], 'D')
+            self.assertEqual(deck[x, 0, -n], 'K')
+
+    def test_clear_bays(self):
+        for x in (-8, 8):
+            for n in (28, 32):
+                self.assertEqual(self.stones[x, -2, -n], 'L')
+                for y in range(-7, -2):
+                    self.assertNotIn((x, y, -n), self.stones)
+        for (x, y, z), k in self.stones.items():
+            self.assertEqual(abs(x), 8)
+            if y >= -6:
+                self.assertEqual(self.stones[-x, y, z], k)

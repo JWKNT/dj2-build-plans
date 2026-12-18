@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "project": "ridge-arcade",
+  "revision": 2,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      -9,
+      -34
+    ],
+    [
+      8,
+      -1,
+      -24
+    ]
+  ],
+  "phases": {
+    "footings": "Check for solid granite below each pier. On the west at north 26 and the east at north 34, set two blocks of Atum sand on the granite before adding stone. The west middle pier already has its granite base.",
+    "shafts": "Lay limestone on the granite feet, then a dark band at rail height and another limestone course.",
+    "arches": "Work from the underside of the gallery floor. Step the shoulders inward with limestone and black granite.",
+    "light": "Fit one Aqua Lamp at the crown of each arch, under the pale top course."
+  },
+  "palette": {
+    "A": {
+      "id": "atum:limestone",
+      "meta": 0,
+      "properties": {},
+      "count": 44
+    },
+    "D": {
+      "id": "atum:sand",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "K": {
+      "id": "undergroundbiomes:igneous_stone",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 33
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    }
+  },
+  "blocks": [
+    [8, -9, -34, "D", "footings"],
+    [-8, -9, -26, "D", "footings"],
+    [8, -8, -34, "D", "footings"],
+    [-8, -8, -26, "D", "footings"],
+    [-8, -7, -34, "K", "footings"],
+    [8, -7, -34, "K", "footings"],
+    [8, -7, -30, "K", "footings"],
+    [-8, -7, -26, "K", "footings"],
+    [8, -7, -26, "K", "footings"],
+    [-8, -6, -34, "A", "shafts"],
+    [8, -6, -34, "A", "shafts"],
+    [-8, -6, -30, "A", "shafts"],
+    [8, -6, -30, "A", "shafts"],
+    [-8, -6, -26, "A", "shafts"],
+    [8, -6, -26, "A", "shafts"],
+    [-8, -5, -34, "K", "shafts"],
+    [8, -5, -34, "K", "shafts"],
+    [-8, -5, -30, "K", "shafts"],
+    [8, -5, -30, "K", "shafts"],
+    [-8, -5, -26, "K", "shafts"],
+    [8, -5, -26, "K", "shafts"],
+    [-8, -4, -34, "A", "shafts"],
+    [8, -4, -34, "A", "shafts"],
+    [-8, -4, -30, "A", "shafts"],
+    [8, -4, -30, "A", "shafts"],
+    [-8, -4, -26, "A", "shafts"],
+    [8, -4, -26, "A", "shafts"],
+    [-8, -3, -34, "A", "arches"],
+    [8, -3, -34, "A", "arches"],
+    [-8, -3, -33, "K", "arches"],
+    [8, -3, -33, "K", "arches"],
+    [-8, -3, -31, "K", "arches"],
+    [8, -3, -31, "K", "arches"],
+    [-8, -3, -30, "A", "arches"],
+    [8, -3, -30, "A", "arches"],
+    [-8, -3, -29, "K", "arches"],
+    [8, -3, -29, "K", "arches"],
+    [-8, -3, -27, "K", "arches"],
+    [8, -3, -27, "K", "arches"],
+    [-8, -3, -26, "A", "arches"],
+    [8, -3, -26, "A", "arches"],
+    [-8, -3, -25, "K", "arches"],
+    [8, -3, -25, "K", "arches"],
+    [-8, -2, -34, "K", "arches"],
+    [8, -2, -34, "K", "arches"],
+    [-8, -2, -33, "A", "arches"],
+    [8, -2, -33, "A", "arches"],
+    [-8, -2, -32, "L", "light"],
+    [8, -2, -32, "L", "light"],
+    [-8, -2, -31, "A", "arches"],
+    [8, -2, -31, "A", "arches"],
+    [-8, -2, -30, "K", "arches"],
+    [8, -2, -30, "K", "arches"],
+    [-8, -2, -29, "A", "arches"],
+    [8, -2, -29, "A", "arches"],
+    [-8, -2, -28, "L", "light"],
+    [8, -2, -28, "L", "light"],
+    [-8, -2, -27, "A", "arches"],
+    [8, -2, -27, "A", "arches"],
+    [-8, -2, -26, "K", "arches"],
+    [8, -2, -26, "K", "arches"],
+    [-8, -2, -25, "A", "arches"],
+    [8, -2, -25, "A", "arches"],
+    [-8, -1, -34, "K", "arches"],
+    [8, -1, -34, "K", "arches"],
+    [-8, -1, -33, "A", "arches"],
+    [8, -1, -33, "A", "arches"],
+    [-8, -1, -32, "A", "arches"],
+    [8, -1, -32, "A", "arches"],
+    [-8, -1, -31, "A", "arches"],
+    [8, -1, -31, "A", "arches"],
+    [-8, -1, -30, "K", "arches"],
+    [8, -1, -30, "K", "arches"],
+    [-8, -1, -29, "A", "arches"],
+    [8, -1, -29, "A", "arches"],
+    [-8, -1, -28, "A", "arches"],
+    [8, -1, -28, "A", "arches"],
+    [-8, -1, -27, "A", "arches"],
+    [8, -1, -27, "A", "arches"],
+    [-8, -1, -26, "K", "arches"],
+    [8, -1, -26, "K", "arches"],
+    [-8, -1, -25, "A", "arches"],
+    [8, -1, -25, "A", "arches"],
+    [-8, -1, -24, "A", "arches"],
+    [8, -1, -24, "A", "arches"]
+  ],
+  "changes": [],
+  "protect": [
+    "The six natural granite footings",
+    "The drawer gallery floor and lights above",
+    "The north crosswalk, its rails and the cable route"
+  ],
+  "notes": [
+    "![East and west elevations](profile.svg)",
+    "Two arches on each side carry the third gallery bay over the ridge. The middle pier and the outer piers meet the black granite below. Striped squares show the surface stone that stays in place.",
+    "Look along the [north crosswalk](../north-crosswalk/) from the recessed lamp. The two blue lights sit one block south and three blocks north of the crosswalk. Keep the opening between the piers clear."
+  ]
+}
