@@ -1,6 +1,6 @@
 # Cloud Walk
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 Take the [Lantern Crossing](../../hub-east-link/lantern-crossing/) to the [Foundry](../). Turn north at east 23. The brick lines frame the three lanes toward Cloud Court.
 This plan supersedes the three rail pieces listed below. Keep the floor beneath them.
-Work in progress. The far end is a construction site.
+All 27 walking positions measured block light 11 to 14.
 
 ## Construction order
 

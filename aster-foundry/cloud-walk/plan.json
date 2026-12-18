@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "cloud-walk",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
@@ -164,6 +164,6 @@
   "notes": [
     "Take the [Lantern Crossing](../../hub-east-link/lantern-crossing/) to the [Foundry](../). Turn north at east 23. The brick lines frame the three lanes toward Cloud Court.",
     "This plan supersedes the three rail pieces listed below. Keep the floor beneath them.",
-    "Work in progress. The far end is a construction site."
+    "All 27 walking positions measured block light 11 to 14."
   ]
 }
