@@ -150,6 +150,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Dining soffit](dining-soffit/) | 1 | Built. Paired oak strips and a clay return over the trophy display. | The center section of the five-block dining table, at tabletop block height |
 | [Loft guard](loft-guard/) | 2 | Built. Three illuminated bays along the north edge and a short return to the dining guard. | The center section of the five-block dining table, at tabletop block height |
 | [Forge crossing](forge-crossing/) | 2 | Built. Carved stone crossing and paired blue lamps at the workshop junction. | The cincinnasite forge beneath the heater |
+| [Sky display](sky-display/) | 1 | Built. Stepped display with a recessed blue panel and an open center for the orb. | The center section of the five-block dining table, at tabletop block height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

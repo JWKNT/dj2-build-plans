@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "project": "sky-display",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center section of the five-block dining table, at tabletop block height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      3,
+      -6,
+      2
+    ],
+    [
+      5,
+      -2,
+      4
+    ]
+  ],
+  "phases": {
+    "plinth": "Retain all eleven soapstone blocks below and beside the center seat. Leave the lower six awards where they are.",
+    "frame": "Fit one limestone block on each shoulder. Set the marble one block farther east and attach the blue Tyrian panel under it."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:limestone2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 2
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 1
+    },
+    "S": {
+      "id": "undergroundbiomes:metamorphic_stone",
+      "meta": 6,
+      "properties": {
+        "type": "soapstone"
+      },
+      "count": 11
+    }
+  },
+  "blocks": [
+    [3, -6, 2, "S", "plinth"],
+    [4, -6, 2, "S", "plinth"],
+    [3, -6, 3, "S", "plinth"],
+    [4, -6, 3, "S", "plinth"],
+    [3, -6, 4, "S", "plinth"],
+    [4, -6, 4, "S", "plinth"],
+    [4, -5, 2, "S", "plinth"],
+    [4, -5, 3, "S", "plinth"],
+    [4, -5, 4, "S", "plinth"],
+    [4, -4, 2, "S", "plinth"],
+    [4, -4, 4, "S", "plinth"],
+    [4, -3, 2, "L", "frame"],
+    [5, -3, 3, "B", "frame"],
+    [4, -3, 4, "L", "frame"],
+    [5, -2, 3, "M", "frame"]
+  ],
+  "changes": [
+    [
+      4,
+      -4,
+      3,
+      "S",
+      "Remove the middle shoulder block to make the upper seat."
+    ],
+    [
+      4,
+      -3,
+      3,
+      "L",
+      "Move the original cap to one shoulder so the orb clears the stone."
+    ]
+  ],
+  "protect": [
+    "All seven original awards",
+    "Glowstone and oak ceiling",
+    "Both side passages and the rear access"
+  ],
+  "notes": [
+    "See [award positions and lighting](display.json) for the manual placements relative to the dining table above the gallery. The structure contains only the stonework and metal.",
+    "Move the existing Explorer of the Skies award out of the aisle and onto the center seat. Preserve its item data. Keep the space directly above the orb clear.",
+    "Reuse the old limestone cap. Bring one extra matching limestone block, one marble block and one blue panel. Leave the [soffit](../dining-soffit/) intact.",
+    "The 14 surveyed passage positions have at least three clear blocks each. Foot level light ranges from 10 to 13."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "anchor": "the center section of the five-block dining table, at tabletop block height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "awards": [
+    [
+      4,
+      -4,
+      3,
+      "Explorer of the Skies Trophy"
+    ],
+    [
+      2,
+      -6,
+      2,
+      "Escaper of Bugs Trophy"
+    ],
+    [
+      2,
+      -6,
+      3,
+      "Applicibly Energized Trophy"
+    ],
+    [
+      2,
+      -6,
+      4,
+      "Survivor of the Sands Trophy"
+    ],
+    [
+      3,
+      -5,
+      2,
+      "Roots Trophy"
+    ],
+    [
+      3,
+      -5,
+      3,
+      "Engineer's Trophy"
+    ],
+    [
+      3,
+      -5,
+      4,
+      "Totem Carver's Trophy"
+    ]
+  ],
+  "previous_orb": [
+    1,
+    -6,
+    4
+  ],
+  "walk_with_block_light": [
+    [
+      1,
+      -6,
+      1,
+      12
+    ],
+    [
+      1,
+      -6,
+      2,
+      11
+    ],
+    [
+      1,
+      -6,
+      3,
+      12
+    ],
+    [
+      1,
+      -6,
+      4,
+      13
+    ],
+    [
+      1,
+      -6,
+      5,
+      12
+    ],
+    [
+      2,
+      -6,
+      1,
+      13
+    ],
+    [
+      3,
+      -6,
+      1,
+      12
+    ],
+    [
+      4,
+      -6,
+      1,
+      11
+    ],
+    [
+      5,
+      -6,
+      1,
+      12
+    ],
+    [
+      6,
+      -6,
+      1,
+      13
+    ],
+    [
+      2,
+      -6,
+      5,
+      13
+    ],
+    [
+      3,
+      -6,
+      5,
+      12
+    ],
+    [
+      4,
+      -6,
+      5,
+      11
+    ],
+    [
+      5,
+      -6,
+      3,
+      10
+    ]
+  ]
+}
