@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="124" viewBox="0 0 136 124">
+<rect width="136" height="124" rx="10" fill="#11212e"/>
+<g text-anchor="middle" font-family="monospace" font-size="13" fill="#bbd7df">
+<text x="64" y="24">-1</text>
+<text x="96" y="24">0</text>
+<text x="23" y="58">-11</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#555969"/><text x="63" y="58" fill="#102330">A</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
+<text x="23" y="90">-10</text>
+<rect x="48" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="90" fill="#fff">.</text>
+<rect x="80" y="70" width="30" height="30" rx="3" fill="#d8bd82"/><text x="95" y="90" fill="#fff">D</text>
+</g></svg>

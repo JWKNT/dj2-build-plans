@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "project": "kiln-bench",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -2,
+      -11
+    ],
+    [
+      0,
+      2,
+      -10
+    ]
+  ],
+  "phases": {
+    "back": "Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.",
+    "cap": "Rework both plain Tyrian blocks from West Dispatch into blue plates. Fit the pair under the ceiling above the tools.",
+    "drawers": "Fit two full-depth birch double drawers facing east. Place the first on the former quern tile and mount the second on the side of the stone wall above the wheel. Leave one full block of air between the wheel and its drawer."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 5
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "D": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 1,
+      "properties": {
+        "block": "full2",
+        "facing": "east",
+        "variant": "birch"
+      },
+      "count": 2
+    },
+    "Q": {
+      "id": "atum:quern",
+      "meta": 4,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-1, -2, -11, "A", "back"],
+    [0, -2, -11, "D", "drawers"],
+    [-1, -1, -11, "A", "back"],
+    [-1, 0, -11, "A", "back"],
+    [0, 0, -10, "D", "drawers"],
+    [-1, 1, -11, "A", "back"],
+    [-1, 2, -11, "A", "back"],
+    [0, 2, -11, "B", "cap"],
+    [0, 2, -10, "B", "cap"]
+  ],
+  "changes": [
+    [
+      0,
+      -2,
+      -11,
+      "Q",
+      "Move the empty quern one block up onto the new cabinet."
+    ]
+  ],
+  "protect": [
+    "Alloy smelter, kiln and adjacent lamp",
+    "Spinning wheel and its loading space",
+    "Both lanes and rear service access"
+  ],
+  "notes": [
+    "This station faces the [kiln road](../kiln-road/). Use the same forge anchor. Keep the existing alloy smelter and kiln stack in place.",
+    "Check that the quern has no contents or unfinished work before lifting it. Set it back on the lower drawer facing west. Leave the spinning wheel in place facing east.",
+    "Use seven birch boards and two chests to craft both drawers together. The structure shows cabinet geometry only. Fit the birch drawers by hand and preserve the machines and inventories separately.",
+    "The [access checks](access.json) record seven visible targets from each of two standing positions. Keep both tool tops, the wheel output and all four drawer fronts within reach."
+  ]
+}

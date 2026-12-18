@@ -1531,6 +1531,16 @@
       "plan": "kiln-road/plan.json",
       "structure": "kiln-road/structure.nbt",
       "blocks": 56
+    },
+    {
+      "id": "kiln-bench",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "kiln-bench/plan.json",
+      "structure": "kiln-bench/structure.nbt",
+      "blocks": 9
     }
   ],
   "assemblies": [

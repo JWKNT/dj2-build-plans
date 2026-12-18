@@ -152,6 +152,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Forge crossing](forge-crossing/) | 2 | Built. Carved stone crossing and paired blue lamps at the workshop junction. | The cincinnasite forge beneath the heater |
 | [Sky display](sky-display/) | 1 | Built. Stepped display with a recessed blue panel and an open center for the orb. | The center section of the five-block dining table, at tabletop block height |
 | [Kiln road](kiln-road/) | 1 | Built. Two open lanes past dispatch and a carved road from the west stair to the forge. | The cincinnasite forge beneath the heater |
+| [Kiln bench](kiln-bench/) | 1 | Built. Staggered birch drawers and a raised quern under blue ceiling plates. | The cincinnasite forge beneath the heater |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
