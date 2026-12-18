@@ -9,7 +9,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Start at the finished [north landing](../aster-north-landing/). Its 51 floor tiles and 16 rail blocks appear in the landing drawing. The first arch rises on its north row. The new floor starts one row farther north.
 Atum limestone frames black granite piers. Black granite traces a pair of pale paths around each lamp. Continue the pattern through the future bays. Follow the overhead lamps along the ridge. Keep the central passage seven blocks wide at floor level and both rear paths open.
 The [equipment overlay](storage.json) keeps all 128 drawer positions and the original eight controller and bus locations. Start with one pair of opposing panels. Each takes sixteen framed drawers in four rows. Match the sample with a black granite face and pale trim. Preserve filters, locks, upgrades and contents.
-Face the west bank east and the east bank west. Reserve the block behind each second column for its controller. The eight limestone tiles below the bus positions stay in place until the network builder is ready. Test each bank separately before opening the next section.
+Face the west bank east and the east bank west. Use the shared link for the first three pairs. The controller and bus positions marked omit are only reference points. The eight limestone tiles below the bus positions stay in place until the network builder is ready. Test each bank separately before opening the next section.
 
 ## North service walk
 
@@ -32,6 +32,19 @@ Read the stored item in each drawer before inserting a new material. The display
 ## Third bay
 
 The [checked shell](progress.json) reaches north 34. The five new rows contain 82 black granite blocks, 78 Atum limestone blocks and 11 Neon lamps. All 11 lamps measured block light 15. The [silver rail](end-rail.json) closes the north end. All three lanes are open at north 29. The shared storage link remains live. Leave the first two pairs of banks and their rear paths clear.
+
+The third pair has 32 framed cabinets and 128 compartments. All cabinets face the aisle and have both locks set. The [equipment drawing](storage.json) gives the exact positions of the six oak trim blocks behind the third row. They connect the new banks to the metals aisle. Leave the two blocks below each trim clear.
+
+Stand in the center aisle facing the bank. Use the bottom cabinet nearest the hall. These are the eight assigned compartments. Keep all other slots locked.
+
+| Bank | Top left | Top right | Bottom left | Bottom right |
+| --- | --- | --- | --- | --- |
+| West 3 | Sand | Sky Stone | Coarse dirt | Gravel |
+| East 3 | Terracotta | Atum limestone | Cracked Atum limestone | Chalk |
+
+Connecting each side added one of each sample to the network. A separate transfer through the terminal added a second Sky Stone block to the west drawer and a second limestone block to the east drawer. The network totals stayed the same after both transfers.
+
+The far row at north 33 is eleven blocks north of the shared controller. Its configured reach is twelve blocks. Plan a separate connection for the fourth bay before putting items there.
 
 ## North Star
 

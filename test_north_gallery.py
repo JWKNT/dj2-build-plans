@@ -34,6 +34,24 @@ class NorthGallery(unittest.TestCase):
         for code, n in star['panel']['counts'].items():
             self.assertEqual(''.join(star['panel']['rows']).count(code), n)
 
+    def test_third_pair(self):
+        data = read(GALLERY / 'storage.json')
+        installed = {tuple(q) for q in data['installed_drawers']}
+        self.assertEqual(len(installed), data['locks']['blocks'])
+        self.assertEqual(len(installed) * 4, data['locks']['compartments'])
+        self.assertEqual(set(data['locks']['attributes']), {'LOCK_EMPTY', 'LOCK_POPULATED'})
+        for name, side, front in [('west 3', -1, 'east'), ('east 3', 1, 'west')]:
+            bank = next(b for b in data['banks'] if b['bay'] == name)
+            self.assertIn(name, data['locks']['banks'])
+            self.assertEqual(bank['front'], front)
+            expected = {(4*side, y, -n) for y in range(1, 5) for n in range(30, 34)}
+            self.assertEqual({tuple(q) for q in bank['drawers']}, expected)
+            self.assertTrue(expected <= installed)
+            self.assertEqual(bank['trim']['positions'], [[5*side, 3, -n] for n in range(28, 31)])
+            self.assertEqual(bank['samples']['at'], [4*side, 1, -30])
+            self.assertEqual(len(set(bank['samples']['front_view'].values())), 4)
+            self.assertEqual(set(bank['omit']), {'controller', 'bus', 'cable_drop'})
+
     def test_metals(self):
         overlay = read(GALLERY / 'metals.json')
         shell = read(GALLERY / 'plan.json')

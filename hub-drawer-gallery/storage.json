@@ -7,7 +7,7 @@
     "up",
     "south"
   ],
-  "status": "Four banks share one controller. Use metals.json for the second pair, including four solid corners.",
+  "status": "Six banks share one controller. The installed_drawers list covers the framed banks. Use metals.json for the compacting pair and four limestone corners.",
   "banks": [
     {
       "bay": "west 1",
@@ -217,7 +217,13 @@
         -26
       ],
       "proposal": "metals.json",
-      "status": "Installed. Use metals.json for the 14 drawers and two limestone corners. Keep the rear path clear."
+      "status": "Installed. Use metals.json for the 14 drawers and two limestone corners. Keep the rear path clear.",
+      "omit": [
+        "controller",
+        "bus",
+        "cable_drop"
+      ],
+      "shared_link": "north-service/link.json"
     },
     {
       "bay": "west 3",
@@ -318,7 +324,47 @@
         -6,
         0,
         -31
-      ]
+      ],
+      "omit": [
+        "controller",
+        "bus",
+        "cable_drop"
+      ],
+      "shared_link": "north-service/link.json",
+      "trim": {
+        "block": "storagedrawers:trim@0",
+        "material": "oak",
+        "positions": [
+          [
+            -5,
+            3,
+            -28
+          ],
+          [
+            -5,
+            3,
+            -29
+          ],
+          [
+            -5,
+            3,
+            -30
+          ]
+        ]
+      },
+      "samples": {
+        "at": [
+          -4,
+          1,
+          -30
+        ],
+        "front_view": {
+          "top_left": "minecraft:sand@0",
+          "top_right": "appliedenergistics2:sky_stone_block@0",
+          "bottom_left": "minecraft:dirt@1",
+          "bottom_right": "minecraft:gravel@0"
+        }
+      }
     },
     {
       "bay": "west 4",
@@ -629,7 +675,13 @@
         -26
       ],
       "proposal": "metals.json",
-      "status": "Installed. Use metals.json for the 14 drawers and two limestone corners. Keep the rear path clear."
+      "status": "Installed. Use metals.json for the 14 drawers and two limestone corners. Keep the rear path clear.",
+      "omit": [
+        "controller",
+        "bus",
+        "cable_drop"
+      ],
+      "shared_link": "north-service/link.json"
     },
     {
       "bay": "east 3",
@@ -730,7 +782,47 @@
         6,
         0,
         -31
-      ]
+      ],
+      "omit": [
+        "controller",
+        "bus",
+        "cable_drop"
+      ],
+      "shared_link": "north-service/link.json",
+      "trim": {
+        "block": "storagedrawers:trim@0",
+        "material": "oak",
+        "positions": [
+          [
+            5,
+            3,
+            -28
+          ],
+          [
+            5,
+            3,
+            -29
+          ],
+          [
+            5,
+            3,
+            -30
+          ]
+        ]
+      },
+      "samples": {
+        "at": [
+          4,
+          1,
+          -30
+        ],
+        "front_view": {
+          "top_left": "minecraft:hardened_clay@0",
+          "top_right": "atum:limestone@0",
+          "bottom_left": "atum:limestone_cracked@0",
+          "bottom_right": "undergroundbiomes:sedimentary_stone@1"
+        }
+      }
     },
     {
       "bay": "east 4",
@@ -994,6 +1086,166 @@
       4,
       4,
       -20
+    ],
+    [
+      -4,
+      1,
+      -30
+    ],
+    [
+      -4,
+      2,
+      -30
+    ],
+    [
+      -4,
+      3,
+      -30
+    ],
+    [
+      -4,
+      4,
+      -30
+    ],
+    [
+      -4,
+      1,
+      -31
+    ],
+    [
+      -4,
+      2,
+      -31
+    ],
+    [
+      -4,
+      3,
+      -31
+    ],
+    [
+      -4,
+      4,
+      -31
+    ],
+    [
+      -4,
+      1,
+      -32
+    ],
+    [
+      -4,
+      2,
+      -32
+    ],
+    [
+      -4,
+      3,
+      -32
+    ],
+    [
+      -4,
+      4,
+      -32
+    ],
+    [
+      -4,
+      1,
+      -33
+    ],
+    [
+      -4,
+      2,
+      -33
+    ],
+    [
+      -4,
+      3,
+      -33
+    ],
+    [
+      -4,
+      4,
+      -33
+    ],
+    [
+      4,
+      1,
+      -30
+    ],
+    [
+      4,
+      2,
+      -30
+    ],
+    [
+      4,
+      3,
+      -30
+    ],
+    [
+      4,
+      4,
+      -30
+    ],
+    [
+      4,
+      1,
+      -31
+    ],
+    [
+      4,
+      2,
+      -31
+    ],
+    [
+      4,
+      3,
+      -31
+    ],
+    [
+      4,
+      4,
+      -31
+    ],
+    [
+      4,
+      1,
+      -32
+    ],
+    [
+      4,
+      2,
+      -32
+    ],
+    [
+      4,
+      3,
+      -32
+    ],
+    [
+      4,
+      4,
+      -32
+    ],
+    [
+      4,
+      1,
+      -33
+    ],
+    [
+      4,
+      2,
+      -33
+    ],
+    [
+      4,
+      3,
+      -33
+    ],
+    [
+      4,
+      4,
+      -33
     ]
   ],
   "drawer_finish": {
@@ -1007,10 +1259,12 @@
   "locks": {
     "banks": [
       "west 1",
-      "east 1"
+      "east 1",
+      "west 3",
+      "east 3"
     ],
-    "blocks": 32,
-    "compartments": 128,
+    "blocks": 64,
+    "compartments": 256,
     "attributes": [
       "LOCK_EMPTY",
       "LOCK_POPULATED"
