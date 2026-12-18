@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+**Crossing update** · Apply the [Lantern Crossing](../hub-east-link/lantern-crossing/) over the original shell at east 17–22. Its outer rails replace the narrower approach shown below. Keep the old floor.
+
 **Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the [ore line](#north-bank) powered through the floor at east 32 and 33, north 6. The return at east 34 sits on graphite.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Gold plates mark the machine doors.
