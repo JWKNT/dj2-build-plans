@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "project": "granite-descent",
+  "revision": 2,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller in Aster Hall",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -28,
+      -5,
+      -29
+    ],
+    [
+      -24,
+      1,
+      -23
+    ]
+  ],
+  "phases": {
+    "core": "Seat four columns of Strange Sand on the natural black granite. The first column rests three blocks higher than the others.",
+    "stringer": "Run graphite Tyrian down both sides. Seat the outside treads on the graphite blocks flanking the sand.",
+    "flight": "Fit nine black granite stairs from below. Each tread faces uphill toward the south. The top step sits level with the end of Cedar Span.",
+    "deck": "Set a light at the foot of the stair. Lay the marble strips to either side and add a second light on the center line.",
+    "rail": "Pair the lights at the first and last steps. Keep the full end rail across the lower landing until the garden is ready."
+  },
+  "palette": {
+    "A": {
+      "id": "atum:sand",
+      "meta": 0,
+      "properties": {},
+      "count": 11
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 32
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 8
+    },
+    "S": {
+      "id": "undergroundbiomes:igneous_stone_stairs_south",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite",
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 9
+    },
+    "W": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 9
+    }
+  },
+  "blocks": [
+    [-26, -5, -26, "A", "core"],
+    [-26, -5, -25, "A", "core"],
+    [-26, -5, -24, "A", "core"],
+    [-26, -4, -26, "A", "core"],
+    [-26, -4, -25, "A", "core"],
+    [-26, -4, -24, "A", "core"],
+    [-28, -3, -29, "E", "deck"],
+    [-27, -3, -29, "E", "deck"],
+    [-26, -3, -29, "E", "deck"],
+    [-25, -3, -29, "E", "deck"],
+    [-24, -3, -29, "E", "deck"],
+    [-28, -3, -28, "E", "deck"],
+    [-27, -3, -28, "W", "deck"],
+    [-26, -3, -28, "L", "deck"],
+    [-25, -3, -28, "W", "deck"],
+    [-24, -3, -28, "E", "deck"],
+    [-28, -3, -27, "E", "deck"],
+    [-27, -3, -27, "W", "deck"],
+    [-26, -3, -27, "E", "deck"],
+    [-25, -3, -27, "W", "deck"],
+    [-24, -3, -27, "E", "deck"],
+    [-28, -3, -26, "E", "deck"],
+    [-27, -3, -26, "W", "deck"],
+    [-26, -3, -26, "L", "deck"],
+    [-25, -3, -26, "W", "deck"],
+    [-24, -3, -26, "E", "deck"],
+    [-27, -3, -25, "E", "stringer"],
+    [-26, -3, -25, "A", "core"],
+    [-25, -3, -25, "E", "stringer"],
+    [-26, -3, -24, "A", "core"],
+    [-28, -2, -29, "E", "rail"],
+    [-27, -2, -29, "E", "rail"],
+    [-26, -2, -29, "W", "rail"],
+    [-25, -2, -29, "E", "rail"],
+    [-24, -2, -29, "E", "rail"],
+    [-28, -2, -28, "E", "rail"],
+    [-24, -2, -28, "E", "rail"],
+    [-28, -2, -27, "L", "rail"],
+    [-24, -2, -27, "L", "rail"],
+    [-28, -2, -26, "E", "rail"],
+    [-24, -2, -26, "E", "rail"],
+    [-28, -2, -25, "E", "stringer"],
+    [-27, -2, -25, "S", "flight"],
+    [-26, -2, -25, "S", "flight"],
+    [-25, -2, -25, "S", "flight"],
+    [-24, -2, -25, "E", "stringer"],
+    [-27, -2, -24, "E", "stringer"],
+    [-26, -2, -24, "A", "core"],
+    [-25, -2, -24, "E", "stringer"],
+    [-26, -2, -23, "A", "core"],
+    [-28, -1, -25, "L", "rail"],
+    [-24, -1, -25, "L", "rail"],
+    [-28, -1, -24, "E", "stringer"],
+    [-27, -1, -24, "S", "flight"],
+    [-26, -1, -24, "S", "flight"],
+    [-25, -1, -24, "S", "flight"],
+    [-24, -1, -24, "E", "stringer"],
+    [-27, -1, -23, "E", "stringer"],
+    [-26, -1, -23, "A", "core"],
+    [-25, -1, -23, "E", "stringer"],
+    [-28, 0, -24, "W", "rail"],
+    [-24, 0, -24, "W", "rail"],
+    [-28, 0, -23, "E", "stringer"],
+    [-27, 0, -23, "S", "flight"],
+    [-26, 0, -23, "S", "flight"],
+    [-25, 0, -23, "S", "flight"],
+    [-24, 0, -23, "E", "stringer"],
+    [-28, 1, -23, "L", "rail"],
+    [-24, 1, -23, "L", "rail"]
+  ],
+  "changes": [
+    [
+      -27,
+      1,
+      -22,
+      "W",
+      "Move the end guard down to the lower landing."
+    ],
+    [
+      -26,
+      1,
+      -22,
+      "W",
+      "Move the end guard down to the lower landing."
+    ],
+    [
+      -25,
+      1,
+      -22,
+      "W",
+      "Move the end guard down to the lower landing."
+    ]
+  ],
+  "protect": [
+    "Both prismarine corners of Cedar Span",
+    "The exposed quartzite and black granite beneath the steps",
+    "The shrub west of the lower landing"
+  ],
+  "notes": [
+    "Three shallow steps descend north from [Cedar Span](../cedar-span/) to a landing between the two outcrops. The paired white strips continue the marble of the bridge.",
+    "Close the approach one row behind the end of the bridge before removing the three marble blocks. Leave both prismarine corners intact. Reuse the marble along the lower landing."
+  ]
+}

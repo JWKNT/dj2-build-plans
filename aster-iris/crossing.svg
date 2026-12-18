@@ -1,14 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1020" viewBox="0 0 1080 1020" font-family="Helvetica Neue, Arial, sans-serif"><title>West crossing from Aster Hall to Wheel Walk</title>
-<rect x="0" y="0" width="1080" height="1020" rx="0" fill="#0f1825"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1130" viewBox="0 0 1080 1130" font-family="Helvetica Neue, Arial, sans-serif"><title>West crossing from Aster Hall to Wheel Walk</title>
+<rect x="0" y="0" width="1080" height="1130" rx="0" fill="#0f1825"/>
 <text x="54" y="54" font-size="35" font-weight="700" fill="#e4eff8" letter-spacing="0">The west crossing</text>
 <text x="794" y="50" font-size="13" font-weight="650" fill="#79f0e1" letter-spacing="1.6">ASTER HALL     /     FLOOR PLAN</text>
 <path d="M54 76 H1026" stroke="#91aeb9" stroke-width="1" fill="none"/>
 <text x="56" y="117" font-size="16" font-weight="700" fill="#e4eff8" letter-spacing="0">N</text>
 <path d="M62 175 V132 M54 145 L62 132 L70 145" stroke="#c2dce6" stroke-width="2" fill="none"/>
-<text x="121" y="142" font-size="23" font-weight="700" fill="#e4eff8" letter-spacing="0">Cedar Span</text>
-<text x="121" y="168" font-size="16" font-weight="500" fill="#e4eff8" letter-spacing="0">North to the ridge</text>
-<path d="M211 181 L237 206 H282" stroke="#91aeb9" stroke-width="1" fill="none"/>
-<g transform="translate(0 92)">
+<text x="121" y="252" font-size="23" font-weight="700" fill="#e4eff8" letter-spacing="0">Cedar Span</text>
+<text x="121" y="278" font-size="16" font-weight="500" fill="#e4eff8" letter-spacing="0">North to the ridge</text>
+<path d="M211 291 L237 316 H282" stroke="#91aeb9" stroke-width="1" fill="none"/>
+<text x="401" y="155" font-size="23" font-weight="700" fill="#e4eff8" letter-spacing="0">Granite Descent</text>
+<text x="401" y="181" font-size="16" font-weight="500" fill="#e4eff8" letter-spacing="0">Three steps to the garden landing</text>
+<path d="M340 147 H378" stroke="#91aeb9" stroke-width="1" fill="none"/>
+<g transform="translate(0 202)">
 <rect x="585" y="110" width="14" height="14" rx="1.2" fill="#2b3747"/>
 <rect x="600" y="110" width="14" height="14" rx="1.2" fill="#2b3747"/>
 <rect x="615" y="110" width="14" height="14" rx="1.2" fill="#2b3747"/>
@@ -1377,6 +1380,45 @@
 <rect x="315" y="260" width="14" height="14" rx="1.2" fill="#ecede4"/>
 <rect x="330" y="260" width="14" height="14" rx="1.2" fill="#4aa69c"/>
 <rect x="345" y="260" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="-85" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="-85" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="315" y="-85" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="330" y="-85" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="345" y="-85" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="-70" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="-70" width="14" height="14" rx="1.2" fill="#ecede4"/>
+<rect x="315" y="-70" width="14" height="14" rx="1.2" fill="#81fff0"/>
+<rect x="318" y="-67" width="8" height="8" rx="1.5" fill="#123135"/>
+<rect x="319.5" y="-65.5" width="5" height="5" rx="1" fill="#fff4c4"/>
+<rect x="330" y="-70" width="14" height="14" rx="1.2" fill="#ecede4"/>
+<rect x="345" y="-70" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="-55" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="-55" width="14" height="14" rx="1.2" fill="#ecede4"/>
+<rect x="315" y="-55" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="330" y="-55" width="14" height="14" rx="1.2" fill="#ecede4"/>
+<rect x="345" y="-55" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="-40" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="-40" width="14" height="14" rx="1.2" fill="#ecede4"/>
+<rect x="315" y="-40" width="14" height="14" rx="1.2" fill="#81fff0"/>
+<rect x="318" y="-37" width="8" height="8" rx="1.5" fill="#123135"/>
+<rect x="319.5" y="-35.5" width="5" height="5" rx="1" fill="#fff4c4"/>
+<rect x="330" y="-40" width="14" height="14" rx="1.2" fill="#ecede4"/>
+<rect x="345" y="-40" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="-25" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="-25" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="315" y="-25" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="330" y="-25" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="345" y="-25" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="-10" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="-10" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="315" y="-10" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="330" y="-10" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="345" y="-10" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="285" y="5" width="14" height="14" rx="1.2" fill="#2b3747"/>
+<rect x="300" y="5" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="315" y="5" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="330" y="5" width="14" height="14" rx="1.2" fill="#8c7f80"/>
+<rect x="345" y="5" width="14" height="14" rx="1.2" fill="#2b3747"/>
 <rect x="90" y="425" width="14" height="14" rx="1.2" fill="#296497"/>
 <rect x="105" y="425" width="14" height="14" rx="1.2" fill="#bbd1da"/>
 <rect x="120" y="425" width="14" height="14" rx="1.2" fill="#81fff0"/>
@@ -1603,6 +1645,8 @@
 <text x="889" y="814" font-size="15" font-weight="500" fill="#e4eff8" letter-spacing="0">Prismarine bricks</text>
 <rect x="510" y="833" width="14" height="14" rx="2" fill="#ecede4"/>
 <text x="533" y="846" font-size="15" font-weight="500" fill="#e4eff8" letter-spacing="0">Marble</text>
+<rect x="688" y="833" width="14" height="14" rx="2" fill="#8c7f80"/>
+<text x="711" y="846" font-size="15" font-weight="500" fill="#e4eff8" letter-spacing="0">Black granite step</text>
 <text x="510" y="879" font-size="16" font-weight="500" fill="#a8bccd" letter-spacing="0">One square per block. Rails and equipment are hidden.</text>
-<text x="510" y="903" font-size="16" font-weight="500" fill="#a8bccd" letter-spacing="0">Turn south for the presses or north for the ridge balcony.</text>
+<text x="510" y="903" font-size="16" font-weight="500" fill="#a8bccd" letter-spacing="0">Turn south for the presses or north for the ridge garden.</text>
 </g></svg>

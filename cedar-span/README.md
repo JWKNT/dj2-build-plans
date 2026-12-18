@@ -1,18 +1,18 @@
 # Cedar Span
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 Stand at the center lamp of [Aster Iris](../aster-iris/) and look north. Three lit frames lead to a balcony over the ridge.
-Leave the two tall magenta piers at the entrance in place. The three middle lanes are open. All 48 walking positions had light levels of 11 to 14. Leave the marble guard at the far end in place.
+Leave the tall magenta piers at the entrance in place. All three lanes lead to [Granite Descent](../granite-descent/). The bridge and steps measured 11 to 14 for block light.
 
 ## Construction order
 
 1. **walk** (85) Start at the north overlook. Set the center tile first, then work out to the graphite edges. The floor lights alternate sides.
-2. **rail** (31) Close the edges as you build each row. Keep the three marble blocks across the ridge end until there is a protected way down.
+2. **rail** (28) Close the edges as you build each row. Keep the three middle lanes clear at both ends once the steps are in place.
 3. **ribs** (33) Raise the paired marble and prismarine piers. Work inward at the top and fit an Aqua Lamp in the middle of each span.
 4. **cedar** (16) Plant red cedar leaves on the low walls. Keep the gaps between them open to the view.
 
@@ -26,7 +26,7 @@ Leave the two tall magenta piers at the entrance in place. The three middle lane
 | M | `minecraft:concrete` | 2 | color=magenta | 0 |
 | P | `minecraft:prismarine` | 1 | variant=prismarine_bricks | 51 |
 | S | `chisel:tyrian` | 15 | variation=15 | 0 |
-| W | `chisel:marble2` | 7 | variation=7 | 56 |
+| W | `chisel:marble2` | 7 | variation=7 | 53 |
 
 ## Changes to existing blocks
 

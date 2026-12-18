@@ -30,9 +30,9 @@ class CedarSpan(unittest.TestCase):
             self.assertIn((q[0], -6), self.lanes)
 
     def test_clearance_and_edges(self):
-        self.assertEqual(len(self.blocks),165)
+        self.assertEqual(len(self.blocks),162)
         self.assertEqual(len(set(self.blocks.values())),5)
-        self.assertEqual(self.lanes,{(self.cx+i,z) for i in (-1,0,1) for z in range(-21,-5)})
+        self.assertEqual(self.lanes,{(self.cx+i,z) for i in (-1,0,1) for z in range(-22,-5)})
         for x,z in self.lanes:
             for y in (1,2,3):
                 self.assertNotIn((x,y,z),self.blocks)

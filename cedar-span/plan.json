@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cedar-span",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller in Aster Hall",
@@ -24,7 +24,7 @@
   ],
   "phases": {
     "walk": "Start at the north overlook. Set the center tile first, then work out to the graphite edges. The floor lights alternate sides.",
-    "rail": "Close the edges as you build each row. Keep the three marble blocks across the ridge end until there is a protected way down.",
+    "rail": "Close the edges as you build each row. Keep the three middle lanes clear at both ends once the steps are in place.",
     "ribs": "Raise the paired marble and prismarine piers. Work inward at the top and fit an Aqua Lamp in the middle of each span.",
     "cedar": "Plant red cedar leaves on the low walls. Keep the gaps between them open to the view."
   },
@@ -83,7 +83,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 56
+      "count": 53
     }
   },
   "blocks": [
@@ -173,9 +173,6 @@
     [-25, 0, -6, "P", "walk"],
     [-24, 0, -6, "E", "walk"],
     [-28, 1, -22, "P", "rail"],
-    [-27, 1, -22, "W", "rail"],
-    [-26, 1, -22, "W", "rail"],
-    [-25, 1, -22, "W", "rail"],
     [-24, 1, -22, "P", "rail"],
     [-28, 1, -21, "W", "rail"],
     [-24, 1, -21, "W", "rail"],
@@ -283,6 +280,6 @@
   ],
   "notes": [
     "Stand at the center lamp of [Aster Iris](../aster-iris/) and look north. Three lit frames lead to a balcony over the ridge.",
-    "Leave the two tall magenta piers at the entrance in place. The three middle lanes are open. All 48 walking positions had light levels of 11 to 14. Leave the marble guard at the far end in place."
+    "Leave the tall magenta piers at the entrance in place. All three lanes lead to [Granite Descent](../granite-descent/). The bridge and steps measured 11 to 14 for block light."
   ]
 }
