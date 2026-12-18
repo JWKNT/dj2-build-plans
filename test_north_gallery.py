@@ -41,3 +41,19 @@ class NorthGallery(unittest.TestCase):
         caps = {tuple(r['at']): r['cap'] for r in overlay['positions'] if 'cap' in r}
         self.assertEqual(caps, {(x, 4, z): 'atum:limestone@0'
                                 for x in (-4, 4) for z in (-25, -28)})
+
+    def test_third_bay(self):
+        plan = read(GALLERY / 'plan.json')
+        progress = read(GALLERY / 'progress.json')
+        placed = {(x,h,z): (c,phase) for x,h,z,c,phase in plan['blocks']
+                  if 30 <= -z <= 34 and h <= 3}
+        self.assertEqual(Counter(p for c,p in placed.values()),
+                         {'floor': 85, 'bays': 6, 'guard': 10})
+        self.assertLessEqual(set(placed), set(map(tuple, progress['checked'])))
+        rail = read(GALLERY / 'end-rail.json')['extension']
+        guard = {tuple(r['position']) for r in rail['as_built']}
+        posts = set(map(tuple, rail['retain']))
+        self.assertEqual(posts, {(x,1,-34) for x in (-8,-4,4,8)})
+        self.assertTrue(posts <= set(placed))
+        self.assertTrue(guard.isdisjoint(placed))
+        self.assertEqual(posts | guard, {(x,1,-34) for x in range(-8,9)})

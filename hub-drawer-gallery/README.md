@@ -29,6 +29,10 @@ The west link added exactly the iron, gold, coal and bone meal shown on the draw
 
 Read the stored item in each drawer before inserting a new material. The displayed block, ingot and nugget counts refer to the same stock. A single ingot can show as nine nuggets. Keep unassigned positions locked until a new sample is ready. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion in the recipe test. Check both directions with one sample before moving shared stock.
 
+## Third bay
+
+The [checked positions](progress.json) include all 85 floor tiles, ten side guards and the first three blocks of each pier at north 34. Both [silver rails](end-rail.json) are in place. Keep north 29 closed during overhead work. Use the lamps in the new piers to align the upper ribs. The shared storage link remains live. Leave the first two pairs of banks and their rear paths clear.
+
 ## North Star
 
 The [compass rose](north-star.json) hangs over the silver rail at north 29. Face north toward the end of the aisle. The limestone tips align with the center stripe and the two illuminated piers.
