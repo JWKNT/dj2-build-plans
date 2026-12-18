@@ -741,16 +741,6 @@
       "blocks": 100
     },
     {
-      "id": "stone-line",
-      "revision": 5,
-      "status": "Built",
-      "owner": "Workshop",
-      "anchor": "the Cincinnasite forge beneath the heater",
-      "plan": "stone-line/plan.json",
-      "structure": "stone-line/structure.nbt",
-      "blocks": 6
-    },
-    {
       "id": "forge-terrace",
       "revision": 1,
       "status": "Built",
@@ -1401,6 +1391,16 @@
       "plan": "harvest-lanterns/plan.json",
       "structure": "harvest-lanterns/structure.nbt",
       "blocks": 10
+    },
+    {
+      "id": "stone-line",
+      "revision": 6,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "stone-line/plan.json",
+      "structure": "stone-line/structure.nbt",
+      "blocks": 11
     }
   ],
   "assemblies": [

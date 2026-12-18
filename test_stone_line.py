@@ -1,4 +1,4 @@
-"""Check the proposed refill against the installed forge and its protected parts."""
+"""Check the installed refill against the installed forge and its protected parts."""
 import json
 from pathlib import Path
 from collections import Counter
@@ -12,7 +12,7 @@ def read(name):
 
 class StoneLine(unittest.TestCase):
     def setUp(self):
-        self.d=read('stone-line/aisle-proposal.json')
+        self.d=read('stone-line/aisle.json')
         self.line=read('stone-line/plan.json')
         self.apron=read('forge-apron/plan.json')
         self.built={tuple(r[:3]):r[3] for r in self.line['blocks']}
@@ -48,8 +48,17 @@ class StoneLine(unittest.TestCase):
         keep=set(map(tuple,d['service_clearance']))|{(1,-1,k) for k in (0,1,2)}
         planned={tuple(r[:3]) for r in d['blocks']}
         self.assertTrue(keep.isdisjoint(planned))
-        self.assertTrue(set(self.built).isdisjoint(planned|keep))
+        self.assertTrue(set(self.built).isdisjoint(keep))
+        self.assertEqual(planned,{tuple(r[:3]) for r in self.line['blocks'] if r[-1]=='aisle'})
+        for x,y,z,key,role in d['blocks']:
+            tile=self.line['palette'][self.built[x,y,z]]
+            self.assertEqual(key,tile['id']+'@'+str(tile['meta']))
+        self.assertEqual(len(self.built),11)
+        self.assertEqual(d['ports'][1]['signal'],'DISABLED')
+        self.assertEqual(d['connections_bottom_up'],[['up','east'],['down','up'],['down','up'],['down','north']])
+        self.assertEqual([(t['input'],t['cobble'],t['stone_before'],t['stone_after']) for t in d['tests']],
+                         [('aisle',8,0,8),('roof',8,8,16)])
         self.assertEqual(planned.intersection(self.apron_blocks),{(0,-1,2)})
-        self.assertIn('Proposed',d['status'])
-        svg=ElementTree.parse(ROOT/'stone-line/aisle-proposal.svg')
-        self.assertIn('PROPOSED FEED',list(svg.getroot().itertext()))
+        self.assertEqual('Built',d['status'])
+        svg=ElementTree.parse(ROOT/'stone-line/aisle.svg')
+        self.assertIn('BOTH TESTED',list(svg.getroot().itertext()))

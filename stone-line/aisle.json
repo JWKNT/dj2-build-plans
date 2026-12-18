@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Proposed. Verify placement access before installation.",
+  "status": "Built",
   "replace": [
     [
       0,
@@ -111,7 +111,7 @@
       ],
       "face": "east",
       "attachment": "thermaldynamics:servo@0",
-      "signal": "HIGH until route verified, then DISABLED for the eight-block test"
+      "signal": "DISABLED"
     },
     {
       "at": [
@@ -131,7 +131,7 @@
     "The stone frame now sits on the north bronze plate. Retain the output drawer and rooftop feed.",
     "Fit the bottom duct first. Disconnect the west arm from the coke oven with the wrench before installing the servo. Inspect from the south passage.",
     "Confirm the input drawer accepts only cobblestone. The only output is the eastbound hopper.",
-    "Compare the contents before and after eight cobblestone, allowing for furnace and hopper buffers. Verify both input routes.",
+    "The servo ignores redstone. Keep both input drawers locked to cobblestone, including when empty.",
     "Store the recovered bronze. Preserve the existing stone screen. Keep the four spaces behind it open for the wrench."
   ],
   "columns": [
@@ -140,5 +140,37 @@
     "south",
     "item",
     "role"
+  ],
+  "tests": [
+    {
+      "input": "aisle",
+      "cobble": 8,
+      "stone_before": 0,
+      "stone_after": 8
+    },
+    {
+      "input": "roof",
+      "cobble": 8,
+      "stone_before": 8,
+      "stone_after": 16
+    }
+  ],
+  "connections_bottom_up": [
+    [
+      "up",
+      "east"
+    ],
+    [
+      "down",
+      "up"
+    ],
+    [
+      "down",
+      "up"
+    ],
+    [
+      "down",
+      "north"
+    ]
   ]
 }
