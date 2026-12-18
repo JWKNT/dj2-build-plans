@@ -56,7 +56,22 @@ Use the same origin as the passage. The overlay begins at (78, −123, 11). Incl
 
 The finished path widens to 5 blocks between south 13 and 20. The center belongs to the passage schematic. Start this overlay at (78, −123, 13) and align the blue crossbands with the floor lamps. The 40 walking positions measured 12–14 block light. Keep the floor at south 21 intact.
 
-The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stairs and lower rooms remain unbuilt.
+### Ceramic vault
+
+[Ceiling blocks and clearance](vault.json) · [Java structure](vault.nbt)
+
+Start at (78, −119, 13). White ceramic rises in steps toward a central blue and silver strip. The corners hang two blocks lower than the ridge to cover the ore pockets. Fit the corner panels from the side walls. The six lamps sit flush with the ceiling.
+
+The table shows the number of clear blocks above the floor. Each pair of rows mirrors across the middle of the gallery.
+
+| South | East 78 | 79 | 80 | 81 | 82 |
+| --- | --- | --- | --- | --- | --- |
+| 13 and 20 | 3 | 4 | 5 | 4 | 3 |
+| 14 and 19 | 3 | 4 | 5 | 4 | 3 |
+| 15 and 18 | 4 | 5 | 5 | 5 | 4 |
+| 16 and 17 | 5 | 5 | 5 | 5 | 5 |
+
+The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair, drawer banks and chamber remain to build.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
 

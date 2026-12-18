@@ -187,3 +187,38 @@ class ServiceHatch(unittest.TestCase):
             self.assertEqual(border['palette'][k], hatch['palette'][k])
             self.assertEqual(border['properties'][k], hatch['properties'][k])
             self.assertIn(border['palette'][k].split('@')[0].encode(), raw)
+
+    def test_ceramic_vault(self):
+        deep = read('depths.json')
+        vault = read(deep['vault'])
+        self.assertEqual(vault['anchor'], deep['anchor'])
+        self.assertEqual(vault['axes'], deep['axes'])
+        self.assertEqual(vault['bounds'], [[78, -119, 13], [82, -117, 20]])
+        self.assertEqual(vault['palette']['W'], 'atum:ceramic_white@0')
+        self.assertEqual(vault['properties']['W'], {})
+        expected = {}
+        voids = set()
+        heights = ['34543', '34543', '45554', '55555']
+        bands = ['BWSWB', 'SWLWS', 'WWSWW', 'WLBLW']
+        for z in range(13, 21):
+            row = min(z - 13, 20 - z)
+            for x in range(78, 83):
+                clear = int(heights[row][x-78])
+                self.assertEqual(vault['heights_from_floor'][z-13][x-78], clear + 1)
+                cap = -122 + clear
+                expected[x, cap, z] = bands[row][x-78]
+                voids.update((x, h, z) for h in range(-119, cap))
+        self.assertEqual(len(vault['blocks']), 40)
+        self.assertEqual({tuple(r[:3]): r[3] for r in vault['blocks']}, expected)
+        self.assertEqual(set(map(tuple, vault['keep_clear'])), voids)
+        self.assertEqual(len(voids), 52)
+        self.assertEqual(deep['gallery']['clear_aisle'], [[78, -122, 13], [82, -120, 20]])
+        reserved = set(expected) | voids
+        for key in ('passage', 'borders', 'landing_trim', 'pilot'):
+            layer = read(deep[key])
+            self.assertTrue(reserved.isdisjoint(tuple(r[:3]) for r in layer['blocks']))
+            self.assertTrue(reserved.isdisjoint(tuple(r) for r in layer.get('keep_clear', [])))
+        self.assertEqual(sum(r[3] == 'L' for r in vault['blocks']), 6)
+        raw = gzip.decompress((SITE / 'vault.nbt').read_bytes())
+        for key in vault['palette'].values():
+            self.assertIn(key.split('@')[0].encode(), raw)

@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Open service ladder, lower landing and central path. The spiral, full gallery, doors and chamber remain to build. Keep the room inactive.",
+  "status": "The ladder, lower landing, gallery floor and ceramic vault are installed. The spiral, cabinets, vestibule and chamber remain to build. Keep the chamber inactive.",
   "shaft": [
     [
       77,
@@ -1061,8 +1061,8 @@
       ],
       [
         82,
-        -117,
-        21
+        -120,
+        20
       ]
     ],
     "wall_bays": [
@@ -1122,7 +1122,8 @@
       }
     ],
     "drawer_positions": 90,
-    "plan": "Reserve both full walls and their rear connection strips. Stage two closable doors in the three-block vestibule before opening a service hatch."
+    "plan": "The banks and service strips are the original design envelope. Check cabinet access against the stepped ceiling and leave the end deposits intact. Stage two closable doors before opening the chamber.",
+    "overhead_clearance": "Use vault.json for the additional clear cells above the aisle."
   },
   "vestibule": [
     [
@@ -1188,5 +1189,6 @@
   ],
   "passage": "passage.json",
   "landing_trim": "landing.json",
-  "borders": "borders.json"
+  "borders": "borders.json",
+  "vault": "vault.json"
 }
