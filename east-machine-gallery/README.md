@@ -71,7 +71,25 @@ The table shows the number of clear blocks above the floor. Each pair of rows mi
 | 15 and 18 | 4 | 5 | 5 | 5 | 4 |
 | 16 and 17 | 5 | 5 | 5 | 5 | 5 |
 
-The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair, drawer banks and chamber remain to build.
+### Facing cabinets
+
+[Cabinet fronts and clearance](cabinets.json) · [Java structure](cabinets.nbt)
+
+The overlay begins at (77, −122, 15). The west bank faces east and the east bank faces west. Each bank has four full-depth oak drawers with four compartments each. Leave the five-block aisle clear and route future connections behind the displays.
+
+Both banks share this elevation. Read from south 15 to 18. Each dash marks existing wall outside the overlay.
+
+| Height above floor | 15 | 16 | 17 | 18 |
+| --- | --- | --- | --- | --- |
+| 5 | — | White | White | — |
+| 4 | Silver | Lamp | Lamp | Silver |
+| 3 | White | Drawer | Drawer | White |
+| 2 | Lamp | Drawer | Drawer | Lamp |
+| 1 | Blue | Graphite | Graphite | Blue |
+
+The schematic stores each unit's facing and oak finish. It contains no inventory or upgrades. Check for existing contents before fitting a replacement.
+
+The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair, vestibule and chamber remain to build.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
 

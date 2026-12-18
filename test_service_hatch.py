@@ -222,3 +222,37 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'vault.nbt').read_bytes())
         for key in vault['palette'].values():
             self.assertIn(key.split('@')[0].encode(), raw)
+
+    def test_facing_drawers(self):
+        deep = read('depths.json')
+        cases = read(deep['cabinets'])
+        self.assertEqual(cases['anchor'], deep['anchor'])
+        self.assertEqual(cases['axes'], deep['axes'])
+        self.assertEqual(cases['bounds'], [[77, -122, 15], [83, -118, 18]])
+        front = set()
+        pattern = ['BEEB', 'LDDL', 'WDDW', 'SLLS', ' WW ']
+        parts = {}
+        for x, face, key in ((77, 'east', 'R'), (83, 'west', 'T')):
+            self.assertEqual(cases['palette'][key], 'storagedrawers:basicdrawers@2')
+            self.assertEqual(cases['properties'][key], dict(facing=face, block='full4', variant='oak'))
+            for h, row in enumerate(pattern, -122):
+                for z, c in enumerate(row, 15):
+                    if c == ' ':
+                        continue
+                    parts[x, h, z] = key if c == 'D' else c
+                    if c == 'D':
+                        front.add((x, h, z, face, 4))
+        self.assertEqual(len(cases['blocks']), 36)
+        self.assertEqual({tuple(r[:3]): r[3] for r in cases['blocks']}, parts)
+        self.assertEqual(front, set(map(tuple, cases['drawers'])))
+        self.assertEqual(len(front), deep['gallery']['installed_drawers'])
+        self.assertEqual(sum(row[4] for row in front), deep['gallery']['installed_compartments'])
+        access = {(x, h, z) for x in (78, 82) for h in range(-122, -119) for z in range(15, 19)}
+        self.assertEqual(access, set(map(tuple, cases['access'])))
+        self.assertTrue(access.issubset(set(map(tuple, read(deep['borders'])['keep_clear']))))
+        for layer in ('borders', 'vault', 'passage', 'landing_trim', 'pilot'):
+            self.assertTrue((access | set(parts)).isdisjoint(tuple(r[:3]) for r in read(deep[layer])['blocks']))
+        raw = gzip.decompress((SITE / 'cabinets.nbt').read_bytes())
+        self.assertEqual(raw.count(b'storagedrawers:basicdrawers.4'), 8)
+        self.assertEqual(raw.count(b'Drawers'), 8)
+        self.assertNotIn(b'ForgeCaps', raw)
