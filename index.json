@@ -1351,6 +1351,16 @@
       "plan": "tool-wall/plan.json",
       "structure": "tool-wall/structure.nbt",
       "blocks": 12
+    },
+    {
+      "id": "dining-lanterns",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center section of the five-block dining table, at tabletop block height",
+      "plan": "dining-lanterns/plan.json",
+      "structure": "dining-lanterns/structure.nbt",
+      "blocks": 72
     }
   ],
   "assemblies": [

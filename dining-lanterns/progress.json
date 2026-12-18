@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "dining-lanterns",
+  "completed_phases": [
+    "frame",
+    "crown",
+    "glass",
+    "beams"
+  ],
+  "checked": []
+}

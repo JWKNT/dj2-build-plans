@@ -1,0 +1,535 @@
+{
+  "schema": 1,
+  "project": "dining-lanterns",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center section of the five-block dining table, at tabletop block height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      3,
+      -3
+    ],
+    [
+      5,
+      6,
+      3
+    ]
+  ],
+  "phases": {
+    "frame": "Keep the original birch frame around the two roof openings and the birch between the prismarine ends.",
+    "crown": "Recess four corner lights and two center lights. Join the long birch sides with the three prismarine bricks on the center line.",
+    "glass": "Replace each glass block individually, keeping a solid ledge on the side you stand on.",
+    "beams": "Open the two short recesses above the central chairs. Set the four lights on the room axes and finish the beam ends in prismarine."
+  },
+  "palette": {
+    "B": {
+      "id": "minecraft:planks",
+      "meta": 2,
+      "properties": {
+        "variant": "birch"
+      },
+      "count": 30
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 16
+    },
+    "H": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 0
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 10
+    },
+    "P": {
+      "id": "minecraft:prismarine",
+      "meta": 1,
+      "properties": {
+        "variant": "prismarine_bricks"
+      },
+      "count": 16
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "minecraft:hardened_clay",
+      "meta": 0,
+      "properties": {},
+      "count": 0
+    },
+    "V": {
+      "id": "minecraft:glass",
+      "meta": 0,
+      "properties": {},
+      "count": 0
+    },
+    "W": {
+      "id": "minecraft:stained_hardened_clay",
+      "meta": 0,
+      "properties": {
+        "color": "white"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [5, 3, 0, "P", "beams"],
+    [0, 4, -3, "L", "beams"],
+    [0, 4, 3, "L", "beams"],
+    [-4, 5, -2, "B", "frame"],
+    [-3, 5, -2, "P", "beams"],
+    [-2, 5, -2, "B", "frame"],
+    [-1, 5, -2, "P", "beams"],
+    [0, 5, -2, "B", "frame"],
+    [1, 5, -2, "P", "beams"],
+    [2, 5, -2, "B", "frame"],
+    [3, 5, -2, "P", "beams"],
+    [4, 5, -2, "B", "frame"],
+    [-4, 5, -1, "P", "beams"],
+    [4, 5, -1, "P", "beams"],
+    [-4, 5, 0, "L", "beams"],
+    [4, 5, 0, "L", "beams"],
+    [-4, 5, 1, "P", "beams"],
+    [4, 5, 1, "P", "beams"],
+    [-4, 5, 2, "B", "frame"],
+    [-3, 5, 2, "P", "beams"],
+    [-2, 5, 2, "B", "frame"],
+    [-1, 5, 2, "P", "beams"],
+    [0, 5, 2, "B", "frame"],
+    [1, 5, 2, "P", "beams"],
+    [2, 5, 2, "B", "frame"],
+    [3, 5, 2, "P", "beams"],
+    [4, 5, 2, "B", "frame"],
+    [-4, 6, -2, "L", "crown"],
+    [-3, 6, -2, "B", "frame"],
+    [-2, 6, -2, "B", "frame"],
+    [-1, 6, -2, "B", "frame"],
+    [0, 6, -2, "B", "frame"],
+    [1, 6, -2, "B", "frame"],
+    [2, 6, -2, "B", "frame"],
+    [3, 6, -2, "B", "frame"],
+    [4, 6, -2, "L", "crown"],
+    [-4, 6, -1, "B", "frame"],
+    [-3, 6, -1, "G", "glass"],
+    [-2, 6, -1, "G", "glass"],
+    [-1, 6, -1, "G", "glass"],
+    [0, 6, -1, "P", "crown"],
+    [1, 6, -1, "G", "glass"],
+    [2, 6, -1, "G", "glass"],
+    [3, 6, -1, "G", "glass"],
+    [4, 6, -1, "B", "frame"],
+    [-4, 6, 0, "B", "frame"],
+    [-3, 6, 0, "G", "glass"],
+    [-2, 6, 0, "L", "crown"],
+    [-1, 6, 0, "G", "glass"],
+    [0, 6, 0, "P", "crown"],
+    [1, 6, 0, "G", "glass"],
+    [2, 6, 0, "L", "crown"],
+    [3, 6, 0, "G", "glass"],
+    [4, 6, 0, "B", "frame"],
+    [-4, 6, 1, "B", "frame"],
+    [-3, 6, 1, "G", "glass"],
+    [-2, 6, 1, "G", "glass"],
+    [-1, 6, 1, "G", "glass"],
+    [0, 6, 1, "P", "crown"],
+    [1, 6, 1, "G", "glass"],
+    [2, 6, 1, "G", "glass"],
+    [3, 6, 1, "G", "glass"],
+    [4, 6, 1, "B", "frame"],
+    [-4, 6, 2, "L", "crown"],
+    [-3, 6, 2, "B", "frame"],
+    [-2, 6, 2, "B", "frame"],
+    [-1, 6, 2, "B", "frame"],
+    [0, 6, 2, "B", "frame"],
+    [1, 6, 2, "B", "frame"],
+    [2, 6, 2, "B", "frame"],
+    [3, 6, 2, "B", "frame"],
+    [4, 6, 2, "L", "crown"]
+  ],
+  "changes": [
+    [
+      -3,
+      7,
+      -2,
+      "R",
+      "Recover the torch."
+    ],
+    [
+      -3,
+      7,
+      2,
+      "R",
+      "Recover the torch."
+    ],
+    [
+      3,
+      7,
+      -2,
+      "R",
+      "Recover the torch."
+    ],
+    [
+      3,
+      7,
+      2,
+      "R",
+      "Recover the torch."
+    ],
+    [
+      -4,
+      6,
+      -2,
+      "T",
+      "Replace with a carved light."
+    ],
+    [
+      -4,
+      6,
+      2,
+      "T",
+      "Replace with a carved light."
+    ],
+    [
+      -3,
+      6,
+      -1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -3,
+      6,
+      0,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -3,
+      6,
+      1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -2,
+      6,
+      -1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -2,
+      6,
+      0,
+      "W",
+      "Replace with a carved light."
+    ],
+    [
+      -2,
+      6,
+      1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -1,
+      6,
+      -1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -1,
+      6,
+      0,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      -1,
+      6,
+      1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      0,
+      6,
+      -1,
+      "W",
+      "Replace with a prismarine brick."
+    ],
+    [
+      0,
+      6,
+      0,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      0,
+      6,
+      1,
+      "W",
+      "Replace with a prismarine brick."
+    ],
+    [
+      1,
+      6,
+      -1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      1,
+      6,
+      0,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      1,
+      6,
+      1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      2,
+      6,
+      -1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      2,
+      6,
+      0,
+      "W",
+      "Replace with a carved light."
+    ],
+    [
+      2,
+      6,
+      1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      3,
+      6,
+      -1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      3,
+      6,
+      0,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      3,
+      6,
+      1,
+      "V",
+      "Replace with steel-framed glass."
+    ],
+    [
+      4,
+      6,
+      -2,
+      "T",
+      "Replace with a carved light."
+    ],
+    [
+      4,
+      6,
+      2,
+      "T",
+      "Replace with a carved light."
+    ],
+    [
+      -4,
+      5,
+      -1,
+      "W",
+      "Replace with a prismarine brick."
+    ],
+    [
+      -4,
+      5,
+      1,
+      "W",
+      "Replace with a prismarine brick."
+    ],
+    [
+      -3,
+      5,
+      -2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      -3,
+      5,
+      2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      -1,
+      5,
+      -2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      -1,
+      5,
+      2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      1,
+      5,
+      -2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      1,
+      5,
+      2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      3,
+      5,
+      -2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      3,
+      5,
+      2,
+      "T",
+      "Replace with a prismarine brick."
+    ],
+    [
+      4,
+      5,
+      -1,
+      "W",
+      "Replace with a prismarine brick."
+    ],
+    [
+      4,
+      5,
+      1,
+      "W",
+      "Replace with a prismarine brick."
+    ],
+    [
+      -4,
+      5,
+      0,
+      "B",
+      "Replace with a carved light."
+    ],
+    [
+      4,
+      5,
+      0,
+      "B",
+      "Replace with a carved light."
+    ],
+    [
+      0,
+      4,
+      -3,
+      "W",
+      "Replace with a carved light."
+    ],
+    [
+      0,
+      4,
+      -2,
+      "W",
+      "Open the recess in front of the new beam light."
+    ],
+    [
+      0,
+      4,
+      2,
+      "W",
+      "Open the recess in front of the new beam light."
+    ],
+    [
+      0,
+      4,
+      3,
+      "W",
+      "Replace with a carved light."
+    ],
+    [
+      4,
+      4,
+      -1,
+      "H",
+      "Recover the torch."
+    ],
+    [
+      4,
+      4,
+      1,
+      "H",
+      "Recover the torch."
+    ],
+    [
+      5,
+      3,
+      0,
+      "T",
+      "Replace with a prismarine brick."
+    ]
+  ],
+  "protect": [
+    "Table, chairs, serving area, roof walk, posts and stairs"
+  ],
+  "notes": [
+    "Look up from the middle of the long table. Each of the two square windows has a single gold center and eight steel-framed panes. The roof pattern continues the colors of the [studio crossing](../studio-skylight/).",
+    "The six birch chairs, five joined table sections, serving table and timber posts stay in place. Keep the passages on both sides of the chairs open.",
+    "All 72 target blocks matched the final survey. The 51 open dining tiles measured 8 to 12 block light. The 45 roof tiles measured 10 to 14. Keep the outer post torches until replacement lighting covers the aisles."
+  ]
+}
