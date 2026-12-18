@@ -1381,6 +1381,16 @@
       "plan": "harvest-east-stair/plan.json",
       "structure": "harvest-east-stair/structure.nbt",
       "blocks": 38
+    },
+    {
+      "id": "harvest-entrance",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House crew",
+      "anchor": "the space directly above the oak floor at the foot of the komatiite stair aligned with the coke oven aisle",
+      "plan": "harvest-entrance/plan.json",
+      "structure": "harvest-entrance/structure.nbt",
+      "blocks": 10
     }
   ],
   "assemblies": [

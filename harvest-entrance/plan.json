@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "project": "harvest-entrance",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House crew",
+  "anchor": "the space directly above the oak floor at the foot of the komatiite stair aligned with the coke oven aisle",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      0,
+      -3
+    ],
+    [
+      0,
+      3,
+      0
+    ]
+  ],
+  "phases": {
+    "lamps": "Replace the two beam ends with gold lamps before removing the torches.",
+    "clear": "Remove both torches and bases. A marks clear air in the finished build. Keep three blocks of headroom over each landing.",
+    "aisle": "Fit two matching lights under the factory beams three blocks north, clear of the squeezer wires."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:air",
+      "meta": 0,
+      "properties": {},
+      "count": 6
+    },
+    "F": {
+      "id": "chisel:factory1",
+      "meta": 3,
+      "properties": {
+        "variation": "3"
+      },
+      "count": 0
+    },
+    "H": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "P": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 0
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-4, 0, 0, "A", "clear"],
+    [0, 0, 0, "A", "clear"],
+    [-4, 1, 0, "A", "clear"],
+    [0, 1, 0, "A", "clear"],
+    [-4, 2, 0, "A", "clear"],
+    [0, 2, 0, "A", "clear"],
+    [-4, 3, -3, "L", "aisle"],
+    [0, 3, -3, "L", "aisle"],
+    [-4, 3, 0, "L", "lamps"],
+    [0, 3, 0, "L", "lamps"]
+  ],
+  "changes": [
+    [
+      0,
+      2,
+      0,
+      "H",
+      "Recover the hanging cap."
+    ],
+    [
+      0,
+      3,
+      0,
+      "P",
+      "Replace the end of the beam with a gold lamp."
+    ],
+    [
+      0,
+      1,
+      0,
+      "R",
+      "Recover the upright torch."
+    ],
+    [
+      0,
+      0,
+      0,
+      "F",
+      "Lift the post and keep the oak floor below."
+    ],
+    [
+      -4,
+      2,
+      0,
+      "H",
+      "Recover the hanging cap."
+    ],
+    [
+      -4,
+      3,
+      0,
+      "P",
+      "Replace the end of the beam with a gold lamp."
+    ],
+    [
+      -4,
+      1,
+      0,
+      "R",
+      "Recover the upright torch."
+    ],
+    [
+      -4,
+      0,
+      0,
+      "F",
+      "Lift the post and keep the oak floor below."
+    ]
+  ],
+  "protect": [
+    "Oak floor and komatiite steps",
+    "Overhead wires, connectors and machines",
+    "Existing glass and steel beams outside the four lamp sites"
+  ],
+  "notes": [
+    "The direct route from the farm to storage runs north through the east opening, then east up the machine hall step. Both newly opened stairs were walked in both directions.",
+    "The landings measured 12 block light. The floor by the squeezer measured 10 to 12 after the second pair went up. Check the existing blocks in the change list before rebuilding. The structure includes six air cells."
+  ]
+}

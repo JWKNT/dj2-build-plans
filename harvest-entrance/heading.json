@@ -1,0 +1,43 @@
+{
+  "anchor": "the floor tile directly in front of the factory column on the right as the south aisle meets the Galley turn",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "blocks": [
+    [
+      0,
+      2,
+      0,
+      "Z",
+      "sign"
+    ]
+  ],
+  "palette": {
+    "Z": "minecraft:wall_sign@2"
+  },
+  "properties": {
+    "Z": {
+      "facing": "north"
+    }
+  },
+  "lines": [
+    "FARM STAIRS",
+    "- - - + - - -",
+    "Turn right",
+    "Via the Galley"
+  ]
+}
