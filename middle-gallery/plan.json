@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "middle-gallery",
-  "revision": 9,
+  "revision": 10,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -84,7 +84,7 @@
       "properties": {
         "variation": "9"
       },
-      "count": 85
+      "count": 86
     },
     "G": {
       "id": "chisel:factory",
@@ -122,7 +122,7 @@
       "properties": {
         "variation": "14"
       },
-      "count": 60
+      "count": 59
     },
     "L": {
       "id": "minecraft:torch",
@@ -130,13 +130,13 @@
       "properties": {
         "facing": "up"
       },
-      "count": 6
+      "count": 5
     },
     "M": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 17
+      "count": 19
     },
     "N": {
       "id": "chisel:marble2",
@@ -423,8 +423,6 @@
     [-26, 1, -2, "K", "west-outlook"],
     [-25, 1, -2, "K", "west-outlook"],
     [-24, 1, -2, "F", "west-outlook"],
-    [-23, 1, -2, "K", "west-outlook"],
-    [-22, 1, -2, "K", "west-outlook"],
     [-21, 1, -2, "F", "west-outlook"],
     [-16, 1, -2, "K", "machine-gates"],
     [-12, 1, -2, "K", "machine-gates"],
@@ -469,8 +467,7 @@
     [-26, 2, -2, "G", "west-outlook"],
     [-25, 2, -2, "L", "west-outlook"],
     [-24, 2, -2, "F", "west-outlook"],
-    [-23, 2, -2, "L", "west-outlook"],
-    [-22, 2, -2, "G", "west-outlook"],
+    [-21, 2, -2, "F", "west-outlook"],
     [-16, 2, -2, "G", "machine-gates"],
     [-12, 2, -2, "G", "machine-gates"],
     [-8, 2, -2, "G", "machine-gates"],
@@ -518,8 +515,7 @@
     [-26, 3, -2, "G", "west-outlook"],
     [-25, 3, -2, "F", "west-outlook"],
     [-24, 3, -2, "F", "west-outlook"],
-    [-23, 3, -2, "F", "west-outlook"],
-    [-22, 3, -2, "G", "west-outlook"],
+    [-21, 3, -2, "F", "west-outlook"],
     [-16, 3, -2, "G", "machine-gates"],
     [-12, 3, -2, "G", "machine-gates"],
     [-8, 3, -2, "G", "machine-gates"],
@@ -583,7 +579,10 @@
     [-26, 4, -6, "G", "west-outlook"],
     [-22, 4, -6, "G", "west-outlook"],
     [-26, 4, -2, "G", "west-outlook"],
+    [-24, 4, -2, "M", "west-outlook"],
+    [-23, 4, -2, "G", "west-outlook"],
     [-22, 4, -2, "G", "west-outlook"],
+    [-21, 4, -2, "M", "west-outlook"],
     [-17, 4, -2, "D", "machine-gates"],
     [-16, 4, -2, "K", "machine-gates"],
     [-15, 4, -2, "D", "machine-gates"],
@@ -752,6 +751,7 @@
     [-8, 5, -3, "G", "turbine-vault"],
     [-4, 5, -3, "G", "turbine-vault"],
     [-26, 5, -2, "G", "west-outlook"],
+    [-23, 5, -2, "G", "west-outlook"],
     [-22, 5, -2, "G", "west-outlook"],
     [-19, 5, -2, "E", "machine-gates"],
     [-18, 5, -2, "B", "machine-gates"],
@@ -858,6 +858,7 @@
     [-3, 6, -3, "C", "turbine-vault"],
     [-2, 6, -3, "C", "turbine-vault"],
     [-26, 6, -2, "K", "west-outlook"],
+    [-23, 6, -2, "K", "west-outlook"],
     [-22, 6, -2, "K", "west-outlook"],
     [-19, 6, -2, "C", "machine-gates"],
     [-18, 6, -2, "C", "machine-gates"],
@@ -1024,7 +1025,7 @@
   "notes": [
     "Thirteen projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.",
     "",
-    "The [placement reservations](reservations.json) include the new stair headroom, both stair entrances, the equipment space under the bolt, the chair positions, the arc crossing, the center aisle, west windows and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.",
+    "The [placement reservations](reservations.json) include the level winter garden entrance, the new stair headroom, both stair entrances, the equipment space under the bolt, the chair positions, the arc crossing, the center aisle, west windows and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.",
     "",
     "Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.",
     "",

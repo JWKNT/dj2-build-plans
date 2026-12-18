@@ -563,9 +563,9 @@
 <rect x="176" y="486" width="30" height="30" rx="3" fill="#dde3e6"/><text x="191" y="506" fill="#102330">G</text>
 <rect x="208" y="486" width="30" height="30" rx="3" fill="#85d6df"/><text x="223" y="506" fill="#102330">F</text>
 <rect x="240" y="486" width="30" height="30" rx="3" fill="#85d6df"/><text x="255" y="506" fill="#102330">F</text>
-<rect x="272" y="486" width="30" height="30" rx="3" fill="#85d6df"/><text x="287" y="506" fill="#102330">F</text>
-<rect x="304" y="486" width="30" height="30" rx="3" fill="#dde3e6"/><text x="319" y="506" fill="#102330">G</text>
-<rect x="336" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="351" y="506" fill="#fff">.</text>
+<rect x="272" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="506" fill="#fff">.</text>
+<rect x="304" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="506" fill="#fff">.</text>
+<rect x="336" y="486" width="30" height="30" rx="3" fill="#85d6df"/><text x="351" y="506" fill="#102330">F</text>
 <rect x="368" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="383" y="506" fill="#fff">.</text>
 <rect x="400" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="415" y="506" fill="#fff">.</text>
 <rect x="432" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="447" y="506" fill="#fff">.</text>

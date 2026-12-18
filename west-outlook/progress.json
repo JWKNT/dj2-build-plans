@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "project": "west-outlook",
   "completed_phases": [
     "deck",
     "posts",
     "ties",
     "lanterns",
-    "windows"
+    "windows",
+    "garden"
   ],
   "checked": []
 }

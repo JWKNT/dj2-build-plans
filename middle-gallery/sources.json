@@ -21,9 +21,9 @@
       "sha256": "b380141f33546b40e0ade26918c37cf71387c31abaa87488a9d2762dfdbfaccd"
     },
     "west-outlook": {
-      "revision": 4,
+      "revision": 5,
       "path": "west-outlook/plan.json",
-      "sha256": "baa47e831740552494fa1186477161998cac572ecce3b778667a643129bb3389"
+      "sha256": "32c0d80ab04e2b94f73bfbda2b2d27adea5d587ea9c2cbc2f74aadedcab85caa"
     },
     "turbine-west": {
       "revision": 1,
@@ -67,9 +67,9 @@
     }
   },
   "attachments": {
-    "west-outlook/seating.json": "1f6dc1a560e9931c46ccc7d4f2050b163926f5afcf23bfdb202a64b97dea275e",
+    "west-outlook/seating.json": "05190481b850ddc9e9b0dc28888507145e450fbceba47eac36b9665a4eba9f5d",
     "relay-bay/keep.json": "a82fb68cb0babc8cc9b263dc70d20f7c04b019bd8200909c6cb44576fd247548",
     "power-room/reserve.json": "6182acaa43c16a0a584745b038e6e09cf6ea1df8dc28da08b3fbc37a8cfa3c0f",
-    "middle-gallery/reservations.json": "1ded1b46f5fbe28eb78df45b6808d2b23a6a3bbb4acaba57b982572764fd020b"
+    "middle-gallery/reservations.json": "319f2e402d838038843bf567549ceffa7d6cb738d82c1cd86be6d2546d4193e3"
   }
 }

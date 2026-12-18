@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "west-outlook",
-  "revision": 4,
+  "revision": 5,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -24,10 +24,11 @@
   ],
   "phases": {
     "deck": "Fit the threshold from the south walkway. Build a central strip from the gate toward the sunset and fill out both sides. Keep the inner end full width and clip the two corners at the outer end.",
-    "posts": "Raise bronze feet, silver shafts and bronze heads at the four outer corners.",
+    "posts": "Build three corner posts. Leave the southeast corner open below the lintel.",
     "ties": "Link each pair to the strip of stone above. Keep both lamps uncovered.",
-    "lanterns": "Set four bronze plinths against the posts. Stand a torch on each and fit a steel-framed glass cap from the column.",
-    "windows": "Close the side windows. Keep the center opening clear for the lower landing."
+    "lanterns": "Set three bronze plinths against the intact posts. Stand a torch on each and fit a steel glass cap.",
+    "windows": "Close the side windows. Keep the center opening clear for the lower landing.",
+    "garden": "Keep both lanes level. Bridge the opening with two silver shafts and bronze caps. Raise the glass on the east side. Fit an Aqua Lamp at each end of the lintel."
   },
   "palette": {
     "B": {
@@ -44,7 +45,7 @@
       "properties": {
         "variation": "9"
       },
-      "count": 12
+      "count": 13
     },
     "E": {
       "id": "chisel:tyrian",
@@ -60,7 +61,13 @@
       "properties": {
         "variation": "14"
       },
-      "count": 12
+      "count": 11
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
     },
     "P": {
       "id": "minecraft:torch",
@@ -68,7 +75,7 @@
       "properties": {
         "facing": "up"
       },
-      "count": 4
+      "count": 3
     },
     "S": {
       "id": "chisel:tyrian",
@@ -138,8 +145,6 @@
     [-26, 1, -2, "F", "posts"],
     [-25, 1, -2, "F", "lanterns"],
     [-24, 1, -2, "C", "windows"],
-    [-23, 1, -2, "F", "lanterns"],
-    [-22, 1, -2, "F", "posts"],
     [-21, 1, -2, "C", "windows"],
     [-26, 2, -6, "V", "posts"],
     [-25, 2, -6, "P", "lanterns"],
@@ -149,8 +154,7 @@
     [-26, 2, -2, "V", "posts"],
     [-25, 2, -2, "P", "lanterns"],
     [-24, 2, -2, "C", "windows"],
-    [-23, 2, -2, "P", "lanterns"],
-    [-22, 2, -2, "V", "posts"],
+    [-21, 2, -2, "C", "garden"],
     [-26, 3, -6, "V", "posts"],
     [-25, 3, -6, "C", "lanterns"],
     [-24, 3, -6, "C", "windows"],
@@ -159,15 +163,18 @@
     [-26, 3, -2, "V", "posts"],
     [-25, 3, -2, "C", "lanterns"],
     [-24, 3, -2, "C", "windows"],
-    [-23, 3, -2, "C", "lanterns"],
-    [-22, 3, -2, "V", "posts"],
+    [-21, 3, -2, "C", "garden"],
     [-26, 4, -6, "V", "posts"],
     [-22, 4, -6, "V", "posts"],
     [-26, 4, -2, "V", "posts"],
+    [-24, 4, -2, "L", "garden"],
+    [-23, 4, -2, "V", "garden"],
     [-22, 4, -2, "V", "posts"],
+    [-21, 4, -2, "L", "garden"],
     [-26, 5, -6, "V", "posts"],
     [-22, 5, -6, "V", "posts"],
     [-26, 5, -2, "V", "posts"],
+    [-23, 5, -2, "V", "garden"],
     [-22, 5, -2, "V", "posts"],
     [-26, 6, -6, "F", "posts"],
     [-22, 6, -6, "F", "posts"],
@@ -178,6 +185,7 @@
     [-26, 6, -3, "B", "ties"],
     [-22, 6, -3, "B", "ties"],
     [-26, 6, -2, "F", "posts"],
+    [-23, 6, -2, "F", "garden"],
     [-22, 6, -2, "F", "posts"]
   ],
   "changes": [
@@ -222,6 +230,62 @@
       -3,
       "C",
       "Open once the adjoining landing and guards are complete."
+    ],
+    [
+      -23,
+      1,
+      -1,
+      "T",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -22,
+      1,
+      -1,
+      "T",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -23,
+      3,
+      -2,
+      "C",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -23,
+      2,
+      -2,
+      "P",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -23,
+      1,
+      -2,
+      "F",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -22,
+      1,
+      -2,
+      "F",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -22,
+      2,
+      -2,
+      "V",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
+    ],
+    [
+      -22,
+      3,
+      -2,
+      "V",
+      "Clear the old corner and raised curb. Leave the walking surface below intact."
     ]
   ],
   "protect": [
@@ -232,6 +296,7 @@
   "notes": [
     "Use the [turbine vault](../turbine-vault/) anchor. The bay faces west across the water. Preserve the view down the central aisle.",
     "The existing sill is three blocks across. Open the middle onto the first supported tile, then walk out to build. Fit each side guard before removing the corresponding sill block. Reuse the recovered stone to finish the corners.",
-    "Leave the three blocks between the two bronze posts open to the [Lookout Stair](../lookout-stair/)."
+    "Leave the three blocks between the two bronze posts open to the [Lookout Stair](../lookout-stair/).",
+    "The level south entrance leads to the winter garden. Keep both lanes and three blocks of headroom clear under the two Aqua Lamps."
   ]
 }

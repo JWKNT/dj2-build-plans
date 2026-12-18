@@ -514,13 +514,13 @@
     },
     {
       "id": "west-outlook",
-      "revision": 4,
+      "revision": 5,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "west-outlook/plan.json",
       "structure": "west-outlook/structure.nbt",
-      "blocks": 83
+      "blocks": 84
     },
     {
       "id": "turbine-west",
@@ -1587,13 +1587,13 @@
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 9,
+      "revision": 10,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "middle-gallery/plan.json",
       "structure": "middle-gallery/structure.nbt",
-      "blocks": 802,
+      "blocks": 803,
       "sources": "middle-gallery/sources.json",
       "reservations": "middle-gallery/reservations.json"
     }
