@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the completed [Cactus Arcade](cactus-arcade/) | Link its south arch to the garden roof | Survey the workshop stair |
-| Pier crew | Survey the south farm path | Prepare steel glass for roof guards | Verify both approaches |
-| North | Trace the old charger feed | Check all loads and branches | Find a shorter route to power |
+| House lead | Verify the [garden roof walk](garden-roof-walk/) | Review field circulation | Check the old press aisle |
+| Pier crew | Survey the paths east of the garden stair | Map irrigation and crop access | Check lighting at field crossings |
+| North | Trace the old charger feed | Confirm the proposed workshop connection | Check spare cable and tool stock |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.

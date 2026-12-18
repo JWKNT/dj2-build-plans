@@ -29,3 +29,21 @@ class GardenRoofWalk(unittest.TestCase):
             for x in (0,1):
                 for h in range(6,9):
                     self.assertNotIn((x,h,z),grid)
+
+    def test_finished_roof(self):
+        folder = Path(__file__).resolve().parent/'garden-roof-walk'
+        plan = json.loads((folder/'plan.json').read_text())
+        survey = json.loads((folder/'survey.json').read_text())
+        self.assertEqual(survey['anchor'], plan['anchor'])
+        self.assertEqual(survey['axes'], plan['axes'])
+        lights = {tuple(row[:3]): row[3] for row in survey['light']}
+        self.assertEqual(len(lights), len(survey['light']))
+        self.assertEqual(len(lights), 59)
+        self.assertGreaterEqual(min(lights.values()), 8)
+        self.assertLessEqual(max(lights.values()), 15)
+        self.assertFalse(set(lights) & {tuple(r[:3]) for r in plan['blocks']})
+        self.assertEqual(survey['finish'], 'chisel:cobblestone')
+        self.assertEqual(len(survey['carving']), 9)
+        self.assertEqual({tuple(r) for r in survey['carving']},
+                         {(3,6,z,7,5) for z in (5,10,15)} |
+                         {(3,6,z,7,6) for z in (2,3,7,8,12,13)})

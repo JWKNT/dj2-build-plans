@@ -1,6 +1,6 @@
 # Garden Roof Walk
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the western floor tile under the first oak arch south of the West Outlook. North is up. Count east from the left and south from the top.
 
@@ -72,3 +72,9 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +7
 
 ![Layer 7](layer-7.svg)
+
+## Roof finish and lighting
+
+The two treads under the southern arch open onto the cactus aisle. Both lanes and the six steps from the fields have been walked in both directions.
+
+The [survey](survey.json) records 59 roof positions with block light from 11 to 14. Use the same anchor for the nine carved faces in the survey. Chisel the existing stone in place before setting the granite steps. The three braided blocks (5) line up with the lamps. Six arrayed brick blocks (6) mark the centers of the arches.
