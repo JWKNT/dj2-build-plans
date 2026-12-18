@@ -1441,6 +1441,16 @@
       "plan": "glass-passage/plan.json",
       "structure": "glass-passage/structure.nbt",
       "blocks": 74
+    },
+    {
+      "id": "house-front",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "house-front/plan.json",
+      "structure": "house-front/structure.nbt",
+      "blocks": 43
     }
   ],
   "assemblies": [

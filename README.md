@@ -143,6 +143,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Court canopy](court-canopy/) | 1 | Built. Glass canopy with silver beams on the garden approach. | The cincinnasite forge beneath the heater |
 | [Court stair](court-stair/) | 2 | Built. Six steps from the garden to the loft with a lit pier under the landing. | The cincinnasite forge beneath the heater |
 | [Glass passage](glass-passage/) | 2 | Built. A three-wide gallery with a glass strip above the lower hall. | The cincinnasite forge beneath the heater |
+| [House front](house-front/) | 1 | In progress. Bronze window piers and a glazed display for the reverse of a mosaic. | The cincinnasite forge beneath the heater |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

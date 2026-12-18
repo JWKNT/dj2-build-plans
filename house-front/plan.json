@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "project": "house-front",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      1,
+      4,
+      -18
+    ],
+    [
+      19,
+      7,
+      -18
+    ]
+  ],
+  "phases": {
+    "piers": "Replace each vertical oak post between the existing sills and lintel. Use graphite at the base and cap, with two courses of bronze alongside the glass.",
+    "case": "Work from the gallery. Replace the plain clay with blue and Neon at the ends, then glaze the solid mosaic. Leave the projecting slabs behind opaque blocks. Keep the design flush with the wall."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 8
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 8
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 4,
+      "properties": {
+        "variation": "4"
+      },
+      "count": 19
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [1, 4, -18, "E", "piers"],
+    [5, 4, -18, "E", "piers"],
+    [9, 4, -18, "E", "piers"],
+    [19, 4, -18, "E", "piers"],
+    [1, 5, -18, "F", "piers"],
+    [5, 5, -18, "F", "piers"],
+    [9, 5, -18, "F", "piers"],
+    [10, 5, -18, "B", "case"],
+    [11, 5, -18, "G", "case"],
+    [12, 5, -18, "G", "case"],
+    [13, 5, -18, "G", "case"],
+    [14, 5, -18, "G", "case"],
+    [15, 5, -18, "G", "case"],
+    [16, 5, -18, "G", "case"],
+    [17, 5, -18, "G", "case"],
+    [18, 5, -18, "B", "case"],
+    [19, 5, -18, "F", "piers"],
+    [1, 6, -18, "F", "piers"],
+    [5, 6, -18, "F", "piers"],
+    [9, 6, -18, "F", "piers"],
+    [10, 6, -18, "L", "case"],
+    [11, 6, -18, "G", "case"],
+    [12, 6, -18, "G", "case"],
+    [13, 6, -18, "G", "case"],
+    [14, 6, -18, "G", "case"],
+    [15, 6, -18, "G", "case"],
+    [16, 6, -18, "G", "case"],
+    [17, 6, -18, "G", "case"],
+    [18, 6, -18, "L", "case"],
+    [19, 6, -18, "F", "piers"],
+    [1, 7, -18, "E", "piers"],
+    [5, 7, -18, "E", "piers"],
+    [9, 7, -18, "E", "piers"],
+    [10, 7, -18, "B", "case"],
+    [11, 7, -18, "B", "case"],
+    [12, 7, -18, "G", "case"],
+    [13, 7, -18, "G", "case"],
+    [14, 7, -18, "G", "case"],
+    [15, 7, -18, "G", "case"],
+    [16, 7, -18, "G", "case"],
+    [17, 7, -18, "B", "case"],
+    [18, 7, -18, "B", "case"],
+    [19, 7, -18, "E", "piers"]
+  ],
+  "changes": [],
+  "protect": [
+    "Original window glass",
+    "Mosaic, wooden slabs and furnishings",
+    "Walkway and rail"
+  ],
+  "notes": [
+    "The [glass passage](../glass-passage/) runs along two windows and a broad clay panel. The reverse of the pink and bone mosaic behind the panel makes a second face for the artwork.",
+    "Use eight graphite Tyrian, eight bronze Factory, six blue Tyrian, two Neon glowstone and 19 Light glass. Preserve the two seven-block windows. Fit the lamps facing the gallery at the middle height.",
+    "Check the [backing map](backing.json) before removing clay. Each transparent cell must have solid bone or pink clay directly behind it. Keep all other cells opaque."
+  ]
+}

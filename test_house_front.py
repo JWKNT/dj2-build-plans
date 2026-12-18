@@ -1,0 +1,31 @@
+import json
+from pathlib import Path
+import unittest
+
+class TestHouseFront(unittest.TestCase):
+    def setUp(self):
+        directory = Path(__file__).parent / 'house-front'
+        self.plan = json.loads((directory / 'plan.json').read_text())
+        self.back = json.loads((directory / 'backing.json').read_text())
+        self.cells = {tuple(r[:3]): r[3] for r in self.plan['blocks']}
+
+    def test_piers_and_original_windows(self):
+        self.assertEqual(len(self.cells), 43)
+        for x in (1,5,9,19):
+            self.assertEqual(''.join(self.cells[x,y,-18] for y in range(4,8)), 'EFFE')
+        windows = set(map(tuple,self.back['windows']))
+        self.assertEqual(len(windows), 14)
+        self.assertFalse(windows & self.cells.keys())
+
+    def test_glass_always_has_a_solid_back(self):
+        self.assertEqual(self.back['anchor'], self.plan['anchor'])
+        self.assertEqual(len(self.back['backing']), 27)
+        for x,y,z,material in self.back['backing']:
+            c = self.cells[x,y,z-1]
+            if c == 'G':
+                self.assertIn(material, ['minecraft:bone_block@0','minecraft:bone_block@8',
+                                         'minecraft:stained_hardened_clay@6'])
+            else:
+                self.assertIn(c, 'BL')
+        for y,row in enumerate(['BGGGGGGGB','LGGGGGGGL','BBGGGGGBB'],5):
+            self.assertEqual(''.join(self.cells[x,y,-18] for x in range(10,19)), row)
