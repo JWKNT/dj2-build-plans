@@ -111,14 +111,14 @@
       80,
       -123,
       22,
-      "E",
+      "L",
       "path"
     ],
     [
       80,
       -123,
       23,
-      "L",
+      "E",
       "path"
     ]
   ],
@@ -291,16 +291,6 @@
     [
       80,
       -122,
-      21
-    ],
-    [
-      80,
-      -121,
-      21
-    ],
-    [
-      80,
-      -122,
       22
     ],
     [
@@ -312,16 +302,6 @@
       80,
       -120,
       22
-    ],
-    [
-      80,
-      -122,
-      23
-    ],
-    [
-      80,
-      -121,
-      23
     ]
   ],
   "walk_light": [
@@ -337,10 +317,10 @@
     13,
     14,
     13,
-    13,
-    14
+    14,
+    13
   ],
   "notes": [
-    "Keep the original floor at south 10 for the last stair. Two silver lintels lower the clear height to two blocks at south 21 and 23. Leave the wall at south 24 sealed."
+    "Keep the original floor at south 10 for the last stair. Both doors require solid Tyrian support. The lamp belongs between them at south 22."
   ]
 }

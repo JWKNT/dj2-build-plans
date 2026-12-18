@@ -325,32 +325,12 @@
     [
       80,
       -122,
-      21
-    ],
-    [
-      80,
-      -122,
-      22
-    ],
-    [
-      80,
-      -122,
-      23
-    ],
-    [
-      80,
-      -121,
-      21
-    ],
-    [
-      80,
-      -121,
       22
     ],
     [
       80,
       -121,
-      23
+      22
     ],
     [
       80,
@@ -359,6 +339,6 @@
     ]
   ],
   "notes": [
-    "Leave the two bottom corners of the end wall intact. Keep the chamber sealed until both doors are ready."
+    "Preserve the lower corners of the end wall. Keep the lamp between the two doors clear."
   ]
 }

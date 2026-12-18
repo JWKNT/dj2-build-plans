@@ -40,9 +40,9 @@ Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps a
 
 [Floor, clearance and lighting](passage.json) · [Java structure](passage.nbt)
 
-At the bottom, turn south. The first tile at south 10 is reserved for the last step. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 23. The fourteen walking positions measured 12–14 block light. The path ends at the solid chamber wall. Keep the wall closed until the vestibule has two doors.
+At the bottom, turn south. The first tile at south 10 is reserved for the last step. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 22. With both doors closed, the fourteen walking positions measured 12–14 block light.
 
-The floor schematic starts at (80, −123, 11). It places only the strip. The JSON also lists three blocks of clearance over the entire route. Follow the landing overlay for the wider entrance.
+The floor schematic starts at (80, −123, 11). It places only the strip. Leave three blocks clear above it except at the two doors. Follow the landing overlay for the wider entrance.
 
 ### Landing arch
 
@@ -95,9 +95,17 @@ The schematic stores each unit's facing and oak finish. It contains no inventory
 
 Start at (77, −122, 13). The blue and silver panels bookend each oak bank. The four side lamps line up with the white ceramic on the cabinet frames. Keep the two bottom corners of the south wall in place to protect the deposit behind the east corner.
 
-Two silver lintels at south 21 and 23 leave two blocks of headroom for the doors. The white ceramic panel between them sits one block higher. Leave the wall at south 24 sealed until both doors are ready.
+Two silver lintels at south 21 and 23 leave two blocks of headroom for the doors. The white ceramic panel between them sits one block higher.
 
-The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair, doors and chamber remain to build.
+### Dark oak vestibule
+
+[Door positions and block states](doors.json) · [Java structure](doors.nbt)
+
+Align the structure at (80, −122, 21). Fit the far door at south 23 first, then the near door at south 21. Face south with the hinge on the left for both. The Tyrian thresholds support the doors. The recessed lamp lights the single space between them. A door placed directly on that lamp breaks loose.
+
+Both doors were opened, closed and checked in place. Keep them closed and leave the solid wall at south 24 intact.
+
+The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair and chamber remain to build.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
 

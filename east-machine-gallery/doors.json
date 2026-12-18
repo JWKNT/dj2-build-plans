@@ -1,0 +1,106 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      80,
+      -122,
+      21
+    ],
+    [
+      80,
+      -121,
+      23
+    ]
+  ],
+  "blocks": [
+    [
+      80,
+      -122,
+      21,
+      "A",
+      "outer"
+    ],
+    [
+      80,
+      -121,
+      21,
+      "B",
+      "outer"
+    ],
+    [
+      80,
+      -122,
+      23,
+      "C",
+      "inner"
+    ],
+    [
+      80,
+      -121,
+      23,
+      "D",
+      "inner"
+    ]
+  ],
+  "palette": {
+    "A": "minecraft:dark_oak_door@1",
+    "B": "minecraft:dark_oak_door@8",
+    "C": "minecraft:dark_oak_door@1",
+    "D": "minecraft:dark_oak_door@8"
+  },
+  "properties": {
+    "A": {
+      "facing": "south",
+      "half": "lower",
+      "hinge": "left",
+      "open": "false",
+      "powered": "false"
+    },
+    "B": {
+      "facing": "south",
+      "half": "upper",
+      "hinge": "left",
+      "open": "false",
+      "powered": "false"
+    },
+    "C": {
+      "facing": "south",
+      "half": "lower",
+      "hinge": "left",
+      "open": "false",
+      "powered": "false"
+    },
+    "D": {
+      "facing": "south",
+      "half": "upper",
+      "hinge": "left",
+      "open": "false",
+      "powered": "false"
+    }
+  },
+  "keep_clear": [
+    [
+      80,
+      -122,
+      22
+    ],
+    [
+      80,
+      -121,
+      22
+    ],
+    [
+      80,
+      -120,
+      22
+    ]
+  ],
+  "notes": [
+    "Place both doors from the north side. Close each door behind you. Keep the wall at south 24 intact."
+  ]
+}

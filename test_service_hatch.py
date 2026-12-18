@@ -114,11 +114,11 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(strip['axes'], deep['axes'])
         cells = {tuple(row[:3]): row[3] for row in strip['blocks']}
         self.assertEqual(len(strip['blocks']), 13)
-        self.assertEqual(cells, {(80, -123, z): ('L' if z in (12, 16, 20, 23) else 'E')
+        self.assertEqual(cells, {(80, -123, z): ('L' if z in (12, 16, 20, 22) else 'E')
                                  for z in range(11, 24)})
         self.assertEqual(set(map(tuple, strip['keep_clear'])),
                          {(80, h, z) for z in range(10, 24) for h in (-122, -121, -120)
-                          if h != -120 or z not in (21, 23)})
+                          if z not in (21, 23)})
         self.assertEqual(len(strip['walk_light']), 14)
         self.assertGreaterEqual(min(strip['walk_light']), 8)
         reserved = set(cells) | set(map(tuple, strip['keep_clear']))
@@ -281,7 +281,7 @@ class ServiceHatch(unittest.TestCase):
         expected.update({(80, -120, 21): 'S', (80, -120, 23): 'S', (80, -119, 22): 'W'})
         self.assertEqual(len(end['blocks']), 40)
         self.assertEqual({tuple(r[:3]): r[3] for r in end['blocks']}, expected)
-        clear = {(80, h, z) for h in (-122, -121) for z in range(21, 24)} | {(80, -120, 22)}
+        clear = {(80, h, 22) for h in (-122, -121, -120)}
         self.assertEqual(set(map(tuple, end['keep_clear'])), clear)
         self.assertTrue(clear.isdisjoint(expected))
         for key in ('cabinets', 'borders', 'passage', 'vault', 'landing_trim', 'pilot'):
@@ -291,3 +291,34 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'panels.nbt').read_bytes())
         for key in end['palette'].values():
             self.assertIn(key.split('@')[0].encode(), raw)
+
+    def test_vestibule(self):
+        deep = read('depths.json')
+        doors = read(deep['doors'])
+        path = read(deep['passage'])
+        panels = read(deep['panels'])
+        for name in ('axes', 'anchor'):
+            self.assertEqual(doors[name], deep[name])
+        self.assertEqual(doors['bounds'], [[80, -122, 21], [80, -121, 23]])
+        self.assertEqual(len(doors['blocks']), 4)
+        steps = {tuple(r[:3]): r[3] for r in doors['blocks']}
+        self.assertEqual(set(steps), {(80, h, z) for h in (-122, -121) for z in (21, 23)})
+        floor = {tuple(r[:3]): r[3] for r in path['blocks']}
+        wall = {tuple(r[:3]): r[3] for r in panels['blocks']}
+        self.assertEqual(floor[80, -123, 22], 'L')
+        self.assertEqual(doors['keep_clear'], panels['keep_clear'])
+        for z in (21, 23):
+            self.assertEqual(floor[80, -123, z], 'E')
+            self.assertEqual(wall[80, -120, z], 'S')
+            for h, half in ((-122, 'lower'), (-121, 'upper')):
+                code = steps[80, h, z]
+                self.assertEqual(doors['palette'][code].split('@')[0], 'minecraft:dark_oak_door')
+                self.assertEqual(doors['properties'][code], dict(
+                    facing='south', half=half, hinge='left', open='false', powered='false'))
+        for key in ('panels', 'cabinets', 'borders', 'passage', 'vault', 'landing_trim', 'pilot'):
+            layer = read(deep[key])
+            self.assertTrue(set(steps).isdisjoint(tuple(r[:3]) for r in layer['blocks']))
+            self.assertTrue(set(steps).isdisjoint(tuple(r) for r in layer.get('keep_clear', [])))
+        raw = gzip.decompress((SITE / 'doors.nbt').read_bytes())
+        for value in (b'minecraft:dark_oak_door', b'south', b'left', b'lower', b'upper'):
+            self.assertIn(value, raw)
