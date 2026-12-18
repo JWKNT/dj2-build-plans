@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "east-machine-canopy",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -24,7 +24,7 @@
   ],
   "phases": {
     "rim": "Keep both west corners. Join the steel glass cover and blue lamp mount to a blue perimeter with bronze and silver accents.",
-    "lining": "Install the two dark strips and the four silver corners around the opening.",
+    "lining": "Install the two dark strips and the four silver corners around the circuit mosaic.",
     "grille": "Center three vents at the south end and a single vent at the north end.",
     "feet": "Hang bronze fittings under the two east corners.",
     "lamp": "Suspend an Aqua Lamp from the southeast fitting. Keep three clear blocks below it.",
@@ -176,13 +176,13 @@
     ]
   ],
   "protect": [
-    "Central opening and motor",
+    "Power room ceiling mosaic and clear equipment space below it",
     "Overhead wires",
     "Both west corners",
     "Machine control face"
   ],
   "notes": [
-    "Maintain the three by five opening over the machine. The [crusher walk](../crusher-walk/) uses two steel glass panels directly above the pair of Aqua Lamps. Its plan has a separate stair anchor.",
+    "The [power room](../power-room/) now fills the former three by five furnace opening with a gold circuit mosaic. The [crusher walk](../crusher-walk/) uses two steel glass panels directly above the pair of Aqua Lamps. Its plan has a separate stair anchor.",
     "The [relay bay](../relay-bay/) and the [west canopy](../turbine-canopy/) share this ladder reference. Leave the power connections and the covered light at the west end in place."
   ]
 }

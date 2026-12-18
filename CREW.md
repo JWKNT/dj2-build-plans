@@ -4,12 +4,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [Lookout stair](lookout-stair/) from below | Fit the glass landing over the farm | Test both lanes after opening |
-| Pier crew | Supply black granite stairs | Choose a direction sign site on the upper walk | Inspect the upper approach for obstacles |
-| North | Supply steel glass and Aqua Lamps | Continue the middle hall survey | Check light at the stair landings |
+| House lead | Review the farm roof from below | Improve the skylight beneath the upper turn | Check access to the tree farm |
+| Pier crew | Update the stair sign | Check both upper approaches | Review the farm corners |
+| North | Continue the east route survey | Locate the main obstacle to machine access | Propose a shorter route |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
+
+The [Lookout Stair](lookout-stair/) is open in both directions. Use the south opening between the silver columns or start at the two chairs below. The [Lookout](west-outlook/) and [Arcade](west-arcade/) plans now leave both entrances clear.
 
 ## Heavy Machinery
 

@@ -514,13 +514,13 @@
     },
     {
       "id": "west-outlook",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "west-outlook/plan.json",
       "structure": "west-outlook/structure.nbt",
-      "blocks": 86
+      "blocks": 83
     },
     {
       "id": "turbine-west",
@@ -701,7 +701,7 @@
     },
     {
       "id": "east-machine-canopy",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
@@ -833,13 +833,13 @@
     },
     {
       "id": "west-arcade",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the westernmost lattice light on the upper bridge",
       "plan": "west-arcade/plan.json",
       "structure": "west-arcade/structure.nbt",
-      "blocks": 64
+      "blocks": 62
     },
     {
       "id": "press-pickup",
@@ -1565,8 +1565,8 @@
     },
     {
       "id": "lookout-stair",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "lookout-stair/plan.json",
@@ -1577,13 +1577,13 @@
   "assemblies": [
     {
       "id": "middle-gallery",
-      "revision": 8,
+      "revision": 9,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "middle-gallery/plan.json",
       "structure": "middle-gallery/structure.nbt",
-      "blocks": 654,
+      "blocks": 802,
       "sources": "middle-gallery/sources.json",
       "reservations": "middle-gallery/reservations.json"
     }

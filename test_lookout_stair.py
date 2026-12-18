@@ -52,3 +52,26 @@ class LookoutStair(unittest.TestCase):
                 self.assertIn(self.grid[a, y+2, b], 'VSL')
         expected = {tuple(row[:3]) for row in self.plan['changes'] if row[3] in 'VK'}
         self.assertEqual(gaps, expected)
+
+    def test_finished_gallery(self):
+        gallery = folder.parent / 'middle-gallery'
+        assembly = json.loads((gallery / 'plan.json').read_text())
+        reserve = json.loads((gallery / 'reservations.json').read_text())
+        protected = {tuple(row[:3]) for row in reserve['cells']}
+        built = {(x, y, z): c for x, y, z, c, phase in assembly['blocks']}
+        self.assertFalse(built.keys() & protected)
+        for point, c in self.grid.items():
+            a = self.plan['palette'][c]
+            b = assembly['palette'][built[point]]
+            for field in ('id', 'meta', 'properties'):
+                self.assertEqual(a[field], b[field])
+        for (x, z), y in self.walk.items():
+            for dy in (1, 2, 3):
+                self.assertIn((x, y+dy, z), protected)
+        for row in self.plan['changes']:
+            if row[3] in 'VK':
+                self.assertIn(tuple(row[:3]), protected)
+        survey = json.loads((folder / 'light.json').read_text())
+        self.assertEqual({(x, y+1, z) for (x, z), y in self.walk.items()},
+                         {tuple(q[:3]) for q in survey['cells']})
+        self.assertGreaterEqual(min(q[3] for q in survey['cells']), 8)

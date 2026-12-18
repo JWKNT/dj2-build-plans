@@ -1,14 +1,14 @@
 # Middle Gallery
 
-**Built** · House lead · Revision 8
+**Built** · House lead · Revision 9
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Eleven projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
+Thirteen projects share this ladder anchor. This page combines their finished structural blocks. Count the source projects once when ordering materials.
 
-The [placement reservations](reservations.json) include the chair positions, the arc crossing, the center aisle, east and west openings and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
+The [placement reservations](reservations.json) include the new stair headroom, both stair entrances, the equipment space under the bolt, the chair positions, the arc crossing, the center aisle, west windows and relay clearances. Apply the [seat and back instructions](../west-outlook/seating.json) after the shell.
 
 Unmarked space may contain machinery, power lines or existing walls. Check it in the game. See each source plan for removals and replacements.
 
@@ -46,13 +46,15 @@ Use the ladder anchor for this separate layer. All 26 panes sit one block above 
 2. **mill-soffit** (65) See the [mill soffit](../mill-soffit/) for the work sequence and existing supports.
 3. **turbine-vault** (46) See the [turbine vault](../turbine-vault/) for the work sequence and existing supports.
 4. **machine-gates** (71) See the [machine gates](../machine-gates/) for the work sequence and existing supports.
-5. **west-outlook** (86) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
+5. **west-outlook** (83) See the [west outlook](../west-outlook/) for the work sequence and existing supports.
 6. **turbine-west** (28) See the [west windows](../turbine-west/) for the work sequence and existing supports.
 7. **turbine-canopy** (42) See the [turbine canopy](../turbine-canopy/) for the work sequence and existing supports.
 8. **relay-bay** (57) See the [relay bay](../relay-bay/) for the work sequence and existing supports.
 9. **cane-gallery** (116) See the [cane gallery](../cane-gallery/) for the work sequence and existing supports.
 10. **east-machine-canopy** (49) See the [east machine canopy](../east-machine-canopy/) for the work sequence and existing supports.
 11. **arc-crossing** (46) See the [arc crossing](../arc-crossing/) for the work sequence and existing supports.
+12. **power-room** (24) See the [power room](../power-room/) for the work sequence and existing supports.
+13. **lookout-stair** (127) See the [lookout stair](../lookout-stair/) for the work sequence and existing supports.
 
 ## Target palette
 
@@ -60,20 +62,25 @@ Use the ladder anchor for this separate layer. All 26 panes sit one block above 
 |---|---|---:|---|---:|
 | A | `chisel:cobblestone` | 7 | variation=7 | 84 |
 | B | `chisel:glowstone1` | 15 | variation=15 | 23 |
-| C | `chisel:tyrian` | 11 | variation=11 | 172 |
-| D | `chisel:tyrian` | 13 | variation=13 | 75 |
-| E | `chisel:tyrian` | 15 | variation=15 | 51 |
-| F | `chisel:glass` | 9 | variation=9 | 57 |
+| C | `chisel:tyrian` | 11 | variation=11 | 217 |
+| D | `chisel:tyrian` | 13 | variation=13 | 79 |
+| E | `chisel:tyrian` | 15 | variation=15 | 86 |
+| F | `chisel:glass` | 9 | variation=9 | 85 |
 | G | `chisel:factory` | 15 | variation=15 | 74 |
 | H | `chisel:factory1` | 3 | variation=3 | 16 |
 | I | `chisel:factory1` | 0 | variation=0 | 9 |
 | J | `minecraft:glowstone` | 0 |  | 3 |
 | K | `chisel:factory` | 14 | variation=14 | 60 |
 | L | `minecraft:torch` | 5 | facing=up | 6 |
-| M | `divinerpg:aqua_lamp` | 0 |  | 7 |
+| M | `divinerpg:aqua_lamp` | 0 |  | 17 |
 | N | `chisel:marble2` | 7 | variation=7 | 11 |
 | O | `chisel:limestone2` | 7 | variation=7 | 3 |
 | P | `undergroundbiomes:igneous_stone_stairs_east` | 6 | facing=east, half=bottom, shape=straight, type=komatiite | 3 |
+| Q | `divinerpg:workshop_lamp` | 0 |  | 3 |
+| R | `chisel:factory` | 10 | variation=10 | 9 |
+| S | `undergroundbiomes:igneous_stone_stairs_south` | 1 | facing=south, half=bottom, shape=straight, type=black_granite | 6 |
+| T | `undergroundbiomes:igneous_stone_stairs_east` | 1 | facing=east, half=bottom, shape=straight, type=black_granite | 6 |
+| U | `undergroundbiomes:igneous_stone_stairs_north` | 1 | facing=north, half=bottom, shape=straight, type=black_granite | 2 |
 
 ## Layers
 

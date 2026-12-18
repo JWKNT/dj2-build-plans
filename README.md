@@ -2,9 +2,10 @@
 
 [Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
+[Middle gallery assembly](middle-gallery/) combines thirteen plans using a single ladder anchor. The combined map has 802 structural positions and separate furniture and clearance records.
+
 Use [measure.py](measure.py) for a local distance check. Refresh the companion scene while standing still, then run `python3 measure.py /path/to/scene.json --target X Y Z --project me-hub --anchor AX AY AZ` with numeric block coordinates. The first map shows observed cells. The second shows the plan at floor height, one block per cell. The offsets start at your feet. A floor mark says only that a block was observed below that cell. Keep the scene file and coordinates private.
 
-[Middle gallery assembly](middle-gallery/) combines eleven plans using a single ladder anchor. The combined map has 654 structural positions and separate furniture and clearance records.
 
 | Plan | Revision | Status | Anchor |
 |---|---:|---|---|
@@ -52,7 +53,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Turbine vault](turbine-vault/) | 2 | Built. Double Tyrian beams with silver ties over the machine walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Machine gates](machine-gates/) | 3 | Built. Five lit entries from the crop walk to the machine hall. | The ladder rung level with the middle gallery floor at foot height |
 | [Ridge garden](ridge-garden/) | 1 | Built. Three planted terraces with a shaded seat above the lake. | The center floor tile of pearl house |
-| [West outlook](west-outlook/) | 3 | Built. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
+| [West outlook](west-outlook/) | 4 | Built. A glass and bronze lookout suspended below the upper walk. | The ladder rung level with the middle gallery floor at foot height |
 | [Turbine west](turbine-west/) | 1 | Built. Three open windows with glass above the generator. | The ladder rung level with the middle gallery floor at foot height |
 | [Turbine canopy](turbine-canopy/) | 1 | Built. Recessed Tyrian panel with four brass grilles over the diesel bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Crusher truss](crusher-truss/) | 2 | Built. Two steel-glass lanterns on a bronze and Tyrian frame. | The center komatiite tread beside the waterwheel window |
@@ -72,20 +73,20 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest ceilings](harvest-ceilings/) | 2 | Built. Paired farm ceilings and the east recess under the cane crossing. | The stone irrigation cap in the northern ceiling |
 | [Arc crossing](arc-crossing/) | 3 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Power room](power-room/) | 2 | Built. A circuit bolt and two pairs of Aqua Lamps above the former furnace bay. | The ladder rung level with the middle gallery floor at foot height |
-| [Lookout stair](lookout-stair/) | 1 | In progress. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
+| [Lookout stair](lookout-stair/) | 2 | Built. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 4 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Forge terrace](forge-terrace/) | 1 | Built. A roof court with four flush lights and a capped refill rail. | The cincinnasite forge beneath the heater |
 | [Summit deck](summit-deck/) | 3 | Built. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |
 | [Beach gateway](beach-gateway/) | 1 | Built. A chalk and acacia gateway and two matching trail markers. | The center floor tile of pearl house |
-| [East machine canopy](east-machine-canopy/) | 3 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
+| [East machine canopy](east-machine-canopy/) | 4 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
 | [Loft stair](loft-stair/) | 3 | Built. Paired stair markers and a lit roof guardrail. | The cincinnasite forge beneath the heater |
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
 | [Oven gallery](oven-gallery/) | 2 | Built. Twin coke ovens and a single dark beam above both mill entrances. | The center komatiite tread beside the waterwheel window |
-| [West arcade](west-arcade/) | 2 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
+| [West arcade](west-arcade/) | 3 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
 | [Harvest station](harvest-station/) | 6 | Built. A relocated post guards the ladder entrance beside two open lanes. | The crafting table at the field edge |
 | [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |

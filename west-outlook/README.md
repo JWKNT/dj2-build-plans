@@ -1,6 +1,6 @@
 # West Outlook
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
@@ -8,6 +8,7 @@ Anchor at the ladder rung level with the middle gallery floor at foot height. No
 
 Use the [turbine vault](../turbine-vault/) anchor. The bay faces west across the water. Preserve the view down the central aisle.
 The existing sill is three blocks across. Open the middle onto the first supported tile, then walk out to build. Fit each side guard before removing the corresponding sill block. Reuse the recovered stone to finish the corners.
+Leave the three blocks between the two bronze posts open to the [Lookout Stair](../lookout-stair/).
 
 ## Construction order
 
@@ -15,14 +16,14 @@ The existing sill is three blocks across. Open the middle onto the first support
 2. **posts** (24) Raise bronze feet, silver shafts and bronze heads at the four outer corners.
 3. **ties** (6) Link each pair to the strip of stone above. Keep both lamps uncovered.
 4. **lanterns** (12) Set four bronze plinths against the posts. Stand a torch on each and fit a steel-framed glass cap from the column.
-5. **windows** (11) Close the sides between the lanterns and fit a low glass rail across the nose. Leave the eye-level opening clear.
+5. **windows** (8) Close the side windows. Keep the center opening clear for the lower landing.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 22 |
-| C | `chisel:glass` | 9 | variation=9 | 15 |
+| C | `chisel:glass` | 9 | variation=9 | 12 |
 | E | `chisel:tyrian` | 13 | variation=13 | 1 |
 | F | `chisel:factory` | 14 | variation=14 | 12 |
 | P | `minecraft:torch` | 5 | facing=up | 4 |
@@ -39,6 +40,9 @@ Check the expected key at every location. Pause on a mismatch.
 | -20, 1, -5 | T | Remove the raised sill in stages. Retain the deck below. |
 | -20, 1, -4 | T | Remove the raised sill in stages. Retain the deck below. |
 | -20, 1, -3 | T | Remove the raised sill in stages. Retain the deck below. |
+| -27, 1, -5 | C | Open once the adjoining landing and guards are complete. |
+| -27, 1, -4 | C | Open once the adjoining landing and guards are complete. |
+| -27, 1, -3 | C | Open once the adjoining landing and guards are complete. |
 
 ## Layers
 
@@ -74,4 +78,4 @@ Each cell shows the target block. A dot means to leave the position alone unless
 
 ## Seating
 
-Follow the four [seat and back placements](seating.json) after the structure is complete. Stand one block west of each chair and face east. Fit a birch seat on the blue floor, then attach the back to the same seat. Keep the aisle between the seats clear.
+Fit the [birch seats and backs](seating.json) beside the center aisle. Keep both approaches to the stair clear.

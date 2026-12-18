@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 8,
+  "revision": 9,
   "project": "middle-gallery",
   "completed_phases": [
     "harvest-lobby",
@@ -13,7 +13,9 @@
     "relay-bay",
     "cane-gallery",
     "east-machine-canopy",
-    "arc-crossing"
+    "arc-crossing",
+    "power-room",
+    "lookout-stair"
   ],
   "checked": []
 }

@@ -1,16 +1,16 @@
 # Lookout Stair
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Verified positions](progress.json)
-
-**Construction update** · 70 of 127 blocks verified. Both main flights are installed. The lower entry has a temporary blue barrier. Keep the upper rail closed until the glass landing and last pair of stairs are ready.
+[Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 A two-wide stair joins the [West Outlook](../west-outlook/) to the [West Arcade](../west-arcade/). The five railing changes here supersede the corresponding positions on the original drawings.
 Follow the black granite from the two chairs. Look down through the second landing for a view into the farm. From above, enter at the south rail and take the first right.
 Bring 14 black granite stairs, 41 blue Tyrian plates, 35 silver Tyrian panels, 31 steel glass blocks and six Aqua Lamps. The three stair symbols show uphill directions.
+
+The stair is open in both directions. [All 30 walking positions](light.json) measured 11 to 14 after the work torches came down. Three blocks of headroom are clear above every tread and landing.
 
 ## Construction order
 

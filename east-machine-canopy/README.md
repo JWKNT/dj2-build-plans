@@ -1,18 +1,18 @@
 # East Machine Canopy
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Maintain the three by five opening over the machine. The [crusher walk](../crusher-walk/) uses two steel glass panels directly above the pair of Aqua Lamps. Its plan has a separate stair anchor.
+The [power room](../power-room/) now fills the former three by five furnace opening with a gold circuit mosaic. The [crusher walk](../crusher-walk/) uses two steel glass panels directly above the pair of Aqua Lamps. Its plan has a separate stair anchor.
 The [relay bay](../relay-bay/) and the [west canopy](../turbine-canopy/) share this ladder reference. Leave the power connections and the covered light at the west end in place.
 
 ## Construction order
 
 1. **rim** (26) Keep both west corners. Join the steel glass cover and blue lamp mount to a blue perimeter with bronze and silver accents.
-2. **lining** (14) Install the two dark strips and the four silver corners around the opening.
+2. **lining** (14) Install the two dark strips and the four silver corners around the circuit mosaic.
 3. **grille** (4) Center three vents at the south end and a single vent at the north end.
 4. **feet** (2) Hang bronze fittings under the two east corners.
 5. **lamp** (1) Suspend an Aqua Lamp from the southeast fitting. Keep three clear blocks below it.

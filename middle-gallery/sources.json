@@ -21,9 +21,9 @@
       "sha256": "b380141f33546b40e0ade26918c37cf71387c31abaa87488a9d2762dfdbfaccd"
     },
     "west-outlook": {
-      "revision": 3,
+      "revision": 4,
       "path": "west-outlook/plan.json",
-      "sha256": "8e32b3147cc0fee1aaf3c83cf3cfb38ac9c238433709ec325050fe40d5b6bd88"
+      "sha256": "baa47e831740552494fa1186477161998cac572ecce3b778667a643129bb3389"
     },
     "turbine-west": {
       "revision": 1,
@@ -46,19 +46,30 @@
       "sha256": "10a17f9241d8300098ad15dbfc9f356457df3c8a2db278a9c3ddd25004d32e4d"
     },
     "east-machine-canopy": {
-      "revision": 3,
+      "revision": 4,
       "path": "east-machine-canopy/plan.json",
-      "sha256": "c6aa9b54414af979849e83c9560a55d4f17ca4721845139ceb20b4333a9ceb95"
+      "sha256": "9fb6e2139bacca65fbc4aae4d9e8d167ea706b07f9382be918ca66f58f28d0fd"
     },
     "arc-crossing": {
       "revision": 3,
       "path": "arc-crossing/plan.json",
       "sha256": "f8d0e5270200c418a1e4e2e3338638031d36802876deefe4ccc398e445b6334e"
+    },
+    "power-room": {
+      "revision": 2,
+      "path": "power-room/plan.json",
+      "sha256": "930d3fd6ccac7f08dad2d5974aae7a2fc435bc6f8cbe40d7793ba29972ffc05b"
+    },
+    "lookout-stair": {
+      "revision": 2,
+      "path": "lookout-stair/plan.json",
+      "sha256": "f272e7c4bc542c84c86be7c93f566200814e23ad7a394f57e2f924b0ecedcc64"
     }
   },
   "attachments": {
-    "west-outlook/seating.json": "804fd901841d8b211365081d4dc06db75fff751445b8d99b729460ff434202cb",
+    "west-outlook/seating.json": "1f6dc1a560e9931c46ccc7d4f2050b163926f5afcf23bfdb202a64b97dea275e",
     "relay-bay/keep.json": "a82fb68cb0babc8cc9b263dc70d20f7c04b019bd8200909c6cb44576fd247548",
-    "middle-gallery/reservations.json": "f111cd05f5d6cb8ea45784d246497bb77d3d629fd5181e7711bac27874b9937a"
+    "power-room/reserve.json": "6182acaa43c16a0a584745b038e6e09cf6ea1df8dc28da08b3fbc37a8cfa3c0f",
+    "middle-gallery/reservations.json": "1ded1b46f5fbe28eb78df45b6808d2b23a6a3bbb4acaba57b982572764fd020b"
   }
 }

@@ -8,6 +8,348 @@
   "anchor": "the ladder rung level with the middle gallery floor at foot height",
   "cells": [
     [
+      -29,
+      1,
+      -5,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      1,
+      -4,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      1,
+      -3,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      2,
+      -5,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      2,
+      -4,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      2,
+      -3,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      2,
+      -2,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      3,
+      -5,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      3,
+      -4,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      3,
+      -3,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      3,
+      -2,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      3,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      4,
+      -2,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      4,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      4,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      4,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      4,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      5,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      5,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      5,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      5,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      6,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      6,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -29,
+      6,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      1,
+      -5,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      1,
+      -4,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      1,
+      -3,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      2,
+      -5,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      2,
+      -4,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      2,
+      -3,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      2,
+      -2,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      3,
+      -5,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      3,
+      -4,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      3,
+      -3,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      3,
+      -2,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      3,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      4,
+      -2,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      4,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      4,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      4,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      4,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      5,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      5,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      5,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      5,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      6,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      6,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -28,
+      6,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -27,
+      1,
+      -5,
+      "Lookout stair entrance"
+    ],
+    [
+      -27,
+      1,
+      -4,
+      "Lookout stair entrance"
+    ],
+    [
+      -27,
+      1,
+      -3,
+      "Lookout stair entrance"
+    ],
+    [
+      -27,
+      5,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -27,
+      5,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -27,
+      6,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -27,
+      6,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -27,
+      7,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -27,
+      7,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
       -26,
       1,
       -4,
@@ -26,6 +368,42 @@
       "west lookout center aisle"
     ],
     [
+      -26,
+      6,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -26,
+      6,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -26,
+      7,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -26,
+      7,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -26,
+      8,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -26,
+      8,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
       -25,
       1,
       -4,
@@ -42,6 +420,42 @@
       3,
       -4,
       "west lookout center aisle"
+    ],
+    [
+      -25,
+      7,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -25,
+      7,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -25,
+      8,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -25,
+      8,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -25,
+      9,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -25,
+      9,
+      2,
+      "Lookout stair headroom"
     ],
     [
       -24,
@@ -74,6 +488,84 @@
       "west lookout center aisle"
     ],
     [
+      -24,
+      7,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      7,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      8,
+      -2,
+      "Lookout stair entrance"
+    ],
+    [
+      -24,
+      8,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      8,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      8,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      8,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      9,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      9,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      9,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      9,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      10,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -24,
+      10,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
       -23,
       1,
       -4,
@@ -90,6 +582,84 @@
       3,
       -4,
       "west lookout center aisle"
+    ],
+    [
+      -23,
+      7,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      7,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      8,
+      -2,
+      "Lookout stair entrance"
+    ],
+    [
+      -23,
+      8,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      8,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      8,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      8,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      9,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      9,
+      0,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      9,
+      1,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      9,
+      2,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      10,
+      -1,
+      "Lookout stair headroom"
+    ],
+    [
+      -23,
+      10,
+      0,
+      "Lookout stair headroom"
     ],
     [
       -22,
@@ -626,94 +1196,754 @@
       "Open space beneath the pendant"
     ],
     [
-      -5,
-      5,
+      -6,
+      0,
       -14,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -5,
-      5,
+      -6,
+      0,
       -13,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -5,
-      5,
+      -6,
+      0,
       -12,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -5,
-      5,
+      -6,
+      0,
       -11,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -5,
-      5,
+      -6,
+      0,
       -10,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -4,
-      5,
+      -6,
+      1,
       -14,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -4,
-      5,
+      -6,
+      1,
       -13,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -4,
-      5,
+      -6,
+      1,
       -12,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -4,
-      5,
+      -6,
+      1,
       -11,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -4,
-      5,
+      -6,
+      1,
       -10,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -3,
-      5,
+      -6,
+      2,
       -14,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -3,
-      5,
+      -6,
+      2,
       -13,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -3,
-      5,
+      -6,
+      2,
       -12,
-      "east machine opening"
+      "Future equipment"
     ],
     [
-      -3,
-      5,
+      -6,
+      2,
       -11,
-      "east machine opening"
+      "Future equipment"
+    ],
+    [
+      -6,
+      2,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -6,
+      3,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -6,
+      3,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -6,
+      3,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -6,
+      3,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -6,
+      3,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -6,
+      4,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -6,
+      4,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -6,
+      4,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -6,
+      4,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -6,
+      4,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -5,
+      0,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -5,
+      0,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -5,
+      0,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -5,
+      0,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -5,
+      0,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -5,
+      1,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -5,
+      1,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -5,
+      1,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -5,
+      1,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -5,
+      1,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -5,
+      2,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -5,
+      2,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -5,
+      2,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -5,
+      2,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -5,
+      2,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -5,
+      3,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -5,
+      3,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -5,
+      3,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -5,
+      3,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -5,
+      3,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -5,
+      4,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -5,
+      4,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -5,
+      4,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -5,
+      4,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -5,
+      4,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -4,
+      0,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -4,
+      0,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -4,
+      0,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -4,
+      0,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -4,
+      0,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -4,
+      1,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -4,
+      1,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -4,
+      1,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -4,
+      1,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -4,
+      1,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -4,
+      2,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -4,
+      2,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -4,
+      2,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -4,
+      2,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -4,
+      2,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -4,
+      3,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -4,
+      3,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -4,
+      3,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -4,
+      3,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -4,
+      3,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -4,
+      4,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -4,
+      4,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -4,
+      4,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -4,
+      4,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -4,
+      4,
+      -10,
+      "Future equipment"
     ],
     [
       -3,
-      5,
+      0,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -3,
+      0,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -3,
+      0,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -3,
+      0,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -3,
+      0,
       -10,
-      "east machine opening"
+      "Future equipment"
+    ],
+    [
+      -3,
+      1,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -3,
+      1,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -3,
+      1,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -3,
+      1,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -3,
+      1,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -3,
+      2,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -3,
+      2,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -3,
+      2,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -3,
+      2,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -3,
+      2,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -3,
+      3,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -3,
+      3,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -3,
+      3,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -3,
+      3,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -3,
+      3,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -3,
+      4,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -3,
+      4,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -3,
+      4,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -3,
+      4,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -3,
+      4,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -2,
+      0,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -2,
+      0,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -2,
+      0,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -2,
+      0,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -2,
+      0,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -2,
+      1,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -2,
+      1,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -2,
+      1,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -2,
+      1,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -2,
+      1,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -2,
+      2,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -2,
+      2,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -2,
+      2,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -2,
+      2,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -2,
+      2,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -2,
+      3,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -2,
+      3,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -2,
+      3,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -2,
+      3,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -2,
+      3,
+      -10,
+      "Future equipment"
+    ],
+    [
+      -2,
+      4,
+      -14,
+      "Future equipment"
+    ],
+    [
+      -2,
+      4,
+      -13,
+      "Future equipment"
+    ],
+    [
+      -2,
+      4,
+      -12,
+      "Future equipment"
+    ],
+    [
+      -2,
+      4,
+      -11,
+      "Future equipment"
+    ],
+    [
+      -2,
+      4,
+      -10,
+      "Future equipment"
     ],
     [
       -1,
