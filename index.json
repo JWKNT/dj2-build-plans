@@ -1541,6 +1541,16 @@
       "plan": "kiln-bench/plan.json",
       "structure": "kiln-bench/structure.nbt",
       "blocks": 9
+    },
+    {
+      "id": "mill-turn",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "mill-turn/plan.json",
+      "structure": "mill-turn/structure.nbt",
+      "blocks": 4
     }
   ],
   "assemblies": [

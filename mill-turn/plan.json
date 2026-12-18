@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "project": "mill-turn",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -12,
+      -3,
+      -11
+    ],
+    [
+      -10,
+      -3,
+      -9
+    ]
+  ],
+  "phases": {
+    "turn": "Use the existing Arrayed Bricks tile on the northeast corner of the turn. Cut Small Tiles on the northwest and southeast corners, with Arrayed Bricks in the southwest corner.",
+    "edge": "Seat the dark stone from the post on the oak at the edge of the preheater alcove. The finished floor meets the adjacent stone at the same height."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 1
+    },
+    "C": {
+      "id": "chisel:cobblestone2",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 1
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 2
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-12, -3, -11, "S", "turn"],
+    [-12, -3, -10, "A", "turn"],
+    [-11, -3, -10, "S", "turn"],
+    [-10, -3, -9, "C", "edge"]
+  ],
+  "changes": [
+    [
+      -12,
+      0,
+      -11,
+      "V",
+      "Recover this post section. Retain the blue lintel and the window."
+    ],
+    [
+      -12,
+      -1,
+      -11,
+      "V",
+      "Recover this post section. Retain the blue lintel and the window."
+    ],
+    [
+      -12,
+      -2,
+      -11,
+      "C",
+      "Recover this post section. Retain the blue lintel and the window."
+    ],
+    [
+      -12,
+      -3,
+      -11,
+      "T",
+      "Carve in place with the iron chisel."
+    ],
+    [
+      -12,
+      -3,
+      -10,
+      "T",
+      "Carve in place with the iron chisel."
+    ],
+    [
+      -11,
+      -3,
+      -10,
+      "T",
+      "Carve in place with the iron chisel."
+    ]
+  ],
+  "protect": [
+    "Window glass and floor glazing",
+    "Blast furnace, preheater and MV lines",
+    "Blue lintel and graphite rail end",
+    "Oak below the service edge"
+  ],
+  "notes": [
+    "Follow the [kiln road](../kiln-road/) to the landing between the west window and the blast furnace. Retain the graphite rail end.",
+    "Opening the window end of the landing gives two walking lanes under the blue lintel. Return both silver panels to stock. The side facing the furnace retains its guard.",
+    "The [eight surveyed positions](path.json) have three blocks of headroom throughout. Block light at foot height ranges from 10 to 12."
+  ]
+}

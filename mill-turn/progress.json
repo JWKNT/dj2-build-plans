@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "mill-turn",
+  "completed_phases": [
+    "turn",
+    "edge"
+  ],
+  "checked": []
+}
