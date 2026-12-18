@@ -1095,11 +1095,30 @@
     "chisel:tyrian@15": 19,
     "chisel:glowstone1@15": 3
   },
-  "status": "Planned. Inspect the acacia before setting the first pane.",
+  "status": "Installed and verified all 150 blocks. Continue to use the ladders until the stairs and railings are ready.",
   "notes": [
     "Fit the five middle columns between the two north piers. Leave the staircase clear."
   ],
-  "lamps": [],
+  "lamps": [
+    [
+      80,
+      -8,
+      5,
+      15
+    ],
+    [
+      80,
+      -20,
+      5,
+      15
+    ],
+    [
+      80,
+      -30,
+      5,
+      15
+    ]
+  ],
   "inspect_acacia": [
     [
       80,

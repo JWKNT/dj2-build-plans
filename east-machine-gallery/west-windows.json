@@ -1305,7 +1305,7 @@
     "chisel:tyrian@15": 27,
     "chisel:glowstone1@15": 6
   },
-  "status": "Installed the upper 18 rows. The lower 12 rows are open.",
+  "status": "Installed and verified all 180 blocks. Continue to use the ladders until the stairs and railings are ready.",
   "notes": [
     "The southwest pier belongs to the south wall. Include the northwest pier."
   ],
@@ -1326,6 +1326,24 @@
       77,
       -16,
       5,
+      15
+    ],
+    [
+      77,
+      -20,
+      8,
+      15
+    ],
+    [
+      77,
+      -28,
+      5,
+      15
+    ],
+    [
+      77,
+      -30,
+      8,
       15
     ]
   ]

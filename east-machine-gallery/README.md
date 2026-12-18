@@ -38,13 +38,21 @@ Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair fac
 
 Keep the deck intact while fitting supports, enclosure and guards below. The five deck tiles listed in the JSON are the final opening. Leave the ladder route usable throughout. Replace the single lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
 
+### Silver stair trim
+
+[Support positions](upper-supports.json) · [Java structure](upper-supports.nbt)
+
+Planned for the upper flights. The 28 silver Tyrian blocks sit immediately under the black granite steps, leaving three blocks of headroom above the flight below. The blue corners and gold lamps break up the silver line at each turn. Align the structure at (78, −31, 6).
+
+The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Keep both ladders available.
+
 ### Stair crossing
 
 [Installed blocks and light readings](crossing.json) · [Java structure](crossing.nbt)
 
 The first five walking blocks sit on the hillside arch. Align this structure at (78, −30, 9). It includes two east-facing granite steps, three flat blocks, six supports and two illuminated posts. Count the walking blocks only once when combining this layer with the spiral.
 
-The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east wall is complete. The west return is unfinished. Continue to use the ladder for travel and keep the upper deck intact.
+The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are complete. Continue to use the ladder for travel and keep the upper deck intact.
 
 ### Tower enclosure
 
@@ -61,7 +69,9 @@ Align the lowest northwest block at (77, −30, 5). The combined file shows the 
 | [West](west-windows.json) | (77, −30, 5) | 6 | 108 | 39 | 27 | 6 | [West](west-windows.nbt) |
 | [North](north-windows.json) | (78, −30, 5) | 5 | 108 | 20 | 19 | 3 | [North](north-windows.nbt) |
 
-The upper 18 rows of the west wall are installed. Start the next row at height -19. Finish the west wall before closing the north side between the two piers. The north survey found six acacia leaf blocks in the wall. Check the positions in `inspect_acacia` again before pruning. Keep the landing closed while fitting the glass.
+Both walls are complete. The final survey matched all 720 exterior blocks. All 24 lamps measured 15 block light. The two ladders are still the route between floors.
+
+To repair the west corner from the north rope, start each row at south 10 before working from south 5 through 9. The block at south 9 would otherwise hide the underside of the corner. On the north face, the six acacia leaves listed in `inspect_acacia` were in the wall. A seventh leaf at (82, −29, 6) had to come out to reach the corner.
 
 ### South windows
 

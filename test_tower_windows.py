@@ -121,3 +121,35 @@ class TowerWindows(unittest.TestCase):
                 'Name': overlay['palette'][key].split('@')[0],
                 'Properties': overlay['properties'][key]})
         self.assertFalse(actual)
+
+    def test_installed_lamps(self):
+        for face, plan in self.plans.items():
+            with self.subTest(face):
+                expected = {(x, h, z, 15) for x, h, z, c, _ in plan['blocks'] if c == 'L'}
+                self.assertCountEqual(expected, map(tuple, plan['lamps']))
+
+    def test_upper_supports(self):
+        name = self.depths['upper_supports']
+        plan = read(name)
+        stairs = read(self.depths['stair'])
+        crossing = read(self.depths['stair_crossing'])
+        fixed = {tuple(row[:3]) for row in crossing['blocks']}
+        expected = {(x, h-1, z) for x, h, z, _, kind in stairs['blocks']
+                    if kind == 'step' and -30 <= h < 0 and (x, h, z) not in fixed}
+        self.assertEqual(len(expected), 28)
+        self.assertCountEqual(expected, (tuple(row[:3]) for row in plan['blocks']))
+        self.assertEqual(plan['inventory'], {'chisel:tyrian@15': 28})
+        self.assertEqual(plan['palette'], {'S': 'chisel:tyrian@15'})
+        self.assertEqual(plan['anchor'], stairs['anchor'])
+        for rows in (stairs['keep_clear'], stairs['blocks'], crossing['blocks'],
+                     self.plans['tower']['blocks'], read(self.depths['access'])['blocks'],
+                     read(self.depths['north_access'])['blocks']):
+            self.assertTrue(expected.isdisjoint(tuple(row[:3]) for row in rows))
+        template = structure((SITE / name).with_suffix('.nbt'))
+        self.assertEqual(template['size'], [5, 30, 5])
+        self.assertEqual(template['entities'], [])
+        self.assertEqual(template['palette'], [{'Name': 'chisel:tyrian', 'Properties': {'variation': '15'}}])
+        for row in template['blocks']:
+            self.assertEqual(row['state'], 0)
+            expected.remove(tuple(a+b for a, b in zip(row['pos'], plan['bounds'][0])))
+        self.assertFalse(expected)
