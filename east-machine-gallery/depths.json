@@ -1187,5 +1187,6 @@
     ]
   ],
   "passage": "passage.json",
-  "landing_trim": "landing.json"
+  "landing_trim": "landing.json",
+  "borders": "borders.json"
 }

@@ -158,3 +158,32 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'landing.nbt').read_bytes())
         for k in set(trim.values()):
             self.assertIn(landing['palette'][k].split('@')[0].encode(), raw)
+
+    def test_gallery_floor(self):
+        deep = read('depths.json')
+        border = read(deep['borders'])
+        strip = read(deep['passage'])
+        self.assertEqual(border['anchor'], strip['anchor'])
+        self.assertEqual(border['axes'], strip['axes'])
+        self.assertEqual(border['bounds'], [[78, -123, 13], [82, -123, 20]])
+        floor = {tuple(r[:3]): r[3] for r in border['blocks']}
+        self.assertEqual(len(border['blocks']), 32)
+        self.assertEqual(len(floor), 32)
+        for z in range(13, 21):
+            for sign in (-1, 1):
+                self.assertEqual(floor[80+sign, -123, z], 'B' if z in (16, 20) else 'S')
+                self.assertEqual(floor[80+2*sign, -123, z], 'L' if z in (14, 18) else 'B')
+        opening = {(x, y, z) for x, _, z in floor for y in range(-122, -119)}
+        self.assertEqual(set(map(tuple, border['keep_clear'])), opening)
+        for section in (strip, read(deep['landing_trim']), read(deep['pilot'])):
+            self.assertTrue((opening | set(floor)).isdisjoint(tuple(r[:3]) for r in section['blocks']))
+        self.assertTrue(opening.isdisjoint(tuple(r) for r in strip['keep_clear']))
+        lit = {tuple(r[:3]): r[3] for r in border['walk_light']}
+        self.assertEqual(set(lit), {(x, -122, z) for x in range(78, 83) for z in range(13, 21)})
+        self.assertGreaterEqual(min(lit.values()), 8)
+        hatch = read(deep['access'])
+        raw = gzip.decompress((SITE / 'borders.nbt').read_bytes())
+        for k in set(floor.values()):
+            self.assertEqual(border['palette'][k], hatch['palette'][k])
+            self.assertEqual(border['properties'][k], hatch['properties'][k])
+            self.assertIn(border['palette'][k].split('@')[0].encode(), raw)
