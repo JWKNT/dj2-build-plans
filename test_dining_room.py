@@ -1,0 +1,60 @@
+import json
+import unittest
+from pathlib import Path
+
+
+def read(plan, name='plan'):
+    return json.loads((Path(__file__).parent / plan / (name + '.json')).read_text())
+
+
+class DiningRoom(unittest.TestCase):
+    def setUp(self):
+        self.anchor = read('dining-lanterns')['anchor']
+        self.lanterns = {tuple(r[:3]) for r in read('dining-lanterns')['blocks']}
+
+    def test_table_border(self):
+        plan = read('dining-inlay')
+        self.assertEqual(plan['anchor'], self.anchor)
+        floor = {(x, z): c for x, y, z, c, _ in plan['blocks'] if y == -1}
+        self.assertEqual(len(floor), 20)
+        for x in range(-3, 4):
+            for z in range(-2, 3):
+                if abs(x) < 3 and abs(z) < 2:
+                    self.assertNotIn((x,z), floor)
+                else:
+                    accent = x in [-3,0,3] and z in [-2,0,2]
+                    self.assertEqual(floor[x,z], 'B' if accent else 'A')
+        self.assertEqual([plan['palette'][c]['meta'] for c in 'AB'], [6,5])
+
+    def test_pedestals_and_clearance(self):
+        plan = read('dining-inlay')
+        self.assertEqual(len(plan['blocks']), 27)
+        posts = {(-5,0,z) for z in (-4,0,4)} | {(x,0,z) for x in (0,5) for z in (-4,4)}
+        self.assertEqual({(x,y,z) for x,y,z,c,_ in plan['blocks'] if c == 'W'}, posts)
+        self.assertEqual(plan['palette']['W']['id'], 'divinerpg:workshop_lamp')
+        self.assertEqual(len(plan['changes']), 5)
+        self.assertEqual({tuple(r[:3]) for r in plan['changes']}, {(-4,2,0)} | {(x,2,z) for x in (0,5) for z in (-3,3)})
+        report = read('dining-inlay','lighting')
+        self.assertEqual(report['anchor'],self.anchor)
+        self.assertEqual(len({tuple(r[:3]) for r in report['survey']}),107)
+        for x,y,z,before,after in report['survey']:
+            self.assertTrue(8 <= before <= 15 and 8 <= after <= 15)
+            self.assertNotIn((x,y,z), posts)
+        self.assertTrue(self.lanterns.isdisjoint(tuple(r[:3]) for r in plan['blocks']))
+
+    def test_guard_and_landing(self):
+        plan = read('dining-guard')
+        route = read('dining-guard', 'clearance')
+        self.assertEqual(plan['anchor'],self.anchor)
+        self.assertEqual(route['anchor'],self.anchor)
+        g = {tuple(r[:3]): r[3] for r in plan['blocks']}
+        self.assertEqual(len(g),11)
+        end = set(map(tuple,route['keep']))
+        self.assertEqual(end,{(-3,6,-7),(5,6,-4)})
+        expected = {(-3,6,z) for z in range(-7,-3)} | {(x,6,-4) for x in range(-2,6)} | {(5,6,-3)}
+        self.assertEqual(set(g) | end,expected)
+        self.assertEqual({p for p,c in g.items() if c=='W'}, {(-2,6,-4),(2,6,-4)})
+        self.assertTrue(self.lanterns.isdisjoint(g))
+        clear = set(map(tuple,route['clear']))
+        self.assertEqual(clear,{(x,6,z) for x in (-5,-4) for z in range(-6,-2)} | {(x,6,-3) for x in range(-3,5)})
+        self.assertTrue(clear.isdisjoint(expected))

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "project": "dining-inlay",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center section of the five-block dining table, at tabletop block height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -5,
+      -1,
+      -4
+    ],
+    [
+      5,
+      0,
+      4
+    ]
+  ],
+  "phases": {
+    "paving": "Chisel the perimeter in place. Cut all twenty Big Tiles to Arrayed Bricks. Recut the four corners and four midpoints to Braid.",
+    "lamps": "Replace one pedestal at a time with a Workshop Lamp. Check the light under each timber before continuing. Keep the stone lip around the tipi closed."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 12
+    },
+    "B": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 8
+    },
+    "E": {
+      "id": "minecraft:torch",
+      "meta": 1,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 0
+    },
+    "N": {
+      "id": "minecraft:torch",
+      "meta": 4,
+      "properties": {
+        "facing": "north"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "minecraft:torch",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 0
+    },
+    "W": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 7
+    }
+  },
+  "blocks": [
+    [-3, -1, -2, "B", "paving"],
+    [-2, -1, -2, "A", "paving"],
+    [-1, -1, -2, "A", "paving"],
+    [0, -1, -2, "B", "paving"],
+    [1, -1, -2, "A", "paving"],
+    [2, -1, -2, "A", "paving"],
+    [3, -1, -2, "B", "paving"],
+    [-3, -1, -1, "A", "paving"],
+    [3, -1, -1, "A", "paving"],
+    [-3, -1, 0, "B", "paving"],
+    [3, -1, 0, "B", "paving"],
+    [-3, -1, 1, "A", "paving"],
+    [3, -1, 1, "A", "paving"],
+    [-3, -1, 2, "B", "paving"],
+    [-2, -1, 2, "A", "paving"],
+    [-1, -1, 2, "A", "paving"],
+    [0, -1, 2, "B", "paving"],
+    [1, -1, 2, "A", "paving"],
+    [2, -1, 2, "A", "paving"],
+    [3, -1, 2, "B", "paving"],
+    [-5, 0, -4, "W", "lamps"],
+    [0, 0, -4, "W", "lamps"],
+    [5, 0, -4, "W", "lamps"],
+    [-5, 0, 0, "W", "lamps"],
+    [-5, 0, 4, "W", "lamps"],
+    [0, 0, 4, "W", "lamps"],
+    [5, 0, 4, "W", "lamps"]
+  ],
+  "changes": [
+    [
+      -4,
+      2,
+      0,
+      "E",
+      "Recover after all seven lamps are lit."
+    ],
+    [
+      0,
+      2,
+      -3,
+      "S",
+      "Recover after all seven lamps are lit."
+    ],
+    [
+      0,
+      2,
+      3,
+      "N",
+      "Recover after all seven lamps are lit."
+    ],
+    [
+      5,
+      2,
+      -3,
+      "S",
+      "Recover after all seven lamps are lit."
+    ],
+    [
+      5,
+      2,
+      3,
+      "N",
+      "Recover after all seven lamps are lit."
+    ]
+  ],
+  "protect": [
+    "Six chairs and their backs",
+    "Five joined table blocks and the separate serving table",
+    "Both cross aisles and the north entrance",
+    "Tipi and its opening",
+    "All 72 roof and beam positions"
+  ],
+  "notes": [
+    "The braid marks the four corners and each side midpoint around the six chairs. The seven blue lamps sit directly under the timber posts and echo the [east balcony](../east-balcony/).",
+    "Use the same table anchor as [Dining Lanterns](../dining-lanterns/). Keep a one-block gap between the long table and the serving table.",
+    "All five inward-facing torches were recovered. The [lighting survey](lighting.json) covers 107 walking positions. Block light after installation ranged from 9 to 14."
+  ]
+}

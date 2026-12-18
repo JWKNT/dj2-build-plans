@@ -1461,6 +1461,26 @@
       "plan": "east-balcony/plan.json",
       "structure": "east-balcony/structure.nbt",
       "blocks": 31
+    },
+    {
+      "id": "dining-guard",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Workshop",
+      "anchor": "the center section of the five-block dining table, at tabletop block height",
+      "plan": "dining-guard/plan.json",
+      "structure": "dining-guard/structure.nbt",
+      "blocks": 11
+    },
+    {
+      "id": "dining-inlay",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center section of the five-block dining table, at tabletop block height",
+      "plan": "dining-inlay/plan.json",
+      "structure": "dining-inlay/structure.nbt",
+      "blocks": 27
     }
   ],
   "assemblies": [
