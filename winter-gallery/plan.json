@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "project": "winter-gallery",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the western floor tile under the first oak arch south of the West Outlook",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      1,
+      5,
+      25
+    ]
+  ],
+  "phases": {
+    "paving": "Leave the stone in place. Carve a braid under each oak arch and paired rows of arrayed bricks in the middle of every bay. Leave a row of big tiles on each side of the bricks.",
+    "post": "Support the west end of the first arch with a vertical oak log between the parapet and the projecting timber.",
+    "beams": "Place ornate glowstone under the glass landing at the first arch. Use one Aqua Lamp at each of the other five. Preserve the skylight over the north arch. Check both levels before taking down temporary lighting."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 20
+    },
+    "B": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 12
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 1,
+      "properties": {
+        "variation": "1"
+      },
+      "count": 1
+    },
+    "O": {
+      "id": "minecraft:log",
+      "meta": 0,
+      "properties": {
+        "axis": "y",
+        "variant": "oak"
+      },
+      "count": 1
+    },
+    "P": {
+      "id": "minecraft:planks",
+      "meta": 0,
+      "properties": {
+        "variant": "oak"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 20
+    },
+    "W": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 5
+    }
+  },
+  "blocks": [
+    [0, 0, 0, "B", "paving"],
+    [1, 0, 0, "B", "paving"],
+    [0, 0, 1, "T", "paving"],
+    [1, 0, 1, "T", "paving"],
+    [0, 0, 2, "A", "paving"],
+    [1, 0, 2, "A", "paving"],
+    [0, 0, 3, "A", "paving"],
+    [1, 0, 3, "A", "paving"],
+    [0, 0, 4, "T", "paving"],
+    [1, 0, 4, "T", "paving"],
+    [0, 0, 5, "B", "paving"],
+    [1, 0, 5, "B", "paving"],
+    [0, 0, 6, "T", "paving"],
+    [1, 0, 6, "T", "paving"],
+    [0, 0, 7, "A", "paving"],
+    [1, 0, 7, "A", "paving"],
+    [0, 0, 8, "A", "paving"],
+    [1, 0, 8, "A", "paving"],
+    [0, 0, 9, "T", "paving"],
+    [1, 0, 9, "T", "paving"],
+    [0, 0, 10, "B", "paving"],
+    [1, 0, 10, "B", "paving"],
+    [0, 0, 11, "T", "paving"],
+    [1, 0, 11, "T", "paving"],
+    [0, 0, 12, "A", "paving"],
+    [1, 0, 12, "A", "paving"],
+    [0, 0, 13, "A", "paving"],
+    [1, 0, 13, "A", "paving"],
+    [0, 0, 14, "T", "paving"],
+    [1, 0, 14, "T", "paving"],
+    [0, 0, 15, "B", "paving"],
+    [1, 0, 15, "B", "paving"],
+    [0, 0, 16, "T", "paving"],
+    [1, 0, 16, "T", "paving"],
+    [0, 0, 17, "A", "paving"],
+    [1, 0, 17, "A", "paving"],
+    [0, 0, 18, "A", "paving"],
+    [1, 0, 18, "A", "paving"],
+    [0, 0, 19, "T", "paving"],
+    [1, 0, 19, "T", "paving"],
+    [0, 0, 20, "B", "paving"],
+    [1, 0, 20, "B", "paving"],
+    [0, 0, 21, "T", "paving"],
+    [1, 0, 21, "T", "paving"],
+    [0, 0, 22, "A", "paving"],
+    [1, 0, 22, "A", "paving"],
+    [0, 0, 23, "A", "paving"],
+    [1, 0, 23, "A", "paving"],
+    [0, 0, 24, "T", "paving"],
+    [1, 0, 24, "T", "paving"],
+    [0, 0, 25, "B", "paving"],
+    [1, 0, 25, "B", "paving"],
+    [-1, 2, 0, "O", "post"],
+    [0, 5, 0, "L", "beams"],
+    [0, 5, 5, "W", "beams"],
+    [0, 5, 10, "W", "beams"],
+    [0, 5, 15, "W", "beams"],
+    [0, 5, 20, "W", "beams"],
+    [0, 5, 25, "W", "beams"]
+  ],
+  "changes": [
+    [
+      0,
+      5,
+      0,
+      "P",
+      "Recover the western plank of the crossbeam and fit the light in the same opening."
+    ],
+    [
+      0,
+      5,
+      5,
+      "P",
+      "Recover the western plank of the crossbeam and fit the light in the same opening."
+    ],
+    [
+      0,
+      5,
+      10,
+      "P",
+      "Recover the western plank of the crossbeam and fit the light in the same opening."
+    ],
+    [
+      0,
+      5,
+      15,
+      "P",
+      "Recover the western plank of the crossbeam and fit the light in the same opening."
+    ],
+    [
+      0,
+      5,
+      20,
+      "P",
+      "Recover the western plank of the crossbeam and fit the light in the same opening."
+    ],
+    [
+      0,
+      5,
+      25,
+      "P",
+      "Recover the western plank of the crossbeam and fit the light in the same opening."
+    ]
+  ],
+  "protect": [
+    "Planters and blue orchids along the garden edge",
+    "The glass landing of the Lookout Stair",
+    "Both lanes from floor to beams"
+  ],
+  "notes": [
+    "Follow the level doorway from the chairs in the [West Outlook](../west-outlook/). The first braid is three blocks south of the threshold. The next five are spaced five blocks apart.",
+    "This drawing covers the new paving, first post and lighting. The oak frame, planters and window glass stay in place. Keep both lanes open to the terrace."
+  ]
+}

@@ -1572,6 +1572,16 @@
       "plan": "lookout-stair/plan.json",
       "structure": "lookout-stair/structure.nbt",
       "blocks": 127
+    },
+    {
+      "id": "winter-gallery",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the western floor tile under the first oak arch south of the West Outlook",
+      "plan": "winter-gallery/plan.json",
+      "structure": "winter-gallery/structure.nbt",
+      "blocks": 59
     }
   ],
   "assemblies": [

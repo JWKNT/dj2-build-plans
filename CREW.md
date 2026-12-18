@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the farm roof from below | Improve the skylight beneath the upper turn | Check access to the tree farm |
-| Pier crew | Update the stair sign | Check both upper approaches | Review the farm corners |
-| North | Continue the east route survey | Locate the main obstacle to machine access | Propose a shorter route |
+| House lead | Fit the [winter gallery](winter-gallery/) ceiling lights | Finish the garden entrance | Check roof lighting |
+| Pier crew | Frame the south garden entrance | Tie the new glass to the terrace | Inspect both openings |
+| North | Guard the vent walk | Survey a direct stair to the workshop | Check clearances below the machines |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
