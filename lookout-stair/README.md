@@ -4,7 +4,9 @@
 
 Anchor at the ladder rung level with the middle gallery floor at foot height. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Verified positions](progress.json)
+
+**Construction update** · 70 of 127 blocks verified. Both main flights are installed. The lower entry has a temporary blue barrier. Keep the upper rail closed until the glass landing and last pair of stairs are ready.
 
 A two-wide stair joins the [West Outlook](../west-outlook/) to the [West Arcade](../west-arcade/). The five railing changes here supersede the corresponding positions on the original drawings.
 Follow the black granite from the two chairs. Look down through the second landing for a view into the farm. From above, enter at the south rail and take the first right.
