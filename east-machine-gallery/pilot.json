@@ -8,8 +8,8 @@
   "bounds": [
     [
       80,
-      -60,
-      9
+      -87,
+      8
     ],
     [
       81,
@@ -18,17 +18,19 @@
     ]
   ],
   "verified": {
-    "ladders": 26,
-    "lights": 3,
+    "ladders": 53,
+    "lights": 6,
     "light_on_rungs": [
       10,
       14
     ],
-    "continuous": true
+    "continuous": true,
+    "reinforced": 3
   },
   "palette": {
     "R": "minecraft:ladder@3",
-    "L": "chisel:glowstone1@15"
+    "L": "chisel:glowstone1@15",
+    "E": "chisel:tyrian@13"
   },
   "properties": {
     "R": {
@@ -36,9 +38,222 @@
     },
     "L": {
       "variation": "15"
+    },
+    "E": {
+      "variation": "13"
     }
   },
   "blocks": [
+    [
+      80,
+      -84,
+      8,
+      "E",
+      "backing"
+    ],
+    [
+      80,
+      -83,
+      8,
+      "E",
+      "backing"
+    ],
+    [
+      80,
+      -82,
+      8,
+      "E",
+      "backing"
+    ],
+    [
+      80,
+      -87,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -86,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -85,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -84,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -83,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -82,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -81,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -80,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -79,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -78,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -77,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -76,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -75,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -74,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -73,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -72,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -71,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -70,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -69,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -68,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -67,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -66,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -65,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -64,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -63,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -62,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -61,
+      9,
+      "R",
+      "ladder"
+    ],
     [
       80,
       -60,
@@ -223,6 +438,27 @@
     ],
     [
       81,
+      -86,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
+      -77,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
+      -68,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
       -59,
       9,
       "L",
@@ -246,7 +482,7 @@
   "backing": [
     [
       80,
-      -60,
+      -87,
       8
     ],
     [
@@ -256,6 +492,7 @@
     ]
   ],
   "notes": [
-    "Keep the full blocks directly north of the wooden ladder. Keep the next solid floor under the lowest rung in place until extending the pilot."
+    "Keep the full blocks directly north of the wooden ladder. Keep the next solid floor under the lowest rung in place until extending the pilot.",
+    "The Tyrian backing closes the cave at \u221282, \u221283, \u221284. Fit these blocks before placing rungs."
   ]
 }

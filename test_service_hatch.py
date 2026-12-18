@@ -73,6 +73,16 @@ class ServiceHatch(unittest.TestCase):
         self.assertIn([80, -34, 9, 'R', 'rope'], ladder['blocks'])
         self.assertEqual(pilot['backing'], [[80, low, 8], [80, -35, 8]])
         self.assertEqual(pilot['properties']['R']['facing'], 'south')
+        backing = {(80, h, 8) for h in range(-84, -81) if h >= low}
+        self.assertEqual({p for p, k in cells.items() if k == 'E'}, backing)
+        if backing:
+            self.assertEqual(pilot['verified']['reinforced'], len(backing))
+            self.assertEqual(pilot['palette']['E'], ladder['palette']['E'])
+            self.assertEqual(pilot['properties']['E'], ladder['properties']['E'])
+        for x, y, z in cells:
+            for a, b, c in zip(pilot['bounds'][0], (x, y, z), pilot['bounds'][1]):
+                self.assertLessEqual(a, b)
+                self.assertLessEqual(b, c)
         lights = [p for p, k in cells.items() if k == 'L']
         self.assertTrue(all(x == 81 and z == 9 for x, _, z in lights))
         self.assertEqual(len(lights), pilot['verified']['lights'])
