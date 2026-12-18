@@ -9,8 +9,8 @@
   "bounds": [
     [
       2,
-      8,
-      -8
+      2,
+      -16
     ],
     [
       12,
@@ -25,7 +25,7 @@
       "properties": {
         "facing": "south"
       },
-      "count": 4
+      "count": 5
     }
   },
   "blocks": [
@@ -54,6 +54,13 @@
       3,
       8,
       -5,
+      "Z",
+      "signs"
+    ],
+    [
+      12,
+      2,
+      -16,
       "Z",
       "signs"
     ]
@@ -109,6 +116,19 @@
         "- - - + - - -",
         "Galley NE",
         "Spare chest NE"
+      ]
+    },
+    {
+      "offset": [
+        12,
+        2,
+        -16
+      ],
+      "lines": [
+        "JUNCTION",
+        "- - - + - - -",
+        "Middle hall N",
+        "Switchback W"
       ]
     }
   ]

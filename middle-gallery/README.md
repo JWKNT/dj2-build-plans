@@ -16,9 +16,9 @@ Use `python3 lookup.py middle-gallery 0 0 0` for relative positions. Replace the
 
 Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that should stay clear or already contain furniture.
 
-## Upper landings
+## Stair directions
 
-[Four sign locations and text](directions.json) · [Java sign structure](directions.nbt)
+[Five sign locations and text](directions.json) · [Java sign structure](directions.nbt)
 
 Face north at both entrances. The signs face south. Their supports sit one block north of each marked cell. The signs use the same ladder anchor as the main plan and are a separate layer.
 
@@ -26,6 +26,8 @@ Face north at both entrances. The signs face south. Their supports sit one block
 |---|---|---|
 | Middle hall | MIDDLE HALL<br>- - - + - - -<br>Down 7 steps<br>Machines west | UPPER HALL<br>- - - + - - -<br>Galley north<br>ME hub north |
 | Harvest switchback | HARVEST<br>- - - + - - -<br>Wheat field SW<br>Machines NW | HUB<br>- - - + - - -<br>Galley NE<br>Spare chest NE |
+
+The lower landing connects the middle hall, east stairs and west passage to the switchback. Keep the floor at its present height so the passage stays level. The south-facing oak sign at (12, 2, -16) reads **JUNCTION** / - - - + - - - / Middle hall N / Switchback W.
 
 ## Window rails
 
