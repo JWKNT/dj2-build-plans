@@ -721,13 +721,13 @@
     },
     {
       "id": "wheel-front",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "Workshop",
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "wheel-front/plan.json",
       "structure": "wheel-front/structure.nbt",
-      "blocks": 43,
+      "blocks": 41,
       "reservations": "wheel-front/keep.json"
     },
     {
@@ -1615,18 +1615,18 @@
     },
     {
       "id": "press-balcony",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
       "plan": "press-balcony/plan.json",
       "structure": "press-balcony/structure.nbt",
-      "blocks": 57
+      "blocks": 55
     },
     {
       "id": "wheel-walk",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
       "plan": "wheel-walk/plan.json",

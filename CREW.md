@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Build the [Wheel Walk](wheel-walk/) | Review field circulation | Check wheel access |
+| House lead | Survey the west gate of Aster Hall | Review the mountain approach | Check the [Wheel Walk](wheel-walk/) at dusk |
 | Pier crew | Design the Roots Overlook | Tie the apron to the [Harvest Ribs](harvest-ribs/) | Check lighting at field crossings |
 | North | Survey westward routes | Review the view toward the mountain | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |

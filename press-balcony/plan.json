@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "press-balcony",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
@@ -24,7 +24,7 @@
   ],
   "phases": {
     "deck": "Extend the silver lane north, keeping the blue edge flush with the steel wall. Fit three lamps in the lane by the wall.",
-    "edge": "Build the outer guard one bay at a time. Line up each capped blue post with a steel column across the walk. Close the north end with amber glass."
+    "edge": "Fit the amber glass between blue posts. Leave both silver lanes open at the north turn."
   },
   "palette": {
     "B": {
@@ -39,7 +39,7 @@
       "id": "erebus:amber_glass",
       "meta": 0,
       "properties": {},
-      "count": 13
+      "count": 11
     },
     "K": {
       "id": "chisel:tyrian",
@@ -106,8 +106,6 @@
     [0, 0, -1, "S", "deck"],
     [1, 0, -1, "B", "deck"],
     [-2, 1, -10, "B", "edge"],
-    [-1, 1, -10, "G", "edge"],
-    [0, 1, -10, "G", "edge"],
     [1, 1, -10, "G", "edge"],
     [-2, 1, -9, "G", "edge"],
     [-2, 1, -8, "G", "edge"],
@@ -146,6 +144,7 @@
   ],
   "notes": [
     "Enter from the [West Arcade](../west-arcade/) opposite the [Lookout Stair](../lookout-stair/). The balcony runs along the back of the original press wall.",
-    "The lamps follow the spacing of the old steel columns. Amber glass frames the view from both walking lanes."
+    "The lamps follow the spacing of the old steel columns. Amber glass frames the view from both walking lanes.",
+    "Continue north onto the [Wheel Walk](../wheel-walk/) for the wheel passage and Kiln Road. The two amber blocks at the end have been recovered."
   ]
 }

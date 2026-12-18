@@ -1,6 +1,6 @@
 # Wheel Walk
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,8 @@ Anchor at the eastern graphite floor tile in the north doorway of the West Arcad
 
 From the [Press Balcony](../press-balcony/), turn right at the mountain to reach [Kiln Road](../kiln-road/). The middle stair leads between the two waterwheels to the presses.
 The deck and ribs take 88 blue Tyrian, 54 silver Tyrian, 34 steel glass, 15 bronze Factory blocks and eight Aqua Lamps. Reuse the existing komatiite stair.
-The two amber openings and the relocated step supersede the older [balcony](../press-balcony/) and [wheel front](../wheel-front/) drawings at these locations. Keep all three approaches closed until their landings are guarded. The outer corner needs a live check from the advancing deck.
+Both lanes continue through to the workshop. The single step between the wheels was recovered from the press end of the passage. All three entrances were walked in both directions.
+The [light survey](light.json) covers 54 walking positions with three blocks of headroom. Block light ranged from 11 to 14.
 
 ## Construction order
 
@@ -29,6 +30,7 @@ The two amber openings and the relocated step supersede the older [balcony](../p
 | N | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 1 |
 | P | `chisel:factory` | 15 | variation=15 | 0 |
 | S | `chisel:tyrian` | 15 | variation=15 | 54 |
+| T | `minecraft:torch` | 2 | facing=west | 0 |
 | V | `chisel:glass` | 9 | variation=9 | 34 |
 
 ## Changes to existing blocks
@@ -47,6 +49,7 @@ Check the expected key at every location. Pause on a mismatch.
 | 16, 1, -20 | C | Open both lanes to the Kiln Road only after the outside edge is safe. Reclaim the silver post. |
 | 16, 2, -20 | V | Open both lanes to the Kiln Road only after the outside edge is safe. Reclaim the silver post. |
 | 16, 3, -20 | V | Open both lanes to the Kiln Road only after the outside edge is safe. Reclaim the silver post. |
+| 9, 2, -17 | T | Recover the torch at the opening once the deck lamp is lit. |
 
 ## Layers
 

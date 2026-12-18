@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "wheel-front",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the center komatiite tread beside the waterwheel window",
@@ -27,7 +27,7 @@
     "west": "Use silver Factory panels on both sides of the western waterfall.",
     "east": "Frame each bronze pair with dark Tyrian above and below. Leave the existing bases in place.",
     "light": "Replace the four post treads with steel glass. Recess a torch below each, attached to the north face of the aisle floor. Recover the four wall torches after checking the lights.",
-    "lookout": "Set silver posts around the end view. Close the ledge with steel glass. Mount the two corridor torches on opposite sides.",
+    "lookout": "Frame the entrance between the silver posts. Mount the single east-facing torch in the passage. Leave the opening at the far end clear.",
     "returns": "Return the inverted komatiite cornice along both walls. Face the last pair north above the silver posts."
   },
   "palette": {
@@ -72,7 +72,7 @@
       "properties": {
         "variation": "9"
       },
-      "count": 5
+      "count": 4
     },
     "L": {
       "id": "minecraft:torch",
@@ -92,14 +92,6 @@
         "type": "komatiite"
       },
       "count": 2
-    },
-    "R": {
-      "id": "minecraft:torch",
-      "meta": 2,
-      "properties": {
-        "facing": "west"
-      },
-      "count": 1
     },
     "T": {
       "id": "minecraft:torch",
@@ -134,7 +126,6 @@
     [-8, -1, 0, "T", "light"],
     [-6, -1, 0, "T", "light"],
     [-2, -1, 0, "T", "light"],
-    [-7, 0, -6, "G", "lookout"],
     [-12, 0, 0, "G", "light"],
     [-8, 0, 0, "G", "light"],
     [-6, 0, 0, "G", "light"],
@@ -146,7 +137,6 @@
     [-6, 1, -1, "E", "east"],
     [-2, 1, -1, "E", "east"],
     [-8, 2, -6, "V", "lookout"],
-    [-7, 2, -6, "R", "lookout"],
     [-6, 2, -6, "V", "lookout"],
     [-7, 2, -4, "L", "lookout"],
     [-12, 2, -1, "V", "west"],
@@ -183,6 +173,7 @@
   "notes": [
     "The two waterfalls flank a narrow service corridor. The three open lanes at the east end lead to the [mill stair](../mill-stair/).",
     "Replace one existing post block at a time. Keep both wheels turning and the water feeds open. Check the [reserved openings](keep.json) and [overhead power route](../press-canopy/power.json) first.",
-    "The corridor lighting fits below the existing power line. Use the full reference in a dry planning world. Inspect each support and water path before changing a live post."
+    "The corridor lighting fits below the existing power line. Use the full reference in a dry planning world. Inspect each support and water path before changing a live post.",
+    "Use the [Wheel Walk](../wheel-walk/) drawing for the step at the far end. The former glass stop and its upper torch have been removed."
   ]
 }

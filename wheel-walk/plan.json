@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "wheel-walk",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
   "axes": [
@@ -91,6 +91,14 @@
         "variation": "15"
       },
       "count": 54
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 2,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 0
     },
     "V": {
       "id": "chisel:glass",
@@ -373,6 +381,13 @@
       -20,
       "V",
       "Open both lanes to the Kiln Road only after the outside edge is safe. Reclaim the silver post."
+    ],
+    [
+      9,
+      2,
+      -17,
+      "T",
+      "Recover the torch at the opening once the deck lamp is lit."
     ]
   ],
   "protect": [
@@ -383,6 +398,7 @@
   "notes": [
     "From the [Press Balcony](../press-balcony/), turn right at the mountain to reach [Kiln Road](../kiln-road/). The middle stair leads between the two waterwheels to the presses.",
     "The deck and ribs take 88 blue Tyrian, 54 silver Tyrian, 34 steel glass, 15 bronze Factory blocks and eight Aqua Lamps. Reuse the existing komatiite stair.",
-    "The two amber openings and the relocated step supersede the older [balcony](../press-balcony/) and [wheel front](../wheel-front/) drawings at these locations. Keep all three approaches closed until their landings are guarded. The outer corner needs a live check from the advancing deck."
+    "Both lanes continue through to the workshop. The single step between the wheels was recovered from the press end of the passage. All three entrances were walked in both directions.",
+    "The [light survey](light.json) covers 54 walking positions with three blocks of headroom. Block light ranged from 11 to 14."
   ]
 }

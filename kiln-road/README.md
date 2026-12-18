@@ -6,7 +6,7 @@ Anchor at the Cincinnasite forge beneath the heater. North is up. Count east fro
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The tread pattern runs from the window by the west stair to the [forge crossing](../forge-crossing/). Use the same forge anchor.
+The tread pattern runs from the [Wheel Walk](../wheel-walk/) opening by the west stair to the [forge crossing](../forge-crossing/). Use the same forge anchor.
 Keep the two blocks in front of the shared jamb of [West Dispatch](../west-dispatch/) open. Recover both plain Tyrian blocks from the aisle, starting at the top.
 Use a single-mode chisel. From Big Tile step forward once for Small Tiles, back once for Arrayed Bricks or back twice for Braid. The first 12 tiles by the stair were in place before the main run.
 The [walk survey](path.json) includes 63 positions with three clear blocks above the floor. Foot level light ranges from 10 to 14.

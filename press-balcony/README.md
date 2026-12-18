@@ -1,6 +1,6 @@
 # Press Balcony
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair. North is up. Count east from the left and south from the top.
 
@@ -8,18 +8,19 @@ Anchor at the eastern graphite floor tile in the north doorway of the West Arcad
 
 Enter from the [West Arcade](../west-arcade/) opposite the [Lookout Stair](../lookout-stair/). The balcony runs along the back of the original press wall.
 The lamps follow the spacing of the old steel columns. Amber glass frames the view from both walking lanes.
+Continue north onto the [Wheel Walk](../wheel-walk/) for the wheel passage and Kiln Road. The two amber blocks at the end have been recovered.
 
 ## Construction order
 
 1. **deck** (40) Extend the silver lane north, keeping the blue edge flush with the steel wall. Fit three lamps in the lane by the wall.
-2. **edge** (17) Build the outer guard one bay at a time. Line up each capped blue post with a steel column across the walk. Close the north end with amber glass.
+2. **edge** (15) Fit the amber glass between blue posts. Leave both silver lanes open at the north turn.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | B | `chisel:tyrian` | 11 | variation=11 | 24 |
-| G | `erebus:amber_glass` | 0 |  | 13 |
+| G | `erebus:amber_glass` | 0 |  | 11 |
 | K | `chisel:tyrian` | 13 | variation=13 | 0 |
 | L | `divinerpg:aqua_lamp` | 0 |  | 3 |
 | S | `chisel:tyrian` | 15 | variation=15 | 17 |
@@ -48,7 +49,3 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +2
 
 ![Layer 2](layer-2.svg)
-
-## Access
-
-Walk through the north opening opposite the stair. Both lanes are clear from the arch to the amber glass. Block light at the 20 walking positions ranges from 11 to 14.
