@@ -30,6 +30,16 @@ The [Arc Furnace layout](arc-layout.json) maps the 77 parts to the north bay. Ke
 
 Before installation, the 119 open road spaces registered light levels 11–14. Both decks had 104 open spaces each. The north deck measured 8–14 and the south deck 11–14. Check the rear lanes again after fitting the equipment.
 
+## East stair
+
+![Plan and unfolded climb to the three feed positions](arc-access.svg)
+
+Start at east 57, north 4 and climb toward the back of the bay. Turn west on the landing and follow the gallery south. The [flight and silver supports](arc-access.json) are in place. Align the [structure](arc-access.nbt) at east 55, up 1, north 9. The glass rails are pending.
+
+The crew walked the entire route in both directions before and after fitting the supports. Light at foot level measured 10–12. The supports clear the existing diagonal wire. Keep the area behind the furnace open for the power drop and slag outlet.
+
+The three planned feed faces are 3.06 to 3.66 blocks from eye level at position 6. Verify the actual hatches after forming the furnace. Leave the old furnace in service until the move.
+
 ## Construction order
 
 1. **road** (162) Continue the silver road east with a graphite edge. Keep the middle seven lanes clear.
