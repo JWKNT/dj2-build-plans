@@ -54,7 +54,13 @@ The [compass rose](north-star.json) hangs over the silver rail at north 34. Face
 
 The nine granite blocks fill rows 3 through 5. The drawing shows the south face. Apply the pattern to the northmost sixteenth of the air at north 33. Each dark cut in the smaller drawing removes one bit from the inward face of a lamp at north 24. Both lamps still give block light 15. All 2,304 cells matched before and after the five-block move.
 
-When the gallery grows, keep the rail in place while moving the nine relief tiles, then the granite and limestone frame. Leave the carved lamps in the pier. Reassemble the rose at the new end with its four tips on the axes.
+### Winged lamps
+
+The new sill sits on the silver rail at height 2. Leave the limestone tip in place between the two lamps. The [six panels](north-star.json) include exact cut and placement layers. Facing north, cut the stars from the south faces of the Neon lamps. Build the feathers in the last sixteenth of the space immediately in front of the granite. Each lamp supplies both of its wings. The lowest block light across the last four rows of the main aisle increased from 9 to 11.
+
+![Lamp cuts and granite inlay](winged-lamps.svg)
+
+Recover these six details before taking down the rail. When the gallery grows, keep the rail in place while moving the nine relief tiles, then the granite and limestone frame. Leave the carved lamps in the pier. Reassemble the rose at the new end with its four tips on the axes.
 
 ## Drawer assignments
 

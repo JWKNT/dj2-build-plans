@@ -62,6 +62,31 @@ class NorthGallery(unittest.TestCase):
         self.assertEqual(caps, {(x, 4, z): 'atum:limestone@0'
                                 for x in (-4, 4) for z in (-25, -28)})
 
+    def test_winged_lamps(self):
+        star = read(GALLERY / 'north-star.json')
+        sill = star['sill']
+        self.assertTrue((GALLERY / sill['elevation']).is_file())
+        base = {(x,y,z): k for x,y,z,k in sill['backing']}
+        self.assertEqual(set(base), {(x,2,-34) for x in (-3,-2,-1,1,2,3)})
+        self.assertFalse(set(base) & {tuple(v[:3]) for v in star['frame']})
+        templates = sill['templates']
+        self.assertEqual([r[::-1] for r in templates['west_wing']], templates['east_wing'])
+        balance = Counter()
+        for item in sill['detail']:
+            x,y,z = item['at']
+            cut = item['action'] == 'cut'
+            self.assertEqual(cut, abs(x) == 2)
+            self.assertEqual(cut, base[x, y, -34] == sill['material'])
+            self.assertEqual((z, item['bit_z']), (-34, 15) if cut else (-33, 0))
+            rows = templates[item['template']]
+            self.assertEqual(len(rows), 16)
+            self.assertTrue(all(len(r) == 16 and set(r) <= set('.L') for r in rows))
+            balance[item['action']] += sum(r.count('L') for r in rows)
+        self.assertEqual(balance, {'cut': 128, 'add': 128})
+        light = sill['observed_light']
+        self.assertEqual(min(map(min, light['north_before'].values())), 9)
+        self.assertGreaterEqual(min(map(min, light['north_after'].values())), 11)
+
     def test_third_bay(self):
         plan = read(GALLERY / 'plan.json')
         progress = read(GALLERY / 'progress.json')
