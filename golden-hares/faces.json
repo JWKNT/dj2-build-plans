@@ -1,0 +1,118 @@
+[
+  {
+    "offset": [
+      0,
+      0,
+      -2
+    ],
+    "face": "west",
+    "rows": [
+      "EEEEEEEEEEEEEEEE",
+      "EEEEEELEEELEEEEE",
+      "EEEEEELLEELLEEEE",
+      "EEEEEEELLELLEEEE",
+      "EEEEEEELLELEEEEE",
+      "EEEEEEEELLLLEEEE",
+      "EEEEEEELLLELLEEE",
+      "EEEEEEELLLLLLEEE",
+      "EEEEEELLLLEEEEEE",
+      "EEEEELLLLLEEEEEE",
+      "EEEEELLLLLEEEEEE",
+      "ELLELLLLLLEEEEEE",
+      "EELLLLLLLLEEEEEE",
+      "EEEELLLELLLEEEEE",
+      "EEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEE"
+    ],
+    "right": "south",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      1,
+      -1,
+      -2
+    ],
+    "face": "up",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLELLLLLLELLLL",
+      "LLLLEEEEEEEELLLL",
+      "LLLLEEEEEEEELLLL",
+      "LLLLEEEEEEEELLLL",
+      "LLLLLEEEEEELLLLL",
+      "LLEELLEEEELLEELL",
+      "LLEELLLLLLLLEELL",
+      "LLEELLLLLLLLEELL",
+      "LLLLEEELLEEELLLL",
+      "LLLLEEELLEEELLLL",
+      "LLLLLEELLEELLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "east",
+    "down": "south",
+    "depth": 1
+  },
+  {
+    "offset": [
+      0,
+      0,
+      2
+    ],
+    "face": "west",
+    "rows": [
+      "EEEEEEEEEEEEEEEE",
+      "EEEEELEEELEEEEEE",
+      "EEEELLEELLEEEEEE",
+      "EEEELLELLEEEEEEE",
+      "EEEEELELLEEEEEEE",
+      "EEEELLLLEEEEEEEE",
+      "EEELLELLLEEEEEEE",
+      "EEELLLLLLEEEEEEE",
+      "EEEEEELLLLEEEEEE",
+      "EEEEEELLLLLEEEEE",
+      "EEEEEELLLLLEEEEE",
+      "EEEEEELLLLLLELLE",
+      "EEEEEELLLLLLLLEE",
+      "EEEEELLLELLLEEEE",
+      "EEEEEEEEEEEEEEEE",
+      "EEEEEEEEEEEEEEEE"
+    ],
+    "right": "south",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      1,
+      -1,
+      2
+    ],
+    "face": "up",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLEELLEELLLLL",
+      "LLLLEEELLEEELLLL",
+      "LLLLEEELLEEELLLL",
+      "LLEELLLLLLLLEELL",
+      "LLEELLLLLLLLEELL",
+      "LLEELLEEEELLEELL",
+      "LLLLLEEEEEELLLLL",
+      "LLLLEEEEEEEELLLL",
+      "LLLLEEEEEEEELLLL",
+      "LLLLEEEEEEEELLLL",
+      "LLLLELLLLLLELLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "east",
+    "down": "south",
+    "depth": 1
+  }
+]

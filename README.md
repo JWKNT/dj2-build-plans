@@ -116,6 +116,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Hub approach](hub-approach/) | 3 | Built. Two lanes from casting and a four-wide entrance to storage. | The center floor tile under the future main controller |
 | [WORKS canopy](works-canopy/) | 1 | Built. Silver ribs and two gold stripes over the four clear workshop lanes. | The center floor tile under the future main controller |
 | [Hub east link](hub-east-link/) | 1 | Built. Three lanes from the east gate to the foundry landing. | The center floor tile under the future main controller |
+| [Lantern Crossing](hub-east-link/lantern-crossing/) | 2 | Built. Seven walking lanes and a lit arch. Apply over the east link and Foundry. | The center floor tile under the future main controller |
 | [Hub service walk](hub-service-walk/) | 2 | Built. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |
 | [Hub vault](hub-vault/) | 1 | Built. Six stepped roof panels over Aster Hall with a removable center. | The center floor tile under the future main controller |
 | [Aster north landing](aster-north-landing/) | 2 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
@@ -167,6 +168,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Loft guard](loft-guard/) | 2 | Built. Three illuminated bays along the north edge and a short return to the dining guard. | The center section of the five-block dining table, at tabletop block height |
 | [Forge crossing](forge-crossing/) | 2 | Built. Carved stone crossing and paired blue lamps at the workshop junction. | The cincinnasite forge beneath the heater |
 | [Sky display](sky-display/) | 1 | Built. Stepped display with a recessed blue panel and an open center for the orb. | The center section of the five-block dining table, at tabletop block height |
+| [Golden Hares](golden-hares/) | 1 | Built. Two inward-facing rabbits and a pair of paw prints on the floor lamps. | The west-facing gift chest beside the trophy alcove |
 | [Kiln road](kiln-road/) | 1 | Built. Two open lanes past dispatch and a carved road from the west stair to the forge. | The cincinnasite forge beneath the heater |
 | [Kiln bench](kiln-bench/) | 1 | Built. Staggered birch drawers and a raised quern under blue ceiling plates. | The cincinnasite forge beneath the heater |
 | [Mill turn](mill-turn/) | 1 | Built. Two-lane landing with a checkerboard turn and level edge by the preheater. | The cincinnasite forge beneath the heater |

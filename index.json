@@ -993,6 +993,16 @@
       "blocks": 28
     },
     {
+      "id": "lantern-crossing",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "hub-east-link/lantern-crossing/plan.json",
+      "structure": "hub-east-link/lantern-crossing/structure.nbt",
+      "blocks": 56
+    },
+    {
       "id": "hub-service-walk",
       "revision": 2,
       "status": "Built",
@@ -1521,6 +1531,16 @@
       "plan": "sky-display/plan.json",
       "structure": "sky-display/structure.nbt",
       "blocks": 15
+    },
+    {
+      "id": "golden-hares",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the west-facing gift chest beside the trophy alcove",
+      "plan": "golden-hares/plan.json",
+      "structure": "golden-hares/structure.nbt",
+      "blocks": 4
     },
     {
       "id": "kiln-road",

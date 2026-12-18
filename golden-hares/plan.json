@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "project": "golden-hares",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the west-facing gift chest beside the trophy alcove",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      -1,
+      -2
+    ],
+    [
+      1,
+      0,
+      2
+    ]
+  ],
+  "phases": {
+    "floor": "Keep the two existing lamps. Each sits one step east of a plinth and one block lower.",
+    "base": "Set the two graphite blocks. Work on one side at a time. Cut both motifs before swapping the bits."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [1, -1, -2, "L", "floor"],
+    [1, -1, 2, "L", "floor"],
+    [0, 0, -2, "E", "base"],
+    [0, 0, 2, "E", "base"]
+  ],
+  "changes": [
+    [
+      0,
+      0,
+      -2,
+      "B",
+      "Recover the old cobblestone plinth if it is still present."
+    ],
+    [
+      0,
+      0,
+      2,
+      "B",
+      "Recover the old cobblestone plinth if it is still present."
+    ]
+  ],
+  "protect": [
+    "Gift chest, sign and contents",
+    "Three displayed trophies",
+    "Stone backdrop",
+    "Both existing floor lights"
+  ],
+  "notes": [
+    "![Four inlay patterns](hares.svg)",
+    "Use [the bit patterns](faces.json) after checking the four base blocks. The Java structure shows the blanks. Skip any finished inlay.",
+    "The sign, chest and trophies stay in place. Stand in the aisle for the west faces, then beside each lamp for the paw print. Use single-bit mode. Each pair exchanges 64 bits of graphite for 64 of gold. All four blocks should finish with 4,096 bits."
+  ]
+}
