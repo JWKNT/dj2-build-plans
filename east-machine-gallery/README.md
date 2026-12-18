@@ -89,7 +89,15 @@ Both banks share this elevation. Read from south 15 to 18. Each dash marks exist
 
 The schematic stores each unit's facing and oak finish. It contains no inventory or upgrades. Check for existing contents before fitting a replacement.
 
-The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair, vestibule and chamber remain to build.
+### End panels
+
+[Side walls and arch](panels.json) · [Java structure](panels.nbt)
+
+Start at (77, −122, 13). The blue and silver panels bookend each oak bank. The four side lamps line up with the white ceramic on the cabinet frames. Keep the two bottom corners of the south wall in place to protect the deposit behind the east corner.
+
+Two silver lintels at south 21 and 23 leave two blocks of headroom for the doors. The white ceramic panel between them sits one block higher. Leave the wall at south 24 sealed until both doors are ready.
+
+The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair, doors and chamber remain to build.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
 

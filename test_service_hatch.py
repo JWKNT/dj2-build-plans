@@ -117,7 +117,8 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(cells, {(80, -123, z): ('L' if z in (12, 16, 20, 23) else 'E')
                                  for z in range(11, 24)})
         self.assertEqual(set(map(tuple, strip['keep_clear'])),
-                         {(80, h, z) for z in range(10, 24) for h in (-122, -121, -120)})
+                         {(80, h, z) for z in range(10, 24) for h in (-122, -121, -120)
+                          if h != -120 or z not in (21, 23)})
         self.assertEqual(len(strip['walk_light']), 14)
         self.assertGreaterEqual(min(strip['walk_light']), 8)
         reserved = set(cells) | set(map(tuple, strip['keep_clear']))
@@ -256,3 +257,37 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(raw.count(b'storagedrawers:basicdrawers.4'), 8)
         self.assertEqual(raw.count(b'Drawers'), 8)
         self.assertNotIn(b'ForgeCaps', raw)
+
+    def test_end_panels(self):
+        deep = read('depths.json')
+        end = read(deep['panels'])
+        self.assertEqual(end['anchor'], deep['anchor'])
+        self.assertEqual(end['axes'], deep['axes'])
+        self.assertEqual(end['bounds'], [[77, -122, 13], [83, -119, 23]])
+        cases = read(deep['cabinets'])
+        self.assertEqual(set(end['palette']), set('EBSLW'))
+        for key in end['palette']:
+            self.assertEqual(end['palette'][key], cases['palette'][key])
+            self.assertEqual(end['properties'][key], cases['properties'][key])
+        expected = {}
+        for x in (77, 83):
+            for h, row in enumerate(('BSSB', 'SBBS', 'BLLB'), -122):
+                for z, code in zip((13, 14, 19, 20), row):
+                    expected[x, h, z] = code
+        for h, row in enumerate((' E E ', 'BL LB', 'SW WS', ' LSL '), -122):
+            for x, code in enumerate(row, 78):
+                if code != ' ':
+                    expected[x, h, 21] = code
+        expected.update({(80, -120, 21): 'S', (80, -120, 23): 'S', (80, -119, 22): 'W'})
+        self.assertEqual(len(end['blocks']), 40)
+        self.assertEqual({tuple(r[:3]): r[3] for r in end['blocks']}, expected)
+        clear = {(80, h, z) for h in (-122, -121) for z in range(21, 24)} | {(80, -120, 22)}
+        self.assertEqual(set(map(tuple, end['keep_clear'])), clear)
+        self.assertTrue(clear.isdisjoint(expected))
+        for key in ('cabinets', 'borders', 'passage', 'vault', 'landing_trim', 'pilot'):
+            layer = read(deep[key])
+            self.assertTrue((clear | set(expected)).isdisjoint(tuple(r[:3]) for r in layer['blocks']))
+            self.assertTrue(set(expected).isdisjoint(tuple(r) for r in layer.get('keep_clear', [])))
+        raw = gzip.decompress((SITE / 'panels.nbt').read_bytes())
+        for key in end['palette'].values():
+            self.assertIn(key.split('@')[0].encode(), raw)

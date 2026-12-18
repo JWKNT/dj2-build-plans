@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "The ladder, landing, gallery floor, ceramic vault and two drawer banks are installed. The spiral, vestibule and chamber remain to build. Keep the chamber inactive.",
+  "status": "The landing, drawer gallery and two door frames are installed. The spiral, doors and chamber remain to build. Keep the chamber inactive.",
   "shaft": [
     [
       77,
@@ -1193,5 +1193,6 @@
   "landing_trim": "landing.json",
   "borders": "borders.json",
   "vault": "vault.json",
-  "cabinets": "cabinets.json"
+  "cabinets": "cabinets.json",
+  "panels": "panels.json"
 }
