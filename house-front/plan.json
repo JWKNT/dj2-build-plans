@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "house-front",
-  "revision": 2,
-  "status": "In progress",
+  "revision": 3,
+  "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
   "axes": [
@@ -18,14 +18,15 @@
     ],
     [
       19,
-      8,
+      9,
       -18
     ]
   ],
   "phases": {
     "piers": "Replace each vertical oak post between the existing sills and lintel. Use graphite at the base and cap, with two courses of bronze alongside the glass.",
     "case": "Work from the gallery. Replace the plain clay with blue and silver Tyrian at the ends, then glaze the solid mosaic. Leave the projecting slabs behind opaque blocks. Keep the design flush with the wall.",
-    "cornice": "Extend a single row out from the top of the wall. Align bronze caps with the piers and center the three highlights over the two windows and the mural. Leave four blocks clear above the pavement."
+    "cornice": "Extend a single row out from the top of the wall. Align bronze caps with the piers and center the three highlights over the two windows and the mural. Leave four blocks clear above the pavement.",
+    "ledge": "From the roof, set a standing torch on the bronze cap between the two windows. Check all 19 positions above the ledge."
   },
   "palette": {
     "B": {
@@ -59,6 +60,14 @@
         "variation": "4"
       },
       "count": 19
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 1
     },
     "V": {
       "id": "chisel:tyrian",
@@ -131,7 +140,8 @@
     [16, 8, -19, "B", "cornice"],
     [17, 8, -19, "B", "cornice"],
     [18, 8, -19, "B", "cornice"],
-    [19, 8, -19, "F", "cornice"]
+    [19, 8, -19, "F", "cornice"],
+    [5, 9, -19, "R", "ledge"]
   ],
   "changes": [],
   "protect": [
@@ -142,7 +152,8 @@
   "notes": [
     "![Front elevation](elevation.svg)\n",
     "The [glass passage](../glass-passage/) runs along two windows and a broad clay panel. The reverse of the pink and bone mosaic behind the panel makes a second face for the artwork.",
-    "Use eight graphite Tyrian, 12 bronze Factory, 18 blue Tyrian, five silver Tyrian and 19 Light glass. Preserve the two seven-block windows. Center the silver highlights between the blue ends of each upright. The gallery already has lighting.",
-    "Check the [backing map](backing.json) before removing clay. Each transparent cell must have solid bone or pink clay directly behind it. Keep all other cells opaque."
+    "Use eight graphite Tyrian, 12 bronze Factory, 18 blue Tyrian, five silver Tyrian and 19 Light glass. Preserve the two seven-block windows. Place the silver highlights at the midpoint of each blue upright. Bring a torch for the top of the ledge.",
+    "Check the [backing map](backing.json) before removing clay. Each transparent cell must have solid bone or pink clay directly behind it. Keep all other cells opaque.",
+    "The [lighting check](lighting.json) covers the walk and the top of the cornice. The wall returned 27 plain clay blocks. Keep the glass panels against the original artwork."
   ]
 }

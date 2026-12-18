@@ -1,9 +1,12 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "house-front",
   "completed_phases": [
-    "piers"
+    "piers",
+    "case",
+    "cornice",
+    "ledge"
   ],
   "checked": []
 }
