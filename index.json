@@ -863,13 +863,13 @@
     },
     {
       "id": "harvest-station",
-      "revision": 5,
+      "revision": 6,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the crafting table at the field edge",
       "plan": "harvest-station/plan.json",
       "structure": "harvest-station/structure.nbt",
-      "blocks": 64
+      "blocks": 65
     },
     {
       "id": "press-bands",
@@ -1390,6 +1390,16 @@
       "anchor": "the space directly above the oak floor at the foot of the komatiite stair aligned with the coke oven aisle",
       "plan": "harvest-entrance/plan.json",
       "structure": "harvest-entrance/structure.nbt",
+      "blocks": 10
+    },
+    {
+      "id": "harvest-lanterns",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House crew",
+      "anchor": "the northern gold light above the stone wall between the crop drawers and the east granite steps",
+      "plan": "harvest-lanterns/plan.json",
+      "structure": "harvest-lanterns/structure.nbt",
       "blocks": 10
     }
   ],

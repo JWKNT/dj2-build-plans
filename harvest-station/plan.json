@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-station",
-  "revision": 5,
+  "revision": 6,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the crafting table at the field edge",
@@ -17,16 +17,16 @@
       -1
     ],
     [
-      5,
+      7,
       5,
       1
     ]
   ],
   "phases": {
-    "posts": "Set silver Factory panels under the two oak sign caps. Replace one post at a time.",
+    "posts": "Move the east post two blocks east, with its oak cap. Keep both silver blocks together. The new position shields the top rung from southbound traffic.",
     "bench": "Set the crafting table between two blue panels and two lights. Keep the west intake lid clear and finish the east end in flush oak.",
-    "labels": "Keep the west sign facing south on its post. Remove the old east sign once the unused drawer is gone.",
-    "beam": "Remove both rows of oak slabs for reuse. Join the two end posts with a silver beam, blue ends and two black blocks below the lamps.",
+    "labels": "Retain the south-facing intake sign on the west post.",
+    "beam": "Keep the glazed roof. Inset a gold light in the one-block gap between the two blue beams above the new passage.",
     "windows": "Install three pairs of steel-framed windows, two amber lights and blue end frames.",
     "cap": "Align the dark ribs with the lamps and posts. Fit blue panels over the windows.",
     "eaves": "Fit the twenty recovered oak slabs along the two sides of the cap. Keep every slab in the lower half."
@@ -76,7 +76,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 5
     },
     "O": {
       "id": "chisel:planks-oak",
@@ -111,15 +111,6 @@
       },
       "count": 4
     },
-    "X": {
-      "id": "minecraft:log",
-      "meta": 0,
-      "properties": {
-        "axis": "y",
-        "variant": "oak"
-      },
-      "count": 0
-    },
     "Y": {
       "id": "minecraft:wall_sign",
       "meta": 3,
@@ -138,11 +129,11 @@
     [1, 0, 0, "B", "bench"],
     [2, 0, 0, "L", "bench"],
     [3, 0, 0, "O", "bench"],
-    [5, 0, 0, "V", "posts"],
+    [7, 0, 0, "V", "posts"],
     [-4, 1, 0, "V", "posts"],
-    [5, 1, 0, "V", "posts"],
+    [7, 1, 0, "V", "posts"],
     [-4, 2, 0, "O", "posts"],
-    [5, 2, 0, "O", "posts"],
+    [7, 2, 0, "O", "posts"],
     [-4, 2, 1, "Y", "labels"],
     [-4, 3, 0, "B", "beam"],
     [-3, 3, 0, "S", "beam"],
@@ -154,6 +145,7 @@
     [3, 3, 0, "S", "beam"],
     [4, 3, 0, "S", "beam"],
     [5, 3, 0, "B", "beam"],
+    [6, 3, 0, "L", "beam"],
     [-4, 4, 0, "B", "windows"],
     [-3, 4, 0, "F", "windows"],
     [-2, 4, 0, "F", "windows"],
@@ -197,186 +189,25 @@
   ],
   "changes": [
     [
-      -4,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -4,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -3,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -3,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -2,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -2,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -1,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -1,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      0,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      0,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      1,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      1,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
+      5,
       2,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      2,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      3,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      3,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      4,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      4,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      5,
-      3,
-      0,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      5,
-      3,
-      1,
-      "R",
-      "Recover before building the beam. Reuse on the eaves."
-    ],
-    [
-      -4,
-      0,
-      0,
-      "X",
-      "Replace during the posts phase."
-    ],
-    [
-      -4,
-      1,
-      0,
-      "X",
-      "Replace during the posts phase."
-    ],
-    [
-      5,
-      0,
-      0,
-      "X",
-      "Replace during the posts phase."
-    ],
-    [
-      5,
-      1,
-      0,
-      "X",
-      "Replace during the posts phase."
-    ],
-    [
-      -1,
-      0,
       0,
       "O",
-      "Replace during the bench phase."
+      "Recover and reinstall two blocks east. Leave this cell clear."
     ],
     [
+      5,
       1,
       0,
+      "V",
+      "Recover and reinstall two blocks east. Leave this cell clear."
+    ],
+    [
+      5,
       0,
-      "O",
-      "Replace during the bench phase."
+      0,
+      "V",
+      "Recover and reinstall two blocks east. Leave this cell clear."
     ]
   ],
   "protect": [
@@ -384,9 +215,11 @@
     "Crafting table",
     "Both paths",
     "Landing stair",
-    "Crop beds"
+    "Crop beds",
+    "All twelve stone ladder rungs and west landing"
   ],
   "notes": [
-    "The west chest is the harvest intake. Move wheat and seeds to the main storage wall. The east end is a solid counter. The working collection drawers by the fields remain in service."
+    "The west intake chest and crafting table stay in service. The east post now directs traffic to two open lanes. The ladder remains accessible from the west.",
+    "All 65 positions and six clearance cells were checked in the field. Both lanes were walked in both directions. Their foot-level block light measured 11 and 12. The top ladder section was tested up and down."
   ]
 }
