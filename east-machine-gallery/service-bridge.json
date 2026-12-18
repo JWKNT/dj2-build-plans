@@ -408,6 +408,18 @@
       1,
       -11,
       "E"
+    ],
+    [
+      60,
+      1,
+      -4,
+      "E"
+    ],
+    [
+      61,
+      1,
+      -4,
+      "E"
     ]
   ],
   "walk_light": [
@@ -484,6 +496,12 @@
       14
     ],
     [
+      60,
+      1,
+      -4,
+      13
+    ],
+    [
       61,
       1,
       -13,
@@ -536,6 +554,12 @@
       1,
       -5,
       13
+    ],
+    [
+      61,
+      1,
+      -4,
+      14
     ],
     [
       62,
@@ -646,7 +670,7 @@
       14
     ]
   ],
-  "status": "Installed. Enter from the three-wide opening on the furnace side.",
+  "status": "Installed. Enter from the three-wide furnace opening or the two-wide road entrance.",
   "notes": [
     "Use the controller floor as origin. Keep the gallery power connector at (63, 3, \u22129) and the insulated wire above the walkway clear.",
     "The east side is a service bay below the connector. Leave the gallery ducts and the rear of the furnace intact."

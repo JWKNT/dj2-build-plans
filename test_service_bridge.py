@@ -20,7 +20,7 @@ class ServiceBridge(unittest.TestCase):
         self.assertFalse(base.keys() & new.keys())
         self.assertEqual(Counter(new.values()), dict(S=26, E=21, L=3))
         self.assertEqual(Counter(link['palette'][v] for v in new.values()), link['inventory'])
-        self.assertEqual(link['remove'], [[59, 1, z, 'E'] for z in range(-13, -10)])
+        self.assertEqual(link['remove'], [[59, 1, z, 'E'] for z in range(-13, -10)] + [[60,1,-4,'E'], [61,1,-4,'E']])
         for x, h, z, k in link['remove']:
             self.assertEqual(base.pop((x, h, z)), k)
         floor = {(x, 0, z) for x in range(60, 64) for z in range(-14, -4)}
@@ -35,7 +35,7 @@ class ServiceBridge(unittest.TestCase):
         self.assertFalse(set(map(tuple, power['cables'])) & new.keys())
         walk = {(x, 1, z) for x, h, z in floor} - rail
         walk |= {tuple(r[:3]) for r in link['remove']}
-        self.assertEqual(len(walk), 39)
+        self.assertEqual(len(walk), 41)
         self.assertCountEqual(walk, [tuple(r[:3]) for r in link['walk_light']])
         self.assertTrue(all(8 <= r[3] <= 15 for r in link['walk_light']))
         for x, h, z in walk:

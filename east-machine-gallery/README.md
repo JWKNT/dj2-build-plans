@@ -217,9 +217,9 @@ All four machines, eight crates and four pairs of ducts are installed. Refill os
 
 [Floor, rails and light readings](service-bridge.json) · [Java structure](service-bridge.nbt)
 
-From the rear of [Heavy Machinery](../heavy-machinery/), take the three-wide opening east. The silver floor continues past two gold lamps to the west side of the power riser. The connector is overhead. Keep the insulated wire clear.
+From the road, turn north through the two-block opening between the lamps. The bridge also connects to [Heavy Machinery](../heavy-machinery/) through the three-wide opening on the west. The silver floor continues past two gold lamps to the west side of the power riser. The connector is overhead. Keep the insulated wire clear.
 
-Align at (60, 0, −14). Install the floor and outer rails before opening the three guard positions in the original furnace bay.
+Align at (60, 0, −14). Install the floor and outer rails before removing the three guards in the original furnace bay and the two road guards at east 60 and 61, south −4. The five exposed floor tiles stay in place.
 
 ![Deck, lights and roof](service-bridge.svg)
 

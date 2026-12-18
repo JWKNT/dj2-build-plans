@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="820" viewBox="0 0 1110 820" role="img"><title>Furnace service bridge</title><desc>Floor materials, rail positions with walkway light readings, and roof grid. North is up.</desc>
-<rect x="0" y="0" width="1110" height="820" rx="0" fill="#101722" stroke="none" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="860" viewBox="0 0 1110 860" role="img"><title>Furnace service bridge</title><desc>Floor materials, rail positions with walkway light readings, and roof grid. North is up.</desc>
+<rect x="0" y="0" width="1110" height="860" rx="0" fill="#101722" stroke="none" />
 <text x="52" y="45" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">ASTER HALL     /     EAST MACHINE GALLERY</text>
 <text x="51" y="95" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="41" font-weight="700">Furnace service bridge</text>
 <text x="1058" y="49" text-anchor="end" fill="#7beada" font-family="Arial,sans-serif" font-size="16" font-weight="700">NORTH   ↑</text>
 <text x="1058" y="89" text-anchor="end" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="16" font-weight="400">East and south offsets from the controller</text>
-<rect x="50" y="133" width="304" height="553" rx="14" fill="#192437" stroke="none" />
+<rect x="50" y="133" width="304" height="592" rx="14" fill="#192437" stroke="none" />
 <text x="72" y="171" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="22" font-weight="700">01   Deck</text>
 <text x="72" y="197" text-anchor="start" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="16" font-weight="400">Floor at height 0</text>
 <text x="125" y="235" text-anchor="middle" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="14" font-weight="400">59</text>
@@ -136,11 +136,22 @@
 <rect x="255" y="582" width="34" height="34" rx="3" fill="#cbd8e1" stroke="none" />
 <text x="272" y="605" text-anchor="middle" fill="#1b293c" font-family="Arial,sans-serif" font-size="16" font-weight="700">S</text>
 <rect x="292" y="582" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<text x="87" y="642" text-anchor="end" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="14" font-weight="400">−4</text>
+<rect x="107" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="144" y="619" width="34" height="34" rx="3" fill="#384761" stroke="none" />
+<text x="161" y="642" text-anchor="middle" fill="#e8eef9" font-family="Arial,sans-serif" font-size="16" font-weight="700">E</text>
+<rect x="181" y="619" width="34" height="34" rx="3" fill="#384761" stroke="none" />
+<text x="198" y="642" text-anchor="middle" fill="#e8eef9" font-family="Arial,sans-serif" font-size="16" font-weight="700">E</text>
+<rect x="218" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="255" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="292" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
 <text x="89" y="308" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">→</text>
 <text x="89" y="345" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">→</text>
 <text x="89" y="382" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">→</text>
-<text x="70" y="653" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">→  Entry from the furnace</text>
-<rect x="403" y="133" width="304" height="553" rx="14" fill="#192437" stroke="none" />
+<text x="161" y="672" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">↑</text>
+<text x="198" y="672" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">↑</text>
+<text x="70" y="692" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">→  Furnace     ↑  Road</text>
+<rect x="403" y="133" width="304" height="592" rx="14" fill="#192437" stroke="none" />
 <text x="425" y="171" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="22" font-weight="700">02   Access</text>
 <text x="425" y="197" text-anchor="start" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="16" font-weight="400">Rails and block light at height 1</text>
 <text x="478" y="235" text-anchor="middle" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="14" font-weight="400">59</text>
@@ -266,11 +277,22 @@
 <rect x="608" y="582" width="34" height="34" rx="3" fill="#183f48" stroke="none" />
 <text x="625" y="604" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="700">14</text>
 <rect x="645" y="582" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<text x="440" y="642" text-anchor="end" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="14" font-weight="400">−4</text>
+<rect x="460" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="497" y="619" width="34" height="34" rx="3" fill="#183f48" stroke="none" />
+<text x="514" y="641" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="700">13</text>
+<rect x="534" y="619" width="34" height="34" rx="3" fill="#183f48" stroke="none" />
+<text x="551" y="641" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="700">14</text>
+<rect x="571" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="608" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="645" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
 <text x="442" y="308" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">→</text>
 <text x="442" y="345" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">→</text>
 <text x="442" y="382" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">→</text>
-<text x="423" y="653" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">Gold outline · connector above</text>
-<rect x="756" y="133" width="304" height="553" rx="14" fill="#192437" stroke="none" />
+<text x="514" y="672" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">↑</text>
+<text x="551" y="672" text-anchor="middle" fill="#7beada" font-family="Arial,sans-serif" font-size="17" font-weight="400">↑</text>
+<text x="423" y="692" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">Gold outline · connector above</text>
+<rect x="756" y="133" width="304" height="592" rx="14" fill="#192437" stroke="none" />
 <text x="778" y="171" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="22" font-weight="700">03   Canopy</text>
 <text x="778" y="197" text-anchor="start" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="16" font-weight="400">Frame and glass at height 6</text>
 <text x="831" y="235" text-anchor="middle" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="14" font-weight="400">59</text>
@@ -392,15 +414,22 @@
 <rect x="924" y="582" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
 <rect x="961" y="582" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
 <rect x="998" y="582" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
-<text x="776" y="653" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">Light glass spans both beams</text>
-<rect x="53" y="718" width="20" height="20" rx="3" fill="#384761" stroke="none" />
-<text x="82" y="734" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Graphite</text>
-<rect x="219" y="718" width="20" height="20" rx="3" fill="#cbd8e1" stroke="none" />
-<text x="248" y="734" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Silver</text>
-<rect x="385" y="718" width="20" height="20" rx="3" fill="#f9c65a" stroke="none" />
-<text x="414" y="734" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Lamp</text>
-<rect x="551" y="718" width="20" height="20" rx="3" fill="#87d9ef" stroke="none" />
-<text x="580" y="734" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Light glass</text>
-<text x="1057" y="734" text-anchor="end" fill="#7beada" font-family="Arial,sans-serif" font-size="16" font-weight="400">Teal outline · rail above</text>
-<text x="53" y="783" text-anchor="start" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="17" font-weight="400">The northeast pier stands on the east rail at (64, −13). Stack blue, graphite, silver and blue below the beam.</text>
+<text x="793" y="642" text-anchor="end" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="14" font-weight="400">−4</text>
+<rect x="813" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="850" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="887" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="924" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="961" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<rect x="998" y="619" width="34" height="34" rx="3" fill="#121d2e" stroke="none" />
+<text x="776" y="692" text-anchor="start" fill="#7beada" font-family="Arial,sans-serif" font-size="15" font-weight="400">Light glass spans both beams</text>
+<rect x="53" y="758" width="20" height="20" rx="3" fill="#384761" stroke="none" />
+<text x="82" y="774" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Graphite</text>
+<rect x="219" y="758" width="20" height="20" rx="3" fill="#cbd8e1" stroke="none" />
+<text x="248" y="774" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Silver</text>
+<rect x="385" y="758" width="20" height="20" rx="3" fill="#f9c65a" stroke="none" />
+<text x="414" y="774" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Lamp</text>
+<rect x="551" y="758" width="20" height="20" rx="3" fill="#87d9ef" stroke="none" />
+<text x="580" y="774" text-anchor="start" fill="#e9f1fc" font-family="Arial,sans-serif" font-size="16" font-weight="400">Light glass</text>
+<text x="1057" y="774" text-anchor="end" fill="#7beada" font-family="Arial,sans-serif" font-size="16" font-weight="400">Teal outline · rail above</text>
+<text x="53" y="823" text-anchor="start" fill="#a8bcd2" font-family="Arial,sans-serif" font-size="17" font-weight="400">The northeast pier stands on the east rail at (64, −13). Stack blue, graphite, silver and blue below the beam.</text>
 </svg>
