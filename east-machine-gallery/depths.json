@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Survey and reservation only. Keep the upper deck guarded. Verify every layer on site before excavation. Leave the spawning surface and activation to the progression crew.",
+  "status": "Service hatch and first 35 rungs installed. Spiral, gallery and chamber reserved. Keep closed between operations. Leave the spawning surface and activation to the progression crew.",
   "shaft": [
     [
       77,
@@ -1174,5 +1174,6 @@
       ]
     ],
     "notes": "Keep the nine by nine floor clear. Seal the ceiling and walls, then keep the room lit and inactive. The surrounding stone buffer is one block thick."
-  }
+  },
+  "access": "hatch.json"
 }
