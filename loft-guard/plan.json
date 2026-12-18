@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "loft-guard",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "Workshop",
   "anchor": "the center section of the five-block dining table, at tabletop block height",
   "axes": [
@@ -43,6 +43,14 @@
       },
       "count": 15
     },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
     "W": {
       "id": "divinerpg:workshop_lamp",
       "meta": 0,
@@ -75,7 +83,36 @@
     [-3, 6, -9, "W", "east"],
     [-3, 6, -8, "P", "east"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -10,
+      6,
+      -11,
+      "T",
+      "Recover once the four Workshop Lamps are lit."
+    ],
+    [
+      -10,
+      6,
+      -7,
+      "T",
+      "Recover once the four Workshop Lamps are lit."
+    ],
+    [
+      -5,
+      6,
+      -11,
+      "T",
+      "Recover once the four Workshop Lamps are lit."
+    ],
+    [
+      -5,
+      6,
+      -7,
+      "T",
+      "Recover once the four Workshop Lamps are lit."
+    ]
+  ],
   "protect": [
     "Stair and its existing side guard",
     "Two stone ends",
@@ -85,6 +122,8 @@
   "notes": [
     "This continues the [Dining Guard](../dining-guard/) around the loft above the [Glass Passage](../glass-passage/). Both guards use the dining table as their origin.",
     "Bring fifteen prismarine bricks, four Big Tile diorite and four Workshop Lamps. Work from the roof side and leave the stair landing clear.",
-    "The north edge faces the glass gallery. The east return ends against the existing stone block. Keep that block in place."
+    "The north edge faces the glass gallery. The east return ends against the existing stone block. Keep that block in place.",
+    "The full run and its two existing ends were verified in place.",
+    "All four standing torches were recovered. Block light at the 152 [survey positions](lighting.json) ranged from 9 to 14, including the tops of the guards."
   ]
 }

@@ -147,8 +147,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [East balcony](east-balcony/) | 2 | Built. Two level lanes outside the open tipi well. | The cincinnasite forge beneath the heater |
 | [Dining inlay](dining-inlay/) | 1 | Built. Braided stone border and seven blue lamps under the dining posts. | The center section of the five-block dining table, at tabletop block height |
 | [Dining guard](dining-guard/) | 2 | Built. Continuous prismarine guard beside the twin skylights. | The center section of the five-block dining table, at tabletop block height |
-| [Loft guard](loft-guard/) | 1 | In progress. Three illuminated bays along the north edge and a short return to the dining guard. | The center section of the five-block dining table, at tabletop block height |
 | [Dining soffit](dining-soffit/) | 1 | Built. Paired oak strips and a clay return over the trophy display. | The center section of the five-block dining table, at tabletop block height |
+| [Loft guard](loft-guard/) | 2 | Built. Three illuminated bays along the north edge and a short return to the dining guard. | The center section of the five-block dining table, at tabletop block height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

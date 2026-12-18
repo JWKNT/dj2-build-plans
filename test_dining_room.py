@@ -84,3 +84,23 @@ class DiningRoom(unittest.TestCase):
         self.assertEqual({tuple(r[:4]) for r in trim['blocks']},
                          {(x,-2,z,'O') for x in (2,4) for z in (2,4)} |
                          {(5,-2,1,'C'),(5,-2,2,'C')})
+
+    def test_loft_lighting(self):
+        plan = read('loft-guard')
+        report = read('loft-guard','lighting')
+        self.assertEqual(report['anchor'],self.anchor)
+        lit = {tuple(row[:3]):row[3:] for row in report['survey']}
+        self.assertEqual(len(lit),152)
+        self.assertEqual(plan['palette']['T']['properties'],{'facing':'up'})
+        cleared = {(x,6,z)for x in (-10,-5)for z in (-11,-7)}
+        self.assertEqual({tuple(row[:3])for row in plan['changes']},cleared)
+        drawing = (Path(__file__).parent / 'loft-guard' / 'layer-6.svg').read_text()
+        self.assertEqual(drawing.count('>×</text>'),len(cleared))
+        for q in cleared:
+            self.assertEqual(lit[q][0],14)
+        for x,y,z,c,_ in plan['blocks']:
+            self.assertNotIn((x,y,z),lit)
+            self.assertIn((x,y+1,z),lit)
+        for before,minimum,after in lit.values():
+            self.assertTrue(8 <= before <= 15)
+            self.assertTrue(8 <= minimum <= after <= 15)

@@ -1483,16 +1483,6 @@
       "blocks": 11
     },
     {
-      "id": "loft-guard",
-      "revision": 1,
-      "status": "In progress",
-      "owner": "Workshop",
-      "anchor": "the center section of the five-block dining table, at tabletop block height",
-      "plan": "loft-guard/plan.json",
-      "structure": "loft-guard/structure.nbt",
-      "blocks": 23
-    },
-    {
       "id": "dining-soffit",
       "revision": 1,
       "status": "Built",
@@ -1501,6 +1491,16 @@
       "plan": "dining-soffit/plan.json",
       "structure": "dining-soffit/structure.nbt",
       "blocks": 6
+    },
+    {
+      "id": "loft-guard",
+      "revision": 2,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center section of the five-block dining table, at tabletop block height",
+      "plan": "loft-guard/plan.json",
+      "structure": "loft-guard/structure.nbt",
+      "blocks": 23
     }
   ],
   "assemblies": [
