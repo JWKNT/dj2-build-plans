@@ -73,8 +73,14 @@ class ServiceHatch(unittest.TestCase):
         self.assertIn([80, -34, 9, 'R', 'rope'], ladder['blocks'])
         self.assertEqual(pilot['backing'], [[80, low, 8], [80, -35, 8]])
         self.assertEqual(pilot['properties']['R']['facing'], 'south')
-        backing = {(80, h, 8) for h in range(-84, -81) if h >= low}
-        self.assertEqual({p for p, k in cells.items() if k == 'E'}, backing)
+        backing = {(80, h, 8) for h in (-84, -83, -82, -108, -107) if h >= low}
+        lining = {(x, y, z) for y in (-111, -112, -113)
+                  for x, z in [(79, 9), (80, 10)]} | {(81, -113, 9)}
+        self.assertEqual({p for p, k in cells.items() if k == 'E'}, backing | lining)
+        self.assertEqual(len(lining), pilot['verified']['lined'])
+        self.assertEqual(cells[81, -112, 9], 'L')
+        self.assertEqual(low, -122)
+        self.assertEqual(pilot['verified']['ladders'], 88)
         if backing:
             self.assertEqual(pilot['verified']['reinforced'], len(backing))
             self.assertEqual(pilot['palette']['E'], ladder['palette']['E'])
@@ -87,7 +93,15 @@ class ServiceHatch(unittest.TestCase):
         self.assertTrue(all(x == 81 and z == 9 for x, _, z in lights))
         self.assertEqual(len(lights), pilot['verified']['lights'])
         self.assertGreaterEqual(pilot['verified']['light_on_rungs'][0], 8)
-        for section in (depth['treads'], arch['blocks'], ladder['blocks']):
+        swaps = [r for r in depth['treads'] if tuple(r[:3]) in cells]
+        self.assertEqual(swaps, [[80, -111, 10, 'east']])
+        self.assertEqual(depth['replace_after_enclosing'], swaps)
+        self.assertEqual(pilot['temporary'], [[80, -111, 10, 'E']])
+        self.assertEqual(cells[80, -111, 10], 'E')
+        for x, y, z, _ in depth['treads']:
+            for dy in range(1, 4):
+                self.assertNotIn((x, y + dy, z), cells)
+        for section in (arch['blocks'], ladder['blocks']):
             self.assertTrue(set(cells).isdisjoint(tuple(r[:3]) for r in section))
         raw = gzip.decompress((SITE / 'pilot.nbt').read_bytes())
         for k in set(cells.values()):

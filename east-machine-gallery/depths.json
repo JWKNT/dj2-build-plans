@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "The service ladder extends below the hillside. Spiral, gallery and chamber reserved. Leave activation to the progression crew.",
+  "status": "Full service ladder installed to the reserved floor. Spiral, drawer gallery and chamber still to build. Keep the room inactive.",
   "shaft": [
     [
       77,
@@ -1177,5 +1177,13 @@
   },
   "access": "hatch.json",
   "hillside": "hillside.json",
-  "pilot": "pilot.json"
+  "pilot": "pilot.json",
+  "replace_after_enclosing": [
+    [
+      80,
+      -111,
+      10,
+      "east"
+    ]
+  ]
 }

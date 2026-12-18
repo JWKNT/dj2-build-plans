@@ -7,25 +7,26 @@
   ],
   "bounds": [
     [
-      80,
-      -87,
+      79,
+      -122,
       8
     ],
     [
       81,
       -35,
-      9
+      10
     ]
   ],
   "verified": {
-    "ladders": 53,
-    "lights": 6,
+    "ladders": 88,
+    "lights": 10,
     "light_on_rungs": [
-      10,
+      9,
       14
     ],
     "continuous": true,
-    "reinforced": 3
+    "reinforced": 5,
+    "lined": 7
   },
   "palette": {
     "R": "minecraft:ladder@3",
@@ -46,6 +47,20 @@
   "blocks": [
     [
       80,
+      -108,
+      8,
+      "E",
+      "backing"
+    ],
+    [
+      80,
+      -107,
+      8,
+      "E",
+      "backing"
+    ],
+    [
+      80,
       -84,
       8,
       "E",
@@ -64,6 +79,300 @@
       8,
       "E",
       "backing"
+    ],
+    [
+      79,
+      -113,
+      9,
+      "E",
+      "lining"
+    ],
+    [
+      80,
+      -113,
+      10,
+      "E",
+      "lining"
+    ],
+    [
+      81,
+      -113,
+      9,
+      "E",
+      "lining"
+    ],
+    [
+      79,
+      -112,
+      9,
+      "E",
+      "lining"
+    ],
+    [
+      80,
+      -112,
+      10,
+      "E",
+      "lining"
+    ],
+    [
+      79,
+      -111,
+      9,
+      "E",
+      "lining"
+    ],
+    [
+      80,
+      -111,
+      10,
+      "E",
+      "lining"
+    ],
+    [
+      80,
+      -122,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -121,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -120,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -119,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -118,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -117,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -116,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -115,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -114,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -113,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -112,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -111,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -110,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -109,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -108,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -107,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -106,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -105,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -104,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -103,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -102,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -101,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -100,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -99,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -98,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -97,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -96,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -95,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -94,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -93,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -92,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -91,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -90,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -89,
+      9,
+      "R",
+      "ladder"
+    ],
+    [
+      80,
+      -88,
+      9,
+      "R",
+      "ladder"
     ],
     [
       80,
@@ -438,6 +747,34 @@
     ],
     [
       81,
+      -120,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
+      -112,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
+      -104,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
+      -96,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      81,
       -86,
       9,
       "L",
@@ -482,7 +819,7 @@
   "backing": [
     [
       80,
-      -87,
+      -122,
       8
     ],
     [
@@ -493,6 +830,14 @@
   ],
   "notes": [
     "Keep the full blocks directly north of the wooden ladder. Keep the next solid floor under the lowest rung in place until extending the pilot.",
-    "The Tyrian backing closes the cave at \u221282, \u221283, \u221284. Fit these blocks before placing rungs."
+    "Tyrian supports bridge the gaps at \u221282, \u221283, \u221284, \u2212107, \u2212108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at \u2212111 through \u2212113. Keep the upper south panel at (80, \u2212111, 10) in place until the stair exterior is sealed and lit. Then swap only that panel for the east-facing step."
+  ],
+  "temporary": [
+    [
+      80,
+      -111,
+      10,
+      "E"
+    ]
   ]
 }

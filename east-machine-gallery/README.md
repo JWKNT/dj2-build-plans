@@ -32,9 +32,9 @@ The top of the arch sits at −31. The next flight crosses at −30 through −2
 
 [Installed ladder and lamps](pilot.json) · [Java structure](pilot.nbt)
 
-The rope changes to a wooden ladder just below the hillside. Stay facing north. The 53 wooden rungs continue down to height −87 relative to the controller floor. This is a service route for builders. There is no lower exit yet.
+The rope changes to a wooden ladder just below the hillside. Stay facing north. The 88 wooden rungs continue down to height −122 relative to the controller floor. This is a service route for builders. There is no lower exit yet. The bottom rung stands on the reserved floor at −123. Leave that floor intact.
 
-Keep the north wall solid at east 80, south 8. The Tyrian backing closes the cave at −82, −83, −84. Fit these blocks before placing rungs. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86. The wooden ladder measured 10–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
+Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place until the stair exterior is sealed and lit. Then swap only that panel for the east-facing step. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86, −96, −104, −112, −120. The wooden ladder measured 9–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
 
 The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stairs and lower rooms remain unbuilt.
 
