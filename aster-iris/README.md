@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller in Aster Hall. 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+![Floor plan from Aster Hall to Wheel Walk](crossing.svg)
+
 The five lanes at the west gate of [Aster Hall](../me-hub/) open onto an eleven-block-wide overlook. The floor echoes the petals in the hall vault. Stand on the central light and look north toward the ridge or south to the mill.
 Turn south at the three lights to reach [Wheel Narrows](../wheel-narrows/). The two silver lanes continue to [Wheel Walk](../wheel-walk/) and the presses. The outer bend looks back along the whole crossing.
 The mountain path will start at the middle of the north rail. Leave the rail in place until the next landing is ready.
