@@ -1,0 +1,121 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      -36,
+      11
+    ],
+    [
+      81,
+      -33,
+      12
+    ]
+  ],
+  "blocks": [
+    [
+      81,
+      -36,
+      11,
+      "B",
+      "perch"
+    ],
+    [
+      81,
+      -35,
+      11,
+      "L",
+      "perch"
+    ],
+    [
+      79,
+      -35,
+      12,
+      "B",
+      "perch"
+    ],
+    [
+      80,
+      -35,
+      12,
+      "S",
+      "perch"
+    ],
+    [
+      81,
+      -35,
+      12,
+      "B",
+      "perch"
+    ],
+    [
+      79,
+      -34,
+      12,
+      "L",
+      "perch"
+    ],
+    [
+      80,
+      -34,
+      12,
+      "B",
+      "perch"
+    ],
+    [
+      81,
+      -34,
+      12,
+      "S",
+      "perch"
+    ],
+    [
+      80,
+      -33,
+      12,
+      "S",
+      "perch"
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "L": "chisel:glowstone1@15",
+    "S": "chisel:tyrian@15"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "L": {
+      "variation": "15"
+    },
+    "S": {
+      "variation": "15"
+    }
+  },
+  "inventory": {
+    "chisel:tyrian@11": 4,
+    "chisel:glowstone1@15": 2,
+    "chisel:tyrian@15": 3
+  },
+  "lamps": [
+    [
+      81,
+      -35,
+      11,
+      15
+    ],
+    [
+      79,
+      -34,
+      12,
+      15
+    ]
+  ],
+  "status": "Temporary exterior access. The platform needs railings and a broader floor before public use."
+}

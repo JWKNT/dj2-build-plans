@@ -36,7 +36,24 @@ Keep the deck intact while fitting supports, enclosure and guards below. The fiv
 
 The first five walking blocks sit on the hillside arch. Align this structure at (78, −30, 9). It includes two east-facing granite steps, three flat blocks, six supports and two illuminated posts. Count the walking blocks only once when combining this layer with the spiral.
 
-The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The outside edge still needs a guard. Continue to use the ladder for travel and keep the upper deck intact.
+The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are unfinished. Continue to use the ladder for travel and keep the upper deck intact.
+
+### South windows
+
+[Window and materials](windows.json) · [Java structure](windows.nbt) · [Temporary exterior steps](perch.json) · [Steps structure](perch.nbt)
+
+Align the installed seven by thirty wall at (77, −30, 11). It spans the full height between the underside of the deck and the hillside arch. Blue Tyrian piers frame three gold lamps on each side. Three more lamps mark the crossbars between the panes. Light glass joins into large sheets with a narrow gold outline.
+
+| Material | Blocks |
+| --- | ---: |
+| Light glass | 108 |
+| Blue Tyrian | 58 |
+| Silver Tyrian | 35 |
+| Gold lamps | 9 |
+
+All nine lamps measured 15 block light. The glass and frame leave three blocks of headroom over each of the five crossing blocks. Reuse each corner pier when fitting the next wall.
+
+The separate nine-block perch starts at (79, −36, 11). It gave access to the underside of the sill. Leave it for builders until it has a wider floor and railings. The three by three hillside opening remains clear.
 
 ### Hillside arch
 

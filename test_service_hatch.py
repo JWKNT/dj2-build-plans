@@ -399,3 +399,33 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'crossing.nbt').read_bytes())
         for name in part['palette'].values():
             self.assertIn(name.split('@')[0].encode(), raw)
+
+    def test_south_windows(self):
+        deep = read('depths.json')
+        wall = read(deep['south_windows'])
+        perch = read(deep['perch'])
+        built = {tuple(r[:3]): r[3] for r in wall['blocks']}
+        self.assertEqual(len(wall['blocks']), 210)
+        self.assertEqual(set(built), {(x, y, 11) for x in range(77, 84) for y in range(-30, 0)})
+        for (x, y, z), code in built.items():
+            self.assertEqual(built[160-x, y, z], code)
+        for code, count in zip("GBSL", (108, 58, 35, 9)):
+            self.assertEqual(list(built.values()).count(code), count)
+            self.assertEqual(wall['inventory'][wall['palette'][code]], count)
+        for layer, count, name in [(wall, 9, 'windows'), (perch, 2, 'perch')]:
+            self.assertEqual(layer['anchor'], deep['anchor'])
+            self.assertEqual(len(layer['lamps']), count)
+            self.assertEqual(layer['lamps'], [[x, y, z, 15] for x, y, z, c, _ in layer['blocks'] if c == 'L'])
+            raw = gzip.decompress((SITE / (name+'.nbt')).read_bytes())
+            for value in layer['palette'].values():
+                self.assertIn(value.split('@')[0].encode(), raw)
+        stair = read(deep['stair'])
+        space = {tuple(row[:3]) for row in stair['blocks'] + stair['keep_clear']}
+        porch = {tuple(r[:3]) for r in perch['blocks']}
+        self.assertEqual(len(porch), 9)
+        self.assertTrue(porch.isdisjoint(built))
+        self.assertTrue(space.isdisjoint(set(built) | porch))
+        for x, h, z, c, part in read(deep['stair_crossing'])['blocks']:
+            if part == 'walk':
+                for dy in range(1, 4):
+                    self.assertIn((x, h+dy, z+1), built)
