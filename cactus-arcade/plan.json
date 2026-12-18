@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "project": "cactus-arcade",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the northernmost glowstone block on the west rail of the upper cactus farm",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      4,
+      15
+    ]
+  ],
+  "phases": {
+    "posts": "Stand two steel glass blocks on each of the four lights in the rail. Finish each post with a blue Tyrian plate.",
+    "arches": "Extend a silver panel into each opening from both posts. Put a blue plate on each panel, then set a pair of Aqua Lamps between the plates. Remove the temporary steps and check lighting above the arch and on the path."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 10
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 8
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 6
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [0, 1, 0, "G", "posts"],
+    [0, 1, 5, "G", "posts"],
+    [0, 1, 10, "G", "posts"],
+    [0, 1, 15, "G", "posts"],
+    [0, 2, 0, "G", "posts"],
+    [0, 2, 5, "G", "posts"],
+    [0, 2, 10, "G", "posts"],
+    [0, 2, 15, "G", "posts"],
+    [0, 3, 0, "B", "posts"],
+    [0, 3, 1, "S", "arches"],
+    [0, 3, 4, "S", "arches"],
+    [0, 3, 5, "B", "posts"],
+    [0, 3, 6, "S", "arches"],
+    [0, 3, 9, "S", "arches"],
+    [0, 3, 10, "B", "posts"],
+    [0, 3, 11, "S", "arches"],
+    [0, 3, 14, "S", "arches"],
+    [0, 3, 15, "B", "posts"],
+    [0, 4, 1, "B", "arches"],
+    [0, 4, 2, "L", "arches"],
+    [0, 4, 3, "L", "arches"],
+    [0, 4, 4, "B", "arches"],
+    [0, 4, 6, "B", "arches"],
+    [0, 4, 7, "L", "arches"],
+    [0, 4, 8, "L", "arches"],
+    [0, 4, 9, "B", "arches"],
+    [0, 4, 11, "B", "arches"],
+    [0, 4, 12, "L", "arches"],
+    [0, 4, 13, "L", "arches"],
+    [0, 4, 14, "B", "arches"]
+  ],
+  "changes": [],
+  "protect": [
+    "All four lights and the rail under the posts",
+    "Both walking lanes inside the farm",
+    "Cactus, sand, irrigation and harvest drawers"
+  ],
+  "notes": [
+    "The three arches face the [Winter Gallery](../winter-gallery/) roof. Reach the inside from the [Cactus Entry](../cactus-entry/). The glass uprights sit directly over the original glowstone, five blocks apart.",
+    "Read the elevation from north to south. The dots stay open. The existing rail is one block below the bottom row.",
+    "```text\n.BLLB.BLLB.BLLB.\nBS..SBS..SBS..SB\nG....G....G....G\nG....G....G....G\n```"
+  ]
+}

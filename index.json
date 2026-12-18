@@ -1582,6 +1582,16 @@
       "plan": "winter-gallery/plan.json",
       "structure": "winter-gallery/structure.nbt",
       "blocks": 69
+    },
+    {
+      "id": "cactus-arcade",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the northernmost glowstone block on the west rail of the upper cactus farm",
+      "plan": "cactus-arcade/plan.json",
+      "structure": "cactus-arcade/structure.nbt",
+      "blocks": 30
     }
   ],
   "assemblies": [

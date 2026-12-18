@@ -68,6 +68,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Cobble spring](cobble-spring/) | 2 | Built. Shielded cobblestone generator with an east-facing pickup drawer. | The collection hopper just behind the oak drawer |
 | [Relay bay](relay-bay/) | 2 | Built. Glazed relay cabinets and hanging Aqua Lamps above the machine stairs. | The ladder rung level with the middle gallery floor at foot height |
 | [Cactus entry](cactus-entry/) | 2 | Built. Three entrances and a blue cap over the harvest drawers. | The westernmost lattice light on the upper bridge |
+| [Cactus arcade](cactus-arcade/) | 1 | In progress. Three illuminated arches above the west rail. | The northernmost glowstone block on the west rail of the upper cactus farm |
 | [Cane return](cane-return/) | 2 | Built. Flush floor windows above two recessed wall torches. | The crafting table at the field edge |
 | [Cane gallery](cane-gallery/) | 2 | Built. A double gallery with a blue support for the recessed cane light. | The ladder rung level with the middle gallery floor at foot height |
 | [Harvest ceilings](harvest-ceilings/) | 2 | Built. Paired farm ceilings and the east recess under the cane crossing. | The stone irrigation cap in the northern ceiling |
