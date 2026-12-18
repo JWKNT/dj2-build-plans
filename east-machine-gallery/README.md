@@ -32,19 +32,19 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-The hillside crossing now connects to two complete turns. The 35 positions from (80, −29, 10) to (82, −4, 10) were walked both ways. Each had three clear blocks overhead. Light measured 10–14 on the way down. Use the ladders for travel while the last flight remains unfinished.
+**Open from the deck to the hillside crossing.** The 41 positions from (80, 0, 6) to (80, −29, 10) were walked both ways. Each had three clear blocks overhead. Block light measured 10–14. Take the south ladder for the lower gallery.
 
-The planned descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
+The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
 Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners all the way down. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
-Keep the deck intact while fitting supports, enclosure and guards below. The five deck tiles listed in the JSON are the final opening. Leave the ladder route usable throughout. Replace the single lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
+The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Replace the lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
 
 ### Silver stair trim
 
 [Support positions](upper-supports.json) · [Java structure](upper-supports.nbt)
 
-24 of 28 supports are installed. The three under the top flight and one below the hillside crossing remain open. The silver Tyrian blocks sit immediately under the black granite steps, leaving three blocks of headroom above the flight below. The blue corners and gold lamps break up the silver line at each turn. Align the structure at (78, −31, 6).
+28 of 29 silver Tyrian supports are installed, including the support under the west-facing entrance step. Each sits immediately under a black granite step. The blue corners and gold lamps interrupt the silver line at each turn. Align at (78, −31, 6).
 
 The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Keep both ladders available.
 
@@ -54,7 +54,7 @@ The two granite steps at the hillside crossing already have supports. Leave thes
 
 Installed along both upper turns and the approach to the deck. Align at (79, −30, 7). A clear central column of 30 Light glass blocks separates the ladders. Another 50 blocks follow the inside of the flights. The glass ends at the existing gold posts over the hillside arch. The four intermediate ladder openings are listed in the plan.
 
-Both ropes and hatches were tested. After the side rails went in, all 35 walking positions still had three clear blocks overhead and block light 10–14. Keep the five deck tiles in place until the last flight is ready.
+Both ropes and hatches were tested. Use the west aisle to move between them. Keep the ladder openings in the glass clear.
 
 ### Deck screen
 
@@ -62,7 +62,7 @@ Both ropes and hatches were tested. After the side rails went in, all 35 walking
 
 The installed screen rises three blocks above the deck. Align at (81, 1, 5). Two Tyrian uprights flank the inner lamp and take the place of glass. From the road, turn south at east 78 and follow the west aisle to the south hatch. The blue tile at (80, 0, 6) keeps the north hatch and stair entrance side by side.
 
-All 24 glass blocks are in place. We walked the west aisle between hatches in both directions. The deck remains closed over the last flight.
+All 24 glass blocks are in place. We walked the west aisle between hatches in both directions. The blue landing opens east onto the finished flight.
 
 ### Stair crossing
 

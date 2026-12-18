@@ -174,10 +174,11 @@ class TowerWindows(unittest.TestCase):
         crossing = read(self.depths['stair_crossing'])
         fixed = {tuple(row[:3]) for row in crossing['blocks']}
         expected = {(x, h-1, z) for x, h, z, _, kind in stairs['blocks']
-                    if kind == 'step' and -30 <= h < 0 and (x, h, z) not in fixed}
-        self.assertEqual(len(expected), 28)
+                    if kind == 'step' and -30 <= h <= 0 and (x, h, z) not in fixed}
+        self.assertEqual(len(expected), 29)
+        self.assertIn((81, -1, 6), expected)
         self.assertCountEqual(expected, (tuple(row[:3]) for row in plan['blocks']))
-        self.assertEqual(plan['inventory'], {'chisel:tyrian@15': 28})
+        self.assertEqual(plan['inventory'], {'chisel:tyrian@15': 29})
         self.assertEqual(plan['palette'], {'S': 'chisel:tyrian@15'})
         self.assertEqual(plan['anchor'], stairs['anchor'])
         for rows in (stairs['keep_clear'], stairs['blocks'], crossing['blocks'],
@@ -185,7 +186,7 @@ class TowerWindows(unittest.TestCase):
                      read(self.depths['north_access'])['blocks']):
             self.assertTrue(expected.isdisjoint(tuple(row[:3]) for row in rows))
         template = structure((SITE / name).with_suffix('.nbt'))
-        self.assertEqual(template['size'], [5, 30, 5])
+        self.assertEqual(template['size'], [5, 31, 5])
         self.assertEqual(template['entities'], [])
         self.assertEqual(template['palette'], [{'Name': 'chisel:tyrian', 'Properties': {'variation': '15'}}])
         for row in template['blocks']:
@@ -196,8 +197,9 @@ class TowerWindows(unittest.TestCase):
     def test_measured_turns(self):
         stair = read(self.depths['stair'])
         readings = stair['walked_upper']
-        self.assertEqual([r[:4] for r in readings], [r[:4] for r in stair['blocks'][6:41]])
-        self.assertEqual(len(readings), 35)
+        self.assertEqual([r[:4] for r in readings], [r[:4] for r in stair['blocks'][:41]])
+        self.assertEqual(len(readings), 41)
+        self.assertEqual([r[:4] for r in readings[6:]], [r[:4] for r in stair['blocks'][6:41]])
         self.assertTrue(all(8 <= r[4] <= 15 for r in readings))
         trims = read(self.depths['upper_supports'])
         self.assertCountEqual(trims['verified_supports'],

@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "Two turns are built and guarded. The walk from the hillside crossing to (82, \u22124, 10) has been tested both ways. The deck is closed above the final flight. The lower flights remain unfinished.",
+  "status": "The upper stair is open between the deck and hillside crossing. The lower flights remain unfinished.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -3834,6 +3834,48 @@
     "Install support and fall protection before exposing any opening. Retain the ladder, hatch and hillside arch. Check light at every tread and add wall lighting as necessary."
   ],
   "walked_upper": [
+    [
+      80,
+      0,
+      6,
+      "B",
+      13
+    ],
+    [
+      81,
+      0,
+      6,
+      "W",
+      13
+    ],
+    [
+      82,
+      -1,
+      6,
+      "L",
+      14
+    ],
+    [
+      82,
+      -1,
+      7,
+      "N",
+      13
+    ],
+    [
+      82,
+      -2,
+      8,
+      "N",
+      13
+    ],
+    [
+      82,
+      -3,
+      9,
+      "N",
+      11
+    ],
     [
       82,
       -4,
