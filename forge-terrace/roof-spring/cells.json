@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "pool_sources": [
+    [
+      -4,
+      5,
+      2
+    ],
+    [
+      -4,
+      5,
+      3
+    ],
+    [
+      -3,
+      5,
+      2
+    ],
+    [
+      -3,
+      5,
+      3
+    ]
+  ],
+  "flow": [
+    -2,
+    5,
+    2
+  ],
+  "drain": [
+    -2,
+    4,
+    2
+  ],
+  "lava": [
+    -2,
+    5,
+    0
+  ],
+  "generated_cobble": [
+    -2,
+    5,
+    1
+  ],
+  "east_window": [
+    -1,
+    5,
+    1
+  ],
+  "feed": [
+    -2,
+    4,
+    1
+  ],
+  "existing_buffer": [
+    -1,
+    4,
+    1
+  ],
+  "existing_jambs": [
+    [
+      -1,
+      5,
+      0
+    ],
+    [
+      -1,
+      5,
+      2
+    ]
+  ],
+  "existing_lintel": [
+    -1,
+    6,
+    1
+  ],
+  "test": {
+    "mine_cycles": 7,
+    "regeneration_seconds_below": 2.5,
+    "refill_seconds_below": 3,
+    "minimum_platform_light": 9
+  },
+  "source": "Reported by the builder after commissioning"
+}

@@ -6,6 +6,8 @@ Anchor at the Cincinnasite forge beneath the heater. North is up. Count east fro
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [Roof Spring](roof-spring/) feeds the roof drawer from the west. Mine through its east window. The pool beside the lamp provides water for the crafting table.
+
 The west rail shares its middle opening with the [stone line](../stone-line/). That plan includes the east-facing drawer, its hoppers and the pickup below.
 The builder measured light levels of at least eight along the walk and twelve to fourteen at the south corner. Check after dark before removing temporary lights.
 

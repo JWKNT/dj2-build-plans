@@ -67,7 +67,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Press parquet](press-parquet/) | 1 | Built. Paired oak borders and four panels aligned to the pillar lamps. | The center komatiite tread beside the waterwheel window |
 | [Upper crossing](upper-crossing/) | 1 | Built. A forty-block stone runner from the court to the library. | The westernmost lattice light on the upper bridge |
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
-| [Cobble spring](cobble-spring/) | 2 | Built. Shielded cobblestone generator with an east-facing pickup drawer. | The collection hopper just behind the oak drawer |
+| [Cobble spring](cobble-spring/) | 2 | Retired. The [Roof Spring](forge-terrace/roof-spring/) now feeds the Stone Line. | The collection hopper just behind the oak drawer |
 | [Relay bay](relay-bay/) | 2 | Built. Glazed relay cabinets and hanging Aqua Lamps above the machine stairs. | The ladder rung level with the middle gallery floor at foot height |
 | [Cactus entry](cactus-entry/) | 2 | Built. Three entrances and a blue cap over the harvest drawers. | The westernmost lattice light on the upper bridge |
 | [Cactus arcade](cactus-arcade/) | 2 | Built. Three illuminated arches above the west rail. | The northernmost glowstone block on the west rail of the upper cactus farm |

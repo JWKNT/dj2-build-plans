@@ -6,6 +6,8 @@ Anchor at the Cincinnasite forge beneath the heater. North is up. Count east fro
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [Roof Spring](../forge-terrace/roof-spring/) now feeds the roof buffer directly. Mine from the east through the marked opening.
+
 Face west at the forge. Put cobblestone in the left drawer and take stone from the drawer immediately to its right. The roof drawer still feeds the same furnace.
 The [connection sheet](aisle.json) records the servo, locks, service clearance and tests. Apply these settings by hand after placing the blocks in the structure. The basic servo ignores redstone. Keep the four spaces south of the ducts free for the wrench.
 Both inputs are locked to cobblestone. The pickup is locked to stone. Eight cobblestone through the aisle yielded eight stone. Eight more through the roof brought the total to sixteen.

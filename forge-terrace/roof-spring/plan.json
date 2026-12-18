@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "project": "roof-spring",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -5,
+      3,
+      -1
+    ],
+    [
+      -2,
+      6,
+      5
+    ]
+  ],
+  "phases": {
+    "wall": "Enclose the source, set the backstop and line the pool. Leave the drain clear above its graphite floor.",
+    "feed": "Point the hopper east into the existing drawer. Check that a single cobble reaches the south furnace.",
+    "bench": "Fit the bottom slab, lamp and crafting table along the east edge of the pool.",
+    "cap": "Set the marble over the lava cell. Fill the four water sources and confirm the runoff goes into the drain before placing lava through the opening."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 13
+    },
+    "H": {
+      "id": "minecraft:hopper",
+      "meta": 5,
+      "properties": {
+        "enabled": "true",
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 1
+    },
+    "S": {
+      "id": "minecraft:stone_slab",
+      "meta": 3,
+      "properties": {
+        "variant": "cobblestone",
+        "half": "bottom"
+      },
+      "count": 1
+    },
+    "T": {
+      "id": "minecraft:crafting_table",
+      "meta": 0,
+      "properties": {},
+      "count": 1
+    },
+    "W": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [-2, 3, 2, "E", "wall"],
+    [-2, 4, -1, "E", "wall"],
+    [-2, 4, 0, "E", "wall"],
+    [-2, 4, 1, "H", "feed"],
+    [-2, 5, -1, "E", "wall"],
+    [-4, 5, 0, "E", "wall"],
+    [-3, 5, 0, "E", "wall"],
+    [-4, 5, 1, "E", "wall"],
+    [-3, 5, 1, "E", "wall"],
+    [-5, 5, 2, "E", "wall"],
+    [-5, 5, 3, "E", "wall"],
+    [-2, 5, 3, "S", "bench"],
+    [-4, 5, 4, "E", "wall"],
+    [-3, 5, 4, "E", "wall"],
+    [-2, 5, 4, "L", "bench"],
+    [-2, 5, 5, "T", "bench"],
+    [-2, 6, -1, "E", "wall"],
+    [-2, 6, 0, "W", "cap"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing buffer and furnace feed",
+    "Old marble jambs and lintel",
+    "Four pool supports and the open east window"
+  ],
+  "notes": [
+    "Mine through the east opening. The hopper sends cobble straight into the roof buffer of the [Stone Line](../../stone-line/). The south furnace still accepts material through the aisle drawer.",
+    "The structure contains the dry additions only. Keep the existing floor and marble opening. Follow the [fluid and transfer positions](cells.json) for the water, lava and generated block. The sign sits on the lintel.",
+    "During commissioning the southeast pool source returned in under three seconds. The builder mined seven times and reported each replacement in under 2.5 seconds. The window and walk stayed dry."
+  ]
+}

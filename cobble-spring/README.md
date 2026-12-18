@@ -6,6 +6,8 @@ Anchor at the collection hopper just behind the oak drawer. North is up. Count e
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+**Retired.** The [Roof Spring](../forge-terrace/roof-spring/) now feeds the Stone Line. This drawing records the original generator. Leave the old trough dry.
+
 The east aisle serves both the mining opening and the four-compartment drawer. The frame on the left marks cobblestone.
 The structure contains the dry shell and empty storage. Set the drawer facing east by hand if the loader resets the facing. [Working cells and label](keep.json) are listed separately.
 
