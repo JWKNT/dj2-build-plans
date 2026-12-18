@@ -1,0 +1,33 @@
+{
+  "anchor": "the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "revision": 3,
+  "drawers": [
+    {
+      "offset": [
+        -1,
+        0,
+        0
+      ],
+      "item": "minecraft:wheat@0",
+      "locked": true,
+      "face": "north",
+      "controller_test_delta": 2
+    },
+    {
+      "offset": [
+        1,
+        0,
+        0
+      ],
+      "item": "minecraft:wheat_seeds@0",
+      "locked": true,
+      "face": "north",
+      "controller_test_delta": 2
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "harvest-counter",
   "completed_phases": [
     "hatches",
     "inlay",
     "ends",
-    "posts"
+    "posts",
+    "drawers"
   ],
   "checked": []
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-counter",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks",
@@ -24,9 +24,10 @@
   ],
   "phases": {
     "hatches": "Hinge the covers along the top of the north faces. Crouch while attaching them to the hoppers. Check that each hatch swings without disturbing the rail above.",
-    "inlay": "Exchange one clay block at a time. Frame the controller in blue and the outer drawers in marble.",
+    "inlay": "Keep the marble inlays above the two outer drawers.",
     "ends": "Place a marble foot and a blue block beyond each end of the drawer bank. Fit a lamp above the walkway in line with each foot.",
-    "posts": "Replace the two dark posts behind the stair bases with marble feet, illuminated centers and blue caps. Preserve the wood lintel."
+    "posts": "Replace the two dark posts behind the stair bases with marble feet, illuminated centers and blue caps. Preserve the wood lintel.",
+    "drawers": "Place two full-depth single oak drawers either side of the controller. Reserve the west one for wheat and the east one for wheat seeds. Lock both filters and test the controller."
   },
   "palette": {
     "B": {
@@ -35,15 +36,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 6
-    },
-    "C": {
-      "id": "chisel:hardenedclay1",
-      "meta": 7,
-      "properties": {
-        "variation": "7"
-      },
-      "count": 0
+      "count": 4
     },
     "D": {
       "id": "minecraft:log2",
@@ -105,6 +98,16 @@
         "variation": "7"
       },
       "count": 0
+    },
+    "W": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 0,
+      "properties": {
+        "block": "full1",
+        "variant": "oak",
+        "facing": "north"
+      },
+      "count": 2
     }
   },
   "blocks": [
@@ -116,8 +119,8 @@
     [3, 0, -2, "L", "posts"],
     [-4, 0, 0, "B", "ends"],
     [-3, 0, 0, "M", "inlay"],
-    [-1, 0, 0, "B", "inlay"],
-    [1, 0, 0, "B", "inlay"],
+    [-1, 0, 0, "W", "drawers"],
+    [1, 0, 0, "W", "drawers"],
     [3, 0, 0, "M", "inlay"],
     [4, 0, 0, "B", "ends"],
     [-3, 1, -2, "B", "posts"],
@@ -162,20 +165,6 @@
       "Replace with B during posts"
     ],
     [
-      -1,
-      0,
-      0,
-      "C",
-      "Replace with B during inlay"
-    ],
-    [
-      1,
-      0,
-      0,
-      "C",
-      "Replace with B during inlay"
-    ],
-    [
       3,
       -1,
       -2,
@@ -202,18 +191,32 @@
       -2,
       "D",
       "Replace with B during posts"
+    ],
+    [
+      -1,
+      0,
+      0,
+      "B",
+      "Recover the blue panel for storage. Install a north-facing oak drawer."
+    ],
+    [
+      1,
+      0,
+      0,
+      "B",
+      "Recover the blue panel for storage. Install a north-facing oak drawer."
     ]
   ],
   "protect": [
-    "seven drawers and their contents",
+    "original seven drawers and their contents",
     "controller and rear ducts",
     "hoppers and rail bed",
     "foliage",
     "two blocks of headroom along the full drawer aisle"
   ],
   "notes": [
-    "The [twin stairs](../harvest-wings/) frame a seven-drawer crop counter. The oak hatch marks the controller. The three birch panels on either side line up with the drawers below.",
+    "The [twin stairs](../harvest-wings/) frame nine drawers. The seven original drawers are below the service panels. The upper pair gives wheat and wheat seeds separate destinations beside the controller.",
     "Flip a panel up against the ceiling for service. The four hoppers run from the west end to the center. Return each cover to vertical after use. In the block data, vertical means open.",
-    "Bring six marble blocks, six blue Tyrian blocks, four lamps, six Quark birch trapdoors and one oak trapdoor. The two existing lamps in the drawer wall stay in place. The structure file includes only the new trim."
+    "The [drawer settings](filters.json) require manual setup after placement. The structure omits stored items. The installer reported that inserting two of each item through the controller increased each matching drawer by two."
   ]
 }
