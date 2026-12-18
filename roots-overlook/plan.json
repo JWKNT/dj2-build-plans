@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "project": "roots-overlook",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Pier crew",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      -1,
+      20
+    ],
+    [
+      -8,
+      1,
+      22
+    ]
+  ],
+  "phases": {
+    "tiles": "Face the two light blue glazed terracotta blocks outward. Fit them from the side above the tracks.",
+    "signs": "Attach the signs to the south faces of the two blue posts of the northern arch."
+  },
+  "palette": {
+    "E": {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "meta": 3,
+      "properties": {
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "W": {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "meta": 1,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 1
+    },
+    "Z": {
+      "id": "minecraft:wall_sign",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [
+      -11,
+      -1,
+      20,
+      "W",
+      "tiles"
+    ],
+    [
+      -10,
+      -1,
+      20,
+      "E",
+      "tiles"
+    ],
+    [
+      -13,
+      1,
+      22,
+      "Z",
+      "signs"
+    ],
+    [
+      -8,
+      1,
+      22,
+      "Z",
+      "signs"
+    ]
+  ],
+  "changes": [],
+  "protect": [
+    "The tracks beneath both tiles and the glowstone on either side",
+    "Both blue arch posts behind the signs"
+  ],
+  "notes": [
+    "At the north end of [Harvest Ribs](../harvest-ribs/), a pair of glazed tiles marks the overlook. The two tracks run under the tiles. Both track lanes and lamps survived the change. The builder measured light level 12 at the crops.",
+    "The west sign identifies the overlook. The east sign gives directions to the stairs, service path and arches. The structure includes both inscriptions."
+  ],
+  "signs": [
+    {
+      "offset": [
+        -13,
+        1,
+        22
+      ],
+      "lines": [
+        "ROOTS",
+        "OVERLOOK",
+        "Crops ahead",
+        "Use side paths"
+      ]
+    },
+    {
+      "offset": [
+        -8,
+        1,
+        22
+      ],
+      "lines": [
+        "FIELD ROUTES",
+        "< Garden stairs",
+        "Rail service >",
+        "South to arch"
+      ]
+    }
+  ]
+}

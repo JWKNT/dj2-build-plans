@@ -1662,6 +1662,16 @@
       "plan": "aster-iris/plan.json",
       "structure": "aster-iris/structure.nbt",
       "blocks": 278
+    },
+    {
+      "id": "roots-overlook",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Pier crew",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "roots-overlook/plan.json",
+      "structure": "roots-overlook/structure.nbt",
+      "blocks": 4
     }
   ],
   "assemblies": [

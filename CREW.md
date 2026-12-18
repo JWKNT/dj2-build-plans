@@ -5,7 +5,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Build the west approach from Aster Hall | Join the west turn to the [Wheel Narrows](wheel-narrows/) | Check the [Wheel Walk](wheel-walk/) at dusk |
-| Pier crew | Design the Roots Overlook | Tie the apron to the [Harvest Ribs](harvest-ribs/) | Check lighting at field crossings |
+| Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
 | North | Build the [Wheel Narrows](wheel-narrows/) from the bend north | Guard the far end and check light in both lanes | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
