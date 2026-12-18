@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "project": "dining-soffit",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center section of the five-block dining table, at tabletop block height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      2,
+      -2,
+      1
+    ],
+    [
+      5,
+      -2,
+      4
+    ]
+  ],
+  "phases": {
+    "oak": "Extend each of the two existing oak strips one block at each end. Use top slabs and leave the central glowstone visible.",
+    "return": "Fit the two clay blocks on the east side above the aisle. Keep the opening beside the tipi clear."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:hardened_clay",
+      "meta": 0,
+      "properties": {},
+      "count": 2
+    },
+    "O": {
+      "id": "minecraft:wooden_slab",
+      "meta": 8,
+      "properties": {
+        "half": "top",
+        "variant": "oak"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [5, -2, 1, "C", "return"],
+    [2, -2, 2, "O", "oak"],
+    [4, -2, 2, "O", "oak"],
+    [5, -2, 2, "C", "return"],
+    [2, -2, 4, "O", "oak"],
+    [4, -2, 4, "O", "oak"]
+  ],
+  "changes": [],
+  "protect": [
+    "Two trophies and the stone display",
+    "Both glowstone lights",
+    "Paintings and tipi"
+  ],
+  "notes": [
+    "The oak strips frame the ceiling lamp above the trophies. The short clay return meets the stone display. Use the same table anchor as the [dining floor](../dining-inlay/).",
+    "Both the five-block north aisle segment and the three-block south segment have four clear blocks above the floor. Block light at foot level ranges from 11 to 13.",
+    "Two trophies sit three air blocks below the oak. The stone display has one air block below the opposite ends. These are display spaces."
+  ]
+}

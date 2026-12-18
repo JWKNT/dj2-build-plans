@@ -60,3 +60,27 @@ class DiningRoom(unittest.TestCase):
         self.assertTrue(clear.isdisjoint(expected))
         self.assertEqual(len(route['walked_light']), len(clear))
         self.assertTrue(all(8 <= level <= 15 for level in route['walked_light']))
+
+    def test_loft_bays(self):
+        plan = read('loft-guard')
+        self.assertEqual(plan['anchor'], self.anchor)
+        run = {tuple(r[:3]):r[3] for r in plan['blocks']}
+        self.assertEqual(len(run),23)
+        self.assertEqual(''.join(run[x,6,-12] for x in range(-21,-2)), 'DPPWPP' * 3 + 'D')
+        self.assertEqual(''.join(run[-3,6,z] for z in range(-11,-7)), 'PPWP')
+        guard = read('dining-guard')
+        self.assertTrue(set(run).isdisjoint(tuple(r[:3]) for r in guard['blocks']))
+        self.assertIn([-3,6,-7], read('dining-guard','clearance')['keep'])
+        for code in 'DPW':
+            for field in ['id','meta','properties']:
+                self.assertEqual(plan['palette'][code][field], guard['palette'][code][field])
+
+    def test_soffit(self):
+        trim = read('dining-soffit')
+        self.assertEqual(trim['anchor'], self.anchor)
+        self.assertEqual(trim['palette']['O']['properties'], {'variant':'oak','half':'top'})
+        self.assertEqual(trim['palette']['O']['meta'], 8)
+        self.assertEqual(trim['palette']['C']['id'], 'minecraft:hardened_clay')
+        self.assertEqual({tuple(r[:4]) for r in trim['blocks']},
+                         {(x,-2,z,'O') for x in (2,4) for z in (2,4)} |
+                         {(5,-2,1,'C'),(5,-2,2,'C')})

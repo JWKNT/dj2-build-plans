@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "dining-soffit",
+  "completed_phases": [
+    "oak",
+    "return"
+  ],
+  "checked": []
+}

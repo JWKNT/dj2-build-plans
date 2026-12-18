@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "project": "loft-guard",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the center section of the five-block dining table, at tabletop block height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -21,
+      6,
+      -12
+    ],
+    [
+      -3,
+      6,
+      -8
+    ]
+  ],
+  "phases": {
+    "north": "Start beside the existing stair guard. Space the four white piers six blocks apart, set a lamp halfway along each bay and fill the gaps with prismarine bricks.",
+    "east": "Turn south from the last pier. Place two bricks, one lamp and one brick to meet the stone end of the dining guard."
+  },
+  "palette": {
+    "D": {
+      "id": "chisel:diorite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 4
+    },
+    "P": {
+      "id": "minecraft:prismarine",
+      "meta": 1,
+      "properties": {
+        "variant": "prismarine_bricks"
+      },
+      "count": 15
+    },
+    "W": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    }
+  },
+  "blocks": [
+    [-21, 6, -12, "D", "north"],
+    [-20, 6, -12, "P", "north"],
+    [-19, 6, -12, "P", "north"],
+    [-18, 6, -12, "W", "north"],
+    [-17, 6, -12, "P", "north"],
+    [-16, 6, -12, "P", "north"],
+    [-15, 6, -12, "D", "north"],
+    [-14, 6, -12, "P", "north"],
+    [-13, 6, -12, "P", "north"],
+    [-12, 6, -12, "W", "north"],
+    [-11, 6, -12, "P", "north"],
+    [-10, 6, -12, "P", "north"],
+    [-9, 6, -12, "D", "north"],
+    [-8, 6, -12, "P", "north"],
+    [-7, 6, -12, "P", "north"],
+    [-6, 6, -12, "W", "north"],
+    [-5, 6, -12, "P", "north"],
+    [-4, 6, -12, "P", "north"],
+    [-3, 6, -12, "D", "north"],
+    [-3, 6, -11, "P", "east"],
+    [-3, 6, -10, "P", "east"],
+    [-3, 6, -9, "W", "east"],
+    [-3, 6, -8, "P", "east"]
+  ],
+  "changes": [],
+  "protect": [
+    "Stair and its existing side guard",
+    "Two stone ends",
+    "Roof paving and inset lights",
+    "Access across the loft"
+  ],
+  "notes": [
+    "This continues the [Dining Guard](../dining-guard/) around the loft above the [Glass Passage](../glass-passage/). Both guards use the dining table as their origin.",
+    "Bring fifteen prismarine bricks, four Big Tile diorite and four Workshop Lamps. Work from the roof side and leave the stair landing clear.",
+    "The north edge faces the glass gallery. The east return ends against the existing stone block. Keep that block in place."
+  ]
+}
