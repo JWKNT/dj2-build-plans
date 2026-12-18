@@ -1361,6 +1361,16 @@
       "plan": "dining-lanterns/plan.json",
       "structure": "dining-lanterns/structure.nbt",
       "blocks": 72
+    },
+    {
+      "id": "harvest-west-stair",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House crew",
+      "anchor": "the highest oak step on the west side of the crop walk",
+      "plan": "harvest-west-stair/plan.json",
+      "structure": "harvest-west-stair/structure.nbt",
+      "blocks": 32
     }
   ],
   "assemblies": [

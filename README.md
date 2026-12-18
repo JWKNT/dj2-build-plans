@@ -135,6 +135,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster drive bank](aster-drive-bank/) | 2 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
 | [Lantern pier](lantern-pier/) | 3 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
 | [Tool wall](tool-wall/) | 2 | Built. Five linked tables beneath the hammer and pick. | The stencil table between the crafting station and part builder |
+| [Harvest west stair](harvest-west-stair/) | 1 | Built. Oak steps descend to the lower wheat floor behind an open oak guard. | The highest oak step on the west side of the crop walk |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

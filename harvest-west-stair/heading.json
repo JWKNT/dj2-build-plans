@@ -1,0 +1,43 @@
+{
+  "anchor": "the highest oak step on the west side of the crop walk",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      1,
+      -3
+    ],
+    [
+      0,
+      1,
+      -3
+    ]
+  ],
+  "blocks": [
+    [
+      0,
+      1,
+      -3,
+      "A",
+      "sign"
+    ]
+  ],
+  "palette": {
+    "A": "minecraft:wall_sign@3"
+  },
+  "properties": {
+    "A": {
+      "facing": "south"
+    }
+  },
+  "lines": [
+    "HARVEST",
+    "Wheat field S",
+    "Factory below",
+    ""
+  ]
+}
