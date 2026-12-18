@@ -78,6 +78,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Winter gallery](winter-gallery/) | 3 | Built. Five lit bays and four granite steps to the crop deck. | The western floor tile under the first oak arch south of the West Outlook |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 4 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
+| [Workshop stair](workshop-stair/) | 1 | Built. Six granite steps from the machine floor to the workshop. | The lowest black granite tread between the machine floor and the workshop |
 | [Forge terrace](forge-terrace/) | 1 | Built. A roof court with four flush lights and a capped refill rail. | The cincinnasite forge beneath the heater |
 | [Summit deck](summit-deck/) | 3 | Built. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |

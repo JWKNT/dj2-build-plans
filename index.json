@@ -1592,6 +1592,16 @@
       "plan": "cactus-arcade/plan.json",
       "structure": "cactus-arcade/structure.nbt",
       "blocks": 30
+    },
+    {
+      "id": "workshop-stair",
+      "revision": 1,
+      "status": "Built",
+      "owner": "North",
+      "anchor": "the lowest black granite tread between the machine floor and the workshop",
+      "plan": "workshop-stair/plan.json",
+      "structure": "workshop-stair/structure.nbt",
+      "blocks": 27
     }
   ],
   "assemblies": [

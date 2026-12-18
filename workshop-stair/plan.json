@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "project": "workshop-stair",
+  "revision": 1,
+  "status": "Built",
+  "owner": "North",
+  "anchor": "the lowest black granite tread between the machine floor and the workshop",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      1,
+      9,
+      5
+    ]
+  ],
+  "phases": {
+    "rail": "Guard the upper opening with steel glass. Fit the lower panels clear of the vent aisle.",
+    "support": "Fill the stair with columns one, two, three and four blocks high. Use the marked light in place of the blue plate where shown.",
+    "stair": "Rise south one block per tread. Open the floor gradually from the north. Replace the final tile with the sixth tread.",
+    "sign": "Face the sign south above the upper opening. Use four lines reading MACHINE FLOOR / - - - + - - - / Down the stairs / XP at the foot."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 9
+    },
+    "D": {
+      "id": "minecraft:wall_sign",
+      "meta": 3,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 1
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 10
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 1
+    },
+    "S": {
+      "id": "undergroundbiomes:igneous_stone_stairs_south",
+      "meta": 1,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 6
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [0, 0, 0, "S", "stair"],
+    [0, 0, 1, "B", "support"],
+    [0, 0, 2, "B", "support"],
+    [0, 0, 3, "B", "support"],
+    [0, 0, 4, "B", "support"],
+    [0, 1, 1, "S", "stair"],
+    [0, 1, 2, "L", "support"],
+    [0, 1, 3, "B", "support"],
+    [0, 1, 4, "B", "support"],
+    [1, 2, 1, "G", "rail"],
+    [0, 2, 2, "S", "stair"],
+    [0, 2, 3, "B", "support"],
+    [0, 2, 4, "B", "support"],
+    [-1, 3, 2, "G", "rail"],
+    [1, 3, 2, "G", "rail"],
+    [0, 3, 3, "S", "stair"],
+    [0, 3, 4, "B", "support"],
+    [-1, 4, 2, "G", "rail"],
+    [-1, 4, 3, "G", "rail"],
+    [1, 4, 3, "G", "rail"],
+    [0, 4, 4, "S", "stair"],
+    [0, 5, 5, "S", "stair"],
+    [-1, 6, 3, "G", "rail"],
+    [1, 6, 3, "G", "rail"],
+    [-1, 6, 4, "G", "rail"],
+    [1, 6, 4, "G", "rail"],
+    [0, 9, 5, "D", "sign"]
+  ],
+  "changes": [
+    [
+      0,
+      5,
+      2,
+      "T",
+      "Allow headroom above the stair."
+    ],
+    [
+      0,
+      5,
+      3,
+      "T",
+      "Allow headroom above the stair."
+    ],
+    [
+      0,
+      5,
+      4,
+      "T",
+      "Allow headroom above the stair."
+    ],
+    [
+      0,
+      5,
+      5,
+      "T",
+      "Replace this tile with the last black granite tread."
+    ]
+  ],
+  "protect": [
+    "Vent and its guard to the west",
+    "The east service path",
+    "Lamp and cap above the lower steps"
+  ],
+  "notes": [
+    "Start on the machine floor and head south toward the workshop. The stair rises six blocks. The last tread sits flush with the workshop floor.",
+    "Keep the approach on the east open. See the [Harvest Switchback](../harvest-switchback/) for the wider connection to the farms."
+  ]
+}
