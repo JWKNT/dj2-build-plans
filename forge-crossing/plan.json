@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "forge-crossing",
-  "revision": 1,
-  "status": "In progress",
+  "revision": 2,
+  "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
   "axes": [
@@ -285,6 +285,7 @@
   "notes": [
     "The new stone star joins the [Forge Runner](../forge-runner/) to the black and white rosette. Use the existing forge as the origin.",
     "Carve the floor without lifting a tile. From Big Tile, step back once for Arrayed Bricks or twice for Braid. Step forward once for Small Tiles.",
-    "Carry four silver Factory panels, two bronze Factory panels, five blue Tyrian and two Workshop Lamps. Keep the glazed light well in the [Forge Ceiling](../forge-ceiling/)."
+    "Carry four silver Factory panels, two bronze Factory panels, five blue Tyrian and two Workshop Lamps. Keep the glazed light well in the [Forge Ceiling](../forge-ceiling/).",
+    "The [walk survey](walk.json) covers 48 positions. Block light at foot level ranges from 10 to 14."
   ]
 }

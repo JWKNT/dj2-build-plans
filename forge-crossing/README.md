@@ -1,6 +1,6 @@
 # Forge Crossing
 
-**In progress** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,7 @@ Anchor at the Cincinnasite forge beneath the heater. North is up. Count east fro
 The new stone star joins the [Forge Runner](../forge-runner/) to the black and white rosette. Use the existing forge as the origin.
 Carve the floor without lifting a tile. From Big Tile, step back once for Arrayed Bricks or twice for Braid. Step forward once for Small Tiles.
 Carry four silver Factory panels, two bronze Factory panels, five blue Tyrian and two Workshop Lamps. Keep the glazed light well in the [Forge Ceiling](../forge-ceiling/).
+The [walk survey](walk.json) covers 48 positions. Block light at foot level ranges from 10 to 14.
 
 ## Construction order
 

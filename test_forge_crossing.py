@@ -34,3 +34,14 @@ class ForgeCrossing(unittest.TestCase):
         self.assertEqual(self.plan['palette']['W']['id'], 'divinerpg:workshop_lamp')
         for k,v in {'B':11,'F':14,'V':15}.items():
             self.assertEqual(self.plan['palette'][k]['meta'],v)
+
+    def test_crossing_clearance(self):
+        path = Path(__file__).parent / 'forge-crossing' / 'walk.json'
+        points = json.loads(path.read_text())
+        self.assertEqual(points['anchor'],self.plan['anchor'])
+        expected = {(x,-2,z) for x in range(10) for z in range(-7,-2)} - {(0,-2,-4),(0,-2,-3)}
+        self.assertEqual(len(points['survey']),48)
+        self.assertEqual({tuple(v[:3]) for v in points['survey']}, expected)
+        self.assertTrue(all(8 <= v[3] <= 15 for v in points['survey']))
+        self.assertTrue(all((x,y-1,z) not in self.grid or self.grid[x,y-1,z] in 'ARS'
+                            for x,y,z in expected))
