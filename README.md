@@ -127,7 +127,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Amber steps](amber-steps/) | 2 | Built. Five stairs from the beds to the pavilion. | Center plank between the flowerpots |
 | [Compass gallery](compass-gallery/) | 2 | Built. Eight color-coded piers under the controller. | Aster Hall floor center |
 | [Harbour of doors](harbour-of-doors/) | 4 | Built. Two piers, fifteen bays and three crossings. | The middle stair block level with the sandstone court, facing the nether gate |
-| [Heavy machinery](heavy-machinery/) | 3 | In progress. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
+| [Heavy machinery](heavy-machinery/) | 4 | Built. Silver east extension for the arc furnace and four metal presses. | The center floor tile under the future main controller |
 | [East machine gallery](east-machine-gallery/) | 4 | Built. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |
 | [Aster south landing](aster-south-landing/) | 2 | Built. Two lanes through the storage wall with paired lamp bands. | The center floor tile under the future main controller |
 | [Aster plinth](aster-plinth/) | 1 | Built. A five-wide illuminated base under the main ME controller. | The center floor tile under the future main controller |

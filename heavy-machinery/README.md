@@ -1,6 +1,6 @@
 # Heavy Machinery
 
-**In progress** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -12,21 +12,21 @@ Use the east road from [Aster Foundry](../aster-foundry/). This second section e
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
 **South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Feed each line from the west and collect on the east. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
 The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.
-Preserve the furnace inventory, molds and electrodes. Leave the existing Arc Furnace running while the north shell and its utilities go in.
+The Arc Furnace faces the press bank. Approach the cauldron from the road and use the stair on the right for top access.
 
 ## On site
 
 **Open road** · The [machine gallery](../east-machine-gallery/) continues east. Omit the seven rail blocks at east 62, up 1, south −3 to +3 from the original shell. Leave the two lamps at −4 and +4 in place. The new end stop is at east 84.
 
-The shell is complete. Both road arches connect the press room to the empty furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches. The gear and rod presses still need their first orders.
+The shell is complete. Both road arches connect the press room to the furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches. The gear and rod presses still need their first orders.
 
 After the scaffolding came down, all 119 road positions were open with block light 11–14. Keep the seven lanes through the arches open.
 
 Feed the **west hoppers** from the outer aisle and collect from the **east iron chests**. From the road, the first pair makes plates and gears. Cross the two open lanes to reach wire and rods. The [port details](equipment.json) include the labels on the graphite plinths. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 
-Two more [insulated spans](arc-power.json) cross above the road and run along the west side of the north bay. The final relay hangs from the rear beam. Keep the two service lanes below it clear.
+The [insulated supply](arc-power.json) crosses the road overhead, runs along the west side of the bay and drops from the rear relay to the middle input. The two rear service lanes are open and measured 12–14 at foot level.
 
-The [Arc Furnace layout](arc-layout.json) maps the 77 parts to the north bay. Keep the cauldron facing the road. Leave the two rear lanes clear for access to the connector and slag outlet.
+All 77 parts in the [Arc Furnace layout](arc-layout.json) formed successfully. The furnace charged from zero to 64,000 IF. All three original graphite electrodes are installed. Check sustained power during the first production batch.
 
 Before installation, the 119 open road spaces registered light levels 11–14. Both decks had 104 open spaces each. The north deck measured 8–14 and the south deck 11–14. Check the rear lanes again after fitting the equipment.
 
@@ -36,9 +36,9 @@ Before installation, the 119 open road spaces registered light levels 11–14. B
 
 Start at east 57, north 4 and climb toward the back of the bay. Turn west on the landing and follow the gallery south. The [flight, silver supports and glass rails](arc-access.json) are in place. Align the [structure](arc-access.nbt) at east 55, up 1, north 9. The sixteen Light glass blocks wrap the outside of the turn and separate the two flights. Leave the west side of the gallery open for the furnace.
 
-The crew walked the entire route in both directions after fitting the glass. Light at foot level measured 10–12. The closest glass sits 0.83 blocks from the sampled diagonal wire. Keep the area behind the furnace open for the power drop and slag outlet.
+The crew walked the entire route in both directions after fitting the silver column. Light at foot level measured 10–12. The closest glass sits 0.83 blocks from the sampled diagonal wire. Keep the area behind the furnace open for the power drop and slag outlet.
 
-The three planned feed faces are 3.06 to 3.66 blocks from eye level at position 6. Verify the actual hatches after forming the furnace. Leave the old furnace in service until the move.
+The three feed positions are visible from step 6, at distances of 3.06 to 3.66 blocks. A silver column on the striped floor tile supports the front of the gallery. The furnace controls remain accessible from the road.
 
 ## Construction order
 

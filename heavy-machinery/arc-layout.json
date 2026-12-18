@@ -5,7 +5,7 @@
     "south"
   ],
   "anchor": "the center floor tile under the future main controller",
-  "status": "The north bay and both overhead relays are in place. The furnace and its contents remain at the original site. Verify the rear power drop and test the machine after relocation.",
+  "status": "Assembled in the north bay. Three graphite electrodes restored. Fully charged at idle.",
   "layout": "Mouth toward the south road. Route the power connector over the service lane at the north rear. Leave all omitted spaces clear.",
   "mouth": [
     52,
@@ -581,5 +581,22 @@
       "Steel Scaffolding"
     ]
   ],
-  "power": "arc-power.json"
+  "power": "arc-power.json",
+  "verification": {
+    "parts": 77,
+    "electrode_slots": [
+      23,
+      24,
+      25
+    ],
+    "empty_process_slots": 23,
+    "initial_IF": 0,
+    "charged_IF": 64000,
+    "capacity_IF": 64000,
+    "production_batch_tested": false,
+    "rear_lane_light": [
+      12,
+      14
+    ]
+  }
 }

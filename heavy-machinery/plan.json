@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "heavy-machinery",
-  "revision": 3,
-  "status": "In progress",
+  "revision": 4,
+  "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
@@ -820,6 +820,6 @@
     "**North bank** \u00b7 Put the five by five by five Arc Furnace at east 50\u201354, north 6\u201310, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12\u201313 open for maintenance. The recessed center output faces the road.",
     "**South bank** \u00b7 Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Feed each line from the west and collect on the east. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.",
     "The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.",
-    "Preserve the furnace inventory, molds and electrodes. Leave the existing Arc Furnace running while the north shell and its utilities go in."
+    "The Arc Furnace faces the press bank. Approach the cauldron from the road and use the stair on the right for top access."
   ]
 }

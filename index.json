@@ -1164,8 +1164,8 @@
     },
     {
       "id": "heavy-machinery",
-      "revision": 3,
-      "status": "In progress",
+      "revision": 4,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "heavy-machinery/plan.json",

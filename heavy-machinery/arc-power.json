@@ -7,7 +7,7 @@
   ],
   "wire_type": "ELECTRUM_INS",
   "source": "South press relay",
-  "status": "Connected through rear relay. The machine drop is pending.",
+  "status": "Three insulated spans connected. Rear connector on the center input.",
   "ceiling_relays": [
     [
       49,
@@ -46,19 +46,19 @@
         -13
       ],
       "minimum_sample_height": 7.146
+    },
+    {
+      "start": [
+        49,
+        7,
+        -13
+      ],
+      "end": [
+        52,
+        2,
+        -11
+      ],
+      "attach": "North face of the assembled furnace at the middle power input."
     }
-  ],
-  "pending": {
-    "start": [
-      49,
-      7,
-      -13
-    ],
-    "end": [
-      52,
-      2,
-      -11
-    ],
-    "attach": "North face of the assembled furnace. Leave the rear connector off until the furnace is installed."
-  }
+  ]
 }

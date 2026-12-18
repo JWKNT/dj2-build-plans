@@ -66,3 +66,20 @@ class FurnaceAccess(unittest.TestCase):
         self.assertEqual(p['verification']['round_trip'], list(range(9))+list(range(7,-1,-1)))
         self.assertEqual(p['bounds'], [[f(axis) for axis in zip(*self.grid)] for f in (min,max)])
         self.assertFalse(any(x==55 and -8<=z<=-6 for x,y,z in rails))
+
+    def test_commissioned_furnace(self):
+        layout = load('arc-layout')
+        wire = load('arc-power')
+        points = {tuple(r[:3]) for r in layout['parts']}
+        self.assertEqual(len(points),77)
+        self.assertEqual(sum(layout['counts'].values()),77)
+        self.assertEqual(wire['installed'][-1]['end'],layout['rear_connector'])
+        self.assertEqual(wire['installed'][-1]['start'],wire['ceiling_relays'][-1])
+        self.assertEqual(wire['wire_type'],'ELECTRUM_INS')
+        self.assertEqual(layout['verification']['charged_IF'],64000)
+        self.assertEqual(layout['verification']['electrode_slots'],[23,24,25])
+        self.assertTrue(self.plan['verification']['control_access'])
+        self.assertEqual(self.plan['verification']['feed_positions_seen'],3)
+        self.assertTrue(all(self.grid[55,y,-5]=='T' for y in range(1,5)))
+        self.assertEqual(self.grid[55,3,-6],'T')
+        self.assertFalse(self.grid.keys() & points)

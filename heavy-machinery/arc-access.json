@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -19,7 +19,7 @@
       -5
     ]
   ],
-  "status": "Stair and rails built. West edge open to the planned furnace.",
+  "status": "Built beside the operating furnace. The road-facing column supports the upper landing.",
   "palette": {
     "G": "chisel:tyrian@13",
     "T": "chisel:tyrian@15",
@@ -251,13 +251,41 @@
       -6,
       "V",
       "rail"
+    ],
+    [
+      55,
+      3,
+      -5,
+      "T",
+      "front support"
+    ],
+    [
+      55,
+      2,
+      -5,
+      "T",
+      "front support"
+    ],
+    [
+      55,
+      1,
+      -5,
+      "T",
+      "front support"
+    ],
+    [
+      55,
+      3,
+      -6,
+      "T",
+      "front support"
     ]
   ],
   "counts": {
     "N": 3,
     "G": 4,
     "W": 1,
-    "T": 8,
+    "T": 12,
     "V": 16
   },
   "walk": [
@@ -497,7 +525,9 @@
       1,
       0
     ],
-    "glass_verified": 16
+    "glass_verified": 16,
+    "control_access": true,
+    "feed_positions_seen": 3
   },
   "sampled_wire_gap_to_rail_seats": 0.83,
   "sampled_wire_gap_to_glass": 0.83

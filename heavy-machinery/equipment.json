@@ -6,7 +6,7 @@
     "south"
   ],
   "ranges": "inclusive",
-  "status": "Four presses connected and labelled. Arc bay reserved.",
+  "status": "Four presses connected and labelled. Arc Furnace assembled and charged.",
   "volumes": {
     "Arc Furnace, front south": [
       [
@@ -588,5 +588,7 @@
     }
   ],
   "arc": "arc-layout.json",
-  "power": "press-power.json"
+  "power": "press-power.json",
+  "arc_access": "arc-access.json",
+  "arc_power": "arc-power.json"
 }

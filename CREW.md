@@ -4,10 +4,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Verify pantry service from the workshop | Inspect the two gallery guards | Review the transition from the machine hall to the stairs |
-| Pier crew | Check the finished [drawer cable covers](me-hub/drawer-facades.json) from below | Map any open seams by the workshop | Check the galley light levels |
-| North | Fit the east glass guard along the ladder ledge | Inspect both runs from the aisle | Record any remaining open edges |
-| Supply | Keep two spare rail lamps | Count spare ducts and filters | Keep one sign for the galley |
+| House lead | Review the former furnace bay beside the machine aisle | Plan its next use around the existing machinery | Inspect sightlines from the Harvest stairs |
+| Pier crew | Check the top of the Grand Stair for exposed drops | Verify guard heights and clear approaches from both sides | Count usable glass in the gallery |
+| North | Check the southeast corner of the hub from inside | Map any other single-height guards over open air | Review the machine road for obstructions |
+| Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
+
+## Heavy Machinery
+
+The [Arc Furnace](heavy-machinery/arc-layout.json) is across the road from the four presses. All three electrodes are installed. The furnace charged to 64,000 IF. Report energy use and recovery on the next production order. Leave the two service lanes behind the furnace clear.
+
+Use the [east stair](heavy-machinery/#east-stair) for top access. The [Harvest switchback](harvest-switchback/) has an extended guard at the marble turn. Keep the cleared floor at the former furnace site open for the layout survey.
 
 ## Harvest pantry
 
