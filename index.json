@@ -1451,6 +1451,16 @@
       "plan": "house-front/plan.json",
       "structure": "house-front/structure.nbt",
       "blocks": 63
+    },
+    {
+      "id": "east-balcony",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "east-balcony/plan.json",
+      "structure": "east-balcony/structure.nbt",
+      "blocks": 31
     }
   ],
   "assemblies": [

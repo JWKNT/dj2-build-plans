@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "project": "east-balcony",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      30,
+      3,
+      -4
+    ],
+    [
+      32,
+      6,
+      4
+    ]
+  ],
+  "phases": {
+    "rail": "Use a temporary row of seven full blocks beyond the existing rail. Extend the outer rail first and close both ends against the old stone corners.",
+    "posts": "Double the two end posts in silver. Give the middle post a blue cap.",
+    "lights": "Put one upright torch on each of the three high points. Check both ends and the walkway after dark.",
+    "walk": "Fit the further lane from below first, then the inner lane. Leave the stone curb intact until the floor is solid and guarded. Reclaim the temporary row and the seven original rail blocks. Walk both lanes."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 9
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 3
+    },
+    "V": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 19
+    }
+  },
+  "blocks": [
+    [30, 3, -3, "V", "walk"],
+    [31, 3, -3, "V", "walk"],
+    [30, 3, -2, "V", "walk"],
+    [31, 3, -2, "V", "walk"],
+    [30, 3, -1, "V", "walk"],
+    [31, 3, -1, "V", "walk"],
+    [30, 3, 0, "B", "walk"],
+    [31, 3, 0, "B", "walk"],
+    [30, 3, 1, "V", "walk"],
+    [31, 3, 1, "V", "walk"],
+    [30, 3, 2, "V", "walk"],
+    [31, 3, 2, "V", "walk"],
+    [30, 3, 3, "V", "walk"],
+    [31, 3, 3, "V", "walk"],
+    [31, 4, -4, "V", "rail"],
+    [32, 4, -4, "B", "rail"],
+    [32, 4, -3, "V", "rail"],
+    [32, 4, -2, "B", "rail"],
+    [32, 4, -1, "B", "rail"],
+    [32, 4, 0, "V", "rail"],
+    [32, 4, 1, "B", "rail"],
+    [32, 4, 2, "B", "rail"],
+    [32, 4, 3, "V", "rail"],
+    [31, 4, 4, "V", "rail"],
+    [32, 4, 4, "B", "rail"],
+    [32, 5, -3, "V", "posts"],
+    [32, 5, 0, "B", "posts"],
+    [32, 5, 3, "V", "posts"],
+    [32, 6, -3, "R", "lights"],
+    [32, 6, 0, "R", "lights"],
+    [32, 6, 3, "R", "lights"]
+  ],
+  "changes": [],
+  "protect": [
+    "Tipi and all nine spaces above it",
+    "Original stone curb around the well",
+    "Lower gallery and artwork",
+    "Dining room posts and torches"
+  ],
+  "notes": [
+    "This balcony carries the dining walk around the outside of an open tipi well. The blue stripe in the silver floor lines up with the middle of the well.",
+    "Bring 19 silver Tyrian, nine blue Tyrian, three torches and seven temporary stone blocks. Keep a spare block for access from below.",
+    "Use the [work sequence](sequence.json) to distinguish the temporary blocks from the existing rail. Leave the old corner returns in place. Keep the opening clear all the way up."
+  ]
+}
