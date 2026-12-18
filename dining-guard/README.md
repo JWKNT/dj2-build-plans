@@ -1,6 +1,6 @@
 # Dining Guard
 
-**In progress** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the center section of the five-block dining table, at tabletop block height. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,7 @@ Anchor at the center section of the five-block dining table, at tabletop block h
 The new guard runs along the two exposed edges above the dining room. Use the [Dining Lanterns](../dining-lanterns/) table anchor.
 Bring five prismarine bricks, four Big Tile diorite blocks and two Workshop Lamps. Install from the landing and the protected side of the roof.
 The [clearance map](clearance.json) shows the two-wide entrance and the access strip beside the skylights.
+All eleven new blocks and both lamps were checked from the roof.
 
 ## Construction order
 

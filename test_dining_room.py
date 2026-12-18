@@ -58,3 +58,5 @@ class DiningRoom(unittest.TestCase):
         clear = set(map(tuple,route['clear']))
         self.assertEqual(clear,{(x,6,z) for x in (-5,-4) for z in range(-6,-2)} | {(x,6,-3) for x in range(-3,5)})
         self.assertTrue(clear.isdisjoint(expected))
+        self.assertEqual(len(route['walked_light']), len(clear))
+        self.assertTrue(all(8 <= level <= 15 for level in route['walked_light']))

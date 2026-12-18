@@ -145,8 +145,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Glass passage](glass-passage/) | 2 | Built. A three-wide gallery with a glass strip above the lower hall. | The cincinnasite forge beneath the heater |
 | [House front](house-front/) | 3 | Built. Bronze window piers and a glazed display for the reverse of a mosaic. | The cincinnasite forge beneath the heater |
 | [East balcony](east-balcony/) | 2 | Built. Two level lanes outside the open tipi well. | The cincinnasite forge beneath the heater |
-| [Dining guard](dining-guard/) | 1 | In progress. Continuous prismarine guard beside the twin skylights. | The center section of the five-block dining table, at tabletop block height |
 | [Dining inlay](dining-inlay/) | 1 | Built. Braided stone border and seven blue lamps under the dining posts. | The center section of the five-block dining table, at tabletop block height |
+| [Dining guard](dining-guard/) | 2 | Built. Continuous prismarine guard beside the twin skylights. | The center section of the five-block dining table, at tabletop block height |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
