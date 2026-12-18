@@ -1305,6 +1305,43 @@
     "chisel:tyrian@15": 27,
     "chisel:glowstone1@15": 6
   },
-  "lamps": [],
-  "status": "East wall reserved for installation. The south wall includes the shared pier."
+  "lamps": [
+    [
+      83,
+      -4,
+      5,
+      15
+    ],
+    [
+      83,
+      -8,
+      8,
+      15
+    ],
+    [
+      83,
+      -16,
+      5,
+      15
+    ],
+    [
+      83,
+      -20,
+      8,
+      15
+    ],
+    [
+      83,
+      -28,
+      5,
+      15
+    ],
+    [
+      83,
+      -30,
+      8,
+      15
+    ]
+  ],
+  "status": "Installed. Keep the deck closed while the remaining walls and stairs are under construction."
 }

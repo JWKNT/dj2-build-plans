@@ -36,7 +36,7 @@ Keep the deck intact while fitting supports, enclosure and guards below. The fiv
 
 The first five walking blocks sit on the hillside arch. Align this structure at (78, −30, 9). It includes two east-facing granite steps, three flat blocks, six supports and two illuminated posts. Count the walking blocks only once when combining this layer with the spiral.
 
-The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are unfinished. Continue to use the ladder for travel and keep the upper deck intact.
+The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east wall is complete. The west return is unfinished. Continue to use the ladder for travel and keep the upper deck intact.
 
 ### Tower enclosure
 
@@ -76,9 +76,11 @@ The separate nine-block perch starts at (79, −36, 11). It gave access to the u
 
 [Exact blocks](east-windows.json) · [Java structure](east-windows.nbt) · [Both elevations](window-elevations.svg)
 
-Planned for the next installation. Leave the deck and ladder intact.
+All 180 blocks are installed. The six lamps each measured 15 block light.
 
 Align the six new columns at (83, −30, 5). The south wall already supplies the seventh column. The gold bands continue around that corner. The outlined pier in the drawing belongs to the south structure. Leave the three blocks above each stair tread open.
+
+Two temporary silver Tyrian blocks at (81, −32, 9) and (82, −32, 9) form a work platform under the east stair. Leave them in place for the next flight and remove them before opening the stairs. They are separate from the finished wall.
 
 ![South and east elevations with a shared corner pier](window-elevations.svg)
 
