@@ -590,5 +590,25 @@
   "arc": "arc-layout.json",
   "power": "press-power.json",
   "arc_access": "arc-access.json",
-  "arc_power": "arc-power.json"
+  "arc_power": "arc-power.json",
+  "arc_sign": {
+    "xyz": [
+      55,
+      2,
+      -4
+    ],
+    "support": [
+      55,
+      2,
+      -5
+    ],
+    "block": "minecraft:wall_sign",
+    "facing": "south",
+    "lines": [
+      "",
+      "< ARC | STAIRS >",
+      "",
+      ""
+    ]
+  }
 }

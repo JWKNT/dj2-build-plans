@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "power-room",
+  "completed_phases": [
+    "bolt",
+    "mounts"
+  ],
+  "checked": []
+}

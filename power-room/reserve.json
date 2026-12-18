@@ -1,0 +1,761 @@
+{
+ "schema": 1,
+ "anchor": "the ladder rung level with the middle gallery floor at foot height",
+ "axes": [
+  "east",
+  "up",
+  "south"
+ ],
+ "cells": [
+  [
+   -6,
+   0,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -6,
+   1,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -6,
+   2,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -6,
+   3,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -6,
+   4,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -6,
+   0,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -6,
+   1,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -6,
+   2,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -6,
+   3,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -6,
+   4,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -6,
+   0,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -6,
+   1,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -6,
+   2,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -6,
+   3,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -6,
+   4,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -6,
+   0,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -6,
+   1,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -6,
+   2,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -6,
+   3,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -6,
+   4,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -6,
+   0,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -6,
+   1,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -6,
+   2,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -6,
+   3,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -6,
+   4,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -5,
+   0,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -5,
+   1,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -5,
+   2,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -5,
+   3,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -5,
+   4,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -5,
+   0,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -5,
+   1,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -5,
+   2,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -5,
+   3,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -5,
+   4,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -5,
+   0,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -5,
+   1,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -5,
+   2,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -5,
+   3,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -5,
+   4,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -5,
+   0,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -5,
+   1,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -5,
+   2,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -5,
+   3,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -5,
+   4,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -5,
+   0,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -5,
+   1,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -5,
+   2,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -5,
+   3,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -5,
+   4,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -4,
+   0,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -4,
+   1,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -4,
+   2,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -4,
+   3,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -4,
+   4,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -4,
+   0,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -4,
+   1,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -4,
+   2,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -4,
+   3,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -4,
+   4,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -4,
+   0,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -4,
+   1,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -4,
+   2,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -4,
+   3,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -4,
+   4,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -4,
+   0,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -4,
+   1,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -4,
+   2,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -4,
+   3,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -4,
+   4,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -4,
+   0,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -4,
+   1,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -4,
+   2,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -4,
+   3,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -4,
+   4,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -3,
+   0,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -3,
+   1,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -3,
+   2,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -3,
+   3,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -3,
+   4,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -3,
+   0,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -3,
+   1,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -3,
+   2,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -3,
+   3,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -3,
+   4,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -3,
+   0,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -3,
+   1,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -3,
+   2,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -3,
+   3,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -3,
+   4,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -3,
+   0,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -3,
+   1,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -3,
+   2,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -3,
+   3,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -3,
+   4,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -3,
+   0,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -3,
+   1,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -3,
+   2,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -3,
+   3,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -3,
+   4,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -2,
+   0,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -2,
+   1,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -2,
+   2,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -2,
+   3,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -2,
+   4,
+   -14,
+   "Future equipment"
+  ],
+  [
+   -2,
+   0,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -2,
+   1,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -2,
+   2,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -2,
+   3,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -2,
+   4,
+   -13,
+   "Future equipment"
+  ],
+  [
+   -2,
+   0,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -2,
+   1,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -2,
+   2,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -2,
+   3,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -2,
+   4,
+   -12,
+   "Future equipment"
+  ],
+  [
+   -2,
+   0,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -2,
+   1,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -2,
+   2,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -2,
+   3,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -2,
+   4,
+   -11,
+   "Future equipment"
+  ],
+  [
+   -2,
+   0,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -2,
+   1,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -2,
+   2,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -2,
+   3,
+   -10,
+   "Future equipment"
+  ],
+  [
+   -2,
+   4,
+   -10,
+   "Future equipment"
+  ]
+ ]
+}

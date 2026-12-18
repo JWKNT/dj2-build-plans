@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "project": "power-room",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -7,
+      3,
+      -14
+    ],
+    [
+      -1,
+      5,
+      -10
+    ]
+  ],
+  "phases": {
+    "bolt": "Set the seven Gold-Plated Circuits and eight black strips flush with the old frame. View the bolt from the stair.",
+    "mounts": "Hang four Blue Plates from the matching pairs of Metal Columns on the side rails.",
+    "lights": "Hang an Aqua Lamp from each blue mount. Check the stair and the aisle by the diesel generator before removing floor torches."
+  },
+  "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 8
+    },
+    "G": {
+      "id": "chisel:factory",
+      "meta": 10,
+      "properties": {
+        "variation": "10"
+      },
+      "count": 7
+    }
+  },
+  "blocks": [
+    [-7, 3, -13, "A", "lights"],
+    [-1, 3, -13, "A", "lights"],
+    [-7, 3, -11, "A", "lights"],
+    [-1, 3, -11, "A", "lights"],
+    [-7, 4, -13, "B", "mounts"],
+    [-1, 4, -13, "B", "mounts"],
+    [-7, 4, -11, "B", "mounts"],
+    [-1, 4, -11, "B", "mounts"],
+    [-5, 5, -14, "G", "bolt"],
+    [-4, 5, -14, "E", "bolt"],
+    [-3, 5, -14, "E", "bolt"],
+    [-5, 5, -13, "E", "bolt"],
+    [-4, 5, -13, "G", "bolt"],
+    [-3, 5, -13, "E", "bolt"],
+    [-5, 5, -12, "G", "bolt"],
+    [-4, 5, -12, "G", "bolt"],
+    [-3, 5, -12, "G", "bolt"],
+    [-5, 5, -11, "E", "bolt"],
+    [-4, 5, -11, "G", "bolt"],
+    [-3, 5, -11, "E", "bolt"],
+    [-5, 5, -10, "E", "bolt"],
+    [-4, 5, -10, "E", "bolt"],
+    [-3, 5, -10, "G", "bolt"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing relay, duct and power cables",
+    "View of the waterfall",
+    "North glass rail and both stair approaches"
+  ],
+  "notes": [
+    "The power room opens off the [Arc Crossing](../arc-crossing/). The furnace moved to [Heavy Machinery](../heavy-machinery/).",
+    "Leave the five by five floor below the bolt clear for equipment. The pendant lamps sit outside this square. Preserve the west service lane and the three steps on the east side.",
+    "The lightning bolt uses the Gold-Plated Circuit finish on Chisel Factory blocks. Bring seven spare Factory blocks and twelve Tyrian panels."
+  ]
+}

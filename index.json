@@ -1551,6 +1551,17 @@
       "plan": "mill-turn/plan.json",
       "structure": "mill-turn/structure.nbt",
       "blocks": 4
+    },
+    {
+      "id": "power-room",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "power-room/plan.json",
+      "structure": "power-room/structure.nbt",
+      "blocks": 23,
+      "reservations": "power-room/reserve.json"
     }
   ],
   "assemblies": [

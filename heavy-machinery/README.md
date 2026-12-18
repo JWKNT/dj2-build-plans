@@ -32,6 +32,8 @@ Before installation, the 119 open road spaces registered light levels 11–14. B
 
 ## East stair
 
+The silver post carries the [road sign](equipment.json) `< ARC | STAIRS >`. Face north from the road for the furnace on the left and the stair on the right.
+
 ![Plan and unfolded climb to the three feed positions](arc-access.svg)
 
 Start at east 57, north 4 and climb toward the back of the bay. Turn west on the landing and follow the gallery south. The [flight, silver supports and glass rails](arc-access.json) are in place. Align the [structure](arc-access.nbt) at east 55, up 1, north 9. The sixteen Light glass blocks wrap the outside of the turn and separate the two flights. Leave the west side of the gallery open for the furnace.
