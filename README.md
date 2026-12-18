@@ -73,7 +73,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Arc crossing](arc-crossing/) | 3 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 3 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
-| [Stone line](stone-line/) | 4 | Built. Concealed cobble feed and eye-level stone pickup for the south furnace. | The cincinnasite forge beneath the heater |
+| [Stone line](stone-line/) | 5 | Built. Concealed cobble feed and eye-level stone pickup for the south furnace. | The cincinnasite forge beneath the heater |
 | [Forge terrace](forge-terrace/) | 1 | Built. A roof court with four flush lights and a capped refill rail. | The cincinnasite forge beneath the heater |
 | [Summit deck](summit-deck/) | 3 | Built. Chalk pavilion with a cantilevered acacia roof and east bench. | The center floor tile of pearl house |
 | [Engineer niche](engineer-niche/) | 2 | Built. A through stair and an inset engineer’s counter. | The center of the opening three blocks below the bronze key |

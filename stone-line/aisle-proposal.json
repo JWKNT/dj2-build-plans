@@ -1,0 +1,144 @@
+{
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Proposed. Verify placement access before installation.",
+  "replace": [
+    [
+      0,
+      -1,
+      2,
+      "chisel:factory@14"
+    ]
+  ],
+  "blocks": [
+    [
+      0,
+      -1,
+      2,
+      "storagedrawers:basicdrawers@0",
+      "face east, lock to cobblestone"
+    ],
+    [
+      -1,
+      -1,
+      2,
+      "thermaldynamics:duct_32@0",
+      "riser"
+    ],
+    [
+      -1,
+      0,
+      2,
+      "thermaldynamics:duct_32@0",
+      "riser"
+    ],
+    [
+      -1,
+      1,
+      2,
+      "thermaldynamics:duct_32@0",
+      "riser"
+    ],
+    [
+      -1,
+      2,
+      2,
+      "thermaldynamics:duct_32@0",
+      "riser"
+    ]
+  ],
+  "external_stock": {
+    "storagedrawers:basicdrawers@0": 1,
+    "thermaldynamics:duct_32@0": 4,
+    "thermaldynamics:servo@0": 1
+  },
+  "service_clearance": [
+    [
+      -1,
+      -1,
+      3
+    ],
+    [
+      -1,
+      0,
+      3
+    ],
+    [
+      -1,
+      1,
+      3
+    ],
+    [
+      -1,
+      2,
+      3
+    ]
+  ],
+  "frame": {
+    "support": [
+      0,
+      -1,
+      0
+    ],
+    "face": "east",
+    "contents": "minecraft:stone@0",
+    "state": "installed"
+  },
+  "ports": [
+    {
+      "at": [
+        -1,
+        -1,
+        2
+      ],
+      "face": "west",
+      "destination": [
+        -2,
+        -1,
+        2
+      ],
+      "state": "disconnected"
+    },
+    {
+      "at": [
+        -1,
+        -1,
+        2
+      ],
+      "face": "east",
+      "attachment": "thermaldynamics:servo@0",
+      "signal": "HIGH until route verified, then DISABLED for the eight-block test"
+    },
+    {
+      "at": [
+        -1,
+        2,
+        2
+      ],
+      "face": "north",
+      "destination": [
+        -1,
+        2,
+        1
+      ]
+    }
+  ],
+  "notes": [
+    "The stone frame now sits on the north bronze plate. Retain the output drawer and rooftop feed.",
+    "Fit the bottom duct first. Disconnect the west arm from the coke oven with the wrench before installing the servo. Inspect from the south passage.",
+    "Confirm the input drawer accepts only cobblestone. The only output is the eastbound hopper.",
+    "Compare the contents before and after eight cobblestone, allowing for furnace and hopper buffers. Verify both input routes.",
+    "Store the recovered bronze. Preserve the existing stone screen. Keep the four spaces behind it open for the wrench."
+  ],
+  "columns": [
+    "east",
+    "up",
+    "south",
+    "item",
+    "role"
+  ]
+}

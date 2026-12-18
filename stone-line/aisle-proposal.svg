@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="848" viewBox="0 0 1120 848" role="img"><title>Stone Line service drawing</title><desc>Face west at the forge. Compare the front with the layer one block behind it. The existing upper drawer and the proposed aisle drawer feed the same hopper.</desc>
+<rect x="0" y="0" width="1120" height="848" rx="0" fill="#faf9f5" stroke="none" stroke-width="1.6"/>
+<rect x="0" y="0" width="1120" height="99" rx="0" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="40" y="45" fill="white" font-size="30" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">Stone Line    /    Aisle refill</text>
+<text x="40" y="76" fill="#d0dfe5" font-size="17" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Face west at the forge. South is on the left. Heights are relative to the forge beneath the heater.</text>
+<rect x="882" y="28" width="192" height="42" rx="9" fill="#f8daab" stroke="none" stroke-width="1.6"/>
+<text x="978" y="55" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">PROPOSED FEED</text>
+<text x="124" y="141" fill="#142535" font-size="22" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">01   Aisle face</text>
+<text x="187" y="179" fill="#546879" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">2 south</text>
+<text x="317" y="179" fill="#546879" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">1 south</text>
+<text x="447" y="179" fill="#546879" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Anchor</text>
+<text x="96" y="236" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+4</text>
+<rect x="124" y="200" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="254" y="200" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="384" y="200" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="96" y="302" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+3</text>
+<rect x="124" y="266" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="254" y="266" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="384" y="266" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="96" y="368" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+2</text>
+<rect x="124" y="332" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="254" y="332" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="384" y="332" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="96" y="434" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+1</text>
+<rect x="124" y="398" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="254" y="398" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="384" y="398" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="96" y="500" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">0</text>
+<rect x="124" y="464" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="254" y="464" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="384" y="464" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="96" y="566" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">-1</text>
+<rect x="124" y="530" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="254" y="530" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="384" y="530" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="628" y="141" fill="#142535" font-size="22" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">02   One block behind</text>
+<text x="691" y="179" fill="#546879" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">2 south</text>
+<text x="821" y="179" fill="#546879" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">1 south</text>
+<text x="951" y="179" fill="#546879" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Anchor</text>
+<text x="600" y="236" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+4</text>
+<rect x="628" y="200" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="758" y="200" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="888" y="200" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="600" y="302" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+3</text>
+<rect x="628" y="266" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="758" y="266" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="888" y="266" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="600" y="368" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+2</text>
+<rect x="628" y="332" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="758" y="332" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="888" y="332" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="600" y="434" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">+1</text>
+<rect x="628" y="398" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="758" y="398" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="888" y="398" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="600" y="500" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">0</text>
+<rect x="628" y="464" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="758" y="464" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="888" y="464" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<text x="600" y="566" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">-1</text>
+<rect x="628" y="530" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="758" y="530" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="888" y="530" width="126" height="62" rx="5" fill="#e9eeef" stroke="none" stroke-width="1.6"/>
+<rect x="124" y="530" width="126" height="62" rx="5" fill="#086c6c" stroke="none" stroke-width="1.6"/>
+<text x="187" y="556" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">New drawer</text>
+<text x="187" y="577" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Cobble in</text>
+<rect x="254" y="530" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="317" y="556" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Drawer</text>
+<text x="317" y="577" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Stone out</text>
+<rect x="384" y="530" width="126" height="62" rx="5" fill="#864120" stroke="none" stroke-width="1.6"/>
+<text x="447" y="556" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Stone frame</text>
+<text x="447" y="577" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">On bronze</text>
+<rect x="384" y="464" width="126" height="62" rx="5" fill="#864120" stroke="none" stroke-width="1.6"/>
+<text x="447" y="490" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Forge</text>
+<text x="447" y="511" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Anchor</text>
+<rect x="254" y="464" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="317" y="490" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Hopper</text>
+<text x="317" y="511" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Down</text>
+<rect x="254" y="398" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="317" y="424" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Furnace</text>
+<text x="317" y="445" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Heated</text>
+<rect x="254" y="332" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="317" y="358" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Hopper</text>
+<text x="317" y="379" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Down</text>
+<rect x="124" y="464" width="126" height="62" rx="5" fill="#956123" stroke="none" stroke-width="1.6"/>
+<text x="187" y="490" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Lattice</text>
+<text x="187" y="511" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Light</text>
+<rect x="758" y="200" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="821" y="226" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Roof drawer</text>
+<text x="821" y="247" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Cobble in</text>
+<rect x="758" y="266" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="821" y="292" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Hopper</text>
+<text x="821" y="313" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Down</text>
+<rect x="758" y="332" width="126" height="62" rx="5" fill="#142535" stroke="none" stroke-width="1.6"/>
+<text x="821" y="358" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Hopper</text>
+<text x="821" y="379" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">To front</text>
+<rect x="888" y="398" width="126" height="62" rx="5" fill="#864120" stroke="none" stroke-width="1.6"/>
+<text x="951" y="424" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Connector</text>
+<text x="951" y="445" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Keep clear</text>
+<rect x="628" y="530" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
+<text x="705" y="567" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<rect x="628" y="464" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
+<text x="705" y="501" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<rect x="628" y="398" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
+<text x="705" y="435" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<rect x="628" y="332" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
+<text x="705" y="383" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<polyline points="653,561 653,349 744,349" fill="none" stroke="#086c6c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M734 339 L751 349 L734 359 Z" fill="#086c6c"/>
+<rect x="643" y="551" width="20" height="20" rx="4" fill="#086c6c" stroke="none" stroke-width="1.6"/>
+<text x="124" y="623" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Replace only the bare south bronze panel.</text>
+<text x="628" y="623" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Fit the servo on the bottom duct facing east.</text>
+<rect x="42" y="655" width="1036" height="154" rx="12" fill="#e3eceb" stroke="none" stroke-width="1.6"/>
+<text x="70" y="689" fill="#142535" font-size="20" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">Commissioning order</text>
+<text x="70" y="720" fill="#086c6c" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">1</text>
+<text x="101" y="720" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Disconnect the west arm from the coke oven. Keep the south service space open for the wrench.</text>
+<text x="70" y="749" fill="#086c6c" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">2</text>
+<text x="101" y="749" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Lock the new drawer to cobblestone. Verify the only destination is the upper eastbound hopper.</text>
+<text x="70" y="778" fill="#086c6c" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">3</text>
+<text x="101" y="778" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Enable the servo. Test eight cobblestone, then verify the roof inlet still works.</text>
+</svg>

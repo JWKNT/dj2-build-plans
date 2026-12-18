@@ -1,14 +1,20 @@
 # Stone Line
 
-**Built** · Workshop · Revision 4
+**Built** · Workshop · Revision 5
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 This retrofit replaces the south grille of the [forge front](../forge-front/). The north grille and batch furnace stay in service. Keep the recovered grille and upper stone panel.
-The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. Refill from the roof. Mount a framed stone on the east face of the bronze block two south of the anchor and one down. The frame occupies the adjacent cell to the east. Keep the aisle clear.
+The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. Refill from the roof. Mount the framed stone on the east face of the bronze block directly below the anchor. Its support is one block north of the output drawer. Leave the south bronze panel bare.
 Lock the upper drawer to cobblestone and the lower one to stone. The builder verified 128 stone from 128 cobblestone, then tested a 64-block refill and pickup.
+
+## Proposed aisle refill
+
+The working line still takes cobblestone from the roof. The [proposed extension](aisle-proposal.json) adds a second input beside the pickup drawer. Its offsets use the same anchor. Keep the four service spaces open behind the existing stonework. The structure file above covers only the installed blocks.
+
+![Aisle face and the layer behind it](aisle-proposal.svg)
 
 ## Construction order
 

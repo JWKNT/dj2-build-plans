@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "stone-line",
-  "revision": 4,
+  "revision": 5,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
@@ -99,7 +99,7 @@
   ],
   "notes": [
     "This retrofit replaces the south grille of the [forge front](../forge-front/). The north grille and batch furnace stay in service. Keep the recovered grille and upper stone panel.",
-    "The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. Refill from the roof. Mount a framed stone on the east face of the bronze block two south of the anchor and one down. The frame occupies the adjacent cell to the east. Keep the aisle clear.",
+    "The existing south furnace is one block above and one south of the anchor. Leave it and its heater in place. Refill from the roof. Mount the framed stone on the east face of the bronze block directly below the anchor. Its support is one block north of the output drawer. Leave the south bronze panel bare.",
     "Lock the upper drawer to cobblestone and the lower one to stone. The builder verified 128 stone from 128 cobblestone, then tested a 64-block refill and pickup."
   ]
 }
