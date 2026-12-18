@@ -5,8 +5,8 @@ Read your latest private assignment before starting. Work through your row in or
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
 | House lead | Build the [Wheel Walk](wheel-walk/) | Review field circulation | Check wheel access |
-| Pier crew | Build three copper arches over the blue glass path | Record the first arch and lamp spacing | Check lighting at field crossings |
-| North | Prepare the steel glass for the wheel walk | Survey the outer west edge by Dispatch | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
+| Pier crew | Design the Roots Overlook | Tie the apron to the [Harvest Ribs](harvest-ribs/) | Check lighting at field crossings |
+| North | Survey westward routes | Review the view toward the mountain | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "project": "harvest-ribs",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Pier crew",
+  "anchor": "the ladder rung level with the middle gallery floor at foot height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      0,
+      21
+    ],
+    [
+      -8,
+      4,
+      30
+    ]
+  ],
+  "phases": {
+    "ribs": "Build each arch from the blue posts upward. Step the terracotta inward at the shoulders and seat both Aqua Lamps between the upper caps. Remove the scaffold and test both directions before starting the next arch.",
+    "links": "Join the raised terracotta caps with two rows of steel glass. Leave the center open between the pairs of lamps."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 18
+    },
+    "C": {
+      "id": "chisel:hardenedclay1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 18
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 6
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 14
+    }
+  },
+  "blocks": [
+    [-13, 0, 21, "B", "ribs"],
+    [-8, 0, 21, "B", "ribs"],
+    [-13, 0, 24, "B", "ribs"],
+    [-8, 0, 24, "B", "ribs"],
+    [-13, 0, 30, "B", "ribs"],
+    [-8, 0, 30, "B", "ribs"],
+    [-13, 1, 21, "B", "ribs"],
+    [-8, 1, 21, "B", "ribs"],
+    [-13, 1, 24, "B", "ribs"],
+    [-8, 1, 24, "B", "ribs"],
+    [-13, 1, 30, "B", "ribs"],
+    [-8, 1, 30, "B", "ribs"],
+    [-13, 2, 21, "B", "ribs"],
+    [-8, 2, 21, "B", "ribs"],
+    [-13, 2, 24, "B", "ribs"],
+    [-8, 2, 24, "B", "ribs"],
+    [-13, 2, 30, "B", "ribs"],
+    [-8, 2, 30, "B", "ribs"],
+    [-13, 3, 21, "C", "ribs"],
+    [-12, 3, 21, "C", "ribs"],
+    [-9, 3, 21, "C", "ribs"],
+    [-8, 3, 21, "C", "ribs"],
+    [-13, 3, 24, "C", "ribs"],
+    [-12, 3, 24, "C", "ribs"],
+    [-9, 3, 24, "C", "ribs"],
+    [-8, 3, 24, "C", "ribs"],
+    [-13, 3, 30, "C", "ribs"],
+    [-12, 3, 30, "C", "ribs"],
+    [-9, 3, 30, "C", "ribs"],
+    [-8, 3, 30, "C", "ribs"],
+    [-12, 4, 21, "C", "ribs"],
+    [-11, 4, 21, "L", "ribs"],
+    [-10, 4, 21, "L", "ribs"],
+    [-9, 4, 21, "C", "ribs"],
+    [-12, 4, 22, "V", "links"],
+    [-9, 4, 22, "V", "links"],
+    [-12, 4, 23, "V", "links"],
+    [-9, 4, 23, "V", "links"],
+    [-12, 4, 24, "C", "ribs"],
+    [-11, 4, 24, "L", "ribs"],
+    [-10, 4, 24, "L", "ribs"],
+    [-9, 4, 24, "C", "ribs"],
+    [-12, 4, 25, "V", "links"],
+    [-9, 4, 25, "V", "links"],
+    [-12, 4, 26, "V", "links"],
+    [-9, 4, 26, "V", "links"],
+    [-12, 4, 27, "V", "links"],
+    [-9, 4, 27, "V", "links"],
+    [-12, 4, 28, "V", "links"],
+    [-9, 4, 28, "V", "links"],
+    [-12, 4, 29, "V", "links"],
+    [-9, 4, 29, "V", "links"],
+    [-12, 4, 30, "C", "ribs"],
+    [-11, 4, 30, "L", "ribs"],
+    [-10, 4, 30, "L", "ribs"],
+    [-9, 4, 30, "C", "ribs"]
+  ],
+  "changes": [],
+  "protect": [
+    "Crop beds, irrigation and blue glass path",
+    "Rail and machinery below the field deck"
+  ],
+  "notes": [
+    "The blue glass path passes through three lit arches. Two copper-colored mosaic shoulders frame the lamps. The opening is four blocks wide.",
+    "The builder checked all three arches and the two glass rows. Both lanes have three blocks of headroom from the south approach to the north apron. The lowest measured block light was 10."
+  ]
+}

@@ -18,6 +18,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Press entry](press-entry/) | 1 | Built. Two low markers at the press hall entrance. | The third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing |
 | [Press skylight](press-skylight/) | 1 | Built. Three silver ribs and two blue glass strips. | The west oak joint above the press approach, directly south of the first silver rib |
 | [Harvest walks](harvest-walks/) | 1 | Built. Two level field crossings with four recessed lamps. | The crafting table at the field edge |
+| [Harvest ribs](harvest-ribs/) | 1 | Built. Three terracotta arches on the blue path. | The ladder rung level with the middle gallery floor at foot height |
 | [Boathouse](boathouse/) | 5 | Built. Covered slip with two seats and boat storage. | The center floor tile of pearl house |
 | [Harvest lobby](harvest-lobby/) | 2 | Built. Three linked landings with a six-pane gallery window. | The ladder rung level with the middle gallery floor at foot height |
 | [Lake bench](lake-bench/) | 1 | Built. Spruce bench with a framed view of the lake. | The center floor tile of pearl house |

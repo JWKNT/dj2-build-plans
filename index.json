@@ -1632,6 +1632,16 @@
       "plan": "wheel-walk/plan.json",
       "structure": "wheel-walk/structure.nbt",
       "blocks": 200
+    },
+    {
+      "id": "harvest-ribs",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Pier crew",
+      "anchor": "the ladder rung level with the middle gallery floor at foot height",
+      "plan": "harvest-ribs/plan.json",
+      "structure": "harvest-ribs/structure.nbt",
+      "blocks": 56
     }
   ],
   "assemblies": [
