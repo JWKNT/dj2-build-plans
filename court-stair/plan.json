@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "project": "court-stair",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      4,
+      -18
+    ],
+    [
+      1,
+      10,
+      -12
+    ]
+  ],
+  "phases": {
+    "house": "Fit the five-block guard along the house side of the loft. Keep the landing temporarily closed while the drop is open.",
+    "flight": "Start at the court and climb south one block per tread. All six stone stairs are straight, lower half, facing south.",
+    "stringer": "Follow the west side of the treads with graphite Tyrian. Carry the strip level for one more block beside the top landing. Leave the windows beneath it visible.",
+    "garden": "Cap the graphite with alternating Neon glowstone and andesite. Finish with andesite next to the landing. Remove temporary supports, check the full flight and open the landing."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:andesite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 7
+    },
+    "D": {
+      "id": "chisel:diorite",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 1
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 7
+    },
+    "G": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "S": {
+      "id": "minecraft:stone_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [-1, 4, -18, "E", "stringer"],
+    [0, 4, -18, "S", "flight"],
+    [-1, 5, -18, "G", "garden"],
+    [-1, 5, -17, "E", "stringer"],
+    [0, 5, -17, "S", "flight"],
+    [-1, 6, -17, "A", "garden"],
+    [-1, 6, -16, "E", "stringer"],
+    [0, 6, -16, "S", "flight"],
+    [-1, 7, -16, "G", "garden"],
+    [-1, 7, -15, "E", "stringer"],
+    [0, 7, -15, "S", "flight"],
+    [-1, 8, -15, "A", "garden"],
+    [-1, 8, -14, "E", "stringer"],
+    [0, 8, -14, "S", "flight"],
+    [-1, 9, -14, "G", "garden"],
+    [-1, 9, -13, "E", "stringer"],
+    [0, 9, -13, "S", "flight"],
+    [-1, 9, -12, "E", "stringer"],
+    [1, 10, -17, "A", "house"],
+    [1, 10, -16, "D", "house"],
+    [1, 10, -15, "A", "house"],
+    [1, 10, -14, "G", "house"],
+    [-1, 10, -13, "A", "garden"],
+    [1, 10, -13, "A", "house"],
+    [-1, 10, -12, "A", "garden"]
+  ],
+  "changes": [],
+  "protect": [
+    "Loft landing",
+    "Roof walk",
+    "House glazing",
+    "Turn at the foot of the stairs"
+  ],
+  "notes": [
+    "Six steps lead from [North Court](../north-court/) to the [loft](../loft-stair/). The west guard follows the steps. The east guard stays level with the [roof walk](../roof-walk/).",
+    "The structure contains the new stair and both guards. Keep the existing landing floor. The temporary barrier across the top of the flight is excluded.",
+    "The [clearance survey](path.json) includes three air blocks above each step and both approaches. Block light ranges from 10 to 14. The crew walked the completed flight both ways."
+  ]
+}

@@ -1421,6 +1421,16 @@
       "plan": "court-canopy/plan.json",
       "structure": "court-canopy/structure.nbt",
       "blocks": 37
+    },
+    {
+      "id": "court-stair",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "court-stair/plan.json",
+      "structure": "court-stair/structure.nbt",
+      "blocks": 25
     }
   ],
   "assemblies": [

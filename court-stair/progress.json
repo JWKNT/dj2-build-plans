@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "court-stair",
+  "completed_phases": [
+    "house",
+    "flight",
+    "stringer",
+    "garden"
+  ],
+  "checked": []
+}
