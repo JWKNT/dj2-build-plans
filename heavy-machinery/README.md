@@ -34,9 +34,9 @@ Before installation, the 119 open road spaces registered light levels 11–14. B
 
 ![Plan and unfolded climb to the three feed positions](arc-access.svg)
 
-Start at east 57, north 4 and climb toward the back of the bay. Turn west on the landing and follow the gallery south. The [flight and silver supports](arc-access.json) are in place. Align the [structure](arc-access.nbt) at east 55, up 1, north 9. The glass rails are pending.
+Start at east 57, north 4 and climb toward the back of the bay. Turn west on the landing and follow the gallery south. The [flight, silver supports and glass rails](arc-access.json) are in place. Align the [structure](arc-access.nbt) at east 55, up 1, north 9. The sixteen Light glass blocks wrap the outside of the turn and separate the two flights. Leave the west side of the gallery open for the furnace.
 
-The crew walked the entire route in both directions before and after fitting the supports. Light at foot level measured 10–12. The supports clear the existing diagonal wire. Keep the area behind the furnace open for the power drop and slag outlet.
+The crew walked the entire route in both directions after fitting the glass. Light at foot level measured 10–12. The closest glass sits 0.83 blocks from the sampled diagonal wire. Keep the area behind the furnace open for the power drop and slag outlet.
 
 The three planned feed faces are 3.06 to 3.66 blocks from eye level at position 6. Verify the actual hatches after forming the furnace. Leave the old furnace in service until the move.
 

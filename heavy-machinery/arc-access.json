@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -14,17 +14,18 @@
       -9
     ],
     [
-      57,
-      4,
+      58,
+      5,
       -5
     ]
   ],
-  "status": "Flight, landing and rail supports installed. Glazing pending.",
+  "status": "Stair and rails built. West edge open to the planned furnace.",
   "palette": {
     "G": "chisel:tyrian@13",
     "T": "chisel:tyrian@15",
     "N": "undergroundbiomes:igneous_stone_stairs_north@1",
-    "W": "undergroundbiomes:igneous_stone_stairs_west@1"
+    "W": "undergroundbiomes:igneous_stone_stairs_west@1",
+    "V": "chisel:glass@4"
   },
   "blocks": [
     [
@@ -138,13 +139,126 @@
       -5,
       "T",
       "rail seat"
+    ],
+    [
+      55,
+      5,
+      -5,
+      "V",
+      "rail"
+    ],
+    [
+      55,
+      5,
+      -9,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      5,
+      -9,
+      "V",
+      "rail"
+    ],
+    [
+      57,
+      4,
+      -9,
+      "V",
+      "rail"
+    ],
+    [
+      57,
+      5,
+      -9,
+      "V",
+      "rail"
+    ],
+    [
+      58,
+      3,
+      -7,
+      "V",
+      "rail"
+    ],
+    [
+      58,
+      4,
+      -7,
+      "V",
+      "rail"
+    ],
+    [
+      58,
+      3,
+      -8,
+      "V",
+      "rail"
+    ],
+    [
+      58,
+      4,
+      -8,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      4,
+      -6,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      4,
+      -7,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      3,
+      -6,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      3,
+      -7,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      5,
+      -6,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      5,
+      -7,
+      "V",
+      "rail"
+    ],
+    [
+      56,
+      2,
+      -6,
+      "V",
+      "rail"
     ]
   ],
   "counts": {
     "N": 3,
     "G": 4,
     "W": 1,
-    "T": 8
+    "T": 8,
+    "V": 16
   },
   "walk": [
     [
@@ -382,7 +496,9 @@
       2,
       1,
       0
-    ]
+    ],
+    "glass_verified": 16
   },
-  "sampled_wire_gap_to_rail_seats": 0.83
+  "sampled_wire_gap_to_rail_seats": 0.83,
+  "sampled_wire_gap_to_glass": 0.83
 }

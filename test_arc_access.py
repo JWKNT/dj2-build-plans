@@ -53,3 +53,16 @@ class FurnaceAccess(unittest.TestCase):
         for a,b,c,length in self.plan['top_face_distances']:
             self.assertAlmostEqual(length,dist((x,y+2.62,z),(a,b+1,c)),places=2)
             self.assertLess(length,4.3)
+
+    def test_glazing(self):
+        p = self.plan
+        rails = {q for q,c in self.grid.items() if c=='V'}
+        self.assertEqual(p['palette']['V'], 'chisel:glass@4')
+        self.assertEqual(len(rails), 16)
+        self.assertEqual(p['verification']['glass_verified'], len(rails))
+        self.assertGreater(p['sampled_wire_gap_to_glass'], .6)
+        self.assertGreaterEqual(min(p['verification']['foot_light']), 8)
+        self.assertEqual(len(p['verification']['foot_light']), len(p['walk']))
+        self.assertEqual(p['verification']['round_trip'], list(range(9))+list(range(7,-1,-1)))
+        self.assertEqual(p['bounds'], [[f(axis) for axis in zip(*self.grid)] for f in (min,max)])
+        self.assertFalse(any(x==55 and -8<=z<=-6 for x,y,z in rails))
