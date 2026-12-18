@@ -1625,13 +1625,13 @@
     },
     {
       "id": "wheel-walk",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
       "plan": "wheel-walk/plan.json",
       "structure": "wheel-walk/structure.nbt",
-      "blocks": 200
+      "blocks": 198
     },
     {
       "id": "harvest-ribs",
@@ -1645,8 +1645,8 @@
     },
     {
       "id": "wheel-narrows",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "North",
       "anchor": "the center floor tile under the future main controller in Aster Hall",
       "plan": "wheel-narrows/plan.json",

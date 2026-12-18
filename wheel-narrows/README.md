@@ -1,6 +1,6 @@
 # Wheel Narrows
 
-**In progress** · North · Revision 1
+**Built** · North · Revision 2
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,8 @@ Anchor at the center floor tile under the future main controller in Aster Hall. 
 
 Follow the blue edges north from [Wheel Walk](../wheel-walk/). This is the southern leg of the new west approach to Aster Hall. The north end stops five blocks south of the hall centerline.
 Bring 38 blue Tyrian, 26 silver Tyrian, 22 steel glass and four Aqua Lamps. Two of the glass blocks can come from the old guard.
-The opening replaces two glass blocks on the Wheel Walk drawing. Fit a temporary barrier across both lanes at the north end until the turn is ready. Walk both lanes and check the light before opening.
+The crew recovered the two glass blocks from the bend and reused them on the rails. Both lanes were walked end to end in each direction. The recorded light range was 11 to 14.
+Keep a temporary stop across the northern end until the [Aster Iris](../aster-iris/) return is complete. The [combined floor drawing](../aster-iris/crossing.svg) shows how the lanes meet.
 
 ## Construction order
 

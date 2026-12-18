@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "wheel-walk",
   "completed_phases": [
     "deck",

@@ -21,16 +21,27 @@ class PressBalcony(unittest.TestCase):
                     self.assertNotIn((x,y,z),g)
         self.assertEqual(g[1,1,-10], 'G')
 
-    def test_three_entrances(self):
+    def test_four_entrances(self):
         root = Path(__file__).resolve().parent
         def plan(name):
             return json.loads((root/name/'plan.json').read_text())
         walk = plan('wheel-walk')
         g = {tuple(r[:3]):r[3] for r in walk['blocks']}
-        self.assertEqual(len(g),200)
-        self.assertEqual(Counter(g.values()),dict(B=88,S=54,F=15,L=8,V=34,N=1))
+        self.assertEqual(len(g),198)
+        self.assertEqual(Counter(g.values()),dict(B=88,S=54,F=15,L=8,V=32,N=1))
         self.assertEqual(g[9,0,-17],'N')
         self.assertEqual(walk['palette']['N']['properties']['facing'],'north')
+        narrows = {(x+39,y,z-42):k for x,y,z,k,_ in plan('wheel-narrows')['blocks']}
+        self.assertFalse(set(narrows).intersection(g))
+        for lane in (-1,0):
+            self.assertEqual(g[lane,0,-22],'B')
+            self.assertEqual(narrows[lane,0,-23],'S')
+            for y in range(1,4):
+                self.assertNotIn((lane,y,-22),g)
+                self.assertNotIn((lane,y,-23),narrows)
+        for post in (-2,1):
+            self.assertEqual(g[post,1,-22],'B')
+            self.assertEqual(narrows[post,1,-23],'V')
         old = {tuple(r[:3]) for r in plan('press-balcony')['blocks']}
         self.assertFalse(old.intersection(g))
         front = {tuple(r[:3]) for r in plan('wheel-front')['blocks']}

@@ -22,8 +22,8 @@
 <text x="640" y="24">16</text>
 <text x="23" y="58">-22</text>
 <rect x="48" y="38" width="30" height="30" rx="3" fill="#205584"/><text x="63" y="58" fill="#fff">B</text>
-<rect x="80" y="38" width="30" height="30" rx="3" fill="#97dcf9"/><text x="95" y="58" fill="#102330">V</text>
-<rect x="112" y="38" width="30" height="30" rx="3" fill="#97dcf9"/><text x="127" y="58" fill="#102330">V</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
+<rect x="112" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="58" fill="#fff">.</text>
 <rect x="144" y="38" width="30" height="30" rx="3" fill="#205584"/><text x="159" y="58" fill="#fff">B</text>
 <rect x="176" y="38" width="30" height="30" rx="3" fill="#97dcf9"/><text x="191" y="58" fill="#102330">V</text>
 <rect x="208" y="38" width="30" height="30" rx="3" fill="#97dcf9"/><text x="223" y="58" fill="#102330">V</text>
