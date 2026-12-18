@@ -1,12 +1,13 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "winter-gallery",
   "completed_phases": [
     "paving",
     "post",
     "beams",
-    "terrace"
+    "terrace",
+    "field"
   ],
   "checked": []
 }

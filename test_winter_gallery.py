@@ -36,7 +36,21 @@ class WinterGallery(unittest.TestCase):
         self.assertEqual(south,{q for q,r in self.grid.items() if r[1]=='terrace'})
         self.assertEqual(len([r for r in self.plan['changes'] if r[3]=='R']),11)
         light = json.loads((Path(__file__).resolve().parent/'winter-gallery/light.json').read_text())
-        for key,n in [('roof',92),('walk',62)]:
+        for key,n in [('roof',92),('walk',62),('field',8)]:
             self.assertEqual(len({tuple(r[:3]) for r in light[key]}),n)
             self.assertGreaterEqual(min(r[3] for r in light[key]),8)
         self.assertEqual(light['anchor'],self.plan['anchor'])
+
+    def test_crop_opening(self):
+        self.assertIn('field',self.progress['completed_phases'])
+        self.assertEqual({q for q,r in self.grid.items() if r==('S','field')},
+                         {(2,0,z) for z in range(16,20)})
+        stair = self.plan['palette']['S']
+        self.assertEqual((stair['id'],stair['meta']),('undergroundbiomes:igneous_stone_stairs_west',1))
+        self.assertEqual(stair['properties'],dict(facing='west',half='bottom',shape='straight',type='black_granite'))
+        old = {tuple(r[:3]):r[3] for r in self.plan['changes']}
+        self.assertEqual(old[2,1,16],'C')
+        self.assertEqual([old[2,0,z] for z in range(16,20)],list('TTMT'))
+        for z in range(16,20):
+            for h in (-1,1,2,3):
+                self.assertNotIn((2,h,z),self.grid)

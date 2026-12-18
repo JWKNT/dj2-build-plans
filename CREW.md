@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit the [winter gallery](winter-gallery/) ceiling lights | Finish the garden entrance | Check roof lighting |
-| Pier crew | Frame the south garden entrance | Tie the new glass to the terrace | Inspect both openings |
-| North | Guard the vent walk | Survey a direct stair to the workshop | Check clearances below the machines |
+| House lead | Open the [Winter Gallery](winter-gallery/) to the crop deck | Survey an upper connection to the cactus walk | Draw the workshop stair |
+| Pier crew | Survey the west glass line of the cactus farm | Check materials for the roof frame | Keep the sand and irrigation intact |
+| North | Build the workshop stair from the machine floor | Test both landings and rails | Return spare treads to storage |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.

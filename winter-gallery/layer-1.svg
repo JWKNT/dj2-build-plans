@@ -99,7 +99,7 @@
 <rect x="48" y="614" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="634" fill="#fff">.</text>
 <rect x="80" y="614" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="634" fill="#fff">.</text>
 <rect x="112" y="614" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="634" fill="#fff">.</text>
-<rect x="144" y="614" width="30" height="30" rx="3" fill="#213443"/><text x="159" y="634" fill="#fff">.</text>
+<rect x="144" y="614" width="30" height="30" rx="3" fill="#ff8974"/><text x="159" y="634" fill="#102330">×</text>
 <text x="23" y="666">17</text>
 <rect x="48" y="646" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="666" fill="#fff">.</text>
 <rect x="80" y="646" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="666" fill="#fff">.</text>

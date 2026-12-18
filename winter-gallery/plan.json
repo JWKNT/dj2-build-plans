@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "winter-gallery",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the western floor tile under the first oak arch south of the West Outlook",
@@ -26,7 +26,8 @@
     "paving": "Leave the stone in place. Carve a braid under each oak arch and paired rows of arrayed bricks in the middle of every bay. Leave a row of big tiles on each side of the bricks.",
     "post": "Support the west end of the first arch with a vertical oak log between the parapet and the projecting timber.",
     "beams": "Place ornate glowstone under the glass landing at the first arch. Use one Aqua Lamp at each of the other five. Preserve the skylight over the north arch. Check both levels before taking down temporary lighting.",
-    "terrace": "Raise two steel glass fins from the outer sides of the last arch. Fit an Aqua Lamp to the south face of each lower glass block. Keep the center open."
+    "terrace": "Raise two steel glass fins from the outer sides of the last arch. Fit an Aqua Lamp to the south face of each lower glass block. Keep the center open.",
+    "field": "From the crop deck, face west and lay four black granite stairs between the oak posts. Test the full width from both sides."
   },
   "palette": {
     "A": {
@@ -45,6 +46,14 @@
       },
       "count": 12
     },
+    "C": {
+      "id": "minecraft:chest",
+      "meta": 4,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 0
+    },
     "G": {
       "id": "chisel:glass",
       "meta": 9,
@@ -60,6 +69,14 @@
         "variation": "1"
       },
       "count": 1
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
     },
     "O": {
       "id": "minecraft:log",
@@ -85,6 +102,17 @@
         "facing": "up"
       },
       "count": 0
+    },
+    "S": {
+      "id": "undergroundbiomes:igneous_stone_stairs_west",
+      "meta": 1,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 4
     },
     "T": {
       "id": "chisel:cobblestone",
@@ -136,12 +164,16 @@
     [1, 0, 15, "B", "paving"],
     [0, 0, 16, "T", "paving"],
     [1, 0, 16, "T", "paving"],
+    [2, 0, 16, "S", "field"],
     [0, 0, 17, "A", "paving"],
     [1, 0, 17, "A", "paving"],
+    [2, 0, 17, "S", "field"],
     [0, 0, 18, "A", "paving"],
     [1, 0, 18, "A", "paving"],
+    [2, 0, 18, "S", "field"],
     [0, 0, 19, "T", "paving"],
     [1, 0, 19, "T", "paving"],
+    [2, 0, 19, "S", "field"],
     [0, 0, 20, "B", "paving"],
     [1, 0, 20, "B", "paving"],
     [0, 0, 21, "T", "paving"],
@@ -287,16 +319,53 @@
       25,
       "R",
       "Remove the old torch once both approaches and the roof have permanent lighting."
+    ],
+    [
+      2,
+      1,
+      16,
+      "C",
+      "Clear the old lending chest after checking all slots. Retain the chest for reuse."
+    ],
+    [
+      2,
+      0,
+      16,
+      "T",
+      "Lift the raised edging. Leave the support below it untouched."
+    ],
+    [
+      2,
+      0,
+      17,
+      "T",
+      "Lift the raised edging. Leave the support below it untouched."
+    ],
+    [
+      2,
+      0,
+      18,
+      "M",
+      "Lift the raised edging. Leave the support below it untouched."
+    ],
+    [
+      2,
+      0,
+      19,
+      "T",
+      "Lift the raised edging. Leave the support below it untouched."
     ]
   ],
   "protect": [
     "Planters and blue orchids along the garden edge",
     "The glass landing of the Lookout Stair",
-    "Both lanes from floor to beams"
+    "Both lanes from floor to beams",
+    "Farm deck and light below the field stair"
   ],
   "notes": [
     "Follow the level doorway from the chairs in the [West Outlook](../west-outlook/). The first braid is three blocks south of the threshold. The next five are spaced five blocks apart.",
     "This drawing covers the new paving, first post and lighting. The oak frame, planters and window glass stay in place. Keep both lanes open to the terrace.",
-    "The [light check](light.json) records both lanes and the exposed roof after the torches came down. Heights and distances use the floor anchor."
+    "The [light check](light.json) records both lanes and the exposed roof after the torches came down. Heights and distances use the floor anchor.",
+    "The opening to the crop beds is in the fourth bay from the outlook. Leave the glowstone in the farm floor under the third tread from the north."
   ]
 }

@@ -1575,13 +1575,13 @@
     },
     {
       "id": "winter-gallery",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the western floor tile under the first oak arch south of the West Outlook",
       "plan": "winter-gallery/plan.json",
       "structure": "winter-gallery/structure.nbt",
-      "blocks": 65
+      "blocks": 69
     }
   ],
   "assemblies": [
