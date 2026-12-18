@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "project": "forge-crossing",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      -3,
+      -7
+    ],
+    [
+      8,
+      2,
+      -2
+    ]
+  ],
+  "phases": {
+    "star": "Set the small tile center between the two existing floor lamps, one block south. Reuse the existing braid on the northeast diagonal. Extend the south edge to the stair rail.",
+    "sill": "Carry the three central stripes across the narrow threshold at the foot of the press approach.",
+    "ceiling": "Extend the two silver ribs around a pair of Workshop Lamps. Continue the bronze band between two blue edges, wrapping the south edge one block farther east."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 11
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 5
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 3
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 7
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    },
+    "V": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "W": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
+    }
+  },
+  "blocks": [
+    [0, -3, -7, "A", "sill"],
+    [4, -3, -7, "S", "star"],
+    [5, -3, -7, "A", "star"],
+    [6, -3, -7, "S", "star"],
+    [0, -3, -6, "S", "sill"],
+    [5, -3, -6, "R", "star"],
+    [6, -3, -6, "A", "star"],
+    [0, -3, -5, "A", "sill"],
+    [4, -3, -5, "A", "star"],
+    [5, -3, -5, "A", "star"],
+    [6, -3, -5, "S", "star"],
+    [7, -3, -5, "A", "star"],
+    [8, -3, -5, "A", "star"],
+    [5, -3, -4, "R", "star"],
+    [6, -3, -4, "A", "star"],
+    [7, -3, -4, "R", "star"],
+    [4, -3, -3, "S", "star"],
+    [5, -3, -3, "A", "star"],
+    [6, -3, -3, "S", "star"],
+    [7, -3, -3, "A", "star"],
+    [8, -3, -3, "S", "star"],
+    [4, 2, -7, "V", "ceiling"],
+    [5, 2, -7, "V", "ceiling"],
+    [4, 2, -6, "W", "ceiling"],
+    [5, 2, -6, "W", "ceiling"],
+    [4, 2, -5, "V", "ceiling"],
+    [5, 2, -5, "V", "ceiling"],
+    [4, 2, -4, "B", "ceiling"],
+    [5, 2, -4, "B", "ceiling"],
+    [4, 2, -3, "F", "ceiling"],
+    [5, 2, -3, "F", "ceiling"],
+    [4, 2, -2, "B", "ceiling"],
+    [5, 2, -2, "B", "ceiling"],
+    [6, 2, -2, "B", "ceiling"]
+  ],
+  "changes": [
+    [
+      0,
+      -3,
+      -7,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      0,
+      -3,
+      -6,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      0,
+      -3,
+      -5,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      4,
+      -3,
+      -7,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      4,
+      -3,
+      -5,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      4,
+      -3,
+      -3,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      5,
+      -3,
+      -7,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      5,
+      -3,
+      -6,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      5,
+      -3,
+      -5,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      5,
+      -3,
+      -4,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      5,
+      -3,
+      -3,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      6,
+      -3,
+      -7,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      6,
+      -3,
+      -6,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      6,
+      -3,
+      -5,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      6,
+      -3,
+      -4,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      6,
+      -3,
+      -3,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      7,
+      -3,
+      -5,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      7,
+      -3,
+      -4,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      7,
+      -3,
+      -3,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      8,
+      -3,
+      -5,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ],
+    [
+      8,
+      -3,
+      -3,
+      "T",
+      "Carve in place with an iron chisel in single mode."
+    ]
+  ],
+  "protect": [
+    "Black and white rosette and the Celtic inlay",
+    "Both floor lamps and stair rail",
+    "The original forge runner and glazed light well",
+    "Existing stair and its landing"
+  ],
+  "notes": [
+    "The new stone star joins the [Forge Runner](../forge-runner/) to the black and white rosette. Use the existing forge as the origin.",
+    "Carve the floor without lifting a tile. From Big Tile, step back once for Arrayed Bricks or twice for Braid. Step forward once for Small Tiles.",
+    "Carry four silver Factory panels, two bronze Factory panels, five blue Tyrian and two Workshop Lamps. Keep the glazed light well in the [Forge Ceiling](../forge-ceiling/)."
+  ]
+}

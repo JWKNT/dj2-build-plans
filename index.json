@@ -1501,6 +1501,16 @@
       "plan": "loft-guard/plan.json",
       "structure": "loft-guard/structure.nbt",
       "blocks": 23
+    },
+    {
+      "id": "forge-crossing",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "forge-crossing/plan.json",
+      "structure": "forge-crossing/structure.nbt",
+      "blocks": 34
     }
   ],
   "assemblies": [
