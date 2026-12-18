@@ -35,3 +35,25 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'hatch.nbt').read_bytes())
         for code in set(new.values()):
             self.assertIn(hatch['palette'][code].split('@')[0].encode(), raw)
+
+    def test_hillside(self):
+        depth = read('depths.json')
+        arch = read(depth['hillside'])
+        ladder = read(depth['access'])
+        self.assertEqual(arch['anchor'], ladder['anchor'])
+        self.assertEqual(arch['axes'], ladder['axes'])
+        built = {tuple(row[:3]): row[3] for row in arch['blocks']}
+        opening = set(map(tuple, arch['keep_clear']))
+        self.assertEqual(len(built), 15)
+        self.assertEqual(len(opening), 9)
+        self.assertTrue(opening.isdisjoint(built))
+        self.assertEqual({q for q, k in built.items() if k == 'L'},
+                         {(79, -35, 10), (81, -35, 10), (80, -31, 10)})
+        reserved = set(built) | opening
+        self.assertTrue(reserved.isdisjoint(tuple(row[:3]) for row in ladder['blocks']))
+        for x, y, z, _ in depth['treads']:
+            self.assertTrue(reserved.isdisjoint((x, y + h, z) for h in range(4)))
+        self.assertIn([78, -30, 10, None], depth['treads'])
+        raw = gzip.decompress((SITE / 'hillside.nbt').read_bytes())
+        for k in set(built.values()):
+            self.assertIn(arch['palette'][k].split('@')[0].encode(), raw)

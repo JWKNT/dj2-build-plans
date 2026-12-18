@@ -20,6 +20,14 @@ Four temporary torches mark the foot of the rope. The 49 readings one block abov
 
 Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
 
+### Hillside arch
+
+[15 blocks and clearance](hillside.json) · [Java structure](hillside.nbt)
+
+At the foot of the rope, step south onto the blue tile between two floor lamps. Leave the earth under the west post in place. The east post has a graphite foundation over the slope. The opening is three blocks wide and three high. Block light measured 13–14 across all nine open cells.
+
+The top of the arch sits at −31. The next flight crosses at −30 through −28. The short side of the stair lands directly on the west post. Keep the opening clear as the landings expand.
+
 The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stairs and lower rooms remain unbuilt.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
