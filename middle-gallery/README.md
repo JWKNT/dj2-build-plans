@@ -20,7 +20,7 @@ Use `python3 lookup.py middle-gallery 0 0 0 --reserved` for the areas that shoul
 
 [Five sign locations and text](directions.json) · [Java sign structure](directions.nbt)
 
-Face north at both entrances. The signs face south. Their supports sit one block north of each marked cell. The signs use the same ladder anchor as the main plan and are a separate layer.
+The HARVEST and HUB signs flank the switchback window at eye level, at (1, 9, −5) and (4, 9, −5). Face north at both entrances. The signs face south. Their supports sit one block north of each marked cell. The signs use the same ladder anchor as the main plan and are a separate layer.
 
 | Stair | West sign | East sign |
 |---|---|---|
