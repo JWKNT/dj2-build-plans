@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "project": "kiln-road",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -11,
+      -3,
+      -17
+    ],
+    [
+      2,
+      -3,
+      -8
+    ]
+  ],
+  "phases": {
+    "stairs": "Follow the small tiles down the center of the landing. The three braided tiles mark the drop to the lower passage.",
+    "window": "Keep both lanes open at West Dispatch. Bend the line of small tiles one block south between the lamps and the dispatch chest.",
+    "kiln": "Center the nine-tile inset between the metal aisle and the dispatch wall. Place a single braid on either side of the middle tile.",
+    "tools": "Carry two staggered bands past the wheel and quern. Join the existing west edge of the forge crossing."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 26
+    },
+    "P": {
+      "id": "chisel:tyrian",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 0
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 9
+    },
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 21
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-11, -3, -17, "R", "stairs"],
+    [-10, -3, -17, "S", "stairs"],
+    [-9, -3, -17, "R", "stairs"],
+    [-8, -3, -17, "A", "window"],
+    [-7, -3, -17, "A", "window"],
+    [-6, -3, -17, "A", "window"],
+    [-11, -3, -16, "A", "stairs"],
+    [-10, -3, -16, "S", "stairs"],
+    [-9, -3, -16, "S", "stairs"],
+    [-8, -3, -16, "S", "window"],
+    [-7, -3, -16, "S", "window"],
+    [-6, -3, -16, "S", "window"],
+    [-5, -3, -16, "S", "window"],
+    [-4, -3, -16, "A", "window"],
+    [-3, -3, -16, "A", "window"],
+    [-2, -3, -16, "A", "kiln"],
+    [-1, -3, -16, "R", "kiln"],
+    [0, -3, -16, "A", "kiln"],
+    [-11, -3, -15, "A", "stairs"],
+    [-10, -3, -15, "S", "stairs"],
+    [-9, -3, -15, "A", "stairs"],
+    [-8, -3, -15, "A", "window"],
+    [-7, -3, -15, "A", "window"],
+    [-6, -3, -15, "A", "window"],
+    [-5, -3, -15, "A", "window"],
+    [-4, -3, -15, "S", "window"],
+    [-3, -3, -15, "S", "window"],
+    [-2, -3, -15, "S", "kiln"],
+    [-1, -3, -15, "S", "kiln"],
+    [0, -3, -15, "S", "kiln"],
+    [-11, -3, -14, "A", "stairs"],
+    [-10, -3, -14, "S", "stairs"],
+    [-9, -3, -14, "A", "stairs"],
+    [-2, -3, -14, "A", "kiln"],
+    [-1, -3, -14, "R", "kiln"],
+    [0, -3, -14, "A", "kiln"],
+    [-11, -3, -13, "A", "stairs"],
+    [-10, -3, -13, "S", "stairs"],
+    [-9, -3, -13, "R", "stairs"],
+    [1, -3, -13, "S", "tools"],
+    [2, -3, -13, "A", "tools"],
+    [-11, -3, -12, "A", "stairs"],
+    [-10, -3, -12, "S", "stairs"],
+    [-9, -3, -12, "R", "stairs"],
+    [1, -3, -12, "A", "tools"],
+    [2, -3, -12, "S", "tools"],
+    [-11, -3, -11, "A", "stairs"],
+    [-10, -3, -11, "S", "stairs"],
+    [-9, -3, -11, "R", "stairs"],
+    [1, -3, -11, "R", "tools"],
+    [2, -3, -11, "A", "tools"],
+    [1, -3, -10, "R", "tools"],
+    [2, -3, -10, "A", "tools"],
+    [1, -3, -9, "A", "tools"],
+    [2, -3, -9, "S", "tools"],
+    [1, -3, -8, "S", "tools"]
+  ],
+  "changes": [
+    [
+      -3,
+      -1,
+      -16,
+      "P",
+      "Lift this freestanding block. Keep the sign, chest and wall behind it intact."
+    ],
+    [
+      -3,
+      -2,
+      -16,
+      "P",
+      "Lift this freestanding block. Keep the sign, chest and wall behind it intact."
+    ],
+    [
+      -11,
+      -3,
+      -17,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -11,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -11,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -10,
+      -3,
+      -17,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -10,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -10,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -9,
+      -3,
+      -17,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -9,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -9,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -8,
+      -3,
+      -17,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -8,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -8,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -7,
+      -3,
+      -17,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -7,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -7,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -6,
+      -3,
+      -17,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -6,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -6,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -5,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -5,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -4,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -4,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -3,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -3,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -2,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -2,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -2,
+      -3,
+      -14,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -1,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -1,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      -1,
+      -3,
+      -14,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      0,
+      -3,
+      -16,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      0,
+      -3,
+      -15,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      0,
+      -3,
+      -14,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      1,
+      -3,
+      -13,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      1,
+      -3,
+      -12,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      1,
+      -3,
+      -11,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      1,
+      -3,
+      -10,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      1,
+      -3,
+      -9,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      1,
+      -3,
+      -8,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      2,
+      -3,
+      -13,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      2,
+      -3,
+      -12,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      2,
+      -3,
+      -11,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      2,
+      -3,
+      -10,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ],
+    [
+      2,
+      -3,
+      -9,
+      "T",
+      "Carve in place. Keep the supporting layer intact."
+    ]
+  ],
+  "protect": [
+    "West Dispatch chest, sign and wall",
+    "Glazed window, lamps and both rails",
+    "Metal aisle and kiln",
+    "Quern, spinning wheel and stair landing"
+  ],
+  "notes": [
+    "The tread pattern runs from the window by the west stair to the [forge crossing](../forge-crossing/). Use the same forge anchor.",
+    "Keep the two blocks in front of the shared jamb of [West Dispatch](../west-dispatch/) open. Recover both plain Tyrian blocks from the aisle, starting at the top.",
+    "Use a single-mode chisel. From Big Tile step forward once for Small Tiles, back once for Arrayed Bricks or back twice for Braid. The first 12 tiles by the stair were in place before the main run.",
+    "The [walk survey](path.json) includes 63 positions with three clear blocks above the floor. Foot level light ranges from 10 to 14."
+  ]
+}

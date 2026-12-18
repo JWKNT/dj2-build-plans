@@ -1521,6 +1521,16 @@
       "plan": "sky-display/plan.json",
       "structure": "sky-display/structure.nbt",
       "blocks": 15
+    },
+    {
+      "id": "kiln-road",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "kiln-road/plan.json",
+      "structure": "kiln-road/structure.nbt",
+      "blocks": 56
     }
   ],
   "assemblies": [
