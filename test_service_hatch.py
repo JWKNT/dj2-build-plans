@@ -57,3 +57,28 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'hillside.nbt').read_bytes())
         for k in set(built.values()):
             self.assertIn(arch['palette'][k].split('@')[0].encode(), raw)
+
+    def test_pilot(self):
+        depth = read('depths.json')
+        ladder = read(depth['access'])
+        arch = read(depth['hillside'])
+        pilot = read(depth['pilot'])
+        self.assertEqual(pilot['anchor'], ladder['anchor'])
+        self.assertEqual(pilot['axes'], ladder['axes'])
+        low = pilot['bounds'][0][1]
+        cells = {tuple(r[:3]): r[3] for r in pilot['blocks']}
+        self.assertEqual(len(cells), len(pilot['blocks']))
+        self.assertEqual({p for p, key in cells.items() if key == 'R'},
+                         {(80, h, 9) for h in range(low, -34)})
+        self.assertIn([80, -34, 9, 'R', 'rope'], ladder['blocks'])
+        self.assertEqual(pilot['backing'], [[80, low, 8], [80, -35, 8]])
+        self.assertEqual(pilot['properties']['R']['facing'], 'south')
+        lights = [p for p, k in cells.items() if k == 'L']
+        self.assertTrue(all(x == 81 and z == 9 for x, _, z in lights))
+        self.assertEqual(len(lights), pilot['verified']['lights'])
+        self.assertGreaterEqual(pilot['verified']['light_on_rungs'][0], 8)
+        for section in (depth['treads'], arch['blocks'], ladder['blocks']):
+            self.assertTrue(set(cells).isdisjoint(tuple(r[:3]) for r in section))
+        raw = gzip.decompress((SITE / 'pilot.nbt').read_bytes())
+        for k in set(cells.values()):
+            self.assertIn(pilot['palette'][k].split('@')[0].encode(), raw)

@@ -28,6 +28,14 @@ At the foot of the rope, step south onto the blue tile between two floor lamps. 
 
 The top of the arch sits at −31. The next flight crosses at −30 through −28. The short side of the stair lands directly on the west post. Keep the opening clear as the landings expand.
 
+### Below the hillside
+
+[Installed ladder and lamps](pilot.json) · [Java structure](pilot.nbt)
+
+The rope changes to a wooden ladder just below the hillside. Stay facing north. The 26 wooden rungs continue down to height −60 relative to the controller floor. This is a service route for builders. There is no lower exit yet.
+
+Keep the north wall solid at east 80, south 8. The lamps sit flush with the east wall at heights −41, −50, −59. The wooden ladder measured 10–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
+
 The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stairs and lower rooms remain unbuilt.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.

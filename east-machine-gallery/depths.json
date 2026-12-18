@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Service tower, first 35 rungs and hillside arch installed. Spiral, gallery and chamber reserved. Leave activation to the progression crew.",
+  "status": "The service ladder extends below the hillside. Spiral, gallery and chamber reserved. Leave activation to the progression crew.",
   "shaft": [
     [
       77,
@@ -1176,5 +1176,6 @@
     "notes": "Keep the nine by nine floor clear. Seal the ceiling and walls, then keep the room lit and inactive. The surrounding stone buffer is one block thick."
   },
   "access": "hatch.json",
-  "hillside": "hillside.json"
+  "hillside": "hillside.json",
+  "pilot": "pilot.json"
 }
