@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "project": "harvest-lanterns",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House crew",
+  "anchor": "the northern gold light above the stone wall between the crop drawers and the east granite steps",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      7
+    ]
+  ],
+  "phases": {
+    "lanterns": "Fit two gold lights six blocks apart along the wall. Frame each with blue Tyrian to the north and south.",
+    "caps": "Add a silver block over each light. Join each silver block to the oak eaves with one blue block on the west. Recover the two torches after checking the lights."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 6
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [0, 0, -1, "B", "lanterns"],
+    [0, 0, 0, "L", "lanterns"],
+    [0, 0, 1, "B", "lanterns"],
+    [0, 0, 5, "B", "lanterns"],
+    [0, 0, 6, "L", "lanterns"],
+    [0, 0, 7, "B", "lanterns"],
+    [-1, 1, 0, "B", "caps"],
+    [0, 1, 0, "S", "caps"],
+    [-1, 1, 6, "B", "caps"],
+    [0, 1, 6, "S", "caps"]
+  ],
+  "changes": [
+    [
+      -1,
+      -2,
+      3,
+      "R",
+      "Recover after fitting both lights."
+    ],
+    [
+      -1,
+      -2,
+      6,
+      "R",
+      "Recover after fitting both lights."
+    ]
+  ],
+  "protect": [
+    "Two clear walking lanes",
+    "Stone wall and oak eaves",
+    "Crop drawers and rail machinery"
+  ],
+  "notes": [
+    "Both walking lanes have three blocks of clearance. Foot-level block light ranges from 9 to 12 across the twenty floor positions."
+  ]
+}

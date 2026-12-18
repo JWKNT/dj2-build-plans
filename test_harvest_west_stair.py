@@ -15,10 +15,12 @@ class WestStair(unittest.TestCase):
         for letter, half in [('R', 'top'), ('H', 'bottom')]:
             self.assertEqual(palette[letter]['properties'], dict(half=half, facing='west', open='true'))
         cells = {tuple(r[:3]): r[3] for r in plan['blocks']}
-        self.assertEqual(len(plan['blocks']), 32)
+        self.assertEqual(len(plan['blocks']), 41)
         lining = {(-1, y, z): 'S' for y in range(-3, 0) for z in range(6)}
         del lining[-1, -1, 0]  # existing oak slab
         lining[-1, -2, 2] = 'L'
+        lining[-1, -1, 1] = lining[-1, -1, 2] = "L"
+        lining.update({(1, -1, z): "O" for z in range(1, 10)})
         expected = dict(lining)
         for i in range(5):
             expected[0, -i, i] = 'T'
@@ -27,7 +29,7 @@ class WestStair(unittest.TestCase):
                     expected[0, h, i] = 'O'
         expected.update({(0, 1, z): k for z, k in enumerate('RRHS', 1)})
         self.assertEqual(cells, expected)
-        self.assertTrue(all(x <= 0 for x, y, z in cells))
+        self.assertTrue(all(x <= 0 or (x == 1 and y == -1 and 1 <= z <= 9) for x, y, z in cells))
         raw = gzip.decompress((ROOT / 'structure.nbt').read_bytes())
         for key in palette.values():
             self.assertIn(key['id'].encode(), raw)
