@@ -12,7 +12,7 @@
       "position": [
         -7,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -20,7 +20,7 @@
       "position": [
         -6,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -28,7 +28,7 @@
       "position": [
         -5,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -36,7 +36,7 @@
       "position": [
         -3,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -44,7 +44,7 @@
       "position": [
         -2,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -52,7 +52,7 @@
       "position": [
         -1,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -60,7 +60,7 @@
       "position": [
         0,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -68,7 +68,7 @@
       "position": [
         1,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -76,7 +76,7 @@
       "position": [
         2,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -84,7 +84,7 @@
       "position": [
         3,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -92,7 +92,7 @@
       "position": [
         5,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -100,7 +100,7 @@
       "position": [
         6,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     },
@@ -108,7 +108,7 @@
       "position": [
         7,
         1,
-        -29
+        -34
       ],
       "block": "chisel:tyrian@15"
     }
@@ -117,152 +117,22 @@
     [
       -8,
       1,
-      -29
+      -34
     ],
     [
       -4,
       1,
-      -29
+      -34
     ],
     [
       4,
       1,
-      -29
+      -34
     ],
     [
       8,
       1,
-      -29
+      -34
     ]
-  ],
-  "extension": {
-    "as_built": [
-      {
-        "position": [
-          -7,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          -6,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          -5,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          -3,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          -2,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          -1,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          0,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          1,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          2,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          3,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          5,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          6,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      },
-      {
-        "position": [
-          7,
-          1,
-          -34
-        ],
-        "block": "chisel:tyrian@15"
-      }
-    ],
-    "retain": [
-      [
-        -8,
-        1,
-        -34
-      ],
-      [
-        -4,
-        1,
-        -34
-      ],
-      [
-        4,
-        1,
-        -34
-      ],
-      [
-        8,
-        1,
-        -34
-      ]
-    ]
-  }
+  ]
 }

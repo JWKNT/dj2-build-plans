@@ -27,6 +27,8 @@ class NorthGallery(unittest.TestCase):
         star = read(GALLERY / 'north-star.json')
         for code, key in expected.items():
             self.assertEqual(star['palette'][code], key)
+        self.assertEqual(star['panel']['upper_left'], [-1,5,-33])
+        self.assertEqual({r[2] for r in star['frame']}, {-34})
         self.assertEqual(Counter(row[3] for row in star['frame']), {'K': 9, 'A': 4})
         self.assertEqual(star['panel']['counts'], {'C': 260, 'L': 128})
         for code, n in star['panel']['counts'].items():
@@ -50,7 +52,7 @@ class NorthGallery(unittest.TestCase):
         self.assertEqual(Counter(p for c,p in placed.values()),
                          {'floor': 85, 'bays': 6, 'guard': 10})
         self.assertLessEqual(set(placed), set(map(tuple, progress['checked'])))
-        rail = read(GALLERY / 'end-rail.json')['extension']
+        rail = read(GALLERY / 'end-rail.json')
         guard = {tuple(r['position']) for r in rail['as_built']}
         posts = set(map(tuple, rail['retain']))
         self.assertEqual(posts, {(x,1,-34) for x in (-8,-4,4,8)})

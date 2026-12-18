@@ -21,7 +21,7 @@ The [north service walk](north-service/) is open under both banks. All 25 walkin
 
 ![Two metal elevations viewed from the center aisle](metals.svg)
 
-The shell is complete through north 29. Its 171 blocks include 85 floor tiles and 11 lamps. Black granite marks each lintel and the two ends of the ridge. All 60 walking positions measured at least 9 block light after the temporary lights came down.
+The metals aisle ends at north 29. Its 171 blocks include 85 floor tiles and 11 lamps. Black granite marks each lintel and the two ends of the ridge. All 60 walking positions measured at least 9 block light after the temporary lights came down.
 
 All 28 cabinets face the center and have both locks set. Three oak links run behind row three on each side. The two rear paths retain two blocks of headroom. Both walls share the first controller and its single storage bus. Leave the second controller and bus positions unused.
 
@@ -31,15 +31,15 @@ Read the stored item in each drawer before inserting a new material. The display
 
 ## Third bay
 
-The [checked shell](progress.json) reaches north 34. The five new rows contain 82 black granite blocks, 78 Atum limestone blocks and 11 Neon lamps. All 11 lamps measured block light 15. Both [silver rails](end-rail.json) are in place. Keep the earlier rail closed for the compass rose move and cabinet work. The shared storage link remains live. Leave the first two pairs of banks and their rear paths clear.
+The [checked shell](progress.json) reaches north 34. The five new rows contain 82 black granite blocks, 78 Atum limestone blocks and 11 Neon lamps. All 11 lamps measured block light 15. The [silver rail](end-rail.json) closes the north end. All three lanes are open at north 29. The shared storage link remains live. Leave the first two pairs of banks and their rear paths clear.
 
 ## North Star
 
-The [compass rose](north-star.json) hangs over the silver rail at north 29. Face north toward the end of the aisle. The limestone tips align with the center stripe and the two illuminated piers.
+The [compass rose](north-star.json) hangs over the silver rail at north 34. Face north toward the end of the aisle. The limestone tips align with the center stripe and the two illuminated piers.
 
 ![North Star and its two lamp patterns](north-star.svg)
 
-The nine granite blocks fill rows 3 through 5. The drawing shows the south face. Apply the pattern to the northmost sixteenth of the air at north 28. Each dark cut in the smaller drawing removes one bit from the inward face of a lamp at north 24. Both lamps still give block light 15. All 2,304 cells of the relief were checked.
+The nine granite blocks fill rows 3 through 5. The drawing shows the south face. Apply the pattern to the northmost sixteenth of the air at north 33. Each dark cut in the smaller drawing removes one bit from the inward face of a lamp at north 24. Both lamps still give block light 15. All 2,304 cells matched before and after the five-block move.
 
 When the gallery grows, keep the rail in place while moving the nine relief tiles, then the granite and limestone frame. Leave the carved lamps in the pier. Reassemble the rose at the new end with its four tips on the axes.
 
@@ -60,7 +60,7 @@ The table gives the sorting plan. Check the live label and contents before movin
 
 ![Cross section at the second arch and front view of the first west drawer bank](sections.svg)
 
-The [checked positions](progress.json) cover ten new floor rows and both finished vaults. The [temporary end rail](end-rail.json) closes all three lanes at north 29. The 13 silver panels fit between four permanent black granite posts. The old rail at north 24 is gone. All 60 clear floor positions in the second bay measured at least 9 block light after removal. Enclose the next end before moving this rail.
+The [checked positions](progress.json) cover fifteen new floor rows and three finished vaults. The [temporary end rail](end-rail.json) closes all three lanes at north 34. The 13 silver panels fit between four permanent black granite posts. The earlier rails at north 24 and north 29 are gone. All 60 clear floor positions in the second bay measured at least 9 block light after removal. Enclose the next end before moving this rail.
 The [equipment register](storage.json) covers 32 framed drawers in the first pair and 28 compacting drawers in the second. The framed drawers have four compartments each. Keep the rear service lanes clear.
 
 Read the arch from the hall, looking north. Face west for the smaller drawing. Its first drawer column is nearest the hall. The east bank reverses that view, with the first column on the right. The dark four-part squares are drawer blocks. The graphite tile marked E belongs to the [landing](../aster-north-landing/).
