@@ -42,7 +42,13 @@ Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps a
 
 At the bottom, turn south. The first tile at south 10 is reserved for the last step. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 23. The fourteen walking positions measured 12–14 block light. The path ends at the solid chamber wall. Keep the wall closed until the vestibule has two doors.
 
-The floor schematic starts at (80, −123, 11). It places only the strip. The JSON also lists three blocks of clearance over the entire route. Leave the surrounding stone in place until the drawer supports are ready.
+The floor schematic starts at (80, −123, 11). It places only the strip. The JSON also lists three blocks of clearance over the entire route. Follow the landing overlay for the wider entrance.
+
+### Landing arch
+
+[Placement, opening and light](landing.json) · [Java structure](landing.nbt)
+
+Use the same origin as the passage. The overlay begins at (78, −123, 11). Include the two center floor tiles from the passage. The five-wide landing has four clear blocks under a pair of recessed lamps. One block south, a lower lintel frames the three-wide opening. Both posts carry a lamp at eye level. The eight walking positions measured 12–14 block light.
 
 The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stairs and lower rooms remain unbuilt.
 

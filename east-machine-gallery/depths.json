@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "The service ladder and central passage are open. The spiral, full gallery, doors and chamber remain to build. Keep the room inactive.",
+  "status": "Open service ladder, lower landing and central path. The spiral, full gallery, doors and chamber remain to build. Keep the room inactive.",
   "shaft": [
     [
       77,
@@ -1186,5 +1186,6 @@
       "east"
     ]
   ],
-  "passage": "passage.json"
+  "passage": "passage.json",
+  "landing_trim": "landing.json"
 }

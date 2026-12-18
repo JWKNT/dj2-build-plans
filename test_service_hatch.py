@@ -127,3 +127,34 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'passage.nbt').read_bytes())
         for k in set(cells.values()):
             self.assertIn(strip['palette'][k].split('@')[0].encode(), raw)
+
+    def test_landing(self):
+        deep = read('depths.json')
+        landing = read(deep['landing_trim'])
+        strip = read(deep['passage'])
+        self.assertEqual(landing['anchor'], deep['anchor'])
+        self.assertEqual(landing['axes'], deep['axes'])
+        trim = {tuple(row[:3]): row[3] for row in landing['blocks']}
+        gaps = set(map(tuple, landing['keep_clear']))
+        self.assertEqual(len(trim), 22)
+        self.assertEqual(len(landing['blocks']), 22)
+        self.assertTrue(gaps.isdisjoint(trim))
+        self.assertEqual(gaps, {(x, h, 11) for x in range(78, 83) for h in range(-122, -118)}
+                         | {(x, h, 12) for x in range(79, 82) for h in range(-122, -119)})
+        self.assertEqual({p for p, k in trim.items() if k == 'L'},
+                         {(79, -118, 11), (81, -118, 11), (80, -119, 12),
+                          (78, -121, 12), (82, -121, 12)})
+        for x, h, z in trim:
+            self.assertEqual(trim[x, h, z], trim[160-x, h, z])
+        for key in ('pilot', 'passage'):
+            self.assertTrue((gaps | set(trim)).isdisjoint(tuple(r[:3]) for r in read(deep[key])['blocks']))
+        for x, h, z, _ in deep['treads']:
+            self.assertTrue((gaps | set(trim)).isdisjoint((x, h + i, z) for i in range(4)))
+        self.assertEqual({tuple(r[:3]) for r in landing['walk_light']}, {q for q in gaps if q[1] == -122})
+        floor = set(trim) | {tuple(r[:3]) for r in strip['blocks']}
+        for x, h, z, light in landing['walk_light']:
+            self.assertGreaterEqual(light, 8)
+            self.assertIn((x, h-1, z), floor)
+        raw = gzip.decompress((SITE / 'landing.nbt').read_bytes())
+        for k in set(trim.values()):
+            self.assertIn(landing['palette'][k].split('@')[0].encode(), raw)
