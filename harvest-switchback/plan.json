@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-switchback",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
@@ -30,7 +30,8 @@
     "cheeks": "Band the edges in blue Tyrian with a silver cap. Set the three stone corbels under the outer rail.",
     "light": "Light the outside of both bends. Check the two original lamps beside the lower entry.",
     "treads": "Use komatiite for the first west-facing pair as well as both end thresholds. Fit dolomite for the remaining rises. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.",
-    "signs": "Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign."
+    "signs": "Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign.",
+    "east guard": "Continue the blue band alongside both lower steps. Raise the silver rail across the east end of the marble turn. Keep the torch at the foot of the stair."
   },
   "palette": {
     "B": {
@@ -39,7 +40,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 13
+      "count": 15
     },
     "E": {
       "id": "chisel:tyrian",
@@ -129,7 +130,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 13
+      "count": 18
     },
     "T": {
       "id": "chisel:cobblestone",
@@ -197,8 +198,10 @@
     [2, -6, 4, "M", "bridge"],
     [3, -6, 4, "M", "bridge"],
     [4, -6, 4, "M", "bridge"],
+    [4, -5, 1, "B", "east guard"],
     [2, -5, 2, "U", "treads"],
     [3, -5, 2, "U", "treads"],
+    [4, -5, 2, "B", "east guard"],
     [-3, -5, 3, "M", "core"],
     [-2, -5, 3, "M", "core"],
     [-1, -5, 3, "M", "core"],
@@ -218,7 +221,9 @@
     [1, -5, 5, "W", "cheeks"],
     [2, -5, 5, "B", "cheeks"],
     [3, -5, 5, "B", "cheeks"],
+    [4, -4, 1, "S", "east guard"],
     [1, -4, 2, "B", "cheeks"],
+    [4, -4, 2, "S", "east guard"],
     [-3, -4, 3, "M", "core"],
     [-2, -4, 3, "M", "core"],
     [-1, -4, 3, "I", "inset"],
@@ -237,14 +242,17 @@
     [3, -4, 5, "S", "cheeks"],
     [0, -3, 2, "B", "cheeks"],
     [1, -3, 2, "S", "cheeks"],
+    [4, -3, 2, "S", "east guard"],
     [-3, -3, 3, "M", "core"],
     [-2, -3, 3, "M", "core"],
     [-1, -3, 3, "M", "core"],
     [0, -3, 3, "R", "treads"],
+    [4, -3, 3, "S", "east guard"],
     [-3, -3, 4, "M", "core"],
     [-2, -3, 4, "M", "core"],
     [-1, -3, 4, "M", "core"],
     [0, -3, 4, "R", "treads"],
+    [4, -3, 4, "S", "east guard"],
     [-1, -3, 5, "W", "cheeks"],
     [0, -3, 5, "B", "cheeks"],
     [1, -3, 5, "S", "cheeks"],
@@ -316,6 +324,7 @@
     "Lower aisle and edge lamps"
   ],
   "notes": [
+    "At the lower landing, turn west to climb toward stores. The new guard covers both steps and both landing tiles. Both lanes were walked in each direction. Foot light along the new rail measured 10\u201312.",
     "The concealed lamp is shown with an upright torch and raw Tyrian beside the glass. These are reconstruction choices. The glass position and the two west-facing komatiite treads were checked in place. Preserve the existing insert when repairing the stairs.",
     "The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.",
     "FIELDS / ------------- / West at foot / South at stair",

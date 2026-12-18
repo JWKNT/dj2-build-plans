@@ -732,13 +732,13 @@
     },
     {
       "id": "harvest-switchback",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
       "plan": "harvest-switchback/plan.json",
       "structure": "harvest-switchback/structure.nbt",
-      "blocks": 100
+      "blocks": 107
     },
     {
       "id": "forge-terrace",

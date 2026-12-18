@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "project": "harvest-switchback",
   "completed_phases": [
     "bridge",
@@ -10,7 +10,8 @@
     "cheeks",
     "light",
     "treads",
-    "signs"
+    "signs",
+    "east guard"
   ],
   "checked": []
 }

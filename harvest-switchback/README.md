@@ -1,11 +1,12 @@
 # Harvest Switchback
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the flush lamp opposite the first open window east of the harvest ladder. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+At the lower landing, turn west to climb toward stores. The new guard covers both steps and both landing tiles. Both lanes were walked in each direction. Foot light along the new rail measured 10–12.
 The concealed lamp is shown with an upright torch and raw Tyrian beside the glass. These are reconstruction choices. The glass position and the two west-facing komatiite treads were checked in place. Preserve the existing insert when repairing the stairs.
 The stair turns twice in the gap between the machine hall and the farm. Keep the original ladder available. The landing beside the upper workshop opens last.
 FIELDS / ------------- / West at foot / South at stair
@@ -21,12 +22,13 @@ MILL + POWER / ------------- / West at foot / Past the stair
 6. **light** (2) Light the outside of both bends. Check the two original lamps beside the lower entry.
 7. **treads** (14) Use komatiite for the first west-facing pair as well as both end thresholds. Fit dolomite for the remaining rises. Face south from the machine aisle, west across the gap, then north to stores. Replace one upper tile at a time. Walk both lanes in both directions.
 8. **signs** (2) Face south from the workshop. Label the left pillar and the right pillar in order. Use the four lines shown for each sign.
+9. **east guard** (7) Continue the blue band alongside both lower steps. Raise the silver rail across the east end of the marble turn. Keep the torch at the foot of the stair.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| B | `chisel:tyrian` | 11 | variation=11 | 13 |
+| B | `chisel:tyrian` | 11 | variation=11 | 15 |
 | E | `chisel:tyrian` | 13 | variation=13 | 1 |
 | I | `chisel:tyrian` | 0 | variation=0 | 1 |
 | J | `undergroundbiomes:igneous_stone_stairs_west` | 6 | facing=west, half=bottom, shape=straight, type=komatiite | 2 |
@@ -36,7 +38,7 @@ MILL + POWER / ------------- / West at foot / Past the stair
 | P | `minecraft:torch` | 5 | facing=up | 3 |
 | Q | `minecraft:glass` | 0 |  | 1 |
 | R | `undergroundbiomes:sedimentary_stone_stairs_west` | 5 | facing=west, half=bottom, shape=straight, type=dolomite | 4 |
-| S | `chisel:tyrian` | 15 | variation=15 | 13 |
+| S | `chisel:tyrian` | 15 | variation=15 | 18 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 0 |
 | U | `undergroundbiomes:sedimentary_stone_stairs_south` | 5 | facing=south, half=bottom, shape=straight, type=dolomite | 2 |
 | W | `chisel:cobblestone2` | 0 | variation=0 | 3 |
