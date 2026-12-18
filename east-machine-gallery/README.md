@@ -20,7 +20,7 @@ Four temporary torches mark the foot of the rope. The 49 readings one block abov
 
 Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
 
-### Spiral stair · proposed
+### Spiral stair · in progress
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
@@ -29,6 +29,14 @@ The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise.
 Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners all the way down. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
 Keep the deck intact while fitting supports, enclosure and guards below. The five deck tiles listed in the JSON are the final opening. Leave the ladder route usable throughout. Replace the single lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
+
+### Stair crossing
+
+[Installed blocks and light readings](crossing.json) · [Java structure](crossing.nbt)
+
+The first five walking blocks sit on the hillside arch. Align this structure at (78, −30, 9). It includes two east-facing granite steps, three flat blocks, six supports and two illuminated posts. Count the walking blocks only once when combining this layer with the spiral.
+
+The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The outside edge still needs a guard. Continue to use the ladder for travel and keep the upper deck intact.
 
 ### Hillside arch
 
@@ -115,7 +123,7 @@ Align the structure at (80, −122, 21). Fit the far door at south 23 first, the
 
 Both doors were opened, closed and checked in place. Keep them closed and leave the solid wall at south 24 intact.
 
-The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stair and chamber remain to build.
+The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The spiral and chamber are unfinished.
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
 

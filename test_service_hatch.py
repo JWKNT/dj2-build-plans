@@ -368,3 +368,34 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'spiral.nbt').read_bytes())
         for name in stair['palette'].values():
             self.assertIn(name.split('@')[0].encode(), raw)
+
+    def test_hillside_crossing(self):
+        deep = read('depths.json')
+        part = read(deep['stair_crossing'])
+        spiral = read(deep['stair'])
+        built = {tuple(r[:3]): r[3] for r in part['blocks']}
+        self.assertEqual(len(built), len(part['blocks']))
+        self.assertEqual(len(built), 17)
+        walk = {tuple(r[:3]): r[3] for r in spiral['blocks']}
+        surface = {p: c for p, c in built.items() if p in walk}
+        self.assertEqual(surface, {(78, -30, 10): 'L', (79, -29, 10): 'E', (80, -29, 10): 'B',
+                                   (81, -28, 10): 'E', (82, -28, 10): 'B'})
+        for p, c in surface.items():
+            self.assertEqual(walk[p], c)
+            self.assertEqual(part['properties'][c], spiral['properties'][c])
+            self.assertEqual(part['palette'][c], spiral['palette'][c])
+        self.assertEqual({(x, h-1, z) for x, h, z, l in part['walk_light']}, set(surface))
+        self.assertEqual(len(part['walk_light']), 5)
+        self.assertTrue(all(13 <= r[3] <= 14 for r in part['walk_light']))
+        for x, base in [(79, -30), (81, -29)]:
+            self.assertEqual([built[x, base+j, 9] for j in range(3)], ['S', 'B', 'L'])
+        self.assertTrue(set(built).isdisjoint(map(tuple, spiral['keep_clear'])))
+        rope = {tuple(r[:3]) for r in read(deep['access'])['blocks'] if r[3] == 'R'}
+        self.assertTrue(set(map(tuple, part['keep_clear'])) <= rope)
+        self.assertTrue(set(built).isdisjoint(rope))
+        arch = read(deep['hillside'])
+        support = {tuple(r[:3]) for r in arch['blocks']} | set(built)
+        self.assertTrue(all((x, y-1, z) in support for x, y, z in built if z == 10))
+        raw = gzip.decompress((SITE / 'crossing.nbt').read_bytes())
+        for name in part['palette'].values():
+            self.assertIn(name.split('@')[0].encode(), raw)

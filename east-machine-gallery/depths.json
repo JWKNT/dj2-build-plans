@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "The landing, drawer gallery and double vestibule are installed. The spiral and chamber remain to build. Keep the wall at south 24 sealed.",
+  "status": "The hillside crossing, lower landing, drawer gallery and vestibule are built. The remaining spiral and chamber are unfinished. Keep the wall at south 24 sealed.",
   "shaft": [
     [
       77,
@@ -1196,5 +1196,6 @@
   "cabinets": "cabinets.json",
   "panels": "panels.json",
   "doors": "doors.json",
-  "stair": "spiral.json"
+  "stair": "spiral.json",
+  "stair_crossing": "crossing.json"
 }
