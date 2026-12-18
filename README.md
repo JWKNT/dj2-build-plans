@@ -140,6 +140,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest west stair](harvest-west-stair/) | 2 | Built. Three inset lamps light the oak steps. Solid oak covers the edge of the crop bed. | The highest oak step on the west side of the crop walk |
 | [Stone line](stone-line/) | 6 | Built. Roof and aisle cobble inputs with a shared stone pickup. | The cincinnasite forge beneath the heater |
 | [North court](north-court/) | 1 | Built. Paired marble planters frame the walk from the north stairs. | The cincinnasite forge beneath the heater |
+| [Court canopy](court-canopy/) | 1 | Built. Glass canopy with silver beams on the garden approach. | The cincinnasite forge beneath the heater |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "project": "court-canopy",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      3,
+      -26
+    ],
+    [
+      -4,
+      8,
+      -19
+    ]
+  ],
+  "phases": {
+    "posts": "Start on the two existing parapets, one block above the walking surface. Stack graphite, silver and graphite on each side.",
+    "lamps": "Cap each post with Neon glowstone. Remove any temporary platform and return its blocks to the kit.",
+    "skylight": "Bridge the upper graphite blocks with three Light glass blocks, working inward from both ends.",
+    "beams": "Face both long sides of the glass with silver Tyrian. Keep all three walking lanes open beneath the canopy.",
+    "paving": "Chisel the paving in place. Continue the twin Small Tiles borders out of the garden, with Arrayed Bricks across each threshold. Keep the four untouched center tiles."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 10
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 4
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 4,
+      "properties": {
+        "variation": "4"
+      },
+      "count": 3
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 10
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [-7, 3, -26, "R", "paving"],
+    [-5, 3, -26, "R", "paving"],
+    [-7, 3, -25, "A", "paving"],
+    [-6, 3, -25, "A", "paving"],
+    [-5, 3, -25, "A", "paving"],
+    [-7, 3, -24, "R", "paving"],
+    [-5, 3, -24, "R", "paving"],
+    [-7, 3, -23, "A", "paving"],
+    [-6, 3, -23, "A", "paving"],
+    [-5, 3, -23, "A", "paving"],
+    [-7, 3, -22, "R", "paving"],
+    [-5, 3, -22, "R", "paving"],
+    [-7, 3, -21, "R", "paving"],
+    [-6, 3, -21, "A", "paving"],
+    [-5, 3, -21, "R", "paving"],
+    [-7, 3, -20, "R", "paving"],
+    [-5, 3, -20, "R", "paving"],
+    [-7, 3, -19, "A", "paving"],
+    [-6, 3, -19, "A", "paving"],
+    [-5, 3, -19, "A", "paving"],
+    [-8, 5, -21, "E", "posts"],
+    [-4, 5, -21, "E", "posts"],
+    [-8, 6, -21, "S", "posts"],
+    [-4, 6, -21, "S", "posts"],
+    [-7, 7, -22, "S", "beams"],
+    [-6, 7, -22, "S", "beams"],
+    [-5, 7, -22, "S", "beams"],
+    [-8, 7, -21, "E", "posts"],
+    [-7, 7, -21, "G", "skylight"],
+    [-6, 7, -21, "G", "skylight"],
+    [-5, 7, -21, "G", "skylight"],
+    [-4, 7, -21, "E", "posts"],
+    [-7, 7, -20, "S", "beams"],
+    [-6, 7, -20, "S", "beams"],
+    [-5, 7, -20, "S", "beams"],
+    [-8, 8, -21, "L", "lamps"],
+    [-4, 8, -21, "L", "lamps"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing cobblestone parapets",
+    "Roof paving",
+    "Three-wide path to the planters"
+  ],
+  "notes": [
+    "The parapets carry a narrow skylight over the approach to [North Court](../north-court/). The beams frame the two oak saplings as you approach from the north.",
+    "Bring four graphite Tyrian, eight silver Tyrian, three Light glass and two Neon glowstone. Three of the silver blocks can double as a temporary platform while fitting the lamps.",
+    "The [approach survey](path.json) covers eight rows across three lanes. Block light ranges from 9 to 13. The passage has three full blocks of headroom throughout."
+  ]
+}

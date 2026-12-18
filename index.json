@@ -1411,6 +1411,16 @@
       "plan": "north-court/plan.json",
       "structure": "north-court/structure.nbt",
       "blocks": 35
+    },
+    {
+      "id": "court-canopy",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the Cincinnasite forge beneath the heater",
+      "plan": "court-canopy/plan.json",
+      "structure": "court-canopy/structure.nbt",
+      "blocks": 37
     }
   ],
   "assemblies": [

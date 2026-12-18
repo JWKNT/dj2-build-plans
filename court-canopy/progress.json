@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "court-canopy",
+  "completed_phases": [
+    "posts",
+    "lamps",
+    "skylight",
+    "beams",
+    "paving"
+  ],
+  "checked": []
+}
