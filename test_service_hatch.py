@@ -106,3 +106,24 @@ class ServiceHatch(unittest.TestCase):
         raw = gzip.decompress((SITE / 'pilot.nbt').read_bytes())
         for k in set(cells.values()):
             self.assertIn(pilot['palette'][k].split('@')[0].encode(), raw)
+
+    def test_lower_passage(self):
+        deep = read('depths.json')
+        strip = read(deep['passage'])
+        self.assertEqual(strip['anchor'], deep['anchor'])
+        self.assertEqual(strip['axes'], deep['axes'])
+        cells = {tuple(row[:3]): row[3] for row in strip['blocks']}
+        self.assertEqual(len(strip['blocks']), 13)
+        self.assertEqual(cells, {(80, -123, z): ('L' if z in (12, 16, 20, 23) else 'E')
+                                 for z in range(11, 24)})
+        self.assertEqual(set(map(tuple, strip['keep_clear'])),
+                         {(80, h, z) for z in range(10, 24) for h in (-122, -121, -120)})
+        self.assertEqual(len(strip['walk_light']), 14)
+        self.assertGreaterEqual(min(strip['walk_light']), 8)
+        reserved = set(cells) | set(map(tuple, strip['keep_clear']))
+        for section in (deep['treads'], read(deep['pilot'])['blocks']):
+            self.assertTrue(reserved.isdisjoint(tuple(row[:3]) for row in section))
+        self.assertEqual(max(z for x, y, z in reserved) + 1, deep['chamber']['shell'][0][2])
+        raw = gzip.decompress((SITE / 'passage.nbt').read_bytes())
+        for k in set(cells.values()):
+            self.assertIn(strip['palette'][k].split('@')[0].encode(), raw)

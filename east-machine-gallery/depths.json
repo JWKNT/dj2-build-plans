@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Full service ladder installed to the reserved floor. Spiral, drawer gallery and chamber still to build. Keep the room inactive.",
+  "status": "The service ladder and central passage are open. The spiral, full gallery, doors and chamber remain to build. Keep the room inactive.",
   "shaft": [
     [
       77,
@@ -1185,5 +1185,6 @@
       10,
       "east"
     ]
-  ]
+  ],
+  "passage": "passage.json"
 }

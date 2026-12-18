@@ -14,7 +14,7 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
-Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The route ends outdoors. Keep the hatch open for a climber and close it after the last person exits.
+Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
 
 Four temporary torches mark the foot of the rope. The 49 readings one block above the surface features in the seven by seven stair footprint ranged from 9 to 13 block light. The ground falls away to the southeast. Check for mobs outside the lit area. The torch coordinates are in the overlay, separate from the permanent structure.
 
@@ -32,9 +32,17 @@ The top of the arch sits at −31. The next flight crosses at −30 through −2
 
 [Installed ladder and lamps](pilot.json) · [Java structure](pilot.nbt)
 
-The rope changes to a wooden ladder just below the hillside. Stay facing north. The 88 wooden rungs continue down to height −122 relative to the controller floor. This is a service route for builders. There is no lower exit yet. The bottom rung stands on the reserved floor at −123. Leave that floor intact.
+The rope changes to a wooden ladder just below the hillside. Stay facing north. The 88 wooden rungs continue down to height −122 relative to the controller floor. This is a service route for builders. The bottom rung stands on the reserved floor at −123. Leave that floor intact.
 
 Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place until the stair exterior is sealed and lit. Then swap only that panel for the east-facing step. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86, −96, −104, −112, −120. The wooden ladder measured 9–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
+
+### Lower passage
+
+[Floor, clearance and lighting](passage.json) · [Java structure](passage.nbt)
+
+At the bottom, turn south. The first tile at south 10 is reserved for the last step. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 23. The fourteen walking positions measured 12–14 block light. The path ends at the solid chamber wall. Keep the wall closed until the vestibule has two doors.
+
+The floor schematic starts at (80, −123, 11). It places only the strip. The JSON also lists three blocks of clearance over the entire route. Leave the surrounding stone in place until the drawer supports are ready.
 
 The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The stairs and lower rooms remain unbuilt.
 
