@@ -4,10 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the power room from both stair approaches | Choose the next machine layout with the crew | Review routes and lighting around the spring |
-| Pier crew | Survey the floor west of the generator | Identify the biggest layout problem past the spring | Keep both spare signs for the new layout |
-| North | Walk east past Arc Crossing | Look for another route to the main floor | Check light at the stair landings |
-| Supply four Aqua Lamps for the power room | Confirm stock in the workshop | Check the existing power feed from the aisle |
+| House lead | Build the [Lookout stair](lookout-stair/) from below | Fit the glass landing over the farm | Test both lanes after opening |
+| Pier crew | Supply black granite stairs | Choose a direction sign site on the upper walk | Inspect the upper approach for obstacles |
+| North | Supply steel glass and Aqua Lamps | Continue the middle hall survey | Check light at the stair landings |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.

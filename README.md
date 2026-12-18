@@ -72,6 +72,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest ceilings](harvest-ceilings/) | 2 | Built. Paired farm ceilings and the east recess under the cane crossing. | The stone irrigation cap in the northern ceiling |
 | [Arc crossing](arc-crossing/) | 3 | Built. A marble crossing through the furnace arch with a glazed lookout at the north end. | The ladder rung level with the middle gallery floor at foot height |
 | [Power room](power-room/) | 2 | Built. A circuit bolt and two pairs of Aqua Lamps above the former furnace bay. | The ladder rung level with the middle gallery floor at foot height |
+| [Lookout stair](lookout-stair/) | 1 | In progress. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 4 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Forge terrace](forge-terrace/) | 1 | Built. A roof court with four flush lights and a capped refill rail. | The cincinnasite forge beneath the heater |
