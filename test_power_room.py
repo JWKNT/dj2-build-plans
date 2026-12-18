@@ -16,7 +16,7 @@ class PowerRoom(unittest.TestCase):
 
     def test_mounts(self):
         self.assertEqual(len(self.grid), len(self.plan['blocks']))
-        self.assertEqual(Counter(self.grid.values()), dict(A=4, B=4, G=7, E=8))
+        self.assertEqual(Counter(self.grid.values()), dict(A=4, B=4, G=9, E=4, W=3))
         for x in (-7, -1):
             for z in (-13, -11):
                 self.assertEqual(self.grid[x,3,z], 'A')
@@ -35,3 +35,28 @@ class PowerRoom(unittest.TestCase):
         self.assertCountEqual(pad, [tuple(q[:3]) for q in protected['cells']])
         self.assertFalse(pad & self.grid.keys())
         self.assertFalse((pad | self.grid.keys()) & {tuple(q[:3]) for q in crossing['blocks']})
+
+    def test_circuit(self):
+        points = {(x,z) for (x,y,z),c in self.grid.items() if y == 5 and c in 'WG' and x != -8}
+        seen = set()
+        queue = [(-5,-14)]
+        while queue:
+            x,z = queue.pop()
+            if (x,z) not in points or (x,z) in seen:
+                continue
+            seen.add((x,z))
+            queue.extend([(x-1,z),(x+1,z),(x,z-1),(x,z+1)])
+        self.assertEqual(seen, points)
+        self.assertEqual(len(points), 11)
+        for q in [(-5,5,-14), (-3,5,-10), (-8,5,-15)]:
+            self.assertEqual(self.grid[q], 'W')
+
+    def test_lighting(self):
+        survey = json.loads((room / 'light.json').read_text())
+        self.assertEqual(survey['anchor'], self.plan['anchor'])
+        self.assertEqual(survey['revision'], self.plan['revision'])
+        levels = {(x,y,z): light for x,y,z,light in survey['cells']}
+        self.assertEqual(len(levels),len(survey['cells']))
+        self.assertTrue(all(8 <= level <= 15 for level in levels.values()))
+        for q in [(-10,0,-15), (-9,0,-13), (-4,0,-9)]:
+            self.assertIn(q, levels)

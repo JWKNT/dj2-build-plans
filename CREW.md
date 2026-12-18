@@ -4,9 +4,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Fit permanent lighting in the former furnace bay | Lay out the power room with a clear machine pad | Check the view from both stairs |
-| Pier crew | Inspect both approaches to Heavy Machinery | Check dark spots and raised edges | Walk both service lanes |
-| North | Supply four Aqua Lamps for the power room | Confirm stock in the workshop | Check the existing power feed from the aisle |
+| House lead | Inspect the power room from both stair approaches | Choose the next machine layout with the crew | Review routes and lighting around the spring |
+| Pier crew | Survey the floor west of the generator | Identify the biggest layout problem past the spring | Keep both spare signs for the new layout |
+| North | Walk east past Arc Crossing | Look for another route to the main floor | Check light at the stair landings |
+| Supply four Aqua Lamps for the power room | Confirm stock in the workshop | Check the existing power feed from the aisle |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
@@ -15,7 +16,7 @@ The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) a
 
 The [Arc Furnace](heavy-machinery/arc-layout.json) is across the road from the four presses. All three electrodes are installed. The furnace charged to 64,000 IF. Report energy use and recovery on the next production order. Leave the two service lanes behind the furnace clear.
 
-Use the [east stair](heavy-machinery/#east-stair) for top access. The [Harvest switchback](harvest-switchback/) has an extended guard at the marble turn. Keep the cleared floor at the former furnace site open for the layout survey.
+Use the [east stair](heavy-machinery/#east-stair) for top access. The [Harvest switchback](harvest-switchback/) has an extended guard at the marble turn. The [power room](power-room/) occupies the old furnace bay. Keep the [equipment space](power-room/reserve.json) clear. The [light survey](power-room/light.json) covers 101 open floor positions with both floor torches removed.
 
 ## Harvest pantry
 

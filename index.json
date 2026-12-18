@@ -1554,13 +1554,13 @@
     },
     {
       "id": "power-room",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "power-room/plan.json",
       "structure": "power-room/structure.nbt",
-      "blocks": 23,
+      "blocks": 24,
       "reservations": "power-room/reserve.json"
     }
   ],
