@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "project": "garden-roof-walk",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the western floor tile under the first oak arch south of the West Outlook",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      4,
+      7,
+      26
+    ]
+  ],
+  "phases": {
+    "support": "Fit the blue supports beside the planters. Leave a silver edge below the upper steps and recess an Aqua Lamp in the fourth support.",
+    "flight": "Rise six steps to the north from the oak deck. Make the turn to the west from a full blue block at the top.",
+    "guard": "Guard the roof perimeter and the raised side of the stair. Keep both floor tiles under the high glass clear for farm traffic.",
+    "entry": "Finish at the southern arch. Face east from the roof and set two granite treads on oak. Open the two sill blocks behind the steps and walk both lanes."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 12
+    },
+    "E": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 1,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 2
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 45
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 1
+    },
+    "N": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 1,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 6
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [3, 0, 23, "S", "support"],
+    [3, 0, 24, "B", "support"],
+    [3, 0, 25, "N", "flight"],
+    [3, 1, 22, "S", "support"],
+    [3, 1, 23, "B", "support"],
+    [3, 1, 24, "N", "flight"],
+    [3, 2, 21, "L", "support"],
+    [3, 2, 22, "B", "support"],
+    [3, 2, 23, "N", "flight"],
+    [3, 3, 20, "S", "support"],
+    [3, 3, 21, "B", "support"],
+    [3, 3, 22, "N", "flight"],
+    [4, 3, 22, "G", "guard"],
+    [4, 3, 23, "G", "guard"],
+    [3, 4, 20, "B", "support"],
+    [3, 4, 21, "N", "flight"],
+    [4, 4, 21, "G", "guard"],
+    [4, 4, 22, "G", "guard"],
+    [3, 5, 19, "B", "support"],
+    [3, 5, 20, "N", "flight"],
+    [4, 5, 20, "G", "guard"],
+    [4, 5, 21, "G", "guard"],
+    [2, 6, 0, "B", "guard"],
+    [-1, 6, 3, "G", "guard"],
+    [-1, 6, 4, "G", "guard"],
+    [-1, 6, 5, "B", "guard"],
+    [-1, 6, 6, "G", "guard"],
+    [-1, 6, 7, "G", "guard"],
+    [-1, 6, 8, "G", "guard"],
+    [-1, 6, 9, "G", "guard"],
+    [-1, 6, 10, "B", "guard"],
+    [-1, 6, 11, "G", "guard"],
+    [-1, 6, 12, "G", "guard"],
+    [2, 6, 12, "E", "entry"],
+    [-1, 6, 13, "G", "guard"],
+    [2, 6, 13, "E", "entry"],
+    [-1, 6, 14, "G", "guard"],
+    [-1, 6, 15, "B", "guard"],
+    [-1, 6, 16, "G", "guard"],
+    [2, 6, 16, "G", "guard"],
+    [-1, 6, 17, "G", "guard"],
+    [2, 6, 17, "G", "guard"],
+    [-1, 6, 18, "G", "guard"],
+    [2, 6, 18, "G", "guard"],
+    [3, 6, 18, "G", "guard"],
+    [-1, 6, 19, "G", "guard"],
+    [4, 6, 19, "G", "guard"],
+    [-1, 6, 20, "B", "guard"],
+    [2, 6, 20, "G", "guard"],
+    [4, 6, 20, "G", "guard"],
+    [-1, 6, 21, "G", "guard"],
+    [2, 6, 21, "G", "guard"],
+    [-1, 6, 22, "G", "guard"],
+    [2, 6, 22, "G", "guard"],
+    [-1, 6, 23, "G", "guard"],
+    [2, 6, 23, "G", "guard"],
+    [-1, 6, 24, "G", "guard"],
+    [2, 6, 24, "G", "guard"],
+    [-1, 6, 25, "B", "guard"],
+    [2, 6, 25, "G", "guard"],
+    [-1, 6, 26, "G", "guard"],
+    [0, 6, 26, "G", "guard"],
+    [1, 6, 26, "G", "guard"],
+    [2, 7, 0, "G", "guard"],
+    [-1, 7, 5, "G", "guard"],
+    [-1, 7, 10, "G", "guard"],
+    [-1, 7, 15, "G", "guard"],
+    [-1, 7, 20, "G", "guard"],
+    [-1, 7, 25, "G", "guard"]
+  ],
+  "changes": [
+    [
+      3,
+      7,
+      12,
+      "G",
+      "Keep closed until the roof is guarded. Lift the sill directly below the paired Aqua Lamps."
+    ],
+    [
+      3,
+      7,
+      13,
+      "S",
+      "Keep closed until the roof is guarded. Lift the sill directly below the paired Aqua Lamps."
+    ]
+  ],
+  "protect": [
+    "Crop beds, stone irrigation caps and the pickup rail",
+    "Blue orchids, oak beams and the terrace entrance",
+    "Two lanes through the upper farm and the lower pass under the stairs"
+  ],
+  "notes": [
+    "The roof of the [Winter Gallery](../winter-gallery/) links the crop deck to the [Cactus Arcade](../cactus-arcade/). Both garden drawings use the same floor anchor.",
+    "Enter from the oak path between the planters and the crop beds. At the top, turn left onto the roof and follow the glass skylights north. Turn right under the first pair of Aqua Lamps to reach the cactus farm.",
+    "This drawing includes only the new steps, supports, lighting and guards. The original glass skylights and oak roof carry the walking lanes."
+  ]
+}

@@ -1602,6 +1602,16 @@
       "plan": "workshop-stair/plan.json",
       "structure": "workshop-stair/structure.nbt",
       "blocks": 27
+    },
+    {
+      "id": "garden-roof-walk",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the western floor tile under the first oak arch south of the West Outlook",
+      "plan": "garden-roof-walk/plan.json",
+      "structure": "garden-roof-walk/structure.nbt",
+      "blocks": 69
     }
   ],
   "assemblies": [

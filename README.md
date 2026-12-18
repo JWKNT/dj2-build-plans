@@ -76,6 +76,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Power room](power-room/) | 2 | Built. A circuit bolt and two pairs of Aqua Lamps above the former furnace bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Lookout stair](lookout-stair/) | 2 | Built. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
 | [Winter gallery](winter-gallery/) | 3 | Built. Five lit bays and four granite steps to the crop deck. | The western floor tile under the first oak arch south of the West Outlook |
+| [Garden roof walk](garden-roof-walk/) | 1 | In progress. A second approach to the cactus farm from the fields. | The western floor tile under the first oak arch south of the West Outlook |
 | [Wheel front](wheel-front/) | 2 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |
 | [Harvest switchback](harvest-switchback/) | 4 | Built. Two lanes, seven rises and a pair of marble landings. | The flush lamp opposite the first open window east of the harvest ladder |
 | [Workshop stair](workshop-stair/) | 1 | Built. Six granite steps from the machine floor to the workshop. | The lowest black granite tread between the machine floor and the workshop |
