@@ -1,0 +1,373 @@
+{
+  "schema": 1,
+  "project": "harvest-east-stair",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House crew",
+  "anchor": "the curb stone one block north of the lower east lane’s last gold lamp",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -6
+    ],
+    [
+      1,
+      8,
+      0
+    ]
+  ],
+  "phases": {
+    "turn": "Recover the single curb stone immediately north of the lamp. Fit the east-facing step and guard its outer side.",
+    "flight": "Turn north. Fit the first step on the existing stone. Add a support under each subsequent step. Recess the light beneath the fifth north-facing step.",
+    "guards": "Raise both glass edges with the steps. Keep two blocks of clear space above the lower lane."
+  },
+  "palette": {
+    "F": {
+      "id": "undergroundbiomes:igneous_stone_stairs_east",
+      "meta": 1,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite",
+        "facing": "east"
+      },
+      "count": 1
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 4,
+      "properties": {
+        "variation": "4"
+      },
+      "count": 25
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "N": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 1,
+      "properties": {
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite",
+        "facing": "north"
+      },
+      "count": 6
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [
+      0,
+      0,
+      0,
+      "F",
+      "turn"
+    ],
+    [
+      0,
+      1,
+      -2,
+      "S",
+      "flight"
+    ],
+    [
+      0,
+      1,
+      -1,
+      "N",
+      "flight"
+    ],
+    [
+      1,
+      1,
+      0,
+      "S",
+      "turn"
+    ],
+    [
+      0,
+      2,
+      -3,
+      "S",
+      "flight"
+    ],
+    [
+      0,
+      2,
+      -2,
+      "N",
+      "flight"
+    ],
+    [
+      -1,
+      2,
+      -1,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      2,
+      -1,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      2,
+      0,
+      "G",
+      "turn"
+    ],
+    [
+      0,
+      3,
+      -4,
+      "S",
+      "flight"
+    ],
+    [
+      0,
+      3,
+      -3,
+      "N",
+      "flight"
+    ],
+    [
+      -1,
+      3,
+      -2,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      3,
+      -2,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      3,
+      -1,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      3,
+      -1,
+      "G",
+      "guards"
+    ],
+    [
+      0,
+      4,
+      -5,
+      "L",
+      "flight"
+    ],
+    [
+      0,
+      4,
+      -4,
+      "N",
+      "flight"
+    ],
+    [
+      -1,
+      4,
+      -3,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      4,
+      -3,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      4,
+      -2,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      4,
+      -2,
+      "G",
+      "guards"
+    ],
+    [
+      0,
+      5,
+      -6,
+      "S",
+      "flight"
+    ],
+    [
+      0,
+      5,
+      -5,
+      "N",
+      "flight"
+    ],
+    [
+      -1,
+      5,
+      -4,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      5,
+      -4,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      5,
+      -3,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      5,
+      -3,
+      "G",
+      "guards"
+    ],
+    [
+      0,
+      6,
+      -6,
+      "N",
+      "flight"
+    ],
+    [
+      -1,
+      6,
+      -5,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      6,
+      -5,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      6,
+      -4,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      6,
+      -4,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      7,
+      -6,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      7,
+      -6,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      7,
+      -5,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      7,
+      -5,
+      "G",
+      "guards"
+    ],
+    [
+      -1,
+      8,
+      -6,
+      "G",
+      "guards"
+    ],
+    [
+      1,
+      8,
+      -6,
+      "G",
+      "guards"
+    ]
+  ],
+  "changes": [
+    [
+      0,
+      0,
+      0,
+      "T",
+      "Recover the curb block before fitting the bottom step."
+    ]
+  ],
+  "protect": [
+    "Both curb lights",
+    "Ladder access opposite the third step",
+    "Lower walking lane",
+    "Field rails and crops"
+  ],
+  "notes": [
+    "Enter from the west and turn north to climb seven rises to the upper oak path. The west glass edge hangs over the existing walkway.",
+    "Both approaches and all seven rises were walked in both directions after the 25 glass guards were installed. The stair measured 11–13 block light."
+  ]
+}

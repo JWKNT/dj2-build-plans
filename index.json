@@ -1364,13 +1364,23 @@
     },
     {
       "id": "harvest-west-stair",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House crew",
       "anchor": "the highest oak step on the west side of the crop walk",
       "plan": "harvest-west-stair/plan.json",
       "structure": "harvest-west-stair/structure.nbt",
-      "blocks": 32
+      "blocks": 41
+    },
+    {
+      "id": "harvest-east-stair",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House crew",
+      "anchor": "the curb stone one block north of the lower east lane\u2019s last gold lamp",
+      "plan": "harvest-east-stair/plan.json",
+      "structure": "harvest-east-stair/structure.nbt",
+      "blocks": 38
     }
   ],
   "assemblies": [
