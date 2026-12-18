@@ -192,5 +192,25 @@
         "south"
       ]
     }
-  ]
+  ],
+  "direction_sign": {
+    "xyz": [
+      7,
+      2,
+      4
+    ],
+    "support": [
+      7,
+      2,
+      5
+    ],
+    "block": "minecraft:wall_sign",
+    "facing": "north",
+    "lines": [
+      "",
+      "ME >",
+      "",
+      ""
+    ]
+  }
 }

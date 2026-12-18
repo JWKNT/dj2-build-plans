@@ -91,7 +91,7 @@ Each symbol stands one bit proud of the wall. The [four exact grids](intake.json
 | (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
 | (5, 1, −6) and (5, 2, −6) | [Two west-facing drives](../aster-drive-bank/), three cells below and ten above |
 
-The [six-wide fascia](console.json) has fourteen trim blocks and eight graphite facades. Face south from south 3 for access to the terminals. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
+The [six-wide fascia](console.json) has fourteen trim blocks and eight graphite facades. Face south from south 3 for access to the terminals. The eye-level `ME >` sign points right to the two panels. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
 
 The [rear workbench](workbench.json) puts two crafting tables at east 6 and 7, south 6. Approach from the south. The two openings on the right when facing north give access to the iron chests. Both lids open under the cyan and magenta lintel.
 

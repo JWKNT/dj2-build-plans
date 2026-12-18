@@ -4,7 +4,8 @@
   "project": "power-room",
   "completed_phases": [
     "bolt",
-    "mounts"
+    "mounts",
+    "lights"
   ],
   "checked": []
 }

@@ -1555,7 +1555,7 @@
     {
       "id": "power-room",
       "revision": 1,
-      "status": "In progress",
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the ladder rung level with the middle gallery floor at foot height",
       "plan": "power-room/plan.json",
