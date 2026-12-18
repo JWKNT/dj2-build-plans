@@ -1652,6 +1652,16 @@
       "plan": "wheel-narrows/plan.json",
       "structure": "wheel-narrows/structure.nbt",
       "blocks": 90
+    },
+    {
+      "id": "aster-iris",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller in Aster Hall",
+      "plan": "aster-iris/plan.json",
+      "structure": "aster-iris/structure.nbt",
+      "blocks": 278
     }
   ],
   "assemblies": [
