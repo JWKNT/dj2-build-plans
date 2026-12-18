@@ -1692,6 +1692,16 @@
       "plan": "granite-descent/plan.json",
       "structure": "granite-descent/structure.nbt",
       "blocks": 69
+    },
+    {
+      "id": "astrolabe-garden",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller in Aster Hall",
+      "plan": "astrolabe-garden/plan.json",
+      "structure": "astrolabe-garden/structure.nbt",
+      "blocks": 303
     }
   ],
   "assemblies": [

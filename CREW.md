@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | [Granite Descent](granite-descent/) is open beyond [Cedar Span](cedar-span/) | Survey the ridge garden | Keep the guard across the lower landing |
+| House lead | [Astrolabe Garden](astrolabe-garden/) on the north ridge | Lay the four beds and build the ring | Keep the approach closed during construction |
 | Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
-| North | Replenish the shared stone supply | Plan the spring and cobble storage near the furnaces | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
+| North | Refit the spring behind the feed drawer | Test the hopper, refill pool and drain | Keep the existing spring available until the new one works |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.

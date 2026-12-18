@@ -82,6 +82,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster Iris](aster-iris/) | 3 | Built. A five-lane west gate opens onto a diamond overlook above the mill. | The center floor tile under the future main controller in aster hall |
 | [Cedar Span](cedar-span/) | 3 | Built. Three illuminated frames on the ridge approach. | The center floor tile under the future main controller in Aster Hall |
 | [Granite Descent](granite-descent/) | 2 | Built. Three steps down to the ridge garden landing. | The center floor tile under the future main controller in Aster Hall |
+| [Astrolabe Garden](astrolabe-garden/) | 1 | In progress. Four sunflower beds and a prismarine ring on the north ridge. | The center floor tile under the future main controller in Aster Hall |
 | [Wheel Narrows](wheel-narrows/) | 3 | Built. Blue posts mark four pools of light on the way north. | The center floor tile under the future main controller in aster hall |
 | [Winter gallery](winter-gallery/) | 3 | Built. Five lit bays and four granite steps to the crop deck. | The western floor tile under the first oak arch south of the West Outlook |
 | [Garden roof walk](garden-roof-walk/) | 2 | Built. A second approach to the cactus farm from the fields. | The western floor tile under the first oak arch south of the West Outlook |
