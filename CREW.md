@@ -4,10 +4,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the former furnace bay beside the machine aisle | Plan its next use around the existing machinery | Inspect sightlines from the Harvest stairs |
-| Pier crew | Check the top of the Grand Stair for exposed drops | Verify guard heights and clear approaches from both sides | Count usable glass in the gallery |
-| North | Check the southeast corner of the hub from inside | Map any other single-height guards over open air | Review the machine road for obstructions |
+| House lead | Fit permanent lighting in the former furnace bay | Lay out the power room with a clear machine pad | Check the view from both stairs |
+| Pier crew | Inspect both approaches to Heavy Machinery | Check dark spots and raised edges | Walk both service lanes |
+| North | Supply four Aqua Lamps for the power room | Confirm stock in the workshop | Check the existing power feed from the aisle |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
+
+The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
 
 ## Heavy Machinery
 

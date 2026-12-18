@@ -260,3 +260,9 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +11
 
 ![Layer 11](layer-11.svg)
+
+## Southeast guard
+
+[Guard blocks](southeast-guard.json) · [Java structure](southeast-guard.nbt)
+
+Three Light glass blocks turn the corner above the black Tyrian sill. Keep the view through the glass clear. The dim positions outside this corner are over open air.

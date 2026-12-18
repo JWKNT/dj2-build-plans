@@ -25,3 +25,9 @@ All 162 new treads face west and form straight bottom stairs. The [final lamp su
 Keep the north opening at west 34 clear. It leads to a side walkway. Maintain the uninterrupted center lane between the court and the upper landing.
 
 ![Block light along the three lanes](rail-light.svg)
+
+## Upper landing
+
+[Guard blocks](top-guard.json) · [Java structure](top-guard.nbt)
+
+Fifteen Light glass blocks follow the sill above the top six rows. The west end stays open for all three lanes. Preserve the four lamps below the glass. The glass is at height +64 relative to the court.

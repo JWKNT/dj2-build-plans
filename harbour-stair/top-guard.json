@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "project": "harbour-stair-top-guard",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -62,
+      64,
+      -2
+    ],
+    [
+      -57,
+      64,
+      2
+    ]
+  ],
+  "palette": {
+    "V": {
+      "id": "chisel:glass",
+      "meta": 4,
+      "properties": {
+        "variation": "4"
+      },
+      "count": 15
+    }
+  },
+  "blocks": [
+    [
+      -62,
+      64,
+      -2,
+      "V",
+      "guard"
+    ],
+    [
+      -62,
+      64,
+      2,
+      "V",
+      "guard"
+    ],
+    [
+      -61,
+      64,
+      -2,
+      "V",
+      "guard"
+    ],
+    [
+      -61,
+      64,
+      2,
+      "V",
+      "guard"
+    ],
+    [
+      -60,
+      64,
+      -2,
+      "V",
+      "guard"
+    ],
+    [
+      -60,
+      64,
+      2,
+      "V",
+      "guard"
+    ],
+    [
+      -59,
+      64,
+      -2,
+      "V",
+      "guard"
+    ],
+    [
+      -59,
+      64,
+      2,
+      "V",
+      "guard"
+    ],
+    [
+      -58,
+      64,
+      -2,
+      "V",
+      "guard"
+    ],
+    [
+      -58,
+      64,
+      2,
+      "V",
+      "guard"
+    ],
+    [
+      -57,
+      64,
+      -2,
+      "V",
+      "guard"
+    ],
+    [
+      -57,
+      64,
+      -1,
+      "V",
+      "guard"
+    ],
+    [
+      -57,
+      64,
+      0,
+      "V",
+      "guard"
+    ],
+    [
+      -57,
+      64,
+      1,
+      "V",
+      "guard"
+    ],
+    [
+      -57,
+      64,
+      2,
+      "V",
+      "guard"
+    ]
+  ],
+  "verified": 15,
+  "notes": [
+    "Fifteen Light glass blocks follow the sill above the top six rows. The west end stays open for all three lanes. Preserve the four lamps below the glass. The glass is at height +64 relative to the court."
+  ]
+}
