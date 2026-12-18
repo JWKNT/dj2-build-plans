@@ -41,3 +41,14 @@ class Passage(unittest.TestCase):
             plan = json.loads((ROOT / project / 'plan.json').read_text())
             other = {tuple(b[:3]) for b in plan['blocks']}
             self.assertFalse(other & (self.rails | self.walk | set(self.blocks)))
+
+    def test_lighting(self):
+        d = ROOT / 'glass-passage'
+        light = json.loads((d / 'lighting.json').read_text())
+        plan = json.loads((d / 'plan.json').read_text())
+        self.assertEqual(light['anchor'], plan['anchor'])
+        self.assertEqual(len(light['upper']), 60)
+        self.assertEqual({tuple(p[:3]) for p in light['upper']}, self.walk)
+        self.assertGreaterEqual(min(p[3] for p in light['upper']), 8)
+        self.assertEqual({tuple(p[:3]) for p in light['lower']}, {(x,-2,-21) for x in range(11,20)})
+        self.assertTrue(all(8 <= p[4] <= 15 for p in light['lower']))

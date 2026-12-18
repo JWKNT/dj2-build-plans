@@ -1,14 +1,15 @@
 # Glass Passage
 
-**In progress** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The proposed gallery runs from the [court stair](../court-stair/) along the house, overlooking the lower hall. The glass admits daylight and gives the passage a third lane along the hub.
-Bring 23 Light glass blocks, five blue Tyrian and two Neon glowstone. The 44 paving blocks are already in place as Big Tiles. Recut them with the chisel. Recover 22 stone rail blocks.
-Keep the current lighting until a full walk verifies the new lamps. The glass strip crosses an open drop. Leave the existing barrier intact during the first two phases.
+The [court stair](../court-stair/) now opens onto two lanes at the garden end and three beside the hub. The glass strip carries daylight into the corridor below.
+Bring 23 Light glass blocks, five blue Tyrian and two Neon glowstone. Recut the 44 existing Big Tiles in place. The old railing yielded 22 blocks for reuse.
+Leave the existing barrier in place until the glass and both guards are secure. Keep the corner block on the east turn. Recover both floor torches once the permanent lights cover the walk.
+The [lighting survey](lighting.json) covers all 60 positions walked after construction. Block light ranged from 10 to 14 above. The nine comparison points below measured 11 to 14 after construction.
 
 ## Construction order
 

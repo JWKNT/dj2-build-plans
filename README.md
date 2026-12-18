@@ -141,8 +141,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Stone line](stone-line/) | 6 | Built. Roof and aisle cobble inputs with a shared stone pickup. | The cincinnasite forge beneath the heater |
 | [North court](north-court/) | 1 | Built. Paired marble planters frame the walk from the north stairs. | The cincinnasite forge beneath the heater |
 | [Court canopy](court-canopy/) | 1 | Built. Glass canopy with silver beams on the garden approach. | The cincinnasite forge beneath the heater |
-| [Court stair](court-stair/) | 1 | Built. Six south-facing steps between the garden and the loft. | The cincinnasite forge beneath the heater |
-| [Glass passage](glass-passage/) | 1 | In progress. Three lanes beside the hub wall with daylight for the hall below. | The cincinnasite forge beneath the heater |
+| [Court stair](court-stair/) | 2 | Built. Six steps from the garden to the loft with a lit pier under the landing. | The cincinnasite forge beneath the heater |
+| [Glass passage](glass-passage/) | 2 | Built. A three-wide gallery with a glass strip above the lower hall. | The cincinnasite forge beneath the heater |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

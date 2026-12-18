@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "glass-passage",
-  "completed_phases": [],
+  "completed_phases": [
+    "glass",
+    "guards",
+    "paving"
+  ],
   "checked": []
 }

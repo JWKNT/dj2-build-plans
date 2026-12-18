@@ -13,7 +13,7 @@ class CourtStair(unittest.TestCase):
         self.cells = {tuple(b[:3]): b[3] for b in self.plan['blocks']}
 
     def test_flight(self):
-        self.assertEqual(len(self.cells), 25)
+        self.assertEqual(len(self.cells), 30)
         stairs = self.plan['palette']['S']
         self.assertEqual(stairs['properties'], dict(facing='south', half='bottom', shape='straight'))
         self.assertEqual(stairs['id'], 'minecraft:stone_stairs')
@@ -39,3 +39,15 @@ class CourtStair(unittest.TestCase):
             self.assertFalse(cells & (set(path) | set(self.cells)))
             if name == 'loft-stair':
                 self.assertIn((0,9,-12), cells)
+
+    def test_pier(self):
+        data = json.loads((ROOT / 'court-stair/landing.json').read_text())
+        self.assertEqual(data['anchor'], self.plan['anchor'])
+        self.assertEqual(''.join(self.cells[0,h,-12] for h in range(4,9)), 'BGBGB')
+        route = {tuple(p[:3]): p[3] for p in data['route']}
+        self.assertEqual(len(route), 9)
+        self.assertGreaterEqual(min(route.values()), 8)
+        self.assertFalse(set(self.cells) & set(route))
+        windows = {(1,y,z) for y in (5,6) for z in (-17,-16,-14,-13)}
+        self.assertEqual(set(map(tuple,data['windows'])), windows)
+        self.assertFalse(windows & set(self.cells))
