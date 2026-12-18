@@ -57,3 +57,17 @@ class NorthGallery(unittest.TestCase):
         self.assertTrue(posts <= set(placed))
         self.assertTrue(guard.isdisjoint(placed))
         self.assertEqual(posts | guard, {(x,1,-34) for x in range(-8,9)})
+
+    def test_third_vault(self):
+        plan = read(GALLERY / 'plan.json')
+        checked = set(map(tuple, read(GALLERY / 'progress.json')['checked']))
+        bay = {(x,h,z): c for x,h,z,c,phase in plan['blocks'] if -34 <= z <= -30}
+        self.assertEqual(Counter(bay.values()), {'K': 82, 'A': 78, 'L': 11})
+        self.assertTrue(set(bay) <= checked)
+        for (x,h,z), code in bay.items():
+            self.assertEqual(bay[-x,h,z], code)
+        for z in range(-33,-29):
+            for x in range(-7,8):
+                self.assertIn((x,0,z), bay)
+                self.assertNotIn((x,1,z), bay)
+                self.assertNotIn((x,2,z), bay)

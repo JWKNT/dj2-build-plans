@@ -31,7 +31,7 @@ Read the stored item in each drawer before inserting a new material. The display
 
 ## Third bay
 
-The [checked positions](progress.json) include all 85 floor tiles, ten side guards and the first three blocks of each pier at north 34. Both [silver rails](end-rail.json) are in place. Keep north 29 closed during overhead work. Use the lamps in the new piers to align the upper ribs. The shared storage link remains live. Leave the first two pairs of banks and their rear paths clear.
+The [checked shell](progress.json) reaches north 34. The five new rows contain 82 black granite blocks, 78 Atum limestone blocks and 11 Neon lamps. All 11 lamps measured block light 15. Both [silver rails](end-rail.json) are in place. Keep the earlier rail closed for the compass rose move and cabinet work. The shared storage link remains live. Leave the first two pairs of banks and their rear paths clear.
 
 ## North Star
 
