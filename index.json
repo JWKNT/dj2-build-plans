@@ -1642,6 +1642,16 @@
       "plan": "harvest-ribs/plan.json",
       "structure": "harvest-ribs/structure.nbt",
       "blocks": 56
+    },
+    {
+      "id": "wheel-narrows",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "North",
+      "anchor": "the center floor tile under the future main controller in Aster Hall",
+      "plan": "wheel-narrows/plan.json",
+      "structure": "wheel-narrows/structure.nbt",
+      "blocks": 90
     }
   ],
   "assemblies": [

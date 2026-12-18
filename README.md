@@ -78,6 +78,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Lookout stair](lookout-stair/) | 2 | Built. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
 | [Press balcony](press-balcony/) | 3 | Built. Amber glass along the back of the press wall. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
 | [Wheel walk](wheel-walk/) | 2 | Built. A two-lane loop with a stair between the waterwheels. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
+| [Wheel Narrows](wheel-narrows/) | 1 | In progress. Blue posts mark four pools of light on the way north. | The center floor tile under the future main controller in aster hall |
 | [Winter gallery](winter-gallery/) | 3 | Built. Five lit bays and four granite steps to the crop deck. | The western floor tile under the first oak arch south of the West Outlook |
 | [Garden roof walk](garden-roof-walk/) | 2 | Built. A second approach to the cactus farm from the fields. | The western floor tile under the first oak arch south of the West Outlook |
 | [Wheel front](wheel-front/) | 3 | Built. Silver and bronze wheel frames with two open access routes. | The center komatiite tread beside the waterwheel window |

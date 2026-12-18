@@ -4,9 +4,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Survey the west gate of Aster Hall | Review the mountain approach | Check the [Wheel Walk](wheel-walk/) at dusk |
+| House lead | Build the west approach from Aster Hall | Join the west turn to the [Wheel Narrows](wheel-narrows/) | Check the [Wheel Walk](wheel-walk/) at dusk |
 | Pier crew | Design the Roots Overlook | Tie the apron to the [Harvest Ribs](harvest-ribs/) | Check lighting at field crossings |
-| North | Survey westward routes | Review the view toward the mountain | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
+| North | Build the [Wheel Narrows](wheel-narrows/) from the bend north | Guard the far end and check light in both lanes | Check the [charger](me-hub/southwest-workshop/#charger) and crafting clearance |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.

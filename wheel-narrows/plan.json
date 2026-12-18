@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "project": "wheel-narrows",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "North",
+  "anchor": "the center floor tile under the future main controller in Aster Hall",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -41,
+      0,
+      5
+    ],
+    [
+      -38,
+      1,
+      19
+    ]
+  ],
+  "phases": {
+    "deck": "Advance north from the outer bend on Wheel Walk. Lay silver on the west lane and set a lamp in the east lane every fourth row starting at row three.",
+    "rail": "Both sides take a single rail. Pair blue posts across each lamp row. Fit the glass between them as you go."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 38
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 26
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 22
+    }
+  },
+  "blocks": [
+    [-41, 0, 5, "B", "deck"],
+    [-40, 0, 5, "S", "deck"],
+    [-39, 0, 5, "L", "deck"],
+    [-38, 0, 5, "B", "deck"],
+    [-41, 0, 6, "B", "deck"],
+    [-40, 0, 6, "S", "deck"],
+    [-39, 0, 6, "S", "deck"],
+    [-38, 0, 6, "B", "deck"],
+    [-41, 0, 7, "B", "deck"],
+    [-40, 0, 7, "S", "deck"],
+    [-39, 0, 7, "S", "deck"],
+    [-38, 0, 7, "B", "deck"],
+    [-41, 0, 8, "B", "deck"],
+    [-40, 0, 8, "S", "deck"],
+    [-39, 0, 8, "S", "deck"],
+    [-38, 0, 8, "B", "deck"],
+    [-41, 0, 9, "B", "deck"],
+    [-40, 0, 9, "S", "deck"],
+    [-39, 0, 9, "L", "deck"],
+    [-38, 0, 9, "B", "deck"],
+    [-41, 0, 10, "B", "deck"],
+    [-40, 0, 10, "S", "deck"],
+    [-39, 0, 10, "S", "deck"],
+    [-38, 0, 10, "B", "deck"],
+    [-41, 0, 11, "B", "deck"],
+    [-40, 0, 11, "S", "deck"],
+    [-39, 0, 11, "S", "deck"],
+    [-38, 0, 11, "B", "deck"],
+    [-41, 0, 12, "B", "deck"],
+    [-40, 0, 12, "S", "deck"],
+    [-39, 0, 12, "S", "deck"],
+    [-38, 0, 12, "B", "deck"],
+    [-41, 0, 13, "B", "deck"],
+    [-40, 0, 13, "S", "deck"],
+    [-39, 0, 13, "L", "deck"],
+    [-38, 0, 13, "B", "deck"],
+    [-41, 0, 14, "B", "deck"],
+    [-40, 0, 14, "S", "deck"],
+    [-39, 0, 14, "S", "deck"],
+    [-38, 0, 14, "B", "deck"],
+    [-41, 0, 15, "B", "deck"],
+    [-40, 0, 15, "S", "deck"],
+    [-39, 0, 15, "S", "deck"],
+    [-38, 0, 15, "B", "deck"],
+    [-41, 0, 16, "B", "deck"],
+    [-40, 0, 16, "S", "deck"],
+    [-39, 0, 16, "S", "deck"],
+    [-38, 0, 16, "B", "deck"],
+    [-41, 0, 17, "B", "deck"],
+    [-40, 0, 17, "S", "deck"],
+    [-39, 0, 17, "L", "deck"],
+    [-38, 0, 17, "B", "deck"],
+    [-41, 0, 18, "B", "deck"],
+    [-40, 0, 18, "S", "deck"],
+    [-39, 0, 18, "S", "deck"],
+    [-38, 0, 18, "B", "deck"],
+    [-41, 0, 19, "B", "deck"],
+    [-40, 0, 19, "S", "deck"],
+    [-39, 0, 19, "S", "deck"],
+    [-38, 0, 19, "B", "deck"],
+    [-41, 1, 5, "B", "rail"],
+    [-38, 1, 5, "B", "rail"],
+    [-41, 1, 6, "V", "rail"],
+    [-38, 1, 6, "V", "rail"],
+    [-41, 1, 7, "V", "rail"],
+    [-38, 1, 7, "V", "rail"],
+    [-41, 1, 8, "V", "rail"],
+    [-38, 1, 8, "V", "rail"],
+    [-41, 1, 9, "B", "rail"],
+    [-38, 1, 9, "B", "rail"],
+    [-41, 1, 10, "V", "rail"],
+    [-38, 1, 10, "V", "rail"],
+    [-41, 1, 11, "V", "rail"],
+    [-38, 1, 11, "V", "rail"],
+    [-41, 1, 12, "V", "rail"],
+    [-38, 1, 12, "V", "rail"],
+    [-41, 1, 13, "B", "rail"],
+    [-38, 1, 13, "B", "rail"],
+    [-41, 1, 14, "V", "rail"],
+    [-38, 1, 14, "V", "rail"],
+    [-41, 1, 15, "V", "rail"],
+    [-38, 1, 15, "V", "rail"],
+    [-41, 1, 16, "V", "rail"],
+    [-38, 1, 16, "V", "rail"],
+    [-41, 1, 17, "B", "rail"],
+    [-38, 1, 17, "B", "rail"],
+    [-41, 1, 18, "V", "rail"],
+    [-38, 1, 18, "V", "rail"],
+    [-41, 1, 19, "V", "rail"],
+    [-38, 1, 19, "V", "rail"]
+  ],
+  "changes": [
+    [
+      -40,
+      1,
+      20,
+      "V",
+      "Lift with Silk Touch. Guard the opening from the path side while working."
+    ],
+    [
+      -39,
+      1,
+      20,
+      "V",
+      "Lift with Silk Touch. Guard the opening from the path side while working."
+    ]
+  ],
+  "protect": [
+    "Both bronze caps at the bend",
+    "Waterwheels and spillway",
+    "The two clear lanes through the bend"
+  ],
+  "notes": [
+    "Follow the blue edges north from [Wheel Walk](../wheel-walk/). This is the southern leg of the new west approach to Aster Hall. The north end stops five blocks south of the hall centerline.",
+    "Bring 38 blue Tyrian, 26 silver Tyrian, 22 steel glass and four Aqua Lamps. Two of the glass blocks can come from the old guard.",
+    "The opening replaces two glass blocks on the Wheel Walk drawing. Fit a temporary barrier across both lanes at the north end until the turn is ready. Walk both lanes and check the light before opening."
+  ]
+}
