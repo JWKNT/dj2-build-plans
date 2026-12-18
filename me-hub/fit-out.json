@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "revision": 12,
+  "revision": 13,
   "units": "inclusive block bounds",
   "status": "Equipment reservations. See southwest-workshop for installation status.",
   "zones": {
@@ -201,166 +201,35 @@
         ]
       }
     },
-    "West drawers": {
-      "allowance": [
-        [
-          5,
-          1,
-          9
-        ],
-        [
-          6,
-          4,
-          9
-        ]
-      ],
-      "front": "north",
-      "ports": {
-        "drawer controller": [
-          5,
-          1,
-          9
-        ]
-      }
-    },
-    "East drawers": {
-      "allowance": [
-        [
-          9,
-          1,
-          9
-        ],
-        [
-          10,
-          4,
-          9
-        ]
-      ],
-      "front": "north",
-      "ports": {
-        "drawer controller": [
-          9,
-          1,
-          9
-        ]
-      }
-    },
     "Early crates": {
       "allowance": [
         [
-          7,
+          5,
           1,
-          9
+          11
         ],
         [
           8,
-          2,
-          9
+          3,
+          11
         ]
       ],
       "front": "north",
       "ports": {
         "parts": [
-          7,
+          6,
           1,
-          9
+          11
         ],
         "blocks": [
-          8,
+          7,
           1,
-          9
+          11
         ]
       },
-      "status": "Physical storage",
-      "signs": "crate-signs.json"
-    },
-    "West drawer bus": {
-      "allowance": [
-        [
-          5,
-          1,
-          10
-        ],
-        [
-          5,
-          1,
-          10
-        ]
-      ],
-      "front": "south",
-      "ports": {
-        "bus": [
-          5,
-          1,
-          10
-        ]
-      }
-    },
-    "West crate bus": {
-      "allowance": [
-        [
-          7,
-          1,
-          10
-        ],
-        [
-          7,
-          1,
-          10
-        ]
-      ],
-      "front": "south",
-      "ports": {
-        "bus": [
-          7,
-          1,
-          10
-        ]
-      }
-    },
-    "East crate bus": {
-      "allowance": [
-        [
-          8,
-          1,
-          10
-        ],
-        [
-          8,
-          1,
-          10
-        ]
-      ],
-      "front": "south",
-      "ports": {
-        "bus": [
-          8,
-          1,
-          10
-        ]
-      }
-    },
-    "East drawer bus": {
-      "allowance": [
-        [
-          9,
-          1,
-          10
-        ],
-        [
-          9,
-          1,
-          10
-        ]
-      ],
-      "front": "south",
-      "ports": {
-        "bus": [
-          9,
-          1,
-          10
-        ]
-      }
+      "status": "Installed with manual access",
+      "signs": "crate-signs.json",
+      "frame": "project-counter.json"
     },
     "South drives": {
       "allowance": [

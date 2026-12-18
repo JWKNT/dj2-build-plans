@@ -25,7 +25,7 @@ class CrateSigns(unittest.TestCase):
         self.assertCountEqual([m['target'] for m in moves], ports.values())
         self.assertEqual(len(set(map(tuple,existing+list(ports.values())))),8)
         self.assertEqual(self.p['crate_slots'],117)
-        self.assertEqual(ports,{'parts':[7,1,9],'blocks':[8,1,9]})
+        self.assertEqual(ports,{'parts':[6,1,11],'blocks':[7,1,11]})
 
     def test_panels(self):
         recovered = Counter()
@@ -34,14 +34,14 @@ class CrateSigns(unittest.TestCase):
         for panel in self.p['panels']:
             x,h,z = panel['at']
             self.assertEqual(h,2)
-            self.assertEqual((panel['face'],panel['depth']), ('north',0) if z==9 else ('south',15))
+            self.assertEqual((panel['face'],panel['depth']), ('north',0) if z==11 else ('south',15))
             self.assertEqual(len(panel['rows']),16)
             self.assertTrue(all(len(r)==16 for r in panel['rows']))
             self.assertEqual(Counter(''.join(panel['rows'])), {panel['blank']:192,panel['ink']:64})
             recovered[panel['blank']] += 64
             placed[panel['ink']] += 64
             tiles.add((x,z))
-        self.assertEqual(tiles,{(2,20),(5,20),(7,9),(8,9)})
+        self.assertEqual(tiles,{(2,20),(5,20),(6,11),(7,11)})
         self.assertEqual(recovered,placed)
         self.assertEqual(placed,{'L':128,'E':128})
         svg = ElementTree.parse(hub/'crate-signs.svg')
@@ -49,5 +49,27 @@ class CrateSigns(unittest.TestCase):
 
     def test_crafting_access(self):
         path = self.p['verified']['walk']
-        self.assertEqual({(x,h,z)for x,h,z,l in path},{(x,1,z)for x in range(4,12)for z in [7,8]})
+        self.assertEqual({(x,h,z)for x,h,z,l in path},{(x,1,z)for x in range(4,12)for z in [7,8,9,10]})
         self.assertGreaterEqual(min(r[-1] for r in path),8)
+
+    def test_counter_and_rear_aisle(self):
+        frame = json.loads((hub/'project-counter.json').read_text())
+        bench = json.loads((hub/'workbench.json').read_text())
+        cells = {tuple(row[:3]):row[3] for row in frame['blocks']}
+        ports = self.fit['zones']['Early crates']['ports']
+        self.assertEqual(ports,frame['manual_crates'])
+        self.assertEqual(Counter(cells.values()),{'E':6,'C':2,'S':2})
+        self.assertEqual(len(cells),len(frame['blocks']))
+        self.assertEqual(set(cells) | set(map(tuple,ports.values())),
+                         {(x,h,11)for x in range(5,9)for h in (1,2,3)})
+        self.assertEqual({x for x,h,z in ports.values()}, {x for x,h,z in bench['crafting_tables']})
+        self.assertEqual(bench['aisles'],[7,8,9,10])
+        self.assertEqual(frame['keep_light'],[6,0,10])
+        rear = self.p['verified']['rear']
+        self.assertEqual({(x,h,z)for x,h,z,l in rear},{(x,1,z)for x in range(5,9)for z in range(12,15)})
+        self.assertGreaterEqual(min(r[3]for r in rear),8)
+        for item in self.fit['zones'].values():
+            (a,b,c),(d,e,f) = item['allowance']
+            for x,h,z,l in rear + self.p['verified']['walk']:
+                self.assertFalse(a<=x<=d and c<=z<=f and b<=2 and e>=1)
+        self.assertTrue((hub/'project-counter.nbt').is_file())

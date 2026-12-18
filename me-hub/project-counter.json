@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      5,
+      1,
+      11
+    ],
+    [
+      8,
+      3,
+      11
+    ]
+  ],
+  "status": "Built",
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15",
+    "C": "minecraft:concrete@9"
+  },
+  "blocks": [
+    [
+      5,
+      1,
+      11,
+      "E",
+      "frame"
+    ],
+    [
+      5,
+      2,
+      11,
+      "S",
+      "frame"
+    ],
+    [
+      5,
+      3,
+      11,
+      "E",
+      "frame"
+    ],
+    [
+      6,
+      3,
+      11,
+      "C",
+      "frame"
+    ],
+    [
+      7,
+      3,
+      11,
+      "C",
+      "frame"
+    ],
+    [
+      8,
+      1,
+      11,
+      "E",
+      "frame"
+    ],
+    [
+      8,
+      2,
+      11,
+      "S",
+      "frame"
+    ],
+    [
+      8,
+      3,
+      11,
+      "E",
+      "frame"
+    ],
+    [
+      6,
+      2,
+      11,
+      "E",
+      "panel blank"
+    ],
+    [
+      7,
+      2,
+      11,
+      "E",
+      "panel blank"
+    ]
+  ],
+  "counts": {
+    "E": 6,
+    "S": 2,
+    "C": 2
+  },
+  "inlays": "crate-signs.json",
+  "manual_crates": {
+    "parts": [
+      6,
+      1,
+      11
+    ],
+    "blocks": [
+      7,
+      1,
+      11
+    ]
+  },
+  "keep_light": [
+    6,
+    0,
+    10
+  ]
+}

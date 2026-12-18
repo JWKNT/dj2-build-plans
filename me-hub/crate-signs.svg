@@ -779,7 +779,7 @@
 <rect x="797" y="384" width="14.65" height="14.65" fill="#1a3042"/>
 <rect x="812" y="384" width="14.65" height="14.65" fill="#1a3042"/>
 <text x="707" y="437" font-size="23" fill="#ebf4f8" font-weight="650" text-anchor="middle">Blocks</text>
-<text x="707" y="467" font-size="16" fill="#b5d4de" font-weight="500" text-anchor="middle">East 8   /   Up 2   /   South 9</text>
+<text x="707" y="467" font-size="16" fill="#b5d4de" font-weight="500" text-anchor="middle">East 7   /   Up 2   /   South 11</text>
 <rect x="841" y="159" width="14.65" height="14.65" fill="#1a3042"/>
 <rect x="856" y="159" width="14.65" height="14.65" fill="#1a3042"/>
 <rect x="871" y="159" width="14.65" height="14.65" fill="#1a3042"/>
@@ -1037,8 +1037,8 @@
 <rect x="1051" y="384" width="14.65" height="14.65" fill="#1a3042"/>
 <rect x="1066" y="384" width="14.65" height="14.65" fill="#1a3042"/>
 <text x="961" y="437" font-size="23" fill="#ebf4f8" font-weight="650" text-anchor="middle">Parts</text>
-<text x="961" y="467" font-size="16" fill="#b5d4de" font-weight="500" text-anchor="middle">East 7   /   Up 2   /   South 9</text>
+<text x="961" y="467" font-size="16" fill="#b5d4de" font-weight="500" text-anchor="middle">East 6   /   Up 2   /   South 11</text>
 <path d="M38 497H1081" stroke="#36586b"/>
 <text x="38" y="537" font-size="20" fill="#edf4f8" font-weight="600" text-anchor="start">Swap the 128 glowstone bits from the landing for 128 graphite bits from the hub.</text>
-<text x="38" y="572" font-size="17" fill="#b5d4de" font-weight="500" text-anchor="start">Set the panels flush above the crates. Keep the two aisles by the crafting tables clear.</text>
+<text x="38" y="572" font-size="17" fill="#b5d4de" font-weight="500" text-anchor="start">Set the panels flush above the crates. Leave four rows clear beside the tables.</text>
 </svg>

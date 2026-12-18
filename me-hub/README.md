@@ -130,11 +130,11 @@ The [equipment plan](fit-out.json) reserves two banks of eight drives. They face
 
 ![Storage signs on the landing and behind the crafting tables](crate-signs.svg)
 
-Stand between the tables and the crates, facing south. Use the left crate under the bricks for building blocks and the right crate under the gear for parts. Both hold 117 stacks. These are manual stores. The two aisles at south 7 and 8 stay open.
+Face south from the crafting tables. The brick symbol on the left marks building blocks, the gear on the right marks parts. Each manual crate holds 117 stacks. The counter now lines up with the two tables at east 6 and 7. Bulk drawers belong in the [north gallery](../hub-drawer-gallery/).
 
-The [four grids](crate-signs.json) show the new panels and the two on the [south landing](../aster-south-landing/). Keep each panel a full block thick. Exchange the outermost bits in single-bit mode. Each symbol uses 64 bits of the opposite color. The upper crates from Study and Vault are now at east 7 and 8, south 9. Preserve the lower crates and signs on the landing.
+The [frame](project-counter.json) spans east 5–8 at south 11. The [structure](project-counter.nbt) includes the two graphite blanks. Install the crates separately. Use the [four grids](crate-signs.json) for the inlays here and on the [south landing](../aster-south-landing/). Each symbol replaces 64 bits on the outer face. When moving an existing symbol, retain the full carved panel and skip its blank.
 
-Reserve east 5–6 and 9–10 at south 9 for two banks of drawers, each two wide and four high. Plan a drawer controller in each bottom row. Leave space for four north-facing storage buses at south 10, height 1. East 5 and 9 serve the drawer controllers and 7 and 8 serve the crates. Keep the floor light at east 6 clear. Check that a test stack in each bank appears exactly once at the terminal before importing bulk stock. Remove the crate buses when the crates retire.
+Leave south 7–10 open between the counter and the tables. The 32 floor positions across this aisle measured light 10–14. The 12 positions behind the counter at south 12–14 measured 11–14. Keep the floor lamp at east 6, south 10 exposed. Leave the rear power support intact.
 
 ## Network layout
 Reserve a 5 × 5 × 5 envelope at levels 3 through 7 above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. The first two main blocks and the first subnet block are installed. Keep the other positions clear. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -158,6 +158,8 @@
   ],
   "aisles": [
     7,
-    8
+    8,
+    9,
+    10
   ]
 }
