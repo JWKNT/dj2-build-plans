@@ -1612,6 +1612,16 @@
       "plan": "garden-roof-walk/plan.json",
       "structure": "garden-roof-walk/structure.nbt",
       "blocks": 69
+    },
+    {
+      "id": "press-balcony",
+      "revision": 1,
+      "status": "In progress",
+      "owner": "House lead",
+      "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",
+      "plan": "press-balcony/plan.json",
+      "structure": "press-balcony/structure.nbt",
+      "blocks": 57
     }
   ],
   "assemblies": [
