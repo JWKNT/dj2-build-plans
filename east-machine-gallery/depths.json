@@ -1203,5 +1203,6 @@
   "east_windows": "east-windows.json",
   "north_windows": "north-windows.json",
   "west_windows": "west-windows.json",
-  "tower_windows": "tower-windows.json"
+  "tower_windows": "tower-windows.json",
+  "north_access": "north-hatch.json"
 }

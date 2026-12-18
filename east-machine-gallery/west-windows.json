@@ -1305,9 +1305,28 @@
     "chisel:tyrian@15": 27,
     "chisel:glowstone1@15": 6
   },
-  "status": "Planned. The six columns were clear at survey time.",
+  "status": "Installed the upper 18 rows. The lower 12 rows are open.",
   "notes": [
     "The southwest pier belongs to the south wall. Include the northwest pier."
   ],
-  "lamps": []
+  "lamps": [
+    [
+      77,
+      -4,
+      5,
+      15
+    ],
+    [
+      77,
+      -8,
+      8,
+      15
+    ],
+    [
+      77,
+      -16,
+      5,
+      15
+    ]
+  ]
 }

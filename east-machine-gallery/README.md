@@ -20,6 +20,14 @@ Four temporary torches mark the foot of the rope. The 49 readings one block abov
 
 Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
 
+### North hatch
+
+[North ladder and hatch](north-hatch.json) · [Java structure](north-hatch.nbt)
+
+The second hatch at (80, 1, 7) serves the hillside. Use the original south hatch to reach the lower gallery. Close both hatches between trips. The two ropes hang from opposite sides of the gold lamp.
+
+Approach from the north. The hatch sits above the opening left by the silver tile at (80, 0, 7). The 33 rungs run down to (80, −32, 7), just above the tall grass. The landing is one block higher than the south landing. Both the descent and the return climb have been tested. Jump from the grass to catch the lowest rung.
+
 ### Spiral stair · in progress
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
@@ -53,7 +61,7 @@ Align the lowest northwest block at (77, −30, 5). The combined file shows the 
 | [West](west-windows.json) | (77, −30, 5) | 6 | 108 | 39 | 27 | 6 | [West](west-windows.nbt) |
 | [North](north-windows.json) | (78, −30, 5) | 5 | 108 | 20 | 19 | 3 | [North](north-windows.nbt) |
 
-Both walls are planned. Fit the west wall from the deck down, then close the north side between the two piers. The north survey found six acacia leaf blocks in the wall. Check the positions in `inspect_acacia` again before pruning. Keep the landing closed while fitting the glass.
+The upper 18 rows of the west wall are installed. Start the next row at height -19. Finish the west wall before closing the north side between the two piers. The north survey found six acacia leaf blocks in the wall. Check the positions in `inspect_acacia` again before pruning. Keep the landing closed while fitting the glass.
 
 ### South windows
 

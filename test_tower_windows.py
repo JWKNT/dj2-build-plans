@@ -94,3 +94,30 @@ class TowerWindows(unittest.TestCase):
                 self.assertEqual(cells.pop((x, y, z)), c)
         self.assertFalse(cells)
         self.assertTrue(xml.parse(SITE / 'tower-windows.svg').getroot().findall('.//{*}polygon'))
+
+    def test_north_hatch(self):
+        name = self.depths['north_access']
+        overlay = read(name)
+        access = read(self.depths['access'])
+        self.assertEqual(overlay['anchor'], access['anchor'])
+        self.assertEqual(overlay['remove'], [[80, 0, 7, 'chisel:tyrian@15']])
+        self.assertEqual(overlay['properties']['R'], {'orientation': 'xp_yp'})
+        self.assertEqual(overlay['properties']['H'], access['properties']['H'])
+        self.assertGreaterEqual(overlay['verified']['landing_light'], 8)
+        actual = {tuple(row[:3]): row[3] for row in overlay['blocks']}
+        target = {(80, h, 7): 'R' for h in range(-32, 1)}
+        target[80, 1, 7] = 'H'
+        self.assertEqual(actual, target)
+        stairs = read(self.depths['stair'])
+        for rows in (access['blocks'], stairs['blocks'], stairs['keep_clear'], self.plans['tower']['blocks']):
+            self.assertTrue(actual.keys().isdisjoint(tuple(row[:3]) for row in rows))
+        template = structure((SITE / name).with_suffix('.nbt'))
+        self.assertEqual(template['size'], [1, 34, 1])
+        self.assertEqual(len(template['blocks']), 34)
+        for row in template['blocks']:
+            offset = tuple(a+b for a, b in zip(row['pos'], overlay['bounds'][0]))
+            key = actual.pop(offset)
+            self.assertEqual(template['palette'][row['state']], {
+                'Name': overlay['palette'][key].split('@')[0],
+                'Properties': overlay['properties'][key]})
+        self.assertFalse(actual)
