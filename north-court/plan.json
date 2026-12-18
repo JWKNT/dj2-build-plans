@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "project": "north-court",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      3,
+      -18
+    ],
+    [
+      -4,
+      6,
+      -12
+    ]
+  ],
+  "phases": {
+    "path": "Use the iron chisel in single mode on the existing Big Tiles. Run Small Tiles along the edges, crossing with Arrayed Bricks at the ends and center. Preserve the four plain tiles between bands.",
+    "light": "Place a Neon glowstone block at each end of both beds.",
+    "marble": "Join each pair of lights with three marble blocks.",
+    "pedestals": "Set a bronze panel on the middle marble block of each bed.",
+    "pots": "Stand on the adjacent marble, place each pot on its bronze pedestal and insert one oak sapling.",
+    "foliage": "Add one acacia leaf block on each remaining marble top. Check that leaf decay is off."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 7
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 2
+    },
+    "G": {
+      "id": "minecraft:leaves2",
+      "meta": 4,
+      "properties": {
+        "check_decay": "false",
+        "decayable": "false",
+        "variant": "acacia"
+      },
+      "count": 4
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "P": {
+      "id": "minecraft:flower_pot",
+      "meta": 0,
+      "properties": {
+        "contents": "oak_sapling",
+        "custom": "false",
+        "legacy_data": "0"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 10
+    },
+    "W": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [-7, 3, -18, "R", "path"],
+    [-5, 3, -18, "R", "path"],
+    [-7, 3, -17, "A", "path"],
+    [-6, 3, -17, "A", "path"],
+    [-5, 3, -17, "A", "path"],
+    [-7, 3, -16, "R", "path"],
+    [-5, 3, -16, "R", "path"],
+    [-7, 3, -15, "R", "path"],
+    [-6, 3, -15, "A", "path"],
+    [-5, 3, -15, "R", "path"],
+    [-7, 3, -14, "R", "path"],
+    [-5, 3, -14, "R", "path"],
+    [-7, 3, -13, "A", "path"],
+    [-6, 3, -13, "A", "path"],
+    [-5, 3, -13, "A", "path"],
+    [-7, 3, -12, "R", "path"],
+    [-5, 3, -12, "R", "path"],
+    [-8, 4, -17, "L", "light"],
+    [-4, 4, -17, "L", "light"],
+    [-8, 4, -16, "W", "marble"],
+    [-4, 4, -16, "W", "marble"],
+    [-8, 4, -15, "W", "marble"],
+    [-4, 4, -15, "W", "marble"],
+    [-8, 4, -14, "W", "marble"],
+    [-4, 4, -14, "W", "marble"],
+    [-8, 4, -13, "L", "light"],
+    [-4, 4, -13, "L", "light"],
+    [-8, 5, -16, "G", "foliage"],
+    [-4, 5, -16, "G", "foliage"],
+    [-8, 5, -15, "F", "pedestals"],
+    [-4, 5, -15, "F", "pedestals"],
+    [-8, 5, -14, "G", "foliage"],
+    [-4, 5, -14, "G", "foliage"],
+    [-8, 6, -15, "P", "pots"],
+    [-4, 6, -15, "P", "pots"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing cobblestone roof",
+    "West stair parapet",
+    "East house windows",
+    "Three-wide north entrance"
+  ],
+  "notes": [
+    "Two five-block planters frame the three-wide path from the north stairs. The lamps illuminate the corners without disturbing the workshop ceiling below.",
+    "The path reuses all 17 floor blocks. Bring four Neon glowstone, six marble, two bronze panels, four acacia leaves, two pots and two oak saplings. The structure includes both potted saplings. Use the inventory variant of the leaves when building by hand.",
+    "The [lighting survey](path.json) records block light 11 to 14 on all 27 positions along the center aisle. Keep the path and both cross aisles clear."
+  ]
+}
