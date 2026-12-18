@@ -1199,5 +1199,6 @@
   "stair": "spiral.json",
   "stair_crossing": "crossing.json",
   "south_windows": "windows.json",
-  "perch": "perch.json"
+  "perch": "perch.json",
+  "east_windows": "east-windows.json"
 }

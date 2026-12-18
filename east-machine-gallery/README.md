@@ -55,6 +55,16 @@ All nine lamps measured 15 block light. The glass and frame leave three blocks o
 
 The separate nine-block perch starts at (79, −36, 11). It gave access to the underside of the sill. Leave it for builders until it has a wider floor and railings. The three by three hillside opening remains clear.
 
+### East windows
+
+[Exact blocks](east-windows.json) · [Java structure](east-windows.nbt) · [Both elevations](window-elevations.svg)
+
+Planned for the next installation. Leave the deck and ladder intact.
+
+Align the six new columns at (83, −30, 5). The south wall already supplies the seventh column. The gold bands continue around that corner. The outlined pier in the drawing belongs to the south structure. Leave the three blocks above each stair tread open.
+
+![South and east elevations with a shared corner pier](window-elevations.svg)
+
 ### Hillside arch
 
 [15 blocks and clearance](hillside.json) · [Java structure](hillside.nbt)

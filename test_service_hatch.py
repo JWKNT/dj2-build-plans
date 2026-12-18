@@ -429,3 +429,33 @@ class ServiceHatch(unittest.TestCase):
             if part == 'walk':
                 for dy in range(1, 4):
                     self.assertIn((x, h+dy, z+1), built)
+
+    def test_east_windows(self):
+        from collections import Counter
+        import xml.etree.ElementTree as xml
+        deep = read('depths.json')
+        east, south = (read(deep[k]) for k in ('east_windows', 'south_windows'))
+        self.assertEqual(east['anchor'], south['anchor'])
+        self.assertEqual(east['axes'], south['axes'])
+        self.assertEqual(east['palette'], south['palette'])
+        self.assertEqual(east['properties'], south['properties'])
+        self.assertEqual(east['bounds'], [[83, -30, 5], [83, -1, 10]])
+        cells = {(x, h, z): c for x, h, z, c, _ in east['blocks']}
+        expected = {(83, h, x-72): c for x, h, z, c, _ in south['blocks'] if x < 83}
+        self.assertEqual(cells, expected)
+        self.assertEqual(len(east['blocks']), 180)
+        self.assertEqual(Counter(cells.values()), dict(G=108, B=39, S=27, L=6))
+        self.assertEqual(east['inventory'], Counter(east['palette'][k] for k in cells.values()))
+        stair = read(deep['stair'])
+        space = {tuple(row[:3]) for row in stair['blocks'] + stair['keep_clear']}
+        for x, h, z, *_ in stair['blocks']:
+            space.update((x, h+i, z) for i in range(1, 4))
+        self.assertTrue(space.isdisjoint(cells))
+        self.assertTrue(set(cells).isdisjoint(tuple(r[:3]) for r in south['blocks']))
+        self.assertEqual(east['lamps'], [[*p, 15] for p, c in cells.items() if c == 'L']
+                         if east['status'].startswith('Installed') else [])
+        raw = gzip.decompress((SITE / 'east-windows.nbt').read_bytes())
+        for name in east['palette'].values():
+            self.assertIn(name.split('@')[0].encode(), raw)
+        root = xml.parse(SITE / 'window-elevations.svg').getroot()
+        self.assertEqual(len(root.findall(".//{*}rect[@width='19']")), 390)
