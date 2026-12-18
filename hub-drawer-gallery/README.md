@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [north crosswalk](north-crosswalk/) extends the service deck to the third pair of banks. Apply its center opening at north 23 over the original rail plan.
+
 Start at the finished [north landing](../aster-north-landing/). Its 51 floor tiles and 16 rail blocks appear in the landing drawing. The first arch rises on its north row. The new floor starts one row farther north.
 Atum limestone frames black granite piers. Black granite traces a pair of pale paths around each lamp. Continue the pattern through the future bays. Follow the overhead lamps along the ridge. Keep the central passage seven blocks wide at floor level and both rear paths open.
 The [equipment overlay](storage.json) keeps all 128 drawer positions and the original eight controller and bus locations. Start with one pair of opposing panels. Each takes sixteen framed drawers in four rows. Match the sample with a black granite face and pale trim. Preserve filters, locks, upgrades and contents.

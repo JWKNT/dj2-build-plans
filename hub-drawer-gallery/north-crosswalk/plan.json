@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "project": "north-crosswalk",
+  "revision": 2,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -5,
+      -6,
+      -34
+    ],
+    [
+      5,
+      -5,
+      -24
+    ]
+  ],
+  "phases": {
+    "line": "Follow the silver path from north 24 to north 34. Recess the light at north 29.",
+    "branch": "At the light, run a silver arm four blocks in each direction. Frame both with graphite.",
+    "rail": "Close both sides as you advance. Mark the three ends in magenta. Reuse the panel from north 23."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 74
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "M": {
+      "id": "minecraft:concrete",
+      "meta": 2,
+      "properties": {
+        "color": "magenta"
+      },
+      "count": 3
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 18
+    }
+  },
+  "blocks": [
+    [-1, -6, -34, "E", "line"],
+    [0, -6, -34, "S", "line"],
+    [1, -6, -34, "E", "line"],
+    [-1, -6, -33, "E", "line"],
+    [0, -6, -33, "S", "line"],
+    [1, -6, -33, "E", "line"],
+    [-1, -6, -32, "E", "line"],
+    [0, -6, -32, "S", "line"],
+    [1, -6, -32, "E", "line"],
+    [-1, -6, -31, "E", "line"],
+    [0, -6, -31, "S", "line"],
+    [1, -6, -31, "E", "line"],
+    [-5, -6, -30, "E", "branch"],
+    [-4, -6, -30, "E", "branch"],
+    [-3, -6, -30, "E", "branch"],
+    [-2, -6, -30, "E", "branch"],
+    [-1, -6, -30, "E", "line"],
+    [0, -6, -30, "S", "line"],
+    [1, -6, -30, "E", "line"],
+    [2, -6, -30, "E", "branch"],
+    [3, -6, -30, "E", "branch"],
+    [4, -6, -30, "E", "branch"],
+    [5, -6, -30, "E", "branch"],
+    [-5, -6, -29, "E", "branch"],
+    [-4, -6, -29, "S", "branch"],
+    [-3, -6, -29, "S", "branch"],
+    [-2, -6, -29, "S", "branch"],
+    [-1, -6, -29, "S", "line"],
+    [0, -6, -29, "L", "line"],
+    [1, -6, -29, "S", "line"],
+    [2, -6, -29, "S", "branch"],
+    [3, -6, -29, "S", "branch"],
+    [4, -6, -29, "S", "branch"],
+    [5, -6, -29, "E", "branch"],
+    [-5, -6, -28, "E", "branch"],
+    [-4, -6, -28, "E", "branch"],
+    [-3, -6, -28, "E", "branch"],
+    [-2, -6, -28, "E", "branch"],
+    [-1, -6, -28, "E", "line"],
+    [0, -6, -28, "S", "line"],
+    [1, -6, -28, "E", "line"],
+    [2, -6, -28, "E", "branch"],
+    [3, -6, -28, "E", "branch"],
+    [4, -6, -28, "E", "branch"],
+    [5, -6, -28, "E", "branch"],
+    [-1, -6, -27, "E", "line"],
+    [0, -6, -27, "S", "line"],
+    [1, -6, -27, "E", "line"],
+    [-1, -6, -26, "E", "line"],
+    [0, -6, -26, "S", "line"],
+    [1, -6, -26, "E", "line"],
+    [-1, -6, -25, "E", "line"],
+    [0, -6, -25, "S", "line"],
+    [1, -6, -25, "E", "line"],
+    [-1, -6, -24, "E", "line"],
+    [0, -6, -24, "S", "line"],
+    [1, -6, -24, "E", "line"],
+    [-1, -5, -34, "E", "rail"],
+    [0, -5, -34, "M", "rail"],
+    [1, -5, -34, "E", "rail"],
+    [-1, -5, -33, "E", "rail"],
+    [1, -5, -33, "E", "rail"],
+    [-1, -5, -32, "E", "rail"],
+    [1, -5, -32, "E", "rail"],
+    [-1, -5, -31, "E", "rail"],
+    [1, -5, -31, "E", "rail"],
+    [-5, -5, -30, "E", "rail"],
+    [-4, -5, -30, "E", "rail"],
+    [-3, -5, -30, "E", "rail"],
+    [-2, -5, -30, "E", "rail"],
+    [-1, -5, -30, "E", "rail"],
+    [1, -5, -30, "E", "rail"],
+    [2, -5, -30, "E", "rail"],
+    [3, -5, -30, "E", "rail"],
+    [4, -5, -30, "E", "rail"],
+    [5, -5, -30, "E", "rail"],
+    [-5, -5, -29, "M", "rail"],
+    [5, -5, -29, "M", "rail"],
+    [-5, -5, -28, "E", "rail"],
+    [-4, -5, -28, "E", "rail"],
+    [-3, -5, -28, "E", "rail"],
+    [-2, -5, -28, "E", "rail"],
+    [-1, -5, -28, "E", "rail"],
+    [1, -5, -28, "E", "rail"],
+    [2, -5, -28, "E", "rail"],
+    [3, -5, -28, "E", "rail"],
+    [4, -5, -28, "E", "rail"],
+    [5, -5, -28, "E", "rail"],
+    [-1, -5, -27, "E", "rail"],
+    [1, -5, -27, "E", "rail"],
+    [-1, -5, -26, "E", "rail"],
+    [1, -5, -26, "E", "rail"],
+    [-1, -5, -25, "E", "rail"],
+    [1, -5, -25, "E", "rail"],
+    [-1, -5, -24, "E", "rail"],
+    [1, -5, -24, "E", "rail"]
+  ],
+  "changes": [
+    [
+      0,
+      -5,
+      -23,
+      "M",
+      "Move the middle rail panel to the new north end. Keep the graphite floor below it."
+    ]
+  ],
+  "protect": [
+    "Service floor and two side panels at north 23",
+    "Drawer links above the north walk"
+  ],
+  "notes": [
+    "Follow [North Service](../north-service/) to the first crosswalk. Pass through the center of the north rail. The flush light at north 29 marks the new intersection directly below the upper aisle.",
+    "The two side arms end beneath the third pair of drawer banks. Keep the trim, controller and existing storage bus in place. Leave space above the center lane for the fourth pair\u2019s connection. The magenta panel at north 34 closes the walk until the next bay is ready."
+  ]
+}

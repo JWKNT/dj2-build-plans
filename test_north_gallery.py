@@ -116,3 +116,37 @@ class NorthGallery(unittest.TestCase):
                 self.assertIn((x,0,z), bay)
                 self.assertNotIn((x,1,z), bay)
                 self.assertNotIn((x,2,z), bay)
+
+
+class NorthCrosswalk(unittest.TestCase):
+    def test_join_and_rails(self):
+        old = read(GALLERY / 'north-service' / 'plan.json')
+        new = read(GALLERY / 'north-crosswalk' / 'plan.json')
+        self.assertEqual(old['anchor'], new['anchor'])
+        self.assertEqual(old['axes'], new['axes'])
+        board = {tuple(b[:3]): b[3] for b in old['blocks']}
+        self.assertEqual([b[:4] for b in new['changes']], [[0, -5, -23, 'M']])
+        self.assertEqual(board.pop((0, -5, -23)), 'M')
+        for x, y, z, code, _ in new['blocks']:
+            self.assertNotIn((x, y, z), board)
+            self.assertIn(y, [-6, -5])
+            board[x, y, z] = code
+        walk = {(0, -n) for n in range(23, 34)}
+        walk.update((x, -29) for x in range(-4, 5))
+        self.assertEqual({(x, z) for x, y, z in board if y == -6 and z < -23
+                          and (x, -5, z) not in board}, walk - {(0, -23)})
+        for x, z in walk:
+            self.assertIn((x, -6, z), board)
+            self.assertNotIn((x, -5, z), board)
+            for u, v in ((x-1, z), (x+1, z), (x, z-1), (x, z+1)):
+                self.assertIn((u, -6, v), board)
+                if (u, v) not in walk and (u, v) != (0, -22):
+                    self.assertIn(board[u, -5, v], {'M', 'E'})
+
+    def test_marks_and_materials(self):
+        plan = read(GALLERY / 'north-crosswalk' / 'plan.json')
+        blocks = plan['blocks']
+        self.assertEqual(Counter(b[3] for b in blocks), dict(E=74, S=18, M=3, L=1))
+        self.assertEqual([b[:3] for b in blocks if b[3] == 'L'], [[0, -6, -29]])
+        self.assertEqual({tuple(b[:3]) for b in blocks if b[3] == 'M'},
+                         {(0, -5, -34), (-5, -5, -29), (5, -5, -29)})
