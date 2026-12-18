@@ -32,7 +32,9 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
+The hillside crossing now connects to two complete turns. The 35 positions from (80, −29, 10) to (82, −4, 10) were walked both ways. Each had three clear blocks overhead. Light measured 10–14 on the way down. Use the ladders for travel while the last flight and the guards remain unfinished.
+
+The planned descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
 Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners all the way down. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
@@ -42,9 +44,17 @@ Keep the deck intact while fitting supports, enclosure and guards below. The fiv
 
 [Support positions](upper-supports.json) · [Java structure](upper-supports.nbt)
 
-Planned for the upper flights. The 28 silver Tyrian blocks sit immediately under the black granite steps, leaving three blocks of headroom above the flight below. The blue corners and gold lamps break up the silver line at each turn. Align the structure at (78, −31, 6).
+24 of 28 supports are installed. The three under the top flight and one below the hillside crossing remain open. The silver Tyrian blocks sit immediately under the black granite steps, leaving three blocks of headroom above the flight below. The blue corners and gold lamps break up the silver line at each turn. Align the structure at (78, −31, 6).
 
 The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Keep both ladders available.
+
+### Inner glass rails
+
+[Guard positions](upper-guards.json) · [Java structure](upper-guards.nbt)
+
+Planned for the two upper turns and the approach to the deck. Align at (79, −30, 7). A clear central column of 30 Light glass blocks separates the ladders. Another 50 blocks follow the inside of the flights. The glass ends at the existing gold posts over the hillside arch. The four intermediate ladder openings are listed in the plan.
+
+Leave both ropes and hatches usable throughout. Check the climb, the return and the light above every step after installation. Keep the five deck tiles over the final flight in place until the edges are protected.
 
 ### Stair crossing
 

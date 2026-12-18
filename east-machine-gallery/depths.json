@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "The hillside crossing and its four enclosed sides, lower landing, drawer gallery and vestibule are built. The remaining spiral and chamber are unfinished. Keep the wall at south 24 sealed.",
+  "status": "Two upper turns are built. The deck is closed for work on the last flight and inner guards. The lower gallery and vestibule are built. Keep the chamber wall at south 24 sealed.",
   "shaft": [
     [
       77,
@@ -1205,5 +1205,6 @@
   "west_windows": "west-windows.json",
   "tower_windows": "tower-windows.json",
   "north_access": "north-hatch.json",
-  "upper_supports": "upper-supports.json"
+  "upper_supports": "upper-supports.json",
+  "upper_guards": "upper-guards.json"
 }

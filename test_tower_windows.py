@@ -153,3 +153,60 @@ class TowerWindows(unittest.TestCase):
             self.assertEqual(row['state'], 0)
             expected.remove(tuple(a+b for a, b in zip(row['pos'], plan['bounds'][0])))
         self.assertFalse(expected)
+
+    def test_measured_turns(self):
+        stair = read(self.depths['stair'])
+        readings = stair['walked_upper']
+        self.assertEqual([r[:4] for r in readings], [r[:4] for r in stair['blocks'][6:41]])
+        self.assertEqual(len(readings), 35)
+        self.assertTrue(all(8 <= r[4] <= 15 for r in readings))
+        trims = read(self.depths['upper_supports'])
+        self.assertCountEqual(trims['verified_supports'],
+                              [[x, h-1, z] for x, h, z, c, _ in readings[:-3] if c in 'NEWS'])
+
+    def test_inner_rails(self):
+        name = self.depths['upper_guards']
+        g = read(name)
+        stair = read(self.depths['stair'])
+        self.assertEqual(g['anchor'], stair['anchor'])
+        self.assertEqual(g['palette'], {'G': 'chisel:glass@4'})
+        self.assertEqual(g['inventory'], {'chisel:glass@4': 80})
+        self.assertEqual(g['bounds'], [[79, -30, 7], [81, -1, 9]])
+        divider = {(80, y, 8) for y in range(-30, 0)}
+        self.assertCountEqual(divider, [tuple(row[:3]) for row in g['blocks'] if row[4] == 'divider'])
+        guard = {tuple(row[:3]) for row in g['blocks']}
+        self.assertEqual(len(guard), 80)
+        self.assertEqual(len(g['blocks']), 80)
+        crossing = read(self.depths['stair_crossing'])['blocks']
+        posts = {tuple(r[:3]) for r in crossing if r[4] == 'post'}
+        gaps = []
+        for x, y, z, c, kind in stair['blocks'][1:44]:
+            if kind != 'step':
+                continue
+            x += {'S': 1, 'N': -1}.get(c, 0)
+            z += {'W': 1, 'E': -1}.get(c, 0)
+            if x == 80:
+                gaps.append([x, y, z])
+                continue
+            for h in range(y, min(0, y + 3)):
+                self.assertIn((x, h, z), guard | posts)
+        self.assertEqual(gaps, g['ladder_openings'])
+        self.assertEqual(len(gaps), 4)
+        ropes = set()
+        for key in ('access', 'north_access'):
+            ropes.update(tuple(r[:3]) for r in read(self.depths[key])['blocks'] if r[3] == 'R')
+        for x, y, z in gaps:
+            for h in range(y, y + 3):
+                self.assertIn((x, h, z), ropes)
+                self.assertIn((x, h, 8), divider)
+        for rows in (stair['keep_clear'], stair['blocks'], crossing, ropes,
+                     self.plans['tower']['blocks'], read(self.depths['upper_supports'])['blocks']):
+            self.assertTrue(guard.isdisjoint(tuple(row[:3]) for row in rows))
+        template = structure((SITE / name).with_suffix('.nbt'))
+        self.assertEqual(template['size'], [3, 30, 3])
+        self.assertEqual(template['entities'], [])
+        self.assertEqual(template['palette'], [{'Name': 'chisel:glass', 'Properties': g['properties']['G']}])
+        for row in template['blocks']:
+            self.assertEqual(row['state'], 0)
+            guard.remove(tuple(a+b for a, b in zip(row['pos'], g['bounds'][0])))
+        self.assertFalse(guard)
