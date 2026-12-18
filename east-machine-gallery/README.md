@@ -14,7 +14,9 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
-Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The descent still needs a travel test and lighting at the bottom.
+Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The route ends outdoors. Keep the hatch open for a climber and close it after the last person exits.
+
+Four temporary torches mark the foot of the rope. The 49 readings one block above the surface features in the seven by seven stair footprint ranged from 9 to 13 block light. The ground falls away to the southeast. Check for mobs outside the lit area. The torch coordinates are in the overlay, separate from the permanent structure.
 
 Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
 
