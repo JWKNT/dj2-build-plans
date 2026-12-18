@@ -24,9 +24,19 @@ class WinterGallery(unittest.TestCase):
 
     def test_beams(self):
         ribs = {(0,5,z) for z in range(0,26,5)}
-        self.assertEqual({tuple(r[:3]) for r in self.plan['changes']},ribs)
+        self.assertEqual({tuple(r[:3]) for r in self.plan['changes'] if r[3]=='P'},ribs)
         self.assertEqual({q for q,r in self.grid.items() if r[1]=='beams'},ribs)
         for q in ribs:
             material = self.plan['palette'][self.grid[q][0]]
             self.assertEqual(material['id'],'chisel:glowstone1' if q[2]==0 else 'divinerpg:aqua_lamp')
         self.assertEqual(self.grid[-1,2,0],('O','post'))
+
+    def test_terrace_and_light(self):
+        south = {(x,h,26) for x in [-1,2] for h in [4,5]} | {(-1,4,27),(2,4,27)}
+        self.assertEqual(south,{q for q,r in self.grid.items() if r[1]=='terrace'})
+        self.assertEqual(len([r for r in self.plan['changes'] if r[3]=='R']),11)
+        light = json.loads((Path(__file__).resolve().parent/'winter-gallery/light.json').read_text())
+        for key,n in [('roof',92),('walk',62)]:
+            self.assertEqual(len({tuple(r[:3]) for r in light[key]}),n)
+            self.assertGreaterEqual(min(r[3] for r in light[key]),8)
+        self.assertEqual(light['anchor'],self.plan['anchor'])
