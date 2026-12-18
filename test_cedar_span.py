@@ -25,7 +25,9 @@ class CedarSpan(unittest.TestCase):
         removed = {(x,y,z):k for x,y,z,k,_ in self.p['changes']}
         self.assertEqual(set(removed),{(self.cx+i,1,-5) for i in (-1,0,1)})
         for q,k in removed.items():
-            self.assertEqual(k,deck[q])
+            self.assertNotIn(q,deck)
+            self.assertIn(k, ("M", "S"))
+            self.assertIn((q[0], -6), self.lanes)
 
     def test_clearance_and_edges(self):
         self.assertEqual(len(self.blocks),165)

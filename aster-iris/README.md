@@ -1,23 +1,22 @@
 # Aster Iris
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-![Floor plan from Aster Hall to Wheel Walk](crossing.svg)
+![The west crossing and north balcony](crossing.svg)
 
 The five lanes at the west gate of [Aster Hall](../me-hub/) open onto an eleven-block-wide overlook. The floor echoes the petals in the hall vault. Stand on the central light and look north toward the ridge or south to the mill.
 Turn south at the three lights to reach [Wheel Narrows](../wheel-narrows/). The two silver lanes continue to [Wheel Walk](../wheel-walk/) and the presses. The outer bend looks back along the whole crossing.
-The mountain path will start at the middle of the north rail. Leave the rail in place until the next landing is ready.
-
-All five west lanes are open. The final survey checked 149 walking positions with three blocks of clear headroom. The lowest block light was 10. The gold light in the floor marks the threshold.
+The three lanes between the magenta piers now lead north to [Cedar Span](../cedar-span/) and its ridge balcony.
+All five west lanes are open. The survey before the north gate opened checked 149 walking positions with three blocks of clear headroom. The lowest block light was 10. The gold light in the floor marks the threshold.
 
 ## Construction order
 
 1. **floor** (203) Work west from the hall. Keep the entrance closed behind you. Lay the silver lanes first and fit the lamps as you go. Match the cyan diamond around the magenta center.
-2. **guard** (54) Close the sides of each row before going farther. Keep both ends guarded until the turn connects to Wheel Narrows. Leave the center of the north overlook closed for now.
+2. **guard** (51) Close the sides of each row before going farther. Keep both ends guarded until the turn connects to Wheel Narrows. Keep three lanes open between the magenta piers on the north side.
 3. **crest** (21) Set the silver caps along the passage. Frame the outlooks with paired magenta and graphite posts. Check the light and walk all three approaches.
 
 ## Target palette
@@ -28,8 +27,8 @@ All five west lanes are open. The final survey checked 149 walking positions wit
 | C | `minecraft:concrete` | 9 | color=cyan | 32 |
 | E | `chisel:tyrian` | 13 | variation=13 | 143 |
 | L | `divinerpg:aqua_lamp` | 0 |  | 11 |
-| M | `minecraft:concrete` | 2 | color=magenta | 13 |
-| S | `chisel:tyrian` | 15 | variation=15 | 79 |
+| M | `minecraft:concrete` | 2 | color=magenta | 12 |
+| S | `chisel:tyrian` | 15 | variation=15 | 77 |
 
 ## Changes to existing blocks
 

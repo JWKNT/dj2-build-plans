@@ -20,7 +20,7 @@ class WestApproach(unittest.TestCase):
         self.assertEqual(len(rows), len(self.blocks))
         self.floor = {(x,z) for x,y,z in self.blocks if y == 0}
         self.walk = {(x,z) for x,z in self.floor if (x,1,z) not in self.blocks}
-        self.doors = {(-16,z) for z in range(-2,3)} | {(-40,20),(-39,20)}
+        self.doors = {(-16,z) for z in range(-2,3)} | {(-40,20),(-39,20)} | {(x,-6) for x in range(-27,-24)}
 
     def test_closed_edges(self):
         exits = set().union(*(neighbors(q) for q in self.walk)) - self.floor

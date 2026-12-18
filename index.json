@@ -1655,13 +1655,13 @@
     },
     {
       "id": "aster-iris",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller in Aster Hall",
       "plan": "aster-iris/plan.json",
       "structure": "aster-iris/structure.nbt",
-      "blocks": 278
+      "blocks": 275
     },
     {
       "id": "roots-overlook",
@@ -1675,8 +1675,8 @@
     },
     {
       "id": "cedar-span",
-      "revision": 1,
-      "status": "In progress",
+      "revision": 2,
+      "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller in Aster Hall",
       "plan": "cedar-span/plan.json",

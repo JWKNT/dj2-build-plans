@@ -1,13 +1,13 @@
 # Cedar Span
 
-**In progress** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 Stand at the center lamp of [Aster Iris](../aster-iris/) and look north. Three lit frames lead to a balcony over the ridge.
-Leave the two tall magenta piers at the entrance in place. Open only the three middle blocks after the side rails and far guard are complete.
+Leave the two tall magenta piers at the entrance in place. The three middle lanes are open. All 48 walking positions had light levels of 11 to 14. Leave the marble guard at the far end in place.
 
 ## Construction order
 
