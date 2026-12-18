@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+[Cloud Walk](cloud-walk/) opens the north rail at east 22–24. The gold lamp at east 23 moves to the post at 25, one block higher.
+
 **Crossing update** · Apply the [Lantern Crossing](../hub-east-link/lantern-crossing/) over the original shell at east 17–22. Its outer rails replace the narrower approach shown below. Keep the old floor.
 
 **Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the [ore line](#north-bank) powered through the floor at east 32 and 33, north 6. The return at east 34 sits on graphite.
@@ -21,7 +23,7 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 Three silver plates hang below the first lantern at east 30. They leave five clear blocks over the road. The rear walks have one overhead lamp at each end, at east 31 and 38. The four spare lamps are for the studio.
 
-The graphite rail continues along the landing. Keep the two lamps at east 23 and 27 and the silver marker at 26 on each side. The silver center of the road stays clear.
+The graphite rail continues along the landing. Keep both south lamps, the north lamp at east 27 and the silver markers at 26. The silver center of the road stays clear.
 
 Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
 

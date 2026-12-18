@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "project": "cloud-walk",
+  "revision": 1,
+  "status": "In progress",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      21,
+      0,
+      -13
+    ],
+    [
+      25,
+      2,
+      -4
+    ]
+  ],
+  "phases": {
+    "light": "Move the middle lamp up one block and two east. Leave the cyan post by the Lantern Crossing in place.",
+    "paving": "Extend from the north rim of the Foundry. Each row spans five blocks. Follow the chevrons toward the ridge.",
+    "parapet": "Raise both parapets with each row. Cap the two pairs of Aqua Lamps in Holystone Brick."
+  },
+  "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 0
+    },
+    "F": {
+      "id": "divinerpg:frozen_stone",
+      "meta": 0,
+      "properties": {},
+      "count": 31
+    },
+    "H": {
+      "id": "aether_legacy:holystone_brick",
+      "meta": 0,
+      "properties": {},
+      "count": 32
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [21, 0, -13, "H", "paving"],
+    [22, 0, -13, "F", "paving"],
+    [23, 0, -13, "F", "paving"],
+    [24, 0, -13, "F", "paving"],
+    [25, 0, -13, "H", "paving"],
+    [21, 0, -12, "H", "paving"],
+    [22, 0, -12, "F", "paving"],
+    [23, 0, -12, "H", "paving"],
+    [24, 0, -12, "F", "paving"],
+    [25, 0, -12, "H", "paving"],
+    [21, 0, -11, "H", "paving"],
+    [22, 0, -11, "H", "paving"],
+    [23, 0, -11, "F", "paving"],
+    [24, 0, -11, "H", "paving"],
+    [25, 0, -11, "H", "paving"],
+    [21, 0, -10, "H", "paving"],
+    [22, 0, -10, "F", "paving"],
+    [23, 0, -10, "F", "paving"],
+    [24, 0, -10, "F", "paving"],
+    [25, 0, -10, "H", "paving"],
+    [21, 0, -9, "H", "paving"],
+    [22, 0, -9, "F", "paving"],
+    [23, 0, -9, "F", "paving"],
+    [24, 0, -9, "F", "paving"],
+    [25, 0, -9, "H", "paving"],
+    [21, 0, -8, "H", "paving"],
+    [22, 0, -8, "F", "paving"],
+    [23, 0, -8, "F", "paving"],
+    [24, 0, -8, "F", "paving"],
+    [25, 0, -8, "H", "paving"],
+    [21, 0, -7, "H", "paving"],
+    [22, 0, -7, "H", "paving"],
+    [23, 0, -7, "F", "paving"],
+    [24, 0, -7, "H", "paving"],
+    [25, 0, -7, "H", "paving"],
+    [21, 0, -6, "H", "paving"],
+    [22, 0, -6, "F", "paving"],
+    [23, 0, -6, "H", "paving"],
+    [24, 0, -6, "F", "paving"],
+    [25, 0, -6, "H", "paving"],
+    [21, 0, -5, "H", "paving"],
+    [22, 0, -5, "F", "paving"],
+    [23, 0, -5, "F", "paving"],
+    [24, 0, -5, "F", "paving"],
+    [25, 0, -5, "H", "paving"],
+    [21, 1, -13, "H", "parapet"],
+    [25, 1, -13, "H", "parapet"],
+    [21, 1, -12, "F", "parapet"],
+    [25, 1, -12, "F", "parapet"],
+    [21, 1, -11, "A", "parapet"],
+    [25, 1, -11, "A", "parapet"],
+    [21, 1, -10, "F", "parapet"],
+    [25, 1, -10, "F", "parapet"],
+    [21, 1, -9, "F", "parapet"],
+    [25, 1, -9, "F", "parapet"],
+    [21, 1, -8, "F", "parapet"],
+    [25, 1, -8, "F", "parapet"],
+    [21, 1, -7, "A", "parapet"],
+    [25, 1, -7, "A", "parapet"],
+    [21, 1, -6, "F", "parapet"],
+    [25, 1, -6, "F", "parapet"],
+    [21, 1, -5, "H", "parapet"],
+    [25, 1, -5, "H", "parapet"],
+    [21, 2, -11, "H", "parapet"],
+    [25, 2, -11, "H", "parapet"],
+    [21, 2, -7, "H", "parapet"],
+    [25, 2, -7, "H", "parapet"],
+    [25, 2, -4, "L", "light"]
+  ],
+  "changes": [
+    [
+      23,
+      1,
+      -4,
+      "L",
+      "Move the gold lamp to the eastern post with Silk Touch."
+    ],
+    [
+      22,
+      1,
+      -4,
+      "E",
+      "Reclaim the panel after both new parapets are in place."
+    ],
+    [
+      24,
+      1,
+      -4,
+      "E",
+      "Reclaim the panel after both new parapets are in place."
+    ]
+  ],
+  "protect": [
+    "Floor and posts of the Foundry landing",
+    "Lantern Crossing arch",
+    "Foundry north bank and service walk"
+  ],
+  "notes": [
+    "Take the [Lantern Crossing](../../hub-east-link/lantern-crossing/) to the [Foundry](../). Turn north at east 23. The brick lines frame the three lanes toward Cloud Court.",
+    "This plan supersedes the three rail pieces listed below. Keep the floor beneath them.",
+    "Work in progress. The far end is a construction site."
+  ]
+}
