@@ -213,6 +213,22 @@ All four machines, eight crates and four pairs of ducts are installed. Refill os
 
 **Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The 18 tiles on the return and all 45 behind the stations measured 11–14 block light. The five roof ribs leave the top open for service. The four signs number the stations from west to east.
 
+## Furnace service bridge
+
+[Floor, rails and light readings](service-bridge.json) · [Java structure](service-bridge.nbt)
+
+From the rear of [Heavy Machinery](../heavy-machinery/), take the three-wide opening east. The silver floor continues past two gold lamps to the west side of the power riser. The connector is overhead. Keep the insulated wire clear.
+
+Align at (60, 0, −14). Install the floor and outer rails before opening the three guard positions in the original furnace bay.
+
+![Deck, lights and roof](service-bridge.svg)
+
+### Glass canopy
+
+[Bridge roof](service-canopy.json) · [Java structure](service-canopy.nbt)
+
+Align the lower northwest corner at (59, 2, −13). Start the pier at (64, 2, −13) above the east guard. Two graphite beams join the furnace piers to the counter roof. The thirty Light glass blocks fill the gap between them. Leave the insulated cable and connector clear underneath.
+
 ## Power riser
 
 [Seven-block casing](riser.json) · [Java structure](riser.nbt)
