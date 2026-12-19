@@ -318,9 +318,15 @@ The raised bed preserves the original stone and ores. Leave the landing clear at
 
 The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights on.
 
-The hopper feeds locked drawers to the north. The iron chest to the east catches rejected drops. Keep the space above the chest clear. The upward servo below the chest allows one exact worn bow variant. It preserves other drops. Always set and verify the allowlist before enabling extraction.
+The hopper feeds locked drawers to the north. All 32 drawer blocks have a void upgrade. Each assigned compartment has a distinct drop. Leave the other compartments locked until there is a sample to assign.
 
-Four fluiducts run west to the XP bottler. The buffer and overflow drain are pending. The diagram below shows the chamber floor. The structure and machine settings also cover the service line.
+The east iron chest catches rejected drops. Its hardened servo sends plain bows, iron shovels and stone, iron or gold swords to trash at any durability. Named and enchanted samples stayed out of the filter. Keep personal gear out of the chest. Leave space above the lid.
+
+#### XP service line
+
+Five fluiducts take XP west into the top of an OpenBlocks tank. A separate servo underneath the tank feeds the bottler from the west. The bottler automatically pulls glass bottles from the east and ejects filled bottles to the east. The iron chest beside the bottler accepts empty bottles and receives filled bottles.
+
+The tank also has a drain on its north face. A comparator reads the tank against a full-strength side input. Its output runs through three redstone dust positions to the high-signal servo on the drain. The empty-tank check passed. Check the full-tank cutoff under load before relying on continuous operation.
 
 ![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
 
@@ -330,7 +336,7 @@ Four fluiducts run west to the XP bottler. The buffer and overflow drain are pen
 
 Mount two lengths of Red Alloy Wire along the underside of the ceiling. Short branches reach the outer pairs of lamps. The nine redstone lamps fit directly beneath the original construction lights. Each lamp blocks the light behind it when the circuit is off.
 
-The entrance lever operates all nine lamps. With the switch on, block light over the open bed measured 10–12. With the switch off, light from the airlock still reached the front rows. The fans and masher have separate controls. Check the blades before approaching the bed.
+The entrance lever operates all nine lamps. The fans and masher have separate controls. With the lamps on, the open floor measured 10–12 block light. With the lamps off, all 78 open positions measured 0–3. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
 
 ![Ninefold ceiling circuit](ninefold-circuit.svg)
 

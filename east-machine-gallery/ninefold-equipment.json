@@ -21,7 +21,15 @@
     "M11": "mob_grinding_utils:saw@11",
     "P0": "thermaldynamics:duct_16@0",
     "T3": "extrautils2:trashcan@3",
-    "X3": "openblocks:xp_bottler@3"
+    "X3": "openblocks:xp_bottler@3",
+    "R1": "minecraft:redstone_wire@0",
+    "R2": "minecraft:redstone_wire@0",
+    "R3": "minecraft:redstone_wire@0",
+    "K3": "minecraft:unpowered_comparator@3",
+    "A0": "minecraft:redstone_block@0",
+    "V0": "openblocks:tank@0",
+    "Z2": "extrautils2:trashcanfluid@2",
+    "G3": "extrautils2:ineffableglass@3"
   },
   "properties": {
     "B0": {
@@ -80,13 +88,49 @@
     },
     "X3": {
       "orientation": "zp_yp"
+    },
+    "R1": {
+      "east": "side",
+      "north": "none",
+      "power": "0",
+      "south": "side",
+      "west": "none"
+    },
+    "R2": {
+      "east": "side",
+      "north": "side",
+      "power": "0",
+      "south": "none",
+      "west": "none"
+    },
+    "R3": {
+      "east": "none",
+      "north": "none",
+      "power": "0",
+      "south": "side",
+      "west": "side"
+    },
+    "K3": {
+      "facing": "east",
+      "mode": "compare",
+      "powered": "false"
+    },
+    "A0": {},
+    "V0": {
+      "orientation": "xp_yp"
+    },
+    "Z2": {
+      "facing": "west"
+    },
+    "G3": {
+      "decorstates": "dark"
     }
   },
   "bounds": [
     [
-      76,
+      73,
       -122,
-      22
+      21
     ],
     [
       84,
@@ -95,6 +139,76 @@
     ]
   ],
   "blocks": [
+    [
+      73,
+      -121,
+      21,
+      "R1",
+      "XP"
+    ],
+    [
+      73,
+      -121,
+      22,
+      "R2",
+      "XP"
+    ],
+    [
+      74,
+      -121,
+      21,
+      "R3",
+      "XP"
+    ],
+    [
+      74,
+      -121,
+      22,
+      "K3",
+      "XP"
+    ],
+    [
+      74,
+      -121,
+      23,
+      "A0",
+      "XP"
+    ],
+    [
+      75,
+      -122,
+      22,
+      "P0",
+      "XP"
+    ],
+    [
+      75,
+      -121,
+      21,
+      "P0",
+      "XP"
+    ],
+    [
+      75,
+      -121,
+      22,
+      "V0",
+      "XP"
+    ],
+    [
+      75,
+      -120,
+      22,
+      "P0",
+      "XP"
+    ],
+    [
+      76,
+      -122,
+      22,
+      "X3",
+      "XP"
+    ],
     [
       76,
       -122,
@@ -161,8 +275,8 @@
     [
       76,
       -121,
-      22,
-      "X3",
+      21,
+      "Z2",
       "XP"
     ],
     [
@@ -185,6 +299,13 @@
       29,
       "L9",
       "controls"
+    ],
+    [
+      77,
+      -122,
+      22,
+      "B0",
+      "XP"
     ],
     [
       77,
@@ -413,6 +534,13 @@
     [
       80,
       -122,
+      24,
+      "G3",
+      "light seal"
+    ],
+    [
+      80,
+      -122,
       26,
       "D0",
       "bed"
@@ -465,6 +593,13 @@
       33,
       "D0",
       "bed"
+    ],
+    [
+      80,
+      -121,
+      24,
+      "G3",
+      "light seal"
     ],
     [
       80,
@@ -763,6 +898,16 @@
   ],
   "clearance": [
     [
+      76,
+      -121,
+      22
+    ],
+    [
+      77,
+      -121,
+      22
+    ],
+    [
       80,
       -122,
       25
@@ -785,7 +930,7 @@
       0,
       3
     ],
-    "west": "fluiducts to XP bottler",
+    "west": "buffer tank then XP bottler",
     "north": "locked drawer controller",
     "east": "iron chest for rejected items",
     "servo": {
@@ -797,11 +942,102 @@
       "side": "up",
       "redstone": "ignored",
       "mode": "allowlist",
-      "exact_damage": true,
+      "exact_damage": false,
       "exact_nbt": true,
       "items": [
-        "minecraft:bow@364"
+        "minecraft:bow",
+        "minecraft:stone_sword",
+        "minecraft:iron_sword",
+        "minecraft:golden_sword",
+        "minecraft:iron_shovel"
+      ],
+      "tier": "hardened"
+    },
+    "drawer_bank": {
+      "locked": 32,
+      "void_upgrades": 32,
+      "templates": [
+        [
+          77,
+          -121,
+          13,
+          [
+            "minecraft:rotten_flesh@0",
+            "minecraft:arrow@0",
+            "minecraft:bone@0",
+            "minecraft:string@0"
+          ]
+        ],
+        [
+          77,
+          -121,
+          14,
+          [
+            "minecraft:gunpowder@0",
+            "minecraft:ender_pearl@0",
+            "minecraft:spider_eye@0",
+            "minecraft:redstone@0"
+          ]
+        ],
+        [
+          77,
+          -121,
+          15,
+          [
+            "minecraft:glowstone_dust@0",
+            "minecraft:stick@0",
+            "minecraft:sugar@0",
+            "minecraft:glass_bottle@0"
+          ]
+        ],
+        [
+          77,
+          -121,
+          16,
+          [
+            "minecraft:carrot@0",
+            "minecraft:slime_ball@0",
+            "actuallyadditions:item_solidified_experience@0",
+            "minecraft:iron_ingot@0"
+          ]
+        ]
       ]
+    },
+    "xp": {
+      "bottler": {
+        "at": [
+          76,
+          -122,
+          22
+        ],
+        "fluid_input": "west",
+        "auto_pull_bottles": "east",
+        "auto_eject_filled": "east"
+      },
+      "tank": [
+        75,
+        -121,
+        22
+      ],
+      "feed_servo": {
+        "at": [
+          75,
+          -122,
+          22
+        ],
+        "side": "up",
+        "redstone": "ignored"
+      },
+      "drain_servo": {
+        "at": [
+          75,
+          -121,
+          21
+        ],
+        "side": "south",
+        "redstone": "high"
+      },
+      "level_control": "Compare the tank signal against a full strength side input. The drain stayed off with an empty tank. Verify the high level cutoff with liquid present."
     }
   },
   "notes": [
@@ -809,6 +1045,7 @@
     "Keep the north landing at bed height clear. Leave both doors closed between crossings.",
     "Leave work lights on until servicing ends. Do not use a Drop of Evil.",
     "Keep the clearance above the iron chest open. Set the servo allowlist before enabling extraction.",
-    "XP overflow and room blackout pending. The structure contains no inventory, upgrade or filter data."
+    "Walk upright through Dark Ineffable Glass. Close the inner door from the airlock.",
+    "The structure contains no inventories, servo attachments, upgrades or filter data. See the separate ceiling circuit."
   ]
 }
