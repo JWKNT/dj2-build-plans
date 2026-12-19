@@ -14,7 +14,7 @@ class Viaduct(unittest.TestCase):
         plan = json.loads((folder / 'plan.json').read_text())
         cells = {(x, h, z): code for x, h, z, code, _ in plan['blocks']}
         self.assertEqual(len(cells), len(plan['blocks']))
-        self.assertEqual(Counter(cells.values()), dict(E=125, S=88, L=31, G=50, W=2))
+        self.assertEqual(Counter(cells.values()), dict(E=135, S=91, A=8, G=60, W=2))
         self.assertEqual({k: v['count'] for k, v in plan['palette'].items()}, Counter(cells.values()))
         before = {}
         for path in (walk / 'lantern-balcony/plan.json', gallery / 'spiral.json', gallery / 'tower-windows.json',
@@ -42,8 +42,8 @@ class Viaduct(unittest.TestCase):
                         self.assertNotIn((x, y, z), taken)
         for x in [*range(42, 46), *range(60, 76)]:
             self.assertIn((x, -1, 10), cable)
-            self.assertIn(cells[x, 0, 10], ('E', 'L'))
-        for x, h, key in ((74, -5, 'W'), (75, -6, 'W'), (76, -7, 'L'), (77, -7, 'B'), (78, -7, 'L')):
+            self.assertIn(cells[x, 0, 10], ('E', 'A'))
+        for x, h, key in ((74, -5, 'W'), (75, -6, 'W'), (76, -7, 'A'), (77, -7, 'B'), (78, -7, 'L')):
             self.assertEqual((cells | before)[x, h, 10], key)
             for y in range(h+1, h+4):
                 self.assertNotIn((x, y, 10), taken)
@@ -56,7 +56,16 @@ class Viaduct(unittest.TestCase):
         folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
         plan = json.loads((folder / 'plan.json').read_text())
         built = json.loads((folder / 'progress.json').read_text())
-        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= 45])
+        swaps = {tuple(row[:3]): row[3:] for row in built['pending_replacements']}
+        self.assertEqual(swaps, {(43, 0, 10): ['chisel:glowstone1@15', 'A'],
+                                 (44, -5, 10): ['chisel:glowstone1@15', 'A']})
+        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= 45 and tuple(r[:3]) not in swaps])
+        lamps = {tuple(r[:3]) for r in plan['blocks'] if r[3] == 'A'}
+        self.assertEqual(lamps, {(x, -5, 10) for x in (44, 52, 60, 68)}
+                         | {(x, 0, 10) for x in (43, 64, 72)} | {(76, -7, 10)})
+        self.assertLessEqual(set(swaps), lamps)
+        self.assertEqual(plan['palette']['A']['id'], 'divinerpg:aqua_lamp')
+        ElementTree.parse(folder / 'lighting.svg')
         self.assertEqual(built['installed'], len(built['blocks']))
         self.assertEqual(built['total'], len(plan['blocks']))
         self.assertEqual(built['removed'], [r[:4] for r in plan['changes'][:2]])

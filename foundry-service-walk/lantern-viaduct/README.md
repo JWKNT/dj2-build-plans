@@ -1,22 +1,30 @@
 # Lantern Viaduct
 
-**In progress** · House lead · Revision 2
+**In progress** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-From the [Lantern Balcony](../lantern-balcony/), follow the paired lights under the machines. The far end descends two blocks to the gold landing on the [tower stair](../../east-machine-gallery/spiral.json).
+From the [Lantern Balcony](../lantern-balcony/), follow the center lights under the machines. The far end descends two blocks to the gold landing on the [tower stair](../../east-machine-gallery/spiral.json).
 This overlay needs five removals, listed below. Leave the existing lower walk and tower stair in place. The east service opening replaces a strip of the west tower window. Recover the glass and silver band before opening the passage.
 Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
 
 ## West crossing
 
-[25 of 296 blocks installed](progress.json). The beam joins the two deck edges. Both balcony panels have been removed. The new path stops at the temporary glass rail at east 45, south 9 through 11. Leave the rail in place until work resumes. The first eight walking positions have three clear blocks overhead.
+[Installed blocks and field readings](progress.json) cover the first 25 positions. Of these, 23 match revision 3. Keep the two original gold lamps lit until their replacements are on hand. Exchange one at a time for Aqua Lamps at (43, 0, 10) and (44, −5, 10). Check the cable and floor after each change.
+
+The beam joins both deck edges. The two balcony panels are out. The new path stops at a temporary glass rail at east 45, south 9 through 11. Leave it in place until work resumes. The eight open walking positions have three clear blocks overhead and measured block light of 11 to 14 with the original lamps.
+
+## Lighting plan
+
+The four floor lights repeat every eight blocks. Three more illuminate the exposed beam, and the last one marks the foot of the stairs. A block light model using only these eight sources predicts at least 9 along the path. It assumes full emission, opaque glass and cable housings, and no light from the adjacent decks. Verify the finished surfaces in game.
+
+![Side elevation with measured offsets and all eight new lamp positions](lighting.svg)
 
 ## Construction order
 
-1. **deck** (155) Extend the two entry tiles into three lanes. The silver floor widens between pairs of lamps. Close the sides as you advance.
+1. **deck** (155) Extend the two entry tiles into three lanes. Space the four flush Aqua Lamps eight blocks apart along the center line. Close the sides as you advance.
 2. **rails** (62) Run gold-edged glass on the graphite borders. Keep both side lanes open for access to the cable.
 3. **beam** (20) Connect the overhead deck edges across the four-block and sixteen-block gaps. The Fluix cable runs one block below this beam.
 4. **frames** (38) Hang the first three frames from the machine deck. Close the two free-standing frames above the cable with silver shoulders.
@@ -26,10 +34,10 @@ Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separat
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| E | `chisel:tyrian` | 13 | variation=13 | 125 |
-| G | `chisel:glass` | 4 | variation=4 | 50 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 31 |
-| S | `chisel:tyrian` | 15 | variation=15 | 88 |
+| A | `divinerpg:aqua_lamp` | 0 |  | 8 |
+| E | `chisel:tyrian` | 13 | variation=13 | 135 |
+| G | `chisel:glass` | 4 | variation=4 | 60 |
+| S | `chisel:tyrian` | 15 | variation=15 | 91 |
 | W | `undergroundbiomes:igneous_stone_stairs_west` | 1 | facing=west, half=bottom, shape=straight, type=black_granite | 2 |
 
 ## Changes to existing blocks
