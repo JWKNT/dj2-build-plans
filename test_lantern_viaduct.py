@@ -67,6 +67,15 @@ class Viaduct(unittest.TestCase):
         live_lamps = {tuple(r[:3]) for r in built['blocks'] if r[3] == 'A'}
         self.assertEqual(live_lamps, {(43, 0, 10), (44, -5, 10), (52, -5, 10)})
         self.assertEqual(plan['palette']['A']['id'], 'divinerpg:aqua_lamp')
+        span = ElementTree.parse(folder / 'west-span.svg')
+        labels = [e.text for e in span.iter() if e.tag.endswith('}text')]
+        self.assertIn('West span', labels)
+        self.assertTrue(any('Next at east 57' in t for t in labels))
+        for x, y, z, value in built['light']:
+            pos = str(130 + 58 * (x - 42)), str(217 + 47 * (z - 8))
+            cells = [e.text for e in span.iter() if e.tag.endswith('}text')
+                     and (e.get('x'), e.get('y')) == pos]
+            self.assertEqual(cells, [str(value)])
         ElementTree.parse(folder / 'lighting.svg')
         self.assertEqual(built['installed'], len(built['blocks']))
         self.assertEqual(built['total'], len(plan['blocks']))

@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | [Twin Lights](hub-service-walk/twin-lights/) is open | Review the lower east approach from the XP deck | Verify machinery access from the main aisle |
+| House lead | Extend the [Lantern Viaduct](foundry-service-walk/lantern-viaduct/) toward the tower | Fit the [vault cable](east-machine-gallery/reliquary-feed.json) behind the beam | Review the lower east approach from the XP deck |
 | Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
 | North | Mark the [Stone Line](cobble-spring/) pickup route | Check access on the press aisle | Map workstations and point out obstructions |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
