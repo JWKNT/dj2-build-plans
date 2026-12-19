@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "twin-lights",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -12,26 +12,35 @@
   ],
   "bounds": [
     [
-      6,
+      3,
       -6,
       7
     ],
     [
       7,
-      -5,
-      20
+      -2,
+      21
     ]
   ],
   "phases": {
     "deck": "Start at the XP end. Add a graphite sill to the east and a silver lane against the old guard. Leave the old guard standing.",
-    "rail": "Above the sill, place an Aqua lamp opposite each gold floor light. Fill the spaces between and beyond the lamps with graphite. Check the light across the silver lane before opening both thresholds and the divider."
+    "rail": "Above the sill, place an Aqua lamp opposite each gold floor light. Fill the spaces between and beyond the lamps with graphite. Check the light across the silver lane before opening both thresholds and the divider.",
+    "gate": "After opening the divider, use two of its panels above the east gate lamp. Fit the west lamp in place of the torch. Open the third lane last."
   },
   "palette": {
     "A": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 3
+      "count": 5
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 0
     },
     "R": {
       "id": "chisel:tyrian",
@@ -39,7 +48,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 25
+      "count": 27
     },
     "S": {
       "id": "chisel:tyrian",
@@ -48,6 +57,14 @@
         "variation": "15"
       },
       "count": 14
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 0
     }
   },
   "blocks": [
@@ -92,7 +109,11 @@
     [7, -5, 17, "R", "rail"],
     [7, -5, 18, "R", "rail"],
     [7, -5, 19, "R", "rail"],
-    [7, -5, 20, "A", "rail"]
+    [7, -5, 20, "A", "rail"],
+    [3, -4, 21, "A", "gate"],
+    [7, -4, 21, "A", "gate"],
+    [7, -3, 21, "R", "gate"],
+    [7, -2, 21, "R", "gate"]
   ],
   "changes": [
     [
@@ -206,17 +227,40 @@
       21,
       "R",
       "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      3,
+      -4,
+      21,
+      "T",
+      "Replace this torch with the west Aqua lamp."
+    ],
+    [
+      6,
+      -4,
+      21,
+      "T",
+      "Take down the torch when both gate lights are lit."
+    ],
+    [
+      6,
+      -5,
+      21,
+      "F",
+      "Remove only the raised pedestal. Keep the rust floor underneath."
     ]
   ],
   "protect": [
     "West branch at south 15 and all three gold lights",
     "Ladder, hatch and north support",
     "Overhead ME cable, relay and wire spans",
-    "Raised torch base at the XP entrance"
+    "Rust floor and west pedestal at the XP entrance",
+    "Tank, drains, shower and controls"
   ],
   "notes": [
     "From the [service hatch](../), turn south to the XP room. Each pair of lights lines up across three lanes. At the second pair, turn west to follow the branch toward the workshop.",
-    "This addition supersedes the east guard on the original walk. For a fresh build, keep its graphite floor stripe and omit the old guard once the outer edge is secure. The two end passages are two blocks wide.",
-    "The finished central walk has 42 walking tiles with block light 10 to 14 at foot level. A comparison of 3,320 positions found only the 42 additions and 16 openings."
+    "This addition supersedes the east guard on the original walk. For a fresh build, keep its graphite floor stripe and omit the old guard once the outer edge is secure. The north threshold is two blocks wide. The XP entrance is three blocks wide.",
+    "The XP door has four clear blocks of height across three lanes. Both blue lamps sit at eye level. Follow the silver lanes up to the tank and turn west for the transfer stairs.",
+    "The central walk has block light 10 to 14. The gate was walked in both directions on all three lanes. Of 539 positions compared at the XP end, only the six gate positions changed. All 18 tank blocks, 11 drains and the shower stayed in place."
   ]
 }

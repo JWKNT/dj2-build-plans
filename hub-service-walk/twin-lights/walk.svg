@@ -130,12 +130,11 @@
 <rect x="330" y="502" rx="3" width="24" height="24" fill="#c6d4dc"/>
 <rect x="358" y="502" rx="3" width="24" height="24" fill="#5fe2f4"/>
 <text x="418" y="547" fill="#99b1c6" text-anchor="start" font-size="13">21</text>
-<rect x="246" y="530" rx="3" width="24" height="24" fill="#28394e"/>
-<path d="M251 542h14" stroke="#8194a9" stroke-width="2"/>
+<rect x="246" y="530" rx="3" width="24" height="24" fill="#5fe2f4"/>
 <rect x="274" y="530" rx="3" width="24" height="24" fill="#627489"/>
 <rect x="302" y="530" rx="3" width="24" height="24" fill="#627489"/>
-<rect x="330" y="530" rx="3" width="24" height="24" fill="#28394e"/>
-<path d="M335 542h14" stroke="#8194a9" stroke-width="2"/>
+<rect x="330" y="530" rx="3" width="24" height="24" fill="#627489"/>
+<rect x="358" y="530" rx="3" width="24" height="24" fill="#5fe2f4"/>
 <text x="305" y="592" fill="#e4f0fb" text-anchor="middle" font-size="17">To XP room</text>
 <text x="170" y="380" fill="#e4f0fb" text-anchor="end" font-size="17">← Workshop</text>
 <text x="485" y="157" fill="#93acc5" text-anchor="start" font-size="14">FINISHES</text>
@@ -148,7 +147,7 @@
 <rect x="485" y="304" rx="3" width="24" height="24" fill="#28394e"/>
 <text x="523" y="322" fill="#eff5fb" text-anchor="start" font-size="16">Guard or support</text>
 <rect x="485" y="346" rx="3" width="24" height="24" fill="#5fe2f4"/>
-<text x="523" y="364" fill="#eff5fb" text-anchor="start" font-size="16">Aqua rail light</text>
+<text x="523" y="364" fill="#eff5fb" text-anchor="start" font-size="16">Aqua lamp</text>
 <text x="485" y="442" fill="#93acc5" text-anchor="start" font-size="14">AT THE SECOND PAIR</text>
 <text x="485" y="475" fill="#eff5fb" text-anchor="start" font-size="17">Turn west at the gold</text>
 <text x="485" y="498" fill="#eff5fb" text-anchor="start" font-size="17">tile for the workshop.</text>

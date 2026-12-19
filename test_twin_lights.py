@@ -13,7 +13,13 @@ class TwinLights(unittest.TestCase):
         deck = {tuple(row[:3]): row[3] for row in plan['blocks']}
         lift = {tuple(row[:3]): row[3] for row in plan['changes']}
         self.assertFalse(old.keys() & deck.keys())
-        self.assertEqual(len(deck), 42)
+        self.assertEqual(len(deck), 46)
+        self.assertEqual({q: c for q, c in deck.items() if q[2] == 21}, {
+            (3, -4, 21): 'A', (7, -4, 21): 'A', (7, -3, 21): 'R', (7, -2, 21): 'R'})
+        self.assertFalse(any((x, y, 21) in deck for x in (4, 5, 6) for y in range(-5, -1)))
+        self.assertEqual(lift.pop((3, -4, 21)), 'T')
+        self.assertEqual(lift.pop((6, -4, 21)), 'T')
+        self.assertEqual(lift.pop((6, -5, 21)), 'F')
         self.assertEqual(lift, {(5, -5, z): 'R' for z in range(6, 22)})
         self.assertEqual(plan['palette']['R']['meta'], original['palette']['E']['meta'])
         self.assertEqual(plan['palette']['A']['id'], 'divinerpg:aqua_lamp')
