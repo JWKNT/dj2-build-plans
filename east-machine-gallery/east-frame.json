@@ -1,0 +1,203 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "base": "plan.json",
+  "bounds": [
+    [
+      84,
+      2,
+      -4
+    ],
+    [
+      84,
+      7,
+      4
+    ]
+  ],
+  "status": "Planned above the existing end rail.",
+  "palette": {
+    "S": "chisel:tyrian@15",
+    "E": "chisel:tyrian@13",
+    "L": "chisel:glowstone1@15",
+    "B": "chisel:tyrian@11"
+  },
+  "properties": {
+    "S": {
+      "variation": "15"
+    },
+    "E": {
+      "variation": "13"
+    },
+    "L": {
+      "variation": "15"
+    },
+    "B": {
+      "variation": "11"
+    }
+  },
+  "blocks": [
+    [
+      84,
+      2,
+      -4,
+      "S",
+      "post"
+    ],
+    [
+      84,
+      2,
+      4,
+      "S",
+      "post"
+    ],
+    [
+      84,
+      3,
+      -4,
+      "E",
+      "post"
+    ],
+    [
+      84,
+      3,
+      4,
+      "E",
+      "post"
+    ],
+    [
+      84,
+      4,
+      -4,
+      "L",
+      "post"
+    ],
+    [
+      84,
+      4,
+      4,
+      "L",
+      "post"
+    ],
+    [
+      84,
+      5,
+      -4,
+      "E",
+      "post"
+    ],
+    [
+      84,
+      5,
+      4,
+      "E",
+      "post"
+    ],
+    [
+      84,
+      5,
+      -3,
+      "S",
+      "shoulder"
+    ],
+    [
+      84,
+      5,
+      3,
+      "S",
+      "shoulder"
+    ],
+    [
+      84,
+      6,
+      -4,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      4,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      -3,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      3,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      -2,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      2,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      -1,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      1,
+      "E",
+      "lintel"
+    ],
+    [
+      84,
+      6,
+      0,
+      "B",
+      "lintel"
+    ],
+    [
+      84,
+      7,
+      -1,
+      "E",
+      "crown"
+    ],
+    [
+      84,
+      7,
+      1,
+      "E",
+      "crown"
+    ],
+    [
+      84,
+      7,
+      0,
+      "L",
+      "crown"
+    ]
+  ],
+  "notes": [
+    "This frame marks the end of the east road. Keep the continuous rail in place. There is no path beyond it.",
+    "Set the silver feet over the two existing lamps at south −4 and 4. Preserve the hazard panels at south −2 and 2.",
+    "Build both posts, then work inward across the lintel. The blue keystone and gold crown follow the center row of floor lamps at south 0."
+  ]
+}

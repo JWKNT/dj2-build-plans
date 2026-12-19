@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))
@@ -127,3 +127,29 @@ class PavilionPath(unittest.TestCase):
         from xml.etree import ElementTree
         drawing = ElementTree.parse(self.root / 'summit-edges.svg')
         self.assertIn('Summit walk edges', ''.join(drawing.getroot().itertext()))
+
+    def test_frame_over_existing_stop(self):
+        road = self.read('plan')
+        frame = self.read('east-frame')
+        self.assertEqual(road['anchor'], frame['anchor'])
+        self.assertEqual(frame['bounds'], [[84,2,-4],[84,7,4]])
+        placed = {tuple(row[:3]):row[3] for row in road['blocks']}
+        grid = {tuple(row[:3]):row[3] for row in frame['blocks']}
+        self.assertEqual(Counter(grid.values()), dict(E=14, S=4, B=1, L=3))
+        self.assertTrue(set(placed).isdisjoint(grid))
+        self.assertEqual(''.join(placed[84,1,z] for z in range(-4,5)), 'LEYEEEYEL')
+        for c in 'ESBL':
+            p = road['palette'][c]
+            self.assertEqual(frame['palette'][c], p['id'] + '@' + str(p['meta']))
+            self.assertEqual(frame['properties'][c], p['properties'])
+        for z in (-4,4):
+            self.assertEqual([grid[84,h,z] for h in range(2,6)], list('SELE'))
+        for (x,h,z),c in grid.items():
+            self.assertEqual(c, grid[x,h,-z])
+            self.assertEqual(x,84)
+            self.assertGreaterEqual(h,2)
+            if 2 <= h < 5:
+                self.assertEqual(abs(z),4)
+        self.assertEqual(grid[84,6,0], 'B')
+        self.assertEqual(grid[84,7,0], 'L')
+        self.assertEqual(placed[83,0,0], 'L')

@@ -48,6 +48,27 @@ All 29 silver Tyrian supports are installed, including the support under the wes
 
 The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Keep both ladders available.
 
+### East frame
+
+[Placement order](east-frame.json) · [Java structure](east-frame.nbt)
+
+The planned frame marks the end of the road. It looks out over open air. Keep the rail and its two hazard panels intact. Center the keystone over the row of floor lamps, directly between the hazard panels. Align the northwest lower corner at (84, 2, −4).
+
+Looking east from the road, north is left. The bottom row shows the existing rail for alignment. Only the six rows above it belong to the structure.
+
+```text
+              North     South
+up 7             ELE
+up 6          EEEEBEEEE
+up 5          ES     SE
+up 4          L       L
+up 3          E       E
+up 2          S       S
+rail          LEYEEEYEL
+```
+
+Use 14 graphite Tyrian (E), four silver Tyrian (S), one blue Tyrian (B) and three gold lattice lamps (L). The two striped panels (Y) stay in the original rail. Build from the deck side.
+
 ### Inner glass rails
 
 [Guard positions](upper-guards.json) · [Java structure](upper-guards.nbt)
