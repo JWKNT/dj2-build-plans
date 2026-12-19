@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cloud-court",
-  "revision": 1,
+  "revision": 2,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -18,25 +18,35 @@
     ],
     [
       29,
-      0,
+      8,
       -14
     ]
   ],
   "phases": {
-    "floor": "Start with the three Frozen Stone blocks immediately north of Cloud Walk. Extend the brick shoulders. Widen each successive row by two until it spans thirteen, then follow the north taper. Set each lamp flush before moving on."
+    "floor": "Start with the three Frozen Stone blocks immediately north of Cloud Walk. Extend the brick shoulders. Widen each successive row by two until it spans thirteen, then follow the north taper. Set each lamp flush before moving on.",
+    "rim": "Run the low rim along the clipped edges. Keep three blocks open toward the bridge.",
+    "wings": "Build up the two shoulders at the back. The lower pairs step down toward the entrance.",
+    "arches": "Spring the side arches from the two ends of each straight wall. Set an Aqua Lamp over the center of each station.",
+    "halo": "Raise the two arms from the north sill. Place the gold sun on a temporary support and remove the support. Close the ring around the top lamp."
   },
   "palette": {
     "A": {
       "id": "divinerpg:aqua_lamp",
       "meta": 0,
       "properties": {},
-      "count": 8
+      "count": 13
+    },
+    "B": {
+      "id": "minecraft:gold_block",
+      "meta": 0,
+      "properties": {},
+      "count": 1
     },
     "F": {
       "id": "divinerpg:frozen_stone",
       "meta": 0,
       "properties": {},
-      "count": 83
+      "count": 133
     },
     "G": {
       "id": "minecraft:grass",
@@ -58,7 +68,7 @@
       "properties": {
         "variant": "default"
       },
-      "count": 22
+      "count": 66
     }
   },
   "blocks": [
@@ -206,7 +216,107 @@
     [23, 0, -14, "F", "floor"],
     [24, 0, -14, "F", "floor"],
     [25, 0, -14, "H", "floor"],
-    [26, 0, -14, "H", "floor"]
+    [26, 0, -14, "H", "floor"],
+    [20, 1, -26, "F", "rim"],
+    [21, 1, -26, "F", "rim"],
+    [22, 1, -26, "F", "rim"],
+    [23, 1, -26, "Q", "rim"],
+    [24, 1, -26, "F", "rim"],
+    [25, 1, -26, "F", "rim"],
+    [26, 1, -26, "F", "rim"],
+    [19, 1, -25, "Q", "rim"],
+    [27, 1, -25, "Q", "rim"],
+    [18, 1, -24, "F", "rim"],
+    [28, 1, -24, "F", "rim"],
+    [17, 1, -23, "F", "rim"],
+    [29, 1, -23, "F", "rim"],
+    [17, 1, -22, "F", "rim"],
+    [29, 1, -22, "F", "rim"],
+    [17, 1, -21, "F", "rim"],
+    [29, 1, -21, "F", "rim"],
+    [17, 1, -20, "Q", "rim"],
+    [29, 1, -20, "Q", "rim"],
+    [17, 1, -19, "F", "rim"],
+    [29, 1, -19, "F", "rim"],
+    [17, 1, -18, "F", "rim"],
+    [29, 1, -18, "F", "rim"],
+    [17, 1, -17, "F", "rim"],
+    [29, 1, -17, "F", "rim"],
+    [18, 1, -16, "F", "rim"],
+    [28, 1, -16, "F", "rim"],
+    [19, 1, -15, "Q", "rim"],
+    [27, 1, -15, "Q", "rim"],
+    [20, 1, -14, "Q", "rim"],
+    [21, 1, -14, "F", "rim"],
+    [25, 1, -14, "F", "rim"],
+    [26, 1, -14, "Q", "rim"],
+    [22, 2, -26, "F", "halo"],
+    [23, 2, -26, "Q", "halo"],
+    [24, 2, -26, "F", "halo"],
+    [19, 2, -25, "F", "wings"],
+    [27, 2, -25, "F", "wings"],
+    [18, 2, -24, "Q", "wings"],
+    [28, 2, -24, "Q", "wings"],
+    [17, 2, -23, "Q", "arches"],
+    [29, 2, -23, "Q", "arches"],
+    [17, 2, -17, "Q", "arches"],
+    [29, 2, -17, "Q", "arches"],
+    [18, 2, -16, "Q", "wings"],
+    [28, 2, -16, "Q", "wings"],
+    [19, 2, -15, "F", "wings"],
+    [27, 2, -15, "F", "wings"],
+    [20, 2, -14, "Q", "wings"],
+    [26, 2, -14, "Q", "wings"],
+    [21, 3, -26, "Q", "halo"],
+    [22, 3, -26, "F", "halo"],
+    [24, 3, -26, "F", "halo"],
+    [25, 3, -26, "Q", "halo"],
+    [19, 3, -25, "Q", "wings"],
+    [27, 3, -25, "Q", "wings"],
+    [18, 3, -24, "F", "wings"],
+    [28, 3, -24, "F", "wings"],
+    [17, 3, -23, "F", "arches"],
+    [29, 3, -23, "F", "arches"],
+    [17, 3, -17, "F", "arches"],
+    [29, 3, -17, "F", "arches"],
+    [21, 4, -26, "F", "halo"],
+    [25, 4, -26, "F", "halo"],
+    [19, 4, -25, "Q", "wings"],
+    [27, 4, -25, "Q", "wings"],
+    [17, 4, -23, "Q", "arches"],
+    [29, 4, -23, "Q", "arches"],
+    [17, 4, -22, "Q", "arches"],
+    [29, 4, -22, "Q", "arches"],
+    [17, 4, -18, "Q", "arches"],
+    [29, 4, -18, "Q", "arches"],
+    [17, 4, -17, "Q", "arches"],
+    [29, 4, -17, "Q", "arches"],
+    [20, 5, -26, "Q", "halo"],
+    [21, 5, -26, "A", "halo"],
+    [23, 5, -26, "B", "halo"],
+    [25, 5, -26, "A", "halo"],
+    [26, 5, -26, "Q", "halo"],
+    [19, 5, -25, "F", "wings"],
+    [27, 5, -25, "F", "wings"],
+    [17, 5, -22, "F", "arches"],
+    [29, 5, -22, "F", "arches"],
+    [17, 5, -21, "Q", "arches"],
+    [29, 5, -21, "Q", "arches"],
+    [17, 5, -20, "A", "arches"],
+    [29, 5, -20, "A", "arches"],
+    [17, 5, -19, "Q", "arches"],
+    [29, 5, -19, "Q", "arches"],
+    [17, 5, -18, "F", "arches"],
+    [29, 5, -18, "F", "arches"],
+    [21, 6, -26, "F", "halo"],
+    [25, 6, -26, "F", "halo"],
+    [21, 7, -26, "Q", "halo"],
+    [22, 7, -26, "F", "halo"],
+    [24, 7, -26, "F", "halo"],
+    [25, 7, -26, "Q", "halo"],
+    [22, 8, -26, "Q", "halo"],
+    [23, 8, -26, "A", "halo"],
+    [24, 8, -26, "Q", "halo"]
   ],
   "changes": [
     [
@@ -260,7 +370,9 @@
   "notes": [
     "Follow [Cloud Walk](../cloud-walk/) north from the Foundry. Its center lane lines up with the white center of the floor at east 23, north 20. The court faces south. Use the same controller origin for both builds.",
     "The brick border follows a clipped square. Eight lamps alternate between the four points of the white sun and its diagonals. Keep the three lanes at the south entrance open.",
-    "The Sun Altar will stand at the north end. The other two stations face each other across the sun. Keep all three machines available at their existing stations until the court is ready.",
-    "Floor phase only. The open edges are under construction. Keep clear of the drop until the parapets are in place."
+    "The Sun Altar belongs at the north end. The Enchanter goes on the west and the Freezer on the east. Keep all three machines available at their existing stations until the court is ready.",
+    "The [station offsets](stations.json) use the controller origin. The three purple cubes in the views mark the working stations. They are separate from the architectural shell. The five building materials include one block of gold.",
+    "![Cloud Court from the bridge](front.svg)",
+    "![View from above the west side](court.svg)"
   ]
 }

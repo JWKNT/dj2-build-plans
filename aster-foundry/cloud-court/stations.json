@@ -1,0 +1,37 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "stations": [
+    {
+      "offset": [
+        23,
+        1,
+        -25
+      ],
+      "block": "aether_legacy:sun_altar",
+      "meta": 0
+    },
+    {
+      "offset": [
+        28,
+        1,
+        -20
+      ],
+      "block": "aether_legacy:freezer",
+      "meta": 0
+    },
+    {
+      "offset": [
+        18,
+        1,
+        -20
+      ],
+      "block": "aether_legacy:enchanter",
+      "meta": 0
+    }
+  ]
+}

@@ -26,3 +26,30 @@ class CloudCourt(unittest.TestCase):
             if code == "A":
                 self.assertEqual(floor[-j,i],"A")
             self.assertLessEqual(min(abs(i-u)+abs(j-v) for u,v in lamps), 6)
+
+    def test_architecture(self):
+        import json
+        from pathlib import Path
+        from xml.etree import ElementTree
+        root = Path(__file__).parent/"aster-foundry"/"cloud-court"
+        plan = load("aster-foundry/cloud-court")
+        stations = json.loads((root/"stations.json").read_text())
+        self.assertEqual(stations["anchor"], plan["anchor"])
+        for view in ("front", "court"):
+            ElementTree.parse(root/(view+".svg"))
+        d = {(x,y,z): c for x,y,z,c,_ in plan["blocks"]}
+        self.assertEqual(len(d), len(plan["blocks"]))
+        self.assertEqual(Counter(d.values()), Counter(F=133,H=32,Q=66,A=13,B=1))
+        self.assertEqual(d[23,5,-26], "B")
+        for x,y,z in d:
+            self.assertEqual(d[46-x,y,z], d[x,y,z])
+            self.assertIn((x,0,z),d)
+        for x in range(22,25):
+            for z in range(-24,-13):
+                for y in (1,2,3):
+                    self.assertNotIn((x,y,z),d)
+        for station in stations["stations"]:
+            x,y,z = station["offset"]
+            self.assertNotIn((x,y,z),d)
+            self.assertIn((x,y-1,z),d)
+            self.assertEqual(d[x+(23-x)//5,y-1,z+(-20-z)//5],"A")
