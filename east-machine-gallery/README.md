@@ -124,6 +124,10 @@ Align the lower northwest corner at (74, −37, 16). The three pairs of gold lam
 
 At the landing, set the Aqua Lamp at (79, −33, 33) in line with the blue tiles. Two blue blocks turn the corner around a single black granite block. A mosaic block finishes each end.
 
+After installation, the lowest block light across 84 hillside samples rose from 6 to 8. All 25 points that had been below 8 now read 8 to 14. The survey covers the two banks and stair approaches shown below.
+
+![Measured light on both banks of the summit walk](summit-lights.svg)
+
 ### Tower enclosure
 
 [All four walls](tower-windows.json) · [Combined Java structure](tower-windows.nbt) · [Northwest view](tower-windows.svg)
