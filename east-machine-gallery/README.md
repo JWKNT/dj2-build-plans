@@ -54,20 +54,9 @@ The two granite steps at the hillside crossing already have supports. Leave thes
 
 The planned frame marks the end of the road. It looks out over open air. Keep the rail and its two hazard panels intact. Center the keystone over the row of floor lamps, directly between the hazard panels. Align the northwest lower corner at (84, 2, −4).
 
-Looking east from the road, north is left. The bottom row shows the existing rail for alignment. Only the six rows above it belong to the structure.
+![East frame above the original end rail](east-frame.svg)
 
-```text
-              North     South
-up 7             ELE
-up 6          EEEEBEEEE
-up 5          ES     SE
-up 4          L       L
-up 3          E       E
-up 2          S       S
-rail          LEYEEEYEL
-```
-
-Use 14 graphite Tyrian (E), four silver Tyrian (S), one blue Tyrian (B) and three gold lattice lamps (L). The two striped panels (Y) stay in the original rail. Build from the deck side.
+Looking east from the road, north is left. The bottom row shows the existing rail for alignment. Only the six rows above it belong to the structure. Build both posts from the deck side, then work inward toward the blue keystone.
 
 ### Inner glass rails
 
