@@ -63,13 +63,27 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:4])
-        graphite = {'down': 'chisel:tyrian@13'}
-        self.assertEqual([r['covers'] for r in d['installed']],
-                         [{'north':'chisel:tyrian@15'}]*2 + [{}, {}, graphite, {}, graphite])
-        self.assertEqual(path[3], [17, -1, 4])
-        self.assertEqual(path[4], [17, -1, 5])
-        self.assertEqual(lots['to_fit'], 196)
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:15])
+        self.assertEqual(path[3:15], [[x, -1, 4] for x in range(17, 29)])
+        self.assertEqual(path[15:21], [[28, -1, z] for z in range(5, 11)])
+        self.assertEqual(lots['to_fit'], 185)
+        covers = [r['covers'] for r in d['installed']]
+        self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
+        self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
+        for x, panel in enumerate(covers[6:], 17):
+            expected = {'down', 'north', 'south'}
+            if x == 17:
+                expected.add('west')
+            if x == 20:
+                expected.remove('north')
+            if x == 28:
+                expected = {'north', 'east', 'down'}
+            self.assertEqual(set(panel), expected)
+            for face, value in panel.items():
+                accent = face == 'south' and x in (19, 25)
+                self.assertEqual(value, 'chisel:tyrian@15' if accent else 'chisel:tyrian@13')
+        chart = ET.parse(self.root / 'foundry-turn.svg')
+        self.assertIn('Foundry cable turn', ''.join(chart.getroot().itertext()))
         port = self.read('reliquary')['connection']['storage_bus']
         self.assertEqual(port['part'], 'appliedenergistics2:part@220')
         self.assertEqual(port['core'], d['cable'])

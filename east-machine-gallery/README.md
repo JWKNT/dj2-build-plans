@@ -179,7 +179,11 @@ Apply the Reliquary after the original cabinet frames and end panels. The two ba
 
 Align the structure at (77, −121, 13). It records all 32 units empty. In an existing world, fit only the 24 positions listed under `replaced`. Leave the center units and any stored items alone. The south lintel holds the drawer controller and six connecting trim blocks. The controller has a black granite body and bone trim.
 
-**Foundry end.** Three new cores run east from the terminal and drop to (17, −1, 4). Graphite Tyrian covers the two exposed undersides. The terminal still uses one channel. Continue south from the bend. The span crosses open air beside a power line, so check the clearance and plan the casing before extending it.
+**Foundry end.** The terminal uses one channel. The new branch leaves its output above the P2P tunnel. It drops to height −1 at east 17 and runs under the graphite edge of the avenue to east 28. All twelve cores at this level have matching Tyrian covers. The two silver accents on the south face align with the lamps below.
+
+![Foundry branch with the current end and the planned south turn](foundry-turn.svg)
+
+Continue from the open south face of the last core. The next six positions follow the underside of the apron at east 28. Keep the working platform separate from the cable and leave the existing power line clear. The old turn at east 17 would have crossed open air.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 
@@ -190,8 +194,8 @@ The planned cable follows the southwest corner pier at east 76, south 11 to keep
 | Between the terminal and bus | 202 |
 | Inside the bus block | 1 |
 | Total needed | 203 |
-| Installed | 7 |
-| Still to fit | 196 |
+| Installed | 18 |
+| Still to fit | 185 |
 | Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)
