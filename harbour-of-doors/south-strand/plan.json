@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "project": "south-strand",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      6,
+      -3,
+      6
+    ],
+    [
+      9,
+      1,
+      15
+    ]
+  ],
+  "phases": {
+    "base": "Build the upper backing from the gate end. Fill the floor of the lower hollow with dirt and run a course of cracked limestone around its exposed edge.",
+    "stone": "Follow the spruce walk with a sandstone border. Step the ends down toward the lower sand. Keep the original sandstone step at east 6, south 13.",
+    "sand": "Set the narrow sand strip at the top and fan it out on the lower level. Check the footing under every block.",
+    "lights": "Set two lights at opposite ends of the upper strip and one on the low stone post near the garden path."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:sandstone",
+      "meta": 0,
+      "properties": {
+        "type": "sandstone"
+      },
+      "count": 18
+    },
+    "D": {
+      "id": "minecraft:dirt",
+      "meta": 0,
+      "properties": {
+        "variant": "dirt",
+        "snowy": "false"
+      },
+      "count": 8
+    },
+    "R": {
+      "id": "atum:limestone_cracked",
+      "meta": 0,
+      "properties": {},
+      "count": 17
+    },
+    "S": {
+      "id": "atum:sand",
+      "meta": 0,
+      "properties": {},
+      "count": 11
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [7, -3, 11, "D", "base"],
+    [8, -3, 11, "D", "base"],
+    [7, -3, 12, "D", "base"],
+    [8, -3, 12, "D", "base"],
+    [9, -3, 12, "R", "base"],
+    [7, -3, 13, "D", "base"],
+    [8, -3, 13, "D", "base"],
+    [9, -3, 13, "R", "base"],
+    [7, -3, 14, "D", "base"],
+    [8, -3, 14, "D", "base"],
+    [9, -3, 14, "R", "base"],
+    [7, -2, 11, "R", "base"],
+    [8, -2, 11, "R", "base"],
+    [9, -2, 11, "R", "base"],
+    [7, -2, 12, "S", "sand"],
+    [8, -2, 12, "S", "sand"],
+    [9, -2, 12, "S", "sand"],
+    [7, -2, 13, "S", "sand"],
+    [8, -2, 13, "S", "sand"],
+    [9, -2, 13, "S", "sand"],
+    [6, -2, 14, "R", "base"],
+    [7, -2, 14, "C", "stone"],
+    [8, -2, 14, "S", "sand"],
+    [9, -2, 14, "C", "stone"],
+    [7, -2, 15, "R", "base"],
+    [8, -1, 6, "R", "base"],
+    [9, -1, 6, "R", "base"],
+    [8, -1, 7, "R", "base"],
+    [8, -1, 8, "R", "base"],
+    [8, -1, 9, "R", "base"],
+    [9, -1, 9, "R", "base"],
+    [8, -1, 10, "R", "base"],
+    [6, -1, 11, "R", "base"],
+    [7, -1, 11, "C", "stone"],
+    [8, -1, 11, "S", "sand"],
+    [9, -1, 11, "C", "stone"],
+    [6, -1, 12, "R", "base"],
+    [7, -1, 15, "C", "stone"],
+    [7, 0, 6, "C", "stone"],
+    [8, 0, 6, "C", "stone"],
+    [9, 0, 6, "C", "stone"],
+    [7, 0, 7, "C", "stone"],
+    [8, 0, 7, "S", "sand"],
+    [9, 0, 7, "C", "stone"],
+    [7, 0, 8, "C", "stone"],
+    [8, 0, 8, "S", "sand"],
+    [7, 0, 9, "C", "stone"],
+    [8, 0, 9, "S", "sand"],
+    [9, 0, 9, "C", "stone"],
+    [7, 0, 10, "C", "stone"],
+    [8, 0, 10, "C", "stone"],
+    [9, 0, 10, "C", "stone"],
+    [6, 0, 11, "C", "stone"],
+    [6, 0, 12, "C", "stone"],
+    [7, 0, 15, "T", "lights"],
+    [9, 1, 6, "T", "lights"],
+    [9, 1, 10, "T", "lights"]
+  ],
+  "changes": [],
+  "protect": [
+    "Timber paths",
+    "Twilight Forest portal and flower beds",
+    "Nether gate frame",
+    "Original rock and sandstone steps"
+  ],
+  "notes": [
+    "From the [Harbour of Doors](../), turn south at the Nether gate. Stay on the spruce path east of the flowers. The curved stone edge leads down to the sand below Pearl House.",
+    "The three levels use eleven blocks of Atum Strange Sand backed by solid fill. All 27 walking positions measured 9 to 13 block light after construction. The four portal tiles, twelve dirt blocks and eight yellow flowers in the adjacent garden were unchanged."
+  ]
+}
