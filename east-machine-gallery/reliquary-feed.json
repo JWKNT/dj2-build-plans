@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "77 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
+  "status": "79 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
   "source": [
     15,
     0,
@@ -230,12 +230,12 @@
     "spare_cable": 1,
     "bus_core": 1,
     "total_cable": 203,
-    "already_fitted": 77,
-    "to_fit": 126
+    "already_fitted": 79,
+    "to_fit": 124
   },
   "instructions": [
     "The branch leaves the foundry terminal above the P2P tunnel. Follow south 4 east to the bend at (28, −1, 4). Match the silver accents to the aisle lamps at east 19 and 25.",
-    "The beam and covered cable now meet the tower. The drop ends at (76, −5, 11). Fit the missing north cover here and continue down. Keep the bottom face open for the next segment.",
+    "The feeder reaches (76, −7, 11). Its north cover at height −6 protects the landing. The last two south faces are still exposed. Leave the bottom face open for the next cable at height −8.",
     "At east 76 turn one block south to south 11. Drop against the solid corner pier. Enclose the riser where it meets the viaduct at height −7 before opening the stairs. Preserve the blue window sill at east 77, south 10. At height −100 step north one block to south 10 before descending past the silver vein. Leave both ladders intact.",
     "The region survey shows a cavity at offsets −114 to −112. Close the sides of the shaft before working over it. Keep footing independent of the cable.",
     "Turn east at height −116, then south at east 79 above the west vault shoulder. Connect to the west face of the existing cable at (80, −116, 21). Leave the four cores, the two silver north covers and the downward bus in place.",
@@ -1142,8 +1142,27 @@
       ],
       "covers": {
         "south": "chisel:tyrian@13",
-        "west": "chisel:tyrian@13"
+        "west": "chisel:tyrian@13",
+        "north": "chisel:tyrian@13"
       }
+    },
+    {
+      "position": [
+        76,
+        -6,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        76,
+        -7,
+        11
+      ],
+      "covers": {}
     }
   ]
 }

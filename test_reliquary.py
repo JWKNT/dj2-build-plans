@@ -63,10 +63,13 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:74])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:76])
         self.assertEqual(path[3:15], [[x, -1, 4] for x in range(17, 29)])
         self.assertEqual(path[15:21], [[28, -1, z] for z in range(5, 11)])
-        self.assertEqual(lots['to_fit'], 126)
+        self.assertEqual(lots['to_fit'], 124)
+        guide = (self.root / 'README.md').read_text()
+        self.assertIn(f"| Installed | {lots['already_fitted']} |", guide)
+        self.assertIn(f"| Still to fit | {lots['to_fit']} |", guide)
         covers = [r['covers'] for r in d['installed']]
         self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
         self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
@@ -93,12 +96,12 @@ class Reliquary(unittest.TestCase):
             accent = 'chisel:tyrian@15' if east in (34, 40, 44, 52, 60, 68) else 'chisel:tyrian@13'
             self.assertEqual(panel, dict(north='chisel:tyrian@13', down='chisel:tyrian@13', south=accent))
         self.assertEqual(path[67:69], [[75, -1, 10], [76, -1, 10]])
-        self.assertEqual(path[69:75], [[76, h, 11] for h in range(-1, -7, -1)])
+        self.assertEqual(path[69:77], [[76, h, 11] for h in range(-1, -9, -1)])
         graphite = 'chisel:tyrian@13'
         self.assertEqual(covers[71], dict(north=graphite, down=graphite))
         for depth, panel in enumerate(covers[72:], 1):
-            expected = dict(south=graphite, west=graphite)
-            if depth in (2, 3, 4):
+            expected = dict(south=graphite, west=graphite) if depth <= 5 else {}
+            if 2 <= depth <= 6:
                 expected['north'] = graphite
             self.assertEqual(panel, expected)
         chart = ET.parse(self.root / 'foundry-turn.svg')

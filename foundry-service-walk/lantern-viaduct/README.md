@@ -1,6 +1,6 @@
 # Lantern Viaduct
 
-**In progress** · House lead · Revision 4
+**Built** · House lead · Revision 4
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -10,15 +10,13 @@ From the [Lantern Balcony](../lantern-balcony/), follow the center lights under 
 The two new lanes line up with the west window at south 9 and 10. Keep the original spiral, both sills and the southwest pier. The eight changes below include the two panels already removed at the balcony.
 Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
 
-## Walkway and tower approach
+## Open route
 
-The [field survey](progress.json) confirms **278 of 300** final blocks. The wider stair uses the full width of the window. One graphite block that counted toward the narrower design now serves as a temporary guard.
+All **300 blocks** match the plan. Both lanes were walked from east 72 to the first tower landing at east 78 and back. The two temporary guards are gone. All eight changes in the table below have been made.
 
-The final two graphite beam blocks and both gold-edged glass caps at east 74 are in place. The remaining 22 blocks form the stair, supports and rails. Keep both guards at east 73, height −4 in place until the stairs and cable enclosure are secure. Recover the graphite at south 9 and the glass at south 10 with Silk Touch. Leave the graphite at south 11 in place.
+The [field survey](progress.json) records 104 walking positions, including the two existing sills and the two tower treads. Measured block light ranges from 9 to 14. The [west span](west-span.svg) and [east span](east-span.svg) show readings by lane. See the [lighting plan](lighting.svg) for the eight Aqua Lamps.
 
-The [west span](west-span.svg) and [east span](east-span.svg) show all 92 walking positions checked after fitting the cable. Block light measured 9 to 14. The 34 cores at east 42 through 75 have graphite covers on the north and underside. Four silver covers on the south face mark the floor lamps. The cable turns down along the tower pier. The last fitted core at (76, −5, 11) still needs its north cover. The feed still needs its connection to the vault.
-
-The [lighting plan](lighting.svg) shows the center lane. With both stair lanes built, the model predicts a minimum of 9 across 100 walking positions. Check the stairs again in the world after removing the guards.
+The ceiling beam carries the covered Fluix line. Four silver panels on the south side mark the floor lamps. The cable turns down along the tower pier to height −7. Keep the north cover at height −6 in place as a guard. The vault bus remains offline until the rest of the vertical run is built and checked.
 
 ## Construction order
 

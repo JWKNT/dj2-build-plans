@@ -10,7 +10,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 The [Lantern Balcony](lantern-balcony/) extends the steel walk south beneath the vault cable. Keep the gold step at east 34 clear.
 
-The [Lantern Viaduct](lantern-viaduct/) is under construction toward the first west landing of the tower stair. Apply it after the balcony.
+The [Lantern Viaduct](lantern-viaduct/) connects the balcony to the first west landing of the tower stair. Apply it after the balcony.
 
 The [Bindery](bindery/) opens off the east rail two blocks north of the junction. Its Enchanter shares the steel feed.
 

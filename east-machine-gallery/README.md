@@ -183,21 +183,21 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 ![Foundry branch and the eastward extension](foundry-turn.svg)
 
-The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The last core sits at (76, −5, 11). Keep the bottom face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
+The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The last core sits at (76, −7, 11). Keep the bottom face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
-The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The first five vertical segments have graphite on the west and south. Fit the remaining north cover at height −5 from the tower side.
+The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The first five vertical segments have graphite on the west and south. Graphite on the north face continues down to height −6 to guard the landing. Two south faces at heights −6 and −7 remain visible from outside. The stair is open.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 
-The planned cable follows the southwest corner pier at east 76, south 11 beside the tower windows. The viaduct entrance at south 10 reuses the blue sill and opens only the three positions above it. Below the tower it steps north at height −100 to avoid the silver vein. Check the channel and concealed crossings on site before cutting.
+The planned cable follows the southwest corner pier at east 76, south 11 beside the tower windows. The two lanes of the viaduct reuse the silver and blue sills at south 9 and 10. The opening spans three blocks above each sill. Below the tower it steps north at height −100 to avoid the silver vein. Check the channel and concealed crossings on site before cutting.
 
 | Cable allocation | Pieces |
 | --- | ---: |
 | Between the terminal and bus | 202 |
 | Inside the bus block | 1 |
 | Total needed | 203 |
-| Installed | 36 |
-| Still to fit | 167 |
+| Installed | 79 |
+| Still to fit | 124 |
 | Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)
