@@ -9,6 +9,8 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 Step out of the Nether gate onto a two-block-deep landing in the [Harbour of Doors](../). Turn either way to reach the court. The rail marks the edge of the mine stair.
 The 14 floor positions measured between 11 and 14 block light, with three clear blocks above the deck. The nine portal blocks, the central support and both stair lanes remain in place.
 
+The [Cedar Cornice](cedar-cornice/) follows the rock above the three lamps.
+
 ## Construction order
 
 1. **arch** (3) Set one lamp in the top of each oak recess below the inverted stairs. Place a third above the middle of the stone lintel. Remove all scaffolding.

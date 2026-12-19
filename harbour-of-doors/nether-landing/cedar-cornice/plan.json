@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "project": "cedar-cornice",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      5,
+      6,
+      -6
+    ],
+    [
+      7,
+      11,
+      6
+    ]
+  ],
+  "phases": {
+    "back": "Follow the lower edge of the cliff in cracked limestone. Leave the three lamps in the landing plan exposed.",
+    "lip": "Step out one block above the oak recesses. Turn the north end out again beneath the lower rock shelf.",
+    "cedar": "Hang two short groups of red cedar at the north end. Tuck the remaining leaves into gaps between ledges. Remove all temporary supports."
+  },
+  "palette": {
+    "H": {
+      "id": "totemic:cedar_leaves",
+      "meta": 0,
+      "properties": {
+        "check_decay": "false",
+        "decayable": "true",
+        "transparent": "false"
+      },
+      "count": 12
+    },
+    "R": {
+      "id": "atum:limestone_cracked",
+      "meta": 0,
+      "properties": {},
+      "count": 33
+    }
+  },
+  "blocks": [
+    [5, 6, -5, "H", "cedar"],
+    [5, 7, -6, "H", "cedar"],
+    [5, 7, -5, "H", "cedar"],
+    [6, 7, -5, "R", "lip"],
+    [6, 7, -3, "R", "lip"],
+    [6, 7, 3, "R", "lip"],
+    [6, 7, 5, "R", "lip"],
+    [6, 7, 6, "H", "cedar"],
+    [5, 8, -6, "H", "cedar"],
+    [6, 8, -6, "R", "lip"],
+    [7, 8, -6, "R", "back"],
+    [5, 8, -5, "R", "lip"],
+    [6, 8, -5, "R", "lip"],
+    [7, 8, -5, "R", "back"],
+    [5, 8, -4, "R", "lip"],
+    [6, 8, -3, "R", "lip"],
+    [7, 8, -3, "R", "back"],
+    [6, 8, -2, "R", "lip"],
+    [7, 8, -2, "R", "back"],
+    [7, 8, -1, "R", "back"],
+    [7, 8, 1, "R", "back"],
+    [6, 8, 2, "R", "lip"],
+    [7, 8, 2, "R", "back"],
+    [6, 8, 3, "R", "lip"],
+    [7, 8, 3, "R", "back"],
+    [6, 8, 5, "R", "lip"],
+    [7, 8, 5, "R", "back"],
+    [6, 8, 6, "H", "cedar"],
+    [7, 8, 6, "R", "back"],
+    [6, 9, -2, "H", "cedar"],
+    [6, 9, -1, "R", "lip"],
+    [6, 9, 0, "R", "lip"],
+    [7, 9, 0, "R", "back"],
+    [6, 9, 1, "R", "lip"],
+    [7, 9, 1, "R", "back"],
+    [7, 9, 3, "R", "back"],
+    [7, 9, 4, "R", "back"],
+    [6, 9, 5, "H", "cedar"],
+    [7, 9, 5, "R", "back"],
+    [7, 9, 6, "H", "cedar"],
+    [6, 10, -3, "H", "cedar"],
+    [7, 10, 0, "R", "back"],
+    [7, 10, 3, "R", "back"],
+    [7, 10, 5, "H", "cedar"],
+    [7, 11, 3, "H", "cedar"]
+  ],
+  "changes": [],
+  "protect": [
+    "Portal and frame",
+    "Three arch lights and landing below",
+    "Ore recess south of the gate"
+  ],
+  "notes": [
+    "From the middle stair, look for a shallow arch around the gold lamp above the [Nether Landing](../). The low north end follows the rock. The higher south end frames the opening beside the gate.",
+    "All nine exposed stone surfaces with standing room measured at least 8 block light. The leaf blocks were stable on inspection. Check them again after changes to nearby logs."
+  ]
+}
