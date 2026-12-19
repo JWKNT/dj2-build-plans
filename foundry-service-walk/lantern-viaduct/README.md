@@ -10,15 +10,27 @@ From the [Lantern Balcony](../lantern-balcony/), follow the center lights under 
 This overlay needs five removals, listed below. Leave the existing lower walk and tower stair in place. The east service opening replaces a strip of the west tower window. Recover the glass and silver band before opening the passage.
 Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
 
-## West crossing
+## Walkway and tower approach
 
-[Field readings and installed blocks](progress.json) cover **121 of 296** final positions through east 57. The two frames at east 46 and 52 connect to the machine deck. Three Aqua Lamps mark the west entrance and the second frame. Both original gold lamps were recovered. The [covered cable](../../east-machine-gallery/reliquary-feed.json) reaches east 56. The next connection is one block above the three-block passage, at (57, −1, 10).
+The [field survey](progress.json) confirms **275 of 296** final blocks. The walkway has three lanes through east 72. All 92 walking positions from the balcony entrance have three clear blocks above the floor. Measured block light ranges from 9 to 14.
 
-All 44 open walking positions have three clear blocks above the floor. With the cable covers fitted, measured block light ranges from 9 to 14. The two balcony panels are out.
+**Keep the stair entrance closed.** At east 73 the two graphite sides are permanent. A single temporary glass panel at (73, −4, 10) closes the middle. Recover it with Silk Touch when the next crew is ready to extend the floor. Keep a barrier in place until the tower riser is enclosed.
 
-Leave the temporary glass rail at east 57, south 9 through 11 until ready to extend the deck. Recover the middle panel with Silk Touch, build out the center of row 58 and close its sides before taking down the other two panels. Keep the passage guarded between shifts.
+### West span
 
-![Installed walkway, measured light and cable covers](west-span.svg)
+The frames at east 46 and 52 join the machine deck. The [covered cable](../../east-machine-gallery/reliquary-feed.json) reaches east 56. Fit the next core at (57, −1, 10).
+
+![West span showing measured light and all three covered cable faces](west-span.svg)
+
+### East span
+
+The last frame under the machine deck stands at east 58. Beyond it, a graphite beam links two freestanding frames at east 64 and 70. Seven of the eight Aqua Lamps are fitted. Save the last one for the lower landing.
+
+![East span showing measured light and the reserved path under the beam](east-span.svg)
+
+### Remaining work
+
+Extend the beam two blocks. Build the two granite steps with their supports and side rails, install the landing lamp and connect to the blue sill. Preserve the tower window until the approach is secure. The exact remaining blocks are the rows east of 73 in [the plan](plan.json).
 
 ## Lighting plan
 

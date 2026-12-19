@@ -58,29 +58,33 @@ class Viaduct(unittest.TestCase):
         built = json.loads((folder / 'progress.json').read_text())
         self.assertEqual(built['pending_replacements'], [])
         end = max(r[0] for r in built['blocks'])
-        self.assertEqual(end, 57)
+        self.assertEqual(end, 73)
         self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= end])
-        self.assertEqual(built['installed'], 121)
+        self.assertEqual(built['installed'], 275)
         lamps = {tuple(r[:3]) for r in plan['blocks'] if r[3] == 'A'}
         self.assertEqual(lamps, {(x, -5, 10) for x in (44, 52, 60, 68)}
                          | {(x, 0, 10) for x in (43, 64, 72)} | {(76, -7, 10)})
         live_lamps = {tuple(r[:3]) for r in built['blocks'] if r[3] == 'A'}
-        self.assertEqual(live_lamps, {(43, 0, 10), (44, -5, 10), (52, -5, 10)})
+        self.assertEqual(live_lamps, lamps - {(76, -7, 10)})
         self.assertEqual(plan['palette']['A']['id'], 'divinerpg:aqua_lamp')
-        span = ElementTree.parse(folder / 'west-span.svg')
-        labels = [e.text for e in span.iter() if e.tag.endswith('}text')]
-        self.assertIn('West span', labels)
-        self.assertTrue(any('Next at east 57' in t for t in labels))
-        for x, y, z, value in built['light']:
-            pos = str(130 + 58 * (x - 42)), str(217 + 47 * (z - 8))
-            cells = [e.text for e in span.iter() if e.tag.endswith('}text')
-                     and (e.get('x'), e.get('y')) == pos]
-            self.assertEqual(cells, [str(value)])
+        for origin, name in ((42, 'west'), (58, 'east')):
+            span = ElementTree.parse(folder / (name + '-span.svg'))
+            labels = [e.text for e in span.iter() if e.tag.endswith('}text')]
+            self.assertIn(name.title() + ' span', labels)
+            if name == 'west':
+                self.assertTrue(any('Next at east 57' in t for t in labels))
+            for x, y, z, value in built['light']:
+                if not origin <= x < origin + 16:
+                    continue
+                pos = str(130 + 58 * (x - origin)), str(217 + 47 * (z - 8))
+                cells = [e.text for e in span.iter() if e.tag.endswith('}text')
+                         and (e.get('x'), e.get('y')) == pos]
+                self.assertEqual(cells, [str(value)])
         ElementTree.parse(folder / 'lighting.svg')
         self.assertEqual(built['installed'], len(built['blocks']))
         self.assertEqual(built['total'], len(plan['blocks']))
         self.assertEqual(built['removed'], [r[:4] for r in plan['changes'][:2]])
-        self.assertEqual(built['temporary'], [[end, -4, z, 'G'] for z in range(9, 12)])
+        self.assertEqual(built['temporary'], [[end, -4, 10, 'G']])
         walk = {(42, -4, z) for z in (10, 11)}
         walk.update((x, -4, z) for x in range(43, end) for z in (9, 10, 11))
         self.assertEqual(len(built['light']), len(walk))
