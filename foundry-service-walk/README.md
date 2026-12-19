@@ -8,6 +8,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Ember Way](ember-way/) widens the run between the lower hall and the machine junction. Use its three lanes and revised north rail in place of the single aisle below.
 
+The [Bindery](bindery/) opens off the east rail two blocks north of the junction. Its Enchanter shares the steel feed.
+
 Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. The opening is clear. Leave the floor in place and close the ladder hatch after use.
 The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.
 Keep the three-wide east cable route clear. Two graphite blocks hang beneath the east road at east 19, south 2. A silver arm turns out over the rail at east 20. The MV relay hangs at (20, −2, 3) beneath the outer silver block. An insulated span runs from the existing branch at (7, −3, 12). Two more reach the MV connectors on the ore and steel banks. The [power study](power-study.json) marks the cells crossed by each wire. All three clear the two blocks of walking space by at least 0.70 blocks. The structure file contains only the walk. Preserve the connected relay and its supports. Check the site and test both new feeds separately before moving working machines.

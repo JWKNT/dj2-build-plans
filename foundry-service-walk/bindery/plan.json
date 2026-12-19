@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "project": "bindery",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      36,
+      -6,
+      0
+    ],
+    [
+      40,
+      -3,
+      4
+    ]
+  ],
+  "phases": {
+    "floor": "Extend the floor east from the junction rail. Frame four recessed lamps with a silver cross and a blue outer rim.",
+    "cases": "Line the north, east and south edges. Stack a second shelf on the two far corners and leave the west side clear.",
+    "crown": "Add blue bookends and a suspended silver lintel above the east shelves. Keep the gap under the lintel open."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 22
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 0
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    },
+    "R": {
+      "id": "minecraft:bookshelf",
+      "meta": 0,
+      "properties": {},
+      "count": 15
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 10
+    }
+  },
+  "blocks": [
+    [36, -6, 0, "B", "floor"],
+    [37, -6, 0, "B", "floor"],
+    [38, -6, 0, "B", "floor"],
+    [39, -6, 0, "B", "floor"],
+    [40, -6, 0, "B", "floor"],
+    [36, -6, 1, "B", "floor"],
+    [37, -6, 1, "L", "floor"],
+    [38, -6, 1, "S", "floor"],
+    [39, -6, 1, "L", "floor"],
+    [40, -6, 1, "B", "floor"],
+    [36, -6, 2, "B", "floor"],
+    [37, -6, 2, "S", "floor"],
+    [38, -6, 2, "S", "floor"],
+    [39, -6, 2, "S", "floor"],
+    [40, -6, 2, "B", "floor"],
+    [36, -6, 3, "B", "floor"],
+    [37, -6, 3, "L", "floor"],
+    [38, -6, 3, "S", "floor"],
+    [39, -6, 3, "L", "floor"],
+    [40, -6, 3, "B", "floor"],
+    [36, -6, 4, "B", "floor"],
+    [37, -6, 4, "B", "floor"],
+    [38, -6, 4, "B", "floor"],
+    [39, -6, 4, "B", "floor"],
+    [40, -6, 4, "B", "floor"],
+    [36, -5, 0, "R", "cases"],
+    [37, -5, 0, "R", "cases"],
+    [38, -5, 0, "R", "cases"],
+    [39, -5, 0, "R", "cases"],
+    [40, -5, 0, "R", "cases"],
+    [40, -5, 1, "R", "cases"],
+    [40, -5, 2, "R", "cases"],
+    [40, -5, 3, "R", "cases"],
+    [36, -5, 4, "R", "cases"],
+    [37, -5, 4, "R", "cases"],
+    [38, -5, 4, "R", "cases"],
+    [39, -5, 4, "R", "cases"],
+    [40, -5, 4, "R", "cases"],
+    [36, -4, 0, "B", "crown"],
+    [37, -4, 0, "B", "crown"],
+    [39, -4, 0, "B", "crown"],
+    [40, -4, 0, "R", "cases"],
+    [36, -4, 4, "B", "crown"],
+    [37, -4, 4, "B", "crown"],
+    [39, -4, 4, "B", "crown"],
+    [40, -4, 4, "R", "cases"],
+    [40, -3, 0, "S", "crown"],
+    [40, -3, 1, "S", "crown"],
+    [40, -3, 2, "S", "crown"],
+    [40, -3, 3, "S", "crown"],
+    [40, -3, 4, "S", "crown"]
+  ],
+  "changes": [
+    [
+      35,
+      -5,
+      2,
+      "E",
+      "Lift one graphite rail panel for the entrance. Keep its supporting tile."
+    ]
+  ],
+  "protect": [
+    "East service aisle",
+    "Existing steel feed",
+    "All other rails"
+  ],
+  "notes": [
+    "Follow [Ember Way](../ember-way/) to the gold junction light. Turn north, walk two blocks and look east. A silver cross and four gold lights mark the center of the reading floor.",
+    "The Java structure covers the room. Fit the seven Basic Universal Cables and the Extra Utilities 2 Enchanter separately using the [equipment plan](equipment.json). The two open layers immediately around the machine let it reach all fifteen shelves.",
+    "The Enchanter faces east. Open its panel from the west entrance. At commissioning its gauge showed 100,000 of 100,000 FE. All 19 surveyed walking positions had light levels between 12 and 14."
+  ]
+}
