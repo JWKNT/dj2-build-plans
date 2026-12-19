@@ -183,9 +183,9 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 ![Foundry branch and the eastward extension](foundry-turn.svg)
 
-The cable turns south under the apron at east 28 and runs east along south 10. The last core sits at (56, −1, 10). Leave its east face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
+The cable turns south under the apron at east 28 and runs east along south 10. The last core sits at (72, −1, 10). Leave its east face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
-The west return and all exposed sides through east 56 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Two more mark the floor lamps at east 44 and 52 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The rest of the crossing to the tower is under construction.
+The west return and all exposed sides through east 72 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The rest of the crossing to the tower is under construction.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 

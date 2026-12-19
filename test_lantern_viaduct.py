@@ -14,7 +14,7 @@ class Viaduct(unittest.TestCase):
         plan = json.loads((folder / 'plan.json').read_text())
         cells = {(x, h, z): code for x, h, z, code, _ in plan['blocks']}
         self.assertEqual(len(cells), len(plan['blocks']))
-        self.assertEqual(Counter(cells.values()), dict(E=135, S=91, A=8, G=60, W=2))
+        self.assertEqual(Counter(cells.values()), dict(E=132, S=94, A=8, G=62, W=4))
         self.assertEqual({k: v['count'] for k, v in plan['palette'].items()}, Counter(cells.values()))
         before = {}
         for path in (walk / 'lantern-balcony/plan.json', gallery / 'spiral.json', gallery / 'tower-windows.json',
@@ -23,7 +23,7 @@ class Viaduct(unittest.TestCase):
             self.assertEqual(plan['anchor'], part['anchor'])
             before.update({tuple(row[:3]): row[3] for row in part['blocks']})
         self.assertFalse(before.keys() & cells.keys())
-        self.assertEqual(len(plan['changes']), 5)
+        self.assertEqual(len(plan['changes']), 8)
         for x, h, z, code, _ in plan['changes']:
             self.assertEqual(before.pop((x, h, z)), code)
         route = json.loads((gallery / 'reliquary-feed.json').read_text())['route']
@@ -37,16 +37,20 @@ class Viaduct(unittest.TestCase):
                 self.assertIn(cells[x, -4, z], ('G', 'E'))
             for z in (9, 10, 11):
                 self.assertIn((x, -5, z), cells)
-                if x < 73 or z == 10:
+                if x < 73 or z in (9, 10):
                     for y in (-4, -3, -2):
                         self.assertNotIn((x, y, z), taken)
         for x in [*range(42, 46), *range(60, 76)]:
             self.assertIn((x, -1, 10), cable)
             self.assertIn(cells[x, 0, 10], ('E', 'A'))
-        for x, h, key in ((74, -5, 'W'), (75, -6, 'W'), (76, -7, 'A'), (77, -7, 'B'), (78, -7, 'L')):
-            self.assertEqual((cells | before)[x, h, 10], key)
-            for y in range(h+1, h+4):
-                self.assertNotIn((x, y, 10), taken)
+        for z, keys in ((9, 'WWSSS'), (10, 'WWABL')):
+            for x, (h, key) in enumerate(zip((-5, -6, -7, -7, -7), keys), 74):
+                self.assertEqual((cells | before)[x, h, z], key)
+                for y in range(h+1, h+4):
+                    self.assertNotIn((x, y, z), taken)
+                if x <= 76:
+                    for edge in (8, 11):
+                        self.assertIn((x, h+1, edge), taken)
         self.assertIn((76, -6, 11), cable)
         self.assertEqual(plan['palette']['W']['properties']['facing'], 'west')
         for h in range(-7, 1):
@@ -60,7 +64,7 @@ class Viaduct(unittest.TestCase):
         end = max(r[0] for r in built['blocks'])
         self.assertEqual(end, 73)
         self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= end])
-        self.assertEqual(built['installed'], 275)
+        self.assertEqual(built['installed'], 274)
         lamps = {tuple(r[:3]) for r in plan['blocks'] if r[3] == 'A'}
         self.assertEqual(lamps, {(x, -5, 10) for x in (44, 52, 60, 68)}
                          | {(x, 0, 10) for x in (43, 64, 72)} | {(76, -7, 10)})
@@ -72,7 +76,7 @@ class Viaduct(unittest.TestCase):
             labels = [e.text for e in span.iter() if e.tag.endswith('}text')]
             self.assertIn(name.title() + ' span', labels)
             if name == 'west':
-                self.assertTrue(any('Next at east 57' in t for t in labels))
+                self.assertTrue(any('Through east 57' in t for t in labels))
             for x, y, z, value in built['light']:
                 if not origin <= x < origin + 16:
                     continue
@@ -84,7 +88,7 @@ class Viaduct(unittest.TestCase):
         self.assertEqual(built['installed'], len(built['blocks']))
         self.assertEqual(built['total'], len(plan['blocks']))
         self.assertEqual(built['removed'], [r[:4] for r in plan['changes'][:2]])
-        self.assertEqual(built['temporary'], [[end, -4, 10, 'G']])
+        self.assertEqual(built['temporary'], [[end, -4, 9, 'E'], [end, -4, 10, 'G']])
         walk = {(42, -4, z) for z in (10, 11)}
         walk.update((x, -4, z) for x in range(43, end) for z in (9, 10, 11))
         self.assertEqual(len(built['light']), len(walk))

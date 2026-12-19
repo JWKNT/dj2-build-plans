@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "lantern-viaduct",
-  "revision": 3,
+  "revision": 4,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -27,7 +27,7 @@
     "rails": "Run gold-edged glass on the graphite borders. Keep both side lanes open for access to the cable.",
     "beam": "Connect the overhead deck edges across the four-block and sixteen-block gaps. The Fluix cable runs one block below this beam.",
     "frames": "Hang the first three frames from the machine deck. Close the two free-standing frames above the cable with silver shoulders.",
-    "stairs": "Keep the east end guarded until the cable riser at east 76, south 11 is enclosed. Descend on two west-facing granite steps to the new lamp, then open the west wall onto the existing blue sill."
+    "stairs": "Keep the east end guarded until the cable riser at east 76, south 11 is enclosed. Fit two rows of west-facing granite stairs, two blocks wide. Match the blue and silver sills at the tower. Open both lanes only after the guards are secure."
   },
   "palette": {
     "A": {
@@ -42,7 +42,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 135
+      "count": 132
     },
     "G": {
       "id": "chisel:glass",
@@ -50,7 +50,7 @@
       "properties": {
         "variation": "4"
       },
-      "count": 60
+      "count": 62
     },
     "S": {
       "id": "chisel:tyrian",
@@ -58,7 +58,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 91
+      "count": 94
     },
     "W": {
       "id": "undergroundbiomes:igneous_stone_stairs_west",
@@ -69,18 +69,22 @@
         "shape": "straight",
         "type": "black_granite"
       },
-      "count": 2
+      "count": 4
     }
   },
   "blocks": [
-    [75, -7, 9, "E", "stairs"],
-    [76, -7, 9, "E", "stairs"],
+    [75, -7, 8, "E", "stairs"],
+    [76, -7, 8, "E", "stairs"],
+    [75, -7, 9, "S", "stairs"],
+    [76, -7, 9, "S", "stairs"],
     [75, -7, 10, "S", "stairs"],
     [76, -7, 10, "A", "stairs"],
     [75, -7, 11, "E", "stairs"],
-    [74, -6, 9, "E", "stairs"],
-    [75, -6, 9, "E", "stairs"],
-    [76, -6, 9, "E", "stairs"],
+    [74, -6, 8, "E", "stairs"],
+    [75, -6, 8, "E", "stairs"],
+    [76, -6, 8, "E", "stairs"],
+    [74, -6, 9, "S", "stairs"],
+    [75, -6, 9, "W", "stairs"],
     [74, -6, 10, "S", "stairs"],
     [75, -6, 10, "W", "stairs"],
     [74, -6, 11, "E", "stairs"],
@@ -116,6 +120,8 @@
     [71, -5, 8, "E", "deck"],
     [72, -5, 8, "E", "deck"],
     [73, -5, 8, "E", "deck"],
+    [74, -5, 8, "E", "stairs"],
+    [75, -5, 8, "G", "stairs"],
     [43, -5, 9, "S", "deck"],
     [44, -5, 9, "S", "deck"],
     [45, -5, 9, "S", "deck"],
@@ -147,8 +153,7 @@
     [71, -5, 9, "S", "deck"],
     [72, -5, 9, "S", "deck"],
     [73, -5, 9, "S", "deck"],
-    [74, -5, 9, "E", "stairs"],
-    [75, -5, 9, "G", "stairs"],
+    [74, -5, 9, "W", "stairs"],
     [43, -5, 10, "S", "deck"],
     [44, -5, 10, "A", "deck"],
     [45, -5, 10, "S", "deck"],
@@ -276,10 +281,9 @@
     [71, -4, 8, "G", "rails"],
     [72, -4, 8, "G", "rails"],
     [73, -4, 8, "E", "rails"],
-    [73, -4, 9, "E", "stairs"],
-    [74, -4, 9, "E", "stairs"],
+    [74, -4, 8, "G", "stairs"],
     [73, -4, 11, "E", "stairs"],
-    [74, -4, 11, "E", "stairs"],
+    [74, -4, 11, "G", "stairs"],
     [43, -4, 12, "E", "rails"],
     [44, -4, 12, "G", "rails"],
     [45, -4, 12, "G", "rails"],
@@ -405,16 +409,37 @@
       10,
       "G",
       "Recover from the completed stair landing. Keep the blue sill at height \u22127."
+    ],
+    [
+      77,
+      -6,
+      9,
+      "G",
+      "Recover from inside the tower behind a temporary guard. Keep the silver sill and the north edge of the window."
+    ],
+    [
+      77,
+      -5,
+      9,
+      "G",
+      "Recover from inside the tower behind a temporary guard. Keep the silver sill and the north edge of the window."
+    ],
+    [
+      77,
+      -4,
+      9,
+      "G",
+      "Recover from inside the tower behind a temporary guard. Keep the silver sill and the north edge of the window."
     ]
   ],
   "protect": [
     "All machine floors, connectors and power spans",
     "The cable at height \u22121 along south 10 and its drop at east 76, south 11",
-    "The blue sill at east 77 and gold landing at east 78, height \u22127, south 10"
+    "Blue and silver sills at east 77, height \u22127, south 9 and 10, and the gold landing at east 78, south 10"
   ],
   "notes": [
     "From the [Lantern Balcony](../lantern-balcony/), follow the center lights under the machines. The far end descends two blocks to the gold landing on the [tower stair](../../east-machine-gallery/spiral.json).",
-    "This overlay needs five removals, listed below. Leave the existing lower walk and tower stair in place. The east service opening replaces a strip of the west tower window. Recover the glass and silver band before opening the passage.",
+    "The two new lanes line up with the west window at south 9 and 10. Keep the original spiral, both sills and the southwest pier. The eight changes below include the two panels already removed at the balcony.",
     "Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid."
   ]
 }

@@ -63,10 +63,10 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:49])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:65])
         self.assertEqual(path[3:15], [[x, -1, 4] for x in range(17, 29)])
         self.assertEqual(path[15:21], [[28, -1, z] for z in range(5, 11)])
-        self.assertEqual(lots['to_fit'], 151)
+        self.assertEqual(lots['to_fit'], 135)
         covers = [r['covers'] for r in d['installed']]
         self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
         self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
@@ -90,9 +90,9 @@ class Reliquary(unittest.TestCase):
                 trim['south'] = 'chisel:tyrian@15'
             self.assertEqual(panel, trim)
         for east, panel in enumerate(covers[24:], 29):
-            accent = 'chisel:tyrian@15' if east in (34, 40, 44, 52) else 'chisel:tyrian@13'
+            accent = 'chisel:tyrian@15' if east in (34, 40, 44, 52, 60, 68) else 'chisel:tyrian@13'
             self.assertEqual(panel, dict(north='chisel:tyrian@13', down='chisel:tyrian@13', south=accent))
-        self.assertEqual(path[48:50], [[56, -1, 10], [57, -1, 10]])
+        self.assertEqual(path[64:66], [[72, -1, 10], [73, -1, 10]])
         chart = ET.parse(self.root / 'foundry-turn.svg')
         self.assertIn('Foundry cable turn', ''.join(chart.getroot().itertext()))
         port = self.read('reliquary')['connection']['storage_bus']

@@ -193,37 +193,37 @@
 <rect x="973" y="557" width="54" height="27" rx="3" fill="#455a72"/>
 <text x="91" y="610" text-anchor="end" fill="#adc2d2" font-family="Arial,sans-serif" font-size="16" font-weight="400">-1</text>
 <rect x="103" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="112" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="103" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="161" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="170" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="161" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="219" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="228" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="219" y="591" width="54" height="27" rx="3" fill="#eff6fa"/>
 <rect x="277" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="286" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="277" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="335" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="344" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="335" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="393" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="402" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="393" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="451" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="460" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="451" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="509" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="518" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="509" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="567" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="576" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="567" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="625" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="634" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="625" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="683" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="692" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="683" y="591" width="54" height="27" rx="3" fill="#eff6fa"/>
 <rect x="741" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="750" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="741" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="799" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="808" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="799" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="857" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="866" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="857" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="915" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="924" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<rect x="915" y="591" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="973" y="591" width="54" height="27" rx="3" fill="#17212f"/>
-<rect x="982" y="603" width="36" height="3" rx="1" fill="#f7bc6a"/>
+<text x="1000" y="611" text-anchor="middle" fill="#f7bc6a" font-family="Arial,sans-serif" font-size="21" font-weight="400">→</text>
 <text x="91" y="644" text-anchor="end" fill="#adc2d2" font-family="Arial,sans-serif" font-size="16" font-weight="400">-5</text>
 <rect x="103" y="625" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="161" y="625" width="54" height="27" rx="3" fill="#eff6fa"/>
@@ -241,5 +241,5 @@
 <rect x="857" y="625" width="54" height="27" rx="3" fill="#eff6fa"/>
 <rect x="915" y="625" width="54" height="27" rx="3" fill="#eff6fa"/>
 <rect x="973" y="625" width="54" height="27" rx="3" fill="#eff6fa"/>
-<text x="105" y="683" text-anchor="start" fill="#adc2d2" font-family="Arial,sans-serif" font-size="17" font-weight="400">Gold dashes mark the reserved cable path. Aqua lamps alternate between the deck and beam.</text>
+<text x="105" y="683" text-anchor="start" fill="#adc2d2" font-family="Arial,sans-serif" font-size="17" font-weight="400">Silver covers line up with the floor lamps. The next cable fits above the guard at east 73.</text>
 </svg>
