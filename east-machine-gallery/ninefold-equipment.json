@@ -5,35 +5,27 @@
     "up",
     "south"
   ],
-  "status": "Installed, lighting on. Leave the farm inactive.",
+  "status": "Fans and masher powered. Work lights on. Spawning not commissioned. Do not enter the conveyor lane.",
   "palette": {
-    "F5": "mob_grinding_utils:fan@5",
-    "L1": "minecraft:lever@1",
-    "F4": "mob_grinding_utils:fan@4",
-    "L2": "minecraft:lever@2",
+    "B0": "ironchest:iron_chest@0",
     "C2": "mob_grinding_utils:entity_conveyor@2",
     "C4": "mob_grinding_utils:entity_conveyor@4",
-    "M3": "mob_grinding_utils:saw@3",
-    "L3": "minecraft:lever@3",
     "D0": "minecraft:dirt@0",
-    "H0": "mob_grinding_utils:absorption_hopper@0"
+    "F12": "mob_grinding_utils:fan@12",
+    "F13": "mob_grinding_utils:fan@13",
+    "H0": "mob_grinding_utils:absorption_hopper@0",
+    "I0": "thermaldynamics:duct_32@0",
+    "L10": "minecraft:lever@10",
+    "L11": "minecraft:lever@11",
+    "L9": "minecraft:lever@9",
+    "M11": "mob_grinding_utils:saw@11",
+    "P0": "thermaldynamics:duct_16@0",
+    "T3": "extrautils2:trashcan@3",
+    "X3": "openblocks:xp_bottler@3"
   },
   "properties": {
-    "F5": {
-      "facing": "east",
-      "powered": "false"
-    },
-    "L1": {
-      "facing": "east",
-      "powered": "false"
-    },
-    "F4": {
-      "facing": "west",
-      "powered": "false"
-    },
-    "L2": {
-      "facing": "west",
-      "powered": "false"
+    "B0": {
+      "variant": "iron"
     },
     "C2": {
       "facing": "north"
@@ -41,25 +33,53 @@
     "C4": {
       "facing": "west"
     },
-    "M3": {
-      "facing": "south",
-      "powered": "false"
-    },
-    "L3": {
-      "facing": "south",
-      "powered": "false"
-    },
     "D0": {
       "snowy": "false",
       "variant": "dirt"
     },
+    "F12": {
+      "facing": "west",
+      "powered": "true"
+    },
+    "F13": {
+      "facing": "east",
+      "powered": "true"
+    },
     "H0": {
       "down": "none",
-      "east": "none",
-      "north": "none",
+      "east": "item",
+      "north": "item",
       "south": "none",
       "up": "none",
-      "west": "none"
+      "west": "fluid"
+    },
+    "I0": {
+      "meta": "0"
+    },
+    "L10": {
+      "facing": "west",
+      "powered": "true"
+    },
+    "L11": {
+      "facing": "south",
+      "powered": "true"
+    },
+    "L9": {
+      "facing": "east",
+      "powered": "true"
+    },
+    "M11": {
+      "facing": "south",
+      "powered": "true"
+    },
+    "P0": {
+      "meta": "0"
+    },
+    "T3": {
+      "facing": "east"
+    },
+    "X3": {
+      "orientation": "zp_yp"
     }
   },
   "bounds": [
@@ -141,15 +161,29 @@
     [
       76,
       -121,
+      22,
+      "X3",
+      "XP"
+    ],
+    [
+      76,
+      -121,
       29,
-      "F5",
+      "F13",
       "fans"
     ],
     [
       76,
       -120,
+      22,
+      "P0",
+      "XP"
+    ],
+    [
+      76,
+      -120,
       29,
-      "L1",
+      "L9",
       "controls"
     ],
     [
@@ -214,6 +248,13 @@
       33,
       "D0",
       "bed"
+    ],
+    [
+      77,
+      -120,
+      22,
+      "P0",
+      "XP"
     ],
     [
       78,
@@ -282,14 +323,21 @@
       78,
       -121,
       25,
-      "M3",
+      "M11",
       "masher"
     ],
     [
       78,
       -120,
+      22,
+      "P0",
+      "XP"
+    ],
+    [
+      78,
+      -120,
       25,
-      "L3",
+      "L11",
       "controls"
     ],
     [
@@ -354,6 +402,13 @@
       33,
       "D0",
       "bed"
+    ],
+    [
+      79,
+      -120,
+      22,
+      "P0",
+      "XP"
     ],
     [
       80,
@@ -482,6 +537,20 @@
       "bed"
     ],
     [
+      81,
+      -121,
+      22,
+      "I0",
+      "overflow"
+    ],
+    [
+      81,
+      -120,
+      22,
+      "B0",
+      "overflow"
+    ],
+    [
       82,
       -122,
       25,
@@ -543,6 +612,13 @@
       33,
       "D0",
       "bed"
+    ],
+    [
+      82,
+      -121,
+      22,
+      "T3",
+      "overflow"
     ],
     [
       83,
@@ -674,14 +750,14 @@
       84,
       -121,
       29,
-      "F4",
+      "F12",
       "fans"
     ],
     [
       84,
       -120,
       29,
-      "L2",
+      "L10",
       "controls"
     ]
   ],
@@ -695,6 +771,11 @@
       80,
       -121,
       25
+    ],
+    [
+      81,
+      -119,
+      22
     ]
   ],
   "settings": {
@@ -704,13 +785,30 @@
       0,
       3
     ],
-    "west": "XP",
-    "north": "drawer controller after lock check",
-    "east": "planned overflow chest"
+    "west": "fluiducts to XP bottler",
+    "north": "locked drawer controller",
+    "east": "iron chest for rejected items",
+    "servo": {
+      "at": [
+        81,
+        -121,
+        22
+      ],
+      "side": "up",
+      "redstone": "ignored",
+      "mode": "allowlist",
+      "exact_damage": true,
+      "exact_nbt": true,
+      "items": [
+        "minecraft:bow@364"
+      ]
+    }
   },
   "notes": [
     "Reference geometry only. Configure machines separately. Do not import over existing machines.",
     "Keep the north landing at bed height clear. Leave both doors closed between crossings.",
-    "Leave work lights on until servicing ends. Do not use a Drop of Evil."
+    "Leave work lights on until servicing ends. Do not use a Drop of Evil.",
+    "Keep the clearance above the iron chest open. Set the servo allowlist before enabling extraction.",
+    "XP overflow and room blackout pending. The structure contains no inventory, upgrade or filter data."
   ]
 }

@@ -316,7 +316,11 @@ The combined structure starts at (75, −122, 24). It includes the same 81 ceili
 
 The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The fans cover the middle row. Keep both doors shut between crossings.
 
-The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. Reserve north for the locked drawers, west for XP and east for overflow. Leave the farm inactive.
+The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights on.
+
+The hopper feeds locked drawers to the north. The iron chest to the east catches rejected drops. Keep the space above the chest clear. The upward servo below the chest allows one exact worn bow variant. It preserves other drops. Always set and verify the allowlist before enabling extraction.
+
+Four fluiducts run west to the XP bottler. The buffer and overflow drain are pending. The diagram below shows the chamber floor. The structure and machine settings also cover the service line.
 
 ![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
 

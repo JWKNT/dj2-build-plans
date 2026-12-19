@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="686" viewBox="0 0 900 686" role="img" aria-label="Ninefold equipment viewed from above, north up">
 <rect width="900" height="686" fill="#0c1c28" rx="12"/>
 <text x="35" y="46" font-family="system-ui,sans-serif" font-size="27" fill="#f2ecdd" text-anchor="start">Ninefold collection floor</text>
-<text x="860" y="45" font-family="system-ui,sans-serif" font-size="16" fill="#aad4e8" text-anchor="end">North up   /   Service mode</text>
+<text x="860" y="45" font-family="system-ui,sans-serif" font-size="16" fill="#aad4e8" text-anchor="end">North up   /   Blades powered</text>
 <text x="93" y="91" font-family="system-ui,sans-serif" font-size="13" fill="#b8cdd5" text-anchor="middle">E76</text>
 <text x="140" y="91" font-family="system-ui,sans-serif" font-size="13" fill="#b8cdd5" text-anchor="middle">E77</text>
 <text x="187" y="91" font-family="system-ui,sans-serif" font-size="13" fill="#b8cdd5" text-anchor="middle">E78</text>
@@ -126,7 +126,7 @@
 <text x="548" y="133" font-family="system-ui,sans-serif" font-size="15" fill="#aad4e8" text-anchor="start">SERVICE THROUGH THE NORTH</text>
 <text x="548" y="169" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">The hopper sits over the airlock.</text>
 <text x="548" y="193" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Shift pickup three blocks south.</text>
-<text x="548" y="217" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Keep the two doors interlocked.</text>
+<text x="548" y="217" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Open one door at a time.</text>
 <rect x="548" y="276" width="23" height="23" rx="3" fill="#967057"/>
 <text x="585" y="293" font-family="system-ui,sans-serif" font-size="16" fill="#f2ecdd" text-anchor="start">Connected soil</text>
 <text x="863" y="293" font-family="system-ui,sans-serif" font-size="16" fill="#f5cf8f" text-anchor="end">70</text>
@@ -149,5 +149,5 @@
 <text x="548" y="585" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Each fan and the masher have a</text>
 <text x="548" y="608" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">lever directly above. The drawing</text>
 <text x="548" y="631" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">shows the equipment over the soil.</text>
-<text x="548" y="654" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Leave the farm inactive.</text>
+<text x="548" y="654" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Keep clear of powered blades.</text>
 </svg>
