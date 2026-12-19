@@ -90,6 +90,16 @@ The planned extension adds 48 full blocks and five steps to the 31-block pavilio
 
 Keep both lanes open beneath the tower. A third lane starts at the first Aqua Lamp. Fired clay frames all five lamps. Three blue bands cross the chalk between them. The broad south stairs meet a seven-by-three landing, with three open tiles facing the pavilion.
 
+### Summit walk edges
+
+[Wall, seats and footings](summit-edges.json) · [Java structure](summit-edges.nbt)
+
+The western wall follows the cut in the slope. Its top sits level with the grass. On the downhill side, three pairs of low chalk seats flank the blue bands. Gaps between the seats and the clay posts keep the path open to the hillside.
+
+![Plan and elevations of the summit walk edges](summit-edges.svg)
+
+Align the northwest lower corner at (75, −36, 13) from the same hall tile. Finish the paving first. Stand on the paved edge and replace the west bank one block at a time. Set the 13 east footings before fitting the seats and posts. The structure contains 44 blocks. It leaves all three walking lanes clear.
+
 ### Tower enclosure
 
 [All four walls](tower-windows.json) · [Combined Java structure](tower-windows.nbt) · [Northwest view](tower-windows.svg)

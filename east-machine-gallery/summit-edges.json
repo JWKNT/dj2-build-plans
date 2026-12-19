@@ -1,0 +1,358 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "base": "summit-approach.json",
+  "status": "Planned retaining wall and three pairs of chalk seats.",
+  "bounds": [
+    [
+      75,
+      -36,
+      13
+    ],
+    [
+      79,
+      -35,
+      30
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "M": "chisel:hardenedclay1@0",
+    "G": "undergroundbiomes:igneous_stone@1",
+    "H": "undergroundbiomes:sedimentary_stone_halfslab@1"
+  },
+  "properties": {
+    "M": {
+      "variation": "0"
+    },
+    "B": {
+      "variation": "11"
+    },
+    "G": {
+      "type": "black_granite"
+    },
+    "H": {
+      "type": "chalk",
+      "half": "bottom"
+    }
+  },
+  "blocks": [
+    [
+      79,
+      -36,
+      14,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      15,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      16,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      17,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      18,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      19,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      20,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      21,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      22,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      23,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      27,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      28,
+      "G",
+      "foundation"
+    ],
+    [
+      79,
+      -36,
+      29,
+      "G",
+      "foundation"
+    ],
+    [
+      75,
+      -35,
+      13,
+      "M",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      13,
+      "M",
+      "post"
+    ],
+    [
+      75,
+      -35,
+      14,
+      "G",
+      "retaining wall"
+    ],
+    [
+      75,
+      -35,
+      15,
+      "G",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      15,
+      "H",
+      "seat"
+    ],
+    [
+      75,
+      -35,
+      16,
+      "B",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      16,
+      "B",
+      "post"
+    ],
+    [
+      75,
+      -35,
+      17,
+      "G",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      17,
+      "H",
+      "seat"
+    ],
+    [
+      75,
+      -35,
+      18,
+      "G",
+      "retaining wall"
+    ],
+    [
+      75,
+      -35,
+      19,
+      "M",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      19,
+      "M",
+      "post"
+    ],
+    [
+      75,
+      -35,
+      20,
+      "G",
+      "retaining wall"
+    ],
+    [
+      75,
+      -35,
+      21,
+      "G",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      21,
+      "H",
+      "seat"
+    ],
+    [
+      75,
+      -35,
+      22,
+      "B",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      22,
+      "B",
+      "post"
+    ],
+    [
+      75,
+      -35,
+      23,
+      "G",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      23,
+      "H",
+      "seat"
+    ],
+    [
+      75,
+      -35,
+      24,
+      "G",
+      "retaining wall"
+    ],
+    [
+      75,
+      -35,
+      25,
+      "M",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      25,
+      "M",
+      "post"
+    ],
+    [
+      75,
+      -35,
+      26,
+      "G",
+      "retaining wall"
+    ],
+    [
+      75,
+      -35,
+      27,
+      "G",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      27,
+      "H",
+      "seat"
+    ],
+    [
+      75,
+      -35,
+      28,
+      "B",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      28,
+      "B",
+      "post"
+    ],
+    [
+      75,
+      -35,
+      29,
+      "G",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      29,
+      "H",
+      "seat"
+    ],
+    [
+      75,
+      -35,
+      30,
+      "M",
+      "retaining wall"
+    ],
+    [
+      79,
+      -35,
+      30,
+      "M",
+      "post"
+    ]
+  ],
+  "notes": [
+    "Leave all three lanes open. These two edges share the hall reference tile with the path.",
+    "Work from the paved side. On the west replace the exposed turf one block at a time. On the east set the granite footings before adding the posts and lower half slabs.",
+    "Keep the five gaps in the downhill edge open for views and access. Preserve the hillside and the trees beyond the two edges."
+  ]
+}

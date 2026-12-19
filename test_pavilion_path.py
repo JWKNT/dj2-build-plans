@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot', 'summit-approach'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))
@@ -93,3 +93,37 @@ class PavilionPath(unittest.TestCase):
         from xml.etree import ElementTree
         guide = ElementTree.parse(self.root / 'summit-approach.svg')
         self.assertIn('Summit approach', ''.join(guide.getroot().itertext()))
+
+    def test_summit_edges(self):
+        plan = self.read('summit-edges')
+        self.assertEqual(plan['anchor'], self.read('pavilion-path')['anchor'])
+        self.assertEqual(plan['base'], 'summit-approach.json')
+        self.assertEqual(plan['bounds'], [[75, -36, 13], [79, -35, 30]])
+        edges = {tuple(b[:3]): b[3] for b in plan['blocks']}
+        self.assertEqual(Counter(edges.values()), dict(G=24, H=6, B=6, M=8))
+        self.assertEqual(plan['properties']['H'], dict(type='chalk', half='bottom'))
+        self.assertEqual(plan['properties']['G'], dict(type='black_granite'))
+        self.assertEqual(plan['palette']['H'], 'undergroundbiomes:sedimentary_stone_halfslab@1')
+        self.assertEqual(plan['palette']['G'], 'undergroundbiomes:igneous_stone@1')
+        for name in ('tower-foot', 'hillside', 'tower-windows', 'spiral', 'landing', 'crossing',
+                     'pavilion-path', 'summit-approach'):
+            work = self.read(name)
+            gap = range(4) if name in ('pavilion-path', 'summit-approach') else [0]
+            self.assertTrue(set(edges).isdisjoint((x,h+j,z) for x,h,z,*_ in work['blocks']
+                                                   for j in gap), name)
+        for z in range(13, 31):
+            west = edges[75, -35, z]
+            east = edges.get((79, -35, z))
+            if z in (13, 19, 25, 30):
+                self.assertEqual((west, east), ('M', 'M'))
+            elif z in (16, 22, 28):
+                self.assertEqual((west, east), ('B', 'B'))
+            else:
+                self.assertEqual(west, 'G')
+                self.assertEqual(east, 'H' if z in (15,17,21,23,27,29) else None)
+            if east in ('H', 'B'):
+                self.assertEqual(edges[79, -36, z], 'G')
+        self.assertEqual({z for x,h,z in edges if h == -36}, set(range(14,24)) | {27,28,29})
+        from xml.etree import ElementTree
+        drawing = ElementTree.parse(self.root / 'summit-edges.svg')
+        self.assertIn('Summit walk edges', ''.join(drawing.getroot().itertext()))
