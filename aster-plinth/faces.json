@@ -1,0 +1,466 @@
+[
+  {
+    "offset": [
+      -2,
+      2,
+      -2
+    ],
+    "face": "west",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "south",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      1,
+      -2
+    ],
+    "face": "west",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "south",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      2,
+      -2
+    ],
+    "face": "north",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "west",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      1,
+      -2
+    ],
+    "face": "north",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "west",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      2,
+      -2
+    ],
+    "face": "east",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "north",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      1,
+      -2
+    ],
+    "face": "east",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "north",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      2,
+      -2
+    ],
+    "face": "north",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "west",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      1,
+      -2
+    ],
+    "face": "north",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "west",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      2,
+      2
+    ],
+    "face": "west",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "south",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      1,
+      2
+    ],
+    "face": "west",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "south",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      2,
+      2
+    ],
+    "face": "south",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "east",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      -2,
+      1,
+      2
+    ],
+    "face": "south",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "east",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      2,
+      2
+    ],
+    "face": "east",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "north",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      1,
+      2
+    ],
+    "face": "east",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "north",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      2,
+      2
+    ],
+    "face": "south",
+    "rows": [
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCLLLLLLLLLLLLCC",
+      "CCCCCLLLLLLCCCCC",
+      "CCCCCCLLLLCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCLLCCCCCCC",
+      "CCCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCCCCCC"
+    ],
+    "right": "east",
+    "down": "down",
+    "depth": 1
+  },
+  {
+    "offset": [
+      2,
+      1,
+      2
+    ],
+    "face": "south",
+    "rows": [
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLCCCCCCCCCCCCLL",
+      "LLLLLCCCCCCLLLLL",
+      "LLLLLLCCCCLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLCCLLLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLL"
+    ],
+    "right": "east",
+    "down": "down",
+    "depth": 1
+  }
+]

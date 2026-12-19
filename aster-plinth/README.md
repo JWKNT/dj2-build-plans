@@ -10,6 +10,12 @@ This five-by-five plinth supports the 44-block main frame in [Aster Hall](../me-
 See [access and connections](ports.json) for the six occupied cable positions and eight open spaces at the top of the well. The structure file contains finishes only. Preserve the live equipment. The three south panels are Tyrian facades on the transport line. The east panels hide the [drive branch](../aster-drive-bank/).
 For future connections from below, remove individual trim blocks under the relevant controller. Start at the magenta key for access from the north. Keep the four approaches clear.
 
+![Paired stars on the outward faces](stars.svg)
+
+The [16 inlay diagrams](faces.json) show the corners after carving. The structure file shows the original blanks. Skip finished faces. Check the exposed side of the lamp and the cap before cutting.
+
+On each outward side, cut 56 cyan concrete bits from the cap and 56 glowstone bits from the lamp. Exchange the two sets in single-bit mode. Work one bit deep. Check for 4,096 bits in each block before moving on. Keep the two-bit border intact so the adjacent stars stay separate.
+
 ## Construction order
 
 1. **inlay** (9) The central lamp lights the open well. The east cyan tile fits under the drive feed.
