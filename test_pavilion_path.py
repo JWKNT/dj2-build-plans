@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))
@@ -58,3 +58,38 @@ class PavilionPath(unittest.TestCase):
                 self.assertEqual(state['Name'], plan['palette'][key].split('@')[0])
                 self.assertEqual(state['Properties'], plan['properties'][key])
             self.assertFalse(positions)
+
+
+    def test_summit_approach(self):
+        extra = self.read('summit-approach')
+        path = self.read(Path(extra['base']).stem)
+        self.assertEqual(extra['anchor'], path['anchor'])
+        base = {tuple(b[:3]): b[3] for b in path['blocks']}
+        paving = {tuple(b[:3]): b[3] for b in extra['blocks']}
+        self.assertTrue(set(base).isdisjoint(paving))
+        self.assertEqual(Counter(paving.values()), dict(K=31, M=10, B=7, N=1, S=4))
+        route = base | paving
+        self.assertEqual(len({(x,z) for x,h,z in route}), 84)
+        for x in (77,78):
+            self.assertEqual(route[x,-35,12], 'N')
+        for x in (76,77,78):
+            self.assertEqual([route[x,h,z] for h,z in [(-35,31),(-34,32)]], ['S','S'])
+        for z in range(13,31):
+            band = ''.join(route[x,-36,z] for x in range(76,79))
+            self.assertEqual(band, 'MAM' if z in (13,19,25,30) else 'BBB' if z in (16,22,28) else 'KBK')
+        for x in range(72,79):
+            for z in range(32,35):
+                self.assertIn((x,-34,z), route)
+        self.assertEqual([route[75,-34,z] for z in (32,33,34)], list('MAM'))
+        for k,facing in [('S','south'), ('N','north')]:
+            self.assertEqual(extra['properties'][k], dict(facing=facing, type='black_granite',
+                                                         shape='straight', half='bottom'))
+        self.assertEqual(extra['properties']['K'], {'type':'chalk'})
+        space = {(x,h+i,z) for x,h,z in route for i in range(4)}
+        foot = self.read('tower-foot')
+        self.assertTrue(space.isdisjoint(tuple(b['position']) for b in foot['cables']))
+        for name in ('tower-foot', 'hillside', 'tower-windows', 'spiral', 'landing', 'crossing'):
+            self.assertTrue(space.isdisjoint(tuple(b[:3]) for b in self.read(name)['blocks']),name)
+        from xml.etree import ElementTree
+        guide = ElementTree.parse(self.root / 'summit-approach.svg')
+        self.assertIn('Summit approach', ''.join(guide.getroot().itertext()))

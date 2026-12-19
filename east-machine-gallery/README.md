@@ -80,6 +80,16 @@ The path is open. Start one block south of the gold arch and turn west. The blue
 
 The footing is installed. The path turns at (77, −35, 11). The three blocks below the blue lintel are clear. The turn measured 12 block light. The two structures align at (73, −36, 11) for the path and (76, −34, 10) for the footing. Install the cable and nine facades separately. Keep the silver strip on the path side flush with the corner.
 
+### Summit approach
+
+[Extra paving and stairs](summit-approach.json) · [Java structure](summit-approach.nbt) · [Summit deck](../summit-deck/)
+
+The planned extension adds 48 full blocks and five steps to the 31-block pavilion path. Align its northwest lower corner at (72, −36, 12). The original path and the new structure occupy separate cells. Both use the hall reference tile. The summit deck file uses a separate origin at Pearl House.
+
+![Combined plan and profile of the summit walk](summit-approach.svg)
+
+Keep both lanes open beneath the tower. A third lane starts at the first Aqua Lamp. Fired clay frames all five lamps. Three blue bands cross the chalk between them. The broad south stairs meet a seven-by-three landing, with three open tiles facing the pavilion.
+
 ### Tower enclosure
 
 [All four walls](tower-windows.json) · [Combined Java structure](tower-windows.nbt) · [Northwest view](tower-windows.svg)
