@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "project": "harvest-arches",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the soil directly beneath the oak",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      3,
+      -26
+    ],
+    [
+      2,
+      10,
+      -13
+    ]
+  ],
+  "phases": {
+    "crown": "Center the dark panel over the grove stone. Face the lanterns west into the room, then remove the work lights and check the floor.",
+    "arches": "Work on the outside of the existing brick wall. Set the two limestone seats before fitting the lanterns. Both faces look south into the orchard. Leave the gap between the wall and the trees clear."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:lit_pumpkin",
+      "meta": 0,
+      "properties": {
+        "facing": "south"
+      },
+      "count": 2
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 12
+    },
+    "C": {
+      "id": "atum:limestone",
+      "meta": 0,
+      "properties": {
+        "contains_scarab": "false"
+      },
+      "count": 25
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      },
+      "count": 7
+    },
+    "R": {
+      "id": "atum:limestone_cracked",
+      "meta": 0,
+      "properties": {},
+      "count": 4
+    },
+    "W": {
+      "id": "minecraft:lit_pumpkin",
+      "meta": 1,
+      "properties": {
+        "facing": "west"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-8, 3, -13, "F", "arches"],
+    [-7, 3, -13, "B", "arches"],
+    [-6, 3, -13, "B", "arches"],
+    [-5, 3, -13, "B", "arches"],
+    [-4, 3, -13, "F", "arches"],
+    [-3, 3, -13, "B", "arches"],
+    [-2, 3, -13, "F", "arches"],
+    [-1, 3, -13, "B", "arches"],
+    [0, 3, -13, "B", "arches"],
+    [1, 3, -13, "B", "arches"],
+    [2, 3, -13, "F", "arches"],
+    [-8, 4, -13, "R", "arches"],
+    [-6, 4, -13, "C", "arches"],
+    [-4, 4, -13, "R", "arches"],
+    [-3, 4, -13, "B", "arches"],
+    [-2, 4, -13, "R", "arches"],
+    [0, 4, -13, "C", "arches"],
+    [2, 4, -13, "R", "arches"],
+    [-8, 5, -13, "C", "arches"],
+    [-6, 5, -13, "A", "arches"],
+    [-4, 5, -13, "C", "arches"],
+    [-3, 5, -13, "B", "arches"],
+    [-2, 5, -13, "C", "arches"],
+    [0, 5, -13, "A", "arches"],
+    [2, 5, -13, "C", "arches"],
+    [-8, 6, -13, "C", "arches"],
+    [-7, 6, -13, "C", "arches"],
+    [-6, 6, -13, "F", "arches"],
+    [-5, 6, -13, "C", "arches"],
+    [-4, 6, -13, "C", "arches"],
+    [-3, 6, -13, "B", "arches"],
+    [-2, 6, -13, "C", "arches"],
+    [-1, 6, -13, "C", "arches"],
+    [0, 6, -13, "F", "arches"],
+    [1, 6, -13, "C", "arches"],
+    [2, 6, -13, "C", "arches"],
+    [-7, 7, -13, "C", "arches"],
+    [-6, 7, -13, "C", "arches"],
+    [-5, 7, -13, "C", "arches"],
+    [-1, 7, -13, "C", "arches"],
+    [0, 7, -13, "C", "arches"],
+    [1, 7, -13, "C", "arches"],
+    [2, 9, -26, "C", "crown"],
+    [2, 9, -25, "W", "crown"],
+    [2, 9, -24, "B", "crown"],
+    [2, 9, -23, "C", "crown"],
+    [2, 9, -22, "B", "crown"],
+    [2, 9, -21, "W", "crown"],
+    [2, 9, -20, "C", "crown"],
+    [2, 10, -24, "C", "crown"],
+    [2, 10, -23, "F", "crown"],
+    [2, 10, -22, "C", "crown"]
+  ],
+  "changes": [],
+  "protect": [
+    "Brick wall and the two paintings inside the animal pens",
+    "Both oak and spruce floors, all existing workstations and the grove stone",
+    "Wind chimes, cedar branches and the working orchard",
+    "The gold glass rail and both orchard entrances"
+  ],
+  "notes": [
+    "A pair of harvest lanterns looks over [Orchard Walk](../orchard-walk/). Look north between the two western oaks to see the eastern lantern. Above the pens, two more lanterns frame the grove stone in the Roots room.",
+    "Craft four jack-o\u2019-lanterns from four pumpkins and four torches. Four pieces of limestone used for temporary steps became the cracked feet of the arches.",
+    "After the work lights came down, all 61 open floor positions in the Roots room measured 8\u201313 block light. The exposed ledges on the arches measured 8\u201313.",
+    "After each harvest, check the view down the west aisle. Keep the outermost four low leaves clear on the west side of the first oak so both lanterns are visible from the path.",
+    "",
+    "### South elevation",
+    "",
+    "Look north. West is on the left. Each row starts eight blocks west of the anchor and ends two blocks east, 13 blocks north of the anchor. Dots leave the existing wall visible.",
+    "",
+    "~~~",
+    ".CCC...CCC.",
+    "CCFCCBCCFCC",
+    "C.A.CBC.A.C",
+    "R.C.RBR.C.R",
+    "FBBBFBFBBBF",
+    "~~~",
+    "",
+    "### Roots room elevation",
+    "",
+    "Look east. North is on the left. Both rows are two blocks east of the anchor. Start 26 blocks north and finish 20 blocks north.",
+    "",
+    "~~~",
+    "..CFC..",
+    "CWBCBWC",
+    "~~~"
+  ]
+}

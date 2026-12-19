@@ -8,6 +8,8 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Orchard Walk](orchard-walk/) adds four working oaks to the north. Use the two blue entrances on the north side of the courts. The four panels at these openings have been removed.
 
+[Harvest Arches](harvest-arches/) face the orchard above the northern rail. The matching lights upstairs mark the Roots room.
+
 Built and inspected. The construction sequence and change list below are historical. Preserve the finished paths. All 39 lane cells measured at least 10 block light.
 For routine operation, trim natural leaves that block the two side lanes. Harvest the oak or birch on its own plot and replant the same species after each harvest. Reserve a sapling before cutting. Keep the raised acacia hedges intact.
 The oak is at X 0 and the birch at X 13. Both are on Z 0. Paths are three blocks wide at Z −1, 0 and +1. Use the side lanes to pass each trunk.
