@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller in Aster Hall. 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The planned [Mill Stair](mill-stair/) starts at the two cyan posts nearest the west gate. Keep the guard intact until the stair is ready.
+The [Mill Stair](mill-stair/) is open between the two cyan posts on the south edge nearest the west gate. Follow the floor lights to the lower workshop deck.
 
 ![The west crossing and north balcony](crossing.svg)
 

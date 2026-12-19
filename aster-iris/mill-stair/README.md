@@ -1,6 +1,6 @@
 # Mill Stair
 
-**Planned** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller in Aster Hall. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,11 @@ Anchor at the center floor tile under the future main controller in Aster Hall. 
 
 The south edge of [Aster Iris](../) overlooks the mill. This staircase connects the first pair of cyan posts to the [lower workshop deck](../../me-hub/southwest-workshop/service-deck/). It leaves the five lanes across the bridge and the service hatch intact.
 The three lights in the lower floor mark the two bends. From the workshop, follow them west, south and west, then climb north. The pair of lights in the rails marks the middle of the flight.
-The clearance survey covered all 135 proposed blocks and three open spaces above each of 41 walking positions. Both gates remain closed until their approaches are complete.
+The ends are open. Leave the cyan posts and the deck below the gates in place.
+
+All 135 blocks matched the survey. The 41 walking positions have at least three clear blocks overhead, with light levels of 9 to 14 at foot level. Both lanes passed in both directions.
+
+![Route and stair profile](route.svg)
 
 ## Construction order
 

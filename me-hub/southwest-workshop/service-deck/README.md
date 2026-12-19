@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Use the [workshop](../) floor anchor. Reach this landing through the hatch by the terminal. The two layers sit below the main floor.
+Use the [workshop](../) floor anchor. Use the hatch by the terminal or the [Mill Stair](../../../aster-iris/mill-stair/) from the west gate. The three center panels of the west guard at west 14, south 5 through 7 have been removed. Keep the graphite floor below them. The two layers sit below the main floor.
 Enter through the opening at west 6, south 5. The southwest corner pillar supports the main deck. Leave that pillar in place. All 61 blocks were checked during installation. The final walkthrough confirmed two blocks of headroom and light levels of 11 to 14 on all 19 walking tiles. See the [inspection record](inspection.json).
 All five inscribers face north. The last two cable segments run above the tile between the eastern lamps. The bottom of the eastern machine now connects to the cable through the floor. Keep this access clear.
 
