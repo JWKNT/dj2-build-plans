@@ -20,20 +20,20 @@
 <rect x="167" y="179" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="89" y="197" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="115" y="197" width="24" height="16" fill="#253d50" rx="2"/>
-<rect x="141" y="197" width="24" height="16" fill="#5c4d39" rx="2"/>
+<rect x="141" y="197" width="24" height="16" fill="#493e68" rx="2"/>
 <rect x="167" y="197" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="89" y="215" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="115" y="215" width="24" height="16" fill="#253d50" rx="2"/>
-<rect x="141" y="215" width="24" height="16" fill="#5c4d39" rx="2"/>
+<rect x="141" y="215" width="24" height="16" fill="#493e68" rx="2"/>
 <rect x="167" y="215" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="89" y="233" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="115" y="233" width="24" height="16" fill="#253d50" rx="2"/>
-<rect x="141" y="233" width="24" height="16" fill="#5c4d39" rx="2"/>
+<rect x="141" y="233" width="24" height="16" fill="#493e68" rx="2"/>
 <rect x="167" y="233" width="24" height="16" fill="#253d50" rx="2"/>
 <text x="77" y="264" fill="#aac3d2" font-size="13" font-weight="400" text-anchor="end">−34</text>
 <rect x="89" y="251" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="115" y="251" width="24" height="16" fill="#253d50" rx="2"/>
-<rect x="141" y="251" width="24" height="16" fill="#5c4d39" rx="2"/>
+<rect x="141" y="251" width="24" height="16" fill="#493e68" rx="2"/>
 <rect x="167" y="251" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="89" y="269" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="115" y="269" width="24" height="16" fill="#253d50" rx="2"/>
@@ -126,7 +126,7 @@
 <rect x="115" y="656" width="24" height="16" fill="#493e68" rx="2"/>
 <rect x="141" y="656" width="24" height="16" fill="#253d50" rx="2"/>
 <rect x="167" y="656" width="24" height="16" fill="#253d50" rx="2"/>
-<path d="M153 277 L153 295" stroke="#c2a1ff" stroke-width="6" fill="none"/>
+<path d="M153 187 L153 295" stroke="#c2a1ff" stroke-width="6" fill="none"/>
 <path d="M153 340 L153 376" stroke="#c2a1ff" stroke-width="6" fill="none"/>
 <path d="M127 376 L127 664" stroke="#c2a1ff" stroke-width="6" fill="none"/>
 <path d="M127 376 L153 376" stroke="#c2a1ff" stroke-width="6" fill="none"/>
@@ -140,15 +140,15 @@
 <circle cx="127" cy="376" r="2" fill="#15283a"/>
 <circle cx="127" cy="664" r="6" fill="#c2a1ff"/>
 <circle cx="127" cy="664" r="2" fill="#15283a"/>
-<rect x="149" y="254" width="8" height="10" fill="#ffc56b" rx="1"/>
-<rect x="149" y="236" width="8" height="10" fill="#ffc56b" rx="1"/>
-<rect x="149" y="218" width="8" height="10" fill="#ffc56b" rx="1"/>
-<rect x="149" y="200" width="8" height="10" fill="#ffc56b" rx="1"/>
+<rect x="158" y="253" width="5" height="12" fill="#f4f4ef" rx="1"/>
+<rect x="158" y="235" width="5" height="12" fill="#aac3d2" rx="1"/>
+<rect x="158" y="217" width="5" height="12" fill="#aac3d2" rx="1"/>
+<rect x="158" y="199" width="5" height="12" fill="#f4f4ef" rx="1"/>
 <circle cx="153" cy="277" r="5" fill="#c2a1ff"/>
-<text x="218" y="190" fill="#f4f4ef" font-size="16" font-weight="700" text-anchor="start">Four cores to fit</text>
-<text x="218" y="212" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">At south 11 close the gap from</text>
-<text x="218" y="231" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">−31 through −34 after testing.</text>
-<text x="218" y="250" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">Keep the path below clear.</text>
+<text x="218" y="190" fill="#f4f4ef" font-size="16" font-weight="700" text-anchor="start">Tower footing</text>
+<text x="218" y="212" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">Nine covers enclose four cores</text>
+<text x="218" y="231" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">at −31 through −34. Keep three</text>
+<text x="218" y="250" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">clear blocks above the turn.</text>
 <text x="218" y="314" fill="#ffc56b" font-size="13" font-weight="600" text-anchor="start">61 straight levels omitted</text>
 <text x="218" y="376" fill="#f4f4ef" font-size="16" font-weight="700" text-anchor="start">Step north one block</text>
 <text x="218" y="398" fill="#aac3d2" font-size="14" font-weight="400" text-anchor="start">Fit both cores on this level.</text>

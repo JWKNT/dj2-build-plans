@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "199 cores installed. Four remain at the foot of the tower. The terminal is live and the storage bus is offline.",
+  "status": "All 203 cores are installed. The storage bus has one channel. Both banks passed a retrieval test from the main ME terminal.",
   "source": [
     15,
     0,
@@ -230,16 +230,16 @@
     "spare_cable": 1,
     "bus_core": 1,
     "total_cable": 203,
-    "already_fitted": 199,
-    "to_fit": 4
+    "already_fitted": 203,
+    "to_fit": 0
   },
   "instructions": [
     "The branch leaves the foundry terminal above the P2P tunnel. Follow south 4 east to the bend at (28, −1, 4). Match the silver accents to the aisle lamps at east 19 and 25.",
-    "The feeder reaches (76, −30, 11). The north, west and south faces match the graphite and silver trim of the viaduct. Silver bands at heights −8, −16 and −28 mark the upper landing and the two illuminated floors. Leave the bottom face open for the next cable at height −31.",
-    "The four positions at east 76, south 11, heights −31 through −34 are open. Keep the south ladder and the blue landing clear.",
+    "The feeder reaches (76, −30, 11). The north, west and south faces match the graphite and silver trim of the viaduct. Silver bands at heights −8, −16 and −28 mark the upper landing and the two illuminated floors.",
+    "Four cables at east 76, south 11, heights −31 through −34 join the upper run to the buried line. See tower-foot.json for all nine covers.",
     "The buried section begins at (76, −35, 11). At height −100 the line steps north one block to avoid the silver vein. Keep the packing and the illuminated windows intact.",
     "At height −116 the route runs east to (79, −116, 10), then south to (79, −116, 21). Turn east once and descend three blocks to the storage bus.",
-    "Check the branch and both banks before connecting. After power and channel checks, verify a drawer at each end independently."
+    "Check the cable ports at the terminal and bus. Verify one drawer from each bank through the terminal."
   ],
   "installed": [
     {
@@ -1053,6 +1053,51 @@
         11
       ],
       "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -34,
+        11
+      ],
+      "covers": {
+        "east": "chisel:tyrian@15"
+      }
+    },
+    {
+      "position": [
+        76,
+        -33,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        76,
+        -32,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        76,
+        -31,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@15",
+        "west": "chisel:tyrian@15"
+      }
     },
     {
       "position": [

@@ -78,7 +78,7 @@ The five positions measured 13–14 block light after both posts were fitted. Th
 
 The path is open. Start one block south of the gold arch and turn west. The blue apron leads to a single descending step. Four Aqua Lamps mark the low stretch. Two granite steps rise to the terrace, where a fifth lamp marks the turn toward the chalk floor. The builder measured 11–14 block light along the walk.
 
-The footing is planned. The path turns at (77, −35, 11). Keep the three cells above that tile clear and place the blue lintel at height −31. The two structures align at (73, −36, 11) for the path and (76, −34, 10) for the footing. Install the cable and nine facades separately. Keep the silver strip on the path side flush with the corner.
+The footing is installed. The path turns at (77, −35, 11). The three blocks below the blue lintel are clear. The turn measured 12 block light. The two structures align at (73, −36, 11) for the path and (76, −34, 10) for the footing. Install the cable and nine facades separately. Keep the silver strip on the path side flush with the corner.
 
 ### Tower enclosure
 
@@ -181,7 +181,7 @@ The table shows the number of clear blocks above the floor. Each pair of rows mi
 
 ### Facing cabinets
 
-[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Installed ends and planned cable route](reliquary-feed.json)
+[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Installed cable and covers](reliquary-feed.json)
 
 Apply the Reliquary after the original cabinet frames and end panels. The two banks now have 16 full-depth drawers each. The eight oak center cabinets stay in place. The 24 new cabinets have black granite sides and bone trim. The five-wide aisle has 40 clear walking positions with light levels from 12 to 14.
 
@@ -191,17 +191,19 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 ![Foundry branch and the eastward extension](foundry-turn.svg)
 
-The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The last core sits at (76, −30, 11). Keep the bottom face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
+The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The line follows the corner pier into the hillside. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
 The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The silver band at height −8 sits immediately below the bridge. The other two bands line up with the gold lights at −16 and −28. Graphite covers the remaining exposed faces. Keep the stair landing and the blue window sill clear.
 
-**Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. The cable turns west at the top and runs north above the drawer aisle. At south 10 it turns west for three blocks and rises at east 76. The line steps south at height −100 to clear the silver vein and continues to (76, −35, 11). Four cable positions remain open between the buried run and the tower, from height −34 through −31. Check power and channel availability before joining the ends.
+**Vault end, online.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. The cable turns west at the top and runs north above the drawer aisle. At south 10 it turns west for three blocks and rises at east 76. The line steps south at height −100 to clear the silver vein and continues to (76, −35, 11). Four cores at heights −34 through −31 link the two runs. Each showed power and one channel in both directions after the covers were fitted.
+
+**Retrieval test.** The storage bus showed one channel. A silver Tyrian block in the west bank and a gold lamp in the east bank each appeared once at the main terminal. Both drawers emptied when the samples were retrieved there. All 128 compartments were empty before and after the test.
 
 ![Riser elevation and cable layout above the drawer aisle](riser-guide.svg)
 
 **Riser chamber.** [Exact blocks](riser-chamber.json) · [Java structure](riser-chamber.nbt)
 
-Align the template at (74, −115, 8). The 33 blocks include a graphite ceiling, two illuminated windows and three recessed gold lamps. Each window faces a torch on a granite shelf. Fit the torches before the glass. The cable is a separate layer. Keep the granite at (75, −116, 10) in place to hold back the water. Leave the approach from the ladder clear until the riser is connected.
+Align the template at (74, −115, 8). The 33 blocks include a graphite ceiling, two illuminated windows and three recessed gold lamps. Each window faces a torch on a granite shelf. Fit the torches before the glass. The cable is a separate layer. Keep the granite at (75, −116, 10) in place to hold back the water. Keep the approach from the ladder clear.
 
 The upper run follows the southwest corner pier at east 76, south 11 beside the tower windows. The two lanes of the viaduct reuse the silver and blue sills at south 9 and 10. The opening spans three blocks above each sill. Below the tower it steps north at height −100 to avoid the silver vein. Leave the granite packing in place behind the cable.
 
@@ -210,8 +212,8 @@ The upper run follows the southwest corner pier at east 76, south 11 beside the 
 | Between the terminal and bus | 202 |
 | Inside the bus block | 1 |
 | Total needed | 203 |
-| Installed | 199 |
-| Still to fit | 4 |
+| Installed | 203 |
+| Still to fit | 0 |
 | Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)

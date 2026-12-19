@@ -459,7 +459,7 @@
         21
       ],
       "facing": "down",
-      "status": "Installed, offline",
+      "status": "Online",
       "part": "appliedenergistics2:part@220",
       "core": "appliedenergistics2:part@16"
     },
