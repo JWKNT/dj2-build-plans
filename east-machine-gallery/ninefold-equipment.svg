@@ -150,4 +150,19 @@
 <text x="548" y="608" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">lever directly above. The drawing</text>
 <text x="548" y="631" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">shows the equipment over the soil.</text>
 <text x="548" y="654" font-family="system-ui,sans-serif" font-size="15" fill="#f2ecdd" text-anchor="start">Keep clear of powered blades.</text>
+<rect x="548" y="511" width="23" height="23" rx="3" fill="#50704a"/>
+<text x="585" y="528" font-family="system-ui,sans-serif" font-size="16" fill="#f2ecdd">IE belts over soil</text>
+<text x="863" y="528" font-family="system-ui,sans-serif" font-size="16" fill="#f5cf8f" text-anchor="end">6</text>
+<rect x="353" y="571" width="44" height="44" rx="3" fill="#50704a"/>
+<text x="375" y="601" font-family="system-ui,sans-serif" font-size="23" fill="white" text-anchor="middle">↑</text>
+<rect x="353" y="524" width="44" height="44" rx="3" fill="#50704a"/>
+<text x="375" y="554" font-family="system-ui,sans-serif" font-size="23" fill="white" text-anchor="middle">↑</text>
+<rect x="353" y="477" width="44" height="44" rx="3" fill="#50704a"/>
+<text x="375" y="507" font-family="system-ui,sans-serif" font-size="23" fill="white" text-anchor="middle">↑</text>
+<rect x="353" y="289" width="44" height="44" rx="3" fill="#50704a"/>
+<text x="375" y="319" font-family="system-ui,sans-serif" font-size="23" fill="white" text-anchor="middle">↓</text>
+<rect x="353" y="336" width="44" height="44" rx="3" fill="#50704a"/>
+<text x="375" y="366" font-family="system-ui,sans-serif" font-size="23" fill="white" text-anchor="middle">↓</text>
+<rect x="353" y="383" width="44" height="44" rx="3" fill="#50704a"/>
+<text x="375" y="413" font-family="system-ui,sans-serif" font-size="23" fill="white" text-anchor="middle">↓</text>
 </svg>

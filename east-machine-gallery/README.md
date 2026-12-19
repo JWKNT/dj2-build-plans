@@ -314,7 +314,7 @@ The combined structure starts at (75, −122, 24). It includes the same 81 ceili
 
 [Machine positions and settings](ninefold-equipment.json) · [Structure reference](ninefold-equipment.nbt)
 
-The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The fans cover the middle row. Keep both doors shut between crossings.
+The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The fans cover the middle row. Two runs of three Immersive Engineering belts sit on the dirt at E82 and feed that row. Aim S26–28 south and S30–32 north. Leave S25, S29 and S33 clear at E82. Check belt type and direction by hand after using the structure reference. Mobs on the remaining dirt can still wander. Keep both doors shut between crossings.
 
 The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights on.
 
@@ -324,7 +324,7 @@ The east iron chest catches rejected drops. Its hardened servo sends plain bows,
 
 #### XP service line
 
-Five fluiducts take XP west into the top of an OpenBlocks tank. A separate servo underneath the tank feeds the bottler from the west. The bottler automatically pulls glass bottles from the east and ejects filled bottles to the east. The iron chest beside the bottler accepts empty bottles and receives filled bottles.
+Five fluiducts carry XP west into the top of a 16,000 mB OpenBlocks tank. Fit a servo to the east arm of the first duct beside the absorption hopper and set redstone control to Ignored. A 100 mB test stayed in the hopper until this servo was enabled. All 100 mB then reached the bottler. A separate servo underneath the tank feeds the bottler from the west. The bottler automatically pulls glass bottles from the east and ejects filled bottles to the east. The iron chest beside the bottler accepts empty bottles and receives filled bottles. A second ore sample brought the total to 180 mB. The bottler filled one bottle, sent it to the chest and kept 20 mB.
 
 The tank also has a drain on its north face. A comparator reads the tank against a full-strength side input. Its output runs through three redstone dust positions to the high-signal servo on the drain. The empty-tank check passed. Check the full-tank cutoff under load before relying on continuous operation.
 
@@ -336,7 +336,7 @@ The tank also has a drain on its north face. A comparator reads the tank against
 
 Mount two lengths of Red Alloy Wire along the underside of the ceiling. Short branches reach the outer pairs of lamps. The nine redstone lamps fit directly beneath the original construction lights. Each lamp blocks the light behind it when the circuit is off.
 
-The entrance lever operates all nine lamps. The fans and masher have separate controls. With the lamps on, the open floor measured 10–12 block light. With the lamps off, all 78 open positions measured 0–3. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
+The entrance lever operates all nine lamps. The fans and masher have separate controls. With the lamps on, the open floor measured 10–12 block light. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
 
 ![Ninefold ceiling circuit](ninefold-circuit.svg)
 

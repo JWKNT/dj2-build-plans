@@ -29,7 +29,10 @@
     "A0": "minecraft:redstone_block@0",
     "V0": "openblocks:tank@0",
     "Z2": "extrautils2:trashcanfluid@2",
-    "G3": "extrautils2:ineffableglass@3"
+    "G3": "extrautils2:ineffableglass@3",
+    "ES": "immersiveengineering:conveyor@0",
+    "EN": "immersiveengineering:conveyor@0",
+    "W9": "atum:ceramic_white@0"
   },
   "properties": {
     "B0": {
@@ -124,7 +127,16 @@
     },
     "G3": {
       "decorstates": "dark"
-    }
+    },
+    "ES": {
+      "facing": "south",
+      "type": "conveyor"
+    },
+    "EN": {
+      "facing": "north",
+      "type": "conveyor"
+    },
+    "W9": {}
   },
   "bounds": [
     [
@@ -282,6 +294,13 @@
     [
       76,
       -121,
+      23,
+      "W9",
+      "XP"
+    ],
+    [
+      76,
+      -121,
       29,
       "F13",
       "fans"
@@ -369,6 +388,13 @@
       33,
       "D0",
       "bed"
+    ],
+    [
+      77,
+      -121,
+      23,
+      "W9",
+      "XP"
     ],
     [
       77,
@@ -756,6 +782,48 @@
       "overflow"
     ],
     [
+      82,
+      -121,
+      26,
+      "ES",
+      "conveyors"
+    ],
+    [
+      82,
+      -121,
+      27,
+      "ES",
+      "conveyors"
+    ],
+    [
+      82,
+      -121,
+      28,
+      "ES",
+      "conveyors"
+    ],
+    [
+      82,
+      -121,
+      30,
+      "EN",
+      "conveyors"
+    ],
+    [
+      82,
+      -121,
+      31,
+      "EN",
+      "conveyors"
+    ],
+    [
+      82,
+      -121,
+      32,
+      "EN",
+      "conveyors"
+    ],
+    [
       83,
       -122,
       25,
@@ -1037,7 +1105,35 @@
         "side": "south",
         "redstone": "high"
       },
-      "level_control": "Compare the tank signal against a full strength side input. The drain stayed off with an empty tank. Verify the high level cutoff with liquid present."
+      "level_control": "Compare the tank signal against a full strength side input. The drain stayed off with an empty tank. Verify the high level cutoff with liquid present.",
+      "pickup_servo": {
+        "at": [
+          79,
+          -120,
+          22
+        ],
+        "side": "east",
+        "redstone": "ignored"
+      }
+    },
+    "crossfeed": {
+      "type": "immersiveengineering:conveyor",
+      "east": 82,
+      "south_facing": [
+        26,
+        27,
+        28
+      ],
+      "north_facing": [
+        30,
+        31,
+        32
+      ],
+      "clear": [
+        25,
+        29,
+        33
+      ]
     }
   },
   "notes": [
