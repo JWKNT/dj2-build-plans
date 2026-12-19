@@ -1,14 +1,16 @@
 # Orchard Walk
 
-**Planned** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the soil directly beneath the oak. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The orchard is open. The two blue entrances connect both courts to the south aisle. All four glass panels were recovered. Light at the 160 walking positions ranged from 8 to 14 before planting.
 A working orchard for four oaks alongside the [Nursery](../). Keep the original oak and birch as display trees. The entrances lie one and two blocks east of the old oak and one and two blocks west of the birch.
 The four soil squares lie nine blocks north of the old tree line. From the anchor, count east −3, 3, 10 and 16. Leave the north aisle and the two rows south of the diamonds clear.
 Plant one ordinary oak sapling on each square. Trees are living features and are omitted from the structure. Reserve four saplings for the next round before moving the surplus to storage.
+Harvest from the blue rings. Check the aisles on either side of the trees for low branches and keep both entrances open.
 
 ## Construction order
 

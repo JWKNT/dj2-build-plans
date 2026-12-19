@@ -6,7 +6,7 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-[Orchard Walk](orchard-walk/) adds four working oaks to the north. Its plan marks the four panels to lift when joining the two courts.
+[Orchard Walk](orchard-walk/) adds four working oaks to the north. Use the two blue entrances on the north side of the courts. The four panels at these openings have been removed.
 
 Built and inspected. The construction sequence and change list below are historical. Preserve the finished paths. All 39 lane cells measured at least 10 block light.
 For routine operation, trim natural leaves that block the two side lanes. Harvest the oak or birch on its own plot and replant the same species after each harvest. Reserve a sapling before cutting. Keep the raised acacia hedges intact.
