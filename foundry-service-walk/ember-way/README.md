@@ -1,6 +1,6 @@
 # Ember Way
 
-**Planned** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,9 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Follow the [Foundry Service Walk](../) east. Stay between the yellow markers, then turn left under the ore line or right for steel. Both approaches keep their original supports.
 The new north lane passes under two arched frames. The narrow silver path and its five gold lights remain on the south side. The midspan stays open above the walk for the power lines.
 Apply this plan over the original service walk. It moves the north rail two blocks out from east 7 to 32. The three-wide route for future cables stays clear.
+All 78 walking positions passed the clearance survey. Light at foot level ranged from 11 to 14. A comparison of 980 positions found only the 98 additions and the 26 removed guard panels.
+
+![Floor plan and portal](way.svg)
 
 ## Construction order
 

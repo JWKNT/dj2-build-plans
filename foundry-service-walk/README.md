@@ -6,7 +6,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-[Ember Way](ember-way/) is planned between the lower hall and the machine junction. Leave the old north rail in place until the new one is complete.
+[Ember Way](ember-way/) widens the run between the lower hall and the machine junction. Use its three lanes and revised north rail in place of the single aisle below.
 
 Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. The opening is clear. Leave the floor in place and close the ladder hatch after use.
 The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.
