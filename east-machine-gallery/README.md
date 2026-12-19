@@ -110,6 +110,20 @@ The western wall follows the cut in the slope. Its top sits level with the grass
 
 Align the northwest lower corner at (75, −36, 13) from the same hall tile. Finish the paving first. Stand on the paved edge and replace the west bank one block at a time. Set the 13 east footings before fitting the seats and posts. All 44 blocks are installed. Light above the exposed surfaces measured 8–14. The three walking lanes still have 10–14 block light and three blocks of headroom. The surrounding grass is darker in places.
 
+### Summit lighting
+
+[Hillside lights and corner](summit-lights.json) · [Java structure](summit-lights.nbt)
+
+Align the lower northwest corner at (74, −37, 16). The three pairs of gold lamps sit flush with the grass, one block beyond the blue stripes. Match the existing grade on each side.
+
+| South offset | West light at east 74 | East light at east 80 |
+| --- | --- | --- |
+| 16 | Up −35 | Up −37 |
+| 22 | Up −35 | Up −37 |
+| 28 | Up −35 | Up −36 |
+
+At the landing, set the Aqua Lamp at (79, −33, 33) in line with the blue tiles. Two blue blocks turn the corner around a single black granite block. A mosaic block finishes each end.
+
 ### Tower enclosure
 
 [All four walls](tower-windows.json) · [Combined Java structure](tower-windows.nbt) · [Northwest view](tower-windows.svg)

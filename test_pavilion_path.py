@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))
@@ -153,3 +153,24 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual(grid[84,6,0], 'B')
         self.assertEqual(grid[84,7,0], 'L')
         self.assertEqual(placed[83,0,0], 'L')
+
+    def test_summit_lighting(self):
+        plan = self.read('summit-lights')
+        self.assertEqual(plan['anchor'], self.read('pavilion-path')['anchor'])
+        self.assertEqual(plan['bounds'], [[74,-37,16],[80,-33,35]])
+        lamps = {tuple(b[:3]): b[3] for b in plan['blocks']}
+        self.assertEqual(Counter(lamps.values()), dict(L=6, A=1, M=2, B=2, G=1))
+        self.assertEqual(plan['palette']['L'], 'chisel:glowstone1@15')
+        self.assertEqual(plan['palette']['A'], 'divinerpg:aqua_lamp@0')
+        bank = {tuple(b[:3]): b[3] for b in self.read('summit-edges')['blocks']}
+        for z in (16, 22, 28):
+            self.assertEqual(lamps[74,-35,z], 'L')
+            self.assertEqual(lamps[80,-36 if z == 28 else -37,z], 'L')
+            for x in (75,79):
+                self.assertEqual(bank[x,-35,z], 'B')
+        self.assertEqual([lamps[79,-33,z] for z in range(32,36)], list('MABG'))
+        self.assertEqual([lamps[x,-33,35] for x in range(77,80)], list('MBG'))
+        for name in ('pavilion-path', 'summit-approach', 'summit-edges', 'tower-foot', 'hillside'):
+            other = self.read(name)
+            self.assertTrue({(x,z) for x,h,z in lamps}.isdisjoint(
+                (x,z) for x,h,z,*_ in other['blocks'] if h < -30), name)

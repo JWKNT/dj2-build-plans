@@ -1,0 +1,135 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "base": "summit-edges.json",
+  "bounds": [
+    [
+      74,
+      -37,
+      16
+    ],
+    [
+      80,
+      -33,
+      35
+    ]
+  ],
+  "status": "Planned hillside lighting and landing return.",
+  "palette": {
+    "G": "undergroundbiomes:igneous_stone@1",
+    "B": "chisel:tyrian@11",
+    "M": "chisel:hardenedclay1@0",
+    "A": "divinerpg:aqua_lamp@0",
+    "L": "chisel:glowstone1@15"
+  },
+  "properties": {
+    "G": {
+      "type": "black_granite"
+    },
+    "M": {
+      "variation": "0"
+    },
+    "B": {
+      "variation": "11"
+    },
+    "A": {},
+    "L": {
+      "variation": "15"
+    }
+  },
+  "blocks": [
+    [
+      74,
+      -35,
+      16,
+      "L",
+      "grass light"
+    ],
+    [
+      74,
+      -35,
+      22,
+      "L",
+      "grass light"
+    ],
+    [
+      74,
+      -35,
+      28,
+      "L",
+      "grass light"
+    ],
+    [
+      80,
+      -37,
+      16,
+      "L",
+      "grass light"
+    ],
+    [
+      80,
+      -37,
+      22,
+      "L",
+      "grass light"
+    ],
+    [
+      80,
+      -36,
+      28,
+      "L",
+      "grass light"
+    ],
+    [
+      79,
+      -33,
+      32,
+      "M",
+      "landing"
+    ],
+    [
+      79,
+      -33,
+      33,
+      "A",
+      "landing"
+    ],
+    [
+      79,
+      -33,
+      34,
+      "B",
+      "landing"
+    ],
+    [
+      79,
+      -33,
+      35,
+      "G",
+      "landing"
+    ],
+    [
+      78,
+      -33,
+      35,
+      "B",
+      "landing"
+    ],
+    [
+      77,
+      -33,
+      35,
+      "M",
+      "landing"
+    ]
+  ],
+  "notes": [
+    "Keep the full width of the approach. The lamps sit flush in grass behind the three blue stripes on both sides.",
+    "The west bank is level. The east side steps up by one block at the south pair. Leave the red flowers and trees intact.",
+    "Fit the cool lamp at the end of the blue band on the upper landing. Wrap its stone border around the exposed cut in the hill."
+  ]
+}
