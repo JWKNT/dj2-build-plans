@@ -10,7 +10,7 @@
   "status": "Three insulated spans connected. Rear connector on the center input.",
   "ceiling_relays": [
     [
-      49,
+      51,
       7,
       -6
     ],
@@ -28,15 +28,15 @@
         9
       ],
       "end": [
-        49,
+        51,
         7,
         -6
       ],
-      "minimum_sample_height": 6.79
+      "minimum_sample_height": 6.796
     },
     {
       "start": [
-        49,
+        51,
         7,
         -6
       ],
@@ -45,7 +45,7 @@
         7,
         -13
       ],
-      "minimum_sample_height": 7.146
+      "minimum_sample_height": 7.134
     },
     {
       "start": [

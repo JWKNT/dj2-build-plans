@@ -26,7 +26,7 @@ The north face of the first input plinth carries the [feed directory](equipment.
 
 Feed the **west hoppers** from the outer aisle and collect from the **east iron chests**. From the road, the first pair makes plates and gears. Cross the two open lanes to reach wire and rods. The [port details](equipment.json) include the labels on the graphite plinths. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 
-The [insulated supply](arc-power.json) crosses the road overhead, runs along the west side of the bay and drops from the rear relay to the middle input. The two rear service lanes are open and measured 12–14 at foot level.
+The [insulated supply](arc-power.json) runs straight across the road at east 51, from south 9 to north 6. The shorter span angles west to the rear relay at east 49, north 13. Its drop feeds the middle input. Keep the machine gallery branch on the rear relay. The two rear service lanes are open and measured 12–14 at foot level.
 
 All 77 parts in the [Arc Furnace layout](arc-layout.json) formed successfully. The furnace charged from zero to 64,000 IF. All three original graphite electrodes are installed. Check sustained power during the first production batch.
 
