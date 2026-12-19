@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "project": "lantern-balcony",
+  "revision": 1,
+  "status": "Planned",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      26,
+      -5,
+      9
+    ],
+    [
+      42,
+      -4,
+      12
+    ]
+  ],
+  "phases": {
+    "spine": "Step up on the existing lamp at east 34. Extend the center row south to the outer rail. Keep the approach three blocks wide.",
+    "floor": "Carry the silver lanes east and west. Match the two blue bands to the posts. Set the five gold lamps flush with the treads.",
+    "rail": "Close both ends. Fill the spaces between the posts with glass, leaving the three entry tiles clear on the north side."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 8
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 42
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 4,
+      "properties": {
+        "variation": "4"
+      },
+      "count": 24
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 24
+    }
+  },
+  "blocks": [
+    [26, -5, 9, "E", "floor"],
+    [27, -5, 9, "E", "floor"],
+    [28, -5, 9, "E", "floor"],
+    [29, -5, 9, "E", "floor"],
+    [30, -5, 9, "E", "floor"],
+    [31, -5, 9, "E", "floor"],
+    [32, -5, 9, "E", "floor"],
+    [33, -5, 9, "S", "floor"],
+    [34, -5, 9, "S", "spine"],
+    [35, -5, 9, "S", "floor"],
+    [36, -5, 9, "E", "floor"],
+    [37, -5, 9, "E", "floor"],
+    [38, -5, 9, "E", "floor"],
+    [39, -5, 9, "E", "floor"],
+    [40, -5, 9, "E", "floor"],
+    [41, -5, 9, "E", "floor"],
+    [42, -5, 9, "E", "floor"],
+    [26, -5, 10, "E", "floor"],
+    [27, -5, 10, "S", "floor"],
+    [28, -5, 10, "L", "floor"],
+    [29, -5, 10, "S", "floor"],
+    [30, -5, 10, "B", "floor"],
+    [31, -5, 10, "S", "floor"],
+    [32, -5, 10, "S", "floor"],
+    [33, -5, 10, "S", "floor"],
+    [34, -5, 10, "L", "spine"],
+    [35, -5, 10, "S", "floor"],
+    [36, -5, 10, "S", "floor"],
+    [37, -5, 10, "S", "floor"],
+    [38, -5, 10, "B", "floor"],
+    [39, -5, 10, "S", "floor"],
+    [40, -5, 10, "L", "floor"],
+    [41, -5, 10, "S", "floor"],
+    [42, -5, 10, "E", "floor"],
+    [26, -5, 11, "E", "floor"],
+    [27, -5, 11, "S", "floor"],
+    [28, -5, 11, "S", "floor"],
+    [29, -5, 11, "S", "floor"],
+    [30, -5, 11, "B", "floor"],
+    [31, -5, 11, "L", "floor"],
+    [32, -5, 11, "S", "floor"],
+    [33, -5, 11, "S", "floor"],
+    [34, -5, 11, "S", "spine"],
+    [35, -5, 11, "S", "floor"],
+    [36, -5, 11, "S", "floor"],
+    [37, -5, 11, "L", "floor"],
+    [38, -5, 11, "B", "floor"],
+    [39, -5, 11, "S", "floor"],
+    [40, -5, 11, "S", "floor"],
+    [41, -5, 11, "S", "floor"],
+    [42, -5, 11, "E", "floor"],
+    [26, -5, 12, "E", "floor"],
+    [27, -5, 12, "E", "floor"],
+    [28, -5, 12, "E", "floor"],
+    [29, -5, 12, "E", "floor"],
+    [30, -5, 12, "E", "floor"],
+    [31, -5, 12, "E", "floor"],
+    [32, -5, 12, "E", "floor"],
+    [33, -5, 12, "E", "floor"],
+    [34, -5, 12, "E", "spine"],
+    [35, -5, 12, "E", "floor"],
+    [36, -5, 12, "E", "floor"],
+    [37, -5, 12, "E", "floor"],
+    [38, -5, 12, "E", "floor"],
+    [39, -5, 12, "E", "floor"],
+    [40, -5, 12, "E", "floor"],
+    [41, -5, 12, "E", "floor"],
+    [42, -5, 12, "E", "floor"],
+    [26, -4, 9, "E", "rail"],
+    [27, -4, 9, "G", "rail"],
+    [28, -4, 9, "G", "rail"],
+    [29, -4, 9, "G", "rail"],
+    [30, -4, 9, "B", "rail"],
+    [31, -4, 9, "G", "rail"],
+    [32, -4, 9, "E", "rail"],
+    [36, -4, 9, "E", "rail"],
+    [37, -4, 9, "G", "rail"],
+    [38, -4, 9, "B", "rail"],
+    [39, -4, 9, "G", "rail"],
+    [40, -4, 9, "G", "rail"],
+    [41, -4, 9, "G", "rail"],
+    [42, -4, 9, "E", "rail"],
+    [26, -4, 10, "G", "rail"],
+    [42, -4, 10, "G", "rail"],
+    [26, -4, 11, "G", "rail"],
+    [42, -4, 11, "G", "rail"],
+    [26, -4, 12, "E", "rail"],
+    [27, -4, 12, "G", "rail"],
+    [28, -4, 12, "G", "rail"],
+    [29, -4, 12, "G", "rail"],
+    [30, -4, 12, "B", "rail"],
+    [31, -4, 12, "G", "rail"],
+    [32, -4, 12, "G", "rail"],
+    [33, -4, 12, "G", "rail"],
+    [34, -4, 12, "E", "rail"],
+    [35, -4, 12, "G", "rail"],
+    [36, -4, 12, "G", "rail"],
+    [37, -4, 12, "G", "rail"],
+    [38, -4, 12, "B", "rail"],
+    [39, -4, 12, "G", "rail"],
+    [40, -4, 12, "G", "rail"],
+    [41, -4, 12, "G", "rail"],
+    [42, -4, 12, "E", "rail"]
+  ],
+  "changes": [],
+  "protect": [
+    "Both banks of machine connections and the MV wire",
+    "Existing rails and entry lamp at south 8",
+    "All cable covers under the upper deck"
+  ],
+  "notes": [
+    "This raised balcony stands one block above the [steel service walk](../). At the junction, look south for the gold step. Continue through the three-block opening to the paired silver lanes.",
+    "The graphite beam above the inner lane carries the [vault cable](../../east-machine-gallery/reliquary-feed.json). The outer lane gives access to the south covers. At the west end, use the space at east 27 to reach the return. Leave three clear blocks over both lanes.",
+    "The plan adds 68 floor tiles and 35 rail blocks. It keeps the existing lower walk intact. The windows between the blue posts face the rest of the base."
+  ]
+}

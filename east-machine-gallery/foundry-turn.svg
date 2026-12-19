@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720" role="img" aria-labelledby="t desc">
-<title id="t">Foundry cable turn</title><desc id="desc">Run east at south four to east twenty-eight. Turn south along the deck edge and turn east again at south ten. The current cable ends at the second bend.</desc>
+<title id="t">Foundry cable turn</title><desc id="desc">Run east at south four to east twenty-eight. Turn south along the deck edge and turn east again at south ten. The cable continues east to east forty.</desc>
 <rect x="0" y="0" width="1040" height="720" rx="0" fill="#101722"/>
 <text x="54" y="48" font-size="16" font-weight="400" fill="#78e9da" text-anchor="start" font-family="Arial,sans-serif">ASTER HALL     /     RELIQUARY</text>
 <text x="54" y="102" font-size="41" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Foundry cable turn</text>
@@ -203,9 +203,9 @@
 <path d="M581,398 L581,436" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M581,436 L581,474" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M581,474 L581,512" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M581,512 L619,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M619,512 L657,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M657,512 L695,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
+<path d="M581,512 L619,512" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M619,512 L657,512" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M657,512 L695,512" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="87" cy="284" r="9" fill="#101722"/>
 <circle cx="87" cy="284" r="5" fill="#c3aafa"/>
 <circle cx="125" cy="284" r="9" fill="#101722"/>
@@ -247,11 +247,11 @@
 <circle cx="581" cy="512" r="9" fill="#101722"/>
 <circle cx="581" cy="512" r="5" fill="#78e9da"/>
 <circle cx="619" cy="512" r="9" fill="#101722"/>
-<circle cx="619" cy="512" r="5" fill="#f7bc6a"/>
+<circle cx="619" cy="512" r="5" fill="#78e9da"/>
 <circle cx="657" cy="512" r="9" fill="#101722"/>
-<circle cx="657" cy="512" r="5" fill="#f7bc6a"/>
+<circle cx="657" cy="512" r="5" fill="#78e9da"/>
 <circle cx="695" cy="512" r="9" fill="#101722"/>
-<circle cx="695" cy="512" r="5" fill="#f7bc6a"/>
+<circle cx="695" cy="512" r="5" fill="#78e9da"/>
 <path d="M87,272 L87,261" fill="none" stroke="#f4f7fb" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
 <circle cx="87" cy="247" r="13" fill="#f4f7fb"/>
 <text x="87" y="252" font-size="14" font-weight="700" fill="#101722" text-anchor="middle" font-family="Arial,sans-serif">1</text>
@@ -281,9 +281,9 @@
 <text x="780" y="441" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">under the graphite deck.</text>
 <circle cx="756" cy="485" r="12" fill="#f4f7fb"/>
 <text x="756" y="490" font-size="14" font-weight="700" fill="#101722" text-anchor="middle" font-family="Arial,sans-serif">4</text>
-<text x="780" y="490" font-size="18" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Current end</text>
-<text x="780" y="515" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">At south 10, continue east.</text>
-<text x="780" y="536" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Keep the power lines clear.</text>
+<text x="780" y="490" font-size="18" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Eastward run</text>
+<text x="780" y="515" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Follow south 10 to east 40.</text>
+<text x="780" y="536" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Next core at east 41.</text>
 <text x="315" y="430" font-size="15" font-weight="700" fill="#a7bad2" text-anchor="middle" font-family="Arial,sans-serif">OPEN AIR</text>
 <text x="315" y="453" font-size="14" font-weight="400" fill="#a7bad2" text-anchor="middle" font-family="Arial,sans-serif">No temporary floor here</text>
 <path d="M54,591 L985,591" fill="none" stroke="#34465e" stroke-width="1" stroke-linecap="round" stroke-dasharray="none"/>
@@ -292,7 +292,7 @@
 <rect x="231" y="616" width="18" height="13" rx="3" fill="#78e9da"/>
 <text x="260" y="628" font-size="16" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Height −1</text>
 <rect x="414" y="616" width="18" height="13" rx="3" fill="#f7bc6a"/>
-<text x="443" y="628" font-size="16" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Planned</text>
+<text x="443" y="628" font-size="16" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Next at E41</text>
 <rect x="578" y="616" width="18" height="13" rx="3" fill="#435973"/>
 <text x="607" y="628" font-size="16" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Deck overhead</text>
 <text x="54" y="678" font-size="17" font-weight="400" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Silver accents on the south face line up with the floor lamps at east 19 and 25.</text>

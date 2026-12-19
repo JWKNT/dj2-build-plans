@@ -181,9 +181,11 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 **Foundry end.** The terminal uses one channel. The new branch leaves its output above the P2P tunnel. It drops to height −1 at east 17 and runs under the graphite edge of the avenue to east 28. All twelve cores along the avenue have matching Tyrian covers. The two silver accents on the south face align with the lamps below.
 
-![Foundry branch with the current end and the planned eastward extension](foundry-turn.svg)
+![Foundry branch and the eastward extension](foundry-turn.svg)
 
-The cable now turns south under the apron and reaches (28, −1, 10). All six undersides are covered. Finish the three west faces at south 8 through 10 and the south face at the corner. Keep the east face at the corner open for the next section. The first new core goes at (29, −1, 10). Check the gaps in the deck and leave the power lines clear.
+The cable turns south under the apron at east 28 and runs east along south 10. The last core sits at (40, −1, 10). Its east face stays open. The first new core goes at (41, −1, 10). Check the gap beyond the deck before extending farther.
+
+The underside is covered through the last core. Use the [Lantern Balcony](../foundry-service-walk/lantern-balcony/) to finish the three west faces at east 28, south 8 through 10, and the 13 south faces from east 28 through 40.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 
@@ -194,8 +196,8 @@ The planned cable follows the southwest corner pier at east 76, south 11 to keep
 | Between the terminal and bus | 202 |
 | Inside the bus block | 1 |
 | Total needed | 203 |
-| Installed | 24 |
-| Still to fit | 179 |
+| Installed | 36 |
+| Still to fit | 167 |
 | Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)
