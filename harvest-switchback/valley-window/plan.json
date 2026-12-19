@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "project": "valley-window",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the flush lamp opposite the first open window east of the harvest ladder",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      8,
+      -6,
+      -17
+    ],
+    [
+      10,
+      -6,
+      -14
+    ]
+  ],
+  "phases": {
+    "floor": "Keep all rails up. Set the silver corners and lamp pair, filling the other six positions with steel glass. Check every tile before opening the turn."
+  },
+  "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 6
+    },
+    "R": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 4
+    }
+  },
+  "blocks": [
+    [8, -6, -17, "S", "floor"],
+    [9, -6, -17, "G", "floor"],
+    [10, -6, -17, "S", "floor"],
+    [8, -6, -16, "G", "floor"],
+    [9, -6, -16, "A", "floor"],
+    [10, -6, -16, "G", "floor"],
+    [8, -6, -15, "G", "floor"],
+    [9, -6, -15, "A", "floor"],
+    [10, -6, -15, "G", "floor"],
+    [8, -6, -14, "S", "floor"],
+    [9, -6, -14, "G", "floor"],
+    [10, -6, -14, "S", "floor"]
+  ],
+  "changes": [
+    [
+      7,
+      -5,
+      -18,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      7,
+      -5,
+      -17,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      7,
+      -5,
+      -16,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      7,
+      -5,
+      -15,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      7,
+      -5,
+      -14,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      8,
+      -5,
+      -18,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      9,
+      -5,
+      -18,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      10,
+      -5,
+      -18,
+      "R",
+      "Recover the inner rail after checking all twelve floor blocks."
+    ],
+    [
+      9,
+      -3,
+      -18,
+      "R",
+      "After opening the turn, lift the three dark trim blocks below the silver lintel."
+    ],
+    [
+      10,
+      -3,
+      -18,
+      "R",
+      "After opening the turn, lift the three dark trim blocks below the silver lintel."
+    ],
+    [
+      8,
+      -3,
+      -18,
+      "R",
+      "After opening the turn, lift the three dark trim blocks below the silver lintel."
+    ]
+  ],
+  "protect": [
+    "East and south guards at the edge of the opening",
+    "Upper vault, silver lintel and black granite stairs",
+    "Existing Tyrian deck below the removed rails",
+    "Valley staircase far below"
+  ],
+  "notes": [
+    "Go north from the [Lantern Wall](../lantern-wall/) and turn east at the foot of the stairs. Climb the single rise toward the XP gallery. The window opens the narrow lane beside the stair support into a landing.",
+    "The steel glass looks down toward the valley steps on the north side and water on the south side. Two inset lamps mark the center of the crossing. The three central lanes have three blocks of headroom for six blocks of travel.",
+    "At the finished turn, all 30 tiles from the approach to the far edge had at least two clear blocks above them. Block light at foot level ranged from 10 to 14."
+  ]
+}

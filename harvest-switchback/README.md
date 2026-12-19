@@ -6,7 +6,7 @@ Anchor at the flush lamp opposite the first open window east of the harvest ladd
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The [Lantern Wall](lantern-wall/) marks the two-wide lower aisle north of the first step.
+The [Lantern Wall](lantern-wall/) marks the two-wide lower aisle north of the first step. The [Valley Window](valley-window/) opens the turn toward the XP gallery.
 
 At the lower landing, turn west to climb toward stores. The new guard covers both steps and both landing tiles. Both lanes were walked in each direction. Foot light along the new rail measured 10–12.
 The concealed lamp is shown with an upright torch and raw Tyrian beside the glass. These are reconstruction choices. The glass position and the two west-facing komatiite treads were checked in place. Preserve the existing insert when repairing the stairs.
