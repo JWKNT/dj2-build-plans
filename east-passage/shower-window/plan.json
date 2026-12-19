@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "project": "shower-window",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      12,
+      2,
+      -4
+    ],
+    [
+      12,
+      4,
+      -4
+    ]
+  ],
+  "phases": {
+    "sill": "Stand on the blue border of the upper deck. Fit a pale Factory sill on the last solid block under the blue lintel.",
+    "glass": "Glaze the two spaces between the sill and lintel with the same steel frames as the corner. Leave the two original window bays clear."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:factory",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [12, 2, -4, "A", "sill"],
+    [12, 3, -4, "V", "glass"],
+    [12, 4, -4, "V", "glass"]
+  ],
+  "changes": [],
+  "protect": [
+    "Shower and lever",
+    "XP tank and drains",
+    "Blue lintel, floor borders and upper aisle"
+  ],
+  "notes": [
+    "This narrow window closes the drop east of the [Shower Steps](../shower-steps/). Follow the blue border of the XP deck north to see the stairwell through the glass.",
+    "Only the three window positions changed among 1,986 positions checked before and after installation. The deck retains three blocks of headroom at all 30 walking positions. The lowest measured block light was 8."
+  ]
+}

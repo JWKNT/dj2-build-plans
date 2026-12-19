@@ -6,7 +6,7 @@ Anchor at the northern of the two lower east-facing komatiite steps at the grand
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The [Shower Steps](shower-steps/) give the XP bank a direct route to the raised room through the north side aisle.
+The [Shower Steps](shower-steps/) give the XP bank a direct route to the raised room through the north side aisle. The [Shower Window](shower-window/) guards the drop at the east end of the steps.
 
 The straight route connects the lower landing to the XP deck. Both lanes passed in both directions. Walk north before the second rise for the side aisle.
 The sill, silver walk and blue border are existing surfaces. The four new stairs take komatiite stair items with metadata 6.
