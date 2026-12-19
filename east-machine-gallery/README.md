@@ -52,7 +52,7 @@ The two granite steps at the hillside crossing already have supports. Leave thes
 
 [Placement order](east-frame.json) · [Java structure](east-frame.nbt)
 
-The planned frame marks the end of the road. It looks out over open air. Keep the rail and its two hazard panels intact. Center the keystone over the row of floor lamps, directly between the hazard panels. Align the northwest lower corner at (84, 2, −4).
+The finished frame marks the end of the road. All 22 frame blocks and the nine rail blocks were verified in place. It looks out over open air. Keep the rail and its two hazard panels intact. Center the keystone over the row of floor lamps, directly between the hazard panels. Align the northwest lower corner at (84, 2, −4).
 
 ![East frame above the original end rail](east-frame.svg)
 
@@ -108,7 +108,7 @@ The western wall follows the cut in the slope. Its top sits level with the grass
 
 ![Plan and elevations of the summit walk edges](summit-edges.svg)
 
-Align the northwest lower corner at (75, −36, 13) from the same hall tile. Finish the paving first. Stand on the paved edge and replace the west bank one block at a time. Set the 13 east footings before fitting the seats and posts. The structure contains 44 blocks. It leaves all three walking lanes clear.
+Align the northwest lower corner at (75, −36, 13) from the same hall tile. Finish the paving first. Stand on the paved edge and replace the west bank one block at a time. Set the 13 east footings before fitting the seats and posts. All 44 blocks are installed. Light above the exposed surfaces measured 8–14. The three walking lanes still have 10–14 block light and three blocks of headroom. The surrounding grass is darker in places.
 
 ### Tower enclosure
 
