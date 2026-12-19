@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller in Aster Hall. 
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The planned [Mill Stair](mill-stair/) starts at the two cyan posts nearest the west gate. Keep the guard intact until the stair is ready.
+
 ![The west crossing and north balcony](crossing.svg)
 
 The five lanes at the west gate of [Aster Hall](../me-hub/) open onto an eleven-block-wide overlook. The floor echoes the petals in the hall vault. Stand on the central light and look north toward the ridge or south to the mill.

@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "project": "mill-stair",
+  "revision": 1,
+  "status": "Planned",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller in Aster Hall",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -22,
+      -6,
+      4
+    ],
+    [
+      -14,
+      2,
+      12
+    ]
+  ],
+  "phases": {
+    "turn": "From the lower workshop deck, extend west. Turn south, then west again to the pair of stair lanes. Install the three floor lamps and close every outside edge before opening the lower passage.",
+    "flight": "Work uphill from south 9 to south 4. Support each tread with graphite and flank each pair with rising side rails. Set a lamp in each side at south 7.",
+    "treads": "Fit two north-facing black granite stairs on each row. The high side points toward the Iris.",
+    "caps": "Cap both rails with steel glass as you go. Test all six rises before opening the upper passage."
+  },
+  "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 5
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 80
+    },
+    "N": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
+      "meta": 1,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 12
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 26
+    },
+    "V": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-18, -6, 4, "E", "turn"],
+    [-17, -6, 4, "E", "turn"],
+    [-16, -6, 4, "E", "turn"],
+    [-15, -6, 4, "E", "turn"],
+    [-18, -6, 5, "E", "turn"],
+    [-17, -6, 5, "S", "turn"],
+    [-16, -6, 5, "S", "turn"],
+    [-15, -6, 5, "S", "turn"],
+    [-18, -6, 6, "E", "turn"],
+    [-17, -6, 6, "S", "turn"],
+    [-16, -6, 6, "A", "turn"],
+    [-15, -6, 6, "S", "turn"],
+    [-18, -6, 7, "E", "turn"],
+    [-17, -6, 7, "S", "turn"],
+    [-16, -6, 7, "S", "turn"],
+    [-15, -6, 7, "S", "turn"],
+    [-18, -6, 8, "E", "turn"],
+    [-17, -6, 8, "S", "turn"],
+    [-16, -6, 8, "S", "turn"],
+    [-15, -6, 8, "S", "turn"],
+    [-21, -6, 9, "E", "flight"],
+    [-20, -6, 9, "E", "flight"],
+    [-18, -6, 9, "E", "turn"],
+    [-17, -6, 9, "S", "turn"],
+    [-16, -6, 9, "S", "turn"],
+    [-15, -6, 9, "S", "turn"],
+    [-14, -6, 9, "E", "turn"],
+    [-22, -6, 10, "E", "turn"],
+    [-21, -6, 10, "S", "turn"],
+    [-20, -6, 10, "A", "turn"],
+    [-19, -6, 10, "S", "turn"],
+    [-18, -6, 10, "S", "turn"],
+    [-17, -6, 10, "S", "turn"],
+    [-16, -6, 10, "A", "turn"],
+    [-15, -6, 10, "S", "turn"],
+    [-14, -6, 10, "E", "turn"],
+    [-22, -6, 11, "E", "turn"],
+    [-21, -6, 11, "S", "turn"],
+    [-20, -6, 11, "S", "turn"],
+    [-19, -6, 11, "S", "turn"],
+    [-18, -6, 11, "S", "turn"],
+    [-17, -6, 11, "S", "turn"],
+    [-16, -6, 11, "S", "turn"],
+    [-15, -6, 11, "S", "turn"],
+    [-14, -6, 11, "E", "turn"],
+    [-22, -6, 12, "E", "turn"],
+    [-21, -6, 12, "E", "turn"],
+    [-20, -6, 12, "E", "turn"],
+    [-19, -6, 12, "E", "turn"],
+    [-18, -6, 12, "E", "turn"],
+    [-17, -6, 12, "E", "turn"],
+    [-16, -6, 12, "E", "turn"],
+    [-15, -6, 12, "E", "turn"],
+    [-14, -6, 12, "E", "turn"],
+    [-18, -5, 4, "E", "turn"],
+    [-17, -5, 4, "E", "turn"],
+    [-16, -5, 4, "E", "turn"],
+    [-15, -5, 4, "E", "turn"],
+    [-18, -5, 5, "E", "turn"],
+    [-18, -5, 6, "E", "turn"],
+    [-18, -5, 7, "E", "turn"],
+    [-21, -5, 8, "E", "flight"],
+    [-20, -5, 8, "E", "flight"],
+    [-18, -5, 8, "E", "turn"],
+    [-22, -5, 9, "E", "flight"],
+    [-21, -5, 9, "N", "treads"],
+    [-20, -5, 9, "N", "treads"],
+    [-19, -5, 9, "E", "flight"],
+    [-18, -5, 9, "E", "turn"],
+    [-14, -5, 9, "E", "turn"],
+    [-22, -5, 10, "E", "turn"],
+    [-14, -5, 10, "E", "turn"],
+    [-22, -5, 11, "E", "turn"],
+    [-14, -5, 11, "E", "turn"],
+    [-22, -5, 12, "E", "turn"],
+    [-21, -5, 12, "E", "turn"],
+    [-20, -5, 12, "E", "turn"],
+    [-19, -5, 12, "E", "turn"],
+    [-18, -5, 12, "E", "turn"],
+    [-17, -5, 12, "E", "turn"],
+    [-16, -5, 12, "E", "turn"],
+    [-15, -5, 12, "E", "turn"],
+    [-14, -5, 12, "E", "turn"],
+    [-21, -4, 7, "E", "flight"],
+    [-20, -4, 7, "E", "flight"],
+    [-22, -4, 8, "E", "flight"],
+    [-21, -4, 8, "N", "treads"],
+    [-20, -4, 8, "N", "treads"],
+    [-19, -4, 8, "E", "flight"],
+    [-22, -4, 9, "E", "flight"],
+    [-19, -4, 9, "E", "flight"],
+    [-21, -3, 6, "E", "flight"],
+    [-20, -3, 6, "E", "flight"],
+    [-22, -3, 7, "E", "flight"],
+    [-21, -3, 7, "N", "treads"],
+    [-20, -3, 7, "N", "treads"],
+    [-19, -3, 7, "E", "flight"],
+    [-22, -3, 8, "E", "flight"],
+    [-19, -3, 8, "E", "flight"],
+    [-22, -3, 9, "V", "caps"],
+    [-19, -3, 9, "V", "caps"],
+    [-21, -2, 5, "E", "flight"],
+    [-20, -2, 5, "E", "flight"],
+    [-22, -2, 6, "E", "flight"],
+    [-21, -2, 6, "N", "treads"],
+    [-20, -2, 6, "N", "treads"],
+    [-19, -2, 6, "E", "flight"],
+    [-22, -2, 7, "A", "flight"],
+    [-19, -2, 7, "A", "flight"],
+    [-22, -2, 8, "V", "caps"],
+    [-19, -2, 8, "V", "caps"],
+    [-21, -1, 4, "E", "flight"],
+    [-20, -1, 4, "E", "flight"],
+    [-22, -1, 5, "E", "flight"],
+    [-21, -1, 5, "N", "treads"],
+    [-20, -1, 5, "N", "treads"],
+    [-19, -1, 5, "E", "flight"],
+    [-22, -1, 6, "E", "flight"],
+    [-19, -1, 6, "E", "flight"],
+    [-22, -1, 7, "V", "caps"],
+    [-19, -1, 7, "V", "caps"],
+    [-22, 0, 4, "E", "flight"],
+    [-21, 0, 4, "N", "treads"],
+    [-20, 0, 4, "N", "treads"],
+    [-19, 0, 4, "E", "flight"],
+    [-22, 0, 5, "E", "flight"],
+    [-19, 0, 5, "E", "flight"],
+    [-22, 0, 6, "V", "caps"],
+    [-19, 0, 6, "V", "caps"],
+    [-22, 1, 4, "E", "flight"],
+    [-19, 1, 4, "E", "flight"],
+    [-22, 1, 5, "V", "caps"],
+    [-19, 1, 5, "V", "caps"],
+    [-22, 2, 4, "V", "caps"],
+    [-19, 2, 4, "V", "caps"]
+  ],
+  "changes": [
+    [
+      -21,
+      1,
+      3,
+      "E",
+      "Open between the two cyan posts after checking the full flight."
+    ],
+    [
+      -20,
+      1,
+      3,
+      "E",
+      "Open between the two cyan posts after checking the full flight."
+    ],
+    [
+      -14,
+      -5,
+      5,
+      "E",
+      "Remove after the lower turn is lit and guarded."
+    ],
+    [
+      -14,
+      -5,
+      6,
+      "E",
+      "Remove after the lower turn is lit and guarded."
+    ],
+    [
+      -14,
+      -5,
+      7,
+      "E",
+      "Remove after the lower turn is lit and guarded."
+    ]
+  ],
+  "protect": [
+    "Two cyan posts with silver caps on the upper bridge",
+    "Five graphite floor tiles under the gates",
+    "Workshop cable and machine access",
+    "All five upper travel lanes"
+  ],
+  "notes": [
+    "The south edge of [Aster Iris](../) overlooks the mill. This staircase connects the first pair of cyan posts to the [lower workshop deck](../../me-hub/southwest-workshop/service-deck/). It leaves the five lanes across the bridge and the service hatch intact.",
+    "The three lights in the lower floor mark the two bends. From the workshop, follow them west, south and west, then climb north. The pair of lights in the rails marks the middle of the flight.",
+    "The clearance survey covered all 135 proposed blocks and three open spaces above each of 41 walking positions. Both gates remain closed until their approaches are complete."
+  ]
+}

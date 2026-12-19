@@ -1,0 +1,32 @@
+from collections import Counter
+import json
+from pathlib import Path
+import unittest
+
+
+class MillStair(unittest.TestCase):
+    def test_clearance(self):
+        root = Path(__file__).parent
+        iris = root / 'aster-iris'
+        stair = json.loads((iris / 'mill-stair/plan.json').read_text())
+        plan = {tuple(b[:3]): b[3] for b in stair['blocks']}
+        self.assertEqual(Counter(plan.values()), dict(E=80, S=26, N=12, V=12, A=5))
+        limits = set()
+        for directory in [iris, root / 'me-hub/southwest-workshop/service-deck']:
+            deck = json.loads((directory / 'plan.json').read_text())
+            tiles = {tuple(b[:3]): b[3] for b in deck['blocks']}
+            self.assertTrue(tiles.keys().isdisjoint(plan))
+            limits.update(tuple(b[:3]) for b in stair['changes'] if tiles.get(tuple(b[:3])) == 'E')
+        self.assertEqual(limits, {(x, 1, 3) for x in (-21, -20)} | {(-14, -5, z) for z in (5, 6, 7)})
+        for z in range(4, 10):
+            h = 4 - z
+            for x in (-21, -20):
+                self.assertEqual(plan[x, h, z], 'N')
+                self.assertEqual(plan[x, h - 1, z], 'E')
+            for x in (-22, -19):
+                self.assertEqual(plan[x, h + 2, z], 'V')
+                self.assertEqual(plan[x, h + 1, z], 'A' if z == 7 else 'E')
+        walk = [(x, h, z) for (x, h, z), k in plan.items() if k in ('S', 'N') or k == 'A' and h == -6]
+        self.assertEqual(len(walk), 41)
+        for x, h, z in walk:
+            self.assertTrue(all((x, y, z) not in plan for y in range(h + 1, h + 4)))
