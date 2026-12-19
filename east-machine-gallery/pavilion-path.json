@@ -1,0 +1,269 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Installed. The path builder walked both ways and measured 11–14 block light at foot level.",
+  "bounds": [
+    [
+      73,
+      -36,
+      11
+    ],
+    [
+      80,
+      -34,
+      34
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "A": "divinerpg:aqua_lamp@0",
+    "N": "undergroundbiomes:igneous_stone_stairs_north@1",
+    "S": "undergroundbiomes:igneous_stone_stairs_south@1"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "A": {},
+    "N": {
+      "facing": "north",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
+    "S": {
+      "facing": "south",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    }
+  },
+  "blocks": [
+    [
+      80,
+      -35,
+      11,
+      "B",
+      "walk"
+    ],
+    [
+      79,
+      -35,
+      11,
+      "B",
+      "walk"
+    ],
+    [
+      78,
+      -35,
+      11,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -35,
+      11,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -35,
+      12,
+      "N",
+      "stair"
+    ],
+    [
+      77,
+      -36,
+      13,
+      "A",
+      "light"
+    ],
+    [
+      77,
+      -36,
+      14,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      15,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      16,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      17,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      18,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      19,
+      "A",
+      "light"
+    ],
+    [
+      77,
+      -36,
+      20,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      21,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      22,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      23,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      24,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      25,
+      "A",
+      "light"
+    ],
+    [
+      77,
+      -36,
+      26,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      27,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      28,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      29,
+      "B",
+      "walk"
+    ],
+    [
+      77,
+      -36,
+      30,
+      "A",
+      "light"
+    ],
+    [
+      77,
+      -35,
+      31,
+      "S",
+      "stair"
+    ],
+    [
+      77,
+      -34,
+      32,
+      "S",
+      "stair"
+    ],
+    [
+      77,
+      -34,
+      33,
+      "B",
+      "walk"
+    ],
+    [
+      76,
+      -34,
+      33,
+      "B",
+      "walk"
+    ],
+    [
+      75,
+      -34,
+      33,
+      "A",
+      "light"
+    ],
+    [
+      74,
+      -34,
+      33,
+      "B",
+      "walk"
+    ],
+    [
+      73,
+      -34,
+      33,
+      "B",
+      "walk"
+    ],
+    [
+      73,
+      -34,
+      34,
+      "B",
+      "walk"
+    ]
+  ],
+  "notes": [
+    "Begin just south of the gold arch. Walk west across the blue apron and turn south at east 77.",
+    "The first stair descends. Pass four flush lamps on the way to the two ascending steps. Turn west at the top, pass the fifth lamp, then turn south to the chalk floor.",
+    "Keep three blocks of headroom above the turn at east 77, south 11. The tower footing spans the path at height −31."
+  ]
+}

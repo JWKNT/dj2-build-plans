@@ -1,0 +1,150 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Planned. Keep the pavilion path open while fitting the last four cables.",
+  "bounds": [
+    [
+      76,
+      -34,
+      10
+    ],
+    [
+      77,
+      -31,
+      12
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "D": "chisel:tyrian@13"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "D": {
+      "variation": "13"
+    }
+  },
+  "blocks": [
+    [
+      77,
+      -34,
+      10,
+      "B",
+      "post"
+    ],
+    [
+      76,
+      -34,
+      12,
+      "D",
+      "post"
+    ],
+    [
+      77,
+      -33,
+      10,
+      "B",
+      "post"
+    ],
+    [
+      76,
+      -33,
+      12,
+      "D",
+      "post"
+    ],
+    [
+      77,
+      -32,
+      10,
+      "B",
+      "post"
+    ],
+    [
+      76,
+      -32,
+      12,
+      "D",
+      "post"
+    ],
+    [
+      77,
+      -31,
+      10,
+      "B",
+      "post"
+    ],
+    [
+      76,
+      -31,
+      12,
+      "D",
+      "post"
+    ],
+    [
+      77,
+      -31,
+      11,
+      "B",
+      "lintel"
+    ]
+  ],
+  "notes": [
+    "Fit the blue post at south 10 and the graphite post at south 12. The single blue lintel runs above the walkway.",
+    "The Java structure contains only solid blocks. Fit the four Fluix cores separately after the channel check. Verify power before adding the covers.",
+    "Use the east face beside the turn for the lower silver accent. The upper two silver panels line up beneath the blue sill."
+  ],
+  "cables": [
+    {
+      "position": [
+        76,
+        -34,
+        11
+      ],
+      "covers": {
+        "east": "chisel:tyrian@15"
+      }
+    },
+    {
+      "position": [
+        76,
+        -33,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        76,
+        -32,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        76,
+        -31,
+        11
+      ],
+      "covers": {
+        "north": "chisel:tyrian@15",
+        "west": "chisel:tyrian@15"
+      }
+    }
+  ]
+}

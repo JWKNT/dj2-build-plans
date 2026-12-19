@@ -72,6 +72,14 @@ The first five walking blocks sit on the hillside arch. Align this structure at 
 
 The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are complete. Continue to use the ladder for travel and keep the upper deck intact.
 
+### Pavilion path and tower footing
+
+[Path blocks](pavilion-path.json) · [Path structure](pavilion-path.nbt) · [Footing and facade plan](tower-foot.json) · [Footing structure](tower-foot.nbt)
+
+The path is open. Start one block south of the gold arch and turn west. The blue apron leads to a single descending step. Four Aqua Lamps mark the low stretch. Two granite steps rise to the terrace, where a fifth lamp marks the turn toward the chalk floor. The builder measured 11–14 block light along the walk.
+
+The footing is planned. The path turns at (77, −35, 11). Keep the three cells above that tile clear and place the blue lintel at height −31. The two structures align at (73, −36, 11) for the path and (76, −34, 10) for the footing. Install the cable and nine facades separately. Keep the silver strip on the path side flush with the corner.
+
 ### Tower enclosure
 
 [All four walls](tower-windows.json) · [Combined Java structure](tower-windows.nbt) · [Northwest view](tower-windows.svg)
