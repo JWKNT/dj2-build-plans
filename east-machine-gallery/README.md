@@ -183,9 +183,9 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 ![Foundry branch and the eastward extension](foundry-turn.svg)
 
-The cable turns south under the apron at east 28 and runs east along south 10. The last core sits at (40, −1, 10). Its east face stays open. The first new core goes at (41, −1, 10). Check the gap beyond the deck before extending farther.
+The cable turns south under the apron at east 28 and runs east along south 10. The last core sits at (41, −1, 10). Leave its east face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
-The underside is covered through the last core. Use the [Lantern Balcony](../foundry-service-walk/lantern-balcony/) to finish the three west faces at east 28, south 8 through 10, and the 13 south faces from east 28 through 40.
+Use the outer lane of the [Lantern Balcony](../foundry-service-walk/lantern-balcony/) to finish the beam. The west return is covered. Graphite covers the underside through east 40. Add silver south covers at east 28, 34 and 40 above the lamps. The core at east 41 still needs its casing.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 

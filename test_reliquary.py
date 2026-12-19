@@ -63,10 +63,10 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:33])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:34])
         self.assertEqual(path[3:15], [[x, -1, 4] for x in range(17, 29)])
         self.assertEqual(path[15:21], [[28, -1, z] for z in range(5, 11)])
-        self.assertEqual(lots['to_fit'], 167)
+        self.assertEqual(lots['to_fit'], 166)
         covers = [r['covers'] for r in d['installed']]
         self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
         self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
@@ -83,13 +83,16 @@ class Reliquary(unittest.TestCase):
                 accent = face == 'south' and x in (19, 25)
                 self.assertEqual(value, 'chisel:tyrian@15' if accent else 'chisel:tyrian@13')
         for south, panel in enumerate(covers[18:24], 5):
-            expected = {'down'}
-            if south <= 7:
-                expected.add('west')
+            expected = {'down', 'west'}
             if south < 10:
                 expected.add('east')
             self.assertEqual(panel, {face: 'chisel:tyrian@13' for face in expected})
-        self.assertEqual(covers[24:], [{'north': 'chisel:tyrian@13', 'down': 'chisel:tyrian@13'}] * 12)
+        for east, panel in enumerate(covers[24:-1], 29):
+            expected = {'north', 'down'}
+            if east not in (34, 40):
+                expected.add('south')
+            self.assertEqual(panel, {face: 'chisel:tyrian@13' for face in expected})
+        self.assertEqual(covers[-1], {})
         self.assertEqual(path[32:34], [[40, -1, 10], [41, -1, 10]])
         chart = ET.parse(self.root / 'foundry-turn.svg')
         self.assertIn('Foundry cable turn', ''.join(chart.getroot().itertext()))
