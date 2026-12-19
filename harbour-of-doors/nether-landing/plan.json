@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "project": "nether-landing",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      4,
+      0,
+      -4
+    ],
+    [
+      7,
+      8,
+      4
+    ]
+  ],
+  "phases": {
+    "arch": "Set one lamp in the top of each oak recess below the inverted stairs. Place a third above the middle of the stone lintel. Remove all scaffolding.",
+    "floor": "Leave the blue stone between the stair lanes. Pair it with two flush lights and close the remaining gap on the south side in sandstone.",
+    "beam": "Span the foot of the landing with a light between two blocks of sandstone. Keep the stair lanes underneath clear.",
+    "rail": "Add three cracked limestone blocks over the beam to connect the two existing posts."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:sandstone",
+      "meta": 0,
+      "properties": {
+        "type": "sandstone"
+      },
+      "count": 3
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    },
+    "R": {
+      "id": "atum:limestone_cracked",
+      "meta": 0,
+      "properties": {},
+      "count": 3
+    }
+  },
+  "blocks": [
+    [4, 0, -1, "C", "beam"],
+    [6, 0, -1, "L", "floor"],
+    [4, 0, 0, "L", "beam"],
+    [4, 0, 1, "C", "beam"],
+    [6, 0, 1, "L", "floor"],
+    [6, 0, 2, "C", "floor"],
+    [4, 1, -1, "R", "rail"],
+    [4, 1, 0, "R", "rail"],
+    [4, 1, 1, "R", "rail"],
+    [7, 6, -4, "L", "arch"],
+    [7, 6, 4, "L", "arch"],
+    [7, 8, 0, "L", "arch"]
+  ],
+  "changes": [],
+  "protect": [
+    "Obsidian frame and portal",
+    "Komatiite stairs and oak recesses",
+    "Blue stone support",
+    "Mine stair below the court"
+  ],
+  "notes": [
+    "Step out of the Nether gate onto a two-block-deep landing in the [Harbour of Doors](../). Turn either way to reach the court. The rail marks the edge of the mine stair.",
+    "The 14 floor positions measured between 11 and 14 block light, with three clear blocks above the deck. The nine portal blocks, the central support and both stair lanes remain in place."
+  ]
+}

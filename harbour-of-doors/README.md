@@ -16,6 +16,8 @@ The four corner lights mark the beach turn. The north pier now has three clear l
 The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes descend from the upper landing.
 The [North Beach](north-beach/) steps down from the timber path beside the gate at the foot of the stair. The [South Strand](south-strand/) follows the flower garden toward Pearl House.
 
+The [Nether Landing](nether-landing/) joins both sides of the court above the mine stair.
+
 ## Construction progress
 
 ![Verified positions by column](checked.svg)
