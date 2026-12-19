@@ -55,13 +55,23 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(path[-1], self.read('reliquary')['connection']['storage_bus']['position'])
         self.assertEqual(len(set(map(tuple, path))), len(path))
         self.assertEqual(len(path)-2, d['count'])
-        self.assertEqual(d['count'], 200)
+        self.assertEqual(d['count'], 202)
         lots = d['lots']
         self.assertEqual(lots['crafts']*lots['yield_per_craft'], d['count']+lots['spare_cable'])
         def gap(a,b):
             return sum(abs(i-j) for i,j in zip(a,b))
         self.assertTrue(all(gap(p,q)==1 for p,q in zip(path,path[1:])))
         self.assertTrue(all(gap(p,q)>1 for p in path[1:] for q in hub['transport']))
+        self.assertTrue(all(gap(a,b) > 1 for i,a in enumerate(path) for b in path[i+2:]))
+        tower = self.read('tower-windows')['blocks']
+        glass = [r[:3] for r in tower if r[3] == 'G']
+        self.assertTrue(glass)
+        self.assertTrue(all(gap(p,q) > 1 for p in path for q in glass))
+        pier = {y for x,y,z,c,role in tower if x == 77 and z == 11 and role == 'pier'}
+        self.assertEqual(pier, set(range(-30, 0)))
+        self.assertTrue(all([76,y,11] in path for y in pier))
+        self.assertIn([76,-100,10], path)
+        self.assertFalse(any([76,y,11] in path for y in (-108,-109)))
         structures = {(38,-1,z) for z in range(2,7)}
         for f in self.root.glob('*.json'):
             plan = json.loads(f.read_text())
@@ -128,3 +138,16 @@ class Reliquary(unittest.TestCase):
         for q in d['doorway'] + [[x,y,z] for x,z in ((85,30),(84,34)) for y in (-119,-120)]:
             self.assertNotIn(tuple(q), walls)
         ET.parse(self.root / 'ninefold-walls.svg')
+
+    def test_ninefold_survey(self):
+        full = self.read('ninefold-full')
+        field = full['survey']
+        self.assertEqual(field['positions'], sum(field[k] for k in
+                         ('floor', 'ceiling', 'wall_positions', 'clear_air')))
+        self.assertEqual(field['clear_air'], 9 * 9 * 5)
+        self.assertEqual(field['wall_positions'], 4 * 9 * 5)
+        self.assertEqual(field['lamps_at_level_15'], 9)
+        for row, predicted in zip(field['levels'], self.read('ninefold')['predicted_foot_light']):
+            self.assertEqual(len(row), 9)
+            self.assertTrue(all(a >= b >= 8 for a, b in zip(row, predicted)))
+        self.assertEqual(len(field['levels']), 9)

@@ -1284,11 +1284,121 @@
       "inlay"
     ]
   ],
-  "status": "Construction plan. The team is keeping the chamber lit and inactive.",
+  "status": "Built and checked. Leave the lights on until the team commissions the room.",
   "notes": [
     "Place only the listed inlays and ceiling tiles. Leave all other positions as found.",
     "The two brass marks on the east elevation show the nickel stones after relocation. Keep both intact.",
     "Check for fluids and concealed devices behind each facing before replacing any block. Keep the southeast corner sealed.",
     "The doorway opens to the existing two-door vestibule. Keep the door at the far end shut while crossing."
-  ]
+  ],
+  "survey": {
+    "order": "Rows run north to south. Each row starts at the west wall.",
+    "levels": [
+      [
+        8,
+        9,
+        9,
+        10,
+        11,
+        10,
+        9,
+        9,
+        8
+      ],
+      [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      [
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8
+      ],
+      [
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8
+      ],
+      [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      [
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8
+      ],
+      [
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8
+      ],
+      [
+        9,
+        10,
+        9,
+        9,
+        10,
+        9,
+        9,
+        10,
+        9
+      ],
+      [
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8
+      ]
+    ],
+    "positions": 747,
+    "clear_air": 405,
+    "floor": 81,
+    "wall_positions": 180,
+    "ceiling": 81,
+    "lamps_at_level_15": 9
+  }
 }

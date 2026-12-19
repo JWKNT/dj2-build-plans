@@ -179,6 +179,8 @@ Apply the Reliquary after the original cabinet frames and end panels. The two ba
 
 Align the structure at (77, −121, 13). It records all 32 units empty. In an existing world, fit only the 24 positions listed under `replaced`. Leave the center units and any stored items alone. The south lintel holds the drawer controller and six connecting trim blocks. Frame the controller with the same granite and bone before depositing items. The storage bus and ME feed are pending.
 
+The planned cable follows the southwest corner pier at east 76, south 11 to keep all 18 panes in the adjacent window column clear. Below the tower it steps north at height −100 to avoid the silver vein. The 202 cable positions fit 34 batches of six with two left over. Before cutting, check the spare channel and every concealed crossing on site. The proposed bus replaces the silver facing above the controller. Finish the exposed face with a matching facade.
+
 ![Both drawer walls and the clear aisle](reliquary.svg)
 
 ### Original cabinet frames
@@ -219,7 +221,7 @@ Both doors were opened, closed and checked in place. Cross one at a time. The do
 
 [Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
 
-Work is underway beyond the Reliquary. Align the ceiling at (76, −117, 25) and keep the nine-by-nine floor clear. The lamps sit above the centers of nine three-by-three squares. The floor light estimates assume an unobstructed room. Confirm the actual levels on site and keep the room lit and inactive.
+The chamber is built and lit. The ceiling starts at (76, −117, 25). Nine lamps sit over the centers of nine three-by-three squares. With the work torches removed, the 81 floor positions measured 8 to 11 at foot height. The five blocks above each floor tile are clear. Keep the room lit and inactive until the team is ready to commission it.
 
 ![Ninefold ceiling and material quantities](ninefold.svg)
 
