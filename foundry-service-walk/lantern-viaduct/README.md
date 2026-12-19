@@ -12,11 +12,11 @@ Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separat
 
 ## Walkway and tower approach
 
-The [field survey](progress.json) confirms **274 of 300** final blocks. The wider stair uses the full width of the window. One graphite block that counted toward the narrower design now serves as a temporary guard.
+The [field survey](progress.json) confirms **278 of 300** final blocks. The wider stair uses the full width of the window. One graphite block that counted toward the narrower design now serves as a temporary guard.
 
-Keep both guards at east 73, height −4 in place until the stairs and cable enclosure are secure. Recover the graphite at south 9 and the glass at south 10 with Silk Touch. Leave the graphite at south 11 in place.
+The final two graphite beam blocks and both gold-edged glass caps at east 74 are in place. The remaining 22 blocks form the stair, supports and rails. Keep both guards at east 73, height −4 in place until the stairs and cable enclosure are secure. Recover the graphite at south 9 and the glass at south 10 with Silk Touch. Leave the graphite at south 11 in place.
 
-The [west span](west-span.svg) and [east span](east-span.svg) show all 92 walking positions checked after fitting the cable. Block light measured 9 to 14. The 31 cores at east 42 through 72 have graphite covers on the north and underside. Four silver covers on the south face mark the floor lamps. The feed still needs its connection to the vault.
+The [west span](west-span.svg) and [east span](east-span.svg) show all 92 walking positions checked after fitting the cable. Block light measured 9 to 14. The 34 cores at east 42 through 75 have graphite covers on the north and underside. Four silver covers on the south face mark the floor lamps. The cable turns down along the tower pier. The last fitted core at (76, −5, 11) still needs its north cover. The feed still needs its connection to the vault.
 
 The [lighting plan](lighting.svg) shows the center lane. With both stair lanes built, the model predicts a minimum of 9 across 100 walking positions. Check the stairs again in the world after removing the guards.
 

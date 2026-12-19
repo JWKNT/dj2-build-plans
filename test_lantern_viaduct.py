@@ -61,10 +61,11 @@ class Viaduct(unittest.TestCase):
         plan = json.loads((folder / 'plan.json').read_text())
         built = json.loads((folder / 'progress.json').read_text())
         self.assertEqual(built['pending_replacements'], [])
-        end = max(r[0] for r in built['blocks'])
+        end = max(r[0] for r in built['temporary'])
         self.assertEqual(end, 73)
-        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= end])
-        self.assertEqual(built['installed'], 274)
+        extra = {(74, 0, 10), (75, 0, 10), (74, -4, 8), (74, -4, 11)}
+        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= end or tuple(r[:3]) in extra])
+        self.assertEqual(built['installed'], 278)
         lamps = {tuple(r[:3]) for r in plan['blocks'] if r[3] == 'A'}
         self.assertEqual(lamps, {(x, -5, 10) for x in (44, 52, 60, 68)}
                          | {(x, 0, 10) for x in (43, 64, 72)} | {(76, -7, 10)})
