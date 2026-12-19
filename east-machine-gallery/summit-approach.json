@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Planned extension to the installed center path.",
+  "status": "Installed and verified. All 84 path and landing blocks match the plans, with three blocks of headroom and block light of 10–14 at foot level.",
   "base": "pavilion-path.json",
   "bounds": [
     [

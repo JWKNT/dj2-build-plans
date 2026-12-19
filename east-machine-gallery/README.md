@@ -84,7 +84,7 @@ The footing is installed. The path turns at (77, −35, 11). The three blocks be
 
 [Extra paving and stairs](summit-approach.json) · [Java structure](summit-approach.nbt) · [Summit deck](../summit-deck/)
 
-The planned extension adds 48 full blocks and five steps to the 31-block pavilion path. Align its northwest lower corner at (72, −36, 12). The original path and the new structure occupy separate cells. Both use the hall reference tile. The summit deck file uses a separate origin at Pearl House.
+The extension adds 48 full blocks and five steps to the 31-block pavilion path. All 84 positions were checked in place, including stair orientation and three blocks of headroom. Block light at foot level ranged from 10 to 14. Align its northwest lower corner at (72, −36, 12). The original path and the new structure occupy separate cells. Both use the hall reference tile. The summit deck file uses a separate origin at Pearl House.
 
 ![Combined plan and profile of the summit walk](summit-approach.svg)
 
