@@ -187,7 +187,11 @@ The cable turns south under the apron at east 28 and runs east along south 10. I
 
 The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The silver band at height −8 sits immediately below the bridge. The other two bands line up with the gold lights at −16 and −28. Graphite covers the remaining exposed faces. Keep the stair landing and the blue window sill clear.
 
-**Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
+**Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. The cable turns west at the top and runs north above the drawer aisle. The last installed core sits at (79, −116, 11). Its north face is open. The next four blocks extend west from (79, −116, 10) to (76, −116, 10).
+
+**Riser chamber.** [Exact blocks](riser-chamber.json) · [Java structure](riser-chamber.nbt)
+
+Align the template at (74, −115, 8). The 33 blocks include a graphite ceiling, two illuminated windows and three recessed gold lamps. Each window faces a torch on a granite shelf. Fit the torches before the glass. The cable is a separate layer. Keep the granite at (75, −116, 10) in place to hold back the water. Leave the approach from the ladder clear until the riser is connected.
 
 The planned cable follows the southwest corner pier at east 76, south 11 beside the tower windows. The two lanes of the viaduct reuse the silver and blue sills at south 9 and 10. The opening spans three blocks above each sill. Below the tower it steps north at height −100 to avoid the silver vein. Check the channel and concealed crossings on site before cutting.
 
@@ -196,8 +200,8 @@ The planned cable follows the southwest corner pier at east 76, south 11 beside 
 | Between the terminal and bus | 202 |
 | Inside the bus block | 1 |
 | Total needed | 203 |
-| Installed | 102 |
-| Still to fit | 101 |
+| Installed | 113 |
+| Still to fit | 90 |
 | Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)

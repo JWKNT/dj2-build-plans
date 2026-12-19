@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "102 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
+  "status": "113 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
   "source": [
     15,
     0,
@@ -230,15 +230,15 @@
     "spare_cable": 1,
     "bus_core": 1,
     "total_cable": 203,
-    "already_fitted": 102,
-    "to_fit": 101
+    "already_fitted": 113,
+    "to_fit": 90
   },
   "instructions": [
     "The branch leaves the foundry terminal above the P2P tunnel. Follow south 4 east to the bend at (28, −1, 4). Match the silver accents to the aisle lamps at east 19 and 25.",
     "The feeder reaches (76, −30, 11). The north, west and south faces match the graphite and silver trim of the viaduct. Silver bands at heights −8, −16 and −28 mark the upper landing and the two illuminated floors. Leave the bottom face open for the next cable at height −31.",
     "At east 76 turn one block south to south 11. Drop against the solid corner pier. Preserve the blue window sill at east 77, south 10. At height −100 step north one block to south 10 before descending past the silver vein. Leave both ladders intact.",
     "The region survey shows a cavity at offsets −114 to −112. Close the sides of the shaft before working over it. Keep footing independent of the cable.",
-    "Turn east at height −116, then south at east 79 above the west vault shoulder. Connect to the west face of the existing cable at (80, −116, 21). Leave the four cores, the two silver north covers and the downward bus in place.",
+    "At height −116 continue east to (79, −116, 10). Turn south to meet the exposed north end of the vault run at (79, −116, 11). The rest of this row and the drop to the storage bus are in place. Leave the wall lights, the drawer roof and the ladder intact.",
     "Check the branch and both banks before connecting. After power and channel checks, verify a drawer at each end independently."
   ],
   "installed": [
@@ -275,6 +275,94 @@
         80,
         -116,
         21
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        21
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        20
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        19
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        18
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        17
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        16
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        15
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        14
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        13
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        12
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        11
       ],
       "covers": {}
     },
@@ -1443,5 +1531,6 @@
         "west": "chisel:tyrian@13"
       }
     }
-  ]
+  ],
+  "service": "riser-chamber.json"
 }

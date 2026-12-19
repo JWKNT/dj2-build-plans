@@ -11,6 +11,33 @@ class Reliquary(unittest.TestCase):
     def read(self, key):
         return json.loads((self.root / (key + '.json')).read_text())
 
+    def test_riser_chamber(self):
+        from test_tower_windows import structure
+        route = self.read('reliquary-feed')
+        chamber = self.read(Path(route['service']).stem)
+        self.assertEqual(chamber['anchor'], route['anchor'])
+        plan = {tuple(r[:3]): r[3] for r in chamber['blocks']}
+        self.assertEqual(len(plan), len(chamber['blocks']))
+        self.assertEqual(Counter(plan.values()), dict(D=20, T=2, G=8, L=3))
+        self.assertTrue(set(plan).isdisjoint(map(tuple, route['route'])))
+        self.assertNotIn((75, -116, 10), plan)
+        for z in (9, 11):
+            self.assertEqual(plan[75, -114, 2*z-10], 'T')
+            for x in (75, 76):
+                self.assertEqual([plan[x,h,z] for h in (-114,-113,-112)], ['G','G','D'])
+        for z in (11, 15, 20):
+            self.assertEqual(plan[80, -115, z], 'L')
+        nbt = structure(self.root / 'riser-chamber.nbt')
+        self.assertEqual(nbt['size'], [7, 5, 13])
+        self.assertEqual(nbt['entities'], [])
+        for row in nbt['blocks']:
+            loc = tuple(a+b for a,b in zip(chamber['bounds'][0], row['pos']))
+            code = plan.pop(loc)
+            state = nbt['palette'][row['state']]
+            self.assertEqual(state['Name'], chamber['palette'][code].split('@')[0])
+            self.assertEqual(state['Properties'], chamber['properties'][code])
+        self.assertFalse(plan)
+
     def test_cabinet_overlay(self):
         d = self.read('reliquary')
         old = {}
@@ -63,14 +90,17 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:99])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-16:-1] + path[1:99])
         self.assertEqual(path[3:15], [[x, -1, 4] for x in range(17, 29)])
         self.assertEqual(path[15:21], [[28, -1, z] for z in range(5, 11)])
-        self.assertEqual(lots['to_fit'], 101)
+        self.assertEqual(lots['to_fit'], 90)
         guide = (self.root / 'README.md').read_text()
         self.assertIn(f"| Installed | {lots['already_fitted']} |", guide)
         self.assertIn(f"| Still to fit | {lots['to_fit']} |", guide)
-        covers = [r['covers'] for r in d['installed']]
+        self.assertEqual([r['position'] for r in d['installed'][4:15]],
+                         [[79, -116, z] for z in range(21, 10, -1)])
+        self.assertTrue(all(not r['covers'] for r in d['installed'][4:15]))
+        covers = [r['covers'] for r in d['installed'][:4] + d['installed'][15:]]
         self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
         self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
         for x, panel in enumerate(covers[6:18], 17):
