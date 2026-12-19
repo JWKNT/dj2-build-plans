@@ -22,6 +22,8 @@ The shell is complete. Both road arches connect the press room to the furnace ba
 
 After the scaffolding came down, all 119 road positions were open with block light 11–14. Keep the seven lanes through the arches open.
 
+The north face of the first input plinth carries the [feed directory](equipment.json). **Line 03 takes plates for wire.** Use ingots on lines 01, 02 and 04.
+
 Feed the **west hoppers** from the outer aisle and collect from the **east iron chests**. From the road, the first pair makes plates and gears. Cross the two open lanes to reach wire and rods. The [port details](equipment.json) include the labels on the graphite plinths. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 
 The [insulated supply](arc-power.json) crosses the road overhead, runs along the west side of the bay and drops from the rear relay to the middle input. The two rear service lanes are open and measured 12–14 at foot level.

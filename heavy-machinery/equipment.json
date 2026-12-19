@@ -610,5 +610,25 @@
       "",
       ""
     ]
+  },
+  "feed_directory": {
+    "xyz": [
+      50,
+      1,
+      5
+    ],
+    "support": [
+      50,
+      1,
+      6
+    ],
+    "block": "minecraft:wall_sign",
+    "facing": "north",
+    "lines": [
+      "IN WEST: ingots",
+      "01 Plate 02 Gear",
+      "03 Wire: PLATES",
+      "04 Rods"
+    ]
   }
 }
