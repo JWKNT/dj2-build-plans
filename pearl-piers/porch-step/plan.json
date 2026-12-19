@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "project": "porch-step",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the same center floor tile as Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -11
+    ],
+    [
+      1,
+      0,
+      -11
+    ]
+  ],
+  "phases": {
+    "crossing": "Set a straight row of bottom oak stairs facing south. The low edge faces the court and the upper edge meets the lamp walk."
+  },
+  "palette": {
+    "A": {
+      "id": "minecraft:oak_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [-1, 0, -11, "A", "crossing"],
+    [0, 0, -11, "A", "crossing"],
+    [1, 0, -11, "A", "crossing"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing lamps and walk",
+    "Water beneath the deck"
+  ],
+  "notes": [
+    "This short crossing connects to the [Pearl Piers](../)."
+  ]
+}

@@ -8,6 +8,8 @@ Anchor at the same center floor tile as Pearl House. North is up. Count east fro
 
 The lamp walk and brackets are complete. The frame builder completed the east crossing and walked it both ways. Its three tiles measured 11, 11 and 12 for block light. The lead builder will verify footing depths from the water before placing the piers.
 
+The [porch step](porch-step/) links the court to the lamp walk.
+
 ## Construction order
 
 1. **walk** (19) Complete. A three-wide landing leads up to a pair of flush lamps. The last row of oak meets the north edge of the plinth.
