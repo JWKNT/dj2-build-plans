@@ -1,6 +1,6 @@
 # Cloud Court
 
-**In progress** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -8,7 +8,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 Follow [Cloud Walk](../cloud-walk/) north from the Foundry. Its center lane lines up with the white center of the floor at east 23, north 20. The court faces south. Use the same controller origin for both builds.
 The brick border follows a clipped square. Eight lamps alternate between the four points of the white sun and its diagonals. Keep the three lanes at the south entrance open.
-The Sun Altar belongs at the north end. The Enchanter goes on the west and the Freezer on the east. Keep all three machines available at their existing stations until the court is ready.
+The Sun Altar stands under the gold sun at the north end. The Enchanter sits under the west arch and the Freezer under the east arch. Both inventories were reopened after the move and their fuel stacks verified.
+All 245 architectural blocks matched the plan. Before the stations went in, the 163 exposed top surfaces measured block light 9 to 14. After installation, all 109 open floor positions measured 10 to 14.
 The [station offsets](stations.json) use the controller origin. The three purple cubes in the views mark the working stations. They are separate from the architectural shell. The five building materials include one block of gold.
 ![Cloud Court from the bridge](front.svg)
 ![View from above the west side](court.svg)
