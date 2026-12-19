@@ -169,6 +169,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Forge crossing](forge-crossing/) | 2 | Built. Carved stone crossing and paired blue lamps at the workshop junction. | The cincinnasite forge beneath the heater |
 | [Sky display](sky-display/) | 1 | Built. Stepped display with a recessed blue panel and an open center for the orb. | The center section of the five-block dining table, at tabletop block height |
 | [Golden Hares](golden-hares/) | 1 | Built. Two inward-facing rabbits and a pair of paw prints on the floor lamps. | The west-facing gift chest beside the trophy alcove |
+| [Trophy Vault](trophy-vault/) | 1 | Built. A prismarine diamond above the gallery between the hares and the studio. | The west-facing gift chest beside the trophy alcove |
 | [Kiln road](kiln-road/) | 1 | Built. Two open lanes past dispatch and a carved road from the west stair to the forge. | The cincinnasite forge beneath the heater |
 | [Kiln bench](kiln-bench/) | 1 | Built. Staggered birch drawers and a raised quern under blue ceiling plates. | The cincinnasite forge beneath the heater |
 | [Mill turn](mill-turn/) | 1 | Built. Two-lane landing with a checkerboard turn and level edge by the preheater. | The cincinnasite forge beneath the heater |

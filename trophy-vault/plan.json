@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "project": "trophy-vault",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the west-facing gift chest beside the trophy alcove",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -6,
+      4,
+      -3
+    ],
+    [
+      0,
+      4,
+      3
+    ]
+  ],
+  "phases": {
+    "light": "Align the glowstone three blocks west of the gift chest and four blocks above it.",
+    "stone": "Set the twelve prismarine bricks around the light, then trace the diamond in pale limestone.",
+    "edge": "Use graphite Tyrian to frame the diamond. Leave the four outer corners open."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 20
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    },
+    "P": {
+      "id": "minecraft:prismarine",
+      "meta": 1,
+      "properties": {
+        "variant": "prismarine_bricks"
+      },
+      "count": 12
+    },
+    "W": {
+      "id": "atum:limestone",
+      "meta": 0,
+      "properties": {
+        "contains_scarab": "false"
+      },
+      "count": 12
+    }
+  },
+  "blocks": [
+    [-5, 4, -3, "E", "edge"],
+    [-4, 4, -3, "E", "edge"],
+    [-3, 4, -3, "W", "stone"],
+    [-2, 4, -3, "E", "edge"],
+    [-1, 4, -3, "E", "edge"],
+    [-6, 4, -2, "E", "edge"],
+    [-5, 4, -2, "E", "edge"],
+    [-4, 4, -2, "W", "stone"],
+    [-3, 4, -2, "P", "stone"],
+    [-2, 4, -2, "W", "stone"],
+    [-1, 4, -2, "E", "edge"],
+    [0, 4, -2, "E", "edge"],
+    [-6, 4, -1, "E", "edge"],
+    [-5, 4, -1, "W", "stone"],
+    [-4, 4, -1, "P", "stone"],
+    [-3, 4, -1, "P", "stone"],
+    [-2, 4, -1, "P", "stone"],
+    [-1, 4, -1, "W", "stone"],
+    [0, 4, -1, "E", "edge"],
+    [-6, 4, 0, "W", "stone"],
+    [-5, 4, 0, "P", "stone"],
+    [-4, 4, 0, "P", "stone"],
+    [-3, 4, 0, "L", "light"],
+    [-2, 4, 0, "P", "stone"],
+    [-1, 4, 0, "P", "stone"],
+    [0, 4, 0, "W", "stone"],
+    [-6, 4, 1, "E", "edge"],
+    [-5, 4, 1, "W", "stone"],
+    [-4, 4, 1, "P", "stone"],
+    [-3, 4, 1, "P", "stone"],
+    [-2, 4, 1, "P", "stone"],
+    [-1, 4, 1, "W", "stone"],
+    [0, 4, 1, "E", "edge"],
+    [-6, 4, 2, "E", "edge"],
+    [-5, 4, 2, "E", "edge"],
+    [-4, 4, 2, "W", "stone"],
+    [-3, 4, 2, "P", "stone"],
+    [-2, 4, 2, "W", "stone"],
+    [-1, 4, 2, "E", "edge"],
+    [0, 4, 2, "E", "edge"],
+    [-5, 4, 3, "E", "edge"],
+    [-4, 4, 3, "E", "edge"],
+    [-3, 4, 3, "W", "stone"],
+    [-2, 4, 3, "E", "edge"],
+    [-1, 4, 3, "E", "edge"]
+  ],
+  "changes": [],
+  "protect": [
+    "Dining floor, seats and tables",
+    "Gift chest, sign, trophies and back wall",
+    "Golden Hares",
+    "Studio, painting and skylight"
+  ],
+  "notes": [
+    "Stand between the [Golden Hares](../golden-hares/) and the studio. The plan shows the ceiling from above with north at the top. The diamond is symmetric when viewed from below.",
+    "Fit the blocks to the underside of the existing dining floor. The arch to the east frames the gift. Keep the timber around the [trophy lamps](../dining-soffit/) clear on the south side.",
+    "All 45 positions were checked against the finished vault. All 42 open floor tiles had four blocks of headroom. Block light at foot level ranged from 10 to 14."
+  ]
+}

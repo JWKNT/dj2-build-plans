@@ -1543,6 +1543,16 @@
       "blocks": 4
     },
     {
+      "id": "trophy-vault",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the west-facing gift chest beside the trophy alcove",
+      "plan": "trophy-vault/plan.json",
+      "structure": "trophy-vault/structure.nbt",
+      "blocks": 45
+    },
+    {
       "id": "kiln-road",
       "revision": 1,
       "status": "Built",
