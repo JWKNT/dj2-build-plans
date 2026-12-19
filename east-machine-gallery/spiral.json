@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "The upper stair is open between the deck and hillside crossing. The lower flights remain unfinished.",
+  "status": "The first 48 positions are open from the deck to the hillside. Take the south ladder for the lower gallery.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -4120,6 +4120,55 @@
       10,
       "B",
       13
+    ],
+    [
+      79,
+      -29,
+      10,
+      "E",
+      14
+    ],
+    [
+      78,
+      -30,
+      10,
+      "L",
+      14
+    ],
+    [
+      78,
+      -30,
+      9,
+      "S",
+      13
+    ],
+    [
+      78,
+      -31,
+      8,
+      "S",
+      14
+    ],
+    [
+      78,
+      -32,
+      7,
+      "S",
+      12
+    ],
+    [
+      78,
+      -33,
+      6,
+      "B",
+      10
+    ],
+    [
+      79,
+      -33,
+      6,
+      "W",
+      11
     ]
   ]
 }

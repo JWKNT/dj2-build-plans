@@ -32,7 +32,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open from the deck to the hillside crossing.** The 41 positions from (80, 0, 6) to (80, −29, 10) were walked both ways. Each had three clear blocks overhead. Block light measured 10–14. Take the south ladder for the lower gallery.
+**Open from the deck to the hillside.** The first 48 positions from (80, 0, 6) through (79, −33, 6) are in place. We walked from the deck down to the west-facing granite step. Each tread had three blocks of headroom and measured 10–14 for block light. Take the south ladder for the lower gallery.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -44,7 +44,7 @@ The five original deck tiles listed in the JSON were recovered. Their replacemen
 
 [Support positions](upper-supports.json) · [Java structure](upper-supports.nbt)
 
-28 of 29 silver Tyrian supports are installed, including the support under the west-facing entrance step. Each sits immediately under a black granite step. The blue corners and gold lamps interrupt the silver line at each turn. Align at (78, −31, 6).
+All 29 silver Tyrian supports are installed, including the support under the west-facing entrance step. Each sits immediately under a black granite step. The blue corners and gold lamps interrupt the silver line at each turn. Align at (78, −31, 6).
 
 The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Keep both ladders available.
 
@@ -183,9 +183,9 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 ![Foundry branch and the eastward extension](foundry-turn.svg)
 
-The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The last core sits at (76, −7, 11). Keep the bottom face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
+The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The last core sits at (76, −30, 11). Keep the bottom face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
-The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The first five vertical segments have graphite on the west and south. Graphite on the north face continues down to height −6 to guard the landing. Two south faces at heights −6 and −7 remain visible from outside. The stair is open.
+The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The silver band at height −8 sits immediately below the bridge. The other two bands line up with the gold lights at −16 and −28. Graphite covers the remaining exposed faces. Keep the stair landing and the blue window sill clear.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 
@@ -196,8 +196,8 @@ The planned cable follows the southwest corner pier at east 76, south 11 beside 
 | Between the terminal and bus | 202 |
 | Inside the bus block | 1 |
 | Total needed | 203 |
-| Installed | 79 |
-| Still to fit | 124 |
+| Installed | 102 |
+| Still to fit | 101 |
 | Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)

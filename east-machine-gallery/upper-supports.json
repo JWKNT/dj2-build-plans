@@ -233,10 +233,10 @@
       10
     ]
   ],
-  "status": "28 of 29 fitted. The west support below the hillside crossing awaits the next flight.",
+  "status": "All 29 silver supports are installed, including the west step at the hillside.",
   "notes": [
     "Fit one silver Tyrian block directly beneath each listed black granite step. The corner lamps and blue landings interrupt the silver line.",
-    "Keep both ropes clear and close both hatches after use. The west-facing stair at the entrance rests on the silver block at (81, \u22121, 6)."
+    "Keep both ropes clear and close both hatches after use. The west-facing stair at the entrance rests on the silver block at (81, −1, 6)."
   ],
   "verified_supports": [
     [
@@ -377,6 +377,11 @@
     [
       82,
       -28,
+      9
+    ],
+    [
+      78,
+      -31,
       9
     ]
   ]

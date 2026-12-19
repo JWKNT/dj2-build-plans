@@ -197,13 +197,15 @@ class TowerWindows(unittest.TestCase):
     def test_measured_turns(self):
         stair = read(self.depths['stair'])
         readings = stair['walked_upper']
-        self.assertEqual([r[:4] for r in readings], [r[:4] for r in stair['blocks'][:41]])
-        self.assertEqual(len(readings), 41)
-        self.assertEqual([r[:4] for r in readings[6:]], [r[:4] for r in stair['blocks'][6:41]])
-        self.assertTrue(all(8 <= r[4] <= 15 for r in readings))
+        self.assertEqual([r[:4] for r in readings], [r[:4] for r in stair['blocks'][:48]])
+        self.assertEqual(len(readings), 48)
+        self.assertEqual([r[:4] for r in readings[6:]], [r[:4] for r in stair['blocks'][6:48]])
+        self.assertTrue(all(10 <= r[4] <= 14 for r in readings))
         trims = read(self.depths['upper_supports'])
-        self.assertCountEqual(trims['verified_supports'],
-                              [[x, h-1, z] for x, h, z, c, _ in readings[:-3] if c in 'NEWS'])
+        self.assertCountEqual(trims['verified_supports'], [r[:3] for r in trims['blocks']])
+        self.assertEqual(readings[-1][:4], [79, -33, 6, 'W'])
+        self.assertTrue(all([x, h + 1, z] in [r[:3] for r in readings]
+                            for x, h, z in trims['verified_supports']))
 
     def test_inner_rails(self):
         name = self.depths['upper_guards']
