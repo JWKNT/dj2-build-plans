@@ -11,6 +11,8 @@ Check that the quern has no contents or unfinished work before lifting it. Set i
 Use seven birch boards and two chests to craft both drawers together. The structure shows cabinet geometry only. Fit the birch drawers by hand and preserve the machines and inventories separately.
 The [access checks](access.json) record seven visible targets from each of two standing positions. Keep both tool tops, the wheel output and all four drawer fronts within reach.
 
+The [third lane](passage.json) passes below the west stair rail. The steps and working machines stay in place. The silver cap and lamp now hang above the aisle. Read the Stone Line sign on the east post. All three lanes have two clear blocks throughout, with light from 10 to 13 at foot level.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.

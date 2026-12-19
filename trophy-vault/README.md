@@ -10,6 +10,8 @@ Stand between the [Golden Hares](../golden-hares/) and the studio. The plan show
 Fit the blocks to the underside of the existing dining floor. The arch to the east frames the gift. Keep the timber around the [trophy lamps](../dining-soffit/) clear on the south side.
 All 45 positions were checked against the finished vault. All 42 open floor tiles had four blocks of headroom. Block light at foot level ranged from 10 to 14.
 
+The [studio passage](passage.json) is open. The old six-block counter and its empty chest have been collected. Keep the six lanes clear between the studio and the gallery. The gift chest and sign remain in the alcove.
+
 ## Construction order
 
 1. **light** (1) Align the glowstone three blocks west of the gift chest and four blocks above it.

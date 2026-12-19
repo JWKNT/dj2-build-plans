@@ -1,0 +1,266 @@
+{
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "changes": [
+    {
+      "offset": [
+        3,
+        -1,
+        -14
+      ],
+      "before": "minecraft:wall_sign[facing=north]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        -2,
+        -13
+      ],
+      "before": "chisel:glowstone1[variation=15]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        -1,
+        -13
+      ],
+      "before": "chisel:tyrian[variation=15]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        -2,
+        -12
+      ],
+      "before": "chisel:tyrian[variation=13]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        -1,
+        -12
+      ],
+      "before": "chisel:tyrian[variation=11]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        1,
+        -12
+      ],
+      "before": "minecraft:air",
+      "after": "chisel:glowstone1[variation=15]"
+    },
+    {
+      "offset": [
+        3,
+        2,
+        -12
+      ],
+      "before": "minecraft:air",
+      "after": "chisel:tyrian[variation=15]"
+    },
+    {
+      "offset": [
+        3,
+        -2,
+        -11
+      ],
+      "before": "chisel:tyrian[variation=13]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        -1,
+        -11
+      ],
+      "before": "chisel:tyrian[variation=13]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        6,
+        -1,
+        -14
+      ],
+      "before": "minecraft:air",
+      "after": "minecraft:wall_sign[facing=north]"
+    }
+  ],
+  "foot_cells": [
+    "east",
+    "up",
+    "south",
+    "block_light"
+  ],
+  "clear_height": 2,
+  "passage": [
+    [
+      1,
+      -2,
+      -15,
+      10
+    ],
+    [
+      2,
+      -2,
+      -15,
+      11
+    ],
+    [
+      3,
+      -2,
+      -15,
+      12
+    ],
+    [
+      1,
+      -2,
+      -14,
+      11
+    ],
+    [
+      2,
+      -2,
+      -14,
+      12
+    ],
+    [
+      3,
+      -2,
+      -14,
+      13
+    ],
+    [
+      1,
+      -2,
+      -13,
+      10
+    ],
+    [
+      2,
+      -2,
+      -13,
+      11
+    ],
+    [
+      3,
+      -2,
+      -13,
+      12
+    ],
+    [
+      1,
+      -2,
+      -12,
+      10
+    ],
+    [
+      2,
+      -2,
+      -12,
+      11
+    ],
+    [
+      3,
+      -2,
+      -12,
+      12
+    ],
+    [
+      1,
+      -2,
+      -11,
+      11
+    ],
+    [
+      2,
+      -2,
+      -11,
+      12
+    ],
+    [
+      3,
+      -2,
+      -11,
+      13
+    ],
+    [
+      1,
+      -2,
+      -10,
+      11
+    ],
+    [
+      2,
+      -2,
+      -10,
+      12
+    ],
+    [
+      3,
+      -2,
+      -10,
+      13
+    ],
+    [
+      1,
+      -2,
+      -9,
+      12
+    ],
+    [
+      2,
+      -2,
+      -9,
+      11
+    ],
+    [
+      3,
+      -2,
+      -9,
+      12
+    ],
+    [
+      1,
+      -2,
+      -8,
+      11
+    ],
+    [
+      2,
+      -2,
+      -8,
+      10
+    ],
+    [
+      3,
+      -2,
+      -8,
+      11
+    ]
+  ],
+  "sign": {
+    "offset": [
+      6,
+      -1,
+      -14
+    ],
+    "text": [
+      "STONE LINE",
+      "15 south",
+      "Cobble left",
+      "Stone right"
+    ]
+  }
+}
