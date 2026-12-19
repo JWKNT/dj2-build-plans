@@ -56,21 +56,29 @@ class Viaduct(unittest.TestCase):
         folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
         plan = json.loads((folder / 'plan.json').read_text())
         built = json.loads((folder / 'progress.json').read_text())
-        swaps = {tuple(row[:3]): row[3:] for row in built['pending_replacements']}
-        self.assertEqual(swaps, {(43, 0, 10): ['chisel:glowstone1@15', 'A'],
-                                 (44, -5, 10): ['chisel:glowstone1@15', 'A']})
-        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= 45 and tuple(r[:3]) not in swaps])
+        self.assertEqual(built['pending_replacements'], [])
+        end = max(r[0] for r in built['blocks'])
+        self.assertEqual(end, 57)
+        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= end])
+        self.assertEqual(built['installed'], 121)
         lamps = {tuple(r[:3]) for r in plan['blocks'] if r[3] == 'A'}
         self.assertEqual(lamps, {(x, -5, 10) for x in (44, 52, 60, 68)}
                          | {(x, 0, 10) for x in (43, 64, 72)} | {(76, -7, 10)})
-        self.assertLessEqual(set(swaps), lamps)
+        live_lamps = {tuple(r[:3]) for r in built['blocks'] if r[3] == 'A'}
+        self.assertEqual(live_lamps, {(43, 0, 10), (44, -5, 10), (52, -5, 10)})
         self.assertEqual(plan['palette']['A']['id'], 'divinerpg:aqua_lamp')
         ElementTree.parse(folder / 'lighting.svg')
         self.assertEqual(built['installed'], len(built['blocks']))
         self.assertEqual(built['total'], len(plan['blocks']))
         self.assertEqual(built['removed'], [r[:4] for r in plan['changes'][:2]])
-        self.assertEqual(built['temporary'], [[45, -4, z, 'G'] for z in range(9, 12)])
-        self.assertEqual(len(built['light']), 8)
+        self.assertEqual(built['temporary'], [[end, -4, z, 'G'] for z in range(9, 12)])
+        walk = {(42, -4, z) for z in (10, 11)}
+        walk.update((x, -4, z) for x in range(43, end) for z in (9, 10, 11))
+        self.assertEqual(len(built['light']), len(walk))
+        self.assertEqual({tuple(row[:3]) for row in built['light']}, walk)
+        clear = {(x, h, z) for x, _, z in walk for h in range(-4, -1)}
+        self.assertTrue(clear.isdisjoint(tuple(row[:3]) for row in built['blocks']))
         for x, h, z, light in built['light']:
             self.assertGreaterEqual(light, 8)
+            self.assertLessEqual(light, 15)
             self.assertNotIn([x, h, z, 'G'], built['temporary'])

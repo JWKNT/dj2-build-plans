@@ -12,9 +12,11 @@ Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separat
 
 ## West crossing
 
-[Installed blocks and field readings](progress.json) cover the first 25 positions. Of these, 23 match revision 3. Keep the two original gold lamps lit until their replacements are on hand. Exchange one at a time for Aqua Lamps at (43, 0, 10) and (44, −5, 10). Check the cable and floor after each change.
+[Field readings and installed blocks](progress.json) cover **121 of 296** final positions through east 57. The two frames at east 46 and 52 connect to the machine deck. Three Aqua Lamps mark the west entrance and the second frame. Both original gold lamps were recovered. The covered cable reaches east 44.
 
-The beam joins both deck edges. The two balcony panels are out. The new path stops at a temporary glass rail at east 45, south 9 through 11. Leave it in place until work resumes. The eight open walking positions have three clear blocks overhead and measured block light of 11 to 14 with the original lamps.
+All 44 open walking positions have three clear blocks above the floor. Measured block light ranges from 9 to 14. The two balcony panels are out.
+
+Leave the temporary glass rail at east 57, south 9 through 11 until ready to extend the deck. Recover the middle panel with Silk Touch, build out the center of row 58 and close its sides before taking down the other two panels. Keep the passage guarded between shifts.
 
 ## Lighting plan
 
