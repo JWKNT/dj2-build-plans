@@ -63,8 +63,13 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1])
-        self.assertEqual([r['covers'] for r in d['installed']], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1] + path[1:4])
+        graphite = {'down': 'chisel:tyrian@13'}
+        self.assertEqual([r['covers'] for r in d['installed']],
+                         [{'north':'chisel:tyrian@15'}]*2 + [{}, {}, graphite, {}, graphite])
+        self.assertEqual(path[3], [17, -1, 4])
+        self.assertEqual(path[4], [17, -1, 5])
+        self.assertEqual(lots['to_fit'], 196)
         port = self.read('reliquary')['connection']['storage_bus']
         self.assertEqual(port['part'], 'appliedenergistics2:part@220')
         self.assertEqual(port['core'], d['cable'])
