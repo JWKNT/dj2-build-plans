@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "project": "twin-hearths",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      17,
+      1,
+      -4
+    ],
+    [
+      20,
+      3,
+      4
+    ]
+  ],
+  "phases": {
+    "back": "Set steel-framed glass on each existing rail.",
+    "bed": "Lay three netherrack blocks against each window.",
+    "mills": "Attach the first Fire Mill to the west column. Extend the row east. Leave one empty space directly below each mill.",
+    "ends": "Set black granite along the front and on the east return. Add a silver end cap on each side.",
+    "front": "Leave the three middle lanes clear. Check each firebox for flammable blocks, cables and players. Ignite each bed with flint and steel and seal the front with glass as you go."
+  },
+  "palette": {
+    "B": {
+      "id": "undergroundbiomes:igneous_cobble",
+      "meta": 1,
+      "properties": {
+        "type": "black_granite"
+      },
+      "count": 8
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      },
+      "count": 12
+    },
+    "M": {
+      "id": "extrautils2:passivegenerator",
+      "meta": 5,
+      "properties": {
+        "active": "false",
+        "generatortype": "fire"
+      },
+      "count": 6
+    },
+    "N": {
+      "id": "minecraft:netherrack",
+      "meta": 0,
+      "properties": {},
+      "count": 6
+    },
+    "P": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [17, 1, -3, "N", "bed"],
+    [18, 1, -3, "N", "bed"],
+    [19, 1, -3, "N", "bed"],
+    [20, 1, -3, "B", "ends"],
+    [17, 1, -2, "B", "ends"],
+    [18, 1, -2, "B", "ends"],
+    [19, 1, -2, "B", "ends"],
+    [17, 1, 2, "B", "ends"],
+    [18, 1, 2, "B", "ends"],
+    [19, 1, 2, "B", "ends"],
+    [17, 1, 3, "N", "bed"],
+    [18, 1, 3, "N", "bed"],
+    [19, 1, 3, "N", "bed"],
+    [20, 1, 3, "B", "ends"],
+    [17, 2, -4, "G", "back"],
+    [18, 2, -4, "G", "back"],
+    [19, 2, -4, "G", "back"],
+    [20, 2, -3, "P", "ends"],
+    [17, 2, -2, "G", "front"],
+    [18, 2, -2, "G", "front"],
+    [19, 2, -2, "G", "front"],
+    [17, 2, 2, "G", "front"],
+    [18, 2, 2, "G", "front"],
+    [19, 2, 2, "G", "front"],
+    [20, 2, 3, "P", "ends"],
+    [17, 2, 4, "G", "back"],
+    [18, 2, 4, "G", "back"],
+    [19, 2, 4, "G", "back"],
+    [17, 3, -3, "M", "mills"],
+    [18, 3, -3, "M", "mills"],
+    [19, 3, -3, "M", "mills"],
+    [17, 3, 3, "M", "mills"],
+    [18, 3, 3, "M", "mills"],
+    [19, 3, 3, "M", "mills"]
+  ],
+  "changes": [],
+  "protect": [
+    "Graphite floor strips and west columns",
+    "Three clear middle lanes",
+    "Relay and cables below the south rail"
+  ],
+  "notes": [
+    "Two banks of three Fire Mills face each other across [Lantern Crossing](../). From the hall, look for the orange flame symbols just before the turn to Cloud Walk.",
+    "The structure file marks the six mill positions. Place the mills by hand for ownership. It omits live fire. Verify power sharing in game after installation. The center path stays three blocks wide."
+  ]
+}

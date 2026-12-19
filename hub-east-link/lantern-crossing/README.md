@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [Twin Hearths](twin-hearths/) now occupy the outer two lanes on each side at east 17 through 20. Keep the three middle lanes open. The survey below predates the hearths.
+
 This revision widens the [east link](../) and the west end of the [Foundry](../../aster-foundry/). Apply the change list to both original plans. Leave the dark floor strips in place as guides through the hall gate.
 The six rows at east 17 through 22 now have seven walking lanes. All 42 positions had three blocks of headroom and block light from 10 to 14 when checked. The opening into the hall is five wide. Keep the middle three lanes open during repairs.
 Both gold lamps came from the old rails. The [service walk](../../foundry-service-walk/) runs directly below the south lane. Leave the relay, silver arm and all three wires in place.
