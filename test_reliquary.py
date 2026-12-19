@@ -90,17 +90,23 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(lots['spare_cable'], 1)
         self.assertEqual(lots['already_fitted'], len(d['installed']))
         self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
-        self.assertEqual([r['position'] for r in d['installed']], path[-1:-16:-1] + path[1:99])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-102:-1] + path[1:99])
         self.assertEqual(path[3:15], [[x, -1, 4] for x in range(17, 29)])
         self.assertEqual(path[15:21], [[28, -1, z] for z in range(5, 11)])
-        self.assertEqual(lots['to_fit'], 90)
+        self.assertEqual(lots['to_fit'], 4)
         guide = (self.root / 'README.md').read_text()
         self.assertIn(f"| Installed | {lots['already_fitted']} |", guide)
         self.assertIn(f"| Still to fit | {lots['to_fit']} |", guide)
         self.assertEqual([r['position'] for r in d['installed'][4:15]],
                          [[79, -116, z] for z in range(21, 10, -1)])
         self.assertTrue(all(not r['covers'] for r in d['installed'][4:15]))
-        covers = [r['covers'] for r in d['installed'][:4] + d['installed'][15:]]
+        self.assertTrue(all(not r['covers'] for r in d['installed'][15:101]))
+        remaining = set(map(tuple, path[1:])) - {tuple(r['position']) for r in d['installed']}
+        self.assertEqual(remaining, {(76, y, 11) for y in range(-34, -30)})
+        section = ET.parse(self.root / d['section'])
+        self.assertIn('Vault connection', ''.join(section.getroot().itertext()))
+        self.assertIn(d['section'], guide)
+        covers = [r['covers'] for r in d['installed'][:4] + d['installed'][101:]]
         self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
         self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
         for x, panel in enumerate(covers[6:18], 17):

@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "113 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
+  "status": "199 cores installed. Four remain at the foot of the tower. The terminal is live and the storage bus is offline.",
   "source": [
     15,
     0,
@@ -230,15 +230,15 @@
     "spare_cable": 1,
     "bus_core": 1,
     "total_cable": 203,
-    "already_fitted": 113,
-    "to_fit": 90
+    "already_fitted": 199,
+    "to_fit": 4
   },
   "instructions": [
     "The branch leaves the foundry terminal above the P2P tunnel. Follow south 4 east to the bend at (28, −1, 4). Match the silver accents to the aisle lamps at east 19 and 25.",
     "The feeder reaches (76, −30, 11). The north, west and south faces match the graphite and silver trim of the viaduct. Silver bands at heights −8, −16 and −28 mark the upper landing and the two illuminated floors. Leave the bottom face open for the next cable at height −31.",
-    "At east 76 turn one block south to south 11. Drop against the solid corner pier. Preserve the blue window sill at east 77, south 10. At height −100 step north one block to south 10 before descending past the silver vein. Leave both ladders intact.",
-    "The region survey shows a cavity at offsets −114 to −112. Close the sides of the shaft before working over it. Keep footing independent of the cable.",
-    "At height −116 continue east to (79, −116, 10). Turn south to meet the exposed north end of the vault run at (79, −116, 11). The rest of this row and the drop to the storage bus are in place. Leave the wall lights, the drawer roof and the ladder intact.",
+    "The four positions at east 76, south 11, heights −31 through −34 are open. Keep the south ladder and the blue landing clear.",
+    "The buried section begins at (76, −35, 11). At height −100 the line steps north one block to avoid the silver vein. Keep the packing and the illuminated windows intact.",
+    "At height −116 the route runs east to (79, −116, 10), then south to (79, −116, 21). Turn east once and descend three blocks to the storage bus.",
     "Check the branch and both banks before connecting. After power and channel checks, verify a drawer at each end independently."
   ],
   "installed": [
@@ -362,6 +362,694 @@
       "position": [
         79,
         -116,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        79,
+        -116,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        78,
+        -116,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        77,
+        -116,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -116,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -115,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -114,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -113,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -112,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -111,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -110,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -109,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -108,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -107,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -106,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -105,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -104,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -103,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -102,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -101,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -100,
+        10
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -100,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -99,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -98,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -97,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -96,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -95,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -94,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -93,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -92,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -91,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -90,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -89,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -88,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -87,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -86,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -85,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -84,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -83,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -82,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -81,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -80,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -79,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -78,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -77,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -76,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -75,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -74,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -73,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -72,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -71,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -70,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -69,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -68,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -67,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -66,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -65,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -64,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -63,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -62,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -61,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -60,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -59,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -58,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -57,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -56,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -55,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -54,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -53,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -52,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -51,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -50,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -49,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -48,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -47,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -46,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -45,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -44,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -43,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -42,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -41,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -40,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -39,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -38,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -37,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -36,
+        11
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        76,
+        -35,
         11
       ],
       "covers": {}
@@ -1532,5 +2220,6 @@
       }
     }
   ],
-  "service": "riser-chamber.json"
+  "service": "riser-chamber.json",
+  "section": "riser-guide.svg"
 }
