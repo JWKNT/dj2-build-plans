@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720" role="img" aria-labelledby="t desc">
-<title id="t">Foundry cable turn</title><desc id="desc">Run east at south four to east twenty-eight. Turn south along the deck edge and turn east again at south ten. The current cable ends at the first bend.</desc>
+<title id="t">Foundry cable turn</title><desc id="desc">Run east at south four to east twenty-eight. Turn south along the deck edge and turn east again at south ten. The current cable ends at the second bend.</desc>
 <rect x="0" y="0" width="1040" height="720" rx="0" fill="#101722"/>
 <text x="54" y="48" font-size="16" font-weight="400" fill="#78e9da" text-anchor="start" font-family="Arial,sans-serif">ASTER HALL     /     RELIQUARY</text>
 <text x="54" y="102" font-size="41" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Foundry cable turn</text>
@@ -123,6 +123,7 @@
 <rect x="487" y="380" width="36" height="36" rx="3" fill="#17212f"/>
 <rect x="487" y="418" width="36" height="36" rx="3" fill="#17212f"/>
 <rect x="487" y="456" width="36" height="36" rx="3" fill="#17212f"/>
+<rect x="487" y="494" width="36" height="36" rx="3" fill="#17212f"/>
 <text x="543" y="178" font-size="14" font-weight="400" fill="#a7bad2" text-anchor="middle" font-family="Arial,sans-serif">27</text>
 <rect x="525" y="190" width="36" height="36" rx="3" fill="#34465e"/>
 <rect x="525" y="228" width="36" height="36" rx="3" fill="#34465e"/>
@@ -196,12 +197,12 @@
 <path d="M467,284 L505,284" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M505,284 L543,284" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M543,284 L581,284" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
-<path d="M581,284 L581,322" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M581,322 L581,360" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M581,360 L581,398" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M581,398 L581,436" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M581,436 L581,474" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
-<path d="M581,474 L581,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
+<path d="M581,284 L581,322" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M581,322 L581,360" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M581,360 L581,398" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M581,398 L581,436" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M581,436 L581,474" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M581,474 L581,512" fill="none" stroke="#78e9da" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
 <path d="M581,512 L619,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
 <path d="M619,512 L657,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
 <path d="M657,512 L695,512" fill="none" stroke="#f7bc6a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 7"/>
@@ -234,17 +235,17 @@
 <circle cx="581" cy="284" r="9" fill="#101722"/>
 <circle cx="581" cy="284" r="5" fill="#78e9da"/>
 <circle cx="581" cy="322" r="9" fill="#101722"/>
-<circle cx="581" cy="322" r="5" fill="#f7bc6a"/>
+<circle cx="581" cy="322" r="5" fill="#78e9da"/>
 <circle cx="581" cy="360" r="9" fill="#101722"/>
-<circle cx="581" cy="360" r="5" fill="#f7bc6a"/>
+<circle cx="581" cy="360" r="5" fill="#78e9da"/>
 <circle cx="581" cy="398" r="9" fill="#101722"/>
-<circle cx="581" cy="398" r="5" fill="#f7bc6a"/>
+<circle cx="581" cy="398" r="5" fill="#78e9da"/>
 <circle cx="581" cy="436" r="9" fill="#101722"/>
-<circle cx="581" cy="436" r="5" fill="#f7bc6a"/>
+<circle cx="581" cy="436" r="5" fill="#78e9da"/>
 <circle cx="581" cy="474" r="9" fill="#101722"/>
-<circle cx="581" cy="474" r="5" fill="#f7bc6a"/>
+<circle cx="581" cy="474" r="5" fill="#78e9da"/>
 <circle cx="581" cy="512" r="9" fill="#101722"/>
-<circle cx="581" cy="512" r="5" fill="#f7bc6a"/>
+<circle cx="581" cy="512" r="5" fill="#78e9da"/>
 <circle cx="619" cy="512" r="9" fill="#101722"/>
 <circle cx="619" cy="512" r="5" fill="#f7bc6a"/>
 <circle cx="657" cy="512" r="9" fill="#101722"/>
@@ -275,13 +276,13 @@
 <text x="780" y="346" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">height 0 to height −1.</text>
 <circle cx="756" cy="390" r="12" fill="#f4f7fb"/>
 <text x="756" y="395" font-size="14" font-weight="700" fill="#101722" text-anchor="middle" font-family="Arial,sans-serif">3</text>
-<text x="780" y="395" font-size="18" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Installed bend</text>
-<text x="780" y="420" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">East 28, south 4. Leave the</text>
-<text x="780" y="441" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">south face open for cable.</text>
+<text x="780" y="395" font-size="18" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">South along the edge</text>
+<text x="780" y="420" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Follow east 28 for six cores</text>
+<text x="780" y="441" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">under the graphite deck.</text>
 <circle cx="756" cy="485" r="12" fill="#f4f7fb"/>
 <text x="756" y="490" font-size="14" font-weight="700" fill="#101722" text-anchor="middle" font-family="Arial,sans-serif">4</text>
-<text x="780" y="490" font-size="18" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Planned turn</text>
-<text x="780" y="515" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Turn east at south 10.</text>
+<text x="780" y="490" font-size="18" font-weight="700" fill="#f4f7fb" text-anchor="start" font-family="Arial,sans-serif">Current end</text>
+<text x="780" y="515" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">At south 10, continue east.</text>
 <text x="780" y="536" font-size="15" font-weight="400" fill="#cbd8ed" text-anchor="start" font-family="Arial,sans-serif">Keep the power lines clear.</text>
 <text x="315" y="430" font-size="15" font-weight="700" fill="#a7bad2" text-anchor="middle" font-family="Arial,sans-serif">OPEN AIR</text>
 <text x="315" y="453" font-size="14" font-weight="400" fill="#a7bad2" text-anchor="middle" font-family="Arial,sans-serif">No temporary floor here</text>

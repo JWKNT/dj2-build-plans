@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "18 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
+  "status": "24 cores installed in two runs. The terminal is live. The remote storage bus is offline.",
   "source": [
     15,
     0,
@@ -230,12 +230,12 @@
     "spare_cable": 1,
     "bus_core": 1,
     "total_cable": 203,
-    "already_fitted": 18,
-    "to_fit": 185
+    "already_fitted": 24,
+    "to_fit": 179
   },
   "instructions": [
     "The branch leaves the foundry terminal above the P2P tunnel. Follow south 4 east to the bend at (28, −1, 4). Match the silver accents to the aisle lamps at east 19 and 25.",
-    "Continue south under the graphite apron to (28, −1, 10). Turn east at south 10. Keep the line under the deck wherever possible. Survey the gaps and provide safe access before crossing them.",
+    "Continue east from (28, −1, 10). The underside is covered up to the turn. Finish the west faces at south 8 through 10 and the south face at 10. Leave the east face at 10 open for the next cable.",
     "At east 76 turn one block south to south 11. Drop against the solid corner pier. Keep the windows clear and cover exposed cable faces with trim matching the pier. At height −100 step north one block to south 10 before descending past the silver vein. Leave both ladders intact.",
     "The region survey shows a cavity at offsets −114 to −112. Close the sides of the shaft before working over it. Keep footing independent of the cable.",
     "Turn east at height −116, then south at east 79 above the west vault shoulder. Connect to the west face of the existing cable at (80, −116, 21). Leave the four cores, the two silver north covers and the downward bus in place.",
@@ -438,6 +438,74 @@
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "north": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        28,
+        -1,
+        5
+      ],
+      "covers": {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        28,
+        -1,
+        6
+      ],
+      "covers": {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        28,
+        -1,
+        7
+      ],
+      "covers": {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        28,
+        -1,
+        8
+      ],
+      "covers": {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        28,
+        -1,
+        9
+      ],
+      "covers": {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13"
+      }
+    },
+    {
+      "position": [
+        28,
+        -1,
+        10
+      ],
+      "covers": {
+        "down": "chisel:tyrian@13"
       }
     }
   ]
