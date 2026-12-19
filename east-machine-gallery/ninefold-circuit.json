@@ -1,0 +1,249 @@
+{
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "anchor": "the center floor tile under the future main controller",
+  "mount": "Use the underside of the ceiling at offset \u2212117. Each part sits one block below its support.",
+  "palette": {
+    "L": "minecraft:redstone_lamp@0",
+    "W": "projectred-transmission:wire@0",
+    "S": "minecraft:lever@0"
+  },
+  "blocks": [
+    [
+      77,
+      -118,
+      26,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      77,
+      -118,
+      29,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      77,
+      -118,
+      32,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      78,
+      -118,
+      26,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      78,
+      -118,
+      29,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      78,
+      -118,
+      32,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      25,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      26,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      27,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      28,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      29,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      30,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      31,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      79,
+      -118,
+      32,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      80,
+      -118,
+      25,
+      "S",
+      "ceiling circuit"
+    ],
+    [
+      80,
+      -118,
+      26,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      80,
+      -118,
+      29,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      80,
+      -118,
+      32,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      25,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      26,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      27,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      28,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      29,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      30,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      31,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      81,
+      -118,
+      32,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      82,
+      -118,
+      26,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      82,
+      -118,
+      29,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      82,
+      -118,
+      32,
+      "W",
+      "ceiling circuit"
+    ],
+    [
+      83,
+      -118,
+      26,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      83,
+      -118,
+      29,
+      "L",
+      "ceiling circuit"
+    ],
+    [
+      83,
+      -118,
+      32,
+      "L",
+      "ceiling circuit"
+    ]
+  ],
+  "settings": {
+    "wire_support": "up",
+    "lever_support": "up"
+  },
+  "notes": [
+    "Use the lever over the entrance to light the room for service.",
+    "The fans and masher have separate controls. Stay off the belts.",
+    "Do not activate the soil."
+  ]
+}

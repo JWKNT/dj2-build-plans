@@ -324,6 +324,16 @@ Four fluiducts run west to the XP bottler. The buffer and overflow drain are pen
 
 ![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
 
+### Ninefold lighting control
+
+[Switch, wire and lamp positions](ninefold-circuit.json)
+
+Mount two lengths of Red Alloy Wire along the underside of the ceiling. Short branches reach the outer pairs of lamps. The nine redstone lamps fit directly beneath the original construction lights. Each lamp blocks the light behind it when the circuit is off.
+
+The entrance lever operates all nine lamps. With the switch on, block light over the open bed measured 10–12. With the switch off, light from the airlock still reached the front rows. The fans and masher have separate controls. Check the blades before approaching the bed.
+
+![Ninefold ceiling circuit](ninefold-circuit.svg)
+
 ### Upper gallery
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
