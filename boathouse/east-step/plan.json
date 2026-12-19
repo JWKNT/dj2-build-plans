@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "project": "east-step",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Frame builder",
+  "anchor": "the center floor tile of Pearl House",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      5,
+      -1,
+      7
+    ],
+    [
+      5,
+      -1,
+      9
+    ]
+  ],
+  "phases": {
+    "crossing": "Join the east walk to the boathouse floor. Lay three smooth oak blocks level with the lamp behind the chest. Keep the water below."
+  },
+  "palette": {
+    "O": {
+      "id": "chisel:planks-oak",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [5, -1, 7, "O", "crossing"],
+    [5, -1, 8, "O", "crossing"],
+    [5, -1, 9, "O", "crossing"]
+  ],
+  "changes": [],
+  "protect": [
+    "Existing lamps and walk",
+    "Water beneath the deck"
+  ],
+  "notes": [
+    "This short crossing connects to the [Boathouse](../)."
+  ]
+}

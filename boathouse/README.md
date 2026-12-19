@@ -8,6 +8,8 @@ Anchor at the center floor tile of Pearl House. North is up. Count east from the
 
 The entrance faces west. Keep the three-wide boat channel open. The north posts take six, seven and six oak logs from west to east. The south posts take five, six and four, including the buried southeast footing.
 
+The [east step](east-step/) closes the gap beside the lamp behind the chest.
+
 ## Construction order
 
 1. **piles** (34) Set six vertical oak posts. Start each one on the surveyed bed and finish at the same height.
