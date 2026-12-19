@@ -310,6 +310,16 @@ The combined structure starts at (75, −122, 24). It includes the same 81 ceili
 
 ![Wall elevations seen from the center of the room](ninefold-walls.svg)
 
+### Ninefold equipment
+
+[Machine positions and settings](ninefold-equipment.json) · [Structure reference](ninefold-equipment.nbt)
+
+The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The fans cover the middle row. Keep both doors shut between crossings.
+
+The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. Reserve north for the locked drawers, west for XP and east for overflow. Leave the farm inactive.
+
+![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
+
 ### Upper gallery
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
