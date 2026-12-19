@@ -213,9 +213,17 @@ Two silver lintels at south 21 and 23 leave two blocks of headroom for the doors
 
 Align the structure at (80, −122, 21). Fit the far door at south 23 first, then the near door at south 21. Face south with the hinge on the left for both. The Tyrian thresholds support the doors. The recessed lamp lights the single space between them. A door placed directly on that lamp breaks loose.
 
-Both doors were opened, closed and checked in place. Keep them closed and leave the solid wall at south 24 intact.
+Both doors were opened, closed and checked in place. Cross one at a time. The doorway through the stone at south 24 is two blocks high and one wide.
 
-The reserved spiral starts on the north side and descends 123 blocks to two facing drawer walls and a sealed room with a nine by nine floor. The spiral and chamber are unfinished.
+### Ninefold chamber
+
+[Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
+
+Work is underway beyond the Reliquary. Align the ceiling at (76, −117, 25) and keep the nine-by-nine floor clear. The lamps sit above the centers of nine three-by-three squares. The floor light estimates assume an unobstructed room. Confirm the actual levels on site and keep the room lit and inactive.
+
+![Ninefold ceiling and material quantities](ninefold.svg)
+
+### Upper gallery
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
 

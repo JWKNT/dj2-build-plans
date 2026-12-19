@@ -88,3 +88,26 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(controller['trim']['id'], 'minecraft:bone_block')
         self.assertEqual(set(map(tuple,d['verification']['deposit_and_recovery'])),
                          {q for q in distances if distances[q]==max(distances.values())})
+
+    def test_ninefold(self):
+        d = self.read('ninefold')
+        depth = self.read('depths')
+        self.assertEqual(d['anchor'], depth['anchor'])
+        self.assertEqual(d['interior'],depth['chamber']['interior'])
+        self.assertEqual(d['floor'],depth['chamber']['floor'])
+        self.assertEqual(d['doorway'],[[80,-122,24],[80,-121,24]])
+        self.assertEqual(d['palette'],self.read('vault')['palette'])
+        self.assertEqual(d['properties'],self.read('vault')['properties'])
+        roof = {(i,j):c for i,h,j,c,_ in d['blocks'] if h==-117}
+        self.assertEqual(len(roof),len(d['blocks']))
+        self.assertEqual(Counter(roof.values()),{'S':48,'B':20,'W':4,'L':9})
+        lamps = {p for p,c in roof.items() if c=='L'}
+        self.assertEqual(lamps,{(i,j) for i in (77,80,83) for j in (26,29,32)})
+        for i in range(76,85):
+            for j in range(25,34):
+                self.assertEqual(roof[i,j],roof[160-i,j])
+                self.assertEqual(roof[i,j],roof[80+j-29,29-i+80])
+                level = max(15-5-abs(i-x)-abs(j-z) for x,z in lamps)
+                self.assertEqual(level,d['predicted_foot_light'][j-25][i-76])
+                self.assertGreaterEqual(level,8)
+        ET.parse(self.root / 'ninefold.svg')

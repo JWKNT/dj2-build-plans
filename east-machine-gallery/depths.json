@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Upper stair open to the hillside crossing. Use the south ladder for the lower gallery. Keep the chamber wall at south 24 sealed.",
+  "status": "Use the south ladder for the Reliquary. The chamber is under construction. Keep the airlock shut between crossings.",
   "shaft": [
     [
       77,
@@ -1207,5 +1207,7 @@
   "north_access": "north-hatch.json",
   "upper_supports": "upper-supports.json",
   "upper_guards": "upper-guards.json",
-  "deck_screen": "deck-screen.json"
+  "deck_screen": "deck-screen.json",
+  "ninefold": "ninefold.json",
+  "reliquary": "reliquary.json"
 }
