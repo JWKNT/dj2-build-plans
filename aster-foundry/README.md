@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [Demon Bath](demon-bath/) replaces one north rail tile at east 43, between the two machinery halls.
+
 [Cloud Walk](cloud-walk/) opens the north rail at east 22–24. The gold lamp at east 23 moves to the post at 25, one block higher.
 
 **Crossing update** · Apply the [Lantern Crossing](../hub-east-link/lantern-crossing/) over the original shell at east 17–22. Its outer rails replace the narrower approach shown below. Keep the old floor.
