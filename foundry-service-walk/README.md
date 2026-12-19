@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Ember Way](ember-way/) widens the run between the lower hall and the machine junction. Use its three lanes and revised north rail in place of the single aisle below.
 
-The [Lantern Balcony](lantern-balcony/) will extend the steel walk south beneath the vault cable. Keep the gold step at east 34 clear.
+The [Lantern Balcony](lantern-balcony/) extends the steel walk south beneath the vault cable. Keep the gold step at east 34 clear.
 
 The [Bindery](bindery/) opens off the east rail two blocks north of the junction. Its Enchanter shares the steel feed.
 

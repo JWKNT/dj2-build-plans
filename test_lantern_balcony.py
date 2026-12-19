@@ -39,3 +39,20 @@ class LanternBalcony(unittest.TestCase):
                 self.assertNotIn((x, -4, 11), cells)
         for h in (-5, -4):
             ElementTree.parse(folder / f'layer-{h}.svg')
+
+    def test_access_diagram(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-balcony'
+        plan = json.loads((folder / 'plan.json').read_text())
+        self.assertEqual(plan['status'], 'Built')
+        cells = {tuple(r[:3]): r[3] for r in plan['blocks']}
+        floor = {(x, z): code for (x, h, z), code in cells.items()
+                 if h == -5 and (x, -4, z) not in cells}
+        diagram = ElementTree.parse(folder / 'access.svg')
+        readings = {(int(t.get('x')), int(t.get('y'))): int(t.text)
+                    for t in diagram.iter('{http://www.w3.org/2000/svg}text')
+                    if t.get('font-size') == '17'}
+        self.assertEqual(len(readings), len(floor))
+        for (x, z), tile in floor.items():
+            light = readings[116 + 44 * (x - 26), 148 + 44 * (z - 5)]
+            self.assertIn(light, (12, 13, 14))
+            self.assertEqual(light == 14, tile == 'L')
