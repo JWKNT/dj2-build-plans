@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "project": "blue-bay",
+  "revision": 2,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      -6,
+      -15
+    ],
+    [
+      4,
+      -5,
+      -11
+    ]
+  ],
+  "phases": {
+    "sill": "Keep both inner guards in place. Center a three-block silver strip on each side of the middle floor lamp. Wrap each strip in graphite, stepping in at both ends.",
+    "rim": "Stand a graphite rail on each new graphite block. Set blue panels across from the lamp. Check the corners and lighting before lifting the inner guards."
+  },
+  "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 2
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 18
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    }
+  },
+  "blocks": [
+    [-1, -6, -15, "E", "sill"],
+    [3, -6, -15, "E", "sill"],
+    [-2, -6, -14, "E", "sill"],
+    [-1, -6, -14, "S", "sill"],
+    [3, -6, -14, "S", "sill"],
+    [4, -6, -14, "E", "sill"],
+    [-2, -6, -13, "E", "sill"],
+    [-1, -6, -13, "S", "sill"],
+    [3, -6, -13, "S", "sill"],
+    [4, -6, -13, "E", "sill"],
+    [-2, -6, -12, "E", "sill"],
+    [-1, -6, -12, "S", "sill"],
+    [3, -6, -12, "S", "sill"],
+    [4, -6, -12, "E", "sill"],
+    [-1, -6, -11, "E", "sill"],
+    [3, -6, -11, "E", "sill"],
+    [-1, -5, -15, "E", "rim"],
+    [3, -5, -15, "E", "rim"],
+    [-2, -5, -14, "E", "rim"],
+    [4, -5, -14, "E", "rim"],
+    [-2, -5, -13, "B", "rim"],
+    [4, -5, -13, "B", "rim"],
+    [-2, -5, -12, "E", "rim"],
+    [4, -5, -12, "E", "rim"],
+    [-1, -5, -11, "E", "rim"],
+    [3, -5, -11, "E", "rim"]
+  ],
+  "changes": [
+    [
+      0,
+      -5,
+      -15,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      0,
+      -5,
+      -14,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      0,
+      -5,
+      -13,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      0,
+      -5,
+      -12,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      0,
+      -5,
+      -11,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      2,
+      -5,
+      -15,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      2,
+      -5,
+      -14,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      2,
+      -5,
+      -13,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      2,
+      -5,
+      -12,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ],
+    [
+      2,
+      -5,
+      -11,
+      "E",
+      "Lift after the new guard is continuous. Keep the block below it."
+    ]
+  ],
+  "protect": [
+    "All three original floor lamps",
+    "The four magenta posts at north 10 and 16",
+    "The trunk cable over the center lane"
+  ],
+  "notes": [
+    "On the [north service walk](../), the second gold light marks a passing place between two pairs of magenta posts. The silver strips give room to step aside under the drawer gallery.",
+    "This addition changes only the five rows from north 11 through 15. Keep the narrow entrances and the cable overhead. The original graphite floor becomes part of the new walking surface.",
+    "Both sides passed a walking test. The 21 floor positions measured 11 to 14 at foot level. A survey of 294 positions found only the 26 additions and ten panel removals."
+  ]
+}

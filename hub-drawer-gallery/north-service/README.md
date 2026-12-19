@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+At the second gold lamp, [Blue Bay](blue-bay/) widens the walkway to five blocks. Its two rails replace the original guards from north 11 through 15.
+
 The [north crosswalk](../north-crosswalk/) extends the service deck to the third pair of banks. Apply its center opening at north 23 over the original rail plan.
 
 Enter from the [lower gallery](../../me-hub/) at east 1, north 6. The guarded walk reaches both drawer banks. Three magenta panels mark the banks and the shared controller. Keep the passage two blocks high. See the [installation and lighting checks](progress.json).
