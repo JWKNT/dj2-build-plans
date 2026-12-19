@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="572" viewBox="0 0 168 572">
+<rect width="168" height="572" rx="10" fill="#11212e"/>
+<g text-anchor="middle" font-family="monospace" font-size="13" fill="#bbd7df">
+<text x="64" y="24">5</text>
+<text x="96" y="24">6</text>
+<text x="128" y="24">7</text>
+<text x="23" y="58">6</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="58" fill="#102330">×</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="58" fill="#fff">.</text>
+<rect x="112" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="58" fill="#fff">.</text>
+<text x="23" y="90">7</text>
+<rect x="48" y="70" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="90" fill="#102330">×</text>
+<rect x="80" y="70" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="90" fill="#fff">.</text>
+<rect x="112" y="70" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="90" fill="#102330">R</text>
+<text x="23" y="122">8</text>
+<rect x="48" y="102" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="122" fill="#102330">×</text>
+<rect x="80" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="122" fill="#fff">.</text>
+<rect x="112" y="102" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="122" fill="#102330">R</text>
+<text x="23" y="154">9</text>
+<rect x="48" y="134" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="154" fill="#102330">×</text>
+<rect x="80" y="134" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="154" fill="#fff">.</text>
+<rect x="112" y="134" width="30" height="30" rx="3" fill="#36bfc9"/><text x="127" y="154" fill="#102330">A</text>
+<text x="23" y="186">10</text>
+<rect x="48" y="166" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="186" fill="#102330">×</text>
+<rect x="80" y="166" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="186" fill="#fff">.</text>
+<rect x="112" y="166" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="186" fill="#102330">R</text>
+<text x="23" y="218">11</text>
+<rect x="48" y="198" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="218" fill="#102330">×</text>
+<rect x="80" y="198" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="218" fill="#fff">.</text>
+<rect x="112" y="198" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="218" fill="#102330">R</text>
+<text x="23" y="250">12</text>
+<rect x="48" y="230" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="250" fill="#102330">×</text>
+<rect x="80" y="230" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="250" fill="#fff">.</text>
+<rect x="112" y="230" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="250" fill="#102330">R</text>
+<text x="23" y="282">13</text>
+<rect x="48" y="262" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="282" fill="#102330">×</text>
+<rect x="80" y="262" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="282" fill="#fff">.</text>
+<rect x="112" y="262" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="282" fill="#102330">R</text>
+<text x="23" y="314">14</text>
+<rect x="48" y="294" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="314" fill="#102330">×</text>
+<rect x="80" y="294" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="314" fill="#fff">.</text>
+<rect x="112" y="294" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="314" fill="#102330">R</text>
+<text x="23" y="346">15</text>
+<rect x="48" y="326" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="346" fill="#102330">×</text>
+<rect x="80" y="326" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="346" fill="#fff">.</text>
+<rect x="112" y="326" width="30" height="30" rx="3" fill="#36bfc9"/><text x="127" y="346" fill="#102330">A</text>
+<text x="23" y="378">16</text>
+<rect x="48" y="358" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="378" fill="#102330">×</text>
+<rect x="80" y="358" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="378" fill="#fff">.</text>
+<rect x="112" y="358" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="378" fill="#102330">R</text>
+<text x="23" y="410">17</text>
+<rect x="48" y="390" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="410" fill="#102330">×</text>
+<rect x="80" y="390" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="410" fill="#fff">.</text>
+<rect x="112" y="390" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="410" fill="#102330">R</text>
+<text x="23" y="442">18</text>
+<rect x="48" y="422" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="442" fill="#102330">×</text>
+<rect x="80" y="422" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="442" fill="#fff">.</text>
+<rect x="112" y="422" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="442" fill="#102330">R</text>
+<text x="23" y="474">19</text>
+<rect x="48" y="454" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="474" fill="#102330">×</text>
+<rect x="80" y="454" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="474" fill="#fff">.</text>
+<rect x="112" y="454" width="30" height="30" rx="3" fill="#354457"/><text x="127" y="474" fill="#102330">R</text>
+<text x="23" y="506">20</text>
+<rect x="48" y="486" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="506" fill="#102330">×</text>
+<rect x="80" y="486" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="506" fill="#fff">.</text>
+<rect x="112" y="486" width="30" height="30" rx="3" fill="#36bfc9"/><text x="127" y="506" fill="#102330">A</text>
+<text x="23" y="538">21</text>
+<rect x="48" y="518" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="538" fill="#102330">×</text>
+<rect x="80" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="538" fill="#fff">.</text>
+<rect x="112" y="518" width="30" height="30" rx="3" fill="#213443"/><text x="127" y="538" fill="#fff">.</text>
+</g></svg>

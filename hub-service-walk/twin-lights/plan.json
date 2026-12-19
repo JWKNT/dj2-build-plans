@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "project": "twin-lights",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      6,
+      -6,
+      7
+    ],
+    [
+      7,
+      -5,
+      20
+    ]
+  ],
+  "phases": {
+    "deck": "Start at the XP end. Add a graphite sill to the east and a silver lane against the old guard. Leave the old guard standing.",
+    "rail": "Above the sill, place an Aqua lamp opposite each gold floor light. Fill the spaces between and beyond the lamps with graphite. Check the light across the silver lane before opening both thresholds and the divider."
+  },
+  "palette": {
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 3
+    },
+    "R": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 25
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 14
+    }
+  },
+  "blocks": [
+    [6, -6, 7, "S", "deck"],
+    [7, -6, 7, "R", "deck"],
+    [6, -6, 8, "S", "deck"],
+    [7, -6, 8, "R", "deck"],
+    [6, -6, 9, "S", "deck"],
+    [7, -6, 9, "R", "deck"],
+    [6, -6, 10, "S", "deck"],
+    [7, -6, 10, "R", "deck"],
+    [6, -6, 11, "S", "deck"],
+    [7, -6, 11, "R", "deck"],
+    [6, -6, 12, "S", "deck"],
+    [7, -6, 12, "R", "deck"],
+    [6, -6, 13, "S", "deck"],
+    [7, -6, 13, "R", "deck"],
+    [6, -6, 14, "S", "deck"],
+    [7, -6, 14, "R", "deck"],
+    [6, -6, 15, "S", "deck"],
+    [7, -6, 15, "R", "deck"],
+    [6, -6, 16, "S", "deck"],
+    [7, -6, 16, "R", "deck"],
+    [6, -6, 17, "S", "deck"],
+    [7, -6, 17, "R", "deck"],
+    [6, -6, 18, "S", "deck"],
+    [7, -6, 18, "R", "deck"],
+    [6, -6, 19, "S", "deck"],
+    [7, -6, 19, "R", "deck"],
+    [6, -6, 20, "S", "deck"],
+    [7, -6, 20, "R", "deck"],
+    [7, -5, 7, "R", "rail"],
+    [7, -5, 8, "R", "rail"],
+    [7, -5, 9, "A", "rail"],
+    [7, -5, 10, "R", "rail"],
+    [7, -5, 11, "R", "rail"],
+    [7, -5, 12, "R", "rail"],
+    [7, -5, 13, "R", "rail"],
+    [7, -5, 14, "R", "rail"],
+    [7, -5, 15, "A", "rail"],
+    [7, -5, 16, "R", "rail"],
+    [7, -5, 17, "R", "rail"],
+    [7, -5, 18, "R", "rail"],
+    [7, -5, 19, "R", "rail"],
+    [7, -5, 20, "A", "rail"]
+  ],
+  "changes": [
+    [
+      5,
+      -5,
+      6,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      7,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      8,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      9,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      10,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      11,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      12,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      13,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      14,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      15,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      16,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      17,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      18,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      19,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      20,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ],
+    [
+      5,
+      -5,
+      21,
+      "R",
+      "Recover the panel after the outer guard is complete. Keep the floor."
+    ]
+  ],
+  "protect": [
+    "West branch at south 15 and all three gold lights",
+    "Ladder, hatch and north support",
+    "Overhead ME cable, relay and wire spans",
+    "Raised torch base at the XP entrance"
+  ],
+  "notes": [
+    "From the [service hatch](../), turn south to the XP room. Each pair of lights lines up across three lanes. At the second pair, turn west to follow the branch toward the workshop.",
+    "This addition supersedes the east guard on the original walk. For a fresh build, keep its graphite floor stripe and omit the old guard once the outer edge is secure. The two end passages are two blocks wide.",
+    "The finished central walk has 42 walking tiles with block light 10 to 14 at foot level. A comparison of 3,320 positions found only the 42 additions and 16 openings."
+  ]
+}
