@@ -83,16 +83,15 @@ class Reliquary(unittest.TestCase):
                 accent = face == 'south' and x in (19, 25)
                 self.assertEqual(value, 'chisel:tyrian@15' if accent else 'chisel:tyrian@13')
         for south, panel in enumerate(covers[18:24], 5):
-            expected = {'down', 'west'}
+            trim = dict(down='chisel:tyrian@13', west='chisel:tyrian@13')
             if south < 10:
-                expected.add('east')
-            self.assertEqual(panel, {face: 'chisel:tyrian@13' for face in expected})
-        for east, panel in enumerate(covers[24:-1], 29):
-            expected = {'north', 'down'}
-            if east not in (34, 40):
-                expected.add('south')
-            self.assertEqual(panel, {face: 'chisel:tyrian@13' for face in expected})
-        self.assertEqual(covers[-1], {})
+                trim['east'] = 'chisel:tyrian@13'
+            else:
+                trim['south'] = 'chisel:tyrian@15'
+            self.assertEqual(panel, trim)
+        for east, panel in enumerate(covers[24:], 29):
+            accent = 'chisel:tyrian@15' if east in (34, 40) else 'chisel:tyrian@13'
+            self.assertEqual(panel, dict(north='chisel:tyrian@13', down='chisel:tyrian@13', south=accent))
         self.assertEqual(path[32:34], [[40, -1, 10], [41, -1, 10]])
         chart = ET.parse(self.root / 'foundry-turn.svg')
         self.assertIn('Foundry cable turn', ''.join(chart.getroot().itertext()))

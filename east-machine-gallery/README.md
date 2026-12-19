@@ -185,11 +185,11 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 The cable turns south under the apron at east 28 and runs east along south 10. The last core sits at (41, −1, 10). Leave its east face open. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
-Use the outer lane of the [Lantern Balcony](../foundry-service-walk/lantern-balcony/) to finish the beam. The west return is covered. Graphite covers the underside through east 40. Add silver south covers at east 28, 34 and 40 above the lamps. The core at east 41 still needs its casing.
+The west return and all exposed sides through east 41 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). The [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/) will carry the line to the tower.
 
 **Vault end, offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
 
-The planned cable follows the southwest corner pier at east 76, south 11 to keep all 18 panes in the adjacent window column clear. Below the tower it steps north at height −100 to avoid the silver vein. Check the channel and concealed crossings on site before cutting.
+The planned cable follows the southwest corner pier at east 76, south 11 beside the tower windows. The viaduct entrance at south 10 reuses the blue sill and opens only the three positions above it. Below the tower it steps north at height −100 to avoid the silver vein. Check the channel and concealed crossings on site before cutting.
 
 | Cable allocation | Pieces |
 | --- | ---: |

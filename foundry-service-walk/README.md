@@ -10,6 +10,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 The [Lantern Balcony](lantern-balcony/) extends the steel walk south beneath the vault cable. Keep the gold step at east 34 clear.
 
+The planned [Lantern Viaduct](lantern-viaduct/) continues east to the first west landing of the tower stair. Apply it after the balcony.
+
 The [Bindery](bindery/) opens off the east rail two blocks north of the junction. Its Enchanter shares the steel feed.
 
 Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. The opening is clear. Leave the floor in place and close the ladder hatch after use.

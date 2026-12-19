@@ -1,0 +1,53 @@
+import json
+import unittest
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+
+
+class Viaduct(unittest.TestCase):
+    def test_overlay(self):
+        root = Path(__file__).parent
+        gallery = root / 'east-machine-gallery'
+        walk = root / 'foundry-service-walk'
+        folder = walk / 'lantern-viaduct'
+        plan = json.loads((folder / 'plan.json').read_text())
+        cells = {(x, h, z): code for x, h, z, code, _ in plan['blocks']}
+        self.assertEqual(len(cells), len(plan['blocks']))
+        self.assertEqual(Counter(cells.values()), dict(E=125, S=88, L=31, G=50, W=2))
+        self.assertEqual({k: v['count'] for k, v in plan['palette'].items()}, Counter(cells.values()))
+        before = {}
+        for path in (walk / 'lantern-balcony/plan.json', gallery / 'spiral.json', gallery / 'tower-windows.json',
+                     gallery / 'upper-guards.json', gallery / 'upper-supports.json'):
+            part = json.loads(path.read_text())
+            self.assertEqual(plan['anchor'], part['anchor'])
+            before.update({tuple(row[:3]): row[3] for row in part['blocks']})
+        self.assertFalse(before.keys() & cells.keys())
+        self.assertEqual(len(plan['changes']), 5)
+        for x, h, z, code, _ in plan['changes']:
+            self.assertEqual(before.pop((x, h, z)), code)
+        route = json.loads((gallery / 'reliquary-feed.json').read_text())['route']
+        cable = set(map(tuple, route))
+        services = {tuple(r[:3]) for r in json.loads((root / 'me-hub/services.json').read_text())['cells']}
+        self.assertFalse((cable | services) & cells.keys())
+        taken = before.keys() | cells.keys() | cable | services
+        for x in range(43, 74):
+            for z in (8, 12):
+                self.assertEqual(cells[x, -5, z], 'E')
+                self.assertIn(cells[x, -4, z], ('G', 'E'))
+            for z in (9, 10, 11):
+                self.assertIn((x, -5, z), cells)
+                if x < 73 or z == 10:
+                    for y in (-4, -3, -2):
+                        self.assertNotIn((x, y, z), taken)
+        for x in [*range(42, 46), *range(60, 76)]:
+            self.assertIn((x, -1, 10), cable)
+            self.assertIn(cells[x, 0, 10], ('E', 'L'))
+        for x, h, key in ((74, -5, 'W'), (75, -6, 'W'), (76, -7, 'L'), (77, -7, 'B'), (78, -7, 'L')):
+            self.assertEqual((cells | before)[x, h, 10], key)
+            for y in range(h+1, h+4):
+                self.assertNotIn((x, y, 10), taken)
+        self.assertIn((76, -6, 11), cable)
+        self.assertEqual(plan['palette']['W']['properties']['facing'], 'west')
+        for h in range(-7, 1):
+            ElementTree.parse(folder / f'layer-{h}.svg')
