@@ -9,6 +9,8 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 A small stepped beach on the north side of the sandstone court in the [Harbour of Doors](../). Step down once at the pale stripe to reach the water. The gate and wooden footpath remain in place.
 The build uses thirteen blocks of Atum Strange Sand. The rock at west 1, north 7 supports one sand block and is part of the original terrain. Preserve it when rebuilding. The survey found block light 10 to 13 at all 22 walking positions.
 
+Follow [Amber Bend](amber-bend/) past the low torch to reach the hillside.
+
 ## Construction order
 
 1. **bank** (5) Extend the sandstone lip beside the existing gate. Work from the timber walk and leave the frame intact.
