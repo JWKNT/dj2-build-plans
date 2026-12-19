@@ -1,0 +1,479 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      77,
+      -121,
+      13
+    ],
+    [
+      83,
+      -120,
+      20
+    ]
+  ],
+  "status": "Installed",
+  "palette": {
+    "EF": "storagedrawers:customdrawers@2",
+    "EO": "storagedrawers:basicdrawers@2",
+    "WF": "storagedrawers:customdrawers@2",
+    "WO": "storagedrawers:basicdrawers@2"
+  },
+  "properties": {
+    "EF": {
+      "block": "full4",
+      "facing": "east"
+    },
+    "EO": {
+      "block": "full4",
+      "facing": "east",
+      "variant": "oak"
+    },
+    "WF": {
+      "block": "full4",
+      "facing": "west"
+    },
+    "WO": {
+      "block": "full4",
+      "facing": "west",
+      "variant": "oak"
+    }
+  },
+  "blocks": [
+    [
+      77,
+      -121,
+      13,
+      "EF"
+    ],
+    [
+      77,
+      -121,
+      14,
+      "EF"
+    ],
+    [
+      77,
+      -121,
+      15,
+      "EF"
+    ],
+    [
+      77,
+      -121,
+      16,
+      "EO"
+    ],
+    [
+      77,
+      -121,
+      17,
+      "EO"
+    ],
+    [
+      77,
+      -121,
+      18,
+      "EF"
+    ],
+    [
+      77,
+      -121,
+      19,
+      "EF"
+    ],
+    [
+      77,
+      -121,
+      20,
+      "EF"
+    ],
+    [
+      77,
+      -120,
+      13,
+      "EF"
+    ],
+    [
+      77,
+      -120,
+      14,
+      "EF"
+    ],
+    [
+      77,
+      -120,
+      15,
+      "EF"
+    ],
+    [
+      77,
+      -120,
+      16,
+      "EO"
+    ],
+    [
+      77,
+      -120,
+      17,
+      "EO"
+    ],
+    [
+      77,
+      -120,
+      18,
+      "EF"
+    ],
+    [
+      77,
+      -120,
+      19,
+      "EF"
+    ],
+    [
+      77,
+      -120,
+      20,
+      "EF"
+    ],
+    [
+      83,
+      -121,
+      13,
+      "WF"
+    ],
+    [
+      83,
+      -121,
+      14,
+      "WF"
+    ],
+    [
+      83,
+      -121,
+      15,
+      "WF"
+    ],
+    [
+      83,
+      -121,
+      16,
+      "WO"
+    ],
+    [
+      83,
+      -121,
+      17,
+      "WO"
+    ],
+    [
+      83,
+      -121,
+      18,
+      "WF"
+    ],
+    [
+      83,
+      -121,
+      19,
+      "WF"
+    ],
+    [
+      83,
+      -121,
+      20,
+      "WF"
+    ],
+    [
+      83,
+      -120,
+      13,
+      "WF"
+    ],
+    [
+      83,
+      -120,
+      14,
+      "WF"
+    ],
+    [
+      83,
+      -120,
+      15,
+      "WF"
+    ],
+    [
+      83,
+      -120,
+      16,
+      "WO"
+    ],
+    [
+      83,
+      -120,
+      17,
+      "WO"
+    ],
+    [
+      83,
+      -120,
+      18,
+      "WF"
+    ],
+    [
+      83,
+      -120,
+      19,
+      "WF"
+    ],
+    [
+      83,
+      -120,
+      20,
+      "WF"
+    ]
+  ],
+  "replaced": [
+    [
+      77,
+      -121,
+      13,
+      "chisel:tyrian@15"
+    ],
+    [
+      77,
+      -121,
+      14,
+      "chisel:tyrian@11"
+    ],
+    [
+      77,
+      -121,
+      15,
+      "chisel:glowstone1@15"
+    ],
+    [
+      77,
+      -121,
+      18,
+      "chisel:glowstone1@15"
+    ],
+    [
+      77,
+      -121,
+      19,
+      "chisel:tyrian@11"
+    ],
+    [
+      77,
+      -121,
+      20,
+      "chisel:tyrian@15"
+    ],
+    [
+      77,
+      -120,
+      13,
+      "chisel:tyrian@11"
+    ],
+    [
+      77,
+      -120,
+      14,
+      "chisel:glowstone1@15"
+    ],
+    [
+      77,
+      -120,
+      15,
+      "atum:ceramic_white@0"
+    ],
+    [
+      77,
+      -120,
+      18,
+      "atum:ceramic_white@0"
+    ],
+    [
+      77,
+      -120,
+      19,
+      "chisel:glowstone1@15"
+    ],
+    [
+      77,
+      -120,
+      20,
+      "chisel:tyrian@11"
+    ],
+    [
+      83,
+      -121,
+      13,
+      "chisel:tyrian@15"
+    ],
+    [
+      83,
+      -121,
+      14,
+      "chisel:tyrian@11"
+    ],
+    [
+      83,
+      -121,
+      15,
+      "chisel:glowstone1@15"
+    ],
+    [
+      83,
+      -121,
+      18,
+      "chisel:glowstone1@15"
+    ],
+    [
+      83,
+      -121,
+      19,
+      "chisel:tyrian@11"
+    ],
+    [
+      83,
+      -121,
+      20,
+      "chisel:tyrian@15"
+    ],
+    [
+      83,
+      -120,
+      13,
+      "chisel:tyrian@11"
+    ],
+    [
+      83,
+      -120,
+      14,
+      "chisel:glowstone1@15"
+    ],
+    [
+      83,
+      -120,
+      15,
+      "atum:ceramic_white@0"
+    ],
+    [
+      83,
+      -120,
+      18,
+      "atum:ceramic_white@0"
+    ],
+    [
+      83,
+      -120,
+      19,
+      "chisel:glowstone1@15"
+    ],
+    [
+      83,
+      -120,
+      20,
+      "chisel:tyrian@11"
+    ]
+  ],
+  "verification": {
+    "positions": 224,
+    "walkable": 40,
+    "light": [
+      12,
+      14
+    ],
+    "compartments": 128,
+    "deposit_and_recovery": [
+      [
+        77,
+        -121,
+        13
+      ],
+      [
+        83,
+        -121,
+        13
+      ]
+    ]
+  },
+  "finish": "Black granite sides and bone trim",
+  "connection": {
+    "status": "Installed",
+    "blocks": [
+      [
+        77,
+        -120,
+        21,
+        "storagedrawers:trim@0"
+      ],
+      [
+        78,
+        -120,
+        21,
+        "storagedrawers:trim@0"
+      ],
+      [
+        79,
+        -120,
+        21,
+        "storagedrawers:trim@0"
+      ],
+      [
+        80,
+        -120,
+        21,
+        "framedcompactdrawers:framed_drawer_controller@0"
+      ],
+      [
+        81,
+        -120,
+        21,
+        "storagedrawers:trim@0"
+      ],
+      [
+        82,
+        -120,
+        21,
+        "storagedrawers:trim@0"
+      ],
+      [
+        83,
+        -120,
+        21,
+        "storagedrawers:trim@0"
+      ]
+    ],
+    "storage_bus": {
+      "position": [
+        80,
+        -119,
+        21
+      ],
+      "facing": "down",
+      "status": "Proposed"
+    },
+    "controller": {
+      "facing": "north",
+      "side": {
+        "id": "undergroundbiomes:igneous_stone",
+        "Count": 1,
+        "Damage": 1
+      },
+      "trim": {
+        "id": "minecraft:bone_block",
+        "Count": 1,
+        "Damage": 0
+      },
+      "front": "inherit"
+    }
+  }
+}

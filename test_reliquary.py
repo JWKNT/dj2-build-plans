@@ -1,0 +1,90 @@
+from collections import Counter
+from pathlib import Path
+import json
+import unittest
+import xml.etree.ElementTree as ET
+
+
+class Reliquary(unittest.TestCase):
+    root = Path(__file__).parent / 'east-machine-gallery'
+
+    def read(self, key):
+        return json.loads((self.root / (key + '.json')).read_text())
+
+    def test_cabinet_overlay(self):
+        d = self.read('reliquary')
+        old = {}
+        for name in ('cabinets', 'panels'):
+            frame = self.read(name)
+            self.assertEqual(frame['anchor'], d['anchor'])
+            for x, y, z, c, *_ in frame['blocks']:
+                old[x, y, z] = frame['palette'][c]
+        layout = {(x,y,z): c for x,y,z,c in d['blocks']}
+        self.assertEqual(len(layout), len(d['blocks']))
+        self.assertEqual(set(layout), {(x,y,z) for x in (77,83)
+                         for y in (-121,-120) for z in range(13,21)})
+        removed = {tuple(r[:3]): r[3] for r in d['replaced']}
+        self.assertEqual(removed, {p: old[p] for p in layout if p[2] not in (16,17)})
+        self.assertEqual(Counter(removed.values()), {
+            'chisel:tyrian@11': 8, 'chisel:tyrian@15': 4,
+            'chisel:glowstone1@15': 8, 'atum:ceramic_white@0': 4})
+        for p,c in layout.items():
+            props = d['properties'][c]
+            self.assertEqual(props['facing'], 'east' if p[0]==77 else 'west')
+            self.assertEqual(props['block'], 'full4')
+            self.assertEqual(d['palette'][c], 'storagedrawers:customdrawers@2'
+                             if p in removed else old[p])
+        self.assertEqual(d['verification']['compartments'], 4*len(layout))
+        self.assertGreaterEqual(min(d['verification']['light']), 8)
+        ET.parse(self.root / 'reliquary.svg')
+
+    def test_bridge(self):
+        link = self.read('reliquary')['connection']
+        cells = {tuple(p[:3]): p[3] for p in link['blocks']}
+        self.assertEqual(set(cells), {(x,-120,21) for x in range(77,84)})
+        self.assertEqual(cells[80,-120,21], 'framedcompactdrawers:framed_drawer_controller@0')
+        self.assertEqual(link['storage_bus']['position'], [80,-119,21])
+        self.assertEqual(link['storage_bus']['facing'], 'down')
+        self.assertFalse(set(cells) & {tuple(r[:3]) for r in self.read('doors')['blocks']})
+
+    def test_proposed_feed(self):
+        d = self.read('reliquary-feed')
+        hub = json.loads((self.root.parent / 'me-hub/east-counter.json').read_text())['feed']
+        path = [d['source'], *d['route'], d['end']]
+        self.assertIn(path[0], hub['downstream'])
+        self.assertEqual(path[-1], self.read('reliquary')['connection']['storage_bus']['position'])
+        self.assertEqual(len(set(map(tuple, path))), len(path))
+        self.assertEqual(len(path)-2, d['count'])
+        self.assertEqual(d['count'], 200)
+        lots = d['lots']
+        self.assertEqual(lots['crafts']*lots['yield_per_craft'], d['count']+lots['spare_cable'])
+        def gap(a,b):
+            return sum(abs(i-j) for i,j in zip(a,b))
+        self.assertTrue(all(gap(p,q)==1 for p,q in zip(path,path[1:])))
+        self.assertTrue(all(gap(p,q)>1 for p in path[1:] for q in hub['transport']))
+        structures = {(38,-1,z) for z in range(2,7)}
+        for f in self.root.glob('*.json'):
+            plan = json.loads(f.read_text())
+            if isinstance(plan, dict):
+                structures.update(tuple(r[:3]) for r in plan.get('blocks',[])
+                                  if isinstance(r,list) and len(r)>=4 and all(type(a)==int for a in r[:3]))
+        self.assertFalse(set(map(tuple,d['route'])) & structures)
+
+    def test_drawer_reach(self):
+        d = self.read('reliquary')
+        cells = {tuple(row[:3]) for row in d['blocks']+d['connection']['blocks']}
+        distances = {(80,-120,21): 0}
+        queue = list(distances)
+        for p in queue:
+            for q in cells - distances.keys():
+                if sum(abs(a-b) for a,b in zip(p,q))==1:
+                    distances[q] = distances[p]+1
+                    queue.append(q)
+        self.assertEqual(set(distances),cells)
+        self.assertLessEqual(max(distances.values()),12)
+        controller = d['connection']['controller']
+        self.assertEqual(controller['facing'], 'north')
+        self.assertEqual(controller['side']['id'], 'undergroundbiomes:igneous_stone')
+        self.assertEqual(controller['trim']['id'], 'minecraft:bone_block')
+        self.assertEqual(set(map(tuple,d['verification']['deposit_and_recovery'])),
+                         {q for q in distances if distances[q]==max(distances.values())})

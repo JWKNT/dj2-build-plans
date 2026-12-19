@@ -173,6 +173,16 @@ The table shows the number of clear blocks above the floor. Each pair of rows mi
 
 ### Facing cabinets
 
+[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Proposed cable route](reliquary-feed.json)
+
+Apply the Reliquary after the original cabinet frames and end panels. The two banks now have 16 full-depth drawers each. The eight oak center cabinets stay in place. The 24 new cabinets have black granite sides and bone trim. The five-wide aisle has 40 clear walking positions with light levels from 12 to 14.
+
+Align the structure at (77, −121, 13). It records all 32 units empty. In an existing world, fit only the 24 positions listed under `replaced`. Leave the center units and any stored items alone. The south lintel holds the drawer controller and six connecting trim blocks. Frame the controller with the same granite and bone before depositing items. The storage bus and ME feed are pending.
+
+![Both drawer walls and the clear aisle](reliquary.svg)
+
+### Original cabinet frames
+
 [Cabinet fronts and clearance](cabinets.json) · [Java structure](cabinets.nbt)
 
 The overlay begins at (77, −122, 15). The west bank faces east and the east bank faces west. Each bank has four full-depth oak drawers with four compartments each. Leave the five-block aisle clear and route future connections behind the displays.
