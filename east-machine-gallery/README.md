@@ -223,6 +223,12 @@ Work is underway beyond the Reliquary. Align the ceiling at (76, −117, 25) and
 
 ![Ninefold ceiling and material quantities](ninefold.svg)
 
+[Full chamber plan](ninefold-full.json) · [Combined wall and ceiling structure](ninefold-full.nbt)
+
+The combined structure starts at (75, −122, 24). It includes the same 81 ceiling blocks and 92 flush wall inlays. Use 94 silver Tyrian, 66 blue Tyrian, 4 white ceramic and 9 lamps in total. Preserve the unmarked stone, the entire floor and the two nickel blocks marked in brass. The lower edge of each wall sits one block above the floor. Keep the southeast corner sealed.
+
+![Wall elevations seen from the center of the room](ninefold-walls.svg)
+
 ### Upper gallery
 
 The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.

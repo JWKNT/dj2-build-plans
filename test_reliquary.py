@@ -111,3 +111,20 @@ class Reliquary(unittest.TestCase):
                 self.assertEqual(level,d['predicted_foot_light'][j-25][i-76])
                 self.assertGreaterEqual(level,8)
         ET.parse(self.root / 'ninefold.svg')
+
+    def test_ninefold_full(self):
+        d = self.read('ninefold-full')
+        ceiling = self.read('ninefold')
+        self.assertEqual(d['anchor'], ceiling['anchor'])
+        self.assertEqual(d['blocks'][:81], ceiling['blocks'])
+        self.assertEqual(d['palette'], ceiling['palette'])
+        self.assertEqual(d['properties'], ceiling['properties'])
+        self.assertEqual(len({tuple(b[:3]) for b in d['blocks']}), 173)
+        walls = {(x,y,z): c for x,y,z,c,phase in d['blocks'] if phase == 'inlay'}
+        self.assertEqual(Counter(walls.values()), {'S': 46, 'B': 46})
+        self.assertTrue(all(-122 <= y <= -118 and (
+            x in (75, 85) and 25 <= z <= 33 or
+            z in (24, 34) and 76 <= x <= 84) for x,y,z in walls))
+        for q in d['doorway'] + [[x,y,z] for x,z in ((85,30),(84,34)) for y in (-119,-120)]:
+            self.assertNotIn(tuple(q), walls)
+        ET.parse(self.root / 'ninefold-walls.svg')
