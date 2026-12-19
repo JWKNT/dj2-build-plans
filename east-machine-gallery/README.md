@@ -110,6 +110,16 @@ The western wall follows the cut in the slope. Its top sits level with the grass
 
 Align the northwest lower corner at (75, −36, 13) from the same hall tile. Finish the paving first. Stand on the paved edge and replace the west bank one block at a time. Set the 13 east footings before fitting the seats and posts. All 44 blocks are installed. Light above the exposed surfaces measured 8–14. The three walking lanes still have 10–14 block light and three blocks of headroom. The surrounding grass is darker in places.
 
+### South lookout
+
+[Block list](south-lookout.json) · [Java structure](south-lookout.nbt)
+
+Stand at east 77, south 11 on the upper deck and look down through the rail toward the summit walk. The canopy has three blocks of headroom. The two end lamps and both hatch approaches stay in place.
+
+Apply this overlay after the gallery shell. Align the lower northwest corner at (76, 0, 10). At south 12, replace the two rows of graphite between the lamps with six full blocks of gold glass. Close one column at a time from the deck. The other six glass blocks form the roof between the silver and graphite edges.
+
+![South lookout elevation and roof](south-lookout.svg)
+
 ### Summit lighting
 
 [Hillside lights and corner](summit-lights.json) · [Java structure](summit-lights.nbt)

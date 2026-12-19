@@ -1,0 +1,224 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "base": "plan.json",
+  "bounds": [
+    [
+      76,
+      0,
+      10
+    ],
+    [
+      80,
+      4,
+      12
+    ]
+  ],
+  "status": "Installed and checked in place.",
+  "palette": {
+    "G": "chisel:glass@4",
+    "S": "chisel:tyrian@15",
+    "E": "chisel:tyrian@13",
+    "B": "chisel:tyrian@11"
+  },
+  "properties": {
+    "G": {
+      "variation": "4"
+    },
+    "S": {
+      "variation": "15"
+    },
+    "E": {
+      "variation": "13"
+    },
+    "B": {
+      "variation": "11"
+    }
+  },
+  "blocks": [
+    [
+      77,
+      0,
+      12,
+      "G",
+      "guard"
+    ],
+    [
+      77,
+      1,
+      12,
+      "G",
+      "guard"
+    ],
+    [
+      78,
+      0,
+      12,
+      "G",
+      "guard"
+    ],
+    [
+      78,
+      1,
+      12,
+      "G",
+      "guard"
+    ],
+    [
+      79,
+      0,
+      12,
+      "G",
+      "guard"
+    ],
+    [
+      79,
+      1,
+      12,
+      "G",
+      "guard"
+    ],
+    [
+      76,
+      2,
+      12,
+      "E",
+      "post"
+    ],
+    [
+      76,
+      3,
+      12,
+      "S",
+      "post"
+    ],
+    [
+      80,
+      2,
+      12,
+      "E",
+      "post"
+    ],
+    [
+      80,
+      3,
+      12,
+      "S",
+      "post"
+    ],
+    [
+      76,
+      4,
+      12,
+      "E",
+      "canopy"
+    ],
+    [
+      77,
+      4,
+      12,
+      "E",
+      "canopy"
+    ],
+    [
+      78,
+      4,
+      12,
+      "B",
+      "canopy"
+    ],
+    [
+      79,
+      4,
+      12,
+      "E",
+      "canopy"
+    ],
+    [
+      80,
+      4,
+      12,
+      "E",
+      "canopy"
+    ],
+    [
+      76,
+      4,
+      11,
+      "E",
+      "canopy"
+    ],
+    [
+      77,
+      4,
+      11,
+      "G",
+      "canopy"
+    ],
+    [
+      78,
+      4,
+      11,
+      "G",
+      "canopy"
+    ],
+    [
+      79,
+      4,
+      11,
+      "G",
+      "canopy"
+    ],
+    [
+      80,
+      4,
+      11,
+      "E",
+      "canopy"
+    ],
+    [
+      76,
+      4,
+      10,
+      "S",
+      "canopy"
+    ],
+    [
+      77,
+      4,
+      10,
+      "G",
+      "canopy"
+    ],
+    [
+      78,
+      4,
+      10,
+      "G",
+      "canopy"
+    ],
+    [
+      79,
+      4,
+      10,
+      "G",
+      "canopy"
+    ],
+    [
+      80,
+      4,
+      10,
+      "S",
+      "canopy"
+    ]
+  ],
+  "notes": [
+    "Keep both end lamps. Replace the six graphite blocks between them, one column at a time. Fit the lower glass before closing each rail section.",
+    "Stand on the silver deck. The support posts rise over the lamps. The canopy joins the tower along its north side, leaving the hatch and walking lanes clear.",
+    "Stand at east 77, south 11 and look down toward the summit landing."
+  ]
+}

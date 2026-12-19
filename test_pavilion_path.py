@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights', 'south-lookout'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))
@@ -153,6 +153,27 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual(grid[84,6,0], 'B')
         self.assertEqual(grid[84,7,0], 'L')
         self.assertEqual(placed[83,0,0], 'L')
+
+    def test_south_lookout(self):
+        deck = self.read('plan')
+        bay = self.read('south-lookout')
+        self.assertEqual(bay['anchor'], deck['anchor'])
+        self.assertEqual(bay['bounds'], [[76,0,10],[80,4,12]])
+        old = {tuple(b[:3]): b[3] for b in deck['blocks']}
+        new = {tuple(b[:3]): b[3] for b in bay['blocks']}
+        self.assertEqual(Counter(new.values()), dict(E=8, G=12, S=4, B=1))
+        self.assertEqual(bay['palette']['G'], 'chisel:glass@4')
+        panels = {(x,h,12) for x in (77,78,79) for h in (0,1)}
+        self.assertEqual(set(new).intersection(old), panels)
+        for q in panels:
+            self.assertEqual((old[q], new[q]), ('E','G'))
+        for x in (76,80):
+            self.assertEqual(old[x,1,12], 'L')
+            self.assertEqual(''.join(new[x,h,12] for h in (2,3,4)), 'ESE')
+        for z, row in enumerate(('SGGGS','EGGGE','EEBEE'), 10):
+            self.assertEqual(''.join(new[x,4,z] for x in range(76,81)), row)
+        for name in ('hatch','north-hatch','deck-screen','tower-windows','upper-supports','upper-guards'):
+            self.assertTrue(set(new).isdisjoint(tuple(b[:3]) for b in self.read(name)['blocks']), name)
 
     def test_summit_lighting(self):
         plan = self.read('summit-lights')

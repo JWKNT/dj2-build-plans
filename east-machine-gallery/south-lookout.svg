@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="544" viewBox="0 0 1100 544" role="img" aria-labelledby="title desc"><title id="title">South lookout</title><desc id="desc">Elevation and roof plan, with existing gold lights on either side of a glass rail. East increases from left to right in both views.</desc><g font-family="Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="1100" height="544" rx="0" fill="#102332"/>
+<text x="36" y="50" fill="#eaf5ff" font-size="33" font-weight="700" text-anchor="start">South lookout</text>
+<text x="1065" y="47" fill="#ffbc60" font-size="14" font-weight="700" text-anchor="end">EAST GALLERY    /    SOUTH RAIL</text>
+<text x="36" y="83" fill="#b4cdda" font-size="18" font-weight="400" text-anchor="start">Gold glass carries the view from the blue tower down to the summit walk.</text>
+<rect x="28" y="110" width="516" height="347" rx="10" fill="#172f41"/>
+<text x="52" y="146" fill="#eaf5ff" font-size="21" font-weight="700" text-anchor="start">Outside elevation</text>
+<text x="172" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E76</text>
+<text x="121" y="223" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">Up 4</text>
+<rect x="138" y="197" width="68" height="42" rx="4" fill="#506375"/>
+<text x="121" y="272" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">Up 3</text>
+<rect x="138" y="246" width="68" height="42" rx="4" fill="#c4d4df"/>
+<text x="121" y="321" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">Up 2</text>
+<rect x="138" y="295" width="68" height="42" rx="4" fill="#506375"/>
+<text x="121" y="370" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">Up 1</text>
+<rect x="138" y="344" width="68" height="42" rx="4" fill="#d58b2d"/>
+<path d="M172 348l24 17 -24 17 -24 -17z" fill="#ffdf94"/>
+<text x="121" y="419" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">Up 0</text>
+<text x="246" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E77</text>
+<rect x="212" y="197" width="68" height="42" rx="4" fill="#506375"/>
+<rect x="212" y="344" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="215" y="347" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M232 375l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="212" y="393" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="215" y="396" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M232 424l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<text x="320" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E78</text>
+<rect x="286" y="197" width="68" height="42" rx="4" fill="#3964a0"/>
+<rect x="307" y="210" width="26" height="16" rx="4" fill="#7ca8cd"/>
+<rect x="286" y="344" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="289" y="347" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M306 375l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="286" y="393" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="289" y="396" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M306 424l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<text x="394" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E79</text>
+<rect x="360" y="197" width="68" height="42" rx="4" fill="#506375"/>
+<rect x="360" y="344" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="363" y="347" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M380 375l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="360" y="393" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="363" y="396" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M380 424l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<text x="468" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E80</text>
+<rect x="434" y="197" width="68" height="42" rx="4" fill="#506375"/>
+<rect x="434" y="246" width="68" height="42" rx="4" fill="#c4d4df"/>
+<rect x="434" y="295" width="68" height="42" rx="4" fill="#506375"/>
+<rect x="434" y="344" width="68" height="42" rx="4" fill="#d58b2d"/>
+<path d="M468 348l24 17 -24 17 -24 -17z" fill="#ffdf94"/>
+<rect x="556" y="110" width="516" height="347" rx="10" fill="#172f41"/>
+<text x="580" y="146" fill="#eaf5ff" font-size="21" font-weight="700" text-anchor="start">Canopy from above</text>
+<text x="700" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E76</text>
+<text x="649" y="223" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">S10</text>
+<rect x="666" y="197" width="68" height="42" rx="4" fill="#c4d4df"/>
+<text x="649" y="272" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">S11</text>
+<rect x="666" y="246" width="68" height="42" rx="4" fill="#506375"/>
+<text x="649" y="321" fill="#ffbc60" font-size="15" font-weight="600" text-anchor="end">S12</text>
+<rect x="666" y="295" width="68" height="42" rx="4" fill="#506375"/>
+<text x="774" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E77</text>
+<rect x="740" y="197" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="743" y="200" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M760 228l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="740" y="246" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="743" y="249" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M760 277l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="740" y="295" width="68" height="42" rx="4" fill="#506375"/>
+<text x="848" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E78</text>
+<rect x="814" y="197" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="817" y="200" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M834 228l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="814" y="246" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="817" y="249" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M834 277l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="814" y="295" width="68" height="42" rx="4" fill="#3964a0"/>
+<rect x="835" y="308" width="26" height="16" rx="4" fill="#7ca8cd"/>
+<text x="922" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E79</text>
+<rect x="888" y="197" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="891" y="200" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M908 228l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="888" y="246" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="891" y="249" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M908 277l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<rect x="888" y="295" width="68" height="42" rx="4" fill="#506375"/>
+<text x="996" y="182" fill="#b4cdda" font-size="14" font-weight="500" text-anchor="middle">E80</text>
+<rect x="962" y="197" width="68" height="42" rx="4" fill="#c4d4df"/>
+<rect x="962" y="246" width="68" height="42" rx="4" fill="#506375"/>
+<rect x="962" y="295" width="68" height="42" rx="4" fill="#506375"/>
+<text x="583" y="395" fill="#eaf5ff" font-size="17" font-weight="400" text-anchor="start">Retain the two existing lamps below the posts.</text>
+<text x="583" y="425" fill="#b4cdda" font-size="16" font-weight="400" text-anchor="start">The front beam appears in both views.</text>
+<rect x="34" y="477" width="68" height="42" rx="4" fill="#dda354"/>
+<rect x="37" y="480" width="62" height="36" rx="2" fill="#285066"/>
+<path d="M54 508l25 -20m-14 20 14 -11" stroke="#84bcc6" stroke-width="2"/>
+<text x="114" y="504" fill="#eaf5ff" font-size="16" font-weight="400" text-anchor="start">12 gold glass</text>
+<rect x="246" y="477" width="68" height="42" rx="4" fill="#506375"/>
+<text x="326" y="504" fill="#eaf5ff" font-size="16" font-weight="400" text-anchor="start">8 graphite</text>
+<rect x="458" y="477" width="68" height="42" rx="4" fill="#c4d4df"/>
+<text x="538" y="504" fill="#eaf5ff" font-size="16" font-weight="400" text-anchor="start">4 silver</text>
+<rect x="670" y="477" width="68" height="42" rx="4" fill="#3964a0"/>
+<rect x="691" y="490" width="26" height="16" rx="4" fill="#7ca8cd"/>
+<text x="750" y="504" fill="#eaf5ff" font-size="16" font-weight="400" text-anchor="start">1 blue</text>
+<rect x="882" y="477" width="68" height="42" rx="4" fill="#d58b2d"/>
+<path d="M916 481l24 17 -24 17 -24 -17z" fill="#ffdf94"/>
+<text x="962" y="504" fill="#eaf5ff" font-size="16" font-weight="400" text-anchor="start">Existing lamp</text>
+</g></svg>
