@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "project": "lamp-wall",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      8,
+      -3,
+      9
+    ],
+    [
+      10,
+      2,
+      15
+    ]
+  ],
+  "phases": {
+    "foot": "Follow the rock lip along the east edge of the sand. At the north end, anchor the limestone to the dolomite beside it. Leave a one-block recess underneath.",
+    "cap": "Step the sandstone down two blocks beyond the high lamp post. At the south end turn west, skipping the exposed ore at the corner.",
+    "lamps": "Place one amber light above each tall post. Check the steps from the lower sand."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:sandstone",
+      "meta": 0,
+      "properties": {
+        "type": "sandstone"
+      },
+      "count": 11
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "R": {
+      "id": "atum:limestone_cracked",
+      "meta": 0,
+      "properties": {},
+      "count": 12
+    }
+  },
+  "blocks": [
+    [10, -3, 12, "R", "foot"],
+    [10, -3, 13, "R", "foot"],
+    [10, -3, 14, "R", "foot"],
+    [9, -3, 15, "R", "foot"],
+    [10, -2, 9, "R", "foot"],
+    [10, -2, 12, "R", "foot"],
+    [10, -2, 13, "R", "foot"],
+    [10, -2, 14, "R", "foot"],
+    [8, -2, 15, "R", "foot"],
+    [9, -2, 15, "R", "foot"],
+    [10, -1, 9, "R", "foot"],
+    [10, -1, 11, "R", "foot"],
+    [10, -1, 12, "C", "cap"],
+    [10, -1, 13, "C", "cap"],
+    [10, -1, 14, "C", "cap"],
+    [8, -1, 15, "C", "cap"],
+    [9, -1, 15, "C", "cap"],
+    [10, 0, 9, "C", "cap"],
+    [10, 0, 10, "C", "cap"],
+    [10, 0, 11, "C", "cap"],
+    [10, 0, 14, "L", "lamps"],
+    [10, 1, 9, "C", "cap"],
+    [10, 1, 10, "C", "cap"],
+    [10, 1, 11, "C", "cap"],
+    [10, 2, 10, "L", "lamps"]
+  ],
+  "changes": [],
+  "protect": [
+    "Exposed ore in the southern bend",
+    "Gravel cliff",
+    "Walking surface and lights on the strand"
+  ],
+  "notes": [
+    "The two lights mark the change in level along the cliff side of the [South Strand](../). The short return runs toward the garden path.",
+    "All 27 walking positions on the strand retain two clear blocks overhead and measure 9 to 13 block light. The hollow beyond the wall remains open."
+  ]
+}

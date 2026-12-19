@@ -9,6 +9,8 @@ Anchor at the middle stair block level with the sandstone court, facing the Neth
 From the [Harbour of Doors](../), turn south at the Nether gate. Stay on the spruce path east of the flowers. The curved stone edge leads down to the sand below Pearl House.
 The three levels use eleven blocks of Atum Strange Sand backed by solid fill. All 27 walking positions measured 9 to 13 block light after construction. The four portal tiles, twelve dirt blocks and eight yellow flowers in the adjacent garden were unchanged.
 
+The [Lamp Wall](lamp-wall/) follows the cliff edge between the upper walk and the lower sand.
+
 ## Construction order
 
 1. **base** (25) Build the upper backing from the gate end. Fill the floor of the lower hollow with dirt and run a course of cracked limestone around its exposed edge.
