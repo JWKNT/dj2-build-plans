@@ -14,6 +14,7 @@ Eden through Mortum now use N3 through N7. At the last crossing, step one block 
 The deck at west 23, north 4 is the pier origin. Continue 30 blocks west and turn north at the four lanterns. The shared deck appears in both plans. Count its 137 blocks only once. Follow the pier file beyond north 13.
 The four corner lights mark the beach turn. The north pier now has three clear lanes through the bend. The beach path between Skythern and Mortum is also three blocks wide.
 The [harbour stair](../harbour-stair/) shares this anchor. Its three lanes descend from the upper landing.
+The [North Beach](north-beach/) steps down from the timber path beside the gate at the foot of the stair.
 
 ## Construction progress
 

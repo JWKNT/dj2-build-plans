@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "project": "north-beach",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the middle stair block level with the sandstone court, facing the Nether gate",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -3,
+      -11
+    ],
+    [
+      0,
+      1,
+      -6
+    ]
+  ],
+  "phases": {
+    "bank": "Extend the sandstone lip beside the existing gate. Work from the timber walk and leave the frame intact.",
+    "footing": "Use cracked limestone to back the upper bank. Retain the solid rock under the sand at west 1, north 7. Leave the water channel beneath the ledge open.",
+    "shelf": "Shape the lower shelf one block below the walk. Put the dirt pads above their limestone supports.",
+    "sand": "Cover the supported positions with Strange Sand. Check the water line along the west edge.",
+    "lights": "Place the two torches on the sandstone corners and check the route back up to the walk."
+  },
+  "palette": {
+    "C": {
+      "id": "minecraft:sandstone",
+      "meta": 0,
+      "properties": {
+        "type": "sandstone"
+      },
+      "count": 10
+    },
+    "D": {
+      "id": "minecraft:dirt",
+      "meta": 0,
+      "properties": {
+        "variant": "dirt",
+        "snowy": "false"
+      },
+      "count": 3
+    },
+    "R": {
+      "id": "atum:limestone_cracked",
+      "meta": 0,
+      "properties": {},
+      "count": 18
+    },
+    "S": {
+      "id": "atum:sand",
+      "meta": 0,
+      "properties": {},
+      "count": 13
+    },
+    "T": {
+      "id": "minecraft:torch",
+      "meta": 5,
+      "properties": {
+        "facing": "up"
+      },
+      "count": 2
+    }
+  },
+  "blocks": [
+    [-3, -3, -10, "R", "footing"],
+    [-4, -3, -9, "R", "footing"],
+    [-3, -3, -9, "R", "footing"],
+    [-4, -2, -11, "R", "footing"],
+    [-3, -2, -11, "R", "footing"],
+    [-2, -2, -11, "R", "footing"],
+    [-4, -2, -10, "R", "footing"],
+    [-3, -2, -10, "D", "shelf"],
+    [-2, -2, -10, "R", "footing"],
+    [-4, -2, -9, "D", "shelf"],
+    [-3, -2, -9, "D", "shelf"],
+    [-2, -2, -6, "R", "footing"],
+    [0, -2, -6, "R", "footing"],
+    [-4, -1, -11, "S", "sand"],
+    [-3, -1, -11, "C", "shelf"],
+    [-2, -1, -11, "S", "sand"],
+    [-4, -1, -10, "S", "sand"],
+    [-3, -1, -10, "S", "sand"],
+    [-2, -1, -10, "S", "sand"],
+    [-1, -1, -10, "R", "footing"],
+    [-4, -1, -9, "S", "sand"],
+    [-3, -1, -9, "S", "sand"],
+    [-2, -1, -9, "C", "shelf"],
+    [-1, -1, -9, "R", "footing"],
+    [-3, -1, -8, "C", "shelf"],
+    [-2, -1, -8, "C", "shelf"],
+    [-1, -1, -8, "R", "footing"],
+    [-3, -1, -7, "C", "shelf"],
+    [-2, -1, -7, "R", "footing"],
+    [0, -1, -7, "R", "footing"],
+    [-2, -1, -6, "R", "footing"],
+    [-1, -1, -6, "R", "footing"],
+    [0, -1, -6, "R", "footing"],
+    [-3, 0, -11, "T", "lights"],
+    [-1, 0, -10, "S", "sand"],
+    [0, 0, -10, "C", "bank"],
+    [-1, 0, -9, "S", "sand"],
+    [0, 0, -9, "C", "bank"],
+    [-1, 0, -8, "S", "sand"],
+    [0, 0, -8, "C", "bank"],
+    [-1, 0, -7, "S", "sand"],
+    [0, 0, -7, "C", "bank"],
+    [-2, 0, -6, "S", "sand"],
+    [-1, 0, -6, "S", "sand"],
+    [0, 0, -6, "C", "bank"],
+    [0, 1, -8, "T", "lights"]
+  ],
+  "changes": [],
+  "protect": [
+    "Portal frame and approach",
+    "Timber path to the pier",
+    "Rock support beneath the upper bank",
+    "Water channel and mine stairs"
+  ],
+  "notes": [
+    "A small stepped beach on the north side of the sandstone court in the [Harbour of Doors](../). Step down once at the pale stripe to reach the water. The gate and wooden footpath remain in place.",
+    "The build uses thirteen blocks of Atum Strange Sand. The rock at west 1, north 7 supports one sand block and is part of the original terrain. Preserve it when rebuilding. The survey found block light 10 to 13 at all 22 walking positions."
+  ]
+}
