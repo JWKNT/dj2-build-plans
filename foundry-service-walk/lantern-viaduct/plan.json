@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "lantern-viaduct",
-  "revision": 1,
-  "status": "Planned",
+  "revision": 2,
+  "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
   "axes": [

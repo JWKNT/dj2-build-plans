@@ -51,3 +51,17 @@ class Viaduct(unittest.TestCase):
         self.assertEqual(plan['palette']['W']['properties']['facing'], 'west')
         for h in range(-7, 1):
             ElementTree.parse(folder / f'layer-{h}.svg')
+
+    def test_installed_end(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        plan = json.loads((folder / 'plan.json').read_text())
+        built = json.loads((folder / 'progress.json').read_text())
+        self.assertEqual(built['blocks'], [r for r in plan['blocks'] if r[0] <= 45])
+        self.assertEqual(built['installed'], len(built['blocks']))
+        self.assertEqual(built['total'], len(plan['blocks']))
+        self.assertEqual(built['removed'], [r[:4] for r in plan['changes'][:2]])
+        self.assertEqual(built['temporary'], [[45, -4, z, 'G'] for z in range(9, 12)])
+        self.assertEqual(len(built['light']), 8)
+        for x, h, z, light in built['light']:
+            self.assertGreaterEqual(light, 8)
+            self.assertNotIn([x, h, z, 'G'], built['temporary'])

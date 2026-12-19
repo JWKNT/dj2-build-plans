@@ -1,6 +1,6 @@
 # Lantern Viaduct
 
-**Planned** · House lead · Revision 1
+**In progress** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -9,6 +9,10 @@ Anchor at the center floor tile under the future main controller. North is up. C
 From the [Lantern Balcony](../lantern-balcony/), follow the paired lights under the machines. The far end descends two blocks to the gold landing on the [tower stair](../../east-machine-gallery/spiral.json).
 This overlay needs five removals, listed below. Leave the existing lower walk and tower stair in place. The east service opening replaces a strip of the west tower window. Recover the glass and silver band before opening the passage.
 Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
+
+## West crossing
+
+[25 of 296 blocks installed](progress.json). The beam joins the two deck edges. Both balcony panels have been removed. The new path stops at the temporary glass rail at east 45, south 9 through 11. Leave the rail in place until work resumes. The first eight walking positions have three clear blocks overhead.
 
 ## Construction order
 
