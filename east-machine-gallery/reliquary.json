@@ -459,7 +459,9 @@
         21
       ],
       "facing": "down",
-      "status": "Proposed"
+      "status": "Installed, offline",
+      "part": "appliedenergistics2:part@220",
+      "core": "appliedenergistics2:part@16"
     },
     "controller": {
       "facing": "north",

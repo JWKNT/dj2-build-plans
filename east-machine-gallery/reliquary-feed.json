@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Study only. Verify the spare channel, the occupied floor, power clearances and the riser in the field.",
+  "status": "Storage bus and four cable cores installed. Offline. Survey remaining route and confirm the channel before connection.",
   "source": [
     15,
     0,
@@ -227,14 +227,56 @@
     "yield_per_craft": 6,
     "fluix": 204,
     "quartz_fiber": 102,
-    "spare_cable": 2
+    "spare_cable": 1,
+    "bus_core": 1,
+    "total_cable": 203,
+    "already_fitted": 4,
+    "to_fit": 199
   },
   "instructions": [
     "Branch from the terminal side of the east counter. Keep the P2P transport below it electrically separate. Confirm a spare channel first.",
     "Cross the deck in two steps. Recover and replace the graphite at east 16 and 17 with matching facades. At east 17 drop one level and turn south to clear the power lines and the Bindery feed. Run east along south 10.",
-    "At east 76 turn one block south to south 11. Drop against the solid corner pier. Keep the windows clear and cover exposed cable faces with trim matching the pier. At height \u2212100 step north one block to south 10 before descending past the silver vein. Leave both ladders intact.",
-    "The region survey shows a cavity at offsets \u2212114 to \u2212112. Close the sides of the shaft before working over it. Keep footing independent of the cable.",
-    "Turn east at height \u2212116, then south at east 79 above the west vault shoulder. Join a downward-facing storage bus over the controller. Replace the existing silver finish with a matching facade.",
-    "Bring the bus online only after checking the branch and the two banks. Verify a drawer at each end independently."
+    "At east 76 turn one block south to south 11. Drop against the solid corner pier. Keep the windows clear and cover exposed cable faces with trim matching the pier. At height −100 step north one block to south 10 before descending past the silver vein. Leave both ladders intact.",
+    "The region survey shows a cavity at offsets −114 to −112. Close the sides of the shaft before working over it. Keep footing independent of the cable.",
+    "Turn east at height −116, then south at east 79 above the west vault shoulder. Connect to the west face of the existing cable at (80, −116, 21). Leave the four cores, the two silver north covers and the downward bus in place.",
+    "Check the branch and both banks before connecting. After power and channel checks, verify a drawer at each end independently."
+  ],
+  "installed": [
+    {
+      "position": [
+        80,
+        -119,
+        21
+      ],
+      "covers": {
+        "north": "chisel:tyrian@15"
+      }
+    },
+    {
+      "position": [
+        80,
+        -118,
+        21
+      ],
+      "covers": {
+        "north": "chisel:tyrian@15"
+      }
+    },
+    {
+      "position": [
+        80,
+        -117,
+        21
+      ],
+      "covers": {}
+    },
+    {
+      "position": [
+        80,
+        -116,
+        21
+      ],
+      "covers": {}
+    }
   ]
 }

@@ -57,7 +57,18 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(len(path)-2, d['count'])
         self.assertEqual(d['count'], 202)
         lots = d['lots']
-        self.assertEqual(lots['crafts']*lots['yield_per_craft'], d['count']+lots['spare_cable'])
+        self.assertEqual(lots['bus_core'], 1)
+        self.assertEqual(lots['total_cable'], d['count'] + lots['bus_core'])
+        self.assertEqual(lots['crafts']*lots['yield_per_craft'], lots['total_cable']+lots['spare_cable'])
+        self.assertEqual(lots['spare_cable'], 1)
+        self.assertEqual(lots['already_fitted'], len(d['installed']))
+        self.assertEqual(lots['to_fit'] + lots['already_fitted'], lots['total_cable'])
+        self.assertEqual([r['position'] for r in d['installed']], path[-1:-5:-1])
+        self.assertEqual([r['covers'] for r in d['installed']], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
+        port = self.read('reliquary')['connection']['storage_bus']
+        self.assertEqual(port['part'], 'appliedenergistics2:part@220')
+        self.assertEqual(port['core'], d['cable'])
+        self.assertEqual(port['status'], 'Installed, offline')
         def gap(a,b):
             return sum(abs(i-j) for i,j in zip(a,b))
         self.assertTrue(all(gap(p,q)==1 for p,q in zip(path,path[1:])))

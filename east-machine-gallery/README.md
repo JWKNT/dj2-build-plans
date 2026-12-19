@@ -173,13 +173,24 @@ The table shows the number of clear blocks above the floor. Each pair of rows mi
 
 ### Facing cabinets
 
-[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Proposed cable route](reliquary-feed.json)
+[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Installed end and planned cable route](reliquary-feed.json)
 
 Apply the Reliquary after the original cabinet frames and end panels. The two banks now have 16 full-depth drawers each. The eight oak center cabinets stay in place. The 24 new cabinets have black granite sides and bone trim. The five-wide aisle has 40 clear walking positions with light levels from 12 to 14.
 
-Align the structure at (77, −121, 13). It records all 32 units empty. In an existing world, fit only the 24 positions listed under `replaced`. Leave the center units and any stored items alone. The south lintel holds the drawer controller and six connecting trim blocks. Frame the controller with the same granite and bone before depositing items. The storage bus and ME feed are pending.
+Align the structure at (77, −121, 13). It records all 32 units empty. In an existing world, fit only the 24 positions listed under `replaced`. Leave the center units and any stored items alone. The south lintel holds the drawer controller and six connecting trim blocks. The controller has a black granite body and bone trim.
 
-The planned cable follows the southwest corner pier at east 76, south 11 to keep all 18 panes in the adjacent window column clear. Below the tower it steps north at height −100 to avoid the silver vein. The 202 cable positions fit 34 batches of six with two left over. Before cutting, check the spare channel and every concealed crossing on site. The proposed bus replaces the silver facing above the controller. Finish the exposed face with a matching facade.
+**Installed and offline.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. Join the west face of the top core from (79, −116, 21). Leave the lamps and the two doors in place.
+
+The planned cable follows the southwest corner pier at east 76, south 11 to keep all 18 panes in the adjacent window column clear. Below the tower it steps north at height −100 to avoid the silver vein. Check the channel and concealed crossings on site before cutting.
+
+| Cable allocation | Pieces |
+| --- | ---: |
+| Between the terminal and bus | 202 |
+| Inside the bus block | 1 |
+| Total needed | 203 |
+| Installed | 4 |
+| Still to fit | 199 |
+| Spare from 34 batches of six | 1 |
 
 ![Both drawer walls and the clear aisle](reliquary.svg)
 
