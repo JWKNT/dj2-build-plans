@@ -597,7 +597,7 @@ All six pieces of rotten flesh in the routing test reached their drawer. One blo
 
 Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler at the west iron chest inside the airlock.
 
-The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog and slot 1 holds a skeleton skull. The drawer above at (77, −120, 18) holds Arlemite, Realmite and Rupee ingots followed by a diamond. The upper drawer directly above the shards at (77, −120, 17) groups each Thermal Foundation rod with its corresponding drop underneath. Use Basalz Rod and Pulverized Obsidian in slots 0 and 1, then Blitz Rod and Niter in slots 2 and 3. The bank has 31 distinct assignments and 97 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
+The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog and slot 1 holds a skeleton skull. The drawer above at (77, −120, 18) holds Arlemite, Realmite and Rupee ingots followed by a diamond. The upper drawer directly above the shards at (77, −120, 17) groups each Thermal Foundation rod with its corresponding drop underneath. Use Basalz Rod and Pulverized Obsidian in slots 0 and 1, then Blitz Rod and Niter in slots 2 and 3. At (77, −121, 19), slots 0 through 2 hold a feather, leather and white wool. Leave slot 3 locked. The bank has 34 distinct assignments and 94 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
 
 All six slots on the hardened servo under the east chest are in use. It sends plain bows, iron shovels, stone swords, iron swords, gold swords and gold boots to trash at any durability. Set redstone control to Ignored, ignore damage and match NBT. Keep personal gear out of the chest.
 
@@ -614,6 +614,10 @@ The tank also has a drain on its north face. A comparator reads the tank against
 The original third piece of dust formed a corner against the comparator and supplied zero power toward the duct. With the tank and hopper empty, a temporary lever powered the block beside the west dust input. The drain duct went from 0 to 15 and back to 0. The servo remained in High mode throughout. Observe at least one full-tank cycle before relying on unattended disposal.
 
 ![Overflow circuit viewed from above](ninefold-drain.svg)
+
+A second itemduct at (82, −120, 22) takes plain, undamaged golden pickaxes from the east side of the iron chest. Fit its basic servo on the **west** arm and allow only a fresh golden pickaxe. Match damage and NBT. Set redstone control to Ignored after verifying the allowlist. Its only outlet leads down into the existing trash can.
+
+For service, first check that the east drawer bank is empty. Temporarily lift the oak trim at (82, −120, 21) and refit it after checking the servo. Keep the oil ore below and the overhead sorter untouched. The reopened filter accepted the fresh pick and rejected worn, named and enchanted picks, a diamond pick, a bone and a gold ingot.
 
 #### Bottle pickup
 

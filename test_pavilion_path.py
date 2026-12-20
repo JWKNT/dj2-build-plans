@@ -230,7 +230,8 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
         items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
         self.assertEqual(len(set(items)), len(items))
-        self.assertEqual(len(items), 31)
+        self.assertEqual(len(items), 34)
+        self.assertIn([77, -121, 19, ['minecraft:feather@0', 'minecraft:leather@0', 'minecraft:wool@0', '-']], drawers['templates'])
         self.assertIn([77, -120, 17, ['thermalfoundation:material@2052', 'thermalfoundation:material@770', 'thermalfoundation:material@2050', 'thermalfoundation:material@772']], drawers['templates'])
         self.assertIn([77, -121, 17, ['mysticalagriculture:crafting@0', 'minecraft:torch@0', 'divinerpg:terran_shards@0', 'divinerpg:ender_shards@0']], drawers['templates'])
         self.assertIn([77, -121, 18, ['bewitchment:tongue_of_dog@0', 'minecraft:skull@0', '-', '-']], drawers['templates'])
@@ -254,3 +255,22 @@ class PavilionPath(unittest.TestCase):
         self.assertIn([*route[3], 'EF'], self.read('reliquary')['blocks'])
         expected = ['minecraft:experience_bottle@0', '-', '-', '-']
         self.assertIn([*route[3], expected], a['settings']['drawer_bank']['templates'])
+
+
+class GoldPickFilter(unittest.TestCase):
+    def test_pick_branch(self):
+        site = Path(__file__).parent / 'east-machine-gallery'
+        plan = json.loads((site / 'ninefold-equipment.json').read_text())
+        cells = {tuple(row[:3]): row[3] for row in plan['blocks']}
+        servo = plan['settings']['pick_servo']
+        self.assertEqual(servo['at'], [82, -120, 22])
+        x, y, z = servo['at']
+        self.assertEqual(servo['source'], [x-1, y, z])
+        self.assertEqual(servo['trash'], [x, y-1, z])
+        self.assertEqual([cells[tuple(servo[k])] for k in ('source','at','trash')], ['B0','I0','T3'])
+        self.assertEqual(servo['allow'], ['minecraft:golden_pickaxe@0'])
+        self.assertTrue(servo['exact_damage'] and servo['exact_nbt'])
+        self.assertEqual((servo['side'], servo['tier'], servo['redstone']), ('west','basic','ignored'))
+        self.assertEqual(servo['verified'], dict(reopened=True, plain=True, worn=False, named=False,
+                         enchanted=False, diamond_pick=False, bone=False, gold_ingot=False))
+        self.assertEqual(len(plan['settings']['servo']['items']), 6)
