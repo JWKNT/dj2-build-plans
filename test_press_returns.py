@@ -1,0 +1,32 @@
+"""The four presses must deliver to the chest below the corresponding input."""
+import json
+from pathlib import Path
+import unittest
+
+
+class PressReturns(unittest.TestCase):
+    def test_west_pickup(self):
+        bank = Path(__file__).parent / 'heavy-machinery'
+        equipment = json.loads((bank / 'equipment.json').read_text())
+        rows = equipment['lines']
+        self.assertEqual([r['south'] for r in rows], [6, 7, 10, 11])
+        for number, row in enumerate(rows, 1):
+            z = row['south']
+            ports = {tuple(p['position']): p['item'] for p in row['ports']}
+            self.assertEqual(ports[50, 2, z], 'minecraft:hopper@0')
+            self.assertEqual(ports[50, 1, z], ports[54, 2, z])
+            self.assertEqual(row['output'], 'west')
+            route = row['return_route']
+            self.assertEqual(route['item'], 'thermaldynamics:duct_32@0' if number == 1
+                             else 'enderio:block_conduit_bundle@0')
+            path = [route['start'], *route['via'], route['pickup']]
+            self.assertEqual((path[0], path[-1]), ([54, 2, z], [50, 1, z]))
+            self.assertEqual(len(path), 8)
+            for start, end in zip(path, path[1:]):
+                self.assertEqual(sum(abs(a - b) for a, b in zip(start, end)), 1)
+                self.assertEqual(start[2], z)
+            west, east = row['signs']
+            self.assertEqual(west['position'], [49, 1, z])
+            self.assertEqual(east['position'], [55, 2, z])
+            self.assertEqual(west['lines'][2], 'Plates in top' if number == 3 else 'Ingots in top')
+            self.assertEqual(east['lines'][-1], 'Collect west')

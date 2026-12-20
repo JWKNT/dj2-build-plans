@@ -10,7 +10,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
-**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Feed each line from the west and collect on the east. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
+**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the west hoppers and collect from the chests directly below them. Each return line replaces five floor tiles from east 50 through 54. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
 The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.
 The Arc Furnace faces the press bank. Approach the cauldron from the road and use the stair on the right for top access.
 
@@ -18,13 +18,22 @@ The Arc Furnace faces the press bank. Approach the cauldron from the road and us
 
 **Open road** · The [machine gallery](../east-machine-gallery/) continues east. Omit the seven rail blocks at east 62, up 1, south −3 to +3 from the original shell. Leave the two lamps at −4 and +4 in place. The new end stop is at east 84.
 
-The shell is complete. Both road arches connect the press room to the furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches. The gear and rod presses still need their first orders.
+The shell is complete. Both road arches connect the press room to the furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches.
 
 After the scaffolding came down, all 119 road positions were open with block light 11–14. Keep the seven lanes through the arches open.
 
-The north face of the first input plinth carries the [feed directory](equipment.json). **Line 03 takes plates for wire.** Use ingots on lines 01, 02 and 04.
+The north face of the first pickup chest carries the [feed directory](equipment.json). **Line 03 takes plates for wire.** Use ingots on lines 01, 02 and 04.
 
-Feed the **west hoppers** from the outer aisle and collect from the **east iron chests**. From the road, the first pair makes plates and gears. Cross the two open lanes to reach wire and rods. The [port details](equipment.json) include the labels on the graphite plinths. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
+**Load and collect on the west.** Put material in the upper hopper at E50, height +2. Take finished parts from the iron chest directly beneath it at +1. Each press discharges into its own east chest at E54. The [return lines](equipment.json) descend one block under that chest and turn west at floor level.
+
+| Line | South | Feed | Product | Return |
+| --- | --- | --- | --- | --- |
+| 01 | 6 | Ingots | Plates | Itemduct |
+| 02 | 7 | Ingots | Gears | Item conduit |
+| 03 | 10 | Plates | Wire | Item conduit |
+| 04 | 11 | Ingots | Rods | Item conduit |
+
+Keep the four runs separate. Preserve the ME cable one level below the wire line at S10. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 
 The [insulated supply](arc-power.json) runs straight across the road at east 51, from south 9 to north 6. The shorter span angles west to the rear relay at east 49, north 13. Its drop feeds the middle input. Keep the machine gallery branch on the rear relay. The two rear service lanes are open and measured 12–14 at foot level.
 

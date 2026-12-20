@@ -6,7 +6,7 @@
     "south"
   ],
   "ranges": "inclusive",
-  "status": "Four presses connected and labelled. Arc Furnace assembled and charged.",
+  "status": "All four presses feed and collect on the west. The arc furnace is assembled and charged.",
   "volumes": {
     "Arc Furnace, front south": [
       [
@@ -116,18 +116,6 @@
         6
       ]
     ],
-    "Press 6 return": [
-      [
-        54,
-        1,
-        6
-      ],
-      [
-        56,
-        2,
-        6
-      ]
-    ],
     "Press 6 overhead power": [
       [
         51,
@@ -148,18 +136,6 @@
       ],
       [
         50,
-        2,
-        7
-      ]
-    ],
-    "Press 7 return": [
-      [
-        54,
-        1,
-        7
-      ],
-      [
-        56,
         2,
         7
       ]
@@ -188,18 +164,6 @@
         10
       ]
     ],
-    "Press 10 return": [
-      [
-        54,
-        1,
-        10
-      ],
-      [
-        56,
-        2,
-        10
-      ]
-    ],
     "Press 10 overhead power": [
       [
         51,
@@ -224,18 +188,6 @@
         11
       ]
     ],
-    "Press 11 return": [
-      [
-        54,
-        1,
-        11
-      ],
-      [
-        56,
-        2,
-        11
-      ]
-    ],
     "Press 11 overhead power": [
       [
         51,
@@ -247,6 +199,102 @@
         5,
         11
       ]
+    ],
+    "Press 6 discharge": [
+      [
+        54,
+        1,
+        6
+      ],
+      [
+        56,
+        2,
+        6
+      ]
+    ],
+    "Press 6 return": [
+      [
+        50,
+        0,
+        6
+      ],
+      [
+        54,
+        0,
+        6
+      ]
+    ],
+    "Press 7 discharge": [
+      [
+        54,
+        1,
+        7
+      ],
+      [
+        56,
+        2,
+        7
+      ]
+    ],
+    "Press 7 return": [
+      [
+        50,
+        0,
+        7
+      ],
+      [
+        54,
+        0,
+        7
+      ]
+    ],
+    "Press 10 discharge": [
+      [
+        54,
+        1,
+        10
+      ],
+      [
+        56,
+        2,
+        10
+      ]
+    ],
+    "Press 10 return": [
+      [
+        50,
+        0,
+        10
+      ],
+      [
+        54,
+        0,
+        10
+      ]
+    ],
+    "Press 11 discharge": [
+      [
+        54,
+        1,
+        11
+      ],
+      [
+        56,
+        2,
+        11
+      ]
+    ],
+    "Press 11 return": [
+      [
+        50,
+        0,
+        11
+      ],
+      [
+        54,
+        0,
+        11
+      ]
     ]
   },
   "lines": [
@@ -255,7 +303,7 @@
       "product": "plate",
       "mold": "immersiveengineering:mold@0",
       "feed": "west",
-      "output": "east",
+      "output": "west",
       "ports": [
         {
           "position": [
@@ -274,24 +322,15 @@
           ],
           "item": "ironchest:iron_chest@0",
           "facing": "east"
-        }
-      ],
-      "plinths": [
+        },
         {
           "position": [
             50,
             1,
             6
           ],
-          "item": "chisel:tyrian@13"
-        },
-        {
-          "position": [
-            54,
-            1,
-            6
-          ],
-          "item": "chisel:tyrian@13"
+          "item": "ironchest:iron_chest@0",
+          "access": "west"
         }
       ],
       "signs": [
@@ -303,24 +342,24 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS  /  01",
+            "PRESS / 01",
             "PLATES",
-            "---------",
-            "Ingots in"
+            "Ingots in top",
+            "Plates out here"
           ]
         },
         {
           "position": [
             55,
-            1,
+            2,
             6
           ],
           "facing": "east",
           "lines": [
-            "PRESS  /  01",
+            "PRESS / 01",
             "PLATES",
             "---------",
-            "Collect here"
+            "Collect west"
           ]
         }
       ],
@@ -345,14 +384,59 @@
             "electrum plate"
           ]
         }
-      ]
+      ],
+      "return_route": {
+        "start": [
+          54,
+          2,
+          6
+        ],
+        "pickup": [
+          50,
+          1,
+          6
+        ],
+        "item": "thermaldynamics:duct_32@0",
+        "via": [
+          [
+            54,
+            1,
+            6
+          ],
+          [
+            54,
+            0,
+            6
+          ],
+          [
+            53,
+            0,
+            6
+          ],
+          [
+            52,
+            0,
+            6
+          ],
+          [
+            51,
+            0,
+            6
+          ],
+          [
+            50,
+            0,
+            6
+          ]
+        ]
+      }
     },
     {
       "south": 7,
       "product": "gear",
       "mold": "immersiveengineering:mold@1",
       "feed": "west",
-      "output": "east",
+      "output": "west",
       "ports": [
         {
           "position": [
@@ -371,24 +455,15 @@
           ],
           "item": "ironchest:iron_chest@0",
           "facing": "east"
-        }
-      ],
-      "plinths": [
+        },
         {
           "position": [
             50,
             1,
             7
           ],
-          "item": "chisel:tyrian@13"
-        },
-        {
-          "position": [
-            54,
-            1,
-            7
-          ],
-          "item": "chisel:tyrian@13"
+          "item": "ironchest:iron_chest@0",
+          "access": "west"
         }
       ],
       "signs": [
@@ -400,35 +475,80 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS  /  02",
+            "PRESS / 02",
             "GEARS",
-            "---------",
-            "Ingots in"
+            "Ingots in top",
+            "Gears out here"
           ]
         },
         {
           "position": [
             55,
-            1,
+            2,
             7
           ],
           "facing": "east",
           "lines": [
-            "PRESS  /  02",
+            "PRESS / 02",
             "GEARS",
             "---------",
-            "Collect here"
+            "Collect west"
           ]
         }
       ],
-      "tested_batches": []
+      "tested_batches": [],
+      "return_route": {
+        "start": [
+          54,
+          2,
+          7
+        ],
+        "pickup": [
+          50,
+          1,
+          7
+        ],
+        "item": "enderio:block_conduit_bundle@0",
+        "via": [
+          [
+            54,
+            1,
+            7
+          ],
+          [
+            54,
+            0,
+            7
+          ],
+          [
+            53,
+            0,
+            7
+          ],
+          [
+            52,
+            0,
+            7
+          ],
+          [
+            51,
+            0,
+            7
+          ],
+          [
+            50,
+            0,
+            7
+          ]
+        ]
+      }
     },
     {
       "south": 10,
       "product": "wire",
       "mold": "immersiveengineering:mold@4",
       "feed": "west",
-      "output": "east",
+      "output": "west",
       "ports": [
         {
           "position": [
@@ -447,24 +567,15 @@
           ],
           "item": "ironchest:iron_chest@0",
           "facing": "east"
-        }
-      ],
-      "plinths": [
+        },
         {
           "position": [
             50,
             1,
             10
           ],
-          "item": "chisel:tyrian@13"
-        },
-        {
-          "position": [
-            54,
-            1,
-            10
-          ],
-          "item": "chisel:tyrian@13"
+          "item": "ironchest:iron_chest@0",
+          "access": "west"
         }
       ],
       "signs": [
@@ -476,24 +587,24 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS  /  03",
+            "PRESS / 03",
             "WIRE",
-            "---------",
-            "Plates in"
+            "Plates in top",
+            "Wire out here"
           ]
         },
         {
           "position": [
             55,
-            1,
+            2,
             10
           ],
           "facing": "east",
           "lines": [
-            "PRESS  /  03",
+            "PRESS / 03",
             "WIRE",
             "---------",
-            "Collect here"
+            "Collect west"
           ]
         }
       ],
@@ -508,14 +619,59 @@
             "electrum wire"
           ]
         }
-      ]
+      ],
+      "return_route": {
+        "start": [
+          54,
+          2,
+          10
+        ],
+        "pickup": [
+          50,
+          1,
+          10
+        ],
+        "item": "enderio:block_conduit_bundle@0",
+        "via": [
+          [
+            54,
+            1,
+            10
+          ],
+          [
+            54,
+            0,
+            10
+          ],
+          [
+            53,
+            0,
+            10
+          ],
+          [
+            52,
+            0,
+            10
+          ],
+          [
+            51,
+            0,
+            10
+          ],
+          [
+            50,
+            0,
+            10
+          ]
+        ]
+      }
     },
     {
       "south": 11,
       "product": "rod",
       "mold": "immersiveengineering:mold@2",
       "feed": "west",
-      "output": "east",
+      "output": "west",
       "ports": [
         {
           "position": [
@@ -534,24 +690,15 @@
           ],
           "item": "ironchest:iron_chest@0",
           "facing": "east"
-        }
-      ],
-      "plinths": [
+        },
         {
           "position": [
             50,
             1,
             11
           ],
-          "item": "chisel:tyrian@13"
-        },
-        {
-          "position": [
-            54,
-            1,
-            11
-          ],
-          "item": "chisel:tyrian@13"
+          "item": "ironchest:iron_chest@0",
+          "access": "west"
         }
       ],
       "signs": [
@@ -563,28 +710,73 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS  /  04",
+            "PRESS / 04",
             "RODS",
-            "---------",
-            "Ingots in"
+            "Ingots in top",
+            "Rods out here"
           ]
         },
         {
           "position": [
             55,
-            1,
+            2,
             11
           ],
           "facing": "east",
           "lines": [
-            "PRESS  /  04",
+            "PRESS / 04",
             "RODS",
             "---------",
-            "Collect here"
+            "Collect west"
           ]
         }
       ],
-      "tested_batches": []
+      "tested_batches": [],
+      "return_route": {
+        "start": [
+          54,
+          2,
+          11
+        ],
+        "pickup": [
+          50,
+          1,
+          11
+        ],
+        "item": "enderio:block_conduit_bundle@0",
+        "via": [
+          [
+            54,
+            1,
+            11
+          ],
+          [
+            54,
+            0,
+            11
+          ],
+          [
+            53,
+            0,
+            11
+          ],
+          [
+            52,
+            0,
+            11
+          ],
+          [
+            51,
+            0,
+            11
+          ],
+          [
+            50,
+            0,
+            11
+          ]
+        ]
+      }
     }
   ],
   "arc": "arc-layout.json",
@@ -629,6 +821,26 @@
       "01 Plate 02 Gear",
       "03 Wire: PLATES",
       "04 Rods"
+    ]
+  },
+  "return_directory": {
+    "xyz": [
+      54,
+      2,
+      5
+    ],
+    "support": [
+      54,
+      2,
+      6
+    ],
+    "block": "minecraft:wall_sign",
+    "facing": "north",
+    "lines": [
+      "PRESS / OUT",
+      "-----------",
+      "01-04 WEST",
+      "next to input"
     ]
   }
 }

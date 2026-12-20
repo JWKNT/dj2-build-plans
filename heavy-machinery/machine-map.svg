@@ -471,8 +471,8 @@
 <text x="510" y="378" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">03    Through road</text>
 <text x="510" y="406" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Seven clear lanes lead back to the hub.</text>
 <text x="510" y="536" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">04    Plates and gears</text>
-<text x="510" y="564" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Input on the west. Collect at the east.</text>
+<text x="510" y="564" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Load west. Collect directly below.</text>
 <text x="510" y="628" text-anchor="start" font-family="Arial,sans-serif" font-size="21" fill="#ffce79">05    Wire and rods</text>
-<text x="510" y="656" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Leave room to exchange molds.</text>
+<text x="510" y="656" text-anchor="start" font-family="Arial,sans-serif" font-size="16" fill="#f2f5f9">Feed plates for wire, ingots for rods.</text>
 <text x="510" y="748" text-anchor="start" font-family="Arial,sans-serif" font-size="15" fill="#b0bcca">Offsets from the controller floor center</text>
 </svg>
