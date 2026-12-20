@@ -69,15 +69,15 @@ The checked route includes the outer aisle, doorway, inside walk and approach be
 
 ## Garden seats
 
-**Planned** · [Canopy plan](terrace.json) · [Java structure](terrace.nbt)
+**Built** · [Canopy plan](terrace.json) · [Java structure](terrace.nbt)
 
 ![Glass canopy and oak slab removal marks](terrace.svg)
 
 Start nine blocks east, eight up and ten north from the forge. Face north toward the bedrooms. The seven-by-three glass center lets you see the sky from the two seats. Four Neon lamps light the paths around them.
 
-Lift the eight oak slabs marked in mint. Replace the patterned stone above the five timber posts and along the existing beams. Complete the south edge between the outer posts and fill the center with steel-framed glass. The structure contains just the roof. Keep the lamp bases, torches, hedges and flowers below it.
+The five silver caps sit directly over the original charred timber posts. A sixth silver block centers the south beam above the entrance. The mint marks show where the eight oak slabs used to hang. The structure contains just the roof. Keep the lamp bases, torches, hedges and flowers below it.
 
-Check both approaches and leave the seats and planters clear.
+Block light at foot level ranges from 9 to 14 across the 35 checked positions. All 33 positions under the canopy and on the unobstructed approaches have four clear blocks. The two outer ends of the south approach have 3½ blocks under the neighboring oak slabs.
 
 ## Construction order
 

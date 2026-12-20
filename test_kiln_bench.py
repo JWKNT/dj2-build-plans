@@ -185,3 +185,26 @@ class KilnBench(unittest.TestCase):
         if p['status']=='Built':
             self.assertEqual(len({(x,y,z) for x,y,z,n in p['walk'] if n>=8 and y==4}),35)
         self.assertEqual(ElementTree.parse(base/'terrace.svg').getroot().get('role'),'img')
+
+    def test_terrace_structure(self):
+        from test_tower_windows import structure
+        base = root / 'kiln-bench'
+        plan = json.loads((base / 'terrace.json').read_text())
+        template = structure(base / 'terrace.nbt')
+        self.assertEqual(template['size'], [9, 1, 5])
+        self.assertEqual(template['entities'], [])
+        self.assertEqual(len(template['blocks']), 45)
+        wanted = {(x,y,z):plan['palette'][code] for x,y,z,code,_ in plan['blocks']}
+        actual = {}
+        for row in template['blocks']:
+            point = tuple(a + b for a,b in zip(row['pos'], plan['bounds'][0]))
+            tile = template['palette'][row['state']]
+            actual[point] = tile['Name'] + '@' + tile['Properties']['variation']
+        self.assertEqual(actual, wanted)
+        if plan['status'] == 'Built':
+            paths = {(x,4,z) for x in range(9,18) for z in (-11,-7,-5)}
+            paths.update((x,4,z) for x in (12,14) for z in range(-10,-5))
+            self.assertEqual({(x,y,z) for x,y,z,n in plan['walk']}, paths)
+            self.assertEqual(len(paths), len(plan['walk']))
+            self.assertTrue(all(8 <= n <= 15 for x,y,z,n in plan['walk']))
+            self.assertEqual(plan['slab_clearance'], [[9,4,-5,3.5],[17,4,-5,3.5]])
