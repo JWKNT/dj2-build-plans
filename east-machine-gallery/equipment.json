@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Stations 01 to 03 tested under load. Station 04 moved and configured. Osmium and gas verified.",
+  "status": "Four counters installed. Station 03 uses a three-lane Basic Smelting Factory with rear item input and automatic output to the east.",
   "stations": [
     {
       "name": "Enrichment Chamber",
@@ -136,7 +136,7 @@
       }
     },
     {
-      "name": "Energized Smelter",
+      "name": "Basic Smelting Factory",
       "front": "south",
       "intake": [
         73,
@@ -190,12 +190,37 @@
       "item_input": "north",
       "auto_eject": true,
       "power_input": "down",
-      "machine_id": "mekanism:machineblock@10",
-      "trial": {
+      "machine_id": "mekanism:machineblock@5",
+      "previous_trial": {
+        "name": "Energized Smelter",
+        "machine_id": "mekanism:machineblock@10",
         "input": "undergroundbiomes:igneous_cobble@1",
         "output": "undergroundbiomes:igneous_stone@1",
         "charge_during": 19950.0,
         "charge_after": 20000.0,
+        "output_recovered": true
+      },
+      "tier": "basic",
+      "recipe": "smelting",
+      "parallel_slots": 3,
+      "item_faces": {
+        "north": "Input",
+        "south": "None",
+        "east": "Output",
+        "west": "Input",
+        "up": "None",
+        "down": "Extra"
+      },
+      "trial": {
+        "input": "minecraft:sand@0",
+        "output": "minecraft:glass@0",
+        "input_count": 12,
+        "output_count": 12,
+        "batches": [
+          1,
+          11
+        ],
+        "via": "left crate to right crate",
         "output_recovered": true
       }
     },
@@ -493,8 +518,8 @@
       },
       {
         "east": 74,
-        "energy": 20000.0,
-        "capacity": 20000.0
+        "energy": 300000.0,
+        "capacity": 300000.0
       },
       {
         "east": 78,

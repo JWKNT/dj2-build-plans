@@ -872,10 +872,10 @@ Stand on the road facing the signs. Put one recipe at a time in the left crate. 
 |---|---|---|
 | 01 · Enrichment | Redstone dust | Compressed redstone |
 | 02 · Crusher | Wheat | Flour |
-| 03 · Smelter | Igneous cobblestone | Igneous stone |
+| 03 · Smelting factory | 12 sand in two batches | 12 glass recovered |
 | 04 · Compressor | Supply and gas checked | Ready for an order |
 
-All three test items passed through the full route. Each machine returned to 20,000 energy after the output left its slot. For service, take the east turn and follow the two blue tiles to the rear walk. The four duct pairs stay separate. The servos face south toward the intake crates with redstone set to Ignore. Machines take items from the north, receive power from below and eject east.
+Station 03 now uses a three-lane Basic Smelting Factory. The rear item face points north toward the ducts. Set it to red Input. Keep the east face on blue Output with automatic ejection enabled. Power enters from the bottom. The factory read 300,000 of 300,000 energy at idle after the change. For service, take the east turn and follow the two blue tiles to the rear walk. The four duct pairs stay separate. The servos face south toward the intake crates with redstone set to Ignore. Machines take items from the north, receive power from below and eject east.
 
 ## Construction order
 
