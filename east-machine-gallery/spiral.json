@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "The first 67 positions are open through the granite stair. Use the south ladder for the lower gallery.",
+  "status": "The first 75 positions are open through the granite stair. Use the south ladder for the lower gallery.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -4306,6 +4306,62 @@
       82,
       -48,
       6,
+      "L",
+      14
+    ],
+    [
+      82,
+      -48,
+      7,
+      "N",
+      13
+    ],
+    [
+      82,
+      -49,
+      8,
+      "N",
+      13
+    ],
+    [
+      82,
+      -50,
+      9,
+      "N",
+      13
+    ],
+    [
+      82,
+      -51,
+      10,
+      "B",
+      13
+    ],
+    [
+      81,
+      -51,
+      10,
+      "E",
+      14
+    ],
+    [
+      80,
+      -52,
+      10,
+      "E",
+      13
+    ],
+    [
+      79,
+      -53,
+      10,
+      "E",
+      13
+    ],
+    [
+      78,
+      -54,
+      10,
       "L",
       14
     ]

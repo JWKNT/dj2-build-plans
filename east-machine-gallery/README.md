@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open through the first two underground flights.** The first 67 walking positions are in place. The south ladder remains the way to the lower gallery.
+**Open through the first underground circuit.** The first 75 walking positions are in place. The south ladder remains the way to the lower gallery.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -70,11 +70,14 @@ The 28-block overlay begins at (78, −42, 9). It includes the four walking posi
 
 [Steps, supports and wall panels](granite-stair.json) · [Java structure](granite-stair.nbt)
 
-From the floor lamp at the south crossing, turn north and descend three steps to the blue corner. Turn east and follow the blue stripe down to the second floor lamp. The four wall lamps sit in pairs at shoulder height. Turn back here to reach the ladder.
+From the floor lamp at the south crossing, turn north. The stair makes one full turn below the hillside. Three granite steps lead into each corner. The blue landings mark the northwest and southeast turns. Gold lamps mark the other two corners.
 
-Align the 57-block structure at (77, −48, 5). Each black granite step sits on silver Tyrian. The high sides face south on the first flight and west on the second. The eight walking positions are also in the long spiral plan. Count them only once. Leave the next three blocks above each position open.
+![Downhill route and repeating lamp panels](granite-stair.svg)
+The south ladder opens onto the **middle step of the westbound flight**. To descend to the machine gallery, turn north toward the ladder. Keep the rungs at east 80, south 9 and their backing at south 8 clear of the new lining. The [ladder lamp](pilot.json) at (81, −50, 9) lights the opening. Leave it in place.
 
-The two walks measured 12–14 block light at foot level. The structure includes the silver ceiling panel and the trim beside the low half of each exposed step.
+Align the 119-block structure at (77, −54, 5). The high sides face south, west, north and east in walking order. Silver Tyrian supports each of the twelve steps. The sixteen walking positions also appear in the long spiral plan. Count each once. Leave the next three blocks above each position open.
+
+Foot-level readings ranged from 12 to 14 on both walks. All eight recessed lamps and both floor lamps measured 15 at the source. The ladder and its backing matched the survey before the crossing was cut.
 
 ### Silver stair trim
 

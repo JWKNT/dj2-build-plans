@@ -1,5 +1,6 @@
-"""Check alignment of the gallery stair and its two first underground flights."""
+"""Check alignment of the gallery stair and the first underground circuit."""
 import unittest
+import xml.etree.ElementTree as xml
 from collections import Counter
 from test_service_hatch import SITE, read
 from test_tower_windows import structure
@@ -31,6 +32,18 @@ class GraniteStair(unittest.TestCase):
                 self.assertEqual(plan["properties"][c], path["properties"][c])
                 self.assertEqual(plan["palette"][c], path["palette"][c])
         self.assertEqual([self.tiles[p] for p in [(77, -43, 6), (78, -43, 5)]], ["B", "B"])
+
+    def test_ladder(self):
+        xml.parse(SITE / "granite-stair.svg")
+        pilot = read("pilot.json")
+        self.assertEqual(self.plan["preserve"], [[81, -50, 9, "chisel:glowstone1@15", "pilot.json"]])
+        self.assertIn([81, -50, 9, "L", "lighting"], pilot["blocks"])
+        self.assertFalse(set(self.tiles).intersection(tuple(r[:3]) for r in pilot["blocks"]))
+        self.assertEqual(len(self.tiles), 119)
+        self.assertEqual(len(self.plan["walk"]), 16)
+        self.assertEqual(Counter(c for c in self.tiles.values() if c in "NEWS"),
+                         {"N": 3, "E": 3, "W": 3, "S": 3})
+        self.assertEqual(sum(c == "L" for c in self.tiles.values()), 10)
 
     def test_templates(self):
         p = self.plan

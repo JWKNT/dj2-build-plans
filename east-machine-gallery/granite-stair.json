@@ -8,24 +8,32 @@
   "bounds": [
     [
       77,
-      -48,
+      -54,
       5
     ],
     [
       83,
       -38,
-      9
+      11
     ]
   ],
   "palette": {
+    "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
     "S": "undergroundbiomes:igneous_stone_stairs_south@1",
+    "N": "undergroundbiomes:igneous_stone_stairs_north@1",
     "B": "chisel:tyrian@11",
     "L": "chisel:glowstone1@15",
     "X": "chisel:tyrian@13",
     "T": "chisel:tyrian@15"
   },
   "properties": {
+    "E": {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
     "W": {
       "facing": "west",
       "half": "bottom",
@@ -34,6 +42,12 @@
     },
     "S": {
       "facing": "south",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
+    "N": {
+      "facing": "north",
       "half": "bottom",
       "shape": "straight",
       "type": "black_granite"
@@ -107,6 +121,83 @@
       6,
       "L",
       "landing"
+    ],
+    [
+      82,
+      -48,
+      7,
+      "N",
+      "step"
+    ],
+    [
+      82,
+      -49,
+      8,
+      "N",
+      "step"
+    ],
+    [
+      82,
+      -50,
+      9,
+      "N",
+      "step"
+    ],
+    [
+      82,
+      -51,
+      10,
+      "B",
+      "landing"
+    ],
+    [
+      81,
+      -51,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      80,
+      -52,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      79,
+      -53,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      78,
+      -54,
+      10,
+      "L",
+      "landing"
+    ],
+    [
+      77,
+      -53,
+      10,
+      "X",
+      "lining"
+    ],
+    [
+      77,
+      -52,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      77,
+      -51,
+      10,
+      "X",
+      "lining"
     ],
     [
       77,
@@ -194,6 +285,34 @@
     ],
     [
       78,
+      -53,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      78,
+      -52,
+      11,
+      "T",
+      "lining"
+    ],
+    [
+      78,
+      -51,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      78,
+      -50,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      78,
       -45,
       7,
       "T",
@@ -238,6 +357,62 @@
       78,
       -38,
       9,
+      "T",
+      "lining"
+    ],
+    [
+      79,
+      -54,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      79,
+      -52,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      79,
+      -52,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      79,
+      -51,
+      9,
+      "B",
+      "lining"
+    ],
+    [
+      79,
+      -51,
+      11,
+      "L",
+      "lining"
+    ],
+    [
+      79,
+      -50,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      79,
+      -50,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      79,
+      -49,
+      10,
       "T",
       "lining"
     ],
@@ -313,6 +488,41 @@
     ],
     [
       80,
+      -53,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      80,
+      -51,
+      11,
+      "T",
+      "lining"
+    ],
+    [
+      80,
+      -50,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      80,
+      -49,
+      11,
+      "T",
+      "lining"
+    ],
+    [
+      80,
+      -48,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      80,
       -47,
       6,
       "T",
@@ -362,8 +572,85 @@
     ],
     [
       81,
+      -52,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -50,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      81,
+      -49,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -49,
+      11,
+      "L",
+      "lining"
+    ],
+    [
+      81,
       -48,
       6,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -48,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -48,
+      9,
+      "B",
+      "lining"
+    ],
+    [
+      81,
+      -48,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      81,
+      -47,
+      7,
+      "X",
+      "lining"
+    ],
+    [
+      81,
+      -47,
+      8,
+      "B",
+      "lining"
+    ],
+    [
+      81,
+      -47,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -47,
+      10,
       "T",
       "lining"
     ],
@@ -378,6 +665,13 @@
       81,
       -46,
       7,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -46,
+      8,
       "T",
       "lining"
     ],
@@ -411,9 +705,58 @@
     ],
     [
       82,
+      -51,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -50,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -50,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      82,
+      -49,
+      7,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -49,
+      11,
+      "B",
+      "lining"
+    ],
+    [
+      82,
+      -48,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      82,
       -47,
       5,
       "X",
+      "lining"
+    ],
+    [
+      82,
+      -47,
+      10,
+      "T",
       "lining"
     ],
     [
@@ -425,8 +768,71 @@
     ],
     [
       82,
+      -46,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      82,
       -45,
       5,
+      "X",
+      "lining"
+    ],
+    [
+      82,
+      -45,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -44,
+      7,
+      "T",
+      "lining"
+    ],
+    [
+      83,
+      -50,
+      10,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -49,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -49,
+      10,
+      "B",
+      "lining"
+    ],
+    [
+      83,
+      -48,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      83,
+      -48,
+      9,
+      "L",
+      "lining"
+    ],
+    [
+      83,
+      -48,
+      10,
       "X",
       "lining"
     ],
@@ -439,6 +845,27 @@
     ],
     [
       83,
+      -47,
+      7,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -47,
+      8,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -47,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      83,
       -46,
       6,
       "T",
@@ -446,18 +873,39 @@
     ],
     [
       83,
+      -46,
+      7,
+      "L",
+      "lining"
+    ],
+    [
+      83,
+      -46,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      83,
       -45,
       6,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -45,
+      7,
       "X",
       "lining"
     ]
   ],
   "inventory": {
-    "undergroundbiomes:igneous_stone_stairs@1": 6,
-    "chisel:tyrian@11": 6,
-    "chisel:glowstone1@15": 5,
-    "chisel:tyrian@13": 22,
-    "chisel:tyrian@15": 18
+    "undergroundbiomes:igneous_stone_stairs@1": 12,
+    "chisel:tyrian@11": 12,
+    "chisel:glowstone1@15": 10,
+    "chisel:tyrian@13": 42,
+    "chisel:tyrian@15": 43
   },
   "walk": [
     [
@@ -513,6 +961,62 @@
       82,
       -48,
       6,
+      "L",
+      14
+    ],
+    [
+      82,
+      -48,
+      7,
+      "N",
+      13
+    ],
+    [
+      82,
+      -49,
+      8,
+      "N",
+      13
+    ],
+    [
+      82,
+      -50,
+      9,
+      "N",
+      13
+    ],
+    [
+      82,
+      -51,
+      10,
+      "B",
+      13
+    ],
+    [
+      81,
+      -51,
+      10,
+      "E",
+      14
+    ],
+    [
+      80,
+      -52,
+      10,
+      "E",
+      13
+    ],
+    [
+      79,
+      -53,
+      10,
+      "E",
+      13
+    ],
+    [
+      78,
+      -54,
+      10,
       "L",
       14
     ]
@@ -637,11 +1141,141 @@
       82,
       -45,
       6
+    ],
+    [
+      82,
+      -47,
+      7
+    ],
+    [
+      82,
+      -46,
+      7
+    ],
+    [
+      82,
+      -45,
+      7
+    ],
+    [
+      82,
+      -48,
+      8
+    ],
+    [
+      82,
+      -47,
+      8
+    ],
+    [
+      82,
+      -46,
+      8
+    ],
+    [
+      82,
+      -49,
+      9
+    ],
+    [
+      82,
+      -48,
+      9
+    ],
+    [
+      82,
+      -47,
+      9
+    ],
+    [
+      82,
+      -50,
+      10
+    ],
+    [
+      82,
+      -49,
+      10
+    ],
+    [
+      82,
+      -48,
+      10
+    ],
+    [
+      81,
+      -50,
+      10
+    ],
+    [
+      81,
+      -49,
+      10
+    ],
+    [
+      81,
+      -48,
+      10
+    ],
+    [
+      80,
+      -51,
+      10
+    ],
+    [
+      80,
+      -50,
+      10
+    ],
+    [
+      80,
+      -49,
+      10
+    ],
+    [
+      79,
+      -52,
+      10
+    ],
+    [
+      79,
+      -51,
+      10
+    ],
+    [
+      79,
+      -50,
+      10
+    ],
+    [
+      78,
+      -53,
+      10
+    ],
+    [
+      78,
+      -52,
+      10
+    ],
+    [
+      78,
+      -51,
+      10
     ]
   ],
   "notes": [
     "Use the facing letters for granite steps. T is silver Tyrian and X is graphite.",
     "The walking positions also appear in the full spiral. Count each once.",
-    "Walk is ordered downhill. Each row ends with the block light at foot level."
+    "Walk is ordered downhill. Each row ends with the block light at foot level.",
+    "Leave the ladder light at E81 H\u221250 S9 in place. The structure omits that position."
+  ],
+  "preserve": [
+    [
+      81,
+      -50,
+      9,
+      "chisel:glowstone1@15",
+      "pilot.json"
+    ]
   ]
 }
