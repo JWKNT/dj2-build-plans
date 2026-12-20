@@ -604,7 +604,9 @@ Both doors were opened, closed and checked in place. Cross one at a time. The do
 
 **The chamber is lit and inactive. Leave the Drop of Evil for the owner.** The masher and both fans have power even when the work lights are on.
 
-From the blue tower, descend the ladder to the bottom landing. Close the hatch behind you. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
+At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above the workbench. Follow the east road between the fires to the blue gable. Take hatch B down to the bottom landing, closing the hatch behind you. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
+
+[Hub sign with lettering](ninefold-turn.nbt) · [Tower signs with lettering](hatch-labels.nbt)
 
 | Task | Where to go | What to check |
 |---|---|---|

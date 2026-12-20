@@ -1,0 +1,56 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      15,
+      2,
+      3
+    ],
+    [
+      15,
+      2,
+      3
+    ]
+  ],
+  "palette": {
+    "P": "minecraft:wall_sign@4"
+  },
+  "properties": {
+    "P": {
+      "facing": "west"
+    }
+  },
+  "inventory": {
+    "minecraft:sign@0": 1
+  },
+  "labels": [
+    [
+      15,
+      2,
+      3,
+      [
+        "NINEFOLD",
+        "EAST ROAD 63m",
+        "BETWEEN FIRES",
+        "FARM HATCH B"
+      ]
+    ]
+  ],
+  "blocks": [
+    [
+      15,
+      2,
+      3,
+      "P",
+      "entrance sign"
+    ]
+  ],
+  "notes": [
+    "Attach to the west face of the silver above the bench. Leave access to the terminal and workbench clear."
+  ]
+}
