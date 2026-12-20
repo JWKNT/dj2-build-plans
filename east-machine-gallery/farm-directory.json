@@ -7,22 +7,22 @@
   ],
   "bounds": [
     [
-      84,
+      83,
       2,
-      3
+      4
     ],
     [
-      84,
+      83,
       3,
-      3
+      4
     ]
   ],
   "palette": {
-    "P": "minecraft:wall_sign@2"
+    "P": "minecraft:wall_sign@4"
   },
   "properties": {
     "P": {
-      "facing": "north"
+      "facing": "west"
     }
   },
   "inventory": {
@@ -30,9 +30,9 @@
   },
   "labels": [
     [
-      84,
+      83,
       2,
-      3,
+      4,
       [
         "LOOK ABOVE",
         "LEFT GOLD LAMP",
@@ -41,9 +41,9 @@
       ]
     ],
     [
-      84,
+      83,
       3,
-      3,
+      4,
       [
         "NINEFOLD",
         "FARM VIA B",
@@ -54,21 +54,21 @@
   ],
   "blocks": [
     [
-      84,
+      83,
       2,
-      3,
+      4,
       "P",
       "farm directory"
     ],
     [
-      84,
+      83,
       3,
-      3,
+      4,
       "P",
       "farm directory"
     ]
   ],
   "notes": [
-    "Place on the north side of the east road post. Read the upper sign first."
+    "Mount the two signs on the west side of the south post, over the rail. Read the upper sign first."
   ]
 }

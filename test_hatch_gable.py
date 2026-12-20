@@ -42,8 +42,12 @@ class HatchGable(unittest.TestCase):
                 self.assertTrue(cells.keys().isdisjoint(tuple(row[:3]) for row in old['blocks']), item)
             labels = {tuple(row[:3]): row[3] for row in plan.get('labels', [])}
             if name == 'farm-directory':
-                self.assertEqual(set(labels), {(84,2,3),(84,3,3)})
-                self.assertEqual(plan['properties']['P']['facing'], 'north')
+                self.assertEqual(set(labels), {(83,2,4),(83,3,4)})
+                self.assertEqual(labels[83,3,4], ["NINEFOLD","FARM VIA B","LIGHT SWITCH","BY AIRLOCK"])
+                self.assertEqual(labels[83,2,4], ["LOOK ABOVE","LEFT GOLD LAMP","LEAVE LIGHTS ON","OWNER STARTS"])
+                posts = {tuple(row[:3]): row[3] for row in read("east-frame.json")["blocks"]}
+                self.assertEqual([posts[x+1,y,z] for x,y,z in sorted(labels)], ["S","E"])
+                self.assertEqual(plan['properties']['P']['facing'], 'west')
             for block in nbt['blocks']:
                 pos = tuple(a+b for a,b in zip(lo,block['pos']))
                 code = cells.pop(pos)

@@ -73,13 +73,13 @@ Leave the seven road lanes clear. All 91 walking positions had at least three bl
 
 [Installed gable](hatch-gable.json) · [Java structure](hatch-gable.nbt) · [Farm signs](farm-directory.json) · [Signs with lettering](farm-directory.nbt)
 
-Stand on the road facing south. The blue peak marks the two hatches. Read the two signs on the left post for the [Ninefold light switch](#ninefold-lighting-control). Follow the three lamps on the right to reach the farm ladder.
+Walk east toward the [sunrise window](#sunrise-window). The two signs on its right post explain the [Ninefold light switch](#ninefold-lighting-control). Turn south toward the blue peak over the two hatches. Follow the three lamps on the right to reach the farm ladder.
 
 ![Gable seen from the road with the existing beam dimmed](hatch-gable.svg)
 
 Align the gable at (76, 5, 5), on the nine-block beam. Set the two outside silver blocks first and work inward on each course. The five Light glass blocks frame the older tower lights. The three new lamps each measured 15. Block light above the nine roof steps ranged from 10 to 11.
 
-Both signs face north. Mount the lower one against silver and the upper one against graphite. Keep the sightline from the road clear.
+Both signs face west over the rail. Mount the lower one against silver and the upper one against graphite. Keep the approach to the hatches clear.
 
 ### Rail markers and directions
 
@@ -372,11 +372,23 @@ The two granite steps at the hillside crossing already have supports. Leave thes
 
 [Placement order](east-frame.json) · [Java structure](east-frame.nbt)
 
-The finished frame marks the end of the road. All 22 frame blocks and the nine rail blocks were verified in place. It looks out over open air. Keep the rail and its two hazard panels intact. Center the keystone over the row of floor lamps, directly between the hazard panels. Align the northwest lower corner at (84, 2, −4).
+The finished frame marks the end of the road. All 22 frame blocks and the nine rail blocks were verified in place. The [sunrise window](#sunrise-window) now fills the opening above the drop. Keep the rail and its two hazard panels intact. Center the keystone over the row of floor lamps, directly between the hazard panels. Align the northwest lower corner at (84, 2, −4).
 
 ![East frame above the original end rail](east-frame.svg)
 
 Looking east from the road, north is left. The bottom row shows the existing rail for alignment. Only the six rows above it belong to the structure. Build both posts from the deck side, then work inward toward the blue keystone.
+
+### Sunrise window
+
+[Installed blocks](sunrise.json) · [Java structure](sunrise.nbt) · [Elevation](sunrise.svg)
+
+Follow the center stripe east. The lamp at the foot of the window lines up with the lamps in the road. The rail marks the edge of the deck. Turn right before the window for the two hatches.
+
+![Window and stepped crown from the road, with the original structure shown in outline](sunrise.svg)
+
+Start with the [east frame](#east-frame). Move both [farm signs](farm-directory.json) to the west face of the south post before glazing. Fit the lower lamp, then work out to each side along the rail. Use amber glass beside the lamp and Thickened Glass in the clear openings. The eight dark blue blocks and eight light blue blocks each take one batch of stained glass. Keep the beam and its original three crown blocks. Finish the shoulders first, then add the two upper courses. The template includes only the 38 new blocks.
+
+The nine positions above the crown measured 9–14 block light. The 20 clear positions on the approach measured 11–14. Keep the low direction sign on the center rail.
 
 ### Inner glass rails
 
