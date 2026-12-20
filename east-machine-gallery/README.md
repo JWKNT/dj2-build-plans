@@ -584,6 +584,7 @@ From the blue tower, descend the ladder to the bottom landing. Close the hatch b
 
 | Task | Where to go | What to check |
 |---|---|---|
+| [Work lights](#ninefold-lighting-control) | Face the closed airlock from the drawer aisle. Look up above the left gold lamp. | Leave the gallery lever on and the inside override off. |
 | Refill bottles | Turn right to the west chest | Add empty glass bottles. A hidden line also takes empties from witch drops. |
 | Collect loot and filled bottles | Main ME terminal | Keep the farm bus on Extract Only. Depositing glass bottles at the terminal will leave them upstairs. |
 | Check for new drops | Turn left to the east chest | Take out rare and enchanted items. Keep personal gear out of this chest. |
@@ -678,7 +679,17 @@ Select north and east for automatic input, west for XP and east for automatic ou
 
 Mount two lengths of Red Alloy Wire along the underside of the ceiling. Short branches reach the outer pairs of lamps. The nine redstone lamps fit directly beneath the original construction lights. Each lamp blocks the light behind it when the circuit is off.
 
-The entrance lever operates all nine lamps. The fans and masher have separate controls. With all nine lamps on, the 78 open floor positions measured 10–12 block light after the side belts were installed. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
+[Gallery switch overlay](gallery-switch.json) · [Java structure](gallery-switch.nbt)
+
+**The gallery switch is on.** Stand between the drawer banks facing the airlock. Look up above the left gold lamp. The lever on the white ceramic ceiling controls all nine work lights from outside both doors. The old lever just inside the chamber is an override. Either lever can hold the lights on. Leave the override off for normal operation.
+
+![Plan of the two feeds above the gallery ceiling](gallery-switch.svg)
+
+The overlay begins at (79, −119, 20). Keep the ceramic above the lever. Lead six redstone dust from the top of that tile toward the airlock, then turn west. Install both repeaters at south 24 with one tick of delay. Their inputs face north and the outputs power the silver blocks above the two Red Alloy lines. Keep the center at south 24 free of dust. Leave the ME cable at (80, −117, 21) in place.
+
+**Tested with the chamber lit.** With the inside override on, switching the gallery lever off dropped all six dust readings to zero and both repeaters went dark. With the gallery lever back on and the override off, both Red Alloy lines measured 255 and all nine lamps stayed lit. Both doors were closed after the test.
+
+**Chamber access.** The fans and masher have separate controls. With all nine lamps on, the 78 open floor positions measured 10–12 block light after the side belts were installed. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
 
 ![Ninefold ceiling circuit](ninefold-circuit.svg)
 

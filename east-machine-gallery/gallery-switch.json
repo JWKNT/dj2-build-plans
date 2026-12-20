@@ -1,0 +1,322 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      -119,
+      20
+    ],
+    [
+      81,
+      -117,
+      24
+    ]
+  ],
+  "palette": {
+    "S": "minecraft:lever@8",
+    "A": "minecraft:redstone_wire@15",
+    "B": "minecraft:redstone_wire@14",
+    "C": "minecraft:redstone_wire@13",
+    "D": "minecraft:redstone_wire@12",
+    "E": "minecraft:redstone_wire@11",
+    "F": "minecraft:redstone_wire@10",
+    "P": "minecraft:powered_repeater@2"
+  },
+  "properties": {
+    "S": {
+      "facing": "down_x",
+      "powered": "true"
+    },
+    "A": {
+      "east": "none",
+      "north": "none",
+      "power": "15",
+      "south": "side",
+      "west": "none"
+    },
+    "B": {
+      "east": "none",
+      "north": "side",
+      "power": "14",
+      "south": "side",
+      "west": "none"
+    },
+    "C": {
+      "east": "none",
+      "north": "side",
+      "power": "13",
+      "south": "side",
+      "west": "none"
+    },
+    "D": {
+      "east": "none",
+      "north": "side",
+      "power": "12",
+      "south": "side",
+      "west": "side"
+    },
+    "E": {
+      "east": "side",
+      "north": "none",
+      "power": "11",
+      "south": "none",
+      "west": "side"
+    },
+    "F": {
+      "east": "side",
+      "north": "none",
+      "power": "10",
+      "south": "side",
+      "west": "none"
+    },
+    "P": {
+      "delay": "1",
+      "facing": "north",
+      "locked": "false"
+    }
+  },
+  "blocks": [
+    [
+      81,
+      -119,
+      20,
+      "S",
+      "gallery control"
+    ],
+    [
+      81,
+      -117,
+      20,
+      "A",
+      "dust"
+    ],
+    [
+      81,
+      -117,
+      21,
+      "B",
+      "dust"
+    ],
+    [
+      81,
+      -117,
+      22,
+      "C",
+      "dust"
+    ],
+    [
+      81,
+      -117,
+      23,
+      "D",
+      "dust"
+    ],
+    [
+      80,
+      -117,
+      23,
+      "E",
+      "dust"
+    ],
+    [
+      79,
+      -117,
+      23,
+      "F",
+      "dust"
+    ],
+    [
+      79,
+      -117,
+      24,
+      "P",
+      "repeater"
+    ],
+    [
+      81,
+      -117,
+      24,
+      "P",
+      "repeater"
+    ]
+  ],
+  "inventory": {
+    "minecraft:lever@0": 1,
+    "minecraft:redstone@0": 6,
+    "minecraft:repeater@0": 2
+  },
+  "supports": [
+    [
+      81,
+      -118,
+      20,
+      "atum:ceramic_white@0"
+    ],
+    [
+      81,
+      -118,
+      21,
+      "undergroundbiomes:igneous_stone@1"
+    ],
+    [
+      81,
+      -118,
+      22,
+      "undergroundbiomes:igneous_stone@1"
+    ],
+    [
+      81,
+      -118,
+      23,
+      "undergroundbiomes:igneous_stone@1"
+    ],
+    [
+      80,
+      -118,
+      23,
+      "undergroundbiomes:igneous_stone@1"
+    ],
+    [
+      79,
+      -118,
+      23,
+      "undergroundbiomes:igneous_stone@1"
+    ],
+    [
+      79,
+      -118,
+      24,
+      "chisel:tyrian@15"
+    ],
+    [
+      81,
+      -118,
+      24,
+      "chisel:tyrian@15"
+    ]
+  ],
+  "overhead_clearance": [
+    [
+      81,
+      -116,
+      20
+    ],
+    [
+      81,
+      -116,
+      21
+    ],
+    [
+      81,
+      -116,
+      22
+    ],
+    [
+      81,
+      -116,
+      23
+    ],
+    [
+      79,
+      -116,
+      23
+    ]
+  ],
+  "refitted_granite": [
+    [
+      81,
+      -117,
+      19
+    ],
+    [
+      81,
+      -116,
+      19
+    ],
+    [
+      81,
+      -115,
+      19
+    ],
+    [
+      80,
+      -117,
+      22
+    ],
+    [
+      79,
+      -117,
+      22
+    ],
+    [
+      79,
+      -116,
+      22
+    ],
+    [
+      80,
+      -116,
+      22
+    ]
+  ],
+  "existing_override": [
+    80,
+    -118,
+    25
+  ],
+  "feed_blocks": [
+    [
+      79,
+      -117,
+      25
+    ],
+    [
+      81,
+      -117,
+      25
+    ]
+  ],
+  "keep_cable": [
+    80,
+    -117,
+    21
+  ],
+  "test": {
+    "gallery_on": [
+      15,
+      14,
+      13,
+      12,
+      11,
+      10
+    ],
+    "gallery_off_with_override": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wire_inputs": [
+      255,
+      255
+    ],
+    "lamps_lit": 9,
+    "lit_floor": [
+      10,
+      12
+    ]
+  },
+  "notes": [
+    "Use with the Ninefold ceiling circuit. Only the nine new electrical blocks are in the structure.",
+    "Hang the switch from the original ceramic above the left gold lamp. It powers dust A through that tile.",
+    "Both repeaters receive from the north. Keep the two silver output blocks directly above the Red Alloy Wire.",
+    "Leave the gallery switch on and the inner override off. Do not activate the soil."
+  ]
+}
