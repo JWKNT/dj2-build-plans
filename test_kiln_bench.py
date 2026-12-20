@@ -233,6 +233,25 @@ class KilnBench(unittest.TestCase):
         extra = read('terrace-south')
         full = read('terrace-full')
         inlay = read('inlay')
+        passage = read('garden-passage')
+        pendants = {(9,7,-6), (17,7,-6)}
+        self.assertEqual({tuple(b[:3]) for b in passage['blocks']}, pendants)
+        self.assertEqual(passage['palette'], {'L': full['palette']['L']})
+        roof = {tuple(b[:3]): b[3] for b in full['blocks']}
+        for x,y,z in pendants:
+            self.assertEqual(roof[x,y+1,z], 'S')
+        self.assertEqual(Counter(row[-1] for row in passage['remove']), {
+            'mysticalworld:charred_log@0': 6, 'minecraft:torch@0': 3,
+            'divinerpg:workshop_lamp@0': 1, 'chisel:andesite@7': 1})
+        self.assertEqual({tuple(r[:3]) for r in passage['remove']},
+                         {(x,y,-6) for x in (9,17) for y in range(4,8)} |
+                         {(x,6,-6) for x in (8,10,16)})
+        self.assertEqual(len(passage['walk']),39)
+        self.assertEqual({tuple(r[:3]) for r in passage['walk']},
+                         {(x,4,z) for x in range(7,20) for z in range(-7,-4)})
+        for x,y,z,level,height in passage['walk']:
+            self.assertTrue(8<=level<=15)
+            self.assertEqual(height, 3 if (x,y+3,z) in pendants else 4)
         self.assertEqual(inlay['palette'], full['palette'])
         self.assertEqual(inlay['bounds'], [[10,3,-9],[16,3,-3]])
         self.assertEqual(inlay['counts'], dict(B=12,G=1,L=4,S=8))

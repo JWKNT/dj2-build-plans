@@ -75,9 +75,9 @@ The checked route includes the outer aisle, doorway, inside walk and approach be
 
 Start nine blocks east, eight up and ten north from the forge. Face north toward the bedrooms. The seven-by-three glass center lets you see the sky from the two seats. Four Neon lamps light the paths around them.
 
-The five silver caps sit directly over the original charred timber posts. A sixth silver block centers the south beam above the entrance. The mint marks show where the eight oak slabs used to hang. The structure contains just the roof. Keep the lamp bases, torches, hedges and flowers below it.
+The north beam rests on three charred timber posts. The shared beam carries two pendant lamps beneath its outer silver caps. The mint marks show where the eight oak slabs used to hang. The structure contains just the roof. Keep the hedges and flowers on both sides of the passage.
 
-Block light at foot level ranges from 9 to 14 across the 35 checked positions. All 33 positions under the canopy and on the unobstructed approaches have four clear blocks. The original 3½-block clearance at the two outer ends of the south approach increased to four when the south bay was built.
+Block light at foot level ranges from 9 to 14 across the 35 checked positions. At that stage, 33 positions had four clear blocks. The original 3½-block clearance at the two outer ends of the south approach increased to four when the south bay was built.
 
 ## South bay and shared beam
 
@@ -89,7 +89,7 @@ Face north from the forge. The extension begins nine east, eight up and five nor
 
 The three silver blocks along the south edge cap the charred timber posts. Keep the lamp bases, planters and seating below the roof. The mint marks indicate the eight oak slabs removed beneath the side and end beams.
 
-Across the 35 checked positions, block light ranges from 9 to 14. All 35 positions have four clear blocks, including both ends of the shared aisle.
+Across the 35 checked positions, block light ranges from 9 to 14. All 35 positions had four clear blocks before the passage opened.
 
 ## Garden compass
 
@@ -102,6 +102,16 @@ The center lies thirteen east, three up and six north of the forge, directly ben
 Replace the cobblestone one tile at a time from adjacent solid ground. Twelve of the old tiles have open space beneath them. Fit the glass last.
 
 Block light at foot height ranges from 11 to 14 across the 25 tiles.
+
+## Garden passage
+
+**Built** · [Removal list, lamps and measured route](garden-passage.json) · [Pendant structure](garden-passage.nbt)
+
+The main aisle runs straight from the stair landing across the compass to the dining tables. Leave three lanes clear between the seats. Keep the six timber posts on the north and south edges.
+
+Remove the three wall torches and both middle posts, including the andesite base and Workshop Lamp. Hang one Neon lamp under each end of the shared beam. Both are seven up and six north of the forge, at nine and seventeen east. The structure contains the two lamps only.
+
+Across the 39 measured positions, block light ranges from 10 to 14. Headroom is three blocks beneath the pendants and at least four elsewhere.
 
 ## Construction order
 
