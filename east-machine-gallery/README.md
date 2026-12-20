@@ -20,6 +20,10 @@ Facing north from the road, line up each lamp with the machine and sign below it
 
 ![Canopy alignment from above](counter-canopy.svg)
 
+For bread, put wheat in the left input at MEK 02. Move the flour from the right output to the left input at MEK 03. Collect the bread on the right. A test batch of 12 wheat yielded 12 loaves.
+
+Heading west from the counters, look up to the left for the [return sign](return-sign.json) over the south Fire Mill. Walk past the mills, turn left and look back toward the east to find the purple ME terminal. [Sign with lettering](return-sign.nbt).
+
 All four signs matched the recorded station labels after installation. The 68 walking positions in front of the counters measured 11–14 block light. The 22 positions above the canopy measured 11–14.
 
 ## Service hatch

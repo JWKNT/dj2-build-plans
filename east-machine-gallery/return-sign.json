@@ -1,0 +1,56 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      17,
+      4,
+      3
+    ],
+    [
+      17,
+      4,
+      3
+    ]
+  ],
+  "palette": {
+    "P": "minecraft:wall_sign@5"
+  },
+  "properties": {
+    "P": {
+      "facing": "east"
+    }
+  },
+  "inventory": {
+    "minecraft:sign@0": 1
+  },
+  "labels": [
+    [
+      17,
+      4,
+      3,
+      [
+        "ME TERMINAL",
+        "PAST THE MILLS",
+        "ON THE LEFT",
+        "LOOK BACK"
+      ]
+    ]
+  ],
+  "blocks": [
+    [
+      17,
+      4,
+      3,
+      "P",
+      "return sign"
+    ]
+  ],
+  "notes": [
+    "Mount on the cyan block above the south Fire Mill. Look back on the left for the ME terminal."
+  ]
+}
