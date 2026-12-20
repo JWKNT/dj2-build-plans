@@ -691,9 +691,9 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 ### East fan passage
 
-**In progress** · [Treads, cuts and lighting](ninefold-rear.json) · [Java structure](ninefold-rear.nbt)
+**Built** · [Treads, cuts and lighting](ninefold-rear.json) · [Java structure](ninefold-rear.nbt)
 
-The crew is cutting the passage from the stairs. Stay clear of the work face. From the bottom of B, climb one step east and turn south at the first recessed lamp. Follow the lighted steps over the ore to the blue panel. Keep the silver lever support in place.
+The east fan held all three width upgrades on reopening. Its airflow covers E79–83 and S26–32 at foot height. The blue panel is back in place. From the bottom of B, climb one step east and turn south at the first recessed lamp. Follow the lighted steps over the ore to the blue panel. Keep the silver lever support in place.
 
 The structure includes air for the path. Use it as a reference only. Do not paste it into the active farm. The fan, its cover, the drawers and the floor underneath the passage are outside the edit list.
 
@@ -717,7 +717,7 @@ The combined structure starts at (75, −122, 24). It includes the same 81 ceili
 
 [Machine positions and settings](ninefold-equipment.json) · [Structure reference](ninefold-equipment.nbt)
 
-The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The fans cover the middle row. Two runs of three Immersive Engineering belts sit on the dirt at E82 and feed that row. Aim S26–28 south and S30–32 north. Leave S25, S29 and S33 clear at E82. Check belt type and direction by hand after using the structure reference. Mobs on the remaining dirt can still wander. Keep both doors shut between crossings.
+The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The west fan covers the middle row. The east fan now pushes west across seven rows at foot height. Two runs of three Immersive Engineering belts sit on the dirt at E82 and feed that row. Aim S26–28 south and S30–32 north. Leave S25, S29 and S33 clear at E82. Check belt type and direction by hand after using the structure reference. Mobs on the remaining dirt can still wander. Keep both doors shut between crossings.
 
 The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights off during production.
 

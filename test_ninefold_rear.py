@@ -12,9 +12,9 @@ class EastFanPassage(unittest.TestCase):
         d = read('ninefold-rear.json')
         self.assertEqual(d['anchor'], read('ninefold-turn.json')['anchor'])
         p = d['walk']
-        self.assertEqual(len(p), 24)
+        self.assertEqual(len(p), 25)
         self.assertEqual(p[0], [82, -121, 10])
-        self.assertEqual(p[-1], [86, -121, 29])
+        self.assertEqual(p[-1], [87, -121, 29])
         for (x, y, z), (u, v, w) in zip(p, p[1:]):
             self.assertEqual(abs(x-u) + abs(z-w), 1)
             self.assertLessEqual(abs(y-v), 1)
@@ -31,22 +31,23 @@ class EastFanPassage(unittest.TestCase):
         self.assertEqual(d['part'], 'mob_grinding_utils:fan_upgrade@0')
         self.assertEqual((d['slot'], d['count']), (0, 3))
         self.assertEqual(Counter(r[-1].split('[')[0] for r in d['previous']),
-                         {'undergroundbiomes:igneous_stone': 50, 'minecraft:dirt': 3})
+                         {'undergroundbiomes:igneous_stone': 51, 'minecraft:dirt': 4})
         for key in ('tread_lighting_prediction', 'measured_foot_light'):
             if key == 'measured_foot_light' and d['status'] != 'Built':
                 continue
             self.assertEqual(len(d[key]), len(p))
             self.assertGreaterEqual(min(d[key]), 8)
         if d['status'] == 'Built':
+            self.assertEqual(d['airflow_cells_inclusive'], [[79, -121, 26], [83, -121, 32]])
             self.assertEqual(d['verified_slot'], [0, d['part'], 3])
 
     def test_reference(self):
         d = read('ninefold-rear.json')
         nbt = structure(SITE / 'ninefold-rear.nbt')
         self.assertEqual(nbt['entities'], [])
-        self.assertEqual(nbt['size'], [4, 4, 20])
-        self.assertEqual(len(nbt['blocks']), 53)
-        self.assertEqual(d['counts'], {'L': 3, 'A': 47, 'T': 3})
+        self.assertEqual(nbt['size'], [5, 4, 20])
+        self.assertEqual(len(nbt['blocks']), 55)
+        self.assertEqual(d['counts'], {'L': 3, 'A': 49, 'T': 3})
         low = d['bounds'][0]
         for row, src in zip(nbt['blocks'], d['blocks']):
             self.assertEqual([v+x for v, x in zip(row['pos'], low)], src[:3])

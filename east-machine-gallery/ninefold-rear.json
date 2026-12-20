@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "In progress",
+  "status": "Built",
   "walk": [
     [
       82,
@@ -124,6 +124,11 @@
     ],
     [
       86,
+      -121,
+      29
+    ],
+    [
+      87,
       -121,
       29
     ]
@@ -378,6 +383,16 @@
       86,
       -121,
       29
+    ],
+    [
+      87,
+      -120,
+      29
+    ],
+    [
+      87,
+      -121,
+      29
     ]
   ],
   "lamps": [
@@ -439,7 +454,8 @@
     12,
     13,
     14,
-    12
+    12,
+    11
   ],
   "access_cover": [
     85,
@@ -463,11 +479,11 @@
   "count": 3,
   "instructions": [
     "Keep the fan and its lever support in place.",
-    "Open the blue panel only from the final tread. Confirm the powered west-facing fan first.",
+    "Remove the blue panel from the penultimate tread and step back to reach the fan. Confirm the powered west-facing fan first.",
     "Verify the width slot and restore the blue panel. Keep both chamber doors closed."
   ],
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "blocks": [
     [
       83,
@@ -820,6 +836,20 @@
       "passage"
     ],
     [
+      87,
+      -120,
+      29,
+      "A",
+      "passage"
+    ],
+    [
+      87,
+      -121,
+      29,
+      "A",
+      "passage"
+    ],
+    [
       85,
       -120,
       10,
@@ -848,7 +878,7 @@
       10
     ],
     [
-      86,
+      87,
       -118,
       29
     ]
@@ -859,7 +889,7 @@
     "T": "minecraft:torch@5"
   },
   "counts": {
-    "A": 47,
+    "A": 49,
     "T": 3,
     "L": 3
   },
@@ -1009,6 +1039,12 @@
     ],
     [
       86,
+      -122,
+      29,
+      "minecraft:stone[variant=diorite]"
+    ],
+    [
+      87,
       -122,
       29,
       "minecraft:stone[variant=diorite]"
@@ -1316,6 +1352,18 @@
       "undergroundbiomes:igneous_stone[type=black_granite]"
     ],
     [
+      87,
+      -120,
+      29,
+      "minecraft:dirt[snowy=false,variant=dirt]"
+    ],
+    [
+      87,
+      -121,
+      29,
+      "undergroundbiomes:igneous_stone[type=black_granite]"
+    ],
+    [
       85,
       -120,
       10,
@@ -1334,5 +1382,49 @@
       "undergroundbiomes:igneous_stone[type=black_granite]"
     ]
   ],
-  "service": "Reference only. The structure contains air. Check the rock by hand. Do not paste into an operating farm."
+  "service": "Reference only. The structure contains air. Check the rock by hand. Do not paste into an operating farm.",
+  "measured_foot_light": [
+    14,
+    13,
+    13,
+    12,
+    11,
+    11,
+    12,
+    13,
+    12,
+    11,
+    11,
+    12,
+    13,
+    13,
+    14,
+    13,
+    11,
+    12,
+    13,
+    14,
+    12,
+    13,
+    14,
+    12,
+    11
+  ],
+  "verified_slot": [
+    0,
+    "mob_grinding_utils:fan_upgrade@0",
+    3
+  ],
+  "airflow_cells_inclusive": [
+    [
+      79,
+      -121,
+      26
+    ],
+    [
+      83,
+      -121,
+      32
+    ]
+  ]
 }
