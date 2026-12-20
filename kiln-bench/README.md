@@ -113,6 +113,16 @@ Remove the three wall torches and both middle posts, including the andesite base
 
 Across the 39 measured positions, block light ranges from 10 to 14. Headroom is three blocks beneath the pendants and at least four elsewhere.
 
+## Rising lights
+
+**Planned** · [Exact facing](rising-lights.json) · [Java structure](rising-lights.nbt)
+
+![The lit diagonal and silver stair edge seen from the garden](rising-lights.svg)
+
+Stand at the garden compass and look west. The arrow marks the foot of the next stair. Each Neon block is one higher and one farther north than the last. Set the structure two east, four up and eleven north of the forge.
+
+Keep the arrow, Aqua Lamp, illuminated ledge and both stair flights in place. The structure contains the exposed facing only. Leave the wall to the terrace crew until fitting is complete.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.

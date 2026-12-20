@@ -289,3 +289,34 @@ class KilnBench(unittest.TestCase):
             self.assertEqual(len(extra['walk']),35)
             self.assertTrue(all(8<=n<=15 and clear>=3 for x,y,z,n,clear in extra['walk']))
         self.assertEqual(ElementTree.parse(base/'terrace-full.svg').getroot().get('role'),'img')
+
+    def test_rising_lights(self):
+        from collections import Counter
+        from test_tower_windows import structure
+        from xml.etree import ElementTree
+        base = root / 'kiln-bench'
+        p = json.loads((base / 'rising-lights.json').read_text())
+        data = structure(base / 'rising-lights.nbt')
+        self.assertEqual(p['anchor'], self.plan['anchor'])
+        self.assertEqual(p['axes'], self.plan['axes'])
+        self.assertEqual(p['bounds'], [[2,4,-11], [2,10,-6]])
+        self.assertEqual(data['size'], [1,7,6])
+        self.assertFalse(data['entities'])
+        self.assertEqual(len(data['blocks']), 24)
+        cells = {(x,y,z): c for x,y,z,c,_ in p['blocks']}
+        self.assertEqual(len(cells), 24)
+        self.assertEqual(p['counts'], dict(S=8, B=12, L=4))
+        self.assertEqual(Counter(cells.values()), p['counts'])
+        self.assertEqual(set(cells), {tuple(r[:3]) for r in p['previous']})
+        self.assertEqual({k for k,c in cells.items() if c=='L'}, {(2,5+i,-7-i) for i in range(4)})
+        keep = {tuple(r[:3]):r[4] for r in p['preserve']}
+        self.assertEqual(keep, {(2,5,-6):'arrow', (2,7,-7):'lamp'})
+        self.assertTrue(set(cells).isdisjoint(keep))
+        for b in data['blocks']:
+            q = tuple(i+j for i,j in zip(b['pos'], p['bounds'][0]))
+            state = data['palette'][b['state']]
+            self.assertEqual(p['palette'][cells[q]], state['Name']+'@'+state['Properties']['variation'])
+        self.assertEqual(ElementTree.parse(base/'rising-lights.svg').getroot().get('role'), 'img')
+        if p['status']=='Built':
+            self.assertEqual({(x,y,z) for x,y,z,t in p['walk'] if 8<=t<=15},
+                             {(x,4,z) for x in range(3,7) for z in range(-7,-4)})
