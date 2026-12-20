@@ -1,0 +1,98 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      5,
+      7
+    ],
+    [
+      81,
+      6,
+      9
+    ]
+  ],
+  "palette": {
+    "L": "chisel:glowstone1@15",
+    "X": "chisel:tyrian@13"
+  },
+  "properties": {
+    "L": {
+      "variation": "15"
+    },
+    "X": {
+      "variation": "13"
+    }
+  },
+  "blocks": [
+    [
+      79,
+      5,
+      7,
+      "X",
+      "post"
+    ],
+    [
+      79,
+      6,
+      7,
+      "L",
+      "light"
+    ],
+    [
+      79,
+      5,
+      9,
+      "X",
+      "post"
+    ],
+    [
+      79,
+      6,
+      9,
+      "L",
+      "light"
+    ],
+    [
+      81,
+      5,
+      7,
+      "X",
+      "post"
+    ],
+    [
+      81,
+      6,
+      7,
+      "L",
+      "light"
+    ],
+    [
+      81,
+      5,
+      9,
+      "X",
+      "post"
+    ],
+    [
+      81,
+      6,
+      9,
+      "L",
+      "light"
+    ]
+  ],
+  "inventory": {
+    "chisel:tyrian@13": 4,
+    "chisel:glowstone1@15": 4
+  },
+  "notes": [
+    "Use the four existing corner posts. Keep both hatch columns and the central shaft open.",
+    "Remove temporary access blocks and check the roof from the road. Each tip measured 15 block light."
+  ]
+}

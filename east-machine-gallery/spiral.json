@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "The first 55 positions are open to the blue landing below the hillside. Take the south ladder for the lower gallery.",
+  "status": "The first 59 positions are open through the south ladder crossing. Use the south ladder for the lower gallery.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -4220,6 +4220,36 @@
       10,
       "B",
       12
+    ]
+  ],
+  "walked_south": [
+    [
+      81,
+      -39,
+      10,
+      "E",
+      13
+    ],
+    [
+      80,
+      -40,
+      10,
+      "E",
+      13
+    ],
+    [
+      79,
+      -41,
+      10,
+      "E",
+      13
+    ],
+    [
+      78,
+      -42,
+      10,
+      "L",
+      14
     ]
   ]
 }

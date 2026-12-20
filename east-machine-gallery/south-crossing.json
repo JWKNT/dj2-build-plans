@@ -1,0 +1,345 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      78,
+      -42,
+      9
+    ],
+    [
+      81,
+      -36,
+      11
+    ]
+  ],
+  "palette": {
+    "L": "chisel:glowstone1@15",
+    "E": "undergroundbiomes:igneous_stone_stairs_east@1",
+    "X": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15"
+  },
+  "properties": {
+    "L": {
+      "variation": "15"
+    },
+    "E": {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
+    "X": {
+      "variation": "13"
+    },
+    "S": {
+      "variation": "15"
+    }
+  },
+  "blocks": [
+    [
+      81,
+      -40,
+      10,
+      "S",
+      "support"
+    ],
+    [
+      80,
+      -41,
+      10,
+      "S",
+      "support"
+    ],
+    [
+      79,
+      -42,
+      10,
+      "S",
+      "support"
+    ],
+    [
+      81,
+      -39,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      80,
+      -40,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      79,
+      -41,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      78,
+      -42,
+      10,
+      "L",
+      "landing"
+    ],
+    [
+      78,
+      -41,
+      11,
+      "S",
+      "walls"
+    ],
+    [
+      78,
+      -40,
+      11,
+      "X",
+      "walls"
+    ],
+    [
+      78,
+      -39,
+      11,
+      "S",
+      "walls"
+    ],
+    [
+      79,
+      -40,
+      9,
+      "X",
+      "walls"
+    ],
+    [
+      79,
+      -40,
+      11,
+      "X",
+      "walls"
+    ],
+    [
+      79,
+      -39,
+      9,
+      "S",
+      "walls"
+    ],
+    [
+      79,
+      -39,
+      11,
+      "L",
+      "walls"
+    ],
+    [
+      79,
+      -38,
+      9,
+      "X",
+      "walls"
+    ],
+    [
+      79,
+      -38,
+      11,
+      "X",
+      "walls"
+    ],
+    [
+      80,
+      -39,
+      11,
+      "S",
+      "walls"
+    ],
+    [
+      80,
+      -38,
+      11,
+      "X",
+      "walls"
+    ],
+    [
+      80,
+      -37,
+      11,
+      "S",
+      "walls"
+    ],
+    [
+      81,
+      -38,
+      9,
+      "X",
+      "walls"
+    ],
+    [
+      81,
+      -38,
+      11,
+      "X",
+      "walls"
+    ],
+    [
+      81,
+      -37,
+      11,
+      "L",
+      "walls"
+    ],
+    [
+      78,
+      -38,
+      10,
+      "S",
+      "soffit"
+    ],
+    [
+      79,
+      -37,
+      10,
+      "S",
+      "soffit"
+    ],
+    [
+      80,
+      -36,
+      10,
+      "S",
+      "soffit"
+    ],
+    [
+      80,
+      -40,
+      11,
+      "S",
+      "sills"
+    ],
+    [
+      81,
+      -39,
+      9,
+      "S",
+      "sills"
+    ],
+    [
+      81,
+      -39,
+      11,
+      "S",
+      "sills"
+    ]
+  ],
+  "inventory": {
+    "chisel:tyrian@15": 14,
+    "undergroundbiomes:igneous_stone_stairs@1": 3,
+    "chisel:glowstone1@15": 3,
+    "chisel:tyrian@13": 8
+  },
+  "notes": [
+    "The south ladder stays open at E80 S9. Preserve its wall on S8.",
+    "Walk west from the blue corner to the floor lamp. The steps face east, with their high edges toward the blue corner.",
+    "Keep three blocks open above each position. The landing ends at the foot of the west wall.",
+    "The four tread positions are also shown in the full spiral. Include them only once."
+  ],
+  "walk": [
+    [
+      81,
+      -39,
+      10,
+      "E",
+      13
+    ],
+    [
+      80,
+      -40,
+      10,
+      "E",
+      13
+    ],
+    [
+      79,
+      -41,
+      10,
+      "E",
+      13
+    ],
+    [
+      78,
+      -42,
+      10,
+      "L",
+      14
+    ]
+  ],
+  "keep_clear": [
+    [
+      81,
+      -38,
+      10
+    ],
+    [
+      81,
+      -37,
+      10
+    ],
+    [
+      81,
+      -36,
+      10
+    ],
+    [
+      80,
+      -39,
+      10
+    ],
+    [
+      80,
+      -38,
+      10
+    ],
+    [
+      80,
+      -37,
+      10
+    ],
+    [
+      79,
+      -40,
+      10
+    ],
+    [
+      79,
+      -39,
+      10
+    ],
+    [
+      79,
+      -38,
+      10
+    ],
+    [
+      78,
+      -41,
+      10
+    ],
+    [
+      78,
+      -40,
+      10
+    ],
+    [
+      78,
+      -39,
+      10
+    ]
+  ]
+}

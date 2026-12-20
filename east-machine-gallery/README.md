@@ -16,9 +16,15 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
 
-Four temporary torches mark the foot of the rope. The 49 readings one block above the surface features in the seven by seven stair footprint ranged from 9 to 13 block light. The ground falls away to the southeast. Check for mobs outside the lit area. The torch coordinates are in the overlay, separate from the permanent structure.
+The initial hillside survey used four temporary torches. The hillside turn replaces the two eastern markers with permanent lights. The 49 readings one block above the surface features in the seven by seven stair footprint ranged from 9 to 13 block light. The ground falls away to the southeast. Check for mobs outside the lit area. The torch coordinates are in the overlay, separate from the permanent structure.
 
 Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
+
+### Four points
+
+[Roof lights](four-points.json) · [Java structure](four-points.nbt)
+
+Four gold lattice lights mark the stair from the road. Place one graphite block above each of the four original corner posts, then fit the lights. The two western tips are at east 79 and the two eastern tips are at east 81. Keep the central lamp and both hatches in place. All four tips measured 15 block light.
 
 ### North hatch
 
@@ -32,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open to the blue landing below the hillside.** The first 55 walking positions are in place. The south ladder remains the way to the lower gallery.
+**Open through the south ladder crossing.** The first 59 walking positions are in place. The south ladder remains the way to the lower gallery.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -47,6 +53,18 @@ The five original deck tiles listed in the JSON were recovered. Their replacemen
 Follow the granite steps east from the hillside. Turn south at the floor lamp, then walk between the two pairs of wall lights. The blue landing at (82, −39, 10) ends this flight. Both directions were tested. The seven new walking positions have three blocks of headroom and measured 12–14 block light.
 
 Align the overlay at (80, −39, 5). It includes the five steps and two landings already shown in the long spiral plan. Count these only once. Place a silver support beneath each step. The silver center of the arch ties the two blue caps together. Retain both ladder shafts, the north rope footing and the passage under the hillside arch.
+
+### South ladder crossing
+
+[Stair, lights and lining](south-crossing.json) · [Java structure](south-crossing.nbt)
+
+Continue west from the blue landing. The open ladder is on your right, opposite the silver panel with the graphite stripe. Three steps lead to the west floor lamp at (78, −42, 10). Use the ladder for the remaining descent.
+
+The four new walking positions measured 13–14 block light in both directions. The flight has three blocks of clear height. The ten nearby ladder sections and their backing passed inspection. Keep the ladder on south 9 and its supports on south 8 clear of the wall works.
+
+The 28-block overlay begins at (78, −42, 9). It includes the four walking positions already in the full spiral. The three stair blocks face east. Position a silver support underneath each and follow the stepped ceiling shown below.
+
+![Two elevations showing the open ladder, stair and south wall](south-crossing.svg)
 
 ### Silver stair trim
 
