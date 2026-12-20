@@ -17,7 +17,7 @@
       12
     ]
   ],
-  "status": "Walk from the deck through position 134. Positions 178–180 open from below. Use the south ladder between them.",
+  "status": "Walk from the deck through position 143. Positions 178–180 open from below. Use the south ladder between them.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -5107,6 +5107,71 @@
       -94,
       6,
       "P",
+      13
+    ]
+  ],
+  "walked_south_turn": [
+    [
+      82,
+      -94,
+      7,
+      "N",
+      13
+    ],
+    [
+      82,
+      -95,
+      8,
+      "N",
+      13
+    ],
+    [
+      82,
+      -96,
+      9,
+      "B",
+      13
+    ],
+    [
+      82,
+      -96,
+      10,
+      "L",
+      14
+    ],
+    [
+      81,
+      -96,
+      10,
+      "E",
+      13
+    ],
+    [
+      80,
+      -97,
+      10,
+      "E",
+      13
+    ],
+    [
+      79,
+      -98,
+      10,
+      "B",
+      13
+    ],
+    [
+      78,
+      -98,
+      10,
+      "L",
+      14
+    ],
+    [
+      77,
+      -98,
+      10,
+      "B",
       13
     ]
   ]

@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the lead corner at height −94. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the west landing at height −98. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -46,9 +46,9 @@ Use 123 black granite stairs, 26 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Descent below the lead corner
+### Descent below the west landing
 
-The proposed route turns south, passes the ladder and widens to the west over the second vein. Leave the ore beneath the first northbound step at (77, −99, 9).
+Turn north at the west end of the landing. Leave the ore beneath the first northbound step at (77, −99, 9).
 
 A wider turn at height −105 takes the stair east around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
@@ -198,6 +198,16 @@ Turn east from the blue tile at height −92. Two steps lead down to a lamp set 
 Align the overlay at (79, −94, 5). It includes the 20 placed blocks. Keep all four lead blocks intact. The full spiral marks the ore landing with P. We walked the flight both ways and measured 13, 13, 14, 13 block light from west to east.
 
 ![Stair profile and the north wall at the lead vein](lead-corner.svg)
+
+### South turn
+
+[Installed overlay](south-turn.json) · [Java structure](south-turn.nbt)
+
+Follow the paired wall lamps south from the lead corner. Turn right at the floor lamp, pass the ladder on your right and follow the silver ceiling to the iron seam. The blue tiles on either side of the next lamp mark the west landing.
+
+Align the 46 new blocks at (77, −98, 7). Keep the ladder, its backing and the ore beneath the west landing in place. We walked both ways. Block light measured 13, 13, 13, 14, 13, 13, 13, 14, 13 in descent order.
+
+![Two stair sections and the ladder crossing](south-turn.svg)
 
 ### Silver stair trim
 
