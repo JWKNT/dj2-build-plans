@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the blue landing at height −86. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the floor lamp at height −89. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -162,6 +162,16 @@ Turn south at the floor lamp. Three black granite steps descend to the blue land
 Align the 30 blocks at (81, −86, 7). Install the four glass blocks at E84 S9 before closing the sides. Keep both spires on their natural granite bases. The overlay leaves the surrounding marble in place. We walked the flight in both directions and measured block light 13 at every step and on the landing.
 
 ![Location of both spires and a section through the stairs](marble-turn.svg)
+
+### Ladder arch
+
+[Installed overlay](ladder-arch.json) · [Java structure](ladder-arch.nbt)
+
+Turn west beneath the marble arch. The center of the three new steps passes the south ladder. The light on the opposite wall marks the opening. Leave all rungs, the wall supporting them and the existing shaft lamp intact.
+
+Start the overlay at (77, −89, 9). The blue stripe on the south wall steps down with the stairs. At the low end, the floor lamp marks the next turn. We walked both ways and measured foot light of 13, 13, 13, 14 from east to west.
+
+![North wall and stair profile at the ladder](ladder-arch.svg)
 
 ### Silver stair trim
 
