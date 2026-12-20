@@ -49,3 +49,17 @@ class MillStair(unittest.TestCase):
                           if y not in (1, 5) or z not in (-6, -2)})
         self.assertTrue((new.keys() | clear).isdisjoint(tuple(b[:3]) for b in stair['blocks']))
         self.assertEqual({q for q, c in new.items() if c == 'L'}, {(-2, 3, -6), (-2, 3, -2)})
+
+    def test_mill_infill(self):
+        root = Path(__file__).parent / 'mill-stair'
+        data = json.loads((root / 'infill.json').read_text())
+        stair = json.loads((root / 'plan.json').read_text())
+        frame = json.loads((root / 'wheel.json').read_text())
+        self.assertEqual(stair['anchor'], data['anchor'])
+        self.assertEqual(data['palette']['Z'], 'chisel:glass@9')
+        glass = {tuple(q[:3]) for q in data['blocks'] if q[3] == 'Z'}
+        self.assertEqual(glass, {(-1, 0, -6), (-1, 0, -5)})
+        self.assertTrue(glass.isdisjoint(tuple(q[:3]) for q in stair['blocks'] + frame['blocks']))
+        self.assertEqual(len({(x, z) for x, z, _ in frame['walk']}), 13)
+        self.assertTrue(all(8 <= light <= 15 for x, z, light in frame['walk']))
+        self.assertEqual(frame['status'], 'Built')

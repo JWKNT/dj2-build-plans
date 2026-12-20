@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "status": "Built",
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      0,
+      -6
+    ],
+    [
+      -1,
+      0,
+      -5
+    ]
+  ],
+  "palette": {
+    "Z": "chisel:glass@9"
+  },
+  "blocks": [
+    [
+      -1,
+      0,
+      -6,
+      "Z",
+      "fill"
+    ],
+    [
+      -1,
+      0,
+      -5,
+      "Z",
+      "fill"
+    ]
+  ]
+}

@@ -15,7 +15,7 @@ The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north fa
 
 ## Waterwheel opening
 
-**Planned** · Face west from the workshop. The two lamps mark the axle height. Keep the landing glass and graphite guard.
+**Built** · Face west from the workshop. The two lamps mark the axle height. Keep the landing glass and graphite guard.
 
 ![Frame around the waterwheel, seen from the glass landing](wheel.svg)
 
@@ -24,6 +24,10 @@ The [work list](wheel.json) gives offsets from the same center tread. The [struc
 1. Check all eleven old stones in `previous`. Leave the four corner blocks and the ceiling in place. Water runs behind the south corners and over the wheel.
 2. From the dry side, open the center column. Keep the wheel and its connections clear. The nine spaces in `opening` should be empty when finished.
 3. Fit the top and bottom rows and the two lamp posts. Build against the stone frame, keeping tools off the paddles. Check the water, wheel, wiring and stair clearance from the landing.
+
+The [landing extension](infill.json) fills two gaps north of the inset lamp with steel-framed glass. Its [structure](infill.nbt) starts one west and six north of the center tread at tread height. Fit the glass before stepping north of the lamp. Return the graphite guard to the top of the lamp after servicing the wheel.
+
+The 13 positions in `walk` have three clear blocks overhead. Measured block light ranged from 10 to 13. The final survey matched the previous wheel and water states.
 
 ## Construction order
 
