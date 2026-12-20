@@ -30,3 +30,22 @@ class MillStair(unittest.TestCase):
         self.assertEqual(len(walk), 41)
         for x, h, z in walk:
             self.assertTrue(all((x, y, z) not in plan for y in range(h + 1, h + 4)))
+
+    def test_waterwheel_frame(self):
+        root = Path(__file__).parent / 'mill-stair'
+        stair = json.loads((root / 'plan.json').read_text())
+        frame = json.loads((root / 'wheel.json').read_text())
+        self.assertEqual(frame['anchor'], stair['anchor'])
+        new = {(x, y, z): key for x, y, z, key, _ in frame['blocks']}
+        old = {tuple(row[:3]) for row in frame['previous']}
+        clear = {tuple(row) for row in frame['opening']}
+        self.assertEqual(len(old), 11)
+        self.assertEqual(Counter(new.values()), dict(S=6, B=4, L=2))
+        self.assertEqual(clear, {(-2, y, z) for y in (2, 3, 4) for z in (-5, -4, -3)})
+        self.assertEqual(old & clear, {(-2, y, -4) for y in (2, 3, 4)})
+        self.assertTrue(clear.isdisjoint(new))
+        self.assertEqual(new.keys() | clear | old,
+                         {(-2, y, z) for y in range(1, 6) for z in range(-6, -1)
+                          if y not in (1, 5) or z not in (-6, -2)})
+        self.assertTrue((new.keys() | clear).isdisjoint(tuple(b[:3]) for b in stair['blocks']))
+        self.assertEqual({q for q, c in new.items() if c == 'L'}, {(-2, 3, -6), (-2, 3, -2)})

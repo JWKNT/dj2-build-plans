@@ -13,6 +13,18 @@ The lamp at the foot of the stair lights both the oak approach and the gallery b
 
 The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
 
+## Waterwheel opening
+
+**Planned** · Face west from the workshop. The two lamps mark the axle height. Keep the landing glass and graphite guard.
+
+![Frame around the waterwheel, seen from the glass landing](wheel.svg)
+
+The [work list](wheel.json) gives offsets from the same center tread. The [structure](wheel.nbt) contains the twelve frame blocks. Its lowest northwest corner is two west, one up and six north of the tread. The wheel stays one block farther west.
+
+1. Check all eleven old stones in `previous`. Leave the four corner blocks and the ceiling in place. Water runs behind the south corners and over the wheel.
+2. From the dry side, open the center column. Keep the wheel and its connections clear. The nine spaces in `opening` should be empty when finished.
+3. Fit the top and bottom rows and the two lamp posts. Build against the stone frame, keeping tools off the paddles. Check the water, wheel, wiring and stair clearance from the landing.
+
 ## Construction order
 
 1. **retain** (1) Keep the original north-facing tread. Check the two stone supports on the east and both blocks under the upper sill.
