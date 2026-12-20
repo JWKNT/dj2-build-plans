@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "loft-stair",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
@@ -25,12 +25,13 @@
   "phases": {
     "retained": "Keep the six original west rail blocks below the flight.",
     "core": "Step the cobble foundation up to the landing. Fill the space between the two sides.",
-    "sides": "Build the stringers in large stone tiles, raising the west side directly on the old rail.",
+    "sides": "Build the stone stringers. The west side rises directly from the old rail.",
     "flight": "Run two lanes of north-facing cobblestone stairs up six courses.",
-    "caps": "Keep the west foot and the two pale heads. Begin the east rail at the second step. Flank the west lamp in bronze.",
+    "caps": "Keep the west foot and both pale heads. Leave the Aqua Lamp on the garden side in place.",
     "landing": "Set a light beside the small tiles. Widen the west corner with diorite where the landing meets the loft.",
     "bridge": "Cross the gap east of the stair with three blocks. Frame the central cut stone in pale diorite.",
-    "guard": "Run fourteen stone tiles from the east side of the stair to the bridge. Cap each one in turn. The four lamps break up the prismarine handrail."
+    "guard": "Run fourteen stone tiles from the east side of the stair to the bridge. Cap each one in turn. The four lamps break up the prismarine handrail.",
+    "facing": "Run four Neon lamps up the blue Tyrian wall. Edge the steps with silver and preserve the up arrow."
   },
   "palette": {
     "A": {
@@ -39,7 +40,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 7
+      "count": 3
     },
     "B": {
       "id": "chisel:cobblestone",
@@ -47,7 +48,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 61
+      "count": 41
     },
     "C": {
       "id": "minecraft:cobblestone",
@@ -63,6 +64,14 @@
       },
       "count": 6
     },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 12
+    },
     "F": {
       "id": "chisel:factory",
       "meta": 14,
@@ -77,7 +86,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
+      "count": 8
     },
     "L": {
       "id": "divinerpg:aqua_lamp",
@@ -127,6 +136,14 @@
       },
       "count": 1
     },
+    "V": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    },
     "W": {
       "id": "chisel:cobblestone2",
       "meta": 0,
@@ -156,11 +173,11 @@
     [-1, 4, -7, "W", "retained"],
     [0, 4, -7, "C", "core"],
     [1, 4, -7, "C", "core"],
-    [2, 4, -7, "B", "sides"],
+    [2, 4, -7, "E", "facing"],
     [-1, 4, -6, "W", "retained"],
     [0, 4, -6, "C", "core"],
     [1, 4, -6, "C", "core"],
-    [2, 4, -6, "B", "sides"],
+    [2, 4, -6, "V", "facing"],
     [-1, 4, -5, "W", "retained"],
     [0, 4, -5, "N", "flight"],
     [1, 4, -5, "N", "flight"],
@@ -168,23 +185,23 @@
     [-1, 5, -11, "B", "sides"],
     [0, 5, -11, "C", "core"],
     [1, 5, -11, "C", "core"],
-    [2, 5, -11, "B", "sides"],
+    [2, 5, -11, "V", "facing"],
     [-1, 5, -10, "B", "sides"],
     [0, 5, -10, "C", "core"],
     [1, 5, -10, "C", "core"],
-    [2, 5, -10, "B", "sides"],
+    [2, 5, -10, "E", "facing"],
     [-1, 5, -9, "B", "sides"],
     [0, 5, -9, "C", "core"],
     [1, 5, -9, "C", "core"],
-    [2, 5, -9, "B", "sides"],
+    [2, 5, -9, "E", "facing"],
     [-1, 5, -8, "B", "sides"],
     [0, 5, -8, "C", "core"],
     [1, 5, -8, "C", "core"],
-    [2, 5, -8, "B", "sides"],
+    [2, 5, -8, "E", "facing"],
     [-1, 5, -7, "B", "sides"],
     [0, 5, -7, "C", "core"],
     [1, 5, -7, "C", "core"],
-    [2, 5, -7, "B", "sides"],
+    [2, 5, -7, "G", "facing"],
     [-1, 5, -6, "B", "sides"],
     [0, 5, -6, "N", "flight"],
     [1, 5, -6, "N", "flight"],
@@ -193,57 +210,57 @@
     [-1, 6, -11, "B", "sides"],
     [0, 6, -11, "C", "core"],
     [1, 6, -11, "C", "core"],
-    [2, 6, -11, "B", "sides"],
+    [2, 6, -11, "V", "facing"],
     [-1, 6, -10, "B", "sides"],
     [0, 6, -10, "C", "core"],
     [1, 6, -10, "C", "core"],
-    [2, 6, -10, "B", "sides"],
+    [2, 6, -10, "E", "facing"],
     [-1, 6, -9, "B", "sides"],
     [0, 6, -9, "C", "core"],
     [1, 6, -9, "C", "core"],
-    [2, 6, -9, "B", "sides"],
+    [2, 6, -9, "E", "facing"],
     [-1, 6, -8, "B", "sides"],
     [0, 6, -8, "C", "core"],
     [1, 6, -8, "C", "core"],
-    [2, 6, -8, "B", "sides"],
+    [2, 6, -8, "G", "facing"],
     [-1, 6, -7, "B", "sides"],
     [0, 6, -7, "N", "flight"],
     [1, 6, -7, "N", "flight"],
-    [2, 6, -7, "B", "sides"],
+    [2, 6, -7, "E", "facing"],
     [-1, 6, -6, "F", "caps"],
-    [2, 6, -6, "A", "caps"],
+    [2, 6, -6, "V", "facing"],
     [-1, 7, -11, "B", "sides"],
     [0, 7, -11, "C", "core"],
     [1, 7, -11, "C", "core"],
-    [2, 7, -11, "B", "sides"],
+    [2, 7, -11, "V", "facing"],
     [-1, 7, -10, "B", "sides"],
     [0, 7, -10, "C", "core"],
     [1, 7, -10, "C", "core"],
-    [2, 7, -10, "B", "sides"],
+    [2, 7, -10, "E", "facing"],
     [-1, 7, -9, "B", "sides"],
     [0, 7, -9, "C", "core"],
     [1, 7, -9, "C", "core"],
-    [2, 7, -9, "B", "sides"],
+    [2, 7, -9, "G", "facing"],
     [-1, 7, -8, "B", "sides"],
     [0, 7, -8, "N", "flight"],
     [1, 7, -8, "N", "flight"],
-    [2, 7, -8, "B", "sides"],
+    [2, 7, -8, "E", "facing"],
     [-1, 7, -7, "L", "caps"],
     [2, 7, -7, "L", "caps"],
     [-1, 8, -11, "B", "sides"],
     [0, 8, -11, "C", "core"],
     [1, 8, -11, "C", "core"],
-    [2, 8, -11, "B", "sides"],
+    [2, 8, -11, "E", "facing"],
     [-1, 8, -10, "B", "sides"],
     [0, 8, -10, "C", "core"],
     [1, 8, -10, "C", "core"],
-    [2, 8, -10, "B", "sides"],
+    [2, 8, -10, "G", "facing"],
     [-1, 8, -9, "B", "sides"],
     [0, 8, -9, "N", "flight"],
     [1, 8, -9, "N", "flight"],
-    [2, 8, -9, "B", "sides"],
+    [2, 8, -9, "E", "facing"],
     [-1, 8, -8, "F", "caps"],
-    [2, 8, -8, "A", "caps"],
+    [2, 8, -8, "V", "facing"],
     [0, 9, -12, "D", "landing"],
     [-1, 9, -11, "B", "sides"],
     [0, 9, -11, "T", "landing"],
@@ -269,9 +286,9 @@
     [-1, 9, -10, "B", "sides"],
     [0, 9, -10, "N", "flight"],
     [1, 9, -10, "N", "flight"],
-    [2, 9, -10, "B", "sides"],
+    [2, 9, -10, "E", "facing"],
     [-1, 9, -9, "A", "caps"],
-    [2, 9, -9, "A", "caps"],
+    [2, 9, -9, "V", "facing"],
     [-1, 10, -11, "D", "caps"],
     [2, 10, -11, "D", "caps"],
     [3, 10, -11, "P", "guard"],
@@ -289,7 +306,7 @@
     [15, 10, -11, "G", "guard"],
     [16, 10, -11, "P", "guard"],
     [-1, 10, -10, "A", "caps"],
-    [2, 10, -10, "A", "caps"]
+    [2, 10, -10, "V", "facing"]
   ],
   "changes": [
     [
@@ -304,14 +321,14 @@
       5,
       -5,
       "A",
-      "Lift the top stone first. Keep the first oak and cobble steps clear."
+      "Lift the top stone first. Keep the first granite and cobble steps clear."
     ],
     [
       2,
       4,
       -5,
       "B",
-      "Lift the top stone first. Keep the first oak and cobble steps clear."
+      "Lift the top stone first. Keep the first granite and cobble steps clear."
     ]
   ],
   "protect": [
@@ -320,8 +337,9 @@
     "Refill drawer and hopper"
   ],
   "notes": [
-    "Walk west from the oak stair between the sunflowers and the loft flight. Two rows of level paving now reach the first step. The west rail guards the edge.",
+    "Walk west from the kiln stair between the sunflowers and the loft flight. Two rows of level paving now reach the first step. The west rail guards the edge.",
     "Inlay the [two chevrons](waymarks.json) after placing the full blocks. The [stair markers](waymarks.svg) show the outermost layer of each face. The Java structure provides the base stone.",
-    "On the roof, follow the lit rail east to the glass canopy. The 18 walking tiles beside it read 12 to 14 block light. Keep the rail continuous above the workshop stairwell."
+    "On the roof, follow the lit rail east to the glass canopy. The 18 walking tiles beside it read 12 to 14 block light. Keep the rail continuous above the workshop stairwell.",
+    "The [garden elevation](../kiln-bench/#rising-lights) shows the 24 replacements from the landing. Its palette letters refer to that inset only."
   ]
 }

@@ -40,3 +40,24 @@ class LoftTurn(unittest.TestCase):
             self.assertEqual(''.join(rows).count(panel['base']),192)
             self.assertEqual(set(''.join(rows)),{'D','B'})
         self.assertEqual([r.translate(str.maketrans('BD','DB')) for r in up['rows'][::-1]],down['rows'])
+
+    def test_garden_facing(self):
+        from test_tower_windows import structure
+        root = Path(__file__).parent
+        plan = json.loads((root/'loft-stair'/'plan.json').read_text())
+        facing = json.loads((root/'kiln-bench'/'rising-lights.json').read_text())
+        self.assertEqual(plan['anchor'], facing['anchor'])
+        self.assertEqual(plan['axes'], facing['axes'])
+        self.assertEqual(facing['status'], 'Built')
+        exact = {tuple(b[:3]): facing['palette'][b[3]] for b in facing['blocks']}
+        tiles = plan['palette']
+        self.assertEqual({(x,y,z): tiles[k]['id']+'@'+str(tiles[k]['meta'])
+                          for x,y,z,k,phase in plan['blocks'] if phase=='facing'}, exact)
+        data = structure(root/'loft-stair'/'structure.nbt')
+        actual = {}
+        for b in data['blocks']:
+            q = tuple(i+j for i,j in zip(b['pos'],plan['bounds'][0]))
+            if q in exact:
+                state = data['palette'][b['state']]
+                actual[q] = state['Name']+'@'+state['Properties']['variation']
+        self.assertEqual(actual, exact)

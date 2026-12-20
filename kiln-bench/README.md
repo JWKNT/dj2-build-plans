@@ -115,13 +115,13 @@ Across the 39 measured positions, block light ranges from 10 to 14. Headroom is 
 
 ## Rising lights
 
-**Planned** · [Exact facing](rising-lights.json) · [Java structure](rising-lights.nbt)
+**Built** · [Exact facing](rising-lights.json) · [Java structure](rising-lights.nbt)
 
 ![The lit diagonal and silver stair edge seen from the garden](rising-lights.svg)
 
 Stand at the garden compass and look west. The arrow marks the foot of the next stair. Each Neon block is one higher and one farther north than the last. Set the structure two east, four up and eleven north of the forge.
 
-Keep the arrow, Aqua Lamp, illuminated ledge and both stair flights in place. The structure contains the exposed facing only. Leave the wall to the terrace crew until fitting is complete.
+Keep the arrow, Aqua Lamp, illuminated ledge and both stair flights in place. The structure contains the exposed facing only. The twelve positions on the approach have at least three blocks of headroom and block light from 10 to 13.
 
 ## Construction order
 
