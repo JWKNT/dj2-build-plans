@@ -87,6 +87,16 @@ Ten glass cables run under the floor to an upward P2P output. It uses one channe
 
 Use the [structure](east-counter.nbt) for the shell only. Its lowest corner is east 15, up 1, south 3. Use the JSON for the cable route and the single floor change. Leave the space above the chest clear and keep the five-wide east gate open.
 
+### Southwest arches
+
+![Four bays from the Press Library around to the pantry](southwest-arches.svg)
+
+Follow the workshop aisle from the Press Library to the [Harvest Pantry](../harvest-pantry/). Paired lamps mark the west entrance. A single lamp above the loaf centers the five-block pantry arch. The hatch marks show the existing piers and pantry wall.
+
+The [34 new blocks](southwest-arches.json) use 16 graphite Tyrian, 13 silver Tyrian and five lamps. Align the lowest corner of the [structure](southwest-arches.nbt) at west 16, up 2, south 4. Approach the south diagonal from the pantry side of the counter.
+
+The Press Library opened after installation and all five panels matched the [bread and wheat design](../harvest-pantry/relief.json). The 46 aisle samples had two blocks of clearance and measured 10 to 14 block light at foot height.
+
 ### Southwest workshop
 
 The [five-machine workshop](southwest-workshop/) faces the cross aisle. Its [Fluix mixer](../fluix-mixer/) is over the lamp at west 6, south 11. Use the two ends and leave the source in the middle. A compact crafting and repair bench fits east of the frame. Keep both lanes at south 8 and 9 open between the workshop and bath.
