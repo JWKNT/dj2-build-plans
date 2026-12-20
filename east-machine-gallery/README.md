@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+**Lower floor** · [Ninefold service guide](#ninefold-service-guide) · [Drawer map](#drawer-assignments) · [Trash filters](#trash-filters) · [XP overflow](#xp-service-line)
+
 ![Road, machine counters, and future stair](gallery.svg)
 Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.
 [Equipment and cable positions](equipment.json) · The four machines face south. Keep both access lanes around the east end clear.
@@ -565,6 +567,22 @@ Align the structure at (80, −122, 21). Fit the far door at south 23 first, the
 
 Both doors were opened, closed and checked in place. Cross one at a time. The doorway through the stone at south 24 is two blocks high and one wide.
 
+### Ninefold service guide
+
+**The chamber is lit and inactive. Leave the Drop of Evil for the owner.** The masher and both fans have power even when the work lights are on.
+
+From the blue tower, descend the ladder to the bottom landing. Close the hatch behind you. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
+
+| Task | Where to go | What to check |
+|---|---|---|
+| Refill bottles | Turn right to the west chest | Add empty glass bottles. A hidden line also takes empties from witch drops. |
+| Collect loot and filled bottles | Main ME terminal | Keep the farm bus on Extract Only. Depositing glass bottles at the terminal will leave them upstairs. |
+| Check for new drops | Turn left to the east chest | Take out rare and enchanted items. Keep personal gear out of this chest. |
+| Assign a new stackable drop | [Drawer map](#drawer-assignments) | Check for an existing slot first. Use one sample in one free slot, then verify both locks and the void upgrade. |
+| Check excess XP | [Tank circuit](#xp-service-line) | Watch the first full cycle. The drain should open at 16,000 mB and stop as the level falls. |
+
+**First run still pending.** The dry test verified power at the drain. The first live run must confirm mob movement, actual equipment disposal and the full tank cycle. Check the east chest early for unexpected drops. The 32 drawers have 34 distinct assignments and 94 locked openings for future samples.
+
 ### Ninefold chamber
 
 [Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
@@ -603,9 +621,15 @@ Face west with the ladder on your right. The XP bottle drawer is closest to the 
 
 The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog and slot 1 holds a skeleton skull. The drawer above at (77, −120, 18) holds Arlemite, Realmite and Rupee ingots followed by a diamond. The upper drawer directly above the shards at (77, −120, 17) groups each Thermal Foundation rod with its corresponding drop underneath. Use Basalz Rod and Pulverized Obsidian in slots 0 and 1, then Blitz Rod and Niter in slots 2 and 3. At (77, −121, 19), slots 0 through 2 hold a feather, leather and white wool. Leave slot 3 locked. The bank has 34 distinct assignments and 94 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
 
+#### Trash filters
+
 All six slots on the hardened servo under the east chest are in use. It sends plain bows, iron shovels, stone swords, iron swords, gold swords and gold boots to trash at any durability. Set redstone control to Ignored, ignore damage and match NBT. Keep personal gear out of the chest.
 
 After reopening the servo, the filter accepted new and worn samples of each type. It rejected renamed and enchanted copies and a bone. Check the chest after startup for other armor, enchanted gear and new stackable drops that still need a drawer.
+
+A second itemduct at (82, −120, 22) takes plain, undamaged golden pickaxes from the east side of the iron chest. Fit its basic servo on the **west** arm and allow only a fresh golden pickaxe. Match damage and NBT. Set redstone control to Ignored after verifying the allowlist. Its only outlet leads down into the existing trash can.
+
+For service, first check that the east drawer bank is empty. Temporarily lift the oak trim at (82, −120, 21) and refit it after checking the servo. Keep the oil ore below and the overhead sorter untouched. The reopened filter accepted the fresh pick and rejected worn, named and enchanted picks, a diamond pick, a bone and a gold ingot.
 
 ![Sorting and XP routes viewed from the chamber](ninefold-sorting.svg)
 
@@ -618,10 +642,6 @@ The tank also has a drain on its north face. A comparator reads the tank against
 The original third piece of dust formed a corner against the comparator and supplied zero power toward the duct. With the tank and hopper empty, a temporary lever powered the block beside the west dust input. The drain duct went from 0 to 15 and back to 0. The servo remained in High mode throughout. Observe at least one full-tank cycle before relying on unattended disposal.
 
 ![Overflow circuit viewed from above](ninefold-drain.svg)
-
-A second itemduct at (82, −120, 22) takes plain, undamaged golden pickaxes from the east side of the iron chest. Fit its basic servo on the **west** arm and allow only a fresh golden pickaxe. Match damage and NBT. Set redstone control to Ignored after verifying the allowlist. Its only outlet leads down into the existing trash can.
-
-For service, first check that the east drawer bank is empty. Temporarily lift the oak trim at (82, −120, 21) and refit it after checking the servo. Keep the oil ore below and the overhead sorter untouched. The reopened filter accepted the fresh pick and rejected worn, named and enchanted picks, a diamond pick, a bone and a gold ingot.
 
 #### Bottle pickup
 
