@@ -36,6 +36,16 @@ From the west crossing, look up at the north face. Three graphite blocks sit und
 
 The [edge plan](edge.json) covers 15 tiles at the same height as the landing. Align the [structure](edge.nbt) two west, five up and nine north of the bottom center tread. Work from below to keep the rails intact. Replace the old cobblestone one tile at a time, then remove all temporary supports.
 
+## Stair lining
+
+![Stepped section beneath the center treads and plan of the lining](lining.svg)
+
+From the lower landing, look south. Two silver bands follow the steps down to WORKS. The small blue block at the west foot closes the gap between the wall and the existing blue trim.
+
+The [29-block lining](lining.json) fits around all 18 original supports. Align the [structure](lining.nbt) two west, one down and six north of the bottom center tread. The center section shows the change in height. The side pieces sit one block higher than the middle three in the same row.
+
+Work from a temporary platform below the stair. Fit the upper lamp first to light the approach, then close the gap at the foot. Fit the side pieces before the middle of each row. Work uphill and take the platform down behind you. All 18 steps remained clear and measured 9 to 14 block light.
+
 ## Construction order
 
 1. **lights** (6) Fit four recessed lights along the edges of the stairs. Stand two matching lamps on the parapets at the top.

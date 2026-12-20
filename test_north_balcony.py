@@ -65,3 +65,25 @@ class NorthBalcony(unittest.TestCase):
         for part in (self.stair, deck, self.plan):
             self.assertTrue(set(cells).isdisjoint(tuple(q[:3]) for q in part['blocks']))
         ElementTree.parse(landing / "edge.svg")
+
+    def test_lining(self):
+        plan = json.loads((landing / 'lining.json').read_text())
+        self.assertEqual(plan['anchor'], self.plan['anchor'])
+        self.assertEqual(plan['bounds'], [[-2,-1,-6], [2,4,0]])
+        cells = {(x,y,z): c for x,y,z,c,_ in plan['blocks']}
+        self.assertEqual(len(cells), len(plan['blocks']))
+        self.assertEqual(Counter(cells.values()), dict(S=12, E=8, B=7, L=2))
+        self.assertEqual(cells[-2,-1,0], 'B')
+        center = [''.join(cells[x,-2-z,z] for x in range(-1,2)) for z in range(-6,0)]
+        self.assertEqual(center, ['SES','SBS','SLS','SBS','SES','SLS'])
+        for x in (-2,2):
+            self.assertEqual(''.join(cells[x,-1-z,z] for z in range(-5,0)), 'BEEEB')
+        treads = {(x,y,z) for x,y,z,c,section in self.stair['blocks'] if section=='stair'}
+        self.assertEqual(len(treads), 18)
+        self.assertTrue(all((x,y-1,z-1) in cells for x,y,z in treads))
+        self.assertTrue(cells.keys().isdisjoint((x,y-1,z) for x,y,z in treads))
+        self.assertEqual(treads, {(x,y-1,z) for x,y,z,light in plan['walk'] if light >= 8})
+        for file in ('landing', 'balcony', 'edge', 'plan'):
+            part = json.loads((landing / (file+'.json')).read_text())
+            self.assertTrue(cells.keys().isdisjoint(tuple(q[:3]) for q in part['blocks']))
+        ElementTree.parse(landing / 'lining.svg')
