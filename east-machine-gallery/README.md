@@ -42,7 +42,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the north window at height −116. The last three walking positions open from the gallery below. The middle run is unfinished.
+**The stair now connects the deck to the gallery.** Both ladders remain available. At the double lamp below the stepped glass, turn east and follow the alternating wall lights. At the floor lamp, turn south. The Realmite floor marks the last turn west.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -50,9 +50,13 @@ Use 123 black granite stairs, 27 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Proposed descent below the north window
+### Redstone flight
 
-Turn east at the gold floor lamp below the stepped window. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
+[Installed overlay](redstone-flight.json) · [Java structure](redstone-flight.nbt)
+
+The last six new stairs connect the north window to the original return. Align the overlay at (79, −121, 5). The covers alternate between blue and silver. Keep the adjacent redstone, ladder and Realmite floor intact.
+
+Walked in both directions. Foot light measured 13, 13, 14, 14, 13, 12, 14, 14, 13 from the first eastbound step to the return.
 
 ### Lower return
 

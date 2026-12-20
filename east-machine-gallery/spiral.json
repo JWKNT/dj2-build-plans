@@ -17,7 +17,7 @@
       12
     ]
   ],
-  "status": "Walk from the deck through position 172. Positions 180–182 open from below. Use the south ladder between them.",
+  "status": "Connected from the deck through position 182 at the gallery. Both ladder routes remain available.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -5435,6 +5435,71 @@
       6,
       "L",
       14
+    ]
+  ],
+  "walked_redstone_flight": [
+    [
+      79,
+      -116,
+      6,
+      "W",
+      13
+    ],
+    [
+      80,
+      -117,
+      6,
+      "W",
+      13
+    ],
+    [
+      81,
+      -118,
+      6,
+      "W",
+      14
+    ],
+    [
+      82,
+      -119,
+      6,
+      "L",
+      14
+    ],
+    [
+      82,
+      -119,
+      7,
+      "N",
+      13
+    ],
+    [
+      82,
+      -120,
+      8,
+      "N",
+      12
+    ],
+    [
+      82,
+      -121,
+      9,
+      "N",
+      14
+    ],
+    [
+      82,
+      -122,
+      10,
+      "R",
+      14
+    ],
+    [
+      81,
+      -122,
+      10,
+      "E",
+      13
     ]
   ]
 }
