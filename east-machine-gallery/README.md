@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the glass corner at height −83. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the blue landing at height −86. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -152,6 +152,16 @@ At the first window, turn east and descend three granite steps to the floor lamp
 Leave the ladder and its backing in place. Attach the silver braces to the front of the existing wall. Temporary footholds let you fit the supports from below before placing the stairs. Both walks measured 12–14 block light at foot level.
 
 ![North window elevation and stair supports](cavern-span.svg)
+
+### Marble turn
+
+[Installed overlay](marble-turn.json) · [Java structure](marble-turn.nbt)
+
+Turn south at the floor lamp. Three black granite steps descend to the blue landing. Look east between the side windows to see two granite spires under the marble ceiling. The shorter spire sits one block closer to the stairs.
+
+Align the 30 blocks at (81, −86, 7). Install the four glass blocks at E84 S9 before closing the sides. Keep both spires on their natural granite bases. The overlay leaves the surrounding marble in place. We walked the flight in both directions and measured block light 13 at every step and on the landing.
+
+![Location of both spires and a section through the stairs](marble-turn.svg)
 
 ### Silver stair trim
 
