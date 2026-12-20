@@ -94,9 +94,9 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(len(lights), pilot['verified']['lights'])
         self.assertGreaterEqual(pilot['verified']['light_on_rungs'][0], 8)
         swaps = [r for r in depth['treads'] if tuple(r[:3]) in cells]
-        self.assertEqual(swaps, [[80, -111, 10, 'east']])
+        self.assertEqual(swaps, [])
         self.assertEqual(depth['replace_after_enclosing'], swaps)
-        self.assertEqual(pilot['temporary'], [[80, -111, 10, 'E']])
+        self.assertEqual(pilot['temporary'], [])
         self.assertEqual(cells[80, -111, 10], 'E')
         for x, y, z, _ in depth['treads']:
             for dy in range(1, 4):
@@ -332,7 +332,7 @@ class ServiceHatch(unittest.TestCase):
         route = deep['treads']
         self.assertEqual(route[0], [80, 0, 6, None])
         self.assertEqual(route[-1], [80, -123, 10, None])
-        self.assertEqual(len(route), 173)
+        self.assertEqual(len(route), 181)
         self.assertEqual(len(stair['blocks']), len(route))
         height = 0
         offset = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}
@@ -352,7 +352,7 @@ class ServiceHatch(unittest.TestCase):
                     type='black_granite', half='bottom', facing=facing, shape='straight'))
                 height -= 1
             else:
-                self.assertIn(row[3], 'BLGRI')
+                self.assertIn(row[3], 'BLGRIP')
         self.assertEqual(height, -123)
         space = {(x, h+j, z) for x, h, z, _ in route for j in range(4)}
         self.assertEqual(len(space), len(route)*4)
@@ -360,7 +360,7 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(set(map(tuple, stair["tin_to_retain"])), tin)
         footings = {(x, y-1, z) for x, y, z, facing in route if facing}
         self.assertTrue(tin.isdisjoint(space | footings))
-        self.assertEqual(stair["bounds"], [[78, -123, 6], [82, 0, 12]])
+        self.assertEqual(stair["bounds"], [[77, -123, 6], [84, 0, 12]])
         self.assertEqual([r[3] for r in stair["blocks"][103:111]], list("BNLEEBBL"))
         self.assertEqual(route[105], [81, -75, 12, None])
         self.assertEqual(route[110], [78, -77, 10, None])
@@ -372,8 +372,8 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(cuts, stair['remove_from_deck'])
         self.assertEqual(stair['replace_after_enclosing'], deep['replace_after_enclosing'])
         self.assertTrue(space.isdisjoint(tuple(r[:3]) for r in read(deep['access'])['blocks']))
-        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'I', 'R', 'G'])
-        for code, n in [('B', 24), ('L', 22)]:
+        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'I', 'P', 'R', 'G'])
+        for code, n in [('B', 26), ('L', 27)]:
             self.assertEqual(sum(r[3] == code and r[4] == 'landing' for r in stair['blocks']), n)
             self.assertEqual(stair['inventory'][stair['palette'][code]], n)
         raw = gzip.decompress((SITE / 'spiral.nbt').read_bytes())

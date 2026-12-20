@@ -8,14 +8,14 @@
   "status": "Use the south ladder for the Reliquary. The chamber is built and lit. Keep the airlock shut between crossings.",
   "shaft": [
     [
-      77,
+      76,
       -123,
       5
     ],
     [
-      83,
+      85,
       0,
-      11
+      13
     ]
   ],
   "tread_columns": [
@@ -827,157 +827,205 @@
       81,
       -94,
       6,
-      "west"
+      null
     ],
     [
       82,
-      -95,
+      -94,
       6,
       null
     ],
     [
       82,
-      -95,
+      -94,
       7,
+      "north"
+    ],
+    [
+      82,
+      -95,
+      8,
       "north"
     ],
     [
       82,
       -96,
-      8,
-      "north"
-    ],
-    [
-      82,
-      -97,
       9,
-      "north"
+      null
     ],
     [
       82,
-      -98,
+      -96,
       10,
       null
     ],
     [
       81,
-      -98,
+      -96,
       10,
       "east"
     ],
     [
       80,
-      -99,
+      -97,
       10,
       "east"
     ],
     [
       79,
-      -100,
-      10,
-      "east"
-    ],
-    [
-      78,
-      -101,
+      -98,
       10,
       null
     ],
     [
       78,
-      -101,
+      -98,
+      10,
+      null
+    ],
+    [
+      77,
+      -98,
+      10,
+      null
+    ],
+    [
+      77,
+      -98,
       9,
       "south"
     ],
     [
-      78,
-      -102,
+      77,
+      -99,
       8,
       "south"
     ],
     [
-      78,
-      -103,
+      77,
+      -100,
       7,
       "south"
     ],
     [
-      78,
-      -104,
+      77,
+      -101,
       6,
       null
     ],
     [
+      78,
+      -101,
+      6,
+      "west"
+    ],
+    [
       79,
-      -104,
+      -102,
       6,
       "west"
     ],
     [
       80,
+      -103,
+      6,
+      "west"
+    ],
+    [
+      81,
+      -104,
+      6,
+      "west"
+    ],
+    [
+      82,
       -105,
       6,
-      "west"
+      null
     ],
     [
-      81,
-      -106,
-      6,
-      "west"
-    ],
-    [
-      82,
-      -107,
+      83,
+      -105,
       6,
       null
     ],
     [
-      82,
-      -107,
+      84,
+      -105,
+      6,
+      null
+    ],
+    [
+      84,
+      -105,
       7,
+      null
+    ],
+    [
+      84,
+      -105,
+      8,
+      null
+    ],
+    [
+      84,
+      -105,
+      9,
       "north"
+    ],
+    [
+      84,
+      -106,
+      10,
+      "north"
+    ],
+    [
+      84,
+      -107,
+      11,
+      null
+    ],
+    [
+      83,
+      -107,
+      11,
+      "east"
     ],
     [
       82,
       -108,
-      8,
-      "north"
-    ],
-    [
-      82,
-      -109,
-      9,
-      "north"
-    ],
-    [
-      82,
-      -110,
-      10,
-      null
+      11,
+      "east"
     ],
     [
       81,
-      -110,
-      10,
+      -109,
+      11,
       "east"
     ],
     [
       80,
-      -111,
-      10,
+      -110,
+      11,
       "east"
     ],
     [
       79,
-      -112,
-      10,
+      -111,
+      11,
       "east"
     ],
     [
       78,
-      -113,
-      10,
+      -112,
+      11,
       null
+    ],
+    [
+      78,
+      -112,
+      10,
+      "south"
     ],
     [
       78,
@@ -1205,14 +1253,7 @@
   "access": "hatch.json",
   "hillside": "hillside.json",
   "pilot": "pilot.json",
-  "replace_after_enclosing": [
-    [
-      80,
-      -111,
-      10,
-      "east"
-    ]
-  ],
+  "replace_after_enclosing": [],
   "passage": "passage.json",
   "landing_trim": "landing.json",
   "borders": "borders.json",

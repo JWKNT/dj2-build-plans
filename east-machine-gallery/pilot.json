@@ -830,14 +830,7 @@
   ],
   "notes": [
     "Keep the full blocks directly north of the wooden ladder. Keep the next solid floor under the lowest rung in place until extending the pilot.",
-    "Tyrian supports bridge the gaps at \u221282, \u221283, \u221284, \u2212107, \u2212108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at \u2212111 through \u2212113. Keep the upper south panel at (80, \u2212111, 10) in place until the stair exterior is sealed and lit. Then swap only that panel for the east-facing step."
+    "Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place. The lower flight now passes one block farther south."
   ],
-  "temporary": [
-    [
-      80,
-      -111,
-      10,
-      "E"
-    ]
-  ]
+  "temporary": []
 }

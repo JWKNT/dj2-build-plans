@@ -40,11 +40,17 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 **Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the quartz pass at height −92. The last three walking positions open from the gallery below. The middle run is unfinished.
 
-The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
+The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
-Use 123 black granite stairs, 24 blue Tyrian blocks and 22 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Two corners retain the original ore. Look for iron at height −74 and Realmite at height −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
+Use 123 black granite stairs, 26 blue Tyrian blocks and 27 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Keep the natural iron at height −74, lead at −94 and Realmite at −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
-The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Replace the lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
+The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
+
+### Planned descent below the quartz pass
+
+Start east from the blue tile at height −92. Descend two steps to a lit landing beside the lead vein. The route then turns south, crosses the ladder and widens to the west over the second vein. Leave the ore beneath the first northbound step at (77, −99, 9).
+
+A wider turn at height −105 takes the stair east around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
 ### Lower return
 
@@ -343,7 +349,7 @@ The top of the arch sits at −31. The next flight crosses at −30 through −2
 
 The rope changes to a wooden ladder just below the hillside. Stay facing north. The 88 wooden rungs continue down to height −122 relative to the controller floor. This is a service route for builders. The bottom rung stands on the reserved floor at −123. Leave that floor intact.
 
-Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place until the stair exterior is sealed and lit. Then swap only that panel for the east-facing step. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86, −96, −104, −112, −120. The wooden ladder measured 9–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
+Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place. The lower flight now passes one block farther south. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86, −96, −104, −112, −120. The wooden ladder measured 9–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
 
 ### Lower passage
 
