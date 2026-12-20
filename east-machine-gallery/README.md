@@ -26,6 +26,18 @@ Heading west from the counters, look up to the left for the [return sign](return
 
 All four signs matched the recorded station labels after installation. The 68 walking positions in front of the counters measured 11–14 block light. The 22 positions above the canopy measured 11–14.
 
+## Gallery skylight
+
+[Placement order](skylight.json) · [Java structure](skylight.nbt) · [Cross sections](skylight.svg)
+
+Follow the center lamps east toward the ladder tower. The three glass bays span the road from the machine counters to the south arcade. Four arches line up with the silver tips on the counter canopy.
+
+![Looking east at one arch and one glazed section](skylight.svg)
+
+Each arch takes four blocks of each Tyrian finish and three Neon lamps. Between arches, alternate steel-framed glass and Thickened Glass in strips running east. Keep the nine existing south trim blocks at S4, height +5. The structure omits those blocks so the south arcade can stay in place. Fit the center strip last and remove the staging.
+
+The middle seven lanes have at least four clear blocks above the floor. After fitting each bay, the 117 positions above the roof measured 11–14 block light and the 91 floor positions measured 11–14.
+
 ## Rear service cabinets
 
 [Placement order](service-cabinets.json) · [Java structure](service-cabinets.nbt) · [Service guide](service-cabinets.svg)
