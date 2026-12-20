@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the quartz pass at height −92. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the lead corner at height −94. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -46,9 +46,9 @@ Use 123 black granite stairs, 26 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Planned descent below the quartz pass
+### Descent below the lead corner
 
-Start east from the blue tile at height −92. Descend two steps to a lit landing beside the lead vein. The route then turns south, crosses the ladder and widens to the west over the second vein. Leave the ore beneath the first northbound step at (77, −99, 9).
+The proposed route turns south, passes the ladder and widens to the west over the second vein. Leave the ore beneath the first northbound step at (77, −99, 9).
 
 A wider turn at height −105 takes the stair east around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
@@ -188,6 +188,16 @@ Turn north at the floor lamp. Two black quartz faces on the left sit below a mar
 Align this 23-block overlay at (77, −92, 5). The floor lamp and the east light at the top belong to the ladder arch. Remove the temporary stop in the arch when opening this flight. The last blue tile marks the east turn. We walked both directions and measured 13, 13, 13, 13 block light from south to north.
 
 ![Wall elevations and retained ore at the north turn](quartz-pass.svg)
+
+### Lead corner
+
+[Installed overlay](lead-corner.json) · [Java structure](lead-corner.nbt)
+
+Turn east from the blue tile at height −92. Two steps lead down to a lamp set flush with the lead vein. The vein continues beneath the east wall and up to the limestone lintel. Two wall lamps on the left share a level above the descending steps.
+
+Align the overlay at (79, −94, 5). It includes the 20 placed blocks. Keep all four lead blocks intact. The full spiral marks the ore landing with P. We walked the flight both ways and measured 13, 13, 14, 13 block light from west to east.
+
+![Stair profile and the north wall at the lead vein](lead-corner.svg)
 
 ### Silver stair trim
 
