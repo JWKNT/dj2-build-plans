@@ -23,6 +23,16 @@ The [plan](plan.json) uses one shared origin for every team. For example, run `p
 
 The [petal vault](petal-vault/) has all 552 blocks in place between the ribs. See the [ceiling plan](petal-vault/ceiling.svg) for the colored bands and the [roof inspection](petal-vault/progress.svg) for light levels above the outer shell. Keep the central pole and the service space under the removable cap clear.
 
+### Northwest arches
+
+![The three open arches and the crown above Casting Stores](northwest-arches.svg)
+
+From the west gate, follow the silver floor past the ingot counter toward [Casting Stores](northwest-casting/casting-stores/). Three openings frame the garden. The fourth arch sits one block forward over the cabinet. Leave both lid spaces clear. Both halves opened to the same inventory after installation.
+
+The [36 blocks](northwest-arches.json) use 16 silver Tyrian, 14 graphite Tyrian and six lamps. Align the lowest corner of the [structure](northwest-arches.nbt) at west 16, up 2, north 15. The chest, posts and roof are already in place.
+
+The 22 aisle positions had three clear blocks overhead and measured 11 to 14 block light at foot height. All 82 [casting equipment positions](northwest-casting/equipment.json) retained their block states. The lever was powered and the clock disabled during inspection.
+
 ### Northeast arches
 
 ![The four openings unfolded from north to east](northeast-arches.svg)
