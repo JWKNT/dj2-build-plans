@@ -397,7 +397,7 @@ With Silk Touch, lift the east lamp at E81 S21. Through the opening, remove the 
 
 All six pieces of rotten flesh in the routing test reached their drawer. One block of dirt reached the iron chest and was recovered. All 32 drawer blocks are locked and have void upgrades. Keep each assigned compartment unique and leave unassigned slots locked for new samples.
 
-The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog. The bank has 22 distinct assignments and 106 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
+The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog. The upper drawer directly above the shards at (77, −120, 17) groups each Thermal Foundation rod with its corresponding drop underneath. Use Basalz Rod and Pulverized Obsidian in slots 0 and 1, then Blitz Rod and Niter in slots 2 and 3. The bank has 26 distinct assignments and 102 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
 
 The hardened servo under the chest sends plain bows, iron shovels and stone, iron or gold swords to trash at any durability. Named and enchanted samples stayed out of the filter. Keep personal gear out of the chest.
 

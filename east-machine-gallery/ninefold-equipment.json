@@ -1144,6 +1144,17 @@
             "-",
             "-"
           ]
+        ],
+        [
+          77,
+          -120,
+          17,
+          [
+            "thermalfoundation:material@2052",
+            "thermalfoundation:material@770",
+            "thermalfoundation:material@2050",
+            "thermalfoundation:material@772"
+          ]
         ]
       ]
     },
