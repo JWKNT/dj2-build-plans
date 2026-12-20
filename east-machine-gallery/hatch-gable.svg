@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="940" height="540" role="img" aria-label="Hatch tower gable seen looking south, east on the left, nine blocks wide and five new courses.">
+<rect x="0" y="0" width="940" height="540" fill="#0c1c28" rx="12"/>
+<text x="35" y="46" font-family="Arial, sans-serif" font-size="27" text-anchor="start" fill="#f5efe2">Hatch tower   /   North elevation</text>
+<text x="904" y="45" font-family="Arial, sans-serif" font-size="16" text-anchor="end" fill="#aad4e8">Face south   ·   East on the left   ·   S5</text>
+<rect x="35" y="68" width="870" height="1" fill="#355162" rx="3"/>
+<text x="110" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E84</text>
+<text x="63" y="153" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#aad4e8">+9</text>
+<text x="63" y="207" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#aad4e8">+8</text>
+<text x="63" y="261" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#aad4e8">+7</text>
+<text x="63" y="315" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#aad4e8">+6</text>
+<text x="63" y="369" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#aad4e8">+5</text>
+<rect x="85" y="338" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="89" y="342" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<text x="63" y="423" font-family="Arial, sans-serif" font-size="15" text-anchor="end" fill="#aad4e8">+4</text>
+<g opacity="0.45">
+<rect x="85" y="392" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="89" y="396" width="42" height="42" fill="#234564" rx="3"/>
+</g>
+<text x="164" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E83</text>
+<rect x="139" y="284" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="143" y="288" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<rect x="139" y="338" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="143" y="342" width="42" height="42" fill="#234564" rx="3"/>
+<g opacity="0.45">
+<rect x="139" y="392" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="143" y="396" width="42" height="42" fill="#a0b8c8" rx="3"/>
+</g>
+<text x="218" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E82</text>
+<rect x="193" y="230" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="197" y="234" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<rect x="193" y="284" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="197" y="288" width="42" height="42" fill="#234564" rx="3"/>
+<rect x="193" y="338" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="197" y="342" width="42" height="42" fill="#234564" rx="3"/>
+<g opacity="0.45">
+<rect x="193" y="392" width="50" height="50" fill="#efae47" rx="3"/>
+<path d="M218 398l19 19 -19 19 -19 -19Z" fill="#ffdf95"/>
+</g>
+<text x="272" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E81</text>
+<rect x="247" y="176" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="251" y="180" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<rect x="247" y="230" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="251" y="234" width="42" height="42" fill="#234564" rx="3"/>
+<rect x="247" y="284" width="50" height="50" fill="#efae47" rx="3"/>
+<path d="M272 290l19 19 -19 19 -19 -19Z" fill="#ffdf95"/>
+<rect x="247" y="338" width="50" height="50" fill="#65bfcf" rx="3"/>
+<rect x="250" y="341" width="44" height="44" fill="#143244" rx="1"/>
+<path d="M257 362l14 -14 M263 368l14 -14" stroke="#98e2ec" stroke-width="2"/>
+<g opacity="0.45">
+<rect x="247" y="392" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="251" y="396" width="42" height="42" fill="#a0b8c8" rx="3"/>
+</g>
+<text x="326" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E80</text>
+<rect x="301" y="122" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="305" y="126" width="42" height="42" fill="#234564" rx="3"/>
+<rect x="301" y="176" width="50" height="50" fill="#efae47" rx="3"/>
+<path d="M326 182l19 19 -19 19 -19 -19Z" fill="#ffdf95"/>
+<rect x="301" y="230" width="50" height="50" fill="#65bfcf" rx="3"/>
+<rect x="304" y="233" width="44" height="44" fill="#143244" rx="1"/>
+<path d="M311 254l14 -14 M317 260l14 -14" stroke="#98e2ec" stroke-width="2"/>
+<rect x="301" y="284" width="50" height="50" fill="#65bfcf" rx="3"/>
+<rect x="304" y="287" width="44" height="44" fill="#143244" rx="1"/>
+<path d="M311 308l14 -14 M317 314l14 -14" stroke="#98e2ec" stroke-width="2"/>
+<rect x="301" y="338" width="50" height="50" fill="#65bfcf" rx="3"/>
+<rect x="304" y="341" width="44" height="44" fill="#143244" rx="1"/>
+<path d="M311 362l14 -14 M317 368l14 -14" stroke="#98e2ec" stroke-width="2"/>
+<g opacity="0.45">
+<rect x="301" y="392" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="305" y="396" width="42" height="42" fill="#234564" rx="3"/>
+</g>
+<text x="380" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E79</text>
+<rect x="355" y="176" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="359" y="180" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<rect x="355" y="230" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="359" y="234" width="42" height="42" fill="#234564" rx="3"/>
+<rect x="355" y="284" width="50" height="50" fill="#efae47" rx="3"/>
+<path d="M380 290l19 19 -19 19 -19 -19Z" fill="#ffdf95"/>
+<rect x="355" y="338" width="50" height="50" fill="#65bfcf" rx="3"/>
+<rect x="358" y="341" width="44" height="44" fill="#143244" rx="1"/>
+<path d="M365 362l14 -14 M371 368l14 -14" stroke="#98e2ec" stroke-width="2"/>
+<g opacity="0.45">
+<rect x="355" y="392" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="359" y="396" width="42" height="42" fill="#a0b8c8" rx="3"/>
+</g>
+<text x="434" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E78</text>
+<rect x="409" y="230" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="413" y="234" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<rect x="409" y="284" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="413" y="288" width="42" height="42" fill="#234564" rx="3"/>
+<rect x="409" y="338" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="413" y="342" width="42" height="42" fill="#234564" rx="3"/>
+<g opacity="0.45">
+<rect x="409" y="392" width="50" height="50" fill="#efae47" rx="3"/>
+<path d="M434 398l19 19 -19 19 -19 -19Z" fill="#ffdf95"/>
+</g>
+<text x="488" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E77</text>
+<rect x="463" y="284" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="467" y="288" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<rect x="463" y="338" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="467" y="342" width="42" height="42" fill="#234564" rx="3"/>
+<g opacity="0.45">
+<rect x="463" y="392" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="467" y="396" width="42" height="42" fill="#a0b8c8" rx="3"/>
+</g>
+<text x="542" y="104" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#aad4e8">E76</text>
+<rect x="517" y="338" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="521" y="342" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<g opacity="0.45">
+<rect x="517" y="392" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="521" y="396" width="42" height="42" fill="#234564" rx="3"/>
+</g>
+<text x="326" y="489" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#a5baca">Existing beam   ·   Keep all nine blocks in place</text>
+<text x="633" y="141" font-family="Arial, sans-serif" font-size="21" text-anchor="start" fill="#f5efe2">25 new blocks</text>
+<rect x="633" y="163" width="50" height="50" fill="#2a557b" rx="3"/>
+<rect x="637" y="167" width="42" height="42" fill="#234564" rx="3"/>
+<text x="702" y="195" font-family="Arial, sans-serif" font-size="17" text-anchor="start" fill="#d5e1eb">Blue Tyrian</text>
+<text x="896" y="195" font-family="Arial, sans-serif" font-size="20" text-anchor="end" fill="#ffe0a5">9</text>
+<rect x="633" y="229" width="50" height="50" fill="#bcd0d9" rx="3"/>
+<rect x="637" y="233" width="42" height="42" fill="#a0b8c8" rx="3"/>
+<text x="702" y="261" font-family="Arial, sans-serif" font-size="17" text-anchor="start" fill="#d5e1eb">Silver Tyrian</text>
+<text x="896" y="261" font-family="Arial, sans-serif" font-size="20" text-anchor="end" fill="#ffe0a5">8</text>
+<rect x="633" y="295" width="50" height="50" fill="#65bfcf" rx="3"/>
+<rect x="636" y="298" width="44" height="44" fill="#143244" rx="1"/>
+<path d="M643 319l14 -14 M649 325l14 -14" stroke="#98e2ec" stroke-width="2"/>
+<text x="702" y="327" font-family="Arial, sans-serif" font-size="17" text-anchor="start" fill="#d5e1eb">Light glass</text>
+<text x="896" y="327" font-family="Arial, sans-serif" font-size="20" text-anchor="end" fill="#ffe0a5">5</text>
+<rect x="633" y="361" width="50" height="50" fill="#efae47" rx="3"/>
+<path d="M658 367l19 19 -19 19 -19 -19Z" fill="#ffdf95"/>
+<text x="702" y="393" font-family="Arial, sans-serif" font-size="17" text-anchor="start" fill="#d5e1eb">Gold lattice lamp</text>
+<text x="896" y="393" font-family="Arial, sans-serif" font-size="20" text-anchor="end" fill="#ffe0a5">3</text>
+<rect x="633" y="436" width="268" height="1" fill="#355162" rx="3"/>
+<text x="633" y="468" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#a5baca">The farm signs sit on the east post.</text>
+<text x="633" y="491" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#a5baca">Follow the right aisle to hatch B.</text>
+</svg>

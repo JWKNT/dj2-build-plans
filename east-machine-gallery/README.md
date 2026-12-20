@@ -23,6 +23,20 @@ Face south from the main road. For **A, the hillside**, walk straight to the nea
 The entrance beam spans nine blocks. Install the 23 blocks in the listed order using eight blue Tyrian, eleven silver Tyrian and four gold lattice lamps. Start at the lookout. Finish the east post and step back over the rail before joining the beam above the glass. All 21 sampled walking positions had three clear blocks and light levels of 12–14. The stairs, glass, rail and both hatches remain in place.
 
 
+### Hatch tower gable
+
+[Installed gable](hatch-gable.json) · [Java structure](hatch-gable.nbt) · [Farm signs](farm-directory.json) · [Signs with lettering](farm-directory.nbt)
+
+Stand on the road facing south. The blue peak marks the two hatches. Read the two signs on the left post for the [Ninefold light switch](#ninefold-lighting-control). Follow the three lamps on the right to reach the farm ladder.
+
+![Gable seen from the road with the existing beam dimmed](hatch-gable.svg)
+
+Align the gable at (76, 5, 5), on the nine-block beam. Set the two outside silver blocks first and work inward on each course. The five Light glass blocks frame the older tower lights. The three new lamps each measured 15. Block light above the nine roof steps ranged from 10 to 11.
+
+Both signs face north. Mount the lower one against silver and the upper one against graphite. Keep the sightline from the road clear.
+
+### Rail markers and directions
+
 [Blue rail markers](rail-caps.json) · [Java structure](rail-caps.nbt)
 
 Two blue caps mark the turns on the upper approach. Stand on the centerline at east 78 as you pass the first rail. Both caps sit on graphite and leave the original floor intact. The installer measured 11 to 14 block light on the walk.

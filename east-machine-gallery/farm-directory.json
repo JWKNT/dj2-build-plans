@@ -1,0 +1,74 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      84,
+      2,
+      3
+    ],
+    [
+      84,
+      3,
+      3
+    ]
+  ],
+  "palette": {
+    "P": "minecraft:wall_sign@2"
+  },
+  "properties": {
+    "P": {
+      "facing": "north"
+    }
+  },
+  "inventory": {
+    "minecraft:sign@0": 2
+  },
+  "labels": [
+    [
+      84,
+      2,
+      3,
+      [
+        "LOOK ABOVE",
+        "LEFT GOLD LAMP",
+        "LEAVE LIGHTS ON",
+        "OWNER STARTS"
+      ]
+    ],
+    [
+      84,
+      3,
+      3,
+      [
+        "NINEFOLD",
+        "FARM VIA B",
+        "LIGHT SWITCH",
+        "BY AIRLOCK"
+      ]
+    ]
+  ],
+  "blocks": [
+    [
+      84,
+      2,
+      3,
+      "P",
+      "farm directory"
+    ],
+    [
+      84,
+      3,
+      3,
+      "P",
+      "farm directory"
+    ]
+  ],
+  "notes": [
+    "Place on the north side of the east road post. Read the upper sign first."
+  ]
+}

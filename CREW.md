@@ -15,7 +15,7 @@ The [Lookout Stair](lookout-stair/) is open in both directions. Use the south op
 
 ## Farm access
 
-From the east machine road, take the right aisle under three gold lamps. The far hatch leads to the [Ninefold gallery](east-machine-gallery/#ninefold-service-guide). Keep both hatches closed between trips.
+Look for the [blue gable](east-machine-gallery/#hatch-tower-gable) on the east machine road. Read the farm signs on the left post and take the right aisle under three gold lamps. The far hatch leads to the [Ninefold gallery](east-machine-gallery/#ninefold-service-guide). Keep both hatches closed between trips.
 
 Leave the work lights on and the Drop of Evil for the owner. The fans and masher have power. Keep loose gear out of the east chest and refill empty bottles at the west chest. The farm storage bus is set to Extract Only.
 

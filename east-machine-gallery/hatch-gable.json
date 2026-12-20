@@ -1,0 +1,283 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      76,
+      5,
+      5
+    ],
+    [
+      84,
+      9,
+      5
+    ]
+  ],
+  "blocks": [
+    [
+      76,
+      5,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      84,
+      5,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      77,
+      5,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      83,
+      5,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      78,
+      5,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      82,
+      5,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      79,
+      5,
+      5,
+      "G",
+      "gable"
+    ],
+    [
+      81,
+      5,
+      5,
+      "G",
+      "gable"
+    ],
+    [
+      80,
+      5,
+      5,
+      "G",
+      "gable"
+    ],
+    [
+      77,
+      6,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      83,
+      6,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      78,
+      6,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      82,
+      6,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      79,
+      6,
+      5,
+      "L",
+      "gable"
+    ],
+    [
+      81,
+      6,
+      5,
+      "L",
+      "gable"
+    ],
+    [
+      80,
+      6,
+      5,
+      "G",
+      "gable"
+    ],
+    [
+      78,
+      7,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      82,
+      7,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      79,
+      7,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      81,
+      7,
+      5,
+      "B",
+      "gable"
+    ],
+    [
+      80,
+      7,
+      5,
+      "G",
+      "gable"
+    ],
+    [
+      79,
+      8,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      81,
+      8,
+      5,
+      "S",
+      "gable"
+    ],
+    [
+      80,
+      8,
+      5,
+      "L",
+      "gable"
+    ],
+    [
+      80,
+      9,
+      5,
+      "B",
+      "gable"
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15",
+    "G": "chisel:glass@4"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "S": {
+      "variation": "15"
+    },
+    "L": {
+      "variation": "15"
+    },
+    "G": {
+      "variation": "4"
+    }
+  },
+  "inventory": {
+    "chisel:tyrian@15": 8,
+    "chisel:tyrian@11": 9,
+    "chisel:glass@4": 5,
+    "chisel:glowstone1@15": 3
+  },
+  "roof_light": [
+    [
+      76,
+      6,
+      5,
+      10
+    ],
+    [
+      77,
+      7,
+      5,
+      10
+    ],
+    [
+      78,
+      8,
+      5,
+      11
+    ],
+    [
+      79,
+      9,
+      5,
+      11
+    ],
+    [
+      80,
+      10,
+      5,
+      11
+    ],
+    [
+      81,
+      9,
+      5,
+      11
+    ],
+    [
+      82,
+      8,
+      5,
+      11
+    ],
+    [
+      83,
+      7,
+      5,
+      10
+    ],
+    [
+      84,
+      6,
+      5,
+      10
+    ]
+  ],
+  "notes": [
+    "Face south from the road and build on the existing beam at south 5. East is on the left.",
+    "Build in the listed order from both edges toward the center on each course. Keep the stair and the two hatches open to foot traffic."
+  ]
+}
