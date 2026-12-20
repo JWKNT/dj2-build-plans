@@ -12,6 +12,16 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.
 [Equipment and cable positions](equipment.json) · The four machines face south. Keep both access lanes around the east end clear.
 
+## Counter canopy
+
+[Placement order](counter-canopy.json) · [Java structure](counter-canopy.nbt) · [Machine settings](equipment.json)
+
+Facing north from the road, line up each lamp with the machine and sign below it. The row starts at E64 and ends at E80. Attach thirteen blue Tyrian blocks and four Neon glowstone lamps to the front of the silver wall at height +4. Add one silver block to the front of each blue divider position. The five silver tips extend one block farther toward the road.
+
+![Canopy alignment from above](counter-canopy.svg)
+
+All four signs matched the recorded station labels after installation. The 68 walking positions in front of the counters measured 11–14 block light. The 22 positions above the canopy measured 11–14.
+
 ## Service hatch
 
 Face south from the main road. For **A, the hillside**, walk straight to the near hatch. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Pass the shallow recess. Turn left at the three floor lamps beside the glass lookout, then face back toward the road. Close the hatch after the last climber.

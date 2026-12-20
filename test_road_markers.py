@@ -16,9 +16,9 @@ class RoadMarkers(unittest.TestCase):
             self.assertFalse(frame.intersection(cells))
             if labels:
                 self.assertEqual(set(labels), set(cells))
-                for y, letter in ((3, "A"), (2, "B")):
+                for y, heading in ((3, "A"), (2, "B FARM")):
                     self.assertIn((79, y, 7), frame)
-                    self.assertEqual(labels[79, y, 6][0], letter)
+                    self.assertEqual(labels[79, y, 6][0], heading)
                     self.assertIn((79, y, 9), frame)
                     self.assertEqual(plan["properties"][cells[79, y, 10]], {"facing": "south"})
                 self.assertEqual(labels[79, 3, 10], ["HATCH B", "STAIR EXIT -63", "GALLERY -122", "SOUTH TO LOCK"])
