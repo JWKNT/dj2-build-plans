@@ -26,6 +26,16 @@ Heading west from the counters, look up to the left for the [return sign](return
 
 All four signs matched the recorded station labels after installation. The 68 walking positions in front of the counters measured 11–14 block light. The 22 positions above the canopy measured 11–14.
 
+## Rear service cabinets
+
+[Placement order](service-cabinets.json) · [Java structure](service-cabinets.nbt) · [Service guide](service-cabinets.svg)
+
+Take the east return behind the machine counters. Face south from the outer lane at north 10. Lower the right shutter of any cabinet to reach its intake servo. Raise it again when finished. All four servo panels opened from this lane and retained their setting to ignore redstone.
+
+![Rear elevation and folding shutter detail](service-cabinets.svg)
+
+Install the dividers and sills along north 7, with one steel-framed glass block above each machine duct. Place the twelve Twilight Oak shutters on the floor at north 8 while facing south. Swing each upright against its cabinet. In the structure file, an upright shutter has `open=true`. The power riser occupies east 65, north 9. Approach the first cabinet from east 66 and aim diagonally at its right shutter. Leave the other 29 walking positions at north 9 and 10 clear.
+
 ## Service hatch
 
 Face south from the main road. For **A, the hillside**, walk straight to the near hatch. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Pass the shallow recess. Turn left at the three floor lamps beside the glass lookout, then face back toward the road. Close the hatch after the last climber.
@@ -739,7 +749,7 @@ The new road measured 11–14 block light across all 147 walking positions. The 
 
 All four machines, eight crates and four pairs of ducts are installed. Refill osmium in the supply slot of the compressor. Reserve the left crate for the ingredient to process.
 
-**Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The 18 tiles on the return and all 45 behind the stations measured 11–14 block light. The five roof ribs leave the top open for service. The four signs number the stations from west to east.
+**Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The original deck measured 11–14 block light. After fitting the [service cabinets](#rear-service-cabinets), the 29 walking positions in the two rear lanes measured 12–14. The five roof ribs leave the top open for service. The four signs number the stations from west to east.
 
 ## Furnace service bridge
 
