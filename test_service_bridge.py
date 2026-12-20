@@ -30,7 +30,16 @@ class ServiceBridge(unittest.TestCase):
         self.assertEqual({q for q, k in new.items() if k == 'L'},
                          {(61, 0, -12), (62, 0, -8), (62, 1, -14)})
         power = read('equipment.json')['power']
-        self.assertEqual(power['connector'], [63, 3, -9])
+        self.assertEqual(power['connector'], [63, 4, -9])
+        self.assertEqual(power['cables'][:2], [[64, 4, -9], [64, 3, -9]])
+        self.assertEqual(power['from_relay'], [49, 7, -13])
+        self.assertEqual(power['wire'], 'ELECTRUM_INS')
+        self.assertEqual(power['observed']['connector_rf'], 8192)
+        self.assertEqual(power['observed']['clearance'], 3.5)
+        self.assertEqual(min(row[1] for row in power['curve']), 4.5)
+        self.assertTrue(all(h < 6 for x, h, s in power['curve'] if 59 <= x < 64))
+        self.assertEqual([v['east'] for v in power['idle']], [66, 70, 74, 78])
+        self.assertTrue(all(v['energy'] == v['capacity'] > 0 for v in power['idle']))
         self.assertNotIn(tuple(power['connector']), new)
         self.assertFalse(set(map(tuple, power['cables'])) & new.keys())
         walk = {(x, 1, z) for x, h, z in floor} - rail

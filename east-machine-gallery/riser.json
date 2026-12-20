@@ -31,7 +31,7 @@
   ],
   "inventory": {
     "chisel:tyrian@11": 5,
-    "chisel:tyrian@15": 2
+    "chisel:tyrian@15": 1
   },
   "blocks": [
     [
@@ -71,21 +71,14 @@
     ],
     [
       64,
-      4,
-      -9,
-      "S",
-      "cap"
-    ],
-    [
-      64,
       5,
       -9,
       "B",
       "cap"
     ]
   ],
-  "status": "Installed. The builder confirmed full energy at all four stations, a clear east bypass and block light 11\u201314 on the front, rear and west paths.",
+  "status": "Built. The raised connector and all four machines read full charge at idle.",
   "notes": [
-    "Keep the west face accessible for the connector. Approach the rear walk at east 66. Leave the insulated span clear."
+    "Keep the west face accessible. The former silver cap at (64, 4, \u22129) now holds Basic Universal Cable. Keep the blue cap at height +5."
   ]
 }

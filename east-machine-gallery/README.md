@@ -781,11 +781,11 @@ Align the lower northwest corner at (59, 2, −13). Start the pier at (64, 2, �
 
 ## Power riser
 
-[Seven-block casing](riser.json) · [Java structure](riser.nbt)
+[Six-block casing](riser.json) · [Java structure](riser.nbt) · [Cable route and measured wire curve](equipment.json)
 
-Align the lower northwest corner of the structure at (64, 1, −9). The silver panel marks the cable inside. The matching band under the canopy caps the riser. Reach the connector from the west and take the rear walk around the east side at 66. Keep the insulated span clear.
+Approach from the furnace bridge. The Basic Universal Cable runs up through the old silver cap at (64, 4, −9). Keep the blue cap one block above. The connector is on the west face at (63, 4, −9). Leave the three blocks beneath it clear. The insulated MV wire runs under the glass to the relay at (49, 7, −13). Its lowest point is 3½ blocks above the deck.
 
-The installer checked all four machines at full power. Light along the front, rear and west routes held at 11–14.
+When upgrading an older build, leave the lower span connected while adding the upper one. Check both ends of the new span before removing the lower connector and recovering its coil. The new connector charged from empty to 8,192 RF. After the swap, all four machine panels showed full charge at idle and kept their original port settings.
 
 ## Using the counters
 

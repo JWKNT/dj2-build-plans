@@ -106,7 +106,20 @@ class TowerWindows(unittest.TestCase):
         occupied = set(map(tuple, power["cables"])) | {tuple(power["connector"])}
         occupied.update(tuple(v[:3]) for v in read("plan.json")["blocks"])
         sleeve = {tuple(v[:3]) for v in read("riser.json")["blocks"]}
-        self.assertEqual(len(sleeve), 7)
+        self.assertEqual(len(sleeve), 6)
+        self.assertIn((64, 5, -9), sleeve)
+        self.assertIn((64, 4, -9), occupied)
+        self.assertTrue(all((63, y, -9) not in sleeve | occupied for y in (1, 2, 3)))
+        case = read("riser.json")
+        nbt = structure(SITE / "riser.nbt")
+        expected = {tuple(v[:3]): case["palette"][v[3]] for v in case["blocks"]}
+        self.assertEqual(Counter(expected.values()), case["inventory"])
+        self.assertEqual(len(nbt["blocks"]), 6)
+        for b in nbt["blocks"]:
+            pos = tuple(a+k for a, k in zip(b["pos"], case["bounds"][0]))
+            tile = nbt["palette"][b["state"]]
+            self.assertEqual(expected.pop(pos), tile["Name"] + "@" + tile["Properties"]["variation"])
+        self.assertFalse(expected)
         self.assertFalse(sleeve & occupied)
         self.assertTrue(all(x < 66 for x, h, z in sleeve))
 

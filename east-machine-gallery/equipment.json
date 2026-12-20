@@ -261,6 +261,11 @@
     "cables": [
       [
         64,
+        4,
+        -9
+      ],
+      [
+        64,
         3,
         -9
       ],
@@ -367,7 +372,7 @@
     ],
     "connector": [
       63,
-      3,
+      4,
       -9
     ],
     "from_relay": [
@@ -376,12 +381,127 @@
       -13
     ],
     "wire": "ELECTRUM_INS",
-    "mount": "Attach the connector to the west face of the riser. Check for a clear span before energizing.",
+    "mount": "Extend Basic Universal Cable to height +4. Mount the MV connector on its west side under the bridge glass. Keep the space directly below it clear.",
     "observed": {
       "connector_rf": 8192,
       "capacity_rf": 8192,
-      "test": "Before machine installation. Check recharge at the machine after a trial operation."
-    }
+      "clearance": 3.5,
+      "test": "The upper connector charged from empty to full on the second span. All four machine panels showed full charge at idle after removing the lower span."
+    },
+    "curve": [
+      [
+        63.45312,
+        4.5,
+        -8.5
+      ],
+      [
+        62.63235,
+        4.53513,
+        -8.73529
+      ],
+      [
+        61.81158,
+        4.58023,
+        -8.97059
+      ],
+      [
+        60.99081,
+        4.64346,
+        -9.20588
+      ],
+      [
+        60.17004,
+        4.72483,
+        -9.44118
+      ],
+      [
+        59.34926,
+        4.82439,
+        -9.67647
+      ],
+      [
+        58.52849,
+        4.94218,
+        -9.91176
+      ],
+      [
+        57.70772,
+        5.07824,
+        -10.14706
+      ],
+      [
+        56.88695,
+        5.23265,
+        -10.38235
+      ],
+      [
+        56.06618,
+        5.40546,
+        -10.61765
+      ],
+      [
+        55.2454,
+        5.59677,
+        -10.85294
+      ],
+      [
+        54.42463,
+        5.80665,
+        -11.08824
+      ],
+      [
+        53.60386,
+        6.03519,
+        -11.32353
+      ],
+      [
+        52.78309,
+        6.28251,
+        -11.55882
+      ],
+      [
+        51.96232,
+        6.54871,
+        -11.79412
+      ],
+      [
+        51.14154,
+        6.83391,
+        -12.02941
+      ],
+      [
+        50.32077,
+        7.13824,
+        -12.26471
+      ],
+      [
+        49.5,
+        7.45312,
+        -12.5
+      ]
+    ],
+    "idle": [
+      {
+        "east": 66,
+        "energy": 20000.0,
+        "capacity": 20000.0
+      },
+      {
+        "east": 70,
+        "energy": 20000.0,
+        "capacity": 20000.0
+      },
+      {
+        "east": 74,
+        "energy": 20000.0,
+        "capacity": 20000.0
+      },
+      {
+        "east": 78,
+        "energy": 80000.0,
+        "capacity": 80000.0
+      }
+    ]
   },
   "utility": "The cable occupies the floor beneath the four workstations. Install it before closing the counter. Do not stand on cable or cover it with structural blocks."
 }
