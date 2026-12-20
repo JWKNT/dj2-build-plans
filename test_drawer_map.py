@@ -29,10 +29,12 @@ class DrawerMap(unittest.TestCase):
             for j, item in enumerate(items):
                 expected[x, h, z, j] = item
         self.assertEqual(seen, expected)
+        self.assertEqual(seen[83,-121,20,0], 'bewitchment:ectoplasm@0')
+        self.assertEqual(seen[83,-121,20,1], 'minecraft:potato@0')
         self.assertEqual(seen[83,-121,20,2], 'thermalfoundation:material@771')
         self.assertEqual(seen[83,-121,20,3], 'minecraft:porkchop@0')
         self.assertEqual(seen[77,-120,19,2], 'thaumcraft:brain@0')
         self.assertEqual(seen[77,-120,19,3], 'minecraft:skull@4')
         assigned = [r for r in seen.values() if r != "-"]
         self.assertEqual(len(assigned), len(set(assigned)))
-        self.assertEqual(len(assigned), 47)
+        self.assertEqual(len(assigned), 49)

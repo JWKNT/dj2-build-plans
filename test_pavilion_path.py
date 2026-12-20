@@ -211,9 +211,17 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual(layout['palette']['CS'], 'storagedrawers:controllerslave@0')
         self.assertEqual(layout['palette']['I0'], 'thermaldynamics:duct_32@0')
         s = layout['settings']
-        self.assertEqual(s['up'], 'items')
+        self.assertEqual(s['east'], 'items')
+        self.assertEqual(s['down'], 'fluid')
+        feed = s['sorting']['chest_return']
+        self.assertEqual(feed['blocked_port'], [80, -119, 22, 'down'])
+        self.assertEqual(feed['servo'], [81, -119, 22])
+        self.assertEqual(feed['face'], 'down')
+        self.assertEqual(feed['destination'], s['sorting']['slave'])
+        self.assertEqual((feed['tier'], feed['redstone']), ('hardened', 'ignored'))
+        self.assertEqual((feed['mode'], feed['items']), ('denylist', []))
         self.assertEqual(s['west'], 'buffer tank then XP bottler')
-        self.assertEqual({s[f] for f in ('east', 'south', 'north', 'down')}, {'off'})
+        self.assertEqual({s[f] for f in ('up', 'south', 'north')}, {'off'})
         self.assertEqual(s['pickup_shift'], [0, 0, 3])
         self.assertEqual(s['sorting']['replaces']['panels.json'], [[80, -119, 22]])
         self.assertEqual(s['servo']['mode'], 'allowlist')
@@ -230,7 +238,7 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
         items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
         self.assertEqual(len(set(items)), len(items))
-        self.assertEqual(len(items), 47)
+        self.assertEqual(len(items), 49)
         self.assertIn([77, -121, 19, ['minecraft:feather@0', 'minecraft:leather@0', 'minecraft:wool@0', 'divinerpg:corrupted_shards@0']], drawers['templates'])
         self.assertIn([77, -120, 17, ['thermalfoundation:material@2052', 'thermalfoundation:material@770', 'thermalfoundation:material@2050', 'thermalfoundation:material@772']], drawers['templates'])
         self.assertIn([77, -121, 17, ['mysticalagriculture:crafting@0', 'minecraft:torch@0', 'divinerpg:terran_shards@0', 'divinerpg:ender_shards@0']], drawers['templates'])

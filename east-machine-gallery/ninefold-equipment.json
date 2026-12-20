@@ -1050,7 +1050,7 @@
     ],
     "west": "buffer tank then XP bottler",
     "north": "off",
-    "east": "off",
+    "east": "items",
     "servo": {
       "at": [
         81,
@@ -1211,8 +1211,8 @@
           -121,
           20,
           [
-            "-",
-            "-",
+            "bewitchment:ectoplasm@0",
+            "minecraft:potato@0",
             "thermalfoundation:material@771",
             "minecraft:porkchop@0"
           ]
@@ -1421,9 +1421,9 @@
         33
       ]
     },
-    "up": "items",
+    "up": "off",
     "south": "off",
-    "down": "off",
+    "down": "fluid",
     "sorting": {
       "controller": [
         80,
@@ -1453,6 +1453,40 @@
         "rotten_flesh_to_drawer": 6,
         "dirt_to_chest": 1,
         "dirt_recovered": 1
+      },
+      "chest_return": {
+        "servo": [
+          81,
+          -119,
+          22
+        ],
+        "face": "down",
+        "tier": "hardened",
+        "redstone": "ignored",
+        "mode": "denylist",
+        "items": [],
+        "blocked_port": [
+          80,
+          -119,
+          22,
+          "down"
+        ],
+        "destination": [
+          79,
+          -119,
+          22
+        ],
+        "verification": {
+          "reopened": true,
+          "observed_items": [
+            857,
+            452,
+            396,
+            363,
+            307
+          ],
+          "potatoes_returned": 2
+        }
       }
     },
     "service_check": {
@@ -1505,7 +1539,7 @@
     "Reference geometry only. Configure machines separately. Do not import over existing machines.",
     "Keep the north landing at bed height clear. Leave both doors closed between crossings.",
     "Leave work lights on until servicing ends. Do not use a Drop of Evil.",
-    "Fit the east overhead ducts through the lamp opening. Configure the east trash allowlist and the west empty bottle exclusion separately before enabling either servo.",
+    "The hopper sends items east to the iron chest. The servo above the chest returns matching drops to locked drawers. Only the lower and east trash servos use disposal allowlists.",
     "Keep both doors shut during production. The gallery switch only operates the work lights.",
     "The structure contains no inventories, servo attachments, upgrades or filter data. See the separate ceiling circuit."
   ]

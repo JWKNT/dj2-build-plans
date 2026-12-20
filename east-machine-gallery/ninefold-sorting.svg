@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1210" height="712" viewBox="0 0 1210 712" role="img" aria-labelledby="title desc">
-<title id="title">Ninefold sorting and XP</title><desc id="desc">South 22 viewed from the chamber. Items rise over the hopper to the drawer slave, with a second duct to overflow. XP travels west to the bottler through a buffer tank.</desc>
+<title id="title">Ninefold sorting and XP</title><desc id="desc">South 22 viewed from the chamber. The hopper feeds the iron chest. Its upper servo returns matching drops to the drawer slave. XP travels west to the bottler through a buffer tank.</desc>
 <rect width="1210" height="712" fill="#102332"/><g font-family="Helvetica,Arial,sans-serif">
 <text x="42" y="57" text-anchor="start" font-size="35" font-weight="700" fill="white">Ninefold   /   Sorting and XP</text>
 <text x="1164" y="53" text-anchor="end" font-size="16" font-weight="700" fill="#8bcada">S22    /    NORTH-FACING VIEW</text>
@@ -102,29 +102,32 @@
 <text x="798" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">slave</text>
 <rect x="853" y="250" width="98" height="83" rx="6" fill="#ffcf80"/>
 <text x="902" y="285" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Hopper</text>
-<text x="902" y="310" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">↑ items</text>
+<text x="902" y="310" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">items →</text>
 <rect x="853" y="160" width="98" height="83" rx="6" fill="#ffcf80"/>
 <text x="902" y="195" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Itemduct</text>
-<text x="902" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">←   →</text>
+<text x="902" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">← west</text>
 <rect x="957" y="340" width="98" height="83" rx="6" fill="#da9990"/>
 <text x="1006" y="375" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Itemduct</text>
 <text x="1006" y="400" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">filter →</text>
 <rect x="957" y="250" width="98" height="83" rx="6" fill="#ffcf80"/>
 <text x="1006" y="285" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Iron chest</text>
-<text x="1006" y="310" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">overflow</text>
+<text x="1006" y="310" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">buffer</text>
 <rect x="957" y="160" width="98" height="83" rx="6" fill="#ffcf80"/>
 <text x="1006" y="195" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Itemduct</text>
-<text x="1006" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">↓ chest</text>
+<text x="1006" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">↑ servo</text>
 <rect x="1061" y="340" width="98" height="83" rx="6" fill="#da9990"/>
 <text x="1110" y="375" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Trash</text>
 <text x="1110" y="400" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">filtered</text>
+<rect x="1061" y="250" width="98" height="83" rx="6" fill="#ffcf80"/>
+<text x="1110" y="285" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Itemduct</text>
+<text x="1110" y="310" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">filter →</text>
 <text x="45" y="573" text-anchor="start" font-size="22" font-weight="700" fill="#ffcf80">01   /   Items</text>
-<text x="45" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">Send items up. Connect the slave to</text>
-<text x="45" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">the trim. The second duct leads to</text>
-<text x="45" y="664" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">the chest for unassigned items.</text>
+<text x="45" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">Feed the chest from the west. Pull</text>
+<text x="45" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">from above to the drawer slave.</text>
+<text x="45" y="664" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">Close its port facing the hopper.</text>
 <text x="442" y="573" text-anchor="start" font-size="22" font-weight="700" fill="#77d1bf">02   /   Experience</text>
-<text x="442" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">XP flows west into the tank. Leave</text>
-<text x="442" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">empty bottles in the chest. Filled</text>
+<text x="442" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">XP flows west into the tank. Feed</text>
+<text x="442" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">empty bottles at E77 S15. Filled</text>
 <text x="442" y="664" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">bottles head north to ME at S20.</text>
 <text x="838" y="573" text-anchor="start" font-size="22" font-weight="700" fill="#da9990">03   /   Disposal</text>
 <text x="838" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">Only allowlisted gear goes to trash.</text>

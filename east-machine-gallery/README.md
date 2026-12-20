@@ -696,7 +696,7 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 **Production confirmed.** The gallery received arrows, bones, rotten flesh and solid XP after the fan layout changed. Inspect from the drawer aisle. The old two-fan drawings describe the first installation.
 
-The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The [XP overflow](#xp-service-line) opened and closed on three full tanks. Continue supplying empty bottles to save XP. The 32 drawers have 47 distinct assignments and 81 locked openings for future samples.
+The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The [XP overflow](#xp-service-line) opened and closed on three full tanks. Continue supplying empty bottles to save XP. The 32 drawers have 49 distinct assignments and 79 locked openings for future samples.
 
 ### East fan passage
 
@@ -732,9 +732,15 @@ Use the [live machine map](ninefold-live.svg) for the chamber. The original stru
 
 At height −119, run two oak trim blocks from the existing trim up at E78 S21 and across to E78 S22. At E79 S22, attach a controller slave and verify that it links to the drawer controller at (80, −120, 21). Keep the ME cable and both lamps intact.
 
-With Silk Touch, lift the east lamp at E81 S21. Through the opening, remove the ceramic panel at E80 S22. Fit an itemduct above the hopper in its place, then a second above the iron chest at E81 S22. Refit the lamp. Check that the chest opens. Set the absorption hopper to send items up and XP west. Leave all four other faces off.
+The absorption hopper sends **items east into the iron chest**. Its west and lower faces are set to fluid. The west line carries XP to the tank. The other three faces are off.
 
-All six pieces of rotten flesh in the routing test reached their drawer. One block of dirt reached the iron chest and was recovered. All 32 drawer blocks are locked and have void upgrades. Keep each assigned compartment unique and leave unassigned slots locked for new samples.
+To service the line, keep both doors closed. Stand on a temporary block at E81 S19 and use Silk Touch to lift the east lamp at E81 S21. Stand one block farther back at E81 S18 at the same height to reach both duct arms.
+
+1. Use the Crescent Hammer to disconnect the bottom of the duct at E80 S22 from the hopper. Check that the arm is gone and both westward connections are intact.
+2. Mount a hardened servo under the E81 S22 duct, facing the chest. Confirm that the only destination is the drawer slave. Use an empty denylist and ignore redstone. Reopen to verify. **This servo feeds storage.** Keep the separate trash filters on their allowlists.
+3. Restore the lamp, remove the steps and check that the chest opens. Items without matching drawers stay in the chest for review.
+
+During production, the chest went from 857 items to 307 across five readings. After one potato went into a new drawer slot, the return line delivered the two remaining potatoes there.
 
 #### Drawer assignments
 
@@ -742,11 +748,11 @@ All six pieces of rotten flesh in the routing test reached their drawer. One blo
 
 Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler through the bottom right slot of the glass bottle drawer.
 
-The 32 drawers have 47 different assignments, 45 on the west wall and two on the east. Each drawer has both locks and a void upgrade. The remaining 81 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
+The 32 drawers have 49 different assignments, 45 on the west wall and four on the east. Each drawer has both locks and a void upgrade. The remaining 79 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
 
 ![East drawers from the center aisle](ninefold-east-drawers.svg)
 
-Face east with the ladder on your left. At S20, height −121, the right column holds sulfur over raw porkchops.
+Face east with the ladder on your left. At S20, height −121, the left column holds Bewitchment ectoplasm over potatoes. The right column holds sulfur over raw porkchops.
 
 Face west to read this chart. The two hearts share the right column at S18. The Heart of Diamond is a Stoneling drop from Quark.
 
