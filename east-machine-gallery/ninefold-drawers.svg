@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
+<title id="name">Ninefold · west drawers</title>
+<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 26 assigned compartments are labeled in their in-game positions.</desc>
+<rect width="1500" height="646" fill="#102230"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">West drawers</text>
+<text x="1456" y="55" font-size="18" fill="#85deef" text-anchor="end" font-weight="600">NINEFOLD    /    STORAGE</text>
+<text x="46" y="99" font-size="22" fill="#b9d0dc" text-anchor="start" font-weight="400">Face west from the center aisle. Column labels give the distance south of the hub.</text>
+<text x="46" y="152" font-size="17" fill="#ffd17d" text-anchor="start" font-weight="700">←  AIRLOCK</text>
+<text x="1454" y="152" font-size="17" fill="#ffd17d" text-anchor="end" font-weight="700">LADDER  →</text>
+<text x="130" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S20</text>
+<rect x="46" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,20,0" data-item="-">
+<rect x="51" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="84" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,20,1" data-item="-">
+<rect x="51" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="84" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,20,2" data-item="-">
+<rect x="132" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="165" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,20,3" data-item="-">
+<rect x="132" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="165" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="46" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,20,0" data-item="minecraft:experience_bottle@0">
+<rect x="51" y="379" width="77" height="73" rx="6" fill="#796141" stroke="none" stroke-width="2"/>
+<text x="89.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">XP</text>
+<text x="89.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">bottle</text>
+</g>
+<g data-position="77,-121,20,1" data-item="-">
+<rect x="51" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="84" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,20,2" data-item="-">
+<rect x="132" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="165" y="414" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,20,3" data-item="-">
+<rect x="132" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="165" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<text x="307" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S19</text>
+<rect x="223" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,19,0" data-item="-">
+<rect x="228" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="261" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,19,1" data-item="-">
+<rect x="228" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="261" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,19,2" data-item="-">
+<rect x="309" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="342" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,19,3" data-item="-">
+<rect x="309" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="342" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="223" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-121,19,0" data-item="-">
+<rect x="228" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="261" y="414" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,19,1" data-item="-">
+<rect x="228" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="261" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,19,2" data-item="-">
+<rect x="309" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="342" y="414" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,19,3" data-item="-">
+<rect x="309" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="342" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<text x="484" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S18</text>
+<rect x="400" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,18,0" data-item="-">
+<rect x="405" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="438" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,18,1" data-item="-">
+<rect x="405" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="438" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,18,2" data-item="-">
+<rect x="486" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="519" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,18,3" data-item="-">
+<rect x="486" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="519" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="400" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,18,0" data-item="bewitchment:tongue_of_dog@0">
+<rect x="405" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="443.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Tongue</text>
+<text x="443.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">of Dog</text>
+</g>
+<g data-position="77,-121,18,1" data-item="-">
+<rect x="405" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="438" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,18,2" data-item="-">
+<rect x="486" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="519" y="414" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-121,18,3" data-item="-">
+<rect x="486" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="519" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<text x="661" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S17</text>
+<rect x="577" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-120,17,0" data-item="thermalfoundation:material@2052">
+<rect x="582" y="211" width="77" height="73" rx="6" fill="#205560" stroke="none" stroke-width="2"/>
+<text x="620.5" y="244" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Basalz</text>
+<text x="620.5" y="262" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">rod</text>
+</g>
+<g data-position="77,-120,17,1" data-item="thermalfoundation:material@770">
+<rect x="582" y="288" width="77" height="73" rx="6" fill="#205560" stroke="none" stroke-width="2"/>
+<text x="620.5" y="321" font-size="12.5" fill="#f4f8ff" text-anchor="middle" font-weight="600">Pulverized</text>
+<text x="620.5" y="339" font-size="14" fill="#f4f8ff" text-anchor="middle" font-weight="600">obsidian</text>
+</g>
+<g data-position="77,-120,17,2" data-item="thermalfoundation:material@2050">
+<rect x="663" y="211" width="77" height="73" rx="6" fill="#205560" stroke="none" stroke-width="2"/>
+<text x="701.5" y="244" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Blitz</text>
+<text x="701.5" y="262" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">rod</text>
+</g>
+<g data-position="77,-120,17,3" data-item="thermalfoundation:material@772">
+<rect x="663" y="288" width="77" height="73" rx="6" fill="#205560" stroke="none" stroke-width="2"/>
+<text x="701.5" y="330" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Niter</text>
+</g>
+<rect x="577" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,17,0" data-item="mysticalagriculture:crafting@0">
+<rect x="582" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="620.5" y="412" font-size="14" fill="#f4f8ff" text-anchor="middle" font-weight="600">Inferium</text>
+<text x="620.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">essence</text>
+</g>
+<g data-position="77,-121,17,1" data-item="minecraft:torch@0">
+<rect x="582" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="620.5" y="498" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Torch</text>
+</g>
+<g data-position="77,-121,17,2" data-item="divinerpg:terran_shards@0">
+<rect x="663" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="701.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Terran</text>
+<text x="701.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">shards</text>
+</g>
+<g data-position="77,-121,17,3" data-item="divinerpg:ender_shards@0">
+<rect x="663" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="701.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Ender</text>
+<text x="701.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">shards</text>
+</g>
+<text x="838" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S16</text>
+<rect x="754" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,16,0" data-item="-">
+<rect x="759" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="792" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,16,1" data-item="-">
+<rect x="759" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="792" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,16,2" data-item="-">
+<rect x="840" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="873" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,16,3" data-item="-">
+<rect x="840" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="873" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="754" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,16,0" data-item="minecraft:carrot@0">
+<rect x="759" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="797.5" y="421" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Carrot</text>
+</g>
+<g data-position="77,-121,16,1" data-item="minecraft:slime_ball@0">
+<rect x="759" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="797.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Slime</text>
+<text x="797.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">ball</text>
+</g>
+<g data-position="77,-121,16,2" data-item="actuallyadditions:item_solidified_experience@0">
+<rect x="840" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="878.5" y="412" font-size="12.5" fill="#f4f8ff" text-anchor="middle" font-weight="600">Solidified</text>
+<text x="878.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">XP</text>
+</g>
+<g data-position="77,-121,16,3" data-item="minecraft:iron_ingot@0">
+<rect x="840" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="878.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Iron</text>
+<text x="878.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">ingot</text>
+</g>
+<text x="1015" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S15</text>
+<rect x="931" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,15,0" data-item="-">
+<rect x="936" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="969" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,15,1" data-item="-">
+<rect x="936" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="969" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,15,2" data-item="-">
+<rect x="1017" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1050" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,15,3" data-item="-">
+<rect x="1017" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1050" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="931" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,15,0" data-item="minecraft:glowstone_dust@0">
+<rect x="936" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="974.5" y="412" font-size="12.5" fill="#f4f8ff" text-anchor="middle" font-weight="600">Glowstone</text>
+<text x="974.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">dust</text>
+</g>
+<g data-position="77,-121,15,1" data-item="minecraft:stick@0">
+<rect x="936" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="974.5" y="498" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Stick</text>
+</g>
+<g data-position="77,-121,15,2" data-item="minecraft:sugar@0">
+<rect x="1017" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1055.5" y="421" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Sugar</text>
+</g>
+<g data-position="77,-121,15,3" data-item="minecraft:glass_bottle@0">
+<rect x="1017" y="456" width="77" height="73" rx="6" fill="#796141" stroke="none" stroke-width="2"/>
+<text x="1055.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Glass</text>
+<text x="1055.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">bottle</text>
+</g>
+<text x="1192" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S14</text>
+<rect x="1108" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,14,0" data-item="-">
+<rect x="1113" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1146" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,14,1" data-item="-">
+<rect x="1113" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1146" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,14,2" data-item="-">
+<rect x="1194" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1227" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,14,3" data-item="-">
+<rect x="1194" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1227" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="1108" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,14,0" data-item="minecraft:gunpowder@0">
+<rect x="1113" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1151.5" y="421" font-size="12.5" fill="#f4f8ff" text-anchor="middle" font-weight="600">Gunpowder</text>
+</g>
+<g data-position="77,-121,14,1" data-item="minecraft:ender_pearl@0">
+<rect x="1113" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1151.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Ender</text>
+<text x="1151.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">pearl</text>
+</g>
+<g data-position="77,-121,14,2" data-item="minecraft:spider_eye@0">
+<rect x="1194" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1232.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Spider</text>
+<text x="1232.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">eye</text>
+</g>
+<g data-position="77,-121,14,3" data-item="minecraft:redstone@0">
+<rect x="1194" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1232.5" y="498" font-size="14" fill="#f4f8ff" text-anchor="middle" font-weight="600">Redstone</text>
+</g>
+<text x="1369" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S13</text>
+<rect x="1285" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="77,-120,13,0" data-item="-">
+<rect x="1290" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1323" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,13,1" data-item="-">
+<rect x="1290" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1323" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,13,2" data-item="-">
+<rect x="1371" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1404" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<g data-position="77,-120,13,3" data-item="-">
+<rect x="1371" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
+<rect x="1404" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+</g>
+<rect x="1285" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-121,13,0" data-item="minecraft:rotten_flesh@0">
+<rect x="1290" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1328.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Rotten</text>
+<text x="1328.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">flesh</text>
+</g>
+<g data-position="77,-121,13,1" data-item="minecraft:arrow@0">
+<rect x="1290" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1328.5" y="498" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Arrow</text>
+</g>
+<g data-position="77,-121,13,2" data-item="minecraft:bone@0">
+<rect x="1371" y="379" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1409.5" y="421" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Bone</text>
+</g>
+<g data-position="77,-121,13,3" data-item="minecraft:string@0">
+<rect x="1371" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
+<text x="1409.5" y="498" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">String</text>
+</g>
+<path d="M46 564 H1454" stroke="#395467" stroke-width="2"/>
+<text x="47" y="610" font-size="19" fill="#f4f8ff" text-anchor="start" font-weight="700">Slot order</text>
+<text x="166" y="610" font-size="19" fill="#b9d0dc" text-anchor="start" font-weight="400">0 over 1 on the left, 2 over 3 on the right.</text>
+<text x="1454" y="610" font-size="19" fill="#b9d0dc" text-anchor="end" font-weight="400">Dark slots and the entire east wall are locked for future drops.</text>
+</g></svg>
