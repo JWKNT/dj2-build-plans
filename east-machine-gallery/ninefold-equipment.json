@@ -1139,7 +1139,7 @@
           18,
           [
             "bewitchment:tongue_of_dog@0",
-            "-",
+            "minecraft:skull@0",
             "-",
             "-"
           ]
@@ -1164,6 +1164,17 @@
             "thermalfoundation:material@770",
             "thermalfoundation:material@2050",
             "thermalfoundation:material@772"
+          ]
+        ],
+        [
+          77,
+          -120,
+          18,
+          [
+            "divinerpg:arlemite_ingot@0",
+            "divinerpg:realmite_ingot@0",
+            "divinerpg:rupee_ingot@0",
+            "minecraft:diamond@0"
           ]
         ]
       ]

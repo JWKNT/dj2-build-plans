@@ -27,4 +27,4 @@ class DrawerMap(unittest.TestCase):
         self.assertEqual(seen, expected)
         assigned = [r for r in seen.values() if r != "-"]
         self.assertEqual(len(assigned), len(set(assigned)))
-        self.assertEqual(len(assigned), 26)
+        self.assertEqual(len(assigned), 31)

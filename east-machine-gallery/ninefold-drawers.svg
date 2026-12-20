@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
 <title id="name">Ninefold · west drawers</title>
-<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 26 assigned compartments are labeled in their in-game positions.</desc>
+<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 31 assigned compartments are labeled in their in-game positions.</desc>
 <rect width="1500" height="646" fill="#102230"/>
 <g font-family="Helvetica, Arial, sans-serif">
 <text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">West drawers</text>
@@ -80,22 +80,25 @@
 <rect x="342" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
 </g>
 <text x="484" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S18</text>
-<rect x="400" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
-<g data-position="77,-120,18,0" data-item="-">
-<rect x="405" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="438" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<rect x="400" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="77,-120,18,0" data-item="divinerpg:arlemite_ingot@0">
+<rect x="405" y="211" width="77" height="73" rx="6" fill="#275465" stroke="none" stroke-width="2"/>
+<text x="443.5" y="244" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Arlemite</text>
+<text x="443.5" y="262" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">ingot</text>
 </g>
-<g data-position="77,-120,18,1" data-item="-">
-<rect x="405" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="438" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,18,1" data-item="divinerpg:realmite_ingot@0">
+<rect x="405" y="288" width="77" height="73" rx="6" fill="#275465" stroke="none" stroke-width="2"/>
+<text x="443.5" y="321" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Realmite</text>
+<text x="443.5" y="339" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">ingot</text>
 </g>
-<g data-position="77,-120,18,2" data-item="-">
-<rect x="486" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="519" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,18,2" data-item="divinerpg:rupee_ingot@0">
+<rect x="486" y="211" width="77" height="73" rx="6" fill="#275465" stroke="none" stroke-width="2"/>
+<text x="524.5" y="244" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Rupee</text>
+<text x="524.5" y="262" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">ingot</text>
 </g>
-<g data-position="77,-120,18,3" data-item="-">
-<rect x="486" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="519" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,18,3" data-item="minecraft:diamond@0">
+<rect x="486" y="288" width="77" height="73" rx="6" fill="#275465" stroke="none" stroke-width="2"/>
+<text x="524.5" y="330" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Diamond</text>
 </g>
 <rect x="400" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
 <g data-position="77,-121,18,0" data-item="bewitchment:tongue_of_dog@0">
@@ -103,9 +106,10 @@
 <text x="443.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Tongue</text>
 <text x="443.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">of Dog</text>
 </g>
-<g data-position="77,-121,18,1" data-item="-">
-<rect x="405" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="438" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-121,18,1" data-item="minecraft:skull@0">
+<rect x="405" y="456" width="77" height="73" rx="6" fill="#275465" stroke="none" stroke-width="2"/>
+<text x="443.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Skeleton</text>
+<text x="443.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">skull</text>
 </g>
 <g data-position="77,-121,18,2" data-item="-">
 <rect x="486" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
