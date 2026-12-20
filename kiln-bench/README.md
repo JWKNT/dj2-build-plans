@@ -79,6 +79,18 @@ The five silver caps sit directly over the original charred timber posts. A sixt
 
 Block light at foot level ranges from 9 to 14 across the 35 checked positions. All 33 positions under the canopy and on the unobstructed approaches have four clear blocks. The two outer ends of the south approach have 3½ blocks under the neighboring oak slabs.
 
+## South bay and shared beam
+
+**Planned** · [South extension](terrace-south.json) · [South structure](terrace-south.nbt) · [Both bays](terrace-full.json) · [Full structure](terrace-full.nbt)
+
+![Roof plan and material counts for both garden bays](terrace-full.svg)
+
+Face north from the forge. The extension begins nine east, eight up and five north. The full roof starts another five blocks north. Both structures contain the roof layer only. Use the extension for the 36 blocks south of the existing beam. The full reference includes that beam once.
+
+The three silver blocks along the south edge cap the charred timber posts. Keep the lamp bases, planters and seating below the roof. The mint marks show where the eight old oak slabs hang below the side and end beams.
+
+The south bay is reserved for the terrace crew. Leave the shared beam in place.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.

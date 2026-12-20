@@ -208,3 +208,49 @@ class KilnBench(unittest.TestCase):
             self.assertEqual(len(paths), len(plan['walk']))
             self.assertTrue(all(8 <= n <= 15 for x,y,z,n in plan['walk']))
             self.assertEqual(plan['slab_clearance'], [[9,4,-5,3.5],[17,4,-5,3.5]])
+
+    def test_terrace_bays(self):
+        from collections import Counter
+        from test_tower_windows import structure
+        from xml.etree import ElementTree
+        base = root / 'kiln-bench'
+        def read(name):
+            p = json.loads((base / (name+'.json')).read_text())
+            self.assertEqual(self.plan['anchor'], p['anchor'])
+            self.assertEqual(self.plan['axes'], p['axes'])
+            self.assertEqual(Counter(b[3] for b in p['blocks']), p['counts'])
+            data = structure(base / (name+'.nbt'))
+            self.assertEqual(data['entities'], [])
+            low, high = p['bounds']
+            self.assertEqual(data['size'], [b-a+1 for a,b in zip(low,high)])
+            self.assertEqual(len(data['blocks']),len(p['blocks']))
+            for block, (x,y,z,c,_) in zip(data['blocks'],p['blocks']):
+                self.assertEqual([x,y,z], [a+b for a,b in zip(low,block['pos'])])
+                state = data['palette'][block['state']]
+                self.assertEqual(p['palette'][c], state['Name']+'@'+state['Properties']['variation'])
+            return p
+        north = read('terrace')
+        extra = read('terrace-south')
+        full = read('terrace-full')
+        self.assertEqual(extra['bounds'], [[9,8,-5],[17,8,-2]])
+        self.assertEqual(extra['counts'], dict(B=8,G=21,L=4,S=3))
+        self.assertEqual(extra['retain'], [r for r in north['blocks'] if r[2]==-6])
+        self.assertEqual(len(extra['retain']),9)
+        self.assertEqual(len(extra['remove_below']),8)
+        self.assertEqual(len(extra['previous']),15)
+        self.assertEqual(full['blocks'],north['blocks']+extra['blocks'])
+        self.assertEqual(full['counts'],dict(B=22,G=42,L=8,S=9))
+        by_position = {(x,y,z):c for x,y,z,c,_ in full['blocks']}
+        self.assertEqual(set(by_position), {(x,8,z) for x in range(9,18) for z in range(-10,-1)})
+        for (x,y,z),c in by_position.items():
+            self.assertEqual(c,by_position[x,y,-12-z])
+        for x,y,z in extra['posts']:
+            self.assertEqual(by_position[x,y+1,z],'S')
+        for x,y,z,b in extra['remove_below']:
+            self.assertEqual(by_position[x,y+1,z],'B')
+            self.assertIn('half=top',b)
+        self.assertEqual(full['status'],extra['status'])
+        if extra['status']=='Built':
+            self.assertEqual(len(extra['walk']),35)
+            self.assertTrue(all(8<=n<=15 and clear>=3 for x,y,z,n,clear in extra['walk']))
+        self.assertEqual(ElementTree.parse(base/'terrace-full.svg').getroot().get('role'),'img')
