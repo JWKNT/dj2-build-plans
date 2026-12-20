@@ -660,7 +660,17 @@ Both doors were opened, closed and checked in place. Cross one at a time. The do
 
 ### Ninefold service guide
 
-**The chamber is lit and inactive. Leave the Drop of Evil for the owner.** The masher and both fans have power even when the work lights are on.
+**The masher can kill a player even with all nine work lights on.** The gallery switch controls the lamps only. Leave the Drop of Evil for the owner.
+
+For maintenance, keep the lamps on and stay off the belts. Use the three separate levers on top of the machines. Verify the masher and both fans have stopped before crossing the collection path. The conveyors can still move you. Keep the inner door shut to service the chests.
+
+| Machine | Lever offset from the controller floor tile (east, up, south) |
+|---|---|
+| Masher, just west of the entrance | (78, −120, 25) |
+| West fan | (76, −120, 29) |
+| East fan | (84, −120, 29) |
+
+See the [equipment layout](ninefold-equipment.svg) for the belt directions.
 
 At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above the workbench. Follow the east road between the fires to the blue gable. Take hatch B down to the bottom landing, closing the hatch behind you. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
 
