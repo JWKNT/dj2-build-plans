@@ -118,3 +118,43 @@ class KilnBench(unittest.TestCase):
         self.assertTrue({(7,4,z) for z in range(-14,-6)} <= walk)
         self.assertTrue({(x,y+i,z) for x,y,z in walk for i in range(3)}.isdisjoint(cells))
         self.assertEqual(ElementTree.parse(base/'lodging.svg').getroot().get('role'), 'img')
+
+    def test_east_room(self):
+        from collections import Counter
+        from xml.etree import ElementTree
+        base = root / 'kiln-bench'
+        east = json.loads((base / 'east-room.json').read_text())
+        landing = json.loads((base / 'lodging.json').read_text())
+        self.assertEqual(east['anchor'], self.plan['anchor'])
+        self.assertEqual(east['axes'], self.plan['axes'])
+        self.assertEqual(east['bounds'], [[10,4,-12],[19,8,-12]])
+        self.assertEqual(landing['bounds'][1][0]+1, east['bounds'][0][0])
+        cells = {(x,y,z): c for x,y,z,c,_ in east['blocks']}
+        self.assertEqual(len(cells), len(east['blocks']))
+        self.assertEqual(Counter(cells.values()), dict(B=11,S=9,G=10))
+        self.assertEqual(set(cells), {tuple(v[:3]) for v in east['previous']})
+        self.assertEqual({k:v['count'] for k,v in east['palette'].items()}, Counter(cells.values()))
+        for k in east['palette']:
+            for key in ('id','meta','properties'):
+                self.assertEqual(east['palette'][k][key], landing['palette'][k][key])
+        keep = {(x,y,z): v for x,y,z,v in east['preserve']}
+        self.assertEqual(len(keep), 20)
+        self.assertEqual(set(keep)|set(cells), {(x,y,-12) for x in range(10,20) for y in range(4,9)})
+        self.assertEqual({q for q,v in keep.items() if v=='minecraft:air'}, {(16,h,-12) for h in range(4,7)})
+        for x in (12,15,17,19):
+            for h in range(5,8):
+                self.assertEqual(keep[x,h,-12], 'mysticalworld:charred_log[axis=y]')
+            self.assertEqual(cells[x,4,-12], 'S')
+            self.assertEqual(cells[x,8,-12], 'S')
+        self.assertEqual(east['torch_mounts'], [[12,6,-12],[17,6,-12]])
+        for x in (10,11,13,14,18):
+            self.assertEqual(keep[x,5,-12], 'undergroundbiomes:sedimentary_stone[type=chalk]')
+            for h in (6,7):
+                self.assertEqual(cells[x,h,-12], 'G')
+        walk = {tuple(q[:3]) for q in east['walk'] if q[-1]>=8}
+        self.assertEqual(len(walk), 23)
+        self.assertTrue({(x,4,-11) for x in range(10,20)} <= walk)
+        self.assertTrue({(16,4,z) for z in range(-14,-10)} <= walk)
+        self.assertTrue({(x,y+i,z) for x,y,z in walk for i in range(3)}.isdisjoint(cells))
+        diagram = ElementTree.parse(base / 'bedrooms.svg').getroot()
+        self.assertEqual(diagram.get('role'), 'img')

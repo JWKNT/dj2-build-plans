@@ -49,6 +49,24 @@ The structure includes the 31 replacement blocks. Leave the lamp and the three b
 
 The walking route covers the top of the stairs, the approach to the bedroom and both sides of the opening. All 20 positions had three blocks of headroom and light levels of 10 to 14 at foot height.
 
+## East bedroom
+
+![Both bedroom walls facing north, with the landing on the left](bedrooms.svg)
+
+[Exact blocks and clearances](east-room.json) · [Java structure](east-room.nbt)
+
+Continue east from the black granite post. Align the first block ten east, four up and twelve north of the forge. Two double windows face the planted seats. A single narrow window lights the chest side of the room. The chalk sill runs below all three openings.
+
+Keep the four charred timber uprights and their two inside torches. Leave the three blocks of air below the lintel open. The structure contains only the 30 replacements. The diagram also shows the original materials to keep and the neighboring [landing](lodging.json).
+
+| Material | Count | Placement |
+|---|---:|---|
+| Blue Tyrian | 11 | Below the chalk and across the top between post caps |
+| Silver Tyrian | 9 | Base and cap of each post, plus the lintel |
+| Steel-framed glass | 10 | Two rows of full blocks above the chalk |
+
+The checked route includes the outer aisle, doorway, inside walk and approach between the seats. All 23 positions had three clear blocks and measured light from 9 to 14 at foot level.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.
