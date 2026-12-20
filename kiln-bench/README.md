@@ -93,7 +93,7 @@ Across the 35 checked positions, block light ranges from 9 to 14. All 35 positio
 
 ## Garden compass
 
-**Planned** · [Exact tiles](inlay.json) · [Floor structure](inlay.nbt)
+**Built** · [Exact tiles](inlay.json) · [Floor structure](inlay.nbt)
 
 ![The terrace floor with the glass center under the shared beam](inlay.svg)
 
@@ -101,7 +101,7 @@ The center lies thirteen east, three up and six north of the forge, directly ben
 
 Replace the cobblestone one tile at a time from adjacent solid ground. Twelve of the old tiles have open space beneath them. Fit the glass last.
 
-The terrace crew will install this inlay. Keep the center block in place until the surrounding paving is complete.
+Block light at foot height ranges from 11 to 14 across the 25 tiles.
 
 ## Construction order
 
