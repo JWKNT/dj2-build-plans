@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="600" viewBox="0 0 1110 600" role="img" aria-labelledby="title desc">
+<title id="title">Cavern span · Hatch B</title>
+<desc id="desc">North windows with blue sills. The west end begins at the existing window. Three stairs face west, with a lamp at the lower landing.</desc>
+<defs><pattern id="ore" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="17" height="17" fill="#394b56"/><path d="M4 4h4v4H4zM11 12h3v3h-3z" fill="#d9eedf"/></pattern></defs>
+<rect width="1110" height="600" fill="#0d202e"/><g font-family="Helvetica,Arial,sans-serif">
+<text x="40" y="54" text-anchor="start" fill="#f0fbff" font-size="35" font-weight="700">Cavern span</text>
+<text x="1070" y="51" text-anchor="end" fill="#83d8f9" font-size="15" font-weight="700">EAST MACHINE GALLERY    /    HATCH B</text>
+<text x="40" y="91" text-anchor="start" fill="#acc4d3" font-size="19" font-weight="400">Look north from the stairs. The first bay at E78 belongs to the previous section.</text>
+<path d="M40 112L1070 112" fill="none" stroke="#385662" stroke-width="2"/>
+<text x="50" y="150" text-anchor="start" fill="#ffc965" font-size="21" font-weight="700">Window wall  ·  S5</text>
+<text x="467" y="150" text-anchor="end" fill="#83d8f9" font-size="14" font-weight="700">EAST →</text>
+<text x="140" y="180" text-anchor="middle" fill="#ffc965" font-size="14" font-weight="600">E78</text>
+<rect x="103" y="190" width="74" height="303" rx="3" fill="#1d3546"/>
+<text x="92" y="215" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−76</text>
+<text x="92" y="252" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−77</text>
+<rect x="105" y="230" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M136 257L155 238" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M125 254L139 240" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<text x="92" y="289" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−78</text>
+<rect x="105" y="267" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M136 294L155 275" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M125 291L139 277" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<text x="92" y="326" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−79</text>
+<rect x="105" y="304" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M136 331L155 312" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M125 328L139 314" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<text x="92" y="363" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−80</text>
+<rect x="105" y="341" width="70" height="34" rx="2" fill="#196b9c"/>
+<text x="92" y="400" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−81</text>
+<text x="92" y="437" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−82</text>
+<text x="92" y="474" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−83</text>
+<text x="213" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E79</text>
+<rect x="178" y="230" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M209 257L228 238" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M198 254L212 240" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="178" y="267" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M209 294L228 275" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M198 291L212 277" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="178" y="304" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M209 331L228 312" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M198 328L212 314" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="178" y="341" width="70" height="34" rx="2" fill="#196b9c"/>
+<text x="286" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E80</text>
+<rect x="251" y="267" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M282 294L301 275" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M271 291L285 277" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="251" y="304" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M282 331L301 312" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M271 328L285 314" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="251" y="341" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M282 368L301 349" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M271 365L285 351" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="251" y="378" width="70" height="34" rx="2" fill="#196b9c"/>
+<text x="359" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E81</text>
+<rect x="324" y="304" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M355 331L374 312" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M344 328L358 314" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="324" y="341" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M355 368L374 349" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M344 365L358 351" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="324" y="378" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M355 405L374 386" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M344 402L358 388" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="324" y="415" width="70" height="34" rx="2" fill="#196b9c"/>
+<text x="432" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E82</text>
+<rect x="397" y="341" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M428 368L447 349" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M417 365L431 351" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="397" y="378" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M428 405L447 386" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M417 402L431 388" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="397" y="415" width="70" height="34" rx="2" fill="#205369"/>
+<path d="M428 442L447 423" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<path d="M417 439L431 425" fill="none" stroke="#83d8f9" stroke-width="2"/>
+<rect x="397" y="452" width="70" height="34" rx="2" fill="#196b9c"/>
+<text x="605" y="150" text-anchor="start" fill="#ffc965" font-size="21" font-weight="700">Stair supports  ·  S6</text>
+<text x="1022" y="150" text-anchor="end" fill="#83d8f9" font-size="14" font-weight="700">EAST →</text>
+<text x="695" y="180" text-anchor="middle" fill="#ffc965" font-size="14" font-weight="600">E78</text>
+<rect x="658" y="190" width="74" height="303" rx="3" fill="#1d3546"/>
+<text x="647" y="215" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−76</text>
+<rect x="660" y="193" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<text x="647" y="252" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−77</text>
+<text x="647" y="289" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−78</text>
+<text x="647" y="326" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−79</text>
+<text x="647" y="363" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−80</text>
+<rect x="660" y="341" width="70" height="34" rx="2" fill="#196b9c"/>
+<text x="647" y="400" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−81</text>
+<text x="647" y="437" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−82</text>
+<text x="647" y="474" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="500">−83</text>
+<text x="768" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E79</text>
+<rect x="733" y="193" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<path d="M733 341h34v17h36v17h-70Z" fill="#526978"/>
+<rect x="733" y="378" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<text x="841" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E80</text>
+<rect x="806" y="230" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<path d="M806 378h34v17h36v17h-70Z" fill="#526978"/>
+<rect x="806" y="415" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<text x="914" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E81</text>
+<rect x="879" y="267" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<path d="M879 415h34v17h36v17h-70Z" fill="#526978"/>
+<rect x="879" y="452" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<text x="987" y="180" text-anchor="middle" fill="#acc4d3" font-size="14" font-weight="600">E82</text>
+<rect x="952" y="304" width="70" height="34" rx="2" fill="#c8dbe6"/>
+<rect x="952" y="452" width="70" height="34" rx="2" fill="#ffc965"/>
+<text x="987" y="474" text-anchor="middle" fill="#0d202e" font-size="12" font-weight="700">LAMP</text>
+<text x="50" y="516" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Add four columns here and one facing east.</text>
+<text x="605" y="516" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Set one silver block under each stair.</text>
+<path d="M40 536L1070 536" fill="none" stroke="#385662" stroke-width="2"/>
+<rect x="40" y="556" width="30" height="21" rx="2" fill="#c8dbe6"/>
+<text x="80" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Silver</text>
+<rect x="196" y="556" width="30" height="21" rx="2" fill="#196b9c"/>
+<text x="236" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Blue sill</text>
+<rect x="386" y="556" width="30" height="21" rx="2" fill="#526978"/>
+<text x="426" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Granite stair</text>
+<rect x="613" y="556" width="30" height="21" rx="2" fill="#205369"/>
+<text x="653" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Glass</text>
+<rect x="810" y="556" width="30" height="21" rx="2" fill="#ffc965"/>
+<text x="850" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Floor light</text>
+</g></svg>

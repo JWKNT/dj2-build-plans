@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the first cavern window at height −80. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the glass corner at height −83. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -142,6 +142,16 @@ From the last lamp at the tin bend, go north down three steps to the blue landin
 Air lies immediately below the landing. Place the floor from the last step, extend the sill while crouched and fit the lower two glass blocks. Attach the top block to the ceiling. A return walk in both directions measured block light of 13 at all four positions.
 
 ![North descent and west wall](cavern-window.svg)
+
+### Cavern span
+
+[Installed overlay](cavern-span.json) · [Java structure](cavern-span.nbt)
+
+At the first window, turn east and descend three granite steps to the floor lamp. Five blue sills carry the north windows and the glass around the east corner. Align this 43-block overlay at (79, −83, 5). The diagram shows the first window as a reference.
+
+Leave the ladder and its backing in place. Attach the silver braces to the front of the existing wall. Temporary footholds let you fit the supports from below before placing the stairs. Both walks measured 12–14 block light at foot level.
+
+![North window elevation and stair supports](cavern-span.svg)
 
 ### Silver stair trim
 
