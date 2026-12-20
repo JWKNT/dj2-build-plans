@@ -37,6 +37,18 @@ Work uphill from the workshop, facing south. Stand on the row below and fit each
 
 Both lanes passed a walk up and down. All sixteen standing positions including the landings had three clear blocks and foot light from 11 to 14.
 
+## Upper landing
+
+![Bedroom window and doorway as seen looking north from the stairs](lodging.svg)
+
+[Wall and walking route](lodging.json) · [Java structure](lodging.nbt)
+
+Set the west end of the wall three east, four up and twelve north from the forge. Face north from the upper landing. The granite posts line up with the ends of the stair rails. A two-block sill keeps the bed below the window when viewed from the landing. Silver Tyrian marks the doorway at floor level and on either side of the original lamp.
+
+The structure includes the 31 replacement blocks. Leave the lamp and the three blocks of air below it untouched. Fit the four panes of steel-framed Chisel glass as full blocks from inside the bedroom. Check both sides of the wall and the stairs for salvage.
+
+The walking route covers the top of the stairs, the approach to the bedroom and both sides of the opening. All 20 positions had three blocks of headroom and light levels of 10 to 14 at foot height.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.

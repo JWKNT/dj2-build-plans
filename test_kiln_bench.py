@@ -92,3 +92,29 @@ class KilnBench(unittest.TestCase):
         air = {(x,y+h,z) for x,y,z,lux in flight['walk'] for h in range(3)}
         self.assertTrue(air.isdisjoint(cells))
         self.assertTrue(air.isdisjoint(tuple(q[:3]) for q in ceiling['blocks']))
+
+    def test_bedroom_wall(self):
+        from collections import Counter
+        from xml.etree import ElementTree
+        base = root / 'kiln-bench'
+        wall = json.loads((base / 'lodging.json').read_text())
+        self.assertEqual(wall['anchor'], self.plan['anchor'])
+        self.assertEqual(wall['axes'], self.plan['axes'])
+        self.assertEqual(wall['bounds'], [[3,4,-12],[9,8,-12]])
+        cells = {(x,y,z): k for x,y,z,k,_ in wall['blocks']}
+        self.assertEqual(len(cells), len(wall['blocks']))
+        self.assertEqual(set(cells), {tuple(q[:3]) for q in wall['previous']})
+        self.assertEqual(Counter(cells.values()), dict(K=17,B=6,S=4,G=4))
+        self.assertEqual({k:v['count'] for k,v in wall['palette'].items()}, Counter(cells.values()))
+        opening = {(7,y,-12) for y in range(4,8)}
+        self.assertEqual(set(cells), {(x,y,-12) for x in range(3,10) for y in range(4,9)} - opening)
+        self.assertEqual({q for q,c in cells.items() if c == 'G'},
+                         {(x,y,-12) for x in (4,5) for y in (6,7)})
+        self.assertEqual(wall['palette']['K']['properties'], {'type':'black_granite'})
+        self.assertEqual(wall['palette']['G']['id'], 'chisel:glass')
+        self.assertEqual(wall['palette']['G']['properties'], {'variation':'9'})
+        walk = {tuple(q[:3]) for q in wall['walk'] if q[-1] >= 8}
+        self.assertEqual(len(walk), 20)
+        self.assertTrue({(7,4,z) for z in range(-14,-6)} <= walk)
+        self.assertTrue({(x,y+i,z) for x,y,z in walk for i in range(3)}.isdisjoint(cells))
+        self.assertEqual(ElementTree.parse(base/'lodging.svg').getroot().get('role'), 'img')
