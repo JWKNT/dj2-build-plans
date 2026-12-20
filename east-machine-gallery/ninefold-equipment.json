@@ -1232,6 +1232,20 @@
         "test": {
           "empty_retained": 48,
           "filled_transferred": 1
+        },
+        "refill": {
+          "item": "minecraft:glass_bottle@0",
+          "observed_count": 64,
+          "outer_door": [
+            80,
+            -122,
+            21
+          ],
+          "keep_closed": [
+            80,
+            -122,
+            23
+          ]
         }
       },
       "relay": {

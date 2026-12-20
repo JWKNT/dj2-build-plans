@@ -431,7 +431,7 @@ The original third piece of dust formed a corner against the comparator and supp
 
 #### Bottle pickup
 
-Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. Refill empty bottles at the service chest.
+Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. To refill, enter the airlock from the drawer aisle and close the outer door. Keep the inner door shut. Turn right to reach the west iron chest. A fresh check after the transfer test found one full stack of 64 empty glass bottles there. Return through the outer door and close it behind you.
 
 Run two itemducts at E77, height −121. Install the hidden duct at S21 against the drawer first, then the one at S22 above the chest. Fit a basic servo on the lower face of the S22 duct. Exclude empty glass bottles before setting redstone control to Ignored. The servo tests passed for both bottle types. Keep the east trash filter separate.
 

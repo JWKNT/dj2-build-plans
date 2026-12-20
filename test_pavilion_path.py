@@ -233,6 +233,11 @@ class PavilionPath(unittest.TestCase):
         xp = a['settings']['xp']['bottle_export']
         self.assertEqual((xp['side'], xp['redstone']), ('down', 'ignored'))
         self.assertEqual(xp['deny'], ['minecraft:glass_bottle@0'])
+        refill = xp['refill']
+        self.assertEqual([refill['item']], xp['deny'])
+        self.assertEqual(refill['observed_count'], 64)
+        self.assertEqual(refill['outer_door'], [80, -122, 21])
+        self.assertEqual(refill['keep_closed'], [80, -122, 23])
         self.assertEqual(xp['slot'], 0)
         cells = {tuple(b[:3]): b[3] for b in a['blocks']}
         route = [tuple(xp[k]) for k in ('chest', 'servo', 'outlet', 'drawer')]
