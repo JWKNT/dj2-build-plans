@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Built the [hatch entrance](east-machine-gallery/#service-hatch) and connected the [vault cable](east-machine-gallery/reliquary-feed.json) | Review the northeast corner of [Aster Hall](me-hub/) | Check access to the drives and service lanes |
+| House lead | Moved the Resonator and Manual Mill to the [Grid Power bench](hub-east-link/lantern-crossing/twin-hearths/#grid-power-bench) | Check available loot samples against the [drawer map](east-machine-gallery/#drawer-assignments) | Check access to the drives and service lanes |
 | Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
 | North | Mark the [Stone Line](cobble-spring/) pickup route | Check access on the press aisle | Map workstations and point out obstructions |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
