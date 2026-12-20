@@ -27,11 +27,19 @@ The [petal vault](petal-vault/) adds 552 blocks between the existing ribs. Use i
 
 ![The four openings unfolded from north to east](northeast-arches.svg)
 
-The [four arches](northeast-arches.json) behind the drives follow the stepped corner from the north aisle to the foundry gate. The straight bays have paired lamps. Each diagonal bay has one lamp set between graphite blocks. Keep the two open rows at levels 3 and 4 in the original arches. A storage emblem now stands one block in front of the north opening.
+The [four arches](northeast-arches.json) behind the drives follow the stepped corner from the north aisle to the foundry gate. The straight bays have paired lamps. Each diagonal bay has one lamp set between graphite blocks. Leave levels 3 and 4 open during framing. The glass layer below adds four corner pieces at level 4. A storage emblem now stands one block in front of the north opening.
 
 The [structure](northeast-arches.nbt) adds 36 blocks. Align its lowest corner at east 4, up 2, north 16. The elevation shows every step of the diagonal separately. Use the plan view to locate the turns. The existing piers, sill and roof stay in place.
 
 After installation the crew checked 64 open spaces and both levels of the walking route. Light at foot level ranged from 11 to 14 across the 19 steps.
+
+#### Glass above the drive aisle
+
+![The stepped bays and the east arch with the glass marked in blue](northeast-glass.svg)
+
+Start by the foundry gate. Fit the [24 Light Glass blocks](northeast-glass.json) into the completed arches. The [glass structure](northeast-glass.nbt) starts at east 9, up 2, north 15. It contains only the new glass. Leave the north arch behind the storage emblem alone.
+
+Fill the recesses on each diagonal first. The ten lower panes bring the exposed sills level with the silver blocks. The upper panes follow the lamps and step down at the ends of each diagonal. All 20 positions at level 3 stay open. After glazing, the 19 aisle tiles had three clear blocks overhead and measured 11–14 block light at foot level.
 
 ### Storage emblem
 
