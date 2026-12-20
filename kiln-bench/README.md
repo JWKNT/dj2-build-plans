@@ -77,19 +77,19 @@ Start nine blocks east, eight up and ten north from the forge. Face north toward
 
 The five silver caps sit directly over the original charred timber posts. A sixth silver block centers the south beam above the entrance. The mint marks show where the eight oak slabs used to hang. The structure contains just the roof. Keep the lamp bases, torches, hedges and flowers below it.
 
-Block light at foot level ranges from 9 to 14 across the 35 checked positions. All 33 positions under the canopy and on the unobstructed approaches have four clear blocks. The two outer ends of the south approach have 3½ blocks under the neighboring oak slabs.
+Block light at foot level ranges from 9 to 14 across the 35 checked positions. All 33 positions under the canopy and on the unobstructed approaches have four clear blocks. The original 3½-block clearance at the two outer ends of the south approach increased to four when the south bay was built.
 
 ## South bay and shared beam
 
-**Planned** · [South extension](terrace-south.json) · [South structure](terrace-south.nbt) · [Both bays](terrace-full.json) · [Full structure](terrace-full.nbt)
+**Built** · [South extension](terrace-south.json) · [South structure](terrace-south.nbt) · [Both bays](terrace-full.json) · [Full structure](terrace-full.nbt)
 
 ![Roof plan and material counts for both garden bays](terrace-full.svg)
 
 Face north from the forge. The extension begins nine east, eight up and five north. The full roof starts another five blocks north. Both structures contain the roof layer only. Use the extension for the 36 blocks south of the existing beam. The full reference includes that beam once.
 
-The three silver blocks along the south edge cap the charred timber posts. Keep the lamp bases, planters and seating below the roof. The mint marks show where the eight old oak slabs hang below the side and end beams.
+The three silver blocks along the south edge cap the charred timber posts. Keep the lamp bases, planters and seating below the roof. The mint marks indicate the eight oak slabs removed beneath the side and end beams.
 
-The south bay is reserved for the terrace crew. Leave the shared beam in place.
+Across the 35 checked positions, block light ranges from 9 to 14. All 35 positions have four clear blocks, including both ends of the shared aisle.
 
 ## Construction order
 
