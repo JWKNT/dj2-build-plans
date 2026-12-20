@@ -38,11 +38,11 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the northeast floor lamp at height −71. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the southeast iron landing at height −74. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
-Use 123 black granite stairs, 22 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners until the final Realmite landing. Measure each flight in the world and supplement the corners with wall lights wherever needed.
+Use 123 black granite stairs, 21 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Two corners retain the original ore. Look for iron at height −74 and Realmite at height −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Replace the lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
 
@@ -114,6 +114,14 @@ Align the 63-block overlay at (77, −65, 7). Its five black granite steps rest 
 From the southwest floor lamp, descend north to the blue landing. Turn right and follow the silver ceiling east to the next floor lamp. The four wall lamps light the six black granite steps. Both walks measured 12–14 block light at foot level.
 
 Align the 64-block overlay at (77, −71, 5). Keep the coal ore at (78, −67, 8) and (78, −68, 7) underneath the second and third steps. The other four steps rest on silver Tyrian. The structure leaves both coal blocks untouched.
+
+### Iron corner
+
+[Exact overlay](iron-corner.json) · [Java structure](iron-corner.nbt)
+
+From the northeast floor lamp, walk south down three steps. The floor at the turn is iron ore. A silver lintel frames the two ore blocks on the east wall. The blue stripe opposite the steps turns toward the next flight.
+
+Align the 30-block overlay at (81, −73, 7). Keep the dirt under the three stairs. A cavity starts directly beneath two of those supports. Fit the graphite block at (83, −73, 9) before setting the last stair. The seven preserved blocks are listed separately. Both walks measured 11–13 block light at foot level.
 
 ### Silver stair trim
 

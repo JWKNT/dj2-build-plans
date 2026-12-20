@@ -1,0 +1,407 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      81,
+      -73,
+      7
+    ],
+    [
+      83,
+      -67,
+      11
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "L": "chisel:glowstone1@15",
+    "N": "undergroundbiomes:igneous_stone_stairs_north@1",
+    "T": "chisel:tyrian@15",
+    "X": "chisel:tyrian@13"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "L": {
+      "variation": "15"
+    },
+    "N": {
+      "facing": "north",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
+    "T": {
+      "variation": "15"
+    },
+    "X": {
+      "variation": "13"
+    }
+  },
+  "blocks": [
+    [
+      82,
+      -71,
+      7,
+      "N",
+      "step"
+    ],
+    [
+      82,
+      -72,
+      8,
+      "N",
+      "step"
+    ],
+    [
+      82,
+      -73,
+      9,
+      "N",
+      "step"
+    ],
+    [
+      81,
+      -73,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      81,
+      -72,
+      8,
+      "X",
+      "lining"
+    ],
+    [
+      81,
+      -72,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      81,
+      -71,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -71,
+      9,
+      "B",
+      "lining"
+    ],
+    [
+      81,
+      -70,
+      8,
+      "B",
+      "lining"
+    ],
+    [
+      81,
+      -70,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      81,
+      -69,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -73,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      82,
+      -72,
+      11,
+      "B",
+      "lining"
+    ],
+    [
+      82,
+      -71,
+      11,
+      "X",
+      "lining"
+    ],
+    [
+      82,
+      -70,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -69,
+      9,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -68,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      82,
+      -67,
+      7,
+      "T",
+      "lining"
+    ],
+    [
+      83,
+      -73,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -72,
+      8,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -72,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -71,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      83,
+      -71,
+      9,
+      "L",
+      "lining"
+    ],
+    [
+      83,
+      -71,
+      10,
+      "T",
+      "lining"
+    ],
+    [
+      83,
+      -70,
+      7,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -70,
+      8,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -70,
+      9,
+      "X",
+      "lining"
+    ],
+    [
+      83,
+      -69,
+      7,
+      "L",
+      "lining"
+    ],
+    [
+      83,
+      -69,
+      8,
+      "T",
+      "lining"
+    ],
+    [
+      83,
+      -68,
+      7,
+      "X",
+      "lining"
+    ]
+  ],
+  "inventory": {
+    "undergroundbiomes:igneous_stone_stairs@1": 3,
+    "chisel:tyrian@13": 12,
+    "chisel:tyrian@15": 10,
+    "chisel:tyrian@11": 3,
+    "chisel:glowstone1@15": 2
+  },
+  "preserve": [
+    [
+      82,
+      -75,
+      10,
+      "undergroundbiomes:igneous_stone_iron_ore@1"
+    ],
+    [
+      82,
+      -74,
+      9,
+      "minecraft:dirt@0"
+    ],
+    [
+      82,
+      -74,
+      10,
+      "undergroundbiomes:igneous_stone_iron_ore@1"
+    ],
+    [
+      82,
+      -73,
+      8,
+      "minecraft:dirt@0"
+    ],
+    [
+      82,
+      -72,
+      7,
+      "minecraft:dirt@0"
+    ],
+    [
+      83,
+      -73,
+      10,
+      "undergroundbiomes:igneous_stone_mekanism_oreblock@1"
+    ],
+    [
+      83,
+      -72,
+      10,
+      "undergroundbiomes:igneous_stone_mekanism_oreblock@1"
+    ]
+  ],
+  "keep_clear": [
+    [
+      82,
+      -70,
+      7
+    ],
+    [
+      82,
+      -69,
+      7
+    ],
+    [
+      82,
+      -68,
+      7
+    ],
+    [
+      82,
+      -71,
+      8
+    ],
+    [
+      82,
+      -70,
+      8
+    ],
+    [
+      82,
+      -69,
+      8
+    ],
+    [
+      82,
+      -72,
+      9
+    ],
+    [
+      82,
+      -71,
+      9
+    ],
+    [
+      82,
+      -70,
+      9
+    ],
+    [
+      82,
+      -73,
+      10
+    ],
+    [
+      82,
+      -72,
+      10
+    ],
+    [
+      82,
+      -71,
+      10
+    ]
+  ],
+  "walk": [
+    [
+      82,
+      -71,
+      7,
+      "N",
+      13
+    ],
+    [
+      82,
+      -72,
+      8,
+      "N",
+      13
+    ],
+    [
+      82,
+      -73,
+      9,
+      "N",
+      13
+    ],
+    [
+      82,
+      -74,
+      10,
+      "I",
+      11
+    ]
+  ],
+  "notes": [
+    "The last number in each walk row gives block light at foot level. The landing belongs to the original iron vein.",
+    "Before replacing the last stair, close the side opening with graphite at (83, -73, 9). Keep the dirt under all three steps.",
+    "The overlay excludes all seven preserved blocks. The full spiral includes the iron floor as an alignment marker."
+  ]
+}
