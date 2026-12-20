@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="600" viewBox="0 0 1110 600" role="img" aria-labelledby="title desc">
+<title id="title">Gold ledge · Hatch B</title>
+<desc id="desc">North wall with a gold vein and a cross section of the landing above the cave.</desc>
+<defs><pattern id="ore" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="17" height="17" fill="#394b56"/><path d="M4 4h4v4H4zM11 12h3v3h-3z" fill="#d9eedf"/></pattern></defs>
+<rect width="1110" height="600" fill="#0d202e"/><g font-family="Helvetica,Arial,sans-serif">
+<text x="40" y="54" text-anchor="start" fill="#f0fbff" font-size="35" font-weight="700">Gold ledge</text>
+<text x="1070" y="51" text-anchor="end" fill="#83d8f9" font-size="15" font-weight="700">EAST MACHINE GALLERY    /    HATCH B</text>
+<text x="40" y="91" text-anchor="start" fill="#acc4d3" font-size="19" font-weight="400">Walk east from the floor lamp. Keep the gold above the last light and the granite under the fourth stair.</text>
+<path d="M40 112L1070 112" fill="none" stroke="#385662" stroke-width="2"/>
+<text x="48" y="150" text-anchor="start" fill="#ffc965" font-size="21" font-weight="700">North wall  ·  S5</text>
+<text x="484" y="150" text-anchor="end" fill="#83d8f9" font-size="14" font-weight="700">EAST →</text>
+<text x="133" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E78</text>
+<text x="84" y="214" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−97</text>
+<rect x="96" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="84" y="243" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−98</text>
+<rect x="96" y="224" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<text x="84" y="272" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−99</text>
+<rect x="96" y="253" width="74" height="26" rx="2" fill="#ffc965"/>
+<text x="133" y="270" text-anchor="middle" fill="#0d202e" font-size="12" font-weight="700">LAMP</text>
+<text x="84" y="301" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−100</text>
+<rect x="96" y="282" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<text x="84" y="330" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−101</text>
+<rect x="96" y="311" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="84" y="359" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−102</text>
+<rect x="96" y="340" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="84" y="388" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−103</text>
+<rect x="96" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="84" y="417" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−104</text>
+<rect x="96" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="84" y="446" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−105</text>
+<rect x="96" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="84" y="475" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−106</text>
+<rect x="96" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="210" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E79</text>
+<rect x="173" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="173" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="173" y="253" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="173" y="282" width="74" height="26" rx="2" fill="#196b9c"/>
+<rect x="173" y="311" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="173" y="340" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="173" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="173" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="173" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="173" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="287" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E80</text>
+<rect x="250" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="250" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="250" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="250" y="282" width="74" height="26" rx="2" fill="#ffc965"/>
+<text x="287" y="299" text-anchor="middle" fill="#0d202e" font-size="12" font-weight="700">LAMP</text>
+<rect x="250" y="311" width="74" height="26" rx="2" fill="#196b9c"/>
+<rect x="250" y="340" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="250" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="250" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="250" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="250" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="364" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E81</text>
+<rect x="327" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="327" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="327" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="327" y="282" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="327" y="311" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="327" y="340" width="74" height="26" rx="2" fill="#196b9c"/>
+<rect x="327" y="369" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="327" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="327" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="327" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="441" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E82</text>
+<rect x="404" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="404" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="404" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="404" y="282" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="404" y="311" width="74" height="26" rx="2" fill="#726047"/>
+<rect x="409" y="317" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="420" y="324" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="431" y="316" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="441" y="324" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="454" y="317" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="465" y="325" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="404" y="340" width="74" height="26" rx="2" fill="#726047"/>
+<rect x="409" y="346" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="420" y="353" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="431" y="345" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="441" y="353" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="454" y="346" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="465" y="354" width="7" height="7" rx="1" fill="#fcd457"/>
+<rect x="404" y="369" width="74" height="26" rx="2" fill="#ffc965"/>
+<text x="441" y="386" text-anchor="middle" fill="#0d202e" font-size="12" font-weight="700">LAMP</text>
+<rect x="404" y="398" width="74" height="26" rx="2" fill="#425c6d"/>
+<rect x="404" y="427" width="74" height="26" rx="2" fill="#384349"/>
+<rect x="404" y="456" width="74" height="26" rx="2" fill="#384349"/>
+<text x="595" y="150" text-anchor="start" fill="#ffc965" font-size="21" font-weight="700">Stair section  ·  S6</text>
+<text x="1031" y="150" text-anchor="end" fill="#83d8f9" font-size="14" font-weight="700">EAST →</text>
+<text x="680" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E78</text>
+<text x="631" y="214" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−97</text>
+<rect x="643" y="195" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<text x="631" y="243" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−98</text>
+<rect x="643" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="631" y="272" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−99</text>
+<rect x="643" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="631" y="301" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−100</text>
+<rect x="643" y="282" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="631" y="330" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−101</text>
+<rect x="643" y="311" width="74" height="26" rx="2" fill="#142e3d"/>
+<path d="M643 311h36v13h38v13h-74Z" fill="#607e93"/>
+<text x="631" y="359" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−102</text>
+<rect x="643" y="340" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<text x="631" y="388" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−103</text>
+<rect x="643" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="631" y="417" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−104</text>
+<rect x="643" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="631" y="446" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−105</text>
+<rect x="643" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="631" y="475" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−106</text>
+<rect x="643" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="757" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E79</text>
+<rect x="720" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="720" y="224" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="720" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="720" y="282" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="720" y="311" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="720" y="340" width="74" height="26" rx="2" fill="#142e3d"/>
+<path d="M720 340h36v13h38v13h-74Z" fill="#607e93"/>
+<rect x="720" y="369" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="720" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="720" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="720" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="834" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E80</text>
+<rect x="797" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="797" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="797" y="253" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="797" y="282" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="797" y="311" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="797" y="340" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="797" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<path d="M797 369h36v13h38v13h-74Z" fill="#607e93"/>
+<rect x="797" y="398" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="797" y="427" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="834" y="444" text-anchor="middle" fill="#83d8f9" font-size="12" font-weight="700">AIR</text>
+<rect x="797" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="911" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E81</text>
+<rect x="874" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="874" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="874" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="874" y="282" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="874" y="311" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="874" y="340" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="874" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="874" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<path d="M874 398h36v13h38v13h-74Z" fill="#607e93"/>
+<rect x="874" y="427" width="74" height="26" rx="2" fill="#384349"/>
+<text x="911" y="444" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">KEEP</text>
+<rect x="874" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="988" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">E82</text>
+<rect x="951" y="195" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="224" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="253" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="282" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="311" width="74" height="26" rx="2" fill="#c8dbe6"/>
+<rect x="951" y="340" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="369" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="398" width="74" height="26" rx="2" fill="#142e3d"/>
+<rect x="951" y="427" width="74" height="26" rx="2" fill="#196b9c"/>
+<rect x="951" y="456" width="74" height="26" rx="2" fill="#142e3d"/>
+<text x="949" y="475" text-anchor="middle" fill="#83d8f9" font-size="13" font-weight="700">OPEN CAVE</text>
+<text x="48" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Frame the last lamp with graphite and gold.</text>
+<text x="595" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Attach the blue landing from the side.</text>
+<path d="M40 536L1070 536" fill="none" stroke="#385662" stroke-width="2"/>
+<rect x="40" y="556" width="30" height="21" rx="2" fill="#c8dbe6"/>
+<text x="80" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Silver</text>
+<rect x="171" y="556" width="30" height="21" rx="2" fill="#425c6d"/>
+<text x="211" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Graphite</text>
+<rect x="320" y="556" width="30" height="21" rx="2" fill="#196b9c"/>
+<text x="360" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Blue</text>
+<rect x="442" y="556" width="30" height="21" rx="2" fill="#ffc965"/>
+<text x="482" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Lamp</text>
+<rect x="585" y="556" width="30" height="21" rx="2" fill="#607e93"/>
+<text x="625" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Stair</text>
+<rect x="713" y="556" width="30" height="21" rx="2" fill="#384349"/>
+<text x="753" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Granite</text>
+<rect x="887" y="556" width="30" height="21" rx="2" fill="#726047"/>
+<rect x="897" y="562" width="9" height="9" rx="1" fill="#fcd457"/>
+<text x="927" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Gold ore</text>
+</g></svg>

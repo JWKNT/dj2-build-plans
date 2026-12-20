@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the opal pass at height −101. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the gold ledge at height −105. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -46,11 +46,9 @@ Use 123 black granite stairs, 26 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Descent below the opal pass
+### Descent below the gold ledge
 
-From the lamp at the end of the opal pass, turn east toward the cave.
-
-A wider turn at height −105 takes the stair east around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
+Continue east at height −105, then turn south around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
 ### Lower return
 
@@ -218,6 +216,16 @@ Blue and silver columns mark the turn from the west landing. Head north with the
 Align the 28 new blocks at (76, −101, 5). Leave the inferium under the upper step at (77, −99, 9). Only the two lower stairs need silver supports. We walked both ways and measured 13, 12, 14, 14 block light from south to north.
 
 ![West wall and stair section through the opal pass](opal-pass.svg)
+
+### Gold ledge
+
+[Installed overlay](gold-ledge.json) · [Java structure](gold-ledge.nbt)
+
+From the opal lamp, follow the blue bands east. The two lamps halfway down sit at different heights on opposite walls. The lamp below the gold vein marks the blue landing.
+
+Align the 40 blocks at (78, −105, 5). Attach the third silver support at (80, −104, 6) from the side. Keep the granite at (81, −105, 6) intact. Fit the blue landing against a solid side before stepping out. Keep both gold blocks and the two Realmite blocks intact. We walked the stairs both ways and measured 13, 12, 14, 13, 13 block light in descent order.
+
+![North wall and the ledge above the cave](gold-ledge.svg)
 
 ### Silver stair trim
 
