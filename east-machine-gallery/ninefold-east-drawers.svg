@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
+<title id="name">Ninefold · east drawers</title>
+<desc id="detail">Face east from the central aisle. The ladder is on your left and the airlock is on your right. The 2 assigned compartments are labeled in their in-game positions.</desc>
+<rect width="1500" height="646" fill="#102230"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">East drawers</text>
+<text x="1456" y="55" font-size="18" fill="#85deef" text-anchor="end" font-weight="600">NINEFOLD    /    STORAGE</text>
+<text x="46" y="99" font-size="22" fill="#b9d0dc" text-anchor="start" font-weight="400">Face east from the center aisle. Column labels give the distance south of the hub.</text>
+<text x="46" y="152" font-size="17" fill="#ffd17d" text-anchor="start" font-weight="700">←  LADDER</text>
+<text x="1454" y="152" font-size="17" fill="#ffd17d" text-anchor="end" font-weight="700">AIRLOCK  →</text>
+<text x="130" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S13</text>
+<rect x="46" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-120,13,0" data-item="-">
+<rect x="51" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="84" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,13,1" data-item="-">
+<rect x="51" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="84" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,13,2" data-item="-">
+<rect x="132" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="165" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,13,3" data-item="-">
+<rect x="132" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="165" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="46" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,13,0" data-item="-">
+<rect x="51" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="84" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,13,1" data-item="-">
+<rect x="51" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="84" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,13,2" data-item="-">
+<rect x="132" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="165" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,13,3" data-item="-">
+<rect x="132" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="165" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="307" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S14</text>
+<rect x="223" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-120,14,0" data-item="-">
+<rect x="228" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="261" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,14,1" data-item="-">
+<rect x="228" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="261" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,14,2" data-item="-">
+<rect x="309" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="342" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,14,3" data-item="-">
+<rect x="309" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="342" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="223" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-121,14,0" data-item="-">
+<rect x="228" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="261" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,14,1" data-item="-">
+<rect x="228" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="261" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,14,2" data-item="-">
+<rect x="309" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="342" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,14,3" data-item="-">
+<rect x="309" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="342" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="484" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S15</text>
+<rect x="400" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-120,15,0" data-item="-">
+<rect x="405" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="438" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,15,1" data-item="-">
+<rect x="405" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="438" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,15,2" data-item="-">
+<rect x="486" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="519" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,15,3" data-item="-">
+<rect x="486" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="519" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="400" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,15,0" data-item="-">
+<rect x="405" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="438" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,15,1" data-item="-">
+<rect x="405" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="438" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,15,2" data-item="-">
+<rect x="486" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="519" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,15,3" data-item="-">
+<rect x="486" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="519" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="661" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S16</text>
+<rect x="577" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-120,16,0" data-item="-">
+<rect x="582" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="615" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,16,1" data-item="-">
+<rect x="582" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="615" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,16,2" data-item="-">
+<rect x="663" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="696" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,16,3" data-item="-">
+<rect x="663" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="696" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="577" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,16,0" data-item="-">
+<rect x="582" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="615" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,16,1" data-item="-">
+<rect x="582" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="615" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,16,2" data-item="-">
+<rect x="663" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="696" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,16,3" data-item="-">
+<rect x="663" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="696" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="838" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S17</text>
+<rect x="754" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-120,17,0" data-item="-">
+<rect x="759" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="792" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,17,1" data-item="-">
+<rect x="759" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="792" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,17,2" data-item="-">
+<rect x="840" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="873" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,17,3" data-item="-">
+<rect x="840" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="873" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="754" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,17,0" data-item="-">
+<rect x="759" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="792" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,17,1" data-item="-">
+<rect x="759" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="792" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,17,2" data-item="-">
+<rect x="840" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="873" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,17,3" data-item="-">
+<rect x="840" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="873" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="1015" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S18</text>
+<rect x="931" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-120,18,0" data-item="-">
+<rect x="936" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="969" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,18,1" data-item="-">
+<rect x="936" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="969" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,18,2" data-item="-">
+<rect x="1017" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1050" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,18,3" data-item="-">
+<rect x="1017" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1050" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="931" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,18,0" data-item="-">
+<rect x="936" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="969" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,18,1" data-item="-">
+<rect x="936" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="969" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,18,2" data-item="-">
+<rect x="1017" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1050" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,18,3" data-item="-">
+<rect x="1017" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1050" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="1192" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S19</text>
+<rect x="1108" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-120,19,0" data-item="-">
+<rect x="1113" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1146" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,19,1" data-item="-">
+<rect x="1113" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1146" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,19,2" data-item="-">
+<rect x="1194" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1227" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,19,3" data-item="-">
+<rect x="1194" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1227" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="1108" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,19,0" data-item="-">
+<rect x="1113" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1146" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,19,1" data-item="-">
+<rect x="1113" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1146" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,19,2" data-item="-">
+<rect x="1194" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1227" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,19,3" data-item="-">
+<rect x="1194" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1227" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<text x="1369" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S20</text>
+<rect x="1285" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
+<g data-position="83,-120,20,0" data-item="-">
+<rect x="1290" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1323" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,20,1" data-item="-">
+<rect x="1290" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1323" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,20,2" data-item="-">
+<rect x="1371" y="211" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1404" y="246" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-120,20,3" data-item="-">
+<rect x="1371" y="288" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1404" y="323" width="11" height="3" fill="#395467"/>
+</g>
+<rect x="1285" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
+<g data-position="83,-121,20,0" data-item="-">
+<rect x="1290" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1323" y="414" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,20,1" data-item="-">
+<rect x="1290" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
+<rect x="1323" y="491" width="11" height="3" fill="#395467"/>
+</g>
+<g data-position="83,-121,20,2" data-item="thermalfoundation:material@771">
+<rect x="1371" y="379" width="77" height="73" rx="6" fill="#195058"/>
+<text x="1409.5" y="421.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Sulfur</text>
+</g>
+<g data-position="83,-121,20,3" data-item="minecraft:porkchop@0">
+<rect x="1371" y="456" width="77" height="73" rx="6" fill="#195058"/>
+<text x="1409.5" y="489.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Raw</text>
+<text x="1409.5" y="507.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">porkchop</text>
+</g>
+<path d="M46 564 H1454" stroke="#395467" stroke-width="2"/>
+<text x="47" y="610" font-size="19" fill="#f4f8ff" text-anchor="start" font-weight="700">Slot order</text>
+<text x="166" y="610" font-size="19" fill="#b9d0dc" text-anchor="start" font-weight="400">0 over 1 on the left, 2 over 3 on the right.</text>
+<text x="1454" y="610" font-size="19" fill="#b9d0dc" text-anchor="end" font-weight="400">Dark slots stay locked until a new drop needs a home.</text>
+</g></svg>

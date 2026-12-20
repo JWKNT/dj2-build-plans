@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
 <title id="name">Ninefold · west drawers</title>
-<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 36 assigned compartments are labeled in their in-game positions.</desc>
+<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 40 assigned compartments are labeled in their in-game positions.</desc>
 <rect width="1500" height="646" fill="#102230"/>
 <g font-family="Helvetica, Arial, sans-serif">
 <text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">West drawers</text>
@@ -36,9 +36,10 @@
 <rect x="51" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
 <rect x="84" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
 </g>
-<g data-position="77,-121,20,2" data-item="-">
-<rect x="132" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="165" y="414" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-121,20,2" data-item="minecraft:skull@2">
+<rect x="132" y="379" width="77" height="73" rx="6" fill="#195058"/>
+<text x="170.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle">Zombie</text>
+<text x="170.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle">head</text>
 </g>
 <g data-position="77,-121,20,3" data-item="-">
 <rect x="132" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
@@ -54,13 +55,15 @@
 <rect x="228" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
 <rect x="261" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
 </g>
-<g data-position="77,-120,19,2" data-item="-">
-<rect x="309" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="342" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,19,2" data-item="thaumcraft:brain@0">
+<rect x="309" y="211" width="77" height="73" rx="6" fill="#195058"/>
+<text x="347.5" y="244.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Zombie</text>
+<text x="347.5" y="262.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">brain</text>
 </g>
-<g data-position="77,-120,19,3" data-item="-">
-<rect x="309" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="342" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,19,3" data-item="minecraft:skull@4">
+<rect x="309" y="288" width="77" height="73" rx="6" fill="#195058"/>
+<text x="347.5" y="321.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Creeper</text>
+<text x="347.5" y="339.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">head</text>
 </g>
 <rect x="223" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
 <g data-position="77,-121,19,0" data-item="minecraft:feather@0">
@@ -76,9 +79,10 @@
 <text x="347.5" y="412" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">White</text>
 <text x="347.5" y="430" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">wool</text>
 </g>
-<g data-position="77,-121,19,3" data-item="-">
-<rect x="309" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="342" y="491" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-121,19,3" data-item="divinerpg:corrupted_shards@0">
+<rect x="309" y="456" width="77" height="73" rx="6" fill="#195058"/>
+<text x="347.5" y="489.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Corrupted</text>
+<text x="347.5" y="507.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">shards</text>
 </g>
 <text x="484" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S18</text>
 <rect x="400" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
@@ -314,5 +318,5 @@
 <path d="M46 564 H1454" stroke="#395467" stroke-width="2"/>
 <text x="47" y="610" font-size="19" fill="#f4f8ff" text-anchor="start" font-weight="700">Slot order</text>
 <text x="166" y="610" font-size="19" fill="#b9d0dc" text-anchor="start" font-weight="400">0 over 1 on the left, 2 over 3 on the right.</text>
-<text x="1454" y="610" font-size="19" fill="#b9d0dc" text-anchor="end" font-weight="400">Dark slots and the entire east wall are locked for future drops.</text>
+<text x="1454" y="610" font-size="19" fill="#b9d0dc" text-anchor="end" font-weight="400">Dark slots stay locked until a new drop needs a home.</text>
 </g></svg>

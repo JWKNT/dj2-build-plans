@@ -664,15 +664,22 @@ Both doors were opened, closed and checked in place. Cross one at a time. The do
 
 **The masher can kill a player even with all nine work lights on.** The gallery switch controls the lamps only. Mobs already inside can survive a lighting change.
 
-Service the drawers from the gallery. Keep the inner door shut to service the chests. The three levers listed below are inside the chamber. Do not enter for a routine check. Before anyone crosses the collection path, arrange a shutdown, turn on the work lights, confirm the chamber is clear and verify that both fans and the masher have stopped. The conveyors can still move you.
+Service the drawers from the gallery. Keep the inner door shut to service the chests. The four levers listed below are inside the chamber. Do not enter for a routine check. Before anyone crosses the collection path, arrange a shutdown, turn on the work lights, confirm the chamber is clear and verify that both fans and the masher have stopped. The conveyors can still move you.
 
 | Machine | Lever offset from the controller floor tile (east, up, south) |
 |---|---|
-| Masher, just west of the entrance | (78, −120, 25) |
-| West fan | (76, −120, 29) |
-| East fan | (84, −120, 29) |
+| Masher, immediately west of the landing | (79, −120, 25) |
+| North fan | (84, −120, 26) |
+| Center fan | (84, −120, 29) |
+| South fan | (84, −120, 32) |
 
-See the [equipment layout](ninefold-equipment.svg) for the belt directions.
+[Production survey](ninefold-live.json) · [Machine structure](ninefold-live.nbt)
+
+![Fan positions, northbound collection lane and entrance](ninefold-live.svg)
+
+All three fans blow west from E85. Their levers sit one tile west and one higher. The eight conveyors run north at E79 from S33 through S26. The masher faces south at E79 S25. The empty landing at E80 S25 is only one tile from the blades. The drawing shows direction. Check installed upgrades separately.
+
+The machine structure starts at (79, −122, 25). It records the sixteen machine, conveyor and lever positions without the active soil. Use it for inspection only. Never paste it over the operating room.
 
 At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above the workbench. Follow the east road between the fires to the blue gable. Take hatch B down to the bottom landing, closing the hatch behind you. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
 
@@ -681,21 +688,21 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 | Task | Where to go | What to check |
 |---|---|---|
 | [Work lights](#ninefold-lighting-control) | Face the closed airlock from the drawer aisle. Look up above the left gold lamp. | Both levers off for production. Turn on the gallery lever for work lighting. |
-| Refill bottles | Turn right to the west chest | Add empty glass bottles. A hidden line also takes empties from witch drops. |
+| Refill bottles | Face west, third drawer from the ladder, lower row | Use the bottom right glass bottle slot. Keep both doors closed. |
 | Collect loot and filled bottles | Main ME terminal | Keep the farm bus on Extract Only. Depositing glass bottles at the terminal will leave them upstairs. |
 | Check for new drops | Turn left to the east chest | Take out rare and enchanted items. Keep personal gear out of this chest. |
 | Assign a new stackable drop | [Drawer map](#drawer-assignments) | Check for an existing slot first. Use one sample in one free slot, then verify both locks and the void upgrade. |
 | Check excess XP | [Tank circuit](#xp-service-line) | Watch the first full cycle. The drain should open at 16,000 mB and stop as the level falls. |
 
-**Production confirmed.** The gallery count rose by one XP bottle and two string in 44 seconds after the east fan upgrade. The owner subsequently reported that a fan or conveyor now covers every spot. The equipment drawing predates that adjustment. Preserve the current floor and check the live controls before service.
+**Production confirmed.** The gallery received arrows, bones, rotten flesh and solid XP after the fan layout changed. Inspect from the drawer aisle. The old two-fan drawings describe the first installation.
 
-The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The XP drain passed its power test with an empty tank. Verify that it closes again after a full tank drains below the threshold. The 32 drawers have 36 distinct assignments and 92 locked openings for future samples.
+The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The XP drain passed its power test with an empty tank. Verify that it closes again after a full tank drains below the threshold. The 32 drawers have 42 distinct assignments and 86 locked openings for future samples.
 
 ### East fan passage
 
 **Built** · [Treads, cuts and lighting](ninefold-rear.json) · [Java structure](ninefold-rear.nbt)
 
-The east fan held all three width upgrades on reopening. Its airflow covers E79–83 and S26–32 at foot height. The blue panel is back in place. From the bottom of B, climb one step east and turn south at the first recessed lamp. Follow the lighted steps over the ore to the blue panel. Keep the silver lever support in place.
+The original single east fan carried three width upgrades. The later three-fan refit moved the center fan into the former access panel. Leave the machines and their supports intact. The original passage drawing shows the approach only.
 
 The structure includes air for the path. Use it as a reference only. Do not paste it into the active farm. The fan, its cover, the drawers and the floor underneath the passage are outside the edit list.
 
@@ -705,7 +712,7 @@ The structure includes air for the path. Use it as a reference only. Do not past
 
 [Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
 
-The chamber is active. The ceiling starts at (76, −117, 25). Nine lamps sit over the centers of nine three-by-three squares. Before the latest conveyor adjustment, the survey counted 62 cursed earth tiles, eight dirt tiles, ten entity conveyors and one open landing. Block light at foot height ranged from 0 to 3 across all 81 positions. The structures show the original construction. Never paste them over the active bed.
+The chamber is active. The ceiling starts at (76, −117, 25). Nine lamps sit over the original three-by-three grid. The new production bed uses 44 cursed earth tiles east of the collection lane, with foot light from 0 to 3. The original ceiling and wall drawings predate the equipment change.
 
 ![Ninefold ceiling and material quantities](ninefold.svg)
 
@@ -717,11 +724,9 @@ The combined structure starts at (75, −122, 24). It includes the same 81 ceili
 
 ### Ninefold equipment
 
-[Machine positions and settings](ninefold-equipment.json) · [Structure reference](ninefold-equipment.nbt)
+[Current controls and equipment](#ninefold-service-guide) · [Storage settings and original machinery](ninefold-equipment.json) · [Original structure](ninefold-equipment.nbt)
 
-The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The west fan covers the middle row. The east fan now pushes west across seven rows at foot height. Two runs of three Immersive Engineering belts sit on the dirt at E82 and feed that row. Aim S26–28 south and S30–32 north. Leave S25, S29 and S33 clear at E82. Check belt type and direction by hand after using the structure reference. Mobs on the remaining dirt can still wander. Keep both doors shut between crossings.
-
-The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights off during production.
+Use the [live machine map](ninefold-live.svg) for the chamber. The original structure and its two-fan conveyor layout are retained for reference. Do not use them to locate controls. The sorter and bottle return remain in service.
 
 #### Overhead sorting line
 
@@ -735,15 +740,21 @@ All six pieces of rotten flesh in the routing test reached their drawer. One blo
 
 ![West drawers viewed from the center aisle](ninefold-drawers.svg)
 
-Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler at the west iron chest inside the airlock.
+Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler through the bottom right slot of the glass bottle drawer.
 
-The west bank has 36 distinct assignments. All 32 drawers have void upgrades and locks on both occupied and empty slots. The remaining 92 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
+The 32 drawers have 42 different assignments, 40 on the west wall and two on the east. Each drawer has both locks and a void upgrade. The remaining 86 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
+
+![East drawers from the center aisle](ninefold-east-drawers.svg)
+
+Face east with the ladder on your left. At S20, height −121, the right column holds sulfur over raw porkchops.
 
 Face west to read this chart. The two hearts share the right column at S18. The Heart of Diamond is a Stoneling drop from Quark.
 
 | South | Height | Top left | Bottom left | Top right | Bottom right |
 | --- | --- | --- | --- | --- | --- |
-| 19 | −121 | Feather | Leather | White wool | Locked spare |
+| 20 | −121 | XP bottle | Locked spare | Zombie head | Locked spare |
+| 19 | −120 | Locked spare | Locked spare | Zombie brain | Creeper head |
+| 19 | −121 | Feather | Leather | White wool | Corrupted shards |
 | 18 | −120 | Arlemite ingot | Realmite ingot | Rupee ingot | Diamond |
 | 18 | −121 | Tongue of Dog | Skeleton skull | Red Heart | Heart of Diamond |
 | 17 | −120 | Basalz Rod | Pulverized Obsidian | Blitz Rod | Niter |
@@ -759,7 +770,7 @@ After reopening the servo, the filter accepted new and worn samples of each type
 
 A second itemduct at (82, −120, 22) takes plain, undamaged golden pickaxes from the east side of the iron chest. Fit its basic servo on the **west** arm and allow only a fresh golden pickaxe. Match damage and NBT. Set redstone control to Ignored after verifying the allowlist. Its only outlet leads down into the existing trash can.
 
-For service, first check that the east drawer bank is empty. Temporarily lift the oak trim at (82, −120, 21) and refit it after checking the servo. Keep the oil ore below and the overhead sorter untouched. The reopened filter accepted the fresh pick and rejected worn, named and enchanted picks, a diamond pick, a bone and a gold ingot.
+For service, first check the contents of the east drawer bank and preserve its assignments. Temporarily lift the oak trim at (82, −120, 21) and refit it after checking the servo. Keep the oil ore below and the overhead sorter untouched. The reopened filter accepted the fresh pick and rejected worn, named and enchanted picks, a diamond pick, a bone and a gold ingot.
 
 ![Sorting and XP routes viewed from the chamber](ninefold-sorting.svg)
 
@@ -775,11 +786,11 @@ The original third piece of dust formed a corner against the comparator and supp
 
 #### Bottle pickup
 
-Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. To refill, enter the airlock from the drawer aisle and close the outer door. Keep the inner door shut. Turn right to reach the west iron chest. A fresh check after the transfer test found one full stack of 64 empty glass bottles there. Return through the outer door and close it behind you.
+Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. For refills, stay in the drawer aisle facing west. Find the third column from the ladder at S15. Use the lower drawer, bottom right quadrant (slot 3, counting from zero). Check the empty glass bottle icon first. The return servo drew all 48 empties from this drawer in batches of eight, and filled bottles reached the XP drawer at S20. Leave both doors closed.
 
 Run two itemducts at E77, height −121. Install the hidden duct at S21 against the drawer first, then the one at S22 above the chest. Fit a basic servo on the lower face of the S22 duct. Exclude empty glass bottles before setting redstone control to Ignored. The servo tests passed for both bottle types. Keep the east trash filter separate.
 
-The first filled bottle reached slot 0 of the framed drawer at (77, −121, 20). The ME count increased by one and all 48 empty bottles stayed in the chest. Both drawer locks and the void upgrade are in place. Keep the other three slots unassigned until needed.
+The first filled bottle reached slot 0 of the framed drawer at (77, −121, 20). The ME count increased by one and all 48 empty bottles stayed in the chest. Both drawer locks and the void upgrade are in place. Keep the zombie head in slot 2 and the two bottom slots locked.
 
 #### Empty bottle return
 
@@ -791,7 +802,7 @@ Witch drops supplement the refill chest. Behind the third west drawer, place a b
 
 Select north and east for automatic input, west for XP and east for automatic output. The test bottle left the drawer and raised the input from 15 to 16. The chest held 64 empties throughout both checks. Leave the solid separator at E77, height −122, S21 intact to keep the two lines apart.
 
-![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
+[Original two-fan layout before activation](ninefold-equipment.svg)
 
 ### Ninefold lighting control
 

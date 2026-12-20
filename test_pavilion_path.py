@@ -230,8 +230,8 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
         items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
         self.assertEqual(len(set(items)), len(items))
-        self.assertEqual(len(items), 36)
-        self.assertIn([77, -121, 19, ['minecraft:feather@0', 'minecraft:leather@0', 'minecraft:wool@0', '-']], drawers['templates'])
+        self.assertEqual(len(items), 42)
+        self.assertIn([77, -121, 19, ['minecraft:feather@0', 'minecraft:leather@0', 'minecraft:wool@0', 'divinerpg:corrupted_shards@0']], drawers['templates'])
         self.assertIn([77, -120, 17, ['thermalfoundation:material@2052', 'thermalfoundation:material@770', 'thermalfoundation:material@2050', 'thermalfoundation:material@772']], drawers['templates'])
         self.assertIn([77, -121, 17, ['mysticalagriculture:crafting@0', 'minecraft:torch@0', 'divinerpg:terran_shards@0', 'divinerpg:ender_shards@0']], drawers['templates'])
         self.assertIn([77, -121, 18, ['bewitchment:tongue_of_dog@0', 'minecraft:skull@0', 'bhc:red_heart@0', 'quark:diamond_heart@0']], drawers['templates'])
@@ -253,7 +253,7 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual(route, [(77, -122, 22), (77, -121, 22), (77, -121, 21), (77, -121, 20)])
         self.assertEqual([cells[p] for p in route[:3]], ['B0', 'I0', 'I0'])
         self.assertIn([*route[3], 'EF'], self.read('reliquary')['blocks'])
-        expected = ['minecraft:experience_bottle@0', '-', '-', '-']
+        expected = ['minecraft:experience_bottle@0', '-', 'minecraft:skull@2', '-']
         self.assertIn([*route[3], expected], a['settings']['drawer_bank']['templates'])
 
 
