@@ -16,11 +16,11 @@ class LowerFlights(unittest.TestCase):
         self.assertIn(".ore.lead.", s["palette"]["P"])
         self.assertEqual(s["properties"]["P"], {"type": "black_granite"})
         self.assertEqual(b[153][:3], [83, -105, 6])
-        self.assertEqual(b[163][:3], [80, -110, 11])
-        self.assertEqual(b[178], [82, -122, 10, "R", "preserve"])
+        self.assertEqual(b[164][:3], [80, -110, 12])
+        self.assertEqual(b[180], [82, -122, 10, "R", "preserve"])
         reserved = {(x, h+j, z) for x, h, z, c, role in b[131:-3]
                     for j in range(-1 if role == "step" else 0, 4)}
-        self.assertEqual(len(reserved), 47 * 4 + 30)
+        self.assertEqual(len(reserved), 49 * 4 + 30)
         for name in ("pilot", "reliquary-feed", "riser-chamber", "lower-return",
                      "landing", "passage", "quartz-pass", "ladder-arch"):
             plan = read(name + ".json")

@@ -332,7 +332,7 @@ class ServiceHatch(unittest.TestCase):
         route = deep['treads']
         self.assertEqual(route[0], [80, 0, 6, None])
         self.assertEqual(route[-1], [80, -123, 10, None])
-        self.assertEqual(len(route), 181)
+        self.assertEqual(len(route), 183)
         self.assertEqual(len(stair['blocks']), len(route))
         height = 0
         offset = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}
@@ -372,8 +372,8 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(cuts, stair['remove_from_deck'])
         self.assertEqual(stair['replace_after_enclosing'], deep['replace_after_enclosing'])
         self.assertTrue(space.isdisjoint(tuple(r[:3]) for r in read(deep['access'])['blocks']))
-        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'I', 'P', 'R', 'G'])
-        for code, n in [('B', 26), ('L', 27)]:
+        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'I', 'P', 'G', 'R', 'G'])
+        for code, n in [('B', 27), ('L', 27)]:
             self.assertEqual(sum(r[3] == code and r[4] == 'landing' for r in stair['blocks']), n)
             self.assertEqual(stair['inventory'][stair['palette'][code]], n)
         raw = gzip.decompress((SITE / 'spiral.nbt').read_bytes())

@@ -38,17 +38,17 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the gold ledge at height −105. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the silver room at height −105. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
-Use 123 black granite stairs, 26 blue Tyrian blocks and 27 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Keep the natural iron at height −74, lead at −94 and Realmite at −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
+Use 123 black granite stairs, 27 blue Tyrian blocks and 27 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Keep the natural iron at height −74, lead at −94 and Realmite at −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Descent below the gold ledge
+### Proposed descent below the silver room
 
-Continue east at height −105, then turn south around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
+Turn south under the glass. Keep the granite at (84, −106, 10) as a flat tread and the block at (84, −107, 11) as support for the next stair. Both protect hanging roots. Turn west at south 12 to skirt the lower ladder enclosure. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
 ### Lower return
 
@@ -226,6 +226,16 @@ From the opal lamp, follow the blue bands east. The two lamps halfway down sit a
 Align the 40 blocks at (78, −105, 5). Attach the third silver support at (80, −104, 6) from the side. Keep the granite at (81, −105, 6) intact. Fit the blue landing against a solid side before stepping out. Keep both gold blocks and the two Realmite blocks intact. We walked the stairs both ways and measured 13, 12, 14, 13, 13 block light in descent order.
 
 ![North wall and the ledge above the cave](gold-ledge.svg)
+
+### Silver room
+
+[Installed overlay](silver-room.json) · [Java structure](silver-room.nbt)
+
+Step east from the gold ledge onto the floor lamp. The three glass panels overhead point south. Follow them to the next floor lamp. The silver vein fills the southwest corner between two silver Tyrian blocks.
+
+Align the 41 blocks at (83, −105, 5). Install the three ceiling lights before the glass. We walked the route both ways and checked all eight floor tiles. Block light ranged from 13 to 14.
+
+![Floor, ceiling and silver corner](silver-room.svg)
 
 ### Silver stair trim
 
