@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Deck and entrance built** · Two machine rows reserved · Revision 2
+**Deck, entrance and frame built** · Two machine rows reserved · Revision 3
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -14,9 +14,21 @@ The 11 × 13 deck sits one block below the service walk. Three black granite sta
 
 [Java 1.12.2 structure](structure.nbt) · Align its northwest bottom corner at E7, level −7, S6. It contains the 143 floor tiles, 41 guard blocks, three stairs and one graphite support beneath the old rail at E7 S16. The structure omits machines and wiring.
 
-The room uses 83 graphite, 49 silver and 36 blue Tyrian blocks, 17 Neon lights and three black granite stairs. Apply this revision after Twin Lights. Remove the three old graphite blocks at E7, level −5, S11–13 only after the new guard and steps are in place. Keep the relay support and both lamps.
+The deck and guard use 83 graphite, 49 silver and 36 blue Tyrian blocks, 17 Neon lights and three black granite stairs. Apply this revision after Twin Lights. Remove the three old graphite blocks at E7, level −5, S11–13 only after the new guard and steps are in place. Keep the relay support and both lamps.
 
-The middle landing at E7 S12 has two blocks of headroom beneath the MV relay. Walk through without jumping. The other 104 walking positions have at least three blocks of headroom. Measured block light ranges from 10 to 14. Keep the three entrance lanes open when adding machinery.
+The middle landing at E7 S12 has two blocks of headroom beneath the MV relay. Walk through without jumping. The other 104 walking positions have at least three blocks of headroom. Before the frame was added, block light ranged from 10 to 14. Keep the three entrance lanes open when adding machinery.
+
+## Daybreak
+
+![East face and side elevations with block counts](frame.svg)
+
+[Frame coordinates](frame.json) · [Java 1.12.2 frame](frame.nbt)
+
+Apply the frame after the deck. The structure starts at E9, level −5, S6 relative to the hub floor. Its 69 blocks sit above the guard. Both side beams start under the hub and join the outer span. Ten Neon lights pick out the two side openings, the posts and the line above the sunrise view.
+
+The center opening looks east across seven columns, S9–15. Keep three clear blocks above the rail through that opening. On the north side, the MV wire passes under the top beam. Leave its diagonal route clear and preserve the fuel connection at E12 S6.
+
+After installation the 105 walking positions measured 10–14 block light. The 22 exposed upper faces measured 10–14.
 
 ## Processing
 
