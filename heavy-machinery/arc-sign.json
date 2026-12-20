@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "revision": 1,
+  "status": "Built",
+  "bounds": [
+    [
+      47,
+      2,
+      -5
+    ],
+    [
+      47,
+      2,
+      -5
+    ]
+  ],
+  "palette": {
+    "A": "minecraft:wall_sign@3"
+  },
+  "blocks": [
+    [
+      47,
+      2,
+      -5,
+      "A",
+      "sign"
+    ]
+  ],
+  "support": [
+    47,
+    2,
+    -6
+  ],
+  "facing": "south",
+  "lines": [
+    "ARC FURNACE",
+    "Output -->",
+    "Rear access",
+    "Next gap -->"
+  ]
+}

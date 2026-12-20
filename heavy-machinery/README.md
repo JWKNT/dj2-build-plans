@@ -119,3 +119,23 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +9
 
 ![Layer 9](layer-9.svg)
+
+## Twin beams above the road
+
+[38 blocks](gantry.json) · [Java structure](gantry.nbt)
+
+Count east 49 and 53 from the controller. Each beam runs from north 5 to south 5 at level +8, between the existing headers. Leave the three columns between the beams clear for the insulated MV line. Check the actual wire sag before installing either bracket.
+
+Both beams use this elevation, looking west with north on the right. Each character represents one block. The brackets hang over the outer aisles, leaving seven blocks of headroom across the seven central lanes.
+
+```
++8  SSBBSLSBBSS
++7  EB       BE
++6  EL       LE
+```
+
+For the pair, cut 12 silver (S), 12 blue (B) and 8 graphite (E) Tyrian blocks. Fit six neon glowstone lamps (L). Build inward from both headers, close the center with a lamp, then hang the brackets from the underside. The structure omits the staging, wires and headers.
+
+Both beams are in place. The crew checked all three furnace spans and all five press spans. The road from east 46 through 56 has seven clear lanes. The closest sampled gap to the wire was 1.06 blocks.
+
+The [furnace sign](arc-sign.json) sits on the south face of the graphite pillar at east 47, level +2, north 6. The [sign template](arc-sign.nbt) includes the lettering. Keep the gap to its right open for rear access.
