@@ -1,0 +1,244 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      -122,
+      9
+    ],
+    [
+      81,
+      -119,
+      10
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "E": "undergroundbiomes:igneous_stone_stairs_east@1",
+    "L": "chisel:glowstone1@15",
+    "T": "chisel:tyrian@15",
+    "X": "chisel:tyrian@13"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "E": {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
+    "L": {
+      "variation": "15"
+    },
+    "T": {
+      "variation": "15"
+    },
+    "X": {
+      "variation": "13"
+    }
+  },
+  "blocks": [
+    [
+      79,
+      -122,
+      9,
+      "X",
+      "frame"
+    ],
+    [
+      79,
+      -121,
+      9,
+      "B",
+      "frame"
+    ],
+    [
+      79,
+      -120,
+      9,
+      "L",
+      "frame"
+    ],
+    [
+      79,
+      -119,
+      9,
+      "T",
+      "frame"
+    ],
+    [
+      79,
+      -119,
+      10,
+      "B",
+      "frame"
+    ],
+    [
+      80,
+      -119,
+      10,
+      "T",
+      "frame"
+    ],
+    [
+      81,
+      -122,
+      9,
+      "X",
+      "frame"
+    ],
+    [
+      81,
+      -122,
+      10,
+      "E",
+      "step"
+    ],
+    [
+      81,
+      -121,
+      9,
+      "B",
+      "frame"
+    ],
+    [
+      81,
+      -119,
+      9,
+      "T",
+      "frame"
+    ]
+  ],
+  "inventory": {
+    "chisel:tyrian@13": 2,
+    "chisel:tyrian@11": 3,
+    "chisel:glowstone1@15": 1,
+    "chisel:tyrian@15": 3,
+    "undergroundbiomes:igneous_stone_stairs@1": 1
+  },
+  "preserve": [
+    [
+      81,
+      -120,
+      9,
+      "chisel:glowstone1@15"
+    ],
+    [
+      81,
+      -123,
+      10,
+      "minecraft:stone@1"
+    ],
+    [
+      82,
+      -122,
+      10,
+      "undergroundbiomes:igneous_stone_divinerpg_realmite_ore@1"
+    ],
+    [
+      80,
+      -123,
+      10,
+      "undergroundbiomes:igneous_stone@1"
+    ]
+  ],
+  "foot_light": [
+    [
+      82,
+      -122,
+      10,
+      14
+    ],
+    [
+      81,
+      -122,
+      10,
+      13
+    ],
+    [
+      80,
+      -123,
+      10,
+      12
+    ],
+    [
+      79,
+      -123,
+      10,
+      12
+    ]
+  ],
+  "keep_clear": [
+    [
+      79,
+      -122,
+      10
+    ],
+    [
+      79,
+      -121,
+      10
+    ],
+    [
+      79,
+      -120,
+      10
+    ],
+    [
+      80,
+      -122,
+      10
+    ],
+    [
+      80,
+      -121,
+      10
+    ],
+    [
+      80,
+      -120,
+      10
+    ],
+    [
+      81,
+      -121,
+      10
+    ],
+    [
+      81,
+      -120,
+      10
+    ],
+    [
+      81,
+      -119,
+      10
+    ],
+    [
+      82,
+      -121,
+      10
+    ],
+    [
+      82,
+      -120,
+      10
+    ],
+    [
+      82,
+      -119,
+      10
+    ]
+  ],
+  "notes": [
+    "The lamp east of the ladder is already included in the pilot shaft. Match it to the west.",
+    "Count the last step only once. It also appears in the complete stair reference."
+  ]
+}

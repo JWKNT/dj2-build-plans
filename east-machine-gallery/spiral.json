@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "The first 83 positions are open through the ore bend. Use the south ladder for the lower gallery.",
+  "status": "Walk from the deck through position 88. Positions 166–168 open from below. Use the south ladder between them.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -25,7 +25,8 @@
     "N": "undergroundbiomes:igneous_stone_stairs_north@1",
     "B": "chisel:tyrian@11",
     "L": "chisel:glowstone1@15",
-    "G": "undergroundbiomes:igneous_stone@1"
+    "G": "undergroundbiomes:igneous_stone@1",
+    "R": "undergroundbiomes:igneous_stone_divinerpg_realmite_ore@1"
   },
   "properties": {
     "E": {
@@ -60,11 +61,14 @@
     },
     "G": {
       "type": "black_granite"
+    },
+    "R": {
+      "type": "black_granite"
     }
   },
   "inventory": {
     "undergroundbiomes:igneous_stone_stairs@1": 123,
-    "chisel:tyrian@11": 23,
+    "chisel:tyrian@11": 22,
     "chisel:glowstone1@15": 21
   },
   "blocks": [
@@ -1234,8 +1238,8 @@
       82,
       -122,
       10,
-      "B",
-      "landing"
+      "R",
+      "preserve"
     ],
     [
       81,
@@ -3831,7 +3835,8 @@
   ],
   "notes": [
     "Coordinates refer to the bottom of each block. Stairs face uphill. Keep the first and last flat blocks in place.",
-    "Install support and fall protection before exposing any opening. Retain the ladder, hatch and hillside arch. Check light at every tread and add wall lighting as necessary."
+    "Install support and fall protection before exposing any opening. Retain the ladder, hatch and hillside arch. Check light at every tread and add wall lighting as necessary.",
+    "The Realmite corner and granite exit remain in place. Use the natural support below the final stair."
   ],
   "walked_upper": [
     [

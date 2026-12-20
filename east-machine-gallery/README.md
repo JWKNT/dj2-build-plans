@@ -38,13 +38,19 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open through the ore bend.** The first 83 walking positions are in place. The south ladder remains the way to the lower gallery.
+**Use the south ladder between flights.** The upper stair reaches the ladder crossing at height −64. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
-Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners all the way down. Measure each flight in the world and supplement the corners with wall lights wherever needed.
+Use 123 black granite stairs, 22 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners until the final Realmite landing. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Replace the lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
+
+### Lower return
+
+[Installed frame and foot lighting](lower-return.json) · [Java structure](lower-return.nbt)
+
+At the bottom of the ladder, turn east for the first stair. A vein of Realmite forms the floor and continues up the wall. Leave it in place. The stair sits directly on the original granite. The blue jambs flank the ladder, each with a lattice light and a silver cap. There are three blocks of headroom above each of the last three walking positions.
 
 ### Hillside turn
 

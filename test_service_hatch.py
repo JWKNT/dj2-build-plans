@@ -352,7 +352,7 @@ class ServiceHatch(unittest.TestCase):
                     type='black_granite', half='bottom', facing=facing, shape='straight'))
                 height -= 1
             else:
-                self.assertIn(row[3], 'BLG')
+                self.assertIn(row[3], 'BLGR')
         self.assertEqual(height, -123)
         space = {(x, h+j, z) for x, h, z, _ in route for j in range(4)}
         self.assertEqual(len(space), len(route)*4)
@@ -364,8 +364,8 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(cuts, stair['remove_from_deck'])
         self.assertEqual(stair['replace_after_enclosing'], deep['replace_after_enclosing'])
         self.assertTrue(space.isdisjoint(tuple(r[:3]) for r in read(deep['access'])['blocks']))
-        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'G'])
-        for code, n in [('B', 23), ('L', 21)]:
+        self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'R', 'G'])
+        for code, n in [('B', 22), ('L', 21)]:
             self.assertEqual(sum(r[3] == code and r[4] == 'landing' for r in stair['blocks']), n)
             self.assertEqual(stair['inventory'][stair['palette'][code]], n)
         raw = gzip.decompress((SITE / 'spiral.nbt').read_bytes())
