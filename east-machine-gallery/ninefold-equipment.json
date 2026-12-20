@@ -398,6 +398,20 @@
     [
       77,
       -121,
+      21,
+      "I0",
+      "bottle pickup"
+    ],
+    [
+      77,
+      -121,
+      22,
+      "I0",
+      "bottle pickup"
+    ],
+    [
+      77,
+      -121,
       23,
       "W9",
       "XP"
@@ -1012,11 +1026,6 @@
       22
     ],
     [
-      77,
-      -121,
-      22
-    ],
-    [
       80,
       -122,
       25
@@ -1104,6 +1113,17 @@
             "actuallyadditions:item_solidified_experience@0",
             "minecraft:iron_ingot@0"
           ]
+        ],
+        [
+          77,
+          -121,
+          20,
+          [
+            "minecraft:experience_bottle@0",
+            "-",
+            "-",
+            "-"
+          ]
         ]
       ]
     },
@@ -1150,6 +1170,38 @@
         ],
         "side": "east",
         "redstone": "ignored"
+      },
+      "bottle_export": {
+        "chest": [
+          77,
+          -122,
+          22
+        ],
+        "servo": [
+          77,
+          -121,
+          22
+        ],
+        "side": "down",
+        "redstone": "ignored",
+        "deny": [
+          "minecraft:glass_bottle@0"
+        ],
+        "outlet": [
+          77,
+          -121,
+          21
+        ],
+        "drawer": [
+          77,
+          -121,
+          20
+        ],
+        "slot": 0,
+        "test": {
+          "empty_retained": 48,
+          "filled_transferred": 1
+        }
       }
     },
     "crossfeed": {
@@ -1210,7 +1262,7 @@
     "Reference geometry only. Configure machines separately. Do not import over existing machines.",
     "Keep the north landing at bed height clear. Leave both doors closed between crossings.",
     "Leave work lights on until servicing ends. Do not use a Drop of Evil.",
-    "Reach through the east lamp and fit the duct over the hopper first. Check lid access. Set the servo allowlist before enabling extraction.",
+    "Fit the east overhead ducts through the lamp opening. Configure the east trash allowlist and the west empty bottle exclusion separately before enabling either servo.",
     "Walk upright through Dark Ineffable Glass. Close the inner door from the airlock.",
     "The structure contains no inventories, servo attachments, upgrades or filter data. See the separate ceiling circuit."
   ]

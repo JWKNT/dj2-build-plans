@@ -352,6 +352,14 @@ Five fluiducts carry XP west into the top of a 16,000 mB OpenBlocks tank. Fit a 
 
 The tank also has a drain on its north face. A comparator reads the tank against a full-strength side input. Its output runs through three redstone dust positions to the high-signal servo on the drain. The empty-tank check passed. Check the full-tank cutoff under load before relying on continuous operation.
 
+#### Bottle pickup
+
+Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. Refill empty bottles at the service chest.
+
+Run two itemducts at E77, height −121. Install the hidden duct at S21 against the drawer first, then the one at S22 above the chest. Fit a basic servo on the lower face of the S22 duct. Exclude empty glass bottles before setting redstone control to Ignored. The servo tests passed for both bottle types. Keep the east trash filter separate.
+
+The first filled bottle reached slot 0 of the framed drawer at (77, −121, 20). The ME count increased by one and all 48 empty bottles stayed in the chest. Both drawer locks and the void upgrade are in place. Keep the other three slots unassigned until needed.
+
 ![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
 
 ### Ninefold lighting control

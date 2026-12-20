@@ -82,6 +82,9 @@
 <rect x="541" y="430" width="98" height="83" rx="6" fill="#77d1bf"/>
 <text x="590" y="465" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Iron chest</text>
 <text x="590" y="490" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">bottles</text>
+<rect x="541" y="340" width="98" height="83" rx="6" fill="#77d1bf"/>
+<text x="590" y="375" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Itemduct</text>
+<text x="590" y="400" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">to S21</text>
 <rect x="541" y="250" width="98" height="83" rx="6" fill="#77d1bf"/>
 <text x="590" y="285" text-anchor="middle" font-size="17" font-weight="700" fill="#112535">Fluiduct</text>
 <text x="590" y="310" text-anchor="middle" font-size="16" font-weight="400" fill="#14293a">← XP</text>
@@ -120,9 +123,9 @@
 <text x="45" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">the trim. The second duct leads to</text>
 <text x="45" y="664" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">the chest for unassigned items.</text>
 <text x="442" y="573" text-anchor="start" font-size="22" font-weight="700" fill="#77d1bf">02   /   Experience</text>
-<text x="442" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">XP flows west. The tank feeds the</text>
-<text x="442" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">bottler below. The same chest holds</text>
-<text x="442" y="664" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">empty and filled bottles.</text>
+<text x="442" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">XP flows west into the tank. Leave</text>
+<text x="442" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">empty bottles in the chest. Filled</text>
+<text x="442" y="664" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">bottles head north to ME at S20.</text>
 <text x="838" y="573" text-anchor="start" font-size="22" font-weight="700" fill="#da9990">03   /   Disposal</text>
 <text x="838" y="610" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">Only allowlisted gear goes to trash.</text>
 <text x="838" y="637" text-anchor="start" font-size="18" font-weight="400" fill="#c0d6e3">The XP drain sits at S21. Verify its</text>

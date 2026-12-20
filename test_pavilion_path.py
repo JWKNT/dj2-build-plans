@@ -223,3 +223,17 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
         items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
         self.assertEqual(len(set(items)), len(items))
+
+    def test_bottle_export(self):
+        a = self.read('ninefold-equipment')
+        xp = a['settings']['xp']['bottle_export']
+        self.assertEqual((xp['side'], xp['redstone']), ('down', 'ignored'))
+        self.assertEqual(xp['deny'], ['minecraft:glass_bottle@0'])
+        self.assertEqual(xp['slot'], 0)
+        cells = {tuple(b[:3]): b[3] for b in a['blocks']}
+        route = [tuple(xp[k]) for k in ('chest', 'servo', 'outlet', 'drawer')]
+        self.assertEqual(route, [(77, -122, 22), (77, -121, 22), (77, -121, 21), (77, -121, 20)])
+        self.assertEqual([cells[p] for p in route[:3]], ['B0', 'I0', 'I0'])
+        self.assertIn([*route[3], 'EF'], self.read('reliquary')['blocks'])
+        expected = ['minecraft:experience_bottle@0', '-', '-', '-']
+        self.assertIn([*route[3], expected], a['settings']['drawer_bank']['templates'])
