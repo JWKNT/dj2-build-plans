@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open through the first underground circuit.** The first 75 walking positions are in place. The south ladder remains the way to the lower gallery.
+**Open through the ore bend.** The first 83 walking positions are in place. The south ladder remains the way to the lower gallery.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -78,6 +78,16 @@ The south ladder opens onto the **middle step of the westbound flight**. To desc
 Align the 119-block structure at (77, −54, 5). The high sides face south, west, north and east in walking order. Silver Tyrian supports each of the twelve steps. The sixteen walking positions also appear in the long spiral plan. Count each once. Leave the next three blocks above each position open.
 
 Foot-level readings ranged from 12 to 14 on both walks. All eight recessed lamps and both floor lamps measured 15 at the source. The ladder and its backing matched the survey before the crossing was cut.
+
+### Ore bend
+
+[Exact overlay](ore-bend.json) · [Java structure](ore-bend.nbt)
+
+At the southwest floor lamp, continue north to the blue corner. Turn east toward the exposed vein. The last lamp on the left highlights the ore above it. Keep the vein in the wall and ceiling. The template leaves these blocks untouched.
+
+Align the 53-block overlay at (77, −60, 5). The first three steps face south and the next three face west. The silver supports go directly beneath them. Count the eight walking positions only once when using the full spiral. The floor lamp at (82, −60, 6) marks the end of this section.
+
+Both walks measured 12–14 block light at foot level. Leave three clear blocks above every walking position.
 
 ### Silver stair trim
 
