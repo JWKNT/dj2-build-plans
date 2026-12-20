@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
 <title id="name">Ninefold · west drawers</title>
-<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 40 assigned compartments are labeled in their in-game positions.</desc>
+<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 45 assigned compartments are labeled in their in-game positions.</desc>
 <rect width="1500" height="646" fill="#102230"/>
 <g font-family="Helvetica, Arial, sans-serif">
 <text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">West drawers</text>
@@ -47,13 +47,15 @@
 </g>
 <text x="307" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S19</text>
 <rect x="223" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
-<g data-position="77,-120,19,0" data-item="-">
-<rect x="228" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="261" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,19,0" data-item="minecraft:beef@0">
+<rect x="228" y="211" width="77" height="73" rx="6" fill="#195058"/>
+<text x="266.5" y="244" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Raw</text>
+<text x="266.5" y="262" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">beef</text>
 </g>
-<g data-position="77,-120,19,1" data-item="-">
-<rect x="228" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="261" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,19,1" data-item="minecraft:mutton@0">
+<rect x="228" y="288" width="77" height="73" rx="6" fill="#195058"/>
+<text x="266.5" y="321" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Raw</text>
+<text x="266.5" y="339" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">mutton</text>
 </g>
 <g data-position="77,-120,19,2" data-item="thaumcraft:brain@0">
 <rect x="309" y="211" width="77" height="73" rx="6" fill="#195058"/>
@@ -169,21 +171,23 @@
 </g>
 <text x="838" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S16</text>
 <rect x="754" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
-<g data-position="77,-120,16,0" data-item="-">
-<rect x="759" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="792" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,16,0" data-item="minecraft:web@0">
+<rect x="759" y="211" width="77" height="73" rx="6" fill="#195058"/>
+<text x="797.5" y="253" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Cobweb</text>
 </g>
-<g data-position="77,-120,16,1" data-item="-">
-<rect x="759" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="792" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,16,1" data-item="quantumflux:craftingpiece@3">
+<rect x="759" y="288" width="77" height="73" rx="6" fill="#195058"/>
+<text x="797.5" y="321" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Ender</text>
+<text x="797.5" y="339" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Crystal</text>
 </g>
 <g data-position="77,-120,16,2" data-item="-">
 <rect x="840" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
 <rect x="873" y="246" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
 </g>
-<g data-position="77,-120,16,3" data-item="-">
-<rect x="840" y="288" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="873" y="323" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-120,16,3" data-item="minecraft:chicken@0">
+<rect x="840" y="288" width="77" height="73" rx="6" fill="#195058"/>
+<text x="878.5" y="321" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Raw</text>
+<text x="878.5" y="339" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">chicken</text>
 </g>
 <rect x="754" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
 <g data-position="77,-121,16,0" data-item="minecraft:carrot@0">

@@ -35,4 +35,4 @@ class DrawerMap(unittest.TestCase):
         self.assertEqual(seen[77,-120,19,3], 'minecraft:skull@4')
         assigned = [r for r in seen.values() if r != "-"]
         self.assertEqual(len(assigned), len(set(assigned)))
-        self.assertEqual(len(assigned), 42)
+        self.assertEqual(len(assigned), 47)

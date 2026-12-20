@@ -1200,8 +1200,8 @@
           -120,
           19,
           [
-            "-",
-            "-",
+            "minecraft:beef@0",
+            "minecraft:mutton@0",
             "thaumcraft:brain@0",
             "minecraft:skull@4"
           ]
@@ -1215,6 +1215,17 @@
             "-",
             "thermalfoundation:material@771",
             "minecraft:porkchop@0"
+          ]
+        ],
+        [
+          77,
+          -120,
+          16,
+          [
+            "minecraft:web@0",
+            "quantumflux:craftingpiece@3",
+            "-",
+            "minecraft:chicken@0"
           ]
         ]
       ]

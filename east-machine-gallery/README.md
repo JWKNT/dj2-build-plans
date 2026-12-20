@@ -696,7 +696,7 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 **Production confirmed.** The gallery received arrows, bones, rotten flesh and solid XP after the fan layout changed. Inspect from the drawer aisle. The old two-fan drawings describe the first installation.
 
-The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The [XP overflow](#xp-service-line) opened and closed on three full tanks. Continue supplying empty bottles to save XP. The 32 drawers have 42 distinct assignments and 86 locked openings for future samples.
+The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The [XP overflow](#xp-service-line) opened and closed on three full tanks. Continue supplying empty bottles to save XP. The 32 drawers have 47 distinct assignments and 81 locked openings for future samples.
 
 ### East fan passage
 
@@ -742,7 +742,7 @@ All six pieces of rotten flesh in the routing test reached their drawer. One blo
 
 Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler through the bottom right slot of the glass bottle drawer.
 
-The 32 drawers have 42 different assignments, 40 on the west wall and two on the east. Each drawer has both locks and a void upgrade. The remaining 86 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
+The 32 drawers have 47 different assignments, 45 on the west wall and two on the east. Each drawer has both locks and a void upgrade. The remaining 81 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
 
 ![East drawers from the center aisle](ninefold-east-drawers.svg)
 
@@ -753,12 +753,13 @@ Face west to read this chart. The two hearts share the right column at S18. The 
 | South | Height | Top left | Bottom left | Top right | Bottom right |
 | --- | --- | --- | --- | --- | --- |
 | 20 | −121 | XP bottle | Locked spare | Zombie head | Locked spare |
-| 19 | −120 | Locked spare | Locked spare | Zombie brain | Creeper head |
+| 19 | −120 | Raw beef | Raw mutton | Zombie brain | Creeper head |
 | 19 | −121 | Feather | Leather | White wool | Corrupted shards |
 | 18 | −120 | Arlemite ingot | Realmite ingot | Rupee ingot | Diamond |
 | 18 | −121 | Tongue of Dog | Skeleton skull | Red Heart | Heart of Diamond |
 | 17 | −120 | Basalz Rod | Pulverized Obsidian | Blitz Rod | Niter |
 | 17 | −121 | Inferium Essence | Torch | Terran Shards | Ender Shards |
+| 16 | −120 | Cobweb | Ender Crystal | Locked spare | Raw chicken |
 
 Use base Inferium Essence (variant 0) and the loose Red Heart from Baubley Heart Canisters. Check the ME terminal after assigning a new sample. The storage bus allows withdrawals, so players can use items from the farm while the filters keep their slot assignments.
 
