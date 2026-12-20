@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="615" viewBox="0 0 1100 615" role="img" aria-labelledby="name detail">
+<title id="name">Blue crossing · south ladder</title>
+<desc id="detail">The stair descends south, then west past the ladder. Exit the ladder to the south onto the middle blue tile. Turn right for the floor lamp or left for the hub.</desc>
+<rect width="1100" height="615" fill="#0e202d"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="42" y="53" text-anchor="start" font-size="36" fill="#f4faff" font-weight="700">Blue crossing</text>
+<text x="1056" y="49" text-anchor="end" font-size="15" fill="#7cdbf5" font-weight="700">EAST MACHINE GALLERY    /    HATCH B</text>
+<text x="44" y="89" text-anchor="start" font-size="19" fill="#cadbe7" font-weight="400">At height −64, step south off the ladder onto the blue landing. Heights are relative to the hub floor.</text>
+<path d="M42,114 L1057,114" stroke="#365567" stroke-width="2"/>
+<text x="43" y="155" text-anchor="start" font-size="22" fill="#ffcb67" font-weight="700">Floor plan</text>
+<text x="467" y="155" text-anchor="end" font-size="15" fill="#7cdbf5" font-weight="700">NORTH ↑</text>
+<text x="129" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E78</text>
+<text x="63" y="253" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">S6</text>
+<text x="203" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E79</text>
+<text x="63" y="321" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">S7</text>
+<text x="277" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E80</text>
+<text x="63" y="389" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">S8</text>
+<text x="351" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E81</text>
+<text x="63" y="457" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">S9</text>
+<text x="425" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E82</text>
+<text x="63" y="525" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">S10</text>
+<rect x="392" y="216" width="66" height="60" rx="5" fill="#ffcb67" stroke="none" stroke-width="1.5"/>
+<text x="425" y="242" text-anchor="middle" font-size="15" fill="#0e202d" font-weight="600">Lamp</text>
+<text x="425" y="264" text-anchor="middle" font-size="16" fill="#0e202d" font-weight="600">−60</text>
+<rect x="392" y="284" width="66" height="60" rx="5" fill="#234455" stroke="none" stroke-width="1.5"/>
+<text x="425" y="310" text-anchor="middle" font-size="18" fill="#f4faff" font-weight="600">↓</text>
+<text x="425" y="332" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−60</text>
+<rect x="392" y="352" width="66" height="60" rx="5" fill="#234455" stroke="none" stroke-width="1.5"/>
+<text x="425" y="378" text-anchor="middle" font-size="18" fill="#f4faff" font-weight="600">↓</text>
+<text x="425" y="400" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−61</text>
+<rect x="392" y="420" width="66" height="60" rx="5" fill="#234455" stroke="none" stroke-width="1.5"/>
+<text x="425" y="446" text-anchor="middle" font-size="18" fill="#f4faff" font-weight="600">↓</text>
+<text x="425" y="468" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−62</text>
+<rect x="392" y="488" width="66" height="60" rx="5" fill="#197394" stroke="none" stroke-width="1.5"/>
+<text x="425" y="514" text-anchor="middle" font-size="15" fill="#f4faff" font-weight="600">Blue</text>
+<text x="425" y="536" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−63</text>
+<rect x="318" y="488" width="66" height="60" rx="5" fill="#234455" stroke="none" stroke-width="1.5"/>
+<text x="351" y="514" text-anchor="middle" font-size="18" fill="#f4faff" font-weight="600">←</text>
+<text x="351" y="536" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−63</text>
+<rect x="244" y="488" width="66" height="60" rx="5" fill="#197394" stroke="#7cdbf5" stroke-width="1.5"/>
+<text x="277" y="514" text-anchor="middle" font-size="15" fill="#f4faff" font-weight="600">Blue</text>
+<text x="277" y="536" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−64</text>
+<rect x="170" y="488" width="66" height="60" rx="5" fill="#234455" stroke="none" stroke-width="1.5"/>
+<text x="203" y="514" text-anchor="middle" font-size="18" fill="#f4faff" font-weight="600">←</text>
+<text x="203" y="536" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">−64</text>
+<rect x="96" y="488" width="66" height="60" rx="5" fill="#ffcb67" stroke="none" stroke-width="1.5"/>
+<text x="129" y="514" text-anchor="middle" font-size="15" fill="#0e202d" font-weight="600">Lamp</text>
+<text x="129" y="536" text-anchor="middle" font-size="16" fill="#0e202d" font-weight="600">−65</text>
+<text x="277" y="399" text-anchor="middle" font-size="16" fill="#ffcb67" font-weight="600">Hatch B</text>
+<path d="M260,422 L260,478" stroke="#ffcb67" stroke-width="4"/>
+<path d="M294,422 L294,478" stroke="#ffcb67" stroke-width="4"/>
+<path d="M261,428 L293,428" stroke="#ffcb67" stroke-width="3"/>
+<path d="M261,442 L293,442" stroke="#ffcb67" stroke-width="3"/>
+<path d="M261,456 L293,456" stroke="#ffcb67" stroke-width="3"/>
+<path d="M261,470 L293,470" stroke="#ffcb67" stroke-width="3"/>
+<text x="44" y="586" text-anchor="start" font-size="16" fill="#cadbe7" font-weight="400">Arrows show the downhill direction.</text>
+<text x="530" y="155" text-anchor="start" font-size="22" fill="#ffcb67" font-weight="700">Looking north from the landing</text>
+<text x="581" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E79</text>
+<rect x="539" y="378" width="84" height="48" rx="5" fill="#435c6b" stroke="none" stroke-width="1.5"/>
+<text x="581" y="408" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">X</text>
+<rect x="539" y="324" width="84" height="48" rx="5" fill="#197394" stroke="none" stroke-width="1.5"/>
+<text x="581" y="354" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">B</text>
+<rect x="539" y="270" width="84" height="48" rx="5" fill="#cbdde6" stroke="none" stroke-width="1.5"/>
+<text x="581" y="300" text-anchor="middle" font-size="16" fill="#0e202d" font-weight="600">T</text>
+<text x="672" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E80</text>
+<path d="M655,216 L655,428" stroke="#ffcb67" stroke-width="4"/>
+<path d="M689,216 L689,428" stroke="#ffcb67" stroke-width="4"/>
+<path d="M656,222 L688,222" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,236 L688,236" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,250 L688,250" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,264 L688,264" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,278 L688,278" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,292 L688,292" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,306 L688,306" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,320 L688,320" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,334 L688,334" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,348 L688,348" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,362 L688,362" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,376 L688,376" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,390 L688,390" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,404 L688,404" stroke="#ffcb67" stroke-width="3"/>
+<path d="M656,418 L688,418" stroke="#ffcb67" stroke-width="3"/>
+<text x="763" y="199" text-anchor="middle" font-size="15" fill="#cadbe7" font-weight="600">E81</text>
+<rect x="721" y="270" width="84" height="48" rx="5" fill="#cbdde6" stroke="none" stroke-width="1.5"/>
+<text x="763" y="300" text-anchor="middle" font-size="16" fill="#0e202d" font-weight="600">T</text>
+<rect x="721" y="216" width="84" height="48" rx="5" fill="#435c6b" stroke="none" stroke-width="1.5"/>
+<text x="763" y="246" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">X</text>
+<rect x="721" y="324" width="84" height="48" rx="5" fill="#197394" stroke="none" stroke-width="1.5"/>
+<text x="763" y="354" text-anchor="middle" font-size="16" fill="#f4faff" font-weight="600">B</text>
+<text x="822" y="247" text-anchor="start" font-size="15" fill="#cadbe7" font-weight="400">−60</text>
+<text x="822" y="301" text-anchor="start" font-size="15" fill="#cadbe7" font-weight="400">−61</text>
+<text x="822" y="355" text-anchor="start" font-size="15" fill="#cadbe7" font-weight="400">−62</text>
+<text x="822" y="409" text-anchor="start" font-size="15" fill="#cadbe7" font-weight="400">−63</text>
+<rect x="912" y="241" width="23" height="23" rx="5" fill="#197394" stroke="none" stroke-width="1.5"/>
+<text x="947" y="259" text-anchor="start" font-size="17" fill="#cadbe7" font-weight="400">Blue</text>
+<rect x="912" y="289" width="23" height="23" rx="5" fill="#cbdde6" stroke="none" stroke-width="1.5"/>
+<text x="947" y="307" text-anchor="start" font-size="17" fill="#cadbe7" font-weight="400">Silver</text>
+<rect x="912" y="337" width="23" height="23" rx="5" fill="#435c6b" stroke="none" stroke-width="1.5"/>
+<text x="947" y="355" text-anchor="start" font-size="17" fill="#cadbe7" font-weight="400">Graphite</text>
+<path d="M531,455 L1055,455" stroke="#365567" stroke-width="2"/>
+<text x="532" y="495" text-anchor="start" font-size="19" fill="#f4faff" font-weight="600">West to the floor lamp  ·  East to the hub</text>
+<text x="532" y="533" text-anchor="start" font-size="17" fill="#cadbe7" font-weight="400">Keep the ladder at E80 S9 and its backing at S8.</text>
+<text x="532" y="563" text-anchor="start" font-size="17" fill="#cadbe7" font-weight="400">Fit silver ceiling panels above three clear blocks.</text>
+</g></svg>

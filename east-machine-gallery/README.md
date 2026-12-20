@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair reaches the ladder crossing at height −64. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the southwest floor lamp at height −65. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -94,6 +94,16 @@ At the southwest floor lamp, continue north to the blue corner. Turn east toward
 Align the 53-block overlay at (77, −60, 5). The first three steps face south and the next three face west. The silver supports go directly beneath them. Count the eight walking positions only once when using the full spiral. The floor lamp at (82, −60, 6) marks the end of this section.
 
 Both walks measured 12–14 block light at foot level. Leave three clear blocks above every walking position.
+
+### Blue crossing
+
+[Exact overlay](blue-crossing.json) · [Java structure](blue-crossing.nbt)
+
+![Blue crossing and ladder opening](blue-crossing.svg)
+
+From the ore bend, walk south down three steps and turn west. The blue tile between the two westbound steps opens onto the south ladder. From the ladder, step south onto the blue tile. Turn right for the southwest floor lamp or left to climb toward the hub.
+
+Align the 63-block overlay at (77, −65, 7). Its five black granite steps rest on silver Tyrian. Four lattice lamps sit between graphite panels. The silver ceiling follows the stair profile. The blue bands on either side of the ladder line up with the blue panel opposite it. Preserve the ladder at east 80, south 9 and its backing at south 8. The eight walking positions overlap the full spiral plan. Both walks measured 12–14 block light with three clear blocks overhead.
 
 ### Silver stair trim
 
