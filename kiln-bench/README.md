@@ -91,6 +91,18 @@ The three silver blocks along the south edge cap the charred timber posts. Keep 
 
 Across the 35 checked positions, block light ranges from 9 to 14. All 35 positions have four clear blocks, including both ends of the shared aisle.
 
+## Garden compass
+
+**Planned** · [Exact tiles](inlay.json) · [Floor structure](inlay.nbt)
+
+![The terrace floor with the glass center under the shared beam](inlay.svg)
+
+The center lies thirteen east, three up and six north of the forge, directly beneath the silver center of the shared beam. Start the structure ten east, three up and nine north. Keep the existing glowstone underneath the glass. The empty corners stay paved.
+
+Replace the cobblestone one tile at a time from adjacent solid ground. Twelve of the old tiles have open space beneath them. Fit the glass last.
+
+The terrace crew will install this inlay. Keep the center block in place until the surrounding paving is complete.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.

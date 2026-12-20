@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "status": "Planned",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "G": "chisel:glass@9",
+    "L": "chisel:glowstone1@15",
+    "S": "chisel:tyrian@15"
+  },
+  "counts": {
+    "L": 4,
+    "B": 12,
+    "S": 8,
+    "G": 1
+  },
+  "bounds": [
+    [
+      10,
+      3,
+      -9
+    ],
+    [
+      16,
+      3,
+      -3
+    ]
+  ],
+  "source": "chisel:cobblestone@7",
+  "lamp_below": [
+    13,
+    2,
+    -6,
+    "minecraft:glowstone@0"
+  ],
+  "blocks": [
+    [
+      13,
+      3,
+      -9,
+      "L",
+      "paving"
+    ],
+    [
+      12,
+      3,
+      -8,
+      "B",
+      "paving"
+    ],
+    [
+      13,
+      3,
+      -8,
+      "S",
+      "paving"
+    ],
+    [
+      14,
+      3,
+      -8,
+      "B",
+      "paving"
+    ],
+    [
+      11,
+      3,
+      -7,
+      "B",
+      "paving"
+    ],
+    [
+      12,
+      3,
+      -7,
+      "S",
+      "paving"
+    ],
+    [
+      13,
+      3,
+      -7,
+      "B",
+      "paving"
+    ],
+    [
+      14,
+      3,
+      -7,
+      "S",
+      "paving"
+    ],
+    [
+      15,
+      3,
+      -7,
+      "B",
+      "paving"
+    ],
+    [
+      10,
+      3,
+      -6,
+      "L",
+      "paving"
+    ],
+    [
+      11,
+      3,
+      -6,
+      "S",
+      "paving"
+    ],
+    [
+      12,
+      3,
+      -6,
+      "B",
+      "paving"
+    ],
+    [
+      13,
+      3,
+      -6,
+      "G",
+      "lens"
+    ],
+    [
+      14,
+      3,
+      -6,
+      "B",
+      "paving"
+    ],
+    [
+      15,
+      3,
+      -6,
+      "S",
+      "paving"
+    ],
+    [
+      16,
+      3,
+      -6,
+      "L",
+      "paving"
+    ],
+    [
+      11,
+      3,
+      -5,
+      "B",
+      "paving"
+    ],
+    [
+      12,
+      3,
+      -5,
+      "S",
+      "paving"
+    ],
+    [
+      13,
+      3,
+      -5,
+      "B",
+      "paving"
+    ],
+    [
+      14,
+      3,
+      -5,
+      "S",
+      "paving"
+    ],
+    [
+      15,
+      3,
+      -5,
+      "B",
+      "paving"
+    ],
+    [
+      12,
+      3,
+      -4,
+      "B",
+      "paving"
+    ],
+    [
+      13,
+      3,
+      -4,
+      "S",
+      "paving"
+    ],
+    [
+      14,
+      3,
+      -4,
+      "B",
+      "paving"
+    ],
+    [
+      13,
+      3,
+      -3,
+      "L",
+      "paving"
+    ]
+  ]
+}

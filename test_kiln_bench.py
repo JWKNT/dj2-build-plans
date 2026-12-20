@@ -232,6 +232,22 @@ class KilnBench(unittest.TestCase):
         north = read('terrace')
         extra = read('terrace-south')
         full = read('terrace-full')
+        inlay = read('inlay')
+        self.assertEqual(inlay['palette'], full['palette'])
+        self.assertEqual(inlay['bounds'], [[10,3,-9],[16,3,-3]])
+        self.assertEqual(inlay['counts'], dict(B=12,G=1,L=4,S=8))
+        self.assertEqual(inlay['lamp_below'], [13,2,-6,'minecraft:glowstone@0'])
+        floor = {(x,y,z): c for x,y,z,c,_ in inlay['blocks']}
+        self.assertEqual(len(floor),25)
+        for (x,y,z),c in floor.items():
+            a,b = abs(x-13),abs(z+6)
+            self.assertEqual(y,3)
+            self.assertLessEqual(a+b,3)
+            self.assertEqual(c,'G' if a+b==0 else 'S' if a+b==2 else 'L' if max(a,b)==3 else 'B')
+        if inlay['status']=='Built':
+            self.assertEqual(len(inlay['light']),25)
+            self.assertEqual({(x,y-1,z) for x,y,z,n in inlay['light'] if 8<=n<=15}, set(floor))
+        self.assertEqual(ElementTree.parse(base/'inlay.svg').getroot().get('role'),'img')
         self.assertEqual(extra['bounds'], [[9,8,-5],[17,8,-2]])
         self.assertEqual(extra['counts'], dict(B=8,G=21,L=4,S=3))
         self.assertEqual(extra['retain'], [r for r in north['blocks'] if r[2]==-6])
