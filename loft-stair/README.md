@@ -13,7 +13,7 @@ The [garden elevation](../kiln-bench/#rising-lights) shows the 24 replacements f
 
 ## Linked rings
 
-**Planned** · [Roof tiles](rings.json) · [Java structure](rings.nbt)
+**Built** · [Roof tiles](rings.json) · [Java structure](rings.nbt)
 
 ![Two silver loops set in a blue floor around the two original lamps](rings.svg)
 
@@ -21,7 +21,7 @@ At the head of the stairs, turn east along the two clear lanes. The rings lie be
 
 Replace 26 cobblestone tiles with 14 silver and 12 blue Tyrian. Work from an adjacent tile and close each opening before moving on. This floor is also a ceiling. Preserve the three oak slabs below it and the two existing lamps shown in the structure.
 
-The crew will fit the tiles from the two middle rows. Keep the lamps in place throughout.
+Block light measures 11 to 14 across the 28 roof tiles. All 19 open positions in the room directly below kept at least their previous light level.
 
 ## Construction order
 
