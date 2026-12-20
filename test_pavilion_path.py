@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights', 'south-lookout'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights', 'south-lookout', 'landing'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))

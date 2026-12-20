@@ -137,14 +137,17 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(landing['axes'], deep['axes'])
         trim = {tuple(row[:3]): row[3] for row in landing['blocks']}
         gaps = set(map(tuple, landing['keep_clear']))
-        self.assertEqual(len(trim), 22)
-        self.assertEqual(len(landing['blocks']), 22)
+        self.assertEqual(len(trim), 30)
+        self.assertEqual(len(landing['blocks']), 30)
         self.assertTrue(gaps.isdisjoint(trim))
-        self.assertEqual(gaps, {(x, h, 11) for x in range(78, 83) for h in range(-122, -118)}
+        self.assertEqual(gaps, {(x, h, 11) for x in range(79, 82) for h in range(-122, -118)}
                          | {(x, h, 12) for x in range(79, 82) for h in range(-122, -119)})
         self.assertEqual({p for p, k in trim.items() if k == 'L'},
                          {(79, -118, 11), (81, -118, 11), (80, -119, 12),
+                          (78, -121, 11), (82, -121, 11),
                           (78, -121, 12), (82, -121, 12)})
+        for x in (78, 82):
+            self.assertEqual(''.join(trim[x, h, 11] for h in range(-122, -118)), 'ELSB')
         for x, h, z in trim:
             self.assertEqual(trim[x, h, z], trim[160-x, h, z])
         for key in ('pilot', 'passage'):
@@ -154,7 +157,7 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual({tuple(r[:3]) for r in landing['walk_light']}, {q for q in gaps if q[1] == -122})
         floor = set(trim) | {tuple(r[:3]) for r in strip['blocks']}
         for x, h, z, light in landing['walk_light']:
-            self.assertGreaterEqual(light, 8)
+            self.assertIn(light, (13, 14))
             self.assertIn((x, h-1, z), floor)
         raw = gzip.decompress((SITE / 'landing.nbt').read_bytes())
         for k in set(trim.values()):

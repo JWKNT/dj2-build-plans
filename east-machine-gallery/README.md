@@ -214,7 +214,9 @@ The floor schematic starts at (80, −123, 11). It places only the strip. Leave 
 
 [Placement, opening and light](landing.json) · [Java structure](landing.nbt)
 
-Use the same origin as the passage. The overlay begins at (78, −123, 11). Include the two center floor tiles from the passage. The five-wide landing has four clear blocks under a pair of recessed lamps. One block south, a lower lintel frames the three-wide opening. Both posts carry a lamp at eye level. The eight walking positions measured 12–14 block light.
+Use the same origin as the passage. The overlay begins at (78, −123, 11). Include the two center floor tiles from the passage. At south 11, build the two posts from graphite, gold light, silver and blue, working from the floor up. The passage is three blocks wide. The ceiling steps down from four clear blocks under the twin lamps to three at the center lamp. All six walking positions measured 13–14 block light. Leave the ladder and last stair at south 10 clear.
+
+![Two elevations of the illuminated lower landing](landing.svg)
 
 ### Gallery floor
 
