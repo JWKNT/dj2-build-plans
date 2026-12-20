@@ -17,7 +17,7 @@
       12
     ]
   ],
-  "status": "Walk from the deck through position 126. Positions 170–172 open from below. Use the south ladder between them.",
+  "status": "Walk from the deck through position 130. Positions 170–172 open from below. Use the south ladder between them.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -4872,6 +4872,36 @@
       10,
       "L",
       14
+    ]
+  ],
+  "walked_quartz_pass": [
+    [
+      78,
+      -89,
+      9,
+      "S",
+      13
+    ],
+    [
+      78,
+      -90,
+      8,
+      "S",
+      13
+    ],
+    [
+      78,
+      -91,
+      7,
+      "S",
+      13
+    ],
+    [
+      78,
+      -92,
+      6,
+      "B",
+      13
     ]
   ]
 }

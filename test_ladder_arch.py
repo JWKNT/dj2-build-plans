@@ -35,7 +35,7 @@ class LadderArch(unittest.TestCase):
         self.assertEqual(clear, set(map(tuple, turn["keep_clear"])))
         self.assertEqual(len(clear), 12)
         keep = {tuple(r[:3]): r[3] for r in turn["preserve"]}
-        self.assertEqual(len(keep), 22)
+        self.assertEqual(len(keep), 21)
         self.assertTrue(set(keep).isdisjoint(clear | set(grid)))
         for h in range(-89, -81):
             self.assertEqual(keep[80, h, 9], "minecraft:ladder@3")

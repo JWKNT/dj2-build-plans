@@ -259,12 +259,6 @@
       "minecraft:stone@3"
     ],
     [
-      78,
-      -87,
-      9,
-      "undergroundbiomes:sedimentary_stone_actuallyadditions_block_misc_3@1"
-    ],
-    [
       80,
       -89,
       8,
@@ -480,6 +474,15 @@
   "notes": [
     "Climb east toward the marble arch or descend west toward the floor lamp.",
     "The shaft lamp belongs to the ladder. Keep that lamp and all eight rungs with their backing.",
-    "The last value of each walk row gives the measured light above that block."
+    "The last value of each walk row gives the measured light above that block.",
+    "The temporary stop at S9 was removed when the next flight opened."
+  ],
+  "temporary": [
+    [
+      78,
+      -87,
+      9,
+      "undergroundbiomes:sedimentary_stone_actuallyadditions_block_misc_3@1"
+    ]
   ]
 }

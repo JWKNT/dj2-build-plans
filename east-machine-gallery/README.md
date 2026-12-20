@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the floor lamp at height −89. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the quartz pass at height −92. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -172,6 +172,16 @@ Turn west beneath the marble arch. The center of the three new steps passes the 
 Start the overlay at (77, −89, 9). The blue stripe on the south wall steps down with the stairs. At the low end, the floor lamp marks the next turn. We walked both ways and measured foot light of 13, 13, 13, 14 from east to west.
 
 ![North wall and stair profile at the ladder](ladder-arch.svg)
+
+### Quartz pass
+
+[Installed overlay](quartz-pass.json) · [Java structure](quartz-pass.nbt)
+
+Turn north at the floor lamp. Two black quartz faces on the left sit below a marble lintel. On the right, a lamp separates a low quartz seam from a band of coal. Look up at the two middle steps for the exposed seams in the ceiling.
+
+Align this 23-block overlay at (77, −92, 5). The floor lamp and the east light at the top belong to the ladder arch. Remove the temporary stop in the arch when opening this flight. The last blue tile marks the east turn. We walked both directions and measured 13, 13, 13, 13 block light from south to north.
+
+![Wall elevations and retained ore at the north turn](quartz-pass.svg)
 
 ### Silver stair trim
 
