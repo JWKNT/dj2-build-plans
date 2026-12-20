@@ -660,9 +660,11 @@ Both doors were opened, closed and checked in place. Cross one at a time. The do
 
 ### Ninefold service guide
 
-**The masher can kill a player even with all nine work lights on.** The gallery switch controls the lamps only. Leave the Drop of Evil for the owner.
+**Ninefold is running. Keep both doors closed.** The owner activated the cursed earth. The fans and masher are powered, and all nine work lights were off at the last inspection. Leave the bed intact.
 
-For maintenance, keep the lamps on and stay off the belts. Use the three separate levers on top of the machines. Verify the masher and both fans have stopped before crossing the collection path. The conveyors can still move you. Keep the inner door shut to service the chests.
+**The masher can kill a player even with all nine work lights on.** The gallery switch controls the lamps only. Mobs already inside can survive a lighting change.
+
+Service the drawers from the gallery. Keep the inner door shut to service the chests. The three levers listed below are inside the chamber. Do not enter for a routine check. Before anyone crosses the collection path, arrange a shutdown, turn on the work lights, confirm the chamber is clear and verify that both fans and the masher have stopped. The conveyors can still move you.
 
 | Machine | Lever offset from the controller floor tile (east, up, south) |
 |---|---|
@@ -678,7 +680,7 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 | Task | Where to go | What to check |
 |---|---|---|
-| [Work lights](#ninefold-lighting-control) | Face the closed airlock from the drawer aisle. Look up above the left gold lamp. | Leave the gallery lever on and the inside override off. |
+| [Work lights](#ninefold-lighting-control) | Face the closed airlock from the drawer aisle. Look up above the left gold lamp. | Both levers off for production. Turn on the gallery lever for work lighting. |
 | Refill bottles | Turn right to the west chest | Add empty glass bottles. A hidden line also takes empties from witch drops. |
 | Collect loot and filled bottles | Main ME terminal | Keep the farm bus on Extract Only. Depositing glass bottles at the terminal will leave them upstairs. |
 | Check for new drops | Turn left to the east chest | Take out rare and enchanted items. Keep personal gear out of this chest. |
@@ -691,7 +693,7 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 [Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
 
-The chamber is built and lit. The ceiling starts at (76, −117, 25). Nine lamps sit over the centers of nine three-by-three squares. With the work torches removed, the 81 floor positions measured 8 to 11 at foot height. The five blocks above each floor tile are clear. Keep the room lit and inactive until the team is ready to commission it.
+The chamber is active. The ceiling starts at (76, −117, 25). Nine lamps sit over the centers of nine three-by-three squares. The live survey counted 62 cursed earth tiles, eight dirt tiles, ten entity conveyors and one open landing. Block light at foot height ranged from 0 to 3 across all 81 positions. The structures show the original construction. Never paste them over the active bed.
 
 ![Ninefold ceiling and material quantities](ninefold.svg)
 
@@ -707,7 +709,7 @@ The combined structure starts at (75, −122, 24). It includes the same 81 ceili
 
 The raised bed preserves the original stone and ores. Leave the landing clear at east 80, south 25. The long belt runs north, then turns west into the masher. The two short belts carry mobs west across the center. The fans cover the middle row. Two runs of three Immersive Engineering belts sit on the dirt at E82 and feed that row. Aim S26–28 south and S30–32 north. Leave S25, S29 and S33 clear at E82. Check belt type and direction by hand after using the structure reference. Mobs on the remaining dirt can still wander. Keep both doors shut between crossings.
 
-The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights on.
+The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights off during production.
 
 #### Overhead sorting line
 
@@ -787,7 +789,7 @@ Mount two lengths of Red Alloy Wire along the underside of the ceiling. Short br
 
 [Gallery switch overlay](gallery-switch.json) · [Java structure](gallery-switch.nbt)
 
-**The gallery switch is on.** Stand between the drawer banks facing the airlock. Look up above the left gold lamp. The lever on the white ceramic ceiling controls all nine work lights from outside both doors. The old lever just inside the chamber is an override. Either lever can hold the lights on. Leave the override off for normal operation.
+**Either switch can light the room.** Stand between the drawer banks facing the airlock. Look up above the left gold lamp. The lever on the white ceramic ceiling controls all nine work lights from outside both doors. The old lever just inside the chamber is an override. Either lever can hold the lights on. Leave the override off for normal operation.
 
 ![Plan of the two feeds above the gallery ceiling](gallery-switch.svg)
 
@@ -795,7 +797,7 @@ The overlay begins at (79, −119, 20). Keep the ceramic above the lever. Lead s
 
 **Tested with the chamber lit.** With the inside override on, switching the gallery lever off dropped all six dust readings to zero and both repeaters went dark. With the gallery lever back on and the override off, both Red Alloy lines measured 255 and all nine lamps stayed lit. Both doors were closed after the test.
 
-**Chamber access.** The fans and masher have separate controls. With all nine lamps on, the 78 open floor positions measured 10–12 block light after the side belts were installed. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
+**Chamber access.** The fans and masher have separate controls. With all nine lamps on, the 78 open floor positions measured 10–12 block light after the side belts were installed. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. The Dark Ineffable Glass behind the inner door lets upright players through. Stay on the gallery side during production.
 
 ![Ninefold ceiling circuit](ninefold-circuit.svg)
 
