@@ -506,6 +506,10 @@ The west return and all exposed sides through east 76 along south 10 are covered
 
 **Vault end, online.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. The cable turns west at the top and runs north above the drawer aisle. At south 10 it turns west for three blocks and rises at east 76. The line steps south at height −100 to clear the silver vein and continues to (76, −35, 11). Four cores at heights −34 through −31 link the two runs. Each showed power and one channel in both directions after the covers were fitted.
 
+**Farm storage bus.** Set Input/Output Mode to **Extract Only** (`READ`) before fitting the east lamp. Close and reopen the bus to verify the setting. ME can retrieve loot and filled bottles. This setting keeps terminal deposits out of all 32 drawers with void upgrades. The hopper and the overhead itemducts still feed the drawers directly.
+
+To refill by hand, place **empty glass bottles** in the west airlock chest at (77, −122, 22). The [empty bottle return](#empty-bottle-return) also sends witch drops to the bottler. Depositing empties in ME leaves them in general storage.
+
 **Retrieval test.** The storage bus showed one channel. A silver Tyrian block in the west bank and a gold lamp in the east bank each appeared once at the main terminal. Both drawers emptied when the samples were retrieved there. All 128 compartments were empty before and after the test.
 
 ![Riser elevation and cable layout above the drawer aisle](riser-guide.svg)

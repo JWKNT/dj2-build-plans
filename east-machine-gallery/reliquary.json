@@ -460,6 +460,7 @@
       ],
       "facing": "down",
       "status": "Online",
+      "access": "READ",
       "part": "appliedenergistics2:part@220",
       "core": "appliedenergistics2:part@16"
     },

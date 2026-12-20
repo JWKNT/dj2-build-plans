@@ -150,6 +150,7 @@ class Reliquary(unittest.TestCase):
         self.assertEqual(port['part'], 'appliedenergistics2:part@220')
         self.assertEqual(port['core'], d['cable'])
         self.assertEqual(port['status'], 'Online')
+        self.assertEqual(port['access'], 'READ')
         def gap(a,b):
             return sum(abs(i-j) for i,j in zip(a,b))
         self.assertTrue(all(gap(p,q)==1 for p,q in zip(path,path[1:])))
