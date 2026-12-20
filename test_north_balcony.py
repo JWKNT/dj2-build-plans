@@ -119,3 +119,21 @@ class NorthBalcony(unittest.TestCase):
                          {(x, y, 0) for x in (3, 4) for y in range(1, 5)})
         self.assertEqual({q for q, c in cells.items() if c == 'L'}, {(-2, 2, 0), (2, 2, 0)})
         self.assertTrue(cells.keys().isdisjoint(tuple(q[:3]) for q in self.stair['blocks']))
+
+    def test_workshop_fascia(self):
+        p = json.loads((landing / 'fascia.json').read_text())
+        self.assertEqual(p['anchor'], self.stair['anchor'])
+        self.assertEqual(p['bounds'], [[-4, -3, 0], [6, -2, 0]])
+        cells = {(x, y, z): c for x, y, z, c, _ in p['blocks']}
+        self.assertEqual(len(cells), 22)
+        self.assertEqual(Counter(cells.values()), dict(S=11, E=9, L=2))
+        self.assertEqual({q for q, c in cells.items() if c == 'S'}, {(x, -2, 0) for x in range(-4, 7)})
+        self.assertEqual({q for q, c in cells.items() if c == 'L'}, {(0, -3, 0), (4, -3, 0)})
+        for wing in ('edge', 'approach'):
+            body = json.loads((landing / (wing+'.json')).read_text())
+            lamps = {x for x, y, z, c, _ in body['blocks'] if c == 'L'}
+            self.assertTrue({0, 4} <= lamps)
+        for name in ('plan', 'window', 'lining', 'approach'):
+            part = json.loads((landing / (name+'.json')).read_text())
+            self.assertTrue(cells.keys().isdisjoint(tuple(q[:3]) for q in part['blocks']))
+        ElementTree.parse(landing / 'fascia.svg')

@@ -66,6 +66,16 @@ The [29-block lining](lining.json) fits around all 18 original supports. Align t
 
 Work from a temporary platform below the stair. Fit the upper lamp first to light the approach, then close the gap at the foot. Fit the side pieces before the middle of each row. Work uphill and take the platform down behind you. All 18 steps remained clear and measured 9 to 14 block light.
 
+## Workshop fascia
+
+![Lamp alignment between the balcony and the workshop edge, looking south](fascia.svg)
+
+**Built** · Look south from the Iris landing. The upper and lower pairs of lamps share the same east offsets. The balcony sits nine blocks closer to the viewer. The diagram shows the two faces separately.
+
+The [22-block strip](fascia.json) runs along the wall directly below the bottom stair. Align the [Java structure](fascia.nbt) four blocks west and three down from the bottom center tread. The silver row sits against the underside of the floor. The graphite row hangs below it with a lamp on the centerline and another four blocks east.
+
+For access from Iris, raise a temporary walkway over the graphite railing and light the return route. Attach each silver block to the floor above before hanging the lower row. Leave the railing, stair supports and waterfall intact.
+
 ## Construction order
 
 1. **lights** (6) Fit four recessed lights along the edges of the stairs. Stand two matching lamps on the parapets at the top.
