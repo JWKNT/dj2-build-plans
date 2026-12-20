@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the root flight at height −107. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the lower cavern window at height −110. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -46,9 +46,9 @@ Use 123 black granite stairs, 27 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Proposed descent below the root flight
+### Proposed descent below the lower cavern window
 
-Turn west at the floor lamp at south 12 to skirt the lower ladder enclosure. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
+Continue west toward the next landing, then turn north. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
 ### Lower return
 
@@ -226,6 +226,16 @@ From the opal lamp, follow the blue bands east. The two lamps halfway down sit a
 Align the 40 blocks at (78, −105, 5). Attach the third silver support at (80, −104, 6) from the side. Keep the granite at (81, −105, 6) intact. Fit the blue landing against a solid side before stepping out. Keep both gold blocks and the two Realmite blocks intact. We walked the stairs both ways and measured 13, 12, 14, 13, 13 block light in descent order.
 
 ![North wall and the ledge above the cave](gold-ledge.svg)
+
+### Lower cavern window
+
+[Installed overlay](lower-window.json) · [Java structure](lower-window.nbt)
+
+Turn west at the floor lamp below the silver room. On the left, two columns of cut glass follow the descending stairs. Each column is three blocks tall and fits flush between the tread and ceiling. Leave the cave open behind the edges. Keep the granite under each tread and the ore above the silver ceiling.
+
+Align the 30 new blocks at (80, −110, 11). The four steps face east to climb. We walked both ways and measured 13, 13, 13, 13 block light from east to west.
+
+![Glazed south wall and stair section at the cavern](lower-window.svg)
 
 ### Root flight
 
