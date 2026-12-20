@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "anchor": "the stencil table between the crafting station and part builder",
   "axes": [
     "east",
@@ -251,5 +251,253 @@
       1,
       14
     ]
-  ]
+  ],
+  "crossing": [
+    [
+      5,
+      -8,
+      12
+    ],
+    [
+      5,
+      -7,
+      13
+    ],
+    [
+      5,
+      -6,
+      12
+    ],
+    [
+      5,
+      -5,
+      11
+    ],
+    [
+      5,
+      -4,
+      12
+    ],
+    [
+      5,
+      -3,
+      13
+    ],
+    [
+      5,
+      -2,
+      12
+    ],
+    [
+      5,
+      -1,
+      11
+    ],
+    [
+      5,
+      0,
+      12
+    ],
+    [
+      5,
+      1,
+      13
+    ],
+    [
+      6,
+      -8,
+      11
+    ],
+    [
+      6,
+      -7,
+      12
+    ],
+    [
+      6,
+      -6,
+      11
+    ],
+    [
+      6,
+      -5,
+      10
+    ],
+    [
+      6,
+      -4,
+      11
+    ],
+    [
+      6,
+      -3,
+      12
+    ],
+    [
+      6,
+      -2,
+      11
+    ],
+    [
+      6,
+      -1,
+      11
+    ],
+    [
+      6,
+      0,
+      12
+    ],
+    [
+      6,
+      1,
+      12
+    ],
+    [
+      7,
+      -8,
+      11
+    ],
+    [
+      7,
+      -7,
+      11
+    ],
+    [
+      7,
+      -6,
+      10
+    ],
+    [
+      7,
+      -5,
+      9
+    ],
+    [
+      7,
+      -4,
+      10
+    ],
+    [
+      7,
+      -3,
+      11
+    ],
+    [
+      7,
+      -2,
+      10
+    ],
+    [
+      7,
+      -1,
+      11
+    ],
+    [
+      7,
+      0,
+      12
+    ],
+    [
+      7,
+      1,
+      13
+    ],
+    [
+      8,
+      -8,
+      12
+    ],
+    [
+      8,
+      -7,
+      11
+    ],
+    [
+      8,
+      -6,
+      10
+    ],
+    [
+      8,
+      -5,
+      9
+    ],
+    [
+      8,
+      -4,
+      9
+    ],
+    [
+      8,
+      -3,
+      10
+    ],
+    [
+      8,
+      -2,
+      11
+    ],
+    [
+      8,
+      -1,
+      12
+    ],
+    [
+      8,
+      0,
+      13
+    ],
+    [
+      8,
+      1,
+      14
+    ]
+  ],
+  "timber": {
+    "drawers": [
+      {
+        "at": [
+          0,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "items": [
+          "minecraft:log@0",
+          "minecraft:log@1",
+          "minecraft:log@2",
+          "minecraft:log2@1"
+        ],
+        "storage_upgrades": 2
+      },
+      {
+        "at": [
+          1,
+          0,
+          -1
+        ],
+        "facing": "north",
+        "items": [
+          "natura:overworld_logs2@1",
+          "bewitchment:elder_wood@0",
+          "mysticalworld:charred_log@0",
+          "totemic:cedar_log@0"
+        ],
+        "storage_upgrades": 0
+      }
+    ],
+    "slot_order": [
+      "upper left",
+      "lower left",
+      "upper right",
+      "lower right"
+    ],
+    "locks": [
+      "empty",
+      "populated"
+    ],
+    "frame": "undergroundbiomes:igneous_stone@1",
+    "trim": "minecraft:bone_block@0"
+  }
 }

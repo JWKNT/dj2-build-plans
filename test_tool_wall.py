@@ -38,3 +38,29 @@ class ToolWall(unittest.TestCase):
         for x in [-1, 1]:
             self.assertEqual({blocks[i, 1, -1] for i in [x, x+1]}, {'E', 'L'})
         ElementTree.parse(wall / 'tools.svg')
+
+    def test_recessed_timber(self):
+        storage = self.tools['timber']
+        cabinets = storage['drawers']
+        self.assertEqual(self.plan['revision'], 3)
+        self.assertEqual([c['at'] for c in cabinets], [[0, 0, -1], [1, 0, -1]])
+        self.assertEqual([c['storage_upgrades'] for c in cabinets], [2, 0])
+        self.assertEqual(storage['locks'], ['empty', 'populated'])
+        self.assertEqual([c['at'] for c in cabinets], [r[:3] for r in self.plan['blocks'] if r[3] == 'D'])
+        self.assertTrue(all(c['facing'] == 'north' and len(c['items']) == 4 for c in cabinets))
+        self.assertEqual(len({k for c in cabinets for k in c['items']}), 8)
+        self.assertEqual(self.plan['palette']['D']['id'], 'storagedrawers:customdrawers')
+        self.assertEqual(self.plan['palette']['D']['properties'], {'facing': 'north', 'block': 'full4'})
+        clear = {(x, z) for x, z, light in self.tools['crossing'] if light >= 8}
+        self.assertEqual(clear, {(x, z) for x in range(5, 9) for z in range(-8, 2)})
+
+    def test_terminal_walk(self):
+        plan = json.loads((wall.parent / 'hub-approach/workshop.json').read_text())
+        path = plan['terminal_walk']['positions']
+        self.assertEqual(len(path), 28)
+        self.assertEqual(path[0][:2], [4, 21])
+        self.assertEqual(path[-1][:2], [5, 3])
+        self.assertTrue(all(level >= 8 for x, z, level in path))
+        self.assertFalse({(4, 3), (5, 4), (6, 11), (7, 11)} & {(x, z) for x, z, _ in path})
+        for (x, z, _), (e, s, _) in zip(path, path[1:]):
+            self.assertEqual(abs(x - e) + abs(z - s), 1)

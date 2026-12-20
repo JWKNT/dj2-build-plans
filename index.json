@@ -1344,7 +1344,7 @@
     },
     {
       "id": "tool-wall",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the stencil table between the crafting station and part builder",

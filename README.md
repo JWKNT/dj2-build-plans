@@ -150,7 +150,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster plinth](aster-plinth/) | 1 | Built. A five-wide illuminated base under the main ME controller. | The center floor tile under the future main controller |
 | [Aster drive bank](aster-drive-bank/) | 2 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
 | [Lantern pier](lantern-pier/) | 3 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
-| [Tool wall](tool-wall/) | 2 | Built. Five linked tables beneath the hammer and pick. | The stencil table between the crafting station and part builder |
+| [Tool wall](tool-wall/) | 3 | Built. Five linked tables with eight wood filters on the reverse. | The stencil table between the crafting station and part builder |
 | [Harvest entrance](harvest-entrance/) | 1 | Built. Two clear lanes and four overhead lamps with a separate sign at the Galley turn. | Foot of the komatiite stair on the coke oven aisle |
 | [Harvest lanterns](harvest-lanterns/) | 1 | Built. Twin gold lights over the east walk. | North light on the stone wall |
 | [Harvest east stair](harvest-east-stair/) | 1 | Built. Seven granite steps turn over the east curb behind gold-edged glass. | The corner step one block north of the last gold lamp |

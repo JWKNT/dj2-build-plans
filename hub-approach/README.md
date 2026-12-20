@@ -16,7 +16,9 @@ The anvil moved to the [repair counter](../me-hub/southwest-workshop/repair-coun
 
 ## Direct route to the terminal
 
-Start beside the workshop crates at east 4, south 21. Walk east two blocks, then turn north. Cross the cyan stripe at south 18 and continue to south 8. Turn west three blocks, then walk north four blocks along the end of the counter. Turn east two blocks and walk one block north to reach the terminal. Reverse these steps on the way back. Leave the open maintenance hatch on the other side of the turn.
+Start beside the workshop crates at east 4, south 21. Walk two blocks east and turn north through the arch. At south 13, turn west three blocks before reaching the project chests. Walk north along east 3 to south 2. Turn east two blocks and step south to the terminal. The last turn keeps the hatch and clipboard clear.
+
+The [walked route](workshop.json) includes block light at all 28 positions. On the workshop side, the [timber drawers](../tool-wall/#timber-drawers) are now in the tool island. Their former positions at east 7 and 8, south 22, are open for traffic.
 
 ## Construction order
 

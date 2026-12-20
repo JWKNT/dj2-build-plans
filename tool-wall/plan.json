@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "tool-wall",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the stencil table between the crafting station and part builder",
@@ -23,7 +23,7 @@
     ]
   ],
   "phases": {
-    "base": "Fit the four support blocks between the upright posts.",
+    "base": "Keep the silver ends. Face south and fit the two framed drawers at floor level between them, with both faces pointing north.",
     "band": "Set a lamp on each silver end and graphite above graphite. Keep the aisle clear beside the XP drain.",
     "racks": "Keep the two blue brackets and both stocked oak racks. The hooks face south."
   },
@@ -36,13 +36,22 @@
       },
       "count": 2
     },
+    "D": {
+      "id": "storagedrawers:customdrawers",
+      "meta": 2,
+      "properties": {
+        "block": "full4",
+        "facing": "north"
+      },
+      "count": 2
+    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 4
+      "count": 2
     },
     "K": {
       "id": "bibliocraft:toolrack",
@@ -71,8 +80,8 @@
   },
   "blocks": [
     [-1, 0, -1, "S", "base"],
-    [0, 0, -1, "E", "base"],
-    [1, 0, -1, "E", "base"],
+    [0, 0, -1, "D", "base"],
+    [1, 0, -1, "D", "base"],
     [2, 0, -1, "S", "base"],
     [-1, 1, -1, "L", "band"],
     [0, 1, -1, "E", "band"],
@@ -88,7 +97,8 @@
     "Five linked Tinkers\u2019 tables and their contents",
     "Anvil at west end",
     "Experience drain, tank and sign",
-    "Both loaded tool racks"
+    "Both loaded tool racks",
+    "Both timber drawers and their eight filters"
   ],
   "notes": [
     "The west anvil and crafting station have traded places. Open the crafting station to reach all five Tinkers\u2019 tabs. The two stocked chests stay at the east end.",
@@ -97,6 +107,19 @@
     "",
     "Use the [bench order and exact bit patterns](tools.json) after placing the full blocks. Leave existing racks and their contents in place. The structure omits inventories, bench blocks and inlays.",
     "",
-    "Checked 118 positions around the wall and read back all four 16 by 16 patterns. Light on the two approach lanes ranged from 12 to 14 at foot height."
+    "## Timber drawers",
+    "",
+    "From WORKS, face south across the aisle. The two drawers are directly under the black panels between the lamps. Both retain their locks and wood filters. The drawer on your right has both storage upgrades. The [slot list](tools.json) includes exact variants.",
+    "",
+    "| Position | Left drawer | Right drawer |",
+    "| --- | --- | --- |",
+    "| Upper left | Eucalyptus | Oak |",
+    "| Lower left | Elder | Spruce |",
+    "| Upper right | Charred log | Birch |",
+    "| Lower right | Cedar | Dark oak |",
+    "",
+    "When moving a drawer, use packing tape and check the seal before lifting it. The structure file records the two empty cabinet positions. Apply the stone frames, bone trim, filters, upgrades and locks in game.",
+    "",
+    "The crossing east of the benches now has four open lanes for ten blocks. Both approaches and the crossing have two clear blocks overhead. Foot light ranged from 9 to 14 across all 56 positions."
   ]
 }
