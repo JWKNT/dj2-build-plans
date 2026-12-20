@@ -675,7 +675,7 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 | Assign a new stackable drop | [Drawer map](#drawer-assignments) | Check for an existing slot first. Use one sample in one free slot, then verify both locks and the void upgrade. |
 | Check excess XP | [Tank circuit](#xp-service-line) | Watch the first full cycle. The drain should open at 16,000 mB and stop as the level falls. |
 
-**First run still pending.** The east chest removed a worn iron shovel and retained all three dirt blocks alongside it. The drain passed its power test with the tank empty. Watch the first mobs reach the masher and check that the drain closes again after the first full tank. Check the east chest early for unexpected drops. The 32 drawers have 34 distinct assignments and 94 locked openings for future samples.
+**First run still pending.** The east chest removed a worn iron shovel and retained all three dirt blocks alongside it. The drain passed its power test with the tank empty. Watch the first mobs reach the masher and check that the drain closes again after the first full tank. Check the east chest early for unexpected drops. The 32 drawers have 35 distinct assignments and 93 locked openings for future samples.
 
 ### Ninefold chamber
 
@@ -713,7 +713,7 @@ All six pieces of rotten flesh in the routing test reached their drawer. One blo
 
 Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler at the west iron chest inside the airlock.
 
-The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog and slot 1 holds a skeleton skull. The drawer above at (77, −120, 18) holds Arlemite, Realmite and Rupee ingots followed by a diamond. The upper drawer directly above the shards at (77, −120, 17) groups each Thermal Foundation rod with its corresponding drop underneath. Use Basalz Rod and Pulverized Obsidian in slots 0 and 1, then Blitz Rod and Niter in slots 2 and 3. At (77, −121, 19), slots 0 through 2 hold a feather, leather and white wool. Leave slot 3 locked. The bank has 34 distinct assignments and 94 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
+The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. Slots 2 and 3 hold Terran Shards and Ender Shards. In the next drawer at (77, −121, 18), slot 0 holds Tongue of Dog, slot 1 holds a skeleton skull and slot 2 holds a Red Heart. Use the loose red heart from Baubley Heart Canisters. The empty fourth slot stays locked. The drawer above at (77, −120, 18) holds Arlemite, Realmite and Rupee ingots followed by a diamond. The upper drawer directly above the shards at (77, −120, 17) groups each Thermal Foundation rod with its corresponding drop underneath. Use Basalz Rod and Pulverized Obsidian in slots 0 and 1, then Blitz Rod and Niter in slots 2 and 3. At (77, −121, 19), slots 0 through 2 hold a feather, leather and white wool. Leave slot 3 locked. The bank has 35 distinct assignments and 93 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
 
 #### Trash filters
 

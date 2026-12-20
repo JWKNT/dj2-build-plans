@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
 <title id="name">Ninefold · west drawers</title>
-<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 34 assigned compartments are labeled in their in-game positions.</desc>
+<desc id="detail">Face west from the central aisle. The airlock is on your left and the ladder is on your right. The 35 assigned compartments are labeled in their in-game positions.</desc>
 <rect width="1500" height="646" fill="#102230"/>
 <g font-family="Helvetica, Arial, sans-serif">
 <text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">West drawers</text>
@@ -112,9 +112,10 @@
 <text x="443.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Skeleton</text>
 <text x="443.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">skull</text>
 </g>
-<g data-position="77,-121,18,2" data-item="-">
-<rect x="486" y="379" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
-<rect x="519" y="414" width="11" height="3" rx="6" fill="#395467" stroke="none" stroke-width="2"/>
+<g data-position="77,-121,18,2" data-item="bhc:red_heart@0">
+<rect x="486" y="379" width="77" height="73" rx="6" fill="#703643" stroke="none" stroke-width="2"/>
+<text x="524.5" y="412" font-size="15" fill="#fff7f2" text-anchor="middle" font-weight="600">Red</text>
+<text x="524.5" y="430" font-size="15" fill="#fff7f2" text-anchor="middle" font-weight="600">Heart</text>
 </g>
 <g data-position="77,-121,18,3" data-item="-">
 <rect x="486" y="456" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
