@@ -397,7 +397,7 @@ With Silk Touch, lift the east lamp at E81 S21. Through the opening, remove the 
 
 All six pieces of rotten flesh in the routing test reached their drawer. One block of dirt reached the iron chest and was recovered. All 32 drawer blocks are locked and have void upgrades. Keep each assigned compartment unique and leave unassigned slots locked for new samples.
 
-The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. The other three compartments stay unassigned. The bank has 18 distinct assignments and 110 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
+The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. Slot 1 holds a torch sample for miner drops. The two remaining compartments are unassigned. The bank has 19 distinct assignments and 109 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
 
 The hardened servo under the chest sends plain bows, iron shovels and stone, iron or gold swords to trash at any durability. Named and enchanted samples stayed out of the filter. Keep personal gear out of the chest.
 
@@ -407,7 +407,11 @@ The hardened servo under the chest sends plain bows, iron shovels and stone, iro
 
 Five fluiducts carry XP west into the top of a 16,000 mB OpenBlocks tank. Fit a servo to the east arm of the first duct beside the absorption hopper and set redstone control to Ignored. A 100 mB test stayed in the hopper until this servo was enabled. All 100 mB then reached the bottler. A separate servo underneath the tank feeds the bottler from the west. The bottler automatically pulls glass bottles from the east and ejects filled bottles to the east. The iron chest beside the bottler accepts empty bottles and receives filled bottles. A second ore sample brought the total to 180 mB. The bottler filled one bottle, sent it to the chest and kept 20 mB.
 
-The tank also has a drain on its north face. A comparator reads the tank against a full-strength side input. Its output runs through three redstone dust positions to the high-signal servo on the drain. The empty-tank check passed. Check the full-tank cutoff under load before relying on continuous operation.
+The tank also has a drain on its north face. A comparator reads the tank against a redstone block on its south side. The expected threshold is 16,000 mB. From the comparator output, run two pieces of dust west and then north. Fit a one-tick repeater at (74, −121, 21). Its input faces west and its output points east at the drain duct. The servo sits on the south face of that duct and requires a high signal.
+
+The original third piece of dust formed a corner against the comparator and supplied zero power toward the duct. With the tank and hopper empty, a temporary lever powered the block beside the west dust input. The drain duct went from 0 to 15 and back to 0. The servo remained in High mode throughout. Observe at least one full-tank cycle before relying on unattended disposal.
+
+![Overflow circuit viewed from above](ninefold-drain.svg)
 
 #### Bottle pickup
 
@@ -425,7 +429,7 @@ The first filled bottle reached slot 0 of the framed drawer at (77, −121, 20).
 
 Mount two lengths of Red Alloy Wire along the underside of the ceiling. Short branches reach the outer pairs of lamps. The nine redstone lamps fit directly beneath the original construction lights. Each lamp blocks the light behind it when the circuit is off.
 
-The entrance lever operates all nine lamps. The fans and masher have separate controls. With the lamps on, the open floor measured 10–12 block light. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
+The entrance lever operates all nine lamps. The fans and masher have separate controls. With all nine lamps on, the 78 open floor positions measured 10–12 block light after the side belts were installed. With the lamps off, all 78 open positions measured 0–3 before the six new belts were fitted. Walk upright through the Dark Ineffable Glass behind the inner door. Crouching blocks passage. Close the inner door from the airlock.
 
 ![Ninefold ceiling circuit](ninefold-circuit.svg)
 

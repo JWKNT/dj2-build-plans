@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" width="1100" height="610" role="img" aria-labelledby="title desc"><title id="title">Ninefold XP overflow</title><desc id="desc">Top view. A comparison against signal 15 gates a repeater pointing east into the drain servo. Empty bottles and the bottler use separate pipes.</desc><rect width="1100" height="610" fill="#0d2130"/><g font-family="Helvetica,Arial,sans-serif">
+<text x="42" y="56" text-anchor="start" font-size="34" font-weight="700" fill="#edf7fb">Ninefold   /   XP overflow</text>
+<text x="873" y="53" text-anchor="start" font-size="16" font-weight="700" fill="#67ddc3">PLAN    /    HEIGHT −121</text>
+<text x="43" y="91" text-anchor="start" font-size="19" font-weight="400" fill="#a6bfcc">North is up. The side input holds the drain closed until the tank reads 15.</text>
+<text x="143" y="135" text-anchor="middle" font-size="16" font-weight="400" fill="#a6bfcc">E73</text>
+<text x="20" y="217" text-anchor="start" font-size="15" font-weight="400" fill="#a6bfcc">S21</text>
+<rect x="82" y="156" width="122" height="110" rx="9" fill="#173448"/>
+<text x="20" y="337" text-anchor="start" font-size="15" font-weight="400" fill="#a6bfcc">S22</text>
+<rect x="82" y="276" width="122" height="110" rx="9" fill="#173448"/>
+<text x="20" y="457" text-anchor="start" font-size="15" font-weight="400" fill="#a6bfcc">S23</text>
+<rect x="82" y="396" width="122" height="110" rx="9" fill="#173448"/>
+<text x="275" y="135" text-anchor="middle" font-size="16" font-weight="400" fill="#a6bfcc">E74</text>
+<rect x="214" y="156" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="214" y="276" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="214" y="396" width="122" height="110" rx="9" fill="#173448"/>
+<text x="407" y="135" text-anchor="middle" font-size="16" font-weight="400" fill="#a6bfcc">E75</text>
+<rect x="346" y="156" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="346" y="276" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="346" y="396" width="122" height="110" rx="9" fill="#173448"/>
+<text x="539" y="135" text-anchor="middle" font-size="16" font-weight="400" fill="#a6bfcc">E76</text>
+<rect x="478" y="156" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="478" y="276" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="478" y="396" width="122" height="110" rx="9" fill="#173448"/>
+<rect x="83" y="157" width="120" height="108" rx="9" fill="#443541"/>
+<text x="143" y="190" text-anchor="middle" font-size="17" font-weight="700" fill="#ff938b">Dust</text>
+<text x="143" y="247" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">14</text>
+<rect x="83" y="277" width="120" height="108" rx="9" fill="#443541"/>
+<text x="143" y="310" text-anchor="middle" font-size="17" font-weight="700" fill="#ff938b">Dust</text>
+<text x="143" y="367" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">15</text>
+<rect x="215" y="157" width="120" height="108" rx="9" fill="#443541"/>
+<text x="275" y="190" text-anchor="middle" font-size="17" font-weight="700" fill="#ff938b">Repeater</text>
+<text x="275" y="247" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">output E</text>
+<rect x="215" y="277" width="120" height="108" rx="9" fill="#443541"/>
+<text x="275" y="310" text-anchor="middle" font-size="17" font-weight="700" fill="#ff938b">Compare</text>
+<text x="275" y="367" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">output W</text>
+<rect x="215" y="397" width="120" height="108" rx="9" fill="#454039"/>
+<text x="275" y="430" text-anchor="middle" font-size="17" font-weight="700" fill="#fdd080">Reference</text>
+<text x="275" y="487" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">15</text>
+<rect x="347" y="157" width="120" height="108" rx="9" fill="#154745"/>
+<text x="407" y="190" text-anchor="middle" font-size="17" font-weight="700" fill="#67ddc3">Drain</text>
+<text x="407" y="247" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">HIGH</text>
+<rect x="347" y="277" width="120" height="108" rx="9" fill="#154745"/>
+<text x="407" y="310" text-anchor="middle" font-size="17" font-weight="700" fill="#67ddc3">XP tank</text>
+<text x="407" y="367" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">16,000 mB</text>
+<rect x="479" y="157" width="120" height="108" rx="9" fill="#154745"/>
+<text x="539" y="190" text-anchor="middle" font-size="17" font-weight="700" fill="#67ddc3">Fluid trash</text>
+<text x="539" y="247" text-anchor="middle" font-size="16" font-weight="400" fill="#edf7fb">excess XP</text>
+<path d="M 243 331 H 100 V 211 H 376" fill="none" stroke="#ff938b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="#ff938b" d="M202 331l14 -8l0 16Z"/>
+<path fill="#ff938b" d="M100 266l8 14l-16 0Z"/>
+<path fill="#ff938b" d="M251 211l-14 8l0 -16Z"/>
+<path fill="#ff938b" d="M380 211l-14 8l0 -16Z"/>
+<path d="M 275 395 V 384" fill="none" stroke="#fdd080" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="#fdd080" d="M275 374l8 14l-16 0Z"/>
+<path d="M 387 331 H 326" fill="none" stroke="#67ddc3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="#67ddc3" d="M316 331l14 -8l0 16Z"/>
+<path d="M 449 331 V 211 H 535" fill="none" stroke="#67ddc3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="#67ddc3" d="M449 261l8 14l-16 0Z"/>
+<path fill="#67ddc3" d="M549 211l-14 8l0 -16Z"/>
+<rect x="640" y="144" width="419" height="362" rx="14" fill="#142e40"/>
+<text x="665" y="188" text-anchor="start" font-size="19" font-weight="700" fill="#fdd080">01   /   Read the tank</text>
+<text x="665" y="216" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Face the comparator toward the tank.</text>
+<text x="665" y="238" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Use compare mode and a redstone block</text>
+<text x="665" y="260" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">on its south side.</text>
+<text x="665" y="306" text-anchor="start" font-size="19" font-weight="700" fill="#ff938b">02   /   Drive the servo</text>
+<text x="665" y="334" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">The repeater reads from the west. Its</text>
+<text x="665" y="356" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">output points east into the fluiduct.</text>
+<text x="665" y="378" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Leave the delay at one tick.</text>
+<text x="665" y="425" text-anchor="start" font-size="19" font-weight="700" fill="#67ddc3">03   /   Check overflow</text>
+<text x="665" y="453" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Mount the servo on the south face.</text>
+<text x="665" y="475" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Test with a full tank before relying on it.</text>
+<text x="43" y="555" text-anchor="start" font-size="17" font-weight="400" fill="#a6bfcc">The arrow at the tank’s west face shows the reading. Fluid leaves through the north face.</text>
+<text x="43" y="581" text-anchor="start" font-size="17" font-weight="400" fill="#a6bfcc">Signal values show the expected full state. The bottler draws from below on a separate line.</text>
+</g></svg>
