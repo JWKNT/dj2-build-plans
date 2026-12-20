@@ -69,6 +69,16 @@ Face south from the machine counters. The three open windows are on the right of
 
 Leave the seven road lanes clear. All 91 walking positions had at least three blocks of headroom and measured 11–14 block light. The 13 positions above the stepped roof measured 11–14.
 
+### North gable
+
+[Placement order](north-gable.json) · [Java structure](north-gable.nbt) · [Elevation](north-gable.svg)
+
+Face north with the hatches behind you. The right opening leads to the rear machine cabinets. The clear glass down the middle lines up with the matching glass over the hatches.
+
+![North gable with existing supports dimmed](north-gable.svg)
+
+Keep the graphite ends and the silver tip over the fourth machine. Fit the glass over that tip, then join it to the ends with blue Tyrian and glass. The seven spaces above the new roof measured 10–12 block light. The passage measured 11–14 at foot height across all 15 tiles, with four clear blocks overhead.
+
 ### Hatch tower gable
 
 [Installed gable](hatch-gable.json) · [Java structure](hatch-gable.nbt) · [Farm signs](farm-directory.json) · [Signs with lettering](farm-directory.nbt)
