@@ -11,6 +11,18 @@ Inlay the [two chevrons](waymarks.json) after placing the full blocks. The [stai
 On the roof, follow the lit rail east to the glass canopy. The 18 walking tiles beside it read 12 to 14 block light. Keep the rail continuous above the workshop stairwell.
 The [garden elevation](../kiln-bench/#rising-lights) shows the 24 replacements from the landing. Its palette letters refer to that inset only.
 
+## Linked rings
+
+**Planned** · [Roof tiles](rings.json) · [Java structure](rings.nbt)
+
+![Two silver loops set in a blue floor around the two original lamps](rings.svg)
+
+At the head of the stairs, turn east along the two clear lanes. The rings lie between that walk and the north parapet. Start the separate roof structure two east, nine up and seventeen north of the forge.
+
+Replace 26 cobblestone tiles with 14 silver and 12 blue Tyrian. Work from an adjacent tile and close each opening before moving on. This floor is also a ceiling. Preserve the three oak slabs below it and the two existing lamps shown in the structure.
+
+The crew will fit the tiles from the two middle rows. Keep the lamps in place throughout.
+
 ## Construction order
 
 1. **retained** (6) Keep the six original west rail blocks below the flight.

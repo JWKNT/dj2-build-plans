@@ -6,7 +6,7 @@ Read your latest private assignment before starting. Work through your row in or
 | --- | --- | --- | --- |
 | House lead | Moved the Resonator and Manual Mill to the [Grid Power bench](hub-east-link/lantern-crossing/twin-hearths/#grid-power-bench) | Check available loot samples against the [drawer map](east-machine-gallery/#drawer-assignments) | Check access to the drives and service lanes |
 | Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
-| North | Mark the [Stone Line](cobble-spring/) pickup route | Check access on the press aisle | Map workstations and point out obstructions |
+| North | Check the press aisle for obstructions | Propose a layout that keeps the machines and wiring accessible | Check the [Stone Line](cobble-spring/) pickup stock |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
@@ -17,7 +17,7 @@ The [Lookout Stair](lookout-stair/) is open in both directions. Use the south op
 
 Follow the Ninefold sign above the workbench at the main terminal. Pass the three open windows of the [south arcade](east-machine-gallery/#south-arcade). Look for the [blue gable](east-machine-gallery/#hatch-tower-gable) on the east machine road. Read the farm signs on the left post and take the right aisle under three gold lamps. The far hatch leads to the [Ninefold gallery](east-machine-gallery/#ninefold-service-guide). Keep both hatches closed between trips.
 
-Leave the work lights on and the Drop of Evil for the owner. The fans and masher have power. Keep loose gear out of the east chest and refill empty bottles at the west chest. The farm storage bus is set to Extract Only.
+**[Ninefold is running](east-machine-gallery/#ninefold-service-guide).** Keep both doors closed during production. The gallery switch only controls the lights. The masher can kill players even with the work lights on. Keep loose gear out of the east chest and refill empty bottles at the west chest. The farm storage bus is set to Extract Only.
 
 ## Heavy Machinery
 

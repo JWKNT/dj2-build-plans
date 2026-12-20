@@ -687,7 +687,9 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 | Assign a new stackable drop | [Drawer map](#drawer-assignments) | Check for an existing slot first. Use one sample in one free slot, then verify both locks and the void upgrade. |
 | Check excess XP | [Tank circuit](#xp-service-line) | Watch the first full cycle. The drain should open at 16,000 mB and stop as the level falls. |
 
-**First run still pending.** The east chest removed a worn iron shovel and retained all three dirt blocks alongside it. The drain passed its power test with the tank empty. Watch the first mobs reach the masher and check that the drain closes again after the first full tank. Check the east chest early for unexpected drops. The 32 drawers have 36 distinct assignments and 92 locked openings for future samples.
+**Production confirmed.** The gallery count rose by one XP bottle and two string in 44 seconds after the east fan upgrade. The owner subsequently reported that a fan or conveyor now covers every spot. The equipment drawing predates that adjustment. Preserve the current floor and check the live controls before service.
+
+The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The XP drain passed its power test with an empty tank. Verify that it closes again after a full tank drains below the threshold. The 32 drawers have 36 distinct assignments and 92 locked openings for future samples.
 
 ### East fan passage
 
@@ -703,7 +705,7 @@ The structure includes air for the path. Use it as a reference only. Do not past
 
 [Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
 
-The chamber is active. The ceiling starts at (76, −117, 25). Nine lamps sit over the centers of nine three-by-three squares. The live survey counted 62 cursed earth tiles, eight dirt tiles, ten entity conveyors and one open landing. Block light at foot height ranged from 0 to 3 across all 81 positions. The structures show the original construction. Never paste them over the active bed.
+The chamber is active. The ceiling starts at (76, −117, 25). Nine lamps sit over the centers of nine three-by-three squares. Before the latest conveyor adjustment, the survey counted 62 cursed earth tiles, eight dirt tiles, ten entity conveyors and one open landing. Block light at foot height ranged from 0 to 3 across all 81 positions. The structures show the original construction. Never paste them over the active bed.
 
 ![Ninefold ceiling and material quantities](ninefold.svg)
 
