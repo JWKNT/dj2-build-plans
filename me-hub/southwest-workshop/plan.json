@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "southwest-workshop",
-  "revision": 10,
+  "revision": 11,
   "status": "In progress",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -19,11 +19,11 @@
     [
       -4,
       5,
-      11
+      12
     ]
   ],
   "phases": {
-    "bath": "Complete. The recovered rim surrounds the lamp at west 6, south 10. Cast at the two ends and keep the middle source intact.",
+    "bath": "Center the rim on the new lamp at west 6, south 11. Cast at the ends and leave the middle source intact.",
     "piers": "Build up from graphite through magenta to the matching lamps. Keep five openings along the deck.",
     "beam": "Work in from each side. The dark center aligns with the lamp in the floor.",
     "crown": "Set the third lamp in the middle with silver shoulders. Check the silhouette from the cross aisle."
@@ -65,14 +65,14 @@
   "blocks": [
     [-13, 1, 6, "E", "piers"],
     [-7, 1, 6, "E", "piers"],
-    [-7, 1, 9, "E", "bath"],
-    [-6, 1, 9, "M", "bath"],
-    [-5, 1, 9, "E", "bath"],
-    [-8, 1, 10, "S", "bath"],
-    [-4, 1, 10, "S", "bath"],
-    [-7, 1, 11, "E", "bath"],
-    [-6, 1, 11, "M", "bath"],
-    [-5, 1, 11, "E", "bath"],
+    [-7, 1, 10, "E", "bath"],
+    [-6, 1, 10, "M", "bath"],
+    [-5, 1, 10, "E", "bath"],
+    [-8, 1, 11, "S", "bath"],
+    [-4, 1, 11, "S", "bath"],
+    [-7, 1, 12, "E", "bath"],
+    [-6, 1, 12, "M", "bath"],
+    [-5, 1, 12, "E", "bath"],
     [-13, 2, 6, "M", "piers"],
     [-7, 2, 6, "M", "piers"],
     [-13, 3, 6, "L", "piers"],
@@ -88,69 +88,12 @@
     [-10, 5, 6, "L", "crown"],
     [-9, 5, 6, "S", "crown"]
   ],
-  "changes": [
-    [
-      -9,
-      1,
-      7,
-      "M",
-      "Already moved to the new rim."
-    ],
-    [
-      -10,
-      1,
-      7,
-      "E",
-      "Already moved to the new rim."
-    ],
-    [
-      -8,
-      1,
-      7,
-      "E",
-      "Already moved to the new rim."
-    ],
-    [
-      -9,
-      1,
-      9,
-      "M",
-      "Already moved to the new rim."
-    ],
-    [
-      -10,
-      1,
-      9,
-      "E",
-      "Already moved to the new rim."
-    ],
-    [
-      -8,
-      1,
-      9,
-      "E",
-      "Already moved to the new rim."
-    ],
-    [
-      -11,
-      1,
-      8,
-      "S",
-      "Already moved to the new rim."
-    ],
-    [
-      -7,
-      1,
-      8,
-      "S",
-      "Already moved to the new rim."
-    ]
-  ],
+  "changes": [],
   "protect": [],
   "notes": [
     "The curing bath is working. The stepped frame is installed. Five machines face north. All ten cable segments are connected below the floor. Use the [service deck](service-deck/) to reach the feed. [Machine and water positions](machines.json) use the [hall](../) origin. The structure contains only the twenty-four decorative blocks.",
-    "Stand on the north side for the machines. The [crafting island](crafting-island/) and western passage now frame the two ends. Leave south 5 and 8 open at walking height. Use the [rear feed plan](rear-feed.md) for the two chests and four installed conduits. See the [repair counter](repair-counter/) for the anvil and eight tool hooks. Keep both silver ends of the bath accessible.",
-    "The old rim has already moved. Its eight blocks are reused here. The change list records the finished relocation. Do not dismantle the new bath.",
+    "Stand on the north side for the machines. The [crafting island](crafting-island/) and western passage now frame the two ends. Leave south 5, 8 and 9 open at walking height. Use the [rear feed plan](rear-feed.md) for the two chests and four installed conduits. See the [repair counter](repair-counter/) for the anvil and eight tool hooks. Keep both silver ends of the bath accessible.",
+    "The [Fluix mixer](../../fluix-mixer/) shares all eight rim blocks with this plan. Its feed, water and lighting are in the mixer structure. Leave both rows between the bath and rear feed clear. Both lanes were walked for eleven blocks from west 13 to west 3. Light at foot level was at least 10.",
     "Use the machines from west to east for silicon, logic, calculation, engineering and assembly. Leave the four presses in place. The workshop produced a logic processor from a fresh gold print, printed silicon and redstone. The next two presses printed a calculation circuit from pure Certus Quartz and an engineering circuit from a diamond. The west station printed one silicon from a single smelted Certus Quartz dust. All five manual cycles passed. All four rear routes passed individual tests. Select the matching extract color at the west chest before loading one blank. Return the selector to red for gold."
   ]
 }

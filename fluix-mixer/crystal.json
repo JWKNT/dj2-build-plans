@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the water source above the recessed lamp beside the inscribers",
   "axes": [
     "east",
@@ -20,12 +20,12 @@
         "backing": [
           1,
           2,
-          -1
+          -2
         ],
         "tile": [
           1,
           2,
-          -2
+          -3
         ],
         "local_z": 15,
         "rows": [
@@ -51,12 +51,12 @@
         "backing": [
           0,
           2,
-          -1
+          -2
         ],
         "tile": [
           0,
           2,
-          -2
+          -3
         ],
         "local_z": 15,
         "rows": [
@@ -82,12 +82,12 @@
         "backing": [
           -1,
           2,
-          -1
+          -2
         ],
         "tile": [
           -1,
           2,
-          -2
+          -3
         ],
         "local_z": 15,
         "rows": [
@@ -123,7 +123,7 @@
         "tile": [
           1,
           2,
-          -4
+          -5
         ],
         "local_z": 15,
         "source": "chisel:glowstone1@15",
@@ -134,7 +134,7 @@
         "tile": [
           -1,
           2,
-          -4
+          -5
         ],
         "local_z": 15,
         "source": "chisel:glowstone1@15",

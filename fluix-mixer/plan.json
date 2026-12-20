@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "fluix-mixer",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the water source above the recessed lamp beside the inscribers",
@@ -14,7 +14,7 @@
     [
       -2,
       -1,
-      -1
+      -2
     ],
     [
       2,
@@ -23,10 +23,10 @@
     ]
   ],
   "phases": {
-    "basin": "Keep the flush lamp and eight existing rim blocks. The two silver ends mark the long axis.",
-    "water": "Keep the source above the lamp. Let it flow to both ends. The F cells show the resulting flow.",
-    "mast": "Start on the north magenta block. Raise a cyan stem three blocks and add an arm on each side of the middle block.",
-    "feed": "Mount the Quark chute on the south face of the upper cyan block. Attach a downward hopper on top."
+    "basin": "Recess a Neon lamp beneath the source. The original lamp stays one north under the back rim. Set the magenta centers between graphite corners and cap both ends in silver.",
+    "water": "Place one source over the new lamp. Check that the flow reaches both ends.",
+    "mast": "Raise a three-block cyan stem above the north rim. Extend the top north one block. Hang the three-wide crystal backing beneath that extension. Leave both lanes clear below it.",
+    "feed": "Mount the chute on the south face of the stem and fit the hopper on top facing down."
   },
   "palette": {
     "B": {
@@ -43,7 +43,7 @@
       "properties": {
         "color": "cyan"
       },
-      "count": 5
+      "count": 7
     },
     "F": {
       "id": "minecraft:water",
@@ -68,7 +68,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 1
+      "count": 2
     },
     "M": {
       "id": "minecraft:concrete",
@@ -104,6 +104,7 @@
     }
   },
   "blocks": [
+    [0, -1, -1, "L", "basin"],
     [0, -1, 0, "L", "basin"],
     [-1, 0, -1, "B", "basin"],
     [0, 0, -1, "M", "basin"],
@@ -117,9 +118,11 @@
     [0, 0, 1, "M", "basin"],
     [1, 0, 1, "B", "basin"],
     [0, 1, -1, "C", "mast"],
-    [-1, 2, -1, "C", "mast"],
+    [-1, 2, -2, "C", "mast"],
+    [0, 2, -2, "C", "mast"],
+    [1, 2, -2, "C", "mast"],
     [0, 2, -1, "C", "mast"],
-    [1, 2, -1, "C", "mast"],
+    [0, 3, -2, "C", "mast"],
     [0, 3, -1, "C", "mast"],
     [0, 3, 0, "Q", "feed"],
     [0, 4, 0, "H", "feed"]
@@ -132,10 +135,19 @@
     "Leave room around the water for collection and keep item magnets away."
   ],
   "notes": [
+    "From the [workshop](../me-hub/southwest-workshop/), line the water source up with west 6, south 11. The two lanes on the press side run along south 8 and 9. Stand at south 13 to open the hopper.",
+    "",
     "Feed equal counts of **Charged Certus Quartz**, **Nether Quartz** and **Redstone** through the hopper. For a single batch, place one in each of three slots. Stand on the south aisle while the crystals form. Step into the water to collect the purple output.",
     "",
-    "The test batch produced two Fluix Crystals. Both were collected and the hopper emptied. The two air blocks between chute and water allow a player to enter the trough.",
+    "One test batch yielded two Fluix Crystals. Two cyan powder blocks also hardened at the east end. Both now form the lower stem of the feed support.",
     "",
-    "The diagram includes the existing lit basin. A retrofit adds only five cyan blocks, one chute and one hopper."
+    "## Press side",
+    "",
+    "![Graphite and glowstone relief and paired lamp cuts](crystal.svg)",
+    "",
+    "The [bit pattern](crystal.json) supplements the full blocks in the Java structure. Center the crystal on the north face of the cyan crossbar, two blocks above the source level. The panel projects one sixteenth of a block into the upper part of the aisle. Keep both walking levels below it empty.",
+    "",
+    "Two lamps face the mixer from the opposite counter. Each has a 36-bit star cut into its south face. Both retained block light 15. Together the cuts supplied the 72 gold bits in the panel.",
+    ""
   ]
 }

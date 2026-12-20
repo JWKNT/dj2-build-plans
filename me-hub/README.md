@@ -71,7 +71,7 @@ Use the [structure](east-counter.nbt) for the shell only. Its lowest corner is e
 
 ### Southwest workshop
 
-The [five-machine workshop](southwest-workshop/) faces the cross aisle. Its curing bath has moved onto the floor lamp at west 6, south 10. Use the two ends and leave the source in the middle. A compact crafting and repair bench fits east of the frame. Leave south 8 open between the workshop and bath.
+The [five-machine workshop](southwest-workshop/) faces the cross aisle. Its [Fluix mixer](../fluix-mixer/) is over the lamp at west 6, south 11. Use the two ends and leave the source in the middle. A compact crafting and repair bench fits east of the frame. Keep both lanes at south 8 and 9 open between the workshop and bath.
 
 ### Starter network
 

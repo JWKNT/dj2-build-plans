@@ -131,7 +131,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Library loggia](library-loggia/) | 1 | Built. Two limestone arches and a level border beside the enchanting table. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Library vault](library-vault/) | 1 | Built. Twin terracotta frames with a sun and crescent moon. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the former spring with two recessed lights. | The andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp |
-| [Fluix mixer](fluix-mixer/) | 1 | Built. One hopper feeds a centered chute above the lit trough. | The water source above the recessed lamp beside the inscribers |
+| [Fluix mixer](fluix-mixer/) | 2 | Built. Two clear lanes run between the presses and the lit trough. | The water source above the recessed lamp beside the inscribers |
 | [Harbour stair](harbour-stair/) | 1 | Built. One gabbro lane between black granite treads. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Harvest wings](harvest-wings/) | 2 | Built. Two turning stairs above the crop drawers. | The oak tile south of the middle machine hall step |
 | [Harvest counter](harvest-counter/) | 3 | Built. Nine drawers with separate wheat and seed filters under seven service panels. | The controller of the crop drawer bank |
