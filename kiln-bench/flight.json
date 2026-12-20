@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "status": "Built",
+  "anchor": "the Cincinnasite forge beneath the heater",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      4,
+      -2,
+      -13
+    ],
+    [
+      5,
+      3,
+      -8
+    ]
+  ],
+  "palette": {
+    "G": {
+      "item": "undergroundbiomes:igneous_stone_stairs@1",
+      "id": "undergroundbiomes:igneous_stone_stairs_south",
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "black_granite"
+      },
+      "count": 4
+    },
+    "C": {
+      "item": "undergroundbiomes:sedimentary_stone_stairs@7",
+      "id": "undergroundbiomes:sedimentary_stone_stairs_south",
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight",
+        "type": "chert"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [
+      4,
+      -2,
+      -13,
+      "G",
+      "west"
+    ],
+    [
+      4,
+      -1,
+      -12,
+      "C",
+      "west"
+    ],
+    [
+      4,
+      0,
+      -11,
+      "C",
+      "west"
+    ],
+    [
+      4,
+      1,
+      -10,
+      "C",
+      "west"
+    ],
+    [
+      4,
+      2,
+      -9,
+      "C",
+      "west"
+    ],
+    [
+      4,
+      3,
+      -8,
+      "G",
+      "west"
+    ],
+    [
+      5,
+      -2,
+      -13,
+      "G",
+      "east"
+    ],
+    [
+      5,
+      -1,
+      -12,
+      "C",
+      "east"
+    ],
+    [
+      5,
+      0,
+      -11,
+      "C",
+      "east"
+    ],
+    [
+      5,
+      1,
+      -10,
+      "C",
+      "east"
+    ],
+    [
+      5,
+      2,
+      -9,
+      "C",
+      "east"
+    ],
+    [
+      5,
+      3,
+      -8,
+      "G",
+      "east"
+    ]
+  ],
+  "previous": "minecraft:oak_stairs[facing=south,half=bottom,shape=straight]",
+  "existing_supports": [
+    [
+      4,
+      -3,
+      -13,
+      "chisel:cobblestone[variation=7]"
+    ],
+    [
+      4,
+      -2,
+      -12,
+      "chisel:andesite[variation=7]"
+    ],
+    [
+      4,
+      -1,
+      -11,
+      "chisel:glowstone1[variation=15]"
+    ],
+    [
+      4,
+      0,
+      -10,
+      "chisel:tyrian[variation=13]"
+    ],
+    [
+      4,
+      1,
+      -9,
+      "chisel:tyrian[variation=11]"
+    ],
+    [
+      4,
+      2,
+      -8,
+      "chisel:tyrian[variation=13]"
+    ],
+    [
+      5,
+      -3,
+      -13,
+      "chisel:cobblestone[variation=7]"
+    ],
+    [
+      5,
+      -2,
+      -12,
+      "chisel:andesite[variation=7]"
+    ],
+    [
+      5,
+      -1,
+      -11,
+      "chisel:glowstone1[variation=15]"
+    ],
+    [
+      5,
+      0,
+      -10,
+      "chisel:tyrian[variation=13]"
+    ],
+    [
+      5,
+      1,
+      -9,
+      "chisel:tyrian[variation=11]"
+    ],
+    [
+      5,
+      2,
+      -8,
+      "chisel:tyrian[variation=13]"
+    ]
+  ],
+  "walk": [
+    [
+      4,
+      -2,
+      -14,
+      14
+    ],
+    [
+      4,
+      -1,
+      -13,
+      12
+    ],
+    [
+      4,
+      0,
+      -12,
+      13
+    ],
+    [
+      4,
+      1,
+      -11,
+      13
+    ],
+    [
+      4,
+      2,
+      -10,
+      12
+    ],
+    [
+      4,
+      3,
+      -9,
+      12
+    ],
+    [
+      4,
+      4,
+      -8,
+      12
+    ],
+    [
+      4,
+      4,
+      -7,
+      11
+    ],
+    [
+      5,
+      -2,
+      -14,
+      13
+    ],
+    [
+      5,
+      -1,
+      -13,
+      11
+    ],
+    [
+      5,
+      0,
+      -12,
+      12
+    ],
+    [
+      5,
+      1,
+      -11,
+      12
+    ],
+    [
+      5,
+      2,
+      -10,
+      12
+    ],
+    [
+      5,
+      3,
+      -9,
+      12
+    ],
+    [
+      5,
+      4,
+      -8,
+      12
+    ],
+    [
+      5,
+      4,
+      -7,
+      11
+    ]
+  ],
+  "clear_height": 3
+}

@@ -63,3 +63,32 @@ class KilnBench(unittest.TestCase):
         self.assertTrue(all(q['after'] == 'minecraft:air' for q in moved))
         reused = [p['palette'][new[tuple(q)]] for q in p['reused']]
         self.assertCountEqual(reused, ['chisel:tyrian@15', 'chisel:tyrian@11', 'chisel:tyrian@13'])
+
+    def test_stair_lanes(self):
+        base = root / 'kiln-bench'
+        flight = json.loads((base / 'flight.json').read_text())
+        self.assertEqual(flight['anchor'], self.plan['anchor'])
+        self.assertEqual(flight['bounds'], [[4,-2,-13],[5,3,-8]])
+        self.assertEqual(flight['clear_height'], 3)
+        cells = {(x,y,z): (c,lane) for x,y,z,c,lane in flight['blocks']}
+        self.assertEqual(len(cells), len(flight['blocks']))
+        self.assertEqual(cells, {(x,i-2,i-13): ('G' if i in (0,5) else 'C', lane)
+                                 for x,lane in [(4,'west'), (5,'east')] for i in range(6)})
+        supports = {(x,y,z): state for x,y,z,state in flight['existing_supports']}
+        self.assertEqual(set(supports), {(x,y-1,z) for x,y,z in cells})
+        for x in (4,5):
+            self.assertEqual(supports[x,-1,-11], 'chisel:glowstone1[variation=15]')
+        for c, stone, kind, meta, n in [('G','black_granite','igneous',1,4), ('C','chert','sedimentary',7,8)]:
+            tile = flight['palette'][c]
+            stem = 'undergroundbiomes:' + kind + '_stone_stairs'
+            self.assertEqual(tile['item'], f'{stem}@{meta}')
+            self.assertEqual(tile['id'], stem + '_south')
+            self.assertEqual(tile['properties'], dict(facing='south',half='bottom',shape='straight',type=stone))
+            self.assertEqual(tile['count'], n)
+        self.assertEqual(len(flight['walk']), 16)
+        self.assertEqual({(x,y,z) for x,y,z,lux in flight['walk'] if lux>=8},
+                         {(x,min(4,i-1),i-13) for x in (4,5) for i in range(-1,7)})
+        ceiling = json.loads((base / 'ceiling.json').read_text())
+        air = {(x,y+h,z) for x,y,z,lux in flight['walk'] for h in range(3)}
+        self.assertTrue(air.isdisjoint(cells))
+        self.assertTrue(air.isdisjoint(tuple(q[:3]) for q in ceiling['blocks']))

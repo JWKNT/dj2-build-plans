@@ -11,7 +11,7 @@ Check that the quern has no contents or unfinished work before lifting it. Set i
 Use seven birch boards and two chests to craft both drawers together. The structure shows cabinet geometry only. Fit the birch drawers by hand and preserve the machines and inventories separately.
 The [access checks](access.json) record seven visible targets from each of two standing positions. Keep both tool tops, the wheel output and all four drawer fronts within reach.
 
-The [third lane](passage.json) passes below the west stair rail. The steps and working machines stay in place. The silver cap and lamp now hang above the aisle. Read the Stone Line sign on the east post. All 24 walking positions have three clear blocks overhead. Block light at foot height ranges from 10 to 13.
+The [third lane](passage.json) passes below the west stair rail. The stair alignment and working machines stay in place. The silver cap and lamp now hang above the aisle. Read the Stone Line sign on the east post. All 24 walking positions have three clear blocks overhead. Block light at foot height ranges from 10 to 13.
 
 ## Aisle ceiling
 
@@ -19,7 +19,23 @@ The [third lane](passage.json) passes below the west stair rail. The steps and w
 
 Follow the [ceiling plan](ceiling.json) from the same forge anchor. Set the [structure](ceiling.nbt) one east, one up and fifteen north. The top layer runs from the workshop crossing toward the forge, with three lamps spaced three blocks apart. A fourth lamp hangs one block lower opposite the first stair lamp.
 
-Lift the silver, blue and graphite blocks below the rail on the east side of the aisle. Keep the oak treads and both existing stair lamps. Reuse the three pieces in the upper layer. The remaining stock is six silver, six blue, two graphite and four Neon lamps. Fit the upper layer to the ceiling before hanging the lower three blocks on the kiln side.
+Lift the silver, blue and graphite blocks below the rail on the east side of the aisle. Keep the treads and both stair lamps in place while raising the ceiling. Reuse the three pieces in the upper layer. The remaining stock is six silver, six blue, two graphite and four Neon lamps. Fit the upper layer to the ceiling before hanging the lower three blocks on the kiln side.
+
+## Kiln stairs
+
+[Exact steps and supports](flight.json) · [Java structure](flight.nbt)
+
+The black granite thresholds mark the change of floor. Four paired rows of warm chert fill the run between them. The structure starts four east, two down and thirteen north of the forge. It contains only the twelve steps.
+
+| South offset | Height | Both lanes |
+|---:|---:|---|
+| −13 | −2 | Black granite |
+| −12 to −9 | −1 to +2 | Chert |
+| −8 | +3 | Black granite |
+
+Work uphill from the workshop, facing south. Stand on the row below and fit each stair on the top face of the existing support. Leave the light blocks under the third row in place. Finish the west lane at east offset +4 before starting the east lane at +5. Return twelve oak stairs to shared stock.
+
+Both lanes passed a walk up and down. All sixteen standing positions including the landings had three clear blocks and foot light from 11 to 14.
 
 ## Construction order
 
