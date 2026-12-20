@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the cinnabar turn at height −112. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the north window at height −116. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -46,9 +46,9 @@ Use 123 black granite stairs, 27 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Proposed descent below the cinnabar turn
+### Proposed descent below the north window
 
-Start north from the blue tile under the cinnabar. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
+Turn east at the gold floor lamp below the stepped window. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
 ### Lower return
 
@@ -226,6 +226,16 @@ From the opal lamp, follow the blue bands east. The two lamps halfway down sit a
 Align the 40 blocks at (78, −105, 5). Attach the third silver support at (80, −104, 6) from the side. Keep the granite at (81, −105, 6) intact. Fit the blue landing against a solid side before stepping out. Keep both gold blocks and the two Realmite blocks intact. We walked the stairs both ways and measured 13, 12, 14, 13, 13 block light in descent order.
 
 ![North wall and the ledge above the cave](gold-ledge.svg)
+
+### North window
+
+[Installed overlay](north-window.json) · [Java structure](north-window.nbt)
+
+Descend four granite steps beside the ladder. The glass steps down with the ceiling on the west side. The blue sill rests on natural granite. Leave the graphite casing and the iron below the window intact.
+
+Align the 36 new blocks at (77, −116, 5). We walked both ways and measured 13, 13, 13, 13, 14 block light from the first stair to the lamp.
+
+![West window, stair profile and ladder casing](north-window.svg)
 
 ### Cinnabar turn
 
