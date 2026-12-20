@@ -14,17 +14,26 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 ## Service hatch
 
+Face south from the main road. For **A, the hillside**, walk straight to the near hatch. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Turn left at the glass lookout, then face back toward the road. Close the hatch after the last climber.
+
+![Two hatch routes viewed from the road](hatch-arcade.svg)
+
+[Beam and post positions](hatch-arcade.json) · [Java structure](hatch-arcade.nbt) · [Tower signs](hatch-labels.json) · [Signs with lettering](hatch-labels.nbt)
+
+The entrance beam spans nine blocks. Install the 23 blocks in the listed order using eight blue Tyrian, eleven silver Tyrian and four gold lattice lamps. Start at the lookout. Finish the east post and step back over the rail before joining the beam above the glass. All 21 sampled walking positions had three clear blocks and light levels of 12–14. The stairs, glass, rail and both hatches remain in place.
+
+
 [Blue rail markers](rail-caps.json) · [Java structure](rail-caps.nbt)
 
 Two blue caps mark the turns on the upper approach. Stand on the centerline at east 78 as you pass the first rail. Both caps sit on graphite and leave the original floor intact. The installer measured 11 to 14 block light on the walk.
 
 [Stair and viaduct signs](fork-signs.json) · [Java structure with lettering](fork-signs.nbt)
 
-The north face of the first blue cap points to the stair bypass. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
+The first blue cap carries the hatch directory. The upper sign on the tower identifies A and the stair. The lower sign identifies B. Add the local heights after HILL and FARM on the second lines. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
 
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
-Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
+Stand on the south side of the tower for B. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
 
 The initial hillside survey used four temporary torches. The hillside turn replaces the two eastern markers with permanent lights. The 49 readings one block above the surface features in the seven by seven stair footprint ranged from 9 to 13 block light. The ground falls away to the southeast. Check for mobs outside the lit area. The torch coordinates are in the overlay, separate from the permanent structure.
 
@@ -44,7 +53,7 @@ The second hatch at (80, 1, 7) serves the hillside. Use the original south hatch
 
 Approach from the north. The hatch sits above the opening left by the silver tile at (80, 0, 7). The 33 rungs run down to (80, −32, 7), just above the tall grass. The landing is one block higher than the south landing. Both the descent and the return climb have been tested. Jump from the grass to catch the lowest rung.
 
-### Spiral stair · in progress
+### Spiral stair
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 

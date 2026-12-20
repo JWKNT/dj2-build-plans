@@ -26,4 +26,4 @@ class ForkSigns(unittest.TestCase):
             else:
                 self.assertEqual(state, dict(Name='minecraft:standing_sign', Properties=dict(rotation='14')))
         self.assertEqual(actual, labels)
-        self.assertEqual(actual[77,2,3][-1], 'SHUT LIDS')
+        self.assertEqual(actual[77,2,3][-1], 'CLOSE HATCHES')

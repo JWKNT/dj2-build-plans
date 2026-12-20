@@ -72,10 +72,10 @@
       2,
       6,
       [
-        "A",
-        "HILL",
-        "NEAR HATCH",
-        "NORTH"
+        "B",
+        "FARM",
+        "3 LAMPS RIGHT",
+        "FAR HATCH"
       ]
     ],
     [
@@ -94,10 +94,10 @@
       3,
       6,
       [
-        "B",
-        "FARM",
-        "FAR HATCH",
-        "AROUND RIGHT"
+        "A",
+        "HILL",
+        "THIS SIDE",
+        "STAIRS EAST"
       ]
     ],
     [

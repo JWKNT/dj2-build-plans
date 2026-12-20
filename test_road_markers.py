@@ -16,7 +16,7 @@ class RoadMarkers(unittest.TestCase):
             self.assertFalse(frame.intersection(cells))
             if labels:
                 self.assertEqual(set(labels), set(cells))
-                for y, letter in ((2, "A"), (3, "B")):
+                for y, letter in ((3, "A"), (2, "B")):
                     self.assertIn((79, y, 7), frame)
                     self.assertEqual(labels[79, y, 6][0], letter)
                     self.assertIn((79, y, 9), frame)

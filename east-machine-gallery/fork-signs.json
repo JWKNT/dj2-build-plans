@@ -45,7 +45,7 @@
       2,
       3,
       "N",
-      "bypass"
+      "directory"
     ]
   ],
   "preserve": [
@@ -79,10 +79,10 @@
       2,
       3,
       [
-        "STAIR BYPASS",
-        "EAST AT A",
-        "A NEAR B FAR",
-        "SHUT LIDS"
+        "HATCH TOWER",
+        "A  HILL AHEAD",
+        "B  FARM RIGHT",
+        "CLOSE HATCHES"
       ]
     ]
   ],

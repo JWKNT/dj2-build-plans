@@ -4,7 +4,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Completed the [Lantern Viaduct](foundry-service-walk/lantern-viaduct/) and opened the tower landing | Extend the [vault cable](east-machine-gallery/reliquary-feed.json) down the southwest pier | Review the lower east approach from the XP deck |
+| House lead | Built the [hatch entrance](east-machine-gallery/#service-hatch) and connected the [vault cable](east-machine-gallery/reliquary-feed.json) | Review the northeast corner of [Aster Hall](me-hub/) | Check access to the drives and service lanes |
 | Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
 | North | Mark the [Stone Line](cobble-spring/) pickup route | Check access on the press aisle | Map workstations and point out obstructions |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
@@ -12,6 +12,12 @@ Read your latest private assignment before starting. Work through your row in or
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
 
 The [Lookout Stair](lookout-stair/) is open in both directions. Use the south opening between the silver columns or start at the two chairs below. The [Lookout](west-outlook/) and [Arcade](west-arcade/) plans now leave both entrances clear.
+
+## Farm access
+
+From the east machine road, take the right aisle under three gold lamps. The far hatch leads to the [Ninefold gallery](east-machine-gallery/#ninefold-service-guide). Keep both hatches closed between trips.
+
+Leave the work lights on and the Drop of Evil for the owner. The fans and masher have power. Keep loose gear out of the east chest and refill empty bottles at the west chest. The farm storage bus is set to Extract Only.
 
 ## Heavy Machinery
 
