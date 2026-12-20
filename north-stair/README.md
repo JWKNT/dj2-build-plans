@@ -10,7 +10,7 @@ Face north from the workshop. The steps rise to a three-wide landing that turns 
 
 ## Workshop approach
 
-**In progress** · 20 of 34 tiles installed. The stair end, chest end and all three lamps are in place. The `installed` list marks the completed positions. Leave the middle aisle clear for the remaining work.
+**Built** · All 34 tiles checked in place.
 
 ![Plan of the lower walkway from the North Stair to the chest](approach.svg)
 
@@ -19,6 +19,14 @@ The silver band leads from the west hall to the workshop. The first lamp marks t
 Align the [Java structure](approach.nbt) two blocks west, one down and one south of the bottom center tread. The [tile list](approach.json) records the original cobblestone, each replacement and the light above it. The 34 walking positions measured 11 to 14 block light.
 
 The path is one block thick. Keep the aisle clear and stand on a neighboring solid tile. Replace each tile against the far edge of its opening before moving on. Leave the supports under the counter and the glass rail in place.
+
+## Side window
+
+**Planned** · Keep the center three columns open for the stair. Face north from the workshop, with the window on your right.
+
+The [25 blocks](window.json) include a blue sill, silver Tyrian jambs, two Neon lights and eight clear glass blocks. Align the [structure](window.nbt) two blocks west of the first center tread, at its height. All positions are in the plane of that tread.
+
+Replace the torch lighting before leaving the aisle. Glaze the two open columns above the sill before swapping the sill blocks. Work from the hall and keep the foundations, stair and rail intact.
 
 ## Landing floor
 

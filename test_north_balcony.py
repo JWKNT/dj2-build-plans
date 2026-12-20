@@ -108,3 +108,14 @@ class NorthBalcony(unittest.TestCase):
         self.assertTrue(installed <= cells.keys())
         self.assertEqual(len(installed), {'Built': 34, 'In progress': 20}[p['status']])
         self.assertTrue({q for q, c in cells.items() if c == 'L'} <= installed)
+
+    def test_side_window(self):
+        p = json.loads((landing / 'window.json').read_text())
+        self.assertEqual(p['anchor'], self.stair['anchor'])
+        cells = {(x, y, z): c for x, y, z, c, _ in p['blocks']}
+        self.assertEqual(set(cells), {(x, y, 0) for x in (-2, 2, 3, 4, 5) for y in range(5)})
+        self.assertEqual(Counter(cells.values()), dict(B=5, L=2, S=10, G=8))
+        self.assertEqual({q for q, c in cells.items() if c == 'G'},
+                         {(x, y, 0) for x in (3, 4) for y in range(1, 5)})
+        self.assertEqual({q for q, c in cells.items() if c == 'L'}, {(-2, 2, 0), (2, 2, 0)})
+        self.assertTrue(cells.keys().isdisjoint(tuple(q[:3]) for q in self.stair['blocks']))
