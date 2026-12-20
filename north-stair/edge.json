@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "status": "Built",
+  "anchor": "the bottom center tread going up to the north roof",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      5,
+      -9
+    ],
+    [
+      6,
+      5,
+      -6
+    ]
+  ],
+  "palette": {
+    "S": "chisel:tyrian@15",
+    "E": "chisel:tyrian@13",
+    "L": "chisel:glowstone1@15"
+  },
+  "counts": {
+    "E": 3,
+    "S": 8,
+    "L": 4
+  },
+  "blocks": [
+    [
+      -2,
+      5,
+      -9,
+      "E",
+      "edge"
+    ],
+    [
+      -1,
+      5,
+      -9,
+      "S",
+      "edge"
+    ],
+    [
+      0,
+      5,
+      -9,
+      "L",
+      "edge"
+    ],
+    [
+      1,
+      5,
+      -9,
+      "S",
+      "edge"
+    ],
+    [
+      2,
+      5,
+      -9,
+      "E",
+      "edge"
+    ],
+    [
+      3,
+      5,
+      -9,
+      "S",
+      "edge"
+    ],
+    [
+      4,
+      5,
+      -9,
+      "L",
+      "edge"
+    ],
+    [
+      5,
+      5,
+      -9,
+      "S",
+      "edge"
+    ],
+    [
+      6,
+      5,
+      -9,
+      "E",
+      "edge"
+    ],
+    [
+      -2,
+      5,
+      -8,
+      "S",
+      "edge"
+    ],
+    [
+      -2,
+      5,
+      -7,
+      "L",
+      "edge"
+    ],
+    [
+      -2,
+      5,
+      -6,
+      "S",
+      "edge"
+    ],
+    [
+      6,
+      5,
+      -8,
+      "S",
+      "edge"
+    ],
+    [
+      6,
+      5,
+      -7,
+      "L",
+      "edge"
+    ],
+    [
+      6,
+      5,
+      -6,
+      "S",
+      "edge"
+    ]
+  ],
+  "previous": "chisel:cobblestone@7"
+}

@@ -49,3 +49,19 @@ class NorthBalcony(unittest.TestCase):
         for x, y, z in path:
             for h in (y, y + 1):
                 self.assertNotIn((x, h, z), self.blocks)
+
+    def test_edge(self):
+        edge = json.loads((landing / 'edge.json').read_text())
+        deck = json.loads((landing / 'landing.json').read_text())
+        self.assertEqual(self.plan['anchor'], edge['anchor'])
+        cells = {(x,y,z): c for x,y,z,c,_ in edge['blocks']}
+        self.assertEqual(Counter(cells.values()), dict(S=8, E=3, L=4))
+        self.assertEqual(len(cells), len(edge['blocks']))
+        self.assertEqual(''.join(cells[x,5,-9] for x in range(-2,7)), 'ESLSESLSE')
+        for x in (-2,6):
+            self.assertEqual(''.join(cells[x,5,z] for z in range(-8,-5)), 'SLS')
+        for (x,y,z), c in cells.items():
+            self.assertEqual(self.blocks[x,y+1,z], 'S' if c == 'E' else 'G')
+        for part in (self.stair, deck, self.plan):
+            self.assertTrue(set(cells).isdisjoint(tuple(q[:3]) for q in part['blocks']))
+        ElementTree.parse(landing / "edge.svg")

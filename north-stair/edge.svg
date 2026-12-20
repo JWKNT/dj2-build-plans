@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" role="img" aria-labelledby="title"><title id="title">North balcony from the west crossing, looking south. Front elevation and returns.</title>
+<rect width="900" height="386" rx="16" fill="#101c29"/><g font-family="system-ui, sans-serif" fill="#d7e5f0">
+<text x="42" y="39" fill="#78d6d4" text-anchor="start" font-size="15" font-weight="700">NORTH STAIR    /    BALCONY EDGE</text>
+<text x="42" y="82" fill="#f3f6fa" text-anchor="start" font-size="30" font-weight="720">The view from the crossing</text>
+<text x="854" y="78" fill="#d7e5f0" text-anchor="end" font-size="18" font-weight="540">Looking south ↓</text>
+<text x="59" y="250" fill="#d7e5f0" text-anchor="middle" font-size="16" font-weight="540">+5</text>
+<rect x="95" y="220" rx="3" width="48" height="48" fill="#37475c"/>
+<text x="119" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">6</text>
+<rect x="147" y="220" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<text x="171" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">5</text>
+<rect x="199" y="220" rx="3" width="48" height="48" fill="#efa451"/>
+<path d="M223 225l19 19 -19 19 -19 -19Z" fill="#ffedb0"/>
+<text x="223" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">4</text>
+<rect x="251" y="220" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<text x="275" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">3</text>
+<rect x="303" y="220" rx="3" width="48" height="48" fill="#37475c"/>
+<text x="327" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">2</text>
+<rect x="355" y="220" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<text x="379" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">1</text>
+<rect x="407" y="220" rx="3" width="48" height="48" fill="#efa451"/>
+<path d="M431 225l19 19 -19 19 -19 -19Z" fill="#ffedb0"/>
+<text x="431" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">0</text>
+<rect x="459" y="220" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<text x="483" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">-1</text>
+<rect x="511" y="220" rx="3" width="48" height="48" fill="#37475c"/>
+<text x="535" y="295" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">-2</text>
+<text x="59" y="198" fill="#d7e5f0" text-anchor="middle" font-size="16" font-weight="540">+6</text>
+<rect x="95" y="168" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<rect x="147" y="168" rx="3" width="48" height="48" fill="#254455"/>
+<path d="M150 171h42v42h-42z M159 199l19 -19m-9 22l13 -13" fill="none" stroke="#83d7d5" stroke-width="2"/>
+<rect x="199" y="168" rx="3" width="48" height="48" fill="#254455"/>
+<path d="M202 171h42v42h-42z M211 199l19 -19m-9 22l13 -13" fill="none" stroke="#83d7d5" stroke-width="2"/>
+<rect x="251" y="168" rx="3" width="48" height="48" fill="#254455"/>
+<path d="M254 171h42v42h-42z M263 199l19 -19m-9 22l13 -13" fill="none" stroke="#83d7d5" stroke-width="2"/>
+<rect x="303" y="168" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<rect x="355" y="168" rx="3" width="48" height="48" fill="#254455"/>
+<path d="M358 171h42v42h-42z M367 199l19 -19m-9 22l13 -13" fill="none" stroke="#83d7d5" stroke-width="2"/>
+<rect x="407" y="168" rx="3" width="48" height="48" fill="#254455"/>
+<path d="M410 171h42v42h-42z M419 199l19 -19m-9 22l13 -13" fill="none" stroke="#83d7d5" stroke-width="2"/>
+<rect x="459" y="168" rx="3" width="48" height="48" fill="#254455"/>
+<path d="M462 171h42v42h-42z M471 199l19 -19m-9 22l13 -13" fill="none" stroke="#83d7d5" stroke-width="2"/>
+<rect x="511" y="168" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<text x="59" y="146" fill="#d7e5f0" text-anchor="middle" font-size="16" font-weight="540">+7</text>
+<rect x="95" y="116" rx="3" width="48" height="48" fill="#efa451"/>
+<path d="M119 121l19 19 -19 19 -19 -19Z" fill="#ffedb0"/>
+<rect x="303" y="116" rx="3" width="48" height="48" fill="#efa451"/>
+<path d="M327 121l19 19 -19 19 -19 -19Z" fill="#ffedb0"/>
+<rect x="511" y="116" rx="3" width="48" height="48" fill="#efa451"/>
+<path d="M535 121l19 19 -19 19 -19 -19Z" fill="#ffedb0"/>
+<text x="95" y="343" fill="#78d6d4" text-anchor="start" font-size="16" font-weight="540">East</text>
+<text x="559" y="343" fill="#78d6d4" text-anchor="end" font-size="16" font-weight="540">West</text>
+<text x="327" y="343" fill="#d7e5f0" text-anchor="middle" font-size="15" font-weight="540">Offset from center tread</text>
+<text x="605" y="139" fill="#f3f6fa" text-anchor="start" font-size="20" font-weight="680">Both corners</text>
+<rect x="605" y="164" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<rect x="657" y="164" rx="3" width="48" height="48" fill="#efa451"/>
+<path d="M681 169l19 19 -19 19 -19 -19Z" fill="#ffedb0"/>
+<rect x="709" y="164" rx="3" width="48" height="48" fill="#a5b5c6"/>
+<text x="605" y="251" fill="#d7e5f0" text-anchor="start" font-size="17" font-weight="540">At each graphite corner,</text>
+<text x="605" y="277" fill="#d7e5f0" text-anchor="start" font-size="17" font-weight="540">turn south for three tiles.</text>
+<text x="605" y="303" fill="#d7e5f0" text-anchor="start" font-size="17" font-weight="540">Center the lamp under</text>
+<text x="605" y="329" fill="#d7e5f0" text-anchor="start" font-size="17" font-weight="540">the middle glass block.</text>
+</g></svg>

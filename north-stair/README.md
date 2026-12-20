@@ -28,6 +28,14 @@ Follow the [block list](balcony.json) for 24 Light glass blocks, ten silver Tyri
 
 The three-wide turn and stairs remained clear. Before repaving, the 44 sampled walking positions measured 10 to 14 block light at foot height.
 
+## Balcony edge
+
+![North face and both side returns](edge.svg)
+
+From the west crossing, look up at the north face. Three graphite blocks sit under the silver posts. Two amber lamps mark the centers of the glass spans. A third and fourth lamp turn the light around the corners.
+
+The [edge plan](edge.json) covers 15 tiles at the same height as the landing. Align the [structure](edge.nbt) two west, five up and nine north of the bottom center tread. Work from below to keep the rails intact. Replace the old cobblestone one tile at a time, then remove all temporary supports.
+
 ## Construction order
 
 1. **lights** (6) Fit four recessed lights along the edges of the stairs. Stand two matching lamps on the parapets at the top.
