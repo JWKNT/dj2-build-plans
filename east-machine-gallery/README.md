@@ -16,6 +16,10 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 Two blue caps mark the turns on the upper approach. Stand on the centerline at east 78 as you pass the first rail. Both caps sit on graphite and leave the original floor intact. The installer measured 11 to 14 block light on the walk.
 
+[Stair and viaduct signs](fork-signs.json) · [Java structure with lettering](fork-signs.nbt)
+
+The north face of the first blue cap points to the stair bypass. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
+
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
 Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
@@ -618,6 +622,16 @@ Keep the west iron chest exclusively for bottles. The bottler draws empty glass 
 Run two itemducts at E77, height −121. Install the hidden duct at S21 against the drawer first, then the one at S22 above the chest. Fit a basic servo on the lower face of the S22 duct. Exclude empty glass bottles before setting redstone control to Ignored. The servo tests passed for both bottle types. Keep the east trash filter separate.
 
 The first filled bottle reached slot 0 of the framed drawer at (77, −121, 20). The ME count increased by one and all 48 empty bottles stayed in the chest. Both drawer locks and the void upgrade are in place. Keep the other three slots unassigned until needed.
+
+#### Empty bottle return
+
+[Route and filter](bottle-return.json) · [Java structure](bottle-return.nbt)
+
+![Side views of the two bottle lines](bottle-return.svg)
+
+Witch drops supplement the refill chest. Behind the third west drawer, place a basic servo on the east arm of the itemduct at E76, height −121, S15. Allow only empty glass bottles. Verify the filter before setting redstone control to Ignored. Drop one level and run south through S21 to the north face of the bottler.
+
+Select north and east for automatic input, west for XP and east for automatic output. The test bottle left the drawer and raised the input from 15 to 16. The chest held 64 empties throughout both checks. Leave the solid separator at E77, height −122, S21 intact to keep the two lines apart.
 
 ![Ninefold bed, conveyor directions and controls](ninefold-equipment.svg)
 

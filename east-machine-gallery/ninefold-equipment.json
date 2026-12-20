@@ -1187,7 +1187,10 @@
           22
         ],
         "fluid_input": "west",
-        "auto_pull_bottles": "east",
+        "auto_pull_bottles": [
+          "north",
+          "east"
+        ],
         "auto_eject_filled": "east"
       },
       "tank": [
@@ -1289,7 +1292,8 @@
             0
           ]
         }
-      }
+      },
+      "empty_return": "bottle-return.json"
     },
     "crossfeed": {
       "type": "immersiveengineering:conveyor",

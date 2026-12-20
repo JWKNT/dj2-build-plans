@@ -1,0 +1,93 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      76,
+      -5,
+      3
+    ],
+    [
+      77,
+      2,
+      8
+    ]
+  ],
+  "palette": {
+    "S": "minecraft:standing_sign@14",
+    "N": "minecraft:wall_sign@2"
+  },
+  "properties": {
+    "S": {
+      "rotation": "14"
+    },
+    "N": {
+      "facing": "north"
+    }
+  },
+  "inventory": {
+    "minecraft:sign@0": 2
+  },
+  "blocks": [
+    [
+      76,
+      -5,
+      8,
+      "S",
+      "fork"
+    ],
+    [
+      77,
+      2,
+      3,
+      "N",
+      "bypass"
+    ]
+  ],
+  "preserve": [
+    [
+      76,
+      -6,
+      8,
+      "chisel:tyrian@13"
+    ],
+    [
+      77,
+      2,
+      4,
+      "chisel:tyrian@11"
+    ]
+  ],
+  "labels": [
+    [
+      76,
+      -5,
+      8,
+      [
+        "FORK -6",
+        "WEST VIADUCT",
+        "NINEFOLD",
+        "NORTH + DOWN"
+      ]
+    ],
+    [
+      77,
+      2,
+      3,
+      [
+        "STAIR BYPASS",
+        "EAST AT A",
+        "A NEAR B FAR",
+        "SHUT LIDS"
+      ]
+    ]
+  ],
+  "notes": [
+    "Use the local walking height on the first line at the fork. The plan gives that height relative to the controller floor.",
+    "Read the lower sign from one step west of the fork. Keep both hatch lids shut between trips."
+  ]
+}

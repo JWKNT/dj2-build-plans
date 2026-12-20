@@ -1,0 +1,247 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      75,
+      -123,
+      13
+    ],
+    [
+      77,
+      -121,
+      21
+    ]
+  ],
+  "palette": {
+    "I": "thermaldynamics:duct_32@0",
+    "R": "undergroundbiomes:igneous_cobble@1",
+    "L": "chisel:glowstone1@15"
+  },
+  "properties": {
+    "I": {
+      "meta": "0"
+    },
+    "R": {
+      "type": "black_granite"
+    },
+    "L": {
+      "variation": "15"
+    }
+  },
+  "blocks": [
+    [
+      75,
+      -123,
+      15,
+      "L",
+      "service light"
+    ],
+    [
+      75,
+      -123,
+      20,
+      "L",
+      "service light"
+    ],
+    [
+      76,
+      -123,
+      13,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      14,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      15,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      16,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      17,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      18,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      19,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -123,
+      20,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -122,
+      13,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -122,
+      14,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -122,
+      15,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -122,
+      16,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -122,
+      17,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -122,
+      18,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -122,
+      19,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -122,
+      20,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -122,
+      21,
+      "I",
+      "bottle return"
+    ],
+    [
+      76,
+      -121,
+      14,
+      "R",
+      "backfill"
+    ],
+    [
+      76,
+      -121,
+      15,
+      "I",
+      "bottle return"
+    ],
+    [
+      77,
+      -123,
+      13,
+      "R",
+      "backfill"
+    ]
+  ],
+  "inventory": {
+    "thermaldynamics:duct_32@0": 8,
+    "undergroundbiomes:igneous_cobble@1": 12,
+    "chisel:glowstone1@15": 2,
+    "thermaldynamics:servo@0": 1
+  },
+  "source": {
+    "drawer": [
+      77,
+      -121,
+      15
+    ],
+    "slot": 3
+  },
+  "destination": {
+    "bottler": [
+      76,
+      -122,
+      22
+    ],
+    "side": "north"
+  },
+  "servo": {
+    "at": [
+      76,
+      -121,
+      15
+    ],
+    "side": "east",
+    "redstone": "ignored",
+    "allow": [
+      "minecraft:glass_bottle@0"
+    ]
+  },
+  "test": {
+    "drawer": [
+      0,
+      1,
+      0
+    ],
+    "input": [
+      15,
+      16
+    ],
+    "reserve": [
+      64,
+      64
+    ],
+    "other_drawer_slots_unchanged": true
+  },
+  "notes": [
+    "Fit the servo manually while unpowered. Sample empty glass, switch to allowlist and verify it before selecting Ignored.",
+    "Keep the north and east input faces selected. Fluid enters from the west. Full bottles leave to the east.",
+    "Leave the solid separator at east 77, up −122, south 21 in place. Preserve the overflow valve and both silver deposits."
+  ]
+}
