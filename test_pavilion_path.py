@@ -230,11 +230,11 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
         items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
         self.assertEqual(len(set(items)), len(items))
-        self.assertEqual(len(items), 35)
+        self.assertEqual(len(items), 36)
         self.assertIn([77, -121, 19, ['minecraft:feather@0', 'minecraft:leather@0', 'minecraft:wool@0', '-']], drawers['templates'])
         self.assertIn([77, -120, 17, ['thermalfoundation:material@2052', 'thermalfoundation:material@770', 'thermalfoundation:material@2050', 'thermalfoundation:material@772']], drawers['templates'])
         self.assertIn([77, -121, 17, ['mysticalagriculture:crafting@0', 'minecraft:torch@0', 'divinerpg:terran_shards@0', 'divinerpg:ender_shards@0']], drawers['templates'])
-        self.assertIn([77, -121, 18, ['bewitchment:tongue_of_dog@0', 'minecraft:skull@0', 'bhc:red_heart@0', '-']], drawers['templates'])
+        self.assertIn([77, -121, 18, ['bewitchment:tongue_of_dog@0', 'minecraft:skull@0', 'bhc:red_heart@0', 'quark:diamond_heart@0']], drawers['templates'])
         self.assertIn([77, -120, 18, ['divinerpg:arlemite_ingot@0', 'divinerpg:realmite_ingot@0', 'divinerpg:rupee_ingot@0', 'minecraft:diamond@0']], drawers['templates'])
 
     def test_bottle_export(self):
