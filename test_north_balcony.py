@@ -1,0 +1,51 @@
+"""The roof walk turns at the stair and preserves both canopy columns."""
+import json
+import unittest
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+
+landing = Path(__file__).parent / 'north-stair'
+
+
+class NorthBalcony(unittest.TestCase):
+    def setUp(self):
+        self.plan = json.loads((landing / 'balcony.json').read_text())
+        self.stair = json.loads((landing / 'plan.json').read_text())
+        self.blocks = {(x, y, z): c for x, y, z, c, _ in self.plan['blocks']}
+
+    def test_rail(self):
+        self.assertEqual(len(self.blocks), 40)
+        self.assertEqual(Counter(self.blocks.values()), dict(G=24, S=10, L=6))
+        ring = {(x, 6, -9) for x in range(-2, 7)}
+        ring.update((-2, 6, z) for z in range(-8, 1))
+        ring.update((6, 6, z) for z in range(-8, -1))
+        ring.update((2, 6, z) for z in range(-5, 1))
+        ring.update((x, 6, 0) for x in (-1, 0, 1))
+        self.assertEqual(ring, {q for q in self.blocks if q[1] == 6})
+        self.assertEqual(''.join(self.blocks[x, 6, -9] for x in range(-2, 7)), 'SGGGSGGGS')
+        ElementTree.parse(landing / 'balcony.svg')
+
+    def test_lamps(self):
+        self.assertEqual(self.stair['anchor'], self.plan['anchor'])
+        original = {tuple(row[:3]) for row in self.stair['blocks']}
+        self.assertFalse(original & self.blocks.keys())
+        keep = set(map(tuple, self.plan['existing']))
+        self.assertEqual(keep, {(-2, 7, -5), (2, 7, -5), (2, 7, -3), (6, 7, -3)})
+        self.assertFalse(keep & self.blocks.keys())
+        tops = {q for q, c in self.blocks.items() if c == 'L'} | keep
+        self.assertEqual(tops, {(x, y + 1, z) for (x, y, z), c in self.blocks.items() if c == 'S'})
+
+    def test_walk(self):
+        path = {(x, y, z): light for x, y, z, light in self.plan['walk']}
+        self.assertEqual(len(path), 44)
+        self.assertGreaterEqual(min(path.values()), 8)
+        for z in (-8, -7, -6):
+            for x in range(-1, 6):
+                self.assertIn((x, 6, z), path)
+        for z in range(-5, 1):
+            for x in (3, 4, 5):
+                self.assertIn((x, 6, z), path)
+        for x, y, z in path:
+            for h in (y, y + 1):
+                self.assertNotIn((x, h, z), self.blocks)

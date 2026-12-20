@@ -8,6 +8,16 @@ Anchor at the bottom center tread going up to the north roof. North is up. Count
 
 Face north from the workshop. The steps rise to a three-wide landing that turns east. The schematic includes the new side panels, lamps and treads. Keep the existing foundations.
 
+## Glass balcony
+
+![Balcony rail, stair opening and path toward North Court](balcony.svg)
+
+At the top of the stairs, turn right for the view over [Aster Hall](../me-hub/). The three silver posts on the north rail line up with the lights at the stair entrance and the turn toward [North Court](../north-court/).
+
+Follow the [block list](balcony.json) for 24 Light glass blocks, ten silver Tyrian posts and six Neon lamps. Align the [structure](balcony.nbt) two blocks west, six up and nine north of the bottom center tread. Replace each of the 34 old cobblestone rail blocks individually. The two existing stair lamps and both [canopy supports](../court-canopy/) stay in place.
+
+The three-wide turn and stairs remained clear. The 44 sampled walking positions measured 10 to 14 block light at foot height.
+
 ## Construction order
 
 1. **lights** (6) Fit four recessed lights along the edges of the stairs. Stand two matching lamps on the parapets at the top.
