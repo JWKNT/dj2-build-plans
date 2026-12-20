@@ -1,0 +1,65 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      76,
+      2,
+      4
+    ],
+    [
+      77,
+      2,
+      10
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    }
+  },
+  "blocks": [
+    [
+      77,
+      2,
+      4,
+      "B",
+      "marker"
+    ],
+    [
+      76,
+      2,
+      10,
+      "B",
+      "marker"
+    ]
+  ],
+  "inventory": {
+    "chisel:tyrian@11": 2
+  },
+  "preserve": [
+    [
+      77,
+      1,
+      4,
+      "chisel:tyrian@13"
+    ],
+    [
+      76,
+      1,
+      10,
+      "chisel:tyrian@13"
+    ]
+  ],
+  "notes": [
+    "Two caps above graphite rails. Stay centered over the silver lane.",
+    "The installer walked both turns and measured 11 to 14 block light."
+  ]
+}

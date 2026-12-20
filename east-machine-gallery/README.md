@@ -12,6 +12,10 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 ## Service hatch
 
+[Blue rail markers](rail-caps.json) · [Java structure](rail-caps.nbt)
+
+Two blue caps mark the turns on the upper approach. Stand on the centerline at east 78 as you pass the first rail. Both caps sit on graphite and leave the original floor intact. The installer measured 11 to 14 block light on the walk.
+
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
 Approach the blue tower from the south. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
