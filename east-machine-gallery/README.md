@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open through the south ladder crossing.** The first 59 walking positions are in place. The south ladder remains the way to the lower gallery.
+**Open through the first two underground flights.** The first 67 walking positions are in place. The south ladder remains the way to the lower gallery.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -65,6 +65,16 @@ The four new walking positions measured 13–14 block light in both directions. 
 The 28-block overlay begins at (78, −42, 9). It includes the four walking positions already in the full spiral. The three stair blocks face east. Position a silver support underneath each and follow the stepped ceiling shown below.
 
 ![Two elevations showing the open ladder, stair and south wall](south-crossing.svg)
+
+### Granite stair
+
+[Steps, supports and wall panels](granite-stair.json) · [Java structure](granite-stair.nbt)
+
+From the floor lamp at the south crossing, turn north and descend three steps to the blue corner. Turn east and follow the blue stripe down to the second floor lamp. The four wall lamps sit in pairs at shoulder height. Turn back here to reach the ladder.
+
+Align the 57-block structure at (77, −48, 5). Each black granite step sits on silver Tyrian. The high sides face south on the first flight and west on the second. The eight walking positions are also in the long spiral plan. Count them only once. Leave the next three blocks above each position open.
+
+The two walks measured 12–14 block light at foot level. The structure includes the silver ceiling panel and the trim beside the low half of each exposed step.
 
 ### Silver stair trim
 
