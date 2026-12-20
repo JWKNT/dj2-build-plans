@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the west floor lamp below the tin bend at height −77. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the first cavern window at height −80. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -132,6 +132,16 @@ From the iron floor, go one block west onto blue. Turn south and descend to the 
 Align the overlay at (77, −77, 10). It contains 50 blocks including the eight walking positions in the spiral. Leave the granite at (79, −72, 12) and (78, −73, 12) under the gravel. The six silver caps and two granite blocks give three clear blocks of headroom. The two ore blocks beside the south turn remain in place. Both directions passed the walking test, with block light of 12–14 at foot level.
 
 ![Tin bend floor plan and cutaway](tin-bend.svg)
+
+### Cavern window
+
+[Installed overlay](cavern-window.json) · [Java structure](cavern-window.nbt)
+
+From the last lamp at the tin bend, go north down three steps to the blue landing. Align the overlay at (77, −80, 5). Its 32 blocks include a three-block window on the north side. Leave the aluminum under the middle step, the limestone on the right and the vein above the left lamp intact. The file lists all 13 preserved blocks separately.
+
+Air lies immediately below the landing. Place the floor from the last step, extend the sill while crouched and fit the lower two glass blocks. Attach the top block to the ceiling. A return walk in both directions measured block light of 13 at all four positions.
+
+![North descent and west wall](cavern-window.svg)
 
 ### Silver stair trim
 
