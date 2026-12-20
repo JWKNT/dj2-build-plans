@@ -19,6 +19,12 @@ class RoadMarkers(unittest.TestCase):
                 for y, letter in ((2, "A"), (3, "B")):
                     self.assertIn((79, y, 7), frame)
                     self.assertEqual(labels[79, y, 6][0], letter)
+                    self.assertIn((79, y, 9), frame)
+                    self.assertEqual(plan["properties"][cells[79, y, 10]], {"facing": "south"})
+                self.assertEqual(labels[79, 3, 10], ["HATCH B", "STAIR EXIT -63", "GALLERY -122", "SOUTH TO LOCK"])
+                self.assertEqual(labels[79, 2, 10], ["AIRLOCK", "OUTER S21", "INNER S23", "KEEP INNER SHUT"])
+                self.assertEqual(plan["inventory"], {"minecraft:sign@0": 4})
+                self.assertEqual(len(labels), 4)
             else:
                 self.assertEqual(cells, {(x, y, z): "X" if y == 2 else "L"
                                          for x in (27, 44, 62) for y in (2, 3) for z in (-4, 4)})

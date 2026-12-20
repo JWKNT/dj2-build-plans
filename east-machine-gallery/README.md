@@ -596,4 +596,6 @@ Follow the three pairs of amber lights east from the workshop. Each graphite pos
 
 At the tower, **A** is the near hatch to the hillside. Walk around the right side of the frame for **B**, the far hatch to the farm. Close the hatch after crossing. Use ladder B for the full descent while the lower stair is under construction.
 
+The two signs on the south face of the post mark the stair exit and the gallery. The sign structure uses heights relative to the controller tile and distances south from it. On site, use local coordinates. Keep the inner airlock door shut during service.
+
 [Post layout](road-markers.json) · [Post structure](road-markers.nbt) · [Directions](hatch-labels.json) · [Sign structure](hatch-labels.nbt)

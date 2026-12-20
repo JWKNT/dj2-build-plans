@@ -14,15 +14,19 @@
     [
       79,
       3,
-      6
+      10
     ]
   ],
   "palette": {
-    "P": "minecraft:wall_sign@2"
+    "P": "minecraft:wall_sign@2",
+    "Q": "minecraft:wall_sign@3"
   },
   "properties": {
     "P": {
       "facing": "north"
+    },
+    "Q": {
+      "facing": "south"
     }
   },
   "blocks": [
@@ -39,13 +43,28 @@
       6,
       "P",
       "directions"
+    ],
+    [
+      79,
+      2,
+      10,
+      "Q",
+      "directions"
+    ],
+    [
+      79,
+      3,
+      10,
+      "Q",
+      "directions"
     ]
   ],
   "inventory": {
-    "minecraft:sign@0": 2
+    "minecraft:sign@0": 4
   },
   "notes": [
-    "Place after the hatch frame. The public labels omit local elevations. Add the destination floor to line two on site."
+    "Mount both pairs on the graphite post, facing away from the hatches.",
+    "Heights give the floor you stand on relative to the controller tile. S is the distance south of that tile. Replace these with local Y and Z values in game."
   ],
   "labels": [
     [
@@ -61,6 +80,17 @@
     ],
     [
       79,
+      2,
+      10,
+      [
+        "AIRLOCK",
+        "OUTER S21",
+        "INNER S23",
+        "KEEP INNER SHUT"
+      ]
+    ],
+    [
+      79,
       3,
       6,
       [
@@ -68,6 +98,17 @@
         "FARM",
         "FAR HATCH",
         "AROUND RIGHT"
+      ]
+    ],
+    [
+      79,
+      3,
+      10,
+      [
+        "HATCH B",
+        "STAIR EXIT -63",
+        "GALLERY -122",
+        "SOUTH TO LOCK"
       ]
     ]
   ]
