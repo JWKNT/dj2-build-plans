@@ -32,13 +32,21 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Open from the deck to the hillside.** The first 48 positions from (80, 0, 6) through (79, −33, 6) are in place. We walked from the deck down to the west-facing granite step. Each tread had three blocks of headroom and measured 10–14 for block light. Take the south ladder for the lower gallery.
+**Open to the blue landing below the hillside.** The first 55 walking positions are in place. The south ladder remains the way to the lower gallery.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
 Use 123 black granite stairs, 23 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. The lamps alternate with blue corners all the way down. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Replace the lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
+
+### Hillside turn
+
+[Installed blocks and light readings](hillside-turn.json) · [Java structure](hillside-turn.nbt)
+
+Follow the granite steps east from the hillside. Turn south at the floor lamp, then walk between the two pairs of wall lights. The blue landing at (82, −39, 10) ends this flight. Both directions were tested. The seven new walking positions have three blocks of headroom and measured 12–14 block light.
+
+Align the overlay at (80, −39, 5). It includes the five steps and two landings already shown in the long spiral plan. Count these only once. Place a silver support beneath each step. The silver center of the arch ties the two blue caps together. Retain both ladder shafts, the north rope footing and the passage under the hillside arch.
 
 ### Silver stair trim
 
