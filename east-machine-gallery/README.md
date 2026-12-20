@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the southeast iron landing at height −74. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the west floor lamp below the tin bend at height −77. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -123,9 +123,15 @@ From the northeast floor lamp, walk south down three steps. The floor at the tur
 
 Align the 30-block overlay at (81, −73, 7). Keep the dirt under the three stairs. A cavity starts directly beneath two of those supports. Fit the graphite block at (83, −73, 9) before setting the last stair. The seven preserved blocks are listed separately. Both walks measured 11–13 block light at foot level.
 
-### Tin bend · planned
+### Tin bend
+
+[Installed overlay](tin-bend.json) · [Java structure](tin-bend.nbt)
 
 From the iron floor, go one block west onto blue. Turn south and descend to the lamp at (81, −75, 12). Turn west there and descend two more steps. Two blue tiles lead north to the lamp at (78, −77, 10), where the spiral resumes. The five tin blocks on the inside of the bend are listed in `tin_to_retain` in [the full route](spiral.json). Leave them exposed where they meet the passage.
+
+Align the overlay at (77, −77, 10). It contains 50 blocks including the eight walking positions in the spiral. Leave the granite at (79, −72, 12) and (78, −73, 12) under the gravel. The six silver caps and two granite blocks give three clear blocks of headroom. The two ore blocks beside the south turn remain in place. Both directions passed the walking test, with block light of 12–14 at foot level.
+
+![Tin bend floor plan and cutaway](tin-bend.svg)
 
 ### Silver stair trim
 

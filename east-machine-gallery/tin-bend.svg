@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="620" viewBox="0 0 1140 620" role="img" aria-labelledby="title desc">
+<title id="title">Tin bend · Hatch B</title>
+<desc id="desc">The path turns south from iron, crosses west below the tin, then returns north. The cutaway shows the three silver supports, three granite steps and the headroom under each cap.</desc>
+<defs><pattern id="ore" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#193744"/><path d="M2 2h4v4H2zM10 9h3v3h-3z" fill="#609399"/></pattern></defs>
+<rect width="1140" height="620" fill="#0d202e"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="40" y="56" text-anchor="start" font-size="36" font-weight="700" fill="#f1faff">Tin bend</text>
+<text x="1098" y="51" text-anchor="end" font-size="15" font-weight="700" fill="#82d9f9">EAST MACHINE GALLERY    /    HATCH B</text>
+<text x="41" y="91" text-anchor="start" font-size="19" font-weight="400" fill="#a8bfce">The path bends two blocks south to leave the tin vein intact. All heights are relative to the hub floor.</text>
+<path d="M40 116L1100 116" stroke="#365667" stroke-width="2" fill="none"/>
+<text x="40" y="160" text-anchor="start" font-size="22" font-weight="700" fill="#ffca68">Floor plan</text>
+<text x="444" y="159" text-anchor="end" font-size="14" font-weight="700" fill="#82d9f9">NORTH ↑</text>
+<text x="520" y="160" text-anchor="start" font-size="22" font-weight="700" fill="#ffca68">Descent from the iron landing</text>
+<text x="117" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#a8bfce">E78</text>
+<text x="190" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#a8bfce">E79</text>
+<text x="263" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#a8bfce">E80</text>
+<text x="336" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#a8bfce">E81</text>
+<text x="409" y="200" text-anchor="middle" font-size="15" font-weight="600" fill="#a8bfce">E82</text>
+<text x="63" y="258" text-anchor="end" font-size="15" font-weight="600" fill="#a8bfce">S10</text>
+<text x="63" y="331" text-anchor="end" font-size="15" font-weight="600" fill="#a8bfce">S11</text>
+<text x="63" y="404" text-anchor="end" font-size="15" font-weight="600" fill="#a8bfce">S12</text>
+<rect x="156" y="219" width="68" height="68" fill="url(#ore)" rx="5" />
+<rect x="160" y="239" width="60" height="28" fill="#0d202e" rx="4" />
+<text x="190" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#82d9f9">TIN</text>
+<rect x="229" y="219" width="68" height="68" fill="url(#ore)" rx="5" />
+<rect x="233" y="239" width="60" height="28" fill="#0d202e" rx="4" />
+<text x="263" y="258" text-anchor="middle" font-size="14" font-weight="700" fill="#82d9f9">TIN</text>
+<rect x="156" y="292" width="68" height="68" fill="url(#ore)" rx="5" />
+<rect x="160" y="312" width="60" height="28" fill="#0d202e" rx="4" />
+<text x="190" y="331" text-anchor="middle" font-size="14" font-weight="700" fill="#82d9f9">TIN</text>
+<rect x="229" y="292" width="68" height="68" fill="url(#ore)" rx="5" />
+<rect x="233" y="312" width="60" height="28" fill="#0d202e" rx="4" />
+<text x="263" y="331" text-anchor="middle" font-size="14" font-weight="700" fill="#82d9f9">TIN</text>
+<rect x="375" y="365" width="68" height="68" fill="url(#ore)" rx="5" />
+<rect x="379" y="385" width="60" height="28" fill="#0d202e" rx="4" />
+<text x="409" y="404" text-anchor="middle" font-size="14" font-weight="700" fill="#82d9f9">ORE</text>
+<rect x="375" y="219" width="68" height="68" fill="#93553f" rx="5" data-index="102"/>
+<text x="409" y="259" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−74</text>
+<path d="M385 260L378 253" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M385 246L378 253" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="302" y="219" width="68" height="68" fill="#166f9c" rx="5" data-index="103"/>
+<text x="336" y="259" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−74</text>
+<path d="M329 277L336 284" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M343 277L336 284" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="302" y="292" width="68" height="68" fill="#243f50" rx="5" data-index="104"/>
+<text x="336" y="332" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−74</text>
+<path d="M329 350L336 357" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M343 350L336 357" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="302" y="365" width="68" height="68" fill="#ffca68" rx="5" data-index="105"/>
+<text x="336" y="405" text-anchor="middle" font-size="18" font-weight="700" fill="#0d202e">−75</text>
+<path d="M312 406L305 399" stroke="#0d202e" stroke-width="3" fill="none"/>
+<path d="M312 392L305 399" stroke="#0d202e" stroke-width="3" fill="none"/>
+<rect x="229" y="365" width="68" height="68" fill="#243f50" rx="5" data-index="106"/>
+<text x="263" y="405" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−75</text>
+<path d="M239 406L232 399" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M239 392L232 399" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="156" y="365" width="68" height="68" fill="#243f50" rx="5" data-index="107"/>
+<text x="190" y="405" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−76</text>
+<path d="M166 406L159 399" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M166 392L159 399" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="83" y="365" width="68" height="68" fill="#166f9c" rx="5" data-index="108"/>
+<text x="117" y="405" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−77</text>
+<path d="M124 375L117 368" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M110 375L117 368" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="83" y="292" width="68" height="68" fill="#166f9c" rx="5" data-index="109"/>
+<text x="117" y="332" text-anchor="middle" font-size="18" font-weight="700" fill="#f1faff">−77</text>
+<path d="M124 302L117 295" stroke="#f1faff" stroke-width="3" fill="none"/>
+<path d="M110 302L117 295" stroke="#f1faff" stroke-width="3" fill="none"/>
+<rect x="83" y="219" width="68" height="68" fill="#ffca68" rx="5" data-index="110"/>
+<text x="117" y="259" text-anchor="middle" font-size="18" font-weight="700" fill="#0d202e">−77</text>
+<text x="83" y="496" text-anchor="start" font-size="16" font-weight="600" fill="#82d9f9">Exit north at the upper left lamp.</text>
+<text x="83" y="468" text-anchor="start" font-size="16" font-weight="600" fill="#ffb694">Start on iron at the upper right.</text>
+<rect x="520" y="258" width="60" height="100" fill="#193445" rx="1" />
+<rect x="520" y="360" width="60" height="32" fill="#93553f" rx="3" />
+<rect x="520" y="224" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="550" y="245" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="550" y="347" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−74</text>
+<text x="550" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">Iron</text>
+<rect x="582" y="258" width="60" height="100" fill="#193445" rx="1" />
+<rect x="582" y="360" width="60" height="32" fill="#166f9c" rx="3" />
+<rect x="582" y="224" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="612" y="245" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="612" y="347" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−74</text>
+<text x="612" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">Blue</text>
+<rect x="644" y="258" width="60" height="100" fill="#193445" rx="1" />
+<rect x="644" y="394" width="60" height="32" fill="#cadae3" rx="3" />
+<path fill="#416079" stroke="#7f9bb0" d="M644 360h30v16h30v16h-60z"/>
+<rect x="644" y="224" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="674" y="245" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="674" y="347" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−74</text>
+<text x="674" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">South</text>
+<rect x="706" y="292" width="60" height="100" fill="#193445" rx="1" />
+<rect x="706" y="394" width="60" height="32" fill="#ffca68" rx="3" />
+<rect x="706" y="258" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="736" y="279" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="736" y="381" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−75</text>
+<text x="736" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">Light</text>
+<rect x="768" y="292" width="60" height="100" fill="#193445" rx="1" />
+<rect x="768" y="428" width="60" height="32" fill="#cadae3" rx="3" />
+<path fill="#416079" stroke="#7f9bb0" d="M768 394h30v16h30v16h-60z"/>
+<rect x="768" y="258" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="798" y="279" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="798" y="381" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−75</text>
+<text x="798" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">West</text>
+<rect x="830" y="326" width="60" height="100" fill="#193445" rx="1" />
+<rect x="830" y="462" width="60" height="32" fill="#cadae3" rx="3" />
+<path fill="#416079" stroke="#7f9bb0" d="M830 428h30v16h30v16h-60z"/>
+<rect x="830" y="292" width="60" height="32" fill="#334958" rx="3" />
+<text x="860" y="313" text-anchor="middle" font-size="11" font-weight="700" fill="#f1faff">KEEP</text>
+<text x="860" y="415" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−76</text>
+<text x="860" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">West</text>
+<rect x="892" y="360" width="60" height="100" fill="#193445" rx="1" />
+<rect x="892" y="462" width="60" height="32" fill="#166f9c" rx="3" />
+<rect x="892" y="326" width="60" height="32" fill="#334958" rx="3" />
+<text x="922" y="347" text-anchor="middle" font-size="11" font-weight="700" fill="#f1faff">KEEP</text>
+<text x="922" y="449" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−77</text>
+<text x="922" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">Blue</text>
+<rect x="954" y="360" width="60" height="100" fill="#193445" rx="1" />
+<rect x="954" y="462" width="60" height="32" fill="#166f9c" rx="3" />
+<rect x="954" y="326" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="984" y="347" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="984" y="449" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−77</text>
+<text x="984" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">Blue</text>
+<rect x="1016" y="360" width="60" height="100" fill="#193445" rx="1" />
+<rect x="1016" y="462" width="60" height="32" fill="#ffca68" rx="3" />
+<rect x="1016" y="326" width="60" height="32" fill="#cadae3" rx="3" />
+<text x="1046" y="347" text-anchor="middle" font-size="11" font-weight="700" fill="#0d202e">CAP</text>
+<text x="1046" y="449" text-anchor="middle" font-size="15" font-weight="600" fill="#f1faff">−77</text>
+<text x="1046" y="521" text-anchor="middle" font-size="14" font-weight="600" fill="#a8bfce">Light</text>
+<text x="83" y="524" text-anchor="start" font-size="16" font-weight="600" fill="#f1faff">Keep both granite caps under the gravel.</text>
+<path d="M40 544L1100 544" stroke="#365667" stroke-width="2" fill="none"/>
+<rect x="40" y="572" width="23" height="19" fill="#166f9c" rx="3" />
+<text x="73" y="587" text-anchor="start" font-size="16" font-weight="400" fill="#f1faff">Blue landing</text>
+<rect x="241" y="572" width="23" height="19" fill="#ffca68" rx="3" />
+<text x="274" y="587" text-anchor="start" font-size="16" font-weight="400" fill="#f1faff">Floor light</text>
+<rect x="426" y="572" width="23" height="19" fill="#243f50" rx="3" />
+<text x="459" y="587" text-anchor="start" font-size="16" font-weight="400" fill="#f1faff">Granite stair</text>
+<rect x="630" y="572" width="23" height="19" fill="#cadae3" rx="3" />
+<text x="663" y="587" text-anchor="start" font-size="16" font-weight="400" fill="#f1faff">Silver support or cap</text>
+<rect x="903" y="572" width="23" height="19" fill="url(#ore)" rx="3" />
+<text x="936" y="587" text-anchor="start" font-size="16" font-weight="400" fill="#f1faff">Retained ore</text>
+</g></svg>
