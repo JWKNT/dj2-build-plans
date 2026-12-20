@@ -605,7 +605,7 @@ From the blue tower, descend the ladder to the bottom landing. Close the hatch b
 | Assign a new stackable drop | [Drawer map](#drawer-assignments) | Check for an existing slot first. Use one sample in one free slot, then verify both locks and the void upgrade. |
 | Check excess XP | [Tank circuit](#xp-service-line) | Watch the first full cycle. The drain should open at 16,000 mB and stop as the level falls. |
 
-**First run still pending.** The dry test verified power at the drain. The first live run must confirm mob movement, actual equipment disposal and the full tank cycle. Check the east chest early for unexpected drops. The 32 drawers have 34 distinct assignments and 94 locked openings for future samples.
+**First run still pending.** The east chest removed a worn iron shovel and retained all three dirt blocks alongside it. The drain passed its power test with the tank empty. Watch the first mobs reach the masher and check that the drain closes again after the first full tank. Check the east chest early for unexpected drops. The 32 drawers have 34 distinct assignments and 94 locked openings for future samples.
 
 ### Ninefold chamber
 
@@ -649,7 +649,7 @@ The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use th
 
 All six slots on the hardened servo under the east chest are in use. It sends plain bows, iron shovels, stone swords, iron swords, gold swords and gold boots to trash at any durability. Set redstone control to Ignored, ignore damage and match NBT. Keep personal gear out of the chest.
 
-After reopening the servo, the filter accepted new and worn samples of each type. It rejected renamed and enchanted copies and a bone. Check the chest after startup for other armor, enchanted gear and new stackable drops that still need a drawer.
+After reopening the servo, the filter accepted new and worn samples of each type. It rejected renamed and enchanted copies and a bone. In a separate test, the east chest held a plain iron shovel with 16 uses left in slot 0 and three dirt blocks in slot 1. The servo extracted only the shovel. We recovered all three blocks and reopened the empty chest. The other six gear types still need a physical test. Check the chest after startup for other armor, enchanted gear and new stackable drops that still need a drawer.
 
 A second itemduct at (82, −120, 22) takes plain, undamaged golden pickaxes from the east side of the iron chest. Fit its basic servo on the **west** arm and allow only a fresh golden pickaxe. Match damage and NBT. Set redstone control to Ignored after verifying the allowlist. Its only outlet leads down into the existing trash can.
 
