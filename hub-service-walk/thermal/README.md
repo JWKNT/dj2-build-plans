@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Deck, entrance and frame built** · Two machine rows reserved · Revision 3
+**Deck, entrance, frame and canopy built** · Two machine rows reserved · Revision 4
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -28,7 +28,17 @@ Apply the frame after the deck. The structure starts at E9, level −5, S6 relat
 
 The center opening looks east across seven columns, S9–15. Keep three clear blocks above the rail through that opening. On the north side, the MV wire passes under the top beam. Leave its diagonal route clear and preserve the fuel connection at E12 S6.
 
-After installation the 105 walking positions measured 10–14 block light. The 22 exposed upper faces measured 10–14.
+Before the canopy went in, the 105 walking positions measured 10–14 block light. The 22 exposed upper faces measured 10–14.
+
+## Canopy
+
+![Daybreak ceiling plan viewed from above, with lamp positions and block counts](canopy.svg)
+
+[Canopy coordinates](canopy.json) · [Java 1.12.2 canopy](canopy.nbt)
+
+Start at E9, level −1, S7. The inset fills the space between the Daybreak beams. Its 99 blocks leave five clear levels over the deck. The silver field reflects the floor pattern, with four lamps on the E11 and E15 axes and a fifth directly over the center aisle. Stand under the center lamp and look east to check the open view.
+
+Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed upper faces. Keep the wire beneath the north beam clear.
 
 ## Processing
 
