@@ -158,3 +158,30 @@ class KilnBench(unittest.TestCase):
         self.assertTrue({(x,y+i,z) for x,y,z in walk for i in range(3)}.isdisjoint(cells))
         diagram = ElementTree.parse(base / 'bedrooms.svg').getroot()
         self.assertEqual(diagram.get('role'), 'img')
+
+    def test_terrace(self):
+        from collections import Counter
+        from xml.etree import ElementTree
+        base = root / 'kiln-bench'
+        p = json.loads((base/'terrace.json').read_text())
+        self.assertEqual(p['anchor'], self.plan['anchor'])
+        self.assertEqual(p['axes'], self.plan['axes'])
+        self.assertEqual(p['bounds'], [[9,8,-10],[17,8,-6]])
+        blocks = {(x,y,z):c for x,y,z,c,_ in p['blocks']}
+        self.assertEqual(len(blocks), 45)
+        self.assertEqual(len(p['blocks']), 45)
+        self.assertEqual(p['counts'], Counter(blocks.values()))
+        self.assertEqual(p['counts'], dict(S=6,B=14,L=4,G=21))
+        self.assertEqual(p['palette'],dict(G='chisel:glass@9',S='chisel:tyrian@15',B='chisel:tyrian@11',L='chisel:glowstone1@15'))
+        self.assertEqual({q for q,c in blocks.items() if c=='G'}, {(x,8,z) for x in range(10,17) for z in range(-9,-6)})
+        self.assertEqual({q for q,c in blocks.items() if c=='L'}, {(9,8,-8),(17,8,-8),(11,8,-10),(15,8,-10)})
+        self.assertEqual({tuple(q) for q in p['posts']}, {(9,7,-10),(13,7,-10),(17,7,-10),(9,7,-6),(17,7,-6)})
+        self.assertTrue(all(blocks[x,y+1,z]=='S' for x,y,z in p['posts']))
+        self.assertEqual({(x,y,z) for x,y,z,k in p['previous']}, {q for q,c in blocks.items() if c!='G' and (q[2]!=-6 or q[0] in (9,17))})
+        self.assertEqual(len(p['remove_below']),8)
+        for x,y,z,k in p['remove_below']:
+            self.assertEqual(blocks[x,y+1,z],'B')
+            self.assertTrue(k.startswith('minecraft:wooden_slab['))
+        if p['status']=='Built':
+            self.assertEqual(len({(x,y,z) for x,y,z,n in p['walk'] if n>=8 and y==4}),35)
+        self.assertEqual(ElementTree.parse(base/'terrace.svg').getroot().get('role'),'img')

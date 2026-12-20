@@ -67,6 +67,18 @@ Keep the four charred timber uprights and their two inside torches. Leave the th
 
 The checked route includes the outer aisle, doorway, inside walk and approach between the seats. All 23 positions had three clear blocks and measured light from 9 to 14 at foot level.
 
+## Garden seats
+
+**Planned** · [Canopy plan](terrace.json) · [Java structure](terrace.nbt)
+
+![Glass canopy and oak slab removal marks](terrace.svg)
+
+Start nine blocks east, eight up and ten north from the forge. Face north toward the bedrooms. The seven-by-three glass center lets you see the sky from the two seats. Four Neon lamps light the paths around them.
+
+Lift the eight oak slabs marked in mint. Replace the patterned stone above the five timber posts and along the existing beams. Complete the south edge between the outer posts and fill the center with steel-framed glass. The structure contains just the roof. Keep the lamp bases, torches, hedges and flowers below it.
+
+Check both approaches and leave the seats and planters clear.
+
 ## Construction order
 
 1. **back** (5) Extend the existing dark stone wall by one column behind the quern. Keep the service path west of the wall clear.
