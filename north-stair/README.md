@@ -22,11 +22,13 @@ The path is one block thick. Keep the aisle clear and stand on a neighboring sol
 
 ## Side window
 
-**Planned** · Keep the center three columns open for the stair. Face north from the workshop, with the window on your right.
+**Built** · Keep the center three columns open for the stair. Face north from the workshop, with the window on your right.
 
 The [25 blocks](window.json) include a blue sill, silver Tyrian jambs, two Neon lights and eight clear glass blocks. Align the [structure](window.nbt) two blocks west of the first center tread, at its height. All positions are in the plane of that tread.
 
-Replace the torch lighting before leaving the aisle. Glaze the two open columns above the sill before swapping the sill blocks. Work from the hall and keep the foundations, stair and rail intact.
+With both lamps in place and the torch removed, the 31 approach tiles nearest the window measured 12 to 14 block light. Each entry in `walk` gives the east and south offsets followed by light at foot height.
+
+Glaze the two open columns before changing the sill. The east end sits behind the counter. For access from the aisle, lift the Factory panel and graphite block in front of it. Fit the blue block, then replace the graphite and panel. Leave the floor, stairs and glass rail intact.
 
 ## Landing floor
 

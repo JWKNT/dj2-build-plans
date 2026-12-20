@@ -111,6 +111,11 @@ class NorthBalcony(unittest.TestCase):
 
     def test_side_window(self):
         p = json.loads((landing / 'window.json').read_text())
+        self.assertEqual((p['status'], p['revision']), ('Built', 2))
+        path = json.loads((landing / 'approach.json').read_text())
+        self.assertEqual({(x, z) for x, z, light in p['walk']},
+                         {(x, z) for x, y, z, *_ in path['blocks'] if x <= 8 and z <= 4})
+        self.assertTrue(all(8 <= light <= 15 for x, z, light in p['walk']))
         self.assertEqual(p['anchor'], self.stair['anchor'])
         cells = {(x, y, z): c for x, y, z, c, _ in p['blocks']}
         self.assertEqual(set(cells), {(x, y, 0) for x in (-2, 2, 3, 4, 5) for y in range(5)})
