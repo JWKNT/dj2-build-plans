@@ -17,7 +17,7 @@
       10
     ]
   ],
-  "status": "Walk from the deck through position 90. Positions 166–168 open from below. Use the south ladder between them.",
+  "status": "Walk from the deck through position 98. Positions 166–168 open from below. Use the south ladder between them.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -4483,6 +4483,64 @@
       78,
       -65,
       10,
+      "L",
+      14
+    ]
+  ],
+  "walked_coal_seam": [
+    [
+      78,
+      -65,
+      9,
+      "S",
+      13
+    ],
+    [
+      78,
+      -66,
+      8,
+      "S",
+      13
+    ],
+    [
+      78,
+      -67,
+      7,
+      "S",
+      13
+    ],
+    [
+      78,
+      -68,
+      6,
+      "B",
+      12
+    ],
+    [
+      79,
+      -68,
+      6,
+      "W",
+      13
+    ],
+    [
+      80,
+      -69,
+      6,
+      "W",
+      13
+    ],
+    [
+      81,
+      -70,
+      6,
+      "W",
+      13
+    ],
+    [
+      82,
+      -71,
+      6,
       "L",
       14
     ]

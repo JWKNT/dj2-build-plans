@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="596" viewBox="0 0 1160 596" role="img" aria-labelledby="title caption">
+<title id="title">Coal seam · stair supports</title>
+<desc id="caption">Two side views of the stair, descending to the right. The northbound run rests on one silver support and two native coal blocks. Turn east at the blue landing. The second run uses three silver supports.</desc>
+<rect width="1160" height="596" fill="#102230"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="46" y="53" font-size="36" font-weight="700" fill="#f5fcff" text-anchor="start">Coal seam</text>
+<text x="1114" y="49" font-size="15" font-weight="700" fill="#7dd6ef" text-anchor="end">EAST MACHINE GALLERY    /    HATCH B</text>
+<text x="47" y="91" font-size="19" font-weight="400" fill="#bdd2df" text-anchor="start">Descend from left to right. Both views show the same blue landing. Heights are relative to the hub floor.</text>
+<path d="M46 116 H1114 M580 144 V470 M46 486 H1114" stroke="#466577" stroke-width="1.5"/>
+<text x="46" y="161" font-size="22" font-weight="700" fill="#f5fcff" text-anchor="start">North at E78</text>
+<text x="171" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">S10</text>
+<text x="171" y="223" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−65</text>
+<rect x="142" y="228" width="58" height="58" fill="#ffd083" rx="4"/>
+<text x="171" y="263" font-size="16" font-weight="700" fill="#102230" text-anchor="middle">Lamp</text>
+<text x="231" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">S9</text>
+<text x="231" y="223" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−65</text>
+<path d="M202 228 h29 v29 h29 v29 h-58 Z" fill="#607d91"/>
+<rect x="202" y="288" width="58" height="58" fill="#c0d4dc" rx="4"/>
+<text x="231" y="323" font-size="15" font-weight="700" fill="#102230" text-anchor="middle">Silver</text>
+<text x="291" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">S8</text>
+<text x="291" y="283" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−66</text>
+<path d="M262 288 h29 v29 h29 v29 h-58 Z" fill="#607d91"/>
+<rect x="262" y="348" width="58" height="58" fill="#495a67" rx="4"/>
+<text x="291" y="383" font-size="15" font-weight="700" fill="#f5fcff" text-anchor="middle">Coal</text>
+<text x="351" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">S7</text>
+<text x="351" y="343" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−67</text>
+<path d="M322 348 h29 v29 h29 v29 h-58 Z" fill="#607d91"/>
+<rect x="322" y="408" width="58" height="58" fill="#495a67" rx="4"/>
+<text x="351" y="443" font-size="15" font-weight="700" fill="#f5fcff" text-anchor="middle">Coal</text>
+<text x="411" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">S6</text>
+<text x="411" y="403" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−68</text>
+<rect x="382" y="408" width="58" height="58" fill="#187898" rx="4"/>
+<text x="411" y="443" font-size="16" font-weight="700" fill="#f5fcff" text-anchor="middle">Blue</text>
+<text x="611" y="161" font-size="22" font-weight="700" fill="#f5fcff" text-anchor="start">East at S6</text>
+<text x="736" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">E78</text>
+<text x="736" y="223" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−68</text>
+<rect x="707" y="228" width="58" height="58" fill="#187898" rx="4"/>
+<text x="736" y="263" font-size="16" font-weight="700" fill="#f5fcff" text-anchor="middle">Blue</text>
+<text x="796" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">E79</text>
+<text x="796" y="223" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−68</text>
+<path d="M767 228 h29 v29 h29 v29 h-58 Z" fill="#607d91"/>
+<rect x="767" y="288" width="58" height="58" fill="#c0d4dc" rx="4"/>
+<text x="796" y="323" font-size="15" font-weight="700" fill="#102230" text-anchor="middle">Silver</text>
+<text x="856" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">E80</text>
+<text x="856" y="283" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−69</text>
+<path d="M827 288 h29 v29 h29 v29 h-58 Z" fill="#607d91"/>
+<rect x="827" y="348" width="58" height="58" fill="#c0d4dc" rx="4"/>
+<text x="856" y="383" font-size="15" font-weight="700" fill="#102230" text-anchor="middle">Silver</text>
+<text x="916" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">E81</text>
+<text x="916" y="343" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−70</text>
+<path d="M887 348 h29 v29 h29 v29 h-58 Z" fill="#607d91"/>
+<rect x="887" y="408" width="58" height="58" fill="#c0d4dc" rx="4"/>
+<text x="916" y="443" font-size="15" font-weight="700" fill="#102230" text-anchor="middle">Silver</text>
+<text x="976" y="196" font-size="15" font-weight="600" fill="#7dd6ef" text-anchor="middle">E82</text>
+<text x="976" y="403" font-size="16" font-weight="500" fill="#f5fcff" text-anchor="middle">−71</text>
+<rect x="947" y="408" width="58" height="58" fill="#ffd083" rx="4"/>
+<text x="976" y="443" font-size="16" font-weight="700" fill="#102230" text-anchor="middle">Lamp</text>
+<text x="47" y="529" font-size="20" font-weight="700" fill="#ffd083" text-anchor="start">Keep both ore blocks under the north flight.</text>
+<text x="48" y="565" font-size="18" font-weight="400" fill="#bdd2df" text-anchor="start">The stair pieces face uphill. Leave three blocks clear overhead and finish the ceiling with silver Tyrian.</text>
+</g></svg>

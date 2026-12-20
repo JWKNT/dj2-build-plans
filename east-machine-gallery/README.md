@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the southwest floor lamp at height −65. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the northeast floor lamp at height −71. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -104,6 +104,16 @@ Both walks measured 12–14 block light at foot level. Leave three clear blocks 
 From the ore bend, walk south down three steps and turn west. The blue tile between the two westbound steps opens onto the south ladder. From the ladder, step south onto the blue tile. Turn right for the southwest floor lamp or left to climb toward the hub.
 
 Align the 63-block overlay at (77, −65, 7). Its five black granite steps rest on silver Tyrian. Four lattice lamps sit between graphite panels. The silver ceiling follows the stair profile. The blue bands on either side of the ladder line up with the blue panel opposite it. Preserve the ladder at east 80, south 9 and its backing at south 8. The eight walking positions overlap the full spiral plan. Both walks measured 12–14 block light with three clear blocks overhead.
+
+### Coal seam
+
+[Exact overlay](coal-seam.json) · [Java structure](coal-seam.nbt)
+
+![Side views of both flights and their supports](coal-seam.svg)
+
+From the southwest floor lamp, descend north to the blue landing. Turn right and follow the silver ceiling east to the next floor lamp. The four wall lamps light the six black granite steps. Both walks measured 12–14 block light at foot level.
+
+Align the 64-block overlay at (77, −71, 5). Keep the coal ore at (78, −67, 8) and (78, −68, 7) underneath the second and third steps. The other four steps rest on silver Tyrian. The structure leaves both coal blocks untouched.
 
 ### Silver stair trim
 
