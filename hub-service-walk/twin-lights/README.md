@@ -13,6 +13,8 @@ The central walk has block light 10 to 14. The gate was walked in both direction
 
 ![Finished deck and turn to the workshop](walk.svg)
 
+The [Thermal processing room](../thermal/) replaces three pieces of the east guard at E7 S11–13. Follow that plan after completing this walk. Use the three black granite steps to descend one block. The relay above the center lane leaves two blocks of headroom.
+
 ## Construction order
 
 1. **deck** (28) Start at the XP end. Add a graphite sill to the east and a silver lane against the old guard. Leave the old guard standing.

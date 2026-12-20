@@ -1,5 +1,5 @@
 {
-  "status": "Proposed. Surveyed, not installed.",
+  "status": "Deck, guard and three entrance lanes built. Machine rows and service lines reserved.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1413,7 +1413,7 @@
   ],
   "notes": [
     "Use black granite steps up to the west. Keep both Aqua lamps and the relay above the old rail. Do not jump on the threshold.",
-    "Complete the floor and perimeter rails before opening the entrance. Check foot lighting, clearances and approaches. Keep all three lanes toward the XP room open.",
+    "Keep the west entrance and three lanes toward the XP room clear. Match the central floor motif after any work under the deck.",
     "Route the north line toward the east. Raise fuel at E12 S6. Turn south into the back of the transposer. Keep item lines off that face. Use covered risers through the deck only after the machines are in place."
   ],
   "stairs": {
@@ -1422,5 +1422,40 @@
     "facing": "west",
     "half": "bottom",
     "material": "black granite"
+  },
+  "footing": [
+    7,
+    -7,
+    16,
+    "E"
+  ],
+  "structure": {
+    "path": "structure.nbt",
+    "origin": [
+      7,
+      -7,
+      6
+    ],
+    "size": [
+      12,
+      2,
+      13
+    ],
+    "placed": 188,
+    "removedSeparately": 3
+  },
+  "inspection": {
+    "clearWalkingPositions": 105,
+    "minimumAirHeight": 2,
+    "threeClear": 104,
+    "relayAbove": [
+      7,
+      -3,
+      12
+    ],
+    "blockLightRange": [
+      10,
+      14
+    ]
   }
 }

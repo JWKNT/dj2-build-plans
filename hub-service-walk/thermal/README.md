@@ -1,22 +1,22 @@
 # Thermal processing room
 
-**Proposed** · Site surveyed · Awaiting construction
+**Deck and entrance built** · Two machine rows reserved · Revision 2
 
-From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The proposed entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
+From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
 ![Plan view of the two machine rows, lit deck, side rails and west entrance](room.svg)
 
 [Block positions, station assignments, service routes and pack recipes](layout.json)
 
-## Setting out the deck
+## Installed deck
 
-The surveyed space spans E8–18 and S6–18. The survey found 1,287 air blocks from level −9 through −1. Insulated power wires cross above the future aisle. Keep them connected to the relay over the entrance.
+The 11 × 13 deck sits one block below the service walk. Three black granite stairs rise west toward the two Aqua lamps. The lower floor keeps the center aisle clear of the overhead power wires.
 
-* Place the 11 × 13 floor at level −7. Lay the lights with the floor and protect each exposed edge. Use the lower deck level to gain an extra block of clearance under the wires.
-* Install the rail and three black granite stairs. Face all three west so the high side meets the existing walk. The stairs form a single step across three lanes. Check the light and the walking surface before opening the entrance.
-* Remove only the three graphite rail blocks at E7, level −5, S11–13. Keep the two Aqua lamps and the relay support. Check the path to the XP room and walk both directions through the new entrance.
+[Java 1.12.2 structure](structure.nbt) · Align its northwest bottom corner at E7, level −7, S6. It contains the 143 floor tiles, 41 guard blocks, three stairs and one graphite support beneath the old rail at E7 S16. The structure omits machines and wiring.
 
-For the deck and rail, set aside 82 graphite, 49 silver and 36 blue Tyrian blocks plus 17 Neon glowstone. The three granite stairs are additional. Recover the three old graphite blocks after opening the entrance.
+The room uses 83 graphite, 49 silver and 36 blue Tyrian blocks, 17 Neon lights and three black granite stairs. Apply this revision after Twin Lights. Remove the three old graphite blocks at E7, level −5, S11–13 only after the new guard and steps are in place. Keep the relay support and both lamps.
+
+The middle landing at E7 S12 has two blocks of headroom beneath the MV relay. Walk through without jumping. The other 104 walking positions have at least three blocks of headroom. Measured block light ranges from 10 to 14. Keep the three entrance lanes open when adding machinery.
 
 ## Processing
 

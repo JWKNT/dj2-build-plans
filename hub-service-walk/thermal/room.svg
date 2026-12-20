@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 828" width="1080" height="828" role="img" aria-label="Thermal machine room plan looking down, with stairs on the left and two rows of stations">
 <rect width="1080" height="828" fill="#101c29"/>
 <g font-family="Arial, sans-serif">
-<text x="43" y="46" font-size="16" fill="#6de4dd" font-weight="700" text-anchor="start">ASTER HALL    /    LOWER WORKSHOP                                      PROPOSED    •    01</text>
+<text x="43" y="46" font-size="16" fill="#6de4dd" font-weight="700" text-anchor="start">ASTER HALL    /    LOWER WORKSHOP                                      DECK BUILT    •    02</text>
 <text x="43" y="96" font-size="38" fill="#e7f0f5" font-weight="700" text-anchor="start">Thermal processing room</text>
 <text x="43" y="127" font-size="18" fill="#a5bbca" font-weight="400" text-anchor="start">North up    /    East from the hub center    /    Floor seven blocks below the main hall</text>
 <text x="86" y="171" font-size="14" fill="#a5bbca" font-weight="700" text-anchor="middle">E8</text>
@@ -306,13 +306,13 @@
 <text x="596" y="477" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Six flexible machines between two buffers.</text>
 <text x="596" y="505" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Both rows face the seven-block aisle.</text>
 <text x="596" y="563" font-size="23" fill="#6de4dd" font-weight="700" text-anchor="start">03    Entrance</text>
-<text x="596" y="600" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Descend three steps side by side from</text>
-<text x="596" y="628" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Twin Lights. Keep the two Aqua lamps</text>
-<text x="596" y="656" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">and the overhead relay in place.</text>
+<text x="596" y="600" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Three lanes descend one block from</text>
+<text x="596" y="628" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Twin Lights. Walk under the relay in</text>
+<text x="596" y="656" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">the center lane without jumping.</text>
 <rect x="597" y="697" width="22" height="22" rx="4" fill="#b2cad6"/>
 <text x="629" y="715" font-size="16" fill="#e7f0f5" font-weight="400" text-anchor="start">Silver Tyrian   49</text>
 <rect x="818" y="697" width="22" height="22" rx="4" fill="#34495b"/>
-<text x="850" y="715" font-size="16" fill="#e7f0f5" font-weight="400" text-anchor="start">Graphite Tyrian   82</text>
+<text x="850" y="715" font-size="16" fill="#e7f0f5" font-weight="400" text-anchor="start">Graphite Tyrian   83</text>
 <rect x="597" y="734" width="22" height="22" rx="4" fill="#ffbd5a"/>
 <text x="629" y="752" font-size="16" fill="#e7f0f5" font-weight="400" text-anchor="start">Neon glowstone   17</text>
 <rect x="818" y="734" width="22" height="22" rx="4" fill="#286caf"/>
