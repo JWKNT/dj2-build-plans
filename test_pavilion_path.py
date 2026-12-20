@@ -223,8 +223,9 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
         items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
         self.assertEqual(len(set(items)), len(items))
-        self.assertEqual(len(items), 19)
-        self.assertIn([77, -121, 17, ['mysticalagriculture:crafting@0', 'minecraft:torch@0', '-', '-']], drawers['templates'])
+        self.assertEqual(len(items), 22)
+        self.assertIn([77, -121, 17, ['mysticalagriculture:crafting@0', 'minecraft:torch@0', 'divinerpg:terran_shards@0', 'divinerpg:ender_shards@0']], drawers['templates'])
+        self.assertIn([77, -121, 18, ['bewitchment:tongue_of_dog@0', '-', '-', '-']], drawers['templates'])
 
     def test_bottle_export(self):
         a = self.read('ninefold-equipment')

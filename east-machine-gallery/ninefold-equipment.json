@@ -1119,6 +1119,17 @@
           [
             "mysticalagriculture:crafting@0",
             "minecraft:torch@0",
+            "divinerpg:terran_shards@0",
+            "divinerpg:ender_shards@0"
+          ]
+        ],
+        [
+          77,
+          -121,
+          18,
+          [
+            "bewitchment:tongue_of_dog@0",
+            "-",
             "-",
             "-"
           ]
