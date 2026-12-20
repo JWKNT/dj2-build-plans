@@ -21,7 +21,7 @@ The [plan](plan.json) uses one shared origin for every team. For example, run `p
 
 [Exterior and diagonal section](../hub-vault/section.png) · The outer vault, inner ceiling and structural frame share one floor origin.
 
-The [petal vault](petal-vault/) adds 552 blocks between the existing ribs. Use its [ceiling plan](petal-vault/ceiling.svg) to line up the colored bands. The aperture above the controller stays open.
+The [petal vault](petal-vault/) has all 552 blocks in place between the ribs. See the [ceiling plan](petal-vault/ceiling.svg) for the colored bands and the [roof inspection](petal-vault/progress.svg) for light levels above the outer shell. Keep the central pole and the service space under the removable cap clear.
 
 ### Northeast arches
 
