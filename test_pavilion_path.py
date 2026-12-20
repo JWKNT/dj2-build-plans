@@ -218,6 +218,13 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual(s['sorting']['replaces']['panels.json'], [[80, -119, 22]])
         self.assertEqual(s['servo']['mode'], 'allowlist')
         self.assertTrue(s['servo']['exact_nbt'])
+        servo = s['servo']
+        self.assertFalse(servo['exact_damage'])
+        self.assertEqual((servo['tier'], servo['redstone']), ('hardened', 'ignored'))
+        self.assertEqual(servo['items'], ['minecraft:' + item for item in (
+            'bow', 'stone_sword', 'iron_sword', 'golden_sword', 'iron_shovel', 'golden_boots')])
+        self.assertEqual(servo['verified'], dict(slots=6, reopened=True, plain=True,
+                         worn=True, named=False, enchanted=False, bone=False))
         self.assertEqual(s['xp']['drain_servo']['redstone'], 'high')
         drawers = s['drawer_bank']
         self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))

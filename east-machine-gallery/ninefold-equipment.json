@@ -1060,9 +1060,19 @@
         "minecraft:stone_sword",
         "minecraft:iron_sword",
         "minecraft:golden_sword",
-        "minecraft:iron_shovel"
+        "minecraft:iron_shovel",
+        "minecraft:golden_boots"
       ],
-      "tier": "hardened"
+      "tier": "hardened",
+      "verified": {
+        "slots": 6,
+        "reopened": true,
+        "plain": true,
+        "worn": true,
+        "named": false,
+        "enchanted": false,
+        "bone": false
+      }
     },
     "drawer_bank": {
       "locked": 32,
