@@ -44,7 +44,7 @@ class PavilionPath(unittest.TestCase):
             self.assertFalse({tuple(b[:3]) for b in plan['blocks']} & (corridor | set(solid) | set(cable)))
 
     def test_exact_stair_and_lamp_states(self):
-        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights', 'south-lookout', 'landing'):
+        for name in ('pavilion-path', 'tower-foot', 'summit-approach', 'summit-edges', 'east-frame', 'summit-lights', 'south-lookout', 'landing', 'ninefold-equipment'):
             plan = self.read(name)
             positions = {tuple(b[:3]):b[3] for b in plan['blocks']}
             self.assertEqual(len(positions), len(plan['blocks']))
@@ -195,3 +195,31 @@ class PavilionPath(unittest.TestCase):
             other = self.read(name)
             self.assertTrue({(x,z) for x,h,z in lamps}.isdisjoint(
                 (x,z) for x,h,z,*_ in other['blocks'] if h < -30), name)
+
+    def test_ninefold_port(self):
+        layout = self.read('ninefold-equipment')
+        self.assertEqual(layout['bounds'], [[73, -122, 21], [84, -119, 33]])
+        blocks = {tuple(row[:3]): row[3] for row in layout['blocks']}
+        self.assertEqual(len(blocks), len(layout['blocks']))
+        self.assertTrue(set(map(tuple, layout['clearance'])).isdisjoint(blocks))
+        layer = {(x, z): c for (x, h, z), c in blocks.items() if h == -119}
+        self.assertEqual(layer, {(78, 21): 'OT', (78, 22): 'OT', (79, 22): 'CS',
+                                 (80, 22): 'I0', (81, 22): 'I0'})
+        self.assertEqual(blocks[80, -120, 22], 'H0')
+        self.assertEqual(blocks[81, -120, 22], 'B0')
+        self.assertEqual(layout['properties']['OT'], {'variant': 'oak'})
+        self.assertEqual(layout['palette']['CS'], 'storagedrawers:controllerslave@0')
+        self.assertEqual(layout['palette']['I0'], 'thermaldynamics:duct_32@0')
+        s = layout['settings']
+        self.assertEqual(s['up'], 'items')
+        self.assertEqual(s['west'], 'buffer tank then XP bottler')
+        self.assertEqual({s[f] for f in ('east', 'south', 'north', 'down')}, {'off'})
+        self.assertEqual(s['pickup_shift'], [0, 0, 3])
+        self.assertEqual(s['sorting']['replaces']['panels.json'], [[80, -119, 22]])
+        self.assertEqual(s['servo']['mode'], 'allowlist')
+        self.assertTrue(s['servo']['exact_nbt'])
+        self.assertEqual(s['xp']['drain_servo']['redstone'], 'high')
+        drawers = s['drawer_bank']
+        self.assertEqual((drawers['locked'], drawers['void_upgrades']), (32, 32))
+        items = [k for x, h, z, row in drawers['templates'] for k in row if k != '-']
+        self.assertEqual(len(set(items)), len(items))

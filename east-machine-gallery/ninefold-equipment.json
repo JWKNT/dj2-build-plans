@@ -32,7 +32,9 @@
     "G3": "extrautils2:ineffableglass@3",
     "ES": "immersiveengineering:conveyor@0",
     "EN": "immersiveengineering:conveyor@0",
-    "W9": "atum:ceramic_white@0"
+    "W9": "atum:ceramic_white@0",
+    "OT": "storagedrawers:trim@0",
+    "CS": "storagedrawers:controllerslave@0"
   },
   "properties": {
     "B0": {
@@ -136,7 +138,11 @@
       "facing": "north",
       "type": "conveyor"
     },
-    "W9": {}
+    "W9": {},
+    "OT": {
+      "variant": "oak"
+    },
+    "CS": {}
   },
   "bounds": [
     [
@@ -146,7 +152,7 @@
     ],
     [
       84,
-      -120,
+      -119,
       33
     ]
   ],
@@ -488,6 +494,20 @@
       "controls"
     ],
     [
+      78,
+      -119,
+      21,
+      "OT",
+      "overhead sorting"
+    ],
+    [
+      78,
+      -119,
+      22,
+      "OT",
+      "overhead sorting"
+    ],
+    [
       79,
       -122,
       25,
@@ -556,6 +576,13 @@
       22,
       "P0",
       "XP"
+    ],
+    [
+      79,
+      -119,
+      22,
+      "CS",
+      "overhead sorting"
     ],
     [
       80,
@@ -635,6 +662,13 @@
       "pickup"
     ],
     [
+      80,
+      -119,
+      22,
+      "I0",
+      "overhead sorting"
+    ],
+    [
       81,
       -122,
       25,
@@ -710,6 +744,13 @@
       22,
       "B0",
       "overflow"
+    ],
+    [
+      81,
+      -119,
+      22,
+      "I0",
+      "overhead sorting"
     ],
     [
       82,
@@ -984,11 +1025,6 @@
       80,
       -121,
       25
-    ],
-    [
-      81,
-      -119,
-      22
     ]
   ],
   "settings": {
@@ -999,8 +1035,8 @@
       3
     ],
     "west": "buffer tank then XP bottler",
-    "north": "locked drawer controller",
-    "east": "iron chest for rejected items",
+    "north": "off",
+    "east": "off",
     "servo": {
       "at": [
         81,
@@ -1134,13 +1170,47 @@
         29,
         33
       ]
+    },
+    "up": "items",
+    "south": "off",
+    "down": "off",
+    "sorting": {
+      "controller": [
+        80,
+        -120,
+        21
+      ],
+      "slave": [
+        79,
+        -119,
+        22
+      ],
+      "overflow": [
+        81,
+        -120,
+        22
+      ],
+      "replaces": {
+        "panels.json": [
+          [
+            80,
+            -119,
+            22
+          ]
+        ]
+      },
+      "test": {
+        "rotten_flesh_to_drawer": 6,
+        "dirt_to_chest": 1,
+        "dirt_recovered": 1
+      }
     }
   },
   "notes": [
     "Reference geometry only. Configure machines separately. Do not import over existing machines.",
     "Keep the north landing at bed height clear. Leave both doors closed between crossings.",
     "Leave work lights on until servicing ends. Do not use a Drop of Evil.",
-    "Keep the clearance above the iron chest open. Set the servo allowlist before enabling extraction.",
+    "Reach through the east lamp and fit the duct over the hopper first. Check lid access. Set the servo allowlist before enabling extraction.",
     "Walk upright through Dark Ineffable Glass. Close the inner door from the airlock.",
     "The structure contains no inventories, servo attachments, upgrades or filter data. See the separate ceiling circuit."
   ]

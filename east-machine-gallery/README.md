@@ -302,7 +302,7 @@ The schematic stores each unit's facing and oak finish. It contains no inventory
 
 Start at (77, −122, 13). The blue and silver panels bookend each oak bank. The four side lamps line up with the white ceramic on the cabinet frames. Keep the two bottom corners of the south wall in place to protect the deposit behind the east corner.
 
-Two silver lintels at south 21 and 23 leave two blocks of headroom for the doors. The white ceramic panel between them sits one block higher.
+Two silver lintels at south 21 and 23 leave two blocks of headroom for the doors. The white ceramic panel between them sits one block higher. Omit it when fitting the overhead sorting line.
 
 ### Dark oak vestibule
 
@@ -334,9 +334,17 @@ The raised bed preserves the original stone and ores. Leave the landing clear at
 
 The structure records geometry only. The masher has three Sharpness upgrades. Shift the hopper pickup three blocks south. The fans and masher are powered. Keep clear of the belts and leave the work lights on.
 
-The hopper feeds locked drawers to the north. All 32 drawer blocks have a void upgrade. Each assigned compartment has a distinct drop. Leave the other compartments locked until there is a sample to assign.
+#### Overhead sorting line
 
-The east iron chest catches rejected drops. Its hardened servo sends plain bows, iron shovels and stone, iron or gold swords to trash at any durability. Named and enchanted samples stayed out of the filter. Keep personal gear out of the chest. Leave space above the lid.
+At height −119, run two oak trim blocks from the existing trim up at E78 S21 and across to E78 S22. At E79 S22, attach a controller slave and verify that it links to the drawer controller at (80, −120, 21). Keep the ME cable and both lamps intact.
+
+With Silk Touch, lift the east lamp at E81 S21. Through the opening, remove the ceramic panel at E80 S22. Fit an itemduct above the hopper in its place, then a second above the iron chest at E81 S22. Refit the lamp. Check that the chest opens. Set the absorption hopper to send items up and XP west. Leave all four other faces off.
+
+All six pieces of rotten flesh in the routing test reached their drawer. One block of dirt reached the iron chest and was recovered. All 32 drawer blocks are locked and have void upgrades. Keep each assigned compartment unique and leave unassigned slots locked for new samples.
+
+The hardened servo under the chest sends plain bows, iron shovels and stone, iron or gold swords to trash at any durability. Named and enchanted samples stayed out of the filter. Keep personal gear out of the chest.
+
+![Sorting and XP routes viewed from the chamber](ninefold-sorting.svg)
 
 #### XP service line
 
