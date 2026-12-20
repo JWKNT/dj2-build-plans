@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "project": "workshop-crossing",
+  "revision": 1,
+  "status": "Built",
+  "owner": "Workshop",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      4,
+      0,
+      21
+    ],
+    [
+      10,
+      0,
+      29
+    ]
+  ],
+  "phases": {
+    "center": "Face south from the hub. Two blue tiles mark the nose of the pattern. The next three rows alternate blue and silver around a blue center.",
+    "edge": "Fit graphite along the north edge and around the western corner by the XP drain. Match the west lamp with a second one on the studio side.",
+    "crossing": "Follow the line between the two existing lamps. Inlay two silver panels around one recessed amber light.",
+    "carve": "Carve the two bands above the XP aisle in place. Use arrayed brick at both ends of the pattern. A pair of braids points toward the library."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 12
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 8
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 12
+    },
+    "F": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 2
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 6
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 8
+    }
+  },
+  "blocks": [
+    [5, 0, 21, "A", "carve"],
+    [6, 0, 21, "A", "carve"],
+    [7, 0, 21, "E", "edge"],
+    [8, 0, 21, "E", "edge"],
+    [9, 0, 21, "A", "carve"],
+    [10, 0, 21, "A", "carve"],
+    [4, 0, 22, "E", "edge"],
+    [5, 0, 22, "E", "edge"],
+    [6, 0, 22, "E", "edge"],
+    [7, 0, 22, "B", "center"],
+    [8, 0, 22, "B", "center"],
+    [9, 0, 22, "E", "edge"],
+    [10, 0, 22, "E", "edge"],
+    [4, 0, 23, "E", "edge"],
+    [5, 0, 23, "E", "edge"],
+    [6, 0, 23, "B", "center"],
+    [7, 0, 23, "S", "center"],
+    [8, 0, 23, "S", "center"],
+    [9, 0, 23, "B", "center"],
+    [10, 0, 23, "E", "edge"],
+    [6, 0, 24, "S", "center"],
+    [7, 0, 24, "B", "center"],
+    [8, 0, 24, "B", "center"],
+    [9, 0, 24, "S", "center"],
+    [10, 0, 24, "L", "edge"],
+    [5, 0, 25, "E", "edge"],
+    [6, 0, 25, "B", "center"],
+    [7, 0, 25, "S", "center"],
+    [8, 0, 25, "S", "center"],
+    [9, 0, 25, "B", "center"],
+    [10, 0, 25, "E", "edge"],
+    [5, 0, 26, "P", "carve"],
+    [6, 0, 26, "A", "carve"],
+    [7, 0, 26, "F", "carve"],
+    [8, 0, 26, "F", "carve"],
+    [9, 0, 26, "A", "carve"],
+    [10, 0, 26, "P", "carve"],
+    [5, 0, 27, "A", "carve"],
+    [6, 0, 27, "A", "carve"],
+    [7, 0, 27, "P", "carve"],
+    [8, 0, 27, "P", "carve"],
+    [9, 0, 27, "A", "carve"],
+    [10, 0, 27, "A", "carve"],
+    [6, 0, 28, "S", "crossing"],
+    [7, 0, 28, "L", "crossing"],
+    [8, 0, 28, "S", "crossing"],
+    [5, 0, 29, "P", "carve"],
+    [6, 0, 29, "A", "carve"],
+    [9, 0, 29, "A", "carve"],
+    [10, 0, 29, "P", "carve"]
+  ],
+  "changes": [],
+  "protect": [
+    "XP drain and tank column",
+    "All service blocks under the floor",
+    "Tinkers\u2019 tables and both timber drawers",
+    "Existing floor lamps and library paving"
+  ],
+  "notes": [
+    "Walk south from the [hub approach](../hub-approach/) between the [tool wall](../tool-wall/) and the [Foundry Studio](../foundry-studio/). The blue pattern mirrors the purple and copper floor toward the library. Their centers are eight blocks apart.",
+    "",
+    "Keep the lamp at east 5, south 24 and the two at east 5 and 9, south 28. The plan shows the 50 changed tiles. North is up and all offsets use the hub origin.",
+    "",
+    "## Materials and access",
+    "",
+    "Start with 17 Tyrian blanks, two graphite panels, one silver panel and two glowstone blocks. Cut the blanks into eight blue, five silver and four graphite. Of the 13 old gray panels, recut six into graphite and two into silver. Return the other five and 17 stone pavers to storage.",
+    "",
+    "Some sections are only one block thick. Keep every stone tile over the open tank aisle in place and use the iron chisel in single mode. From Big Tile, step back once for Arrayed Bricks or twice for Braid. Step forward once for Small Tiles.",
+    "",
+    "The [walk survey](walk.json) covers all 68 positions in the four-wide aisle. Each has two clear blocks above the floor and foot light from 10 to 14. On the studio side at east 10, south 23 the light rose from 8 to 13."
+  ]
+}

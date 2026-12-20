@@ -1,29 +1,31 @@
 # Studio Entrance
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center of the nine seared floor tiles in the former casting bay. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The [studio](../foundry-studio/) now opens onto the west aisle at floor level. This retrofit supersedes the earlier instruction to leave the old hopper run and ladder in place. Dark Tyrian and Factory vents alternate along the gallery ceiling below. All six paving tiles passed a walk test with block light levels from 8 to 10.
-Leave the northwest casting line in service. The recovery list refers only to the former bay. The layer files show the final floor and its supports. Use the change list for the parts removed above it.
+The [studio](../foundry-studio/) opens along the eastern edge of the [Workshop Crossing](../workshop-crossing/). The two plans share five surface tiles. Count them once. The six supports below still alternate between dark Tyrian and Factory vents.
+The old hopper run and ladder have already been removed. The change list records that initial conversion. Preserve the northwest casting line.
 
 ## Construction order
 
 1. **soffit** (6) Fit the supports from the gallery below. Keep the rail, tank access, cable run and light sources clear.
-2. **paving** (6) Work from the bend toward the former catch chest. Empty each container and replace one tile at a time.
+2. **paving** (6) Match the crossing along the western edge. Count from north to south. Fit one brick tile, two graphite panels, one lamp and one graphite panel. Keep the stone at the turn.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| E | `chisel:tyrian` | 13 | variation=13 | 3 |
+| A | `chisel:cobblestone` | 6 | variation=6 | 1 |
+| E | `chisel:tyrian` | 13 | variation=13 | 6 |
 | F | `chisel:factory1` | 3 | variation=3 | 0 |
 | H | `minecraft:chest` | 3 | facing=south | 0 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 1 |
 | N | `minecraft:hopper` | 2 | enabled=true, facing=north | 0 |
 | R | `minecraft:ladder` | 2 | facing=north | 0 |
-| T | `chisel:cobblestone` | 7 | variation=7 | 6 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 1 |
 | V | `chisel:factory` | 13 | variation=13 | 3 |
 | W | `minecraft:hopper` | 4 | enabled=true, facing=west | 0 |
 
@@ -55,3 +57,19 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +0
 
 ![Layer 0](layer-0.svg)
+
+### Y +1
+
+![Layer 1](layer-1.svg)
+
+### Y +2
+
+![Layer 2](layer-2.svg)
+
+### Y +3
+
+![Layer 3](layer-3.svg)
+
+### Y +4
+
+![Layer 4](layer-4.svg)

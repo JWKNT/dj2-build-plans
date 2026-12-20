@@ -126,7 +126,6 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Studio skylight](studio-skylight/) | 4 | Built. Four level entrances framed in prismarine and gold. | The center of the five by five opening over the former casting bay, six blocks above the center seared floor tile |
 | [Dining lanterns](dining-lanterns/) | 1 | Built. Twin glazed roof lanterns above the birch table. | the center section of the five-block dining table, at tabletop block height |
 | [Foundry studio](foundry-studio/) | 3 | Built. Desk and picture wall in the former casting bay. | The center of the nine seared floor tiles, one step west of the middle worktop |
-| [Studio entrance](studio-entrance/) | 1 | Built. Flush western approach with a ventilated ceiling below. | The center of the nine seared floor tiles in the former casting bay |
 | [Studio arcade](studio-arcade/) | 1 | Built. Gabbro rail, paired silver trim and four recessed lamps. | The center of the nine seared floor tiles in the former casting bay |
 | [Library loggia](library-loggia/) | 1 | Built. Two limestone arches and a level border beside the enchanting table. | The floor block directly beneath the enchanting table by the upper bookshelves |
 | [Library vault](library-vault/) | 1 | Built. Twin terracotta frames with a sun and crescent moon. | The floor block directly beneath the enchanting table by the upper bookshelves |
@@ -173,6 +172,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Kiln road](kiln-road/) | 1 | Built. Two open lanes past dispatch and a carved road from the west stair to the forge. | The cincinnasite forge beneath the heater |
 | [Kiln bench](kiln-bench/) | 1 | Built. Staggered birch drawers and a raised quern under blue ceiling plates. | The cincinnasite forge beneath the heater |
 | [Mill turn](mill-turn/) | 1 | Built. Two-lane landing with a checkerboard turn and level edge by the preheater. | The cincinnasite forge beneath the heater |
+| [Workshop crossing](workshop-crossing/) | 1 | Built. Blue and silver inlay between the tools and Foundry Studio. | The center floor tile under the future main controller |
+| [Studio entrance](studio-entrance/) | 2 | Built. Recessed light and graphite paving along the workshop crossing. | The center of the nine seared floor tiles in the former casting bay |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
 | [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |

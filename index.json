@@ -1083,16 +1083,6 @@
       "blocks": 8
     },
     {
-      "id": "studio-entrance",
-      "revision": 1,
-      "status": "Built",
-      "owner": "House lead",
-      "anchor": "the center of the nine seared floor tiles in the former casting bay",
-      "plan": "studio-entrance/plan.json",
-      "structure": "studio-entrance/structure.nbt",
-      "blocks": 12
-    },
-    {
       "id": "studio-arcade",
       "revision": 1,
       "status": "Built",
@@ -1732,6 +1722,26 @@
       "plan": "astrolabe-garden/plan.json",
       "structure": "astrolabe-garden/structure.nbt",
       "blocks": 303
+    },
+    {
+      "id": "workshop-crossing",
+      "revision": 1,
+      "status": "Built",
+      "owner": "Workshop",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "workshop-crossing/plan.json",
+      "structure": "workshop-crossing/structure.nbt",
+      "blocks": 50
+    },
+    {
+      "id": "studio-entrance",
+      "revision": 2,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center of the nine seared floor tiles in the former casting bay",
+      "plan": "studio-entrance/plan.json",
+      "structure": "studio-entrance/structure.nbt",
+      "blocks": 12
     }
   ],
   "assemblies": [

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "studio-entrance",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center of the nine seared floor tiles in the former casting bay",
@@ -24,16 +24,24 @@
   ],
   "phases": {
     "soffit": "Fit the supports from the gallery below. Keep the rail, tank access, cable run and light sources clear.",
-    "paving": "Work from the bend toward the former catch chest. Empty each container and replace one tile at a time."
+    "paving": "Match the crossing along the western edge. Count from north to south. Fit one brick tile, two graphite panels, one lamp and one graphite panel. Keep the stone at the turn."
   },
   "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 1
+    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 3
+      "count": 6
     },
     "F": {
       "id": "chisel:factory1",
@@ -50,6 +58,14 @@
         "facing": "south"
       },
       "count": 0
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
     },
     "N": {
       "id": "minecraft:hopper",
@@ -74,7 +90,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 6
+      "count": 1
     },
     "V": {
       "id": "chisel:factory",
@@ -101,11 +117,11 @@
     [-3, -1, 1, "V", "soffit"],
     [-3, -1, 2, "E", "soffit"],
     [-2, -1, 2, "V", "soffit"],
-    [-3, 0, -2, "T", "paving"],
-    [-3, 0, -1, "T", "paving"],
-    [-3, 0, 0, "T", "paving"],
-    [-3, 0, 1, "T", "paving"],
-    [-3, 0, 2, "T", "paving"],
+    [-3, 0, -2, "A", "paving"],
+    [-3, 0, -1, "E", "paving"],
+    [-3, 0, 0, "E", "paving"],
+    [-3, 0, 1, "L", "paving"],
+    [-3, 0, 2, "E", "paving"],
     [-2, 0, 2, "T", "paving"]
   ],
   "changes": [
@@ -186,7 +202,7 @@
     "Lower gallery equipment and walk rail"
   ],
   "notes": [
-    "The [studio](../foundry-studio/) now opens onto the west aisle at floor level. This retrofit supersedes the earlier instruction to leave the old hopper run and ladder in place. Dark Tyrian and Factory vents alternate along the gallery ceiling below. All six paving tiles passed a walk test with block light levels from 8 to 10.",
-    "Leave the northwest casting line in service. The recovery list refers only to the former bay. The layer files show the final floor and its supports. Use the change list for the parts removed above it."
+    "The [studio](../foundry-studio/) opens along the eastern edge of the [Workshop Crossing](../workshop-crossing/). The two plans share five surface tiles. Count them once. The six supports below still alternate between dark Tyrian and Factory vents.",
+    "The old hopper run and ladder have already been removed. The change list records that initial conversion. Preserve the northwest casting line."
   ]
 }
