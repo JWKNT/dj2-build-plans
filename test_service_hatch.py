@@ -332,7 +332,7 @@ class ServiceHatch(unittest.TestCase):
         route = deep['treads']
         self.assertEqual(route[0], [80, 0, 6, None])
         self.assertEqual(route[-1], [80, -123, 10, None])
-        self.assertEqual(len(route), 169)
+        self.assertEqual(len(route), 173)
         self.assertEqual(len(stair['blocks']), len(route))
         height = 0
         offset = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}
@@ -356,6 +356,14 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(height, -123)
         space = {(x, h+j, z) for x, h, z, _ in route for j in range(4)}
         self.assertEqual(len(space), len(route)*4)
+        tin = {(79, -76, 10), (79, -75, 10), (79, -75, 11), (80, -75, 10), (80, -75, 11)}
+        self.assertEqual(set(map(tuple, stair["tin_to_retain"])), tin)
+        footings = {(x, y-1, z) for x, y, z, facing in route if facing}
+        self.assertTrue(tin.isdisjoint(space | footings))
+        self.assertEqual(stair["bounds"], [[78, -123, 6], [82, 0, 12]])
+        self.assertEqual([r[3] for r in stair["blocks"][103:111]], list("BNLEEBBL"))
+        self.assertEqual(route[105], [81, -75, 12, None])
+        self.assertEqual(route[110], [78, -77, 10, None])
         self.assertEqual(stair['keep_clear'],
                          [[x, h+j, z] for x, h, z, _ in route for j in range(1, 4)])
         cuts = [r[:4] for r in read('plan.json')['blocks']
@@ -365,7 +373,7 @@ class ServiceHatch(unittest.TestCase):
         self.assertEqual(stair['replace_after_enclosing'], deep['replace_after_enclosing'])
         self.assertTrue(space.isdisjoint(tuple(r[:3]) for r in read(deep['access'])['blocks']))
         self.assertEqual([r[3] for r in stair['blocks'] if r[4] == 'preserve'], ['B', 'I', 'R', 'G'])
-        for code, n in [('B', 21), ('L', 21)]:
+        for code, n in [('B', 24), ('L', 22)]:
             self.assertEqual(sum(r[3] == code and r[4] == 'landing' for r in stair['blocks']), n)
             self.assertEqual(stair['inventory'][stair['palette'][code]], n)
         raw = gzip.decompress((SITE / 'spiral.nbt').read_bytes())

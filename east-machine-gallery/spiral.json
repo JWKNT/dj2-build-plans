@@ -14,10 +14,10 @@
     [
       82,
       0,
-      10
+      12
     ]
   ],
-  "status": "Walk from the deck through position 102. Positions 166–168 open from below. Use the south ladder between them.",
+  "status": "Walk from the deck through position 102. Positions 170–172 open from below. Use the south ladder between them.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -72,8 +72,8 @@
   },
   "inventory": {
     "undergroundbiomes:igneous_stone_stairs@1": 123,
-    "chisel:tyrian@11": 21,
-    "chisel:glowstone1@15": 21
+    "chisel:tyrian@11": 24,
+    "chisel:glowstone1@15": 22
   },
   "blocks": [
     [
@@ -801,22 +801,50 @@
       81,
       -74,
       10,
-      "E",
+      "B",
+      "landing"
+    ],
+    [
+      81,
+      -74,
+      11,
+      "N",
       "step"
+    ],
+    [
+      81,
+      -75,
+      12,
+      "L",
+      "landing"
     ],
     [
       80,
       -75,
-      10,
+      12,
       "E",
       "step"
     ],
     [
       79,
       -76,
-      10,
+      12,
       "E",
       "step"
+    ],
+    [
+      78,
+      -77,
+      12,
+      "B",
+      "landing"
+    ],
+    [
+      78,
+      -77,
+      11,
+      "B",
+      "landing"
     ],
     [
       78,
@@ -2822,34 +2850,94 @@
       10
     ],
     [
+      81,
+      -73,
+      11
+    ],
+    [
+      81,
+      -72,
+      11
+    ],
+    [
+      81,
+      -71,
+      11
+    ],
+    [
+      81,
+      -74,
+      12
+    ],
+    [
+      81,
+      -73,
+      12
+    ],
+    [
+      81,
+      -72,
+      12
+    ],
+    [
       80,
       -74,
-      10
+      12
     ],
     [
       80,
       -73,
-      10
+      12
     ],
     [
       80,
       -72,
-      10
+      12
     ],
     [
       79,
       -75,
-      10
+      12
     ],
     [
       79,
       -74,
-      10
+      12
     ],
     [
       79,
       -73,
-      10
+      12
+    ],
+    [
+      78,
+      -76,
+      12
+    ],
+    [
+      78,
+      -75,
+      12
+    ],
+    [
+      78,
+      -74,
+      12
+    ],
+    [
+      78,
+      -76,
+      11
+    ],
+    [
+      78,
+      -75,
+      11
+    ],
+    [
+      78,
+      -74,
+      11
     ],
     [
       78,
@@ -3841,7 +3929,8 @@
     "Coordinates refer to the bottom of each block. Stairs face uphill. Keep the first and last flat blocks in place.",
     "Install support and fall protection before exposing any opening. Retain the ladder, hatch and hillside arch. Check light at every tread and add wall lighting as necessary.",
     "The Realmite corner and granite exit remain in place. Use the natural support below the final stair.",
-    "Leave the iron ore at the southeast landing in place. The three stairs immediately above it rest on the existing dirt."
+    "Leave the iron ore at the southeast landing in place. The three stairs immediately above it rest on the existing dirt.",
+    "At the iron landing take one block west, then turn south. The next flight wraps around five tin blocks. Keep the inside corner intact."
   ],
   "walked_upper": [
     [
@@ -4577,6 +4666,33 @@
       -74,
       10,
       "I",
+      11
+    ]
+  ],
+  "tin_to_retain": [
+    [
+      79,
+      -76,
+      10
+    ],
+    [
+      79,
+      -75,
+      10
+    ],
+    [
+      79,
+      -75,
+      11
+    ],
+    [
+      80,
+      -75,
+      10
+    ],
+    [
+      80,
+      -75,
       11
     ]
   ]

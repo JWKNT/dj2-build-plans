@@ -9,16 +9,16 @@ class LowerReturn(unittest.TestCase):
         stair = read("spiral.json")
         cells = {tuple(r[:3]): r[3] for r in plan["blocks"]}
         self.assertEqual(len(cells), 10)
-        self.assertEqual(stair["blocks"][166], [82, -122, 10, "R", "preserve"])
+        self.assertEqual(stair["blocks"][-3], [82, -122, 10, "R", "preserve"])
         self.assertEqual(stair["palette"]["R"], "undergroundbiomes:igneous_stone_divinerpg_realmite_ore@1")
         self.assertNotIn(stair["palette"]["R"], stair["inventory"])
         self.assertEqual(cells[81, -122, 10], "E")
         self.assertFalse(cells.keys() & set(map(tuple, stair["keep_clear"])))
         self.assertFalse(cells.keys() & {tuple(r[:3]) for r in read("pilot.json")["blocks"]})
         self.assertFalse(cells.keys() & {tuple(r[:3]) for r in plan["preserve"]})
-        self.assertEqual(plan["foot_light"][:3], [r[:3] + [n] for r, n in zip(stair["blocks"][166:], (14, 13, 12))])
+        self.assertEqual(plan["foot_light"][:3], [r[:3] + [n] for r, n in zip(stair["blocks"][-3:], (14, 13, 12))])
         self.assertTrue(all(n >= 8 for *_, n in plan["foot_light"]))
-        for x, h, z, *_ in stair["blocks"][166:]:
+        for x, h, z, *_ in stair["blocks"][-3:]:
             for j in (1, 2, 3):
                 self.assertIn([x, h+j, z], plan["keep_clear"])
         nbt = structure(SITE / "lower-return.nbt")

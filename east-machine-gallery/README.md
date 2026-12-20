@@ -42,7 +42,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (78, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
-Use 123 black granite stairs, 21 blue Tyrian blocks and 21 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Two corners retain the original ore. Look for iron at height −74 and Realmite at height −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
+Use 123 black granite stairs, 24 blue Tyrian blocks and 22 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Two corners retain the original ore. Look for iron at height −74 and Realmite at height −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Replace the lower crossing panel only once its exterior is secure. The structure covers the walking surface alone.
 
@@ -122,6 +122,10 @@ Align the 64-block overlay at (77, −71, 5). Keep the coal ore at (78, −67, 8
 From the northeast floor lamp, walk south down three steps. The floor at the turn is iron ore. A silver lintel frames the two ore blocks on the east wall. The blue stripe opposite the steps turns toward the next flight.
 
 Align the 30-block overlay at (81, −73, 7). Keep the dirt under the three stairs. A cavity starts directly beneath two of those supports. Fit the graphite block at (83, −73, 9) before setting the last stair. The seven preserved blocks are listed separately. Both walks measured 11–13 block light at foot level.
+
+### Tin bend · planned
+
+From the iron floor, go one block west onto blue. Turn south and descend to the lamp at (81, −75, 12). Turn west there and descend two more steps. Two blue tiles lead north to the lamp at (78, −77, 10), where the spiral resumes. The five tin blocks on the inside of the bend are listed in `tin_to_retain` in [the full route](spiral.json). Leave them exposed where they meet the passage.
 
 ### Silver stair trim
 
