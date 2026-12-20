@@ -391,6 +391,8 @@ With Silk Touch, lift the east lamp at E81 S21. Through the opening, remove the 
 
 All six pieces of rotten flesh in the routing test reached their drawer. One block of dirt reached the iron chest and was recovered. All 32 drawer blocks are locked and have void upgrades. Keep each assigned compartment unique and leave unassigned slots locked for new samples.
 
+The west bank now accepts Inferium Essence in slot 0 at (77, −121, 17). Use the base essence, variant 0. The other three compartments stay unassigned. The bank has 18 distinct assignments and 110 locked spares. The locks for empty and occupied slots and void upgrades passed inspection after the change.
+
 The hardened servo under the chest sends plain bows, iron shovels and stone, iron or gold swords to trash at any durability. Named and enchanted samples stayed out of the filter. Keep personal gear out of the chest.
 
 ![Sorting and XP routes viewed from the chamber](ninefold-sorting.svg)

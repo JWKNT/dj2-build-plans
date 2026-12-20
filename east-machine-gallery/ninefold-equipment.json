@@ -1117,6 +1117,17 @@
         [
           77,
           -121,
+          17,
+          [
+            "mysticalagriculture:crafting@0",
+            "-",
+            "-",
+            "-"
+          ]
+        ],
+        [
+          77,
+          -121,
           20,
           [
             "minecraft:experience_bottle@0",
