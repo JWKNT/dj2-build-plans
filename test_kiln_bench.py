@@ -37,3 +37,29 @@ class KilnBench(unittest.TestCase):
         for view in views:
             self.assertEqual({tuple(hit[:5]) for hit in view['hits']},expected)
             self.assertTrue(all(0<hit[-1]<4.4 for hit in view['hits']))
+
+    def test_kiln_ceiling(self):
+        from collections import Counter
+        base = root / 'kiln-bench'
+        p = json.loads((base / 'ceiling.json').read_text())
+        path = json.loads((base / 'passage.json').read_text())
+        self.assertEqual(p['anchor'], self.plan['anchor'])
+        self.assertEqual(p['axes'], self.plan['axes'])
+        self.assertEqual(path['clear_height'], 3)
+        self.assertEqual(p['bounds'], [[1, 1, -15], [3, 2, -8]])
+        new = {(x, y, z): k for x, y, z, k, _ in p['blocks']}
+        self.assertEqual(len(new), len(p['blocks']))
+        self.assertEqual(Counter(new.values()), dict(S=7, B=7, E=3, L=4))
+        self.assertEqual(p['counts'], Counter(new.values()))
+        self.assertEqual({q for q,c in new.items() if c == 'L'},
+                         {(2, 2, -14), (2, 2, -11), (2, 2, -8), (1, 1, -12)})
+        self.assertTrue(all((x, 2, z) in new for x, y, z in new if y == 1))
+        walk = {(x, y+i, z) for x, y, z, _ in path['passage'] for i in range(3)}
+        self.assertTrue(walk.isdisjoint(new))
+        self.assertTrue(new.keys().isdisjoint(self.grid))
+        self.assertTrue(all(1 <= x <= 3 and 1 <= y <= 2 and -15 <= z <= -8 for x,y,z in new))
+        moved = [q for q in path['changes'] if q['offset'][1] == 0]
+        self.assertEqual({tuple(q['offset']) for q in moved}, {(3, 0, z) for z in (-12,-11,-10)})
+        self.assertTrue(all(q['after'] == 'minecraft:air' for q in moved))
+        reused = [p['palette'][new[tuple(q)]] for q in p['reused']]
+        self.assertCountEqual(reused, ['chisel:tyrian@15', 'chisel:tyrian@11', 'chisel:tyrian@13'])

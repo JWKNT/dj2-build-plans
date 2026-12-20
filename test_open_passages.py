@@ -6,7 +6,7 @@ import unittest
 class ThroughRoutes(unittest.TestCase):
     def test_openings(self):
         for slug, width, length, height, changes in [
-            ('trophy-vault', 6, 6, 3, 7), ('kiln-bench', 3, 8, 2, 10)
+            ('trophy-vault', 6, 6, 3, 7), ('kiln-bench', 3, 8, 3, 13)
         ]:
             root = Path(__file__).parent / slug
             doc = json.loads((root/'passage.json').read_text())

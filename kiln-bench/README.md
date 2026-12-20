@@ -11,7 +11,15 @@ Check that the quern has no contents or unfinished work before lifting it. Set i
 Use seven birch boards and two chests to craft both drawers together. The structure shows cabinet geometry only. Fit the birch drawers by hand and preserve the machines and inventories separately.
 The [access checks](access.json) record seven visible targets from each of two standing positions. Keep both tool tops, the wheel output and all four drawer fronts within reach.
 
-The [third lane](passage.json) passes below the west stair rail. The steps and working machines stay in place. The silver cap and lamp now hang above the aisle. Read the Stone Line sign on the east post. All three lanes have two clear blocks throughout, with light from 10 to 13 at foot level.
+The [third lane](passage.json) passes below the west stair rail. The steps and working machines stay in place. The silver cap and lamp now hang above the aisle. Read the Stone Line sign on the east post. All 24 walking positions have three clear blocks overhead. Block light at foot height ranges from 10 to 13.
+
+## Aisle ceiling
+
+![Three layers of the ceiling with reused blocks outlined in mint](ceiling.svg)
+
+Follow the [ceiling plan](ceiling.json) from the same forge anchor. Set the [structure](ceiling.nbt) one east, one up and fifteen north. The top layer runs from the workshop crossing toward the forge, with three lamps spaced three blocks apart. A fourth lamp hangs one block lower opposite the first stair lamp.
+
+Lift the silver, blue and graphite blocks below the rail on the east side of the aisle. Keep the oak treads and both existing stair lamps. Reuse the three pieces in the upper layer. The remaining stock is six silver, six blue, two graphite and four Neon lamps. Fit the upper layer to the ceiling before hanging the lower three blocks on the kiln side.
 
 ## Construction order
 

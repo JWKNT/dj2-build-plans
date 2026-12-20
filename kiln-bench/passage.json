@@ -95,6 +95,33 @@
       ],
       "before": "minecraft:air",
       "after": "minecraft:wall_sign[facing=north]"
+    },
+    {
+      "offset": [
+        3,
+        0,
+        -12
+      ],
+      "before": "chisel:tyrian[variation=15]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        0,
+        -11
+      ],
+      "before": "chisel:tyrian[variation=11]",
+      "after": "minecraft:air"
+    },
+    {
+      "offset": [
+        3,
+        0,
+        -10
+      ],
+      "before": "chisel:tyrian[variation=13]",
+      "after": "minecraft:air"
     }
   ],
   "foot_cells": [
@@ -103,7 +130,7 @@
     "south",
     "block_light"
   ],
-  "clear_height": 2,
+  "clear_height": 3,
   "passage": [
     [
       1,
@@ -145,7 +172,7 @@
       1,
       -2,
       -13,
-      10
+      11
     ],
     [
       2,
@@ -163,7 +190,7 @@
       1,
       -2,
       -12,
-      10
+      12
     ],
     [
       2,
@@ -241,7 +268,7 @@
       2,
       -2,
       -8,
-      10
+      11
     ],
     [
       3,
