@@ -689,6 +689,16 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 **First run still pending.** The east chest removed a worn iron shovel and retained all three dirt blocks alongside it. The drain passed its power test with the tank empty. Watch the first mobs reach the masher and check that the drain closes again after the first full tank. Check the east chest early for unexpected drops. The 32 drawers have 36 distinct assignments and 92 locked openings for future samples.
 
+### East fan passage
+
+**In progress** · [Treads, cuts and lighting](ninefold-rear.json) · [Java structure](ninefold-rear.nbt)
+
+The crew is cutting the passage from the stairs. Stay clear of the work face. From the bottom of B, climb one step east and turn south at the first recessed lamp. Follow the lighted steps over the ore to the blue panel. Keep the silver lever support in place.
+
+The structure includes air for the path. Use it as a reference only. Do not paste it into the active farm. The fan, its cover, the drawers and the floor underneath the passage are outside the edit list.
+
+![Route around the back of the east fan](ninefold-rear.svg)
+
 ### Ninefold chamber
 
 [Ceiling, doorway and clearances](ninefold.json) · [Ceiling structure](ninefold.nbt)
