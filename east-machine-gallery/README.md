@@ -38,7 +38,7 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the west landing at height −98. The last three walking positions open from the gallery below. The middle run is unfinished.
+**Use the south ladder between flights.** The upper stair passes the ladder crossing at height −64 and reaches the opal pass at height −101. The last three walking positions open from the gallery below. The middle run is unfinished.
 
 The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
 
@@ -46,9 +46,9 @@ Use 123 black granite stairs, 26 blue Tyrian blocks and 27 lamps. Each stair fac
 
 The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
-### Descent below the west landing
+### Descent below the opal pass
 
-Turn north at the west end of the landing. Leave the ore beneath the first northbound step at (77, −99, 9).
+From the lamp at the end of the opal pass, turn east toward the cave.
 
 A wider turn at height −105 takes the stair east around the cave. The westbound flight crosses south 11 and leaves the lower ladder enclosure intact. Survey each level before opening it. Build supports and close exposed sides before advancing over the cavern.
 
@@ -208,6 +208,16 @@ Follow the paired wall lamps south from the lead corner. Turn right at the floor
 Align the 46 new blocks at (77, −98, 7). Keep the ladder, its backing and the ore beneath the west landing in place. We walked both ways. Block light measured 13, 13, 13, 14, 13, 13, 13, 14, 13 in descent order.
 
 ![Two stair sections and the ladder crossing](south-turn.svg)
+
+### Opal pass
+
+[Installed overlay](opal-pass.json) · [Java structure](opal-pass.nbt)
+
+Blue and silver columns mark the turn from the west landing. Head north with the quartz and opal on your left and Realmite on your right. The light below the Realmite faces the opal. At the floor lamp, turn right.
+
+Align the 28 new blocks at (76, −101, 5). Leave the inferium under the upper step at (77, −99, 9). Only the two lower stairs need silver supports. We walked both ways and measured 13, 12, 14, 14 block light from south to north.
+
+![West wall and stair section through the opal pass](opal-pass.svg)
 
 ### Silver stair trim
 

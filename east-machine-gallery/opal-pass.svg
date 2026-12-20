@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="600" viewBox="0 0 1110 600" role="img" aria-labelledby="title desc">
+<title id="title">Opal pass · Hatch B</title>
+<desc id="desc">West wall in elevation beside the descending flight. Preserve all three opal blocks and the inferium support.</desc>
+<defs><pattern id="ore" width="17" height="17" patternUnits="userSpaceOnUse"><rect width="17" height="17" fill="#394b56"/><path d="M4 4h4v4H4zM11 12h3v3h-3z" fill="#d9eedf"/></pattern></defs>
+<rect width="1110" height="600" fill="#0d202e"/><g font-family="Helvetica,Arial,sans-serif">
+<text x="40" y="54" text-anchor="start" fill="#f0fbff" font-size="35" font-weight="700">Opal pass</text>
+<text x="1070" y="51" text-anchor="end" fill="#83d8f9" font-size="15" font-weight="700">EAST MACHINE GALLERY    /    HATCH B</text>
+<text x="40" y="91" text-anchor="start" fill="#acc4d3" font-size="19" font-weight="400">Descend north from the west landing. Turn east at the floor lamp under the silver ceiling.</text>
+<path d="M40 112L1070 112" fill="none" stroke="#385662" stroke-width="2"/>
+<text x="48" y="150" text-anchor="start" fill="#ffc965" font-size="21" font-weight="700">West wall  ·  E76</text>
+<text x="484" y="150" text-anchor="end" fill="#83d8f9" font-size="14" font-weight="700">NORTH →</text>
+<text x="142" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S9</text>
+<text x="84" y="216" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−94</text>
+<rect x="96" y="195" width="94" height="33" rx="2" fill="#333c47"/>
+<rect x="102" y="204" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="112" y="213" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="128" y="202" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="142" y="212" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="159" y="204" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="175" y="213" width="8" height="8" rx="1" fill="#14191e"/>
+<text x="84" y="252" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−95</text>
+<rect x="96" y="231" width="94" height="33" rx="2" fill="#333c47"/>
+<rect x="102" y="240" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="112" y="249" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="128" y="238" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="142" y="248" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="159" y="240" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="175" y="249" width="8" height="8" rx="1" fill="#14191e"/>
+<text x="84" y="288" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−96</text>
+<rect x="96" y="267" width="94" height="33" rx="2" fill="#ffc965"/>
+<text x="143" y="288" text-anchor="middle" fill="#0d202e" font-size="12" font-weight="700">LAMP</text>
+<text x="84" y="324" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−97</text>
+<rect x="96" y="303" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<text x="84" y="360" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−98</text>
+<rect x="96" y="339" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="84" y="396" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−99</text>
+<rect x="96" y="375" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="84" y="432" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−100</text>
+<rect x="96" y="411" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="84" y="468" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−101</text>
+<rect x="96" y="447" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="239" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S8</text>
+<rect x="193" y="195" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="193" y="231" width="94" height="33" rx="2" fill="#333c47"/>
+<rect x="199" y="240" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="209" y="249" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="225" y="238" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="239" y="248" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="256" y="240" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="272" y="249" width="8" height="8" rx="1" fill="#14191e"/>
+<rect x="193" y="267" width="94" height="33" rx="2" fill="#425c6d"/>
+<rect x="193" y="303" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="193" y="339" width="94" height="33" rx="2" fill="#425c6d"/>
+<rect x="193" y="375" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="193" y="411" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="193" y="447" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="336" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S7</text>
+<rect x="290" y="195" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="290" y="231" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="290" y="267" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="290" y="303" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="290" y="339" width="94" height="33" rx="2" fill="#494967"/>
+<rect x="296" y="348" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="306" y="357" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="322" y="346" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="336" y="356" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="353" y="348" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="369" y="357" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="290" y="375" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="290" y="411" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="290" y="447" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="433" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S6</text>
+<rect x="387" y="195" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="387" y="231" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="387" y="267" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="387" y="303" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="387" y="339" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="387" y="375" width="94" height="33" rx="2" fill="#494967"/>
+<rect x="393" y="384" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="403" y="393" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="419" y="382" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="433" y="392" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="450" y="384" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="466" y="393" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="387" y="411" width="94" height="33" rx="2" fill="#494967"/>
+<rect x="393" y="420" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="403" y="429" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="419" y="418" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="433" y="428" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="450" y="420" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="466" y="429" width="8" height="8" rx="1" fill="#f2c5ff"/>
+<rect x="387" y="447" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="595" y="150" text-anchor="start" fill="#ffc965" font-size="21" font-weight="700">Stairs  ·  E77</text>
+<text x="1031" y="150" text-anchor="end" fill="#83d8f9" font-size="14" font-weight="700">NORTH →</text>
+<text x="689" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S9</text>
+<text x="631" y="216" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−94</text>
+<rect x="643" y="195" width="94" height="33" rx="2" fill="#754d41"/>
+<rect x="649" y="204" width="8" height="8" rx="1" fill="#f19d72"/>
+<rect x="659" y="213" width="8" height="8" rx="1" fill="#f19d72"/>
+<rect x="675" y="202" width="8" height="8" rx="1" fill="#f19d72"/>
+<rect x="689" y="212" width="8" height="8" rx="1" fill="#f19d72"/>
+<rect x="706" y="204" width="8" height="8" rx="1" fill="#f19d72"/>
+<rect x="722" y="213" width="8" height="8" rx="1" fill="#f19d72"/>
+<text x="631" y="252" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−95</text>
+<rect x="643" y="231" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="631" y="288" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−96</text>
+<rect x="643" y="267" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="631" y="324" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−97</text>
+<rect x="643" y="303" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="631" y="360" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−98</text>
+<rect x="643" y="339" width="94" height="33" rx="2" fill="#142e3d"/>
+<path d="M643 339h46v16h48v17h-94Z" fill="#556e7e"/>
+<text x="631" y="396" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−99</text>
+<rect x="643" y="375" width="94" height="33" rx="2" fill="#315845"/>
+<rect x="649" y="384" width="8" height="8" rx="1" fill="#adf998"/>
+<rect x="659" y="393" width="8" height="8" rx="1" fill="#adf998"/>
+<rect x="675" y="382" width="8" height="8" rx="1" fill="#adf998"/>
+<rect x="689" y="392" width="8" height="8" rx="1" fill="#adf998"/>
+<rect x="706" y="384" width="8" height="8" rx="1" fill="#adf998"/>
+<rect x="722" y="393" width="8" height="8" rx="1" fill="#adf998"/>
+<text x="631" y="432" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−100</text>
+<rect x="643" y="411" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="631" y="468" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−101</text>
+<rect x="643" y="447" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="786" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S8</text>
+<rect x="740" y="195" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="740" y="231" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="740" y="267" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="740" y="303" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="740" y="339" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="740" y="375" width="94" height="33" rx="2" fill="#142e3d"/>
+<path d="M740 375h46v16h48v17h-94Z" fill="#556e7e"/>
+<rect x="740" y="411" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="740" y="447" width="94" height="33" rx="2" fill="#142e3d"/>
+<text x="883" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S7</text>
+<rect x="837" y="195" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="837" y="231" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="837" y="267" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="837" y="303" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="837" y="339" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="837" y="375" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="837" y="411" width="94" height="33" rx="2" fill="#142e3d"/>
+<path d="M837 411h46v16h48v17h-94Z" fill="#556e7e"/>
+<rect x="837" y="447" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<text x="980" y="181" text-anchor="middle" fill="#83d8f9" font-size="15" font-weight="600">S6</text>
+<rect x="934" y="195" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="934" y="231" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="934" y="267" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="934" y="303" width="94" height="33" rx="2" fill="#c8dbe6"/>
+<rect x="934" y="339" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="934" y="375" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="934" y="411" width="94" height="33" rx="2" fill="#142e3d"/>
+<rect x="934" y="447" width="94" height="33" rx="2" fill="#ffc965"/>
+<text x="981" y="468" text-anchor="middle" fill="#0d202e" font-size="12" font-weight="700">LAMP</text>
+<text x="48" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Leave the quartz and opal exposed.</text>
+<text x="595" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">The first stair rests on inferium.</text>
+<path d="M40 536L1070 536" fill="none" stroke="#385662" stroke-width="2"/>
+<rect x="40" y="556" width="30" height="21" rx="2" fill="#c8dbe6"/>
+<text x="80" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Silver</text>
+<rect x="171" y="556" width="30" height="21" rx="2" fill="#425c6d"/>
+<text x="211" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Graphite</text>
+<rect x="320" y="556" width="30" height="21" rx="2" fill="#556e7e"/>
+<text x="360" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Stair</text>
+<rect x="442" y="556" width="30" height="21" rx="2" fill="#333c47"/>
+<rect x="452" y="562" width="9" height="9" rx="1" fill="#14191e"/>
+<text x="482" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Quartz</text>
+<rect x="585" y="556" width="30" height="21" rx="2" fill="#494967"/>
+<rect x="595" y="562" width="9" height="9" rx="1" fill="#f2c5ff"/>
+<text x="625" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Opal</text>
+<rect x="713" y="556" width="30" height="21" rx="2" fill="#754d41"/>
+<rect x="723" y="562" width="9" height="9" rx="1" fill="#f19d72"/>
+<text x="753" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Realmite</text>
+<rect x="887" y="556" width="30" height="21" rx="2" fill="#315845"/>
+<rect x="897" y="562" width="9" height="9" rx="1" fill="#adf998"/>
+<text x="927" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Inferium</text>
+</g></svg>

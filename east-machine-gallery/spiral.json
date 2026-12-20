@@ -17,7 +17,7 @@
       12
     ]
   ],
-  "status": "Walk from the deck through position 143. Positions 178–180 open from below. Use the south ladder between them.",
+  "status": "Walk from the deck through position 147. Positions 178–180 open from below. Use the south ladder between them.",
   "palette": {
     "E": "undergroundbiomes:igneous_stone_stairs_east@1",
     "W": "undergroundbiomes:igneous_stone_stairs_west@1",
@@ -5173,6 +5173,36 @@
       10,
       "B",
       13
+    ]
+  ],
+  "walked_opal_pass": [
+    [
+      77,
+      -98,
+      9,
+      "S",
+      13
+    ],
+    [
+      77,
+      -99,
+      8,
+      "S",
+      12
+    ],
+    [
+      77,
+      -100,
+      7,
+      "S",
+      14
+    ],
+    [
+      77,
+      -101,
+      6,
+      "L",
+      14
     ]
   ]
 }
