@@ -1,14 +1,14 @@
 # Court Canopy
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The parapets carry a narrow skylight over the approach to [North Court](../north-court/). The beams frame the two oak saplings as you approach from the north.
-Bring four graphite Tyrian, eight silver Tyrian, three Light glass and two Neon glowstone. Three of the silver blocks can double as a temporary platform while fitting the lamps.
-The [approach survey](path.json) covers eight rows across three lanes. Block light ranges from 9 to 13. The passage has three full blocks of headroom throughout.
+The glass skylight and its silver beams frame the two saplings at [North Court](../north-court/).
+Revision 2 includes the same 24 floor tiles as the east side of the [North Stair landing](../north-stair/#landing-floor). These plans use different origins. Build the shared floor once.
+The [walkway](path.json) has three clear blocks above all 24 positions. The foot of the walkway measured 12 to 14 block light.
 
 ## Construction order
 
@@ -16,18 +16,17 @@ The [approach survey](path.json) covers eight rows across three lanes. Block lig
 2. **lamps** (2) Cap each post with Neon glowstone. Remove any temporary platform and return its blocks to the kit.
 3. **skylight** (3) Bridge the upper graphite blocks with three Light glass blocks, working inward from both ends.
 4. **beams** (6) Face both long sides of the glass with silver Tyrian. Keep all three walking lanes open beneath the canopy.
-5. **paving** (20) Chisel the paving in place. Continue the twin Small Tiles borders out of the garden, with Arrayed Bricks across each threshold. Keep the four untouched center tiles.
+5. **paving** (24) Follow the marble line from the stair turn to the garden. Center one lamp at the turn and one directly below the skylight. Keep the glass rails on their original course.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `chisel:cobblestone` | 6 | variation=6 | 10 |
-| E | `chisel:tyrian` | 13 | variation=13 | 4 |
+| E | `chisel:tyrian` | 13 | variation=13 | 8 |
 | G | `chisel:glass` | 4 | variation=4 | 3 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
-| R | `chisel:cobblestone` | 8 | variation=8 | 10 |
-| S | `chisel:tyrian` | 15 | variation=15 | 8 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 4 |
+| M | `chisel:marble2` | 7 | variation=7 | 10 |
+| S | `chisel:tyrian` | 15 | variation=15 | 16 |
 
 ## Layers
 

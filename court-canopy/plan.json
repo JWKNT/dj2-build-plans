@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "court-canopy",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
@@ -27,24 +27,16 @@
     "lamps": "Cap each post with Neon glowstone. Remove any temporary platform and return its blocks to the kit.",
     "skylight": "Bridge the upper graphite blocks with three Light glass blocks, working inward from both ends.",
     "beams": "Face both long sides of the glass with silver Tyrian. Keep all three walking lanes open beneath the canopy.",
-    "paving": "Chisel the paving in place. Continue the twin Small Tiles borders out of the garden, with Arrayed Bricks across each threshold. Keep the four untouched center tiles."
+    "paving": "Follow the marble line from the stair turn to the garden. Center one lamp at the turn and one directly below the skylight. Keep the glass rails on their original course."
   },
   "palette": {
-    "A": {
-      "id": "chisel:cobblestone",
-      "meta": 6,
-      "properties": {
-        "variation": "6"
-      },
-      "count": 10
-    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
       "properties": {
         "variation": "13"
       },
-      "count": 4
+      "count": 8
     },
     "G": {
       "id": "chisel:glass",
@@ -60,13 +52,13 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 4
     },
-    "R": {
-      "id": "chisel:cobblestone",
-      "meta": 8,
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
       "properties": {
-        "variation": "8"
+        "variation": "7"
       },
       "count": 10
     },
@@ -76,30 +68,34 @@
       "properties": {
         "variation": "15"
       },
-      "count": 8
+      "count": 16
     }
   },
   "blocks": [
-    [-7, 3, -26, "R", "paving"],
-    [-5, 3, -26, "R", "paving"],
-    [-7, 3, -25, "A", "paving"],
-    [-6, 3, -25, "A", "paving"],
-    [-5, 3, -25, "A", "paving"],
-    [-7, 3, -24, "R", "paving"],
-    [-5, 3, -24, "R", "paving"],
-    [-7, 3, -23, "A", "paving"],
-    [-6, 3, -23, "A", "paving"],
-    [-5, 3, -23, "A", "paving"],
-    [-7, 3, -22, "R", "paving"],
-    [-5, 3, -22, "R", "paving"],
-    [-7, 3, -21, "R", "paving"],
-    [-6, 3, -21, "A", "paving"],
-    [-5, 3, -21, "R", "paving"],
-    [-7, 3, -20, "R", "paving"],
-    [-5, 3, -20, "R", "paving"],
-    [-7, 3, -19, "A", "paving"],
-    [-6, 3, -19, "A", "paving"],
-    [-5, 3, -19, "A", "paving"],
+    [-7, 3, -26, "S", "paving"],
+    [-6, 3, -26, "M", "paving"],
+    [-5, 3, -26, "S", "paving"],
+    [-7, 3, -25, "M", "paving"],
+    [-6, 3, -25, "L", "paving"],
+    [-5, 3, -25, "M", "paving"],
+    [-7, 3, -24, "S", "paving"],
+    [-6, 3, -24, "M", "paving"],
+    [-5, 3, -24, "S", "paving"],
+    [-7, 3, -23, "E", "paving"],
+    [-6, 3, -23, "M", "paving"],
+    [-5, 3, -23, "E", "paving"],
+    [-7, 3, -22, "S", "paving"],
+    [-6, 3, -22, "M", "paving"],
+    [-5, 3, -22, "S", "paving"],
+    [-7, 3, -21, "M", "paving"],
+    [-6, 3, -21, "L", "paving"],
+    [-5, 3, -21, "M", "paving"],
+    [-7, 3, -20, "S", "paving"],
+    [-6, 3, -20, "M", "paving"],
+    [-5, 3, -20, "S", "paving"],
+    [-7, 3, -19, "E", "paving"],
+    [-6, 3, -19, "M", "paving"],
+    [-5, 3, -19, "E", "paving"],
     [-8, 5, -21, "E", "posts"],
     [-4, 5, -21, "E", "posts"],
     [-8, 6, -21, "S", "posts"],
@@ -120,13 +116,13 @@
   ],
   "changes": [],
   "protect": [
-    "Existing cobblestone parapets",
-    "Roof paving",
-    "Three-wide path to the planters"
+    "Glass rails and silver posts",
+    "Three lanes beneath the canopy",
+    "North Court planters"
   ],
   "notes": [
-    "The parapets carry a narrow skylight over the approach to [North Court](../north-court/). The beams frame the two oak saplings as you approach from the north.",
-    "Bring four graphite Tyrian, eight silver Tyrian, three Light glass and two Neon glowstone. Three of the silver blocks can double as a temporary platform while fitting the lamps.",
-    "The [approach survey](path.json) covers eight rows across three lanes. Block light ranges from 9 to 13. The passage has three full blocks of headroom throughout."
+    "The glass skylight and its silver beams frame the two saplings at [North Court](../north-court/).",
+    "Revision 2 includes the same 24 floor tiles as the east side of the [North Stair landing](../north-stair/#landing-floor). These plans use different origins. Build the shared floor once.",
+    "The [walkway](path.json) has three clear blocks above all 24 positions. The foot of the walkway measured 12 to 14 block light."
   ]
 }

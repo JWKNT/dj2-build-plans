@@ -8,6 +8,16 @@ Anchor at the bottom center tread going up to the north roof. North is up. Count
 
 Face north from the workshop. The steps rise to a three-wide landing that turns east. The schematic includes the new side panels, lamps and treads. Keep the existing foundations.
 
+## Landing floor
+
+![Marble path from the stair head through the skylight](landing.svg)
+
+Follow the marble east from the top step. The second lamp marks the turn south. The third sits under the skylight on the way to North Court.
+
+The [landing plan](landing.json) covers 41 tiles, including the 24 shared with [Court Canopy](../court-canopy/). Count those tiles once. Align the [structure](landing.nbt) one block west, five up and eight north of the bottom center tread.
+
+The floor spans an open space. Stand on an adjacent tile and replace one block at a time against the far edge. Keep the path clear while working. All 44 positions on the finished approach have three clear blocks overhead and measured 12 to 14 block light at foot height.
+
 ## Glass balcony
 
 ![Balcony rail, stair opening and path toward North Court](balcony.svg)
@@ -16,7 +26,7 @@ At the top of the stairs, turn right for the view over [Aster Hall](../me-hub/).
 
 Follow the [block list](balcony.json) for 24 Light glass blocks, ten silver Tyrian posts and six Neon lamps. Align the [structure](balcony.nbt) two blocks west, six up and nine north of the bottom center tread. Replace each of the 34 old cobblestone rail blocks individually. The two existing stair lamps and both [canopy supports](../court-canopy/) stay in place.
 
-The three-wide turn and stairs remained clear. The 44 sampled walking positions measured 10 to 14 block light at foot height.
+The three-wide turn and stairs remained clear. Before repaving, the 44 sampled walking positions measured 10 to 14 block light at foot height.
 
 ## Construction order
 
