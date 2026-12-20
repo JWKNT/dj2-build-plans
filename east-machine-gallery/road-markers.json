@@ -1,0 +1,126 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      27,
+      2,
+      -4
+    ],
+    [
+      62,
+      3,
+      4
+    ]
+  ],
+  "palette": {
+    "L": "chisel:glowstone1@15",
+    "X": "chisel:tyrian@13"
+  },
+  "properties": {
+    "L": {
+      "variation": "15"
+    },
+    "X": {
+      "variation": "13"
+    }
+  },
+  "blocks": [
+    [
+      27,
+      2,
+      -4,
+      "X",
+      "post"
+    ],
+    [
+      27,
+      3,
+      -4,
+      "L",
+      "light"
+    ],
+    [
+      27,
+      2,
+      4,
+      "X",
+      "post"
+    ],
+    [
+      27,
+      3,
+      4,
+      "L",
+      "light"
+    ],
+    [
+      44,
+      2,
+      -4,
+      "X",
+      "post"
+    ],
+    [
+      44,
+      3,
+      -4,
+      "L",
+      "light"
+    ],
+    [
+      44,
+      2,
+      4,
+      "X",
+      "post"
+    ],
+    [
+      44,
+      3,
+      4,
+      "L",
+      "light"
+    ],
+    [
+      62,
+      2,
+      -4,
+      "X",
+      "post"
+    ],
+    [
+      62,
+      3,
+      -4,
+      "L",
+      "light"
+    ],
+    [
+      62,
+      2,
+      4,
+      "X",
+      "post"
+    ],
+    [
+      62,
+      3,
+      4,
+      "L",
+      "light"
+    ]
+  ],
+  "inventory": {
+    "chisel:tyrian@13": 6,
+    "chisel:glowstone1@15": 6
+  },
+  "notes": [
+    "Keep the six existing lattice lights at height +1. Center each post directly above its light.",
+    "Use the controller floor as the origin. The two rows frame the road without narrowing its center."
+  ]
+}

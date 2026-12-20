@@ -1,0 +1,74 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      2,
+      6
+    ],
+    [
+      79,
+      3,
+      6
+    ]
+  ],
+  "palette": {
+    "P": "minecraft:wall_sign@2"
+  },
+  "properties": {
+    "P": {
+      "facing": "north"
+    }
+  },
+  "blocks": [
+    [
+      79,
+      2,
+      6,
+      "P",
+      "directions"
+    ],
+    [
+      79,
+      3,
+      6,
+      "P",
+      "directions"
+    ]
+  ],
+  "inventory": {
+    "minecraft:sign@0": 2
+  },
+  "notes": [
+    "Place after the hatch frame. The public labels omit local elevations. Add the destination floor to line two on site."
+  ],
+  "labels": [
+    [
+      79,
+      2,
+      6,
+      [
+        "A",
+        "HILL",
+        "NEAR HATCH",
+        "NORTH"
+      ]
+    ],
+    [
+      79,
+      3,
+      6,
+      [
+        "B",
+        "FARM",
+        "FAR HATCH",
+        "AROUND RIGHT"
+      ]
+    ]
+  ]
+}

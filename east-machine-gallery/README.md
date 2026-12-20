@@ -541,3 +541,11 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +6
 
 ![Layer 6](layer-6.svg)
+
+## Road markers
+
+Follow the three pairs of amber lights east from the workshop. Each graphite post rests on a light in the existing rail. Keep the space between the rails clear for carts and foot traffic.
+
+At the tower, **A** is the near hatch to the hillside. Walk around the right side of the frame for **B**, the far hatch to the farm. Close the hatch after crossing. The stair ends at the ore bend.
+
+[Post layout](road-markers.json) · [Post structure](road-markers.nbt) · [Directions](hatch-labels.json) · [Sign structure](hatch-labels.nbt)
