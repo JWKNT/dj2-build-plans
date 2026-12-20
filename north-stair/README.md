@@ -8,6 +8,18 @@ Anchor at the bottom center tread going up to the north roof. North is up. Count
 
 Face north from the workshop. The steps rise to a three-wide landing that turns east. The schematic includes the new side panels, lamps and treads. Keep the existing foundations.
 
+## Workshop approach
+
+**In progress** · 20 of 34 tiles installed. The stair end, chest end and all three lamps are in place. The `installed` list marks the completed positions. Leave the middle aisle clear for the remaining work.
+
+![Plan of the lower walkway from the North Stair to the chest](approach.svg)
+
+The silver band leads from the west hall to the workshop. The first lamp marks the turn to the stairs. The third sits in front of the chest. The glass rail is on the south side.
+
+Align the [Java structure](approach.nbt) two blocks west, one down and one south of the bottom center tread. The [tile list](approach.json) records the original cobblestone, each replacement and the light above it. The 34 walking positions measured 11 to 14 block light.
+
+The path is one block thick. Keep the aisle clear and stand on a neighboring solid tile. Replace each tile against the far edge of its opening before moving on. Leave the supports under the counter and the glass rail in place.
+
 ## Landing floor
 
 ![Marble path from the stair head through the skylight](landing.svg)

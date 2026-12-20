@@ -87,3 +87,24 @@ class NorthBalcony(unittest.TestCase):
             part = json.loads((landing / (file+'.json')).read_text())
             self.assertTrue(cells.keys().isdisjoint(tuple(q[:3]) for q in part['blocks']))
         ElementTree.parse(landing / 'lining.svg')
+
+    def test_approach(self):
+        p = json.loads((landing / 'approach.json').read_text())
+        self.assertEqual(p['anchor'], self.stair['anchor'])
+        cells = {(x, y, z): c for x, y, z, c, _ in p['blocks']}
+        self.assertEqual(len(cells), 34)
+        self.assertEqual(Counter(cells.values()), dict(B=13, S=14, E=4, L=3))
+        self.assertEqual({q for q, c in cells.items() if c == 'L'},
+                         {(x, -1, 2) for x in (0, 4, 8)})
+        self.assertEqual({tuple(b[:3]) for b in p['previous']}, cells.keys())
+        self.assertTrue(all(b[3].startswith('chisel:cobblestone@') for b in p['previous']))
+        self.assertEqual({(x, y-1, z) for x, y, z, light in p['walk'] if light >= 8}, cells.keys())
+        for x, y, z in cells:
+            self.assertEqual(y, -1)
+            self.assertTrue(z != 1 or x < 5)
+            self.assertTrue(z != 4 or x <= 1)
+        ElementTree.parse(landing / 'approach.svg')
+        installed = {tuple(q) for q in p['installed']}
+        self.assertTrue(installed <= cells.keys())
+        self.assertEqual(len(installed), {'Built': 34, 'In progress': 20}[p['status']])
+        self.assertTrue({q for q, c in cells.items() if c == 'L'} <= installed)
