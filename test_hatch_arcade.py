@@ -54,7 +54,7 @@ class HatchArcade(unittest.TestCase):
                   for q in read(f + ".json")["labels"]}
         self.assertEqual(labels[77,2,3], ["HATCH TOWER", "A  HILL AHEAD", "B  FARM RIGHT", "CLOSE HATCHES"])
         self.assertEqual(labels[79,3,6], ["A", "HILL", "THIS SIDE", "STAIRS EAST"])
-        self.assertEqual(labels[79,2,6], ["B", "FARM", "3 LAMPS RIGHT", "FAR HATCH"])
+        self.assertEqual(labels[79,2,6], ["B FARM", "RIGHT AISLE", "PASS RECESS", "LEFT AT LAMPS"])
         svg = ET.parse(SITE / "hatch-arcade.svg")
         markers = [tuple(map(int, v.get("data-lamp").split(","))) for v in svg.findall(".//*[@data-lamp]")]
         self.assertEqual(markers, [(78,4,z) for z in (5,7,9)])

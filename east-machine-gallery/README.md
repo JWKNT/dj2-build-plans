@@ -14,7 +14,7 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 ## Service hatch
 
-Face south from the main road. For **A, the hillside**, walk straight to the near hatch. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Turn left at the glass lookout, then face back toward the road. Close the hatch after the last climber.
+Face south from the main road. For **A, the hillside**, walk straight to the near hatch. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Pass the shallow recess. Turn left at the three floor lamps beside the glass lookout, then face back toward the road. Close the hatch after the last climber.
 
 ![Two hatch routes viewed from the road](hatch-arcade.svg)
 
@@ -22,6 +22,16 @@ Face south from the main road. For **A, the hillside**, walk straight to the nea
 
 The entrance beam spans nine blocks. Install the 23 blocks in the listed order using eight blue Tyrian, eleven silver Tyrian and four gold lattice lamps. Start at the lookout. Finish the east post and step back over the rail before joining the beam above the glass. All 21 sampled walking positions had three clear blocks and light levels of 12–14. The stairs, glass, rail and both hatches remain in place.
 
+
+### South arcade
+
+[Block positions and placement order](south-arcade.json) · [Java structure](south-arcade.nbt)
+
+Face south from the machine counters. The three open windows are on the right of the hatch tower. Build from the tower toward the west on the existing rail at S4. Start the four posts at E76, E72, E68 and E64. Each post has a silver block between two blue blocks. Extend the blue tops toward the middle of each opening, then set a lamp between two silver blocks one course higher.
+
+![South arcade seen from the road](south-arcade.svg)
+
+Leave the seven road lanes clear. All 91 walking positions had at least three blocks of headroom and measured 11–14 block light. The 13 positions above the stepped roof measured 11–14.
 
 ### Hatch tower gable
 
