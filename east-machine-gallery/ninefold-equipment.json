@@ -1256,7 +1256,7 @@
         "side": "south",
         "redstone": "high"
       },
-      "level_control": "Compare against 15. Route the output through two pieces of dust, then a repeater pointing east into the drain. Verify cycling when the tank reaches capacity.",
+      "level_control": "Compare against 15. Route the output through two pieces of dust, then a repeater pointing east into the drain. The signal reached 15 at capacity and returned to zero in three live cycles.",
       "pickup_servo": {
         "at": [
           79,
@@ -1322,7 +1322,7 @@
         "output": "east",
         "delay": 1,
         "empty_tank_power": 0,
-        "full_tank_tested": false,
+        "full_tank_tested": true,
         "dry_test": {
           "source": "temporary lever at the west dust input",
           "reservoir_mb": 0,
@@ -1330,6 +1330,62 @@
             0,
             15,
             0
+          ]
+        },
+        "production_test": {
+          "columns": [
+            "tank_mb",
+            "power_at_duct"
+          ],
+          "samples": [
+            "before",
+            "full",
+            "first off reading"
+          ],
+          "bottler_mb": 160,
+          "cycles": [
+            [
+              [
+                15969,
+                0
+              ],
+              [
+                16000,
+                15
+              ],
+              [
+                15380,
+                0
+              ]
+            ],
+            [
+              [
+                15948,
+                0
+              ],
+              [
+                16000,
+                15
+              ],
+              [
+                15391,
+                0
+              ]
+            ],
+            [
+              [
+                15969,
+                0
+              ],
+              [
+                16000,
+                15
+              ],
+              [
+                15188,
+                0
+              ]
+            ]
           ]
         }
       },

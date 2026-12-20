@@ -68,7 +68,7 @@
 <text x="665" y="378" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Leave the delay at one tick.</text>
 <text x="665" y="425" text-anchor="start" font-size="19" font-weight="700" fill="#67ddc3">03   /   Check overflow</text>
 <text x="665" y="453" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Mount the servo on the south face.</text>
-<text x="665" y="475" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Test with a full tank before relying on it.</text>
+<text x="665" y="475" text-anchor="start" font-size="16" font-weight="400" fill="#edf7fb">Three live cycles passed at 16,000 mB.</text>
 <text x="43" y="555" text-anchor="start" font-size="17" font-weight="400" fill="#a6bfcc">The arrow at the tank’s west face shows the reading. Fluid leaves through the north face.</text>
-<text x="43" y="581" text-anchor="start" font-size="17" font-weight="400" fill="#a6bfcc">Signal values show the expected full state. The bottler draws from below on a separate line.</text>
+<text x="43" y="581" text-anchor="start" font-size="17" font-weight="400" fill="#a6bfcc">Signal values show the full tank reading. The bottler draws from below on a separate line.</text>
 </g></svg>

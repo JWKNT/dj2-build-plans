@@ -31,3 +31,15 @@ class DrainTest(unittest.TestCase):
         states = [nbt["palette"][b["state"]] for b in nbt["blocks"] if b["pos"] == wanted]
         self.assertEqual(states, [{"Name": "minecraft:unpowered_repeater", "Properties": relay}])
         self.assertEqual(nbt["entities"], [])
+
+    def test_live_overflow(self):
+        relay = read("ninefold-equipment.json")["settings"]["xp"]["relay"]
+        self.assertTrue(relay["full_tank_tested"])
+        test = relay["production_test"]
+        self.assertEqual(test["bottler_mb"], 160)
+        self.assertEqual(len(test["cycles"]), 3)
+        for before, full, after in test["cycles"]:
+            self.assertEqual(full, [16000, 15])
+            self.assertEqual([before[1], after[1]], [0, 0])
+            self.assertLess(after[0], before[0])
+            self.assertLess(before[0], full[0])

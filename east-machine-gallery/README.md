@@ -696,7 +696,7 @@ At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above 
 
 **Production confirmed.** The gallery received arrows, bones, rotten flesh and solid XP after the fan layout changed. Inspect from the drawer aisle. The old two-fan drawings describe the first installation.
 
-The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The XP drain passed its power test with an empty tank. Verify that it closes again after a full tank drains below the threshold. The 32 drawers have 42 distinct assignments and 86 locked openings for future samples.
+The east chest removed a worn iron shovel and kept all three dirt blocks in a filter test. Check for rare drops regularly. The [XP overflow](#xp-service-line) opened and closed on three full tanks. Continue supplying empty bottles to save XP. The 32 drawers have 42 distinct assignments and 86 locked openings for future samples.
 
 ### East fan passage
 
@@ -780,7 +780,15 @@ Five fluiducts carry XP west into the top of a 16,000 mB OpenBlocks tank. Fit a 
 
 The tank also has a drain on its north face. A comparator reads the tank against a redstone block on its south side. The expected threshold is 16,000 mB. From the comparator output, run two pieces of dust west and then north. Fit a one-tick repeater at (74, −121, 21). Its input faces west and its output points east at the drain duct. The servo sits on the south face of that duct and requires a high signal.
 
-The original third piece of dust formed a corner against the comparator and supplied zero power toward the duct. With the tank and hopper empty, a temporary lever powered the block beside the west dust input. The drain duct went from 0 to 15 and back to 0. The servo remained in High mode throughout. Observe at least one full-tank cycle before relying on unattended disposal.
+The original third piece of dust formed a corner against the comparator and supplied zero power toward the duct. With the tank and hopper empty, a temporary lever powered the block beside the west dust input. The drain duct went from 0 to 15 and back to 0. The servo remained in High mode throughout.
+
+**Live overflow test** · With no bottles in the feed, the bottler stayed full at 160 mB. The drain switched on at 16,000 mB and off again in three consecutive cycles. The final column shows the first reading after each shutoff, which can vary with sampling time and incoming XP.
+
+| Cycle | Before, signal 0 | Full, signal 15 | Off again, signal 0 |
+|---|---:|---:|---:|
+| 1 | 15,969 mB | 16,000 mB | 15,380 mB |
+| 2 | 15,948 mB | 16,000 mB | 15,391 mB |
+| 3 | 15,969 mB | 16,000 mB | 15,188 mB |
 
 ![Overflow circuit viewed from above](ninefold-drain.svg)
 
