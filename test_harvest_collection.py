@@ -1,0 +1,39 @@
+import json
+from pathlib import Path
+from unittest import TestCase
+
+
+class HarvestCollection(TestCase):
+    def setUp(self):
+        path = Path(__file__).parent / "hub-service-walk/farming/collector.json"
+        self.plan = json.loads(path.read_text())
+        self.hopper, = self.plan["place"]
+
+    def test_outlet_and_mount(self):
+        parts = {tuple(p["at"]): p["id"] for p in self.plan["preserve"]}
+        x, y, z = self.hopper["at"]
+        self.assertNotIn((x, y, z), parts)
+        self.assertEqual(self.hopper["itemOutput"], "north")
+        self.assertEqual(parts[x, y+1, z], "minecraft:sandstone@0")
+        for dz in (1, 2):
+            self.assertEqual(parts[x, y, z-dz], "thermaldynamics:duct_32@0")
+        self.assertEqual(parts[x, y, z-3], "storagedrawers:controller@2")
+
+    def test_coverage(self):
+        upgrades = self.hopper["upgrades"]["mob_grinding_utils:absorption_upgrade@0"]
+        r = 3 + upgrades
+        self.assertEqual(r, self.plan["radius"])
+        center = [a+b for a, b in zip(self.hopper["at"], self.hopper["offset"])]
+        self.assertEqual(self.plan["targetBlocks"], [[v+d for v in center] for d in (-r, r)])
+        lo, hi = self.plan["bed"]
+        field = [(x, 0, z) for x in range(lo[0], hi[0]+1) for z in range(lo[2], hi[2]+1)]
+        self.assertEqual(len(field), 240)
+        self.assertEqual(max(abs(a-b) for p in field for a, b in zip(p, center)), r)
+        self.assertLess(center[2]+r, 16)
+
+    def test_five_crafts(self):
+        self.assertEqual(self.plan["partsForUpgrades"], {
+            "projectred-core:resource_item@103": 20,
+            "contenttweaker:mobgrindium_ingot@0": 20,
+            "minecraft:ender_pearl@0": 20,
+        })

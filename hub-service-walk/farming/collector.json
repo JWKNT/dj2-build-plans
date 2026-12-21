@@ -1,0 +1,99 @@
+{
+  "stage": "Proposed. Keep the carts running through the trial.",
+  "origin": "Northwest corner of the main aubergine field at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "soil": "roots:elemental_soil_water@0",
+  "bed": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      15,
+      0,
+      14
+    ]
+  ],
+  "protected": [
+    "rail bed two blocks below crops",
+    "water soil",
+    "north drawer bank",
+    "Roots rows from south 16"
+  ],
+  "preserve": [
+    {
+      "at": [
+        8,
+        -4,
+        0
+      ],
+      "id": "storagedrawers:controller@2"
+    },
+    {
+      "at": [
+        8,
+        -4,
+        1
+      ],
+      "id": "thermaldynamics:duct_32@0"
+    },
+    {
+      "at": [
+        8,
+        -4,
+        2
+      ],
+      "id": "thermaldynamics:duct_32@0"
+    },
+    {
+      "at": [
+        8,
+        -3,
+        3
+      ],
+      "id": "minecraft:sandstone@0"
+    }
+  ],
+  "place": [
+    {
+      "at": [
+        8,
+        -4,
+        3
+      ],
+      "id": "mob_grinding_utils:absorption_hopper@0",
+      "itemOutput": "north",
+      "upgrades": {
+        "mob_grinding_utils:absorption_upgrade@0": 5
+      },
+      "offset": [
+        0,
+        0,
+        4
+      ]
+    }
+  ],
+  "targetBlocks": [
+    [
+      0,
+      -12,
+      -1
+    ],
+    [
+      16,
+      4,
+      15
+    ]
+  ],
+  "radius": 8,
+  "partsForUpgrades": {
+    "projectred-core:resource_item@103": 20,
+    "contenttweaker:mobgrindium_ingot@0": 20,
+    "minecraft:ender_pearl@0": 20
+  }
+}
