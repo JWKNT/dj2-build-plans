@@ -8,7 +8,7 @@
 
 Use the wheel center as zero. Coordinates run east, up and south. Check the charge, clear the wheel area and open the west chest from **−8, −3, 0**. Leave room for both shale and gravel. Return to the north panel. Use a single step at **−4, −3, −5** to reach both controls. Remove the step when finished.
 
-With the lower charge torch dark and the upper timer torch lit, release the stop lever. The drive should remain still until the button is pressed. Press once. The timer is set to 840 ticks. At the end of the cycle, confirm the wheel has stopped, power the lever and collect the chest. Keep the lever powered if the charge drops or the output backs up. There is no automatic full-chest cutoff.
+With the lower charge torch dark and the upper timer torch lit, release the stop lever. The drive should remain still until the button is pressed. Press once. The timer is set to 840 ticks. At the end of the cycle, confirm the wheel has stopped, power the lever and inspect the drawers. Keep the lever powered if the charge drops or the output backs up. The storage bus cannot stop a full drawer. Keep space for gravel, flint and bitumen before you start.
 
 ![Nine deposits and a plan for the wheel, controls, access and power](oilgravel.svg)
 
@@ -36,6 +36,18 @@ Keep all three drawer slots locked. The chest servo ignores redstone and sends u
 With the timer set to 840 ticks, the wheel stopped after 42.3 seconds. The operator re-engaged the manual stop. **17 shale and 2 gravel** yielded **51 bitumen and 13 flint**, plus the two gravel. We carried this batch of bitumen to ME. Allow time for the mill to finish before counting products.
 
 The energy cube dropped 956,589 FE during the run. Just before the start, other loads drew about 2,200 FE per second. Subtracting that baseline puts the extra load near 864,000 FE. One minute after the stop, the cube was still discharging. Check the charge trend before scheduling another run.
+
+## Bitumen supply to Daybreak
+
+[All 130 new cable positions and facade faces](drawer-link.json) · [Automatic dust restock](../thermal/meter.md)
+
+The split drawer is on ME. A west-facing Storage Bus on its east side uses one channel. Keep it in **Extract Only** mode. Bitumen and flint remain in the drawer until requested. The adjacent gravel drawer stays separate. During the connection test ME showed 172 bitumen before connection and 176 afterward, including the 4 in the drawer. Count that stock once.
+
+![ME cable bends above and below the mining lift](drawer-link.svg)
+
+Use the white mining lift block as the origin for both views. The cable falls 60 blocks beside the lift. Just beneath the floor it runs two blocks west, 18 south and 14 west, then rises two blocks behind the drawer. The gallery pass leaves the service opening clear. Keep all lift pads and the space directly above them unobstructed.
+
+When moving the wheel, leave the Pulverizer, drawer and cable connected. Empty the chest and duct before removing the chest. Check that the drawer still appears in ME afterward.
 
 ## Reading the archive
 

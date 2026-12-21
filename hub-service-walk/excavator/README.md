@@ -148,12 +148,14 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 ## Works lift
 
-The deck and Works are connected. Both glass stops measured light level 13 inside.
+[ME route beside the lift](oilgravel.md#bitumen-supply-to-daybreak) · [Cable and facade positions](drawer-link.json)
+
+The deck and Works are connected. Both glass stops measured light level 13 inside. The drawer cable occupies the southeast diagonal one block east and one south of the pad.
 
 [All permanent blocks and the temporary column](lift.json) · [Deck access by stair](mining-access.json)
 
 ![Lift stops and three horizontal sections of each glass enclosure](lift.svg)
 
-The white pad sits **11 east and 20 north** of the mining deck center, flush with the floor. The matching pad in the Works is 60 blocks directly above it. Jump to go up and sneak to go down. Release between stops. Three presses cover the full trip. Each glass stop has room for one player. Leave both exits clear.
+The white pad sits **11 east and 20 north** of the mining deck center, flush with the floor. The matching pad in the Works is 60 blocks directly above it. Stand still in the center of the pad. Jump to go up and tap sneak to go down. Release between stops and check your landing before moving again. Three presses cover the full trip. Each glass stop has room for one player. Leave both exits clear.
 
 For repairs, take the deck pad as zero. The Tyrian mast runs from +1 through +43 on the northwest diagonal. The two glass stops share the same plan. The top floor has a silver backing block at +59. Keep the center column clear except for the four pads, two Neon roof lights and that backing. Preserve the stairs as an alternate route.
