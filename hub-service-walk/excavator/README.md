@@ -110,3 +110,9 @@ The [console](north.json) sits east of the north drive. Keep the inhibit lever *
 Each column runs from south −5 to −3. Mount both gates on the floor, facing west, rotation 3 and shape 0. The button sits directly on the southern plinth. A wall button on an extra solid block here can hold the latch high after release. The latch drives the torch support to its west. At rest it inhibits the timer to the north. While the wheel runs the timer counts to 840 ticks, then resets the latch.
 
 Two dry runs and a live trial used 240 ticks. A second live trial confirmed automatic shutoff at the normal setting of 840 ticks. The two live trials together produced **22 coal ore and 2 diamond ore**. Both ended with all 68 parts idle. The normal batch can use up to 860,160 RF at the machine, before wire losses or other loads. This circuit has no cube sensor.
+
+## Relay access
+
+[Installed ladder and landing](relay-ladder.json) · Use the stone column carrying the vertical MV cables as the origin. The bottom rung is one block north of the column at deck level. Climb the north face, then step east onto the illuminated landing **20 blocks above the deck**. The north and east sides of that step have Tyrian guards. The south side opens onto the post for servicing. Stay on the glowstone when working.
+
+The 24 rungs run above the exit so you can step sideways. The existing MV relays sit on the west side. Reserve the opposite face 22 blocks above the deck for the low-power signal. Keep the inhibit lever on during wiring and check the actual signal at the receiving end before using the wheel.

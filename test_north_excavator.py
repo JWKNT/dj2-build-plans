@@ -67,3 +67,21 @@ class NorthExcavator(TestCase):
         self.assertEqual(r["servo"]["face"], "up")
         self.assertNotIn(r["leaveRedstone"], route)
         self.assertEqual(r["removeTrack"], [[x, y+1, z] for x,y,z in r["path"] if y == -3])
+
+
+class RelayLadder(TestCase):
+    def test_exit_and_clearance(self):
+        source = Path(__file__).parent / "hub-service-walk/excavator/relay-ladder.json"
+        plan = json.loads(source.read_text())
+        blocks = {tuple(q): k for k, pieces in plan['parts'].items() for q in pieces}
+        self.assertEqual(len(blocks), 34)
+        self.assertTrue(all(blocks[0, y, -1] == 'minecraft:ladder@2' for y in range(24)))
+        x, y, z = plan['exit']
+        self.assertEqual(blocks[x, y-1, z], 'minecraft:glowstone@0')
+        for h in (y, y + 1):
+            self.assertNotIn((x, h, z), blocks)
+            for a, b in ((x + 1, z), (x, z - 1)):
+                self.assertEqual(blocks[a, h, b], 'chisel:tyrian@0')
+        self.assertNotIn(tuple(plan['signalConnectorReservation']), blocks)
+        for q in plan['preserve']['mediumVoltageRelays']:
+            self.assertNotIn(tuple(q), blocks)
