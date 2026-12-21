@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Proposed north output on coal. Survey before moving.",
+  "status": "Survey passed. Ten temporary supports in place. The excavator is still on iron.",
   "blocks": [
     [
       0,
@@ -469,5 +469,67 @@
     "oreEmerald": 0.01
   },
   "testSeconds": 60,
-  "maxRF": 1228800
+  "maxRF": 1228800,
+  "supports": [
+    [
+      0,
+      -3,
+      -4
+    ],
+    [
+      0,
+      -3,
+      -3
+    ],
+    [
+      0,
+      -3,
+      -2
+    ],
+    [
+      0,
+      -3,
+      -1
+    ],
+    [
+      0,
+      -3,
+      1
+    ],
+    [
+      0,
+      -3,
+      2
+    ],
+    [
+      0,
+      -3,
+      3
+    ],
+    [
+      0,
+      -2,
+      -4
+    ],
+    [
+      0,
+      -2,
+      -3
+    ],
+    [
+      0,
+      -2,
+      3
+    ],
+    [
+      0,
+      -1,
+      -3
+    ],
+    [
+      0,
+      -1,
+      3
+    ]
+  ]
 }

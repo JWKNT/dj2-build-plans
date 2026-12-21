@@ -54,7 +54,7 @@ A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin 
 
 ## Coal site plan
 
-[All 68 blocks rotated for the north output](north.json) · Proposed. Keep the existing iron drawer for its three ores.
+[All 68 blocks rotated for the north output](north.json) · The live survey found clear space for all 68 parts, the three service blocks and the temporary supports. The iron drawer stands on a matching three-block stone post.
 
 The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The planned span measures 15.65 blocks between centers. Verify the path before cutting the iron feed.
 
@@ -65,4 +65,6 @@ The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emer
 | Inhibit lever | 1 | 0 | −5 | North |
 | Insulated MV feed | −2 | −1 | −3 | West |
 
-Start with an empty chest and the lever powered. Check the floor, reserve and output after a short trial. Move coal ore to a SAG Mill if available. The pack recipe yields three coal per ore with a chance of pulverized coal and diamond. Only ordinary coal goes into the dust line.
+Start with an empty chest and the lever powered. Check the floor, reserve and output after a short trial. Use the press hall Crusher for its four-coal recipe. Feed it from the north-facing hopper on the south side. Collect from the chest two blocks below that hopper. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
+
+The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. Floor lighting ranged from level 8 upward before construction. Check the lighting again after assembly. Ten of the twelve dirt supports are in place. Fit the two high supports from the wheel scaffold, then remove all temporary blocks before forming the machine.
