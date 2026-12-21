@@ -54,6 +54,8 @@ A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin 
 
 ## Coal installation
 
+[Nine-chunk core map and Oilgravel relocation plan](oilgravel.md)
+
 [Installed charge cutoff and operating steps](charge-relay.md) · [Signal wire spans](charge-relay.json)
 
 [All 68 blocks rotated for the north output](north.json) · All 68 parts moved from the iron site. The north-facing drive and wheel formed on the first hammer strike. The iron drawer stands on a matching three-block stone post.

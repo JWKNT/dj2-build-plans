@@ -1,0 +1,135 @@
+{
+  "anchor": "Oilgravel chunk",
+  "axes": [
+    "chunks east",
+    "chunks south"
+  ],
+  "zeroBased": true,
+  "records": [
+    {
+      "position": [
+        -1,
+        -1
+      ],
+      "chestIndex": 0,
+      "name": "Garnet",
+      "atSampling": 38400,
+      "mix": {
+        "oreGarnet": 0.5,
+        "oreRedstone": 0.25,
+        "oreAmethyst": 0.25
+      }
+    },
+    {
+      "position": [
+        0,
+        -1
+      ],
+      "chestIndex": 1,
+      "name": "Gold",
+      "atSampling": 38400,
+      "mix": {
+        "oreGold": 0.65,
+        "oreCopper": 0.25,
+        "oreNickel": 0.1
+      }
+    },
+    {
+      "position": [
+        1,
+        -1
+      ],
+      "chestIndex": 2,
+      "name": "Amethyst",
+      "atSampling": 38400,
+      "mix": {
+        "oreAmethyst": 0.6,
+        "oreCinnabar": 0.3,
+        "oreDiamond": 0.1
+      }
+    },
+    {
+      "position": [
+        -1,
+        0
+      ],
+      "chestIndex": 9,
+      "name": "Inferium",
+      "atSampling": 38400,
+      "mix": {
+        "oreInferium": 0.6,
+        "oreProsperity": 0.4
+      }
+    },
+    {
+      "position": [
+        0,
+        0
+      ],
+      "chestIndex": 10,
+      "name": "Oilgravel",
+      "atSampling": 38400,
+      "mix": {
+        "oreClathrateOilShale": 0.9,
+        "gravel": 0.1
+      }
+    },
+    {
+      "position": [
+        1,
+        0
+      ],
+      "chestIndex": 11,
+      "name": "Coal",
+      "atSampling": 38400,
+      "mix": {
+        "oreCoal": 0.84,
+        "oreDiamond": 0.15,
+        "oreEmerald": 0.01
+      }
+    },
+    {
+      "position": [
+        -1,
+        1
+      ],
+      "chestIndex": 18,
+      "name": "Coralium",
+      "atSampling": 38400,
+      "mix": {
+        "oreCoralium": 1.0
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        0,
+        1
+      ],
+      "chestIndex": 19,
+      "name": "Iron",
+      "atSampling": 35797,
+      "mix": {
+        "oreIron": 0.55,
+        "oreNickel": 0.25,
+        "oreTin": 0.2
+      }
+    },
+    {
+      "position": [
+        1,
+        1
+      ],
+      "chestIndex": 20,
+      "name": "Silt",
+      "atSampling": 38400,
+      "mix": {
+        "blockClay": 0.3,
+        "blockSalt": 0.2,
+        "oreAquamarine": 0.1,
+        "sand": 0.2,
+        "gravel": 0.2
+      }
+    }
+  ]
+}
