@@ -1,6 +1,10 @@
-# Daybreak automatic restock proposal
+# Daybreak automatic restock
 
-[Block positions, gate settings and filters](meter.json) · Survey complete. Awaiting a live test. Use the [west chest](README.md#daybreak) for now.
+[Block positions, gate settings and filters](meter.json) · [Daybreak operating guide](README.md#daybreak)
+
+Take **Energized Dark Dust** from ME. The line requests more below 64 dust when at least 65 ordinary coal and 9 bitumen are available. The target controls the intake. The machines finish any work already in progress.
+
+For ingots, maintenance or manual batches, **power the lever at E10, level −8, S9 first**. Look up from the service deck. Wait for the line to clear. Restore the upper Pulverizer to Ignored before switching the lever off to resume automatic restocking.
 
 ## Service deck
 
@@ -10,11 +14,11 @@ Open the hatch beside the east return at E17, level −7, S10. Approach from the
 
 The service deck starts at E8, level −13, S6. Its 11 × 6 floor uses 53 graphite Tyrian panels, 12 Neon lights and one silver landing tile. The silver tile came from the hatch opening. Four graphite posts, 25 iron bars and the ladder wall enclose the edge. The 35 open walking positions measured 12–14 block light before cabling.
 
-Apply the structure after the main floor. It replaces the single silver tile at the hatch. The structure omits air and carries no machines or live settings. The cable and gate layout below remains a proposal until the feed passes the bench check.
+Apply the structure after the main floor. It replaces the single silver tile at the hatch. The structure omits air and carries no machines or live settings. Follow the separate control plan below after fitting the deck.
 
 ## From the service side
 
-Connect to the storage network at the dust import cable. The 20 new Fluix cable positions stay in one chunk. The export bus needs one channel and the three level emitters need three more. Confirm four free channels upstream before opening the floor. Keep the chest accessible from the central aisle. Fit matching Tyrian facades where visible.
+Connect to the storage network at the dust import cable. The 20 new Fluix cable positions stay in one chunk. The export bus needs one channel and the three level emitters need three more. Confirm four free channels upstream before opening the floor. Keep the chest accessible from the central aisle. Keep all emitter tips clear.
 
 The plan below looks down at the control layer. East increases to the right. Heights are relative to the center of the hall floor.
 
@@ -33,12 +37,25 @@ South             9 10 11 12       17
 - **L** is the stop lever on the south side of the timer. Keep it powered during setup.
 - **T** is a west-facing timer set to 140 ticks. Its output powers **B**, a solid Tyrian block directly below the export bus. Vertical cable runs are marked with │.
 
+Attach the timer, NAND and lever to the underside of the existing Tyrian ceiling at level −7. Stand east of each gate looking west to fit it. Verify both outputs point west. The three inputs active together should leave the NAND output dark. Either fuel signal dropping out or the dust signal turning off should light the output. On this ceiling, the gate metadata reads side 1, rotation 1 and shape 0.
+
+The bus faces up into the chest. To service it, power the lever and remove the silver Tyrian relay beneath the bus. Stand at E9, level −12, S9. Aim at the exposed south edge of the bus. Replace the silver relay before resuming. Leave the Fluix core in place.
+
 ## Bench check before connecting
 
 1. Start on a test chest with the timer stopped and no items configured. Fit one Redstone Card and one Capacity Card. Use pulse mode and round robin. Leave the speed slots empty.
 2. Set the five filter positions in order to coal, coal, coal, bitumen and blank. Check each slot after reopening the panel. Shift-click can skip duplicate samples. Place them individually.
-3. Keep the lever powered. Check that nothing transfers. Apply eight separate pulses. Verify exactly six coal and two bitumen, including the transition past the blank slot. Repeat after stopping mid-cycle.
+3. Keep the lever powered. Clear any single item released when setting the filters and confirm the count stays steady. Apply eight separate pulses. Verify exactly six coal and two bitumen, including the transition past the blank slot. Repeat after stopping mid-cycle.
 4. Adjust one emitter at a time to hold the timer off. Confirm each one stops the feed independently. Restore the thresholds above. Verify that the lever also stops the feed.
 5. Check that both pulverizers are running and finished dust is reaching ME. Move the bus to the underside of the intake chest with the timer stopped. Install the cards and set pulse mode again before assigning any items. Restore service only after checking that the import bus still has its channel.
 
 One item every seven seconds at normal tick speed gives a nominal 56 seconds per six coal and two bitumen. Ingredients already in the machines can bring the final count above 64. Monitor tar, secondary outputs and empty slots in the line. Keep the lever on during manual ingot runs.
+
+
+## Test results
+
+The isolated crate received three coal and one bitumen after four pulses, then six and two after eight. A separate test stopped at eight and two after ten pulses. Nine seconds later the counts were unchanged. Two further pulses brought the totals to nine and three.
+
+All three emitters and the export bus acquired channels. Changing the signal on each emitter separately triggered the NAND output and restoring the setting cleared it. Three consecutive timer pulses reached the installed export bus at strength 15, seven seconds apart.
+
+With 60 dust in ME, the automatic feed started and then stopped on the dust signal alone. The export bus stayed unpowered for the next 16 seconds. Both fuel signals remained active. After the line cleared, the terminal held **65 dust**. The intake and east return drawer were empty. Five finished pieces reached ME while the sample was out of storage.

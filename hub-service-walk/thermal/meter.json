@@ -1,5 +1,5 @@
 {
-  "status": "Proposed. Check available channels and test in isolation before enabling.",
+  "status": "Installed. Automatic replenishment enabled.",
   "anchor": "Aster Hall floor center",
   "axes": [
     "east",
@@ -157,29 +157,10 @@
       -8,
       9,
       "lever"
-    ],
-    [
-      10,
-      -9,
-      8,
-      "support"
-    ],
-    [
-      11,
-      -9,
-      8,
-      "support"
-    ],
-    [
-      10,
-      -9,
-      9,
-      "support"
     ]
   ],
   "parts": {
     "relay": "chisel:tyrian@15",
-    "support": "chisel:tyrian@13",
     "nand": "projectred-integration:gate@4",
     "timer": "projectred-integration:gate@17",
     "lever": "minecraft:lever@0"
@@ -235,6 +216,64 @@
     "cards": [
       "Redstone",
       "Capacity"
-    ]
+    ],
+    "speedCards": 0,
+    "chest": [
+      9,
+      -6,
+      8
+    ],
+    "serviceFrom": [
+      9,
+      -12,
+      9
+    ],
+    "maintenance": "Stop the timer. Temporarily remove the silver relay panel for access. Keep the chest and the cable core above the relay in place."
+  },
+  "mount": {
+    "timer": "ceiling",
+    "nand": "ceiling",
+    "lever": "ceiling",
+    "relay": "directly under export bus",
+    "gateSide": 1,
+    "gateRotation": 1,
+    "gateShape": 0
+  },
+  "verification": {
+    "cablePositions": 20,
+    "isolatedTests": [
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        8,
+        6,
+        2
+      ],
+      [
+        10,
+        8,
+        2
+      ],
+      [
+        12,
+        9,
+        3
+      ]
+    ],
+    "testAxes": [
+      "pulses",
+      "coal",
+      "bitumen"
+    ],
+    "gateState": {
+      "ready": 14,
+      "coalStop": 22,
+      "bitumenStop": 28,
+      "dustStop": 26
+    },
+    "relayPower": 15
   }
 }

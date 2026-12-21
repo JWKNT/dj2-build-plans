@@ -42,3 +42,27 @@ class DustMeter(unittest.TestCase):
         self.assertEqual(len(bus["slots"]), 5)
         self.assertEqual(sequence*2, [fuel,fuel,fuel,bit]*2)
         self.assertEqual(8*self.d["intervalTicks"], 56*20)
+
+    def test_live_controls(self):
+        d = self.d
+        self.assertEqual(len(d["panel"]), 4)
+        p = {role: (x,y,z) for x,y,z,role in d["panel"]}
+        x,y,z = p["timer"]
+        self.assertEqual(p["lever"], (x,y,z+1))
+        self.assertEqual(p["relay"], (x-1,y,z))
+        self.assertEqual(p["nand"], (x+1,y,z))
+        self.assertEqual(d["face"], "west")
+        for part in ("lever", "timer", "nand"):
+            self.assertEqual(d["mount"][part], "ceiling")
+        self.assertEqual(d["mount"]["gateRotation"], 1)
+        self.assertEqual(d["mount"]["gateSide"], 1)
+        self.assertEqual(d["mount"]["gateShape"], 0)
+        self.assertEqual([row[-2:] for row in d["emitters"]],
+                         [["at least",65],["at least",9],["below",64]])
+        self.assertEqual(d["export"]["speedCards"], 0)
+        self.assertEqual(d["export"]["face"], "up")
+        bx,by,bz = d["export"]["at"]
+        self.assertEqual(d["export"]["chest"], [bx,by+1,bz])
+        for pulses, coal, bitumen in d["verification"]["isolatedTests"]:
+            self.assertEqual(coal+bitumen, pulses)
+            self.assertEqual(bitumen, pulses//4)

@@ -32,7 +32,7 @@ Before the canopy went in, the 105 walking positions measured 10–14 block ligh
 
 ### Access below Daybreak
 
-The [service deck](meter.md#service-deck) is installed below the north row. Use the hatch next to the east return. The intake still accepts manual batches.
+The [service deck](meter.md#service-deck) is installed below the north row. Use the hatch next to the east return. Power the stop lever below the west intake before feeding manual batches.
 
 ## Canopy
 
@@ -46,17 +46,17 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 
 ## Processing
 
-Put **6 coal and 2 bitumen** in the west chest. Collect **Energized Dark Dust** at any ME terminal. The locked east drawer buffers finished dust during network interruptions. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
+ME automatically requests more below 64 dust. For a manual batch, power the stop lever on the service deck and put **6 coal and 2 bitumen** in the west chest. Collect **Energized Dark Dust** at any ME terminal. The locked east drawer buffers finished dust during network interruptions. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
 
 Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB refined oil. Two runs of the second give 200 mB refined fuel, enough for two fills. Each first-stage run has a 75% chance of yielding tar, so the number of finished pieces varies. Leftover fuel, ingots or tar can carry over between runs.
 
 A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 dust. All 16 pieces arrived within seven minutes. A second order of the same size raised stock from 45 to 61. There were 311 coal and 96 bitumen left after that run. Batch times can vary.
 
-[Automatic restock proposal](meter.md) · The power, routing and filter checks are still pending.
+[Automatic restock controls and tests](meter.md) · Keep at least 65 coal and 9 bitumen available for the intake to start.
 
 ### Taking ingots
 
-The upper Pulverizer at E16 normally ignores redstone. To collect ingots, wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running.
+The upper Pulverizer at E16 normally ignores redstone. To collect ingots, power the stop lever and wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running. Release the lever when finished.
 
 The test batch of 24 coal and 8 bitumen supplied eight ingots. That test preceded the ME connection. A second test with 48 coal and 16 bitumen delivered 16 ingots. We restored automatic dust production after each run. Tar yields vary across batches.
 
