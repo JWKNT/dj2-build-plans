@@ -227,10 +227,10 @@
 <text x="218" y="652" font-size="18" fill="#6de4dd" font-weight="700" text-anchor="middle">B</text>
 <rect x="241" y="625" width="42" height="42" rx="4" fill="#b2cad6"/>
 <rect x="243" y="627" width="38" height="38" rx="8" fill="#122331"/>
-<text x="262" y="652" font-size="18" fill="#ffbd5a" font-weight="700" text-anchor="middle">3</text>
+<text x="262" y="652" font-size="18" fill="#6de4dd" font-weight="700" text-anchor="middle">C</text>
 <rect x="285" y="625" width="42" height="42" rx="4" fill="#b2cad6"/>
 <rect x="287" y="627" width="38" height="38" rx="8" fill="#122331"/>
-<text x="306" y="652" font-size="18" fill="#ffbd5a" font-weight="700" text-anchor="middle">4</text>
+<text x="306" y="652" font-size="18" fill="#6de4dd" font-weight="700" text-anchor="middle">D</text>
 <rect x="329" y="625" width="42" height="42" rx="4" fill="#b2cad6"/>
 <rect x="331" y="627" width="38" height="38" rx="8" fill="#122331"/>
 <text x="350" y="652" font-size="18" fill="#ffbd5a" font-weight="700" text-anchor="middle">5</text>
@@ -325,7 +325,7 @@
 <text x="596" y="369" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Dust mill above the east drawer</text>
 <text x="596" y="440" font-size="23" fill="#ffbd5a" font-weight="700" text-anchor="start">02    South bank</text>
 <text x="596" y="477" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">A    Simple Alloy Smelter      B    Soul Binder</text>
-<text x="596" y="505" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Both rows face the seven-block aisle.</text>
+<text x="596" y="505" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">C    Slice’N’Splice      D    Diamond infuser</text>
 <text x="596" y="563" font-size="23" fill="#6de4dd" font-weight="700" text-anchor="start">03    Entrance</text>
 <text x="596" y="600" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Three lanes descend one block from</text>
 <text x="596" y="628" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Twin Lights. Walk under the relay in</text>

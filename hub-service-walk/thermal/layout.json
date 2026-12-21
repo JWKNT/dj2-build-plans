@@ -1360,7 +1360,16 @@
         16
       ],
       "front": "north",
-      "role": "Flexible station 3"
+      "role": "Slice'N'Splice",
+      "installed": true,
+      "block": "enderio:block_slice_and_splice@0",
+      "energyRF": 100000,
+      "capacitor": "enderio:item_basic_capacitor@0",
+      "tools": [
+        "Dark Axe",
+        "Dark Shears"
+      ],
+      "testedOutput": "2 Z-Logic Controllers"
     },
     {
       "at": [
@@ -1369,7 +1378,12 @@
         16
       ],
       "front": "north",
-      "role": "Flexible station 4"
+      "role": "Metallurgic Infuser",
+      "installed": true,
+      "block": "mekanism:machineblock@8",
+      "energyRF": 8000,
+      "infusion": "Diamond",
+      "testedOutput": "8 Refined Obsidian Dust"
     },
     {
       "at": [
@@ -2394,6 +2408,26 @@
       {
         "at": [
           11,
+          -5,
+          16
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "Basic",
+        "down": "NORMAL"
+      },
+      {
+        "at": [
+          12,
+          -5,
+          16
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "Basic",
+        "down": "NORMAL"
+      },
+      {
+        "at": [
+          13,
           -5,
           16
         ],

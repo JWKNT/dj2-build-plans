@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust, alloy smelting and soul binding · Revision 10
+**Daybreak** · Automatic dust and Farming Station parts · Revision 11
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -104,7 +104,18 @@ Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top.
 
 The **Soul Binder** at E11, level −6, S16 faces north beside the smelter. Extend the cable one block east across the top of the binder at level −5. Leave the downward connection on Normal. Fit a Basic Capacitor in the upgrade slot. The panel reached 100,000 of 100,000 RF.
 
-Reserve E12–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
+Extend the overhead Basic Universal Cable two more blocks along S16 at level −5. Both new machines face north into the aisle.
+
+| Bay | Machine | Setup | Verified output |
+| --- | --- | --- | --- |
+| E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
+| E13 | Metallurgic Infuser | Keep this infuser for diamond. Full charge of 8,000 FE | Eight Refined Obsidian Dust |
+
+At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
+
+At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obsidian. Take the dust to MEK04, the Osmium Compressor. Eight dust and eight Osmium Ingots produced eight Refined Obsidian Ingots. Keeping diamond separate lets the steel line keep its carbon.
+
+Reserve E14–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
 ### Organic dyes for a Soul Machine Chassis
 
