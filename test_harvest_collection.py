@@ -64,12 +64,22 @@ class HarvestCollection(TestCase):
         pos = plan["installed"]
         x, y, z = pos["sprinkler"]
         self.assertEqual(pos["hopper facing west"], [x+1, y, z])
-        self.assertEqual(pos["chest facing south"], [x+1, y+1, z])
+        self.assertEqual(pos["small storage crate"], [x+1, y+1, z])
         self.assertEqual(pos["reservoir"], [x+1, y-1, z])
         self.assertEqual(len(set(map(tuple, pos.values()))), len(pos))
         data = plan["fertilizer"]
-        self.assertEqual(data["added"], 64 * 6)
-        self.assertEqual(data["slots"], [27, 5, 9])
+        self.assertEqual(data["added"], 320 * 6)
+        self.assertEqual(data["slots"], [117, 5, 9])
+        self.assertEqual(data["block"], "actuallyadditions:block_giant_chest@0")
+        self.assertEqual([v["added"] for v in data["batches"]], [640] * 3)
+        self.assertEqual(data["batches"][0]["before"], data["before"])
+        self.assertEqual(data["batches"][-1]["after"], data["after"])
+        self.assertGreaterEqual(sum(data["after"]), 24*120)
+        for row in data["batches"]:
+            self.assertEqual(row["after"][1:], [320, 576])
+            self.assertLess(row["atSeconds"], row["endSeconds"])
+            delta = sum(row["before"]) + row["added"] - sum(row["after"])
+            self.assertAlmostEqual(delta, (row["endSeconds"]-row["atSeconds"])/30, delta=1.5)
         for key in ["before", "after"]:
             for quantity, slots in zip(data[key], data["slots"]):
                 self.assertTrue(0 <= quantity <= 64*slots)

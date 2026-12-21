@@ -61,13 +61,19 @@ The wheat drawer has a void upgrade. It held 860 wheat and 1,024 seeds at the fo
 
 ## East sprinkler supply
 
-Put a west-facing hopper above the water source, pointing into the sprinkler. Set a south-facing chest on the hopper. Leave the water pipe connected to the top of the sprinkler. See the [east station coordinates](east.json).
+The [east station](east.json) has a **Small Storage Crate** directly above a west-facing hopper. The hopper points into the sprinkler. Keep the water supply connected from above. The other five sprinklers can continue to use water alone.
 
-| Inventory | Before | After |
-|---|---:|---:|
-| Chest | 0 | 193 |
-| Hopper | 132 | 320 |
-| Sprinkler | 576 | 576 |
-| Total | 708 | 1089 |
+To copy the retrofit, place a single chest on the hopper and sneak-use an Actually Additions Chest To Storage Crate Upgrade. Reopen the result and confirm its contents. The upgrade expanded the feeder from 27 to 117 slots in the same space. With the hopper and sprinkler, the whole line holds 8,384 bone meal. Water keeps flowing if fertilizer runs out.
 
-When the chest was empty, the hopper and sprinkler still held 708 bone meal. We ran 64 bones through the west Crusher and transferred all six stacks into the chest. The line used 3 bone meal over about 105 seconds, including the time to transfer the stacks. At the configured 600 ticks per item and 20 ticks per second, the refill brought the supply to about 9 hours 4 minutes. Check all three inventories before restocking. Water continues to work when the fertilizer runs out.
+### Refill check
+
+Check available bones before loading the west Crusher. Keep 900 in reserve for shared crafting. For this refill, 320 bones gave 1,920 bone meal. We delivered ten stacks on each of three trips. The table includes the meal already in the system.
+
+| Reading | Crate | Hopper | Sprinkler | Total |
+|---|---:|---:|---:|---:|
+| Before delivery | 124 | 320 | 576 | 1020 |
+| After 640 | 763 | 320 | 576 | 1659 |
+| After 1280 | 1395 | 320 | 576 | 2291 |
+| After 1920 | 2026 | 320 | 576 | 2922 |
+
+The line consumed 18 bone meal during 555 seconds of deliveries. With the farm loaded at 20 ticks per second, one piece every 600 ticks gives roughly **24 hours 21 minutes** from the last reading. Check the crate, hopper and sprinkler together. Refilling the crate still requires a delivery.

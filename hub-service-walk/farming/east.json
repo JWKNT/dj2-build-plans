@@ -61,7 +61,7 @@
       1,
       1
     ],
-    "chest facing south": [
+    "small storage crate": [
       0,
       2,
       1
@@ -200,28 +200,77 @@
   ],
   "fertilizer": {
     "order": [
-      "chest",
+      "crate",
       "hopper",
       "sprinkler"
     ],
     "slots": [
-      27,
+      117,
       5,
       9
     ],
     "item": "minecraft:dye@15",
     "configuredTicksPerItem": 600,
     "before": [
-      0,
-      132,
-      576
-    ],
-    "added": 384,
-    "after": [
-      193,
+      124,
       320,
       576
     ],
-    "sampleSeconds": 105
+    "added": 1920,
+    "after": [
+      2026,
+      320,
+      576
+    ],
+    "sampleSeconds": 555,
+    "upgrade": "actuallyadditions:item_chest_to_crate_upgrade@0",
+    "block": "actuallyadditions:block_giant_chest@0",
+    "batches": [
+      {
+        "atSeconds": 0,
+        "before": [
+          124,
+          320,
+          576
+        ],
+        "added": 640,
+        "after": [
+          763,
+          320,
+          576
+        ],
+        "endSeconds": 27
+      },
+      {
+        "atSeconds": 258,
+        "before": [
+          755,
+          320,
+          576
+        ],
+        "added": 640,
+        "after": [
+          1395,
+          320,
+          576
+        ],
+        "endSeconds": 285
+      },
+      {
+        "atSeconds": 528,
+        "before": [
+          1386,
+          320,
+          576
+        ],
+        "added": 640,
+        "after": [
+          2026,
+          320,
+          576
+        ],
+        "endSeconds": 555
+      }
+    ]
   }
 }
