@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 11
+**Daybreak** · Automatic dust and Farming Station parts · Revision 12
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -56,6 +56,14 @@ A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 d
 
 ### Taking ingots
 
+For a chassis or a small batch of Dark Steel, take up to **eight Energized Dark Ingots** from the locked oak drawer behind the Fluid Transposer. It faces north at E14 S7, level −5. Approach from the west end of the north walk. Keep the drawer locked when empty.
+
+A Reinforced Filter on the upper face of the duct below limits the drawer to eight. The drawer refills the next time the line runs. Taking ingots alone does not trigger a batch. The ME level emitter watches dust. If the drawer holds six, the next two ingots refill it. The rest go to the finishing mill.
+
+To reproduce the test, start with one ingot in the drawer, pause automatic feed and stop the finishing mill. With 24 coal and eight bitumen, seven ingots went to the drawer and one reached the mill. We took the last ingot and restored both controls.
+
+### Larger ingot orders
+
 The upper Pulverizer at E16 normally ignores redstone. To collect ingots, power the stop lever and wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running. Release the lever when finished.
 
 The test batch of 24 coal and 8 bitumen supplied eight ingots. That test preceded the ME connection. A second test with 48 coal and 16 bitumen delivered 16 ingots. We restored automatic dust production after each run. Tar yields vary across batches.
@@ -92,7 +100,7 @@ The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. 
 2. Set the chest servo to allow only bitumen. Verify it rejects coal, sulfur, tar, pulverized coal and iron. Set redstone control to Ignored. The bridge reports this as `DISABLED`.
 3. Assign sulfur to the upper slot of the locked west drawer. Both the first Pulverizer and the second still send sulfur to this drawer.
 4. Set the smelter flux lock **off**. Fit a Reinforced Filter to the south face of the E15 duct, against the smelter. Set the maximum stock to **16 per item**. Reopen it and verify the limit. Both bitumen and tar must pass. This leaves room for both ingredients.
-5. Keep both east drawer slots locked. Assign the lower slot to tar. The shorter duct route supplies the smelter first. Once its 16-item limit is met, excess tar can take the longer route to the drawer and enter ME. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot travels through the rear ducts to the upper Pulverizer. It costs 2,000 RF to grind.
+5. Keep both east drawer slots locked. Assign the lower slot to tar. The shorter duct route supplies the smelter first. Once its 16-item limit is met, excess tar can take the longer route to the drawer and enter ME. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot goes into the oak reserve at E14 first. Once the reserve holds eight, the rear ducts carry further ingots to the upper Pulverizer. It costs 2,000 RF to grind.
 6. On a new installation, take the first energized dark dust from the finishing mill. Assign it to the upper east drawer slot. Verify the next piece lands there automatically. The first commissioning batch delivered two pieces, including the sample.
 
 ### ME return

@@ -116,7 +116,27 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(line['byproducts']['slots'], [self.plan['recipes'][3]['secondary']['item'], None])
         self.assertTrue(line['byproducts']['locked'] and line['output']['locked'])
         self.assertEqual(line['output']['at'], self.plan['stations'][7]['at'])
-        self.assertEqual(line['output']['slots'], ['contenttweaker:energized_dark_dust@0', None])
+        self.assertEqual(line['output']['slots'], ['contenttweaker:energized_dark_dust@0', 'thermalfoundation:material@833'])
+
+    def test_ingot_reserve(self):
+        line = self.plan['returnLine']
+        reserve = line['ingotReserve']
+        valve = reserve['filter']
+        self.assertIn(valve['at'], [d['at'] for d in line['ducts']])
+        x, h, z = valve['at']
+        self.assertEqual(reserve['at'], [x, h + 1, z])
+        self.assertTrue(reserve['locked'])
+        self.assertEqual(reserve['front'], 'north')
+        self.assertEqual(valve['face'], 'up')
+        self.assertEqual(valve['maxPerItem'], 8)
+        mill = self.plan['finishingMill']
+        self.assertEqual(reserve['slots'], [mill['recipe']['inputs'][0] + '@0'])
+        trial = reserve['trial']
+        self.assertEqual(trial['end'], valve['maxPerItem'])
+        self.assertEqual(trial['end'] - trial['start'] + trial['toMill'], trial['bitumen'])
+        self.assertEqual(trial['coal'], trial['bitumen'] * 3)
+        self.assertEqual(trial['toMill'], 1)
+        self.assertEqual(trial['restored'], mill['redstone'])
 
     def test_aisle_signs(self):
         row = self.plan['signboard']

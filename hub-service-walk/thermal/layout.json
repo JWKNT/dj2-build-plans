@@ -2015,7 +2015,7 @@
       "locked": true,
       "slots": [
         "contenttweaker:energized_dark_dust@0",
-        null
+        "thermalfoundation:material@833"
       ]
     },
     "smelterFilter": {
@@ -2027,6 +2027,38 @@
       "face": "south",
       "item": "thermaldynamics:filter@2",
       "maxPerItem": 16
+    },
+    "ingotReserve": {
+      "at": [
+        14,
+        -5,
+        7
+      ],
+      "front": "north",
+      "material": "oak",
+      "block": "storagedrawers:basicdrawers@0",
+      "locked": true,
+      "slots": [
+        "contenttweaker:energized_dark_ingot@0"
+      ],
+      "filter": {
+        "at": [
+          14,
+          -6,
+          7
+        ],
+        "face": "up",
+        "item": "thermaldynamics:filter@2",
+        "maxPerItem": 8
+      },
+      "trial": {
+        "coal": 24,
+        "bitumen": 8,
+        "start": 1,
+        "end": 8,
+        "toMill": 1,
+        "restored": "DISABLED"
+      }
     }
   },
   "signboard": {
