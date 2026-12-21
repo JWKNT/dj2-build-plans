@@ -40,3 +40,5 @@ With the lever on, open the northern dispenser from the west. To reload the sout
 At 32 seconds the southern chamber was still burning when the second pulse arrived. The north tool used two charges and the south tool used one. The hopper collected two grains with the player magnet switched off. This prompted the change to 36 seconds.
 
 The next three pulses produced five observed ignitions and two more grains. One fire lasted roughly 40 seconds, so even at 36 seconds a chamber can miss a pulse. Leave both beds to cool naturally. A pulse during an existing fire did not use an extra charge in the first trial.
+
+In a separate production run, the hopper started at four grains and ended at 27. The timer ran for about 15 minutes while the operator worked upstairs. Both fires went out after shutdown and the hopper yielded the entire stack. Allow for random drops and chunk loading when planning a batch.
