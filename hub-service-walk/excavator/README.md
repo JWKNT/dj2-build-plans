@@ -1,10 +1,8 @@
 # Excavator relocation
 
-**Current site · [Oilgravel](oilgravel.md)**
+**Iron bay** · [All 68 parts and the south console](parts.json) · [Coal](north.json) · [Oilgravel](oilgravel.md)
 
-The iron and coal layouts below are retained for future moves. The coal drawer and cutoff remain in place, with the motor feed disconnected.
-
-[Block positions and ports](parts.json) · Assembled and tested
+The same wheel serves all three deposits. Leave both idle sites locked out. Only the active motor gets a lead. Keep the separate Pulverizer feed connected so the shale buffer can drain into the ME drawers.
 
 Center the wheel on the iron deposit with the output facing east. Keep the wheel, the Heavy Engineering Block four blocks east, and the output all in the sampled chunk. Leave a clear walkway around the machine. The second site is the coal deposit with diamond and emerald.
 
@@ -32,14 +30,26 @@ The wheel center is **0, 0, 0**. East is right. Every row starts three blocks we
 | `A` | Radiator Block | 3 |
 | `L` | Light Engineering Block | 9 |
 
-## Controls and test
+## Iron controls
 
-1. Check all 68 positions. Remove temporary supports. With the power disconnected, use an Engineer’s Hammer on the east face of the central Heavy Engineering Block at **4, 0, 0**. Verify both the engine and the wheel have formed.
-2. Fit a lever on the east face of the redstone control at **4, 0, 1**. Power the lever to inhibit the machine. Place an empty chest at **5, 0, 0** for the test. This catches any deck material along with the first ores.
-3. Fit the MV connector on the north face at **3, −1, −2**. Keep wire spans below 16 blocks. Check head clearance, both approaches and the power reserve before connecting the feed.
-4. With the crew clear, release the lever for up to one minute. At 20 ticks per second the excavator alone can draw up to 1,228,800 RF. Stop early for falling supply, loose drops or a blocked output. Switch the inhibit lever back on and verify the wheel stops.
-5. Compare the cube and chest readings before and after the run. The iron mix is 55% iron, 25% nickel and 20% tin over many passes. A short run can differ substantially.
-6. With the wheel stopped, replace the buffer with an east-facing upgraded 2×2 drawer. Seed one compartment per ore and leave the fourth empty. Keep void upgrades out of the ore line. Keep the previous osmium stock separate.
+![Iron bay controls and assembly](iron.svg)
+
+1. Remove all 12 temporary supports. With the MV lead disconnected, hit the east face of the Heavy Engineering Block at **4, 0, 0** with the Engineer’s Hammer. The 29 wheel blocks and 39 drive blocks must form together.
+2. Keep the manual lever on. Restore the east-facing oak drawer at **5, 0, 0** above its post. Verify the storage upgrade and space for iron, nickel and tin. Keep the fourth slot spare and retain all ore.
+3. Install the MV connector on the north face at **3, −1, −2**. Connect it to the last relay in the table below. Confirm the drive remains still.
+4. Step up one block at **4, −3, 5** to reach the south panel. Check that the generator has recharged the bank, the fuel supply is sound and nobody is near the wheel. The upper timer torch should be lit and the lower cutoff torch dark. Release the lever. The wheel should wait for the button.
+5. Press the stone button once. A cycle lasts 840 ticks, normally 42 seconds, and draws up to 860,160 FE at the motor. Power the lever immediately if the cutoff torch lights, output stalls or items spill. A brief loss of the charge signal can clear before the timer resets.
+6. Once the timer torch relights, confirm the wheel is stopped and engage the lever. Check all four compartments, the deck and the power trend. Remove the step when leaving.
+
+The 108 million FE bank stopped charging automatically at about 100.30 million FE, when its comparator reached 14. The restart was observed, but the lower switching point of 84.86 million FE is an estimate. Check the actual reserve and trend before and after each batch.
+
+The lower torch sits west of the signal post. The white receiver shares the coal signal via a second mast. The orange output atop the mast relays the wire network without powering its base on the white channel. Both new wire spans clear the coal and iron wheel positions.
+
+With the motor disconnected and the charge signal absent, the stop stayed at 15 over 111 observations. With a signal, the button released the stop for one cycle. It returned to 15 after 44.22 seconds including button handling. We restored the manual stop after both tests.
+
+## Return from Oilgravel
+
+We recovered all 68 blocks and formed the machine with one hammer strike. The first timed run delivered **7 iron ore, 4 nickel ore and 3 tin ore** to separate drawer slots. The fourth slot stayed empty. After 44.42 seconds including button handling, all 68 parts were idle. All 11 floor blocks matched the preflight survey and there were no loose items. The manual stop is back on.
 
 ## Iron installation
 

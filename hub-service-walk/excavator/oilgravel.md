@@ -2,11 +2,11 @@
 
 [Core samples and ore mixes](cores.json) · [68 parts, controls and temporary supports](oilgravel.json) · [Coal installation](README.md#coal-installation)
 
-**The wheel is on Oilgravel. Leave the manual stop engaged between batches.** All 68 parts came from the coal site. The old coal drawer, timer and charge receiver remain in place.
+**Wheel moved to [iron](README.md).** Keep the shale processor connected. The west chest, split drawer, storage bus, cutoff and timer stay in place for the next move.
 
 ## Running a batch
 
-Use the wheel center as zero. Coordinates run east, up and south. Check the charge, clear the wheel area and open the west chest from **−8, −3, 0**. Leave room for both shale and gravel. Return to the north panel. Use a single step at **−4, −3, −5** to reach both controls. Remove the step when finished.
+Use the wheel center as zero. Coordinates run east, up and south. Check the charge, clear the wheel area and open the west chest from **−5, −3, 2** south of the ducts. Leave room for both shale and gravel. Return to the north panel. Use a single step at **−4, −3, −5** to reach both controls. Remove the step when finished.
 
 With the lower charge torch dark and the upper timer torch lit, release the stop lever. The drive should remain still until the button is pressed. Press once. The timer is set to 840 ticks. At the end of the cycle, confirm the wheel has stopped, power the lever and inspect the drawers. Keep the lever powered if the charge drops or the output backs up. The storage bus cannot stop a full drawer. Keep space for gravel, flint and bitumen before you start.
 
