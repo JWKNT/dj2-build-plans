@@ -1,0 +1,241 @@
+{
+  "anchor": "Bedrock under the north dispenser",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "floor": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ]
+  ],
+  "air": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      -1,
+      2,
+      0
+    ],
+    [
+      -1,
+      3,
+      0
+    ],
+    [
+      -1,
+      4,
+      0
+    ],
+    [
+      -2,
+      3,
+      1
+    ],
+    [
+      -2,
+      4,
+      1
+    ],
+    [
+      -1,
+      3,
+      1
+    ],
+    [
+      -1,
+      4,
+      1
+    ]
+  ],
+  "blocks": [
+    [
+      1,
+      1,
+      -1,
+      "chisel:tyrian@0",
+      "chisel:tyrian[variation=0]"
+    ],
+    [
+      1,
+      2,
+      -1,
+      "chisel:tyrian@0",
+      "chisel:tyrian[variation=0]"
+    ],
+    [
+      1,
+      1,
+      0,
+      "chisel:tyrian@0",
+      "chisel:tyrian[variation=0]"
+    ],
+    [
+      1,
+      2,
+      0,
+      "chisel:tyrian@0",
+      "chisel:tyrian[variation=0]"
+    ],
+    [
+      -1,
+      1,
+      1,
+      "undergroundbiomes:igneous_stone@1",
+      "undergroundbiomes:igneous_stone[type=black_granite]"
+    ],
+    [
+      -1,
+      2,
+      1,
+      "undergroundbiomes:igneous_cobble@1",
+      "undergroundbiomes:igneous_cobble[type=black_granite]"
+    ],
+    [
+      0,
+      2,
+      0,
+      "minecraft:dispenser@0",
+      "minecraft:dispenser[facing=down,triggered=false]"
+    ],
+    [
+      0,
+      2,
+      1,
+      "minecraft:dispenser@0",
+      "minecraft:dispenser[facing=down,triggered=false]"
+    ],
+    [
+      -1,
+      1,
+      0,
+      "openblocks:vacuum_hopper@0",
+      "openblocks:vacuum_hopper[orientation=xp_yp]"
+    ],
+    [
+      1,
+      3,
+      -1,
+      "minecraft:lever@14",
+      "minecraft:lever[facing=up_x,powered=true]"
+    ],
+    [
+      1,
+      3,
+      0,
+      "forgemultipartcbe:multipart_block@0",
+      "forgemultipartcbe:multipart_block"
+    ],
+    [
+      0,
+      3,
+      0,
+      "minecraft:redstone_wire@0",
+      "minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]"
+    ],
+    [
+      0,
+      3,
+      1,
+      "minecraft:redstone_wire@0",
+      "minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=none]"
+    ]
+  ],
+  "materials": {
+    "chisel:tyrian@0": 4,
+    "undergroundbiomes:igneous_stone@1": 1,
+    "undergroundbiomes:igneous_cobble@1": 1,
+    "minecraft:dispenser@0": 2,
+    "openblocks:vacuum_hopper@0": 1,
+    "minecraft:lever@0": 1,
+    "projectred-integration:gate@17": 1,
+    "minecraft:redstone@0": 2
+  },
+  "timer": {
+    "at": [
+      1,
+      3,
+      0
+    ],
+    "side": 0,
+    "rotation": 3,
+    "shape": 0,
+    "intervalTicks": 720
+  },
+  "stop": {
+    "at": [
+      1,
+      3,
+      -1
+    ],
+    "powered": true
+  },
+  "service": [
+    -1,
+    3,
+    1
+  ],
+  "dialAccess": [
+    -2,
+    3,
+    1
+  ],
+  "load": [
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "slot": 4,
+      "item": "minecraft:flint_and_steel",
+      "count": 1
+    },
+    {
+      "at": [
+        0,
+        2,
+        1
+      ],
+      "slot": 4,
+      "item": "minecraft:flint_and_steel",
+      "count": 1
+    }
+  ]
+}

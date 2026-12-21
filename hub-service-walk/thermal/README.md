@@ -130,6 +130,8 @@ At E12, place **one item in each slot**. The top row takes Soularium, a Zombie H
 
 At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obsidian. Take the dust to MEK04, the Osmium Compressor. Eight dust and eight Osmium Ingots produced eight Refined Obsidian Ingots. Keeping diamond separate lets the steel line keep its carbon.
 
+The [Grains of Infinity station](infinity.md) below ladder B supplies the machine chassis and bimetal gears. Its timer runs independently of the power grid.
+
 The E14 cable connects west to the one over the Infuser. The Simple SAG Mill has no grinding ball slot. Save grinding balls for the full mill. For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 
 Reserve E15 for another machine, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
