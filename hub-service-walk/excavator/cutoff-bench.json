@@ -1,5 +1,5 @@
 {
-  "status": "Bench test only. The north wheel retains its original timer and stop lever.",
+  "status": "Bench results. See charge-relay.json for the live installation.",
   "anchor": "Side-mounted redstone torch, facing south",
   "axes": [
     "east",

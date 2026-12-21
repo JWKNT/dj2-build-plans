@@ -124,3 +124,50 @@ class RelayLadder(TestCase):
         self.assertEqual(len(plan["lights"]["west"]), 2)
         self.assertEqual(len(plan["support"]), 6)
         self.assertEqual(sum(k == plan["lights"]["material"] for *_, k in plan["support"]), 1)
+
+
+class ChargeRelay(TestCase):
+    def setUp(self):
+        folder = Path(__file__).parent / "hub-service-walk/excavator"
+        self.plan = json.loads((folder / "charge-relay.json").read_text())
+        self.wheel = json.loads((folder / "north.json").read_text())
+
+    def test_spans(self):
+        nodes = self.plan["connectors"]
+        self.assertEqual([n["mode"] for n in nodes], ["input"] + 4 * ["output"])
+        self.assertEqual([n["channel"] for n in nodes], ["white"] + 3 * ["orange"] + ["white"])
+        self.assertEqual(len(self.plan["spans"]), 4)
+        for a, b, span in zip(nodes, nodes[1:], self.plan["spans"]):
+            self.assertEqual((a["name"], b["name"]), (span["start"], span["end"]))
+            length = math.dist(a["at"], b["at"])
+            self.assertLess(length, 32)
+            self.assertAlmostEqual(length, span["length"], places=2)
+
+    def test_retrofit(self):
+        panel = self.plan["console"]
+        x, y, z = self.plan["connectors"][-1]["at"]
+        blocks = panel["tyrian0"]
+        self.assertEqual(len(blocks), 4)
+        for i in range(3):
+            self.assertIn([x, y-i, z+1], blocks)
+        self.assertEqual(panel["torchFacingSouth"], [x, y, z+2])
+        self.assertIn([x, y+1, z+2], blocks)
+        self.assertEqual(self.wheel["ports"]["lever"], [x, y+1, z+2])
+        self.assertEqual(panel["leverFacingEast"], [x+1, y+1, z+2])
+        rig = {tuple(row[:3]): row[3] for row in self.wheel["blocks"]}
+        self.assertEqual(rig[x, y+1, z+3], "R")
+        solid = set(rig) | {tuple(row[:3]) for row in self.wheel["console"]["blocks"]}
+        new = set(map(tuple, blocks + [panel["torchFacingSouth"], panel["leverFacingEast"], [x,y,z]]))
+        self.assertEqual(len(new), 7)
+        self.assertFalse(new & solid)
+        self.assertNotIn(tuple(panel["operatorFeet"]), new | solid)
+
+    def test_charge_cycle(self):
+        obs = self.plan["observations"]
+        self.assertAlmostEqual(obs["timedDurationMs"], 42000, delta=1500)
+        cycle = obs["powerCycle"]
+        self.assertEqual(cycle[0][2], 0)
+        self.assertIn([0, "on", 15, 15], [row[2:] for row in cycle])
+        self.assertTrue(all(r[-1] == 15 for r in cycle))
+        self.assertEqual(cycle[-1][2:], [15, "off", 0, 15])
+        self.assertEqual(sorted(r[1] for r in cycle), [r[1] for r in cycle])

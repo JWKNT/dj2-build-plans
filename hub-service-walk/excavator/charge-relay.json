@@ -1,0 +1,174 @@
+{
+  "anchor": "Wheel center, four blocks above the top layer of the deck",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "connector": "immersiveengineering:connector@12",
+  "wire": "immersiveengineering:wirecoil@5",
+  "connectors": [
+    {
+      "at": [
+        -15,
+        47,
+        -25
+      ],
+      "name": "Tap",
+      "channel": "white",
+      "mode": "input"
+    },
+    {
+      "at": [
+        -17,
+        43,
+        -23
+      ],
+      "name": "Upper",
+      "channel": "orange",
+      "mode": "output"
+    },
+    {
+      "at": [
+        -20,
+        19,
+        -23
+      ],
+      "name": "Middle",
+      "channel": "orange",
+      "mode": "output"
+    },
+    {
+      "at": [
+        -22,
+        0,
+        -11
+      ],
+      "name": "Lower",
+      "channel": "orange",
+      "mode": "output"
+    },
+    {
+      "at": [
+        1,
+        -1,
+        -7
+      ],
+      "name": "Receiver",
+      "channel": "white",
+      "mode": "output"
+    }
+  ],
+  "spans": [
+    {
+      "start": "Tap",
+      "end": "Upper",
+      "length": 4.9
+    },
+    {
+      "start": "Upper",
+      "end": "Middle",
+      "length": 24.19
+    },
+    {
+      "start": "Middle",
+      "end": "Lower",
+      "length": 22.56
+    },
+    {
+      "start": "Lower",
+      "end": "Receiver",
+      "length": 23.37
+    }
+  ],
+  "console": {
+    "tyrian0": [
+      [
+        1,
+        -3,
+        -6
+      ],
+      [
+        1,
+        -2,
+        -6
+      ],
+      [
+        1,
+        -1,
+        -6
+      ],
+      [
+        1,
+        0,
+        -5
+      ]
+    ],
+    "torchFacingSouth": [
+      1,
+      -1,
+      -5
+    ],
+    "leverFacingEast": [
+      2,
+      0,
+      -5
+    ],
+    "operatorFeet": [
+      5,
+      -3,
+      -4
+    ],
+    "buttonFace": "east"
+  },
+  "observations": {
+    "timedDurationMs": 41779,
+    "columns": [
+      "elapsedMs",
+      "tickOffset",
+      "supportStrong",
+      "inverter",
+      "aboveStrong",
+      "motorStop"
+    ],
+    "powerCycle": [
+      [
+        0,
+        0,
+        0,
+        "off",
+        0,
+        15
+      ],
+      [
+        48,
+        1,
+        0,
+        "on",
+        15,
+        15
+      ],
+      [
+        498,
+        10,
+        15,
+        "on",
+        15,
+        15
+      ],
+      [
+        548,
+        11,
+        15,
+        "off",
+        0,
+        15
+      ]
+    ],
+    "newBatchMs": 41771,
+    "newBatchOre": {
+      "minecraft:coal_ore@0": 18,
+      "minecraft:diamond_ore@0": 1
+    }
+  }
+}

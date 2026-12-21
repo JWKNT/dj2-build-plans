@@ -54,6 +54,8 @@ A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin 
 
 ## Coal installation
 
+[Installed charge cutoff and operating steps](charge-relay.md) · [Signal wire spans](charge-relay.json)
+
 [All 68 blocks rotated for the north output](north.json) · All 68 parts moved from the iron site. The north-facing drive and wheel formed on the first hammer strike. The iron drawer stands on a matching three-block stone post.
 
 The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The insulated MV span measures 15.65 blocks between centers. It uses the existing relay.
@@ -62,7 +64,8 @@ The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emer
 |---|---:|---:|---:|---|
 | Hammer target | 0 | 0 | −4 | North |
 | Output buffer | 0 | 0 | −5 | North |
-| Inhibit lever | 1 | 0 | −5 | North |
+| Original lever, now Tyrian 0 | 1 | 0 | −5 | North |
+| Live stop lever | 2 | 0 | −5 | East |
 | Insulated MV feed | −2 | −1 | −3 | West |
 
 Start with an empty chest and the lever powered. Check the floor, reserve and output after a short trial. Use the press hall Crusher for its four-coal recipe. Feed it from the north-facing hopper on the south side. Collect from the chest two blocks below that hopper. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
@@ -98,7 +101,7 @@ With the rig parked, automatic extraction lowered the fruit count from 195 to 12
 
 ## One batch per press
 
-The [console](north.json) sits east of the north drive. Keep the inhibit lever **powered** during assembly and between batches. The torch should be lit. Check the drawer has room, the deck is clear and the cube is recharging. Release the lever, verify the wheel remains still, then tap the stone button once. Expect about 42 seconds of motion at normal tick speed. When the torch lights again, verify the wheel has stopped and power the lever again. Power the lever immediately to interrupt a run. Wait for the torch to light before releasing it again.
+The [console](north.json) sits east of the north drive. Keep the inhibit lever **powered** during assembly and between batches. The timer torch should be lit and the lower cutoff torch should be dark. Check the drawer has room, the deck is clear and the cube is recharging. Release the lever, verify the wheel remains still, then tap the stone button once. Expect about 42 seconds of motion at normal tick speed. When the torch lights again, verify the wheel has stopped and power the lever again. Power the lever immediately to interrupt a run. Wait for the torch to light before releasing it again.
 
 | Height from wheel center | East 2, north to south | East 3, north to south |
 |---|---|---|
@@ -115,11 +118,11 @@ Two dry runs and a live trial used 240 ticks. A second live trial confirmed auto
 
 [Installed ladder and landing](relay-ladder.json) · Use the stone column carrying the vertical MV cables as the origin. The bottom rung is one block north of the column at deck level. Climb the north face, then step east onto the illuminated landing **20 blocks above the deck**. The north and east sides of that step have Tyrian guards. The south side opens onto the post for servicing. Stay on the glowstone when working.
 
-The 24 rungs run above the exit so you can step sideways. The existing MV relays sit on the west side. Reserve the opposite face 22 blocks above the deck for the low-power signal. Keep the inhibit lever on during wiring and check the actual signal at the receiving end before using the wheel.
+The 24 rungs run above the exit so you can step sideways. The existing MV relays sit on the west side. The opposite face 22 blocks above the deck carries the low-power signal. Keep the inhibit lever on during wiring and check the actual signal at the receiving end before using the wheel.
 
 ## Low-power cutoff bench test
 
-[Six positions and eight readings](cutoff-bench.json) · **Test circuit only.** The live wheel still uses the timed console. Leave its lever powered between runs.
+[Six positions and eight readings](cutoff-bench.json) · The [live installation](charge-relay.md) combines this circuit with the timed console. Leave its lever powered between runs.
 
 We placed a redstone torch on the south side of a solid support and a Tyrian block directly above the torch. A lever on the east face of the Tyrian block served as the manual stop. We measured the signal one block south of the Tyrian block, where the machine would receive it.
 
@@ -131,7 +134,7 @@ We placed a redstone torch on the south side of a solid support and a Tyrian blo
 
 A redstone block next to the support gave a misleading reading of 15. The support received zero **strong** power and the torch stayed lit. A lever mounted on the north face delivered strong power and switched the torch off. Before connecting the live receiver, confirm that the support follows both power states, including a falling signal from the energy bank. The bench readings do not establish how the wire behaves when chunks unload.
 
-The last two timed runs yielded 22 coal ore and two diamond ore. We used the west Crusher for all 22 coal ore and collected 88 coal from the gold chest. The diamond ore went to ME intact.
+Two timed runs before the retrofit yielded 22 coal ore and two diamond ore. We used the west Crusher for all 22 coal ore and collected 88 coal from the gold chest. The diamond ore went to ME intact.
 
 ### Access from the harbor
 

@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "North output has a locked ore drawer and a timed start. Keep the manual inhibit lever powered between batches.",
+  "status": "The original rotated ports describe assembly. In service the lever port holds the charge combiner. Use the live stop lever on its east face.",
   "blocks": [
     [
       0,
@@ -725,5 +725,16 @@
     ],
     "rotation": 3,
     "shape": 0
+  },
+  "installedControls": {
+    "plan": "charge-relay.json",
+    "replaces": "lever",
+    "manualStop": [
+      2,
+      0,
+      -5
+    ],
+    "face": "east",
+    "idle": "powered"
   }
 }
