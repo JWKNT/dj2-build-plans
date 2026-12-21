@@ -78,6 +78,20 @@ Turn south at east 43 or 44 to descend from the road. The two rows of black gran
 
 Apply the stair changes after the viaduct and the foundry shell. Keep the old railing until the treads and side guards are in place. The structure contains just the 28 fitted blocks. Use the JSON for removals, retained edges and headroom.
 
+### Road inlay
+
+[Frame and exact face patterns](lantern-inlay.json) · [Eight-block frame](lantern-inlay.nbt)
+
+![Amber double chevron between two graphite diamonds, seen from the road](lantern-inlay.svg)
+
+Build the stair first. The frame adds four silver Tyrian blocks, three graphite Tyrian blocks and one Neon lamp. The other lamp belongs to the east post. Keep the west sign and all three blocks of headroom above each tread.
+
+Stand on the road facing south. East is on your left. The structure file gives the solid blocks before carving. Use Chisels & Bits in single-bit mode for the faces. The chart shows each face from the top down, one bit deep.
+
+1. Pair the graphite at east 43 with the lamp at 42. Remove 48 graphite bits in the two diagonal stripes and 48 Neon bits in the diamond and its center.
+2. Swap those bits between the two faces. Each finished block holds 4,096 bits.
+3. Repeat at east 44 and 45. The stripes meet at the low points above the stair.
+
 ## Steel bank
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)

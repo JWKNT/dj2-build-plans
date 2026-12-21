@@ -49,3 +49,30 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(len(p['walk']), 10)
         self.assertGreaterEqual(min(q[-1] for q in p['walk']), 8)
         self.assertEqual([placed[45, h, 4] for h in (1, 2, 3)], list('LEL'))
+
+    def test_lantern_frame(self):
+        p = json.loads((DIR / 'lantern-inlay.json').read_text())
+        stair = json.loads((DIR / 'lantern-stair.json').read_text())
+        frame = {tuple(q[:3]): q[3] for q in p['blocks']}
+        steps = {tuple(q[:3]): q[3] for q in stair['blocks']}
+        self.assertEqual(len(frame), 8)
+        self.assertEqual(Counter(frame.values()), dict(S=4, E=3, L=1))
+        self.assertFalse(set(frame) & (set(steps) | set(map(tuple, stair['keep_clear']))))
+        self.assertEqual(set(map(tuple, p['keep_clear'])), {(x,h,4) for h in (1,2,3) for x in (43,44)})
+        self.assertEqual(steps[tuple(p['existing_panel'][:3])], 'L')
+        for panel in p['inlays']:
+            self.assertEqual((frame | steps)[tuple(panel['at'])], panel['base'])
+
+    def test_lantern_faces(self):
+        p = json.loads((DIR / 'lantern-inlay.json').read_text())
+        faces = {f['at'][0]: f for f in p['inlays']}
+        self.assertEqual(list(faces), [45,44,43,42])
+        for x, f in faces.items():
+            self.assertEqual((f['face'], f['depth']), ('north', 0))
+            self.assertEqual(len(f['rows']), 16)
+            self.assertTrue(all(len(r)==16 for r in f['rows']))
+            self.assertEqual(Counter(''.join(f['rows'])), {f['base']:208, f['inlay']:48})
+            self.assertEqual(f['rows'], [r[::-1] for r in faces[87-x]['rows']])
+        for a, b in p['exchange_pairs']:
+            self.assertEqual((faces[a]['base'], faces[b]['base']), ('E','L'))
+            self.assertEqual((faces[a]['inlay'], faces[b]['inlay']), ('L','E'))

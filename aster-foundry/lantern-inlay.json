@@ -1,0 +1,273 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "schema": 1,
+  "status": "Built",
+  "revision": 1,
+  "bounds": [
+    [
+      42,
+      2,
+      4
+    ],
+    [
+      45,
+      5,
+      4
+    ]
+  ],
+  "blocks": [
+    [
+      42,
+      2,
+      4,
+      "E",
+      "frame"
+    ],
+    [
+      42,
+      3,
+      4,
+      "L",
+      "frame"
+    ],
+    [
+      42,
+      4,
+      4,
+      "S",
+      "frame"
+    ],
+    [
+      43,
+      4,
+      4,
+      "E",
+      "frame"
+    ],
+    [
+      43,
+      5,
+      4,
+      "S",
+      "cap"
+    ],
+    [
+      44,
+      4,
+      4,
+      "E",
+      "frame"
+    ],
+    [
+      44,
+      5,
+      4,
+      "S",
+      "cap"
+    ],
+    [
+      45,
+      4,
+      4,
+      "S",
+      "frame"
+    ]
+  ],
+  "palette": {
+    "E": "chisel:tyrian@13",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15"
+  },
+  "counts": {
+    "E": 3,
+    "L": 1,
+    "S": 4
+  },
+  "existing_panel": [
+    45,
+    3,
+    4,
+    "L"
+  ],
+  "preserve": [
+    [
+      42,
+      1,
+      4,
+      "E"
+    ],
+    [
+      42,
+      1,
+      3,
+      "sign"
+    ]
+  ],
+  "keep_clear": [
+    [
+      43,
+      1,
+      4
+    ],
+    [
+      43,
+      2,
+      4
+    ],
+    [
+      43,
+      3,
+      4
+    ],
+    [
+      44,
+      1,
+      4
+    ],
+    [
+      44,
+      2,
+      4
+    ],
+    [
+      44,
+      3,
+      4
+    ]
+  ],
+  "view": "Stand on the road facing south. Read each row left to right from east to west, starting at the top. Depth zero is the exposed surface.",
+  "inlays": [
+    {
+      "at": [
+        45,
+        3,
+        4
+      ],
+      "face": "north",
+      "depth": 0,
+      "base": "L",
+      "inlay": "E",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLEEEELLLLLL",
+        "LLLLLEELLEELLLLL",
+        "LLLLEELLLLEELLLL",
+        "LLLEELLLLLLEELLL",
+        "LLEELLLEELLLEELL",
+        "LLEELLLEELLLEELL",
+        "LLLEELLLLLLEELLL",
+        "LLLLEELLLLEELLLL",
+        "LLLLLEELLEELLLLL",
+        "LLLLLLEEEELLLLLL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    },
+    {
+      "at": [
+        44,
+        4,
+        4
+      ],
+      "face": "north",
+      "depth": 0,
+      "base": "E",
+      "inlay": "L",
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEELLEEEEEEEEEE",
+        "EEEELLLLEEEEEEEE",
+        "EEEEEELLLLEEEEEE",
+        "EEEEEEEELLLLEEEE",
+        "EEEEEEEEEELLLLEE",
+        "EEEEEEEEEEEELLLL",
+        "EEEELLEEEEEEEELL",
+        "EEEELLLLEEEEEEEE",
+        "EEEEEELLLLEEEEEE",
+        "EEEEEEEELLLLEEEE",
+        "EEEEEEEEEELLLLEE",
+        "EEEEEEEEEEEELLLL",
+        "EEEEEEEEEEEEEELL",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "at": [
+        43,
+        4,
+        4
+      ],
+      "face": "north",
+      "depth": 0,
+      "base": "E",
+      "inlay": "L",
+      "rows": [
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE",
+        "EEEEEEEEEELLEEEE",
+        "EEEEEEEELLLLEEEE",
+        "EEEEEELLLLEEEEEE",
+        "EEEELLLLEEEEEEEE",
+        "EELLLLEEEEEEEEEE",
+        "LLLLEEEEEEEEEEEE",
+        "LLEEEEEEEELLEEEE",
+        "EEEEEEEELLLLEEEE",
+        "EEEEEELLLLEEEEEE",
+        "EEEELLLLEEEEEEEE",
+        "EELLLLEEEEEEEEEE",
+        "LLLLEEEEEEEEEEEE",
+        "LLEEEEEEEEEEEEEE",
+        "EEEEEEEEEEEEEEEE"
+      ]
+    },
+    {
+      "at": [
+        42,
+        3,
+        4
+      ],
+      "face": "north",
+      "depth": 0,
+      "base": "L",
+      "inlay": "E",
+      "rows": [
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLEEEELLLLLL",
+        "LLLLLEELLEELLLLL",
+        "LLLLEELLLLEELLLL",
+        "LLLEELLLLLLEELLL",
+        "LLEELLLEELLLEELL",
+        "LLEELLLEELLLEELL",
+        "LLLEELLLLLLEELLL",
+        "LLLLEELLLLEELLLL",
+        "LLLLLEELLEELLLLL",
+        "LLLLLLEEEELLLLLL",
+        "LLLLLLLEELLLLLLL",
+        "LLLLLLLLLLLLLLLL",
+        "LLLLLLLLLLLLLLLL"
+      ]
+    }
+  ],
+  "exchange_pairs": [
+    [
+      43,
+      42
+    ],
+    [
+      44,
+      45
+    ]
+  ],
+  "bits_per_exchange": 48
+}
