@@ -57,6 +57,27 @@ A basic servo holds three filter entries. The five tiers hold 3, 6, 9, 12 and 15
 
 The rear servo at 31 extracts on its south face and ignores redstone. The duct at 32 connects to the chamber. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The [power map](routing-study.json) and shell include the new cable route. Leave the supports beneath the north bank untouched.
 
+## Ore return
+
+The return crate at east 34 feeds ME automatically. Keep it empty for smelter output. The servo at **ORE IN** still passes everything, so sort the ores using the table above. Do not feed coal, quartz or gems. Use the terminal to take iron for the steel hopper.
+
+[Routing and cover schedule](ore-return.json) · [Service walk](../foundry-service-walk/)
+
+1. Keep the existing line south to the vault intact. Branch east at `(28, -1, 4)` and continue to east 34 under the road.
+2. Turn north to `(34, -1, -7)`. Cross **below** the live power line at north 6. Leave all seven Basic Universal Cables in place.
+3. Replace the single graphite floor tile behind OUT with a Fluix core. Mount an import bus against the crate’s north face. Its port faces south. Fit the final core in the same space as the bus.
+4. Fit the sides before the underside. Use 49 graphite and five silver Tyrian facades. One silver face marks the turn below the road. The other four enclose the bus behind the crate.
+
+The schedule lists all 19 new cores and 54 covers separately from the shell. The import bus used one channel during the transfer test. The crate emptied and the terminal count rose by one iron ingot. Both rear lanes stayed open. The service walk measured 12–14 block light across 18 positions.
+
+## Lantern stair
+
+[Stair blocks and clearance](lantern-stair.json) · [Java structure](lantern-stair.nbt) · [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/)
+
+Turn south at east 43 or 44 to descend from the road. The two rows of black granite steps meet the viaduct at south 9. The top pair replaces two road tiles so both lanes work in either direction without a jump. Leave the sign on the west side. The lamp post now stands at east 45.
+
+Apply the stair changes after the viaduct and the foundry shell. Keep the old railing until the treads and side guards are in place. The structure contains just the 28 fitted blocks. Use the JSON for removals, retained edges and headroom.
+
 ## Steel bank
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)

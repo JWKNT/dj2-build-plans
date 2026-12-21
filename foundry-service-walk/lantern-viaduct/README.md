@@ -10,6 +10,8 @@ From the [Lantern Balcony](../lantern-balcony/), follow the center lights under 
 The two new lanes line up with the west window at south 9 and 10. Keep the original spiral, both sills and the southwest pier. The eight changes below include the two panels already removed at the balcony.
 Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
 
+The [Lantern stair](../../aster-foundry/#lantern-stair) now opens the north rail at east 43–44. Apply those changes last. The original structure below still contains the two rail blocks at the foot of the stair.
+
 ## Open route
 
 All **300 blocks** match the plan. Both lanes were walked from east 72 to the first tower landing at east 78 and back. The two temporary guards are gone. All eight changes in the table below have been made.

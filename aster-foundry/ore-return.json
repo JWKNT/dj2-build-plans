@@ -1,0 +1,734 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "schema": 1,
+  "revision": 1,
+  "status": "Built",
+  "source": [
+    28,
+    -1,
+    4
+  ],
+  "route": [
+    [
+      29,
+      -1,
+      4
+    ],
+    [
+      30,
+      -1,
+      4
+    ],
+    [
+      31,
+      -1,
+      4
+    ],
+    [
+      32,
+      -1,
+      4
+    ],
+    [
+      33,
+      -1,
+      4
+    ],
+    [
+      34,
+      -1,
+      4
+    ],
+    [
+      34,
+      -1,
+      3
+    ],
+    [
+      34,
+      -1,
+      2
+    ],
+    [
+      34,
+      -1,
+      1
+    ],
+    [
+      34,
+      -1,
+      0
+    ],
+    [
+      34,
+      -1,
+      -1
+    ],
+    [
+      34,
+      -1,
+      -2
+    ],
+    [
+      34,
+      -1,
+      -3
+    ],
+    [
+      34,
+      -1,
+      -4
+    ],
+    [
+      34,
+      -1,
+      -5
+    ],
+    [
+      34,
+      -1,
+      -6
+    ],
+    [
+      34,
+      -1,
+      -7
+    ],
+    [
+      34,
+      0,
+      -7
+    ],
+    [
+      34,
+      1,
+      -7
+    ]
+  ],
+  "cable": "appliedenergistics2:part@16",
+  "count": 19,
+  "end": {
+    "at": [
+      34,
+      1,
+      -7
+    ],
+    "face": "south",
+    "part": "appliedenergistics2:part@240",
+    "crate": [
+      34,
+      1,
+      -6
+    ]
+  },
+  "remove": [
+    [
+      34,
+      0,
+      -7,
+      "chisel:tyrian@13"
+    ]
+  ],
+  "preserve": [
+    [
+      32,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ],
+    [
+      33,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ],
+    [
+      34,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ],
+    [
+      35,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ],
+    [
+      36,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ],
+    [
+      37,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ],
+    [
+      38,
+      0,
+      -6,
+      "mekanism:transmitter@0"
+    ]
+  ],
+  "facade": "appliedenergistics2:facade@0",
+  "textures": {
+    "chisel:tyrian@13": 49,
+    "chisel:tyrian@15": 5
+  },
+  "covers": [
+    [
+      29,
+      -1,
+      4,
+      {
+        "down": "chisel:tyrian@13",
+        "north": "chisel:tyrian@13",
+        "south": "chisel:tyrian@13"
+      }
+    ],
+    [
+      30,
+      -1,
+      4,
+      {
+        "down": "chisel:tyrian@13",
+        "north": "chisel:tyrian@13",
+        "south": "chisel:tyrian@13"
+      }
+    ],
+    [
+      31,
+      -1,
+      4,
+      {
+        "south": "chisel:tyrian@13"
+      }
+    ],
+    [
+      32,
+      -1,
+      4,
+      {
+        "down": "chisel:tyrian@13",
+        "north": "chisel:tyrian@13",
+        "south": "chisel:tyrian@13"
+      }
+    ],
+    [
+      33,
+      -1,
+      4,
+      {
+        "down": "chisel:tyrian@13",
+        "north": "chisel:tyrian@13",
+        "south": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      4,
+      {
+        "down": "chisel:tyrian@15",
+        "east": "chisel:tyrian@13",
+        "south": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      3,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      2,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      1,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      0,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -1,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -2,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -3,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -4,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -5,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -6,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      -1,
+      -7,
+      {
+        "down": "chisel:tyrian@13",
+        "east": "chisel:tyrian@13",
+        "north": "chisel:tyrian@13",
+        "west": "chisel:tyrian@13"
+      }
+    ],
+    [
+      34,
+      0,
+      -7,
+      {}
+    ],
+    [
+      34,
+      1,
+      -7,
+      {
+        "east": "chisel:tyrian@15",
+        "north": "chisel:tyrian@15",
+        "up": "chisel:tyrian@15",
+        "west": "chisel:tyrian@15"
+      }
+    ]
+  ],
+  "service_light": [
+    [
+      28,
+      -5,
+      4,
+      12
+    ],
+    [
+      29,
+      -5,
+      4,
+      12
+    ],
+    [
+      30,
+      -5,
+      4,
+      13
+    ],
+    [
+      31,
+      -5,
+      4,
+      14
+    ],
+    [
+      32,
+      -5,
+      4,
+      13
+    ],
+    [
+      33,
+      -5,
+      4,
+      13
+    ],
+    [
+      34,
+      -5,
+      4,
+      14
+    ],
+    [
+      34,
+      -5,
+      3,
+      13
+    ],
+    [
+      34,
+      -5,
+      2,
+      13
+    ],
+    [
+      34,
+      -5,
+      1,
+      14
+    ],
+    [
+      34,
+      -5,
+      0,
+      13
+    ],
+    [
+      34,
+      -5,
+      -1,
+      12
+    ],
+    [
+      34,
+      -5,
+      -2,
+      13
+    ],
+    [
+      34,
+      -5,
+      -3,
+      14
+    ],
+    [
+      34,
+      -5,
+      -4,
+      13
+    ],
+    [
+      34,
+      -5,
+      -5,
+      12
+    ],
+    [
+      34,
+      -5,
+      -6,
+      13
+    ],
+    [
+      34,
+      -5,
+      -7,
+      14
+    ]
+  ],
+  "test": {
+    "item": "minecraft:iron_ingot@0",
+    "quantity": 1,
+    "before": {},
+    "after": {},
+    "me_before": 463,
+    "me_after": 464
+  },
+  "keep_clear": [
+    [
+      29,
+      1,
+      -9
+    ],
+    [
+      29,
+      1,
+      -8
+    ],
+    [
+      29,
+      2,
+      -9
+    ],
+    [
+      29,
+      2,
+      -8
+    ],
+    [
+      30,
+      1,
+      -9
+    ],
+    [
+      30,
+      1,
+      -8
+    ],
+    [
+      30,
+      2,
+      -9
+    ],
+    [
+      30,
+      2,
+      -8
+    ],
+    [
+      31,
+      1,
+      -9
+    ],
+    [
+      31,
+      1,
+      -8
+    ],
+    [
+      31,
+      2,
+      -9
+    ],
+    [
+      31,
+      2,
+      -8
+    ],
+    [
+      32,
+      1,
+      -9
+    ],
+    [
+      32,
+      1,
+      -8
+    ],
+    [
+      32,
+      2,
+      -9
+    ],
+    [
+      32,
+      2,
+      -8
+    ],
+    [
+      33,
+      1,
+      -9
+    ],
+    [
+      33,
+      1,
+      -8
+    ],
+    [
+      33,
+      2,
+      -9
+    ],
+    [
+      33,
+      2,
+      -8
+    ],
+    [
+      34,
+      1,
+      -9
+    ],
+    [
+      34,
+      1,
+      -8
+    ],
+    [
+      34,
+      2,
+      -9
+    ],
+    [
+      34,
+      2,
+      -8
+    ],
+    [
+      35,
+      1,
+      -9
+    ],
+    [
+      35,
+      1,
+      -8
+    ],
+    [
+      35,
+      2,
+      -9
+    ],
+    [
+      35,
+      2,
+      -8
+    ],
+    [
+      36,
+      1,
+      -9
+    ],
+    [
+      36,
+      1,
+      -8
+    ],
+    [
+      36,
+      2,
+      -9
+    ],
+    [
+      36,
+      2,
+      -8
+    ],
+    [
+      37,
+      1,
+      -9
+    ],
+    [
+      37,
+      1,
+      -8
+    ],
+    [
+      37,
+      2,
+      -9
+    ],
+    [
+      37,
+      2,
+      -8
+    ],
+    [
+      38,
+      1,
+      -9
+    ],
+    [
+      38,
+      1,
+      -8
+    ],
+    [
+      38,
+      2,
+      -9
+    ],
+    [
+      38,
+      2,
+      -8
+    ],
+    [
+      39,
+      1,
+      -9
+    ],
+    [
+      39,
+      1,
+      -8
+    ],
+    [
+      39,
+      2,
+      -9
+    ],
+    [
+      39,
+      2,
+      -8
+    ],
+    [
+      40,
+      1,
+      -9
+    ],
+    [
+      40,
+      1,
+      -8
+    ],
+    [
+      40,
+      2,
+      -9
+    ],
+    [
+      40,
+      2,
+      -8
+    ]
+  ]
+}

@@ -1,0 +1,51 @@
+from collections import Counter
+from pathlib import Path
+import json
+import unittest
+
+DIR = Path(__file__).resolve().parent / 'aster-foundry'
+
+
+class OreReturn(unittest.TestCase):
+    def test_clearance(self):
+        p = json.loads((DIR / 'ore-return.json').read_text())
+        path = [tuple(q) for q in [p['source'], *p['route']]]
+        self.assertEqual(path[0], (28, -1, 4))
+        self.assertEqual(len(set(path)), 20)
+        self.assertEqual(len(path), p['count'] + 1)
+        for a, b in zip(path, path[1:]):
+            self.assertEqual(sum(abs(x-y) for x, y in zip(a, b)), 1)
+        self.assertFalse(set(path) & {tuple(q[:3]) for q in p['preserve'] + p['keep_clear']})
+        self.assertEqual(p['end']['face'], 'south')
+        x, h, z = path[-1]
+        self.assertEqual([x, h, z+1], p['end']['crate'])
+        self.assertEqual(p['end']['part'], 'appliedenergistics2:part@240')
+        self.assertEqual(p['remove'], [[34, 0, -7, 'chisel:tyrian@13']])
+        self.assertEqual(p['preserve'], [[x, 0, -6, 'mekanism:transmitter@0'] for x in range(32, 39)])
+
+    def test_covers(self):
+        p = json.loads((DIR / 'ore-return.json').read_text())
+        covers = {tuple(q[:3]): q[3] for q in p['covers']}
+        self.assertEqual(list(covers), list(map(tuple, p['route'])))
+        counts = Counter(k for row in covers.values() for k in row.values())
+        self.assertEqual(dict(counts), p['textures'])
+        self.assertEqual(counts, {'chisel:tyrian@13': 49, 'chisel:tyrian@15': 5})
+        self.assertEqual(set(covers[34, 1, -7]), {'west', 'east', 'up', 'north'})
+        self.assertEqual(covers[34, -1, 4]['down'], 'chisel:tyrian@15')
+        self.assertEqual(len(p['service_light']), 18)
+        self.assertGreaterEqual(min(q[-1] for q in p['service_light']), 8)
+
+    def test_stair(self):
+        p = json.loads((DIR / 'lantern-stair.json').read_text())
+        placed = {(x, h, s): c for x, h, s, c, _ in p['blocks']}
+        self.assertEqual(len(placed), len(p['blocks']))
+        self.assertEqual(Counter(placed.values()), dict(N=10, E=14, L=4))
+        for x in (43, 44):
+            for s in range(4, 9):
+                self.assertEqual(placed[x, 4-s, s], 'N')
+                for j in range(1, 4):
+                    self.assertIn([x, 4-s+j, s], p['keep_clear'])
+        self.assertFalse(set(placed) & set(map(tuple, p['keep_clear'])))
+        self.assertEqual(len(p['walk']), 10)
+        self.assertGreaterEqual(min(q[-1] for q in p['walk']), 8)
+        self.assertEqual([placed[45, h, 4] for h in (1, 2, 3)], list('LEL'))
