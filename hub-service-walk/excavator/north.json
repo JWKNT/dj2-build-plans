@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Formed and commissioned with north-facing chest. Park with lever powered.",
+  "status": "North output has a locked ore drawer and a timed start. Keep the manual inhibit lever powered between batches.",
   "blocks": [
     [
       0,
@@ -546,5 +546,184 @@
     "coalOre": 28,
     "diamondOre": 2,
     "emeraldOre": 0
+  },
+  "drawer": {
+    "at": [
+      0,
+      0,
+      -5
+    ],
+    "block": "storagedrawers:basicdrawers@2",
+    "facing": "north",
+    "capacityEach": 2048,
+    "upgrade": "storagedrawers:upgrade_storage@1",
+    "void": false,
+    "locks": [
+      "LOCK_POPULATED",
+      "LOCK_EMPTY"
+    ],
+    "slots": [
+      "minecraft:coal_ore@0",
+      "minecraft:emerald_ore@0",
+      "minecraft:diamond_ore@0",
+      null
+    ],
+    "afterTest": [
+      31,
+      3,
+      7,
+      0
+    ],
+    "start": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "withDrawer": {
+    "seconds": 91,
+    "coalOre": 30,
+    "diamondOre": 6,
+    "emeraldOre": 2,
+    "looseDrops": 0
+  },
+  "console": {
+    "seconds": 42,
+    "ticks": 840,
+    "maxRF": 860160,
+    "idle": {
+      "latch": 96,
+      "timer": 8,
+      "torch": "lit",
+      "control": 15
+    },
+    "running": {
+      "latch": 144,
+      "timer": 0,
+      "torch": "unlit",
+      "control": 0
+    },
+    "palette": {
+      "A": "chisel:tyrian@13",
+      "B": "chisel:tyrian@15",
+      "G": "minecraft:glowstone@0",
+      "I": "minecraft:redstone_torch@0",
+      "S": "projectred-integration:gate@12",
+      "T": "projectred-integration:gate@17",
+      "P": "minecraft:stone_button@0"
+    },
+    "blocks": [
+      [
+        2,
+        -3,
+        -5,
+        "B"
+      ],
+      [
+        2,
+        -3,
+        -4,
+        "A"
+      ],
+      [
+        2,
+        -3,
+        -3,
+        "B"
+      ],
+      [
+        3,
+        -3,
+        -5,
+        "A"
+      ],
+      [
+        3,
+        -3,
+        -4,
+        "A"
+      ],
+      [
+        3,
+        -3,
+        -3,
+        "A"
+      ],
+      [
+        2,
+        -2,
+        -5,
+        "G"
+      ],
+      [
+        2,
+        -2,
+        -4,
+        "A"
+      ],
+      [
+        2,
+        -2,
+        -3,
+        "G"
+      ],
+      [
+        3,
+        -2,
+        -5,
+        "A"
+      ],
+      [
+        3,
+        -2,
+        -4,
+        "A"
+      ],
+      [
+        3,
+        -2,
+        -3,
+        "A"
+      ],
+      [
+        2,
+        -1,
+        -4,
+        "A"
+      ],
+      [
+        2,
+        0,
+        -4,
+        "I"
+      ],
+      [
+        3,
+        -1,
+        -5,
+        "T"
+      ],
+      [
+        3,
+        -1,
+        -4,
+        "S"
+      ],
+      [
+        3,
+        -1,
+        -3,
+        "P"
+      ]
+    ],
+    "topMounted": [
+      "S",
+      "T",
+      "P",
+      "I"
+    ],
+    "rotation": 3,
+    "shape": 0
   }
 }

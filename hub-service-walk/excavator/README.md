@@ -72,12 +72,41 @@ The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. 
 
 The first 40-second run delivered **11 coal ore, 1 diamond ore and 1 emerald ore** to the chest. The lever stopped the wheel. There were no loose drops. None of the eleven floor blocks under the wheel changed.
 
-Another 71 seconds added **28 coal ore and 2 diamond ore**. The combined haul was 39 coal ore, 3 diamond ore and 1 emerald ore. Leave the lever powered while transferring ore.
+Another 71 seconds added **28 coal ore and 2 diamond ore**. The chest haul was 39 coal ore, 3 diamond ore and 1 emerald ore. Leave the lever powered while transferring ore.
+
+## Locked output
+
+The test chest gave way to a north-facing 2×2 Basic Drawer. Stand on the north side, facing south. Each slot holds 2,048 items with the Tier II upgrade. Both populated and empty slots are locked. There is no void upgrade.
+
+| Left | Right |
+| --- | --- |
+| Coal ore | Diamond ore |
+| Emerald ore | Empty |
+
+Seed each ore slot with one block before locking. Two short trials totaling about 91 seconds added 30 coal ore, 6 diamond ore and 2 emerald ore. Including the samples, the drawer read **31 coal, 7 diamond and 3 emerald ore**. The fourth slot stayed empty. The full haul across the chest and drawer trials was **69 coal, 9 diamond and 3 emerald ore**. The three samples came from the chest.
 
 ## Power checks
+
+During the drawer trials, the cube went from 107.96 to 106.72 million FE. About a minute after shutdown it was at 106.85 million. Check the reserve before starting the next batch.
+
 
 The last iron batch produced 49 iron, 17 nickel and 14 tin ore in about 182 seconds. The cube fell from 103.29 to 99.38 million FE, then fell another 0.09 million over the next minute. The machine was off during that last minute. Watch the reserve after each run as well as during it.
 
 The diesel line needs equal volumes of plant oil and ethanol. Four aubergine seeds in the Squeezer yield 560 mB of plant oil. Seven aubergines in the Fermenter yield 560 mB of ethanol. That makes 1,120 mB of biodiesel. If plant oil is already full, check the fruit feed first.
 
 With the rig parked, automatic extraction lowered the fruit count from 195 to 128 during a one-minute observation. The fermenter processed batches of eight. The generator reached 3,792 mB of biodiesel during the two-minute check and the cube reached 107,995,294 FE out of 108,000,000. An empty ethanol tank alone can mean the refinery is using ethanol immediately. Check fruit movement and generator fuel together before changing the sorter.
+
+## One batch per press
+
+The [console](north.json) sits east of the north drive. Keep the inhibit lever **powered** during assembly and between batches. The torch should be lit. Check the drawer has room, the deck is clear and the cube is recharging. Release the lever, verify the wheel remains still, then tap the stone button once. Expect about 42 seconds of motion at normal tick speed. When the torch lights again, verify the wheel has stopped and power the lever again. Power the lever immediately to interrupt a run. Wait for the torch to light before releasing it again.
+
+| Height from wheel center | East 2, north to south | East 3, north to south |
+|---|---|---|
+| 0 | · upright redstone torch · | · · · |
+| −1 | · Tyrian 13 · | Timer, SR Latch, stone button |
+| −2 | Glowstone, Tyrian 13, Glowstone | Tyrian 13 × 3 |
+| −3 | Tyrian 15, Tyrian 13, Tyrian 15 | Tyrian 13 × 3 |
+
+Each column runs from south −5 to −3. Mount both gates on the floor, facing west, rotation 3 and shape 0. The button sits directly on the southern plinth. A wall button on an extra solid block here can hold the latch high after release. The latch drives the torch support to its west. At rest it inhibits the timer to the north. While the wheel runs the timer counts to 840 ticks, then resets the latch.
+
+Two dry runs and a live trial used 240 ticks. A second live trial confirmed automatic shutoff at the normal setting of 840 ticks. The two live trials together produced **22 coal ore and 2 diamond ore**. Both ended with all 68 parts idle. The normal batch can use up to 860,160 RF at the machine, before wire losses or other loads. This circuit has no cube sensor.

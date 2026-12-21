@@ -159,7 +159,17 @@
       6,
       18
     ],
-    "powerBuffer": 1000000
+    "powerBuffer": 1000000,
+    "afterCartRemoval": [
+      {
+        "fruit": 328,
+        "seed": 207
+      },
+      {
+        "fruit": 384,
+        "seed": 232
+      }
+    ]
   },
   "proposedExtraCrop": [
     -1,

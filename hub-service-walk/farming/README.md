@@ -46,3 +46,9 @@ The final span needs a relay at **3, 3, −1** under the glass rail. From the pr
 5. Confirm harvesting, planting and collection over two cycles with no tool wear or drops. Test aubergine separately before retiring its cart. Preserve the rest of the farms until their replacements have run under load.
 
 [Main field collection and cart retirement](collector.md) covers the separate 16 × 15 aubergine bed on Roots water soil.
+
+## Fuel from the east station
+
+After cart recovery, two reads of the east drawer showed **328 fruit and 207 seeds**, then **384 fruit and 232 seeds**. The [proposed ceiling route](east-return.json) uses the main field origin from [the collector](collector.md). The return starts under the east station’s birch drawer and ends **above** the Controller Access Point. Fit one basic servo under the drawer, facing up. Allow aubergines and aubergine seeds. Check the full path before starting extraction.
+
+Run 27 clear itemducts. From the source go down three blocks, north 22 and west two. Lift only the 25 marked supports and their rails, the marked lever and the dirt directly under the drawer. Keep the soil, the redstone blocks on either side of the run, and the existing sorter and export ducts. The old cart circuit will be open once the first rail comes out.

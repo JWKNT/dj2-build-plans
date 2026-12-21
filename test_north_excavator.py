@@ -28,3 +28,42 @@ class NorthExcavator(TestCase):
         self.assertEqual(tap, self.coal["ports"]["power"])
         self.assertEqual(self.coal["maxRF"], self.coal["testSeconds"] * 20 * 1024)
         self.assertAlmostEqual(sum(self.coal["mix"].values()), 1.0)
+
+    def test_drawer_flow(self):
+        drawer = self.coal["drawer"]
+        self.assertEqual(drawer["at"], self.coal["ports"]["output"])
+        self.assertEqual(drawer["facing"], "north")
+        self.assertFalse(drawer["void"])
+        self.assertEqual(set(drawer["locks"]), {"LOCK_POPULATED", "LOCK_EMPTY"})
+        self.assertEqual(drawer["slots"], ["minecraft:coal_ore@0", "minecraft:emerald_ore@0", "minecraft:diamond_ore@0", None])
+        self.assertEqual(drawer["afterTest"][-1], 0)
+        for index, ore in enumerate(["coalOre", "emeraldOre", "diamondOre"]):
+            self.assertEqual(drawer["afterTest"][index] - drawer["start"][index], self.coal["withDrawer"][ore])
+            self.assertLess(drawer["afterTest"][index], drawer["capacityEach"])
+
+    def test_console(self):
+        c = self.coal["console"]
+        self.assertEqual(c["ticks"], 20 * c["seconds"])
+        self.assertEqual(c["maxRF"], 1024 * c["ticks"])
+        pad = {(x, y, z): k for x, y, z, k in c["blocks"]}
+        self.assertEqual(len(pad), 17)
+        self.assertEqual(set(pad.values()), set(c["palette"]))
+        self.assertTrue(pad.keys().isdisjoint((x, y, z) for x, y, z, _ in self.coal["blocks"]))
+        self.assertTrue(pad.keys().isdisjoint(map(tuple, self.coal["ports"].values())))
+        for (x, y, z), k in pad.items():
+            if k in c["topMounted"]:
+                self.assertEqual(pad[x, y - 1, z], "A")
+        self.assertEqual([pad[3, -1, z] for z in (-5, -4, -3)], list("TSP"))
+        self.assertEqual(pad[2, 0, -4], "I")
+
+    def test_crop_return(self):
+        p = Path(__file__).parent / "hub-service-walk/farming/east-return.json"
+        r = json.loads(p.read_text())
+        route = [r["source"], *r["path"], r["target"]]
+        self.assertEqual(len(set(map(tuple, route))), 29)
+        for left, right in zip(route, route[1:]):
+            self.assertEqual(math.dist(left, right), 1)
+        self.assertEqual(r["servo"]["on"], route[1])
+        self.assertEqual(r["servo"]["face"], "up")
+        self.assertNotIn(r["leaveRedstone"], route)
+        self.assertEqual(r["removeTrack"], [[x, y+1, z] for x,y,z in r["path"] if y == -3])
