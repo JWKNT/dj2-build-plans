@@ -85,7 +85,7 @@ class ThermalRoom(unittest.TestCase):
             row = self.plan['stations'][x - 9]
             self.assertTrue(row['installed'])
             self.assertTrue(row['autoOutput'])
-            self.assertFalse(row['autoInput'])
+            self.assertEqual(row['autoInput'], x == 10)
             self.assertEqual(row['sides'], dict(down=0, up=0, north=north, south=0, west=west, east=east))
 
     def test_power(self):
@@ -109,14 +109,14 @@ class ThermalRoom(unittest.TestCase):
         line = self.plan['returnLine']
         self.assertEqual([r['at'] for r in line['ducts']], [[x, -6, 7] for x in range(9, 17)])
         self.assertEqual(line['servo']['at'], line['ducts'][0]['at'])
-        self.assertEqual(line['servo']['control'], 'HIGH')
+        self.assertEqual(line['servo']['control'], 'DISABLED')
         self.assertEqual(line['servo']['allow'], [self.plan['recipes'][4]['inputs'][1]])
         self.assertIn(self.plan['recipes'][0]['inputs'][0], line['servo']['rejected'])
         self.assertEqual(line['byproducts']['at'], [9, -5, 7])
         self.assertEqual(line['byproducts']['slots'], [self.plan['recipes'][3]['secondary']['item'], None])
         self.assertTrue(line['byproducts']['locked'] and line['output']['locked'])
         self.assertEqual(line['output']['at'], self.plan['stations'][7]['at'])
-        self.assertEqual(line['output']['slots'], [None, None])
+        self.assertEqual(line['output']['slots'], ['contenttweaker:energized_dark_dust@0', None])
 
     def test_aisle_signs(self):
         row = self.plan['signboard']
@@ -134,4 +134,21 @@ class ThermalRoom(unittest.TestCase):
             self.assertEqual(sign['face'], 'south')
             self.assertEqual(len(sign['lines']), 4)
             self.assertTrue(all(len(line) <= 15 for line in sign['lines']))
-        self.assertEqual(signs[1]['lines'][-2:], ['Intake off', 'Keep empty'])
+        self.assertEqual(signs[1]['lines'][-2:], ['6 Coal', '+ 2 Bitumen'])
+
+
+    def test_finishing_mill(self):
+        mill = self.plan['finishingMill']
+        rear = self.plan['returnLine']
+        self.assertEqual(mill['sides'], dict(down=2, up=0, north=1, south=0, west=0, east=0))
+        self.assertEqual(mill['recipe']['inputs'], [self.plan['recipes'][-1]['result']])
+        self.assertEqual(mill['recipe']['result'] + '@0', rear['output']['slots'][0])
+        x, h, z = mill['at']
+        self.assertEqual([x, h-1, z], rear['output']['at'])
+        self.assertEqual([x, h, z-1], mill['inputDuct']['at'])
+        self.assertEqual([x, h-1, z-1], rear['ducts'][-1]['at'])
+        self.assertEqual([x-1, h, z], self.plan['power']['cables'][-1]['at'])
+        self.assertEqual(rear['smelterFilter']['at'], rear['ducts'][-2]['at'])
+        self.assertEqual(rear['smelterFilter']['maxPerItem'], 16)
+        self.assertTrue(mill['autoOutput'])
+        self.assertEqual(mill['machineRF'], 20000)

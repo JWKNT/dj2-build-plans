@@ -1,5 +1,5 @@
 {
-  "status": "North row powered. Rear ducts fitted. Intake off. Ingot drawer awaits samples. Production untested.",
+  "status": "Energized dark dust line online. Coal and bitumen only.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1197,7 +1197,7 @@
         "west": 1,
         "east": 2
       },
-      "autoInput": false,
+      "autoInput": true,
       "autoOutput": true
     },
     {
@@ -1948,7 +1948,7 @@
         7
       ],
       "face": "south",
-      "control": "HIGH",
+      "control": "DISABLED",
       "allow": [
         "thermalfoundation:material@892"
       ],
@@ -1983,9 +1983,19 @@
       "material": "birch",
       "locked": true,
       "slots": [
-        null,
+        "contenttweaker:energized_dark_dust@0",
         null
       ]
+    },
+    "smelterFilter": {
+      "at": [
+        15,
+        -6,
+        7
+      ],
+      "face": "south",
+      "item": "thermaldynamics:filter@2",
+      "maxPerItem": 16
     }
   },
   "signboard": {
@@ -2056,8 +2066,8 @@
         "lines": [
           "DAYBREAK",
           "- - - + - - -",
-          "Intake off",
-          "Keep empty"
+          "6 Coal",
+          "+ 2 Bitumen"
         ]
       },
       {
@@ -2070,10 +2080,61 @@
         "lines": [
           "EAST / OUT",
           "- - - + - - -",
-          "Dark Ingot",
-          "Energized Dark"
+          "Energized",
+          "Dark Dust"
         ]
       }
     ]
-  }
+  },
+  "finishingMill": {
+    "at": [
+      16,
+      -5,
+      8
+    ],
+    "front": "south",
+    "role": "Pulverizer",
+    "installed": true,
+    "block": "thermalexpansion:machine@1",
+    "sides": {
+      "down": 2,
+      "up": 0,
+      "north": 1,
+      "south": 0,
+      "west": 0,
+      "east": 0
+    },
+    "autoInput": false,
+    "autoOutput": true,
+    "machineRF": 20000,
+    "powerFrom": [
+      15,
+      -5,
+      8
+    ],
+    "inputDuct": {
+      "at": [
+        16,
+        -5,
+        7
+      ],
+      "block": "thermaldynamics:duct_32@0"
+    },
+    "recipe": {
+      "inputs": [
+        "contenttweaker:energized_dark_ingot"
+      ],
+      "result": "contenttweaker:energized_dark_dust",
+      "rf": 2000,
+      "source": "PulverizerManager"
+    }
+  },
+  "commissioning": [
+    {
+      "coal": 6,
+      "bitumen": 2,
+      "dust": 2,
+      "manualDrawerSeed": 1
+    }
+  ]
 }

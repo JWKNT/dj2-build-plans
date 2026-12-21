@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Deck, entrance, frame and canopy built** · North row powered · Revision 7
+**Energized dark dust online** · Revision 8
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -42,66 +42,46 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 
 ## Processing
 
-**Leave the intake empty. The line has power but has yet to run a batch.** All eight positions are on S8, level −6. The fronts face south toward the seven-block aisle.
+Put **6 coal and 2 bitumen** in the west chest. Collect energized dark dust from the top slot of the east birch drawer. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
 
-| East | Station | Status | Planned route |
-| --- | --- | --- | --- |
-| 9 | Intake chest | Installed | Coal and bitumen only |
-| 10 | Pulverizer | Installed | Coal to dust, sulfur to byproduct storage |
-| 11 | Magma Crucible | Installed | Pulverized coal to liquid coal |
-| 12 | Fractionating Still I | Installed | Liquid coal to refined oil, tar to the smelter |
-| 13 | Fractionating Still II | Installed | Refined oil to refined fuel, sulfur to storage |
-| 14 | Fluid Transposer | Installed | Dark ingot and 100 mB fuel to energized dark ingot |
-| 15 | Induction Smelter | Installed | One tar plus one bitumen to dark ingot |
-| 16 | Birch 1×2 drawer | Installed | Separate slots for the two ingots |
+Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB refined oil. Two runs of the second give 200 mB refined fuel, enough for two fills. Each first-stage run has a 75% chance of yielding tar, so the number of finished pieces varies. Leftover fuel, ingots or tar can carry over between runs.
 
-### Aisle signs
+### North row
 
-Hang the five Tyrian blocks from the canopy at level −2 on S8. Use blue at E11, E13 and E15, with silver between them. Mount the three oak signs on the south faces at S9. An existing wire runs through the level below, so keep the space under the signs open.
+Stand in the center aisle facing north. The machines face south at S8, level −6. The final Pulverizer sits one level higher. Use the [layout file](layout.json) for all six port indices and both power spans.
+
+| East | Station | West | North | East port |
+| --- | --- | --- | --- | --- |
+| 9 | Intake chest | — | Bitumen servo | Coal pickup |
+| 10 | Pulverizer | Input | Secondary output | Primary output |
+| 11 | Magma Crucible | Input | Off | All outputs |
+| 12 | Fractionating Still I | Input | Secondary output | Primary output |
+| 13 | Fractionating Still II | Input | Secondary output | Primary output |
+| 14 | Fluid Transposer | Input | Primary output | Input |
+| 15 | Induction Smelter | Primary output | Input | Primary output |
+| 16 | Locked birch drawer | Reject plain ingots | Reject loose ingredients | — |
+| 16 upper | Finishing Pulverizer | Off | Input | Off |
+
+Only the coal Pulverizer has automatic input enabled. Enable automatic output on all machines. The finishing mill sends its primary output **down**. Leave other vertical faces and all fronts off.
+
+### Wiring and routing
+
+The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. A second insulated span drops to the connector at E10, level −4, S8. Six Basic Universal Cables run above the machines at level −5. The last one powers the finishing Pulverizer from the west. Each machine showed 20,000 RF at rest except the Crucible, which showed 40,000 RF.
+
+1. Run eight clear itemducts along S7 at level −6, from E9 to E16. Raise the east end by one duct behind the finishing mill. Keep E17 open for maintenance and leave the space above the chest free for the lid.
+2. Set the chest servo to allow only bitumen. Verify it rejects coal, sulfur, tar, pulverized coal and iron. Set redstone control to Ignored. The bridge reports this as `DISABLED`.
+3. Assign sulfur to the upper slot of the locked west drawer. Both the first Pulverizer and the second still send sulfur to this drawer.
+4. Set the smelter flux lock **off**. Fit a Reinforced Filter to the south face of the E15 duct, against the smelter. Set the maximum stock to **16 per item**. Reopen it and verify the limit. Both bitumen and tar must pass. This leaves room for both ingredients.
+5. Keep both east drawer slots locked. Leave the lower slot unassigned. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot travels through the rear ducts to the upper Pulverizer. It costs 2,000 RF to grind.
+6. On a new installation, take the first energized dark dust from the finishing mill. Assign it to the upper east drawer slot. Verify the next piece lands there automatically. The first commissioning batch delivered two pieces, including the sample.
+
+### Signs and access
+
+Hang five Tyrian blocks under the canopy at level −2 on S8. Use blue at E11, E13 and E15, with silver between them. Mount three signs on the south faces at S9. Keep the space beneath them clear for the wire.
 
 | West · E11 | Center · E13 | East · E15 |
 | --- | --- | --- |
-| Coal + Bitumen | Intake off | Dark Ingot |
-| No oil blocks | Keep empty | Energized Dark |
+| Coal + Bitumen | 6 Coal | Energized |
+| No oil blocks | + 2 Bitumen | Dark Dust |
 
-Change the center sign when the line goes into service. The exact sign text and backing blocks are in the [layout file](layout.json).
-
-### Power and service access
-
-The existing MV relay over the middle entrance step feeds a new ceiling relay at E10, level −2, S9. A second insulated span drops to the connector at E10, level −4, S8. Six Basic Universal Cables run east from there at level −5 above the machines. Each machine showed 20,000 RF at rest except the Crucible, which showed 40,000 RF. Both wire curves are in the [layout file](layout.json) in hub coordinates.
-
-Eight clear itemducts run behind the row at S7, level −6. The Crucible's north port is off. Keep the east end at E17 clear for service and leave the air block above the chest open for the lid.
-
-The amber dot marks the chest servo. It requires a high redstone signal and currently has none. Its allowlist contains only bitumen. After reopening the panel, the filter accepted bitumen and rejected coal, sulfur, tar, pulverized coal and iron.
-
-### Before the first batch
-
-The west drawer sits one block behind and above the chest. Its upper compartment holds one sulfur. The empty lower compartment stays locked. The east drawer is locked and empty. Once both ingots are in use, assign a separate slot to each and confirm that the drawer retains its assignments.
-
-Keep the intake off until then. For the first test, use a small batch and observe the tar and sulfur routes before adding more stock. The Pulverizer still needs automatic input enabled for coal. The servo needs a signal for bitumen. Check the smelter's two outputs separately, since feeding the Transposer and storing the plain ingot compete for the same product.
-
-### Machine settings
-
-The six panels have automatic output enabled and automatic input disabled. The top, bottom and front ports are off. The compass directions below are absolute. Stand in the aisle and face north. West is on the left.
-
-| Station | West | North, behind machine | East |
-| --- | --- | --- | --- |
-| Pulverizer | Input | Secondary output | Primary output |
-| Magma Crucible | Input | Off | All outputs |
-| Both stills | Input | Secondary output | Primary output |
-| Fluid Transposer | Input | Primary output | Input |
-| Induction Smelter | Primary output | Input | Primary output |
-
-Keep the Induction Smelter’s flux lock **off**. With it on, tar and bitumen compete for the same slot. With it off, both slots accept either ingredient. Limit each ingredient to one stack in the smelter.
-
-The [layout file](layout.json) records the panel index for each face. Index 2 on the Crucible means all outputs. On the other machines it means primary output.
-
-### Routing
-
-Keep the two raw materials separate after the intake. Feed coal to the Pulverizer and send bitumen straight to the Induction Smelter. Only pulverized coal may enter the Crucible. It will also melt bitumen into crude oil, which would interrupt this line. Process oil sand or oil shale separately for three bitumen per block.
-
-Pass liquid coal, refined oil and refined fuel east through neighboring machines. Route tar to the smelter. Keep sulfur away from the ingredient slots. Route dark ingots either to storage or west to the Fluid Transposer. The transposer accepts the ingot directly. Send the energized ingots to their own drawer slot.
-
-Six coal yield 600 mB liquid coal. The first still runs three times for 300 mB refined oil, with a 75% chance of one tar each time. The second still runs twice for 200 mB fuel. This supplies two fills. Tar yield varies, so two fills do not guarantee two finished ingots.
-
-Keep the south row free for six machines between two buffers. The lower service lanes in the plan are reserved space. The deck, frame and canopy structure files contain architecture only.
+Keep the south row free for six machines between two buffers. Reserve the lower service lanes for utilities. The deck, frame and canopy structure files contain architecture only.

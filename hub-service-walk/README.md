@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 Apply [Twin Lights](twin-lights/) after this plan. The east guard moves two blocks out and the walk now has three lanes. Leave the west branch open at the middle light.
 
-Three granite steps lead east from Twin Lights to the [Thermal processing room](thermal/). The lit deck and guard are complete. All eight north stations face the aisle. Keep the south row clear.
+Three granite steps lead east from Twin Lights to the [Thermal processing room](thermal/). The lit deck and guard are complete. Feed six coal and two bitumen into the west chest on the north row. Collect energized dark dust at the east end. Keep the south row clear.
 
 The [hall](../me-hub/) service entrance follows the lower gallery. The fourteen new floor tiles run level at −6. Turn west at the middle lamp to reach the workshop feed. The [power layout](../me-hub/power.json) includes overhead mounts and the cable route.
 Leave the new doorway at (4, −5, 6) open. The temporary end rail has been removed and the guarded gallery is accessible. The original gallery opening is at (4, −5, 21).
