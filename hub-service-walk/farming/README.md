@@ -1,5 +1,7 @@
 # Paired farm stations
 
+[Main field irrigation](irrigation.md) · [Collection and storage](collector.md)
+
 [Block coordinates and cable route](pilot.json) · Both sprinklers are running. The wheat station is powered and pushes east into its birch drawer. Both stations work independently of the old hopper cart, which has been recovered.
 
 Start with the west bed. The station is the origin at crop height. North is up and the central aisle is to the right.
