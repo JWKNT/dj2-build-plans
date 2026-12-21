@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" role="img" aria-labelledby="title">
-<title id="title">Mining survey and proposed Oilgravel layout, north up</title>
+<title id="title">Mining survey and installed Oilgravel layout, north up</title>
 <rect width="920" height="510" rx="15" fill="#102436"/>
 <g font-family="system-ui,sans-serif" fill="#f5f6eb">
 <text x="26" y="37" font-size="23" fill="#f5f6eb" text-anchor="start">Core archive</text>
-<text x="468" y="37" font-size="23" fill="#f5f6eb" text-anchor="start">Oilgravel  /  proposed move</text>
+<text x="468" y="37" font-size="23" fill="#f5f6eb" text-anchor="start">Oilgravel  /  installed</text>
 <text x="26" y="60" font-size="14" fill="#abcddd" text-anchor="start">One square per chunk  ·  north up</text>
 <text x="468" y="60" font-size="14" fill="#abcddd" text-anchor="start">One square per block  ·  top view</text>
 <rect x="26" y="82" width="129" height="115" rx="6" fill="#2b465c"/>
@@ -25,7 +25,7 @@
 <rect x="161" y="203" width="129" height="115" rx="6" fill="#dcad50"/>
 <text x="172" y="227" font-size="13" fill="#112334" text-anchor="start">Slot 10</text>
 <text x="172" y="265" font-size="16" fill="#112334" text-anchor="start">Oilgravel</text>
-<text x="172" y="301" font-size="13" fill="#112334" text-anchor="start">Planned</text>
+<text x="172" y="301" font-size="13" fill="#112334" text-anchor="start">Installed</text>
 <rect x="161" y="324" width="129" height="115" rx="6" fill="#ef8f6f"/>
 <text x="172" y="348" font-size="13" fill="#112334" text-anchor="start">Slot 19</text>
 <text x="172" y="386" font-size="16" fill="#112334" text-anchor="start">Iron</text>
@@ -37,7 +37,7 @@
 <rect x="296" y="203" width="129" height="115" rx="6" fill="#6dd5cc"/>
 <text x="307" y="227" font-size="13" fill="#112334" text-anchor="start">Slot 11</text>
 <text x="307" y="265" font-size="16" fill="#112334" text-anchor="start">Coal</text>
-<text x="307" y="301" font-size="13" fill="#112334" text-anchor="start">Installed</text>
+<text x="307" y="301" font-size="13" fill="#112334" text-anchor="start">Parked</text>
 <rect x="296" y="324" width="129" height="115" rx="6" fill="#2b465c"/>
 <text x="307" y="348" font-size="13" fill="#f5f6eb" text-anchor="start">Slot 20</text>
 <text x="307" y="386" font-size="16" fill="#f5f6eb" text-anchor="start">Silt</text>

@@ -1,4 +1,8 @@
-# Iron first · Excavator relocation
+# Excavator relocation
+
+**Current site · [Oilgravel](oilgravel.md)**
+
+The iron and coal layouts below are retained for future moves. The coal drawer and cutoff remain in place, with the motor feed disconnected.
 
 [Block positions and ports](parts.json) · Assembled and tested
 
@@ -54,7 +58,7 @@ A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin 
 
 ## Coal installation
 
-[Nine-chunk core map and Oilgravel relocation plan](oilgravel.md)
+[Nine-chunk core map and Oilgravel controls](oilgravel.md)
 
 [Installed charge cutoff and operating steps](charge-relay.md) · [Signal wire spans](charge-relay.json)
 

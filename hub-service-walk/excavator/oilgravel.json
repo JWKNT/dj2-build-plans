@@ -1,6 +1,6 @@
 {
-  "anchor": "Proposed Oilgravel wheel center",
-  "status": "Survey and relocation plan only. The working wheel is on coal.",
+  "anchor": "Oilgravel wheel center",
+  "status": "Installed. The coal motor feed is disconnected.",
   "axes": [
     "east",
     "up",
@@ -720,7 +720,7 @@
     "seconds": 42,
     "operatorFeet": [
       -4,
-      -3,
+      -2,
       -5
     ],
     "orientation": "Rotate the coal console a quarter turn counterclockwise seen from above, including the two gate faces.",
@@ -729,6 +729,23 @@
       "T",
       "P",
       "I"
+    ],
+    "operatorStep": [
+      -4,
+      -3,
+      -5
+    ],
+    "readChestFrom": [
+      -8,
+      -3,
+      0
     ]
+  },
+  "trial": {
+    "drySecondsIncludingPress": 43.38,
+    "liveSecondsIncludingPress": 43.94,
+    "shale": 13,
+    "gravel": 1,
+    "manualStopReapplied": true
   }
 }
