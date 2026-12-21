@@ -79,7 +79,7 @@ Stand in the center aisle facing north. The machines face south at S8, level −
 | 13 | Fractionating Still II | Input | Secondary output | Primary output |
 | 14 | Fluid Transposer | Input | Primary output | Input |
 | 15 | Induction Smelter | Primary output | Input | Primary output |
-| 16 | Locked birch drawer | Reject plain ingots | Reject loose ingredients | — |
+| 16 | Locked birch drawer | Reject plain ingots | Accept surplus tar | — |
 | 16 upper | Finishing Pulverizer | Off | Input | Off |
 
 Only the coal Pulverizer has automatic input enabled. Enable automatic output on all machines. The finishing mill sends its primary output **down**. Leave other vertical faces and all fronts off.
@@ -92,7 +92,7 @@ The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. 
 2. Set the chest servo to allow only bitumen. Verify it rejects coal, sulfur, tar, pulverized coal and iron. Set redstone control to Ignored. The bridge reports this as `DISABLED`.
 3. Assign sulfur to the upper slot of the locked west drawer. Both the first Pulverizer and the second still send sulfur to this drawer.
 4. Set the smelter flux lock **off**. Fit a Reinforced Filter to the south face of the E15 duct, against the smelter. Set the maximum stock to **16 per item**. Reopen it and verify the limit. Both bitumen and tar must pass. This leaves room for both ingredients.
-5. Keep both east drawer slots locked. Leave the lower slot unassigned. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot travels through the rear ducts to the upper Pulverizer. It costs 2,000 RF to grind.
+5. Keep both east drawer slots locked. Assign the lower slot to tar. The shorter duct route supplies the smelter first. Once its 16-item limit is met, excess tar can take the longer route to the drawer and enter ME. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot travels through the rear ducts to the upper Pulverizer. It costs 2,000 RF to grind.
 6. On a new installation, take the first energized dark dust from the finishing mill. Assign it to the upper east drawer slot. Verify the next piece lands there automatically. The first commissioning batch delivered two pieces, including the sample.
 
 ### ME return

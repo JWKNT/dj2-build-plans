@@ -59,3 +59,9 @@ The isolated crate received three coal and one bitumen after four pulses, then s
 All three emitters and the export bus acquired channels. Changing the signal on each emitter separately triggered the NAND output and restoring the setting cleared it. Three consecutive timer pulses reached the installed export bus at strength 15, seven seconds apart.
 
 With 60 dust in ME, the automatic feed started and then stopped on the dust signal alone. The export bus stayed unpowered for the next 16 seconds. Both fuel signals remained active. After the line cleared, the terminal held **65 dust**. The intake and east return drawer were empty. Five finished pieces reached ME while the sample was out of storage.
+
+A second test withdrew four dust from a stock of 66. The count recovered from 62 to 63 and then 64 in 112 seconds without touching the lever. The four test pieces went back into ME afterward.
+
+## Tar overflow
+
+Keep the upper east drawer locked to dust and the lower drawer locked to tar. Leave the ME import bus unfiltered. During the retrofit the smelter retained its 16 tar and the first still emptied six excess tar into the network. ME increased from 27 to 33 after the sample returned. A further tar arrived during the restart test.

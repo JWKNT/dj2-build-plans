@@ -1317,7 +1317,10 @@
       "installed": true,
       "block": "storagedrawers:basicdrawers@1",
       "wood": "birch",
-      "slots": 2
+      "slots": 2,
+      "locked": true,
+      "upper": "contenttweaker:energized_dark_dust@0",
+      "lower": "thermalfoundation:material@833"
     },
     {
       "at": [
