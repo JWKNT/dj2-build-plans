@@ -1,5 +1,5 @@
 {
-  "status": "Deck, guard and three entrance lanes built. Machine rows and service lines reserved.",
+  "status": "All eight north stations installed. Machine sides configured. External power and item routing pending.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1175,7 +1175,9 @@
         8
       ],
       "front": "south",
-      "role": "Input buffer"
+      "role": "Intake chest",
+      "installed": true,
+      "block": "minecraft:chest@3"
     },
     {
       "at": [
@@ -1184,7 +1186,19 @@
         8
       ],
       "front": "south",
-      "role": "Induction Smelter"
+      "role": "Pulverizer",
+      "installed": true,
+      "block": "thermalexpansion:machine@1",
+      "sides": {
+        "down": 0,
+        "up": 0,
+        "north": 3,
+        "south": 0,
+        "west": 1,
+        "east": 2
+      },
+      "autoInput": false,
+      "autoOutput": true
     },
     {
       "at": [
@@ -1193,7 +1207,19 @@
         8
       ],
       "front": "south",
-      "role": "Pulverizer"
+      "role": "Magma Crucible",
+      "installed": true,
+      "block": "thermalexpansion:machine@6",
+      "sides": {
+        "down": 0,
+        "up": 0,
+        "north": 0,
+        "south": 0,
+        "west": 1,
+        "east": 2
+      },
+      "autoInput": false,
+      "autoOutput": true
     },
     {
       "at": [
@@ -1202,7 +1228,19 @@
         8
       ],
       "front": "south",
-      "role": "Fluid Transposer"
+      "role": "Fractionating Still I",
+      "installed": true,
+      "block": "thermalexpansion:machine@7",
+      "sides": {
+        "down": 0,
+        "up": 0,
+        "north": 3,
+        "south": 0,
+        "west": 1,
+        "east": 2
+      },
+      "autoInput": false,
+      "autoOutput": true
     },
     {
       "at": [
@@ -1211,7 +1249,19 @@
         8
       ],
       "front": "south",
-      "role": "Output buffer"
+      "role": "Fractionating Still II",
+      "installed": true,
+      "block": "thermalexpansion:machine@7",
+      "sides": {
+        "down": 0,
+        "up": 0,
+        "north": 3,
+        "south": 0,
+        "west": 1,
+        "east": 2
+      },
+      "autoInput": false,
+      "autoOutput": true
     },
     {
       "at": [
@@ -1220,7 +1270,19 @@
         8
       ],
       "front": "south",
-      "role": "Fuel buffer"
+      "role": "Fluid Transposer",
+      "installed": true,
+      "block": "thermalexpansion:machine@8",
+      "sides": {
+        "down": 0,
+        "up": 0,
+        "north": 2,
+        "south": 0,
+        "west": 1,
+        "east": 1
+      },
+      "autoInput": false,
+      "autoOutput": true
     },
     {
       "at": [
@@ -1229,7 +1291,20 @@
         8
       ],
       "front": "south",
-      "role": "Fuel treatment reserve"
+      "role": "Induction Smelter",
+      "installed": true,
+      "block": "thermalexpansion:machine@3",
+      "sides": {
+        "down": 0,
+        "up": 0,
+        "north": 1,
+        "south": 0,
+        "west": 2,
+        "east": 2
+      },
+      "autoInput": false,
+      "autoOutput": true,
+      "fluxLock": false
     },
     {
       "at": [
@@ -1238,7 +1313,11 @@
         8
       ],
       "front": "south",
-      "role": "Fuel treatment reserve"
+      "role": "Birch 1×2 drawer",
+      "installed": true,
+      "block": "storagedrawers:basicdrawers@1",
+      "wood": "birch",
+      "slots": 2
     },
     {
       "at": [
@@ -1382,39 +1461,78 @@
   ],
   "recipes": [
     {
+      "machine": "Pulverizer",
+      "inputs": [
+        "minecraft:coal@0"
+      ],
+      "result": "thermalfoundation:material@768",
+      "rf": 2000,
+      "source": "PulverizerManager",
+      "secondary": {
+        "item": "thermalfoundation:material@771",
+        "chance": 0.15
+      }
+    },
+    {
+      "machine": "Magma Crucible",
+      "inputs": [
+        "thermalfoundation:material@768"
+      ],
+      "result": "coal 100 mB",
+      "rf": 4000,
+      "source": "CrucibleManager"
+    },
+    {
+      "machine": "Fractionating Still I",
+      "inputs": [
+        "coal 200 mB"
+      ],
+      "result": "refined_oil 100 mB",
+      "rf": 5000,
+      "source": "RefineryManager",
+      "secondary": {
+        "item": "thermalfoundation:material@833",
+        "chance": 0.75
+      }
+    },
+    {
+      "machine": "Fractionating Still II",
+      "inputs": [
+        "refined_oil 150 mB"
+      ],
+      "result": "refined_fuel 100 mB",
+      "rf": 5000,
+      "source": "RefineryManager",
+      "secondary": {
+        "item": "thermalfoundation:material@771",
+        "chance": 0.5
+      }
+    },
+    {
       "machine": "Induction Smelter",
       "inputs": [
-        "thermalfoundation:material@892",
-        "thermalfoundation:material@833"
+        "thermalfoundation:material@833",
+        "thermalfoundation:material@892"
       ],
       "result": "contenttweaker:dark_ingot",
       "rf": 8000,
       "source": "ModSpecific/ContentTweakerRecipes.zs 332"
     },
     {
-      "machine": "Pulverizer",
-      "inputs": [
-        "contenttweaker:dark_ingot"
-      ],
-      "result": "contenttweaker:dark_dust",
-      "rf": 2000,
-      "source": "Unifying/OreProcessingAdditions.zs 30-45 and 221"
-    },
-    {
       "machine": "Fluid Transposer",
       "inputs": [
-        "contenttweaker:dark_dust",
+        "contenttweaker:dark_ingot",
         "refined_fuel 100 mB"
       ],
-      "result": "contenttweaker:energized_dark_dust",
+      "result": "contenttweaker:energized_dark_ingot",
       "rf": 1000,
-      "source": "ModSpecific/ContentTweakerRecipes.zs 348-349"
+      "source": "ModSpecific/ContentTweakerRecipes.zs 340"
     }
   ],
   "notes": [
     "Use black granite steps up to the west. Keep both Aqua lamps and the relay above the old rail. Do not jump on the threshold.",
     "Keep the west entrance and three lanes toward the XP room clear. Match the central floor motif after any work under the deck.",
-    "Route the north line toward the east. Raise fuel at E12 S6. Turn south into the back of the transposer. Keep item lines off that face. Use covered risers through the deck only after the machines are in place."
+    "Keep the underfloor paths in reserve. Use the north row for coal and bitumen. Restrict the Crucible to pulverized coal. Pass the three fluids east between adjacent machines."
   ],
   "stairs": {
     "id": "undergroundbiomes:igneous_stone_stairs",

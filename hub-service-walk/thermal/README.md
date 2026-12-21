@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Deck, entrance, frame and canopy built** · Two machine rows reserved · Revision 4
+**Deck, entrance, frame and canopy built** · North row installed · Revision 5
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -42,6 +42,41 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 
 ## Processing
 
-The north row faces south. Send the two ingredients to the Induction Smelter, pass the dark ingot to the Pulverizer and feed the dust into the Fluid Transposer. Run refined fuel to its rear from the north. The three operations cost 11,000 RF per dust before upgrades. A bucket of refined fuel makes ten energized dust in the transposer or eight by hand.
+**Leave the intake empty until wiring and routing tests are complete.** All eight positions are on S8, level −6. The fronts face south toward the seven-block aisle.
 
-The south row faces north. Keep the six middle stations flexible, with a buffer at either end. Reserve level −8 for separate item and power lines and −9 for fuel. Keep the deck intact until the machines are available. Open only the covered positions needed for their connections. Test a single recipe before linking additional stations.
+| East | Station | Status | Planned route |
+| --- | --- | --- | --- |
+| 9 | Intake chest | Installed | Coal and bitumen only |
+| 10 | Pulverizer | Installed | Coal to dust, sulfur to byproduct storage |
+| 11 | Magma Crucible | Installed | Pulverized coal to liquid coal |
+| 12 | Fractionating Still I | Installed | Liquid coal to refined oil, tar to the smelter |
+| 13 | Fractionating Still II | Installed | Refined oil to refined fuel, sulfur to storage |
+| 14 | Fluid Transposer | Installed | Dark ingot and 100 mB fuel to energized dark ingot |
+| 15 | Induction Smelter | Installed | One tar plus one bitumen to dark ingot |
+| 16 | Birch 1×2 drawer | Installed | Separate slots for the two ingots |
+
+### Machine settings
+
+The six panels have automatic output enabled and automatic input disabled. The top, bottom and front ports are off. The compass directions below are absolute. Stand in the aisle and face north. West is on the left.
+
+| Station | West | North, behind machine | East |
+| --- | --- | --- | --- |
+| Pulverizer | Input | Secondary output | Primary output |
+| Magma Crucible | Input | Off | All outputs |
+| Both stills | Input | Secondary output | Primary output |
+| Fluid Transposer | Input | Primary output | Input |
+| Induction Smelter | Primary output | Input | Primary output |
+
+Keep the Induction Smelter’s flux lock **off**. With it on, tar and bitumen compete for the same slot. With it off, both slots accept either ingredient. Limit each ingredient to one stack in the smelter.
+
+The [layout file](layout.json) records the panel index for each face. Index 2 on the Crucible means all outputs. On the other machines it means primary output.
+
+### Routing
+
+Keep the two raw materials separate after the intake. Feed coal to the Pulverizer and send bitumen straight to the Induction Smelter. Only pulverized coal may enter the Crucible. It will also melt bitumen into crude oil, which would interrupt this line. Process oil sand or oil shale separately for three bitumen per block.
+
+Pass liquid coal, refined oil and refined fuel east through neighboring machines. Route tar to the smelter. Keep sulfur away from the ingredient slots. Route dark ingots either to storage or west to the Fluid Transposer. The transposer accepts the ingot directly. Send the energized ingots to their own drawer slot.
+
+Six coal yield 600 mB liquid coal. The first still runs three times for 300 mB refined oil, with a 75% chance of one tar each time. The second still runs twice for 200 mB fuel. This supplies two fills. Tar yield varies, so two fills do not guarantee two finished ingots.
+
+Keep the south row free for six machines between two buffers. The lower service lanes in the plan are reserved space. The deck, frame and canopy structure files contain architecture only.
