@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 13
+**Daybreak** · Automatic dust and Farming Station parts · Revision 14
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -120,7 +120,17 @@ Hang five Tyrian blocks under the canopy at level −2 on S8. Use blue at E11, E
 
 ### South row
 
-The **Simple Alloy Smelter** at E10, level −6, S16 faces north into the aisle. Its panel reached 2,000 of 2,000 RF after connection. Use the three input slots for alloy recipes. Keep the north processing line separate.
+The **Alloy Smelter** at E10, level −6, S16 faces north into the aisle. Fit a Double-Layer Capacitor in the upgrade slot. One Steel Ingot and one Silicon produced one Electrical Steel Ingot in **6.2 seconds**, down from 17.1 seconds with a Basic Capacitor. The buffer increased from 100,000 to 300,000 RF. Wait for the machine to charge after changing capacitors.
+
+For the upgrade, let the original Simple Alloy Smelter finish and empty all four slots. Recover it with a pickaxe. Leave the overhead power connection in place. Craft the new machine using the pattern below. The recovered smelter may retain its charge and stay separate from the new one in your inventory.
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Steel Plate | Steel Plate | Steel Plate |
+| Simple Alloy Smelter | Industrial Machine Chassis | Simple Alloy Smelter |
+| Dark Bimetal Gear | Electrical Steel Ingot | Dark Bimetal Gear |
+
+Use the metal press for the plates. For the SAG Mill, replace both smelters in the middle row with Simple SAG Mills.
 
 Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top. Hang an MV Wire Relay from the silver ceiling tile at E10, level −1, S15. Use one insulated MV coil to link the connector to that relay and another to join it to the existing entrance relay. The measured wire paths are in `southPower` in the layout file.
 
@@ -131,8 +141,8 @@ Extend the overhead Basic Universal Cable through E14 along S16 at level −5. A
 | Bay | Machine | Setup | Verified output |
 | --- | --- | --- | --- |
 | E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
-| E13 | Metallurgic Infuser | Keep this infuser for diamond. Full charge of 8,000 FE | Eight Refined Obsidian Dust |
-| E14 | SAG Mill | Basic Capacitor, full charge of 100,000 FE | 12 diamond ore yielded 32 diamonds and one pulverized coal in 91 seconds |
+| E13 | Metallurgic Infuser | Reserve for diamond. Two Speed Upgrades and four Energy Upgrades | Eight Refined Obsidian Dust |
+| E14 | SAG Mill | Double-Layer Capacitor, 300,000 FE capacity | Four blocks of diamond ore yielded 11 diamonds in 11.4 seconds |
 
 At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
 
@@ -140,9 +150,9 @@ At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obs
 
 The [Grains of Infinity station](infinity.md) below ladder B supplies the machine chassis and bimetal gears. Its timer runs independently of the power grid.
 
-The E14 cable connects west to the one over the Infuser. To upgrade the original mill, empty it and recover it with a pickaxe. Put three pressed steel plates across the top of the crafting grid. Place an Industrial Machine Chassis between the two Simple SAG Mills. Put Electrical Steel between two Dark Bimetal Gears on the bottom row. The old mill can retain charge and occupy a separate inventory slot.
+The E14 cable connects west to the one over the Infuser. The [upgrade pattern](#south-row) matches E10. The Osmium Compressor at MEK04 now has the same two speed and four energy upgrades as E13. In timed tests, E13 made four Enriched Alloy and MEK04 made four Refined Glowstone Ingots. Each batch took about 24 seconds. We used the last of the redstone in E13 and left the infusion tank empty for diamond.
 
-For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our 12-ore test left about 32% of one ball and the power buffer filled during the run. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
+For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our earlier Basic Capacitor test yielded 32 diamonds and one pulverized coal from 12 ore in 91 seconds. The next four ore used the same grinding ball, taking it from 32% to 9.3% remaining. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
 
 For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 

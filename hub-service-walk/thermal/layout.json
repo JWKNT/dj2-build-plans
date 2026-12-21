@@ -1,5 +1,5 @@
 {
-  "status": "Online with automatic ME return. Load coal and bitumen at the west chest.",
+  "status": "Online. ME restocks Energized Dark Dust automatically from coal and bitumen. For manual batches, stop the feed before loading the west chest.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1338,10 +1338,23 @@
         16
       ],
       "front": "north",
-      "role": "Simple Alloy Smelter",
+      "role": "Alloy Smelter",
       "installed": true,
-      "block": "enderio:block_simple_alloy_smelter@0",
-      "energyRF": 2000
+      "block": "enderio:block_alloy_smelter@0",
+      "energyRF": 300000,
+      "previousTrial": {
+        "role": "Simple Alloy Smelter",
+        "energyRF": 2000,
+        "testedOutput": "12 Dark Steel Ingots"
+      },
+      "capacitor": "enderio:item_basic_capacitor@1",
+      "basicTrial": {
+        "energyRF": 100000,
+        "reportedSeconds": 17.11
+      },
+      "testedInput": "1 Steel Ingot and 1 Silicon",
+      "testedOutput": "1 Electrical Steel Ingot",
+      "reportedSeconds": 6.2
     },
     {
       "at": [
@@ -1384,9 +1397,13 @@
       "role": "Metallurgic Infuser",
       "installed": true,
       "block": "mekanism:machineblock@8",
-      "energyRF": 8000,
+      "energyRF": 25298,
       "infusion": "Diamond",
-      "testedOutput": "8 Refined Obsidian Dust"
+      "testedOutput": "8 Refined Obsidian Dust",
+      "upgrades": {
+        "speed": 2,
+        "energy": 4
+      }
     },
     {
       "at": [
@@ -1398,22 +1415,22 @@
       "role": "SAG Mill",
       "installed": true,
       "block": "enderio:block_sag_mill@0",
-      "energyFE": 100000,
+      "energyFE": 300000,
       "grindingBallSlot": true,
-      "testedInput": "12 Diamond Ore",
-      "testedOutput": "32 Diamonds and 1 Pulverized Coal",
-      "reportedSeconds": 91,
+      "testedInput": "4 Diamond Ore",
+      "testedOutput": "11 diamonds",
+      "reportedSeconds": 11.4,
       "previousTrial": {
         "role": "Simple SAG Mill",
         "testedInput": "1 Diamond Ore",
         "testedOutput": "2 Diamonds",
         "reportedSeconds": 13
       },
-      "capacitor": "enderio:item_basic_capacitor@0",
+      "capacitor": "enderio:item_basic_capacitor@1",
       "trialBall": {
         "item": "enderio:item_alloy_ball@7",
-        "count": 1,
-        "remainingPermille": 319
+        "startingPermille": 319,
+        "remainingPermille": 93
       },
       "slots": {
         "ore": 0,
@@ -1425,6 +1442,18 @@
           5
         ],
         "capacitor": 6
+      },
+      "basicTrial": {
+        "testedInput": "12 Diamond Ore",
+        "testedOutput": "32 Diamonds and 1 Pulverized Coal",
+        "reportedSeconds": 91,
+        "energyFE": 100000,
+        "trialBall": {
+          "item": "enderio:item_alloy_ball@7",
+          "count": 1,
+          "remainingPermille": 319
+        },
+        "capacitor": "enderio:item_basic_capacitor@0"
       }
     },
     {

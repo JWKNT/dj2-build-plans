@@ -49,6 +49,21 @@ class ThermalRoom(unittest.TestCase):
         self.assertIn((12, -9, 6), services)
         self.assertNotIn((12, -8, 6), services)
 
+    def test_south_machines(self):
+        row = {s['at'][0]: s for s in self.plan['stations'] if s['at'][2] == 16}
+        for x, suffix in [(10, 'alloy_smelter'), (14, 'sag_mill')]:
+            self.assertTrue(row[x]['installed'])
+            self.assertEqual(row[x]['front'], 'north')
+            self.assertEqual(row[x]['block'], f'enderio:block_{suffix}@0')
+            self.assertEqual(row[x]['capacitor'], 'enderio:item_basic_capacitor@1')
+            self.assertTrue(row[x]['previousTrial']['role'].startswith('Simple '))
+            self.assertGreater(row[x]['reportedSeconds'], 0)
+        self.assertLess(row[10]['reportedSeconds'], row[10]['basicTrial']['reportedSeconds'])
+        self.assertEqual(row[14]['trialBall']['startingPermille'], row[14]['basicTrial']['trialBall']['remainingPermille'])
+        self.assertLess(row[14]['trialBall']['remainingPermille'], row[14]['trialBall']['startingPermille'])
+        self.assertEqual(row[13]['upgrades'], dict(speed=2, energy=4))
+        self.assertEqual(row[13]['infusion'], 'Diamond')
+
     def test_north_row(self):
         from xml.etree import ElementTree
         image = ElementTree.parse(self.root / 'thermal/room.svg')
