@@ -756,6 +756,8 @@ Face west with the ladder on your right. The XP bottle drawer is closest to the 
 
 The 32 drawers have 49 different assignments, 45 on the west wall and four on the east. Each drawer has both locks and a void upgrade. The remaining 79 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
 
+The lower west drawers at S13, S14, S16 and S17 each have a Storage Upgrade II alongside the void upgrade. Each slot holds 32 stacks, or 2,048 items for a 64-stack drop. Keep the locks on when servicing them. The glass feed at S15 sits between the two upgraded pairs.
+
 ![East drawers from the center aisle](ninefold-east-drawers.svg)
 
 Face east with the ladder on your left. At S20, height −121, the left column holds Bewitchment ectoplasm over potatoes. The right column holds sulfur over raw porkchops.
@@ -772,6 +774,10 @@ Face west to read this chart. The two hearts share the right column at S18. The 
 | 17 | −120 | Basalz Rod | Pulverized Obsidian | Blitz Rod | Niter |
 | 17 | −121 | Inferium Essence | Torch | Terran Shards | Ender Shards |
 | 16 | −120 | Cobweb | Ender Crystal | Locked spare | Raw chicken |
+| 16 | −121 | Carrot | Slimeball | Solidified XP | Iron ingot |
+| 15 | −121 | Glowstone dust | Stick | Sugar | Glass bottle |
+| 14 | −121 | Gunpowder | Ender pearl | Spider eye | Redstone |
+| 13 | −121 | Rotten flesh | Arrow | Bone | String |
 
 Use base Inferium Essence (variant 0) and the loose Red Heart from Baubley Heart Canisters. Check the ME terminal after assigning a new sample. The storage bus allows withdrawals, so players can use items from the farm while the filters keep their slot assignments.
 

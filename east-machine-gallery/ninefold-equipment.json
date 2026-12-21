@@ -1084,6 +1084,13 @@
     "drawer_bank": {
       "locked": 32,
       "void_upgrades": 32,
+      "capacity_upgrades": {
+        "item": "Storage Upgrade II",
+        "multiplier": 4,
+        "slots_per_drawer": 4,
+        "stacks_per_slot": 32,
+        "positions": [[77, -121, 13], [77, -121, 14], [77, -121, 16], [77, -121, 17]]
+      },
       "templates": [
         [
           77,

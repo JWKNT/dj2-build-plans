@@ -38,3 +38,15 @@ class DrawerMap(unittest.TestCase):
         assigned = [r for r in seen.values() if r != "-"]
         self.assertEqual(len(assigned), len(set(assigned)))
         self.assertEqual(len(assigned), 49)
+
+    def test_capacity(self):
+        bank = read('ninefold-equipment.json')['settings']['drawer_bank']
+        extra = bank['capacity_upgrades']
+        self.assertEqual(extra['item'], 'Storage Upgrade II')
+        self.assertEqual(extra['positions'], [[77, -121, z] for z in (13,14,16,17)])
+        self.assertEqual(extra['stacks_per_slot'], 8 * extra['multiplier'])
+        self.assertEqual(extra['stacks_per_slot'] * 64, 2048)
+        self.assertEqual(bank['void_upgrades'], bank['locked'])
+        samples = {tuple(t[:3]):t[3] for t in bank['templates']}
+        for q in extra['positions']:
+            self.assertEqual(len(samples[tuple(q)]), extra['slots_per_drawer'])
