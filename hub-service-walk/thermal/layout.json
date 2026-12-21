@@ -1987,5 +1987,93 @@
         null
       ]
     }
+  },
+  "signboard": {
+    "backing": [
+      {
+        "at": [
+          11,
+          -2,
+          8
+        ],
+        "block": "chisel:tyrian@11"
+      },
+      {
+        "at": [
+          12,
+          -2,
+          8
+        ],
+        "block": "chisel:tyrian@15"
+      },
+      {
+        "at": [
+          13,
+          -2,
+          8
+        ],
+        "block": "chisel:tyrian@11"
+      },
+      {
+        "at": [
+          14,
+          -2,
+          8
+        ],
+        "block": "chisel:tyrian@15"
+      },
+      {
+        "at": [
+          15,
+          -2,
+          8
+        ],
+        "block": "chisel:tyrian@11"
+      }
+    ],
+    "signs": [
+      {
+        "at": [
+          11,
+          -2,
+          9
+        ],
+        "face": "south",
+        "lines": [
+          "WEST / IN",
+          "- - - + - - -",
+          "Coal + Bitumen",
+          "No oil blocks"
+        ]
+      },
+      {
+        "at": [
+          13,
+          -2,
+          9
+        ],
+        "face": "south",
+        "lines": [
+          "DAYBREAK",
+          "- - - + - - -",
+          "Intake off",
+          "Keep empty"
+        ]
+      },
+      {
+        "at": [
+          15,
+          -2,
+          9
+        ],
+        "face": "south",
+        "lines": [
+          "EAST / OUT",
+          "- - - + - - -",
+          "Dark Ingot",
+          "Energized Dark"
+        ]
+      }
+    ]
   }
 }

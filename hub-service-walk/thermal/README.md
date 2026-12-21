@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Deck, entrance, frame and canopy built** · North row powered · Revision 6
+**Deck, entrance, frame and canopy built** · North row powered · Revision 7
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -54,6 +54,17 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 | 14 | Fluid Transposer | Installed | Dark ingot and 100 mB fuel to energized dark ingot |
 | 15 | Induction Smelter | Installed | One tar plus one bitumen to dark ingot |
 | 16 | Birch 1×2 drawer | Installed | Separate slots for the two ingots |
+
+### Aisle signs
+
+Hang the five Tyrian blocks from the canopy at level −2 on S8. Use blue at E11, E13 and E15, with silver between them. Mount the three oak signs on the south faces at S9. An existing wire runs through the level below, so keep the space under the signs open.
+
+| West · E11 | Center · E13 | East · E15 |
+| --- | --- | --- |
+| Coal + Bitumen | Intake off | Dark Ingot |
+| No oil blocks | Keep empty | Energized Dark |
+
+Change the center sign when the line goes into service. The exact sign text and backing blocks are in the [layout file](layout.json).
 
 ### Power and service access
 

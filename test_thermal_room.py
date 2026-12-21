@@ -117,3 +117,21 @@ class ThermalRoom(unittest.TestCase):
         self.assertTrue(line['byproducts']['locked'] and line['output']['locked'])
         self.assertEqual(line['output']['at'], self.plan['stations'][7]['at'])
         self.assertEqual(line['output']['slots'], [None, None])
+
+    def test_aisle_signs(self):
+        row = self.plan['signboard']
+        backing = row['backing']
+        signs = row['signs']
+        roof = json.loads((self.root / 'thermal/canopy.json').read_text())
+        supports = {tuple(r[:3]) for r in roof['blocks']}
+        self.assertEqual([b['at'] for b in backing], [[x, -2, 8] for x in range(11, 16)])
+        for panel in backing:
+            x, h, z = panel['at']
+            self.assertIn((x, h + 1, z), supports)
+            self.assertEqual(panel['block'], self.plan['colors']['B' if x % 2 else 'S'])
+        self.assertEqual([s['at'] for s in signs], [[x, -2, 9] for x in (11, 13, 15)])
+        for sign in signs:
+            self.assertEqual(sign['face'], 'south')
+            self.assertEqual(len(sign['lines']), 4)
+            self.assertTrue(all(len(line) <= 15 for line in sign['lines']))
+        self.assertEqual(signs[1]['lines'][-2:], ['Intake off', 'Keep empty'])
