@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and powered alloy smelting · Revision 9
+**Daybreak** · Automatic dust, alloy smelting and soul binding · Revision 10
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -50,7 +50,7 @@ Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB ref
 
 The upper Pulverizer at E16 normally ignores redstone. To collect ingots, wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running.
 
-The test batch of 24 coal and 8 bitumen supplied eight ingots. The six dust already in storage stayed in the drawer. Tar yields vary across batches.
+The test batch of 24 coal and 8 bitumen supplied eight ingots. The six dust already in storage stayed in the drawer. A second test with 48 coal and 16 bitumen delivered 16 ingots. We restored automatic dust production after each run. Tar yields vary across batches.
 
 ### Checking the intermediate ingots
 
@@ -102,7 +102,9 @@ The **Simple Alloy Smelter** at E10, level −6, S16 faces north into the aisle.
 
 Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top. Hang an MV Wire Relay from the silver ceiling tile at E10, level −1, S15. Use one insulated MV coil to link the connector to that relay and another to join it to the existing entrance relay. The measured wire paths are in `southPower` in the layout file.
 
-Reserve E11–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
+The **Soul Binder** at E11, level −6, S16 faces north beside the smelter. Extend the cable one block east across the top of the binder at level −5. Leave the downward connection on Normal. Fit a Basic Capacitor in the upgrade slot. The panel reached 100,000 of 100,000 RF.
+
+Reserve E12–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
 ### Organic dyes for a Soul Machine Chassis
 
@@ -118,3 +120,17 @@ Pulverize 16 Nether Quartz and 4 lapis in the upper foundry. Both yield one powd
 
 * **Industrial Dye Blend** uses Crushed Lapis in the top left and bottom right corners. Fill the other two corners with Organic Green Dye.
 * **Soul Attuned Dye Blend** uses Organic Brown Dye in all four corners.
+
+
+### Farming Station parts
+
+Use the south smelter for Dark Steel. The pack lists 20,000 RF per ingot here and 204,800 RF per ingot in the Arc Furnace. Both take one Energized Dark Ingot, one Steel Ingot and one Refined Obsidian Ingot. The Osmium Compressor makes the Refined Obsidian.
+
+For two Simple Machine Chassis, use two Machine Frames, eight Grains of Infinity and eight Energized Dark Ingots. Place the frame in the center with ingots in the corners and grains on the edges. Craft twice. Upgrade each chassis separately.
+
+| Output | Center | Four corners | Four edges |
+| --- | --- | --- | --- |
+| Industrial Machine Chassis | Simple Machine Chassis | Dark Steel | Industrial Dye Blend |
+| Soul Machine Chassis | Industrial Machine Chassis | Soularium | Soul Attuned Dye Blend |
+
+Keep one Soul Machine Chassis for the Slice'N'Splice and one for the Farming Station. The Soul Binder accepts a Z-Logic Controller and a Soul Vial containing a zombie for the Frank'N'Zombie recipe. It needs four levels of experience and a full basic charge.
