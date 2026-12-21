@@ -18,6 +18,25 @@ The disconnected test returned to idle in 43.38 seconds including the button pre
 
 The energy cube fell from 94,860,886 to 93,853,907 FE over a 58-second interval around that run. The reading includes other machines. At 1,024 FE per tick the wheel alone has a nominal cost of 860,160 FE for 840 ticks.
 
+## Shale processing
+
+[Installed blocks, faces, filter and trial readings](shale.json)
+
+The west chest now feeds a Pulverizer on the mining deck. The chest may look empty while the wheel is running. Check the drawers before assuming the machine stalled. From the west, look east at the following row.
+
+| South offset | Equipment at east −6, level −3 | Setting |
+| --- | --- | --- |
+| 0 | Single drawer | Gravel only |
+| 1 | Split drawer | Bitumen above flint, 1,024 of each |
+| 2 | Pulverizer | Input above, both outputs north, auto-output on |
+| 3 | Fluxduct | Rise to level −1 and place the downward-facing MV connector at level 0 |
+
+Keep all three drawer slots locked. The chest servo ignores redstone and sends up to eight items at a time. The filter above the Pulverizer admits only oil shale. We tested gravel alone, then gravel together with shale. The gravel bypassed the mill both times.
+
+With the timer set to 840 ticks, the wheel stopped after 42.3 seconds. The operator re-engaged the manual stop. **17 shale and 2 gravel** yielded **51 bitumen and 13 flint**, plus the two gravel. We carried this batch of bitumen to ME. Allow time for the mill to finish before counting products.
+
+The energy cube dropped 956,589 FE during the run. Just before the start, other loads drew about 2,200 FE per second. Subtracting that baseline puts the extra load near 864,000 FE. One minute after the stop, the cube was still discharging. Check the charge trend before scheduling another run.
+
 ## Reading the archive
 
 Stand facing north with the core chest open. The first three columns of its top three rows are a map. Each step is one chunk. Oilgravel is in the middle. Slot 18 is the southwest Coralium sample, confirmed by the drill operator. The 38,400 ore estimates were recorded when the samples were taken. Later excavation has already drawn down the iron and coal deposits.

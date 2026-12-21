@@ -1,0 +1,176 @@
+{
+  "anchor": "Oilgravel wheel center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "installed": [
+    [
+      -6,
+      -3,
+      0,
+      "gravel"
+    ],
+    [
+      -6,
+      -3,
+      1,
+      "products"
+    ],
+    [
+      -6,
+      -3,
+      2,
+      "mill"
+    ],
+    [
+      -6,
+      -3,
+      3,
+      "power"
+    ],
+    [
+      -6,
+      -2,
+      3,
+      "power"
+    ],
+    [
+      -6,
+      -1,
+      3,
+      "power"
+    ],
+    [
+      -6,
+      0,
+      3,
+      "connector"
+    ],
+    [
+      -6,
+      -2,
+      0,
+      "items"
+    ],
+    [
+      -6,
+      -1,
+      0,
+      "items"
+    ],
+    [
+      -6,
+      0,
+      0,
+      "items"
+    ],
+    [
+      -6,
+      -2,
+      1,
+      "items"
+    ],
+    [
+      -6,
+      -2,
+      2,
+      "items"
+    ]
+  ],
+  "blocks": {
+    "gravel": "storagedrawers:basicdrawers@0",
+    "products": "storagedrawers:basicdrawers@1",
+    "mill": "thermalexpansion:machine@1",
+    "power": "thermaldynamics:duct_0@0",
+    "connector": "immersiveengineering:connector@2",
+    "items": "thermaldynamics:duct_32@0"
+  },
+  "faces": {
+    "gravel": "west",
+    "products": "west",
+    "mill": "west",
+    "connector": "down"
+  },
+  "connections": {
+    "servo": {
+      "at": [
+        -6,
+        0,
+        0
+      ],
+      "face": "east",
+      "redstone": "ignored",
+      "stack": 8,
+      "filter": []
+    },
+    "filter": {
+      "at": [
+        -6,
+        -2,
+        2
+      ],
+      "face": "down",
+      "allow": [
+        "thermalfoundation:ore_fluid@1"
+      ]
+    },
+    "mvWire": [
+      [
+        -6,
+        0,
+        3
+      ],
+      [
+        -6,
+        1,
+        5
+      ]
+    ],
+    "sourceChest": [
+      -5,
+      0,
+      0
+    ]
+  },
+  "pulverizer": {
+    "up": "input",
+    "north": "both outputs",
+    "east": "off",
+    "south": "off",
+    "down": "off",
+    "autoOutput": true
+  },
+  "drawers": {
+    "gravel": [
+      "minecraft:gravel@0"
+    ],
+    "products": [
+      "thermalfoundation:material@892",
+      "minecraft:flint@0"
+    ],
+    "locked": true,
+    "capacityPerProduct": 1024
+  },
+  "trial": {
+    "shale": 17,
+    "gravel": 2,
+    "bitumen": 51,
+    "flint": 13,
+    "power": {
+      "ticks": 840,
+      "observedSeconds": 42.3,
+      "manualStopRestored": true,
+      "capacity": 108000000,
+      "units": "FE",
+      "start": 89537082,
+      "finish": 88580493,
+      "fall": 956589,
+      "idleLossPerSecond": 2219,
+      "estimatedAdditionalLoad": 864109,
+      "expectedDriveLoad": 860160,
+      "oneMinuteLater": 88406276
+    }
+  }
+}
