@@ -23,6 +23,27 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(p['remove'], [[34, 0, -7, 'chisel:tyrian@13']])
         self.assertEqual(p['preserve'], [[x, 0, -6, 'mekanism:transmitter@0'] for x in range(32, 39)])
 
+    def test_steel_branch(self):
+        plan = json.loads((DIR / 'ore-return.json').read_text())
+        bank = json.loads((DIR / 'equipment.json').read_text())
+        branch = plan['steelBranch']
+        self.assertIn(branch['source'], plan['route'])
+        path = [branch['source'], *branch['route']]
+        self.assertEqual(len(set(map(tuple, path))), len(path))
+        for a, b in zip(path, path[1:]):
+            self.assertEqual(sum(abs(x-y) for x, y in zip(a, b)), 1)
+        self.assertEqual([p for p in path if p[1] == 0], branch['floorReplacements'])
+        self.assertFalse(set(map(tuple, path[1:])) & set(map(tuple, plan['route'])))
+        bus = branch['end']
+        self.assertEqual(bus['at'], path[-1])
+        self.assertEqual(bus['part'], plan['end']['part'])
+        self.assertEqual(bus['face'], 'up')
+        x, h, z = path[-1]
+        self.assertEqual(bus['drawer'], [x, h+1, z])
+        drawer, = (m for m in bank['installed'] if m['position'] == bus['drawer'])
+        self.assertTrue(drawer['item_locked'])
+        self.assertEqual(bus['filter'], [drawer['reserved_for']])
+
     def test_covers(self):
         p = json.loads((DIR / 'ore-return.json').read_text())
         covers = {tuple(q[:3]): q[3] for q in p['covers']}

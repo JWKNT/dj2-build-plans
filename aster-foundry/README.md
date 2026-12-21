@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 12
+**Built** · House lead · Revision 13
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -27,7 +27,7 @@ Three silver plates hang below the first lantern at east 30. They leave five cle
 
 The graphite rail continues along the landing. Keep both south lamps, the north lamp at east 27 and the silver markers at 26. The silver center of the road stays clear.
 
-Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using an older plan, skip all three graphite tiles under the steel row at east offsets 32 through 34.
+Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using the architectural shell, skip the five floor tiles at east 30–34, south 6. The first two carry the steel return. The last three carry power.
 
 The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.
 
@@ -103,7 +103,7 @@ Face the ingot emblem from the main road. The **carbon crate at 36** sits immedi
 1. Check the gauges, work slots and drawer capacity. For a fresh batch, start with both carbon tanks empty and room for eight steel.
 2. Place **two compressed carbon in one stack** in the front crate. Make them by enriching two coal. The servo takes compressed carbon only. Leave loose coal out.
 3. Put **eight iron ingots** in the adjacent hopper. Keep west ejection enabled on all three machines.
-4. Check the return drawer for eight more ingots. If iron is already queued, count it toward the batch. A partly filled tank can carry carbon into the next run.
+4. Check the ME terminal for eight more steel ingots. If the network is offline, check the drawer. If iron is already queued, count it toward the batch. A partly filled tank can carry carbon into the next run.
 
 ### Carbon feed
 
@@ -127,7 +127,11 @@ Both infusers accept material from the east and send output west. The smelter no
 
 ### Steel return
 
-The smelter at (32, 1, 6) turned eight dust into eight ingots. All eight went directly west into the compacting drawer at (31, 1, 6). The drawer is locked to steel. Its block, ingot and nugget counts are three views of the same stock. Anyone can take steel from the front.
+The smelter at (32, 1, 6) turned eight dust into eight ingots. All eight went directly west into the compacting drawer at (31, 1, 6). The drawer is locked to steel. Its block, ingot and nugget counts are three views of the same stock. Take steel from ME. The drawer buffers output if the network is offline.
+
+The [steel branch](ore-return.json) starts on the ore return at (30, −1, 4). Run Fluix glass cable two blocks south, then up beneath the pillar. Turn east into the block under the drawer. Fit an upward-facing ME Import Bus and filter it to **Steel Ingot** before connecting the branch. An empty filter can pull steel blocks first.
+
+During testing, the drawer emptied from 119 ingots to zero in about 40 seconds. A separate item placed in the ore return crate reached ME in under eight seconds.
 
 Keep west output enabled on all three machines. No item conduit is needed between them or at the drawer.
 
