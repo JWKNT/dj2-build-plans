@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Energized dark dust online** · Revision 8
+**Daybreak** · Automatic dust and powered alloy smelting · Revision 9
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -46,6 +46,12 @@ Put **6 coal and 2 bitumen** in the west chest. Collect energized dark dust from
 
 Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB refined oil. Two runs of the second give 200 mB refined fuel, enough for two fills. Each first-stage run has a 75% chance of yielding tar, so the number of finished pieces varies. Leftover fuel, ingots or tar can carry over between runs.
 
+### Taking ingots
+
+The upper Pulverizer at E16 normally ignores redstone. To collect ingots, wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running.
+
+The test batch of 24 coal and 8 bitumen supplied eight ingots. The six dust already in storage stayed in the drawer. Tar yields vary across batches.
+
 ### North row
 
 Stand in the center aisle facing north. The machines face south at S8, level −6. The final Pulverizer sits one level higher. Use the [layout file](layout.json) for all six port indices and both power spans.
@@ -84,4 +90,10 @@ Hang five Tyrian blocks under the canopy at level −2 on S8. Use blue at E11, E
 | Coal + Bitumen | 6 Coal | Energized |
 | No oil blocks | + 2 Bitumen | Dark Dust |
 
-Keep the south row free for six machines between two buffers. Reserve the lower service lanes for utilities. The deck, frame and canopy structure files contain architecture only.
+### South row
+
+The **Simple Alloy Smelter** at E10, level −6, S16 faces north into the aisle. Its panel reached 2,000 of 2,000 RF after connection. Use the three input slots for alloy recipes. Keep the north processing line separate.
+
+Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top. Hang an MV Wire Relay from the silver ceiling tile at E10, level −1, S15. Use one insulated MV coil to link the connector to that relay and another to join it to the existing entrance relay. The measured wire paths are in `southPower` in the layout file.
+
+Reserve E11–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.

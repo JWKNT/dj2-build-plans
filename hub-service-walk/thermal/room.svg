@@ -221,7 +221,7 @@
 <text x="130" y="652" font-size="14" fill="#ffbd5a" font-weight="700" text-anchor="middle">IN</text>
 <rect x="153" y="625" width="42" height="42" rx="4" fill="#b2cad6"/>
 <rect x="155" y="627" width="38" height="38" rx="8" fill="#122331"/>
-<text x="174" y="652" font-size="18" fill="#ffbd5a" font-weight="700" text-anchor="middle">1</text>
+<text x="174" y="652" font-size="18" fill="#6de4dd" font-weight="700" text-anchor="middle">A</text>
 <rect x="197" y="625" width="42" height="42" rx="4" fill="#b2cad6"/>
 <rect x="199" y="627" width="38" height="38" rx="8" fill="#122331"/>
 <text x="218" y="652" font-size="18" fill="#ffbd5a" font-weight="700" text-anchor="middle">2</text>
@@ -324,7 +324,7 @@
 <text x="596" y="341" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">IS   Induction Smelter</text>
 <text x="596" y="369" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Dust mill above the east drawer</text>
 <text x="596" y="440" font-size="23" fill="#ffbd5a" font-weight="700" text-anchor="start">02    South bank</text>
-<text x="596" y="477" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Six flexible machines between two buffers.</text>
+<text x="596" y="477" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">A    Simple Alloy Smelter at E10.</text>
 <text x="596" y="505" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Both rows face the seven-block aisle.</text>
 <text x="596" y="563" font-size="23" fill="#6de4dd" font-weight="700" text-anchor="start">03    Entrance</text>
 <text x="596" y="600" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Three lanes descend one block from</text>
