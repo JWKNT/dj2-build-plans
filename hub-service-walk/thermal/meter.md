@@ -62,6 +62,12 @@ With 60 dust in ME, the automatic feed started and then stopped on the dust sign
 
 A second test withdrew four dust from a stock of 66. The count recovered from 62 to 63 and then 64 in 112 seconds without touching the lever. The four test pieces went back into ME afterward.
 
+### Refilling both stocks
+
+We took all eight ingots from the [reserve drawer](README.md#taking-ingots) and confirmed it remained locked at zero. We then took 14 dust from a stock of 65. Without touching the feed or the redstone tabs, we saw ME stock rise through 53, 57 and 62 to 65 within 16 minutes. The drawer held eight ingots again. The finishing mill was empty and set to Ignored. Bitumen fell from 87 to 65, matching 14 dust and eight ingots.
+
+If the drawer was empty, check it before troubleshooting a slow start. It takes the first eight ingots. With a full drawer, the next ingot goes to the mill.
+
 ## Tar overflow
 
 Keep the upper east drawer locked to dust and the lower drawer locked to tar. Leave the ME import bus unfiltered. During the retrofit the smelter retained its 16 tar and the first still emptied six excess tar into the network. ME increased from 27 to 33 after the sample returned. A further tar arrived during the restart test.

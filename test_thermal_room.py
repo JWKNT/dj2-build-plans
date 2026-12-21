@@ -137,6 +137,12 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(trial['coal'], trial['bitumen'] * 3)
         self.assertEqual(trial['toMill'], 1)
         self.assertEqual(trial['restored'], mill['redstone'])
+        auto = reserve['automaticTest']
+        self.assertFalse(auto['manualFeed'])
+        self.assertEqual(auto['dustReadings'][-1], auto['dustBeforeWithdrawal'])
+        self.assertEqual(auto['endIngots'], valve['maxPerItem'])
+        self.assertEqual(auto['bitumenBefore'] - auto['bitumenAfter'],
+                         auto['dustTaken'] + auto['endIngots'] - auto['startIngots'])
 
     def test_aisle_signs(self):
         row = self.plan['signboard']

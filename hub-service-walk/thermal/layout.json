@@ -2081,6 +2081,21 @@
         "end": 8,
         "toMill": 1,
         "restored": "DISABLED"
+      },
+      "automaticTest": {
+        "startIngots": 0,
+        "endIngots": 8,
+        "dustBeforeWithdrawal": 65,
+        "dustTaken": 14,
+        "dustReadings": [
+          53,
+          57,
+          62,
+          65
+        ],
+        "bitumenBefore": 87,
+        "bitumenAfter": 65,
+        "manualFeed": false
       }
     }
   },
