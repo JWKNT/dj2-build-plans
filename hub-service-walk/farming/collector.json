@@ -1,5 +1,5 @@
 {
-  "stage": "Installed. Keep the carts running through the trial.",
+  "stage": "Isolated from export. Dedicated east return planned. Keep the cart running.",
   "origin": "Northwest corner of the main aubergine field at crop height",
   "axes": [
     "east",
@@ -57,6 +57,14 @@
         3
       ],
       "id": "minecraft:sandstone@0"
+    },
+    {
+      "at": [
+        9,
+        -4,
+        0
+      ],
+      "id": "storagedrawers:basicdrawers@0"
     }
   ],
   "place": [
@@ -67,7 +75,7 @@
         3
       ],
       "id": "mob_grinding_utils:absorption_hopper@0",
-      "itemOutput": "north",
+      "itemOutput": "east",
       "upgrades": {
         "mob_grinding_utils:absorption_upgrade@0": 5
       },
@@ -76,6 +84,30 @@
         0,
         4
       ]
+    },
+    {
+      "at": [
+        9,
+        -4,
+        1
+      ],
+      "id": "storagedrawers:trim@0"
+    },
+    {
+      "at": [
+        9,
+        -4,
+        2
+      ],
+      "id": "storagedrawers:trim@0"
+    },
+    {
+      "at": [
+        9,
+        -4,
+        3
+      ],
+      "id": "storagedrawers:controllerslave@0"
     }
   ],
   "targetBlocks": [
@@ -95,5 +127,13 @@
     "projectred-core:resource_item@103": 20,
     "contenttweaker:mobgrindium_ingot@0": 20,
     "minecraft:ender_pearl@0": 20
+  },
+  "isolate": {
+    "duct": [
+      8,
+      -4,
+      2
+    ],
+    "face": "south"
   }
 }

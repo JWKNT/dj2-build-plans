@@ -7,13 +7,20 @@ class HarvestCollection(TestCase):
     def setUp(self):
         path = Path(__file__).parent / "hub-service-walk/farming/collector.json"
         self.plan = json.loads(path.read_text())
-        self.hopper, = self.plan["place"]
+        self.hopper = self.plan["place"][0]
 
     def test_outlet_and_mount(self):
         parts = {tuple(p["at"]): p["id"] for p in self.plan["preserve"]}
         x, y, z = self.hopper["at"]
         self.assertNotIn((x, y, z), parts)
-        self.assertEqual(self.hopper["itemOutput"], "north")
+        self.assertEqual(self.hopper["itemOutput"], "east")
+        self.assertEqual(self.plan["isolate"], {"duct": [x, y, z-1], "face": "south"})
+        bridge = {tuple(p["at"]): p["id"] for p in self.plan["place"][1:]}
+        self.assertEqual(bridge[x+1,y,z], "storagedrawers:controllerslave@0")
+        for i in (1, 2):
+            self.assertEqual(bridge[x+1,y,z-i], "storagedrawers:trim@0")
+        self.assertEqual(parts[x+1,y,z-3], "storagedrawers:basicdrawers@0")
+        self.assertFalse(set(parts).intersection(bridge))
         self.assertEqual(parts[x, y+1, z], "minecraft:sandstone@0")
         for dz in (1, 2):
             self.assertEqual(parts[x, y, z-dz], "thermaldynamics:duct_32@0")
