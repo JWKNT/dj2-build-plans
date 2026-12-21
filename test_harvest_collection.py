@@ -18,7 +18,7 @@ class HarvestCollection(TestCase):
         bridge = {tuple(p["at"]): p["id"] for p in self.plan["place"][1:]}
         self.assertEqual(bridge[x+1,y,z], "storagedrawers:controllerslave@0")
         for i in (1, 2):
-            self.assertEqual(bridge[x+1,y,z-i], "storagedrawers:trim@0")
+            self.assertEqual(bridge[x+1,y,z-i], "storagedrawers:customtrim@0")
         self.assertEqual(parts[x+1,y,z-3], "storagedrawers:basicdrawers@0")
         self.assertFalse(set(parts).intersection(bridge))
         self.assertEqual(parts[x, y+1, z], "minecraft:sandstone@0")
@@ -44,3 +44,14 @@ class HarvestCollection(TestCase):
             "contenttweaker:mobgrindium_ingot@0": 20,
             "minecraft:ender_pearl@0": 20,
         })
+
+    def test_pair(self):
+        path = Path(__file__).parent / "hub-service-walk/farming/east.json"
+        east = json.loads(path.read_text())
+        pos = east["installed"]
+        self.assertEqual(pos["birch 1x2 facing west"], [-1, 0, 0])
+        self.assertEqual(east["station"]["west"], "PUSH")
+        crops = set(map(tuple, east["crops"]))
+        self.assertEqual(len(crops), 18)
+        self.assertFalse(crops.intersection(map(tuple, pos.values())))
+        self.assertLessEqual(max(abs(n) for p in crops for n in p), east["station"]["radius"])

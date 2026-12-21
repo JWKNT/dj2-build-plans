@@ -1,0 +1,176 @@
+{
+  "anchor": "East Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "offsetFromWheat": [
+    9,
+    0,
+    0
+  ],
+  "installed": {
+    "Farming Station": [
+      0,
+      0,
+      0
+    ],
+    "Basic Universal Cable": [
+      0,
+      1,
+      0
+    ],
+    "MV connector": [
+      0,
+      2,
+      0
+    ],
+    "birch 1x2 facing west": [
+      -1,
+      0,
+      0
+    ],
+    "reservoir": [
+      0,
+      0,
+      1
+    ],
+    "lamp": [
+      1,
+      0,
+      1
+    ],
+    "sprinkler feed": [
+      -1,
+      0,
+      1
+    ],
+    "sprinkler": [
+      -1,
+      1,
+      1
+    ],
+    "south wall": [
+      0,
+      0,
+      2
+    ]
+  },
+  "crops": [
+    [
+      -1,
+      0,
+      -2
+    ],
+    [
+      0,
+      0,
+      -2
+    ],
+    [
+      1,
+      0,
+      -2
+    ],
+    [
+      2,
+      0,
+      -2
+    ],
+    [
+      -1,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      2,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      -1,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      3
+    ]
+  ],
+  "station": {
+    "capacitor": "Basic",
+    "tool": "Unbreakable Flint-Paper Mattock",
+    "seedStartPerQuadrant": 4,
+    "radius": 3,
+    "west": "PUSH"
+  },
+  "proposedWire": [
+    [
+      -6,
+      3,
+      -1
+    ],
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "proposedExtraCrop": [
+    -1,
+    0,
+    -3
+  ]
+}

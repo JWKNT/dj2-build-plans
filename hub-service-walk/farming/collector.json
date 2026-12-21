@@ -1,5 +1,5 @@
 {
-  "stage": "Isolated from export. Dedicated east return planned. Keep the cart running.",
+  "stage": "Isolated from export. East return verified. Keep the cart running.",
   "origin": "Northwest corner of the main aubergine field at crop height",
   "axes": [
     "east",
@@ -91,7 +91,7 @@
         -4,
         1
       ],
-      "id": "storagedrawers:trim@0"
+      "id": "storagedrawers:customtrim@0"
     },
     {
       "at": [
@@ -99,7 +99,7 @@
         -4,
         2
       ],
-      "id": "storagedrawers:trim@0"
+      "id": "storagedrawers:customtrim@0"
     },
     {
       "at": [

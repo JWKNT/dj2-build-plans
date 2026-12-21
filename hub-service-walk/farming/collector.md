@@ -1,6 +1,6 @@
 # Main field collector
 
-[Block positions and settings](collector.json) · Dedicated return planned
+[Block positions and settings](collector.json) · East return verified
 
 **Keep the south arm of the export duct disconnected.** At the drawer controller the servo pulls items out. A hopper connected to that duct received 960 Dewgonia and 64 seeds from storage. The south arm is now disconnected. The sorter remains connected below.
 
@@ -17,7 +17,7 @@ South 0      C   D
       3      H > A
 ```
 
-Preserve the controller **C**, drawer **D** and the two export ducts **|**. Mount the Absorption Hopper **H** under sandstone. Place two matching pieces of Storage Drawers trim **T** from the back of the drawer to a Controller Access Point **A**. Direct items east into the access point. Confirm the crops return to the correct drawers and that no traffic enters the hopper from the servo.
+Preserve the controller **C**, drawer **D** and the two export ducts **|**. Mount the Absorption Hopper **H** under sandstone. Place two pieces of Framed Trim **T** from the back of the drawer to a Controller Access Point **A**. Direct items east into the access point. The first test emptied all 16 hopper slots. The Dewgonia drawer rose from 1,169 to its capacity of 2,048. Seeds rose from 2,023 to 2,048. Both drawers void overflow. The aubergine drawer rose from 49 to 101 during the same interval.
 
 ## Pickup test
 

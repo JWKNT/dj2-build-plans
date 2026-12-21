@@ -1,4 +1,4 @@
-# Wheat pilot
+# Paired farm stations
 
 [Block coordinates and cable route](pilot.json) · Both sprinklers are running. The wheat station is powered and pushes east into its birch drawer. The cart routes are still intact.
 
@@ -24,6 +24,10 @@ Start with the west bed. The station is the origin at crop height. North is up a
 | S | Sprinkler feed with sprinkler above |
 | # | Existing clay wall |
 | . | Outside the work or unchanged |
+
+## East station
+
+[East station plan](east.json) · The second Farming Station is nine blocks east of the first. The birch drawer faces west across the same aisle. Both stations have unbreakable flint and paper mattocks, Basic Capacitors and four seeds per quadrant. The east drawer is set to Push from the station. Confirm the last insulated MV span and measure aubergine harvest and regrowth before retiring any shared collection hardware.
 
 ## Live checks
 
