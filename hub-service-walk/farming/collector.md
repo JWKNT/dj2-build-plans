@@ -1,8 +1,14 @@
 # Main field collection trial
 
-[Relative block positions and settings](collector.json) · Proposed
+[Relative block positions and settings](collector.json) · Installed and under test
 
 The 16 × 15 bed uses Roots water soil. The soil can harvest ripe plants. A collector underneath can take the drops without using crop space. The two smaller beds use ordinary farmland and need their own planting tools.
+
+## Live checks
+
+The hopper reports a 17 × 17 × 17 pickup volume after reopening. It covers the entire bed, reaches one block east of the crops and extends one row beyond both short edges. The north side exports items. The other five sides are closed.
+
+The shared drawer bank also receives Dewgonia. Its drawer reached 2,048 items and the new hopper started accumulating the excess. Keep both cart routes intact while testing the return line. Check that the backlog drains before extending collection to the next beds.
 
 ## Feed to storage
 
