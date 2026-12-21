@@ -30,6 +30,10 @@ The center opening looks east across seven columns, S9–15. Keep three clear bl
 
 Before the canopy went in, the 105 walking positions measured 10–14 block light. The 22 exposed upper faces measured 10–14.
 
+### Access below Daybreak
+
+The [service deck](meter.md#service-deck) is installed below the north row. Use the hatch next to the east return. The intake still accepts manual batches.
+
 ## Canopy
 
 ![Daybreak ceiling plan viewed from above, with lamp positions and block counts](canopy.svg)

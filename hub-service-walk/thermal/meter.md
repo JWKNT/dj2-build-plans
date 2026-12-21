@@ -2,6 +2,16 @@
 
 [Block positions, gate settings and filters](meter.json) · Survey complete. Awaiting a live test. Use the [west chest](README.md#daybreak) for now.
 
+## Service deck
+
+[Installed blocks](service.json) · [Java 1.12.2 structure](service.nbt)
+
+Open the hatch beside the east return at E17, level −7, S10. Approach from the west. The five ladder rungs and the top half of the trapdoor all face west. Close the hatch after crossing. Leave the landing immediately west of the ladder clear on both floors.
+
+The service deck starts at E8, level −13, S6. Its 11 × 6 floor uses 53 graphite Tyrian panels, 12 Neon lights and one silver landing tile. The silver tile came from the hatch opening. Four graphite posts, 25 iron bars and the ladder wall enclose the edge. The 35 open walking positions measured 12–14 block light before cabling.
+
+Apply the structure after the main floor. It replaces the single silver tile at the hatch. The structure omits air and carries no machines or live settings. The cable and gate layout below remains a proposal until the feed passes the bench check.
+
 ## From the service side
 
 Connect to the storage network at the dust import cable. The 20 new Fluix cable positions stay in one chunk. The export bus needs one channel and the three level emitters need three more. Confirm four free channels upstream before opening the floor. Keep the chest accessible from the central aisle. Fit matching Tyrian facades where visible.
