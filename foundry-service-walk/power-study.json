@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Three insulated spans installed. Both underfloor runs reached full charge without machines attached. Test each machine under load before moving production.",
+  "status": "Original survey. Replace the first span with the two links and capacitor in east-buffer.json. Keep the ore and steel branches.",
   "existing_relay": [
     7,
     -3,
@@ -26,7 +26,7 @@
       ],
       "straight_length": 15.843,
       "modeled_clearance": 0.678,
-      "status": "installed",
+      "status": "Removed. Leave open to keep the two circuits separate.",
       "observed_clearance": 0.702,
       "occupied_between_endpoints": [
         [
@@ -479,7 +479,7 @@
     "S",
     "S"
   ],
-  "model": "Scale a measured insulated span to each new length. Check the centerline with sag adjusted by ±6%. Clearance is the minimum gap on a separating axis from the two blocks of headroom, with 6% extra sag. Confirm the actual curves after installation.",
+  "model": "Scale a measured insulated span to each new length. Check the centerline with sag adjusted by \u00b16%. Clearance is the minimum gap on a separating axis from the two blocks of headroom, with 6% extra sag. Confirm the actual curves after installation.",
   "installed_relay": [
     20,
     -2,

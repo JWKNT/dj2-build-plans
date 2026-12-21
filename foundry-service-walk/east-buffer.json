@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "anchor": "Center floor tile under the main controller in Aster Hall",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "parts": [
+    {
+      "at": [
+        16,
+        -1,
+        3
+      ],
+      "block": "chisel:tyrian@13",
+      "role": "Graphite hanger"
+    },
+    {
+      "at": [
+        16,
+        -2,
+        3
+      ],
+      "block": "immersiveengineering:metal_device0@0",
+      "role": "LV capacitor",
+      "west": "input",
+      "east": "output",
+      "maxInput": 4096,
+      "maxOutput": 4096,
+      "units": "RF/t"
+    },
+    {
+      "at": [
+        15,
+        -2,
+        3
+      ],
+      "block": "immersiveengineering:connector@2",
+      "role": "MV connector",
+      "mountedOn": "west face of capacitor"
+    },
+    {
+      "at": [
+        17,
+        -2,
+        3
+      ],
+      "block": "immersiveengineering:connector@2",
+      "role": "MV connector",
+      "mountedOn": "east face of capacitor"
+    }
+  ],
+  "omitDirect": [
+    [
+      7,
+      -3,
+      12
+    ],
+    [
+      20,
+      -2,
+      3
+    ]
+  ],
+  "links": [
+    {
+      "start": [
+        7,
+        -3,
+        12
+      ],
+      "end": [
+        15,
+        -2,
+        3
+      ],
+      "coil": "immersiveengineering:wirecoil@7",
+      "length": 12.083,
+      "role": "input"
+    },
+    {
+      "start": [
+        17,
+        -2,
+        3
+      ],
+      "end": [
+        20,
+        -2,
+        3
+      ],
+      "coil": "immersiveengineering:wirecoil@7",
+      "length": 3.0,
+      "role": "output"
+    }
+  ],
+  "preserve": [
+    [
+      [
+        7,
+        -3,
+        12
+      ],
+      [
+        7,
+        -1,
+        6
+      ]
+    ],
+    [
+      [
+        7,
+        -3,
+        12
+      ],
+      [
+        10,
+        -2,
+        9
+      ]
+    ],
+    [
+      [
+        20,
+        -2,
+        3
+      ],
+      [
+        31,
+        -2,
+        -7
+      ]
+    ],
+    [
+      [
+        20,
+        -2,
+        3
+      ],
+      [
+        31,
+        -2,
+        7
+      ]
+    ]
+  ]
+}

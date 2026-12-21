@@ -1,6 +1,6 @@
 # Foundry Service Walk
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -16,11 +16,26 @@ The [Bindery](bindery/) opens off the east rail two blocks north of the junction
 
 Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. The opening is clear. Leave the floor in place and close the ladder hatch after use.
 The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.
-Keep the three-wide east cable route clear. Two graphite blocks hang beneath the east road at east 19, south 2. A silver arm turns out over the rail at east 20. The MV relay hangs at (20, −2, 3) beneath the outer silver block. An insulated span runs from the existing branch at (7, −3, 12). Two more reach the MV connectors on the ore and steel banks. The [power study](power-study.json) marks the cells crossed by each wire. All three clear the two blocks of walking space by at least 0.70 blocks. The structure file contains only the walk. Preserve the connected relay and its supports. Check the site and test both new feeds separately before moving working machines.
+Keep the three-wide east cable route clear. Two graphite blocks hang beneath the east road at east 19, south 2. A silver arm turns out over the rail at east 20. The MV relay hangs at (20, −2, 3) beneath the outer silver block. Two insulated leads reach the ore and steel banks from the arm. The [original study](power-study.json) locates these branches. The revised feeder below replaces its first span.
 
-## Power and access
+![Separate input and output on the capacitor between the hall and the two machine banks](east-buffer.svg)
 
-![Cable routes above the walk and planned machine inputs](power.svg)
+## East feeder
+
+Use the [buffer layout](east-buffer.json) for the first span. The original power study shows the old direct connection for reference. Keep the two outgoing lines to ore and steel. Leave the storage and Daybreak feeds on the hall relay.
+
+From the service walk, look up at E16 S3. The graphite hanger sits at level −1. The capacitor and both connectors sit one block lower, leaving three air blocks above the floor. Check the hammer settings before attaching the connectors. West takes input and east supplies output. Leave the other faces clear of powered equipment.
+
+1. Run insulated MV from the hall relay at (7, −3, 12) to the west connector at (15, −2, 3).
+2. Check that the ME terminal lists items and that the input wire holds.
+3. Run a second insulated MV wire from the east connector at (17, −2, 3) to the silver arm at (20, −2, 3).
+4. Check the press return and the ore machines under load. The two sides share a 100,000 RF reserve. Input and output are each limited to 4,096 RF/t in this pack.
+
+Keep the direct hall-to-arm span disconnected. It bypasses the capacitor.
+
+## Machine connections
+
+![Legacy survey of the two machine inputs. Use the new feeder for the hall connection.](power.svg)
 
 ## East approach
 
