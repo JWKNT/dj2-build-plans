@@ -52,11 +52,11 @@ The first timed run of about 40 seconds sent **9 iron, 3 nickel and 1 tin** to t
 
 A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin ore. All 91 went to ME. The energy cube read 105.8 million of 108 million FE after the run and was recharging. Keep the lever powered between batches.
 
-## Coal site plan
+## Coal installation
 
-[All 68 blocks rotated for the north output](north.json) · The live survey found clear space for all 68 parts, the three service blocks and the temporary supports. The iron drawer stands on a matching three-block stone post.
+[All 68 blocks rotated for the north output](north.json) · All 68 parts moved from the iron site. The north-facing drive and wheel formed on the first hammer strike. The iron drawer stands on a matching three-block stone post.
 
-The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The planned span measures 15.65 blocks between centers. Verify the path before cutting the iron feed.
+The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The insulated MV span measures 15.65 blocks between centers. It uses the existing relay.
 
 | Part | East | Up | South | Face |
 |---|---:|---:|---:|---|
@@ -67,4 +67,13 @@ The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emer
 
 Start with an empty chest and the lever powered. Check the floor, reserve and output after a short trial. Use the press hall Crusher for its four-coal recipe. Feed it from the north-facing hopper on the south side. Collect from the chest two blocks below that hopper. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
 
-The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. Floor lighting ranged from level 8 upward before construction. Check the lighting again after assembly. Ten of the twelve dirt supports are in place. Fit the two high supports from the wheel scaffold, then remove all temporary blocks before forming the machine.
+The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. Floor lighting ranged from level 8 upward before construction. Check the lighting again after assembly. The two high supports went in from the wheel scaffold. All twelve temporary dirt blocks came back out before forming the machine. The final check found no dark walking spots inside the survey.
+
+
+The first 40-second run delivered **11 coal ore, 1 diamond ore and 1 emerald ore** to the chest. The lever stopped the wheel. There were no loose drops. None of the eleven floor blocks under the wheel changed.
+
+## Power checks
+
+The last iron batch produced 49 iron, 17 nickel and 14 tin ore in about 182 seconds. The cube fell from 103.29 to 99.38 million FE, then fell another 0.09 million over the next minute. The machine was off during that last minute. Watch the reserve after each run as well as during it.
+
+The diesel line needs equal volumes of plant oil and ethanol. Four aubergine seeds in the Squeezer yield 560 mB of plant oil. Seven aubergines in the Fermenter yield 560 mB of ethanol. That makes 1,120 mB of biodiesel. If plant oil is already full, check the fruit feed first.
