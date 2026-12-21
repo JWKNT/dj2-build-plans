@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 11,
+  "revision": 12,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic. North machine survey supersedes the former manual smelter layout. Use ore-recipes.json for intake. Keep both bottom feeds clear. Confirm item transfer settings before batch loading.",
+  "status": "The front crate takes compressed carbon in pairs. Load iron through the adjacent hopper. The ore line stays separate from the four standalone Thermal machines.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -217,7 +217,7 @@
       35,
       1,
       -6,
-      "clear"
+      "manual compactor"
     ],
     [
       35,
@@ -241,7 +241,7 @@
       35,
       2,
       7,
-      "upper conduit"
+      "carbon transfer"
     ],
     [
       35,
@@ -265,19 +265,19 @@
       36,
       1,
       -6,
-      "clear"
+      "manual induction smelter"
     ],
     [
       36,
       1,
       6,
-      "carbon buffer"
+      "compressed carbon intake"
     ],
     [
       36,
       1,
       7,
-      "rear power and distribution"
+      "carbon transfer"
     ],
     [
       36,
@@ -289,7 +289,7 @@
       36,
       2,
       7,
-      "upper conduit"
+      "carbon transfer"
     ],
     [
       36,
@@ -313,7 +313,7 @@
       37,
       1,
       -6,
-      "clear"
+      "manual sawmill"
     ],
     [
       37,
@@ -361,7 +361,7 @@
       38,
       1,
       -6,
-      "spare smelter"
+      "manual pulverizer"
     ],
     [
       38,
@@ -682,49 +682,333 @@
     },
     {
       "position": [
+        31,
+        1,
+        -7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "purpose": "itemduct",
+      "access": [
+        31,
+        1,
+        -8
+      ],
+      "servo": {
+        "face": "south",
+        "redstone": "ignored",
+        "filter": "Verify in the panel before using. Hand-sort ores at the crate."
+      }
+    },
+    {
+      "position": [
+        32,
+        1,
+        -7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "purpose": "itemduct",
+      "access": [
+        32,
+        1,
+        -8
+      ]
+    },
+    {
+      "position": [
+        35,
+        1,
+        -6
+      ],
+      "name": "Compactor",
+      "item": "thermalexpansion:machine@5",
+      "purpose": "manual compactor",
+      "access": [
+        35,
+        1,
+        -4
+      ],
+      "power": [
+        35,
+        0,
+        -6
+      ]
+    },
+    {
+      "position": [
+        36,
+        1,
+        -6
+      ],
+      "name": "Induction Smelter",
+      "item": "thermalexpansion:machine@3",
+      "purpose": "manual induction smelter",
+      "access": [
+        36,
+        1,
+        -4
+      ],
+      "power": [
+        36,
+        0,
+        -6
+      ]
+    },
+    {
+      "position": [
+        37,
+        1,
+        -6
+      ],
+      "name": "Sawmill",
+      "item": "thermalexpansion:machine@2",
+      "purpose": "manual sawmill",
+      "access": [
+        37,
+        1,
+        -4
+      ],
+      "power": [
+        37,
+        0,
+        -6
+      ]
+    },
+    {
+      "position": [
         38,
         1,
         -6
       ],
-      "name": "Spare Energized Smelter",
-      "item": "mekanism:machineblock@10",
-      "purpose": "spare energized smelter",
+      "name": "Pulverizer",
+      "item": "thermalexpansion:machine@1",
+      "purpose": "manual pulverizer",
       "access": [
         38,
         1,
         -4
+      ],
+      "power": [
+        38,
+        0,
+        -6
       ]
     },
     {
       "position": [
-        31,
+        36,
         1,
-        -7
+        6
+      ],
+      "name": "Wooden Storage Crate",
+      "item": "immersiveengineering:wooden_device0@0",
+      "purpose": "compressed carbon intake",
+      "access": [
+        36,
+        1,
+        4
+      ],
+      "load_test": {
+        "mekanism:compressedcarbon@0": 2,
+        "input_empty_after": true,
+        "carbon_before": [
+          0,
+          0
+        ],
+        "carbon_after": [
+          0,
+          0
+        ],
+        "gauge_order": [
+          34,
+          33
+        ],
+        "running_sample": [
+          80,
+          70
+        ],
+        "iron_before": 63,
+        "iron_after": 55,
+        "enriched_before": 1,
+        "enriched_after": 1,
+        "steel_returned": 8
+      }
+    },
+    {
+      "position": [
+        36,
+        1,
+        7
       ],
       "name": "Itemduct",
       "item": "thermaldynamics:duct_32@0",
-      "purpose": "itemduct",
+      "purpose": "carbon transfer",
       "access": [
-        31,
+        36,
         1,
-        -8
+        9
+      ],
+      "servo": {
+        "item": "thermaldynamics:servo@0",
+        "face": "north",
+        "redstone": "ignored",
+        "allow": [
+          "mekanism:compressedcarbon@0"
+        ],
+        "access": [
+          37,
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "position": [
+        36,
+        2,
+        7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "purpose": "carbon transfer",
+      "access": [
+        36,
+        1,
+        9
       ]
     },
     {
       "position": [
-        32,
-        1,
-        -7
+        35,
+        2,
+        7
       ],
       "name": "Itemduct",
       "item": "thermaldynamics:duct_32@0",
-      "purpose": "itemduct",
+      "purpose": "carbon transfer",
       "access": [
-        32,
+        35,
         1,
-        -8
+        9
       ]
     }
   ],
-  "press_feed": "../heavy-machinery/press-power.json"
+  "press_feed": "../heavy-machinery/press-power.json",
+  "trim": [
+    {
+      "position": [
+        38,
+        1,
+        6
+      ],
+      "item": "chisel:tyrian@11"
+    },
+    {
+      "position": [
+        37,
+        1,
+        6
+      ],
+      "item": "chisel:tyrian@11"
+    },
+    {
+      "position": [
+        36,
+        2,
+        5
+      ],
+      "item": "minecraft:wall_sign@2",
+      "text": [
+        "CARBON / IN",
+        "- - - + - - -",
+        "2 compressed",
+        "in one stack"
+      ]
+    },
+    {
+      "position": [
+        35,
+        2,
+        5
+      ],
+      "item": "minecraft:wall_sign@2",
+      "text": [
+        "IRON / IN",
+        "- - - + - - -",
+        "8 iron ingots",
+        "Hopper below"
+      ]
+    },
+    {
+      "position": [
+        31,
+        2,
+        5
+      ],
+      "item": "minecraft:wall_sign@2",
+      "text": [
+        "STEEL / OUT",
+        "- - - + - - -",
+        "8 ingots",
+        "per batch"
+      ]
+    },
+    {
+      "position": [
+        31,
+        2,
+        -5
+      ],
+      "item": "minecraft:wall_sign@3",
+      "text": [
+        "ORE / IN",
+        "- - - + - - -",
+        "Sort by hand",
+        "No quartz"
+      ]
+    },
+    {
+      "position": [
+        34,
+        2,
+        -5
+      ],
+      "item": "minecraft:wall_sign@3",
+      "text": [
+        "INGOTS / OUT",
+        "- - - + - - -",
+        "Ore line",
+        "Return crate"
+      ]
+    },
+    {
+      "position": [
+        35,
+        2,
+        -5
+      ],
+      "item": "minecraft:wall_sign@3",
+      "text": [
+        "MANUAL / 1-2",
+        "- - - + - - -",
+        "1 Gear press",
+        "2 Induction"
+      ]
+    },
+    {
+      "position": [
+        38,
+        2,
+        -5
+      ],
+      "item": "minecraft:wall_sign@3",
+      "text": [
+        "MANUAL / 3-4",
+        "- - - + - - -",
+        "3 Sawmill",
+        "4 Pulverizer"
+      ]
+    }
+  ]
 }

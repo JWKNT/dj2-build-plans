@@ -121,7 +121,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Hub vault](hub-vault/) | 1 | Built. Six stepped roof panels over Aster Hall with a removable center. | The center floor tile under the future main controller |
 | [Aster north landing](aster-north-landing/) | 2 | Built. Three rows and both short rails at the north gate. | The center floor tile under the future main controller |
 | [Hub drawer gallery](hub-drawer-gallery/) | 3 | In progress. Stone arches, eight drawer panels and a seven-wide aisle. | The center floor tile under the future main controller |
-| [Aster foundry](aster-foundry/) | 11 | Built. A stepped skylight spans the powered banks. An iron hopper feeds the two infusers, smelter and steel drawer. | The center floor tile under the future main controller |
+| [Aster foundry](aster-foundry/) | 12 | Built. A stepped skylight spans the powered banks. Front inputs feed the steel line. Four manual Thermal stations share the north bank. | The center floor tile under the future main controller |
 | [Foundry service walk](foundry-service-walk/) | 1 | Built. Guarded lower walk with access beneath both machine banks. | The center floor tile under the future main controller |
 | [Studio skylight](studio-skylight/) | 4 | Built. Four level entrances framed in prismarine and gold. | The center of the five by five opening over the former casting bay, six blocks above the center seared floor tile |
 | [Dining lanterns](dining-lanterns/) | 1 | Built. Twin glazed roof lanterns above the birch table. | the center section of the five-block dining table, at tabletop block height |

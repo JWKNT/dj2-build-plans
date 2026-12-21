@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 11
+**Built** · House lead · Revision 12
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -12,10 +12,10 @@ The [Demon Bath](demon-bath/) replaces one north rail tile at east 43, between t
 
 **Crossing update** · Apply the [Lantern Crossing](../hub-east-link/lantern-crossing/) over the original shell at east 17–22. Its outer rails replace the narrower approach shown below. Keep the old floor.
 
-**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the [ore line](#north-bank) powered through the floor at east 32 and 33, north 6. The return at east 34 sits on graphite.
+**Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Preserve the [north bank](#north-bank) cable from east 32 through 38 at floor level. It runs under the return crate to the four Thermal stations.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Gold plates mark the machine doors.
-The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.
+The [equipment layout](equipment.json) includes two banks, the ducts behind them and a separate trim list. Load both steel inputs from the road. Keep the north ore line separate from the four manual stations.
 The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.
 See the [temporary guards](../me-hub/gates.json) and [completed work](progress.json). The structure contains the architectural shell. Equipment and temporary edge protection are separate.
 
@@ -35,13 +35,13 @@ The two lantern arches now share a stepped frame. Leave the four by three openin
 
 The silver surface continues from the landing to the [press and furnace hall](../heavy-machinery/). All 128 former cyan shell positions use silver Tyrian. Keep both lamps at east 44 and the road between them clear. The seven temporary rail blocks there moved when the new hall opened.
 
-Both lantern arches span the road. The [equipment list](equipment.json) records 16 installed positions across both banks. Preserve the machine supports, floor connections and bit details.
+Both lantern arches span the road. The [equipment list](equipment.json) records 23 installed positions, seven signs and two removable panels across both banks. Preserve the machine supports, floor connections and bit details.
 
 ## North bank
 
-![Ore intake, two itemducts, chamber, smelter, return and spare](north-bank.svg)
+![Ore intake, two itemducts, chamber, smelter, return and four manual Thermal machines](north-bank.svg)
 
-Face the crystal from the center road. The four blocks on the left are the **intake at 31, enrichment chamber at 32, smelter at 33 and return crate at 34**. Two itemducts run behind the first pair. Leave the spare smelter at 38 separate. Keep the three spaces between it and the return clear for service.
+Face the crystal from the center road. The four blocks on the left are the **intake at 31, enrichment chamber at 32, smelter at 33 and return crate at 34**. Two itemducts run behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
 
 **Sort by hand at the intake.** The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
 
@@ -55,25 +55,26 @@ Keep nether quartz out unless you want quartz glass. Redstone, lapis, emerald, b
 
 A basic servo holds three filter entries. The five tiers hold 3, 6, 9, 12 and 15 respectively. Match metadata on Thermal ores. For six entries, make a Hardened Servo with three pressed Invar plates, one red alloy ingot and two glass. Arrange the top row as plate, alloy, plate and the bottom row as glass, plate, glass.
 
-The survey confirms the positions above the floor. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The [power map](routing-study.json) and shell include the new cable route. Leave the supports beneath the north bank untouched.
+The rear servo at 31 extracts on its south face and ignores redstone. The duct at 32 connects to the chamber. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The [power map](routing-study.json) and shell include the new cable route. Leave the supports beneath the north bank untouched.
 
 ## Steel bank
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)
 
-Stand on the main road facing south. The iron hopper is on your left and the steel return is on your right. The coal intake shown farther left is planned. The drawing uses the same offsets as the [machine list](equipment.json). Each batch of eight uses two compressed carbon, one for each infusion stage. Make them from two coal at the west enrichment chamber until the local one is running.
+Face the ingot emblem from the main road. The **carbon crate at 36** sits immediately left of the **iron hopper at 35**. The **steel drawer at 31** is on the far right. Read the matching signs above those three positions. The two blue Tyrian panels at 37 and 38 cover future machine bays. Keep the space behind them open for servo access.
 
 ### Run a batch
 
-1. Check both infusers are empty. Walk around either end of the steel bank. Put **two compressed carbon in a single stack** in the double chest at the back. Wait for the pair to drain.
-2. Put eight iron ingots in the west-facing hopper at east 35, immediately left of the first infuser. Keep the west outputs on.
-3. Collect eight steel ingots from the drawer at east 31. The line takes about two minutes. A full test batch traveled from the hopper through all three machines and into the drawer. Both carbon tanks ended empty.
+1. Check the gauges, work slots and drawer capacity. For a fresh batch, start with both carbon tanks empty and room for eight steel.
+2. Place **two compressed carbon in one stack** in the front crate. Make them by enriching two coal. The servo takes compressed carbon only. Leave loose coal out.
+3. Put **eight iron ingots** in the adjacent hopper. Keep west ejection enabled on all three machines.
+4. Check the return drawer for eight more ingots. If iron is already queued, count it toward the batch. A partly filled tank can carry carbon into the next run.
 
 ### Carbon feed
 
-The chest straddles two north-facing hoppers at east 33 and 34, south 7. Each hopper feeds the rear **Infuse** port of one machine. Leave the two blocks above the lid clear. The chest faces south toward the maintenance walk.
+A basic servo on the north face of the lower itemduct extracts from the crate. It ignores redstone and allows only compressed carbon. The duct rises behind the crate, turns west and enters the double chest above two north-facing hoppers. Keep both lids clear. Each hopper feeds one rear **Infuse** port. The shared chest remains accessible from the service walk at 33 and 34.
 
-In the test, both hoppers drew from the same stack. Each infuser received 80 units, enough for eight iron. If the machines already contain carbon, check both gauges before refilling. A single item can go to either machine.
+The front crate test resumed a stalled line with 63 iron and one enriched iron. Two compressed carbon supplied both machines. The drawer gained eight ingots, both tanks emptied and 55 iron plus one enriched iron remained. The smelter finished empty.
 
 ### Iron intake
 
@@ -81,7 +82,7 @@ Use the hopper from the front aisle. Its outlet faces west into the east input o
 
 ### First infusion batch
 
-The first infuser at (34, 1, 6) passed a manual batch test. The west enrichment chamber made one compressed carbon from one coal. That supplied 80 units for eight iron ingots. Each cycle used 10 units and produced one enriched iron. After the eighth cycle the tank was empty and power had returned to full. All four slots were empty after collection.
+The first infuser at (34, 1, 6) passed a manual batch test. An enrichment chamber made one compressed carbon from one coal. That supplied 80 units for eight iron ingots. Each cycle used 10 units and produced one enriched iron. After the eighth cycle the tank was empty and power had returned to full. All four slots were empty after collection.
 
 ### Second infusion batch
 
@@ -119,17 +120,17 @@ The two illuminated overhangs and their silver front edges are installed. Keep t
 
 ## Underfloor power
 
-Follow the [service walk](../foundry-service-walk/) to the north branch. The MV connector at east 31, north 7 sits two blocks below floor level. The five Basic Universal Cables form one continuous line.
+Follow the [service walk](../foundry-service-walk/) to the north branch. The MV connector at east 31, north 7 sits two blocks below floor level. The ten Basic Universal Cables form one continuous line.
 
 | Height from floor | North offset | East offsets | Function |
 | --- | --- | --- | --- |
 | −1 | 7 | 31 | Inlet above the connector |
 | −1 | 6 | 31, 32 | Turn south and run east |
-| 0 | 6 | 32, 33 | Feed the chamber and smelter from below |
+| 0 | 6 | 32–38 | Feed the chamber and smelter, bridge the return and power the four manual machines |
 
-Keep the cable at 33 connected sideways to 32. There is air below 33. Leave the graphite tile under the return crate at 34 and under the spare at 38. Preserve the two itemducts one block behind the intake and chamber.
+Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the two itemducts one block behind the intake and chamber.
 
-The steel bank retains eleven cables including its inlet and three floor connections. Leave the rear carbon chest and hoppers accessible. Keep the future carbon feed separate from the iron hopper.
+The steel bank retains eleven cables including its inlet and three floor connections. Leave the rear carbon chest and hoppers accessible. Keep the carbon feed separate from the iron hopper.
 
 ## Room to expand
 
@@ -144,7 +145,7 @@ Keep five layers beneath the road available for utilities and access. Separate t
 1. **landing** (66) Fan out from five tiles to nine. Set the two pairs of hazard plates flush with the shoulders.
 2. **cheeks** (16) Cap both flared edges with short runs of silver, lamps and graphite.
 3. **road** (144) Lay the center and two adjacent lanes first. Widen in pairs. Keep a temporary rail at each exposed end.
-4. **bays** (162) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
+4. **bays** (157) Extend two six-deep platforms. Light the two rear aisles and leave the end returns clear.
 5. **rail** (53) Keep the end lamps at east 44. Leave the seven lanes between them open to Heavy Machinery.
 6. **portal** (56) Build the four side frames. Pass behind either end post to reach the service aisle.
 7. **fascia** (32) Frame the eight machine faces on each side, leaving the bottom opening free for equipment.
@@ -158,7 +159,7 @@ Keep five layers beneath the road available for utilities and access. Separate t
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| E | `chisel:tyrian` | 13 | variation=13 | 294 |
+| E | `chisel:tyrian` | 13 | variation=13 | 289 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 77 |
 | S | `chisel:tyrian` | 15 | variation=15 | 327 |
 | Y | `chisel:factory` | 6 | variation=6 | 12 |

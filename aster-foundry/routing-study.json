@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "North power and rear ducts surveyed from above and below. Keep all five cable positions clear of shell blocks.",
+  "status": "Preserve ten north cables and eleven south cables. Keep the two independent itemduct runs behind their own banks.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -81,6 +81,31 @@
             33,
             0,
             -6
+          ],
+          [
+            34,
+            0,
+            -6
+          ],
+          [
+            35,
+            0,
+            -6
+          ],
+          [
+            36,
+            0,
+            -6
+          ],
+          [
+            37,
+            0,
+            -6
+          ],
+          [
+            38,
+            0,
+            -6
           ]
         ],
         "bottom_inputs": [
@@ -93,9 +118,29 @@
             33,
             0,
             -6
+          ],
+          [
+            35,
+            0,
+            -6
+          ],
+          [
+            36,
+            0,
+            -6
+          ],
+          [
+            37,
+            0,
+            -6
+          ],
+          [
+            38,
+            0,
+            -6
           ]
         ],
-        "connection_check": "The feed turns up under the chamber and east through floor level to the smelter. The return sits on graphite.",
+        "connection_check": "A continuous line runs from 32 to 38 at floor height. Cable under the return at 34 bridges the ore machines and four independent Thermal stations.",
         "machines": [
           {
             "position": [
@@ -125,6 +170,86 @@
               33,
               1,
               -4
+            ]
+          },
+          {
+            "position": [
+              35,
+              1,
+              -6
+            ],
+            "name": "Compactor",
+            "item": "thermalexpansion:machine@5",
+            "purpose": "manual compactor",
+            "access": [
+              35,
+              1,
+              -4
+            ],
+            "power": [
+              35,
+              0,
+              -6
+            ]
+          },
+          {
+            "position": [
+              36,
+              1,
+              -6
+            ],
+            "name": "Induction Smelter",
+            "item": "thermalexpansion:machine@3",
+            "purpose": "manual induction smelter",
+            "access": [
+              36,
+              1,
+              -4
+            ],
+            "power": [
+              36,
+              0,
+              -6
+            ]
+          },
+          {
+            "position": [
+              37,
+              1,
+              -6
+            ],
+            "name": "Sawmill",
+            "item": "thermalexpansion:machine@2",
+            "purpose": "manual sawmill",
+            "access": [
+              37,
+              1,
+              -4
+            ],
+            "power": [
+              37,
+              0,
+              -6
+            ]
+          },
+          {
+            "position": [
+              38,
+              1,
+              -6
+            ],
+            "name": "Pulverizer",
+            "item": "thermalexpansion:machine@1",
+            "purpose": "manual pulverizer",
+            "access": [
+              38,
+              1,
+              -4
+            ],
+            "power": [
+              38,
+              0,
+              -6
             ]
           }
         ]
@@ -484,7 +609,7 @@
             34,
             33
           ],
-          "status": "Put two compressed carbon together in the rear chest and eight iron in the front hopper. Both infusers and the steel return are automatic.",
+          "status": "Put two compressed carbon in one stack in the crate at 36. Load eight iron in the hopper at 35.",
           "observed_ports": {
             "32": {
               "down": "Energy",
@@ -564,6 +689,58 @@
             ],
             "chest_empty": true,
             "infusers_recharged": true
+          },
+          "carbon_route": [
+            [
+              36,
+              1,
+              6
+            ],
+            [
+              36,
+              1,
+              7
+            ],
+            [
+              36,
+              2,
+              7
+            ],
+            [
+              35,
+              2,
+              7
+            ],
+            [
+              34,
+              2,
+              7
+            ]
+          ],
+          "front_test": {
+            "mekanism:compressedcarbon@0": 2,
+            "input_empty_after": true,
+            "carbon_before": [
+              0,
+              0
+            ],
+            "carbon_after": [
+              0,
+              0
+            ],
+            "gauge_order": [
+              34,
+              33
+            ],
+            "running_sample": [
+              80,
+              70
+            ],
+            "iron_before": 63,
+            "iron_after": 55,
+            "enriched_before": 1,
+            "enriched_after": 1,
+            "steel_returned": 8
           }
         },
         "iron_hopper": {
@@ -664,7 +841,7 @@
         ]
       },
       "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor.",
-      "future_feed": "Reserve a path to the double chest. Deliver carbon as pairs. Test the transfer before using a continuous source."
+      "future_feed": "The front crate accepts compressed carbon. The two removable panels to its east reserve space for local enrichment."
     }
   }
 }

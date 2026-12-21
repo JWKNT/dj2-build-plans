@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 11,
+  "revision": 12,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -43,7 +43,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 294
+      "count": 289
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -131,11 +131,6 @@
     [29, 0, -6, "E", "bays"],
     [30, 0, -6, "E", "bays"],
     [31, 0, -6, "E", "bays"],
-    [34, 0, -6, "E", "bays"],
-    [35, 0, -6, "E", "bays"],
-    [36, 0, -6, "E", "bays"],
-    [37, 0, -6, "E", "bays"],
-    [38, 0, -6, "E", "bays"],
     [39, 0, -6, "E", "bays"],
     [40, 0, -6, "E", "bays"],
     [41, 0, -6, "E", "bays"],
@@ -892,13 +887,14 @@
     "Middle steel bank cable at east 33, south 6",
     "Entire north row and its underfloor feeds. Use equipment.json for the later machine positions.",
     "Press riser at east 41, south 7",
-    "Seven road lanes at east 44"
+    "Seven road lanes at east 44",
+    "Carbon servo, three rear ducts and shared chest lids at south 7"
   ],
   "notes": [
-    "**Powered** \u00b7 The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Keep the [ore line](#north-bank) powered through the floor at east 32 and 33, north 6. The return at east 34 sits on graphite.",
+    "**Powered** \u00b7 The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Preserve the [north bank](#north-bank) cable from east 32 through 38 at floor level. It runs under the return crate to the four Thermal stations.",
     "**Live power** \u00b7 Keep the [press feed](../heavy-machinery/press-power.json) at east 41, south 7. The column carries Universal Cable from height \u22121 through 2 and the MV connector at 3. Never fill it when restoring an older layer.",
     "Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Gold plates mark the machine doors.",
-    "The [equipment layout](equipment.json) reserves the north bank for ore and the south bank for steel. Feed the south line from the east. Split compressed carbon between both infusion inputs. Keep existing processing online until both replacement lines pass a test batch.",
+    "The [equipment layout](equipment.json) includes two banks, the ducts behind them and a separate trim list. Load both steel inputs from the road. Keep the north ore line separate from the four manual stations.",
     "The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.",
     "See the [temporary guards](../me-hub/gates.json) and [completed work](progress.json). The structure contains the architectural shell. Equipment and temporary edge protection are separate.",
     "The two lantern arches now share a stepped frame. Leave the four by three opening over the road clear. The four central lamps above the rear walks moved into the upper rim. Both service lanes still measured at least 12 block light across the 32 tiles below the changed ribs.",
