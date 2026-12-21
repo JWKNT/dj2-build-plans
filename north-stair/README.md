@@ -22,6 +22,8 @@ The path is one block thick. Keep the aisle clear and stand on a neighboring sol
 
 ## Side window
 
+**Current opening** · The [Repair Walk](../me-hub/#repair-walk) passes through the lower part of this window. Leave the third and fourth columns east of the center tread open from tread height through two blocks above it. Keep the four upper panes. The [doorway list](../me-hub/repair-walk.json) supersedes those six cells in the original window below.
+
 **Built** · Keep the center three columns open for the stair. Face north from the workshop, with the window on your right.
 
 The [25 blocks](window.json) include a blue sill, silver Tyrian jambs, two Neon lights and eight clear glass blocks. Align the [structure](window.nbt) two blocks west of the first center tread, at its height. All positions are in the plane of that tread.

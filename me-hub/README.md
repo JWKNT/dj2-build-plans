@@ -111,6 +111,16 @@ The Press Library opened after installation and all five panels matched the [bre
 
 The [five-machine workshop](southwest-workshop/) faces the cross aisle. Its [Fluix mixer](../fluix-mixer/) is over the lamp at west 6, south 11. Use the two ends and leave the source in the middle. A compact crafting and repair bench fits east of the frame. Keep both lanes at south 8 and 9 open between the workshop and bath.
 
+### Repair Walk
+
+From the anvil, follow the blue stripes west, then turn south under the skylight. Both lanes lead through the [North Stair window](../north-stair/#side-window) to the workshop. Turn right at the end for the stairs.
+
+![Repair Walk floor plan and doorway viewed from the stair](repair-walk.svg)
+
+The [deck plan](repair-walk.json) lists 73 placements and 11 removals. Align the [deck structure](repair-walk.nbt) 19 west and 8 south of the hub center, at floor level. Complete the rails before opening the stair end. The removal list takes precedence over the earlier curb and window plans.
+
+The [skylight](repair-skylight.json) reuses all 11 recovered blocks. The blue sill now spans the lamps, and the four lower panes catch the light above the turn. Add two cyan blocks and one Neon lamp. Align the [skylight structure](repair-skylight.nbt) two blocks above the deck origin. The east post belongs to the original arch.
+
 ### Starter network
 
 The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. Use the [controller structures](equipment.nbt) for the final equipment envelope.

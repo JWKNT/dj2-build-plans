@@ -59,3 +59,39 @@ class RepairWalk(unittest.TestCase):
             self.assertEqual(r['pos'], [x + 19, y, z - 8])
             name, value = plan['palette'][code].split('@')
             self.assertEqual(doc['palette'][r['state']], {'Name': name, 'Properties': {'variation': value}})
+
+
+class RepairSkylight(unittest.TestCase):
+    def test_reuse(self):
+        roof = source('repair-skylight')
+        path = source('repair-walk')
+        self.assertEqual(roof['anchor'], path['anchor'])
+        used = Counter(roof['palette'][r[3]] for r in roof['blocks'])
+        saved = Counter(r[3] for r in path['remove'])
+        self.assertEqual(used, saved + Counter({'minecraft:concrete@9': 2, 'chisel:glowstone1@15': 1}))
+        self.assertEqual({tuple(row[:3]) for row in roof['walk']},
+                         {tuple(row[:3]) for row in path['walk']})
+        self.assertTrue(all(v[3] >= 8 for v in roof['walk']))
+        self.assertTrue(set(map(tuple, path['keep_clear'])).isdisjoint(
+            tuple(row[:3]) for row in roof['blocks']))
+
+    def test_lanterns(self):
+        p = source('repair-skylight')
+        blocks = {tuple(r[:3]): r[3] for r in p['blocks'] + p['existing']}
+        self.assertEqual(len(blocks), 18)
+        for x in (-19, -16):
+            self.assertEqual(''.join(blocks[x, y, 8] for y in range(2, 6)), 'SCCL')
+        for z, row in enumerate(('LBBL', 'EGGE', 'EGGE'), 8):
+            self.assertEqual(''.join(blocks[x, 5, z] for x in range(-19, -15)), row)
+
+    def test_canopy_structure(self):
+        p = source('repair-skylight')
+        nbt = structure(base / 'repair-skylight.nbt')
+        self.assertEqual(nbt['size'], [4, 4, 3])
+        self.assertEqual(nbt['entities'], [])
+        self.assertEqual(len(nbt['blocks']), 14)
+        for r, (x, y, z, code, _) in zip(nbt['blocks'], p['blocks']):
+            self.assertEqual(r['pos'], [x + 19, y - 2, z - 8])
+            name, value = p['palette'][code].split('@')
+            props = {'color': 'cyan'} if code == 'C' else {'variation': value}
+            self.assertEqual(nbt['palette'][r['state']], {'Name': name, 'Properties': props})
