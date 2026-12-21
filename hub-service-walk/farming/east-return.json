@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Proposed. Verify every support from the service floor before lifting the first rail.",
+  "status": "Installed. All 27 ducts checked. Fruit delivered. Seed transfer still under observation.",
   "source": [
     11,
     0,
@@ -163,6 +163,13 @@
     "items": [
       "mysticalworld:aubergine@0",
       "mysticalworld:aubergine_seed@0"
+    ],
+    "mode": "Ignored",
+    "attachment": "thermaldynamics:servo@0",
+    "rejected": [
+      "minecraft:wheat@0",
+      "minecraft:coal@0",
+      "minecraft:wheat_seeds@0"
     ]
   },
   "removeSwitch": [
@@ -302,5 +309,33 @@
     -3,
     19
   ],
-  "material": "thermaldynamics:duct_32@0"
+  "material": "thermaldynamics:duct_32@0",
+  "bankFruit": [
+    0,
+    8,
+    16,
+    8,
+    16,
+    24,
+    16,
+    24,
+    25,
+    33,
+    25,
+    33,
+    42
+  ],
+  "eastFruit": [
+    123,
+    115,
+    115,
+    107,
+    99,
+    92,
+    92,
+    84,
+    76,
+    0
+  ],
+  "eastSeedsAtEnd": 312
 }

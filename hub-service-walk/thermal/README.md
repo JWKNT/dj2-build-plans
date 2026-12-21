@@ -46,7 +46,7 @@ Put **6 coal and 2 bitumen** in the west chest. Collect **Energized Dark Dust** 
 
 Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB refined oil. Two runs of the second give 200 mB refined fuel, enough for two fills. Each first-stage run has a 75% chance of yielding tar, so the number of finished pieces varies. Leftover fuel, ingots or tar can carry over between runs.
 
-A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 dust. All 16 pieces arrived within seven minutes. This is a measured batch time, and the next batch may differ.
+A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 dust. All 16 pieces arrived within seven minutes. A second order of the same size raised stock from 45 to 61. There were 311 coal and 96 bitumen left after that run. Batch times can vary.
 
 [Automatic restock proposal](meter.md) · The power, routing and filter checks are still pending.
 
