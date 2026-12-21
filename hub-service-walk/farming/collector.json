@@ -20,7 +20,7 @@
     ]
   ],
   "protected": [
-    "rail bed two blocks below crops",
+    "rail bed outside the marked east return",
     "water soil",
     "north drawer bank",
     "Roots rows from south 16"
@@ -153,6 +153,16 @@
     "salvage": [
       "minecraft:hopper",
       "minecraft:minecart"
-    ]
-  }
+    ],
+    "liftedPositions": 25,
+    "service": "The old circuit is open. The east ceiling route replaces part of the track."
+  },
+  "overflow": [
+    "Stalicripe",
+    "Cloud Berry",
+    "Aubergine Seed",
+    "Dewgonia",
+    "Aubergine",
+    "Infernal Bulb"
+  ]
 }

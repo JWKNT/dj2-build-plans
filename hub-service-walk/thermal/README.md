@@ -48,6 +48,8 @@ Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB ref
 
 A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 dust. All 16 pieces arrived within seven minutes. This is a measured batch time, and the next batch may differ.
 
+[Automatic restock proposal](meter.md) · The power, routing and filter checks are still pending.
+
 ### Taking ingots
 
 The upper Pulverizer at E16 normally ignores redstone. To collect ingots, wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running.

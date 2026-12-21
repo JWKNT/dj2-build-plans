@@ -1,0 +1,44 @@
+from pathlib import Path
+import json
+import math
+import unittest
+
+
+class DustMeter(unittest.TestCase):
+    def setUp(self):
+        p = Path(__file__).parent / "hub-service-walk/thermal/meter.json"
+        self.d = json.loads(p.read_text())
+
+    def test_branch(self):
+        d = self.d
+        seen = {tuple(d["tap"])}
+        for q in map(tuple, d["cable"]):
+            self.assertNotIn(q, seen)
+            self.assertTrue(any(math.dist(q, p) == 1 for p in seen))
+            seen.add(q)
+        self.assertEqual(len(seen), 21)
+        self.assertIn(tuple(d["export"]["at"]), seen)
+        self.assertTrue(seen.isdisjoint((x,y,z) for x,y,z,k in d["panel"]))
+        for x,y,z,k in d["remove"]:
+            self.assertIn((x,y,z), seen)
+
+    def test_signals(self):
+        d = self.d
+        p = {(x,y,z): k for x,y,z,k in d["panel"]}
+        self.assertEqual([p[x,-8,8] for x in range(9,12)], ["relay","timer","nand"])
+        for x,y,z,face,*_ in d["emitters"]:
+            self.assertIn([x,y,z], d["cable"])
+            dx,dz = {"west":(-1,0),"north":(0,-1),"south":(0,1)}[face]
+            self.assertEqual(p[x+dx,y,z+dz], "nand")
+        x,y,z = d["export"]["at"]
+        self.assertEqual(p[x,y-1,z], "relay")
+
+    def test_order(self):
+        bus = self.d["export"]
+        self.assertEqual(set(bus["cards"]), {"Capacity","Redstone"})
+        self.assertEqual((bus["mode"],bus["order"]), ("SIGNAL_PULSE","ROUNDROBIN"))
+        fuel,bit,_ = [row[4] for row in self.d["emitters"]]
+        sequence = [v for v in bus["slots"] if v]
+        self.assertEqual(len(bus["slots"]), 5)
+        self.assertEqual(sequence*2, [fuel,fuel,fuel,bit]*2)
+        self.assertEqual(8*self.d["intervalTicks"], 56*20)

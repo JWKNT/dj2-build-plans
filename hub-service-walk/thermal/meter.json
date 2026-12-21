@@ -1,0 +1,240 @@
+{
+  "status": "Proposed. Check available channels and test in isolation before enabling.",
+  "anchor": "Aster Hall floor center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "cable": [
+    [
+      17,
+      -7,
+      8
+    ],
+    [
+      17,
+      -8,
+      8
+    ],
+    [
+      17,
+      -9,
+      8
+    ],
+    [
+      16,
+      -9,
+      8
+    ],
+    [
+      15,
+      -9,
+      8
+    ],
+    [
+      14,
+      -9,
+      8
+    ],
+    [
+      13,
+      -9,
+      8
+    ],
+    [
+      12,
+      -9,
+      8
+    ],
+    [
+      12,
+      -9,
+      7
+    ],
+    [
+      11,
+      -9,
+      7
+    ],
+    [
+      10,
+      -9,
+      7
+    ],
+    [
+      9,
+      -9,
+      7
+    ],
+    [
+      9,
+      -8,
+      7
+    ],
+    [
+      9,
+      -7,
+      7
+    ],
+    [
+      9,
+      -7,
+      8
+    ],
+    [
+      12,
+      -8,
+      8
+    ],
+    [
+      11,
+      -8,
+      7
+    ],
+    [
+      12,
+      -9,
+      9
+    ],
+    [
+      11,
+      -9,
+      9
+    ],
+    [
+      11,
+      -8,
+      9
+    ]
+  ],
+  "tap": [
+    17,
+    -6,
+    8
+  ],
+  "remove": [
+    [
+      9,
+      -7,
+      7,
+      "chisel:tyrian@11"
+    ],
+    [
+      9,
+      -7,
+      8,
+      "chisel:tyrian@15"
+    ],
+    [
+      17,
+      -7,
+      8,
+      "chisel:tyrian@15"
+    ]
+  ],
+  "panel": [
+    [
+      9,
+      -8,
+      8,
+      "relay"
+    ],
+    [
+      10,
+      -8,
+      8,
+      "timer"
+    ],
+    [
+      11,
+      -8,
+      8,
+      "nand"
+    ],
+    [
+      10,
+      -8,
+      9,
+      "lever"
+    ],
+    [
+      10,
+      -9,
+      8,
+      "support"
+    ],
+    [
+      11,
+      -9,
+      8,
+      "support"
+    ],
+    [
+      10,
+      -9,
+      9,
+      "support"
+    ]
+  ],
+  "parts": {
+    "relay": "chisel:tyrian@15",
+    "support": "chisel:tyrian@13",
+    "nand": "projectred-integration:gate@4",
+    "timer": "projectred-integration:gate@17",
+    "lever": "minecraft:lever@0"
+  },
+  "face": "west",
+  "intervalTicks": 140,
+  "arm": "lever unpowered",
+  "emitters": [
+    [
+      11,
+      -8,
+      7,
+      "south",
+      "minecraft:coal@0",
+      "at least",
+      65
+    ],
+    [
+      11,
+      -8,
+      9,
+      "north",
+      "thermalfoundation:material@892",
+      "at least",
+      9
+    ],
+    [
+      12,
+      -8,
+      8,
+      "west",
+      "contenttweaker:energized_dark_dust@0",
+      "below",
+      64
+    ]
+  ],
+  "export": {
+    "at": [
+      9,
+      -7,
+      8
+    ],
+    "face": "up",
+    "mode": "SIGNAL_PULSE",
+    "order": "ROUNDROBIN",
+    "slots": [
+      "minecraft:coal@0",
+      "minecraft:coal@0",
+      "minecraft:coal@0",
+      "thermalfoundation:material@892",
+      null
+    ],
+    "cards": [
+      "Redstone",
+      "Capacity"
+    ]
+  }
+}
