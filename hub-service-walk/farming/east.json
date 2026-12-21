@@ -154,9 +154,19 @@
     "tool": "Unbreakable Flint-Paper Mattock",
     "seedStartPerQuadrant": 4,
     "radius": 3,
-    "west": "PUSH"
+    "west": "PUSH",
+    "observedAubergines": [
+      6,
+      18
+    ],
+    "powerBuffer": 1000000
   },
-  "proposedWire": [
+  "proposedExtraCrop": [
+    -1,
+    0,
+    -3
+  ],
+  "insulatedMV": [
     [
       -6,
       3,
@@ -167,10 +177,5 @@
       2,
       0
     ]
-  ],
-  "proposedExtraCrop": [
-    -1,
-    0,
-    -3
   ]
 }

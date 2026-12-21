@@ -27,7 +27,9 @@ Start with the west bed. The station is the origin at crop height. North is up a
 
 ## East station
 
-[East station plan](east.json) · The second Farming Station is nine blocks east of the first. The birch drawer faces west across the same aisle. Both stations have unbreakable flint and paper mattocks, Basic Capacitors and four seeds per quadrant. The east drawer is set to Push from the station. Confirm the last insulated MV span and measure aubergine harvest and regrowth before retiring any shared collection hardware.
+[East station plan](east.json) · The second Farming Station is nine blocks east of the first. The birch drawer faces west across the same aisle. Both stations have unbreakable flint and paper mattocks, Basic Capacitors and four seeds per quadrant. The east station pushes west into its drawer. One insulated MV span from the wheat relay powers the second station. Both ends are reachable from the aisle.
+
+With the cart parked, the east drawer went from empty to 6 and then 18 aubergines. All 18 plants were replanted. The station reached 1,000,000 RF with no warnings. The wheat drawer advanced from 490 to 491 wheat and from 323 to 324 seeds during the trial.
 
 ## Live checks
 

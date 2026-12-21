@@ -23,4 +23,4 @@ Preserve the controller **C**, drawer **D** and the two export ducts **|**. Moun
 
 All six upgrades are installed. Set the center six blocks south of the hopper and leave the other two offsets at zero. The verified volume spans 19 blocks on each axis. It covers the 16 × 15 main field and both Roots rows at south 16 and 17. The Infernal Bulb drawer now also has a void upgrade. An aubergine seed entered and cleared the collector in consecutive checks.
 
-The cart travels one continuous circuit of 496 track positions, including four trapdoor rails. Keep it running until the collector covers the Roots rows, the return drains reliably and both smaller stations demonstrate repeat harvests.
+The cart travels one continuous circuit of 496 track positions, including four trapdoor rails. The cart is parked on the two powered rails at east 15, south 20 and 21. The service lever below the first rail is off. Leave the track intact while checking independent collection and repeat harvests.
