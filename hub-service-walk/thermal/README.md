@@ -42,7 +42,7 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 
 ## Processing
 
-Put **6 coal and 2 bitumen** in the west chest. Collect energized dark dust from the top slot of the east birch drawer. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
+Put **6 coal and 2 bitumen** in the west chest. Collect **Energized Dark Dust** at any ME terminal. The locked east drawer buffers finished dust during network interruptions. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
 
 Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB refined oil. Two runs of the second give 200 mB refined fuel, enough for two fills. Each first-stage run has a 75% chance of yielding tar, so the number of finished pieces varies. Leftover fuel, ingots or tar can carry over between runs.
 
@@ -50,7 +50,7 @@ Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB ref
 
 The upper Pulverizer at E16 normally ignores redstone. To collect ingots, wait for the line to clear. Set **only the upper Pulverizer** to High with no signal. Load the west chest as usual. Take the energized dark ingots from the upper machine’s input slot. Set its redstone tab back to **Ignored** and reopen it to confirm. Leave the lower Pulverizer at E10 running.
 
-The test batch of 24 coal and 8 bitumen supplied eight ingots. The six dust already in storage stayed in the drawer. A second test with 48 coal and 16 bitumen delivered 16 ingots. We restored automatic dust production after each run. Tar yields vary across batches.
+The test batch of 24 coal and 8 bitumen supplied eight ingots. That test preceded the ME connection. A second test with 48 coal and 16 bitumen delivered 16 ingots. We restored automatic dust production after each run. Tar yields vary across batches.
 
 ### Checking the intermediate ingots
 
@@ -80,12 +80,18 @@ Only the coal Pulverizer has automatic input enabled. Enable automatic output on
 
 The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. A second insulated span drops to the connector at E10, level −4, S8. Six Basic Universal Cables run above the machines at level −5. The last one powers the finishing Pulverizer from the west. Each machine showed 20,000 RF at rest except the Crucible, which showed 40,000 RF.
 
-1. Run eight clear itemducts along S7 at level −6, from E9 to E16. Raise the east end by one duct behind the finishing mill. Keep E17 open for maintenance and leave the space above the chest free for the lid.
+1. Run eight clear itemducts along S7 at level −6, from E9 to E16. Raise the east end by one duct behind the finishing mill. The ME riser closes the east end at E17 S8. Access the back from the north service walk. Leave room for the west chest lid.
 2. Set the chest servo to allow only bitumen. Verify it rejects coal, sulfur, tar, pulverized coal and iron. Set redstone control to Ignored. The bridge reports this as `DISABLED`.
 3. Assign sulfur to the upper slot of the locked west drawer. Both the first Pulverizer and the second still send sulfur to this drawer.
 4. Set the smelter flux lock **off**. Fit a Reinforced Filter to the south face of the E15 duct, against the smelter. Set the maximum stock to **16 per item**. Reopen it and verify the limit. Both bitumen and tar must pass. This leaves room for both ingredients.
 5. Keep both east drawer slots locked. Leave the lower slot unassigned. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot travels through the rear ducts to the upper Pulverizer. It costs 2,000 RF to grind.
 6. On a new installation, take the first energized dark dust from the finishing mill. Assign it to the upper east drawer slot. Verify the next piece lands there automatically. The first commissioning batch delivered two pieces, including the sample.
+
+### ME return
+
+The [cable path](layout.json) starts at E17 S4, level −1, on the **storage side** of the P2P tunnel. The nearby E14 S4 line carries the tunnels themselves. An import bus there can light up without reaching storage. Keep the two networks separate.
+
+Follow the eleven Fluix cables to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Keep the bus set to ignore redstone. Check the count at the terminal and in the drawer together. During commissioning, the drawer went from 11 to empty and ME gained exactly 11 dust.
 
 ### Signs and access
 

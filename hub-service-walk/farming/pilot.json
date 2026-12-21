@@ -6,10 +6,15 @@
     "south"
   ],
   "installed": [
+    "Farming Station",
+    "Basic Universal Cable",
+    "MV connector",
+    "birch 1x2 facing east",
     "reservoir",
     "lamp",
     "sprinkler feed",
-    "sprinkler"
+    "sprinkler",
+    "south wall"
   ],
   "pilot": {
     "Farming Station": [
@@ -274,10 +279,26 @@
       -3
     ],
     [
+      3,
+      3,
+      -1
+    ],
+    [
       0,
       2,
       0
     ]
   ],
-  "otherBed": "Reflect east offset x to 9 minus x. Check aubergine compatibility before installing the second station."
+  "otherBed": "Reflect east offset x to 9 minus x. Check aubergine compatibility before installing the second station.",
+  "station": {
+    "capacitor": "Basic",
+    "tool": "Unbreakable Flint-Paper Mattock",
+    "seedStartPerQuadrant": 4,
+    "radius": 3,
+    "east": "PUSH",
+    "observedWheat": [
+      18,
+      40
+    ]
+  }
 }

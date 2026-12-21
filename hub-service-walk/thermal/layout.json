@@ -1,5 +1,5 @@
 {
-  "status": "Energized dark dust line online. Coal and bitumen only.",
+  "status": "Online with automatic ME return. Load coal and bitumen at the west chest.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -2436,5 +2436,81 @@
         "down": "NORMAL"
       }
     ]
+  },
+  "dustImport": {
+    "origin": "Use the hub floor coordinates. The first two bends pass north of the room.",
+    "source": [
+      17,
+      -1,
+      4
+    ],
+    "cable": "appliedenergistics2:part@16",
+    "path": [
+      [
+        17,
+        -1,
+        5
+      ],
+      [
+        16,
+        -1,
+        5
+      ],
+      [
+        16,
+        -2,
+        5
+      ],
+      [
+        16,
+        -2,
+        6
+      ],
+      [
+        16,
+        -2,
+        7
+      ],
+      [
+        17,
+        -2,
+        7
+      ],
+      [
+        17,
+        -2,
+        8
+      ],
+      [
+        17,
+        -3,
+        8
+      ],
+      [
+        17,
+        -4,
+        8
+      ],
+      [
+        17,
+        -5,
+        8
+      ],
+      [
+        17,
+        -6,
+        8
+      ]
+    ],
+    "part": "appliedenergistics2:part@240",
+    "face": "west",
+    "redstone": "IGNORE",
+    "target": [
+      16,
+      -6,
+      8
+    ],
+    "channels": 1,
+    "verifiedTransfer": 11
   }
 }
