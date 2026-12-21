@@ -9,7 +9,7 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 The lamps face the [press canopy](../press-canopy/). The charger moved to the workshop. The north window now faces the [Press Balcony](../press-balcony/).
 The builder confirmed four standing torches. A second inspection found all ten glass blocks and measured 9 to 12 light along the aisle.
 
-The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
 
 ## Construction order
 

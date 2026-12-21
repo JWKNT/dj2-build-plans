@@ -11,7 +11,19 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 Align with the [mill stair](../mill-stair/). Keep the [space beneath the output chest](../press-spares/) open.
 Keep the center lane open. The metal press sends finished parts to the iron chest.
 
-The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
+
+## Crusher bypass
+
+Walk east past the two recessed lamps on the west side of the crusher. Both lanes now pass the gold chest. The nearest lane serves the chest while the second stays open. From the stone bridge, look for the striped sides and the straight copper line behind four panes of Light Glass.
+
+The [block list](bypass.json) records 12 placements, eight removals, the two mounts and all three insulated leads. Align the [structure](bypass.nbt) five blocks west, one down and eight south of the mill stair anchor. It contains the floor patch, silver cap, glass and two striped sides. The live connections require manual work.
+
+1. Leave the original diagonal connected. From the gallery below, attach an MV relay to the south face of the oak backing. Connect it to the junction below. From the bridge, attach another to the south face of the [oven grille](../oven-gallery/) and link it to the existing post.
+2. Guard the central tread on its two sides. Recover the tread. Connect the relays vertically and check all three new spans before touching the original circuit. Fit the four glass blocks and the silver cap from the bridge.
+3. Recover the old relay at `(-4, -1, 8)` and fill its socket with smooth oak. Keep the existing cable between the two lower junctions. Reuse the four graphite blocks and two hazard stripes from the partition on the sides of the new wire shaft. Remove all staging.
+
+The [power map](power.json) includes each cable cell once, including one shared by the two overhead wires near the post. The 18 walking tiles had three clear blocks overhead and measured 9 to 14 block light. The output chest opened from the new lane with its hopper still in place.
 
 ## Overhead feed
 

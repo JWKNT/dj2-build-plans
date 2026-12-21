@@ -85,13 +85,13 @@
     {
       "start": [
         -4,
-        -1,
-        8
+        -3,
+        10
       ],
       "end": [
-        -7,
-        5,
-        10
+        -4,
+        -1,
+        11
       ],
       "coil": "immersiveengineering:wirecoil@7"
     },
@@ -99,12 +99,25 @@
       "start": [
         -4,
         -1,
-        8
+        11
       ],
       "end": [
         -4,
-        -3,
-        8
+        4,
+        11
+      ],
+      "coil": "immersiveengineering:wirecoil@7"
+    },
+    {
+      "start": [
+        -4,
+        4,
+        11
+      ],
+      "end": [
+        -7,
+        5,
+        10
       ],
       "coil": "immersiveengineering:wirecoil@7"
     }
@@ -345,57 +358,21 @@
       "Overhead MV cable"
     ],
     [
-      -7,
-      4,
-      10,
-      "Insulated MV riser"
-    ],
-    [
-      -6,
-      1,
-      9,
-      "Insulated MV riser"
-    ],
-    [
-      -6,
-      2,
-      9,
-      "Insulated MV riser"
-    ],
-    [
-      -6,
-      3,
-      9,
-      "Insulated MV riser"
-    ],
-    [
-      -6,
-      3,
-      10,
-      "Insulated MV riser"
-    ],
-    [
       -6,
       4,
       10,
       "Insulated MV riser"
     ],
     [
-      -5,
-      0,
-      8,
+      -6,
+      4,
+      11,
       "Insulated MV riser"
     ],
     [
       -5,
-      0,
-      9,
-      "Insulated MV riser"
-    ],
-    [
-      -5,
-      1,
-      9,
+      4,
+      11,
       "Insulated MV riser"
     ],
     [
@@ -406,27 +383,69 @@
     ],
     [
       -4,
-      -2,
-      8,
-      "Insulated MV riser"
-    ],
-    [
-      -4,
-      -1,
-      8,
+      -3,
+      10,
       "MV relay"
     ],
     [
       -4,
+      -2,
+      10,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
+      -2,
+      11,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
       -1,
-      9,
+      10,
       "Relay support"
     ],
     [
       -4,
+      -1,
+      11,
+      "MV relay"
+    ],
+    [
+      -4,
       0,
-      8,
+      11,
       "Insulated MV riser"
+    ],
+    [
+      -4,
+      1,
+      11,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
+      2,
+      11,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
+      3,
+      11,
+      "Insulated MV riser"
+    ],
+    [
+      -4,
+      4,
+      10,
+      "Relay support"
+    ],
+    [
+      -4,
+      4,
+      11,
+      "MV relay"
     ]
   ],
   "mounts": [
@@ -454,11 +473,21 @@
       "at": [
         -4,
         -1,
-        8
+        11
       ],
       "item": "immersiveengineering:connector@3",
-      "face": "north",
+      "face": "south",
       "support": "chisel:planks-oak@0"
+    },
+    {
+      "at": [
+        -4,
+        4,
+        11
+      ],
+      "item": "immersiveengineering:connector@3",
+      "face": "south",
+      "support": "chisel:factory1@0"
     }
   ]
 }

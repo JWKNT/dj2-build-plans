@@ -13,7 +13,7 @@ The [machine canopy](../east-machine-canopy/) supports the pickup and the return
 
 The CRUSHER sign is on the west face. Feed the hopper from the south pocket and collect from the gold chest below. Keep the approach beside the insulated MV drop open.
 
-The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
 
 ## Construction order
 

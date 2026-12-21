@@ -10,7 +10,7 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 
 Use the [mill stair](../mill-stair/) origin. The two light wells sit over the smooth south lane of the [crusher walk](../crusher-walk/).
 
-The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
 
 ## Construction order
 

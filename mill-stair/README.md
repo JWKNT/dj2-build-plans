@@ -11,7 +11,13 @@ Two ceiling relays carry the press and mill supply across three overhead spans w
 The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.
 The lamp at the foot of the stair lights both the oak approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.
 
-The oak tile at stair offset `(-4, -1, 9)` supports the MV relay on its north face. Leave it in place when changing finishes. Two insulated spans connect the relay to the post above and the junction below. Check both links after service.
+The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
+
+## Silver turn
+
+From [North Stair](../north-stair/) follow the silver stripe south, then turn right at the furnace. The last silver tile marks the glass lane above the wheel. Either lane leads to the [crusher bypass](../press-canopy/#crusher-bypass).
+
+The [five floor markers](turn.json) replace cobblestone above a live wire. Align the [structure](turn.nbt) six north of the center tread at its height. Exchange one tile at a time from an adjacent tile. Keep the graphite backing, glass and waterwheel in place.
 
 ## Waterwheel opening
 
