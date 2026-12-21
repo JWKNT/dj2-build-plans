@@ -118,18 +118,21 @@ Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top.
 
 The **Soul Binder** at E11, level −6, S16 faces north beside the smelter. Extend the cable one block east across the top of the binder at level −5. Leave the downward connection on Normal. Fit a Basic Capacitor in the upgrade slot. The panel reached 100,000 of 100,000 RF.
 
-Extend the overhead Basic Universal Cable two more blocks along S16 at level −5. Both new machines face north into the aisle.
+Extend the overhead Basic Universal Cable through E14 along S16 at level −5. All three machines face north into the aisle.
 
 | Bay | Machine | Setup | Verified output |
 | --- | --- | --- | --- |
 | E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
 | E13 | Metallurgic Infuser | Keep this infuser for diamond. Full charge of 8,000 FE | Eight Refined Obsidian Dust |
+| E14 | Simple SAG Mill | Basic Universal Cable above, full charge of 2,000 FE | One diamond ore yielded two diamonds in about 13 seconds |
 
 At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
 
 At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obsidian. Take the dust to MEK04, the Osmium Compressor. Eight dust and eight Osmium Ingots produced eight Refined Obsidian Ingots. Keeping diamond separate lets the steel line keep its carbon.
 
-Reserve E14–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
+The E14 cable connects west to the one over the Infuser. The Simple SAG Mill has no grinding ball slot. Save grinding balls for the full mill. For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
+
+Reserve E15 for another machine, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
 ### Organic dyes for a Soul Machine Chassis
 

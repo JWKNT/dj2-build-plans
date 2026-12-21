@@ -1395,7 +1395,14 @@
         16
       ],
       "front": "north",
-      "role": "Flexible station 5"
+      "role": "Simple SAG Mill",
+      "installed": true,
+      "block": "enderio:block_simple_sag_mill@0",
+      "energyFE": 2000,
+      "grindingBallSlot": false,
+      "testedInput": "1 Diamond Ore",
+      "testedOutput": "2 Diamonds",
+      "reportedSeconds": 13
     },
     {
       "at": [
@@ -2437,6 +2444,15 @@
         "block": "mekanism:transmitter@0",
         "tier": "Basic",
         "down": "NORMAL"
+      },
+      {
+        "at": [
+          14,
+          -5,
+          16
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "Basic"
       }
     ]
   },
