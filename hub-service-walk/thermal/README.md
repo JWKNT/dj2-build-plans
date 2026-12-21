@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 14
+**Daybreak** · Automatic dust and Farming Station parts · Revision 15
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -33,6 +33,27 @@ Before the canopy went in, the 105 walking positions measured 10–14 block ligh
 ### Access below Daybreak
 
 The [service deck](meter.md#service-deck) is installed below the north row. Use the hatch next to the east return. Power the stop lever below the west intake before feeding manual batches.
+
+## Elemental powders
+
+![Four drawer columns facing the aisle and their hidden pipes, viewed looking south](powder.svg)
+
+[Block list, recipes, machine sides and proposed cable route](powder.json) · [South deck](south-service.json)
+
+All 50 blocks of the machine bank are installed. The Glacial Precipitator draws water from the Unending Bowl. We observed snowballs in the upper drawer and in the Blizz transposer. The ME parts shown in purple above the controller and the fluid tunnel on the east end are planned. The XP line is empty.
+
+### Reading the row
+
+Use the lower service hatch and turn south. From left to right, the drawers hold supplies for Blaze, Blitz, Basalz and Blizz. Each transposer takes two ingredients from the top and 200 mB of liquid XP from the back. It sends one powder to the drawer below. A downgrade limits each lower drawer to 64. Materials can also remain in the machines.
+
+Leave the four fronts accessible. The frame uses dark igneous stone and bone trim. A framed drawer controller sits at E13 between the supply drawers. The two open slots in the machine row carry power. The water pipe and the XP pipe have an air gap at E10, level −10, S17.
+
+### Connection order
+
+1. Use the powered spur at E12, level −9, S9. Start with one block south, then one east. Keep E13 S9 clear to avoid a second path through the dust controls.
+2. Seed and lock the supply and powder drawers before connecting them to shared storage. Mount the storage bus downward on the controller.
+3. Run the last seven cable segments east and behind the machines. The fluid output faces west into the XP pipe at E16, level −11, S17.
+4. Test one small batch with the bottler running. Give the bottler first call on XP and preserve the overflow drain if the receiving end fills up.
 
 ## Canopy
 

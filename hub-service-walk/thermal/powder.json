@@ -1,0 +1,527 @@
+{
+  "anchor": "Aster Hall floor center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "deck": "south-service.json",
+  "status": "Cabinets, machines, power and fluid lines installed. Snowball transfer verified. XP supply and ME connections pending.",
+  "replace": [
+    [
+      11,
+      -7,
+      17,
+      "chisel:tyrian@11",
+      "power"
+    ]
+  ],
+  "materials": {
+    "input": "storagedrawers:customdrawers@0",
+    "output": "storagedrawers:customdrawers@0",
+    "trim": "storagedrawers:customtrim@0",
+    "controller": "framedcompactdrawers:framed_drawer_controller@0",
+    "power": "mekanism:transmitter@0",
+    "xp": "thermaldynamics:duct_16@0",
+    "water": "thermaldynamics:duct_16@0",
+    "bowl": "roots:unending_bowl@0",
+    "snow": "thermalexpansion:machine@14",
+    "transposer": "thermalexpansion:machine@8",
+    "data": "appliedenergistics2:part@16",
+    "storage": "appliedenergistics2:part@16"
+  },
+  "installed": [
+    [
+      10,
+      -12,
+      16,
+      "output"
+    ],
+    [
+      10,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      10,
+      -11,
+      16,
+      "transposer"
+    ],
+    [
+      10,
+      -11,
+      17,
+      "xp"
+    ],
+    [
+      10,
+      -10,
+      16,
+      "input"
+    ],
+    [
+      10,
+      -9,
+      16,
+      "snow"
+    ],
+    [
+      10,
+      -9,
+      17,
+      "water"
+    ],
+    [
+      10,
+      -8,
+      17,
+      "bowl"
+    ],
+    [
+      11,
+      -12,
+      16,
+      "trim"
+    ],
+    [
+      11,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      11,
+      -11,
+      16,
+      "power"
+    ],
+    [
+      11,
+      -11,
+      17,
+      "power"
+    ],
+    [
+      11,
+      -10,
+      16,
+      "trim"
+    ],
+    [
+      11,
+      -10,
+      17,
+      "power"
+    ],
+    [
+      11,
+      -9,
+      16,
+      "power"
+    ],
+    [
+      11,
+      -9,
+      17,
+      "power"
+    ],
+    [
+      11,
+      -8,
+      17,
+      "power"
+    ],
+    [
+      11,
+      -7,
+      17,
+      "power"
+    ],
+    [
+      11,
+      -6,
+      17,
+      "power"
+    ],
+    [
+      11,
+      -5,
+      17,
+      "power"
+    ],
+    [
+      12,
+      -12,
+      16,
+      "output"
+    ],
+    [
+      12,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      12,
+      -11,
+      16,
+      "transposer"
+    ],
+    [
+      12,
+      -11,
+      17,
+      "xp"
+    ],
+    [
+      12,
+      -10,
+      16,
+      "input"
+    ],
+    [
+      12,
+      -8,
+      17,
+      "power"
+    ],
+    [
+      13,
+      -12,
+      16,
+      "trim"
+    ],
+    [
+      13,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      13,
+      -11,
+      16,
+      "trim"
+    ],
+    [
+      13,
+      -10,
+      16,
+      "controller"
+    ],
+    [
+      13,
+      -8,
+      17,
+      "power"
+    ],
+    [
+      14,
+      -12,
+      16,
+      "output"
+    ],
+    [
+      14,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      14,
+      -11,
+      16,
+      "transposer"
+    ],
+    [
+      14,
+      -11,
+      17,
+      "xp"
+    ],
+    [
+      14,
+      -10,
+      16,
+      "input"
+    ],
+    [
+      14,
+      -8,
+      17,
+      "power"
+    ],
+    [
+      15,
+      -12,
+      16,
+      "trim"
+    ],
+    [
+      15,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      15,
+      -11,
+      16,
+      "power"
+    ],
+    [
+      15,
+      -11,
+      17,
+      "power"
+    ],
+    [
+      15,
+      -10,
+      16,
+      "trim"
+    ],
+    [
+      15,
+      -10,
+      17,
+      "power"
+    ],
+    [
+      15,
+      -9,
+      17,
+      "power"
+    ],
+    [
+      15,
+      -8,
+      17,
+      "power"
+    ],
+    [
+      16,
+      -12,
+      16,
+      "output"
+    ],
+    [
+      16,
+      -12,
+      17,
+      "xp"
+    ],
+    [
+      16,
+      -11,
+      16,
+      "transposer"
+    ],
+    [
+      16,
+      -11,
+      17,
+      "xp"
+    ],
+    [
+      16,
+      -10,
+      16,
+      "input"
+    ]
+  ],
+  "drawers": {
+    "front": "north",
+    "side": "undergroundbiomes:igneous_stone@1",
+    "trim": "minecraft:bone_block@0",
+    "outputUpgrade": "storagedrawers:upgrade_one_stack@0",
+    "capacityPerOutput": 64
+  },
+  "stations": [
+    {
+      "east": 10,
+      "powder": "Blizz Powder",
+      "supply": "Snowball",
+      "input": "minecraft:snowball@0",
+      "count": 2,
+      "fluid": "xpjuice",
+      "mB": 200,
+      "output": "thermalfoundation:material@2049",
+      "yieldCount": 1
+    },
+    {
+      "east": 12,
+      "powder": "Basalz Powder",
+      "supply": "Pulverized Obsidian",
+      "input": "thermalfoundation:material@770",
+      "count": 2,
+      "fluid": "xpjuice",
+      "mB": 200,
+      "output": "thermalfoundation:material@2053",
+      "yieldCount": 1
+    },
+    {
+      "east": 14,
+      "powder": "Blitz Powder",
+      "supply": "Niter",
+      "input": "thermalfoundation:material@772",
+      "count": 2,
+      "fluid": "xpjuice",
+      "mB": 200,
+      "output": "thermalfoundation:material@2051",
+      "yieldCount": 1
+    },
+    {
+      "east": 16,
+      "powder": "Blaze Powder",
+      "supply": "Sulfur",
+      "input": "thermalfoundation:material@771",
+      "count": 2,
+      "fluid": "xpjuice",
+      "mB": 200,
+      "output": "minecraft:blaze_powder@0",
+      "yieldCount": 1
+    }
+  ],
+  "transposers": {
+    "front": "north",
+    "input": "up",
+    "fluid": "south",
+    "output": "down",
+    "autoInput": true,
+    "autoOutput": true,
+    "sides": [
+      2,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "snow": {
+    "front": "north",
+    "output": "down",
+    "water": "south",
+    "sides": [
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "select": "minecraft:snowball@0",
+    "servoAt": [
+      10,
+      -9,
+      17
+    ],
+    "servoFace": "up",
+    "servo": "thermaldynamics:servo@0",
+    "redstone": "ignored"
+  },
+  "proposed": {
+    "tap": [
+      12,
+      -9,
+      9
+    ],
+    "glassCable": [
+      [
+        12,
+        -9,
+        10
+      ],
+      [
+        13,
+        -9,
+        10
+      ],
+      [
+        13,
+        -9,
+        11
+      ],
+      [
+        13,
+        -9,
+        12
+      ],
+      [
+        13,
+        -9,
+        13
+      ],
+      [
+        13,
+        -9,
+        14
+      ],
+      [
+        13,
+        -9,
+        15
+      ],
+      [
+        13,
+        -9,
+        16
+      ],
+      [
+        14,
+        -9,
+        16
+      ],
+      [
+        15,
+        -9,
+        16
+      ],
+      [
+        16,
+        -9,
+        16
+      ],
+      [
+        17,
+        -9,
+        16
+      ],
+      [
+        17,
+        -9,
+        17
+      ],
+      [
+        17,
+        -10,
+        17
+      ],
+      [
+        17,
+        -11,
+        17
+      ]
+    ],
+    "storageBus": {
+      "at": [
+        13,
+        -9,
+        16
+      ],
+      "face": "down",
+      "part": "appliedenergistics2:part@220"
+    },
+    "fluidTunnelOutput": {
+      "at": [
+        17,
+        -11,
+        17
+      ],
+      "face": "west"
+    }
+  }
+}
