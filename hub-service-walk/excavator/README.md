@@ -1,6 +1,6 @@
 # Iron first · Excavator relocation
 
-[Block positions and ports](parts.json) · Relocation plan
+[Block positions and ports](parts.json) · Assembled and tested
 
 Center the wheel on the iron deposit with the output facing east. Keep the wheel, the Heavy Engineering Block four blocks east, and the output all in the sampled chunk. Leave a clear walkway around the machine. The second site is the coal deposit with diamond and emerald.
 
@@ -31,9 +31,21 @@ The wheel center is **0, 0, 0**. East is right. Every row starts three blocks we
 ## Controls and test
 
 1. Check all 68 positions. Remove temporary supports. With the power disconnected, use an Engineer’s Hammer on the east face of the central Heavy Engineering Block at **4, 0, 0**. Verify both the engine and the wheel have formed.
-2. Fit a lever on the east face of the redstone control at **4, 0, 1**. Power the lever to inhibit the machine. Place an upgraded 2×2 drawer at **5, 0, 0**. Keep one compartment per ore and leave the fourth free for inspection. Keep void upgrades out of the ore line.
+2. Fit a lever on the east face of the redstone control at **4, 0, 1**. Power the lever to inhibit the machine. Place an empty chest at **5, 0, 0** for the test. This catches any deck material along with the first ores.
 3. Fit the MV connector on the north face at **3, −1, −2**. Keep wire spans below 16 blocks. Check head clearance, both approaches and the power reserve before connecting the feed.
 4. With the crew clear, release the lever for up to one minute. At 20 ticks per second the excavator alone can draw up to 1,228,800 RF. Stop early for falling supply, loose drops or a blocked output. Switch the inhibit lever back on and verify the wheel stops.
-5. Compare the cube and drawer readings before and after the run. The iron mix is 55% iron, 25% nickel and 20% tin over many passes. A short run can differ substantially.
+5. Compare the cube and chest readings before and after the run. The iron mix is 55% iron, 25% nickel and 20% tin over many passes. A short run can differ substantially.
+6. With the wheel stopped, replace the buffer with an east-facing upgraded 2×2 drawer. Seed one compartment per ore and leave the fourth empty. Keep void upgrades out of the ore line. Keep the previous osmium stock separate.
 
-Keep the previous stock of osmium separate. Recover every wire, drawer and temporary support before leaving the deck.
+## Iron installation
+
+Three insulated MV spans approach the connector from the north. Coordinates below are relative to the wheel center.
+
+| Point | East | Up | South | Span to next |
+|---|---:|---:|---:|---:|
+| Existing supply | −17 | 1 | −36 | 13.42 m |
+| First relay | −11 | 1 | −24 | 13.42 m |
+| Second relay | −5 | 1 | −12 | 12.96 m |
+| MV connector | 3 | −1 | −2 | — |
+
+The first timed run of about 40 seconds sent **9 iron, 3 nickel and 1 tin** to the chest. All 11 deck blocks beneath the wheel stayed in place. The wheel stopped when the lever was powered. We found no loose drops. Check the floor again after any move, since other materials can behave differently.
