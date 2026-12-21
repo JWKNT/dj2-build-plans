@@ -49,3 +49,20 @@ Three insulated MV spans approach the connector from the north. Coordinates belo
 | MV connector | 3 | −1 | −2 | — |
 
 The first timed run of about 40 seconds sent **9 iron, 3 nickel and 1 tin** to the chest. All 11 deck blocks beneath the wheel stayed in place. The wheel stopped when the lever was powered. We found no loose drops. Check the floor again after any move, since other materials can behave differently.
+
+A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin ore. All 91 went to ME. The energy cube read 105.8 million of 108 million FE after the run and was recharging. Keep the lever powered between batches.
+
+## Coal site plan
+
+[All 68 blocks rotated for the north output](north.json) · Proposed. Keep the existing iron drawer for its three ores.
+
+The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The planned span measures 15.65 blocks between centers. Verify the path before cutting the iron feed.
+
+| Part | East | Up | South | Face |
+|---|---:|---:|---:|---|
+| Hammer target | 0 | 0 | −4 | North |
+| Output buffer | 0 | 0 | −5 | North |
+| Inhibit lever | 1 | 0 | −5 | North |
+| Insulated MV feed | −2 | −1 | −3 | West |
+
+Start with an empty chest and the lever powered. Check the floor, reserve and output after a short trial. Move coal ore to a SAG Mill if available. The pack recipe yields three coal per ore with a chance of pulverized coal and diamond. Only ordinary coal goes into the dust line.
