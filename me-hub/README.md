@@ -63,11 +63,21 @@ Face north and align the [plain structure](storage-emblem.nbt) at east 4, up 1, 
 
 ![The frames at the south gate, the stepped corner and the east counter](southeast-arches.svg)
 
-From the south gate, follow the silver sills toward the east counter. A single lamp marks each bend. Two adjacent lamps mark the east counter. The [layout](southeast-arches.json) keeps 49 spaces open and preserves the four backing blocks shared with the counter.
+From the south gate, follow the silver sills toward the east counter. A single lamp marks each bend. Two adjacent lamps mark the east counter. The [frame](southeast-arches.json) leaves 49 spaces for the windows and sightlines and preserves the four backing blocks shared with the counter.
 
-Align the [27-block structure](southeast-arches.nbt) at east 9, up 2, south 4. The drawing marks the counter backing in pink. Leave those four blocks in place. The terminal, chest and crafting table remain accessible from east 13, south 4.
+Align the [27-block structure](southeast-arches.nbt) at east 9, up 2, south 4. The drawing marks the counter backing in pink. Leave those four blocks in place. The terminal, chest and crafting table remain accessible from the adjacent silver strip at east 14.
 
 The offering altar moved to the [library loggia](../library-loggia/#offering-altar). Both lanes behind the crafting tables now run through to east 13. All 18 positions along south 7 and 8 from east 5 to east 13 had two blocks of headroom and light levels of 11 to 14.
+
+#### Gallery windows and through lane
+
+![Window courses and floor plan of the east counter](southeast-glass.svg)
+
+From the foundry road, turn south at the gold floor light. Follow the cyan strip for five steps to reach the window corner. For shared storage, step east onto silver at east 14, south 4. The two chests open toward the aisle. The path and counter had two clear blocks overhead at all 26 checked positions. Foot lighting ranged from 11 to 14.
+
+**Windows.** Fit the [three existing guards](#southeast-guard) first. The [19 new Light Glass blocks](southeast-glass.json) fill the remaining sills and follow the lamps above. Install the outer panes before reaching into the corner. Leave 27 spaces open, including every gap at eye level. Align the [glass structure](southeast-glass.nbt) at east 9, up 2, south 6.
+
+**Floor.** Start on the gold light. Replace the [five silver tiles](east-through-lane.json) with cyan concrete one at a time. Place each block against the side of the next floor tile. Keep the cable directly beneath the first tile connected. The [floor structure](east-through-lane.nbt) starts at east 13, up 0, south 4.
 
 ## Circulation and fit-out
 
