@@ -52,6 +52,12 @@ The upper Pulverizer at E16 normally ignores redstone. To collect ingots, wait f
 
 The test batch of 24 coal and 8 bitumen supplied eight ingots. The six dust already in storage stayed in the drawer. Tar yields vary across batches.
 
+### Checking the intermediate ingots
+
+If the questbook needs to see plain Dark Ingots, pause the **E14 Fluid Transposer** on High as well as the upper E16 Pulverizer before loading the batch. Leave both unpowered by redstone. Wait until at least four ingots reach the Transposer input. Take the stack, check the questbook, then return the stack to the same input. Switch E14 back to **Ignored**. Take the energized ingots from E16 when ready and restore **Ignored** there too.
+
+In a second test, four Dark Ingots registered in the questbook and went back into the Transposer. The full batch yielded eight Energized Dark Ingots. Both machines resumed normal operation. Check both redstone tabs before leaving.
+
 ### North row
 
 Stand in the center aisle facing north. The machines face south at S8, level −6. The final Pulverizer sits one level higher. Use the [layout file](layout.json) for all six port indices and both power spans.
@@ -97,3 +103,18 @@ The **Simple Alloy Smelter** at E10, level −6, S16 faces north into the aisle.
 Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top. Hang an MV Wire Relay from the silver ceiling tile at E10, level −1, S15. Use one insulated MV coil to link the connector to that relay and another to join it to the existing entrance relay. The measured wire paths are in `southPower` in the layout file.
 
 Reserve E11–15 for more machines, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
+
+### Organic dyes for a Soul Machine Chassis
+
+Run these batches separately in the south smelter. Empty the output between colors. The quantities below made enough dye for one chassis.
+
+| Organic dye | Pulverized coal | Slimeballs | Third ingredient | Output |
+| --- | ---: | ---: | --- | ---: |
+| Black | 12 | 2 | 2 coal | 4 |
+| Green | 4 | 2 | 4 cactus green | 4 |
+| Brown | 8 | 4 | 8 cocoa beans | 8 |
+
+Pulverize 16 Nether Quartz and 4 lapis in the upper foundry. Both yield one powder per item. Craft each pattern twice for four portions of each blend. Put Nether Quartz Dust in all four edge slots and Organic Black Dye in the center every time.
+
+* **Industrial Dye Blend** uses Crushed Lapis in the top left and bottom right corners. Fill the other two corners with Organic Green Dye.
+* **Soul Attuned Dye Blend** uses Organic Brown Dye in all four corners.
