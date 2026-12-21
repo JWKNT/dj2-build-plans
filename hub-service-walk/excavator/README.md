@@ -132,3 +132,7 @@ We placed a redstone torch on the south side of a solid support and a Tyrian blo
 A redstone block next to the support gave a misleading reading of 15. The support received zero **strong** power and the torch stayed lit. A lever mounted on the north face delivered strong power and switched the torch off. Before connecting the live receiver, confirm that the support follows both power states, including a falling signal from the energy bank. The bench readings do not establish how the wire behaves when chunks unload.
 
 The last two timed runs yielded 22 coal ore and two diamond ore. We used the west Crusher for all 22 coal ore and collected 88 coal from the gold chest. The diamond ore went to ME intact.
+
+### Access from the harbor
+
+Use [the installed route](mining-access.json) from the bottom stair. Its origin is the center floor block of the square platform. Walk coordinates mark feet. Block coordinates mark the lamps and supports. Follow the south aisle to the western bay, then step up twice onto the white border. Nine Neon lamps mark the south and west edges. Two more light the old iron bay. Its three drawers now stand on a Tyrian base with a central Neon light.

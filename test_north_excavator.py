@@ -103,3 +103,24 @@ class RelayLadder(TestCase):
             self.assertGreater(count, 0)
             self.assertEqual(power, 0 if signal and not manual else 15)
         self.assertEqual(sum(row[3] for row in plan["readings"]), 8)
+
+    def test_mining_access(self):
+        source = Path(__file__).parent / "hub-service-walk/excavator/mining-access.json"
+        plan = json.loads(source.read_text())
+        r = plan["edge"]
+        route = plan["walkFromBottomTread"]
+        self.assertEqual(route[-1], [0, 1, -r])
+        for (x, y, z), (a, b, c) in zip(route, route[1:]):
+            self.assertNotEqual(x == a, z == c)
+            self.assertLessEqual(abs(y - b), 1)
+            if y != b:
+                self.assertEqual(abs(x - a) + abs(z - c), 1)
+        lights = set(map(tuple, plan["lights"]["edge"]))
+        self.assertEqual(len(lights), 9)
+        for x, y, z in lights:
+            self.assertEqual(y, 1)
+            self.assertTrue(x == -r or z == r)
+            self.assertEqual(max(abs(x), abs(z)), r)
+        self.assertEqual(len(plan["lights"]["west"]), 2)
+        self.assertEqual(len(plan["support"]), 6)
+        self.assertEqual(sum(k == plan["lights"]["material"] for *_, k in plan["support"]), 1)

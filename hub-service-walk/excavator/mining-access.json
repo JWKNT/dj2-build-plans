@@ -1,0 +1,154 @@
+{
+  "anchor": "Center floor block of the square mining platform",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "edge": 23,
+  "walkFromBottomTread": [
+    [
+      59,
+      -1,
+      -36
+    ],
+    [
+      59,
+      -1,
+      -33
+    ],
+    [
+      53,
+      -1,
+      -33
+    ],
+    [
+      53,
+      -1,
+      -32
+    ],
+    [
+      0,
+      -1,
+      -32
+    ],
+    [
+      0,
+      -1,
+      -25
+    ],
+    [
+      0,
+      0,
+      -24
+    ],
+    [
+      0,
+      1,
+      -23
+    ]
+  ],
+  "feetAboveFloor": true,
+  "route": "Walk the south aisle of the harbor. Turn south at the middle of the westernmost south bay. Step up the Neon light and then the white border.",
+  "status": "Installed",
+  "lights": {
+    "material": "chisel:glowstone1@15",
+    "edge": [
+      [
+        23,
+        1,
+        23
+      ],
+      [
+        11,
+        1,
+        23
+      ],
+      [
+        0,
+        1,
+        23
+      ],
+      [
+        -11,
+        1,
+        23
+      ],
+      [
+        -23,
+        1,
+        23
+      ],
+      [
+        -23,
+        1,
+        11
+      ],
+      [
+        -23,
+        1,
+        0
+      ],
+      [
+        -23,
+        1,
+        -11
+      ],
+      [
+        -23,
+        1,
+        -23
+      ]
+    ],
+    "west": [
+      [
+        -36,
+        1,
+        -7
+      ],
+      [
+        -29,
+        1,
+        -7
+      ]
+    ]
+  },
+  "support": [
+    [
+      -28,
+      1,
+      -18,
+      "chisel:tyrian@11"
+    ],
+    [
+      -28,
+      2,
+      -18,
+      "chisel:tyrian@13"
+    ],
+    [
+      -28,
+      1,
+      -17,
+      "chisel:glowstone1@15"
+    ],
+    [
+      -28,
+      2,
+      -17,
+      "chisel:tyrian@13"
+    ],
+    [
+      -28,
+      1,
+      -16,
+      "chisel:tyrian@11"
+    ],
+    [
+      -28,
+      2,
+      -16,
+      "chisel:tyrian@13"
+    ]
+  ]
+}
