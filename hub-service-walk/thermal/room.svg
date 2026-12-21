@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 828" width="1080" height="828" role="img" aria-label="Thermal machine room plan looking down, with stairs on the left and two rows of stations">
 <rect width="1080" height="828" fill="#101c29"/>
 <g font-family="Arial, sans-serif">
-<text x="43" y="46" font-size="16" fill="#6de4dd" font-weight="700" text-anchor="start">ASTER HALL    /    LOWER WORKSHOP                                      NORTH ROW    •    05</text>
+<text x="43" y="46" font-size="16" fill="#6de4dd" font-weight="700" text-anchor="start">ASTER HALL    /    LOWER WORKSHOP                                      NORTH ROW    •    06</text>
 <text x="43" y="96" font-size="38" fill="#e7f0f5" font-weight="700" text-anchor="start">Thermal processing room</text>
 <text x="43" y="127" font-size="18" fill="#a5bbca" font-weight="400" text-anchor="start">North up    /    East from the hub center    /    Floor seven blocks below the main hall</text>
 <text x="86" y="171" font-size="14" fill="#a5bbca" font-weight="700" text-anchor="middle">E8</text>
@@ -294,6 +294,27 @@
 <rect x="505" y="713" width="42" height="42" rx="4" fill="#34495b"/>
 <rect x="510" y="718" width="32" height="32" rx="4" fill="#122331"/>
 <rect x="513" y="721" width="26" height="26" rx="4" fill="#34495b"/>
+<g stroke="#122331" stroke-width="3"><path d="M130 250H438" stroke-width="12"/>
+<path d="M130 250H438" stroke="#6de4dd" stroke-width="5"/>
+<path d="M130 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="130" cy="250" r="8" fill="#ffbd5a"/>
+<path d="M174 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="174" cy="250" r="8" fill="#6de4dd"/>
+<circle cx="218" cy="250" r="8" fill="#6de4dd"/>
+<path d="M262 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="262" cy="250" r="8" fill="#6de4dd"/>
+<path d="M306 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="306" cy="250" r="8" fill="#6de4dd"/>
+<path d="M350 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="350" cy="250" r="8" fill="#6de4dd"/>
+<path d="M394 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="394" cy="250" r="8" fill="#6de4dd"/>
+<path d="M438 250V275" stroke="#6de4dd" stroke-width="4"/>
+<circle cx="438" cy="250" r="8" fill="#6de4dd"/>
+<path d="M174 316H394" stroke="#122331" stroke-width="9"/>
+<path d="M174 316H394" stroke="#f4d967" stroke-width="4"/></g>
+<text x="596" y="397" font-size="16" fill="#6de4dd">Teal line    Itemducts</text>
+<text x="818" y="397" font-size="16" fill="#f4d967">Gold line    Power</text>
 <text x="65" y="794" font-size="16" fill="#a5bbca" font-weight="400" text-anchor="start">Inset square = rail     /     Three bars = entry steps</text>
 <text x="596" y="192" font-size="23" fill="#6de4dd" font-weight="700" text-anchor="start">01    North bank</text>
 <text x="596" y="229" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">IN    P    C    1    2    T    IS    OUT</text>
@@ -301,7 +322,7 @@
 <text x="596" y="285" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">1   Coal still         2   Refined oil still</text>
 <text x="596" y="313" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">T   Fluid Transposer</text>
 <text x="596" y="341" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">IS   Induction Smelter</text>
-<text x="596" y="369" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">All eight stations installed</text>
+<text x="596" y="369" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Six powered machines, intake off</text>
 <text x="596" y="440" font-size="23" fill="#ffbd5a" font-weight="700" text-anchor="start">02    South bank</text>
 <text x="596" y="477" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Six flexible machines between two buffers.</text>
 <text x="596" y="505" font-size="18" fill="#e7f0f5" font-weight="400" text-anchor="start">Both rows face the seven-block aisle.</text>

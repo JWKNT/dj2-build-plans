@@ -87,3 +87,33 @@ class ThermalRoom(unittest.TestCase):
             self.assertTrue(row['autoOutput'])
             self.assertFalse(row['autoInput'])
             self.assertEqual(row['sides'], dict(down=0, up=0, north=north, south=0, west=west, east=east))
+
+    def test_power(self):
+        power = self.plan['power']
+        bars = power['cables']
+        self.assertEqual([r['at'] for r in bars], [[x, -5, 8] for x in range(10, 16)])
+        self.assertEqual([r['machineRF'] for r in bars], [20000, 40000] + [20000] * 4)
+        self.assertEqual(power['existingRelay'], self.plan['inspection']['relayAbove'])
+        points = [power[k] for k in ('connector', 'ceilingRelay', 'existingRelay')]
+        self.assertEqual(len(power['spans']), 2)
+        for wire, a, b in zip(power['spans'], points, points[1:]):
+            self.assertEqual((wire['start'], wire['end']), (a, b))
+            self.assertGreater(len(wire['path']), 2)
+            for point, block in [(wire['path'][0], a), (wire['path'][-1], b)]:
+                self.assertTrue(all(i <= j < i + 1 for i, j in zip(block, point)))
+            for x, y, z in wire['path']:
+                if x < 9 and z >= 11:
+                    self.assertGreaterEqual(y, -3)
+
+    def test_itemducts(self):
+        line = self.plan['returnLine']
+        self.assertEqual([r['at'] for r in line['ducts']], [[x, -6, 7] for x in range(9, 17)])
+        self.assertEqual(line['servo']['at'], line['ducts'][0]['at'])
+        self.assertEqual(line['servo']['control'], 'HIGH')
+        self.assertEqual(line['servo']['allow'], [self.plan['recipes'][4]['inputs'][1]])
+        self.assertIn(self.plan['recipes'][0]['inputs'][0], line['servo']['rejected'])
+        self.assertEqual(line['byproducts']['at'], [9, -5, 7])
+        self.assertEqual(line['byproducts']['slots'], [self.plan['recipes'][3]['secondary']['item'], None])
+        self.assertTrue(line['byproducts']['locked'] and line['output']['locked'])
+        self.assertEqual(line['output']['at'], self.plan['stations'][7]['at'])
+        self.assertEqual(line['output']['slots'], [None, None])

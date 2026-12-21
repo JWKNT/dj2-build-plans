@@ -1,5 +1,5 @@
 {
-  "status": "All eight north stations installed. Machine sides configured. External power and item routing pending.",
+  "status": "North row powered. Rear ducts fitted. Intake off. Ingot drawer awaits samples. Production untested.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1575,5 +1575,417 @@
       10,
       14
     ]
+  },
+  "power": {
+    "wire": "ELECTRUM_INS",
+    "spans": [
+      {
+        "start": [
+          10,
+          -4,
+          8
+        ],
+        "end": [
+          10,
+          -2,
+          9
+        ],
+        "path": [
+          [
+            10.5,
+            -3.45312,
+            8.5
+          ],
+          [
+            10.5,
+            -3.38097,
+            8.55882
+          ],
+          [
+            10.5,
+            -3.30472,
+            8.61765
+          ],
+          [
+            10.5,
+            -3.2242,
+            8.67647
+          ],
+          [
+            10.5,
+            -3.13926,
+            8.73529
+          ],
+          [
+            10.5,
+            -3.04974,
+            8.79412
+          ],
+          [
+            10.5,
+            -2.95547,
+            8.85294
+          ],
+          [
+            10.5,
+            -2.85628,
+            8.91176
+          ],
+          [
+            10.5,
+            -2.75197,
+            8.97059
+          ],
+          [
+            10.5,
+            -2.64234,
+            9.02941
+          ],
+          [
+            10.5,
+            -2.5272,
+            9.08824
+          ],
+          [
+            10.5,
+            -2.40631,
+            9.14706
+          ],
+          [
+            10.5,
+            -2.27946,
+            9.20588
+          ],
+          [
+            10.5,
+            -2.1464,
+            9.26471
+          ],
+          [
+            10.5,
+            -2.00688,
+            9.32353
+          ],
+          [
+            10.5,
+            -1.86063,
+            9.38235
+          ],
+          [
+            10.5,
+            -1.70738,
+            9.44118
+          ],
+          [
+            10.5,
+            -1.54688,
+            9.5
+          ]
+        ]
+      },
+      {
+        "start": [
+          10,
+          -2,
+          9
+        ],
+        "end": [
+          7,
+          -3,
+          12
+        ],
+        "path": [
+          [
+            10.5,
+            -1.54688,
+            9.5
+          ],
+          [
+            10.32353,
+            -1.64819,
+            9.67647
+          ],
+          [
+            10.14706,
+            -1.74549,
+            9.85294
+          ],
+          [
+            9.97059,
+            -1.83714,
+            10.02941
+          ],
+          [
+            9.79412,
+            -1.92317,
+            10.20588
+          ],
+          [
+            9.61765,
+            -2.00364,
+            10.38235
+          ],
+          [
+            9.44118,
+            -2.07857,
+            10.55882
+          ],
+          [
+            9.26471,
+            -2.148,
+            10.73529
+          ],
+          [
+            9.08824,
+            -2.21195,
+            10.91176
+          ],
+          [
+            8.91176,
+            -2.27047,
+            11.08824
+          ],
+          [
+            8.73529,
+            -2.32357,
+            11.26471
+          ],
+          [
+            8.55882,
+            -2.37128,
+            11.44118
+          ],
+          [
+            8.38235,
+            -2.41362,
+            11.61765
+          ],
+          [
+            8.20588,
+            -2.4506,
+            11.79412
+          ],
+          [
+            8.02941,
+            -2.48225,
+            11.97059
+          ],
+          [
+            7.85294,
+            -2.50858,
+            12.14706
+          ],
+          [
+            7.67647,
+            -2.52961,
+            12.32353
+          ],
+          [
+            7.5,
+            -2.54688,
+            12.5
+          ]
+        ]
+      }
+    ],
+    "cables": [
+      {
+        "at": [
+          10,
+          -5,
+          8
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "BASIC",
+        "machineRF": 20000
+      },
+      {
+        "at": [
+          11,
+          -5,
+          8
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "BASIC",
+        "machineRF": 40000
+      },
+      {
+        "at": [
+          12,
+          -5,
+          8
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "BASIC",
+        "machineRF": 20000
+      },
+      {
+        "at": [
+          13,
+          -5,
+          8
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "BASIC",
+        "machineRF": 20000
+      },
+      {
+        "at": [
+          14,
+          -5,
+          8
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "BASIC",
+        "machineRF": 20000
+      },
+      {
+        "at": [
+          15,
+          -5,
+          8
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "BASIC",
+        "machineRF": 20000
+      }
+    ],
+    "connector": [
+      10,
+      -4,
+      8
+    ],
+    "ceilingRelay": [
+      10,
+      -2,
+      9
+    ],
+    "existingRelay": [
+      7,
+      -3,
+      12
+    ]
+  },
+  "returnLine": {
+    "ducts": [
+      {
+        "at": [
+          9,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "DUCT"
+      },
+      {
+        "at": [
+          10,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      },
+      {
+        "at": [
+          11,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      },
+      {
+        "at": [
+          12,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      },
+      {
+        "at": [
+          13,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      },
+      {
+        "at": [
+          14,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      },
+      {
+        "at": [
+          15,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      },
+      {
+        "at": [
+          16,
+          -6,
+          7
+        ],
+        "block": "thermaldynamics:duct_32@0",
+        "south": "TILE_CONNECTION"
+      }
+    ],
+    "servo": {
+      "at": [
+        9,
+        -6,
+        7
+      ],
+      "face": "south",
+      "control": "HIGH",
+      "allow": [
+        "thermalfoundation:material@892"
+      ],
+      "rejected": [
+        "minecraft:coal@0",
+        "thermalfoundation:material@771",
+        "thermalfoundation:material@833",
+        "thermalfoundation:material@768",
+        "minecraft:iron_ingot@0"
+      ]
+    },
+    "byproducts": {
+      "at": [
+        9,
+        -5,
+        7
+      ],
+      "front": "south",
+      "material": "birch",
+      "locked": true,
+      "slots": [
+        "thermalfoundation:material@771",
+        null
+      ]
+    },
+    "output": {
+      "at": [
+        16,
+        -6,
+        8
+      ],
+      "material": "birch",
+      "locked": true,
+      "slots": [
+        null,
+        null
+      ]
+    }
   }
 }

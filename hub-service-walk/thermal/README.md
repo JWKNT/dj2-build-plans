@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Deck, entrance, frame and canopy built** · North row installed · Revision 5
+**Deck, entrance, frame and canopy built** · North row powered · Revision 6
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -42,7 +42,7 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 
 ## Processing
 
-**Leave the intake empty until wiring and routing tests are complete.** All eight positions are on S8, level −6. The fronts face south toward the seven-block aisle.
+**Leave the intake empty. The line has power but has yet to run a batch.** All eight positions are on S8, level −6. The fronts face south toward the seven-block aisle.
 
 | East | Station | Status | Planned route |
 | --- | --- | --- | --- |
@@ -54,6 +54,20 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 | 14 | Fluid Transposer | Installed | Dark ingot and 100 mB fuel to energized dark ingot |
 | 15 | Induction Smelter | Installed | One tar plus one bitumen to dark ingot |
 | 16 | Birch 1×2 drawer | Installed | Separate slots for the two ingots |
+
+### Power and service access
+
+The existing MV relay over the middle entrance step feeds a new ceiling relay at E10, level −2, S9. A second insulated span drops to the connector at E10, level −4, S8. Six Basic Universal Cables run east from there at level −5 above the machines. Each machine showed 20,000 RF at rest except the Crucible, which showed 40,000 RF. Both wire curves are in the [layout file](layout.json) in hub coordinates.
+
+Eight clear itemducts run behind the row at S7, level −6. The Crucible's north port is off. Keep the east end at E17 clear for service and leave the air block above the chest open for the lid.
+
+The amber dot marks the chest servo. It requires a high redstone signal and currently has none. Its allowlist contains only bitumen. After reopening the panel, the filter accepted bitumen and rejected coal, sulfur, tar, pulverized coal and iron.
+
+### Before the first batch
+
+The west drawer sits one block behind and above the chest. Its upper compartment holds one sulfur. The empty lower compartment stays locked. The east drawer is locked and empty. Once both ingots are in use, assign a separate slot to each and confirm that the drawer retains its assignments.
+
+Keep the intake off until then. For the first test, use a small batch and observe the tar and sulfur routes before adding more stock. The Pulverizer still needs automatic input enabled for coal. The servo needs a signal for bitumen. Check the smelter's two outputs separately, since feeding the Transposer and storing the plain ingot compete for the same product.
 
 ### Machine settings
 
