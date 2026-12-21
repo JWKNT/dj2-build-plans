@@ -1395,14 +1395,37 @@
         16
       ],
       "front": "north",
-      "role": "Simple SAG Mill",
+      "role": "SAG Mill",
       "installed": true,
-      "block": "enderio:block_simple_sag_mill@0",
-      "energyFE": 2000,
-      "grindingBallSlot": false,
-      "testedInput": "1 Diamond Ore",
-      "testedOutput": "2 Diamonds",
-      "reportedSeconds": 13
+      "block": "enderio:block_sag_mill@0",
+      "energyFE": 100000,
+      "grindingBallSlot": true,
+      "testedInput": "12 Diamond Ore",
+      "testedOutput": "32 Diamonds and 1 Pulverized Coal",
+      "reportedSeconds": 91,
+      "previousTrial": {
+        "role": "Simple SAG Mill",
+        "testedInput": "1 Diamond Ore",
+        "testedOutput": "2 Diamonds",
+        "reportedSeconds": 13
+      },
+      "capacitor": "enderio:item_basic_capacitor@0",
+      "trialBall": {
+        "item": "enderio:item_alloy_ball@7",
+        "count": 1,
+        "remainingPermille": 319
+      },
+      "slots": {
+        "ore": 0,
+        "ball": 1,
+        "outputs": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "capacitor": 6
+      }
     },
     {
       "at": [

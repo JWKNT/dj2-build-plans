@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 12
+**Daybreak** · Automatic dust and Farming Station parts · Revision 13
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -132,7 +132,7 @@ Extend the overhead Basic Universal Cable through E14 along S16 at level −5. A
 | --- | --- | --- | --- |
 | E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
 | E13 | Metallurgic Infuser | Keep this infuser for diamond. Full charge of 8,000 FE | Eight Refined Obsidian Dust |
-| E14 | Simple SAG Mill | Basic Universal Cable above, full charge of 2,000 FE | One diamond ore yielded two diamonds in about 13 seconds |
+| E14 | SAG Mill | Basic Capacitor, full charge of 100,000 FE | 12 diamond ore yielded 32 diamonds and one pulverized coal in 91 seconds |
 
 At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
 
@@ -140,7 +140,11 @@ At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obs
 
 The [Grains of Infinity station](infinity.md) below ladder B supplies the machine chassis and bimetal gears. Its timer runs independently of the power grid.
 
-The E14 cable connects west to the one over the Infuser. The Simple SAG Mill has no grinding ball slot. Save grinding balls for the full mill. For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
+The E14 cable connects west to the one over the Infuser. To upgrade the original mill, empty it and recover it with a pickaxe. Put three pressed steel plates across the top of the crafting grid. Place an Industrial Machine Chassis between the two Simple SAG Mills. Put Electrical Steel between two Dark Bimetal Gears on the bottom row. The old mill can retain charge and occupy a separate inventory slot.
+
+For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our 12-ore test left about 32% of one ball and the power buffer filled during the run. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
+
+For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 
 Reserve E15 for another machine, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
