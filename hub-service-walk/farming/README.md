@@ -2,7 +2,7 @@
 
 [Main field irrigation](irrigation.md) · [Collection and storage](collector.md)
 
-[Block coordinates and cable route](pilot.json) · Both sprinklers are running. The wheat station is powered and pushes east into its birch drawer. Both stations work independently of the old hopper cart, which has been recovered.
+[Block coordinates and cable route](pilot.json) · Both station sprinklers are running alongside the four main field heads. The wheat station is powered and pushes east into its birch drawer. Both stations work independently of the old hopper cart, which has been recovered.
 
 Start with the west bed. The station is the origin at crop height. North is up and the central aisle is to the right.
 
@@ -55,4 +55,6 @@ After cart recovery, two reads of the east drawer showed **328 fruit and 207 see
 
 Run 27 clear itemducts. From the source go down three blocks, north 22 and west two. Lift only the 25 marked supports and their rails, the marked lever and the dirt directly under the drawer. Keep the soil, the redstone blocks on either side of the run, and the existing sorter and export ducts. The old cart circuit will be open once the first rail comes out.
 
-We checked every exposed duct face. The only destinations are the east drawer and the access point. The bank went from zero fruit to 42 with extraction still running. At the east drawer the fruit count dropped from 123 to 76 and later to zero. The second check found all 18 plants growing and 1,000,000 RF available. The seed count held at 312 for eight readings. Check for movement again before relying on seed delivery.
+We checked every exposed duct face. The only destinations are the east drawer and the access point. The bank went from zero fruit to 42 with extraction still running. At the east drawer the fruit count dropped from 123 to 76 and later to zero. The second check found all 18 plants growing and 1,000,000 RF available. The seed count initially held at 312. In a later visit both slots were empty across eight readings, the station had no backed-up outputs and all 18 plants were growing. Both local sprinkler tanks held 49 of 50 mB.
+
+The wheat drawer has a void upgrade. It held 860 wheat and 1,024 seeds at the follow-up inspection. Each compartment holds 1,024 items. The station was pushing east with its full 1,000,000 RF and no warnings.

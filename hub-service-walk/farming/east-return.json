@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Installed. All 27 ducts checked. Fruit delivered. Seed transfer still under observation.",
+  "status": "Installed. All 27 ducts checked. East drawer drained both fruit and seeds.",
   "source": [
     11,
     0,
@@ -337,5 +337,13 @@
     76,
     0
   ],
-  "eastSeedsAtEnd": 312
+  "eastSeedsAtEnd": 312,
+  "eastDrawerFollowUp": {
+    "fruit": 0,
+    "seeds": 0,
+    "readings": 8,
+    "crops": 18,
+    "RF": 1000000,
+    "warnings": false
+  }
 }
