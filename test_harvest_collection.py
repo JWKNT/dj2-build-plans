@@ -36,13 +36,15 @@ class HarvestCollection(TestCase):
         field = [(x, 0, z) for x in range(lo[0], hi[0]+1) for z in range(lo[2], hi[2]+1)]
         self.assertEqual(len(field), 240)
         self.assertEqual(max(abs(a-b) for p in field for a, b in zip(p, center)), r)
-        self.assertLess(center[2]+r, 16)
+        for z in self.plan["rootsRows"]:
+            for x in range(16):
+                self.assertLessEqual(max(abs(a-b) for a, b in zip((x,0,z), center)), r)
 
-    def test_five_crafts(self):
+    def test_six_crafts(self):
         self.assertEqual(self.plan["partsForUpgrades"], {
-            "projectred-core:resource_item@103": 20,
-            "contenttweaker:mobgrindium_ingot@0": 20,
-            "minecraft:ender_pearl@0": 20,
+            "projectred-core:resource_item@103": 24,
+            "contenttweaker:mobgrindium_ingot@0": 24,
+            "minecraft:ender_pearl@0": 24,
         })
 
     def test_pair(self):

@@ -21,6 +21,6 @@ Preserve the controller **C**, drawer **D** and the two export ducts **|**. Moun
 
 ## Pickup test
 
-The five installed upgrades give a radius of eight. The current center is four blocks south of the hopper. This covers the 16 × 15 main field but misses the two Roots rows across the walkway. The Dewgonia drawer now has a void upgrade. The water soil harvests mature crops.
+All six upgrades are installed. Set the center six blocks south of the hopper and leave the other two offsets at zero. The verified volume spans 19 blocks on each axis. It covers the 16 × 15 main field and both Roots rows at south 16 and 17. The Infernal Bulb drawer now also has a void upgrade. An aubergine seed entered and cleared the collector in consecutive checks.
 
 The cart travels one continuous circuit of 496 track positions, including four trapdoor rails. Keep it running until the collector covers the Roots rows, the return drains reliably and both smaller stations demonstrate repeat harvests.
