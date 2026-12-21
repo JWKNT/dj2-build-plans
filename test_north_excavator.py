@@ -85,3 +85,21 @@ class RelayLadder(TestCase):
         self.assertNotIn(tuple(plan['signalConnectorReservation']), blocks)
         for q in plan['preserve']['mediumVoltageRelays']:
             self.assertNotIn(tuple(q), blocks)
+
+    def test_cutoff_bench(self):
+        source = Path(__file__).parent / "hub-service-walk/excavator/cutoff-bench.json"
+        plan = json.loads(source.read_text())
+        blocks = {tuple(row[1:]): row[0] for row in plan["bench"]}
+        self.assertEqual(len(blocks), 6)
+        self.assertEqual(blocks[0, 0, 0], "redstone torch")
+        self.assertEqual(blocks[0, 0, -1], "solid support")
+        self.assertIn("north", blocks[0, 0, -2])
+        self.assertEqual(blocks[0, 1, 0], "Tyrian 0")
+        self.assertIn("east", blocks[1, 1, 0])
+        self.assertEqual(blocks[0, 1, 1], "measurement point")
+        self.assertEqual({(s, m) for s, m, *_ in plan["readings"]},
+                         {(0, 0), (0, 1), (1, 0), (1, 1)})
+        for signal, manual, power, count in plan["readings"]:
+            self.assertGreater(count, 0)
+            self.assertEqual(power, 0 if signal and not manual else 15)
+        self.assertEqual(sum(row[3] for row in plan["readings"]), 8)

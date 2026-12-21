@@ -1,0 +1,79 @@
+{
+  "status": "Bench test only. The north wheel retains its original timer and stop lever.",
+  "anchor": "Side-mounted redstone torch, facing south",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bench": [
+    [
+      "solid support",
+      0,
+      0,
+      -1
+    ],
+    [
+      "test input lever mounted north",
+      0,
+      0,
+      -2
+    ],
+    [
+      "redstone torch",
+      0,
+      0,
+      0
+    ],
+    [
+      "Tyrian 0",
+      0,
+      1,
+      0
+    ],
+    [
+      "manual lever mounted east",
+      1,
+      1,
+      0
+    ],
+    [
+      "measurement point",
+      0,
+      1,
+      1
+    ]
+  ],
+  "columns": [
+    "input",
+    "manual stop",
+    "measured stop strength",
+    "observations"
+  ],
+  "readings": [
+    [
+      0,
+      0,
+      15,
+      1
+    ],
+    [
+      0,
+      1,
+      15,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      15,
+      3
+    ]
+  ]
+}

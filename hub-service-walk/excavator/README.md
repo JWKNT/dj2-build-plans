@@ -116,3 +116,19 @@ Two dry runs and a live trial used 240 ticks. A second live trial confirmed auto
 [Installed ladder and landing](relay-ladder.json) · Use the stone column carrying the vertical MV cables as the origin. The bottom rung is one block north of the column at deck level. Climb the north face, then step east onto the illuminated landing **20 blocks above the deck**. The north and east sides of that step have Tyrian guards. The south side opens onto the post for servicing. Stay on the glowstone when working.
 
 The 24 rungs run above the exit so you can step sideways. The existing MV relays sit on the west side. Reserve the opposite face 22 blocks above the deck for the low-power signal. Keep the inhibit lever on during wiring and check the actual signal at the receiving end before using the wheel.
+
+## Low-power cutoff bench test
+
+[Six positions and eight readings](cutoff-bench.json) · **Test circuit only.** The live wheel still uses the timed console. Leave its lever powered between runs.
+
+We placed a redstone torch on the south side of a solid support and a Tyrian block directly above the torch. A lever on the east face of the Tyrian block served as the manual stop. We measured the signal one block south of the Tyrian block, where the machine would receive it.
+
+| Input at the support | Manual stop | Signal toward machine |
+|---|---|---|
+| Absent | Off or on | 15 · stop |
+| Strong | On | 15 · stop |
+| Strong | Off | 0 · timer controls the wheel |
+
+A redstone block next to the support gave a misleading reading of 15. The support received zero **strong** power and the torch stayed lit. A lever mounted on the north face delivered strong power and switched the torch off. Before connecting the live receiver, confirm that the support follows both power states, including a falling signal from the energy bank. The bench readings do not establish how the wire behaves when chunks unload.
+
+The last two timed runs yielded 22 coal ore and two diamond ore. We used the west Crusher for all 22 coal ore and collected 88 coal from the gold chest. The diamond ore went to ME intact.
