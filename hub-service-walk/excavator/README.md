@@ -72,8 +72,12 @@ The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. 
 
 The first 40-second run delivered **11 coal ore, 1 diamond ore and 1 emerald ore** to the chest. The lever stopped the wheel. There were no loose drops. None of the eleven floor blocks under the wheel changed.
 
+Another 71 seconds added **28 coal ore and 2 diamond ore**. The combined haul was 39 coal ore, 3 diamond ore and 1 emerald ore. Leave the lever powered while transferring ore.
+
 ## Power checks
 
 The last iron batch produced 49 iron, 17 nickel and 14 tin ore in about 182 seconds. The cube fell from 103.29 to 99.38 million FE, then fell another 0.09 million over the next minute. The machine was off during that last minute. Watch the reserve after each run as well as during it.
 
 The diesel line needs equal volumes of plant oil and ethanol. Four aubergine seeds in the Squeezer yield 560 mB of plant oil. Seven aubergines in the Fermenter yield 560 mB of ethanol. That makes 1,120 mB of biodiesel. If plant oil is already full, check the fruit feed first.
+
+With the rig parked, automatic extraction lowered the fruit count from 195 to 128 during a one-minute observation. The fermenter processed batches of eight. The generator reached 3,792 mB of biodiesel during the two-minute check and the cube reached 107,995,294 FE out of 108,000,000. An empty ethanol tank alone can mean the refinery is using ethanol immediately. Check fruit movement and generator fuel together before changing the sorter.

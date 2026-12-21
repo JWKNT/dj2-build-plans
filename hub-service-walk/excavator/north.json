@@ -540,5 +540,11 @@
     "floorRemoved": 0,
     "looseDrops": 0
   },
-  "supportsRemoved": true
+  "supportsRemoved": true,
+  "secondRun": {
+    "seconds": 71,
+    "coalOre": 28,
+    "diamondOre": 2,
+    "emeraldOre": 0
+  }
 }

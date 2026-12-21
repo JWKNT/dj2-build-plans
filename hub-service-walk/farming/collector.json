@@ -1,5 +1,5 @@
 {
-  "stage": "East return verified. All rows within range. Check pickup independently of the cart.",
+  "stage": "East return and independent collection verified. Hopper cart recovered.",
   "origin": "Northwest corner of the main aubergine field at crop height",
   "axes": [
     "east",
@@ -139,5 +139,20 @@
   "rootsRows": [
     16,
     17
-  ]
+  ],
+  "railCircuit": {
+    "positions": 496,
+    "trapdoorRails": 4,
+    "lever": [
+      15,
+      -4,
+      20
+    ],
+    "leverPowered": false,
+    "cartPresent": false,
+    "salvage": [
+      "minecraft:hopper",
+      "minecraft:minecart"
+    ]
+  }
 }

@@ -23,6 +23,6 @@ Preserve the controller **C**, drawer **D** and the two export ducts **|**. Moun
 
 All six upgrades are installed. Set the center six blocks south of the hopper and leave the other two offsets at zero. The verified volume spans 19 blocks on each axis. It covers the 16 × 15 main field and both Roots rows at south 16 and 17. The Infernal Bulb drawer now also has a void upgrade. An aubergine seed entered and cleared the collector in consecutive checks.
 
-The cart travels one continuous circuit of 496 track positions, including four trapdoor rails. The cart is parked on the two powered rails at east 15, south 20 and 21. The service lever below the first rail is off. Leave the track intact while checking independent collection and repeat harvests.
+The **hopper cart has been removed**. All five cargo slots were empty. The hopper and minecart were both recovered. The original circuit still has 496 track positions, including four trapdoor rails. The service lever at east 15, south 20, four below crop height, is off. If the collection line ever needs a backup, check the circuit first. Combine the hopper with the minecart, place it on a straight track and restore power to the pair at south 20 and 21.
 
 With the cart stopped, the main aubergine field and both Roots rows continued to grow and reset. A second check found all 16 hopper slots clear. Aubergines rose from 213 to 217 during the check. Both sprinklers held 49 of 50 mB.

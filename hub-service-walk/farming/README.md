@@ -1,6 +1,6 @@
 # Paired farm stations
 
-[Block coordinates and cable route](pilot.json) · Both sprinklers are running. The wheat station is powered and pushes east into its birch drawer. The cart routes are still intact.
+[Block coordinates and cable route](pilot.json) · Both sprinklers are running. The wheat station is powered and pushes east into its birch drawer. Both stations work independently of the old hopper cart, which has been recovered.
 
 Start with the west bed. The station is the origin at crop height. North is up and the central aisle is to the right.
 
@@ -39,10 +39,10 @@ The final span needs a relay at **3, 3, −1** under the glass rail. From the pr
 
 ## Installation
 
-1. Keep the cart system operating. Verify the pump, both sprinkler levels and the water source. Bucket the source before taking out the clay immediately north of it. Keep the Tyrian floor beneath the clay.
+1. During conversion, keep the cart operating until independent pickup is verified. Verify the pump, both sprinkler levels and the water source. Bucket the source before taking out the clay immediately north of it. Keep the Tyrian floor beneath the clay.
 2. Fit the station and replace the water once all four sides are closed. Connect one Basic Universal Cable on top, then an MV connector. Leave the final span open while configuring the station.
 3. Harvest the wheat directly east of the station. Use its space for the birch drawer with one slot for wheat and one for seeds. Move the crop to the northeast edge of the bed at **1, 0, −3**. Keep the rail below intact. This keeps all 19 plants in range.
 4. Fit the unbreakable Flint-Paper Mattock. Start each quadrant with four wheat seeds. Set the east face to Push. Check the displayed range, east output and spare capacity. Use the insulated MV route in the coordinate file. Check actual clearance before completing the last span.
 5. Confirm harvesting, planting and collection over two cycles with no tool wear or drops. Test aubergine separately before retiring its cart. Preserve the rest of the farms until their replacements have run under load.
 
-[Main field collection trial](collector.md) covers the separate 16 × 15 aubergine bed on Roots water soil.
+[Main field collection and cart retirement](collector.md) covers the separate 16 × 15 aubergine bed on Roots water soil.
