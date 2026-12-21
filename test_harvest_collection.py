@@ -57,3 +57,22 @@ class HarvestCollection(TestCase):
         self.assertEqual(len(crops), 18)
         self.assertFalse(crops.intersection(map(tuple, pos.values())))
         self.assertLessEqual(max(abs(n) for p in crops for n in p), east["station"]["radius"])
+
+    def test_east_feeder(self):
+        path = Path(__file__).parent / "hub-service-walk/farming/east.json"
+        plan = json.loads(path.read_text())
+        pos = plan["installed"]
+        x, y, z = pos["sprinkler"]
+        self.assertEqual(pos["hopper facing west"], [x+1, y, z])
+        self.assertEqual(pos["chest facing south"], [x+1, y+1, z])
+        self.assertEqual(pos["reservoir"], [x+1, y-1, z])
+        self.assertEqual(len(set(map(tuple, pos.values()))), len(pos))
+        data = plan["fertilizer"]
+        self.assertEqual(data["added"], 64 * 6)
+        self.assertEqual(data["slots"], [27, 5, 9])
+        for key in ["before", "after"]:
+            for quantity, slots in zip(data[key], data["slots"]):
+                self.assertTrue(0 <= quantity <= 64*slots)
+        used = sum(data["before"]) + data["added"] - sum(data["after"])
+        expected = data["sampleSeconds"] * 20 / data["configuredTicksPerItem"]
+        self.assertAlmostEqual(used, expected, delta=1.5)

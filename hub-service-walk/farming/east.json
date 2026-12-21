@@ -55,6 +55,16 @@
       0,
       0,
       2
+    ],
+    "hopper facing west": [
+      0,
+      1,
+      1
+    ],
+    "chest facing south": [
+      0,
+      2,
+      1
     ]
   },
   "crops": [
@@ -187,5 +197,31 @@
       2,
       0
     ]
-  ]
+  ],
+  "fertilizer": {
+    "order": [
+      "chest",
+      "hopper",
+      "sprinkler"
+    ],
+    "slots": [
+      27,
+      5,
+      9
+    ],
+    "item": "minecraft:dye@15",
+    "configuredTicksPerItem": 600,
+    "before": [
+      0,
+      132,
+      576
+    ],
+    "added": 384,
+    "after": [
+      193,
+      320,
+      576
+    ],
+    "sampleSeconds": 105
+  }
 }

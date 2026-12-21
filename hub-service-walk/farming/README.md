@@ -58,3 +58,16 @@ Run 27 clear itemducts. From the source go down three blocks, north 22 and west 
 We checked every exposed duct face. The only destinations are the east drawer and the access point. The bank went from zero fruit to 42 with extraction still running. At the east drawer the fruit count dropped from 123 to 76 and later to zero. The second check found all 18 plants growing and 1,000,000 RF available. The seed count initially held at 312. In a later visit both slots were empty across eight readings, the station had no backed-up outputs and all 18 plants were growing. Both local sprinkler tanks held 49 of 50 mB.
 
 The wheat drawer has a void upgrade. It held 860 wheat and 1,024 seeds at the follow-up inspection. Each compartment holds 1,024 items. The station was pushing east with its full 1,000,000 RF and no warnings.
+
+## East sprinkler supply
+
+Put a west-facing hopper above the water source, pointing into the sprinkler. Set a south-facing chest on the hopper. Leave the water pipe connected to the top of the sprinkler. See the [east station coordinates](east.json).
+
+| Inventory | Before | After |
+|---|---:|---:|
+| Chest | 0 | 193 |
+| Hopper | 132 | 320 |
+| Sprinkler | 576 | 576 |
+| Total | 708 | 1089 |
+
+When the chest was empty, the hopper and sprinkler still held 708 bone meal. We ran 64 bones through the west Crusher and transferred all six stacks into the chest. The line used 3 bone meal over about 105 seconds, including the time to transfer the stacks. At the configured 600 ticks per item and 20 ticks per second, the refill brought the supply to about 9 hours 4 minutes. Check all three inventories before restocking. Water continues to work when the fertilizer runs out.
