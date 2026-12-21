@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 16
+**Daybreak** · Automatic dust and Farming Station parts · Revision 17
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -38,22 +38,29 @@ The [service deck](meter.md#service-deck) is installed below the north row. Use 
 
 ![Four drawer columns facing the aisle and their hidden pipes, viewed looking south](powder.svg)
 
-[Block list, recipes, machine sides and proposed cable route](powder.json) · [South deck](south-service.json)
+[Installed blocks, recipes, machine sides and ME connections](powder.json) · [South deck](south-service.json)
 
-All 50 blocks of the machine bank are installed. The Glacial Precipitator draws water from the Unending Bowl. We observed snowballs in the upper drawer and in the Blizz transposer. The ME parts shown in purple above the controller and the fluid tunnel on the east end are planned. The XP line is empty.
+All four powders are available at the ME terminal. The storage bus on the framed controller is set to **Extract Only** with no cards or filters. The drawers remember their assignments when empty. All eight are locked and none voids excess items.
 
-### Reading the row
+### Refill from the aisle
 
-Use the lower service hatch and turn south. From left to right, the drawers hold supplies for Blaze, Blitz, Basalz and Blizz. Each transposer takes two ingredients from the top and 200 mB of liquid XP from the back. It sends one powder to the drawer below. A downgrade limits each lower drawer to 64. Materials can also remain in the machines.
+Descend through the lower service hatch and face south. Right-click the appropriate top drawer with the supply. The machine may pull the entire deposit immediately. The bottom drawer holds up to 64 powder, with room for additional material inside the machine.
 
-Leave the four fronts accessible. The frame uses dark igneous stone and bone trim. A framed drawer controller sits at E13 between the supply drawers. The two open slots in the machine row carry power. The water pipe and the XP pipe have an air gap at E10, level −10, S17.
+| From the left | Upper drawer | Refill method | First batch added to ME |
+| --- | --- | --- | --- |
+| E16 · Blaze | Sulfur | Hand load | 8 sulfur gave 4 powder |
+| E14 · Blitz | Niter | Hand load | 16 niter gave 8 powder |
+| E12 · Basalz | Pulverized obsidian | Hand load | 16 dust gave 8 powder |
+| E10 · Blizz | Snowballs | Glacial Precipitator and Unending Bowl | 22 powder observed and still rising |
 
-### Connection order
+Each transposer takes two items from the top and 200 mB of XP from behind. The XP bottler has first call on the mob farm supply. If the machines pause, check the reservoir level before changing the pipes. The west water line and the XP line have an air gap at E10, level −10, S17.
 
-1. Use the powered spur at E12, level −9, S9. Start with one block south, then one east. Keep E13 S9 clear to avoid a second path through the dust controls.
-2. Seed and lock the supply and powder drawers before connecting them to shared storage. Mount the storage bus downward on the controller.
-3. Run the last seven cable segments east and behind the machines. The fluid output faces west into the XP pipe at E16, level −11, S17.
-4. Test one small batch with the bottler running. Give the bottler first call on XP and preserve the overflow drain if the receiving end fills up.
+### Service connections
+
+1. Follow the 15 Fluix cables from E12, level −9, S9. The route goes south one block, east one, then south to the controller. Keep E13 S9 clear so the cable stays separate from the dust controls.
+2. The downward bus shares the cable at E13, level −9, S16. The controller is one block below it. Verify all eight locks and item types before reconnecting after service.
+3. Follow the remaining seven cables east and behind the row. The fluid tunnel faces west into the XP pipe at E16, level −11, S17. Preserve the overflow drain at the source.
+4. Keep the two power feeds between the machines clear. When replacing a drawer, copy the dark igneous stone and bone trim and fit a one-stack downgrade to each lower drawer.
 
 ## Canopy
 
@@ -130,10 +137,10 @@ Two ME P2P outputs share the carrier at E14 S4, level −1. Both use the control
 
 | Output | Route | Channels in use | Available |
 | --- | --- | --- | --- |
-| East | E15 S4, then up to the foundry terminal, two machine imports and the vault | 4 | 4 |
-| South | E14 S5, then east to E16 S5 and down to Daybreak | 5 | 3 |
+| East | E15 S4, then up to the foundry terminal, two machine imports and the vault with its fluid tunnel | 5 | 3 |
+| South | E14 S5, then east to E16 S5 and down to Daybreak | 7 | 1 |
 
-Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Set the bus to ignore redstone. The other four channels on this branch supply the export bus and three level emitters. Reserve two of the remaining three for the powder bank’s storage bus and XP tunnel.
+Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Set the bus to ignore redstone. The export bus, three level emitters, powder storage bus and XP tunnel use six more channels. Leave one free for service.
 
 Use a crescent wrench while sneaking to remove an individual graphite cover. A pickaxe removes the whole assembly. Check both branches at the terminal after maintenance. The vault drawers should add their arrows and gunpowder to the shared inventory, and dropping below 64 energized dark dust should start the feeder.
 

@@ -6,7 +6,7 @@
     "south"
   ],
   "deck": "south-service.json",
-  "status": "Cabinets, machines, power and fluid lines installed. Snowball transfer verified. XP supply and ME connections pending.",
+  "status": "All four powders reached ME. Snowballs replenish from the bowl. Refill the other three supplies by hand.",
   "replace": [
     [
       11,
@@ -337,7 +337,9 @@
     "side": "undergroundbiomes:igneous_stone@1",
     "trim": "minecraft:bone_block@0",
     "outputUpgrade": "storagedrawers:upgrade_one_stack@0",
-    "capacityPerOutput": 64
+    "capacityPerOutput": 64,
+    "locked": true,
+    "void": false
   },
   "stations": [
     {
@@ -423,7 +425,7 @@
     "servo": "thermaldynamics:servo@0",
     "redstone": "ignored"
   },
-  "proposed": {
+  "network": {
     "tap": [
       12,
       -9,
@@ -513,7 +515,10 @@
         16
       ],
       "face": "down",
-      "part": "appliedenergistics2:part@220"
+      "part": "appliedenergistics2:part@220",
+      "access": "Extract Only",
+      "filters": [],
+      "cards": []
     },
     "fluidTunnelOutput": {
       "at": [
@@ -521,7 +526,47 @@
         -11,
         17
       ],
-      "face": "west"
+      "face": "west",
+      "source": "Surplus from the mob farm after the XP bottler"
+    }
+  },
+  "commissioning": {
+    "lockedDrawers": 8,
+    "initialCheck": [
+      {
+        "east": 10,
+        "powder": "Blizz",
+        "seen": 12,
+        "inlet": 2048
+      },
+      {
+        "east": 12,
+        "powder": "Basalz",
+        "seen": 2,
+        "inlet": 0
+      },
+      {
+        "east": 14,
+        "powder": "Blitz",
+        "seen": 1,
+        "inlet": 0
+      },
+      {
+        "east": 16,
+        "powder": "Blaze",
+        "seen": 1,
+        "inlet": 0
+      }
+    ],
+    "testFeed": {
+      "pulverizedObsidian": 16,
+      "niter": 16,
+      "sulfur": 8
+    },
+    "netOutput": {
+      "Basalz": 8,
+      "Blitz": 8,
+      "Blaze": 4
     }
   }
 }
