@@ -99,7 +99,7 @@ Two blue caps mark the turns on the upper approach. Stand on the centerline at e
 
 [Stair and viaduct signs](fork-signs.json) · [Java structure with lettering](fork-signs.nbt)
 
-The first blue cap carries the hatch directory. The upper sign on the tower identifies A and the stair. The lower sign identifies B. Add the local heights after HILL and FARM on the second lines. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
+The first blue cap marks A as the near hatch to the hill and B as the far hatch to the farm. The upper sign on the tower identifies A and the stair. The lower sign identifies B. Add the local heights after HILL and FARM on the second lines. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
 
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
@@ -659,6 +659,12 @@ Align the structure at (80, −122, 21). Fit the far door at south 23 first, the
 Both doors were opened, closed and checked in place. Cross one at a time. The doorway through the stone at south 24 is two blocks high and one wide.
 
 ### Ninefold service guide
+
+[Service labels](ninefold-signs.json) · [Signs with lettering](ninefold-signs.nbt)
+
+The upstairs [directory](farm-directory.json) marks the live masher at hatch B. Downstairs, face the oak door from the drawer aisle. The left sign points up to the light switch. The right sign warns that the masher stays live when the room is lit. Leave both lamps behind the signs in place. They still emit block light 15.
+
+The **GLASS / IN** sign is on the west wall above the empty bottle slot. Use the lower drawer directly below that sign, bottom right quadrant. Keep the drawer controller above the airlock clear.
 
 **Ninefold is running. Keep both doors closed.** The owner activated the cursed earth. The fans and masher are powered, and all nine work lights were off at the last inspection. Leave the bed intact.
 

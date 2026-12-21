@@ -44,7 +44,7 @@ class HatchGable(unittest.TestCase):
             if name == 'farm-directory':
                 self.assertEqual(set(labels), {(83,2,4),(83,3,4)})
                 self.assertEqual(labels[83,3,4], ["NINEFOLD","FARM VIA B","LIGHT SWITCH","BY AIRLOCK"])
-                self.assertEqual(labels[83,2,4], ["LOOK ABOVE","LEFT GOLD LAMP","LEAVE LIGHTS ON","OWNER STARTS"])
+                self.assertEqual(labels[83,2,4], ["LEFT GOLD LAMP", "LIGHTS ONLY", "LIVE MASHER", "KEEP OUT"])
                 posts = {tuple(row[:3]): row[3] for row in read("east-frame.json")["blocks"]}
                 self.assertEqual([posts[x+1,y,z] for x,y,z in sorted(labels)], ["S","E"])
                 self.assertEqual(plan['properties']['P']['facing'], 'west')

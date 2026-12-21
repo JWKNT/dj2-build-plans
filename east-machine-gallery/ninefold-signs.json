@@ -1,0 +1,97 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      78,
+      -121,
+      15
+    ],
+    [
+      81,
+      -119,
+      20
+    ]
+  ],
+  "palette": {
+    "N": "minecraft:wall_sign@2",
+    "E": "minecraft:wall_sign@5"
+  },
+  "properties": {
+    "N": {
+      "facing": "north"
+    },
+    "E": {
+      "facing": "east"
+    }
+  },
+  "inventory": {
+    "minecraft:sign@0": 3
+  },
+  "labels": [
+    [
+      78,
+      -119,
+      15,
+      [
+        "GLASS / IN",
+        "- - - + - - -",
+        "Empty bottles",
+        "Bottom right"
+      ]
+    ],
+    [
+      79,
+      -121,
+      20,
+      [
+        "LIVE MASHER",
+        "- - - + - - -",
+        "Keep out",
+        "Even when lit"
+      ]
+    ],
+    [
+      81,
+      -121,
+      20,
+      [
+        "LIGHTS ONLY",
+        "- - - + - - -",
+        "Lever above",
+        "Off for mobs"
+      ]
+    ]
+  ],
+  "blocks": [
+    [
+      78,
+      -119,
+      15,
+      "E",
+      "service labels"
+    ],
+    [
+      79,
+      -121,
+      20,
+      "N",
+      "service labels"
+    ],
+    [
+      81,
+      -121,
+      20,
+      "N",
+      "service labels"
+    ]
+  ],
+  "notes": [
+    "The north-facing signs sit on the two lamps beside the outer door. The east-facing sign sits over the glass bottle drawer.",
+    "Apply the three signs individually from the drawer aisle. Leave the switches, controller, lights, doors and drawers in place."
+  ]
+}
