@@ -6,9 +6,17 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Follow [Ember Way](../ember-way/) to the gold junction light. Turn north, walk two blocks and look east. A silver cross and four gold lights mark the center of the reading floor.
+Follow [Ember Way](../ember-way/) to the blue beam at east 34. Turn north, walk two blocks and look east. A silver cross and four gold lights mark the center of the reading floor.
 The Java structure covers the room. Fit the seven Basic Universal Cables and the Extra Utilities 2 Enchanter separately using the [equipment plan](equipment.json). The two open layers immediately around the machine let it reach all fifteen shelves.
 The Enchanter faces east. Open its panel from the west entrance. At commissioning its gauge showed 100,000 of 100,000 FE. All 19 surveyed walking positions had light levels between 12 and 14.
+
+## Three-wide junction
+
+[Layer drawing](junction.svg) · [Changes and clearances](junction.json) · [Java additions](junction.nbt)
+
+Apply this last, after the room and the balcony. At height −5, take the graphite panel at E33 S5 and set it at E36 S5 to close the edge. Lift the other eight graphite panels and the old junction lamp. Keep the floor at −6 intact. The structure adds the guard and 44 trim blocks. Skip the guard if already in place.
+
+Keep E33–35 S1–6 clear from −5 through −3. The beam covers the cable crossing and leaves the MV connector exposed. Leave all 15 shelves in place. The 18 aisle readings ranged from 12 to 14 block light. After fitting the trim, the Enchanter opened from the west and showed 100,000 of 100,000 FE.
 
 ## Construction order
 

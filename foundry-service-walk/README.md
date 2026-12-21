@@ -12,7 +12,7 @@ The [Lantern Balcony](lantern-balcony/) extends the steel walk south beneath the
 
 The [Lantern Viaduct](lantern-viaduct/) connects the balcony to the first west landing of the tower stair. Apply it after the balcony.
 
-The [Bindery](bindery/) opens off the east rail two blocks north of the junction. Its Enchanter shares the steel feed.
+The [Bindery](bindery/) opens off the east rail two blocks north of the junction. Its Enchanter shares the steel feed. Apply the [three-wide junction](bindery/#three-wide-junction) last to open the approach to the balcony.
 
 Use the [hall](../me-hub/) origin. Enter from the lower gallery through the east rail at (6, −5, 4). The floor continues at level −6. The opening is clear. Leave the floor in place and close the ladder hatch after use.
 The two ten-block walks line up with the [foundry equipment](../aster-foundry/equipment.json) overhead. Each machine has a service position below its rear connections. The two extra positions give access from either end of the line.

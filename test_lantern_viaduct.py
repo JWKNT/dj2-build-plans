@@ -100,3 +100,49 @@ class Viaduct(unittest.TestCase):
             self.assertGreaterEqual(light, 9)
             self.assertLessEqual(light, 15)
             self.assertNotIn([x, h, z, 'G'], built['temporary'])
+
+
+class HighRails(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        root = Path(__file__).parent
+        cls.folder = root / 'foundry-service-walk/lantern-viaduct'
+        cls.rail = json.loads((cls.folder / 'upper-rails.json').read_text())
+        cls.cells = {tuple(r[:3]): r[3] for r in cls.rail['blocks']}
+        cls.stair = json.loads((root / 'aster-foundry/lantern-stair.json').read_text())
+
+    def test_parts(self):
+        cells = self.cells
+        self.assertEqual(len(cells), 148)
+        self.assertEqual(len(self.rail['blocks']), len(cells))
+        self.assertEqual(self.rail['counts'], dict(G=35, F=34, L=27, S=26, E=19, B=4, C=3))
+        self.assertEqual(Counter(cells.values()), self.rail['counts'])
+        self.assertEqual(self.rail['remaining'], [])
+        self.assertEqual(self.rail['status'], 'Built')
+        self.assertTrue((self.folder / 'upper-rails.nbt').is_file())
+        ElementTree.parse(self.folder / 'upper-rails.svg')
+
+    def test_access(self):
+        stair = {tuple(q[:3]) for q in self.stair['blocks'] + self.stair['keep_clear']}
+        self.assertTrue(stair.isdisjoint(self.cells))
+        self.assertEqual(self.rail['beam'], [[x, -1, 10] for x in range(28, 76)])
+        self.assertTrue(set(map(tuple, self.rail['beam'])).isdisjoint(self.cells))
+        path = {(x, -4, z) for x in range(27, 73) for z in (10, 11)}
+        path.update((x, -4, 9) for x in [33, 34, 35, *range(43, 73)])
+        self.assertEqual({tuple(r[:3]) for r in self.rail['light']}, path)
+        self.assertGreaterEqual(min(q[3] for q in self.rail['light']), 8)
+        clear = {(x, h+j, z) for x, h, z in path for j in range(3)}
+        self.assertEqual(clear, set(map(tuple, self.rail['keep_clear'])))
+        self.assertTrue(clear.isdisjoint(self.cells))
+
+    def test_bays(self):
+        c = self.cells
+        for s in [8, 12]:
+            for start, pane in [(47, 'G'), (53, 'F'), (59, 'G'), (65, 'F')]:
+                self.assertEqual([c[x, -3, s] for x in range(start, start+5)], [pane]*5)
+            for start, band in [(60, 'LSSL'), (65, 'LSSSL'), (71, 'LSSSL')]:
+                self.assertEqual(''.join(c[start+j, 0, s] for j in range(len(band))), band)
+        for x in range(26, 43, 4):
+            self.assertEqual(''.join(c[x+j, 0, 12] for j in range(4)), 'ELSL')
+            self.assertEqual([c[x, -1, 11], c[x, -1, 12], c[x, -2, 12]], ['S', 'E', 'L'])
+        self.assertEqual([c[75, h, 8] for h in (-4, -3)], ['C', 'C'])

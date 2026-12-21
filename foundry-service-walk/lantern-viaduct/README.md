@@ -10,7 +10,22 @@ From the [Lantern Balcony](../lantern-balcony/), follow the center lights under 
 The two new lanes line up with the west window at south 9 and 10. Keep the original spiral, both sills and the southwest pier. The eight changes below include the two panels already removed at the balcony.
 Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
 
-The [Lantern stair](../../aster-foundry/#lantern-stair) now opens the north rail at east 43–44. Apply those changes last. The original structure below still contains the two rail blocks at the foot of the stair.
+The [Lantern stair](../../aster-foundry/#lantern-stair) now opens the north rail at east 43–44. Build the stair before the upper rails. The original structure below still contains the two rail blocks at the foot of the stair.
+
+## Upper rails and eaves
+
+[148 additions and clearance](upper-rails.json) · [Java structure](upper-rails.nbt) · [Stair and chevrons](../../aster-foundry/#road-inlay)
+
+From the east exit of Aster Hall, follow the signs for the Lantern Viaduct. Turn south under the two gold chevrons. At the foot of the stairs, turn left for the tower or right for the balcony and steel walk.
+
+![Elevations of the two rail lines and the short return around the west end](upper-rails.svg)
+
+Use the hub floor as height zero. On both elevations east runs to the right. Read the inset at S9 from E26 through E42. The two squares at E26 show S10 and S11. Keep the three-wide opening at E33–35 for the steel walk.
+
+1. Leave the lower rail in place. Match the post caps to the graphite or blue below. The northwest corner at E26 S9 takes one full gold-edged glass block so the two panes can meet it at right angles.
+2. Above the balcony, start at the existing frame at E46 and work west. Repeat Neon, silver, Neon, graphite to E26. Hang graphite and a lamp below each graphite joint. Fit a silver bracket one block inward. Keep the south covers on the Fluix cable.
+3. Alternate whole bays of gold-edged panes and Modern Fence. Fit each pane on top of the lower glass. At the tower, keep the sign and bring the short north post up to the last pane with two full glass blocks.
+4. Fit the east eaves between the existing frames. The first bay is four blocks wide, followed by two five-block bays. Fit Neon at the ends and silver in the middle. Keep both lanes open below.
 
 ## Open route
 
