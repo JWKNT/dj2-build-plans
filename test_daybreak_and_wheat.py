@@ -10,13 +10,20 @@ class ServiceConnections(unittest.TestCase):
         room = json.loads((self.root / "thermal/layout.json").read_text())
         branch = room["dustImport"]
         path = [tuple(branch["source"])] + list(map(tuple, branch["path"]))
-        self.assertEqual(path[0], (17, -1, 4))
-        self.assertEqual(len(set(path)), 12)
-        self.assertEqual(len(path), 12)
+        self.assertEqual(path[:3], [(14, -1, 4), (14, -1, 5), (15, -1, 5)])
+        self.assertEqual(len(set(path)), 13)
+        self.assertEqual(len(path), 13)
         for a, b in zip(path, path[1:]):
             self.assertEqual(sum(abs(x-y) for x, y in zip(a, b)), 1)
-        # No link to the tunnel carrier at E15 or any point farther west.
-        self.assertTrue(all(x > 15 for x, _, _ in path))
+        # A south-facing anchor stops the two outputs joining at the corner.
+        stop = branch["separator"]
+        self.assertEqual(stop["at"], [15, -1, 4])
+        self.assertEqual(stop["face"], "south")
+        self.assertEqual(stop["part"], "appliedenergistics2:part@120")
+        self.assertNotIn((17, -1, 5), path)
+        self.assertTrue(all(x > 15 for x, _, _ in path[3:]))
+        self.assertEqual(branch["outputs"]["south"]["load"], 5)
+        self.assertEqual(branch["outputs"]["east"]["load"], 4)
         x, h, z = path[-1]
         self.assertEqual(branch["face"], "west")
         self.assertEqual([x-1, h, z], room["returnLine"]["output"]["at"])

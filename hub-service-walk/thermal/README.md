@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 15
+**Daybreak** · Automatic dust and Farming Station parts · Revision 16
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -126,9 +126,16 @@ The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. 
 
 ### ME return
 
-The [cable path](layout.json) starts at E17 S4, level −1, on the **storage side** of the P2P tunnel. The nearby E14 S4 line carries the tunnels themselves. An import bus there can light up without reaching storage. Keep the two networks separate.
+Two ME P2P outputs share the carrier at E14 S4, level −1. Both use the controller input's frequency. Install the outputs on the east and south faces. Put a cable anchor on the **south face of E15 S4** at the same level. Leave E17 S5 clear. These two details keep the outputs separate.
 
-Follow the eleven Fluix cables to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Keep the bus set to ignore redstone. Check the count at the terminal and in the drawer together. During commissioning, the drawer went from 11 to empty and ME gained exactly 11 dust.
+| Output | Route | Channels in use | Available |
+| --- | --- | --- | --- |
+| East | E15 S4, then up to the foundry terminal, two machine imports and the vault | 4 | 4 |
+| South | E14 S5, then east to E16 S5 and down to Daybreak | 5 | 3 |
+
+Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Set the bus to ignore redstone. The other four channels on this branch supply the export bus and three level emitters. Reserve two of the remaining three for the powder bank’s storage bus and XP tunnel.
+
+Use a crescent wrench while sneaking to remove an individual graphite cover. A pickaxe removes the whole assembly. Check both branches at the terminal after maintenance. The vault drawers should add their arrows and gunpowder to the shared inventory, and dropping below 64 energized dark dust should start the feeder.
 
 ### Signs and access
 
