@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 12,
+  "revision": 13,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -437,7 +437,11 @@
       "item_input": [
         "east",
         "up"
-      ]
+      ],
+      "upgrades": {
+        "speed": 2,
+        "energy": 4
+      }
     },
     {
       "position": [
@@ -472,7 +476,11 @@
       },
       "item_eject": "west",
       "item_input": "east",
-      "infusion_input": "south"
+      "infusion_input": "south",
+      "upgrades": {
+        "speed": 2,
+        "energy": 4
+      }
     },
     {
       "position": [
@@ -507,7 +515,11 @@
       },
       "item_eject": "west",
       "item_input": "east",
-      "infusion_input": "south"
+      "infusion_input": "south",
+      "upgrades": {
+        "speed": 4,
+        "energy": 2
+      }
     },
     {
       "position": [
@@ -648,7 +660,11 @@
         32,
         1,
         -4
-      ]
+      ],
+      "upgrades": {
+        "speed": 8,
+        "energy": 8
+      }
     },
     {
       "position": [
@@ -663,7 +679,11 @@
         33,
         1,
         -4
-      ]
+      ],
+      "upgrades": {
+        "speed": 8,
+        "energy": 8
+      }
     },
     {
       "position": [
@@ -1010,5 +1030,23 @@
         "4 Pulverizer"
       ]
     }
-  ]
+  ],
+  "batchTests": {
+    "iron": {
+      "ore": 8,
+      "ingots": 16,
+      "secondsBefore": 57,
+      "secondsAfter": 22
+    },
+    "steel": {
+      "iron": 8,
+      "compressedCarbon": 2,
+      "ingots": 8,
+      "seconds": 55
+    },
+    "energyCubeMFE": {
+      "before": 97.2,
+      "after": 99.0
+    }
+  }
 }

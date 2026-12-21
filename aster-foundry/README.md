@@ -92,6 +92,18 @@ Stand on the road facing south. East is on your left. The structure file gives t
 2. Swap those bits between the two faces. Each finished block holds 4,096 bits.
 3. Repeat at east 44 and 45. The stripes meet at the low points above the stair.
 
+## Machine upgrades
+
+| Machine | East | South | Speed | Energy |
+| --- | ---: | ---: | ---: | ---: |
+| Enrichment Chamber | 32 | −6 | 8 | 8 |
+| Ore smelter | 33 | −6 | 8 | 8 |
+| Iron infuser | 34 | 6 | 2 | 4 |
+| Enriched iron infuser | 33 | 6 | 4 | 2 |
+| Steel smelter | 32 | 6 | 2 | 4 |
+
+Eight iron ore yielded 16 ingots in about 22 seconds after upgrading the ore smelter, down from 57 seconds. On the steel line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
+
 ## Steel bank
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)
