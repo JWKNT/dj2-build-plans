@@ -16,6 +16,14 @@ The service deck starts at E8, level −13, S6. Its 11 × 6 floor uses 53 graphi
 
 Apply the structure after the main floor. It replaces the single silver tile at the hatch. The structure omits air and carries no machines or live settings. Follow the separate control plan below after fitting the deck.
 
+### South extension
+
+[Extension blocks and removals](south-service.json) · [Java 1.12.2 structure](south-service.nbt)
+
+The service floor now reaches S18. The original deck file above covers the northern section. Remove the nine bars across S11 between the two graphite posts when joining the floors. Align the extension at E8, level −13, S12. Both sections use the same ladder. Leave the opening at S11 clear.
+
+The extension has 61 graphite floor tiles, 16 Neon lights and two graphite corner posts. The new perimeter takes 21 bars, including the nine recovered from the divider. Measured block light was 12–14 after fitting the guardrails.
+
 ## From the service side
 
 Connect to the storage network at the dust import cable. The 20 new Fluix cable positions stay in one chunk. The export bus needs one channel and the three level emitters need three more. Confirm four free channels upstream before opening the floor. Keep the chest accessible from the central aisle. Keep all emitter tips clear.
