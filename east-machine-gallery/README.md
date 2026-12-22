@@ -604,9 +604,18 @@ Apply the Reliquary after the original cabinet frames and end panels. The two ba
 
 Align the structure at (77, −121, 13). It records all 32 units empty. In an existing world, fit only the 24 positions listed under `replaced`. Leave the center units and any stored items alone. The south lintel holds the drawer controller and six connecting trim blocks. The controller has a black granite body and bone trim.
 
-**Foundry end.** The terminal uses one channel. The new branch leaves its output above the P2P tunnel. It drops to height −1 at east 17 and runs under the graphite edge of the avenue to east 28. All twelve cores along the avenue have matching Tyrian covers. The two silver accents on the south face align with the lamps below.
+**Current feed.** Apply the [vault junction](vault-junction.json) after the original route. The farm now shares the steel branch. Its storage bus and fluid tunnel use the last two channels. The ore branch is also full. Leave both outputs separate.
 
-![Foundry branch and the eastward extension](foundry-turn.svg)
+1. At west 1 and south 2, replace the graphite block at height 2 with Fluix glass cable. Connect it east to the existing smart cable. Mount an upward ME P2P tunnel under the controller. Pair it to the east output at east 14, south 4, height −1 using a fresh memory card. Keep the adjacent north and south outputs on their original frequency. Restore the graphite facade on the south face of the new input.
+2. At east 28 and south 6, one block below floor level, remove the Fluix core and its covers. Fit a solid graphite Tyrian block in the gap.
+3. One block south at the same level, open the underside of the cable. Reuse the recovered core one block below it. It connects straight down to the steel cable at height −3. Cover the new core on its east and south faces.
+4. Verify that the south connection carries two channels. Check the Foundry ore devices, then retrieve a filled bottle from the main terminal. Keep the storage bus in Extract Only mode.
+
+The first check after moving the cable still showed a single XP bottle. After pairing the second input, the main terminal listed 317 bottles, 2,048 gunpowder, 2,047 bones and 15 Enderman heads. Withdrawing two bottles and returning them restored the total to 317.
+
+The diagram records the original installation. Use the junction above at east 28.
+
+![Original Foundry branch and eastward extension](foundry-turn.svg)
 
 The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The line follows the corner pier into the hillside. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 

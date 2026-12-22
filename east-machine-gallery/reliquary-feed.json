@@ -5,7 +5,8 @@
     "up",
     "south"
   ],
-  "status": "All 203 cores are installed. The storage bus has one channel. Both banks passed a retrieval test from the main ME terminal.",
+  "status": "Original bill of materials and installation order. Apply vault-junction.json for the current route. Keep east 28, south 6 at height -1 isolated.",
+  "currentRoute": "vault-junction.json",
   "source": [
     15,
     0,
