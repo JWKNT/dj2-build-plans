@@ -18,9 +18,28 @@ class NorthExcavator(TestCase):
         self.assertEqual(rotated, {(x, y, z): k for x, y, z, k in self.coal["blocks"]})
         self.assertEqual(rotated[tuple(self.coal["hammerBlock"])], "H")
         self.assertEqual(rotated[1, 0, -4], "R")
+        # The coal plan retains the original stop position. Read the installed
+        # lever and cutoff parts from the retrofit, and the gates from the pad.
+        controls = self.coal["installedControls"]
+        folder = Path(__file__).parent / "hub-service-walk/excavator"
+        relay = json.loads((folder / controls["plan"]).read_text())
+        panel = relay["console"]
+        pad = {code: [x, y, z] for x, y, z, code in self.coal["console"]["blocks"]}
+        ports = dict(self.coal["ports"])
+        self.assertEqual(controls["manualStop"], panel["leverFacingEast"])
+        control, = (list(q) for q, block in rotated.items() if block == "R")
+        self.assertEqual(pad["I"], [control[0] + 1, control[1], control[2]])
+        ports.update(receiver=relay["connectors"][-1]["at"],
+                     torch=panel["torchFacingSouth"], lever=controls["manualStop"],
+                     latch=pad["S"], button=pad["P"], timer=pad["T"],
+                     control=control, operator=panel["operatorFeet"])
+        self.assertEqual(set(ports), set(self.iron["ports"]))
         for k, (x, y, z) in self.iron["ports"].items():
-            self.assertEqual(self.coal["ports"][k], [z, y, -x])
-            self.assertNotIn((z, y, -x), rotated)
+            # The operator stands one block lower at the coal wheel.
+            expected = [z, y - 1 if k == "operator" else y, -x]
+            self.assertEqual(ports[k], expected, k)
+            if k != "control":
+                self.assertNotIn(tuple(expected), rotated)
 
     def test_power(self):
         relay, tap = self.coal["supplyFromEastUpSouth"]
