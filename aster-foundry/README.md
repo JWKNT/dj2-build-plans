@@ -136,6 +136,27 @@ Two batches of eight iron ore returned 32 ingots to ME. The timed batch took 15�
 
 On the steel line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
 
+## Stock four Thermal Machine Frames
+
+Reserve 32 steel ingots, 4 Energized Osmium Ingots, 48 Black Granite, 6 GP Powder, 32 tin ingots, 8 clay balls, 8 sand, 8 gravel, 8 Atomic Alloys and 8 RF Powder. Use solid Black Granite from Underground Biomes. Check each shared machine and its output before loading.
+
+| Station | Batch | Collect |
+| --- | --- | --- |
+| Press 01 and press 04 | Send 16 steel ingots to each press | 16 plates from 01 and 16 rods from 04 |
+| Resonator at E22 S3 | Surround one GP Powder with eight stone per craft. Run all six crafts together through the Resonator. | 24 Stoneburnt from 24 Polished Stone |
+| Compactor at E35 S−6 | Select the gear die and feed 32 tin ingots while the Resonator runs | 8 tin gears |
+| MEK03 at E74 S−6 | Mix one clay ball, one sand and one gravel eight times. Load the 16 Grout into the west crate. | 16 individual Seared Bricks from the east crate |
+
+Craft each row four times, working from the top down. Keep the other two presses and the main ore return free.
+
+| Result | Four corners | Top and bottom center | Left and right center | Center |
+| --- | --- | --- | --- | --- |
+| Steel Casing | Steel plates | Steel rods | Steel rods | Energized Osmium Ingot |
+| Extra Utilities 2 Machine Block | Stoneburnt | Stoneburnt | Atomic Alloys | Steel Casing |
+| Thermal Machine Frame | Seared Bricks | Tin gears | RF Powder | Machine Block |
+
+Return the four frames to ME. Check the count before committing to a machine order. A second full Alloy Smelter used three frames from the first batch.
+
 ## Steel bank
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)
