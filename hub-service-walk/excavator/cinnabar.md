@@ -10,10 +10,10 @@ The upward storage bus is active in Extract Only mode. Eleven graphite facades c
 
 | Birch drawer | Left | Right |
 | --- | --- | --- |
-| Top | Destabilized Redstone Ore ×3 | Cinnabar Ore ×4 |
-| Bottom | Redstone Ore ×7 | Empty |
+| Top | Destabilized Redstone Ore ×3 | Redstone Ore ×7 |
+| Bottom | Cinnabar Ore ×4 | Empty during first run |
 
-Those counts are from the first run. Both lock settings are active. The drawer has Storage Upgrade I and no void upgrade. The main terminal delivered all seven redstone ore to MEK01. Two batches of five and two ore produced 60 and 24 dust respectively.
+Those counts are from the first run. The bottom right compartment now holds redstone dust. Both lock settings are active. The drawer has Storage Upgrade I and no void upgrade. The main terminal delivered all seven redstone ore to MEK01. Two batches of five and two ore produced 60 and 24 dust respectively.
 
 Use the surveyed chunk two east and two south of [Oilgravel](oilgravel.md). Count three east, four up and five south from the northwest floor block to locate the wheel center. That point is the origin in the [block list](cinnabar-plan.json). The axes are east, up and south, in that order.
 
@@ -27,12 +27,30 @@ Use the surveyed chunk two east and two south of [Oilgravel](oilgravel.md). Coun
 4. Place the pair of four-block Tyrian posts. The second insulated span crosses an existing signal wire with about 1.9 blocks of vertical clearance in the survey. Recheck clearance in the world. Leave the final motor connection open until the charge cutoff and stop work.
 5. After moving the drive, verify all 39 excavator and 29 bucket wheel parts. Remove the temporary supports. Fit the north-facing drawer and check access from the main terminal before connecting the motor.
 
+## Redstone processing
+
+![Drawer face, filter, cable and chamber](enrichment.svg)
+
+Read [the block list](cinnabar-plan.json) from the wheel center. The following blocks all sit at North 5. Looking south from the approach, west is on the right.
+
+| East | Height | Block | Setting |
+| ---: | ---: | --- | --- |
+| 0 | 0 | Birch drawer | Lock the four samples, including dust at bottom right |
+| −1 | 0 | Itemduct | Basic Servo on the east face, ordinary redstone ore only |
+| −1 | 1 | Itemduct | Join the west side of the chamber |
+| 0 | 1 | Enrichment Chamber | West input and automatic output down |
+| 0 | 2 | MV Wire Connector | Insulated MV wire from the second relay |
+
+Keep the manual stop engaged during service. Set the servo to ignore redstone only after verifying the filter and the four samples. Keep the motor on its own wire. The existing storage bus under the drawer exposes the finished dust to ME. One ordinary ore yields twelve dust. Allow room for the full batch before starting the wheel.
+
+In the first automatic test the chamber converted ten ordinary ores into 120 dust. The drawer went from one dust to 121. All six destabilized ores and ten cinnabar ores remained in place.
+
 ## Ore return
 
 | Expected share | Output | Use |
 | ---: | --- | --- |
-| 65% | Redstone Ore | Send to MEK 01 for 12 dust per ore |
+| 65% | Redstone Ore | Enrich here for 12 dust per ore |
 | 20% | Cinnabar Ore | Keep separate for processing |
 | 15% | Destabilized Redstone Ore | Keep separate from plain redstone |
 
-Use a separate compartment for each drop and leave the fourth empty. Capture a real sample of each ore before locking the empty slot. Keep overflow visible and leave out the void upgrade. Check charge and remaining space between timed batches.
+Leave overflow visible and keep the void upgrade out. Check the charge and free drawer space before starting another timed batch.

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 694" width="1160" height="694" role="img" aria-labelledby="t d">
+<title id="t">Redstone at the wheel</title><desc id="d">Face the north side of the Cinnabar drawer. Ordinary redstone ore travels right and up into the chamber. Dust returns directly into the drawer below. The ME storage bus reads all four compartments.</desc>
+<rect x="0" y="0" width="1160" height="694" rx="0" fill="#0b2031"/>
+<text x="42" y="58" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="39" font-weight="700">Redstone at the wheel</text>
+<text x="1118" y="54" text-anchor="end" fill="#ff907e" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">CINNABAR    /    NORTH FACE</text>
+<text x="44" y="96" text-anchor="start" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="500">Look south from the approach. All fittings are five blocks north of the wheel center.</text>
+<rect x="42" y="126" width="555" height="521" rx="12" fill="#112b3d"/>
+<text x="237" y="163" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700">CENTER</text>
+<text x="455" y="163" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700">WEST 1</text>
+<text x="90" y="218" text-anchor="end" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="500">+2</text>
+<rect x="133" y="174" width="208" height="76" rx="6" fill="#183348"/>
+<rect x="351" y="174" width="208" height="76" rx="6" fill="#183348"/>
+<text x="90" y="316" text-anchor="end" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="500">+1</text>
+<rect x="133" y="272" width="208" height="76" rx="6" fill="#183348"/>
+<rect x="351" y="272" width="208" height="76" rx="6" fill="#183348"/>
+<text x="90" y="468" text-anchor="end" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="500">0</text>
+<rect x="133" y="384" width="208" height="156" rx="6" fill="#183348"/>
+<rect x="351" y="384" width="208" height="156" rx="6" fill="#183348"/>
+<text x="90" y="597" text-anchor="end" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="500">−1</text>
+<rect x="133" y="553" width="208" height="76" rx="6" fill="#183348"/>
+<rect x="351" y="553" width="208" height="76" rx="6" fill="#183348"/>
+<path d="M237 212 Q356 182 525 207" fill="none" stroke="#ffd079" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="187" y="190" width="100" height="44" rx="7" fill="#ffd079"/>
+<text x="237" y="218" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700">MV</text>
+<text x="455" y="237" text-anchor="middle" fill="#ffd079" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="500">To relay 2</text>
+<path d="M237 234 V273" fill="none" stroke="#ffd079" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="145" y="279" width="184" height="62" rx="6" fill="#72ddca"/>
+<text x="237" y="306" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="700">Enrichment</text>
+<text x="237" y="328" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="500">Input from west</text>
+<path d="M237 341 V397" fill="none" stroke="#ff907e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M225 372 L237 384 L249 372" fill="none" stroke="#ff907e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="140" y="395" width="194" height="134" rx="7" fill="#d8b68b"/>
+<rect x="148" y="403" width="86" height="56" rx="5" fill="#0b2031"/>
+<text x="191" y="437" text-anchor="middle" fill="#f2eee4" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Fluid ore</text>
+<rect x="240" y="403" width="86" height="56" rx="5" fill="#ffd079"/>
+<text x="283" y="437" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Ore</text>
+<rect x="148" y="465" width="86" height="56" rx="5" fill="#0b2031"/>
+<text x="191" y="499" text-anchor="middle" fill="#f2eee4" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Cinnabar</text>
+<rect x="240" y="465" width="86" height="56" rx="5" fill="#ff907e"/>
+<text x="283" y="499" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Dust</text>
+<path d="M366 462 H455 V310 H332" fill="none" stroke="#061625" stroke-width="35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366 462 H455 V310 H332" fill="none" stroke="#ffd079" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353 298 L341 310 L353 322 M443 405 L455 393 L467 405" fill="none" stroke="#ffd079" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="333" y="439" width="43" height="46" rx="5" fill="#ffd079"/>
+<text x="355" y="469" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="700">S</text>
+<text x="455" y="517" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Itemduct</text>
+<text x="455" y="288" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Itemduct</text>
+<path d="M237 529 V582" fill="none" stroke="#d7affa" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="151" y="565" width="172" height="52" rx="6" fill="#d7affa"/>
+<text x="237" y="598" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700">Storage bus</text>
+<text x="643" y="164" text-anchor="start" fill="#ffd079" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">01</text>
+<text x="690" y="164" text-anchor="start" fill="#ffd079" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="700">Take only redstone ore</text>
+<text x="644" y="200" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Fit the servo on the east face of the lower duct.</text>
+<text x="644" y="227" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Use the ordinary ore as the only allowed item.</text>
+<path d="M645 256 h463" fill="none" stroke="#254358" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="643" y="295" text-anchor="start" fill="#ff907e" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">02</text>
+<text x="690" y="295" text-anchor="start" fill="#ff907e" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="700">Return dust directly</text>
+<text x="644" y="331" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Set the bottom face to output and enable auto-eject.</text>
+<text x="644" y="358" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Keep the fourth compartment for redstone dust.</text>
+<path d="M645 387 h463" fill="none" stroke="#254358" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="643" y="426" text-anchor="start" fill="#d7affa" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">03</text>
+<text x="690" y="426" text-anchor="start" fill="#d7affa" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="700">Keep the existing bus</text>
+<text x="644" y="462" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Leave both drawer locks on and the bus extract-only.</text>
+<text x="644" y="489" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Keep the north face open for service.</text>
+<path d="M645 518 h463" fill="none" stroke="#254358" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="643" y="557" text-anchor="start" fill="#72ddca" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">04</text>
+<text x="690" y="557" text-anchor="start" fill="#72ddca" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="700">Feed power from above</text>
+<text x="644" y="593" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Attach the MV connector to the top of the chamber.</text>
+<text x="644" y="620" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Leave the motor and its stop circuit independent.</text>
+</svg>

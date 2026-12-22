@@ -30,6 +30,8 @@ class Cinnabar(unittest.TestCase):
         structures = [d['machine'], d['temporary'], d['landing']['blocks'],
                       d['cutoff'], d['console']['blocks'], d['storage']['cable'],
                       d['power']['masts'], d['power']['relays'], [d['output']['at'], d['power']['motor']]]
+        line = d['enrichment']
+        structures.extend([line['ducts'], [line['connector']['at'], line['chamber']['at']]])
         occupied = set(cells) - {(0, -4, -5)}
         for structure in structures:
             for v in structure:
@@ -52,7 +54,7 @@ class Cinnabar(unittest.TestCase):
         for a, b in zip(route, route[1:]):
             self.assertEqual(sum(abs(x-y) for x, y in zip(a,b)), 1)
         self.assertEqual(s['mode'], 'READ')
-        self.assertEqual(set(d['output']['reserve']), {'oreRedstone', 'oreCinnabar', 'oreClathrateRedstone', None})
+        self.assertEqual(set(d['output']['reserve']), {'oreRedstone', 'oreCinnabar', 'oreClathrateRedstone', 'dustRedstone'})
         self.assertFalse(d['output']['void'])
         power = d['power']
         spans = power['spans']
@@ -77,6 +79,25 @@ class Cinnabar(unittest.TestCase):
         self.assertEqual(trial['firstDrawerCounts'], [3, 4, 7, 0])
         self.assertEqual(d['output']['actualItems'], [
             'thermalfoundation:ore_fluid@2', 'thaumcraft:ore_cinnabar@0',
-            'minecraft:redstone_ore@0', None])
+            'minecraft:redstone_ore@0', 'minecraft:redstone@0'])
         self.assertEqual(set(d['output']['locks']), {'LOCK_EMPTY', 'LOCK_POPULATED'})
         self.assertEqual(d['storage']['mode'], 'READ')
+
+    def test_local_redstone(self):
+        from math import dist
+        import xml.etree.ElementTree as ET
+        ET.parse(folder / 'enrichment.svg')
+        e = d['enrichment']
+        ore, dust = d['output']['actualItems'][2:]
+        self.assertEqual(e['servo']['allow'], [ore])
+        self.assertEqual(e['servo']['face'], 'east')
+        self.assertEqual(e['recipe'], dict(input=ore, output=dust, count=12))
+        self.assertTrue(e['chamber']['autoEject'])
+        self.assertEqual((e['chamber']['input'], e['chamber']['output']), ('west', 'down'))
+        route = [d['output']['at'], *e['ducts'], e['chamber']['at']]
+        self.assertEqual(route, [[0,0,-5], [-1,0,-5], [-1,1,-5], [0,1,-5]])
+        self.assertEqual(e['span']['start'], d['power']['relays'][1])
+        self.assertEqual(e['span']['end'], e['connector']['at'])
+        self.assertEqual(dist(e['connector']['at'], route[-1]), 1)
+        self.assertLessEqual(dist(e['span']['start'], e['span']['end']), 16)
+        self.assertGreaterEqual(e['verification']['dustIncrease'], 12)

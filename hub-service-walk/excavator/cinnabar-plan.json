@@ -1533,7 +1533,7 @@
       "oreClathrateRedstone",
       "oreCinnabar",
       "oreRedstone",
-      null
+      "dustRedstone"
     ],
     "void": false,
     "locks": [
@@ -1545,11 +1545,17 @@
       "thermalfoundation:ore_fluid@2",
       "thaumcraft:ore_cinnabar@0",
       "minecraft:redstone_ore@0",
-      null
+      "minecraft:redstone@0"
     ],
     "wood": "birch",
     "front": "north",
-    "upgrade": "Storage Upgrade I"
+    "upgrade": "Storage Upgrade I",
+    "faceOrder": [
+      "top left",
+      "bottom left",
+      "top right",
+      "bottom right"
+    ]
   },
   "power": {
     "masts": [
@@ -1889,5 +1895,79 @@
     ],
     "temporarySupportsRemaining": 0,
     "facades": 11
+  },
+  "enrichment": {
+    "ducts": [
+      [
+        -1,
+        0,
+        -5
+      ],
+      [
+        -1,
+        1,
+        -5
+      ]
+    ],
+    "itemduct": "thermaldynamics:duct_32@0",
+    "servo": {
+      "duct": 0,
+      "face": "east",
+      "item": "thermaldynamics:servo@0",
+      "mode": "ignored",
+      "allow": [
+        "minecraft:redstone_ore@0"
+      ]
+    },
+    "chamber": {
+      "at": [
+        0,
+        1,
+        -5
+      ],
+      "item": "mekanism:machineblock@0",
+      "front": "north",
+      "input": "west",
+      "output": "down",
+      "autoEject": true
+    },
+    "recipe": {
+      "input": "minecraft:redstone_ore@0",
+      "output": "minecraft:redstone@0",
+      "count": 12
+    },
+    "connector": {
+      "at": [
+        0,
+        2,
+        -5
+      ],
+      "item": "immersiveengineering:connector@2",
+      "attachedTo": "down"
+    },
+    "span": {
+      "start": [
+        -7,
+        1,
+        -13
+      ],
+      "end": [
+        0,
+        2,
+        -5
+      ],
+      "length": 10.68,
+      "item": "immersiveengineering:wirecoil@7"
+    },
+    "verification": {
+      "reopen": true,
+      "dustIncrease": 120,
+      "filterVerified": true,
+      "powerAbove": "Input",
+      "manualStop": true,
+      "autoEject": true,
+      "bothLocks": true,
+      "front": "north"
+    }
   }
 }
