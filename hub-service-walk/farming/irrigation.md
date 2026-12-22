@@ -41,3 +41,25 @@ The pump pushes water overhead. Keep the four field heads on water alone. Each c
 All four heads held 49 of 50 mB for six consecutive readings. After replanting 14 gaps, the 240 spaces held **233 aubergines, four illuminated bases and three torches**. Keep the torches in column 4 at rows 5, 8 and 13. The lowest block light measured at the crops and one block above was 9.
 
 Check the [collection route](collector.md) below the field before changing the elevation. Watch fruit entering the drawer while the Fermenter is running. A low count during extraction can mean the harvest is going straight to fuel.
+
+## Pavilion approach
+
+[Installed crosspipe and recovered ducts](court-feed.json) · Use the same northwest crop as the main plan. Follow the aisle south to row 26. The west riser supplies both sides. The crosspipe sits one block above the old route and seven rows farther north, between the two sprinkler drops. This leaves the stair below the arch clear.
+
+```text
+             columns 4 through 11
+             at +2       at +3
+    row 25   ........    .......|
+    row 26   S......S    +------+
+    row 27   |.......    ........
+    row 28   |.......    ........
+    row 29   |.......    ........
+    row 30   |.......    ........
+    row 31   |.......    ........
+    row 32   |.......    ........
+    row 33   R.......    ........
+```
+
+The two station sprinklers are at +1 below `S`. The west riser enters from below at `R`. The east corner at +3 is already part of the 41-duct field plan. Seven new clear fluiducts complete the upper line. Leave the side branch west of column 4 alone. Removing the old run returned 13 ducts, saving six overall.
+
+For repairs, work from east to west and verify both drops before opening any existing line. Read the four field heads in pairs from north to south, then the west and east station sprinklers. Check again after a minute so water left in the heads cannot mask a broken supply.
