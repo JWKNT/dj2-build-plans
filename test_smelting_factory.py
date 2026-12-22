@@ -54,3 +54,15 @@ class SmeltingFactory(unittest.TestCase):
         self.assertEqual(trial["count"], 4)
         self.assertLess(trial["upgradedSeconds"], trial["baselineSeconds"])
         self.assertLess(stations[1]["upgrades"]["ticks"], trial["baselineTicks"])
+
+    def test_redstone_order(self):
+        chamber = self.equipment["stations"][0]
+        run = chamber["redstone_trial"]
+        self.assertEqual(chamber["name"], "Enrichment Chamber")
+        self.assertEqual((run["input"], run["output"]),
+                         ("minecraft:redstone@0", "mekanism:compressedredstone@0"))
+        self.assertEqual(run["count"], 5)
+        self.assertLess(chamber["upgrades"]["ticks"], run["baselineTicks"])
+        for seconds, ticks in ((run["baselineSeconds"], run["baselineTicks"]),
+                               (run["upgradedSeconds"], chamber["upgrades"]["ticks"])):
+            self.assertGreaterEqual(seconds * 20, run["count"] * ticks)

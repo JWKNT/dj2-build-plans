@@ -18,10 +18,12 @@ Face north. Feed the crate on the left of each machine and collect from the righ
 
 | Counter | Machine | Speed upgrades | Energy upgrades | Ticks per operation |
 | --- | --- | --- | --- | --- |
-| MEK 01 | Enrichment Chamber | 4 | 5 | 63 |
+| MEK 01 | Enrichment Chamber | 6 | 7 | 35 |
 | MEK 02 | Crusher | 4 | 6 | 63 |
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
 | MEK 04 | Osmium Compressor | 4 | 6 | 63 |
+
+For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compressed Redstone in 14.56 seconds including crate transport. The same batch took 22.95 seconds before the upgrade. Each compressed piece supplies enough redstone for eight iron ingots at the E13 infuser.
 
 For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds after the upgrade, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer changed from 200 to 63 ticks per item. MEK 03 processes up to three items at once.
 

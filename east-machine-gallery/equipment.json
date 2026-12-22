@@ -71,9 +71,17 @@
         "output_recovered": true
       },
       "upgrades": {
-        "speed": 4,
-        "energy": 5,
-        "ticks": 63
+        "speed": 6,
+        "energy": 7,
+        "ticks": 35
+      },
+      "redstone_trial": {
+        "input": "minecraft:redstone@0",
+        "output": "mekanism:compressedredstone@0",
+        "count": 5,
+        "baselineSeconds": 22.95,
+        "upgradedSeconds": 14.56,
+        "baselineTicks": 63
       }
     },
     {
@@ -543,8 +551,8 @@
     "idle": [
       {
         "east": 66,
-        "energy": 84339.3,
-        "capacity": 84339.3
+        "energy": 149978.84,
+        "capacity": 149978.84
       },
       {
         "east": 70,
