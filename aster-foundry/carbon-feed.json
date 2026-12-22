@@ -89,11 +89,11 @@
         7
       ],
       "upgrades": {
-        "speed": 2,
-        "energy": 2
+        "speed": 4,
+        "energy": 4
       },
-      "cycleTicks": 112,
-      "capacityJ": 35565.59
+      "cycleTicks": 63,
+      "capacityJ": 63245.55
     },
     {
       "position": [
@@ -112,7 +112,12 @@
         4,
         7
       ],
-      "cycleTicks": 200
+      "cycleTicks": 63,
+      "upgrades": {
+        "speed": 4,
+        "energy": 4
+      },
+      "capacityJ": 63245.55
     }
   ],
   "power": {

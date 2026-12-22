@@ -211,11 +211,11 @@ Stand on the road facing south. East is on your left. The structure file gives t
 | --- | ---: | ---: | ---: | ---: |
 | Basic Enriching Factory | 32 | −6 | 8 | 8 |
 | Basic Smelting Factory | 33 | −6 | 8 | 8 |
-| Iron infuser | 34 | 6 | 6 | 6 |
-| Enriched iron infuser | 33 | 6 | 6 | 6 |
-| Steel smelter | 32 | 6 | 6 | 6 |
-| Carbon chamber | 35 | 7 | 2 | 2 |
-| Charcoal smelter | 35 | 7 | 0 | 0 |
+| Iron infuser | 34 | 6 | 8 | 8 |
+| Enriched iron infuser | 33 | 6 | 8 | 8 |
+| Steel smelter | 32 | 6 | 8 | 8 |
+| Carbon chamber | 35 | 7 | 4 | 4 |
+| Charcoal smelter | 35 | 7 | 4 | 4 |
 
 Face both factories south toward the road. At E32, accept ore from the rear duct on the north face and eject east into E33. Power the machine from below and enable auto-sort. A test with both factories running sent 48 tin ingots to ME from 24 tin ore in about 34 seconds.
 
@@ -223,9 +223,9 @@ At E33, use the smelting recipe. Feed it from the west, power it from below and 
 
 Two batches of eight iron ore returned 32 ingots to ME. The timed batch took 15–18 seconds. The previous single smelter took about 22 seconds with the same upgrades and 57 seconds before the upgrades.
 
-The two infusers and the smelter each take **35 ticks**. With carbon preloaded, eight iron took **19.03 seconds** from the hopper until the smelter was idle after the eighth firing. The same order took 33.03 seconds with four upgrades of each kind. These timings exclude transport back to ME.
+The two infusers and the smelter each take **20 ticks**. The eight-ingot test took 19.03 seconds with six upgrades of each kind and 33.03 seconds with four. These timings exclude transport back to ME.
 
-The charcoal smelter takes 200 ticks per log. The enrichment chamber takes 112 ticks per charcoal. One birch log yields one charcoal and then one compressed carbon. Eight steel ingots use two compressed carbon, one per infusion stage. Allow the tanks to refill between large orders.
+The charcoal smelter and enrichment chamber each take **63 ticks**. One birch log yields one charcoal and then one compressed carbon. Eight steel use two compressed carbon, one per infusion stage. With both carbon machines working in parallel, each needs 126 ticks to supply 160 ticks of steel production. The previous three-upgrade setting took 84 ticks per item, or 168 ticks for two. Adding the fourth upgrade gives each machine 34 ticks to spare per eight steel. Let both infusers build up a buffer on a cold start.
 
 Before balancing the line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
 

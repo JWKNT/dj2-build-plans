@@ -131,16 +131,19 @@ class OreReturn(unittest.TestCase):
         bank = json.loads((DIR / 'equipment.json').read_text())
         for x in (32, 33, 34):
             machine, = (m for m in bank['installed'] if m['position'] == [x, 1, 6])
-            self.assertEqual(machine['upgrades'], {'speed': 6, 'energy': 6})
-            self.assertEqual(machine['cycleTicks'], 35)
+            self.assertEqual(machine['upgrades'], {'speed': 8, 'energy': 8})
+            self.assertEqual(machine['cycleTicks'], 20)
             self.assertEqual(machine['item_eject'], 'west')
 
-
-        chamber, = (m for m in bank['installed'] if m['position'] == [35, 3, 7])
-        self.assertEqual(chamber['upgrades'], {'speed': 2, 'energy': 2})
-        self.assertEqual(chamber['cycleTicks'], 112)
+        carbon = [m for m in bank['installed'] if m['position'] in ([35, 3, 7], [35, 4, 7])]
+        self.assertEqual(len(carbon), 2)
+        for stage in carbon:
+            self.assertEqual(stage['upgrades'], {'speed': 4, 'energy': 4})
+            self.assertEqual(stage['cycleTicks'], 63)
+            self.assertEqual(stage['output'], 'down')
+            self.assertTrue(stage['autoEject'])
+            self.assertLess(2 * stage['cycleTicks'], 8 * machine['cycleTicks'])
         trial = bank['batchTests']['matchedSteel']
-        self.assertLess(2 * chamber['cycleTicks'], 8 * trial['ticksPerStage'])
         self.assertEqual(len(trial['completionSeconds']), 8)
         self.assertLessEqual(trial['completionSeconds'][-1], trial['elapsedSeconds'])
         self.assertLess(trial['elapsedSeconds'], bank['batchTests']['balancedSteel']['elapsedSeconds'])
