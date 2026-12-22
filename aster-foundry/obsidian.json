@@ -1,5 +1,5 @@
 {
-  "status": "Both machines installed, charged and configured for Obsidian. Rear water supply and production test pending.",
+  "status": "Installed and tested. Feed Netherrack and collect Obsidian by hand. Both fluid transfers run automatically.",
   "anchor": "Center floor under the main ME controller",
   "axes": [
     "east",
@@ -118,7 +118,7 @@
         "redstone": "ignored",
         "mode": "extract water"
       },
-      "installed": false
+      "installed": true
     },
     {
       "position": [
@@ -128,7 +128,7 @@
       ],
       "item": "roots:unending_bowl@0",
       "replace": "minecraft:air@0",
-      "installed": false
+      "installed": true
     }
   ],
   "keepClear": [
@@ -168,5 +168,54 @@
     "lava_mB": 1000,
     "water_mB": 1000,
     "output": "1 Obsidian"
+  },
+  "signs": [
+    {
+      "position": [
+        37,
+        2,
+        5
+      ],
+      "facing": "north",
+      "item": "minecraft:wall_sign@2",
+      "lines": [
+        "LAVA / FEED",
+        "- - - + - - -",
+        "Netherrack",
+        "1 per block"
+      ]
+    },
+    {
+      "position": [
+        38,
+        2,
+        5
+      ],
+      "facing": "north",
+      "item": "minecraft:wall_sign@2",
+      "lines": [
+        "OBSIDIAN / OUT",
+        "- - - + - - -",
+        "Take below",
+        "Water auto"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "netherrack": 1,
+      "obsidian": 1,
+      "secondsToObservedOutput": 10.03
+    },
+    {
+      "netherrack": 16,
+      "obsidian": 16,
+      "secondsToObservedOutput": 85.51
+    }
+  ],
+  "service": {
+    "waterAfterRun_mB": 4000,
+    "input": "manual",
+    "output": "manual"
   }
 }

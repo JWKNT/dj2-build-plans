@@ -55,6 +55,14 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(changes[38, 1, 7]['servo']['face'], 'up')
         self.assertEqual(changes[38, 2, 7]['item'], 'roots:unending_bowl@0')
 
+        self.assertTrue(all(row['installed'] for row in changes.values()))
+        self.assertEqual([s['position'] for s in plan['signs']], [[37, 2, 5], [38, 2, 5]])
+        for sign in plan['signs']:
+            self.assertEqual(len(sign['lines']), 4)
+            self.assertTrue(all(len(line) <= 15 for line in sign['lines']))
+        self.assertEqual([(t['netherrack'], t['obsidian']) for t in plan['trials']], [(1, 1), (16, 16)])
+        self.assertEqual(plan['service']['waterAfterRun_mB'], 4000)
+
     def test_clearance(self):
         p = json.loads((DIR / 'ore-return.json').read_text())
         path = [tuple(q) for q in [p['source'], *p['route']]]

@@ -67,6 +67,17 @@ For a manual recipe, power the lever and wait for the ore slot, duct and both sm
 
 In the live trial, iron stock rose from 354 to 372 ingots. Multiple terminal checks showed 16 raw ore left. The smelter finished empty with 30,000 FE, the upper drawer held 64 sand and the lower slot was empty. No rich slag dropped in this batch. The Hardened machine finishes pairs about ten seconds apart, compared with eighteen on the Basic machine.
 
+### Platinum from Nickel Ore
+
+Use the north Induction Smelter at E36 for the highest platinum yield measured so far. Follow the manual changeover above, including the iron stop lever. Keep some Cinnabar in ME for other recipes. Use the [Daybreak SAG Mill](../hub-service-walk/thermal/#south-row) if Cinnabar is scarce. These are observed batches. The SAG Mill has random secondary outputs.
+
+| Route | Inputs | Collected | Approximate time |
+| --- | --- | --- | --- |
+| Induction Smelter | 12 Nickel Ore and 12 Cinnabar | 12 Platinum Ingots and 36 Nickel Ingots | 90 s |
+| SAG Mill with a Soularium Grinding Ball | 16 Nickel Ore | 5 Platinum Dust, 40 Nickel Dust and 9 Cobblestone | 20 s |
+
+The mill leaves dust. Allow time for the separate smelting step.
+
 ### Other ores
 
 **Sort by hand at the intake.** The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
@@ -161,7 +172,16 @@ Return the four frames to ME. Check the count before committing to a machine ord
 
 ## Obsidian pair
 
-**Machines installed · water supply pending** · [Six block changes and service clearances](obsidian.json)
+**In service** · [Blocks, signs and service clearances](obsidian.json)
+
+Stand under the ingot emblem facing south. Place Netherrack in **LAVA / FEED**. Take Obsidian from the machine immediately to its left, **OBSIDIAN / OUT**. Both fluids move automatically. Leave the recipe on Obsidian and the Daybreak coal line on its own Crucible.
+
+| Netherrack loaded | Obsidian collected | Time to see the full output |
+| --- | --- | --- |
+| 1 | 1 | 10.03 s |
+| 16 | 16 | 85.51 s |
+
+These times include walking to the Extruder and checking its output. Its water tank returned to 4,000 mB after the run.
 
 The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. Only the west and south inputs are enabled. Keep the rear aisle at south 8 open and preserve the carbon servo at east 36.
 
@@ -173,7 +193,7 @@ The machines at E37 and E38 replace two blue panels. Both draw power from the ex
 
 Face both machines north. Replace each floor tile behind the gold plates with one Basic Universal Cable. Leave both existing cables at level −1 in place. Finish the wiring beneath each machine before setting it down.
 
-Select **Obsidian** before admitting either fluid. Test with one Netherrack and check for one Obsidian after the Extruder takes 1,000 mB of each fluid. Leave the Daybreak coal line running on its own Crucible.
+When rebuilding, select **Obsidian** before admitting either fluid. Mount the clear Fluiduct behind the Extruder. Fit the Unending Bowl above it and the servo on the upper duct face. Choose Ignore for redstone, then check the water tank fills before loading Netherrack.
 
 ## Steel bank
 
