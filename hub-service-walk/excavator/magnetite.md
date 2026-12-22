@@ -26,9 +26,9 @@ During diesel restart, the receiver signal dropped from 15 to 0 and returned to 
 
 ## Works split
 
-Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. Both ME tunnels share the same input. The original south outlet feeds the local drawer. The new west outlet feeds the mines and farms and uses all eight channels. Use a separate branch for future devices.
+Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. Both ME tunnels share the same input. The south outlet feeds the local drawer and the mill. The west outlet feeds the mines and farms and uses all eight channels. Connect mill equipment on the south branch.
 
-Keep the one-block gap between outputs clear. The eleven new glass cables have graphite covers underneath and the seven across the gallery also have north covers. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Remove any facade separating the two ends first.
+Keep the one-block gap between outputs clear. The eleven new glass cables have graphite covers underneath and the seven across the gallery also have north covers. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Check for a live connection before removing a cover. The mill branch connects through the existing panel.
 
 ## Operator landing
 
@@ -63,3 +63,12 @@ Each dot is stone. L marks a flush lamp. D is the stone to replace with the draw
 3. Check all three wire paths in the world. The short signal span from the iron bay crosses its control blocks. Instead, plan a 31.08-block run from the existing signal connector at (−1, 0, −38) to (1, −1, −7). The proposed MV relay sits on a four-block post at (2, 1, −15). The power spans are 11.18 and 12.81 blocks. Leave the final span disconnected.
 4. Inventory the 68 parts and lock the adjacent drive. Reuse the [coal orientation](north.json) with the output facing north. Remove all twelve temporary supports before forming the machine. The output drawer covers the hammer face. If the drawer is installed, use Packing Tape and check the seal before lifting it. Hammer the exposed north face of the block four north of center. Check for 39 excavator and 29 wheel parts, then replace the drawer. Confirm the upgrade, locks, samples and active storage bus.
 5. Test both stops, the timer and the drawer connection before connecting motor power. Confirm the bank has recharged, run one attended batch and check both ore slots, the ME counts and the floor before extending production.
+
+## Mill channel repair
+
+The [mill branch](mill-route.json) uses the same origin as the Works split. A ninth device on the west outlet left the Cinnabar bus powered with no channel. Moving the mill drawer to the south outlet restores capacity there and leaves room for the Crusher.
+
+1. Start under the west end of the south outlet’s cable. Keep the original gap open. Lay the 39 Fluix glass cables in order. Check continuity at each turn.
+2. Find the old riser directly below the mill corner. Recover the single glass cable at `separate`, one block below that corner. Leave this gap open too.
+3. Use the recovered cable at `close` to connect to the mill. Check the upward storage bus for an active channel. Check the terminal for Destabilized Redstone Ore, iron ore, bitumen and coal ore.
+4. Fit graphite Tyrian covers on the underside and the two south faces listed in the plan. The raised turn clears the central walkway.
