@@ -76,7 +76,11 @@ Face the machines from the road. The lever to the right of the spruce drawer pau
 
 For a manual recipe, power the lever and wait for the ore slot, duct and both smelter inputs to clear. Collect any other outputs by hand. Check the machine before restoring automatic operation.
 
-In the live trial, iron stock rose from 354 to 372 ingots. Multiple terminal checks showed 16 raw ore left. The smelter finished empty with 30,000 FE, the upper drawer held 64 sand and the lower slot was empty. No rich slag dropped in this batch. The Hardened machine finishes pairs about ten seconds apart, compared with eighteen on the Basic machine.
+In the live trial, iron stock rose from 354 to 372 ingots. Multiple terminal checks showed 16 raw ore left. The smelter finished empty with 30,000 FE, the upper drawer held 64 sand and the lower slot was empty. No rich slag dropped in this batch. Before fitting a coil, the Hardened machine finished pairs about ten seconds apart, compared with eighteen on the Basic machine.
+
+Three timed excavator runs confirmed that the ore feed resumed after a manual platinum order. Iron ingots rose from 153 to 165 while ore was arriving. The feed returned to 16 raw iron ore and stopped automatically.
+
+The Hardened smelter now has one **Auxiliary Reception Coil** in the first augment slot. Its rating rose from 30 to 60 FE/t and its fully charged buffer rose from 30,000 to 60,000 FE. Check timing under load before using these ratings to estimate throughput. For a replacement, put a Redstone Reception Coil in the center, four Cinnabar on the edges and gold ingots at the corners. The similarly named Transmission Coil fits dynamos.
 
 ### Platinum from Nickel Ore
 

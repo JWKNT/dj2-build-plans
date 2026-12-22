@@ -218,9 +218,16 @@
       "afterTwoMinutesIdle": {
         "fruit": 512,
         "seeds": 512
-      },
-      "estimatedFruitDeliveredPerMinute": 64,
-      "estimatedFruitConsumedPerMinute": 60
+      }
+    },
+    "hardenedTest": {
+      "minutes": 4,
+      "steadyFruit": [
+        448,
+        449
+      ],
+      "afterOneMinuteIdle": 512,
+      "observedFruitPerMinute": 57
     }
   }
 }

@@ -104,7 +104,11 @@
     "autoImport": [
       "minecraft:iron_ingot@0",
       "thermalfoundation:material@865"
-    ]
+    ],
+    "tier": "Hardened",
+    "augment": "thermalexpansion:augment@128",
+    "ratedRFPerTick": 60,
+    "chargedRF": 60000
   },
   "basic": {
     "servoDelay": 60,
@@ -211,6 +215,13 @@
       "oreInTray": 0,
       "smelterFE": 30000,
       "extraRichSlag": 0
+    },
+    "postPlatinumCheck": {
+      "timedWheelRuns": 3,
+      "initialIron": 153,
+      "firstObservedIron": 165,
+      "finalRawOre": 16,
+      "automatic": true
     }
   },
   "trim": [

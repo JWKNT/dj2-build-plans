@@ -265,7 +265,7 @@
       36,
       1,
       -6,
-      "manual induction smelter"
+      "automatic iron and manual induction smelting"
     ],
     [
       36,
@@ -809,7 +809,7 @@
       ],
       "name": "Induction Smelter",
       "item": "thermalexpansion:machine@3",
-      "purpose": "manual induction smelter",
+      "purpose": "automatic iron and manual induction smelting",
       "access": [
         36,
         1,
@@ -819,7 +819,11 @@
         36,
         0,
         -6
-      ]
+      ],
+      "tier": "Hardened",
+      "augment": "thermalexpansion:augment@128",
+      "ratedRFPerTick": 60,
+      "chargedRF": 60000
     },
     {
       "position": [

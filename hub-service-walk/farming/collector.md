@@ -27,7 +27,7 @@ The shared route delivered seeds first. During a four-minute generator run, the 
 
 With the generator idle, the Fermenter held 512 fruit. Over 41 seconds the bank gained 15 fruit and seven seeds. During a four-minute burn with the Basic Servo, the Fermenter fell from 512 fruit to 450 in the first minute, then held between 444 and 453. The Squeezer received seeds during the same burn. Two minutes after shutdown both machines held 512 items.
 
-The Basic Servo delivered about 64 fruit per minute against demand of about 60. We replaced it with the Hardened Servo to increase this margin. Check its delivery rate under load during the next burn. Watch the second minute. A falling count after the first minute warrants checking the drawer stock, the servo filter and the south duct connection.
+During a second four-minute burn with the Hardened Servo, the Fermenter held 448–449 fruit and returned to 512 within a minute of shutdown. It used about 57 fruit per minute. Both servos kept up. The gap of roughly one stack is consistent with travel time in the duct. If the level keeps falling after the first minute, inspect the fruit drawer, filter and south duct connection.
 
 ## Pickup test
 

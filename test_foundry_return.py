@@ -7,6 +7,20 @@ DIR = Path(__file__).resolve().parent / 'aster-foundry'
 
 
 class OreReturn(unittest.TestCase):
+    def test_induction_augment(self):
+        iron = json.loads((DIR / 'iron-feed.json').read_text())
+        self.assertEqual(iron['controls']['postPlatinumCheck']['finalRawOre'], iron['controls']['reserve'])
+        machine = iron['smelter']
+        self.assertEqual(machine['augment'], 'thermalexpansion:augment@128')
+        self.assertEqual(machine['chargedRF'], 2 * iron['hardened']['bufferFE'])
+        self.assertEqual(machine['ratedRFPerTick'], 60)
+        equipment = json.loads((DIR / 'equipment.json').read_text())['installed']
+        routing = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']['machines']
+        for rows in (equipment, routing):
+            smelter, = (m for m in rows if m['position'] == [36, 1, -6])
+            for field in ('tier', 'augment', 'ratedRFPerTick', 'chargedRF'):
+                self.assertEqual(machine[field], smelter[field])
+
     def test_parallel_smelting(self):
         bank = json.loads((DIR / 'equipment.json').read_text())
         feed = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']
