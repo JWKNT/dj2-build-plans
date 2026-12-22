@@ -19,13 +19,13 @@ Face north. Feed the crate on the left of each machine and collect from the righ
 | Counter | Machine | Speed upgrades | Energy upgrades | Ticks per operation |
 | --- | --- | --- | --- | --- |
 | MEK 01 | Enrichment Chamber | 6 | 7 | 35 |
-| MEK 02 | Crusher | 4 | 6 | 63 |
+| MEK 02 | Crusher | 6 | 8 | 35 |
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
 | MEK 04 | Osmium Compressor | 4 | 6 | 63 |
 
 For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compressed Redstone in 14.56 seconds including crate transport. The same batch took 22.95 seconds before the upgrade. Each compressed piece supplies enough redstone for eight iron ingots at the E13 infuser.
 
-For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds after the upgrade, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer changed from 200 to 63 ticks per item. MEK 03 processes up to three items at once.
+For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds with four Speed Upgrades, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer dropped from 200 to 63 ticks per item in that test. Two more Speed Upgrades later brought it to 35 ticks. MEK 03 processes up to three items at once.
 
 ## Counter canopy
 
@@ -35,7 +35,7 @@ Facing north from the road, line up each lamp with the machine and sign below it
 
 ![Canopy alignment from above](counter-canopy.svg)
 
-For bread, put wheat in the left input at MEK 02. Move the flour from the right output to the left input at MEK 03. Collect the bread on the right. A test batch of 12 wheat yielded 12 loaves.
+For bread, put wheat in the left input at MEK 02. Carry the flour by hand from the right output to the left input at MEK 03. Collect the bread on the right. With the current upgrades, 48 wheat yielded 48 flour and then 48 loaves. We measured 89.08 seconds for milling and 25.23 seconds for baking. Both times include crate transport.
 
 Heading west from the counters, look up to the left for the [return sign](return-sign.json) over the south Fire Mill. Walk past the mills, turn left and look back toward the east to find the purple ME terminal. [Sign with lettering](return-sign.nbt).
 

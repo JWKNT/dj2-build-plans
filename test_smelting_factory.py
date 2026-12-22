@@ -66,3 +66,19 @@ class SmeltingFactory(unittest.TestCase):
         for seconds, ticks in ((run["baselineSeconds"], run["baselineTicks"]),
                                (run["upgradedSeconds"], chamber["upgrades"]["ticks"])):
             self.assertGreaterEqual(seconds * 20, run["count"] * ticks)
+
+    def test_mill_to_bakery(self):
+        stations = self.equipment["stations"]
+        mill = stations[1]
+        bake = mill["bread_trial"]
+        factory = stations[bake["bakeAt"] - 1]
+        self.assertEqual(mill["name"], "Crusher")
+        self.assertEqual(factory["name"], "Basic Smelting Factory")
+        self.assertEqual((bake["input"], bake["flour"], bake["output"]),
+                         ("minecraft:wheat@0", "natura:materials@2", "minecraft:bread@0"))
+        self.assertEqual(bake["count"], 48)
+        self.assertGreaterEqual(bake["crushingSeconds"] * 20,
+                                bake["count"] * mill["upgrades"]["ticks"])
+        self.assertGreaterEqual(bake["bakingSeconds"] * 20 * factory["parallel_slots"],
+                                bake["count"] * factory["upgrades"]["ticks"])
+        self.assertLess(mill["upgrades"]["ticks"], mill["osmium_trial"]["upgradedTicks"])
