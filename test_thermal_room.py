@@ -80,7 +80,16 @@ class ThermalRoom(unittest.TestCase):
         row = {s['at'][0]: s for s in self.plan['stations'] if s['at'][2] == 16}
         self.assertEqual(row[9]['block'], row[10]['block'])
         self.assertEqual(row[9]['testedOutput'], row[10]['doubleLayerTrial']['testedOutput'])
-        self.assertEqual(row[9]['capacitor'], 'enderio:item_basic_capacitor@1')
+        self.assertEqual(row[9]['capacitor'], row[10]['capacitor'])
+        self.assertEqual(row[9]['energyRF'], row[10]['energyRF'])
+        earlier = row[9]['doubleLayerTrial']
+        self.assertEqual(earlier['capacitor'], 'enderio:item_basic_capacitor@1')
+        self.assertEqual(earlier['testedInput'], row[9]['testedInput'])
+        self.assertLess(row[9]['reportedSeconds'], earlier['reportedSeconds'])
+        vibrant = row[10]['vibrantTrial']
+        self.assertEqual(vibrant['energeticAlloy'], vibrant['enderPearls'])
+        self.assertEqual(vibrant['vibrantAlloy'], vibrant['enderPearls'])
+        self.assertGreater(vibrant['seconds'], 0)
         self.assertEqual(row[9]['basicTrial']['capacitor'], 'enderio:item_basic_capacitor@0')
         self.assertGreater(row[9]['energyRF'], row[9]['basicTrial']['energyRF'])
         self.assertLess(row[9]['reportedSeconds'], row[9]['basicTrial']['reportedSeconds'])

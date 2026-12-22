@@ -1332,15 +1332,22 @@
       "role": "Alloy Smelter",
       "block": "enderio:block_alloy_smelter@0",
       "installed": true,
-      "energyRF": 300000,
-      "capacitor": "enderio:item_basic_capacitor@1",
+      "energyRF": 500000,
+      "capacitor": "enderio:item_basic_capacitor@2",
       "testedInput": "1 Steel Ingot and 1 Silicon",
       "testedOutput": "1 Electrical Steel Ingot",
-      "reportedSeconds": 6.25,
+      "reportedSeconds": 4.33,
       "basicTrial": {
         "capacitor": "enderio:item_basic_capacitor@0",
         "energyRF": 100000,
         "reportedSeconds": 17.51
+      },
+      "doubleLayerTrial": {
+        "capacitor": "enderio:item_basic_capacitor@1",
+        "energyRF": 300000,
+        "reportedSeconds": 6.25,
+        "testedInput": "1 Steel Ingot and 1 Silicon",
+        "testedOutput": "1 Electrical Steel Ingot"
       }
     },
     {
@@ -1377,7 +1384,13 @@
         3.69
       ],
       "timing": "Final input click to visible output",
-      "energyRF": 500000
+      "energyRF": 500000,
+      "vibrantTrial": {
+        "energeticAlloy": 4,
+        "enderPearls": 4,
+        "vibrantAlloy": 4,
+        "seconds": 14.68
+      }
     },
     {
       "at": [

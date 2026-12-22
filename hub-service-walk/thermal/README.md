@@ -198,7 +198,14 @@ For diamond ore, load a **Soularium Grinding Ball** in the right slot and the or
 
 For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 
-Use the second **Alloy Smelter at E9** for parallel jobs. It faces north beside E10 and shares the overhead power line. The Double-Layer Capacitor recovered during the Octadic upgrade holds 300,000 RF. One Steel Ingot and one Silicon yielded one Electrical Steel Ingot in **6.25 seconds**, down from 17.51 seconds with the Basic Capacitor.
+The **Alloy Smelters at E9 and E10** each hold 500,000 RF with an Octadic Capacitor. Use them in parallel. For example, run Electrical Steel at E9 and Vibrant Alloy at E10. Both face north and share the overhead power line.
+
+| Job | Inputs | Output | Time from final input |
+| --- | --- | --- | --- |
+| E9 | 1 Steel Ingot and 1 Silicon | 1 Electrical Steel Ingot | 4.33 s |
+| E10 | 4 Energetic Alloy Ingots and 4 Ender Pearls | 4 Vibrant Alloy Ingots | 14.68 s |
+
+The same Electrical Steel recipe at E9 took 6.25 seconds with a Double-Layer Capacitor and 17.51 seconds with a Basic Capacitor. The two jobs above were timed separately.
 
 Keep the **Pulverizer at E15** supplied from above with Basic Universal Cable. The north-facing chest at E16 sits on a west-facing hopper that feeds the Pulverizer. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
