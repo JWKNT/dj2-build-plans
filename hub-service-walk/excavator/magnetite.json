@@ -1,5 +1,5 @@
 {
-  "status": "Second drive in assembly. Keep the lever engaged. See drive-pair.json for placement.",
+  "status": "Dedicated Magnetite wheel commissioned. Leave the independent Cinnabar drive stopped during iron and gold production.",
   "axes": [
     "east",
     "up",
@@ -1622,5 +1622,36 @@
       -2,
       -4
     ]
+  },
+  "secondDrive": {
+    "excavatorParts": 39,
+    "bucketWheelParts": 29,
+    "placement": "drive-pair.json",
+    "motorConnected": true,
+    "temporarySupportsRemaining": 0,
+    "busActive": true,
+    "upgradedDrawer": true,
+    "manualStopAfterTest": true,
+    "light": {
+      "checked": 67,
+      "min": 10,
+      "max": 14
+    },
+    "firstBatch": {
+      "seconds": 43.6,
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        14,
+        0,
+        0,
+        0
+      ],
+      "floorCellsUnchanged": 85
+    }
   }
 }

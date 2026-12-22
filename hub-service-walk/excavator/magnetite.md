@@ -1,6 +1,10 @@
 # Magnetite bay
 
-**Assembly in progress.** The original motor and wheel remain at [Cinnabar](cinnabar.md). The second kit contains 68 parts, one MV wire connector and one insulated MV coil. Leave the lever engaged until commissioning. Use the [layer diagram](drive-pair.svg) for placement and the [bay plan](magnetite.json) for the controls, drawer and landing.
+**Dedicated drive in service.** The original machine remains at [Cinnabar](cinnabar.md), 37 blocks east. Keep the other bay stopped during each batch. Use the [layer diagram](drive-pair.svg) and [block plan](drive-pair.json) to rebuild.
+
+The nine crafted Thermal Foundation steel blocks worked in the bucket wheel. After assembly, we counted 39 excavator parts and 29 wheel parts. All 12 temporary supports came out. The spruce drawer retained its upgrade, locks and assigned ores after packing and replacement. The upward bus reconnected. Light measured 10 to 14 across 67 clear spaces.
+
+The first full timed batch reset after **43.60 seconds**. The empty drawer ended with 14 iron ore and 0 gold ore. These are drawer counts after any withdrawals. All 85 surveyed floor cells were unchanged and the manual stop was restored.
 
 Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the wheel center. From the old iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
 

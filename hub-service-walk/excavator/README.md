@@ -2,7 +2,7 @@
 
 **Iron bay** · [All 68 parts and the south console](parts.json) · [Coal](north.json) · [Oilgravel](oilgravel.md) · [Magnetite deck](magnetite.md)
 
-[Cinnabar](cinnabar.md) supplies redstone. The second drive is being assembled at [Magnetite](magnetite.md) for iron and gold. Keep both manual stops engaged between runs. Both bays share the same MV supply. Run **one wheel at a time** and check the bank before each batch. Leave the separate Pulverizer feed connected so the shale buffer can drain into ME.
+[Cinnabar](cinnabar.md) supplies redstone. The dedicated [Magnetite drive](magnetite.md) supplies iron and gold. Keep both manual stops engaged between runs. Both bays share the same MV supply. Run **one wheel at a time** and check the bank before each batch. Leave the separate Pulverizer feed connected so the shale buffer can drain into ME.
 
 ## Two north-facing drives
 

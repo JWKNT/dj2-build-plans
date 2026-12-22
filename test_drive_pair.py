@@ -47,3 +47,17 @@ class DrivePair(unittest.TestCase):
                 self.assertNotIn(pos, occupied)
                 occupied.add(pos)
         self.assertEqual(len(occupied), 160)
+
+    def test_new_drive(self):
+        proof = read('magnetite.json')['secondDrive']
+        self.assertEqual((proof['excavatorParts'], proof['bucketWheelParts']), (39, 29))
+        self.assertEqual(proof['temporarySupportsRemaining'], 0)
+        self.assertEqual(proof['placement'], 'drive-pair.json')
+        for k in ('motorConnected','busActive','upgradedDrawer','manualStopAfterTest'):
+            self.assertTrue(proof[k])
+        batch = proof['firstBatch']
+        self.assertEqual(batch['floorCellsUnchanged'], len(read('magnetite.json')['footprint']))
+        self.assertEqual(batch['before'], [0]*4)
+        self.assertEqual(batch['after'], [14, 0, 0, 0])
+        self.assertTrue(42 <= batch['seconds'] < 54)
+        self.assertGreaterEqual(proof['light']['min'], 8)
