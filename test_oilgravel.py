@@ -44,6 +44,12 @@ class Oilgravel(TestCase):
         self.assertEqual(by_cell[2, 0]['mix']['dustSulfur'], .5)
         self.assertEqual(by_cell[-2, 1]['mix']['blockClay'], .3)
         self.assertEqual(by_cell[2, 2]['mix']['oreRedstone'], .65)
+        self.assertFalse(unknown)
+        self.assertEqual([by_cell[-2,z]['name'] for z in range(-2,3)],
+                         ['Nickel', 'Osmium', 'Oilsand', 'Silt', 'Divine'])
+        self.assertEqual(by_cell[-1,-2]['name'], 'Coralium')
+        self.assertEqual(by_cell[-2,-1]['atSampling'], 36070)
+        self.assertEqual(by_cell[-2,0]['mix']['oreClathrateOilSand'], .9)
         for (x, z), core in by_cell.items():
             self.assertAlmostEqual(sum(core['mix'].values()), 1, delta=.011)
             self.assertGreater(core['atSampling'], 0)

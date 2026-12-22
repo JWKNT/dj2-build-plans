@@ -281,30 +281,74 @@
         "gravel": 0.2
       },
       "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -2,
+        -2
+      ],
+      "name": "Nickel",
+      "atSampling": 38400,
+      "mix": {
+        "oreNickel": 0.85,
+        "oreIron": 0.15
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -1,
+        -2
+      ],
+      "name": "Coralium",
+      "atSampling": 38400,
+      "mix": {
+        "oreCoralium": 1.0
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -2,
+        -1
+      ],
+      "name": "Osmium",
+      "atSampling": 36070,
+      "mix": {
+        "oreOsmium": 0.8,
+        "oreIron": 0.2
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -2,
+        0
+      ],
+      "name": "Oilsand",
+      "atSampling": 38400,
+      "mix": {
+        "oreClathrateOilSand": 0.9,
+        "sand": 0.1
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -2,
+        2
+      ],
+      "name": "Divine",
+      "atSampling": 38400,
+      "mix": {
+        "oreRupee": 0.33,
+        "oreRealmite": 0.33,
+        "oreArlemite": 0.33
+      },
+      "source": "Field report from the drill operator"
     }
   ],
-  "unmapped": [
-    [
-      -2,
-      -2
-    ],
-    [
-      -1,
-      -2
-    ],
-    [
-      -2,
-      -1
-    ],
-    [
-      -2,
-      0
-    ],
-    [
-      -2,
-      2
-    ]
-  ],
+  "unmapped": [],
   "prospecting": {
     "Certus Quartz": {
       "oreCertusQuartz": 0.6,

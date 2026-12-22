@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="900" viewBox="0 0 1100 900" role="img" aria-labelledby="title desc">
-<title id="title">Excavator core survey · 20 deposits</title>
-<desc id="desc">North is up. Oilgravel in the center, Iron one chunk south. The nearest mapped Cinnabar is two east and two south. Magnetite is one west and two south. Five unsurveyed cells. All offsets are in chunks.</desc>
+<title id="title">Excavator core survey · 25 deposits</title>
+<desc id="desc">North is up. Oilgravel in the center, Iron one chunk south. The nearest mapped Cinnabar is two east and two south. Magnetite is one west and two south. All 25 cells surveyed. All offsets are in chunks.</desc>
 <rect width="1100" height="900" rx="20" fill="#0D1C29"/>
 <g font-family="system-ui, sans-serif" fill="#ECF4F7">
 <text x="62" y="57" font-size="34" fill="#ECF4F7" font-weight="700" text-anchor="start">Excavator core survey</text>
-<text x="62" y="90" font-size="17" fill="#AFC5D2" font-weight="450" text-anchor="start">20 deposits   /   One cell per chunk   /   Oilgravel is the origin</text>
+<text x="62" y="90" font-size="17" fill="#AFC5D2" font-weight="450" text-anchor="start">25 deposits   /   One cell per chunk   /   Oilgravel is the origin</text>
 <text x="1038" y="55" font-size="16" fill="#96D8BD" font-weight="700" text-anchor="end">↑  NORTH</text>
 <text x="1038" y="90" font-size="16" fill="#96D8BD" font-weight="700" text-anchor="end">EAST  →</text>
 <text x="170" y="132" font-size="16" fill="#B7CCDC" font-weight="700" text-anchor="middle">−2</text>
@@ -17,10 +17,19 @@
 <text x="43" y="594" font-size="16" fill="#B7CCDC" font-weight="700" text-anchor="middle">+1</text>
 <text x="962" y="132" font-size="16" fill="#B7CCDC" font-weight="700" text-anchor="middle">+2</text>
 <text x="43" y="722" font-size="16" fill="#B7CCDC" font-weight="700" text-anchor="middle">+2</text>
-<rect x="72" y="146" width="188" height="118" rx="8" fill="#122533" stroke="#253D4D" stroke-width="2"/>
-<text x="166" y="209" font-size="15" fill="#97AEBD" font-weight="500" text-anchor="middle">Unsurveyed</text>
-<rect x="270" y="146" width="188" height="118" rx="8" fill="#122533" stroke="#253D4D" stroke-width="2"/>
-<text x="364" y="209" font-size="15" fill="#97AEBD" font-weight="500" text-anchor="middle">Unsurveyed</text>
+<rect x="72" y="146" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
+<text x="86" y="174" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Nickel</text>
+<rect x="86.000" y="189" width="136.000" height="8" fill="#96D8BD"/>
+<rect x="222.000" y="189" width="24.000" height="8" fill="#A2B4FF"/>
+<text x="86" y="223" font-size="14" fill="#96D8BD" font-weight="450" text-anchor="start">Nickel</text>
+<text x="246" y="223" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">85%</text>
+<text x="86" y="245" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Iron</text>
+<text x="246" y="245" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">15%</text>
+<rect x="270" y="146" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
+<text x="284" y="174" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Coralium</text>
+<rect x="284.000" y="189" width="160.000" height="8" fill="#96D8BD"/>
+<text x="284" y="223" font-size="14" fill="#96D8BD" font-weight="450" text-anchor="start">Coralium</text>
+<text x="444" y="223" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">100%</text>
 <rect x="468" y="146" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
 <text x="482" y="174" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Divine</text>
 <rect x="482.000" y="189" width="53.333" height="8" fill="#96D8BD"/>
@@ -47,8 +56,14 @@
 <text x="1038" y="223" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">50%</text>
 <text x="878" y="245" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Silver</text>
 <text x="1038" y="245" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">50%</text>
-<rect x="72" y="274" width="188" height="118" rx="8" fill="#122533" stroke="#253D4D" stroke-width="2"/>
-<text x="166" y="337" font-size="15" fill="#97AEBD" font-weight="500" text-anchor="middle">Unsurveyed</text>
+<rect x="72" y="274" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
+<text x="86" y="302" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Osmium</text>
+<rect x="86.000" y="317" width="128.000" height="8" fill="#96D8BD"/>
+<rect x="214.000" y="317" width="32.000" height="8" fill="#A2B4FF"/>
+<text x="86" y="351" font-size="14" fill="#96D8BD" font-weight="450" text-anchor="start">Osmium</text>
+<text x="246" y="351" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">80%</text>
+<text x="86" y="373" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Iron</text>
+<text x="246" y="373" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">20%</text>
 <rect x="270" y="274" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
 <text x="284" y="302" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Garnet</text>
 <rect x="284.000" y="317" width="80.000" height="8" fill="#96D8BD"/>
@@ -84,8 +99,14 @@
 <text x="1038" y="351" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">80%</text>
 <text x="878" y="373" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Iron</text>
 <text x="1038" y="373" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">20%</text>
-<rect x="72" y="402" width="188" height="118" rx="8" fill="#122533" stroke="#253D4D" stroke-width="2"/>
-<text x="166" y="465" font-size="15" fill="#97AEBD" font-weight="500" text-anchor="middle">Unsurveyed</text>
+<rect x="72" y="402" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
+<text x="86" y="430" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Oilsand</text>
+<rect x="86.000" y="445" width="144.000" height="8" fill="#96D8BD"/>
+<rect x="230.000" y="445" width="16.000" height="8" fill="#A2B4FF"/>
+<text x="86" y="479" font-size="14" fill="#96D8BD" font-weight="450" text-anchor="start">Oil sand</text>
+<text x="246" y="479" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">90%</text>
+<text x="86" y="501" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Sand</text>
+<text x="246" y="501" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">10%</text>
 <rect x="270" y="402" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
 <text x="284" y="430" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Inferium</text>
 <rect x="284.000" y="445" width="96.000" height="8" fill="#96D8BD"/>
@@ -163,8 +184,15 @@
 <text x="1038" y="607" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">70%</text>
 <text x="878" y="629" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Tin</text>
 <text x="1038" y="629" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">30%</text>
-<rect x="72" y="658" width="188" height="118" rx="8" fill="#122533" stroke="#253D4D" stroke-width="2"/>
-<text x="166" y="721" font-size="15" fill="#97AEBD" font-weight="500" text-anchor="middle">Unsurveyed</text>
+<rect x="72" y="658" width="188" height="118" rx="8" fill="#193143" stroke="none" stroke-width="2"/>
+<text x="86" y="686" font-size="18" fill="#F2F6F8" font-weight="700" text-anchor="start">Divine</text>
+<rect x="86.000" y="701" width="53.333" height="8" fill="#96D8BD"/>
+<rect x="139.333" y="701" width="53.333" height="8" fill="#A2B4FF"/>
+<rect x="192.667" y="701" width="53.333" height="8" fill="#EEBE76"/>
+<text x="86" y="735" font-size="14" fill="#96D8BD" font-weight="450" text-anchor="start">Rupee</text>
+<text x="246" y="735" font-size="14" fill="#96D8BD" font-weight="650" text-anchor="end">33%</text>
+<text x="86" y="757" font-size="14" fill="#A2B4FF" font-weight="450" text-anchor="start">Realmite</text>
+<text x="246" y="757" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">33%</text>
 <rect x="270" y="658" width="188" height="118" rx="8" fill="#193143" stroke="#96D8BD" stroke-width="2"/>
 <text x="284" y="686" font-size="18" fill="#96D8BD" font-weight="700" text-anchor="start">Magnetite</text>
 <rect x="284.000" y="701" width="136.000" height="8" fill="#96D8BD"/>
@@ -202,5 +230,5 @@
 <text x="1038" y="757" font-size="14" fill="#A2B4FF" font-weight="650" text-anchor="end">20%</text>
 <text x="72" y="816" font-size="15" fill="#96D8BD" font-weight="700" text-anchor="start">SOUTH ↓</text>
 <text x="187" y="816" font-size="16" fill="#AFC5D2" font-weight="450" text-anchor="start">The bars show the full mix. Labels give the two largest shares, rounded.</text>
-<text x="72" y="858" font-size="17" fill="#ECF4F7" font-weight="550" text-anchor="start">Magnetite yields 85% iron ore. Cinnabar yields 65% redstone ore. No Certus deposit found yet.</text>
+<text x="72" y="858" font-size="17" fill="#ECF4F7" font-weight="550" text-anchor="start">Magnetite yields 85% iron ore. Cinnabar yields 65% redstone ore. Look beyond this grid for Certus.</text>
 </g></svg>

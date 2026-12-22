@@ -2,7 +2,7 @@
 
 [Core samples and ore mixes](cores.json) · [68 parts, controls and temporary supports](oilgravel.json) · [Coal installation](README.md#coal-installation)
 
-**Wheel moved to [iron](README.md).** Keep the shale processor connected. The west chest, split drawer, storage bus, cutoff and timer stay in place for the next move.
+**Wheel moved to [Magnetite](magnetite.md).** Keep the shale processor connected. The west chest, split drawer, storage bus, cutoff and timer stay in place for the next move.
 
 ## Running a batch
 
@@ -51,16 +51,18 @@ When moving the wheel, leave the Pulverizer, drawer and cable connected. Empty t
 
 ## Core survey
 
-![Twenty sampled deposits around Oilgravel, including Magnetite, Iron and Cinnabar](core-survey.svg)
+![Twenty-five sampled deposits around Oilgravel, including Magnetite, Iron and Cinnabar](core-survey.svg)
 
-Use chunk offsets from Oilgravel. North is up. The inner nine records have chest slots. Eleven field reports extend coverage in all four directions. The [core index](cores.json) lists all outputs and the amount remaining when each sample was taken. The three Divine ores have equal weights.
+Use chunk offsets from Oilgravel. North is up. The inner nine records have chest slots. Sixteen field reports complete the outer ring of the five-by-five survey. The [core index](cores.json) lists all outputs and the amount remaining when each sample was taken. The three Divine ores have equal weights.
 
-* For iron and gold, prepare the Magnetite site one chunk west and two south. Of every 100 successful extractions, expect about 85 iron ore and 15 gold ore. Keep the working wheel one south until the new deck, power and controls are ready. The current deposit gives about 55 iron ore per 100, plus nickel and tin.
+* For iron and gold, use the [working Magnetite bay](magnetite.md) one chunk west and two south. Expect about 85 iron ore and 15 gold ore per 100 successful extractions. The previous Iron bay retains its controls, power connection and drawer.
 * For coal and diamonds, use the existing site one chunk east. Leave the iron controls and drawer in place when moving.
 * For redstone, the Cinnabar deposit two chunks east and two south has a 65% redstone ore share. Allow separate slots for Cinnabar Ore and the redstone clathrate (`oreClathrateRedstone`). Survey the deck and power route before moving equipment.
 * For sulfur, the chunk two east between Osmium and Aluminum is Pyrite. It splits evenly between iron ore and sulfur dust.
 * For clay, salt and sand, use Silt two west and one south.
-* For Certus, five unsurveyed chunks remain along the west and northwest edges. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
+* For Certus, survey outside this grid. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
+
+The west edge runs from Nickel in the north through Osmium, Oilsand and Silt to Divine in the south. The western Osmium sample showed 36,070 units remaining. The western Oilsand deposit gives oil sand. The central Oilgravel processor takes oil shale. Check recipes before changing the oil supply.
 
 ## Reading the archive
 
