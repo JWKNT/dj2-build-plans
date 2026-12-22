@@ -75,6 +75,11 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(machine['chargedRF'], 1000 * machine['ratedRFPerTick'])
         self.assertEqual(machine['kit']['pattern'], ['PPP', 'PZP', 'RRR'])
         self.assertTrue(machine['manualTrialBeforeUpgrade']['resumedFeed'])
+        trial = machine['loadedTrial']
+        gaps = trial['gapTicksByRun']
+        self.assertEqual([len(run) for run in gaps], [7, 7, 8])
+        self.assertEqual(trial['meanTicks'], round(sum(map(sum, gaps)) / 22, 2))
+        self.assertEqual(trial['finalRawOre'], iron['controls']['reserve'])
         equipment = json.loads((DIR / 'equipment.json').read_text())['installed']
         routing = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']['machines']
         for rows in (equipment, routing):

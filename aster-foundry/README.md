@@ -99,6 +99,8 @@ In a timed run with the coil installed, ME went from 168 to 191 iron ingots and 
 
 E36 is now rated at **80 FE/t** with an **80,000 FE** buffer. It retains the Auxiliary Reception Coil. These are the panel readings at full charge. The ore transfer times above describe the earlier Hardened machine.
 
+Three excavator runs with the Reinforced machine gave **118.73 ticks per iron ore** on average (5.94 seconds at 20 TPS). The 22 complete intervals ranged from 99 to 130 ticks. Time the drops in the iron drawer count after the first pull of each run. This measures the entire feed including duct and redstone delays. ME settled back at the 16 ore reserve.
+
 For one kit, keep three ProjectRed Red Alloy Ingots aside. Pause iron and smelt five more Red Alloy with five AE2 Silicon in E36. Collect all five Ender IO Redstone Alloy Ingots and restore the lever. At E10, add five Electrum Ingots and five Pyrotheum Dust to those five Redstone Alloy Ingots. The Alloy Smelter uses 16,000 RF per ingot. Press all five Fluxed Electrum Ingots into five plates with the plate die.
 
 | Left | Center | Right |

@@ -125,6 +125,41 @@
       "count": 5,
       "recipe": "enderio:item_alloy_ingot@3",
       "resumedFeed": true
+    },
+    "loadedTrial": {
+      "gapTicksByRun": [
+        [
+          120,
+          126,
+          99,
+          130,
+          121,
+          123,
+          106
+        ],
+        [
+          127,
+          122,
+          105,
+          128,
+          119,
+          127,
+          106
+        ],
+        [
+          119,
+          115,
+          121,
+          115,
+          118,
+          117,
+          125,
+          123
+        ]
+      ],
+      "meanTicks": 118.73,
+      "finalRawOre": 16,
+      "sampling": "Iron drawer decrements after the first observed pull. Includes duct and redstone delays."
     }
   },
   "basic": {
