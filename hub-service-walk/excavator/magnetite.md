@@ -1,8 +1,16 @@
 # Magnetite bay
 
-**Deck built.** The drive is still at the [iron bay](README.md). Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
+**The new bay is waiting for an ME channel.** The drive is still at the [iron bay](README.md). Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
 
 Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the proposed wheel center. From the current iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
+
+## Current handoff
+
+Leave the manual stop engaged and the final power span open. The new station has the deck, control cabinet, signal wire and first MV span. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. All temporary supports have been removed.
+
+The north-facing spruce drawer holds one sample of each ore. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
+
+The bus has power but reports inactive. Neither sample has reached the terminal count. Keep both existing ore connections intact. Wait for a live channel and check both samples in the main terminal before moving the wheel.
 
 ## Deck
 

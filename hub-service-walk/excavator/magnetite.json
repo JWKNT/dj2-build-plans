@@ -1,5 +1,5 @@
 {
-  "status": "Deck built. Drive and controls planned. Recheck wire clearance in the world.",
+  "status": "Deck, console, signal, first power span and ore drawer installed. The powered storage bus still needs a channel. Drive remains at iron.",
   "axes": [
     "east",
     "up",
@@ -1142,7 +1142,14 @@
       null
     ],
     "sealed": false,
-    "void": false
+    "void": false,
+    "material": "spruce",
+    "upgrade": "storagedrawers:upgrade_storage@0",
+    "capacityPerSlot": 1024,
+    "locks": [
+      "LOCK_POPULATED",
+      "LOCK_EMPTY"
+    ]
   },
   "power": {
     "post": [
@@ -1374,6 +1381,49 @@
         -4,
         -5
       ]
+    ],
+    "facades": [
+      {
+        "at": [
+          0,
+          -3,
+          -5
+        ],
+        "faces": [
+          "north",
+          "south",
+          "west",
+          "east"
+        ],
+        "block": "chisel:tyrian@13"
+      },
+      {
+        "at": [
+          0,
+          -2,
+          -5
+        ],
+        "faces": [
+          "north",
+          "south",
+          "west",
+          "east"
+        ],
+        "block": "chisel:tyrian@13"
+      },
+      {
+        "at": [
+          0,
+          -1,
+          -5
+        ],
+        "faces": [
+          "north",
+          "south",
+          "west"
+        ],
+        "block": "chisel:tyrian@13"
+      }
     ]
   },
   "lighting": {
@@ -1427,5 +1477,17 @@
     "undergroundbiomes:igneous_stone@1": 29,
     "undergroundbiomes:metamorphic_stone@6": 18,
     "chisel:glowstone1@15": 8
+  },
+  "commissioning": {
+    "timerTicks": 840,
+    "dryResetSeconds": 43.35,
+    "manualStop": true,
+    "firstPowerSpan": true,
+    "motorConnected": false,
+    "signalAtTest": 15,
+    "glassCablePlaced": 27,
+    "driveMoved": false,
+    "busPowered": true,
+    "busActive": false
   }
 }
