@@ -1,6 +1,6 @@
 # Copper quay
 
-**Wheel formed. Motor isolated.** The deck, landing, control panel and motor connector are installed. Leave the manual stop engaged until the shared return is tested.
+**In service.** The first loaded run stopped automatically after 44.09 seconds. Copper reached the shared drawer and a subsequent iron run used the same outlet successfully. Leave the manual stop engaged between orders.
 
 [Deck structure](copper-deck.nbt) · [Floor, controls and wiring](copper.json) · [Drive layers](drive-pair.svg) · [Ore survey](cores.json)
 
@@ -20,10 +20,23 @@ The assembled drive has 39 excavator blocks and 29 wheel blocks. All 12 temporar
 
 Use the 68 permanent cells and 12 temporary supports in the [north-facing drive](drive-pair.json). Apply its local offsets once at Copper. Fit the ends of each row first and work toward its center so the finished blocks leave a clear angle to the remaining faces. Keep the north face of the hammer target clear until the wheel forms.
 
-## Remaining work
+## Ore return
 
-Install a locked north-facing drawer with spare capacity and no void upgrade.
+One basic servo extracts from the top of the birch drawer into a straight line of 22 clear itemducts. The line runs west above the service walk into the spruce drawer at Magnetite. Its existing extract-only ME storage bus handles all four ores. This keeps the west outlet within its eight-channel limit.
 
-The eight channels at the west outlet are occupied. Use the two spare compartments in the [Magnetite drawer](magnetite.md) for copper and nickel. Retain iron above gold on the left. Prime both new slots, recheck both locks and confirm that ME still sees the original pair. Run 22 clear itemducts from the top of the Copper drawer west to the top of the Magnetite drawer. Fit the extraction servo only at Copper. Allow copper, gold and nickel ore with metadata matching. Test each one before enabling extraction for the full batch.
+Both north-facing drawers are locked, with a tier I storage upgrade and capacity for 1,024 items per compartment. Leave void upgrades out. The servo ignores redstone and accepts only the three copper-vein ores, with metadata matching enabled.
 
-Take the insulated motor feed from the existing relay four west and eighteen north, one above center. The charge control uses the separate signal span in the plan. Verify the manual stop and charge cutoff with the motor disconnected. Once commissioned, run one 840-tick order at a time across the entire fleet, with a starting charge signal of at least 12. Restore the manual stop at the end of every order.
+| Face viewed from the north | Copper | Magnetite |
+| --- | --- | --- |
+| Upper left | Copper | Iron |
+| Lower left | Gold | Gold |
+| Upper right | Nickel | Copper |
+| Lower right | Locked empty | Nickel |
+
+## Running an order
+
+1. Check all other wheels are stopped, the receiving drawer has space, the service deck is clear and the charge signal is at least 12.
+2. From the lit landing, release the manual stop and press the button once. The timer runs for 840 ticks. The charge interlock can cut the run short.
+3. Watch the wheel come to rest. Reapply the manual stop before leaving the landing. Allow time for items in transit to arrive. An empty source drawer alone does not confirm delivery.
+
+The insulated feed runs from the relay four west and eighteen north, one above center. Keep the charge wire on the separate span shown in the plan.

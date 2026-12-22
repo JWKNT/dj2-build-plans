@@ -1061,9 +1061,9 @@
     "thermalfoundation:ore@0",
     "thermalfoundation:ore@5"
   ],
-  "motorStatus": "isolated",
-  "controlStatus": "dry tested",
-  "returnStatus": "planned",
+  "motorStatus": "connected",
+  "controlStatus": "tested under load",
+  "returnStatus": "in service",
   "cutoffTest": {
     "motorConnected": false,
     "start": [
@@ -1076,5 +1076,35 @@
     ],
     "stopObservedSeconds": 43.55,
     "locked": true
+  },
+  "sourceSlots": [
+    "thermalfoundation:ore@0",
+    "minecraft:gold_ore@0",
+    "thermalfoundation:ore@5",
+    null
+  ],
+  "drawerCapacityPerSlot": 1024,
+  "drawerUpgrade": "storagedrawers:upgrade_storage@0",
+  "transfer": {
+    "item": "thermaldynamics:duct_32@0",
+    "servo": "thermaldynamics:servo@0",
+    "side": "down",
+    "mode": "ignore redstone",
+    "allowed": [
+      "thermalfoundation:ore@0",
+      "minecraft:gold_ore@0",
+      "thermalfoundation:ore@5"
+    ],
+    "destination": "Magnetite",
+    "void": false,
+    "locked": true
+  },
+  "liveTest": {
+    "observedSeconds": 44.09,
+    "startSignal": 12,
+    "endSignal": 12,
+    "automaticStop": true,
+    "minimumStartSignal": 12,
+    "concurrency": 1
   }
 }

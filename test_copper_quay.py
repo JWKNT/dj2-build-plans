@@ -66,3 +66,20 @@ class CopperQuay(unittest.TestCase):
             self.assertEqual(test[sample], [state['control'], state['latch']])
         self.assertGreaterEqual(test['stopObservedSeconds'], 40)
         self.assertLess(test['stopObservedSeconds'], 54)
+
+    def test_shared_return(self):
+        p = self.p
+        source, destination = p['sourceSlots'], p['returnSlots']
+        self.assertIsNone(source[3])
+        self.assertEqual(source[:3], [destination[i] for i in (2, 1, 3)])
+        self.assertEqual(p['transfer']['allowed'], source[:3])
+        self.assertEqual(p['transfer']['side'], 'down')
+        self.assertTrue(p['transfer']['locked'])
+        self.assertFalse(p['transfer']['void'])
+        self.assertEqual(p['drawerCapacityPerSlot'], 1024)
+        self.assertEqual(p['ducts'][0], [0, 1, -5])
+        self.assertEqual(p['ducts'][-1], [-21, 1, -5])
+        self.assertEqual(p['liveTest']['concurrency'], 1)
+        self.assertTrue(p['liveTest']['automaticStop'])
+        self.assertGreaterEqual(p['liveTest']['startSignal'], 12)
+        self.assertTrue(40 <= p['liveTest']['observedSeconds'] <= 54)
