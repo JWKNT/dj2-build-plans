@@ -1,0 +1,56 @@
+from collections import Counter
+from pathlib import Path
+import json
+import unittest
+
+folder = Path(__file__).parent / 'hub-service-walk' / 'excavator'
+d = json.loads((folder / 'cinnabar-plan.json').read_text())
+
+
+class Cinnabar(unittest.TestCase):
+    def test_geometry(self):
+        cells = {tuple(v[:3]): v[3] for v in d['floor']}
+        self.assertEqual(len(cells), 121)
+        self.assertEqual(Counter(cells.values()), dict(g=28, c=38, s=43, l=11, b=1))
+        self.assertEqual(d['chunkFromOilgravel'], [2, 2])
+        self.assertEqual(d['originFromChunkNorthwestFloor'], [3, 4, 5])
+        for x, h, z, k in d['machine']:
+            self.assertIn(k, d['machinePalette'])
+            self.assertIn(x+3, range(16))
+            self.assertIn(z+5, range(16))
+            self.assertIn((x,-4,z), cells)
+        self.assertEqual(len(d['machine']), 68)
+        self.assertEqual(len(d['landing']['extraFloor']), 3)
+        for x, h, z, name in d['landing']['extraFloor']:
+            self.assertEqual(name, d['floorPalette']['g'])
+            self.assertEqual(cells[x, h, z], 'g')
+        for x, h, z, k in d['landing']['blocks']:
+            self.assertIn((x, h-1, z), cells)
+        self.assertEqual(cells[0, -4, -5], 'b')
+        structures = [d['machine'], d['temporary'], d['landing']['blocks'],
+                      d['cutoff'], d['console']['blocks'], d['storage']['cable'],
+                      d['power']['masts'], d['power']['relays'], [d['output']['at'], d['power']['motor']]]
+        occupied = set(cells) - {(0, -4, -5)}
+        for structure in structures:
+            for v in structure:
+                self.assertNotIn(tuple(v[:3]), occupied)
+                occupied.add(tuple(v[:3]))
+
+    def test_route(self):
+        s = d['storage']
+        self.assertEqual(len(s['cable']), 31)
+        route = [s['tee'], *s['cable'], d['output']['at']]
+        for a, b in zip(route, route[1:]):
+            self.assertEqual(sum(abs(x-y) for x, y in zip(a,b)), 1)
+        self.assertEqual(s['mode'], 'READ')
+        self.assertEqual(set(d['output']['reserve']), {'oreRedstone', 'oreCinnabar', 'oreClathrateRedstone', None})
+        self.assertFalse(d['output']['void'])
+        power = d['power']
+        spans = power['spans']
+        self.assertEqual([v['end'] for v in spans[:3]], [*power['relays'],power['motor']])
+        self.assertEqual([v['start'] for v in spans[1:3]], power['relays'])
+        from math import dist
+        for link, limit in zip(spans, (16,16,16,32)):
+            self.assertEqual(link['length'], round(dist(link['start'], link['end']), 2))
+            self.assertLessEqual(link['length'], limit)
+        self.assertEqual(spans[-1]['end'], [1,-1,-7])

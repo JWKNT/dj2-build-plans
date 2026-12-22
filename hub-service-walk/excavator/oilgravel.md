@@ -57,7 +57,7 @@ Use chunk offsets from Oilgravel. North is up. The inner nine records have chest
 
 * For iron and gold, use the [working Magnetite bay](magnetite.md) one chunk west and two south. Expect about 85 iron ore and 15 gold ore per 100 successful extractions. The previous Iron bay retains its controls, power connection and drawer.
 * For coal and diamonds, use the existing site one chunk east. Leave the iron controls and drawer in place when moving.
-* For redstone, the Cinnabar deposit two chunks east and two south has a 65% redstone ore share. Allow separate slots for Cinnabar Ore and the redstone clathrate (`oreClathrateRedstone`). Survey the deck and power route before moving equipment.
+* For redstone, the Cinnabar deposit two chunks east and two south has a 65% redstone ore share. Allow separate slots for Cinnabar Ore and the redstone clathrate (`oreClathrateRedstone`). Follow the [Cinnabar deck and connection plan](cinnabar.md) before moving equipment.
 * For sulfur, the chunk two east between Osmium and Aluminum is Pyrite. It splits evenly between iron ore and sulfur dust.
 * For clay, salt and sand, use Silt two west and one south.
 * For Certus, survey outside this grid. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
