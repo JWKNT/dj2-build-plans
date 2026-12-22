@@ -87,7 +87,13 @@
         36,
         3,
         7
-      ]
+      ],
+      "upgrades": {
+        "speed": 2,
+        "energy": 2
+      },
+      "cycleTicks": 112,
+      "capacityJ": 35565.59
     }
   ],
   "power": {

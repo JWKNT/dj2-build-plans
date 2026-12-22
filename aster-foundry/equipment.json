@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 17,
+  "revision": 18,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -423,8 +423,6 @@
       "item": "mekanism:machineblock@10",
       "facing": "north",
       "power_from": "down",
-      "charge_FE": 8000,
-      "capacity_FE": 8000,
       "access": [
         32,
         1,
@@ -451,10 +449,13 @@
         "up"
       ],
       "upgrades": {
-        "speed": 4,
-        "energy": 4
+        "speed": 6,
+        "energy": 6
       },
-      "cycleTicks": 63
+      "cycleTicks": 35,
+      "initial_charge_FE": 8000,
+      "initial_capacity_FE": 8000,
+      "capacityJ": 112468.27
     },
     {
       "position": [
@@ -466,7 +467,6 @@
       "item": "mekanism:machineblock@8",
       "facing": "north",
       "power_from": "down",
-      "stored_energy_internal": 20000,
       "access": [
         34,
         1,
@@ -491,10 +491,12 @@
       "item_input": "east",
       "infusion_input": "south",
       "upgrades": {
-        "speed": 4,
-        "energy": 4
+        "speed": 6,
+        "energy": 6
       },
-      "cycleTicks": 63
+      "cycleTicks": 35,
+      "initial_stored_energy_internal": 20000,
+      "capacityJ": 112468.27
     },
     {
       "position": [
@@ -506,7 +508,6 @@
       "item": "mekanism:machineblock@8",
       "facing": "north",
       "power_from": "down",
-      "stored_energy_internal": 20000,
       "access": [
         33,
         1,
@@ -531,10 +532,12 @@
       "item_input": "east",
       "infusion_input": "south",
       "upgrades": {
-        "speed": 4,
-        "energy": 4
+        "speed": 6,
+        "energy": 6
       },
-      "cycleTicks": 63
+      "cycleTicks": 35,
+      "initial_stored_energy_internal": 20000,
+      "capacityJ": 112468.27
     },
     {
       "position": [
@@ -1040,7 +1043,13 @@
         36,
         3,
         7
-      ]
+      ],
+      "upgrades": {
+        "speed": 2,
+        "energy": 2
+      },
+      "cycleTicks": 112,
+      "capacityJ": 35565.59
     }
   ],
   "press_feed": "../heavy-machinery/press-power.json",
@@ -1211,6 +1220,23 @@
       "cycles": 8,
       "ticksPerStage": 63,
       "elapsedSeconds": 33.03,
+      "timing": "Manual hopper load to idle after the eighth firing. Carbon preloaded. Excludes the ME return."
+    },
+    "matchedSteel": {
+      "iron": 8,
+      "cycles": 8,
+      "ticksPerStage": 35,
+      "elapsedSeconds": 19.03,
+      "completionSeconds": [
+        5.79,
+        8.16,
+        9.8,
+        11.97,
+        13.76,
+        15.36,
+        17.3,
+        18.87
+      ],
       "timing": "Manual hopper load to idle after the eighth firing. Carbon preloaded. Excludes the ME return."
     }
   },

@@ -111,9 +111,19 @@ class OreReturn(unittest.TestCase):
         bank = json.loads((DIR / 'equipment.json').read_text())
         for x in (32, 33, 34):
             machine, = (m for m in bank['installed'] if m['position'] == [x, 1, 6])
-            self.assertEqual(machine['upgrades'], {'speed': 4, 'energy': 4})
-            self.assertEqual(machine['cycleTicks'], 63)
+            self.assertEqual(machine['upgrades'], {'speed': 6, 'energy': 6})
+            self.assertEqual(machine['cycleTicks'], 35)
             self.assertEqual(machine['item_eject'], 'west')
+
+
+        chamber, = (m for m in bank['installed'] if m['position'] == [35, 3, 7])
+        self.assertEqual(chamber['upgrades'], {'speed': 2, 'energy': 2})
+        self.assertEqual(chamber['cycleTicks'], 112)
+        trial = bank['batchTests']['matchedSteel']
+        self.assertLess(2 * chamber['cycleTicks'], 8 * trial['ticksPerStage'])
+        self.assertEqual(len(trial['completionSeconds']), 8)
+        self.assertLessEqual(trial['completionSeconds'][-1], trial['elapsedSeconds'])
+        self.assertLess(trial['elapsedSeconds'], bank['batchTests']['balancedSteel']['elapsedSeconds'])
 
     def test_compactor(self):
         bank = json.loads((DIR / 'equipment.json').read_text())
