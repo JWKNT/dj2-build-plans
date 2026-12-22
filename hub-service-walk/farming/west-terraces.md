@@ -1,6 +1,6 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · First planting strips and split return, revision 9
+[Block layers and material keys](west-terraces.json) · Timber storage and restart, revision 10
 
 The origin is the aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
@@ -50,4 +50,6 @@ To move a strip, replace each lifted Aqueous block with Black Granite. Check the
 
 The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The resulting 204 growing spaces leave a clear path to the north-facing output drawer at south 31. The birch trial yielded 55 logs. The station should refill saplings internally before exporting excess. Separate logs and saplings in the drawer.
 
-Commission the south bed separately with a durable axe, sapling return and a capped log buffer. Leave room for the canopy. Put service runs under the floor. The station and sprinkler marks reserve positions. The drawings cover the gallery floor, workshop aisle and planting pattern. Service connections, workroom interiors and pens follow in later revisions.
+The station at **0, 0, 32** feeds the drawer one block north. Storage Upgrade III raises the log slot to 8,192. Leave the slot capped to stop cutting when the buffer fills. During the full-drawer test, taking three logs restarted harvesting without a redstone signal. After the upgrade, the crew counted 2,600 logs and 136 saplings and confirmed another harvest and replant.
+
+Use the drawer directly until the farm storage connection is commissioned. Route any new cables below the walk. Keep the approach and both drawer slots accessible.

@@ -256,7 +256,9 @@
       "slots": [
         "birch log",
         "birch sapling"
-      ]
+      ],
+      "upgrade": "Storage Upgrade III",
+      "logCapacity": 8192
     },
     "sprinkler_supports": [
       [
@@ -748,6 +750,22 @@
         -8
       ],
       "test_seeds_extracted": 21
+    },
+    "timber": {
+      "at": [
+        0,
+        0,
+        32
+      ],
+      "output": "north",
+      "onFull": "pause",
+      "restart": "automatic",
+      "observed": {
+        "logsRemovedToRestart": 3,
+        "logsAfterUpgrade": 2600,
+        "saplingsAfterUpgrade": 136,
+        "replanted": true
+      }
     }
   },
   "remove_guards_for_access": [
