@@ -95,6 +95,11 @@ class HarvestCollection(TestCase):
         self.assertEqual(self.plan["isolate"]["duct"], [x-1, y+1, z+1])
         self.assertEqual(feed["servo"]["face"], "north")
         self.assertEqual(feed["servo"]["allow"], ["mysticalworld:aubergine@0"])
-        self.assertEqual(feed["servo"]["batch"], 8)
+        self.assertEqual(feed["servo"]["id"], "thermaldynamics:servo@1")
+        self.assertEqual(feed["servo"]["batch"], 16)
+        trial = feed["burnTest"]
+        self.assertEqual(trial["servo"], "thermaldynamics:servo@0")
+        self.assertTrue(trial["seedRefilledDuringBurn"])
+        self.assertGreater(min(trial["steadyFruit"]), trial["previousFinalFruit"])
         self.assertEqual(feed["servo"]["redstone"], "ignored")
         self.assertEqual(feed["destination"], "Fermenter")

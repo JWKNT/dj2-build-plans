@@ -179,11 +179,11 @@
     ],
     "servo": {
       "face": "north",
-      "id": "thermaldynamics:servo@0",
+      "id": "thermaldynamics:servo@1",
       "allow": [
         "mysticalworld:aubergine@0"
       ],
-      "batch": 8,
+      "batch": 16,
       "redstone": "ignored"
     },
     "join": [

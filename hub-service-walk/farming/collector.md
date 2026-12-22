@@ -21,13 +21,13 @@ Preserve the controller **C**, drawer **D** and the two export ducts **|**. Moun
 
 ## Dedicated fruit feed
 
-One level lower, the new clear Itemduct at **(9, −5, 1)** supplies the Fermenter. Put a Basic Servo on its north face against the fruit drawer. Allow only aubergines, pull eight per batch and set the servo to ignore redstone. Join the south face to the existing fruit duct at (9, −5, 2). Keep the upper collector isolated as shown above.
+One level lower, the new clear Itemduct at **(9, −5, 1)** supplies the Fermenter. Fit a Hardened Servo on its north face against the fruit drawer. Allow only aubergines, set the batch to 16, then set the servo to ignore redstone. Join the south face to the existing fruit duct at (9, −5, 2). Keep the upper collector isolated as shown above.
 
 The shared route delivered seeds first. During a four-minute generator run, the Fermenter used 245 fruit before refilling. The separate servo gives the Fermenter its own extraction point. The Squeezer keeps its seed supply.
 
 With the generator idle, the Fermenter held 512 fruit. Over 41 seconds the bank gained 15 fruit and seven seeds. During a four-minute burn with the Basic Servo, the Fermenter fell from 512 fruit to 450 in the first minute, then held between 444 and 453. The Squeezer received seeds during the same burn. Two minutes after shutdown both machines held 512 items.
 
-The Basic Servo delivered about 64 fruit per minute against demand of about 60. For sustained loads, watch the second minute. A falling count after the first minute warrants checking the drawer stock, the servo filter and the south duct connection.
+The Basic Servo delivered about 64 fruit per minute against demand of about 60. We replaced it with the Hardened Servo to increase this margin. Check its delivery rate under load during the next burn. Watch the second minute. A falling count after the first minute warrants checking the drawer stock, the servo filter and the south duct connection.
 
 ## Pickup test
 
