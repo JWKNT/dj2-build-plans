@@ -1,6 +1,6 @@
 # Cinnabar bay
 
-**Construction in progress.** The drive still serves [Magnetite](magnetite.md). Leave it there while the new bay gets its deck, controls and ore return.
+**All 121 floor cells are in place.** The first full lighting check measured 9 to 14 at foot height. A removable granite tile covers the cable opening. The drive still serves [Magnetite](magnetite.md). Leave it there until the new controls and ore return are ready.
 
 Use the surveyed chunk two east and two south of [Oilgravel](oilgravel.md). Count three east, four up and five south from the northwest floor block to locate the wheel center. That point is the origin in the [block list](cinnabar-plan.json). The axes are east, up and south, in that order.
 

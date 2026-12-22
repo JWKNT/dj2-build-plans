@@ -36,6 +36,15 @@ class Cinnabar(unittest.TestCase):
                 self.assertNotIn(tuple(v[:3]), occupied)
                 occupied.add(tuple(v[:3]))
 
+    def test_as_built(self):
+        survey = d['deckSurvey']
+        plug_x, plug_y, plug_z, plug = survey['plug']
+        actual = Counter(d['floorPalette'][plug if (x, y, z) == (plug_x, plug_y, plug_z) else k]
+                         for x, y, z, k in d['floor'])
+        self.assertEqual(actual, survey['installed'])
+        self.assertEqual(sum(actual.values()), survey['cells'])
+        self.assertTrue(8 <= survey['minimumBlockLight'] <= survey['maximumBlockLight'] <= 15)
+
     def test_route(self):
         s = d['storage']
         self.assertEqual(len(s['cable']), 31)

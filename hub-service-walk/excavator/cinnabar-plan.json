@@ -1,5 +1,5 @@
 {
-  "status": "Deck under construction. Keep the drive at Magnetite until the new services are ready.",
+  "status": "Deck built with a temporary plug at the riser. Drive remains at Magnetite.",
   "axes": [
     "east",
     "up",
@@ -1830,5 +1830,22 @@
     "mode": "READ",
     "part": "appliedenergistics2:part@220",
     "floorCableIncluded": true
+  },
+  "deckSurvey": {
+    "cells": 121,
+    "minimumBlockLight": 9,
+    "maximumBlockLight": 14,
+    "plug": [
+      0,
+      -4,
+      -5,
+      "g"
+    ],
+    "installed": {
+      "undergroundbiomes:igneous_stone@1": 29,
+      "undergroundbiomes:sedimentary_stone@2": 43,
+      "chisel:glowstone1@15": 11,
+      "undergroundbiomes:sedimentary_stone@7": 38
+    }
   }
 }
