@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 15,
+  "revision": 16,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -439,9 +439,10 @@
         "up"
       ],
       "upgrades": {
-        "speed": 2,
+        "speed": 4,
         "energy": 4
-      }
+      },
+      "cycleTicks": 63
     },
     {
       "position": [
@@ -478,9 +479,10 @@
       "item_input": "east",
       "infusion_input": "south",
       "upgrades": {
-        "speed": 2,
+        "speed": 4,
         "energy": 4
-      }
+      },
+      "cycleTicks": 63
     },
     {
       "position": [
@@ -518,8 +520,9 @@
       "infusion_input": "south",
       "upgrades": {
         "speed": 4,
-        "energy": 2
-      }
+        "energy": 4
+      },
+      "cycleTicks": 63
     },
     {
       "position": [
@@ -1062,7 +1065,21 @@
       "iron": 8,
       "compressedCarbon": 2,
       "ingots": 8,
-      "seconds": 55
+      "seconds": 55,
+      "upgradesAtTest": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ]
     },
     "energyCubeMFE": {
       "before": 97.2,

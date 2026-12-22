@@ -27,6 +27,29 @@ class OreReturn(unittest.TestCase):
                 self.assertEqual(machine['item_eject'], 'east')
                 self.assertTrue(machine['auto_eject'] and machine['sorting'])
 
+    def test_steel_cycles(self):
+        bank = json.loads((DIR / 'equipment.json').read_text())
+        for x in (32, 33, 34):
+            machine, = (m for m in bank['installed'] if m['position'] == [x, 1, 6])
+            self.assertEqual(machine['upgrades'], {'speed': 4, 'energy': 4})
+            self.assertEqual(machine['cycleTicks'], 63)
+            self.assertEqual(machine['item_eject'], 'west')
+
+    def test_obsidian_pair(self):
+        plan = json.loads((DIR / 'obsidian.json').read_text())
+        changes = {tuple(r['position']): r for r in plan['changes']}
+        self.assertEqual(len(changes), 6)
+        self.assertFalse(set(map(tuple, plan['keepClear'])) & changes.keys())
+        self.assertNotIn((36, 1, 7), changes)
+        for x in (37, 38):
+            self.assertEqual(changes[x, 0, 6]['item'], 'mekanism:transmitter@0')
+            self.assertEqual(changes[x, 1, 6]['access'], [x, 1, 4])
+            self.assertIn([x, 1, 8], plan['keepClear'])
+        self.assertEqual(changes[37, 1, 6]['fluid']['east'], 'lava out')
+        self.assertEqual(changes[38, 1, 6]['fluid'], {'west': 'lava in', 'south': 'water in'})
+        self.assertEqual(changes[38, 1, 7]['servo']['face'], 'up')
+        self.assertEqual(changes[38, 2, 7]['item'], 'roots:unending_bowl@0')
+
     def test_clearance(self):
         p = json.loads((DIR / 'ore-return.json').read_text())
         path = [tuple(q) for q in [p['source'], *p['route']]]

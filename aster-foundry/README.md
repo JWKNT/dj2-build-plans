@@ -124,9 +124,9 @@ Stand on the road facing south. East is on your left. The structure file gives t
 | --- | ---: | ---: | ---: | ---: |
 | Basic Enriching Factory | 32 | −6 | 8 | 8 |
 | Basic Smelting Factory | 33 | −6 | 8 | 8 |
-| Iron infuser | 34 | 6 | 2 | 4 |
-| Enriched iron infuser | 33 | 6 | 4 | 2 |
-| Steel smelter | 32 | 6 | 2 | 4 |
+| Iron infuser | 34 | 6 | 4 | 4 |
+| Enriched iron infuser | 33 | 6 | 4 | 4 |
+| Steel smelter | 32 | 6 | 4 | 4 |
 
 Face both factories south toward the road. At E32, accept ore from the rear duct on the north face and eject east into E33. Power the machine from below and enable auto-sort. A test with both factories running sent 48 tin ingots to ME from 24 tin ore in about 34 seconds.
 
@@ -134,7 +134,9 @@ At E33, use the smelting recipe. Feed it from the west, power it from below and 
 
 Two batches of eight iron ore returned 32 ingots to ME. The timed batch took 15–18 seconds. The previous single smelter took about 22 seconds with the same upgrades and 57 seconds before the upgrades.
 
-On the steel line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
+All three steel stages now take **63 ticks per operation**. The final smelter used to take 112 ticks. Each machine showed a full charge after the change.
+
+Before balancing the line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
 
 ## Stock four Thermal Machine Frames
 
@@ -156,6 +158,22 @@ Craft each row four times, working from the top down. Keep the other two presses
 | Thermal Machine Frame | Seared Bricks | Tin gears | RF Powder | Machine Block |
 
 Return the four frames to ME. Check the count before committing to a machine order. A second full Alloy Smelter used three frames from the first batch.
+
+## Obsidian pair
+
+**Planned** · [Six block changes and service clearances](obsidian.json)
+
+Use the two blue panels at the east end of the steel bank. The existing underground power line passes directly below both. Keep the aisle at south 8 open and preserve the carbon servo at east 36.
+
+| Position | Machine | Connection |
+| --- | --- | --- |
+| E37 S6 | Magma Crucible | Power from below. Send lava east into the Extruder. |
+| E38 S6 | Igneous Extruder | Power from below. Take lava from the west and water from the south. |
+| E38 S7 | Clear Fluiduct | Extract from the Unending Bowl above with a servo set to ignore redstone. |
+
+Face both machines north. Replace each floor tile behind the gold plates with one Basic Universal Cable. Leave both existing cables at level −1 in place. Finish the wiring beneath each machine before setting it down.
+
+Select **Obsidian** before admitting either fluid. Test with one Netherrack and check for one Obsidian after the Extruder takes 1,000 mB of each fluid. Leave the Daybreak coal line running on its own Crucible.
 
 ## Steel bank
 

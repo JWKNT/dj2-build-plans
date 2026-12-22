@@ -1,0 +1,141 @@
+{
+  "status": "Planned. Keep the blue panels until both machines and their cables are ready.",
+  "anchor": "Center floor under the main ME controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "changes": [
+    {
+      "position": [
+        37,
+        0,
+        6
+      ],
+      "item": "mekanism:transmitter@0",
+      "replace": "chisel:tyrian@13",
+      "connect": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "position": [
+        37,
+        1,
+        6
+      ],
+      "item": "thermalexpansion:machine@6",
+      "replace": "chisel:tyrian@11",
+      "name": "Magma Crucible",
+      "facing": "north",
+      "power": "down",
+      "access": [
+        37,
+        1,
+        4
+      ],
+      "fluid": {
+        "east": "lava out"
+      },
+      "recipe": "minecraft:netherrack@0"
+    },
+    {
+      "position": [
+        38,
+        0,
+        6
+      ],
+      "item": "mekanism:transmitter@0",
+      "replace": "chisel:tyrian@13",
+      "connect": [
+        "up",
+        "down"
+      ]
+    },
+    {
+      "position": [
+        38,
+        1,
+        6
+      ],
+      "item": "thermalexpansion:machine@15",
+      "replace": "chisel:tyrian@11",
+      "name": "Igneous Extruder",
+      "facing": "north",
+      "power": "down",
+      "access": [
+        38,
+        1,
+        4
+      ],
+      "fluid": {
+        "west": "lava in",
+        "south": "water in"
+      },
+      "recipe": "minecraft:obsidian@0"
+    },
+    {
+      "position": [
+        38,
+        1,
+        7
+      ],
+      "item": "thermaldynamics:duct_16@0",
+      "replace": "minecraft:air@0",
+      "servo": {
+        "face": "up",
+        "redstone": "ignored",
+        "mode": "extract water"
+      }
+    },
+    {
+      "position": [
+        38,
+        2,
+        7
+      ],
+      "item": "roots:unending_bowl@0",
+      "replace": "minecraft:air@0"
+    }
+  ],
+  "keepClear": [
+    [
+      37,
+      1,
+      4
+    ],
+    [
+      37,
+      1,
+      5
+    ],
+    [
+      37,
+      1,
+      8
+    ],
+    [
+      38,
+      1,
+      4
+    ],
+    [
+      38,
+      1,
+      5
+    ],
+    [
+      38,
+      1,
+      8
+    ]
+  ],
+  "test": {
+    "input": "1 Netherrack",
+    "lava_mB": 1000,
+    "water_mB": 1000,
+    "output": "1 Obsidian"
+  }
+}
