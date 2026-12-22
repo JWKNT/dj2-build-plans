@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 14
+**Built** · House lead · Revision 15
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -45,14 +45,27 @@ Face the crystal from the center road. The four blocks on the left are the **int
 
 ### Iron and sand
 
-Use the spruce drawer above the sawmill for ordinary iron ore from the [excavator](../hub-service-walk/excavator/). Put up to **64 iron ore in the lower half**. ME keeps the upper half stocked with sand. Each pair yields two iron ingots. The import bus collects the ingots and any rich slag.
+The Foundry automatically smelts ordinary iron ore above **16 in ME**. The count includes the [excavator drawer](../hub-service-walk/excavator/) and the storage cells. Check a terminal for the total. The wheel still runs on a separate timer.
 
-Wait for the lower half and both smelter inputs to clear before using a manual recipe. Check the output before leaving. The import bus only takes iron ingots and rich slag.
+Face the machines from the road. The lever to the right of the spruce drawer pauses new ore when powered. Leave it off for automatic operation. Sand refills independently.
 
-[Machine positions, bus faces and measured timing](iron-feed.json)
+![Iron controls and stock limits](iron-feed.svg)
 
-* Keep both drawer locks on. The feed waits for both ingredients. Set the east servo to **High** with a pull size of one. Keep the filter below the duct at one per ingredient.
-* The first 37 ore cleared with a Basic machine and servo. The servo checked every 60 ticks and pairs finished about 18 seconds apart. With a Hardened machine and Reinforced Servo, the next three ore yielded six ingots at about 10 seconds per pair. Both runs ended with 64 sand and no ore or ingredients left in the machine.
+[Bus faces, settings and exact positions](iron-feed.json) · [ME branch connections](../hub-service-walk/thermal/#me-return)
+
+| Control | Setting |
+| --- | --- |
+| Level emitter | Emit below 17 iron ore into the support behind the lever |
+| Ore export | Down into the drawer, Redstone Card, active without signal, no acceleration |
+| Upper slot | Keep 64 sand available |
+| Lower slot | Ordinary iron ore, both drawer locks enabled |
+| Reinforced Servo | High, pull one at a time |
+| Duct filter | Stock one per ingredient |
+| Output | Import iron ingots and rich slag |
+
+For a manual recipe, power the lever and wait for the ore slot, duct and both smelter inputs to clear. Collect any other outputs by hand. Check the machine before restoring automatic operation.
+
+In the live trial, iron stock rose from 354 to 372 ingots. Multiple terminal checks showed 16 raw ore left. The smelter finished empty with 30,000 FE, the upper drawer held 64 sand and the lower slot was empty. No rich slag dropped in this batch. The Hardened machine finishes pairs about ten seconds apart, compared with eighteen on the Basic machine.
 
 ### Other ores
 

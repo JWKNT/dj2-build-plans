@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 518" width="1000" height="518" role="img" aria-labelledby="title desc">
+<title id="title">Aster Foundry iron feed</title><desc id="desc">The level emitter controls an ore export above a two-slot drawer. The smelter returns iron and rich slag to ME. The lever pauses new ore.</desc>
+<rect x="0" y="0" width="1000" height="518" rx="0" fill="#102230"/>
+<text x="34" y="46" text-anchor="start" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#eef7fa">Iron feed</text>
+<text x="34" y="74" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">Aster Foundry   /   north bank   /   facing north from the road</text>
+<text x="960" y="47" text-anchor="end" font-family="Arial,sans-serif" font-weight="700" font-size="23" fill="#69d9d5">16 ore in reserve</text>
+<text x="960" y="74" text-anchor="end" font-family="Arial,sans-serif" font-weight="400" font-size="15" fill="#adc6d5">Count all ME storage</text>
+<text x="131" y="117" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#adc6d5">E36</text>
+<text x="336" y="117" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#adc6d5">E37</text>
+<text x="541" y="117" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#adc6d5">E38</text>
+<rect x="34" y="137" width="193" height="81" rx="7" fill="#1c394b"/>
+<text x="130.5" y="174.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#eef7fa">Silver trim</text>
+<text x="130.5" y="197.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#eef7fa">upper wall</text>
+<rect x="239" y="137" width="193" height="81" rx="7" fill="#69d9d5"/>
+<text x="335.5" y="174.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#102230">Ore export</text>
+<text x="335.5" y="197.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#102230">down into drawer</text>
+<rect x="444" y="137" width="193" height="81" rx="7" fill="#ffc669"/>
+<text x="540.5" y="174.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#102230">Pause lever</text>
+<text x="540.5" y="197.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#102230">power to pause</text>
+<rect x="34" y="230" width="193" height="81" rx="7" fill="#1c394b"/>
+<text x="130.5" y="267.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#eef7fa">Itemduct</text>
+<text x="130.5" y="290.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#eef7fa">one of each input</text>
+<rect x="239" y="230" width="193" height="39" rx="7" fill="#d7bd88"/>
+<rect x="239" y="272" width="193" height="39" rx="7" fill="#bd8e70"/>
+<text x="335" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="17" fill="#102230">Sand   /   64</text>
+<text x="335" y="297" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="17" fill="#102230">Iron ore</text>
+<rect x="444" y="230" width="193" height="81" rx="7" fill="#1c394b"/>
+<text x="540.5" y="267.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#eef7fa">Wall</text>
+<text x="540.5" y="290.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#eef7fa">sign faces the road</text>
+<rect x="34" y="323" width="193" height="81" rx="7" fill="#69d9d5"/>
+<text x="130.5" y="360.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#102230">Induction smelter</text>
+<text x="130.5" y="383.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#102230">two ingots per ore</text>
+<rect x="239" y="323" width="193" height="81" rx="7" fill="#1c394b"/>
+<text x="335.5" y="360.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#eef7fa">Sawmill</text>
+<text x="335.5" y="383.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#eef7fa">separate machine</text>
+<rect x="444" y="323" width="193" height="81" rx="7" fill="#1c394b"/>
+<text x="540.5" y="360.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#eef7fa">Pulverizer</text>
+<text x="540.5" y="383.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="400" font-size="14" fill="#eef7fa">separate machine</text>
+<path d="M 335 207 L 335 232" stroke="#69d9d5" stroke-width="4" fill="none"/>
+<path d="M 244 288 L 211 288" stroke="#ffc669" stroke-width="4" fill="none"/>
+<path d="M 130 299 L 130 334" stroke="#69d9d5" stroke-width="4" fill="none"/>
+<polygon points="327,226 343,226 335,237" fill="#69d9d5"/>
+<polygon points="213,280 213,296 202,288" fill="#ffc669"/>
+<polygon points="122,329 138,329 130,340" fill="#69d9d5"/>
+<path d="M 667 114 L 667 404" stroke="#365465" stroke-width="2" fill="none"/>
+<text x="695" y="148" text-anchor="start" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#eef7fa">1   Check stock</text>
+<text x="695" y="175" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">The emitter behind the lever</text>
+<text x="695" y="196" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">powers the wall below 17 ore.</text>
+<text x="695" y="251" text-anchor="start" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#eef7fa">2   Feed the excess</text>
+<text x="695" y="278" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">The export runs without a signal.</text>
+<text x="695" y="299" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">Sand refills separately.</text>
+<text x="695" y="354" text-anchor="start" font-family="Arial,sans-serif" font-weight="700" font-size="19" fill="#eef7fa">3   Collect in ME</text>
+<text x="695" y="381" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">The rear import takes iron ingots</text>
+<text x="695" y="402" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="16" fill="#adc6d5">and any rich slag.</text>
+<rect x="34" y="435" width="932" height="54" rx="7" fill="#203b48"/>
+<text x="54" y="469" text-anchor="start" font-family="Arial,sans-serif" font-weight="700" font-size="17" fill="#ffc669">Manual batches</text>
+<text x="218" y="469" text-anchor="start" font-family="Arial,sans-serif" font-weight="400" font-size="17" fill="#eef7fa">Power the lever and wait for the ore slot, duct and smelter inputs to clear.</text>
+</svg>

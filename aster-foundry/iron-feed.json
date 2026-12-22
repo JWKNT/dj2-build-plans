@@ -59,9 +59,27 @@
       2,
       -6,
       "storagedrawers:basicdrawers@1"
+    ],
+    [
+      37,
+      3,
+      -7,
+      "-"
+    ],
+    [
+      37,
+      3,
+      -6,
+      "PartExportBus"
+    ],
+    [
+      38,
+      3,
+      -7,
+      "PartLevelEmitter"
     ]
   ],
-  "cable": "PartCableGlass, Fluix. A dash means cable only. All listed bus attachments face south.",
+  "cable": "Fluix glass. A dash denotes plain cable. All parts face south except the downward iron export.",
   "tray": {
     "wood": "spruce",
     "front": "south",
@@ -128,5 +146,106 @@
       200,
       194
     ]
-  }
+  },
+  "controls": {
+    "reserve": 16,
+    "counts": "ME total, including the wheel drawer and cell storage",
+    "oreExport": {
+      "at": [
+        37,
+        3,
+        -6
+      ],
+      "face": "down",
+      "item": "minecraft:iron_ore@0",
+      "redstone": "active without signal",
+      "cards": [
+        "redstone"
+      ],
+      "cover": {
+        "south": "chisel:tyrian@15"
+      }
+    },
+    "levelEmitter": {
+      "at": [
+        38,
+        3,
+        -7
+      ],
+      "face": "south",
+      "item": "minecraft:iron_ore@0",
+      "emit": "below",
+      "amount": 17
+    },
+    "support": {
+      "at": [
+        38,
+        3,
+        -6
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    "pause": {
+      "at": [
+        38,
+        3,
+        -5
+      ],
+      "face": "south",
+      "block": "minecraft:lever@3",
+      "powered": false
+    },
+    "label": {
+      "at": [
+        39,
+        3,
+        -5
+      ],
+      "face": "south"
+    },
+    "trial": {
+      "startIngots": 354,
+      "endIngots": 372,
+      "steadyOre": 16,
+      "sandInTray": 64,
+      "oreInTray": 0,
+      "smelterFE": 30000,
+      "extraRichSlag": 0
+    }
+  },
+  "trim": [
+    {
+      "at": [
+        36,
+        2,
+        -7
+      ],
+      "block": "undergroundbiomes:igneous_stone@1"
+    },
+    {
+      "at": [
+        37,
+        3,
+        -7
+      ],
+      "facade": "chisel:tyrian@13",
+      "faces": [
+        "north",
+        "west"
+      ]
+    },
+    {
+      "at": [
+        38,
+        3,
+        -7
+      ],
+      "facade": "chisel:tyrian@13",
+      "faces": [
+        "north",
+        "east",
+        "down"
+      ]
+    }
+  ]
 }
