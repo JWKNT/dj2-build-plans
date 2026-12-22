@@ -14,14 +14,14 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 ## Station upgrades
 
-Face north. Feed the crate on the left of each machine and collect from the right. The Osmium Compressor takes a separate supply of Osmium Ingots in its lower slot. Keep the supply slot stocked. Four Glowstone Dust in the top slot took 13.46 seconds to process. Collect the four Glowstone Ingots from the right crate.
+Face north. Feed the crate on the left of each machine and collect from the right. The Osmium Compressor takes a separate supply of Osmium Ingots in its lower slot. Keep the supply slot stocked. Before the latest upgrade, four Glowstone Dust in the top slot took 13.46 seconds to process. Collect the four Glowstone Ingots from the right crate.
 
 | Counter | Machine | Speed upgrades | Energy upgrades | Ticks per operation |
 | --- | --- | --- | --- | --- |
 | MEK 01 | Enrichment Chamber | 6 | 7 | 35 |
 | MEK 02 | Crusher | 6 | 8 | 35 |
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
-| MEK 04 | Osmium Compressor | 4 | 6 | 63 |
+| MEK 04 | Osmium Compressor | 6 | 8 | 35 |
 
 For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compressed Redstone in 14.56 seconds including crate transport. The same batch took 22.95 seconds before the upgrade. Each compressed piece supplies enough redstone for eight iron ingots at the E13 infuser.
 

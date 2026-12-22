@@ -48,6 +48,7 @@ class SmeltingFactory(unittest.TestCase):
                 self.assertEqual(upgrades["ticks"], int(200 * 10 ** (-upgrades["speed"] / 8)))
                 capacity = base[i] * 10 ** (upgrades["energy"] / 8)
                 self.assertAlmostEqual(source["capacity"], capacity, delta=0.01)
+        self.assertEqual(stations[3]["upgrades"], {"speed": 6, "energy": 8, "ticks": 35})
         trial = stations[1]["osmium_trial"]
         self.assertEqual(trial["input"], stations[3]["supply"])
         self.assertEqual(trial["output"], "mekanism:dust@2")

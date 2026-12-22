@@ -322,9 +322,9 @@
       "power_input": "down",
       "machine_id": "mekanism:machineblock@1",
       "upgrades": {
-        "speed": 4,
-        "energy": 6,
-        "ticks": 63
+        "speed": 6,
+        "energy": 8,
+        "ticks": 35
       },
       "supply": "mekanism:ingot@1",
       "glowstone_trial": {
@@ -576,8 +576,8 @@
       },
       {
         "east": 78,
-        "energy": 449873.06,
-        "capacity": 449873.06
+        "energy": 800000,
+        "capacity": 800000
       }
     ]
   },
