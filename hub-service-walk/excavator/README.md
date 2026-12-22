@@ -122,6 +122,16 @@ For the final assembly, lock the stop, disconnect the motor and remove all 12 te
 
 The manual stop held through a full timer cycle. The first powered batch produced **13 coal ore and 1 diamond ore**. We saw the control return to 15 and all 68 parts stop 41.22 seconds after the button interaction. All 117 floor blocks matched the initial survey. Light levels on the 101 walkable cells ranged from 8 to 13.
 
+### Coal storage connection
+
+[Six cables and ten facade faces](fleet.json) · [Shared drawer line](drawer-link.json)
+
+Measure from the coal wheel center. The existing cable passes two west, five down and five north of center. Run two Fluix glass cables east below the deck. Turn up and place four more cables to the underside of the drawer. Fit an upward ME Storage Bus and set it to **Extract Only**. Reopen the panel before adding facades.
+
+Put a Neon light flush with the deck over the first new cable. Cover all four sides of the two lower exposed cables with graphite Tyrian. Cover only the north and west faces at the bus. The cutoff torch and excavator occupy the other two sides. The north face of the drawer remains clear.
+
+The locked drawer held 55 coal ore, 14 diamond ore and 1 emerald ore after four batches. The new bus was powered and active. The drawer stock counts toward the ME totals.
+
 ## Coal installation
 
 [Nine-chunk core map and Oilgravel controls](oilgravel.md)

@@ -141,5 +141,116 @@
       13
     ],
     "manualStop": true
+  },
+  "coalLink": {
+    "wheelFromLiftFloor": [
+      1,
+      4,
+      22
+    ],
+    "junction": [
+      -2,
+      -5,
+      -5
+    ],
+    "drawerLineIndex": 112,
+    "cable": "appliedenergistics2:part@16",
+    "new": [
+      [
+        -1,
+        -5,
+        -5
+      ],
+      [
+        0,
+        -5,
+        -5
+      ],
+      [
+        0,
+        -4,
+        -5
+      ],
+      [
+        0,
+        -3,
+        -5
+      ],
+      [
+        0,
+        -2,
+        -5
+      ],
+      [
+        0,
+        -1,
+        -5
+      ]
+    ],
+    "facades": [
+      {
+        "at": [
+          0,
+          -3,
+          -5
+        ],
+        "faces": [
+          "east",
+          "north",
+          "south",
+          "west"
+        ]
+      },
+      {
+        "at": [
+          0,
+          -2,
+          -5
+        ],
+        "faces": [
+          "east",
+          "north",
+          "south",
+          "west"
+        ]
+      },
+      {
+        "at": [
+          0,
+          -1,
+          -5
+        ],
+        "faces": [
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "skin": "chisel:tyrian@13",
+    "lamp": {
+      "at": [
+        -1,
+        -4,
+        -5
+      ],
+      "id": "chisel:glowstone1@15"
+    },
+    "port": {
+      "at": [
+        0,
+        -1,
+        -5
+      ],
+      "face": "up",
+      "id": "appliedenergistics2:part@220",
+      "mode": "READ",
+      "active": true
+    },
+    "drawerAfterFourRuns": [
+      55,
+      1,
+      14,
+      0
+    ]
   }
 }

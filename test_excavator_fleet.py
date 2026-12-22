@@ -56,3 +56,24 @@ class Fleet(unittest.TestCase):
                 self.assertNotIn(q, occupied)
                 occupied.add(q)
         self.assertEqual(len(occupied), 240)
+
+    def test_coal_return(self):
+        doc = read('fleet.json')
+        route = doc['coalLink']
+        tap = read('drawer-link.json')['path'][route['drawerLineIndex']]['at']
+        self.assertEqual(tap, plus(route['wheelFromLiftFloor'], route['junction']))
+        cable = [route['junction']] + route['new']
+        self.assertEqual(len(set(map(tuple, cable))), 7)
+        for a, b in zip(cable, cable[1:]):
+            self.assertEqual(math.dist(a,b), 1)
+        self.assertEqual(plus(cable[1], [0,1,0]), route['lamp']['at'])
+        self.assertEqual(plus(cable[-1], [0,1,0]), read('north.json')['drawer']['at'])
+        port = route['port']
+        self.assertEqual(port['at'], cable[-1])
+        self.assertEqual((port['mode'], port['face'], port['active']), ('READ','up',True))
+        self.assertEqual(sum(len(v['faces']) for v in route['facades']), 10)
+        self.assertEqual(route['facades'][-1]['faces'], ['north','west'])
+        self.assertEqual(sum(route['drawerAfterFourRuns']), 70)
+        self.assertEqual(doc['coalTest']['after'], [13,0,1,0])
+        self.assertTrue(doc['coalTest']['manualStop'])
+        self.assertGreaterEqual(doc['coalTest']['light'][0], 8)
