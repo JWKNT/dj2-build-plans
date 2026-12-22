@@ -43,6 +43,17 @@ Both lantern arches span the road. The [equipment list](equipment.json) records 
 
 Face the crystal from the center road. The four blocks on the left are the **intake at 31, Basic Enriching Factory at 32, Basic Smelting Factory at 33 and return crate at 34**. Two itemducts run behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
 
+### Gear press
+
+Use the **Hardened Compactor at E35**. Keep the gear die installed. Four Tin Ingots make one Tin Gear for 4,000 RF. Load 32 Tin Ingots for the eight gears in a four-frame order. The machine is ready for individual batches from the road.
+
+| Tier | Rating | Eight ingots to two gears |
+| --- | --- | --- |
+| Basic | 20 RF/t | 20.69 s |
+| Hardened | 30 RF/t | 13.93 s |
+
+Both trials used the same die and input quantity. The machine returned to 30,000 RF after the second batch.
+
 ### Iron and sand
 
 The Foundry automatically smelts ordinary iron ore above **16 in ME**. The count includes the [excavator drawer](../hub-service-walk/excavator/) and the storage cells. Check a terminal for the total. The wheel still runs on a separate timer.

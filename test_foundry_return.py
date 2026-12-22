@@ -35,6 +35,19 @@ class OreReturn(unittest.TestCase):
             self.assertEqual(machine['cycleTicks'], 63)
             self.assertEqual(machine['item_eject'], 'west')
 
+    def test_compactor(self):
+        bank = json.loads((DIR / 'equipment.json').read_text())
+        machine, = (m for m in bank['installed'] if m['position'] == [35, 1, -6])
+        self.assertEqual(machine['die'], 'GEAR')
+        self.assertEqual(machine['augment'], 'thermalexpansion:augment@337')
+        self.assertEqual(machine['tier'], 'Hardened')
+        basic, hardened = machine['gearRuns']
+        self.assertEqual(hardened['rated'], machine['ratedRFPerTick'])
+        self.assertLess(hardened['ticks'], basic['ticks'])
+        for trial in [basic, hardened]:
+            self.assertEqual(trial['gears'] * 4, trial['tin'])
+            self.assertGreaterEqual(trial['ticks'] * trial['rated'], trial['gears'] * 4000)
+
     def test_obsidian_pair(self):
         plan = json.loads((DIR / 'obsidian.json').read_text())
         changes = {tuple(r['position']): r for r in plan['changes']}

@@ -776,6 +776,29 @@
         35,
         0,
         -6
+      ],
+      "tier": "Hardened",
+      "die": "GEAR",
+      "augment": "thermalexpansion:augment@337",
+      "ratedRFPerTick": 30,
+      "chargedRF": 30000,
+      "gearRuns": [
+        {
+          "tier": 0,
+          "tin": 8,
+          "gears": 2,
+          "ticks": 416,
+          "seconds": 20.69,
+          "rated": 20
+        },
+        {
+          "tier": 1,
+          "tin": 8,
+          "gears": 2,
+          "ticks": 280,
+          "seconds": 13.93,
+          "rated": 30
+        }
       ]
     },
     {
