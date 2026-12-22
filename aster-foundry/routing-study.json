@@ -669,7 +669,7 @@
             34,
             33
           ],
-          "status": "Steel runs on metered iron and locally enriched coal. Keep the front hopper and compressed carbon crate for service. Use the carbon-feed overlay for rear power and controls.",
+          "status": "Steel uses metered iron and carbon from birch logs. Keep the hopper and compressed carbon crate accessible. See carbon-feed.json for rear power and controls.",
           "observed_ports": {
             "32": {
               "down": "Energy",
@@ -971,6 +971,25 @@
             },
             "cycleTicks": 112,
             "capacityJ": 35565.59
+          },
+          {
+            "position": [
+              35,
+              4,
+              7
+            ],
+            "name": "Energized Smelter",
+            "item": "mekanism:machineblock@10",
+            "facing": "south",
+            "input": "up",
+            "output": "down",
+            "autoEject": true,
+            "power": [
+              36,
+              4,
+              7
+            ],
+            "cycleTicks": 200
           }
         ],
         "carbon_power": {
@@ -1009,12 +1028,17 @@
               36,
               3,
               7
+            ],
+            [
+              36,
+              4,
+              7
             ]
           ],
           "item": "mekanism:transmitter@0",
           "tier": "Basic"
         },
-        "coal_control": {
+        "birch_control": {
           "existing": [
             34,
             3,
@@ -1027,21 +1051,26 @@
               7
             ],
             [
+              34,
+              5,
+              7
+            ],
+            [
               35,
-              4,
+              5,
               7
             ]
           ],
           "exportBusAt": [
             35,
-            4,
+            5,
             7
           ],
           "control": {
             "orientation": "north",
-            "material": "minecraft:coal@0",
+            "material": "minecraft:log@2",
             "trigger": "HIGH_SIGNAL",
-            "atLeast": 257,
+            "atLeast": 1025,
             "card": "appliedenergistics2:material@26",
             "bus": "down",
             "busMode": "HIGH_SIGNAL"

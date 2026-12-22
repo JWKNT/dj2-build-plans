@@ -58,17 +58,17 @@ class FoundryTests(unittest.TestCase):
             self.assertEqual(self.at[x, 1, 6]['item_eject'], 'west')
         self.assertTrue(self.at[31, 1, 6]['item_locked'])
 
-    def test_automatic_coal(self):
+    def test_automatic_birch(self):
         overlay = read('carbon-feed')
         network = overlay['network']
         control = network['control']
-        self.assertEqual(control['material'], 'minecraft:coal@0')
-        self.assertEqual(control['atLeast'], 257)
+        self.assertEqual(control['material'], 'minecraft:log@2')
+        self.assertEqual(control['atLeast'], 1025)
         self.assertEqual(control['bus'], 'down')
         self.assertEqual(control['trigger'], 'HIGH_SIGNAL')
         self.assertEqual(control['busMode'], control['trigger'])
         self.assertEqual(control['card'], 'appliedenergistics2:material@26')
-        self.assertEqual(network['exportBusAt'], [35, 4, 7])
+        self.assertEqual(network['exportBusAt'], [35, 5, 7])
         self.assertEqual(network['glassCable'][-1], network['exportBusAt'])
         chamber = self.at[35, 3, 7]
         self.assertEqual(chamber['item'], 'mekanism:machineblock@0')
@@ -84,18 +84,27 @@ class FoundryTests(unittest.TestCase):
             cap = self.at[x, 1, 7]['filter']
             self.assertEqual((cap['face'], cap['stock']), ('north', 4))
             self.assertEqual(cap['item'], 'thermaldynamics:filter@2')
+        kiln = self.at[35, 4, 7]
+        self.assertEqual(kiln['item'], 'mekanism:machineblock@10')
+        self.assertEqual((kiln['input'], kiln['output'], kiln['autoEject']), ('up','down',True))
+        self.assertTrue(overlay['birchTrial']['automatic'])
+        self.assertTrue(overlay['birchTrial']['cutoffTest'])
+        self.assertEqual(overlay['conversion'], ['minecraft:log@2','minecraft:coal@1','mekanism:compressedcarbon@0'])
+        self.assertEqual(self.routes['steel']['installed']['birch_control'], network)
         power = overlay['power']
+        self.assertEqual(power['cables'][-1], kiln['power'])
         self.assertIn(power['start'], [r['position'] for r in read('obsidian')['changes']])
-        self.assertEqual(power['cables'][-1], chamber['power'])
+        self.assertEqual(power['cables'][-2], chamber['power'])
         self.assertEqual(power['cables'][0], power['replaceFloor'])
-        self.assertEqual(len(power['cables']), 5)
+        self.assertEqual(len(power['cables']), 6)
         occupied = (self.shell - {tuple(power['replaceFloor'])}) | set(self.at) | set(self.trim)
         for q in power['cables'] + network['glassCable']:
             self.assertNotIn(tuple(q), occupied)
             occupied.add(tuple(q))
         for path in [*paths, overlay['manualEntry'],
-                     [power['start'], *power['cables'], chamber['position']],
-                     [network['existing'], *network['glassCable'], chamber['position']]]:
+                     [power['start'], *power['cables'][:-1], chamber['position']],
+                     [power['start'], *power['cables'], kiln['position']],
+                     [network['existing'], *network['glassCable'], kiln['position'], chamber['position']]]:
             self.assertEqual(len(path), len(set(map(tuple, path))))
             for a, b in zip(path, path[1:]):
                 self.assertEqual(sum(abs(x-y) for x, y in zip(a, b)), 1)

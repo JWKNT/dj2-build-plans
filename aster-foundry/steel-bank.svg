@@ -59,7 +59,7 @@
 <path d="M429 274V196H591" stroke="#ffcf75" stroke-width="3" fill="none"/>
 <text x="449" y="184" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#9eb3c7">Manual input</text>
 <rect x="591" y="163" width="446" height="64" rx="8" fill="#18414a" stroke="#ffcf75" stroke-width="2"/>
-<text x="814" y="189" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffcf75">Coal to compressed carbon</text>
+<text x="814" y="189" font-family="Helvetica,Arial,sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffcf75">Birch to compressed carbon</text>
 <text x="814" y="211" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#eef6ff">Chamber at +35   /   Four per port at +33 and +34</text>
 <path d="M724 232h26v12h-26z M732 232v12 M742 232v12" stroke="#ffcf75" stroke-width="1.5" fill="#18414a"/>
 <path d="M737 247v20m-6-8l6 8 6-8" stroke="#ffcf75" stroke-width="3" fill="none"/>

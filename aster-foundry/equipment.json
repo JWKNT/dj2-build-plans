@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 18,
+  "revision": 19,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "Steel runs on metered iron and locally enriched coal. Keep the front hopper and compressed carbon crate for service. Use the carbon-feed overlay for rear power and controls.",
+  "status": "Steel uses metered iron and carbon from birch logs. Keep the hopper and compressed carbon crate accessible. See carbon-feed.json for rear power and controls.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -319,7 +319,7 @@
       37,
       1,
       6,
-      "carbon enrichment"
+      "Magma Crucible (obsidian.json)"
     ],
     [
       37,
@@ -367,13 +367,13 @@
       38,
       1,
       6,
-      "coal intake"
+      "Igneous Extruder (obsidian.json)"
     ],
     [
       38,
       1,
       7,
-      "rear power and distribution"
+      "Fluiduct (obsidian.json)"
     ],
     [
       38,
@@ -385,7 +385,7 @@
       38,
       2,
       7,
-      "upper conduit"
+      "Unending Bowl (obsidian.json)"
     ],
     [
       38,
@@ -408,6 +408,24 @@
     [
       35,
       4,
+      7,
+      "Energized Smelter"
+    ],
+    [
+      36,
+      4,
+      7,
+      "Basic Universal Cable"
+    ],
+    [
+      34,
+      5,
+      7,
+      "ME control"
+    ],
+    [
+      35,
+      5,
       7,
       "ME control"
     ]
@@ -1050,6 +1068,25 @@
       },
       "cycleTicks": 112,
       "capacityJ": 35565.59
+    },
+    {
+      "position": [
+        35,
+        4,
+        7
+      ],
+      "name": "Energized Smelter",
+      "item": "mekanism:machineblock@10",
+      "facing": "south",
+      "input": "up",
+      "output": "down",
+      "autoEject": true,
+      "power": [
+        36,
+        4,
+        7
+      ],
+      "cycleTicks": 200
     }
   ],
   "press_feed": "../heavy-machinery/press-power.json",

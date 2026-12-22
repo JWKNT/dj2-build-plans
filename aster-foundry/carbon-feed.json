@@ -94,6 +94,25 @@
       },
       "cycleTicks": 112,
       "capacityJ": 35565.59
+    },
+    {
+      "position": [
+        35,
+        4,
+        7
+      ],
+      "name": "Energized Smelter",
+      "item": "mekanism:machineblock@10",
+      "facing": "south",
+      "input": "up",
+      "output": "down",
+      "autoEject": true,
+      "power": [
+        36,
+        4,
+        7
+      ],
+      "cycleTicks": 200
     }
   ],
   "power": {
@@ -132,6 +151,11 @@
         36,
         3,
         7
+      ],
+      [
+        36,
+        4,
+        7
       ]
     ],
     "item": "mekanism:transmitter@0",
@@ -150,21 +174,26 @@
         7
       ],
       [
+        34,
+        5,
+        7
+      ],
+      [
         35,
-        4,
+        5,
         7
       ]
     ],
     "exportBusAt": [
       35,
-      4,
+      5,
       7
     ],
     "control": {
       "orientation": "north",
-      "material": "minecraft:coal@0",
+      "material": "minecraft:log@2",
       "trigger": "HIGH_SIGNAL",
-      "atLeast": 257,
+      "atLeast": 1025,
       "card": "appliedenergistics2:material@26",
       "bus": "down",
       "busMode": "HIGH_SIGNAL"
@@ -316,6 +345,19 @@
       "storedCarbon",
       "inputItems"
     ],
-    "coalEmitterAtRest": true
-  }
+    "originalCoalEmitterAtRest": true
+  },
+  "birchTrial": {
+    "automatic": true,
+    "cutoffTest": true,
+    "offTest": 4100,
+    "birchReserve": 1024,
+    "smeltTicks": 200,
+    "front": "south"
+  },
+  "conversion": [
+    "minecraft:log@2",
+    "minecraft:coal@1",
+    "mekanism:compressedcarbon@0"
+  ]
 }

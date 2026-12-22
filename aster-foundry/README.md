@@ -199,6 +199,7 @@ Stand on the road facing south. East is on your left. The structure file gives t
 | Enriched iron infuser | 33 | 6 | 6 | 6 |
 | Steel smelter | 32 | 6 | 6 | 6 |
 | Carbon chamber | 35 | 7 | 2 | 2 |
+| Charcoal smelter | 35 | 7 | 0 | 0 |
 
 Face both factories south toward the road. At E32, accept ore from the rear duct on the north face and eject east into E33. Power the machine from below and enable auto-sort. A test with both factories running sent 48 tin ingots to ME from 24 tin ore in about 34 seconds.
 
@@ -208,7 +209,7 @@ Two batches of eight iron ore returned 32 ingots to ME. The timed batch took 15�
 
 The two infusers and the smelter each take **35 ticks**. With carbon preloaded, eight iron took **19.03 seconds** from the hopper until the smelter was idle after the eighth firing. The same order took 33.03 seconds with four upgrades of each kind. These timings exclude transport back to ME.
 
-The chamber needs 112 ticks per coal. Each set of eight steel uses two coal, so the chamber needs 224 ticks to supply the 280 ticks of work at each steel stage. This assumes steady operation with power, coal and iron available.
+The charcoal smelter takes 200 ticks per log. The enrichment chamber takes 112 ticks per charcoal. One birch log yields one charcoal and then one compressed carbon. Eight steel ingots use two compressed carbon, one per infusion stage. Allow the tanks to refill between large orders.
 
 Before balancing the line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
 
@@ -266,11 +267,17 @@ Face the ingot emblem from the main road. The **carbon crate at 36** sits immedi
 
 ### Automatic supply
 
-The [carbon feed](carbon-feed.json) runs behind the iron hopper. The chamber takes coal from the top and ejects compressed carbon down into the itemduct. Its power cable rises behind the lava feed at E37 and turns west at height +3. Leave south 8 clear for service.
+![Rear elevation of the birch feed](birch.svg)
+
+The [carbon feed](carbon-feed.json) sits behind the iron hopper. Face north from South 8. At E35, stack the smelter at +4 over the enrichment chamber at +3. Both accept items from above and eject down. Extend the existing power line vertically at E36. The front crate remains available for manual compressed carbon.
+
+Keep the existing E34 control cable. Rise one block to +5 and turn east into E35. Place the level emitter facing north into the Tyrian panel and the export bus facing down. Use a Redstone Card and set both controls to High. Configure the filter with an actual birch log. Keep South 8 open. Face both machines south for service.
+
+During commissioning, the feed held at a test threshold of 4,100 logs. It ran at 1,025. A stock of 1,024 logs is reserved for other work. The machines can finish logs that have already left ME.
 
 | ME stock | Response |
 | --- | --- |
-| Coal at least 257 | The upper emitter turns on the export bus above the chamber. It accepts ordinary coal only. |
+| Birch logs at least 1,025 | Feed the smelter from ME. Keep 1,024 logs in reserve. |
 | Steel at least 96 | Stop admitting iron. |
 | Iron below 193 | Stop admitting iron even if steel is low. |
 
@@ -346,7 +353,7 @@ Follow the [service walk](../foundry-service-walk/) to the north branch. The MV 
 
 Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the two itemducts one block behind the intake and chamber.
 
-Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add the five cables for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
+Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add the six cables for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
 
 ## Room to expand
 
