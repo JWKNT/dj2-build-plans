@@ -1,6 +1,6 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · Timber return to ME, revision 11
+[Block layers and material keys](west-terraces.json) · North farm and timber return, revision 12
 
 The origin is the aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
@@ -18,13 +18,13 @@ The railings use 36 glass panes between the posts, five more lamps and twelve so
 
 The new workshop aisle is three wide. It runs south from the gallery to the timber rim. Keep it clear for deliveries as the plastic shop grows around it. The center lamp in each of the three bands lines up with the route to the timber plot. The eleven rows use 24 Frozen Stone, six carved cobblestone and three lamps. The first block of the timber rim is one step beyond this walk. All 33 aisle blocks matched the drawing and the lowest measured block light was 11.
 
-The north rim matches all 64 positions, with a minimum measured block light of 12. The center is a work area until the soil and utility runs are in. Access from the gallery is at the gap immediately west of the middle post. The solid guards in the initial construction layer are temporary. The JSON lists the guards that come out for the farm and workshop. The separate ranch entrance uses the next opening east.
+The north rim matches all 64 positions, with a minimum measured block light of 12. Approach the station from the south. Access from the gallery is at the gap immediately west of the middle post. The solid guards in the initial construction layer are temporary. The JSON lists the guards that come out for the farm and workshop. The separate ranch entrance uses the next opening east.
 
-Each 17 × 17 foundation includes 48 granite blocks and 16 lamps on the rim. Reserve one central granite block for the station base, four lamps for the sprinkler positions and another four lamps just north, south, east and west of the station. Keep the station base removable for service connections. The north bed keeps all 216 planting spaces. The south bed started with 216 dirt blocks. Replace 12 with granite for the timber aisle described below.
+Each 17 × 17 foundation includes 48 granite blocks and 16 lamps on the rim. Reserve one central granite block for the station base, four lamps for the sprinkler positions and another four lamps just north, south, east and west of the station. Keep the station base removable for service connections. The north bed uses 215 spaces for aubergines and keeps the northwest corner for Wildroot. The south bed started with 216 dirt blocks. Replace 12 with granite for the timber aisle described below.
 
 The four inner lamps bring the predicted minimum block light at crop height from 8 to 10 in an unobstructed bed. We checked all 73 permanent foundation blocks in the north bed and measured 10 to 13 over the 216 planting positions at night. The timber foundation also measured a minimum of 10 before trees. Measure again after fitting the machines and irrigation. Each sprinkler needs a solid block underneath at crop height, one above the foundation lamp.
 
-Each Octadic bed fits within a single chunk. Build the granite perimeter first and light the work area. Reset each Aqueous Soil in a single crafting slot to get Elemental Soil. Throw the base soil onto a clear platform above Y90 with open sky to make Caelic. A test tile under the east station reached full growth, reset to age zero and grew again on the same Caelic Soil. Use four Caelic blocks to prove the north station harvests, replants and pushes real fruit into a separate drawer before committing the other 212 blocks. Test the sprinkler line and block light at night. Keep the main Aqueous field and west grain station live. The former east station now serves the north bed. Its earlier drawing records the original installation.
+Each Octadic bed fits within a single chunk. Build the granite perimeter first and light the work area. Reset each Aqueous Soil in a single crafting slot to get Elemental Soil. Throw the base soil onto a clear platform above Y90 with open sky to make Caelic. A test tile under the east station reached full growth, reset to age zero and grew again on the same Caelic Soil. The test confirmed both replanting and transfer into the fruit drawer. The old main field supplied the soil for the new north bed. Keep the west grain station live. The former east station now serves the north bed. Its earlier drawing records the original installation.
 
 ### Power
 
@@ -34,17 +34,53 @@ The timber feed branches from the same post. It runs west of the workshop walk t
 
 ### Fruit return
 
-The north station pushes east into a south-facing birch drawer. The service route starts under the drawer, descends to four below crop height, then heads east to meet the existing duct at east 40. Keep the next row south clear of ducts where a timber support crosses. The top servo accepts aubergines and their seeds.
+The north station pushes east into a south-facing birch drawer. The service route starts under the drawer, descends to four below crop height, then heads east to meet the existing duct at east 40. Keep the next row south clear of ducts where a timber support crosses. Fit a Reinforced Servo at the top, allow only aubergines and their seeds, and set it to ignore redstone. The Basic Servo let the seed backlog reach 996. After the swap, the drawer cleared in under two minutes.
 
 The shared access point kept fruit moving while 21 test seeds waited over five minutes. A second Controller Access Point at east 39, down 5, north 8 cleared the test queue. The seed drawer was full and voiding overflow, so this verifies extraction only. Check receiving capacity and fuel use before upsizing the feed.
 
 ### Caelic planting
 
-The station planted all 35 installed tiles. From the station, lay Caelic one below crop height at east −2, −1, +1, +2 and +3, each extending south 1 through 7. Leave the temporary center aisle clear. The full design still reserves 216 planting positions. The installed subset is in `service.north.installed_caelic`.
+The last survey counted 215 Caelic Soil blocks. Of those, 211 held a crop at the instant of the survey. The lowest block light over Caelic Soil was 10.
+
+The foundation below runs from north to south. Each row starts at the west rim. Use the [coordinate file](west-terraces.json) for the individual water ducts and sprinkler levels.
+
+```text
+LGGGLGGGLGGGLGGGL
+GACCCCCCCCCCCCCCG
+GCCCCCCCCCCCCCCCG
+GCCCCCCCCCCCCCCCG
+LCCCLCCCCCCCLCCCL
+GCCCCCCCCCCCCCCCG
+GCCCCCCCCCCCCCCCG
+GCCCCCCCLCCCCCCCG
+LCCCCCCLGDCCCCCCL
+GCCCCCCCLCCCCCCCG
+GCCCCCCCCCCCCCCCG
+GCCCCCCCCCCCCCCCG
+LCCCLCCCCCCCLCCCL
+GCCCCCCCCCCCCCCCG
+GCCCCCCCCCCCCCCCG
+GCCCCCCCCCCCCCCCG
+LGGGLGGGLGGGLGGGL
+```
+
+C is Caelic Soil, A is Aqueous Soil, G is Black Granite, L is Neon Glowstone. D is the drawer outlet. Dots are open spaces. Preserve the Wildroot planter above the northwest corner of the growing area.
+
+Check all four seed slots. If the northwest section stays empty, inspect its padlock. Here it held one sugar cane. Unlocking that slot and supplying four aubergine seeds restored planting. The station replenished the slot to eleven seeds in under a minute.
+
+### Irrigation and harvest
+
+Run the clear fluiducts three blocks above crop level. Starting at the southeast sprinkler, follow the eastern row north eight blocks and turn west eight more. Put one short drop above each new sprinkler. Mount each head one above the crops on a Neon Glowstone support. All four held 49 of 50 mB during the test. Check the Farming Station tank separately.
+
+With 193 Caelic blocks and the sprinklers running, the station showed 357 crop age resets across 193 distinct planting spaces in 207.8 seconds. This count measures harvest cycles. Check the receiving drawers separately for fruit and seeds. A growing seed queue at the station means the outlet needs attention even when the fruit moves freely.
+
+The north frame sits one block outside the rim and leaves the entire walkway open. The sill repeats three Frozen Stone blocks between Black Granite feet. Extend all five feet upward with two more granite blocks each, then add the Frozen Stone caps and shoulders. The four openings at the top line up with the centers of the windows.
+
+### Earlier trials
 
 The first four plants ran through harvest with the station at 2,500,000 FE. Both southern seed slots refilled from 14 to 16. The longer strips measured at least light 10, and two of the newer plants also cycled. Verify both harvest and replant after each expansion.
 
-The next 16 plants went in within nine seconds. During the following 155 seconds the station harvested and replanted 15 of those 16 at least once. Across the whole bed it completed 42 harvests. The old field edge now has a two-wide chiseled oak walk and 177 aubergines.
+The next 16 plants went in within nine seconds. During the following 155 seconds the station harvested and replanted 15 of those 16 at least once. Across the whole bed it completed 42 harvests. At that stage the old field edge had a two-wide chiseled oak walk and 177 aubergines.
 
 When moving a strip, fill each hole with Black Granite or match the adjoining path. Check the absorption hopper below the old field before leaving. A 15-block batch yielded 15 Elemental Soil in one crafting slot, then 15 Caelic Soil after one throw onto the open gallery. An iron builder’s wand on the exposed west face extended the bed by five in one use.
 
