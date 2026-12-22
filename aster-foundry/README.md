@@ -54,6 +54,17 @@ Use the **Hardened Compactor at E35**. Keep the gear die installed. Four Tin Ing
 
 Both trials used the same die and input quantity. The machine returned to 30,000 RF after the second batch.
 
+### Pulverizer at E38
+
+Use the **Hardened Pulverizer** at the east end of the north row for small orders. Leave its input and both output slots empty between jobs. For Nether Quartz Dust, each quartz takes 2,000 RF and gives one dust. Both tests below used two quartz. Timings include the transfer and the delay before reading the result.
+
+| Tier | Rating | Stored at full charge | Game ticks | Elapsed |
+| --- | --- | --- | --- | --- |
+| Basic | 20 RF/t | 20,000 RF | 211 | 10.52 s |
+| Hardened | 30 RF/t | 30,000 RF | 152 | 7.63 s |
+
+For a spare upgrade kit, press five Invar Ingots into plates. Use E35 to shape four Mithril Ingots into one gear for 4,000 RF. Place the gear in the center of the crafting grid and three Red Alloy Ingots along the bottom. Fill the other five positions with the plates.
+
 ### Iron and sand
 
 The Foundry automatically smelts ordinary iron ore above **16 in ME**. The count includes the [excavator drawer](../hub-service-walk/excavator/) and the storage cells. Check a terminal for the total. The wheel still runs on a separate timer.

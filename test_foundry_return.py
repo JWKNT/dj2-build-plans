@@ -7,6 +7,21 @@ DIR = Path(__file__).resolve().parent / 'aster-foundry'
 
 
 class OreReturn(unittest.TestCase):
+    def test_pulverizer(self):
+        equipment = json.loads((DIR / 'equipment.json').read_text())['installed']
+        routing = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']['machines']
+        for rows in (equipment, routing):
+            mill, = (m for m in rows if m['position'] == [38, 1, -6])
+            self.assertEqual(mill['item'], 'thermalexpansion:machine@1')
+            self.assertEqual(mill['tier'], 'Hardened')
+            self.assertEqual(mill['ratedRFPerTick'], 30)
+            self.assertEqual(mill['chargedRF'], 30000)
+            trial = mill['quartzTest']
+            self.assertEqual(trial['count'], 2)
+            self.assertEqual(trial['output'], 'appliedenergistics2:material@3')
+            self.assertLess(trial['hardenedTicks'], trial['basicTicks'])
+            self.assertLess(trial['hardenedSeconds'], trial['basicSeconds'])
+
     def test_induction_augment(self):
         iron = json.loads((DIR / 'iron-feed.json').read_text())
         self.assertEqual(iron['controls']['postPlatinumCheck']['finalRawOre'], iron['controls']['reserve'])

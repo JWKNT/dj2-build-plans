@@ -863,7 +863,19 @@
         38,
         0,
         -6
-      ]
+      ],
+      "tier": "Hardened",
+      "chargedRF": 30000,
+      "ratedRFPerTick": 30,
+      "quartzTest": {
+        "input": "minecraft:quartz@0",
+        "output": "appliedenergistics2:material@3",
+        "count": 2,
+        "basicTicks": 211,
+        "hardenedTicks": 152,
+        "basicSeconds": 10.52,
+        "hardenedSeconds": 7.63
+      }
     },
     {
       "position": [
