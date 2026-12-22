@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 13
+**Built** · House lead · Revision 14
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -15,7 +15,7 @@ The [Demon Bath](demon-bath/) replaces one north rail tile at east 43, between t
 **Powered** · The steel bank has three bottom connections. Keep all three Basic Universal Cables at east offsets 32, 33 and 34, height 0, south 6. The return drawer at 31, the smelter at 32 and both infusers at 33 and 34 face north. Stand at south offset 4 for access. Preserve the [north bank](#north-bank) cable from east 32 through 38 at floor level. It runs under the return crate to the four Thermal stations.
 
 Follow the [east link](../hub-east-link/) from the controller. The two banks face one another across a nine-wide road. Gold plates mark the machine doors.
-The [equipment layout](equipment.json) includes two banks, the ducts behind them and a separate trim list. Load both steel inputs from the road. Keep the north ore line separate from the four manual stations.
+The [equipment layout](equipment.json) includes two banks, the ducts behind them and a separate trim list. Load both steel inputs from the road. Keep the north ore line separate from the four Thermal stations.
 The two rear lanes on each side return to the road at both ends. Route utilities below the road and rise behind the machines. Keep cable and item transport out of sight and individually accessible.
 See the [temporary guards](../me-hub/gates.json) and [completed work](progress.json). The structure contains the architectural shell. Equipment and temporary edge protection are separate.
 
@@ -39,9 +39,22 @@ Both lantern arches span the road. The [equipment list](equipment.json) records 
 
 ## North bank
 
-![Ore intake, two itemducts, chamber, smelter, return and four manual Thermal machines](north-bank.svg)
+![Ore intake, two itemducts, chamber, smelter, return and four Thermal machines](north-bank.svg)
 
 Face the crystal from the center road. The four blocks on the left are the **intake at 31, enrichment chamber at 32, smelter at 33 and return crate at 34**. Two itemducts run behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
+
+### Iron and sand
+
+Use the spruce drawer above the sawmill for ordinary iron ore from the [excavator](../hub-service-walk/excavator/). Put up to **64 iron ore in the lower half**. ME keeps the upper half stocked with sand. Each pair yields two iron ingots. The import bus collects the ingots and any rich slag.
+
+Wait for the lower half and both smelter inputs to clear before using a manual recipe. Check the output before leaving. The import bus only takes iron ingots and rich slag.
+
+[Machine positions, bus faces and measured timing](iron-feed.json)
+
+* Keep both drawer locks on. The feed waits for both ingredients. Set the east servo to **High** with a pull size of one. Keep the filter below the duct at one per ingredient.
+* The first 37 ore cleared with a Basic machine and servo. The servo checked every 60 ticks and pairs finished about 18 seconds apart. With a Hardened machine and Reinforced Servo, the next three ore yielded six ingots at about 10 seconds per pair. Both runs ended with 64 sand and no ore or ingredients left in the machine.
+
+### Other ores
 
 **Sort by hand at the intake.** The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
 
