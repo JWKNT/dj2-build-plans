@@ -1,8 +1,8 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · Octadic stations and fruit return, revision 8
+[Block layers and material keys](west-terraces.json) · First planting strips and split return, revision 9
 
-The origin is the planned aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
+The origin is the aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
 | Area | West to east | North to south | Purpose |
 | --- | --- | --- | --- |
@@ -34,16 +34,20 @@ The timber feed branches from the same post. It runs west of the workshop walk t
 
 ### Fruit return
 
-The north station pushes east into a south-facing birch drawer. In the service layer, replace the lamp directly below the drawer with the first of 42 clear Itemducts. Continue straight down to four below crop height. Turn east and stop at east 39 against the existing duct at east 40. The survey found air in 41 positions and the lamp in the first. Moving one row south would hit a timber support.
+The north station pushes east into a south-facing birch drawer. The service route starts under the drawer, descends to four below crop height, then heads east to meet the existing duct at east 40. Keep the next row south clear of ducts where a timber support crosses. The top servo accepts aubergines and their seeds.
 
-Fit the servo on top of the first duct. Allow only aubergines and their seeds. Verify output in the drawer before switching extraction on. At the far end check both the old return and the bank. Measure the light on the eastern half of the bed once the lamp comes out.
+The shared access point kept fruit moving while 21 test seeds waited over five minutes. A second Controller Access Point at east 39, down 5, north 8 cleared the test queue. The seed drawer was full and voiding overflow, so this verifies extraction only. Check receiving capacity and fuel use before upsizing the feed.
 
-### Caelic trial
+### Caelic planting
 
-Four Caelic blocks are in place, two on either side of the approach. Both near the center measured 13 at crop height, and the other two measured 12. The station planted all four from its own supply. The two southern seed slots each went from 16 to 14. Both plants in the second row reached stage 7 and reset. The drawer received four aubergines, the four seed slots all refilled to 16 and the station reached 2,500,000 FE. The second drawer slot is still empty pending excess seeds. Leave the middle lane open for now. The first block came from the main field. Resetting one Aqueous block yielded one Elemental block, which converted to Caelic in roughly three seconds on the uncovered gallery.
+The station planted all 19 installed tiles. From the station, lay Caelic one block below crop height at east −1 and +1, south 1 through 7. Add the five tiles at east −2, south 3 through 7. Leave the temporary center aisle clear. The full design still reserves 216 planting positions. The installed subset is in `service.north.installed_caelic`.
+
+The first four plants ran through harvest with the station at 2,500,000 FE. Both southern seed slots refilled from 14 to 16. The longer strips measured at least light 10, and two of the newer plants also cycled. Verify both harvest and replant after each expansion.
+
+To move a strip, replace each lifted Aqueous block with Black Granite. Check the absorption hopper below the old field before leaving. A 15-block batch yielded 15 Elemental Soil in one crafting slot, then 15 Caelic Soil after one throw onto the open gallery. An iron builder’s wand on the exposed west face extended the bed by five in one use.
 
 ### Timber access
 
-The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The resulting 204 growing spaces leave a clear path to the north-facing output drawer at south 31. Test birch first. The station should refill saplings internally before exporting excess. Separate logs and saplings in the drawer.
+The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The resulting 204 growing spaces leave a clear path to the north-facing output drawer at south 31. The birch trial yielded 55 logs. The station should refill saplings internally before exporting excess. Separate logs and saplings in the drawer.
 
 Commission the south bed separately with a durable axe, sapling return and a capped log buffer. Leave room for the canopy. Put service runs under the floor. The station and sprinkler marks reserve positions. The drawings cover the gallery floor, workshop aisle and planting pattern. Service connections, workroom interiors and pens follow in later revisions.
