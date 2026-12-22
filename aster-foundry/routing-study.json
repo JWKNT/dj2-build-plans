@@ -148,14 +148,24 @@
               1,
               -6
             ],
-            "name": "Enrichment Chamber",
-            "item": "mekanism:machineblock@0",
-            "purpose": "enrichment chamber",
+            "name": "Basic Enriching Factory",
+            "item": "mekanism:machineblock@5",
+            "purpose": "parallel ore enrichment",
             "access": [
               32,
               1,
               -4
-            ]
+            ],
+            "recipeType": 1,
+            "lanes": 3,
+            "facing": "south",
+            "power_from": "down",
+            "item_input": [
+              "north"
+            ],
+            "item_eject": "east",
+            "auto_eject": true,
+            "sorting": true
           },
           {
             "position": [

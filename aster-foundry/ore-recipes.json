@@ -1,6 +1,6 @@
 {
   "machines": [
-    "Enrichment Chamber",
+    "Basic Enriching Factory",
     "Basic Smelting Factory"
   ],
   "scope": "Recipe reference only. Match registry name and metadata at the ore intake. Each smelting yield is for one enriched item.",
