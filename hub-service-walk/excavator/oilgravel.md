@@ -51,14 +51,16 @@ When moving the wheel, leave the Pulverizer, drawer and cable connected. Empty t
 
 ## Core survey
 
-![Seventeen sampled deposits around Oilgravel, including the Iron and Cinnabar sites](core-survey.svg)
+![Twenty sampled deposits around Oilgravel, including Magnetite, Iron and Cinnabar](core-survey.svg)
 
-Use chunk offsets from Oilgravel. North is up. The inner nine records have chest slots. Eight additional field reports extend the survey to the east, north and south. The [core index](cores.json) lists all outputs and the amount remaining when each sample was taken. The three Divine ores have equal weights.
+Use chunk offsets from Oilgravel. North is up. The inner nine records have chest slots. Eleven field reports extend coverage in all four directions. The [core index](cores.json) lists all outputs and the amount remaining when each sample was taken. The three Divine ores have equal weights.
 
-* For iron, keep the current wheel one chunk south. Its other products are nickel and tin.
+* For iron and gold, prepare the Magnetite site one chunk west and two south. Of every 100 successful extractions, expect about 85 iron ore and 15 gold ore. Keep the working wheel one south until the new deck, power and controls are ready. The current deposit gives about 55 iron ore per 100, plus nickel and tin.
 * For coal and diamonds, use the existing site one chunk east. Leave the iron controls and drawer in place when moving.
 * For redstone, the Cinnabar deposit two chunks east and two south has a 65% redstone ore share. Allow separate slots for Cinnabar Ore and the redstone clathrate (`oreClathrateRedstone`). Survey the deck and power route before moving equipment.
-* For Certus, try the unsurveyed chunk two east between Osmium and Aluminum first if there is a safe approach. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
+* For sulfur, the chunk two east between Osmium and Aluminum is Pyrite. It splits evenly between iron ore and sulfur dust.
+* For clay, salt and sand, use Silt two west and one south.
+* For Certus, five unsurveyed chunks remain along the west and northwest edges. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
 
 ## Reading the archive
 

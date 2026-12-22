@@ -38,6 +38,11 @@ class Oilgravel(TestCase):
         self.assertEqual(unknown.union(by_cell), {(i, j) for i in range(-2, 3) for j in range(-2, 3)})
         self.assertEqual(by_cell[0, 0]['name'], 'Oilgravel')
         self.assertEqual(by_cell[0, 1]['name'], 'Iron')
+        self.assertEqual(by_cell[-1, 2]['name'], 'Magnetite')
+        self.assertEqual(by_cell[-1, 2]['mix'], {'oreIron': .85, 'oreGold': .15})
+        self.assertGreater(by_cell[-1, 2]['mix']['oreIron'], by_cell[0, 1]['mix']['oreIron'])
+        self.assertEqual(by_cell[2, 0]['mix']['dustSulfur'], .5)
+        self.assertEqual(by_cell[-2, 1]['mix']['blockClay'], .3)
         self.assertEqual(by_cell[2, 2]['mix']['oreRedstone'], .65)
         for (x, z), core in by_cell.items():
             self.assertAlmostEqual(sum(core['mix'].values()), 1, delta=.011)

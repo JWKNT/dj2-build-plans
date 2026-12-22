@@ -1,6 +1,6 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · Timber storage and restart, revision 10
+[Block layers and material keys](west-terraces.json) · Timber return to ME, revision 11
 
 The origin is the aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
@@ -48,8 +48,19 @@ To move a strip, replace each lifted Aqueous block with Black Granite. Check the
 
 ### Timber access
 
-The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The resulting 204 growing spaces leave a clear path to the north-facing output drawer at south 31. The birch trial yielded 55 logs. The station should refill saplings internally before exporting excess. Separate logs and saplings in the drawer.
+The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The walkway leaves a clear path to the north-facing output drawer at south 31. The return line occupies one additional dirt position, leaving 203 growing spaces. The birch trial yielded 55 logs. The station should refill saplings internally before exporting excess. Separate logs and saplings in the drawer.
 
 The station at **0, 0, 32** feeds the drawer one block north. Storage Upgrade III raises the log slot to 8,192. Leave the slot capped to stop cutting when the buffer fills. During the full-drawer test, taking three logs restarted harvesting without a redstone signal. After the upgrade, the crew counted 2,600 logs and 136 saplings and confirmed another harvest and replant.
 
-Use the drawer directly until the farm storage connection is commissioned. Route any new cables below the walk. Keep the approach and both drawer slots accessible.
+### Timber return to ME
+
+Keep the local drawer for saplings and overflow. Fit a servo on the **west face of the duct immediately east of the drawer**. Allow birch logs only. The 35 new ducts run under the walkway, beside the power connection. Use the reference point at the north Farming Station.
+
+| East | Height | South | Path |
+| --- | --- | --- | --- |
+| 1 | 0 down to −2 | 31 | Descend through the soil beside the drawer |
+| 1 | −2 | 30 to 7 | Run north along the east side of the insulated MV wire |
+| 0 | −2 | 7 to 1 | Turn west and continue north |
+| 1 | −2 | 1 | Turn east into the existing riser at south 0 |
+
+Follow the existing ducts down to height −4, east to 40 and north to south −8. Install a locked birch log drawer immediately below the last duct, facing east. Its west face touches the Controller Access Point. Keep this direct input. With the drawer below the access point instead, the count stayed at 129. After the move, it reached 233 in 41 seconds and ME later showed 512 additional logs.

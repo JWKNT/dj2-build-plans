@@ -239,6 +239,48 @@
         "oreClathrateRedstone": 0.15
       },
       "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        2,
+        0
+      ],
+      "name": "Pyrite",
+      "atSampling": 38400,
+      "mix": {
+        "oreIron": 0.5,
+        "dustSulfur": 0.5
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -1,
+        2
+      ],
+      "name": "Magnetite",
+      "atSampling": 38400,
+      "mix": {
+        "oreIron": 0.85,
+        "oreGold": 0.15
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        -2,
+        1
+      ],
+      "name": "Silt",
+      "atSampling": 38400,
+      "mix": {
+        "blockClay": 0.3,
+        "blockSalt": 0.2,
+        "oreAquamarine": 0.1,
+        "sand": 0.2,
+        "gravel": 0.2
+      },
+      "source": "Field report from the drill operator"
     }
   ],
   "unmapped": [
@@ -259,19 +301,7 @@
       0
     ],
     [
-      2,
-      0
-    ],
-    [
       -2,
-      1
-    ],
-    [
-      -2,
-      2
-    ],
-    [
-      -1,
       2
     ]
   ],
