@@ -161,9 +161,9 @@ Return the four frames to ME. Check the count before committing to a machine ord
 
 ## Obsidian pair
 
-**Crucible powered** · [Six block changes and service clearances](obsidian.json)
+**Machines installed · water supply pending** · [Six block changes and service clearances](obsidian.json)
 
-Apply this overlay after the original shell and trim. The Magma Crucible has replaced the first blue panel at E37. Its buffer charged to 40,000 RF. Automatic output is enabled on the east face only. Keep the panel at E38 until the Extruder is ready. The existing underground power line passes directly below both. Keep the aisle at south 8 open and preserve the carbon servo at east 36.
+The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. Only the west and south inputs are enabled. Keep the rear aisle at south 8 open and preserve the carbon servo at east 36.
 
 | Position | Machine | Connection |
 | --- | --- | --- |

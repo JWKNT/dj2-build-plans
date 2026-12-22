@@ -1,5 +1,5 @@
 {
-  "status": "Magma Crucible and its cable installed. Igneous Extruder and water supply planned.",
+  "status": "Both machines installed, charged and configured for Obsidian. Rear water supply and production test pending.",
   "anchor": "Center floor under the main ME controller",
   "axes": [
     "east",
@@ -42,7 +42,7 @@
       },
       "recipe": "minecraft:netherrack@0",
       "installed": true,
-      "chargedRF": 40000,
+      "chargedRF": 60000,
       "autoOutput": true,
       "sides": [
         0,
@@ -51,7 +51,10 @@
         0,
         0,
         2
-      ]
+      ],
+      "tier": "Hardened",
+      "augment": "thermalexpansion:augment@352",
+      "specialization": "Pyroconvective Loop"
     },
     {
       "position": [
@@ -65,7 +68,7 @@
         "up",
         "down"
       ],
-      "installed": false
+      "installed": true
     },
     {
       "position": [
@@ -88,7 +91,19 @@
         "south": "water in"
       },
       "recipe": "minecraft:obsidian@0",
-      "installed": false
+      "installed": true,
+      "chargedRF": 20000,
+      "autoOutput": true,
+      "sides": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "tier": "Basic",
+      "selected": "minecraft:obsidian@0"
     },
     {
       "position": [
