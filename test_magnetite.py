@@ -1,0 +1,54 @@
+import json
+import math
+import unittest
+from pathlib import Path
+
+
+class Magnetite(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        d = Path(__file__).parent / 'hub-service-walk/excavator'
+        cls.site = json.loads((d / 'magnetite.json').read_text())
+        cls.coal = json.loads((d / 'north.json').read_text())
+
+    def test_structure(self):
+        m = self.site
+        self.assertEqual(m['machine'], self.coal['blocks'])
+        self.assertEqual(m['console'], self.coal['console'])
+        self.assertEqual(m['temporary'], self.coal['supports'])
+        self.assertEqual(m['console']['ticks'], 840)
+        self.assertEqual(m['directions']['stop'], 'east')
+        parts = m['machine'] + m['console']['blocks'] + m['cutoff']
+        occupied = {tuple(p[:3]) for p in parts}
+        self.assertEqual(len(occupied), 68+17+7)
+        self.assertFalse(occupied.intersection(map(tuple,m['temporary'])))
+        for x,y,z in [r[:3] for r in m['machine']] + [m['output']['at']]:
+            u,h,v = m['originFromMagnetiteNorthwestFloor']
+            self.assertTrue(0<=x+u<16 and 0<=z+v<16)
+            self.assertGreater(y+h, 0)
+
+    def test_deck(self):
+        m = self.site
+        deck = set(map(tuple,m['footprint']))
+        self.assertEqual(len(deck),85)
+        self.assertEqual(sum(m['initialDeck'].values()),85)
+        lamps = set(map(tuple,m['lighting']['lamps']))
+        self.assertEqual(len(lamps), 8)
+        self.assertTrue(lamps < deck)
+        self.assertIn((m['operator'][0],-4,m['operator'][2]), lamps)
+        for p in m['machine'] + m['temporary'] + m['console']['blocks']:
+            self.assertIn((p[0],-4,p[2]), deck-lamps)
+
+    def test_routes(self):
+        m = self.site
+        power = m['power']
+        for span,limit in zip(power['spans'],[16,16,32]):
+            distance = math.dist(span['start'],span['end'])
+            self.assertAlmostEqual(distance,span['length'],places=2)
+            self.assertLess(distance,limit)
+        cable = m['storage']
+        path = [cable['tee']] + cable['cable'] + [m['output']['at']]
+        self.assertEqual(len(set(map(tuple,path))),29)
+        for a,b in zip(path,path[1:]):
+            self.assertEqual(math.dist(a,b),1)
+        self.assertEqual([p for p in cable['cable'] if p in m['footprint']], cable['replaceDeck'])

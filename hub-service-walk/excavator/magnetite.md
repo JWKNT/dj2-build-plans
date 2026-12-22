@@ -1,0 +1,33 @@
+# Magnetite bay
+
+**Deck built.** The drive is still at the [iron bay](README.md). Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
+
+Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the proposed wheel center. From the current iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
+
+## Deck
+
+The deck is four below the wheel center. North is up. Each row starts three west of center. The five extra positions along the east edge give the operator room to reach the stop lever.
+
+```text
+South   Deck
+   −5   ...D.....
+   −4   L.......L
+   −3   .........
+   −2   .........
+   −1   .........
+    0   L......L
+    1   ........
+    2   ........
+    3   ........
+    4   L.L..L.L
+```
+
+Each dot is stone. L marks a flush lamp. D is the stone to replace with the drawer cable. The initial 85 tiles comprise 30 blueschist, 29 black granite, 18 soapstone and 8 lamps. The deck builder measured block light 10 to 13. Recheck the walks after assembly.
+
+## Installation order
+
+1. Tee off the iron branch at (14, −5, −14). Run south eight blocks to south −6. Follow the underside of the existing stone rim west fourteen blocks to east 0. Turn south one block, then rise four blocks to meet the drawer. Check the rim for obstructions before closing the route. Set an upward Storage Bus to Extract Only. Fit a north-facing drawer at (0, 0, −5) and reserve separate slots for iron and gold.
+2. Build the 840-tick [north console](README.md#one-batch-per-press) and [charge cutoff](charge-relay.md). Use the east face of the stop block for the manual lever. Keep it powered. Stand over the lamp five east and four north of center.
+3. Check all three wire paths in the world. The short signal span from the iron bay crosses its control blocks. Instead, plan a 31.08-block run from the existing signal connector at (−1, 0, −38) to (1, −1, −7). The proposed MV relay sits on a four-block post at (2, 1, −15). The power spans are 11.18 and 12.81 blocks. Leave the final span disconnected.
+4. Inventory the existing 68 parts and lock the original drive. Disconnect its motor lead before disassembly. Reuse the [coal orientation](north.json) with the output facing north. Remove all twelve temporary supports before forming the machine. Hammer the north face of the block four north of center.
+5. Test both stops, the timer and the drawer connection before connecting motor power. Confirm the bank has recharged, run one attended batch and check both ore slots, the ME counts and the floor before extending production.

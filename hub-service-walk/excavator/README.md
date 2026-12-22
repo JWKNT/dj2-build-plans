@@ -1,8 +1,8 @@
 # Excavator relocation
 
-**Iron bay** · [All 68 parts and the south console](parts.json) · [Coal](north.json) · [Oilgravel](oilgravel.md)
+**Iron bay** · [All 68 parts and the south console](parts.json) · [Coal](north.json) · [Oilgravel](oilgravel.md) · [Magnetite deck](magnetite.md)
 
-The same wheel serves all three deposits. Leave both idle sites locked out. Only the active motor gets a lead. Keep the separate Pulverizer feed connected so the shale buffer can drain into the ME drawers.
+One wheel serves the mining bays. Leave the controls at each idle site locked out. Only the active motor gets a lead. Keep the separate Pulverizer feed connected so the shale buffer can drain into the ME drawers.
 
 Center the wheel on the iron deposit with the output facing east. Keep the wheel, the Heavy Engineering Block four blocks east, and the output all in the sampled chunk. Leave a clear walkway around the machine. The second site is the coal deposit with diamond and emerald.
 
