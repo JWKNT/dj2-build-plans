@@ -63,3 +63,20 @@ class Cinnabar(unittest.TestCase):
             self.assertEqual(link['length'], round(dist(link['start'], link['end']), 2))
             self.assertLessEqual(link['length'], limit)
         self.assertEqual(spans[-1]['end'], [1,-1,-7])
+
+    def test_commissioned_return(self):
+        trial = d['commissioning']
+        self.assertEqual(trial['assembled'], {'excavator': 39, 'wheel': 29})
+        self.assertEqual(sum(trial['assembled'].values()), len(d['machine']))
+        self.assertEqual(trial['temporarySupportsRemaining'], 0)
+        self.assertTrue(trial['manualStopAfterTest'])
+        self.assertTrue(trial['motorAttached'])
+        self.assertEqual(trial['insulatedSpans'], 3)
+        self.assertEqual(trial['timerTicks'], d['console']['ticks'])
+        self.assertTrue(40 <= trial['firstLiveRunSeconds'] <= 53)
+        self.assertEqual(trial['firstDrawerCounts'], [3, 4, 7, 0])
+        self.assertEqual(d['output']['actualItems'], [
+            'thermalfoundation:ore_fluid@2', 'thaumcraft:ore_cinnabar@0',
+            'minecraft:redstone_ore@0', None])
+        self.assertEqual(set(d['output']['locks']), {'LOCK_EMPTY', 'LOCK_POPULATED'})
+        self.assertEqual(d['storage']['mode'], 'READ')

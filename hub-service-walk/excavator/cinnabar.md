@@ -1,14 +1,25 @@
 # Cinnabar bay
 
-**The controls passed a test with the motor disconnected.** The stop output returned to 15 after 43.7 seconds and the latch reset. The manual stop is engaged. The operator landing, the two insulated spans between relays and the 31-block storage spur are in place. The cable riser replaces the temporary granite plug recorded in the original 121-cell lighting survey.
+**The excavator is at Cinnabar.** All 39 drive parts and 29 wheel parts formed. The first live batch stopped after 44.07 seconds, with the floor intact and no loose items. The [Magnetite station](magnetite.md) retains its controls and ore return.
 
-The drive is still at [Magnetite](magnetite.md). Leave the motor span open. Form the drive before attaching the drawer and its bus.
+## Running a batch
+
+Stand on the illuminated center of the landing. Confirm the lower cutoff torch is dark and the timer torch is lit. Wait for a steady charge reading of 12 or more on the dust line. Check drawer space, clear the wheel area, release the lever and press the button once. Watch the 840-tick timer reset and re-engage the lever. If the charge signal drops, engage the lever and wait for a full reset.
+
+The upward storage bus is active in Extract Only mode. Eleven graphite facades cover the riser. Leave the upper east face clear at the cutoff torch. The cable through the deck replaced the temporary plug from the first lighting survey.
+
+| Birch drawer | Left | Right |
+| --- | --- | --- |
+| Top | Destabilized Redstone Ore ×3 | Cinnabar Ore ×4 |
+| Bottom | Redstone Ore ×7 | Empty |
+
+Those counts are from the first run. Both lock settings are active. The drawer has Storage Upgrade I and no void upgrade. The main terminal delivered all seven redstone ore to MEK01. Two batches of five and two ore produced 60 and 24 dust respectively.
 
 Use the surveyed chunk two east and two south of [Oilgravel](oilgravel.md). Count three east, four up and five south from the northwest floor block to locate the wheel center. That point is the origin in the [block list](cinnabar-plan.json). The axes are east, up and south, in that order.
 
 ![Cinnabar deck tiles, drive footprint, stairs and connections](cinnabar.svg)
 
-## Building sequence
+## Rebuilding the bay
 
 1. Continue the three-wide approach east. Lay the lamp row first and follow it with the black granite and chert edges. Use a temporary granite plug at the cable opening until the riser is ready. The three blocks under the outside edge of the steps count toward the 28 permanent granite tiles.
 2. Build the raised operator landing with three south-facing Black Granite Stairs, five granite blocks and a twelfth Neon lamp. Stand on the lamp at **[5, −2, −4]**. The timer, latch and push button run north to south. Match the 840-tick setting at Magnetite and engage the stop lever before testing the cutoff.

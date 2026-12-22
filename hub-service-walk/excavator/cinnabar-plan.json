@@ -1,5 +1,5 @@
 {
-  "status": "Deck, operator station, cutoff signal, cable riser and two insulated spans installed. Motor span open. Drive at Magnetite.",
+  "status": "Cinnabar drive commissioned. Use one timed batch per press and restore the manual stop after each batch.",
   "axes": [
     "east",
     "up",
@@ -1530,9 +1530,9 @@
     ],
     "type": "2 by 2 drawer",
     "reserve": [
-      "oreRedstone",
-      "oreCinnabar",
       "oreClathrateRedstone",
+      "oreCinnabar",
+      "oreRedstone",
       null
     ],
     "void": false,
@@ -1540,7 +1540,16 @@
       "LOCK_POPULATED",
       "LOCK_EMPTY"
     ],
-    "samplesRequired": true
+    "samplesRequired": true,
+    "actualItems": [
+      "thermalfoundation:ore_fluid@2",
+      "thaumcraft:ore_cinnabar@0",
+      "minecraft:redstone_ore@0",
+      null
+    ],
+    "wood": "birch",
+    "front": "north",
+    "upgrade": "Storage Upgrade I"
   },
   "power": {
     "masts": [
@@ -1850,9 +1859,9 @@
   },
   "commissioning": {
     "timerTicks": 840,
-    "motorAttached": false,
+    "motorAttached": true,
     "manualStopAfterTest": true,
-    "insulatedSpans": 2,
+    "insulatedSpans": 3,
     "noLoadReadings": [
       {
         "seconds": 2.32,
@@ -1866,6 +1875,19 @@
         "latchState": 96,
         "chargePermit": 15
       }
-    ]
+    ],
+    "assembled": {
+      "excavator": 39,
+      "wheel": 29
+    },
+    "firstLiveRunSeconds": 44.07,
+    "firstDrawerCounts": [
+      3,
+      4,
+      7,
+      0
+    ],
+    "temporarySupportsRemaining": 0,
+    "facades": 11
   }
 }

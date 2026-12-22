@@ -1,18 +1,18 @@
 # Magnetite bay
 
-**The drive is at Magnetite.** The [iron bay](README.md) retains its controls and drawer. All 68 drive parts were recovered. Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
+**Standby.** The motor connector, final insulated lead and all 68 drive parts moved to [Cinnabar](cinnabar.md). The manual stop remains engaged. Leave the control station, drawer, upward bus and relay intact. The [block plan](magnetite.json) gives the offsets for rebuilding.
 
 Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the wheel center. From the old iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
 
 ![Magnetite operator plan and labeled connections](magnetite.svg)
 
-## Operating notes
+## Commissioning history
 
-The motor is connected and tested. Keep the manual stop engaged between batches. Wait for a settled charge signal of 12 or above and check that the drawer has space. All 39 drive parts and 29 wheel parts are in place. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The final span uses the motor connector and insulated wire recovered from the iron bay.
+The motor passed its original test here. Keep the manual stop engaged between batches. Wait for a settled charge signal of 12 or above and check that the drawer has space. Verify all 39 drive parts and 29 wheel parts before returning to service. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The final span uses the motor connector and insulated wire recovered from the iron bay.
 
-The north-facing spruce drawer holds one sample of each ore. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
+The north-facing spruce drawer retains both ore types. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
 
-The main terminal now sees both samples. Iron ore rose from 15 to 16 and gold ore from 3 to 4. Bitumen, hemp and birch remained available.
+During commissioning the main terminal saw both samples. Iron ore rose from 15 to 16 and gold ore from 3 to 4. Bitumen, hemp and birch remained available.
 
 ## Live tests
 

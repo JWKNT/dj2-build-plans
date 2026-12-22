@@ -1,5 +1,5 @@
 {
-  "status": "Magnetite drive in service. Use the permanent landing and run one timed batch at a time.",
+  "status": "Standby. Drive and final insulated motor span moved to Cinnabar. Leave the drawer, bus, cutoff and operator landing in place.",
   "axes": [
     "east",
     "up",

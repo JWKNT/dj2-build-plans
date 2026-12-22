@@ -2,7 +2,7 @@
 
 **Iron bay** · [All 68 parts and the south console](parts.json) · [Coal](north.json) · [Oilgravel](oilgravel.md) · [Magnetite deck](magnetite.md)
 
-The wheel is at [Magnetite](magnetite.md). See the [operator map](magnetite.svg) for that panel. The iron layout below is retained for future moves.
+The wheel is at [Cinnabar](cinnabar.md). See the [operator map](cinnabar.svg) for that panel. Magnetite retains its locked drawer and controls. The iron layout below is retained for future moves.
 
 One wheel serves the mining bays. Leave the controls at each idle site locked out. Only the active motor gets a lead. Keep the separate Pulverizer feed connected so the shale buffer can drain into the ME drawers.
 
