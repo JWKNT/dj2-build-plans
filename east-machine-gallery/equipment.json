@@ -51,7 +51,11 @@
           -7
         ],
         "face": "south",
-        "redstone": "ignore"
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
       },
       "text": [
         "MEK  /  01",
@@ -85,6 +89,12 @@
         "intermediateSeconds": 14.56,
         "intermediateTicks": 35,
         "upgradedTicks": 20
+      },
+      "signalum_trial": {
+        "input": "minecraft:redstone@0",
+        "output": "mekanism:compressedredstone@0",
+        "count": 5,
+        "seconds": 8.44
       }
     },
     {
@@ -275,6 +285,12 @@
             ]
           }
         ]
+      },
+      "signalum_trial": {
+        "input": "minecraft:wheat@0",
+        "output": "natura:materials@2",
+        "count": 48,
+        "seconds": 51.05
       }
     },
     {
@@ -321,7 +337,11 @@
           -7
         ],
         "face": "south",
-        "redstone": "ignore"
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
       },
       "text": [
         "MEK  /  03",
@@ -369,6 +389,12 @@
         "speed": 8,
         "energy": 8,
         "ticks": 20
+      },
+      "signalum_trial": {
+        "input": "natura:materials@2",
+        "output": "minecraft:bread@0",
+        "count": 48,
+        "seconds": 18.9
       }
     },
     {
@@ -415,7 +441,11 @@
           -7
         ],
         "face": "south",
-        "redstone": "ignore"
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
       },
       "text": [
         "MEK  /  04",
@@ -438,6 +468,12 @@
         "output": "mekanism:ingot@3",
         "count": 4,
         "seconds": 13.46
+      },
+      "signalum_trial": {
+        "input": "minecraft:glowstone_dust@0",
+        "output": "mekanism:ingot@3",
+        "count": 4,
+        "seconds": 7.55
       }
     }
   ],

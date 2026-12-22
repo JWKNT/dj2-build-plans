@@ -66,3 +66,9 @@ Keep the local drawer for saplings and overflow. Fit a servo on the **west face 
 | 1 | −2 | 1 | Turn east into the existing riser at south 0 |
 
 Follow the existing ducts down to height −4, east to 40 and north to south −8. Install a locked birch log drawer immediately below the last duct, facing east. Its west face touches the Controller Access Point. Keep this direct input. With the drawer below the access point instead, the count stayed at 129. After the move, it reached 233 in 41 seconds and ME later showed 512 additional logs.
+
+### Count the birch reserve
+
+The station drawer and the ME drawer are separate. The station holds up to 8,192 logs outside ME. Its duct feeds the smaller 2,048-log drawer, which **is included** in the terminal count. Add only the station drawer to the terminal total. In one crew check, ME showed 3,567 logs including 2,048 in the smaller drawer and 1,519 in cells. With 8,192 at the station, that gave 11,759 logs across the two stores.
+
+The [steel line](../../aster-foundry/#automatic-supply) reads the ME count. It can use logs in the cells while the smaller drawer stays full. To check the farm itself, take four logs from the station drawer. In the last check the station felled trees, replanted and refilled the drawer within seven seconds.

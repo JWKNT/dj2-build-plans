@@ -23,7 +23,16 @@ Face north. Feed the crate on the left of each machine and collect from the righ
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
 | MEK 04 | Osmium Compressor | 8 | 8 | 20 |
 
-For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compressed Redstone in 12.08 seconds including crate transport. The same batch took 14.56 seconds at 35 ticks per operation and 22.95 seconds at 63 ticks. Each compressed piece supplies enough redstone for eight iron ingots at the E13 infuser.
+All four intakes use **Signalum servos**. Each can pull a stack every ten ticks. The two crates at each station stay separate. These are the first timed orders after the refit. Times run from loading the intake to seeing the full output.
+
+| Counter | Put in the left crate | Take from the right crate | Time |
+| --- | --- | --- | ---: |
+| MEK 01 | 5 Redstone Dust | 5 Compressed Redstone | 8.44 s |
+| MEK 02 | 48 Wheat | 48 Flour | 51.05 s |
+| MEK 03 | 48 Flour | 48 Bread | 18.90 s |
+| MEK 04 | 4 Glowstone Dust | 4 Glowstone Ingots | 7.55 s |
+
+For Compressed Redstone use MEK 01. The same order took 12.08 seconds with the basic servo and 14.56 seconds before the final machine upgrades. We ran the five redstone while the wheat was milling. For bread, carry the flour from MEK 02 to MEK 03. For Glowstone Ingots, check the compressor's lower slot for Osmium Ingots first.
 
 For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds with four Speed Upgrades, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer dropped from 200 to 63 ticks per item in that test. The next pair of Speed Upgrades brought it to 35 ticks. After the final pair, three Bronze Ingots gave three Bronze Blend in 10.23 seconds compared with 10.25 seconds at 35 ticks. Use the blend for [RF Powder](../aster-foundry/#restock-the-powders). MEK 03 processes up to three items at once.
 

@@ -10,6 +10,25 @@ class SmeltingFactory(unittest.TestCase):
         self.equipment = json.loads((GALLERY / "equipment.json").read_text())
         self.station = self.equipment["stations"][2]
 
+    def test_signalum_orders(self):
+        stations = self.equipment["stations"]
+        for each in stations:
+            servo = each["servo"]
+            self.assertEqual(servo["item"], "thermaldynamics:servo@3")
+            self.assertEqual(servo["face"], "south")
+            self.assertEqual(servo["redstone"], "ignore")
+            self.assertEqual(servo["position"], each["ducts"][0])
+            self.assertEqual((servo["maxPerPull"], servo["delayTicks"], servo["speed"]), (64, 10, 2))
+            order = each["signalum_trial"]
+            self.assertLessEqual(order["count"], servo["maxPerPull"])
+            self.assertGreater(order["seconds"], 0)
+        red, wheat, bread, glow = [s["signalum_trial"] for s in stations]
+        self.assertEqual(red["output"], stations[0]["redstone_trial"]["output"])
+        self.assertEqual(wheat["output"], bread["input"])
+        self.assertEqual(wheat["count"], bread["count"])
+        self.assertEqual(bread["output"], "minecraft:bread@0")
+        self.assertEqual(glow["output"], "mekanism:ingot@3")
+
     def test_crusher_intake(self):
         crusher = self.equipment["stations"][1]
         servo = crusher["servo"]
