@@ -4,7 +4,7 @@
 
 [Cinnabar](cinnabar.md) supplies redstone. The dedicated [Magnetite drive](magnetite.md) supplies iron and gold. Keep both manual stops engaged between runs. Both bays share the same MV supply. Run **one wheel at a time** and check the bank before each batch. Leave the separate Pulverizer feed connected so the shale buffer can drain into ME.
 
-The [Copper quay](copper.md) sits between Magnetite and Cinnabar. Its deck and operator landing are built. The new drive and overhead return are planned.
+The [Copper quay](copper.md) sits between Magnetite and Cinnabar. The drive is formed and the timer passed its test. Keep the motor isolated while the overhead return is built.
 
 ## Two north-facing drives
 

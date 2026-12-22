@@ -6,7 +6,7 @@
     "south"
   ],
   "deckStatus": "built",
-  "driveStatus": "planned",
+  "driveStatus": "formed",
   "fromMagnetite": [
     21,
     0,
@@ -1060,5 +1060,21 @@
     "minecraft:gold_ore@0",
     "thermalfoundation:ore@0",
     "thermalfoundation:ore@5"
-  ]
+  ],
+  "motorStatus": "isolated",
+  "controlStatus": "dry tested",
+  "returnStatus": "planned",
+  "cutoffTest": {
+    "motorConnected": false,
+    "start": [
+      0,
+      144
+    ],
+    "stop": [
+      15,
+      96
+    ],
+    "stopObservedSeconds": 43.55,
+    "locked": true
+  }
 }

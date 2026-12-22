@@ -46,3 +46,23 @@ class CopperQuay(unittest.TestCase):
             length = sum((x-y)**2 for x,y in zip(span['start'],span['end']))**0.5
             self.assertEqual(round(length, 2), span['length'])
             self.assertLessEqual(length, limit)
+
+    def test_control_and_drive(self):
+        drive = json.loads((self.base / self.p['drive']).read_text())
+        panel = self.p['console']
+        body = {tuple(x[:3]) for x in drive['cells'] if x[3] != 'd'}
+        console = {tuple(x[:3]) for x in panel['blocks'] + self.p['cutoff']}
+        self.assertEqual((len(body), len(console)), (68, 24))
+        self.assertFalse(body & console)
+        self.assertEqual(self.p['drawer'], drive['hammer']['clearFirst'])
+        self.assertEqual(drive['operator'], [5, -2, -4])
+        self.assertEqual(self.p['supply'][1]['end'], self.p['cutoff'][-1][:3])
+        self.assertEqual(panel['ticks'], 840)
+        test = self.p['cutoffTest']
+        self.assertFalse(test['motorConnected'])
+        self.assertTrue(test['locked'])
+        for sample, name in [('start', 'running'), ('stop', 'idle')]:
+            state = panel[name]
+            self.assertEqual(test[sample], [state['control'], state['latch']])
+        self.assertGreaterEqual(test['stopObservedSeconds'], 40)
+        self.assertLess(test['stopObservedSeconds'], 54)
