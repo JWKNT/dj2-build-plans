@@ -1437,7 +1437,7 @@
       "infusion": "Diamond",
       "testedOutput": "8 Refined Obsidian Dust",
       "upgrades": {
-        "speed": 6,
+        "speed": 8,
         "energy": 8
       },
       "alloyTrial": {
@@ -1445,14 +1445,16 @@
         "compressedRedstone": 1,
         "enrichedAlloy": 8,
         "oldTicks": 112,
-        "ticks": 35,
+        "ticks": 20,
         "oldSeconds": [
           52.56,
           51.51
         ],
-        "seconds": 20.77,
+        "seconds": 16.21,
         "intermediateTicks": 63,
-        "intermediateSeconds": 31.92
+        "intermediateSeconds": 31.92,
+        "sixTicks": 35,
+        "sixSeconds": 20.77
       }
     },
     {

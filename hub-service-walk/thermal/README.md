@@ -181,7 +181,7 @@ Extend the overhead Basic Universal Cable through E14 along S16 at level −5. A
 | Bay | Machine | Setup | Verified output |
 | --- | --- | --- | --- |
 | E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
-| E13 | Metallurgic Infuser | Leave empty between charges. Six Speed Upgrades and eight Energy Upgrades | Eight Refined Obsidian Dust |
+| E13 | Metallurgic Infuser | Leave empty between charges. Eight Speed Upgrades and eight Energy Upgrades | Eight Refined Obsidian Dust |
 | E14 | SAG Mill | Octadic Capacitor, 500,000 FE capacity | Coal to Pulverized Coal in 1.10–1.25 seconds from the last input click |
 
 At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
@@ -192,7 +192,14 @@ The [Grains of Infinity station](infinity.md) below ladder B supplies the machin
 
 The E14 cable connects west to the one over the Infuser. The [upgrade pattern](#south-row) matches E10.
 
-E13 runs at 35 ticks per item. For eight Enriched Alloy, put one Compressed Redstone in E13 and add eight Iron Ingots. Collect all eight alloys and check the charge is empty before switching to diamond. The eight ingots took 20.77 seconds including loading and collection. The same order took 31.92 seconds at four Speed Upgrades and about 52 seconds at two.
+E13 runs at **20 ticks per item**. For eight Enriched Alloy, load one Compressed Redstone and eight Iron Ingots. Collect all eight alloys and verify the redstone charge is empty before switching to diamond.
+
+| Speed Upgrades | Ticks per item | Eight alloys including loading and collection |
+| ---: | ---: | ---: |
+| 2 | 112 | 51.51–52.56 s |
+| 4 | 63 | 31.92 s |
+| 6 | 35 | 20.77 s |
+| 8 | 20 | 16.21 s |
 
 For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our earlier Basic Capacitor test yielded 32 diamonds and one pulverized coal from 12 ore in 91 seconds. With a Double-Layer Capacitor, four more ore yielded 11 diamonds in 11.4 seconds. That batch used the same grinding ball, taking it from 32% to 9.3% remaining. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
 

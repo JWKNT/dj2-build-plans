@@ -68,11 +68,14 @@ class ThermalRoom(unittest.TestCase):
         wear = row[14]['doubleLayerTrial']['trialBall']
         self.assertEqual(wear['startingPermille'], row[14]['basicTrial']['trialBall']['remainingPermille'])
         self.assertLess(wear['remainingPermille'], wear['startingPermille'])
-        self.assertEqual(row[13]['upgrades'], dict(speed=6, energy=8))
+        self.assertEqual(row[13]['upgrades'], dict(speed=8, energy=8))
         trial = row[13]['alloyTrial']
         self.assertEqual(trial['iron'], trial['enrichedAlloy'])
         self.assertEqual(trial['iron'], 8 * trial['compressedRedstone'])
-        self.assertEqual((trial['ticks'], trial['intermediateTicks'], trial['oldTicks']), (35, 63, 112))
+        self.assertEqual((trial['ticks'], trial['sixTicks'], trial['intermediateTicks'], trial['oldTicks']),
+                         (20, 35, 63, 112))
+        self.assertLess(trial['sixSeconds'], trial['intermediateSeconds'])
+        self.assertGreaterEqual(trial['seconds'], trial['ticks'] * trial['iron'] / 20)
         self.assertLess(trial['seconds'], trial['intermediateSeconds'])
         self.assertLess(trial['intermediateSeconds'], min(trial['oldSeconds']))
         self.assertLess(trial['seconds'], min(trial['oldSeconds']))
