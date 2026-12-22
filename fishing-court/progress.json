@@ -1,5 +1,5 @@
 {
-  "revision": 1,
-  "completed_phases": ["bracket", "mosaic", "sill", "foundation", "deck", "parapet", "water-base", "water-surface"],
+  "revision": 2,
+  "completed_phases": ["bracket", "mosaic", "sill", "foundation", "deck", "parapet", "water-base", "water-surface", "upper-glass"],
   "checked": []
 }
