@@ -1,6 +1,6 @@
 # Magnetite bay
 
-**The drive is moving to Magnetite.** The [iron bay](README.md) retains its controls and drawer. All 68 drive parts were recovered. Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
+**The drive is at Magnetite.** The [iron bay](README.md) retains its controls and drawer. All 68 drive parts were recovered. Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
 
 Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the wheel center. From the old iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
 
@@ -8,7 +8,7 @@ Use the Magnetite chunk one west and two south of Oilgravel. From its northwest 
 
 ## Current handoff
 
-Leave the manual stop engaged and the final power span open. The new station has the deck, control cabinet, signal wire and first MV span. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The motor connector and insulated wire from the iron bay are reserved for the final span.
+The motor is connected. Keep the manual stop engaged until the bank has enough charge. All 39 drive parts and 29 wheel parts are in place. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The final span uses the motor connector and insulated wire recovered from the iron bay.
 
 The north-facing spruce drawer holds one sample of each ore. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
 
@@ -19,6 +19,12 @@ The main terminal now sees both samples. Iron ore rose from 15 to 16 and gold or
 Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. Both ME tunnels share the same input. The original south outlet feeds the local drawer. The new west outlet feeds the mines and farms and uses all eight channels. Use a separate branch for future devices.
 
 Keep the one-block gap between outputs clear. The eleven new glass cables have graphite covers underneath and the seven across the gallery also have north covers. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Remove any facade separating the two ends first.
+
+## Operator landing
+
+Walk south from the north rim at east 5. Climb the three-wide black granite stair to the illuminated center tile. Stand five east, two down and four north of the wheel center. Look west to reach the lever on the right and the button on the left.
+
+The landing extends the deck by three blocks on the east. The lower supports are at east 6, height −4, south −5 through −3. Above the supports and deck, place a 3 × 3 platform at height −3 spanning east 4 through 6. The north row has three stairs ascending south. The other two rows contain five black granite blocks and a chiseled glowstone lamp at the center of the platform.
 
 ## Deck
 

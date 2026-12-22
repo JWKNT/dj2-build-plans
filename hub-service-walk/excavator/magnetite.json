@@ -1,5 +1,5 @@
 {
-  "status": "Drive being rebuilt at Magnetite. Drawer verified online. Motor disconnected.",
+  "status": "Magnetite drive installed and connected. Manual stop engaged. Awaiting the first powered cycle.",
   "axes": [
     "east",
     "up",
@@ -1488,10 +1488,10 @@
     "dryResetSeconds": 43.35,
     "manualStop": true,
     "firstPowerSpan": true,
-    "motorConnected": false,
+    "motorConnected": true,
     "signalAtTest": 15,
     "glassCablePlaced": 27,
-    "driveMoved": false,
+    "driveMoved": true,
     "busPowered": true,
     "busActive": true,
     "visibleSampleDelta": {
@@ -1501,6 +1501,98 @@
     "worksSplit": "works-split.json",
     "oldBayClear": true,
     "removedParts": 68,
-    "originalDrawerRetained": true
+    "originalDrawerRetained": true,
+    "reusedLead": true,
+    "driveParts": 39,
+    "wheelParts": 29
+  },
+  "landing": {
+    "approach": [
+      5,
+      -3,
+      -6
+    ],
+    "extraFloor": [
+      [
+        6,
+        -4,
+        -5,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        6,
+        -4,
+        -4,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        6,
+        -4,
+        -3,
+        "undergroundbiomes:igneous_stone@1"
+      ]
+    ],
+    "blocks": [
+      [
+        4,
+        -3,
+        -5,
+        "undergroundbiomes:igneous_stone_stairs@1"
+      ],
+      [
+        4,
+        -3,
+        -4,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        4,
+        -3,
+        -3,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        5,
+        -3,
+        -5,
+        "undergroundbiomes:igneous_stone_stairs@1"
+      ],
+      [
+        5,
+        -3,
+        -4,
+        "chisel:glowstone1@15"
+      ],
+      [
+        5,
+        -3,
+        -3,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        6,
+        -3,
+        -5,
+        "undergroundbiomes:igneous_stone_stairs@1"
+      ],
+      [
+        6,
+        -3,
+        -4,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        6,
+        -3,
+        -3,
+        "undergroundbiomes:igneous_stone@1"
+      ]
+    ],
+    "stairs": "south",
+    "operatorFeet": [
+      5,
+      -2,
+      -4
+    ]
   }
 }

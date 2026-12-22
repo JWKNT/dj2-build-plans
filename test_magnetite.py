@@ -81,3 +81,23 @@ class Magnetite(unittest.TestCase):
         self.assertEqual(site['hammer']['clearFirst'],[x,y,z-1])
         self.assertEqual(site['output']['at'],site['hammer']['clearFirst'])
         self.assertEqual(site['commissioning']['removedParts'],len(site['machine']))
+
+    def test_landing(self):
+        d = self.site
+        plan = d['landing']
+        deck = set(map(tuple,d['footprint']))
+        extension = {tuple(q[:3]) for q in plan['extraFloor']}
+        self.assertEqual(len(extension),3)
+        self.assertFalse(deck & extension)
+        blocks = {tuple(q[:3]):q[3] for q in plan['blocks']}
+        self.assertEqual(len(blocks),9)
+        self.assertTrue(all((x,y-1,z) in deck|extension for x,y,z in blocks))
+        for x in (4,5,6):
+            self.assertIn('stairs',blocks[x,-3,-5])
+        self.assertEqual(plan['stairs'],'south')
+        x,y,z = plan['operatorFeet']
+        self.assertEqual(plan['approach'],[x,y-1,z-2])
+        self.assertEqual(blocks[x,y-1,z],'chisel:glowstone1@15')
+        fixed=d['machine']+d['cutoff']+d['console']['blocks']
+        self.assertFalse(set(blocks)&{tuple(p[:3])for p in fixed})
+        self.assertEqual(d['commissioning']['driveParts'] + d['commissioning']['wheelParts'],68)
