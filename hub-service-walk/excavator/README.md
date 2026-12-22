@@ -51,6 +51,14 @@ With the motor disconnected and the charge signal absent, the stop stayed at 15 
 
 We recovered all 68 blocks and formed the machine with one hammer strike. The first timed run delivered **7 iron ore, 4 nickel ore and 3 tin ore** to separate drawer slots. The fourth slot stayed empty. After 44.42 seconds including button handling, all 68 parts were idle. All 11 floor blocks matched the preflight survey and there were no loose items. The manual stop is back on.
 
+## Iron drawer connection
+
+The cable starts at the existing junction **5, −5, −16**. Run 16 Fluix glass cables south under the deck and four up to **5, −1, 0**. The storage bus on the top face of the last cable reads the underside of the drawer. Use **Extract Only**. Keep the east face clear for hand access.
+
+The graphite pedestal conceals the vertical run. Fit ten Tyrian facades to the exposed faces listed in [the parts file](parts.json). Leave the west and south faces of the top cable clear for the excavator and the cutoff torch.
+
+The locked drawer has a storage upgrade and no void upgrade. Leave the spare slot empty. On connection, ME stock increased by 25 nickel ore, 37 iron ore and 9 tin ore. Check available drawer capacity before each batch.
+
 ## Iron installation
 
 Three insulated MV spans approach the connector from the north. Coordinates below are relative to the wheel center.
@@ -72,7 +80,7 @@ A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin 
 
 [Installed charge cutoff and operating steps](charge-relay.md) · [Signal wire spans](charge-relay.json)
 
-[All 68 blocks rotated for the north output](north.json) · All 68 parts moved from the iron site. The north-facing drive and wheel formed on the first hammer strike. The iron drawer stands on a matching three-block stone post.
+[All 68 blocks rotated for the north output](north.json) · All 68 parts moved from the iron site. The north-facing drive and wheel formed on the first hammer strike. Leave the iron drawer and its ME connection in place when moving the wheel.
 
 The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The insulated MV span measures 15.65 blocks between centers. It uses the existing relay.
 
