@@ -1,5 +1,5 @@
 {
-  "status": "Deck built with a temporary plug at the riser. Drive remains at Magnetite.",
+  "status": "Deck, operator station, cutoff signal, cable riser and two insulated spans installed. Motor span open. Drive at Magnetite.",
   "axes": [
     "east",
     "up",
@@ -1847,5 +1847,25 @@
       "chisel:glowstone1@15": 11,
       "undergroundbiomes:sedimentary_stone@7": 38
     }
+  },
+  "commissioning": {
+    "timerTicks": 840,
+    "motorAttached": false,
+    "manualStopAfterTest": true,
+    "insulatedSpans": 2,
+    "noLoadReadings": [
+      {
+        "seconds": 2.32,
+        "stopLevel": 0,
+        "latchState": 144,
+        "chargePermit": 15
+      },
+      {
+        "seconds": 43.7,
+        "stopLevel": 15,
+        "latchState": 96,
+        "chargePermit": 15
+      }
+    ]
   }
 }

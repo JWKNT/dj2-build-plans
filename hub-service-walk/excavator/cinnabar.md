@@ -1,6 +1,8 @@
 # Cinnabar bay
 
-**All 121 floor cells are in place.** The first full lighting check measured 9 to 14 at foot height. A removable granite tile covers the cable opening. The drive still serves [Magnetite](magnetite.md). Leave it there until the new controls and ore return are ready.
+**The controls passed a test with the motor disconnected.** The stop output returned to 15 after 43.7 seconds and the latch reset. The manual stop is engaged. The operator landing, the two insulated spans between relays and the 31-block storage spur are in place. The cable riser replaces the temporary granite plug recorded in the original 121-cell lighting survey.
+
+The drive is still at [Magnetite](magnetite.md). Leave the motor span open. Form the drive before attaching the drawer and its bus.
 
 Use the surveyed chunk two east and two south of [Oilgravel](oilgravel.md). Count three east, four up and five south from the northwest floor block to locate the wheel center. That point is the origin in the [block list](cinnabar-plan.json). The axes are east, up and south, in that order.
 
