@@ -1,0 +1,198 @@
+{
+  "origin": "Gold output chest on the south face of the Crusher",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "hopper": [
+    0,
+    2,
+    0
+  ],
+  "millBus": [
+    3,
+    -2,
+    3
+  ],
+  "glassItem": "appliedenergistics2:part@16",
+  "glass": [
+    [
+      2,
+      -2,
+      3
+    ],
+    [
+      1,
+      -2,
+      3
+    ],
+    [
+      1,
+      -2,
+      2
+    ],
+    [
+      1,
+      -2,
+      1
+    ],
+    [
+      1,
+      -2,
+      0
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ]
+  ],
+  "replaced": {
+    "at": [
+      1,
+      -1,
+      0
+    ],
+    "block": "chisel:planks-oak@2"
+  },
+  "surface": "chisel:tyrian@13",
+  "cladding": [
+    {
+      "at": [
+        2,
+        -2,
+        3
+      ],
+      "face": "down"
+    },
+    {
+      "at": [
+        1,
+        -2,
+        3
+      ],
+      "face": "down"
+    },
+    {
+      "at": [
+        1,
+        -2,
+        2
+      ],
+      "face": "down"
+    },
+    {
+      "at": [
+        1,
+        -2,
+        1
+      ],
+      "face": "down"
+    },
+    {
+      "at": [
+        1,
+        -2,
+        0
+      ],
+      "face": "down"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "face": "south"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "face": "south"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "face": "west"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "face": "south"
+    }
+  ],
+  "export": {
+    "at": [
+      1,
+      2,
+      0
+    ],
+    "face": "west",
+    "item": "appliedenergistics2:part@260",
+    "filter": "minecraft:coal_ore@0"
+  },
+  "recipe": {
+    "input": "minecraft:coal_ore@0",
+    "output": "minecraft:coal@0",
+    "count": 4
+  },
+  "import": {
+    "at": [
+      1,
+      0,
+      0
+    ],
+    "face": "west",
+    "item": "appliedenergistics2:part@240",
+    "filter": "minecraft:coal@0"
+  }
+}

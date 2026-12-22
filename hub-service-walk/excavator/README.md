@@ -150,7 +150,7 @@ The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emer
 | Live stop lever | 2 | 0 | −5 | East |
 | Insulated MV feed | −2 | −1 | −3 | West |
 
-The original trial started with an empty chest and the lever powered. Keep the upgraded drawer for current runs. Check the floor, reserve and output after a short trial. Use the press hall Crusher for its four-coal recipe. Feed it from the north-facing hopper on the south side. Collect from the chest two blocks below that hopper. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
+The original trial started with an empty chest and the lever powered. Keep the upgraded drawer for current runs. Check the floor, reserve and output after a short trial. The [automated press hall Crusher](../../crusher-walk/#automatic-coal) now takes coal ore from ME and returns four coal per ore. Diamond and emerald ore stay in storage. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
 
 The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. Floor lighting ranged from level 8 upward before construction. Check the lighting again after assembly. The two high supports went in from the wheel scaffold. All twelve temporary dirt blocks came back out before forming the machine. The final check found no dark walking spots inside the survey.
 
