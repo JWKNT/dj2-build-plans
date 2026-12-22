@@ -1480,7 +1480,7 @@
           7
         ]
       ],
-      "planted_count": 211,
+      "planted_count": 215,
       "prior_19_min_light": 10,
       "second_strip": {
         "newTiles": 16,
@@ -1492,6 +1492,16 @@
       "irrigation": {
         "ducts": [
           [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
             -4,
             2,
             -4
@@ -1500,6 +1510,11 @@
             4,
             2,
             -4
+          ],
+          [
+            0,
+            2,
+            -1
           ],
           [
             -4,
@@ -1575,6 +1590,11 @@
             4,
             3,
             -2
+          ],
+          [
+            0,
+            3,
+            -1
           ],
           [
             4,
@@ -1708,6 +1728,12 @@
           "observedAgeResets": 357,
           "distinctPlants": 193,
           "peakPlanted": 193
+        },
+        "station": {
+          "face": "north",
+          "tank_mB": 2000,
+          "capacity_mB": 2000,
+          "notification": false
         }
       },
       "current_aqueous": [
@@ -1722,7 +1748,7 @@
           -7
         ]
       ],
-      "crop_total": 211,
+      "crop_total": 215,
       "min_planted_light": 10,
       "north_frame": {
         "first": [
@@ -1732,9 +1758,9 @@
         ],
         "rows_bottom_to_top": [
           "GFFFGFFFGFFFGFFFG",
-          "G...G...G...G...G",
-          "G...G...G...G...G",
-          "FF.FFF.FFF.FFF.FF"
+          "GVVVGVVVGVVVGVVVG",
+          "GVVVGVVVGVVVGVVVG",
+          "FFLFFFLFFFLFFFLFF"
         ]
       }
     },

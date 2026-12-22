@@ -40,7 +40,7 @@ The shared access point kept fruit moving while 21 test seeds waited over five m
 
 ### Caelic planting
 
-The last survey counted 215 Caelic Soil blocks. Of those, 211 held a crop at the instant of the survey. The lowest block light over Caelic Soil was 10.
+The last survey counted 215 Caelic Soil blocks. All 215 held aubergines in the survey after connecting the tank. The lowest block light over Caelic Soil was 10.
 
 The foundation below runs from north to south. Each row starts at the west rim. Use the [coordinate file](west-terraces.json) for the individual water ducts and sprinkler levels.
 
@@ -70,11 +70,20 @@ Check all four seed slots. If the northwest section stays empty, inspect its pad
 
 ### Irrigation and harvest
 
-Run the clear fluiducts three blocks above crop level. Starting at the southeast sprinkler, follow the eastern row north eight blocks and turn west eight more. Put one short drop above each new sprinkler. Mount each head one above the crops on a Neon Glowstone support. All four held 49 of 50 mB during the test. Check the Farming Station tank separately.
+Run the clear fluiducts three blocks above crop level. Starting at the southeast sprinkler, follow the eastern row north eight blocks and turn west eight more. Put one short drop above each new sprinkler. Mount each head one above the crops on a Neon Glowstone support. All four held 49 of 50 mB during the test. From the midpoint of the northern pipe, bring three clear ducts south, then descend three blocks to the north face of the Farming Station. Leave the south face free for service. The branch brought the tank to 2,000 of 2,000 mB and cleared the warning. All 39 pipe positions within the rim are in the coordinate file.
 
 With 193 Caelic blocks and the sprinklers running, the station showed 357 crop age resets across 193 distinct planting spaces in 207.8 seconds. This count measures harvest cycles. Check the receiving drawers separately for fruit and seeds. A growing seed queue at the station means the outlet needs attention even when the fruit moves freely.
 
-The north frame sits one block outside the rim and leaves the entire walkway open. The sill repeats three Frozen Stone blocks between Black Granite feet. Extend all five feet upward with two more granite blocks each, then add the Frozen Stone caps and shoulders. The four openings at the top line up with the centers of the windows.
+The north frame sits one block outside the rim and leaves the entire walkway open. The sill repeats three Frozen Stone blocks between Black Granite feet. Extend all five feet upward with two more granite blocks each, then add the Frozen Stone caps and shoulders. Set a Neon Glowstone block over the middle of each window. Fit six Lattice Glass Panes per opening, three across and two high. All 68 blocks matched on inspection.
+
+From inside the bed, facing north, V represents a glass pane and the top row is the lintel.
+
+```text
+FFLFFFLFFFLFFFLFF
+GVVVGVVVGVVVGVVVG
+GVVVGVVVGVVVGVVVG
+GFFFGFFFGFFFGFFFG
+```
 
 ### Earlier trials
 
