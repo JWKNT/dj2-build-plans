@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 17
+**Daybreak** · Automatic dust and Farming Station parts · Revision 18
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -133,16 +133,19 @@ The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. 
 
 ### ME return
 
-Two ME P2P outputs share the carrier at E14 S4, level −1. Both use the controller input's frequency. Install the outputs on the east and south faces. Put a cable anchor on the **south face of E15 S4** at the same level. Leave E17 S5 clear. These two details keep the outputs separate.
+Three outputs at **E14 S4, level −1** share the main controller input frequency. The north cable passes over the capacitor and turns south at E17. The east output rises directly into the terminal. The south output feeds Daybreak.
 
-| Output | Route | Channels in use | Available |
-| --- | --- | --- | --- |
-| East | E15 S4, then up to the foundry terminal, two machine imports and the vault with its fluid tunnel | 5 | 3 |
-| South | E14 S5, then east to E16 S5 and down to Daybreak | 7 | 1 |
+| Output | Equipment | Active channels | Spare |
+| --- | --- | ---: | ---: |
+| North | Two machine imports, vault storage, XP tunnel, iron ingot import and sand export | 6 | 2 reserved for iron |
+| East | Foundry terminal | 1 | 7 |
+| South | Dust import, feed controls, powder storage and XP tunnel | 7 | 1 |
+
+Keep **both anchors** on E15 S4 at level −1, facing north and south. Leave E16 S4 and E17 S5 open at this level. A solid graphite Tyrian block at E16 S4 on floor level replaces the old cable. Joining across these gaps would connect separate outputs. Use the terminal branch for future local tools.
 
 Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Set the bus to ignore redstone. The export bus, three level emitters, powder storage bus and XP tunnel use six more channels. Leave one free for service.
 
-Use a crescent wrench while sneaking to remove an individual graphite cover. A pickaxe removes the whole assembly. Check both branches at the terminal after maintenance. The vault drawers should add their arrows and gunpowder to the shared inventory, and dropping below 64 energized dark dust should start the feeder.
+During maintenance, keep spare Fluix glass cable on hand. A wrench click on a narrow cover can also remove the cable behind it. Check all three outputs after a change. Verify the terminal opens, the vault contributes arrows and gunpowder, and the dust feeder starts below 64.
 
 ### Signs and access
 

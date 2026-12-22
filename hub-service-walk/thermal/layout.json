@@ -2556,7 +2556,7 @@
     ]
   },
   "dustImport": {
-    "origin": "South face of the twin ME P2P outputs below the foundry terminal. The first cable is outside the tunnel.",
+    "origin": "South face of the three ME P2P outputs below the Foundry terminal. All share the controller input frequency.",
     "source": [
       14,
       -1,
@@ -2638,19 +2638,97 @@
     "outputs": {
       "part": "appliedenergistics2:part@460",
       "south": {
-        "load": 5,
+        "load": 7,
         "consumers": [
           "dust import",
           "coal and bitumen export",
-          "three level emitters"
+          "coal emitter",
+          "bitumen emitter",
+          "dust emitter",
+          "powder storage",
+          "XP fluid tunnel"
         ]
       },
       "east": {
-        "load": 4,
+        "load": 1,
         "consumers": [
-          "foundry terminal",
-          "two machine imports",
-          "vault storage"
+          "Foundry terminal"
+        ],
+        "path": [
+          [
+            15,
+            -1,
+            4
+          ],
+          [
+            15,
+            0,
+            4
+          ],
+          [
+            15,
+            1,
+            4
+          ],
+          [
+            15,
+            2,
+            4
+          ]
+        ],
+        "face": "west"
+      },
+      "north": {
+        "load": 6,
+        "consumers": [
+          "steel import",
+          "excavator import",
+          "vault storage",
+          "XP fluid tunnel",
+          "iron ingot import",
+          "sand export"
+        ],
+        "reserved": [
+          "iron ore export",
+          "iron ore level emitter"
+        ],
+        "path": [
+          [
+            14,
+            -1,
+            3
+          ],
+          [
+            15,
+            -1,
+            3
+          ],
+          [
+            16,
+            -1,
+            3
+          ],
+          [
+            17,
+            -1,
+            3
+          ],
+          [
+            17,
+            -1,
+            4
+          ],
+          [
+            18,
+            -1,
+            4
+          ]
+        ],
+        "continues": "east along the existing trunk",
+        "stub": [
+          17,
+          0,
+          4
         ]
       }
     },
@@ -2668,7 +2746,29 @@
         17,
         -1,
         5
+      ],
+      [
+        16,
+        -1,
+        4
       ]
-    ]
+    ],
+    "northSeparator": {
+      "at": [
+        15,
+        -1,
+        4
+      ],
+      "part": "appliedenergistics2:part@120",
+      "face": "north"
+    },
+    "infill": {
+      "at": [
+        16,
+        0,
+        4
+      ],
+      "block": "chisel:tyrian@13"
+    }
   }
 }

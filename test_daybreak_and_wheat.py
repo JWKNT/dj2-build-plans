@@ -15,15 +15,38 @@ class ServiceConnections(unittest.TestCase):
         self.assertEqual(len(path), 13)
         for a, b in zip(path, path[1:]):
             self.assertEqual(sum(abs(x-y) for x, y in zip(a, b)), 1)
-        # A south-facing anchor stops the two outputs joining at the corner.
+        # Anchors separate the terminal from the two longer routes.
         stop = branch["separator"]
         self.assertEqual(stop["at"], [15, -1, 4])
         self.assertEqual(stop["face"], "south")
         self.assertEqual(stop["part"], "appliedenergistics2:part@120")
         self.assertNotIn((17, -1, 5), path)
         self.assertTrue(all(x > 15 for x, _, _ in path[3:]))
-        self.assertEqual(branch["outputs"]["south"]["load"], 5)
-        self.assertEqual(branch["outputs"]["east"]["load"], 4)
+        north = branch["northSeparator"]
+        self.assertEqual(north, dict(stop, face="north"))
+        outputs = branch["outputs"]
+        self.assertEqual(outputs["south"]["load"], 7)
+        self.assertEqual(outputs["east"]["load"], 1)
+        self.assertEqual(outputs["north"]["load"], 6)
+        self.assertEqual(len(outputs["north"]["reserved"]), 2)
+        routes = {"south": path[1:]}
+        for face in ("north", "east"):
+            route = list(map(tuple, outputs[face]["path"]))
+            for a, b in zip([path[0]] + route, route):
+                self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
+            routes[face] = route
+        routes["north"].append(tuple(outputs["north"]["stub"]))
+        for face, route in routes.items():
+            bus = outputs[face]
+            self.assertEqual(len(bus["consumers"]), bus["load"])
+            self.assertLessEqual(bus["load"] + len(bus.get("reserved", [])), 8)
+            for p in route:
+                self.assertNotIn(list(p), branch["keepClear"])
+                self.assertNotEqual(list(p), branch["infill"]["at"])
+        for side in ("north", "south"):
+            adjacent = [(p,q) for p in routes["east"] for q in routes[side]
+                        if sum(abs(x-y) for x,y in zip(p,q)) <= 1]
+            self.assertEqual(adjacent, [(tuple(stop["at"]), routes[side][1])])
         x, h, z = path[-1]
         self.assertEqual(branch["face"], "west")
         self.assertEqual([x-1, h, z], room["returnLine"]["output"]["at"])
