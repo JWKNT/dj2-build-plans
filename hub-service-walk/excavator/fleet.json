@@ -1,0 +1,145 @@
+{
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "origin": "Coal wheel center",
+  "placement": "drive-pair.json",
+  "sites": [
+    {
+      "name": "Coal",
+      "source": "north.json",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "stand": [
+        5,
+        -3,
+        -4
+      ],
+      "drawer": [
+        0,
+        0,
+        -5
+      ],
+      "mv": [
+        [
+          -17,
+          1,
+          1
+        ],
+        [
+          -2,
+          -1,
+          -3
+        ]
+      ]
+    },
+    {
+      "name": "Magnetite",
+      "source": "magnetite.json",
+      "center": [
+        -21,
+        0,
+        27
+      ],
+      "stand": [
+        -16,
+        -2,
+        23
+      ],
+      "drawer": [
+        -21,
+        0,
+        22
+      ],
+      "mv": [
+        [
+          -17,
+          1,
+          1
+        ],
+        [
+          -19,
+          1,
+          12
+        ],
+        [
+          -23,
+          -1,
+          24
+        ]
+      ]
+    },
+    {
+      "name": "Cinnabar",
+      "source": "cinnabar-plan.json",
+      "center": [
+        16,
+        0,
+        27
+      ],
+      "stand": [
+        21,
+        -2,
+        23
+      ],
+      "drawer": [
+        16,
+        0,
+        22
+      ],
+      "mv": [
+        [
+          -17,
+          1,
+          1
+        ],
+        [
+          -4,
+          1,
+          9
+        ],
+        [
+          9,
+          1,
+          14
+        ],
+        [
+          14,
+          -1,
+          24
+        ]
+      ]
+    }
+  ],
+  "timerTicks": 840,
+  "maxConcurrentRuns": 1,
+  "minimumSignal": 12,
+  "coalTest": {
+    "heldSeconds": 44.79,
+    "runSeconds": 41.22,
+    "before": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "after": [
+      13,
+      0,
+      1,
+      0
+    ],
+    "floorChecked": 117,
+    "walks": 101,
+    "light": [
+      8,
+      13
+    ],
+    "manualStop": true
+  }
+}

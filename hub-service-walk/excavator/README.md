@@ -92,13 +92,43 @@ The first timed run of about 40 seconds sent **9 iron, 3 nickel and 1 tin** to t
 
 A later run of about 205 seconds produced 55 iron ore, 21 nickel ore and 15 tin ore. All 91 went to ME. The energy cube read 105.8 million of 108 million FE after the run and was recharging. Keep the lever powered between batches.
 
+## Three active bays
+
+[Coordinates and MV wire paths](fleet.json) · [Assembly layers](drive-pair.svg) · [Charge cutoff](charge-relay.md)
+
+![Three excavators and the routes from their shared MV supply](fleet.svg)
+
+The coal, [Magnetite](magnetite.md) and [Cinnabar](cinnabar.md) bays each have a dedicated excavator. Leave the other two stopped during a batch. Use the coal wheel center as zero for this map. Each machine plan uses its own wheel center. The white square marks the operator's feet. The coal controls are one block lower than the other two.
+
+**Before each batch**, check the drawer, keep people clear and wait for a steady charge reading of at least 12. Check the lower cutoff torch is dark and the timer torch is lit. Release the manual stop and verify the machine stays still. Press the stone button once. Watch the run and power the stop lever again after the timer resets. If charge falls or the drawer fills, engage the stop immediately.
+
+### Coal rebuild
+
+The new machine uses the [north layout](north.json) with nine Thermal Foundation steel blocks in the wheel. The original console, charge cutoff, relay and spruce drawer remain in place. Confirm 39 excavator and 29 wheel parts after assembly.
+
+| Item | Installed | Fabrication |
+| --- | ---: | --- |
+| Steel blocks | 9 | 81 steel ingots |
+| Steel scaffolding | 26 | Press 52 steel rods and combine with 52 steel ingots |
+| Steel sheetmetal | 15 | Four batches give 16 sheets from 16 plates and 16 ingots |
+| Light engineering blocks | 9 | 18 iron components, 36 iron ingots, 18 copper ingots and 9 copper plates |
+| Heavy engineering blocks | 5 | 10 steel components, 20 steel ingots, 10 pistons and 5 electrum plates |
+| Radiator blocks | 3 | Two new radiators used 4 steel plates, 4 HOP graphite and 1 copper block. One was in storage. |
+| Redstone engineering block | 1 | Place immediately east of the hammer target |
+
+At the Engineer’s Workbench, use the components blueprint. Combine 20 pressed steel plates with 10 osmium ingots for the steel components, then 36 iron plates with 18 osmium ingots for the iron components.
+
+For the final assembly, lock the stop, disconnect the motor and remove all 12 temporary supports. When the empty drawer covers the hammer face, use Packing Tape and check the seal before lifting it with an axe. Strike the north face of the exposed heavy engineering block. Reinstall the drawer, rotate it north and check the upgrade, ore assignments and both locks. Test the timer with the manual stop on. Connect the insulated MV lead only after the test.
+
+The manual stop held through a full timer cycle. The first powered batch produced **13 coal ore and 1 diamond ore**. We saw the control return to 15 and all 68 parts stop 41.22 seconds after the button interaction. All 117 floor blocks matched the initial survey. Light levels on the 101 walkable cells ranged from 8 to 13.
+
 ## Coal installation
 
 [Nine-chunk core map and Oilgravel controls](oilgravel.md)
 
 [Installed charge cutoff and operating steps](charge-relay.md) · [Signal wire spans](charge-relay.json)
 
-[All 68 blocks rotated for the north output](north.json) · All 68 parts moved from the iron site. The north-facing drive and wheel formed on the first hammer strike. Leave the iron drawer and its ME connection in place when moving the wheel.
+[All 68 blocks rotated for the north output](north.json) · The first coal installation used the 68 parts from the iron site. The north-facing drive and wheel formed on the first hammer strike. Leave the iron drawer and its ME connection in place when moving the wheel.
 
 The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emerald ore. The quantities vary. Rotating the iron assembly a quarter turn counterclockwise lets the final supply wire approach the west connector directly from the existing relay. The insulated MV span measures 15.65 blocks between centers. It uses the existing relay.
 
@@ -110,7 +140,7 @@ The coal sample has an expected mix of 84% coal ore, 15% diamond ore and 1% emer
 | Live stop lever | 2 | 0 | −5 | East |
 | Insulated MV feed | −2 | −1 | −3 | West |
 
-Start with an empty chest and the lever powered. Check the floor, reserve and output after a short trial. Use the press hall Crusher for its four-coal recipe. Feed it from the north-facing hopper on the south side. Collect from the chest two blocks below that hopper. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
+The original trial started with an empty chest and the lever powered. Keep the upgraded drawer for current runs. Check the floor, reserve and output after a short trial. Use the press hall Crusher for its four-coal recipe. Feed it from the north-facing hopper on the south side. Collect from the chest two blocks below that hopper. One iron ore yielded two iron dust in this feed test. Verify the first coal ore before loading a stack. Only ordinary coal goes into the dust line.
 
 The survey covered a 9 × 13 area, nine blocks high. The stone floor is intact. Floor lighting ranged from level 8 upward before construction. Check the lighting again after assembly. The two high supports went in from the wheel scaffold. All twelve temporary dirt blocks came back out before forming the machine. The final check found no dark walking spots inside the survey.
 
