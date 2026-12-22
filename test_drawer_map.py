@@ -37,7 +37,9 @@ class DrawerMap(unittest.TestCase):
         self.assertEqual(seen[77,-120,19,3], 'minecraft:skull@4')
         assigned = [r for r in seen.values() if r != "-"]
         self.assertEqual(len(assigned), len(set(assigned)))
-        self.assertEqual(len(assigned), 49)
+        self.assertEqual(len(assigned), 51)
+        self.assertEqual(seen[77,-121,20,3], 'enderio:block_enderman_skull@0')
+        self.assertEqual(seen[83,-121,13,0], 'enderio:item_material@20')
 
     def test_capacity(self):
         bank = read('ninefold-equipment.json')['settings']['drawer_bank']

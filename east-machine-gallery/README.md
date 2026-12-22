@@ -769,19 +769,19 @@ During production, the chest went from 857 items to 307 across five readings. Af
 
 Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler through the bottom right slot of the glass bottle drawer.
 
-The 32 drawers have 49 different assignments, 45 on the west wall and four on the east. Each drawer has both locks and a void upgrade. The remaining 79 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
+The 32 drawers have 51 different assignments, 46 on the west wall and five on the east. Each drawer has both locks and a void upgrade. The remaining 77 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
 
 The lower west drawers at S13, S14, S16 and S17 each have a Storage Upgrade II alongside the void upgrade. Each slot holds 32 stacks, or 2,048 items for a 64-stack drop. Keep the locks on when servicing them. The glass feed at S15 sits between the two upgraded pairs.
 
 ![East drawers from the center aisle](ninefold-east-drawers.svg)
 
-Face east with the ladder on your left. At S20, height −121, the left column holds Bewitchment ectoplasm over potatoes. The right column holds sulfur over raw porkchops.
+Face east with the ladder on your left. The top left slot of the lower drawer at S13 holds [Grains of Infinity](../hub-service-walk/thermal/infinity.md). At S20, height −121, the left column holds Bewitchment ectoplasm over potatoes. The right column holds sulfur over raw porkchops.
 
 Face west to read this chart. The two hearts share the right column at S18. The Heart of Diamond is a Stoneling drop from Quark.
 
 | South | Height | Top left | Bottom left | Top right | Bottom right |
 | --- | --- | --- | --- | --- | --- |
-| 20 | −121 | XP bottle | Locked spare | Zombie head | Locked spare |
+| 20 | −121 | XP bottle | Locked spare | Zombie head | Enderman head |
 | 19 | −120 | Raw beef | Raw mutton | Zombie brain | Creeper head |
 | 19 | −121 | Feather | Leather | White wool | Corrupted shards |
 | 18 | −120 | Arlemite ingot | Realmite ingot | Rupee ingot | Diamond |

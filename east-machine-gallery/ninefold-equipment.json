@@ -1177,7 +1177,7 @@
             "minecraft:experience_bottle@0",
             "-",
             "minecraft:skull@2",
-            "-"
+            "enderio:block_enderman_skull@0"
           ]
         ],
         [
@@ -1233,6 +1233,17 @@
             "quantumflux:craftingpiece@3",
             "-",
             "minecraft:chicken@0"
+          ]
+        ],
+        [
+          83,
+          -121,
+          13,
+          [
+            "enderio:item_material@20",
+            "-",
+            "-",
+            "-"
           ]
         ]
       ]

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="646" viewBox="0 0 1500 646" role="img" aria-labelledby="name detail">
 <title id="name">Ninefold · east drawers</title>
-<desc id="detail">Face east from the central aisle. The ladder is on your left and the airlock is on your right. The 4 assigned compartments are labeled in their in-game positions.</desc>
+<desc id="detail">Face east from the central aisle. The ladder is on your left and the airlock is on your right. The 5 assigned compartments are labeled in their in-game positions.</desc>
 <rect width="1500" height="646" fill="#102230"/>
 <g font-family="Helvetica, Arial, sans-serif">
 <text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">East drawers</text>
@@ -27,9 +27,10 @@
 <rect x="165" y="323" width="11" height="3" fill="#395467"/>
 </g>
 <rect x="46" y="374" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
-<g data-position="83,-121,13,0" data-item="-">
-<rect x="51" y="379" width="77" height="73" rx="6" fill="#182d3c"/>
-<rect x="84" y="414" width="11" height="3" fill="#395467"/>
+<g data-position="83,-121,13,0" data-item="enderio:item_material@20">
+<rect x="51" y="379" width="77" height="73" rx="6" fill="#195058"/>
+<text x="89.5" y="412" font-size="12" fill="#f4f8ff" text-anchor="middle" font-weight="600">Grains of</text>
+<text x="89.5" y="428" font-size="12" fill="#f4f8ff" text-anchor="middle" font-weight="600">Infinity</text>
 </g>
 <g data-position="83,-121,13,1" data-item="-">
 <rect x="51" y="456" width="77" height="73" rx="6" fill="#182d3c"/>
