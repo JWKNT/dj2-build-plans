@@ -1329,7 +1329,14 @@
         16
       ],
       "front": "north",
-      "role": "Input buffer"
+      "role": "Alloy Smelter",
+      "block": "enderio:block_alloy_smelter@0",
+      "installed": true,
+      "energyRF": 100000,
+      "capacitor": "enderio:item_basic_capacitor@0",
+      "testedInput": "1 Steel Ingot and 1 Silicon",
+      "testedOutput": "1 Electrical Steel Ingot",
+      "reportedSeconds": 17.51
     },
     {
       "at": [
@@ -1463,7 +1470,9 @@
         16
       ],
       "front": "north",
-      "role": "Flexible station 6"
+      "role": "Pulverizer",
+      "block": "thermalexpansion:machine@1",
+      "installed": true
     },
     {
       "at": [
@@ -1471,8 +1480,19 @@
         -6,
         16
       ],
-      "front": "north",
-      "role": "Output buffer"
+      "front": "west",
+      "role": "Pulverizer feed",
+      "block": "minecraft:hopper@4",
+      "installed": true,
+      "chest": {
+        "at": [
+          16,
+          -5,
+          16
+        ],
+        "block": "minecraft:chest@2",
+        "front": "north"
+      }
     }
   ],
   "services": [
@@ -2516,6 +2536,16 @@
     "extensions": [
       {
         "at": [
+          9,
+          -5,
+          16
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "Basic",
+        "down": "NORMAL"
+      },
+      {
+        "at": [
           11,
           -5,
           16
@@ -2547,6 +2577,15 @@
       {
         "at": [
           14,
+          -5,
+          16
+        ],
+        "block": "mekanism:transmitter@0",
+        "tier": "Basic"
+      },
+      {
+        "at": [
+          15,
           -5,
           16
         ],

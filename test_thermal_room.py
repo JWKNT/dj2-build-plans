@@ -64,6 +64,18 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(row[13]['upgrades'], dict(speed=2, energy=4))
         self.assertEqual(row[13]['infusion'], 'Diamond')
 
+    def test_parallel_alloy(self):
+        row = {s['at'][0]: s for s in self.plan['stations'] if s['at'][2] == 16}
+        self.assertEqual(row[9]['block'], row[10]['block'])
+        self.assertEqual(row[9]['testedOutput'], row[10]['testedOutput'])
+        self.assertEqual(row[9]['capacitor'], 'enderio:item_basic_capacitor@0')
+        self.assertEqual(row[15]['block'], 'thermalexpansion:machine@1')
+        self.assertEqual(row[16]['front'], 'west')
+        self.assertEqual(row[16]['chest']['at'], [16, -5, 16])
+        power = self.plan['southPower']
+        wire = [power['cable'], *power['extensions']]
+        self.assertEqual(sorted(q['at'] for q in wire), [[x, -5, 16] for x in range(9, 16)])
+
     def test_north_row(self):
         from xml.etree import ElementTree
         image = ElementTree.parse(self.root / 'thermal/room.svg')

@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 18
+**Daybreak** · Automatic dust and Farming Station parts · Revision 19
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -194,7 +194,9 @@ For diamond ore, load a **Soularium Grinding Ball** in the right slot and the or
 
 For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 
-Reserve E15 for another machine, with E9 and E16 available as buffers. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
+Use the second **Alloy Smelter at E9** for parallel jobs. It faces north beside E10 and shares the overhead power line. Its Basic Capacitor holds 100,000 RF. One Steel Ingot and one Silicon yielded one Electrical Steel Ingot in 17.5 seconds. Put longer batches in E10 while it has the faster capacitor.
+
+Keep the **Pulverizer at E15** supplied from above with Basic Universal Cable. The north-facing chest at E16 sits on a west-facing hopper that feeds the Pulverizer. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
 ### Organic dyes for a Soul Machine Chassis
 
