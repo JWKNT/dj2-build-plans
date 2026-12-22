@@ -91,9 +91,23 @@ In the live trial, iron stock rose from 354 to 372 ingots. Multiple terminal che
 
 Three timed excavator runs confirmed that the ore feed resumed after a manual platinum order. Iron ingots rose from 153 to 165 while ore was arriving. The feed returned to 16 raw iron ore and stopped automatically.
 
-The Hardened smelter now has one **Auxiliary Reception Coil** in the first augment slot. Its rating rose from 30 to 60 FE/t and its fully charged buffer rose from 30,000 to 60,000 FE. For a replacement, put a Redstone Reception Coil in the center, four Cinnabar on the edges and gold ingots at the corners. The similarly named Transmission Coil fits dynamos.
+The Hardened smelter first received one **Auxiliary Reception Coil** in the first augment slot. Its rating rose from 30 to 60 FE/t and its fully charged buffer rose from 30,000 to 60,000 FE. For a replacement, put a Redstone Reception Coil in the center, four Cinnabar on the edges and gold ingots at the corners. The similarly named Transmission Coil fits dynamos.
 
 In a timed run with the coil installed, ME went from 168 to 191 iron ingots and returned to 16 raw ore. The last three ore above the reserve left the drawer in 14.82 seconds after our first observation. Two complete gaps between pulls measured 131 and 148 ticks. Those readings include the feed controls. They do not measure the smelter in isolation. Other players can also affect ME counts.
+
+### Reinforced induction smelter
+
+E36 is now rated at **80 FE/t** with an **80,000 FE** buffer. It retains the Auxiliary Reception Coil. These are the panel readings at full charge. The ore transfer times above describe the earlier Hardened machine.
+
+For one kit, keep three ProjectRed Red Alloy Ingots aside. Pause iron and smelt five more Red Alloy with five AE2 Silicon in E36. Collect all five Ender IO Redstone Alloy Ingots and restore the lever. At E10, add five Electrum Ingots and five Pyrotheum Dust to those five Redstone Alloy Ingots. The Alloy Smelter uses 16,000 RF per ingot. Press all five Fluxed Electrum Ingots into five plates with the plate die.
+
+| Left | Center | Right |
+| --- | --- | --- |
+| Fluxed Electrum Plate | Fluxed Electrum Plate | Fluxed Electrum Plate |
+| Fluxed Electrum Plate | Z-Logic Controller | Fluxed Electrum Plate |
+| Red Alloy Ingot | Red Alloy Ingot | Red Alloy Ingot |
+
+Use the kit once on an idle Hardened machine. Verify the coil and the new rating in the panel before loading more ore.
 
 ### Platinum from Nickel Ore
 

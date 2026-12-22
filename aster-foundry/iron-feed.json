@@ -96,7 +96,7 @@
     "down": "Filter, stock 1 per item"
   },
   "smelter": {
-    "level": "Hardened",
+    "level": "Reinforced",
     "south": "front",
     "top": "in",
     "north": "out",
@@ -105,36 +105,26 @@
       "minecraft:iron_ingot@0",
       "thermalfoundation:material@865"
     ],
-    "tier": "Hardened",
+    "tier": "Reinforced",
     "augment": "thermalexpansion:augment@128",
-    "ratedRFPerTick": 60,
-    "chargedRF": 60000,
-    "coilTrial": {
-      "startIngots": 168,
-      "observedIngots": 191,
-      "observedRaw": 16,
-      "drawerSamples": [
-        {
-          "seconds": 0,
-          "ore": 19
-        },
-        {
-          "seconds": 0.87,
-          "ore": 18
-        },
-        {
-          "seconds": 7.42,
-          "ore": 17
-        },
-        {
-          "seconds": 14.82,
-          "ore": 16
-        }
+    "ratedRFPerTick": 80,
+    "chargedRF": 80000,
+    "kit": {
+      "item": "thermalfoundation:upgrade@1",
+      "pattern": [
+        "PPP",
+        "PZP",
+        "RRR"
       ],
-      "extractionGapsTicks": [
-        131,
-        148
-      ]
+      "P": "contenttweaker:fluxed_electrum_plate@0",
+      "Z": "enderio:item_material@41",
+      "R": "projectred-core:resource_item@103"
+    },
+    "manualTrialBeforeUpgrade": {
+      "pausedFeed": true,
+      "count": 5,
+      "recipe": "enderio:item_alloy_ingot@3",
+      "resumedFeed": true
     }
   },
   "basic": {
@@ -176,7 +166,39 @@
     "spacingTicks": [
       200,
       194
-    ]
+    ],
+    "withCoil": {
+      "chargedRF": 60000,
+      "ratedRFPerTick": 60,
+      "augment": "thermalexpansion:augment@128",
+      "coilTrial": {
+        "startIngots": 168,
+        "observedIngots": 191,
+        "observedRaw": 16,
+        "drawerSamples": [
+          {
+            "seconds": 0,
+            "ore": 19
+          },
+          {
+            "seconds": 0.87,
+            "ore": 18
+          },
+          {
+            "seconds": 7.42,
+            "ore": 17
+          },
+          {
+            "seconds": 14.82,
+            "ore": 16
+          }
+        ],
+        "extractionGapsTicks": [
+          131,
+          148
+        ]
+      }
+    }
   },
   "controls": {
     "reserve": 16,

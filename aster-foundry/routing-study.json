@@ -231,10 +231,10 @@
               0,
               -6
             ],
-            "tier": "Hardened",
+            "tier": "Reinforced",
             "augment": "thermalexpansion:augment@128",
-            "ratedRFPerTick": 60,
-            "chargedRF": 60000
+            "ratedRFPerTick": 80,
+            "chargedRF": 80000
           },
           {
             "position": [

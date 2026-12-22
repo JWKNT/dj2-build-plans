@@ -45,8 +45,15 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(iron['controls']['postPlatinumCheck']['finalRawOre'], iron['controls']['reserve'])
         machine = iron['smelter']
         self.assertEqual(machine['augment'], 'thermalexpansion:augment@128')
-        self.assertEqual(machine['chargedRF'], 2 * iron['hardened']['bufferFE'])
-        self.assertEqual(machine['ratedRFPerTick'], 60)
+        previous = iron['hardened']['withCoil']
+        self.assertEqual(previous['ratedRFPerTick'], 60)
+        self.assertEqual(previous['chargedRF'], 2 * iron['hardened']['bufferFE'])
+        self.assertEqual(machine['tier'], 'Reinforced')
+        self.assertEqual(machine['tier'], machine['level'])
+        self.assertGreater(machine['ratedRFPerTick'], previous['ratedRFPerTick'])
+        self.assertEqual(machine['chargedRF'], 1000 * machine['ratedRFPerTick'])
+        self.assertEqual(machine['kit']['pattern'], ['PPP', 'PZP', 'RRR'])
+        self.assertTrue(machine['manualTrialBeforeUpgrade']['resumedFeed'])
         equipment = json.loads((DIR / 'equipment.json').read_text())['installed']
         routing = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']['machines']
         for rows in (equipment, routing):
