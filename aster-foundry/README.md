@@ -81,7 +81,7 @@ Face the machines from the road. The lever to the right of the spruce drawer pau
 | Ore export | Down into the drawer, Redstone Card, active without signal, no acceleration |
 | Upper slot | Keep 64 sand available |
 | Lower slot | Ordinary iron ore, both drawer locks enabled |
-| Reinforced Servo | High, pull one at a time |
+| Signalum Servo | High, pull one at a time |
 | Duct filter | Stock one per ingredient |
 | Output | Import iron ingots and rich slag |
 
@@ -97,9 +97,25 @@ In a timed run with the coil installed, ME went from 168 to 191 iron ingots and 
 
 ### Reinforced induction smelter
 
-E36 is now rated at **80 FE/t** with an **80,000 FE** buffer. It retains the Auxiliary Reception Coil. These are the panel readings at full charge. The ore transfer times above describe the earlier Hardened machine.
+E36 has **two Auxiliary Reception Coils** in the first two slots. The Reinforced machine reports **120 FE/t** and a full buffer of **120,000 FE**. Open the augment tab while the machine is idle. Leave the ore and sand controls in place.
 
-Three excavator runs with the Reinforced machine gave **118.73 ticks per iron ore** on average (5.94 seconds at 20 TPS). The 22 complete intervals ranged from 99 to 130 ticks. Time the drops in the iron drawer count after the first pull of each run. This measures the entire feed including duct and redstone delays. ME settled back at the 16 ore reserve.
+![Iron transfer timing](iron-intervals.svg)
+
+| Reinforced smelter | Servo | Rating | Intervals | Mean ticks per ore | Seconds at 20 TPS |
+| --- | --- | ---: | ---: | ---: | ---: |
+| One coil | Reinforced | 80 FE/t | 22 | 118.73 | 5.94 |
+| Two coils | Reinforced | 120 FE/t | 17 | 119.53 | 5.98 |
+| Two coils | Signalum | 120 FE/t | 12 | 77.67 | 3.88 |
+
+We measured individual iron withdrawals from the Magnetite drawer after each timed run. Skip the first withdrawal and ignore gold transfers. An extra ore deposit during the fourth run with the old servo excluded that run from the comparison. With the Signalum Servo, we measured 12 intervals across 5 runs. ME returned to the 16 ore reserve.
+
+Increasing the power rating alone did little for the transfer rate. To check the feed, we put six ore directly into the tray with each servo. The four intervals between the starts of smelts two through six averaged 121.25 ticks with the Reinforced Servo and 74.75 with Signalum. Each trial ended with 64 sand, zero ore and an empty smelter.
+
+**Servo replacement.** Pause new ore with the lever and let both inputs clear. Use a Crescent Hammer on the east attachment above E36. Keep the filter on the underside. Replace the servo, leave it on High and reduce the pull size from 64 to one. Reopen the panel to check it before releasing the lever. The new servo checks every ten ticks and moves items at twice the previous speed.
+
+For one Signalum Servo, press three Signalum Ingots into plates. Place RF Powder between two plates in the top row, then place the last plate between two Red Alloy Ingots in the next row.
+
+#### Reinforced Upgrade Kit
 
 For one kit, keep three ProjectRed Red Alloy Ingots aside. Pause iron and smelt five more Red Alloy with five AE2 Silicon in E36. Collect all five Ender IO Redstone Alloy Ingots and restore the lever. At E10, add five Electrum Ingots and five Pyrotheum Dust to those five Redstone Alloy Ingots. The Alloy Smelter uses 16,000 RF per ingot. Press all five Fluxed Electrum Ingots into five plates with the plate die.
 

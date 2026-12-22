@@ -92,8 +92,67 @@
     "batchMax": 64
   },
   "duct": {
-    "east": "Reinforced Servo, High, pull 1",
-    "down": "Filter, stock 1 per item"
+    "east": "Signalum Servo, High, pull 1",
+    "down": "Filter, stock 1 per item",
+    "servo": {
+      "item": "thermaldynamics:servo@3",
+      "mode": "HIGH",
+      "pull": 1,
+      "delayTicks": 10,
+      "speed": 2,
+      "allow": "All items in the locked tray",
+      "recipe": {
+        "pattern": [
+          "SRS",
+          "ASA"
+        ],
+        "S": "thermalfoundation:material@357",
+        "R": "contenttweaker:rf_powder@0",
+        "A": "projectred-core:resource_item@103"
+      }
+    },
+    "trayTrials": [
+      {
+        "ore": 6,
+        "servoDelay": 20,
+        "itemSpeed": 1,
+        "smeltGaps": [
+          125,
+          116,
+          123,
+          121
+        ],
+        "trayGaps": [
+          124,
+          119,
+          117,
+          120
+        ],
+        "meanTicks": 121.25,
+        "finishSand": 64,
+        "finishOre": 0
+      },
+      {
+        "ore": 6,
+        "servoDelay": 10,
+        "itemSpeed": 2,
+        "smeltGaps": [
+          81,
+          88,
+          68,
+          62
+        ],
+        "trayGaps": [
+          108,
+          60,
+          77,
+          81
+        ],
+        "meanTicks": 74.75,
+        "finishSand": 64,
+        "finishOre": 0
+      }
+    ]
   },
   "smelter": {
     "level": "Reinforced",
@@ -107,8 +166,8 @@
     ],
     "tier": "Reinforced",
     "augment": "thermalexpansion:augment@128",
-    "ratedRFPerTick": 80,
-    "chargedRF": 80000,
+    "ratedRFPerTick": 120,
+    "chargedRF": 120000,
     "kit": {
       "item": "thermalfoundation:upgrade@1",
       "pattern": [
@@ -126,40 +185,104 @@
       "recipe": "enderio:item_alloy_ingot@3",
       "resumedFeed": true
     },
-    "loadedTrial": {
+    "singleCoil": {
+      "ratedRFPerTick": 80,
+      "chargedRF": 80000,
+      "loadedTrial": {
+        "gapTicksByRun": [
+          [
+            120,
+            126,
+            99,
+            130,
+            121,
+            123,
+            106
+          ],
+          [
+            127,
+            122,
+            105,
+            128,
+            119,
+            127,
+            106
+          ],
+          [
+            119,
+            115,
+            121,
+            115,
+            118,
+            117,
+            125,
+            123
+          ]
+        ],
+        "meanTicks": 118.73,
+        "finalRawOre": 16,
+        "sampling": "Iron drawer decrements after the first observed pull. Includes duct and redstone delays."
+      }
+    },
+    "augmentCount": 2,
+    "reinforcedServoTrial": {
       "gapTicksByRun": [
         [
           120,
+          108,
           126,
-          99,
-          130,
-          121,
-          123,
-          106
+          132,
+          103,
+          130
         ],
         [
-          127,
+          107,
           122,
-          105,
-          128,
-          119,
-          127,
-          106
+          108,
+          120,
+          130,
+          123
         ],
         [
-          119,
-          115,
-          121,
-          115,
-          118,
-          117,
-          125,
-          123
+          138,
+          102,
+          139,
+          114,
+          110
         ]
       ],
-      "meanTicks": 118.73,
+      "meanTicks": 119.53,
       "finalRawOre": 16,
-      "sampling": "Iron drawer decrements after the first observed pull. Includes duct and redstone delays."
+      "sampling": "Complete intervals between single iron withdrawals after the first pull in each timed run. Excludes gold transfers."
+    },
+    "loadedTrial": {
+      "gapTicksByRun": [
+        [
+          96,
+          71
+        ],
+        [
+          74,
+          84
+        ],
+        [
+          66,
+          74,
+          87,
+          88,
+          63
+        ],
+        [
+          82,
+          81
+        ],
+        [
+          66
+        ]
+      ],
+      "meanTicks": 77.67,
+      "finalRawOre": 16,
+      "sampling": "Intervals between single iron withdrawals after the first pull in each Magnetite run. An empty row has fewer than two pulls."
     }
   },
   "basic": {

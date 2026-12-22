@@ -75,7 +75,27 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(machine['chargedRF'], 1000 * machine['ratedRFPerTick'])
         self.assertEqual(machine['kit']['pattern'], ['PPP', 'PZP', 'RRR'])
         self.assertTrue(machine['manualTrialBeforeUpgrade']['resumedFeed'])
-        trial = machine['loadedTrial']
+        self.assertEqual(machine['augmentCount'], 2)
+        self.assertEqual(machine['ratedRFPerTick'], 120)
+        duct = iron['duct']
+        self.assertEqual(duct['servo']['item'], 'thermaldynamics:servo@3')
+        self.assertEqual(duct['servo']['pull'], 1)
+        self.assertEqual(duct['servo']['mode'], 'HIGH')
+        self.assertEqual(duct['servo']['delayTicks'], 10)
+        for row in duct['trayTrials']:
+            self.assertEqual(row['meanTicks'], sum(row['smeltGaps']) / 4)
+            self.assertEqual([row['finishSand'],row['finishOre']], [64,0])
+        final = machine['loadedTrial']
+        ticks = sum(final['gapTicksByRun'], [])
+        self.assertEqual(final['meanTicks'], round(sum(ticks)/len(ticks), 2))
+        self.assertEqual(final['finalRawOre'], iron['controls']['reserve'])
+        dual = machine['reinforcedServoTrial']
+        values = sum(dual['gapTicksByRun'], [])
+        self.assertGreaterEqual(len(values), 6)
+        self.assertTrue(all(x > 0 for x in values))
+        self.assertEqual(dual['meanTicks'], round(sum(values)/len(values),2))
+        self.assertEqual(dual['finalRawOre'], iron['controls']['reserve'])
+        trial = machine['singleCoil']['loadedTrial']
         gaps = trial['gapTicksByRun']
         self.assertEqual([len(run) for run in gaps], [7, 7, 8])
         self.assertEqual(trial['meanTicks'], round(sum(map(sum, gaps)) / 22, 2))
@@ -84,7 +104,7 @@ class OreReturn(unittest.TestCase):
         routing = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']['machines']
         for rows in (equipment, routing):
             smelter, = (m for m in rows if m['position'] == [36, 1, -6])
-            for field in ('tier', 'augment', 'ratedRFPerTick', 'chargedRF'):
+            for field in ('tier', 'augment', 'augmentCount', 'ratedRFPerTick', 'chargedRF'):
                 self.assertEqual(machine[field], smelter[field])
 
     def test_parallel_smelting(self):

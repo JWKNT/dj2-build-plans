@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 19,
+  "revision": 20,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -892,8 +892,9 @@
       ],
       "tier": "Reinforced",
       "augment": "thermalexpansion:augment@128",
-      "ratedRFPerTick": 80,
-      "chargedRF": 80000
+      "ratedRFPerTick": 120,
+      "chargedRF": 120000,
+      "augmentCount": 2
     },
     {
       "position": [

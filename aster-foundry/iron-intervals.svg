@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490" viewBox="0 0 1080 490" role="img" aria-labelledby="t d">
+<title id="t">Iron ore withdrawals at Magnetite</title>
+<desc id="d">Mean server ticks between successive withdrawals from the drawer. Adding a second coil had little effect until the servo was replaced.</desc>
+<rect width="1080" height="490" fill="#102330" rx="18"/>
+<text x="42" y="51" fill="#eef7ff" font-family="Helvetica, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Iron ore withdrawals at Magnetite</text>
+<text x="42" y="85" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">Mean server ticks per ore. Shorter bars indicate faster transfers.</text>
+<text x="337" y="129" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">0</text>
+<path d="M337 141 L337 394" stroke="#304654" stroke-width="2"/>
+<text x="457" y="129" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">30</text>
+<path d="M457 141 L457 394" stroke="#304654" stroke-width="2"/>
+<text x="577" y="129" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">60</text>
+<path d="M577 141 L577 394" stroke="#304654" stroke-width="2"/>
+<text x="697" y="129" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">90</text>
+<path d="M697 141 L697 394" stroke="#304654" stroke-width="2"/>
+<text x="817" y="129" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">120</text>
+<path d="M817 141 L817 394" stroke="#304654" stroke-width="2"/>
+<text x="937" y="129" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="500" text-anchor="middle">150</text>
+<path d="M937 141 L937 394" stroke="#304654" stroke-width="2"/>
+<text x="42" y="173" fill="#eef7ff" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">One coil  /  Reinforced</text>
+<text x="42" y="199" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">22 intervals   ·   5.94 s at 20 TPS</text>
+<rect x="337" y="163" width="474.92" height="20" fill="#87b5d6" rx="3"/>
+<path d="M733 197 L857 197" stroke="#87b5d6" stroke-width="2"/>
+<path d="M733 191 L733 203" stroke="#87b5d6" stroke-width="2"/>
+<path d="M857 191 L857 203" stroke="#87b5d6" stroke-width="2"/>
+<text x="1034" y="181" fill="#87b5d6" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end">118.73</text>
+<text x="42" y="263" fill="#eef7ff" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Two coils  /  Reinforced</text>
+<text x="42" y="289" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">17 intervals   ·   5.98 s at 20 TPS</text>
+<rect x="337" y="253" width="478.12" height="20" fill="#87b5d6" rx="3"/>
+<path d="M745 287 L893 287" stroke="#87b5d6" stroke-width="2"/>
+<path d="M745 281 L745 293" stroke="#87b5d6" stroke-width="2"/>
+<path d="M893 281 L893 293" stroke="#87b5d6" stroke-width="2"/>
+<text x="1034" y="271" fill="#87b5d6" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end">119.53</text>
+<text x="42" y="353" fill="#eef7ff" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Two coils  /  Signalum</text>
+<text x="42" y="379" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start">12 intervals   ·   3.88 s at 20 TPS</text>
+<rect x="337" y="343" width="310.68" height="20" fill="#79e3ca" rx="3"/>
+<path d="M589 377 L721 377" stroke="#79e3ca" stroke-width="2"/>
+<path d="M589 371 L589 383" stroke="#79e3ca" stroke-width="2"/>
+<path d="M721 371 L721 383" stroke="#79e3ca" stroke-width="2"/>
+<text x="1034" y="361" fill="#79e3ca" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end">77.67</text>
+<path d="M42 414 L1038 414" stroke="#395360" stroke-width="2"/>
+<text x="42" y="452" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start">Whiskers span the shortest and longest measured gaps. The first pull after each stop is excluded.</text>
+</svg>
