@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="432" viewBox="0 0 1080 432" role="img" aria-labelledby="t d">
+<title id="t">Osmium through MEK 02</title>
+<desc id="d">A top marker records the empty intake. Dots mark the first sighting of each output count. Labels give the time to collect eight dust.</desc>
+<rect width="1080" height="432" fill="#102330" rx="18"/>
+<text x="40" y="53" fill="#edf7ff" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start">MEK 02   /   Osmium through the Crusher</text>
+<text x="40" y="87" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">Eight ingots per test. Both runs use eight Speed and eight Energy Upgrades.</text>
+<path d="M185.0 145 V322" stroke="#32505d"/>
+<text x="185.0" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">0 s</text>
+<path d="M272.5 145 V322" stroke="#32505d"/>
+<text x="272.5" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">2 s</text>
+<path d="M360.0 145 V322" stroke="#32505d"/>
+<text x="360.0" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">4 s</text>
+<path d="M447.5 145 V322" stroke="#32505d"/>
+<text x="447.5" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">6 s</text>
+<path d="M535.0 145 V322" stroke="#32505d"/>
+<text x="535.0" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">8 s</text>
+<path d="M622.5 145 V322" stroke="#32505d"/>
+<text x="622.5" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">10 s</text>
+<path d="M710.0 145 V322" stroke="#32505d"/>
+<text x="710.0" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">12 s</text>
+<path d="M797.5 145 V322" stroke="#32505d"/>
+<text x="797.5" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">14 s</text>
+<path d="M885.0 145 V322" stroke="#32505d"/>
+<text x="885.0" y="134" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle">16 s</text>
+<text x="40" y="195" fill="#ffbd6d" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">Basic</text>
+<path d="M185 188 H866.4" stroke="#ffbd6d" stroke-width="5" opacity=".43"/>
+<path d="M326.7 165l-7 -10h14z" fill="#ffbd6d"/>
+<circle cx="547.6" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="600.6" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="652.1" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="692.0" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="744.0" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="765.7" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="816.1" cy="188" r="7" fill="#ffbd6d"/>
+<circle cx="866.4" cy="188" r="7" fill="#ffbd6d"/>
+<text x="1034" y="196" fill="#ffbd6d" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end">15.575 s</text>
+<text x="40" y="291" fill="#65e1d6" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">Signalum</text>
+<path d="M185 284 H677.0" stroke="#65e1d6" stroke-width="5" opacity=".43"/>
+<path d="M219.8 261l-7 -10h14z" fill="#65e1d6"/>
+<circle cx="360.0" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="411.9" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="464.7" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="485.0" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="528.0" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="580.8" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="633.4" cy="284" r="7" fill="#65e1d6"/>
+<circle cx="677.0" cy="284" r="7" fill="#65e1d6"/>
+<text x="1034" y="292" fill="#65e1d6" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="end">11.246 s</text>
+<text x="40" y="363" fill="#edf7ff" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start">Triangle = intake empty      •      Dot = change in output count      •      Bold time = all eight dust seen</text>
+<text x="40" y="397" fill="#b5c9d7" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start">Measured at the crates. Times include itemduct travel, server response and client observation.</text>
+</svg>

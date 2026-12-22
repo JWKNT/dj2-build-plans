@@ -10,6 +10,24 @@ class SmeltingFactory(unittest.TestCase):
         self.equipment = json.loads((GALLERY / "equipment.json").read_text())
         self.station = self.equipment["stations"][2]
 
+    def test_crusher_intake(self):
+        crusher = self.equipment["stations"][1]
+        servo = crusher["servo"]
+        self.assertEqual(servo["position"], crusher["ducts"][0])
+        self.assertEqual(servo["redstone"], "ignore")
+        self.assertEqual(servo["item"], "thermaldynamics:servo@3")
+        trial = crusher["transfer_trial"]
+        self.assertEqual(trial["ticksPerOperation"], crusher["upgrades"]["ticks"])
+        old, new = trial["runs"]
+        for key in ("delayTicks", "speed", "maxPerPull"):
+            self.assertEqual(new[key], servo[key])
+        for run in (old, new):
+            times, counts = zip(*run["observations"])
+            self.assertEqual(list(times), sorted(set(times)))
+            self.assertEqual(list(counts), list(range(1, trial["count"] + 1)))
+            self.assertLess(run["empty"], times[0])
+        self.assertLess(new["observations"][-1][0], old["observations"][-1][0])
+
     def test_ports(self):
         station = self.station
         self.assertEqual(station["name"], "Basic Smelting Factory")

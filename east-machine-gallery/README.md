@@ -27,6 +27,16 @@ For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compres
 
 For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds with four Speed Upgrades, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer dropped from 200 to 63 ticks per item in that test. The next pair of Speed Upgrades brought it to 35 ticks. After the final pair, three Bronze Ingots gave three Bronze Blend in 10.23 seconds compared with 10.25 seconds at 35 ticks. Use the blend for [RF Powder](../aster-foundry/#restock-the-powders). MEK 03 processes up to three items at once.
 
+### Crusher intake
+
+![Two eight-ingot runs through the Crusher. Signalum brought the first dust forward by 4.29 seconds.](crusher-transport.svg)
+
+Eight Osmium Ingots gave eight Osmium Dust in each run. With a basic servo the first dust appeared at 8.288 seconds and the last at 15.575. With Signalum they appeared at 4.000 and 11.246 seconds. The interval from first to last barely changed. Expect the biggest benefit on short orders. These are two single runs, so server load and the phase of the pull cycle can affect a repeat.
+
+For a replacement, press three Signalum Ingots into plates. Put a plate in each top corner with RF Powder between them. Place the last plate in the middle with a Red Alloy Ingot on each side. Leave the bottom row empty.
+
+Check both crates and the machine are empty. Face south from E69 at north 10 and lower the right shutter. Mount the Signalum servo on the south arm at (69, 1, −7). Use an empty denylist, keep the stack limit at 64 and set redstone control to Ignored. Reopen to verify and raise the shutter. The [equipment record](equipment.json) includes both sets of crate timings.
+
 ## Counter canopy
 
 [Placement order](counter-canopy.json) · [Java structure](counter-canopy.nbt) · [Machine settings](equipment.json)
