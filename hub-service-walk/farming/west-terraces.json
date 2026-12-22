@@ -32,6 +32,7 @@
     ]
   },
   "palette": {
+    "V": "chisel:glasspane@4",
     "G": "undergroundbiomes:igneous_stone@1",
     "F": "divinerpg:frozen_stone@0",
     "L": "chisel:glowstone1@15",
@@ -50,8 +51,8 @@
       ],
       "rows": [
         "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
-        "FFFLFFFFLFFFFLFFFFLFFFFLFFFFLFF",
-        "FFLFFFFLFFFFLFFFFLFFFFLFFFFLFFF",
+        "FFFLFFFFLFFFFLFFFFLFFFFLFFFFFFF",
+        "FFLFFFFLBFFFLFFFFLFFFFLFFFFLFFF",
         "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
       ]
     },
@@ -66,6 +67,42 @@
         "...............................",
         "...............................",
         "B...B...B...B...B....B....B...B"
+      ]
+    },
+    "gallery 1": {
+      "first": [
+        22,
+        1,
+        9
+      ],
+      "rows": [
+        "L"
+      ]
+    },
+    "temporary railings 0": {
+      "first": [
+        -8,
+        0,
+        9
+      ],
+      "rows": [
+        ".VVV.BBB.VVV.VVV.VVVV.VVVV.VVV",
+        "B.............................",
+        "B.............................",
+        ".VVV.VVV.BBB.VVV.BBBB.VVVV.VVV"
+      ]
+    },
+    "temporary railings 1": {
+      "first": [
+        -8,
+        1,
+        9
+      ],
+      "rows": [
+        "L...............L..............",
+        "...............................",
+        "...............................",
+        "L...............L.............L"
       ]
     },
     "plots -1": {
