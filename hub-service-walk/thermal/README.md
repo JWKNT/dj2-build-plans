@@ -158,7 +158,9 @@ Hang five Tyrian blocks under the canopy at level −2 on S8. Use blue at E11, E
 
 ### South row
 
-The **Alloy Smelter** at E10, level −6, S16 faces north into the aisle. Fit a Double-Layer Capacitor in the upgrade slot. One Steel Ingot and one Silicon produced one Electrical Steel Ingot in **6.2 seconds**, down from 17.1 seconds with a Basic Capacitor. The buffer increased from 100,000 to 300,000 RF. Wait for the machine to charge after changing capacitors.
+The **Alloy Smelter** at E10, level −6, S16 faces north into the aisle. The Octadic Capacitor holds 500,000 RF. A test with gold, redstone and glowstone produced Energetic Alloy in **3.54–3.69 seconds** from the last input click. Wait for the machine to charge after changing capacitors.
+
+Earlier tests used a different recipe. One Steel Ingot and one Silicon produced one Electrical Steel Ingot in 6.2 seconds with a Double-Layer Capacitor and 17.1 seconds with a Basic Capacitor.
 
 For the upgrade, let the original Simple Alloy Smelter finish and empty all four slots. Recover it with a pickaxe. Leave the overhead power connection in place. Craft the new machine using the pattern below. The recovered smelter may retain its charge and stay separate from the new one in your inventory.
 
@@ -180,7 +182,7 @@ Extend the overhead Basic Universal Cable through E14 along S16 at level −5. A
 | --- | --- | --- | --- |
 | E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
 | E13 | Metallurgic Infuser | Reserve for diamond. Two Speed Upgrades and four Energy Upgrades | Eight Refined Obsidian Dust |
-| E14 | SAG Mill | Double-Layer Capacitor, 300,000 FE capacity | Four blocks of diamond ore yielded 11 diamonds in 11.4 seconds |
+| E14 | SAG Mill | Octadic Capacitor, 500,000 FE capacity | Coal to Pulverized Coal in 1.10–1.25 seconds from the last input click |
 
 At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
 
@@ -190,11 +192,11 @@ The [Grains of Infinity station](infinity.md) below ladder B supplies the machin
 
 The E14 cable connects west to the one over the Infuser. The [upgrade pattern](#south-row) matches E10. The Osmium Compressor at MEK04 now has the same two speed and four energy upgrades as E13. In timed tests, E13 made four Enriched Alloy and MEK04 made four Refined Glowstone Ingots. Each batch took about 24 seconds. We used the last of the redstone in E13 and left the infusion tank empty for diamond.
 
-For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our earlier Basic Capacitor test yielded 32 diamonds and one pulverized coal from 12 ore in 91 seconds. The next four ore used the same grinding ball, taking it from 32% to 9.3% remaining. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
+For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our earlier Basic Capacitor test yielded 32 diamonds and one pulverized coal from 12 ore in 91 seconds. With a Double-Layer Capacitor, four more ore yielded 11 diamonds in 11.4 seconds. That batch used the same grinding ball, taking it from 32% to 9.3% remaining. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
 
 For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 
-Use the second **Alloy Smelter at E9** for parallel jobs. It faces north beside E10 and shares the overhead power line. Its Basic Capacitor holds 100,000 RF. One Steel Ingot and one Silicon yielded one Electrical Steel Ingot in 17.5 seconds. Put longer batches in E10 while it has the faster capacitor.
+Use the second **Alloy Smelter at E9** for parallel jobs. It faces north beside E10 and shares the overhead power line. The Double-Layer Capacitor recovered during the Octadic upgrade holds 300,000 RF. One Steel Ingot and one Silicon yielded one Electrical Steel Ingot in **6.25 seconds**, down from 17.51 seconds with the Basic Capacitor.
 
 Keep the **Pulverizer at E15** supplied from above with Basic Universal Cable. The north-facing chest at E16 sits on a west-facing hopper that feeds the Pulverizer. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 

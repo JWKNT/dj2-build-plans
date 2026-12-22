@@ -55,20 +55,30 @@ class ThermalRoom(unittest.TestCase):
             self.assertTrue(row[x]['installed'])
             self.assertEqual(row[x]['front'], 'north')
             self.assertEqual(row[x]['block'], f'enderio:block_{suffix}@0')
-            self.assertEqual(row[x]['capacitor'], 'enderio:item_basic_capacitor@1')
+            self.assertEqual(row[x]['capacitor'], 'enderio:item_basic_capacitor@2')
             self.assertTrue(row[x]['previousTrial']['role'].startswith('Simple '))
-            self.assertGreater(row[x]['reportedSeconds'], 0)
-        self.assertLess(row[10]['reportedSeconds'], row[10]['basicTrial']['reportedSeconds'])
-        self.assertEqual(row[14]['trialBall']['startingPermille'], row[14]['basicTrial']['trialBall']['remainingPermille'])
-        self.assertLess(row[14]['trialBall']['remainingPermille'], row[14]['trialBall']['startingPermille'])
+            trial = row[x]['doubleLayerTrial']
+            self.assertEqual(trial['capacitor'], 'enderio:item_basic_capacitor@1')
+            unit = 'energyRF' if x == 10 else 'energyFE'
+            self.assertGreater(row[x][unit], trial[unit])
+            start, end = row[x]['reportedSecondsRange']
+            self.assertGreater(start, 0)
+            self.assertLessEqual(start, end)
+        self.assertLess(row[10]['doubleLayerTrial']['reportedSeconds'], row[10]['basicTrial']['reportedSeconds'])
+        wear = row[14]['doubleLayerTrial']['trialBall']
+        self.assertEqual(wear['startingPermille'], row[14]['basicTrial']['trialBall']['remainingPermille'])
+        self.assertLess(wear['remainingPermille'], wear['startingPermille'])
         self.assertEqual(row[13]['upgrades'], dict(speed=2, energy=4))
         self.assertEqual(row[13]['infusion'], 'Diamond')
 
     def test_parallel_alloy(self):
         row = {s['at'][0]: s for s in self.plan['stations'] if s['at'][2] == 16}
         self.assertEqual(row[9]['block'], row[10]['block'])
-        self.assertEqual(row[9]['testedOutput'], row[10]['testedOutput'])
-        self.assertEqual(row[9]['capacitor'], 'enderio:item_basic_capacitor@0')
+        self.assertEqual(row[9]['testedOutput'], row[10]['doubleLayerTrial']['testedOutput'])
+        self.assertEqual(row[9]['capacitor'], 'enderio:item_basic_capacitor@1')
+        self.assertEqual(row[9]['basicTrial']['capacitor'], 'enderio:item_basic_capacitor@0')
+        self.assertGreater(row[9]['energyRF'], row[9]['basicTrial']['energyRF'])
+        self.assertLess(row[9]['reportedSeconds'], row[9]['basicTrial']['reportedSeconds'])
         self.assertEqual(row[15]['block'], 'thermalexpansion:machine@1')
         self.assertEqual(row[16]['front'], 'west')
         self.assertEqual(row[16]['chest']['at'], [16, -5, 16])

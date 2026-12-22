@@ -1332,11 +1332,16 @@
       "role": "Alloy Smelter",
       "block": "enderio:block_alloy_smelter@0",
       "installed": true,
-      "energyRF": 100000,
-      "capacitor": "enderio:item_basic_capacitor@0",
+      "energyRF": 300000,
+      "capacitor": "enderio:item_basic_capacitor@1",
       "testedInput": "1 Steel Ingot and 1 Silicon",
       "testedOutput": "1 Electrical Steel Ingot",
-      "reportedSeconds": 17.51
+      "reportedSeconds": 6.25,
+      "basicTrial": {
+        "capacitor": "enderio:item_basic_capacitor@0",
+        "energyRF": 100000,
+        "reportedSeconds": 17.51
+      }
     },
     {
       "at": [
@@ -1348,20 +1353,31 @@
       "role": "Alloy Smelter",
       "installed": true,
       "block": "enderio:block_alloy_smelter@0",
-      "energyRF": 300000,
       "previousTrial": {
         "role": "Simple Alloy Smelter",
         "energyRF": 2000,
         "testedOutput": "12 Dark Steel Ingots"
       },
-      "capacitor": "enderio:item_basic_capacitor@1",
       "basicTrial": {
         "energyRF": 100000,
         "reportedSeconds": 17.11
       },
-      "testedInput": "1 Steel Ingot and 1 Silicon",
-      "testedOutput": "1 Electrical Steel Ingot",
-      "reportedSeconds": 6.2
+      "doubleLayerTrial": {
+        "capacitor": "enderio:item_basic_capacitor@1",
+        "energyRF": 300000,
+        "testedInput": "1 Steel Ingot and 1 Silicon",
+        "testedOutput": "1 Electrical Steel Ingot",
+        "reportedSeconds": 6.2
+      },
+      "capacitor": "enderio:item_basic_capacitor@2",
+      "testedInput": "1 Gold Ingot, 1 Redstone, 1 Glowstone Dust",
+      "testedOutput": "Energetic Alloy",
+      "reportedSecondsRange": [
+        3.54,
+        3.69
+      ],
+      "timing": "Final input click to visible output",
+      "energyRF": 500000
     },
     {
       "at": [
@@ -1422,22 +1438,12 @@
       "role": "SAG Mill",
       "installed": true,
       "block": "enderio:block_sag_mill@0",
-      "energyFE": 300000,
       "grindingBallSlot": true,
-      "testedInput": "4 Diamond Ore",
-      "testedOutput": "11 diamonds",
-      "reportedSeconds": 11.4,
       "previousTrial": {
         "role": "Simple SAG Mill",
         "testedInput": "1 Diamond Ore",
         "testedOutput": "2 Diamonds",
         "reportedSeconds": 13
-      },
-      "capacitor": "enderio:item_basic_capacitor@1",
-      "trialBall": {
-        "item": "enderio:item_alloy_ball@7",
-        "startingPermille": 319,
-        "remainingPermille": 93
       },
       "slots": {
         "ore": 0,
@@ -1461,7 +1467,28 @@
           "remainingPermille": 319
         },
         "capacitor": "enderio:item_basic_capacitor@0"
-      }
+      },
+      "doubleLayerTrial": {
+        "capacitor": "enderio:item_basic_capacitor@1",
+        "energyFE": 300000,
+        "testedInput": "4 Diamond Ore",
+        "testedOutput": "11 diamonds",
+        "reportedSeconds": 11.4,
+        "trialBall": {
+          "item": "enderio:item_alloy_ball@7",
+          "startingPermille": 319,
+          "remainingPermille": 93
+        }
+      },
+      "capacitor": "enderio:item_basic_capacitor@2",
+      "testedInput": "1 Coal",
+      "testedOutput": "Pulverized Coal",
+      "reportedSecondsRange": [
+        1.1,
+        1.25
+      ],
+      "timing": "Final input click to visible output",
+      "energyFE": 500000
     },
     {
       "at": [
