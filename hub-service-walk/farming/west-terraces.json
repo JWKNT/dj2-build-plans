@@ -36,7 +36,7 @@
     "G": "undergroundbiomes:igneous_stone@1",
     "F": "divinerpg:frozen_stone@0",
     "L": "chisel:glowstone1@15",
-    "C": "Caelic Soil",
+    "C": "roots:elemental_soil_air@0",
     "T": "minecraft:dirt@0",
     "B": "chisel:cobblestone@7",
     "S": "enderio:block_farm_station@0",
@@ -145,12 +145,12 @@
         ".................",
         ".................",
         "LGGGLGGGLGGGLGGGL",
-        "GTTTTTTTTTTTTTTTG",
-        "GTTTTTTTTTTTTTTTG",
-        "GTTTTTTTTTTTTTTTG",
-        "LTTTLTTTTTTTLTTTL",
-        "GTTTTTTTTTTTTTTTG",
-        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTGGTTTTTTG",
+        "GTTTTTTTGGTTTTTTG",
+        "GTTTTTTTGGTTTTTTG",
+        "LTTTLTTTGGTTLTTTL",
+        "GTTTTTTTGGTTTTTTG",
+        "GTTTTTTTGGTTTTTTG",
         "GTTTTTTTLTTTTTTTG",
         "LTTTTTTLGLTTTTTTL",
         "GTTTTTTTLTTTTTTTG",
@@ -243,6 +243,77 @@
         "FFF"
       ]
     }
+  },
+  "service": {
+    "timber_drawer": {
+      "at": [
+        0,
+        0,
+        31
+      ],
+      "front": "north",
+      "input": "south",
+      "slots": [
+        "birch log",
+        "birch sapling"
+      ]
+    },
+    "sprinkler_supports": [
+      [
+        -4,
+        0,
+        -4
+      ],
+      [
+        -4,
+        0,
+        4
+      ],
+      [
+        4,
+        0,
+        -4
+      ],
+      [
+        4,
+        0,
+        4
+      ]
+    ],
+    "support_block": "L",
+    "insulated_mv_route": [
+      [
+        36,
+        2,
+        4
+      ],
+      [
+        23,
+        3,
+        5
+      ],
+      [
+        8,
+        2,
+        9
+      ],
+      [
+        0,
+        2,
+        9
+      ],
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    "verified_span_indices": [
+      [
+        1,
+        2
+      ]
+    ]
   },
   "remove_guards_for_access": [
     [
