@@ -108,7 +108,34 @@
     "tier": "Hardened",
     "augment": "thermalexpansion:augment@128",
     "ratedRFPerTick": 60,
-    "chargedRF": 60000
+    "chargedRF": 60000,
+    "coilTrial": {
+      "startIngots": 168,
+      "observedIngots": 191,
+      "observedRaw": 16,
+      "drawerSamples": [
+        {
+          "seconds": 0,
+          "ore": 19
+        },
+        {
+          "seconds": 0.87,
+          "ore": 18
+        },
+        {
+          "seconds": 7.42,
+          "ore": 17
+        },
+        {
+          "seconds": 14.82,
+          "ore": 16
+        }
+      ],
+      "extractionGapsTicks": [
+        131,
+        148
+      ]
+    }
   },
   "basic": {
     "servoDelay": 60,
