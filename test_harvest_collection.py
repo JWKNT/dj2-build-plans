@@ -86,3 +86,15 @@ class HarvestCollection(TestCase):
         used = sum(data["before"]) + data["added"] - sum(data["after"])
         expected = data["sampleSeconds"] * 20 / data["configuredTicksPerItem"]
         self.assertAlmostEqual(used, expected, delta=1.5)
+
+    def test_fermenter_feed(self):
+        feed = self.plan["fruitFeed"]
+        x, y, z = feed["at"]
+        self.assertEqual(feed["source"], [x, y, z-1])
+        self.assertEqual(feed["join"], [x, y, z+1])
+        self.assertEqual(self.plan["isolate"]["duct"], [x-1, y+1, z+1])
+        self.assertEqual(feed["servo"]["face"], "north")
+        self.assertEqual(feed["servo"]["allow"], ["mysticalworld:aubergine@0"])
+        self.assertEqual(feed["servo"]["batch"], 8)
+        self.assertEqual(feed["servo"]["redstone"], "ignored")
+        self.assertEqual(feed["destination"], "Fermenter")

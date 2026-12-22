@@ -2,7 +2,7 @@
 
 [Block positions and settings](collector.json) · East return verified
 
-**Keep the south arm of the export duct disconnected.** At the drawer controller the servo pulls items out. A hopper connected to that duct received 960 Dewgonia and 64 seeds from storage. The south arm is now disconnected. The sorter remains connected below.
+**Keep the upper export duct at (8, −4, 2) disconnected on its south face.** At the drawer controller the servo pulls items out. A hopper connected to that duct received 960 Dewgonia and 64 seeds from storage. The south arm is now disconnected. The sorter remains connected below.
 
 ## Return to storage
 
@@ -18,6 +18,14 @@ South 0      C   D
 ```
 
 Preserve the controller **C**, drawer **D** and the two export ducts **|**. Mount the Absorption Hopper **H** under sandstone. Place two pieces of Framed Trim **T** from the back of the drawer to a Controller Access Point **A**. Direct items east into the access point. The first test emptied all 16 hopper slots. The Dewgonia drawer rose from 1,169 to its capacity of 2,048. Seeds rose from 2,023 to 2,048. Both drawers void overflow. The aubergine drawer rose from 49 to 101 during the same interval.
+
+## Dedicated fruit feed
+
+One level lower, the new clear Itemduct at **(9, −5, 1)** supplies the Fermenter. Put a Basic Servo on its north face against the fruit drawer. Allow only aubergines, pull eight per batch and set the servo to ignore redstone. Join the south face to the existing fruit duct at (9, −5, 2). Keep the upper collector isolated as shown above.
+
+The shared route delivered seeds first. During a four-minute generator run, the Fermenter used 245 fruit before refilling. The separate servo gives the Fermenter its own extraction point. The Squeezer keeps its seed supply.
+
+With the generator idle, the Fermenter held 512 fruit. Over 41 seconds the bank gained 15 fruit and seven seeds. Check both deliveries during the next burn before relying on sustained operation.
 
 ## Pickup test
 

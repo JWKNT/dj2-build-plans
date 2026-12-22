@@ -164,5 +164,46 @@
     "Dewgonia",
     "Aubergine",
     "Infernal Bulb"
-  ]
+  ],
+  "fruitFeed": {
+    "at": [
+      9,
+      -5,
+      1
+    ],
+    "id": "thermaldynamics:duct_32@0",
+    "source": [
+      9,
+      -5,
+      0
+    ],
+    "servo": {
+      "face": "north",
+      "id": "thermaldynamics:servo@0",
+      "allow": [
+        "mysticalworld:aubergine@0"
+      ],
+      "batch": 8,
+      "redstone": "ignored"
+    },
+    "join": [
+      9,
+      -5,
+      2
+    ],
+    "destination": "Fermenter",
+    "observedIdle": {
+      "seconds": 41,
+      "fruit": [
+        5722,
+        5737
+      ],
+      "seeds": [
+        3563,
+        3570
+      ],
+      "fermenter": 512
+    },
+    "burnTest": "Pending simultaneous seed and fruit extraction"
+  }
 }
