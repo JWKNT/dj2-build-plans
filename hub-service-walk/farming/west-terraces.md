@@ -1,6 +1,6 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · Station approaches and first power span, revision 6
+[Block layers and material keys](west-terraces.json) · Shared power branch and Caelic trial, revision 7
 
 The origin is the planned aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
@@ -28,7 +28,13 @@ Each Octadic bed fits within a single chunk. Build the granite perimeter first a
 
 ### Power
 
-The service list in the block plan follows the intended insulated MV run from the existing field to the new north station. The span from the hanging balcony relay to the relay above the gallery lamp is installed and verified. It runs 15.56 blocks out of the 16 allowed. Keep the middle of the bed clear above the lamp cross for the last connection. The remaining spans are planned.
+Three insulated MV spans are installed. The field relay still has both of its earlier links. From there the new line reaches the hanging balcony relay, then the first gallery lamp and the branch lamp at east 0, south 9. The longest span measures 15.56 blocks against a limit of 16. The last nine blocks to the north station await its installation.
+
+The timber route in the plan branches from the same post. Run the wire west of the workshop walk to a relay under the north edge of the timber plot, then to the connector under the center. Check wire clearance before closing the floor. Replace the removable granite under the station with Basic Universal Cable.
+
+### Caelic trial
+
+Four Caelic blocks are in place, two on either side of the approach. Both near the center measured 13 at crop height, and the other two measured 12. Leave the middle lane open for now. The first block came from the main field. Resetting one Aqueous block yielded one Elemental block, which converted to Caelic in roughly three seconds on the uncovered gallery.
 
 ### Timber access
 
