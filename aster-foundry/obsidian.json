@@ -1,5 +1,5 @@
 {
-  "status": "Planned. Keep the blue panels until both machines and their cables are ready.",
+  "status": "Magma Crucible and its cable installed. Igneous Extruder and water supply planned.",
   "anchor": "Center floor under the main ME controller",
   "axes": [
     "east",
@@ -18,7 +18,8 @@
       "connect": [
         "up",
         "down"
-      ]
+      ],
+      "installed": true
     },
     {
       "position": [
@@ -39,7 +40,18 @@
       "fluid": {
         "east": "lava out"
       },
-      "recipe": "minecraft:netherrack@0"
+      "recipe": "minecraft:netherrack@0",
+      "installed": true,
+      "chargedRF": 40000,
+      "autoOutput": true,
+      "sides": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
     },
     {
       "position": [
@@ -52,7 +64,8 @@
       "connect": [
         "up",
         "down"
-      ]
+      ],
+      "installed": false
     },
     {
       "position": [
@@ -74,7 +87,8 @@
         "west": "lava in",
         "south": "water in"
       },
-      "recipe": "minecraft:obsidian@0"
+      "recipe": "minecraft:obsidian@0",
+      "installed": false
     },
     {
       "position": [
@@ -88,7 +102,8 @@
         "face": "up",
         "redstone": "ignored",
         "mode": "extract water"
-      }
+      },
+      "installed": false
     },
     {
       "position": [
@@ -97,7 +112,8 @@
         7
       ],
       "item": "roots:unending_bowl@0",
-      "replace": "minecraft:air@0"
+      "replace": "minecraft:air@0",
+      "installed": false
     }
   ],
   "keepClear": [

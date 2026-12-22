@@ -1099,6 +1099,16 @@
       "count": 24,
       "ingotsReturnedToME": 48,
       "approxSeconds": 34
+    },
+    "balancedSteel": {
+      "iron": 8,
+      "cycles": 8,
+      "ticksPerStage": 63,
+      "elapsedSeconds": 33.03,
+      "timing": "Manual hopper load to idle after the eighth firing. Carbon preloaded. Excludes the ME return."
     }
-  }
+  },
+  "overlays": [
+    "obsidian.json"
+  ]
 }

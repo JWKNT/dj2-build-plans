@@ -134,7 +134,7 @@ At E33, use the smelting recipe. Feed it from the west, power it from below and 
 
 Two batches of eight iron ore returned 32 ingots to ME. The timed batch took 15–18 seconds. The previous single smelter took about 22 seconds with the same upgrades and 57 seconds before the upgrades.
 
-All three steel stages now take **63 ticks per operation**. The final smelter used to take 112 ticks. Each machine showed a full charge after the change.
+All three steel stages now take **63 ticks per operation**. The final smelter used to take 112 ticks. Each machine showed a full charge after the change. With carbon already loaded, eight iron took **33 seconds** from loading the hopper to the end of the eighth smelting cycle. This excludes the return to ME.
 
 Before balancing the line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
 
@@ -161,9 +161,9 @@ Return the four frames to ME. Check the count before committing to a machine ord
 
 ## Obsidian pair
 
-**Planned** · [Six block changes and service clearances](obsidian.json)
+**Crucible powered** · [Six block changes and service clearances](obsidian.json)
 
-Use the two blue panels at the east end of the steel bank. The existing underground power line passes directly below both. Keep the aisle at south 8 open and preserve the carbon servo at east 36.
+Apply this overlay after the original shell and trim. The Magma Crucible has replaced the first blue panel at E37. Its buffer charged to 40,000 RF. Automatic output is enabled on the east face only. Keep the panel at E38 until the Extruder is ready. The existing underground power line passes directly below both. Keep the aisle at south 8 open and preserve the carbon servo at east 36.
 
 | Position | Machine | Connection |
 | --- | --- | --- |
@@ -179,7 +179,7 @@ Select **Obsidian** before admitting either fluid. Test with one Netherrack and 
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)
 
-Face the ingot emblem from the main road. The **carbon crate at 36** sits immediately left of the **iron hopper at 35**. The **steel drawer at 31** is on the far right. Read the matching signs above those three positions. The two blue Tyrian panels at 37 and 38 cover future machine bays. Keep the space behind them open for servo access.
+Face the ingot emblem from the main road. The **carbon crate at 36** sits immediately left of the **iron hopper at 35**. The **steel drawer at 31** is on the far right. Read the matching signs above those three positions. Apply the [obsidian pair](#obsidian-pair) over the original blue panels at 37 and 38. Keep the carbon servo accessible from the back.
 
 ### Run a batch
 
