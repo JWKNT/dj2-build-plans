@@ -1,0 +1,190 @@
+{
+  "origin": "planned aubergine station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "area_bounds_inclusive_xzXZ": {
+    "Caelic": [
+      -7,
+      -7,
+      7,
+      7
+    ],
+    "Timber": [
+      -7,
+      25,
+      7,
+      39
+    ],
+    "Plastic": [
+      -7,
+      14,
+      7,
+      22
+    ],
+    "Ranch": [
+      10,
+      25,
+      22,
+      39
+    ]
+  },
+  "palette": {
+    "G": "undergroundbiomes:igneous_stone@1",
+    "F": "divinerpg:frozen_stone@0",
+    "L": "chisel:glowstone1@15",
+    "C": "Caelic Soil",
+    "T": "minecraft:dirt@0",
+    "B": "chisel:cobblestone@7",
+    "S": "enderio:block_farm_station@0",
+    "W": "openblocks:sprinkler@0"
+  },
+  "layers": {
+    "gallery -1": {
+      "first": [
+        -8,
+        -1,
+        9
+      ],
+      "rows": [
+        "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+        "FFFLFFFFLFFFFLFFFFLFFFFLFFFFLFF",
+        "FFLFFFFLFFFFLFFFFLFFFFLFFFFLFFF",
+        "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
+      ]
+    },
+    "gallery 0": {
+      "first": [
+        -8,
+        0,
+        9
+      ],
+      "rows": [
+        "B...B...B...B...B....B....B...B",
+        "...............................",
+        "...............................",
+        "B...B...B...B...B....B....B...B"
+      ]
+    },
+    "plots -1": {
+      "first": [
+        -8,
+        -1,
+        -8
+      ],
+      "rows": [
+        "LGGGLGGGLGGGLGGGL",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "LCCCLCCCCCCCLCCCL",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCFCCCCCCCG",
+        "LCCCCCCFGFCCCCCCL",
+        "GCCCCCCCFCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "LCCCLCCCCCCCLCCCL",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "GCCCCCCCCCCCCCCCG",
+        "LGGGLGGGLGGGLGGGL",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        ".................",
+        "LGGGLGGGLGGGLGGGL",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "LTTTLTTTTTTTLTTTL",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTFTTTTTTTG",
+        "LTTTTTTFGFTTTTTTL",
+        "GTTTTTTTFTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "LTTTLTTTTTTTLTTTL",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "GTTTTTTTTTTTTTTTG",
+        "LGGGLGGGLGGGLGGGL"
+      ]
+    },
+    "plots 0": {
+      "first": [
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        "S",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "S"
+      ]
+    },
+    "plots 1": {
+      "first": [
+        -4,
+        1,
+        -4
+      ],
+      "rows": [
+        "W.......W",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        ".........",
+        "W.......W"
+      ]
+    }
+  }
+}
