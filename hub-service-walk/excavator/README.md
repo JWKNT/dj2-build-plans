@@ -37,11 +37,11 @@ The wheel center is **0, 0, 0**. East is right. Every row starts three blocks we
 1. Remove all 12 temporary supports. With the MV lead disconnected, hit the east face of the Heavy Engineering Block at **4, 0, 0** with the Engineer’s Hammer. The 29 wheel blocks and 39 drive blocks must form together.
 2. Keep the manual lever on. Restore the east-facing oak drawer at **5, 0, 0** above its post. Verify the storage upgrade and space for iron, nickel and tin. Keep the fourth slot spare and retain all ore.
 3. Install the MV connector on the north face at **3, −1, −2**. Connect it to the last relay in the table below. Confirm the drive remains still.
-4. Step up one block at **4, −3, 5** to reach the south panel. Check that the generator has recharged the bank, the fuel supply is sound and nobody is near the wheel. The upper timer torch should be lit and the lower cutoff torch dark. Release the lever. The wheel should wait for the button.
+4. Take the center stair and face north on the light at **4, −3, 5** to reach the south panel. Check that the generator has recharged the bank, the fuel supply is sound and nobody is near the wheel. The upper timer torch should be lit and the lower cutoff torch dark. Release the lever. The wheel should wait for the button.
 5. Press the stone button once. A cycle lasts 840 ticks, normally 42 seconds, and draws up to 860,160 FE at the motor. Power the lever immediately if the cutoff torch lights, output stalls or items spill. A brief loss of the charge signal can clear before the timer resets.
-6. Once the timer torch relights, confirm the wheel is stopped and engage the lever. Check all four compartments, the deck and the power trend. Remove the step when leaving.
+6. Once the timer torch relights, confirm the wheel is stopped and engage the lever. Check all four compartments, the deck and the power trend. Leave the stairs and landing in place.
 
-The 108 million FE bank stopped charging automatically at about 100.30 million FE, when its comparator reached 14. The restart was observed, but the lower switching point of 84.86 million FE is an estimate. Check the actual reserve and trend before and after each batch.
+The 108 million FE bank stopped charging automatically at about 100.30 million FE, when its comparator reached 14. The lowest reading during a live restart was 84,868,674 FE. Within two seconds the bank was back to 84,984,046 FE. The precise switching point lies between samples. Check the actual reserve and trend before and after each batch.
 
 The lower torch sits west of the signal post. The white receiver shares the coal signal via a second mast. The orange output atop the mast relays the wire network without powering its base on the white channel. Both new wire spans clear the coal and iron wheel positions.
 
@@ -50,6 +50,14 @@ With the motor disconnected and the charge signal absent, the stop stayed at 15 
 ## Return from Oilgravel
 
 We recovered all 68 blocks and formed the machine with one hammer strike. The first timed run delivered **7 iron ore, 4 nickel ore and 3 tin ore** to separate drawer slots. The fourth slot stayed empty. After 44.42 seconds including button handling, all 68 parts were idle. All 11 floor blocks matched the preflight survey and there were no loose items. The manual stop is back on.
+
+### Interrupted runs
+
+In a live test, the motor stopped about 15 seconds into the cycle while the timer was still counting. The drawer had received three iron, one nickel and two tin ore. We engaged the lever, waited for the latch to reset and verified that all 68 parts were idle. If this happens, leave the lever engaged through recharge. A normal 42-second run can cost about a million FE including other loads, so aim for 87 million FE or more before a full run.
+
+### Console landing
+
+At height **−3**, build three blocks wide from **3 to 5 east**. Lay Black Granite four and five blocks south of the wheel center. Replace the middle block of the second row with Neon Glowstone. Along the south edge, six blocks from center, place three lower Black Granite stairs facing north. Keep the approach clear. The center light marks the spot that puts both controls within reach.
 
 ## Iron drawer connection
 
@@ -136,7 +144,7 @@ The [console](north.json) sits east of the north drive. Keep the inhibit lever *
 
 Each column runs from south −5 to −3. Mount both gates on the floor, facing west, rotation 3 and shape 0. The button sits directly on the southern plinth. A wall button on an extra solid block here can hold the latch high after release. The latch drives the torch support to its west. At rest it inhibits the timer to the north. While the wheel runs the timer counts to 840 ticks, then resets the latch.
 
-Two dry runs and a live trial used 240 ticks. A second live trial confirmed automatic shutoff at the normal setting of 840 ticks. The two live trials together produced **22 coal ore and 2 diamond ore**. Both ended with all 68 parts idle. The normal batch can use up to 860,160 RF at the machine, before wire losses or other loads. This circuit has no cube sensor.
+Two dry runs and a live trial used 240 ticks. A second live trial confirmed automatic shutoff at the normal setting of 840 ticks. The two live trials together produced **22 coal ore and 2 diamond ore**. Both ended with all 68 parts idle. The normal batch can use up to 860,160 RF at the machine, before wire losses or other loads. The timer alone has no cube sensor. The [separate charge relay](charge-relay.md) provides the power cutoff.
 
 ## Relay access
 

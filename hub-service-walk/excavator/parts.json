@@ -1024,5 +1024,73 @@
       ]
     ],
     "channelCount": 1
+  },
+  "landing": {
+    "rows": [
+      [
+        3,
+        -3,
+        4,
+        "stone"
+      ],
+      [
+        4,
+        -3,
+        4,
+        "stone"
+      ],
+      [
+        5,
+        -3,
+        4,
+        "stone"
+      ],
+      [
+        3,
+        -3,
+        5,
+        "stone"
+      ],
+      [
+        4,
+        -3,
+        5,
+        "neon"
+      ],
+      [
+        5,
+        -3,
+        5,
+        "stone"
+      ],
+      [
+        3,
+        -3,
+        6,
+        "stairs"
+      ],
+      [
+        4,
+        -3,
+        6,
+        "stairs"
+      ],
+      [
+        5,
+        -3,
+        6,
+        "stairs"
+      ]
+    ],
+    "stone": "undergroundbiomes:igneous_stone@1",
+    "stairs": "undergroundbiomes:igneous_stone_stairs@1",
+    "facing": "north",
+    "half": "bottom",
+    "neon": "chisel:glowstone1@15",
+    "standingPosition": [
+      4,
+      -2,
+      5
+    ]
   }
 }
