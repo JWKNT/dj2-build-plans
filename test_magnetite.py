@@ -101,3 +101,15 @@ class Magnetite(unittest.TestCase):
         fixed=d['machine']+d['cutoff']+d['console']['blocks']
         self.assertFalse(set(blocks)&{tuple(p[:3])for p in fixed})
         self.assertEqual(d['commissioning']['driveParts'] + d['commissioning']['wheelParts'],68)
+
+    def test_timed_output(self):
+        info = self.site['commissioning']
+        self.assertTrue(info['motorConnected'] and info['driveMoved'] and info['busActive'])
+        run = info['firstRun']
+        self.assertTrue(run['stopped'] and info['restartTest']['manualStopHeld'])
+        self.assertEqual(run['floorChecked'],len(self.site['footprint']))
+        self.assertGreaterEqual(run['startBankSignal'],12)
+        self.assertGreaterEqual(run['secondsIncludingButton'],info['timerTicks']/20)
+        self.assertEqual(run['slotsAfter'][2:],[0,0])
+        for i in (0,1):
+            self.assertGreater(run['slotsAfter'][i],run['slotsBefore'][i])

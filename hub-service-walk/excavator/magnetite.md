@@ -6,13 +6,19 @@ Use the Magnetite chunk one west and two south of Oilgravel. From its northwest 
 
 ![Magnetite operator plan and labeled connections](magnetite.svg)
 
-## Current handoff
+## Operating notes
 
-The motor is connected. Keep the manual stop engaged until the bank has enough charge. All 39 drive parts and 29 wheel parts are in place. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The final span uses the motor connector and insulated wire recovered from the iron bay.
+The motor is connected and tested. Keep the manual stop engaged between batches. Wait for a settled charge signal of 12 or above and check that the drawer has space. All 39 drive parts and 29 wheel parts are in place. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The final span uses the motor connector and insulated wire recovered from the iron bay.
 
 The north-facing spruce drawer holds one sample of each ore. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
 
 The main terminal now sees both samples. Iron ore rose from 15 to 16 and gold ore from 3 to 4. Bitumen, hemp and birch remained available.
+
+## Live tests
+
+The first powered cycle stopped after **43.56 seconds** including the button action. All 68 parts were idle, the 85 original deck blocks matched the preflight scan and there were no loose items. The bank signal read 12 before and after. The drawer went from one iron and one gold to seven iron and three gold. The smelter can withdraw iron during a run, so those changes measure only what remained in the drawer.
+
+During diesel restart, the receiver signal dropped from 15 to 0 and returned to 15. The cutoff torch lit and then went dark. The manual stop held the motor input at 15 throughout. Leave the lever engaged during recharge.
 
 ## Works split
 

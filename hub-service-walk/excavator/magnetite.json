@@ -1,5 +1,5 @@
 {
-  "status": "Magnetite drive installed and connected. Manual stop engaged. Awaiting the first powered cycle.",
+  "status": "Magnetite drive in service. Use the permanent landing and run one timed batch at a time.",
   "axes": [
     "east",
     "up",
@@ -1504,7 +1504,35 @@
     "originalDrawerRetained": true,
     "reusedLead": true,
     "driveParts": 39,
-    "wheelParts": 29
+    "wheelParts": 29,
+    "firstRun": {
+      "secondsIncludingButton": 43.56,
+      "startBankSignal": 12,
+      "endBankSignal": 12,
+      "slotsBefore": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "slotsAfter": [
+        7,
+        3,
+        0,
+        0
+      ],
+      "stopped": true,
+      "floorChecked": 85
+    },
+    "restartTest": {
+      "received": [
+        15,
+        0,
+        15
+      ],
+      "cutoffLit": true,
+      "manualStopHeld": true
+    }
   },
   "landing": {
     "approach": [
