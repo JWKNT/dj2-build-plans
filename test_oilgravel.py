@@ -26,3 +26,26 @@ class Oilgravel(TestCase):
             source, dest = oil[name]
             self.assertEqual(dest, oil['ports'][port])
             self.assertLess(math.dist(source, dest), 16)
+
+    def test_core_survey(self):
+        from xml.etree import ElementTree
+        folder = Path(__file__).parent / 'hub-service-walk/excavator'
+        data = json.loads((folder / 'cores.json').read_text())
+        by_cell = {tuple(r['position']): r for r in data['records']}
+        self.assertEqual(len(by_cell), len(data['records']))
+        unknown = set(map(tuple, data['unmapped']))
+        self.assertFalse(unknown.intersection(by_cell))
+        self.assertEqual(unknown.union(by_cell), {(i, j) for i in range(-2, 3) for j in range(-2, 3)})
+        self.assertEqual(by_cell[0, 0]['name'], 'Oilgravel')
+        self.assertEqual(by_cell[0, 1]['name'], 'Iron')
+        self.assertEqual(by_cell[2, 2]['mix']['oreRedstone'], .65)
+        for (x, z), core in by_cell.items():
+            self.assertAlmostEqual(sum(core['mix'].values()), 1, delta=.011)
+            self.assertGreater(core['atSampling'], 0)
+            if 'chestIndex' in core:
+                self.assertEqual(core['chestIndex'], x + 1 + 9 * (z + 1))
+        image = ElementTree.parse(folder / 'core-survey.svg')
+        labels = [t.text for t in image.iter('{http://www.w3.org/2000/svg}text')]
+        self.assertEqual(labels.count('Unsurveyed'), len(unknown))
+        for record in by_cell.values():
+            self.assertIn(record['name'], labels)

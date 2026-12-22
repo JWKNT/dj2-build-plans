@@ -130,6 +130,162 @@
         "sand": 0.2,
         "gravel": 0.2
       }
+    },
+    {
+      "position": [
+        0,
+        -2
+      ],
+      "name": "Divine",
+      "atSampling": 38400,
+      "mix": {
+        "oreRupee": 0.33,
+        "oreRealmite": 0.33,
+        "oreArlemite": 0.33
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        1,
+        -2
+      ],
+      "name": "Lapis",
+      "atSampling": 38400,
+      "mix": {
+        "oreLapis": 0.65,
+        "oreIron": 0.3,
+        "dustSulfur": 0.05
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        2,
+        -2
+      ],
+      "name": "Galena",
+      "atSampling": 38400,
+      "mix": {
+        "oreLead": 0.5,
+        "oreSilver": 0.5
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        2,
+        -1
+      ],
+      "name": "Osmium",
+      "atSampling": 38400,
+      "mix": {
+        "oreOsmium": 0.8,
+        "oreIron": 0.2
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        2,
+        1
+      ],
+      "name": "Aluminum",
+      "atSampling": 38400,
+      "mix": {
+        "oreAluminum": 0.7,
+        "oreTin": 0.3
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        1,
+        2
+      ],
+      "name": "Copper",
+      "atSampling": 38400,
+      "mix": {
+        "oreCopper": 0.7,
+        "oreGold": 0.25,
+        "oreNickel": 0.05
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        0,
+        2
+      ],
+      "name": "Garnet",
+      "atSampling": 38400,
+      "mix": {
+        "oreGarnet": 0.5,
+        "oreRedstone": 0.25,
+        "oreAmethyst": 0.25
+      },
+      "source": "Field report from the drill operator"
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "name": "Cinnabar",
+      "atSampling": 38400,
+      "mix": {
+        "oreRedstone": 0.65,
+        "oreCinnabar": 0.2,
+        "oreClathrateRedstone": 0.15
+      },
+      "source": "Field report from the drill operator"
     }
-  ]
+  ],
+  "unmapped": [
+    [
+      -2,
+      -2
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      -2,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -2,
+      1
+    ],
+    [
+      -2,
+      2
+    ],
+    [
+      -1,
+      2
+    ]
+  ],
+  "prospecting": {
+    "Certus Quartz": {
+      "oreCertusQuartz": 0.6,
+      "oreChargedCertusQuartz": 0.1,
+      "oreQuartzBlack": 0.3
+    },
+    "Quartzite": {
+      "oreOverworldQuartz": 0.5,
+      "oreCertusQuartz": 0.35,
+      "oreChargedCertusQuartz": 0.05,
+      "oreQuartzBlack": 0.1
+    }
+  }
 }

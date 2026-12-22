@@ -49,6 +49,17 @@ Use the white mining lift block as the origin for both views. The cable falls 60
 
 When moving the wheel, leave the Pulverizer, drawer and cable connected. Empty the chest and duct before removing the chest. Check that the drawer still appears in ME afterward.
 
+## Core survey
+
+![Seventeen sampled deposits around Oilgravel, including the Iron and Cinnabar sites](core-survey.svg)
+
+Use chunk offsets from Oilgravel. North is up. The inner nine records have chest slots. Eight additional field reports extend the survey to the east, north and south. The [core index](cores.json) lists all outputs and the amount remaining when each sample was taken. The three Divine ores have equal weights.
+
+* For iron, keep the current wheel one chunk south. Its other products are nickel and tin.
+* For coal and diamonds, use the existing site one chunk east. Leave the iron controls and drawer in place when moving.
+* For redstone, the Cinnabar deposit two chunks east and two south has a 65% redstone ore share. Allow separate slots for Cinnabar Ore and the redstone clathrate (`oreClathrateRedstone`). Survey the deck and power route before moving equipment.
+* For Certus, try the unsurveyed chunk two east between Osmium and Aluminum first if there is a safe approach. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
+
 ## Reading the archive
 
 Stand facing north with the core chest open. The first three columns of its top three rows are a map. Each step is one chunk. Oilgravel is in the middle. Slot 18 is the southwest Coralium sample, confirmed by the drill operator. The 38,400 ore estimates were recorded when the samples were taken. Later excavation has already drawn down the iron and coal deposits.
