@@ -25,7 +25,9 @@ One level lower, the new clear Itemduct at **(9, −5, 1)** supplies the Ferment
 
 The shared route delivered seeds first. During a four-minute generator run, the Fermenter used 245 fruit before refilling. The separate servo gives the Fermenter its own extraction point. The Squeezer keeps its seed supply.
 
-With the generator idle, the Fermenter held 512 fruit. Over 41 seconds the bank gained 15 fruit and seven seeds. Check both deliveries during the next burn before relying on sustained operation.
+With the generator idle, the Fermenter held 512 fruit. Over 41 seconds the bank gained 15 fruit and seven seeds. During a four-minute burn with the Basic Servo, the Fermenter fell from 512 fruit to 450 in the first minute, then held between 444 and 453. The Squeezer received seeds during the same burn. Two minutes after shutdown both machines held 512 items.
+
+The Basic Servo delivered about 64 fruit per minute against demand of about 60. For sustained loads, watch the second minute. A falling count after the first minute warrants checking the drawer stock, the servo filter and the south duct connection.
 
 ## Pickup test
 

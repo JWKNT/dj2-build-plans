@@ -204,6 +204,23 @@
       ],
       "fermenter": 512
     },
-    "burnTest": "Pending simultaneous seed and fruit extraction"
+    "burnTest": {
+      "servo": "thermaldynamics:servo@0",
+      "minutes": 4,
+      "initialFruit": 512,
+      "afterMinute": 450,
+      "steadyFruit": [
+        444,
+        453
+      ],
+      "previousFinalFruit": 267,
+      "seedRefilledDuringBurn": true,
+      "afterTwoMinutesIdle": {
+        "fruit": 512,
+        "seeds": 512
+      },
+      "estimatedFruitDeliveredPerMinute": 64,
+      "estimatedFruitConsumedPerMinute": 60
+    }
   }
 }
