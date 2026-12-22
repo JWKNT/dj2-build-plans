@@ -7,6 +7,24 @@ DIR = Path(__file__).resolve().parent / 'aster-foundry'
 
 
 class OreReturn(unittest.TestCase):
+    def test_servo_samples(self):
+        bank = json.loads((DIR / 'equipment.json').read_text())['installed']
+        unit, = (m for m in bank if m['position'] == [31, 1, -7])
+        servo = unit['servo']
+        recipes = json.loads((DIR / 'ore-recipes.json').read_text())['allow']
+        self.assertEqual(servo['item'], 'thermaldynamics:servo@4')
+        self.assertTrue(servo['matchMetadata'])
+        self.assertEqual(len(servo['allow']), 15)
+        self.assertEqual(set(servo['allow']), {r['item'] for r in recipes})
+        self.assertTrue(set(servo['allow']).isdisjoint(servo['rejected']))
+        self.assertIn('draconicevolution:draconium_ore@2', servo['rejected'])
+        self.assertIn('draconicevolution:draconium_ore@1', servo['allow'])
+        trial = servo['trial']
+        self.assertIn(trial['held'], servo['rejected'])
+        recipe, = (r for r in recipes if r['item'] == trial['ore'])
+        self.assertEqual(trial['meCopperAfter'] - trial['meCopperBefore'],
+                         recipe['enrichment']['yield_per_input'] * recipe['smelting']['yield_per_input'])
+
     def test_pulverizer(self):
         equipment = json.loads((DIR / 'equipment.json').read_text())['installed']
         routing = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']['machines']

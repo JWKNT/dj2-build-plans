@@ -108,7 +108,7 @@ The mill leaves dust. Allow time for the separate smelting step.
 
 ### Other ores
 
-**Sort by hand at the intake.** The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
+**Put mixed ores in ORE IN.** The Resonant Servo feeds only the entries below. Check the crate for leftovers after a delivery. The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
 
 | Source | Accepted ores |
 | --- | --- |
@@ -118,13 +118,13 @@ The mill leaves dust. Allow time for the separate smelting step.
 
 Keep nether quartz out unless you want quartz glass. Redstone, lapis, emerald, bloodgem and cincinnasite lack a second step. Cobalt, ardite and cinnabar lack the first step. Check any new ore against both recipes before including it.
 
-A basic servo holds three filter entries. The five tiers hold 3, 6, 9, 12 and 15 respectively. Match metadata on Thermal ores. For six entries, make a Hardened Servo with three pressed Invar plates, one red alloy ingot and two glass. Arrange the top row as plate, alloy, plate and the bottom row as glass, plate, glass.
+The Resonant Servo sits on the south face of the rear duct at E31. Set redstone control to Ignore. Select the allowlist and keep metadata matching on. Use all 15 entries from the [installed filter](equipment.json). Nether Draconium and Ender Draconium share an item ID and require different handling.
 
-The rear servo at 31 extracts on its south face and ignores redstone. The duct at 32 connects to the Enriching Factory. Verify the filter, transfer settings and final destination with one approved ore before feeding a mixed batch. The [power map](routing-study.json) and shell include the new cable route. Leave the supports beneath the north bank untouched.
+To replace the servo, use the Arc Furnace for four Enderium Base from one platinum, three lead and four Ender Pearls. Process two base at a time with one sand. Each pair uses 20,480 RF in the Arc Furnace. Press three ingots into three plates and save the last ingot. Craft the top row with a plate, RF Powder and another plate. Use Red Alloy, a plate and Red Alloy in the second row.
 
 ## Ore return
 
-The return crate at east 34 feeds ME automatically. Keep it empty for smelter output. The servo at **ORE IN** still passes everything, so sort the ores using the table above. Do not feed coal, quartz or gems. Use the terminal to take iron for the steel hopper.
+E32 enriches the accepted ores and E33 smelts the dust. The return crate at E34 feeds ME automatically. Leave space in that crate for ingots. The first live test put cobblestone in the first slot of ORE IN and copper ore in the second. The copper ore left first, ME gained two copper ingots and the cobblestone stayed available for pickup.
 
 [Routing and cover schedule](ore-return.json) · [Service walk](../foundry-service-walk/)
 

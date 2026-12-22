@@ -738,9 +738,47 @@
         -8
       ],
       "servo": {
+        "item": "thermaldynamics:servo@4",
         "face": "south",
         "redstone": "ignored",
-        "filter": "Verify in the panel before using. Hand-sort ores at the crate."
+        "allow": [
+          "thermalfoundation:ore@0",
+          "thermalfoundation:ore@2",
+          "thermalfoundation:ore@3",
+          "thermalfoundation:ore@5",
+          "minecraft:iron_ore@0",
+          "minecraft:gold_ore@0",
+          "thermalfoundation:ore@1",
+          "mekanism:oreblock@0",
+          "divinerpg:arlemite_ore@0",
+          "draconicevolution:draconium_ore@1",
+          "divinerpg:netherite_ore@0",
+          "divinerpg:rupee_ore@0",
+          "thermalfoundation:ore@4",
+          "divinerpg:realmite_ore@0",
+          "bigreactors:oreyellorite@0"
+        ],
+        "matchMetadata": true,
+        "rejected": [
+          "draconicevolution:draconium_ore@2",
+          "minecraft:coal_ore@0",
+          "minecraft:cobblestone@0",
+          "minecraft:diamond_ore@0",
+          "minecraft:emerald_ore@0",
+          "minecraft:gold_ingot@0",
+          "minecraft:iron_ingot@0",
+          "minecraft:quartz_ore@0",
+          "minecraft:redstone_ore@0",
+          "tconstruct:ore@0",
+          "thermalfoundation:ore@6"
+        ],
+        "trial": {
+          "ore": "thermalfoundation:ore@0",
+          "held": "minecraft:cobblestone@0",
+          "seconds": 7.74,
+          "meCopperBefore": 125,
+          "meCopperAfter": 127
+        }
       }
     },
     {
