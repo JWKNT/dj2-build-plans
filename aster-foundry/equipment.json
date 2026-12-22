@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 16,
+  "revision": 17,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -9,7 +9,7 @@
     "south",
     "reservation"
   ],
-  "status": "The front crate takes compressed carbon in pairs. Load iron through the adjacent hopper. The ore line stays separate from the four standalone Thermal machines.",
+  "status": "Steel runs on metered iron and locally enriched coal. Keep the front hopper and compressed carbon crate for service. Use the carbon-feed overlay for rear power and controls.",
   "faces": {
     "north_bank": "south",
     "south_bank": "north"
@@ -133,7 +133,7 @@
       33,
       1,
       7,
-      "carbon hopper"
+      "carbon filter and duct"
     ],
     [
       33,
@@ -145,7 +145,7 @@
       33,
       2,
       7,
-      "carbon chest half"
+      "carbon transfer"
     ],
     [
       33,
@@ -181,7 +181,7 @@
       34,
       1,
       7,
-      "carbon hopper"
+      "carbon filter and duct"
     ],
     [
       34,
@@ -193,7 +193,7 @@
       34,
       2,
       7,
-      "carbon chest half"
+      "carbon transfer"
     ],
     [
       34,
@@ -205,7 +205,7 @@
       34,
       3,
       7,
-      "service cover"
+      "ME control"
     ],
     [
       35,
@@ -253,7 +253,7 @@
       35,
       3,
       7,
-      "service cover"
+      "Enrichment Chamber"
     ],
     [
       36,
@@ -301,7 +301,7 @@
       36,
       3,
       7,
-      "service cover"
+      "Basic Universal Cable"
     ],
     [
       37,
@@ -325,7 +325,7 @@
       37,
       1,
       7,
-      "rear power and distribution"
+      "Basic Universal Cable"
     ],
     [
       37,
@@ -337,7 +337,7 @@
       37,
       2,
       7,
-      "upper conduit"
+      "Basic Universal Cable"
     ],
     [
       37,
@@ -349,7 +349,7 @@
       37,
       3,
       7,
-      "service cover"
+      "Basic Universal Cable"
     ],
     [
       38,
@@ -398,6 +398,18 @@
       3,
       7,
       "service cover"
+    ],
+    [
+      34,
+      4,
+      7,
+      "ME control"
+    ],
+    [
+      35,
+      4,
+      7,
+      "ME control"
     ]
   ],
   "installed": [
@@ -571,14 +583,21 @@
         1,
         7
       ],
-      "name": "Carbon hopper",
-      "item": "minecraft:hopper@0",
-      "facing": "north",
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:hopper@0",
       "destination": [
         33,
         1,
         6
-      ]
+      ],
+      "filter": {
+        "item": "thermaldynamics:filter@2",
+        "face": "north",
+        "stock": 4,
+        "deliveredItem": "mekanism:compressedcarbon@0",
+        "blacklist": []
+      }
     },
     {
       "position": [
@@ -586,19 +605,9 @@
         2,
         7
       ],
-      "name": "Carbon chest half",
-      "item": "minecraft:chest@0",
-      "facing": "south",
-      "access": [
-        33,
-        1,
-        9
-      ],
-      "keep_clear": [
-        33,
-        3,
-        7
-      ]
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:chest@0"
     },
     {
       "position": [
@@ -606,14 +615,21 @@
         1,
         7
       ],
-      "name": "Carbon hopper",
-      "item": "minecraft:hopper@0",
-      "facing": "north",
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:hopper@0",
       "destination": [
         34,
         1,
         6
-      ]
+      ],
+      "filter": {
+        "item": "thermaldynamics:filter@2",
+        "face": "north",
+        "stock": 4,
+        "deliveredItem": "mekanism:compressedcarbon@0",
+        "blacklist": []
+      }
     },
     {
       "position": [
@@ -621,19 +637,9 @@
         2,
         7
       ],
-      "name": "Carbon chest half",
-      "item": "minecraft:chest@0",
-      "facing": "south",
-      "access": [
-        34,
-        1,
-        9
-      ],
-      "keep_clear": [
-        34,
-        3,
-        7
-      ]
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:chest@0"
     },
     {
       "position": [
@@ -1017,6 +1023,24 @@
         1,
         9
       ]
+    },
+    {
+      "position": [
+        35,
+        3,
+        7
+      ],
+      "name": "Enrichment Chamber",
+      "item": "mekanism:machineblock@0",
+      "facing": "south",
+      "input": "up",
+      "output": "down",
+      "autoEject": true,
+      "power": [
+        36,
+        3,
+        7
+      ]
     }
   ],
   "press_feed": "../heavy-machinery/press-power.json",
@@ -1191,6 +1215,7 @@
     }
   },
   "overlays": [
-    "obsidian.json"
+    "obsidian.json",
+    "carbon-feed.json"
   ]
 }

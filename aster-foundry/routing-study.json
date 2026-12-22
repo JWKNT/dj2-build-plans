@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Preserve ten north cables and eleven south cables. Keep the two independent itemduct runs behind their own banks.",
+  "status": "Preserve both machine trunks and apply the obsidian and carbon-feed overlays for the south branch. Each bank has its own itemduct run.",
   "banks": {
     "ore": {
       "mv_connector": [
@@ -645,7 +645,7 @@
             34,
             33
           ],
-          "status": "Put two compressed carbon in one stack in the crate at 36. Load eight iron in the hopper at 35.",
+          "status": "Steel runs on metered iron and locally enriched coal. Keep the front hopper and compressed carbon crate for service. Use the carbon-feed overlay for rear power and controls.",
           "observed_ports": {
             "32": {
               "down": "Energy",
@@ -706,11 +706,6 @@
             "hopper_empty": true,
             "machines_empty": true
           },
-          "future_coal_route": [
-            38,
-            37,
-            36
-          ],
           "shared_chest_test": {
             "simultaneous_compressed_carbon": 2,
             "iron": 8,
@@ -777,7 +772,68 @@
             "enriched_before": 1,
             "enriched_after": 1,
             "steel_returned": 8
-          }
+          },
+          "carbon_paths": [
+            [
+              [
+                35,
+                3,
+                7
+              ],
+              [
+                35,
+                2,
+                7
+              ],
+              [
+                34,
+                2,
+                7
+              ],
+              [
+                33,
+                2,
+                7
+              ],
+              [
+                33,
+                1,
+                7
+              ],
+              [
+                33,
+                1,
+                6
+              ]
+            ],
+            [
+              [
+                35,
+                3,
+                7
+              ],
+              [
+                35,
+                2,
+                7
+              ],
+              [
+                34,
+                2,
+                7
+              ],
+              [
+                34,
+                1,
+                7
+              ],
+              [
+                34,
+                1,
+                6
+              ]
+            ]
+          ]
         },
         "iron_hopper": {
           "position": [
@@ -807,77 +863,162 @@
           {
             "position": [
               33,
-              1,
+              2,
               7
             ],
-            "name": "Carbon hopper",
-            "item": "minecraft:hopper@0",
-            "facing": "north",
-            "destination": [
-              33,
-              1,
-              6
-            ]
+            "name": "Itemduct",
+            "item": "thermaldynamics:duct_32@0",
+            "replaces": "minecraft:chest@0"
           },
           {
             "position": [
               33,
+              1,
+              7
+            ],
+            "name": "Itemduct",
+            "item": "thermaldynamics:duct_32@0",
+            "replaces": "minecraft:hopper@0",
+            "destination": [
+              33,
+              1,
+              6
+            ],
+            "filter": {
+              "item": "thermaldynamics:filter@2",
+              "face": "north",
+              "stock": 4,
+              "deliveredItem": "mekanism:compressedcarbon@0",
+              "blacklist": []
+            }
+          },
+          {
+            "position": [
+              34,
               2,
               7
             ],
-            "name": "Carbon chest half",
-            "item": "minecraft:chest@0",
-            "facing": "south",
-            "access": [
-              33,
+            "name": "Itemduct",
+            "item": "thermaldynamics:duct_32@0",
+            "replaces": "minecraft:chest@0"
+          },
+          {
+            "position": [
+              34,
               1,
-              9
+              7
             ],
-            "keep_clear": [
-              33,
+            "name": "Itemduct",
+            "item": "thermaldynamics:duct_32@0",
+            "replaces": "minecraft:hopper@0",
+            "destination": [
+              34,
+              1,
+              6
+            ],
+            "filter": {
+              "item": "thermaldynamics:filter@2",
+              "face": "north",
+              "stock": 4,
+              "deliveredItem": "mekanism:compressedcarbon@0",
+              "blacklist": []
+            }
+          },
+          {
+            "position": [
+              35,
               3,
               7
-            ]
-          },
-          {
-            "position": [
-              34,
-              1,
-              7
             ],
-            "name": "Carbon hopper",
-            "item": "minecraft:hopper@0",
-            "facing": "north",
-            "destination": [
-              34,
-              1,
-              6
-            ]
-          },
-          {
-            "position": [
-              34,
-              2,
-              7
-            ],
-            "name": "Carbon chest half",
-            "item": "minecraft:chest@0",
+            "name": "Enrichment Chamber",
+            "item": "mekanism:machineblock@0",
             "facing": "south",
-            "access": [
-              34,
-              1,
-              9
-            ],
-            "keep_clear": [
-              34,
+            "input": "up",
+            "output": "down",
+            "autoEject": true,
+            "power": [
+              36,
               3,
               7
             ]
           }
-        ]
+        ],
+        "carbon_power": {
+          "start": [
+            37,
+            0,
+            6
+          ],
+          "replaceFloor": [
+            37,
+            0,
+            7
+          ],
+          "cables": [
+            [
+              37,
+              0,
+              7
+            ],
+            [
+              37,
+              1,
+              7
+            ],
+            [
+              37,
+              2,
+              7
+            ],
+            [
+              37,
+              3,
+              7
+            ],
+            [
+              36,
+              3,
+              7
+            ]
+          ],
+          "item": "mekanism:transmitter@0",
+          "tier": "Basic"
+        },
+        "coal_control": {
+          "existing": [
+            34,
+            3,
+            7
+          ],
+          "glassCable": [
+            [
+              34,
+              4,
+              7
+            ],
+            [
+              35,
+              4,
+              7
+            ]
+          ],
+          "exportBusAt": [
+            35,
+            4,
+            7
+          ],
+          "control": {
+            "orientation": "north",
+            "material": "minecraft:coal@0",
+            "trigger": "HIGH_SIGNAL",
+            "atLeast": 257,
+            "card": "appliedenergistics2:material@26",
+            "bus": "down",
+            "busMode": "HIGH_SIGNAL"
+          }
+        }
       },
-      "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor.",
-      "future_feed": "The front crate accepts compressed carbon. The two removable panels to its east reserve space for local enrichment."
+      "buffer_note": "The inlet cable occupies the buffer position. No separate capacitor."
     }
   }
 }

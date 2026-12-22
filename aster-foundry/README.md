@@ -261,18 +261,29 @@ When rebuilding, select **Obsidian** before admitting either fluid. Mount the cl
 
 Face the ingot emblem from the main road. The **carbon crate at 36** sits immediately left of the **iron hopper at 35**. The **steel drawer at 31** is on the far right. Read the matching signs above those three positions. Apply the [obsidian pair](#obsidian-pair) over the original blue panels at 37 and 38. Keep the carbon servo accessible from the back.
 
-### Run a batch
+### Automatic supply
 
-1. Check the gauges, work slots and drawer capacity. For a fresh batch, start with both carbon tanks empty and room for eight steel.
-2. Place **two compressed carbon in one stack** in the front crate. Make them by enriching two coal. The servo takes compressed carbon only. Leave loose coal out.
-3. Put **eight iron ingots** in the adjacent hopper. Keep west ejection enabled on all three machines.
-4. Check the ME terminal for eight more steel ingots. If the network is offline, check the drawer. If iron is already queued, count it toward the batch. A partly filled tank can carry carbon into the next run.
+The [carbon feed](carbon-feed.json) runs behind the iron hopper. The chamber takes coal from the top and ejects compressed carbon down into the itemduct. Its power cable rises behind the lava feed at E37 and turns west at height +3. Leave south 8 clear for service.
 
-### Carbon feed
+| ME stock | Response |
+| --- | --- |
+| Coal at least 257 | The upper emitter turns on the export bus above the chamber. It accepts ordinary coal only. |
+| Steel at least 96 | Stop admitting iron. |
+| Iron below 193 | Stop admitting iron even if steel is low. |
 
-A basic servo on the north face of the lower itemduct extracts from the crate. It ignores redstone and allows only compressed carbon. The duct rises behind the crate, turns west and enters the double chest above two north-facing hoppers. Keep both lids clear. Each hopper feeds one rear **Infuse** port. The shared chest remains accessible from the service walk at 33 and 34.
+Both iron limits apply to new work. Ingots already in the machines can finish. The chamber can keep filling its own buffer while iron is stopped.
 
-The front crate test resumed a stalled line with 63 iron and one enriched iron. Two compressed carbon supplied both machines. The drawer gained eight ingots, both tanks emptied and 55 iron plus one enriched iron remained. The smelter finished empty.
+### Rear filters
+
+Run the upper itemduct west from E35 through E34 to E33 at south 7, height +2. Drop one block at each infuser. Put a Reinforced Filter on each lower north face and set the inventory limit to **four**. Both infusers take carbon from the south. Leave their west item outputs enabled.
+
+### Manual service
+
+The front crate still accepts compressed carbon. Its servo ignores redstone and rejects loose coal. The adjacent hopper accepts iron. Check what's already queued before adding either ingredient. For eight steel starting from empty tanks, put one compressed carbon directly in each infuser. A pair sent through the crate may both go to the nearer one. Check the return at the drawer or ME terminal.
+
+### Transfer check
+
+The closer infuser fills first. We saw it reach 970 units with three compressed carbon waiting. Once it held four, the second tank went from 480 to 640 units. On a cold start, let the second tank charge before loading iron. The filters limit each input slot. Extra output can wait in the chamber.
 
 ### Iron intake
 
@@ -332,7 +343,7 @@ Follow the [service walk](../foundry-service-walk/) to the north branch. The MV 
 
 Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the two itemducts one block behind the intake and chamber.
 
-The steel bank retains eleven cables including its inlet and three floor connections. Leave the rear carbon chest and hoppers accessible. Keep the carbon feed separate from the iron hopper.
+Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add the five cables for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
 
 ## Room to expand
 

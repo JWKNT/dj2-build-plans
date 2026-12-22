@@ -1,0 +1,315 @@
+{
+  "origin": "Main controller floor center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "keepClear": "South 8 service aisle",
+  "changes": [
+    {
+      "position": [
+        33,
+        2,
+        7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:chest@0"
+    },
+    {
+      "position": [
+        33,
+        1,
+        7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:hopper@0",
+      "destination": [
+        33,
+        1,
+        6
+      ],
+      "filter": {
+        "item": "thermaldynamics:filter@2",
+        "face": "north",
+        "stock": 4,
+        "deliveredItem": "mekanism:compressedcarbon@0",
+        "blacklist": []
+      }
+    },
+    {
+      "position": [
+        34,
+        2,
+        7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:chest@0"
+    },
+    {
+      "position": [
+        34,
+        1,
+        7
+      ],
+      "name": "Itemduct",
+      "item": "thermaldynamics:duct_32@0",
+      "replaces": "minecraft:hopper@0",
+      "destination": [
+        34,
+        1,
+        6
+      ],
+      "filter": {
+        "item": "thermaldynamics:filter@2",
+        "face": "north",
+        "stock": 4,
+        "deliveredItem": "mekanism:compressedcarbon@0",
+        "blacklist": []
+      }
+    },
+    {
+      "position": [
+        35,
+        3,
+        7
+      ],
+      "name": "Enrichment Chamber",
+      "item": "mekanism:machineblock@0",
+      "facing": "south",
+      "input": "up",
+      "output": "down",
+      "autoEject": true,
+      "power": [
+        36,
+        3,
+        7
+      ]
+    }
+  ],
+  "power": {
+    "start": [
+      37,
+      0,
+      6
+    ],
+    "replaceFloor": [
+      37,
+      0,
+      7
+    ],
+    "cables": [
+      [
+        37,
+        0,
+        7
+      ],
+      [
+        37,
+        1,
+        7
+      ],
+      [
+        37,
+        2,
+        7
+      ],
+      [
+        37,
+        3,
+        7
+      ],
+      [
+        36,
+        3,
+        7
+      ]
+    ],
+    "item": "mekanism:transmitter@0",
+    "tier": "Basic"
+  },
+  "network": {
+    "existing": [
+      34,
+      3,
+      7
+    ],
+    "glassCable": [
+      [
+        34,
+        4,
+        7
+      ],
+      [
+        35,
+        4,
+        7
+      ]
+    ],
+    "exportBusAt": [
+      35,
+      4,
+      7
+    ],
+    "control": {
+      "orientation": "north",
+      "material": "minecraft:coal@0",
+      "trigger": "HIGH_SIGNAL",
+      "atLeast": 257,
+      "card": "appliedenergistics2:material@26",
+      "bus": "down",
+      "busMode": "HIGH_SIGNAL"
+    }
+  },
+  "priorControls": [
+    {
+      "at": [
+        34,
+        2,
+        6
+      ],
+      "face": "up",
+      "item": "thermalfoundation:material@160",
+      "trigger": "HIGH_SIGNAL",
+      "atLeast": 96
+    },
+    {
+      "at": [
+        34,
+        3,
+        7
+      ],
+      "face": "north",
+      "item": "minecraft:iron_ingot@0",
+      "trigger": "LOW_SIGNAL",
+      "below": 193
+    }
+  ],
+  "paths": [
+    [
+      [
+        35,
+        3,
+        7
+      ],
+      [
+        35,
+        2,
+        7
+      ],
+      [
+        34,
+        2,
+        7
+      ],
+      [
+        33,
+        2,
+        7
+      ],
+      [
+        33,
+        1,
+        7
+      ],
+      [
+        33,
+        1,
+        6
+      ]
+    ],
+    [
+      [
+        35,
+        3,
+        7
+      ],
+      [
+        35,
+        2,
+        7
+      ],
+      [
+        34,
+        2,
+        7
+      ],
+      [
+        34,
+        1,
+        7
+      ],
+      [
+        34,
+        1,
+        6
+      ]
+    ]
+  ],
+  "manualEntry": [
+    [
+      36,
+      1,
+      6
+    ],
+    [
+      36,
+      1,
+      7
+    ],
+    [
+      36,
+      2,
+      7
+    ],
+    [
+      35,
+      2,
+      7
+    ]
+  ],
+  "trial": {
+    "orderedEast": [
+      34,
+      33
+    ],
+    "before": [
+      [
+        490,
+        0
+      ],
+      [
+        480,
+        0
+      ]
+    ],
+    "during": [
+      [
+        970,
+        3
+      ],
+      [
+        480,
+        0
+      ]
+    ],
+    "afterCrossover": [
+      [
+        970,
+        4
+      ],
+      [
+        640,
+        0
+      ]
+    ],
+    "fields": [
+      "storedCarbon",
+      "inputItems"
+    ],
+    "coalEmitterAtRest": true
+  }
+}
