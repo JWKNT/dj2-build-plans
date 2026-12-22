@@ -1,0 +1,162 @@
+{
+  "origin": "Carrier above the Works gallery, four blocks north of the original south-facing tunnel",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "tunnelItem": "appliedenergistics2:part@460",
+  "cableItem": "appliedenergistics2:part@16",
+  "carrier": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      4
+    ]
+  ],
+  "original": {
+    "at": [
+      0,
+      0,
+      4
+    ],
+    "face": "south",
+    "cable": [
+      [
+        0,
+        0,
+        5
+      ],
+      [
+        -1,
+        0,
+        5
+      ],
+      [
+        -2,
+        0,
+        5
+      ],
+      [
+        -3,
+        0,
+        5
+      ],
+      [
+        -4,
+        0,
+        5
+      ],
+      [
+        -5,
+        0,
+        5
+      ]
+    ],
+    "drawerBus": [
+      -5,
+      1,
+      5
+    ]
+  },
+  "new": {
+    "at": [
+      0,
+      0,
+      0
+    ],
+    "face": "west",
+    "cable": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -2,
+        0,
+        0
+      ],
+      [
+        -3,
+        0,
+        0
+      ],
+      [
+        -4,
+        0,
+        0
+      ],
+      [
+        -5,
+        0,
+        0
+      ],
+      [
+        -6,
+        0,
+        0
+      ],
+      [
+        -7,
+        0,
+        0
+      ],
+      [
+        -7,
+        0,
+        1
+      ],
+      [
+        -7,
+        0,
+        2
+      ],
+      [
+        -7,
+        0,
+        3
+      ],
+      [
+        -7,
+        0,
+        4
+      ]
+    ],
+    "join": [
+      -7,
+      0,
+      5
+    ],
+    "next": [
+      -7,
+      0,
+      6
+    ]
+  },
+  "airGap": [
+    -6,
+    0,
+    5
+  ]
+}

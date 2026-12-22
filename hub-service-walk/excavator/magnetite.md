@@ -1,6 +1,6 @@
 # Magnetite bay
 
-**The new bay is waiting for an ME channel.** The drive is still at the [iron bay](README.md). Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
+**The new bay has a working ore drawer.** The drive is still at the [iron bay](README.md). Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
 
 Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the proposed wheel center. From the current iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
 
@@ -10,7 +10,13 @@ Leave the manual stop engaged and the final power span open. The new station has
 
 The north-facing spruce drawer holds one sample of each ore. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
 
-The bus has power but reports inactive. Neither sample has reached the terminal count. Keep both existing ore connections intact. Wait for a live channel and check both samples in the main terminal before moving the wheel.
+The main terminal now sees both samples. Iron ore rose from 15 to 16 and gold ore from 3 to 4. Bitumen, hemp and birch remained available.
+
+## Works split
+
+Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. Both ME tunnels share the same input. The original south outlet feeds the local drawer. The new west outlet feeds the mines and farms and uses all eight channels. Use a separate branch for future devices.
+
+Keep the one-block gap between outputs clear. The eleven new glass cables have graphite covers underneath and the seven across the gallery also have north covers. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Remove any facade separating the two ends first.
 
 ## Deck
 

@@ -1,5 +1,5 @@
 {
-  "status": "Deck, console, signal, first power span and ore drawer installed. The powered storage bus still needs a channel. Drive remains at iron.",
+  "status": "Drawer online through the Works split. Motor lead open. Drive remains at iron.",
   "axes": [
     "east",
     "up",
@@ -1488,6 +1488,11 @@
     "glassCablePlaced": 27,
     "driveMoved": false,
     "busPowered": true,
-    "busActive": false
+    "busActive": true,
+    "visibleSampleDelta": {
+      "iron": 1,
+      "gold": 1
+    },
+    "worksSplit": "works-split.json"
   }
 }

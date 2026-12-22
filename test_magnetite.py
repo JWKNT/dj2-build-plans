@@ -52,3 +52,23 @@ class Magnetite(unittest.TestCase):
         for a,b in zip(path,path[1:]):
             self.assertEqual(math.dist(a,b),1)
         self.assertEqual([p for p in cable['cable'] if p in m['footprint']], cable['replaceDeck'])
+
+    def test_works_split(self):
+        path = Path(__file__).parent / 'hub-service-walk/excavator/works-split.json'
+        fork = json.loads(path.read_text())
+        first, second = fork['original'], fork['new']
+        self.assertEqual(first['face'], 'south')
+        self.assertEqual(second['face'], 'west')
+        a = first['cable'] + [first['drawerBus']]
+        b = second['cable'] + [second['join'],second['next']]
+        self.assertEqual(len(second['cable']),11)
+        for line in (fork['carrier'], [first['at']]+a, [second['at']]+b):
+            self.assertEqual(len(set(map(tuple,line))),len(line))
+            for cell,other in zip(line,line[1:]):
+                self.assertEqual(math.dist(cell,other),1)
+        for x in a:
+            for y in b:
+                self.assertGreater(math.dist(x,y),1)
+        self.assertNotIn(fork['airGap'],a+b+fork['carrier'])
+        self.assertEqual(math.dist(fork['airGap'],a[-2]),1)
+        self.assertEqual(math.dist(fork['airGap'],b[-2]),1)
