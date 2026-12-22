@@ -4,6 +4,8 @@
 
 Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the wheel center. From the old iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
 
+![Magnetite operator plan and labeled connections](magnetite.svg)
+
 ## Current handoff
 
 Leave the manual stop engaged and the final power span open. The new station has the deck, control cabinet, signal wire and first MV span. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The motor connector and insulated wire from the iron bay are reserved for the final span.

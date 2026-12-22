@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="752" viewBox="0 0 1040 752" role="img" aria-labelledby="title desc">
+<title id="title">Magnetite mine</title><desc id="desc">North is up. Operate the north-facing excavator from the lamp east of the button and stop lever. The output faces north and the motor connects on the west.</desc>
+<rect x="0" y="0" width="1040" height="752" rx="0" fill="#102230"/>
+<text x="36" y="46" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="29">Magnetite   /   operator plan</text>
+<text x="36" y="76" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="17">North faces up. Count from the wheel center. Each square is one block.</text>
+<rect x="30" y="94" width="468" height="637" rx="14" fill="#152e3f"/>
+<text x="91" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-3</text>
+<text x="137" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-2</text>
+<text x="183" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-1</text>
+<text x="229" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">0</text>
+<text x="275" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">1</text>
+<text x="321" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">2</text>
+<text x="367" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">3</text>
+<text x="413" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">4</text>
+<text x="459" y="121" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">5</text>
+<text x="51" y="162" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-7</text>
+<text x="51" y="208" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-6</text>
+<text x="51" y="254" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-5</text>
+<text x="51" y="300" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-4</text>
+<text x="51" y="346" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-3</text>
+<text x="51" y="392" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-2</text>
+<text x="51" y="438" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">-1</text>
+<text x="51" y="484" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">0</text>
+<text x="51" y="530" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">1</text>
+<text x="51" y="576" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">2</text>
+<text x="51" y="622" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">3</text>
+<text x="51" y="668" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="middle" font-size="14">4</text>
+<rect x="392" y="458" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="406" y="472" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="346" y="366" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="412" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="392" y="320" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="438" y="228" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="458" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="84" y="472" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="254" y="182" width="42" height="42" rx="5" fill="#af706b"/>
+<rect x="208" y="274" width="42" height="42" rx="5" fill="#eff6fc"/>
+<text x="229" y="300" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">H</text>
+<rect x="300" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="254" y="458" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="116" y="366" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="116" y="412" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="366" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="162" y="412" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="392" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="458" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="438" y="320" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="208" y="366" width="42" height="42" rx="5" fill="#4f83ad"/>
+<rect x="208" y="412" width="42" height="42" rx="5" fill="#4f83ad"/>
+<rect x="300" y="228" width="42" height="42" rx="5" fill="#ff907f"/>
+<text x="321" y="254" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">STOP</text>
+<rect x="254" y="136" width="42" height="42" rx="5" fill="#ff907f"/>
+<text x="275" y="162" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">RS</text>
+<rect x="300" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="314" y="656" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="254" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="208" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="300" y="504" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="116" y="458" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="458" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="392" y="228" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="392" y="504" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="438" y="274" width="42" height="42" rx="5" fill="#ffc767"/>
+<text x="459" y="300" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">OP</text>
+<rect x="70" y="228" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="84" y="656" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="70" y="504" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="208" y="458" width="42" height="42" rx="5" fill="#eff6fc"/>
+<text x="229" y="484" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">0</text>
+<rect x="300" y="320" width="42" height="42" rx="5" fill="#4d697e"/>
+<rect x="254" y="228" width="42" height="42" rx="5" fill="#af706b"/>
+<rect x="254" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="300" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="274" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="162" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="116" y="550" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="228" width="42" height="42" rx="5" fill="#a7c7d3"/>
+<text x="367" y="254" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">T</text>
+<rect x="346" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="392" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="504" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="438" y="366" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="438" y="412" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="320" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="208" y="550" width="42" height="42" rx="5" fill="#4f83ad"/>
+<rect x="254" y="320" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="300" y="274" width="42" height="42" rx="5" fill="#4d697e"/>
+<rect x="254" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="116" y="228" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="228" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="116" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="176" y="656" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="116" y="504" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="504" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="346" y="320" width="42" height="42" rx="5" fill="#65debf"/>
+<text x="367" y="346" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">GO</text>
+<rect x="392" y="274" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="274" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="84" y="288" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="208" y="228" width="42" height="42" rx="5" fill="#65debf"/>
+<text x="229" y="254" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">D</text>
+<rect x="208" y="504" width="42" height="42" rx="5" fill="#4f83ad"/>
+<rect x="300" y="366" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="254" y="274" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="300" y="412" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="116" y="320" width="42" height="42" rx="5" fill="#c4a4fa"/>
+<text x="137" y="346" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">MV</text>
+<rect x="162" y="320" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="116" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="162" y="596" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="392" y="366" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="346" y="274" width="42" height="42" rx="5" fill="#a7c7d3"/>
+<text x="367" y="300" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="14">S</text>
+<rect x="392" y="412" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="392" y="642" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="406" y="656" width="14" height="14" rx="3" fill="#ffc767"/>
+<rect x="70" y="366" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="70" y="412" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="208" y="320" width="42" height="42" rx="5" fill="#4f83ad"/>
+<rect x="254" y="504" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="208" y="596" width="42" height="42" rx="5" fill="#4f83ad"/>
+<rect x="300" y="458" width="42" height="42" rx="5" fill="#2b4658"/>
+<rect x="254" y="366" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="254" y="412" width="42" height="42" rx="5" fill="#83b2d6"/>
+<rect x="116" y="274" width="42" height="42" rx="5" fill="#2b4658"/>
+<text x="261" y="708" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="middle" font-size="14">East increases to the right     /     South increases down</text>
+<text x="532" y="128" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="24">85% iron ore    /    15% gold ore</text>
+<text x="532" y="159" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="17">One 840-tick batch uses up to 860,160 FE at the motor.</text>
+<rect x="532" y="193" width="48" height="42" rx="6" fill="#ffc767"/>
+<text x="556" y="220" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">OP</text>
+<text x="598" y="207" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Operator position</text>
+<text x="598" y="232" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">Stand one block up over the east lamp.</text>
+<rect x="532" y="261" width="48" height="42" rx="6" fill="#ff907f"/>
+<text x="556" y="288" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">STOP</text>
+<text x="598" y="275" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Manual stop</text>
+<text x="598" y="300" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">Leave the lever on between batches.</text>
+<rect x="532" y="329" width="48" height="42" rx="6" fill="#65debf"/>
+<text x="556" y="356" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">GO</text>
+<text x="598" y="343" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Start one batch</text>
+<text x="598" y="368" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">Check charge and storage. Unlock and press once.</text>
+<rect x="532" y="397" width="48" height="42" rx="6" fill="#65debf"/>
+<text x="556" y="424" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">D</text>
+<text x="598" y="411" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Locked spruce drawer</text>
+<text x="598" y="436" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">Iron above gold on the left. Check ME after a run.</text>
+<rect x="532" y="465" width="48" height="42" rx="6" fill="#eff6fc"/>
+<text x="556" y="492" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">H</text>
+<text x="598" y="479" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Assembly point</text>
+<text x="598" y="504" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">Pack the drawer to expose the north face.</text>
+<rect x="532" y="533" width="48" height="42" rx="6" fill="#c4a4fa"/>
+<text x="556" y="560" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">MV</text>
+<text x="598" y="547" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Insulated motor lead</text>
+<text x="598" y="572" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">Connect from the west while the stop is on.</text>
+<rect x="532" y="601" width="48" height="42" rx="6" fill="#ff907f"/>
+<text x="556" y="628" font-family="Arial,sans-serif" font-weight="700" fill="#102230" text-anchor="middle" font-size="16">RS</text>
+<text x="598" y="615" font-family="Arial,sans-serif" font-weight="700" fill="#eff6fc" text-anchor="start" font-size="18">Charge signal</text>
+<text x="598" y="640" font-family="Arial,sans-serif" font-weight="400" fill="#a7c7d3" text-anchor="start" font-size="16">The white receiver controls the low charge cutoff.</text>
+<text x="532" y="701" font-family="Arial,sans-serif" font-weight="700" fill="#a7c7d3" text-anchor="start" font-size="15">T   Timer       S   Latch       Blue   Drive       Gold dots   Lamps</text>
+</svg>
