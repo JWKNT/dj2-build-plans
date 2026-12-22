@@ -1,5 +1,5 @@
 {
-  "status": "Standby. Drive and final insulated motor span moved to Cinnabar. Leave the drawer, bus, cutoff and operator landing in place.",
+  "status": "Second drive in assembly. Keep the lever engaged. See drive-pair.json for placement.",
   "axes": [
     "east",
     "up",

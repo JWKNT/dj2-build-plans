@@ -2,9 +2,17 @@
 
 **Iron bay** · [All 68 parts and the south console](parts.json) · [Coal](north.json) · [Oilgravel](oilgravel.md) · [Magnetite deck](magnetite.md)
 
-The wheel is at [Cinnabar](cinnabar.md). See the [operator map](cinnabar.svg) for that panel. Magnetite retains its locked drawer and controls. The iron layout below is retained for future moves.
+[Cinnabar](cinnabar.md) supplies redstone. The second drive is being assembled at [Magnetite](magnetite.md) for iron and gold. Keep both manual stops engaged between runs. Both bays share the same MV supply. Run **one wheel at a time** and check the bank before each batch. Leave the separate Pulverizer feed connected so the shale buffer can drain into ME.
 
-One wheel serves the mining bays. Leave the controls at each idle site locked out. Only the active motor gets a lead. Keep the separate Pulverizer feed connected so the shale buffer can drain into the ME drawers.
+## Two north-facing drives
+
+![Seven horizontal layers of the north-facing drive, including temporary supports](drive-pair.svg)
+
+The [combined block plan](drive-pair.json) uses the Magnetite wheel center as its origin. Add 37 east for Cinnabar. The [west operator plan](magnetite.svg) and [east operator plan](cinnabar.svg) show the separate cable paths. The two landings face the same direction.
+
+For a new wheel, craft nine steel blocks from 81 steel ingots. The crafting table gives `thermalfoundation:storage_alloy@0`. The older drive used `immersiveengineering:storage@8`. Either version fills the nine uppercase S positions. The lowercase s positions use steel scaffolding.
+
+## Original iron layout
 
 Center the wheel on the iron deposit with the output facing east. Keep the wheel, the Heavy Engineering Block four blocks east, and the output all in the sampled chunk. Leave a clear walkway around the machine. The second site is the coal deposit with diamond and emerald.
 
