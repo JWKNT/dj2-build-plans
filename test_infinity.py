@@ -55,3 +55,23 @@ class Infinity(unittest.TestCase):
                  'forgemultipartcbe:multipart_block@0': 'projectred-integration:gate@17'}
         self.assertEqual(Counter(parts.get(k, k) for k, _ in self.blocks.values()),
                          self.plan['materials'])
+
+    def test_grain_return(self):
+        r = self.plan['itemReturn']
+        self.assertEqual((r['side'], r['xpSides']), ('south', []))
+        path = [(-1, 1, 0)] + list(map(tuple, r['ducts'])) + [tuple(r['destination'])]
+        self.assertEqual(len(set(path)), 8)
+        for start, end in zip(path, path[1:]):
+            self.assertEqual(sum(abs(x - y) for x, y in zip(start, end)), 1)
+        for q in path[1:-1]:
+            self.assertEqual(self.blocks[q][0], 'thermaldynamics:duct_32@0')
+        for q in r['floor']:
+            self.assertEqual(self.blocks[tuple(q)][0], 'undergroundbiomes:igneous_stone@1')
+        self.assertGreaterEqual(min(r['serviceLight']), 8)
+        self.assertGreater(r['observedIncrease'], 0)
+        self.assertEqual(r['hubDestination'], [p + shift for p, shift in
+                                              zip(r['destination'], (85, -124, 9))])
+        hall = Path(__file__).parent / 'east-machine-gallery'
+        wall = json.loads((hall / 'ninefold-equipment.json').read_text())['settings']['drawer_bank']
+        assigned = next(row[-1] for row in wall['templates'] if row[:3] == r['hubDestination'])
+        self.assertEqual(assigned[r['drawerSlot']], r['template'])

@@ -35,6 +35,21 @@
       1,
       0,
       -1
+    ],
+    [
+      -1,
+      0,
+      2
+    ],
+    [
+      -1,
+      0,
+      3
+    ],
+    [
+      -2,
+      0,
+      3
     ]
   ],
   "air": [
@@ -114,20 +129,6 @@
       "chisel:tyrian[variation=0]"
     ],
     [
-      -1,
-      1,
-      1,
-      "undergroundbiomes:igneous_stone@1",
-      "undergroundbiomes:igneous_stone[type=black_granite]"
-    ],
-    [
-      -1,
-      2,
-      1,
-      "undergroundbiomes:igneous_cobble@1",
-      "undergroundbiomes:igneous_cobble[type=black_granite]"
-    ],
-    [
       0,
       2,
       0,
@@ -175,17 +176,80 @@
       1,
       "minecraft:redstone_wire@0",
       "minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=none]"
+    ],
+    [
+      -1,
+      1,
+      1,
+      "thermaldynamics:duct_32@0",
+      "thermaldynamics:duct_32[meta=0]"
+    ],
+    [
+      -1,
+      1,
+      2,
+      "thermaldynamics:duct_32@0",
+      "thermaldynamics:duct_32[meta=0]"
+    ],
+    [
+      -1,
+      1,
+      3,
+      "thermaldynamics:duct_32@0",
+      "thermaldynamics:duct_32[meta=0]"
+    ],
+    [
+      -2,
+      1,
+      3,
+      "thermaldynamics:duct_32@0",
+      "thermaldynamics:duct_32[meta=0]"
+    ],
+    [
+      -2,
+      2,
+      3,
+      "thermaldynamics:duct_32@0",
+      "thermaldynamics:duct_32[meta=0]"
+    ],
+    [
+      -2,
+      3,
+      3,
+      "thermaldynamics:duct_32@0",
+      "thermaldynamics:duct_32[meta=0]"
+    ],
+    [
+      -1,
+      2,
+      1,
+      "undergroundbiomes:igneous_stone@1",
+      "undergroundbiomes:igneous_stone[type=black_granite]"
+    ],
+    [
+      -1,
+      2,
+      2,
+      "undergroundbiomes:igneous_stone@1",
+      "undergroundbiomes:igneous_stone[type=black_granite]"
+    ],
+    [
+      -1,
+      2,
+      3,
+      "undergroundbiomes:igneous_stone@1",
+      "undergroundbiomes:igneous_stone[type=black_granite]"
     ]
   ],
   "materials": {
     "chisel:tyrian@0": 4,
-    "undergroundbiomes:igneous_stone@1": 1,
-    "undergroundbiomes:igneous_cobble@1": 1,
+    "undergroundbiomes:igneous_stone@1": 3,
     "minecraft:dispenser@0": 2,
     "openblocks:vacuum_hopper@0": 1,
     "minecraft:lever@0": 1,
     "projectred-integration:gate@17": 1,
-    "minecraft:redstone@0": 2
+    "minecraft:redstone@0": 2,
+    "thermaldynamics:duct_32@0": 6
   },
   "timer": {
     "at": [
@@ -237,5 +301,78 @@
       "item": "minecraft:flint_and_steel",
       "count": 1
     }
-  ]
+  ],
+  "itemReturn": {
+    "side": "south",
+    "xpSides": [],
+    "ducts": [
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        2
+      ],
+      [
+        -1,
+        1,
+        3
+      ],
+      [
+        -2,
+        1,
+        3
+      ],
+      [
+        -2,
+        2,
+        3
+      ],
+      [
+        -2,
+        3,
+        3
+      ]
+    ],
+    "floor": [
+      [
+        -1,
+        2,
+        1
+      ],
+      [
+        -1,
+        2,
+        2
+      ],
+      [
+        -1,
+        2,
+        3
+      ]
+    ],
+    "destination": [
+      -2,
+      3,
+      4
+    ],
+    "hubDestination": [
+      83,
+      -121,
+      13
+    ],
+    "drawerSlot": 0,
+    "template": "enderio:item_material@20",
+    "position": "upper left",
+    "serviceLight": [
+      13,
+      12,
+      13,
+      12
+    ],
+    "observedIncrease": 1
+  }
 }
