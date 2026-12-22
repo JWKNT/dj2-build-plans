@@ -69,6 +69,11 @@
         "charge_during": 19950.0,
         "charge_after": 20000.0,
         "output_recovered": true
+      },
+      "upgrades": {
+        "speed": 4,
+        "energy": 5,
+        "ticks": 63
       }
     },
     {
@@ -133,6 +138,19 @@
         "charge_during": 19950.0,
         "charge_after": 20000.0,
         "output_recovered": true
+      },
+      "upgrades": {
+        "speed": 4,
+        "energy": 6,
+        "ticks": 63
+      },
+      "osmium_trial": {
+        "input": "mekanism:ingot@1",
+        "output": "mekanism:dust@2",
+        "count": 4,
+        "baselineSeconds": 45.94,
+        "upgradedSeconds": 20.5,
+        "baselineTicks": 200
       }
     },
     {
@@ -222,6 +240,11 @@
         ],
         "via": "left crate to right crate",
         "output_recovered": true
+      },
+      "upgrades": {
+        "speed": 8,
+        "energy": 8,
+        "ticks": 20
       }
     },
     {
@@ -279,7 +302,13 @@
       "item_input": "north",
       "auto_eject": true,
       "power_input": "down",
-      "machine_id": "mekanism:machineblock@1"
+      "machine_id": "mekanism:machineblock@1",
+      "upgrades": {
+        "speed": 2,
+        "energy": 4,
+        "ticks": 112
+      },
+      "supply": "mekanism:ingot@1"
     }
   ],
   "power": {
@@ -508,13 +537,13 @@
     "idle": [
       {
         "east": 66,
-        "energy": 20000.0,
-        "capacity": 20000.0
+        "energy": 84339.3,
+        "capacity": 84339.3
       },
       {
         "east": 70,
-        "energy": 20000.0,
-        "capacity": 20000.0
+        "energy": 112468.27,
+        "capacity": 112468.27
       },
       {
         "east": 74,
@@ -523,8 +552,8 @@
       },
       {
         "east": 78,
-        "energy": 80000.0,
-        "capacity": 80000.0
+        "energy": 252982.21,
+        "capacity": 252982.21
       }
     ]
   },

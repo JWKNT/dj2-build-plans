@@ -32,3 +32,25 @@ class SmeltingFactory(unittest.TestCase):
         self.assertTrue(trial["output_recovered"])
         self.assertEqual(self.station["previous_trial"]["name"], "Energized Smelter")
         self.assertIn("12 glass recovered", (GALLERY / "README.md").read_text())
+
+    def test_east_upgrades(self):
+        stations = self.equipment["stations"]
+        power = self.equipment["power"]["idle"]
+        self.assertEqual(len(stations), 4)
+        self.assertEqual(len(power), 4)
+        base = [20000, 20000, 30000, 80000]
+        for i, (row, source) in enumerate(zip(stations, power)):
+            with self.subTest(machine=row["name"]):
+                self.assertEqual(source["east"], row["machine"][0])
+                self.assertEqual(source["energy"], source["capacity"])
+                upgrades = row["upgrades"]
+                self.assertTrue(0 <= upgrades["speed"] <= upgrades["energy"] <= 8)
+                self.assertEqual(upgrades["ticks"], int(200 * 10 ** (-upgrades["speed"] / 8)))
+                capacity = base[i] * 10 ** (upgrades["energy"] / 8)
+                self.assertAlmostEqual(source["capacity"], capacity, delta=0.01)
+        trial = stations[1]["osmium_trial"]
+        self.assertEqual(trial["input"], stations[3]["supply"])
+        self.assertEqual(trial["output"], "mekanism:dust@2")
+        self.assertEqual(trial["count"], 4)
+        self.assertLess(trial["upgradedSeconds"], trial["baselineSeconds"])
+        self.assertLess(stations[1]["upgrades"]["ticks"], trial["baselineTicks"])
