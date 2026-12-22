@@ -1742,6 +1742,16 @@
       "plan": "studio-entrance/plan.json",
       "structure": "studio-entrance/structure.nbt",
       "blocks": 12
+    },
+    {
+      "id": "works-silver-deck",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "works-silver-deck/plan.json",
+      "structure": "works-silver-deck/structure.nbt",
+      "blocks": 30
     }
   ],
   "assemblies": [

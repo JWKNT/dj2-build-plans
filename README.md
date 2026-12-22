@@ -115,6 +115,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Me hub](me-hub/) | 3 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 3 | Built. Two lanes from casting and a four-wide entrance to storage. | The center floor tile under the future main controller |
 | [WORKS canopy](works-canopy/) | 1 | Built. Silver ribs and two gold stripes over the four clear workshop lanes. | The center floor tile under the future main controller |
+| [Works silver deck](works-silver-deck/) | 1 | Built. A three-wide crossing beside the lever wall with a silver lane and three recessed lights. | The center floor tile under the future main controller |
 | [Hub east link](hub-east-link/) | 1 | Built. Three lanes from the east gate to the foundry landing. | The center floor tile under the future main controller |
 | [Lantern Crossing](hub-east-link/lantern-crossing/) | 2 | Built. Seven walking lanes and a lit arch. Apply over the east link and Foundry. | The center floor tile under the future main controller |
 | [Hub service walk](hub-service-walk/) | 2 | Built. Lower access to the service gallery, ladder and two relay mounts. | The center floor tile under the future main controller |

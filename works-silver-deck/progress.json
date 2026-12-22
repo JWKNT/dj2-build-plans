@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "works-silver-deck",
+  "completed_phases": [
+    "corner",
+    "span"
+  ],
+  "checked": []
+}

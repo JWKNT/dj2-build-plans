@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "project": "works-silver-deck",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -15,
+      1,
+      12
+    ],
+    [
+      -10,
+      1,
+      19
+    ]
+  ],
+  "phases": {
+    "corner": "Stand on the east lip and close the six gaps beside the diagonal trim. Put the single corner light at west 12, south 15. Keep both levers and their trapdoors clear.",
+    "span": "Attach the graphite lane to the east face of the west rim. Follow with the silver lane, including lamps at south 13 and 18, then the last graphite lane. Check headroom before walking the stripe."
+  },
+  "palette": {
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 18
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 9
+    }
+  },
+  "blocks": [
+    [-15, 1, 12, "E", "span"],
+    [-14, 1, 12, "S", "span"],
+    [-13, 1, 12, "E", "span"],
+    [-15, 1, 13, "E", "span"],
+    [-14, 1, 13, "L", "span"],
+    [-13, 1, 13, "E", "span"],
+    [-12, 1, 13, "S", "corner"],
+    [-15, 1, 14, "E", "span"],
+    [-14, 1, 14, "S", "span"],
+    [-13, 1, 14, "E", "span"],
+    [-12, 1, 14, "E", "corner"],
+    [-11, 1, 14, "S", "corner"],
+    [-15, 1, 15, "E", "span"],
+    [-14, 1, 15, "S", "span"],
+    [-13, 1, 15, "E", "span"],
+    [-12, 1, 15, "L", "corner"],
+    [-11, 1, 15, "E", "corner"],
+    [-10, 1, 15, "S", "corner"],
+    [-15, 1, 16, "E", "span"],
+    [-14, 1, 16, "S", "span"],
+    [-13, 1, 16, "E", "span"],
+    [-15, 1, 17, "E", "span"],
+    [-14, 1, 17, "S", "span"],
+    [-13, 1, 17, "E", "span"],
+    [-15, 1, 18, "E", "span"],
+    [-14, 1, 18, "L", "span"],
+    [-13, 1, 18, "E", "span"],
+    [-15, 1, 19, "E", "span"],
+    [-14, 1, 19, "S", "span"],
+    [-13, 1, 19, "E", "span"]
+  ],
+  "changes": [],
+  "protect": [
+    "Lever wall and iron trapdoors",
+    "Power lines below the deck",
+    "Existing west rim and lower passage"
+  ],
+  "notes": [
+    "The silver stripe crosses the former opening beside the lever wall. From the hall, take the west step at south 13. Follow the diagonal silver tiles to the graphite lane and turn south between the lamps. The [Works canopy](../works-canopy/) marks the workshop beyond.",
+    "The deck is one block above the hall floor. Check the edges from solid footing before replacing any tile. The area below opens onto the pier. All 30 tiles were checked after installation. Light at foot level ranged from 11 to 14."
+  ]
+}
