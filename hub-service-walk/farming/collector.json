@@ -229,5 +229,26 @@
       "afterOneMinuteIdle": 512,
       "observedFruitPerMinute": 57
     }
+  },
+  "seedFeed": {
+    "controller": [
+      8,
+      -4,
+      0
+    ],
+    "duct": [
+      8,
+      -4,
+      1
+    ],
+    "face": "north",
+    "allow": [
+      "mysticalworld:aubergine_seed@0"
+    ],
+    "batch": 8,
+    "redstone": "ignored",
+    "squeezerBefore": 173,
+    "squeezerAfter": 509,
+    "fermenterDuringCheck": 512
   }
 }

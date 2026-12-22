@@ -40,11 +40,13 @@ The shared access point kept fruit moving while 21 test seeds waited over five m
 
 ### Caelic planting
 
-The station planted all 19 installed tiles. From the station, lay Caelic one block below crop height at east −1 and +1, south 1 through 7. Add the five tiles at east −2, south 3 through 7. Leave the temporary center aisle clear. The full design still reserves 216 planting positions. The installed subset is in `service.north.installed_caelic`.
+The station planted all 35 installed tiles. From the station, lay Caelic one below crop height at east −2, −1, +1, +2 and +3, each extending south 1 through 7. Leave the temporary center aisle clear. The full design still reserves 216 planting positions. The installed subset is in `service.north.installed_caelic`.
 
 The first four plants ran through harvest with the station at 2,500,000 FE. Both southern seed slots refilled from 14 to 16. The longer strips measured at least light 10, and two of the newer plants also cycled. Verify both harvest and replant after each expansion.
 
-To move a strip, replace each lifted Aqueous block with Black Granite. Check the absorption hopper below the old field before leaving. A 15-block batch yielded 15 Elemental Soil in one crafting slot, then 15 Caelic Soil after one throw onto the open gallery. An iron builder’s wand on the exposed west face extended the bed by five in one use.
+The next 16 plants went in within nine seconds. During the following 155 seconds the station harvested and replanted 15 of those 16 at least once. Across the whole bed it completed 42 harvests. The old field edge now has a two-wide chiseled oak walk and 177 aubergines.
+
+When moving a strip, fill each hole with Black Granite or match the adjoining path. Check the absorption hopper below the old field before leaving. A 15-block batch yielded 15 Elemental Soil in one crafting slot, then 15 Caelic Soil after one throw onto the open gallery. An iron builder’s wand on the exposed west face extended the bed by five in one use.
 
 ### Timber access
 

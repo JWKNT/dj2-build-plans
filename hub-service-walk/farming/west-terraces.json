@@ -498,10 +498,97 @@
           -2,
           -1,
           7
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          -1,
+          2
+        ],
+        [
+          2,
+          -1,
+          3
+        ],
+        [
+          2,
+          -1,
+          4
+        ],
+        [
+          2,
+          -1,
+          5
+        ],
+        [
+          2,
+          -1,
+          6
+        ],
+        [
+          2,
+          -1,
+          7
+        ],
+        [
+          3,
+          -1,
+          1
+        ],
+        [
+          3,
+          -1,
+          2
+        ],
+        [
+          3,
+          -1,
+          3
+        ],
+        [
+          3,
+          -1,
+          4
+        ],
+        [
+          3,
+          -1,
+          5
+        ],
+        [
+          3,
+          -1,
+          6
+        ],
+        [
+          3,
+          -1,
+          7
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          -1,
+          2
         ]
       ],
-      "planted_count": 19,
-      "min_planted_light": 10
+      "planted_count": 35,
+      "prior_19_min_light": 10,
+      "second_strip": {
+        "newTiles": 16,
+        "plantingSeconds": 9,
+        "newTilesReplanted": 15,
+        "wholeBedHarvests": 42,
+        "observationSeconds": 155
+      }
     },
     "north_return": {
       "status": "operating",

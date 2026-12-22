@@ -23,7 +23,9 @@ Preserve the controller **C**, drawer **D** and the two export ducts **|**. Moun
 
 One level lower, the new clear Itemduct at **(9, −5, 1)** supplies the Fermenter. Fit a Hardened Servo on its north face against the fruit drawer. Allow only aubergines, set the batch to 16, then set the servo to ignore redstone. Join the south face to the existing fruit duct at (9, −5, 2). Keep the upper collector isolated as shown above.
 
-The shared route delivered seeds first. During a four-minute generator run, the Fermenter used 245 fruit before refilling. The separate servo gives the Fermenter its own extraction point. The Squeezer keeps its seed supply.
+Set the servo facing the controller at (8, −4, 1) to **aubergine seeds only**, eight per pull, ignoring redstone. An unfiltered servo can hold fruit while the Fermenter is full and starve the Squeezer. With the seed filter, the Squeezer rose from 173 to 509 seeds while the Fermenter stayed full at 512 fruit.
+
+The shared route originally delivered seeds first. During a four-minute generator run, the Fermenter used 245 fruit before refilling. The separate servo gives the Fermenter its own extraction point. The Squeezer keeps its seed supply.
 
 With the generator idle, the Fermenter held 512 fruit. Over 41 seconds the bank gained 15 fruit and seven seeds. During a four-minute burn with the Basic Servo, the Fermenter fell from 512 fruit to 450 in the first minute, then held between 444 and 453. The Squeezer received seeds during the same burn. Two minutes after shutdown both machines held 512 items.
 
