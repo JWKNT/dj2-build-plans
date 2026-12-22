@@ -163,14 +163,24 @@
               1,
               -6
             ],
-            "name": "Energized Smelter",
-            "item": "mekanism:machineblock@10",
-            "purpose": "energized smelter",
+            "name": "Basic Smelting Factory",
+            "item": "mekanism:machineblock@5",
+            "purpose": "parallel ore smelting",
             "access": [
               33,
               1,
               -4
-            ]
+            ],
+            "recipeType": 0,
+            "lanes": 3,
+            "facing": "south",
+            "power_from": "down",
+            "item_input": [
+              "west"
+            ],
+            "item_eject": "east",
+            "auto_eject": true,
+            "sorting": true
           },
           {
             "position": [

@@ -7,6 +7,25 @@ DIR = Path(__file__).resolve().parent / 'aster-foundry'
 
 
 class OreReturn(unittest.TestCase):
+    def test_parallel_smelting(self):
+        bank = json.loads((DIR / 'equipment.json').read_text())
+        feed = json.loads((DIR / 'routing-study.json').read_text())['banks']['ore']['installed']
+        recipe = json.loads((DIR / 'ore-recipes.json').read_text())
+        factory, = (m for m in bank['installed'] if m['position'] == [33, 1, -6])
+        self.assertEqual(factory['name'], recipe['machines'][1])
+        self.assertEqual(factory['upgrades'], {'speed': 8, 'energy': 8})
+        self.assertIn([33, 0, -6], feed['cable_cells'])
+        self.assertEqual([34, 1, -6], json.loads((DIR / 'ore-return.json').read_text())['end']['crate'])
+        routed, = (m for m in feed['machines'] if m['position'] == factory['position'])
+        for machine in (factory, routed):
+            self.assertEqual(machine['item'], 'mekanism:machineblock@5')
+            self.assertEqual(machine['recipeType'], 0)
+            self.assertEqual(machine['lanes'], 3)
+            self.assertEqual(machine['power_from'], 'down')
+            self.assertEqual(machine['item_input'], ['west'])
+            self.assertEqual(machine['item_eject'], 'east')
+            self.assertTrue(machine['auto_eject'] and machine['sorting'])
+
     def test_clearance(self):
         p = json.loads((DIR / 'ore-return.json').read_text())
         path = [tuple(q) for q in [p['source'], *p['route']]]

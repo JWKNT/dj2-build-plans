@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 13,
+  "revision": 14,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -672,9 +672,9 @@
         1,
         -6
       ],
-      "name": "Energized Smelter",
-      "item": "mekanism:machineblock@10",
-      "purpose": "energized smelter",
+      "name": "Basic Smelting Factory",
+      "item": "mekanism:machineblock@5",
+      "purpose": "parallel ore smelting",
       "access": [
         33,
         1,
@@ -683,7 +683,17 @@
       "upgrades": {
         "speed": 8,
         "energy": 8
-      }
+      },
+      "recipeType": 0,
+      "lanes": 3,
+      "facing": "south",
+      "power_from": "down",
+      "item_input": [
+        "west"
+      ],
+      "item_eject": "east",
+      "auto_eject": true,
+      "sorting": true
     },
     {
       "position": [
@@ -1047,6 +1057,15 @@
     "energyCubeMFE": {
       "before": 97.2,
       "after": 99.0
+    },
+    "basicSmeltingFactory": {
+      "orePerBatch": 8,
+      "batches": 2,
+      "ingotsReturnedToME": 32,
+      "timedBatchSeconds": [
+        15,
+        18
+      ]
     }
   }
 }

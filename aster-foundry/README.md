@@ -1,6 +1,6 @@
 # Aster Foundry
 
-**Built** · House lead · Revision 15
+**Built** · House lead · Revision 16
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -41,7 +41,7 @@ Both lantern arches span the road. The [equipment list](equipment.json) records 
 
 ![Ore intake, two itemducts, chamber, smelter, return and four Thermal machines](north-bank.svg)
 
-Face the crystal from the center road. The four blocks on the left are the **intake at 31, enrichment chamber at 32, smelter at 33 and return crate at 34**. Two itemducts run behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
+Face the crystal from the center road. The four blocks on the left are the **intake at 31, enrichment chamber at 32, Basic Smelting Factory at 33 and return crate at 34**. Two itemducts run behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
 
 ### Iron and sand
 
@@ -123,12 +123,16 @@ Stand on the road facing south. East is on your left. The structure file gives t
 | Machine | East | South | Speed | Energy |
 | --- | ---: | ---: | ---: | ---: |
 | Enrichment Chamber | 32 | −6 | 8 | 8 |
-| Ore smelter | 33 | −6 | 8 | 8 |
+| Basic Smelting Factory | 33 | −6 | 8 | 8 |
 | Iron infuser | 34 | 6 | 2 | 4 |
 | Enriched iron infuser | 33 | 6 | 4 | 2 |
 | Steel smelter | 32 | 6 | 2 | 4 |
 
-Eight iron ore yielded 16 ingots in about 22 seconds after upgrading the ore smelter, down from 57 seconds. On the steel line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
+At E33, face the Basic Smelting Factory south toward the road. Feed it from the west, power it from below and enable automatic ejection east into the return crate. Turn on auto-sort to spread dust across the three lanes. Leave E32 connected to the factory.
+
+Two batches of eight iron ore returned 32 ingots to ME. The timed batch took 15–18 seconds. The previous single smelter took about 22 seconds with the same upgrades and 57 seconds before the upgrades.
+
+On the steel line, eight iron and two compressed carbon returned eight steel ingots to ME in about 55 seconds, including startup. The energy cube rose from 97.2 to 99.0 million FE during the combined check. Check the current charge before adding a heavy load.
 
 ## Steel bank
 
