@@ -72,3 +72,12 @@ class Magnetite(unittest.TestCase):
         self.assertNotIn(fork['airGap'],a+b+fork['carrier'])
         self.assertEqual(math.dist(fork['airGap'],a[-2]),1)
         self.assertEqual(math.dist(fork['airGap'],b[-2]),1)
+
+    def test_hammer_clearance(self):
+        site = self.site
+        x,y,z = site['hammer']['block']
+        self.assertEqual(site['hammer']['face'], 'north')
+        self.assertIn([x,y,z],[r[:3] for r in site['machine']])
+        self.assertEqual(site['hammer']['clearFirst'],[x,y,z-1])
+        self.assertEqual(site['output']['at'],site['hammer']['clearFirst'])
+        self.assertEqual(site['commissioning']['removedParts'],len(site['machine']))

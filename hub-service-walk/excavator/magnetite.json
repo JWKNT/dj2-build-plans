@@ -1,5 +1,5 @@
 {
-  "status": "Drawer online through the Works split. Motor lead open. Drive remains at iron.",
+  "status": "Drive being rebuilt at Magnetite. Drawer verified online. Motor disconnected.",
   "axes": [
     "east",
     "up",
@@ -938,7 +938,12 @@
       0,
       -4
     ],
-    "face": "north"
+    "face": "north",
+    "clearFirst": [
+      0,
+      0,
+      -5
+    ]
   },
   "console": {
     "seconds": 42,
@@ -1493,6 +1498,9 @@
       "iron": 1,
       "gold": 1
     },
-    "worksSplit": "works-split.json"
+    "worksSplit": "works-split.json",
+    "oldBayClear": true,
+    "removedParts": 68,
+    "originalDrawerRetained": true
   }
 }

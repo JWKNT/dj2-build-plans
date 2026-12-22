@@ -1,12 +1,12 @@
 # Magnetite bay
 
-**The new bay has a working ore drawer.** The drive is still at the [iron bay](README.md). Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
+**The drive is moving to Magnetite.** The [iron bay](README.md) retains its controls and drawer. All 68 drive parts were recovered. Refer to the [block plan](magnetite.json) for all offsets. East, up and south are positive.
 
-Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the proposed wheel center. From the current iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
+Use the Magnetite chunk one west and two south of Oilgravel. From its northwest floor block count 14 east, 4 up and 5 south to the wheel center. From the old iron wheel the same point is 9 west and 14 south. The core sample gives 85% iron ore and 15% gold ore. Leave both existing drawers where they are.
 
 ## Current handoff
 
-Leave the manual stop engaged and the final power span open. The new station has the deck, control cabinet, signal wire and first MV span. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. All temporary supports have been removed.
+Leave the manual stop engaged and the final power span open. The new station has the deck, control cabinet, signal wire and first MV span. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The motor connector and insulated wire from the iron bay are reserved for the final span.
 
 The north-facing spruce drawer holds one sample of each ore. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
 
@@ -43,5 +43,5 @@ Each dot is stone. L marks a flush lamp. D is the stone to replace with the draw
 1. Tee off the iron branch at (14, −5, −14). Run south eight blocks to south −6. Follow the underside of the existing stone rim west fourteen blocks to east 0. Turn south one block, then rise four blocks to meet the drawer. Check the rim for obstructions before closing the route. Set an upward Storage Bus to Extract Only. Fit a north-facing drawer at (0, 0, −5) and reserve separate slots for iron and gold.
 2. Build the 840-tick [north console](README.md#one-batch-per-press) and [charge cutoff](charge-relay.md). Use the east face of the stop block for the manual lever. Keep it powered. Stand over the lamp five east and four north of center.
 3. Check all three wire paths in the world. The short signal span from the iron bay crosses its control blocks. Instead, plan a 31.08-block run from the existing signal connector at (−1, 0, −38) to (1, −1, −7). The proposed MV relay sits on a four-block post at (2, 1, −15). The power spans are 11.18 and 12.81 blocks. Leave the final span disconnected.
-4. Inventory the existing 68 parts and lock the original drive. Disconnect its motor lead before disassembly. Reuse the [coal orientation](north.json) with the output facing north. Remove all twelve temporary supports before forming the machine. Hammer the north face of the block four north of center.
+4. Inventory the existing 68 parts and lock the original drive. Disconnect its motor lead before disassembly. Reuse the [coal orientation](north.json) with the output facing north. Remove all twelve temporary supports before forming the machine. The output drawer covers the hammer face. If the drawer is installed, use Packing Tape and check the seal before lifting it. Hammer the exposed north face of the block four north of center. Check for 39 excavator and 29 wheel parts, then replace the drawer. Confirm the upgrade, locks, samples and active storage bus.
 5. Test both stops, the timer and the drawer connection before connecting motor power. Confirm the bank has recharged, run one attended batch and check both ore slots, the ME counts and the floor before extending production.
