@@ -163,6 +163,12 @@ The [first storage link](first-link.json) now feeds both terminals. The [control
 
 The input at (0, 2, 2) faces up into the main controller. The output at (6, 0, 5) faces up into the glass riser. The paired tunnel route uses 22 smart cable cores including both tunnel positions. A separate smart core supports the fiber under the east controller. The four glass cores in the console link both terminals to the output and the power tap. Keep each quartz fiber between its own core and its neighboring device.
 
+### Tunnel capacity
+
+The [transport split](transport-split.json) uses two faces of the lower controller. The upper smart cable carries **8 of 8 channels** for the two inputs and six outputs. The north face carries one tunnel serving the northern drawer controller. Give future tunnel endpoints their own route to a controller face.
+
+Run glass cable north at (1, −3, −5) and (1, −3, −6). Turn up at the second block to meet the existing north line. Leave (1, −2, −5) empty. Bridging that gap sent both routes through the upper cable and disconnected Daybreak. Check both the northern storage bus and the upward Daybreak bus after any change. Allow time for the device status to refresh.
+
 ### Power from the workshop
 
 The [workshop feed](power.json) runs below the deck. Four insulated MV spans reach the storage side. The measured curves use the same anchor as the shell. The third cable dips to 1.82 blocks above the edge of the west walking lane. Keep the low edge clear and check for a higher mounting point before expanding the walk. Leave the workshop junction in service.

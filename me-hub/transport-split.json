@@ -1,0 +1,133 @@
+{
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "origin": "Main controller floor center",
+  "controller": [
+    1,
+    -3,
+    -4
+  ],
+  "branches": {
+    "up": {
+      "connection": [
+        1,
+        -2,
+        -4
+      ],
+      "active": [
+        [
+          0,
+          2,
+          2,
+          "up"
+        ],
+        [
+          -1,
+          2,
+          2,
+          "up"
+        ],
+        [
+          6,
+          0,
+          5,
+          "up"
+        ],
+        [
+          4,
+          -1,
+          15,
+          "west"
+        ],
+        [
+          14,
+          -1,
+          4,
+          "north"
+        ],
+        [
+          14,
+          -1,
+          4,
+          "south"
+        ],
+        [
+          14,
+          -1,
+          4,
+          "east"
+        ],
+        [
+          4,
+          -1,
+          19,
+          "south"
+        ]
+      ]
+    },
+    "north": {
+      "connection": [
+        1,
+        -3,
+        -5
+      ],
+      "active": [
+        [
+          1,
+          -2,
+          -21,
+          "west"
+        ]
+      ]
+    }
+  },
+  "add": [
+    [
+      1,
+      -3,
+      -5
+    ],
+    [
+      1,
+      -3,
+      -6
+    ]
+  ],
+  "item": "appliedenergistics2:part@16",
+  "remove": [
+    [
+      1,
+      -2,
+      -5
+    ]
+  ],
+  "keep": [
+    [
+      1,
+      -2,
+      -6
+    ],
+    [
+      1,
+      -2,
+      -4
+    ]
+  ],
+  "verifiedBuses": [
+    [
+      0,
+      -1,
+      -21,
+      "north"
+    ],
+    [
+      -1,
+      0,
+      20,
+      "up"
+    ]
+  ]
+}
