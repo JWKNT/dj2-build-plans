@@ -231,7 +231,9 @@ Before balancing the line, eight iron and two compressed carbon returned eight s
 
 ## Stock four Thermal Machine Frames
 
-Reserve 32 steel ingots, 4 Energized Osmium Ingots, 48 Black Granite, 6 GP Powder, 32 tin ingots, 8 clay balls, 8 sand, 8 gravel, 8 Atomic Alloys and 8 RF Powder. Use solid Black Granite from Underground Biomes. Check each shared machine and its output before loading.
+For **four frames**, set aside 32 steel ingots, 4 Energized Osmium Ingots, 48 stone, 6 GP Powder, 32 tin ingots, 8 clay balls, 8 sand, 8 gravel, 8 Atomic Alloys and 8 RF Powder. Check each machine and its output before loading.
+
+**Stone selection** · Underground Biomes Black Granite, Shale and Quartzite all pass the Polished Stone recipe. Vanilla Granite fails. In the Shale run, six crafts yielded 24 Polished Stone and the Resonator turned all 24 into Stoneburnt. Start the Resonator before visiting the east gallery.
 
 | Station | Batch | Collect |
 | --- | --- | --- |
@@ -249,6 +251,20 @@ Craft each row four times, working from the top down. Keep the other two presses
 | Thermal Machine Frame | Seared Bricks | Tin gears | RF Powder | Machine Block |
 
 Return the four frames to ME. Check the count before committing to a machine order. A second full Alloy Smelter used three frames from the first batch.
+
+### Restock the powders
+
+**Keep one GP Powder in ME.** The duplication recipe needs a second piece at the bench. Combine that piece with one each of Diamond Dust, Crushed Black Quartz, Glowstone Dust and Redstone Dust. You get two GP Powder back, a net gain of one. Check the press hall Crusher chest before grinding more diamonds.
+
+| Round | GP Powder at bench | Units of each dust | GP Powder out |
+| --- | ---: | ---: | ---: |
+| 1 | 2 | 2 | 4 |
+| 2 | 4 | 4 | 8 |
+| 3 | 8 | 8 | 16 |
+
+To make RF Powder, take one Thermal Conductor Rod, one GP Powder, one Bronze Blend and one Bottle o' Enchanting per craft. Each craft yields two RF Powder and uses one point of rod durability. Collect the rod after crafting.
+
+For a shortfall of five RF Powder, put three Bronze Ingots through [MEK 02](../east-machine-gallery/#station-upgrades) while the Resonator runs. Use the three Bronze Blend for six RF Powder. With three RF Powder on hand, that leaves one spare after four frames.
 
 ## Obsidian pair
 
