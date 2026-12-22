@@ -1,6 +1,6 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · Shared power branch and Caelic trial, revision 7
+[Block layers and material keys](west-terraces.json) · Octadic stations and fruit return, revision 8
 
 The origin is the planned aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
@@ -24,17 +24,23 @@ Each 17 × 17 foundation includes 48 granite blocks and 16 lamps on the rim. Res
 
 The four inner lamps bring the predicted minimum block light at crop height from 8 to 10 in an unobstructed bed. We checked all 73 permanent foundation blocks in the north bed and measured 10 to 13 over the 216 planting positions at night. The timber foundation also measured a minimum of 10 before trees. Measure again after fitting the machines and irrigation. Each sprinkler needs a solid block underneath at crop height, one above the foundation lamp.
 
-Each Octadic bed fits within a single chunk. Build the granite perimeter first and light the work area. Reset each Aqueous Soil in a single crafting slot to get Elemental Soil. Throw the base soil onto a clear platform above Y90 with open sky to make Caelic. A test tile under the east station reached full growth, reset to age zero and grew again on the same Caelic Soil. Use four Caelic blocks to prove the north station harvests, replants and pushes real fruit into a separate drawer before committing the other 212 blocks. Test the sprinkler line and block light at night. Keep the main Aqueous field and west grain station live. Move the small east station only when the receiving site is ready.
+Each Octadic bed fits within a single chunk. Build the granite perimeter first and light the work area. Reset each Aqueous Soil in a single crafting slot to get Elemental Soil. Throw the base soil onto a clear platform above Y90 with open sky to make Caelic. A test tile under the east station reached full growth, reset to age zero and grew again on the same Caelic Soil. Use four Caelic blocks to prove the north station harvests, replants and pushes real fruit into a separate drawer before committing the other 212 blocks. Test the sprinkler line and block light at night. Keep the main Aqueous field and west grain station live. The former east station now serves the north bed. Its earlier drawing records the original installation.
 
 ### Power
 
-Three insulated MV spans are installed. The field relay still has both of its earlier links. From there the new line reaches the hanging balcony relay, then the first gallery lamp and the branch lamp at east 0, south 9. The longest span measures 15.56 blocks against a limit of 16. The last nine blocks to the north station await its installation.
+Four insulated MV spans feed the north station. The field relay still has both of its earlier links. From there the new line reaches the hanging balcony relay, then the first gallery lamp and the branch lamp at east 0, south 9. The longest span measures 15.56 blocks against a limit of 16. A nine-block wire reaches the connector above the north station. Both stations are charging.
 
-The timber route in the plan branches from the same post. Run the wire west of the workshop walk to a relay under the north edge of the timber plot, then to the connector under the center. Check wire clearance before closing the floor. Replace the removable granite under the station with Basic Universal Cable.
+The timber feed branches from the same post. It runs west of the workshop walk to the relay under the north edge of the timber plot. It then reaches the connector under the center. The removable granite under the machine gives way to Basic Universal Cable.
+
+### Fruit return
+
+The north station pushes east into a south-facing birch drawer. In the service layer, replace the lamp directly below the drawer with the first of 42 clear Itemducts. Continue straight down to four below crop height. Turn east and stop at east 39 against the existing duct at east 40. The survey found air in 41 positions and the lamp in the first. Moving one row south would hit a timber support.
+
+Fit the servo on top of the first duct. Allow only aubergines and their seeds. Verify output in the drawer before switching extraction on. At the far end check both the old return and the bank. Measure the light on the eastern half of the bed once the lamp comes out.
 
 ### Caelic trial
 
-Four Caelic blocks are in place, two on either side of the approach. Both near the center measured 13 at crop height, and the other two measured 12. Leave the middle lane open for now. The first block came from the main field. Resetting one Aqueous block yielded one Elemental block, which converted to Caelic in roughly three seconds on the uncovered gallery.
+Four Caelic blocks are in place, two on either side of the approach. Both near the center measured 13 at crop height, and the other two measured 12. The station planted all four from its own supply. The two southern seed slots each went from 16 to 14. Both plants in the second row reached stage 7 and reset. The drawer received four aubergines, the four seed slots all refilled to 16 and the station reached 2,500,000 FE. The second drawer slot is still empty pending excess seeds. Leave the middle lane open for now. The first block came from the main field. Resetting one Aqueous block yielded one Elemental block, which converted to Caelic in roughly three seconds on the uncovered gallery.
 
 ### Timber access
 
