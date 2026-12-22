@@ -304,11 +304,17 @@
       "power_input": "down",
       "machine_id": "mekanism:machineblock@1",
       "upgrades": {
-        "speed": 2,
-        "energy": 4,
-        "ticks": 112
+        "speed": 4,
+        "energy": 6,
+        "ticks": 63
       },
-      "supply": "mekanism:ingot@1"
+      "supply": "mekanism:ingot@1",
+      "glowstone_trial": {
+        "input": "minecraft:glowstone_dust@0",
+        "output": "mekanism:ingot@3",
+        "count": 4,
+        "seconds": 13.46
+      }
     }
   ],
   "power": {
@@ -552,8 +558,8 @@
       },
       {
         "east": 78,
-        "energy": 252982.21,
-        "capacity": 252982.21
+        "energy": 449873.06,
+        "capacity": 449873.06
       }
     ]
   },

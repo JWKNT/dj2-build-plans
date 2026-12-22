@@ -181,7 +181,7 @@ Extend the overhead Basic Universal Cable through E14 along S16 at level −5. A
 | Bay | Machine | Setup | Verified output |
 | --- | --- | --- | --- |
 | E12 | Slice'N'Splice | Basic Capacitor, Dark Axe and Dark Shears. Full charge of 100,000 RF | Two Z-Logic Controllers in two cycles |
-| E13 | Metallurgic Infuser | Reserve for diamond. Two Speed Upgrades and four Energy Upgrades | Eight Refined Obsidian Dust |
+| E13 | Metallurgic Infuser | Leave empty between charges. Four Speed Upgrades and six Energy Upgrades | Eight Refined Obsidian Dust |
 | E14 | SAG Mill | Octadic Capacitor, 500,000 FE capacity | Coal to Pulverized Coal in 1.10–1.25 seconds from the last input click |
 
 At E12, place **one item in each slot**. The top row takes Soularium, a Zombie Head and Soularium. The bottom row takes Silicon, Redstone and Silicon. Leave both tools in the machine.
@@ -190,7 +190,9 @@ At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obs
 
 The [Grains of Infinity station](infinity.md) below ladder B supplies the machine chassis and bimetal gears. Its timer runs independently of the power grid.
 
-The E14 cable connects west to the one over the Infuser. The [upgrade pattern](#south-row) matches E10. The Osmium Compressor at MEK04 now has the same two speed and four energy upgrades as E13. In timed tests, E13 made four Enriched Alloy and MEK04 made four Refined Glowstone Ingots. Each batch took about 24 seconds. We used the last of the redstone in E13 and left the infusion tank empty for diamond.
+The E14 cable connects west to the one over the Infuser. The [upgrade pattern](#south-row) matches E10.
+
+E13 and [MEK 04](../../east-machine-gallery/README.md#station-upgrades) both run at 63 ticks per item. For eight Enriched Alloy, put one Compressed Redstone in E13 and add eight Iron Ingots. Collect all eight alloys and check the charge is empty before switching to diamond. This batch took 31.92 seconds including loading and collection, down from 52.56 and 51.51 seconds in the two earlier runs.
 
 For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our earlier Basic Capacitor test yielded 32 diamonds and one pulverized coal from 12 ore in 91 seconds. With a Double-Layer Capacitor, four more ore yielded 11 diamonds in 11.4 seconds. That batch used the same grinding ball, taking it from 32% to 9.3% remaining. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
 

@@ -14,14 +14,14 @@ Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue di
 
 ## Station upgrades
 
-Face north. Feed the crate on the left of each machine and collect from the right. The Osmium Compressor takes a separate supply of Osmium Ingots in its lower slot. Keep the supply slot stocked.
+Face north. Feed the crate on the left of each machine and collect from the right. The Osmium Compressor takes a separate supply of Osmium Ingots in its lower slot. Keep the supply slot stocked. Four Glowstone Dust in the top slot took 13.46 seconds to process. Collect the four Glowstone Ingots from the right crate.
 
 | Counter | Machine | Speed upgrades | Energy upgrades | Ticks per operation |
 | --- | --- | --- | --- | --- |
 | MEK 01 | Enrichment Chamber | 4 | 5 | 63 |
 | MEK 02 | Crusher | 4 | 6 | 63 |
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
-| MEK 04 | Osmium Compressor | 2 | 4 | 112 |
+| MEK 04 | Osmium Compressor | 4 | 6 | 63 |
 
 For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds after the upgrade, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer changed from 200 to 63 ticks per item. MEK 03 processes up to three items at once.
 
