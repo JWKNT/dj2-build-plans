@@ -71,17 +71,20 @@
         "output_recovered": true
       },
       "upgrades": {
-        "speed": 6,
-        "energy": 7,
-        "ticks": 35
+        "speed": 8,
+        "energy": 8,
+        "ticks": 20
       },
       "redstone_trial": {
         "input": "minecraft:redstone@0",
         "output": "mekanism:compressedredstone@0",
         "count": 5,
         "baselineSeconds": 22.95,
-        "upgradedSeconds": 14.56,
-        "baselineTicks": 63
+        "upgradedSeconds": 12.08,
+        "baselineTicks": 63,
+        "intermediateSeconds": 14.56,
+        "intermediateTicks": 35,
+        "upgradedTicks": 20
       }
     },
     {
@@ -148,9 +151,9 @@
         "output_recovered": true
       },
       "upgrades": {
-        "speed": 6,
+        "speed": 8,
         "energy": 8,
-        "ticks": 35
+        "ticks": 20
       },
       "osmium_trial": {
         "input": "mekanism:ingot@1",
@@ -169,6 +172,15 @@
         "crushingSeconds": 89.08,
         "bakingSeconds": 25.23,
         "bakeAt": 3
+      },
+      "bronze_trial": {
+        "input": "thermalfoundation:material@163",
+        "output": "thermalfoundation:material@99",
+        "count": 3,
+        "baselineSeconds": 10.25,
+        "baselineTicks": 35,
+        "upgradedSeconds": 10.23,
+        "upgradedTicks": 20
       }
     },
     {
@@ -322,9 +334,9 @@
       "power_input": "down",
       "machine_id": "mekanism:machineblock@1",
       "upgrades": {
-        "speed": 6,
+        "speed": 8,
         "energy": 8,
-        "ticks": 35
+        "ticks": 20
       },
       "supply": "mekanism:ingot@1",
       "glowstone_trial": {
@@ -561,18 +573,18 @@
     "idle": [
       {
         "east": 66,
-        "energy": 149978.84,
-        "capacity": 149978.84
+        "energy": 200000,
+        "capacity": 200000
       },
       {
         "east": 70,
-        "energy": 200000.0,
-        "capacity": 200000.0
+        "energy": 200000,
+        "capacity": 200000
       },
       {
         "east": 74,
-        "energy": 300000.0,
-        "capacity": 300000.0
+        "energy": 300000,
+        "capacity": 300000
       },
       {
         "east": 78,

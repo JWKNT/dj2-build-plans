@@ -48,7 +48,14 @@ class SmeltingFactory(unittest.TestCase):
                 self.assertEqual(upgrades["ticks"], int(200 * 10 ** (-upgrades["speed"] / 8)))
                 capacity = base[i] * 10 ** (upgrades["energy"] / 8)
                 self.assertAlmostEqual(source["capacity"], capacity, delta=0.01)
-        self.assertEqual(stations[3]["upgrades"], {"speed": 6, "energy": 8, "ticks": 35})
+        for machine in stations:
+            self.assertEqual(machine["upgrades"], {"speed": 8, "energy": 8, "ticks": 20})
+        bronze = stations[1]["bronze_trial"]
+        self.assertEqual((bronze["input"], bronze["output"], bronze["count"]),
+                         ("thermalfoundation:material@163", "thermalfoundation:material@99", 3))
+        for sample in (bronze, stations[0]["redstone_trial"]):
+            self.assertEqual(sample["upgradedTicks"], 20)
+            self.assertGreaterEqual(sample["upgradedSeconds"], sample["count"])
         trial = stations[1]["osmium_trial"]
         self.assertEqual(trial["input"], stations[3]["supply"])
         self.assertEqual(trial["output"], "mekanism:dust@2")

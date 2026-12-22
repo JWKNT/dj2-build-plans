@@ -1,6 +1,6 @@
 # East Machine Gallery
 
-**Built** · House lead · Revision 4
+**Built** · House lead · Revision 5
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -18,14 +18,14 @@ Face north. Feed the crate on the left of each machine and collect from the righ
 
 | Counter | Machine | Speed upgrades | Energy upgrades | Ticks per operation |
 | --- | --- | --- | --- | --- |
-| MEK 01 | Enrichment Chamber | 6 | 7 | 35 |
-| MEK 02 | Crusher | 6 | 8 | 35 |
+| MEK 01 | Enrichment Chamber | 8 | 8 | 20 |
+| MEK 02 | Crusher | 8 | 8 | 20 |
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
-| MEK 04 | Osmium Compressor | 6 | 8 | 35 |
+| MEK 04 | Osmium Compressor | 8 | 8 | 20 |
 
-For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compressed Redstone in 14.56 seconds including crate transport. The same batch took 22.95 seconds before the upgrade. Each compressed piece supplies enough redstone for eight iron ingots at the E13 infuser.
+For Compressed Redstone, use **MEK 01**. Five Redstone Dust yielded five Compressed Redstone in 12.08 seconds including crate transport. The same batch took 14.56 seconds at 35 ticks per operation and 22.95 seconds at 63 ticks. Each compressed piece supplies enough redstone for eight iron ingots at the E13 infuser.
 
-For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds with four Speed Upgrades, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer dropped from 200 to 63 ticks per item in that test. Two more Speed Upgrades later brought it to 35 ticks. MEK 03 processes up to three items at once.
+For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 seconds with four Speed Upgrades, down from 45.94 seconds. Both measurements include transport through the crates and time to observe the output. The machine timer dropped from 200 to 63 ticks per item in that test. The next pair of Speed Upgrades brought it to 35 ticks. After the final pair, three Bronze Ingots gave three Bronze Blend in 10.23 seconds compared with 10.25 seconds at 35 ticks. Use the blend for [RF Powder](../aster-foundry/#restock-the-powders). MEK 03 processes up to three items at once.
 
 ## Counter canopy
 
@@ -35,7 +35,7 @@ Facing north from the road, line up each lamp with the machine and sign below it
 
 ![Canopy alignment from above](counter-canopy.svg)
 
-For bread, put wheat in the left input at MEK 02. Carry the flour by hand from the right output to the left input at MEK 03. Collect the bread on the right. With the current upgrades, 48 wheat yielded 48 flour and then 48 loaves. We measured 89.08 seconds for milling and 25.23 seconds for baking. Both times include crate transport.
+For bread, put wheat in the left input at MEK 02. Carry the flour by hand from the right output to the left input at MEK 03. Collect the bread on the right. Before the final two Crusher speed upgrades, 48 wheat yielded 48 flour and then 48 loaves. We measured 89.08 seconds for milling and 25.23 seconds for baking. Both times include crate transport.
 
 Heading west from the counters, look up to the left for the [return sign](return-sign.json) over the south Fire Mill. Walk past the mills, turn left and look back toward the east to find the purple ME terminal. [Sign with lettering](return-sign.nbt).
 
