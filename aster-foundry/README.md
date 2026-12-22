@@ -120,6 +120,22 @@ Use the north Induction Smelter at E36 for the highest platinum yield measured s
 
 The mill leaves dust. Allow time for the separate smelting step.
 
+### Automatic gold
+
+[Positions and commissioning readings](gold-feed.json)
+
+The north bank draws ordinary gold ore from ME when the total reaches **18**. Aim to keep about 16 raw ore. Two left ME in the controlled test. The separate Erebus ore stays in storage. Players can still load the mixed ore crate at E31.
+
+Stand in the rear aisle facing south. Remove the silver Tyrian covers on top and on the north face to service E33. Keep the existing east cable at E34 and its return bus. The branch uses seven of eight channels.
+
+| East | Height | North | Fitting |
+| --- | --- | --- | --- |
+| 32 | 1 | 7 | Basic Servo on the east face of the clear itemduct. Keep its default High setting. The bare duct did not take items from the bus. |
+| 33 | 1 | 7 | Fluix glass cable with a west export bus and a downward level emitter. Keep the full Tyrian tile underneath. |
+| 33 | 1 | 7 | Fit one Redstone Card in the bus. Select ordinary gold ore on both parts. Emit at 18 or more and export only with a signal. |
+
+For the trial, we held one sample outside the network and temporarily set the trigger to 12. Ore fell from 12 to 10, and ingots rose from 228 to 232. The signal went dark before the two factories finished. We set the trigger to 18 and returned the sample. Check ME totals after the next timed wheel run. To suspend only gold processing, clear the filter slot on the export bus.
+
 ### Other ores
 
 **Put mixed ores in ORE IN.** The Resonant Servo feeds only the entries below. Check the crate for leftovers after a delivery. The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.

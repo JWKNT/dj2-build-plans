@@ -1,0 +1,151 @@
+{
+  "origin": "Main controller floor center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "port": [
+    33,
+    1,
+    -7
+  ],
+  "cable": "appliedenergistics2:part@16",
+  "supply": [
+    34,
+    1,
+    -7
+  ],
+  "channels": {
+    "before": 5,
+    "after": 7
+  },
+  "facades": {
+    "north": "chisel:tyrian@15",
+    "up": "chisel:tyrian@15"
+  },
+  "export": {
+    "item": "appliedenergistics2:part@260",
+    "face": "west",
+    "mode": "HIGH_SIGNAL",
+    "card": "appliedenergistics2:material@26",
+    "filter": "minecraft:gold_ore@0"
+  },
+  "emitter": {
+    "item": "appliedenergistics2:part@280",
+    "face": "down",
+    "mode": "HIGH_SIGNAL",
+    "atLeast": 18,
+    "filter": "minecraft:gold_ore@0"
+  },
+  "path": [
+    [
+      32,
+      1,
+      -7
+    ],
+    [
+      32,
+      1,
+      -6
+    ],
+    [
+      33,
+      1,
+      -6
+    ],
+    [
+      34,
+      1,
+      -6
+    ]
+  ],
+  "servo": {
+    "item": "thermaldynamics:servo@0",
+    "face": "east",
+    "setting": "HIGH"
+  },
+  "trial": {
+    "trigger": 12,
+    "ore": [
+      12,
+      10
+    ],
+    "ingots": [
+      228,
+      232
+    ],
+    "sampleOut": 1,
+    "active": [
+      "emitter",
+      "enriching",
+      "smelting"
+    ],
+    "events": [
+      [
+        0.19,
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      [
+        1.52,
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      [
+        3.73,
+        [
+          false,
+          true,
+          false
+        ]
+      ],
+      [
+        4.41,
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      [
+        4.73,
+        [
+          false,
+          false,
+          true
+        ]
+      ],
+      [
+        5.1,
+        [
+          false,
+          true,
+          true
+        ]
+      ],
+      [
+        5.76,
+        [
+          false,
+          true,
+          false
+        ]
+      ],
+      [
+        6.33,
+        [
+          false,
+          false,
+          true
+        ]
+      ]
+    ]
+  }
+}

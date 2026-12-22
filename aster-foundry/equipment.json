@@ -789,12 +789,17 @@
       ],
       "name": "Itemduct",
       "item": "thermaldynamics:duct_32@0",
-      "purpose": "itemduct",
+      "purpose": "Join the automatic gold feed and the filtered intake at the enriching factory",
       "access": [
         32,
         1,
         -8
-      ]
+      ],
+      "servo": {
+        "item": "thermaldynamics:servo@0",
+        "face": "east",
+        "setting": "HIGH"
+      }
     },
     {
       "position": [
