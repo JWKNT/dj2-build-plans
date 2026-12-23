@@ -10,7 +10,7 @@
     "up",
     "south"
   ],
-  "status": "Power, drawers, bus and item transport installed. Three factory bays open. Test each pair of products separately.",
+  "status": "All three factories are installed and powered. All six products are available. The filter targets 128 of each product in the drawers.",
   "machine": "industrialforegoing:material_stonework_factory@0",
   "drawer": "storagedrawers:compdrawers@0",
   "controller": [
@@ -46,7 +46,8 @@
             1,
             -1
           ],
-          "item": "minecraft:cobblestone@0"
+          "item": "minecraft:cobblestone@0",
+          "capacity": 82944
         },
         {
           "at": [
@@ -54,7 +55,8 @@
             2,
             -1
           ],
-          "item": "minecraft:stone@0"
+          "item": "minecraft:stone@0",
+          "capacity": 1024
         }
       ]
     },
@@ -82,7 +84,8 @@
             1,
             0
           ],
-          "item": "minecraft:gravel@0"
+          "item": "minecraft:gravel@0",
+          "capacity": 82944
         },
         {
           "at": [
@@ -90,7 +93,8 @@
             2,
             0
           ],
-          "item": "appliedenergistics2:material@5"
+          "item": "appliedenergistics2:material@5",
+          "capacity": 9216
         }
       ]
     },
@@ -118,7 +122,8 @@
             1,
             1
           ],
-          "item": "minecraft:sand@0"
+          "item": "minecraft:sand@0",
+          "capacity": 4096
         },
         {
           "at": [
@@ -126,7 +131,8 @@
             2,
             1
           ],
-          "item": "minecraft:glass@0"
+          "item": "minecraft:glass@0",
+          "capacity": 1024
         }
       ]
     }
@@ -250,5 +256,32 @@
       0,
       1
     ]
+  ],
+  "outlet_filters": [
+    {
+      "at": [
+        -1,
+        1,
+        0
+      ],
+      "face": "up",
+      "item": "thermaldynamics:filter@3",
+      "mode": "blacklist",
+      "entries": [],
+      "stock_per_item": 128,
+      "count_in_transit": true
+    },
+    {
+      "at": [
+        -1,
+        1,
+        0
+      ],
+      "face": "east",
+      "item": "thermaldynamics:filter@0",
+      "mode": "whitelist",
+      "entries": [],
+      "purpose": "Block the shortcut into gravel"
+    }
   ]
 }

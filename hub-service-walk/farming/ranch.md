@@ -31,6 +31,12 @@ The three-wide pen uses the overlap between the two range previews. The feeder r
 
 For a retrofit, leave the old stall shut. Fit and preview both upgrades, then close the new west gate and install all six glass blocks. From above, clear the old east divider at east 17 and remove the old gate at east 15. Both are on south 28. Keep the two service paths either side of the separator clear.
 
+## Why the calf landing stays small
+
+A healthy calf and a healthy adult each have 10 HP. The slaughter factory makes 8 mB of pink slime and 5 mB of liquid meat per point of damage to a cow. The same cow yields 80 mB and 50 mB at either age when fully healthy. One of the four calves raised in the extended stall grew up with 9 HP. Waiting for adulthood adds a holding pen and another transfer without raising the yield.
+
+Keep four pairs for normal production. When expanding, stop the separator briefly to let the chosen calves grow up in the breeding pen. First check space and keep the west gate closed. Once eight adults were present we restarted the separator. The two drums gained 880 mB and 550 mB as the waiting calves cleared. All eight adults stayed inside.
+
 ## Feed and power
 
 All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Verify each duct against the drum on its side before enabling the servos.

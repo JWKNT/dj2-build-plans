@@ -39,3 +39,18 @@ class Cobbleworks(unittest.TestCase):
             self.assertEqual(items,[d['item']for d in m['drawers']])
             supply.update(items)
         self.assertEqual(supply,set(outputs.values())|{'minecraft:cobblestone@0'})
+
+    def test_filter_path(self):
+        p=self.p
+        cap,stop=p['outlet_filters']
+        self.assertEqual(cap['at'],stop['at'])
+        self.assertIn(cap['at'],p['itemduct'])
+        x,y,z=cap['at']
+        self.assertEqual((cap['face'],[x,y+1,z]),('up',p['controller']))
+        self.assertEqual((stop['face'],[x+1,y,z]),('east',p['machines'][1]['drawers'][0]['at']))
+        self.assertEqual((stop['mode'],stop['entries']),('whitelist',[]))
+        self.assertEqual((cap['mode'],cap['entries']),('blacklist',[]))
+        self.assertEqual(cap['stock_per_item'],128)
+        for m in p['machines']:
+            for d in m['drawers']:
+                self.assertGreaterEqual(d['capacity'],cap['stock_per_item'])
