@@ -48,3 +48,19 @@ class CertusBay(TestCase):
         self.assertLess(math.dist(p['relay'], p['connector']), 16)
         self.assertEqual(p['connector'], [3, -1, -2])
         self.assertIn((3, -1, -1), self.blocks)
+
+    def test_controls(self):
+        panel = self.plan['console']
+        parts = {(x, y, z): k for x, y, z, k in panel['survey']}
+        self.assertEqual(panel['periodTicks'], 840)
+        self.assertEqual(parts[tuple(panel['start'])], 'minecraft:stone_button@5')
+        normal = panel['behavior']['normal']
+        for control in ('lock', 'off'):
+            key = parts[tuple(panel[control])]
+            self.assertTrue(key.startswith('minecraft:lever@'))
+            self.assertEqual(bool(int(key.split('@')[1]) & 8), normal[control])
+        self.assertTrue(normal['lock'])
+        self.assertFalse(normal['off'])
+        self.assertFalse(panel['behavior']['lockCancelsPulse'])
+        self.assertTrue(panel['behavior']['offCancelsPulse'])
+        self.assertFalse(panel['behavior']['autoRestart'])

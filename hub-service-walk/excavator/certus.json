@@ -924,7 +924,16 @@
       0,
       1
     ],
-    "periodTicks": 840
+    "periodTicks": 840,
+    "behavior": {
+      "normal": {
+        "lock": true,
+        "off": false
+      },
+      "lockCancelsPulse": false,
+      "offCancelsPulse": true,
+      "autoRestart": false
+    }
   },
   "staging": {
     "center": [

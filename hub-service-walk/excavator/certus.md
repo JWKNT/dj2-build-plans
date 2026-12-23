@@ -15,7 +15,7 @@ The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in plac
 | Control lamp | 4 | 0 | 1 |
 | Start button | 3 | −1 | 3 |
 | Maintenance lock | 5 | 0 | 2 |
-| Enable lever | 7 | 0 | 2 |
+| OFF lever by the stairs | 7 | 0 | 2 |
 | Wireless receiver | 6 | −1 | 3 |
 | Hammer block | 4 | 0 | 0 |
 | Output drawer | 5 | 0 | 0 |
@@ -24,11 +24,22 @@ The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in plac
 
 ## Assembly order
 
-1. Keep the lock on, enable off and motor disconnected. Verify the lamp is lit. Clear the service aisle below the foundry.
+1. Engage LOCK, leave the OFF lever unpulled and disconnect the motor before assembly. Verify the lamp is lit. Clear the service aisle below the foundry.
 2. Turn the [Oilgravel pattern](oilgravel.md#assembly-at-the-existing-mill) half a turn. The JSON already contains that rotation. Build the 29-block wheel and the back of the drive from the temporary supports. Fit the north side first.
 3. Recover the test lamp when ready to fit its redstone engineering block. Fit the south side. Remove all 12 supports and check each of the 68 positions.
 4. Use the hammer on the east face. Fit the east-facing drawer after formation. Leave its top free for the downward storage bus. Assign one locked slot each to ordinary Certus ore, charged Certus ore and black quartz ore. Keep the spare slot locked empty and leave voiding off.
 5. Test the stop controls with the motor disconnected. Leave the lock engaged while connecting the final insulated MV span. Keep all other drives parked during the first timed batch.
+
+## Panel operation
+
+| Control | Behavior |
+| --- | --- |
+| LOCK | Holds the wheel in place. The timer keeps counting. Releasing LOCK early can restart the wheel for the rest of the interval. |
+| OFF | Cancels the pulse and blocks START. Returning this lever to its normal unpulled position leaves the machine idle. |
+| START | Runs one 840-tick batch, about 42 seconds at full tick rate. |
+| Low charge or loss of the tested signal | Stops the batch. Restoring charge alone leaves the drive idle. |
+
+To park, engage LOCK. To cancel a batch, pull OFF, engage LOCK and verify that the latch has reset before returning OFF to normal. Before a new batch, verify the other drives are idle, the drawer has space and the charge signal is present. Release LOCK and check that the wheel remains still. Press START once. Re-engage LOCK after the timer resets.
 
 ## Control checks
 
