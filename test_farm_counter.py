@@ -25,12 +25,14 @@ class FarmCounter(unittest.TestCase):
             x,y,z = d['at']
             self.assertIn((x,y-1,z), base)
 
-    def test_covers(self):
-        covers = {(tuple(c['at']),c['face']) for c in counter['covers']}
-        self.assertEqual(len(covers),6)
-        for drawer in counter['drawers']:
+    def test_exposed_inlets(self):
+        self.assertEqual(counter['covers'], [])
+        ports = counter['inlets']
+        self.assertEqual(len(ports), len(counter['drawers']))
+        for inlet, drawer in zip(ports, counter['drawers']):
             x,y,z = drawer['at']
-            self.assertIn(((x,y+1,z), 'east'), covers)
-        self.assertTrue(all(face in ('east','west') for p,face in covers))
-        self.assertEqual({p for p,face in covers if face=='west'},
-                         {tuple(compost['inlet']), tuple(slime['inlet'])})
+            self.assertEqual(inlet['at'], [x,y+1,z])
+            self.assertEqual(inlet['side'], 'down')
+            self.assertEqual(inlet['type'], 'thermaldynamics:duct_32@0')
+        self.assertEqual(ports[0]['at'], compost['inlet'])
+        self.assertEqual(ports[1]['at'], slime['inlet'])

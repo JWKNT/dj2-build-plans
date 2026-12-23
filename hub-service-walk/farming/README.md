@@ -31,7 +31,7 @@ Use 16 Chisel glowstone blocks, variation 15. Keep each original lamp position i
 
 ## Farm storage counter
 
-[Block and cover coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All four labels face east.
+[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All four labels face east.
 
 | Blocks north | Drawer | Face |
 | ---: | --- | --- |
@@ -42,7 +42,7 @@ Use 16 Chisel glowstone blocks, variation 15. Keep each original lamp position i
 
 Leave all four drawers locked, including when empty. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
-Each drawer rests on a graphite Tyrian block. One more supports the drawer behind the north end. Leave the space under the access point at east 39, north 8 clear beside the pipe. Make six covers with one more graphite Tyrian block and one Structuralduct. Fit four to the east faces of the clear Itemducts above the drawers and two on the west faces above the fertilizer and pink slime. Leave the downward connections and the connections along the pipe untouched. The full blocks are at height −6, the drawers at −5 and the covers at −4.
+Each drawer rests on a graphite Tyrian block. One more supports the drawer behind the north end. Leave the space under the access point at east 39, north 8 clear beside the pipe. Keep all four Itemducts visible at height −4. Each has a downward connection to the drawer at −5 and the base blocks are at −6. All six covers have been removed. The main field absorption hopper picked up all six. After removal the four drawers retained their locks and the fertilizer count increased by four. If you reroute this run, verify the downward connections and check for new deliveries before removing the existing line.
 
 For a drawer move, check the main field absorption hopper before looking elsewhere for the packed drawer. Its pickup area includes the entire counter. Empty the packed item from the hopper, check the block beneath the opening and stand east of the opening to replace the drawer. Confirm both locks, the item count and the duct above. The fertilizer drawer retained all 128 items during the move and received a new delivery after installation.
 

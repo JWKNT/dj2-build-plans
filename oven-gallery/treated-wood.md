@@ -31,6 +31,8 @@ The output drawer started with one board. Four birch planks raised the count to 
 
 The next 96 planks brought the drawer to **101 boards** including the original seed. The input drawer and internal item slots were empty. After the run the transposer held 10,000 mB of creosote and 20,000 RF. The north and south drawer locks were still set.
 
-## Power duct finish
+## Maintenance access
 
-Use twelve graphite Tyrian covers. Chisel two Tyrian blocks to variant 13 and craft each with one Structuralduct. Fit the west covers on the top two ducts first, beside the ME cable. Fit one on the north and south of each fluxduct, then cover the underside of both ducts in the bottom row. Leave the power connections clear.
+Leave the fluxducts exposed. Inspect the vertical feed from either aisle and the elbow from below. The ME cable next to the upper turn carries the output drawer’s storage bus. Keep access to its west connection. Check that the bus is online and that the transposer has power after servicing either line.
+
+For a future shared route, use Ender IO conduits where multiple services follow the same path. The existing creosote and power lines approach opposite sides of this machine. Keep the current ports available until the replacement has passed a batch test.

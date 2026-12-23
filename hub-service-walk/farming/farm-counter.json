@@ -79,14 +79,25 @@
     ]
   ],
   "block": "chisel:tyrian@13",
-  "covers": [
+  "covers": [],
+  "inlets": [
     {
       "at": [
         40,
         -4,
-        -8
+        -5
       ],
-      "face": "east"
+      "side": "down",
+      "type": "thermaldynamics:duct_32@0"
+    },
+    {
+      "at": [
+        40,
+        -4,
+        -6
+      ],
+      "side": "down",
+      "type": "thermaldynamics:duct_32@0"
     },
     {
       "at": [
@@ -94,39 +105,17 @@
         -4,
         -7
       ],
-      "face": "east"
+      "side": "down",
+      "type": "thermaldynamics:duct_32@0"
     },
     {
       "at": [
         40,
         -4,
-        -6
+        -8
       ],
-      "face": "east"
-    },
-    {
-      "at": [
-        40,
-        -4,
-        -5
-      ],
-      "face": "east"
-    },
-    {
-      "at": [
-        40,
-        -4,
-        -6
-      ],
-      "face": "west"
-    },
-    {
-      "at": [
-        40,
-        -4,
-        -5
-      ],
-      "face": "west"
+      "side": "down",
+      "type": "thermaldynamics:duct_32@0"
     }
   ]
 }
