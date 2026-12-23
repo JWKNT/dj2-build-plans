@@ -37,5 +37,15 @@
   "latex": {
     "clear_fluiduct": [[-3,0,19],[-3,0,20]],
     "servo": {"duct": [-3,0,19], "face": "east", "redstone": "ignored"}
+  },
+  "finishing": {
+    "itemduct": [[-2,0,21],[-2,1,21]],
+    "servo": {"duct": [-2,0,21], "face": "north", "redstone": "ignored"},
+    "rubber_drawer": [-3,1,21],
+    "furnace": [-3,0,21],
+    "plastic_drawer": [-4,0,21],
+    "facing": "south",
+    "automatic_input": "up",
+    "automatic_output": "west"
   }
 }

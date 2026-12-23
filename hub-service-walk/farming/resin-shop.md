@@ -83,7 +83,7 @@ During substrate production, ethene passes directly into the Rotary Condensentra
 
 ## West bench
 
-Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south 22 and turn north along the clear aisle four blocks west of the station axis. The two bays between the glass rail and this aisle carry the entire line.
+Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south 22 and turn north five blocks west of the station axis. The output drawer extends one block west of the two machine rows.
 
 | South | West 3 | West 2 |
 | ---: | --- | --- |
@@ -97,3 +97,17 @@ Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south
 Branch the timber line two levels below the floor surface. Pass beneath the wire, then rise through the deck into the locked drawer. Keep the two-channel network separate from main storage. The north import bus reads the drawer. The south formation plane replaces each log as it breaks. The extractor faces south and works on the log to its north.
 
 The upper ducts carry water. The short pair at crop height carries latex. Fit the servo on the east arm of the first lower duct, next to the extractor. Check for water in the processor and a birch log in the gap before starting the servo. Check for tiny dry rubber before connecting output storage.
+
+### Finishing the plastic
+
+The workshop end faces the south crossing. The westmost drawer holds finished plastic. The upper drawer compacts nine tiny dry rubber into one dry rubber. The two readouts there are different views of one inventory.
+
+| Level at south 21 | West 4 | West 3 | West 2 |
+| --- | --- | --- | --- |
+| One above crop height | Open | Compacting Drawer | Itemduct |
+| Crop height | Plastic drawer | Redstone Furnace | Itemduct with north servo |
+| Floor | Existing floor | Basic Universal Cable | Existing floor |
+
+Set the furnace to pull from the top and push west. Disable the four unused sides. Mount the lower Itemduct first and fit a basic Servo to its north arm against the processing unit. Connect the upper duct before setting the servo to ignore redstone. Access the servo from the crossing, one east of the duct.
+
+The trial started with 59 tiny dry rubber already in the processor. The furnace reached 20,000 FE, pulled dry rubber, and sent the first six plastic to the west drawer. Leave the crossing at south 22 open for collecting stock. At the end of the west aisle, step around the output drawer on its west side.

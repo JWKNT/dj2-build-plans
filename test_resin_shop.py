@@ -151,3 +151,27 @@ class ResinShop(unittest.TestCase):
         for a in w['clear_fluiduct']:
             for z in l['clear_fluiduct']:
                 self.assertGreater(sum(abs(i-j) for i,j in zip(a,z)),1)
+
+    def test_west_finishing(self):
+        root = Path(__file__).parent / 'hub-service-walk/farming'
+        b = json.loads((root / 'west-bench.json').read_text())
+        p, f = b['power'], b['finishing']
+        line = [b['machines'][1][:3], *f['itemduct'], f['rubber_drawer'],
+                f['furnace'], f['plastic_drawer']]
+        for a, z in zip(line, line[1:]):
+            self.assertEqual(sum(abs(i-j) for i,j in zip(a,z)),1)
+        self.assertEqual(f['servo']['duct'],line[1])
+        self.assertEqual(f['servo']['face'],'north')
+        self.assertEqual((f['automatic_input'], f['automatic_output']), ('up','west'))
+        x, y, z = f['furnace']
+        self.assertEqual([x,y-1,z],p['basic_universal_cable'][-1])
+        self.assertEqual(f['rubber_drawer'], [x,y+1,z])
+        self.assertEqual(f['plastic_drawer'], [x-1,y,z])
+        self.assertEqual(f['facing'],'south')
+        landing = {(x,y,z+1) for x,y,z in line[1:]}
+        self.assertFalse(landing & self.rails.keys())
+        self.assertFalse(landing & set(map(tuple,line)))
+        self.assertTrue(all((x,-1,z) in self.floor for x,y,z in landing))
+        self.assertFalse(set(map(tuple,line)) & self.rails.keys())
+        for layer in self.plan['windows'].values():
+            self.assertFalse((landing | set(map(tuple,line))) & cells(layer).keys())
