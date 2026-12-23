@@ -64,3 +64,19 @@ class CertusBay(TestCase):
         self.assertFalse(panel['behavior']['lockCancelsPulse'])
         self.assertTrue(panel['behavior']['offCancelsPulse'])
         self.assertFalse(panel['behavior']['autoRestart'])
+
+    def test_landing(self):
+        plan = self.plan
+        stair = plan['stair']
+        colors = plan['deck']['palette']
+        self.assertEqual([colors[k] for k in plan['output']['post']],
+                         ['chisel:tyrian@13', 'chisel:glowstone1@15', 'chisel:tyrian@13'])
+        self.assertEqual(stair['railLights'], [[8, 3, -1], [11, 3, -1]])
+        self.assertEqual(len(stair['blockLight']), 11)
+        self.assertTrue(all(len(row) == 2 and min(row) >= 8 for row in stair['blockLight']))
+        self.assertEqual(stair['blockLight'][4], [14, 14])
+        console = plan['console']
+        blocks = {tuple(s[:3]): s[3] for s in console['survey']}
+        for control in ('latch', 'timer'):
+            self.assertEqual(blocks[tuple(console[control])], 'forgemultipartcbe:multipart_block@0')
+        self.assertNotIn(tuple(console['operator']), blocks)

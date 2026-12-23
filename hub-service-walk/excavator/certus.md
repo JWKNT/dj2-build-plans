@@ -2,17 +2,17 @@
 
 [Wheel, inspected floor and controls](certus.json) · [Other mining bays](README.md)
 
-**Deck ready. Wheel pending.** The locked test lamp occupies the future redstone engineering block. ES installed the insulated supply span to the new relay. The motor end remains open.
+**Formed and dry tested.** The machine reports 39 west-facing excavator parts and 29 south-facing wheel parts. All 12 temporary supports have been recovered. The east-facing birch drawer sits on the illuminated stand.
 
 ## Finding the center
 
-From the foot of the lower flight, look west along the gallery. The wheel center is ten blocks west, three up and five north. An independent check starts at the lit test lamp. Count four west and one north at the same height. Both measurements must agree.
+From the foot of the lower flight, look west along the gallery. The wheel center is ten blocks west, three up and five north. An independent check starts at the control port that replaced the test lamp. Count four west and one north at the same height. Both measurements must agree.
 
-The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in place. Each schematic coordinate starts at the wheel center with east, up and south positive. The test lamp is the sole intersection between the proposed machine and the installed panel. Preserve the other controls and their wiring.
+The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in place. Each schematic coordinate starts at the wheel center with east, up and south positive. The JSON retains the original panel survey to guide repairs. The only cell shared with the machine is the former lamp position.
 
 | Position | East | Up | South |
 | --- | ---: | ---: | ---: |
-| Control lamp | 4 | 0 | 1 |
+| Redstone engineering block | 4 | 0 | 1 |
 | Start button | 3 | −1 | 3 |
 | Maintenance lock | 5 | 0 | 2 |
 | OFF lever by the stairs | 7 | 0 | 2 |
@@ -21,6 +21,10 @@ The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in plac
 | Output drawer | 5 | 0 | 0 |
 | Motor connector | 3 | −1 | −2 |
 | Upper relay | −3 | 3 | −6 |
+
+## Stair and drawer stand
+
+A pair of inset lamps marks the middle of the lower flight. The light readings in the JSON follow the two treads in each row from west to east, starting at the top. All 22 positions measured at least 8. Both graphite caps went into the output stand, one below the lamp and one above it. The top of the stand is one block beneath the drawer.
 
 ## Assembly order
 
@@ -42,5 +46,8 @@ The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in plac
 To park, engage LOCK. To cancel a batch, pull OFF, engage LOCK and verify that the latch has reset before returning OFF to normal. Before a new batch, verify the other drives are idle, the drawer has space and the charge signal is present. Release LOCK and check that the wheel remains still. Press START once. Re-engage LOCK after the timer resets.
 
 ## Control checks
+
+The assembled control port completed a full interval with the motor disconnected. The observed interval including button and polling delays was 44.09 seconds. All 68 parts remained stationary. The latch returned to 96 and the control port to signal 15. The manual lock was re-engaged.
+
 
 The wireless lamp test caught a real signal loss about 41 seconds into the 42-second interval. The lamp indicated lockout and stayed locked for 60 seconds after signal recovery. The observed loss was near the end of that interval. The lever tests covered earlier interruptions. Repeat the checks on the assembled drive before handing it over.
