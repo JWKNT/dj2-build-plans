@@ -1,6 +1,6 @@
 # Cattle court
 
-[Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md)
+[Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md) · [Automatic slime collector](slime-collector.md)
 
 The court uses the north Farming Station as its origin. At crop height, follow the center of the court south along column 16. Keep both long aisles open for service. Route power above the machines and feed wheat from below or from the north.
 
@@ -100,7 +100,13 @@ The three neon lights mark the collection point. Approach along south 35 and tur
 
 Use Chisel Basalt for **a**, Chisel Marble for **m**, Frozen Stone for **I** and neon Glowstone for **L**. The dark base and white uprights frame a clear five-block entrance. The two side beams follow the top of the glass north to south 27, where marble replaces the corner panes. The lowest block light measured above the beams was 9 and above the arch was 11.
 
-## Slime cell and service aisle
+## Automatic collection
+
+The west drum now feeds the [slime collector](slime-collector.md) across the aisle. The three T blocks over the drum in the layer file are the start of its 12-block line. Count those once. Keep all four gates closed for normal collection. Leave all three ranch machines running.
+
+## Original manual cell and service aisle
+
+The original cell is a spare. For manual conversion, first stop extraction at the west drum and wait for a full bucket in the drum. The tower lever stops dispensing while the line can still draw fluid.
 
 The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read rows north to south and characters west to east. Start at height −2. A dot is empty at that height. The feed duct enters from the west. Follow the cable up from each machine to the common line two blocks above crop height.
 

@@ -39,3 +39,5 @@ ES tested this with a full gravel stage and an overfilled silicon drawer. Once s
 ### Commissioning check
 
 With all three machines active, we took a stack each of stone and glass from ME. The stone listing climbed from 97 during refilling to 129 while the stack was still in hand. The glass listing held at 131 on both follow-up checks. For another test keep the withdrawal separate until the drawer count recovers.
+
+In the final check all six drawers held exactly 128 units. ES verified that the sand and glass pair recovered in about 15 seconds and cobblestone went from 55 to 128 in under 50 seconds. These times include the material already waiting inside the factories. A long continuous withdrawal will refill more slowly.
