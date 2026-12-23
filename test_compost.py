@@ -53,3 +53,27 @@ class CompostCourt(unittest.TestCase):
             self.assertEqual(ranch['layers']['-2'][3][x-12],'G')
             self.assertEqual(ranch['layers']['-1'][3][x-12],'L')
         self.assertEqual(ranch['layers']['-2'][3][4],'J')
+
+    def test_return(self):
+        pickup=plan['return']
+        ball=json.loads((base/'slime-collector.json').read_text())['return']
+        chain=pickup['chain']
+        self.assertEqual(pickup['item'],ball['item'])
+        self.assertEqual(len(chain),8)
+        self.assertEqual(len(set(map(tuple,chain))),len(chain))
+        self.assertTrue(contiguous([plan['column'][4]['at']]+chain+[pickup['tee']]))
+        self.assertIn(pickup['tee'],ball['chain'])
+        self.assertEqual(pickup['servo']['at'],chain[0])
+        self.assertEqual(chain[0],[16,-5,30])
+        self.assertEqual(pickup['servo']['face'],'north')
+        taken=ball['chain']+plan['basic_universal_cables']+plan['keep_clear']
+        taken.extend(v['at'] for v in plan['column']+plan['sides'])
+        self.assertFalse(any(q in taken for q in chain))
+        for q in chain:
+            for machine in plan['column'][:4]:
+                self.assertFalse(contiguous([q,machine['at']]))
+        self.assertTrue(contiguous([pickup['drawer'],pickup['inlet']]))
+        self.assertNotEqual(pickup['drawer'],ball['drawer'])
+        self.assertTrue(pickup['lock'])
+        self.assertFalse(pickup['void'])
+        self.assertEqual(pickup['whitelist'],[plan['column'][4]['lock']])

@@ -315,5 +315,82 @@
       ],
       "block": "chisel:glass@4"
     }
-  ]
+  ],
+  "return": {
+    "item": "thermaldynamics:duct_32@0",
+    "chain": [
+      [
+        16,
+        -5,
+        30
+      ],
+      [
+        15,
+        -5,
+        30
+      ],
+      [
+        15,
+        -4,
+        30
+      ],
+      [
+        15,
+        -3,
+        30
+      ],
+      [
+        15,
+        -2,
+        30
+      ],
+      [
+        14,
+        -2,
+        30
+      ],
+      [
+        13,
+        -2,
+        30
+      ],
+      [
+        12,
+        -2,
+        30
+      ]
+    ],
+    "tee": [
+      11,
+      -2,
+      30
+    ],
+    "servo": {
+      "at": [
+        16,
+        -5,
+        30
+      ],
+      "face": "north",
+      "item": "thermaldynamics:servo@0",
+      "redstone": "ignored"
+    },
+    "whitelist": [
+      "industrialforegoing:fertilizer@0"
+    ],
+    "drawer": [
+      40,
+      -5,
+      -5
+    ],
+    "inlet": [
+      40,
+      -4,
+      -5
+    ],
+    "lock": true,
+    "void": false,
+    "front": "south",
+    "wood": "oak"
+  }
 }
