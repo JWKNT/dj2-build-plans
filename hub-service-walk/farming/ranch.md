@@ -1,6 +1,6 @@
 # Cattle court
 
-[Machine layout](ranch.json) · [Five block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md)
+[Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md)
 
 The court uses the north Farming Station as its origin. At crop height, follow the center of the court south along column 16. Keep both long aisles open for service. Route power above the machines and feed wheat from below or from the north.
 
@@ -38,6 +38,19 @@ Leave the overhead cable intact and all four birch gates shut. A cow crossed the
 To raise two additional breeders in the adult pen, wait until the required slime is in storage. Pause only the Animal Baby Separator. Keep wheat flowing to the Animal Feeder. Check that young cows stay with the pair. After the first two calves mature, count four adults and restore the separator to its usual mode. Any younger calves can now pass through. Confirm the adult count again and check both drum levels.
 
 A healthy calf and a healthy adult both have 10 HP here. The factory yields 8 mB of pink slime and 5 mB of meat for each point of health removed. Growing out every calf would add a wait without increasing either yield. Use the extra adults for breeding.
+
+## South entrance
+
+The three neon lights mark the collection point. Approach along south 35 and turn north under the center light. The two dark feet at south 34 interrupt the previous crossing.
+
+| Height | South face from east 13 through 19 |
+| --- | --- |
+| +3 | `.aILIa.` |
+| +2 | `ILI.ILI` |
+| +1 | `m.....m` |
+| 0 | `a.....a` |
+
+Use Chisel Basalt for **a**, Chisel Marble for **m**, Frozen Stone for **I** and neon Glowstone for **L**. The dark base and white uprights frame a clear five-block entrance. The two side beams follow the top of the glass north to south 27, where marble replaces the corner panes. The lowest block light measured above the beams was 9 and above the arch was 11.
 
 ## Slime cell and service aisle
 

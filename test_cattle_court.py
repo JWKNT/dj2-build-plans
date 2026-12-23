@@ -115,3 +115,15 @@ class CourtDetail(unittest.TestCase):
             x,h,z=d[key]
             self.assertIn(b[x,h-1,z],('B','I','L'))
             for u in (0,1):self.assertNotIn((x,h+u,z),b)
+
+    def test_court_arch(self):
+        b=self.blocks
+        for x in (13,19):
+            self.assertEqual([b[x,h,34]for h in range(3)],list('amI'))
+            self.assertEqual(b[x,1,27],'m')
+            self.assertEqual([b[x,2,z]for z in range(27,34)],list('amImIma'))
+        for x in range(14,19):
+            for y in (0,1):
+                self.assertIsNone(b.get((x,y,34)))
+        self.assertEqual([b[x,3,34]for x in range(14,19)],list('aILIa'))
+        self.assertEqual([b.get((x,2,34),'.')for x in range(13,20)],list('ILI.ILI'))
