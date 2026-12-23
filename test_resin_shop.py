@@ -175,3 +175,33 @@ class ResinShop(unittest.TestCase):
         self.assertFalse(set(map(tuple,line)) & self.rails.keys())
         for layer in self.plan['windows'].values():
             self.assertFalse((landing | set(map(tuple,line))) & cells(layer).keys())
+
+    def test_plastic_return(self):
+        root = Path(__file__).parent / 'hub-service-walk/farming'
+        b = json.loads((root / 'west-bench.json').read_text())
+        r = b['plastic_return']
+        self.assertIn(r['tee'], b['birch']['itemduct'])
+        pipe = list(map(tuple,r['itemduct']))
+        self.assertEqual(len(pipe), 10)
+        self.assertEqual(len(set(pipe)), 10)
+        route = [r['tee'], *pipe, b['finishing']['plastic_drawer']]
+        for a,z in zip(route,route[1:]):
+            self.assertEqual(sum(abs(i-j) for i,j in zip(a,z)),1)
+        x,y,z = pipe[-1]
+        self.assertEqual(r['servo'], dict(duct=[x,y,z],face='east',redstone='ignored'))
+        self.assertEqual(route[-1],[x+1,y,z])
+        self.assertEqual(set(pipe) & self.floor.keys(), {(x,-1,z)})
+        self.assertEqual(self.floor[x,-1,z],'D')
+        self.assertTrue(all(s < 22 for e,h,s in pipe))
+        clear = set(map(tuple,self.plan['timber_mv_clearance']))
+        for line in (b['power']['basic_universal_cable'],b['finishing']['itemduct'],
+                     b['birch']['itemduct'], b['latex']['clear_fluiduct']):
+            clear.update(map(tuple,line))
+        self.assertFalse(clear & set(pipe))
+        self.assertFalse(set(pipe) & self.rails.keys())
+        x,y,z = r['access_point']
+        self.assertEqual(r['locked_drawer'],[x,y,z+1])
+        self.assertEqual(r['direct_inlet'], [x,y+1,z+1])
+        self.assertEqual(r['shared_inlet'], [x+1,y+1,z+1])
+        self.assertIn(r['shared_inlet'], self.service['timber_return']['shared'])
+        self.assertEqual(r['access_point'], self.service['timber_return']['receiver']['controller_access'])

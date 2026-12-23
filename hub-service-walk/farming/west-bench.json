@@ -47,5 +47,19 @@
     "facing": "south",
     "automatic_input": "up",
     "automatic_output": "west"
+  },
+  "plastic_return": {
+    "tee": [-2,-2,16],
+    "itemduct": [
+      [-3,-2,16],[-4,-2,16],[-5,-2,16],
+      [-5,-2,17],[-5,-2,18],[-5,-2,19],[-5,-2,20],[-5,-2,21],
+      [-5,-1,21],[-5,0,21]
+    ],
+    "servo": {"duct": [-5,0,21], "face": "east", "redstone": "ignored"},
+    "shared_inlet": [40,-4,-7],
+    "direct_inlet": [39,-4,-7],
+    "access_point": [39,-5,-8],
+    "locked_drawer": [39,-5,-7],
+    "item": "industrialforegoing:plastic"
   }
 }

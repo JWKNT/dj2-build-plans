@@ -110,6 +110,17 @@ The workshop end faces the south crossing. The westmost drawer holds finished pl
 
 Set the furnace to pull from the top and push west. Disable the four unused sides. Mount the lower Itemduct first and fit a basic Servo to its north arm against the processing unit. Connect the upper duct before setting the servo to ignore redstone. Access the servo from the crossing, one east of the duct.
 
-The trial started with 59 tiny dry rubber already in the processor. The furnace reached 20,000 FE, pulled dry rubber, and sent the first six plastic to the west drawer. Leave the crossing at south 22 open for collecting stock. At the end of the west aisle, step around the output drawer on its west side.
+The trial started with 59 tiny dry rubber already in the processor. The furnace reached 20,000 FE, pulled dry rubber, and sent the first six plastic to the west drawer. Leave the crossing at south 22 open for collecting stock. The plastic return occupies the tile just west of the output drawer. Approach both from the south.
+
+### Plastic return to ME
+
+The [west bench plan](west-bench.json) follows the birch line back to the farm controller. Both drawers must be locked to plastic. Keep the local drawer beside the furnace as a buffer.
+
+1. From the duct under the locked birch drawer, continue three blocks west at height −2. Pass under the power cable at west 3.
+2. At west 5, turn south for five blocks. Rise two blocks at south 21. The upper duct replaces the end of the aisle and its support replaces one diorite tile. Cover the rest of the trench. Leave the entire crossing at south 22 clear.
+3. Fit the servo facing east toward the plastic drawer. At the receiving end, put the second locked drawer on the south face of the Controller Access Point. Feed it from the duct directly above it. This inlet touches the main line on the east.
+4. Verify the receiving drawer in ME, then set the workshop servo to ignore redstone. A sheet in the receiving drawer checks the storage bus. To test transport, watch a fresh batch leave the workshop and compare both counts after it arrives.
+
+The first batch sat in the workshop until the direct inlet went in. The receiving drawer then rose from 1 to 9 to 13 sheets and the terminal showed 13. The two readings count the same stock. The furnace had 20,000 FE and the processor had 50,000 FE and 8,000 mB of water.
 
 [The cattle court](ranch.md) lies southeast of the workshop. Its three machines share one centerline.
