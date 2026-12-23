@@ -1,0 +1,239 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "planned",
+  "floor_bounds": [
+    [
+      12,
+      -7,
+      25
+    ],
+    [
+      20,
+      -7,
+      33
+    ]
+  ],
+  "catwalk_center": [
+    [
+      26,
+      -7,
+      12
+    ],
+    [
+      16,
+      -7,
+      12
+    ],
+    [
+      16,
+      -7,
+      25
+    ]
+  ],
+  "column": [
+    {
+      "at": [
+        16,
+        -1,
+        29
+      ],
+      "block": "industrialforegoing:animal_byproduct_recolector",
+      "replaces": "undergroundbiomes:igneous_stone@1",
+      "addon": "industrialforegoing:range_addon@0"
+    },
+    {
+      "at": [
+        16,
+        -2,
+        29
+      ],
+      "block": "enderio:block_conduit_bundle",
+      "fluid": "enderio:item_liquid_conduit@2",
+      "energy": "enderio:item_power_conduit@0",
+      "extract": "up",
+      "insert": "down",
+      "signal": "IGNORE"
+    },
+    {
+      "at": [
+        16,
+        -3,
+        29
+      ],
+      "block": "industrialforegoing:sewage_composter_solidifier"
+    },
+    {
+      "at": [
+        16,
+        -4,
+        29
+      ],
+      "block": "minecraft:hopper",
+      "facing": "down"
+    },
+    {
+      "at": [
+        16,
+        -5,
+        29
+      ],
+      "block": "storagedrawers:basicdrawers@0",
+      "facing": "north",
+      "lock": "industrialforegoing:fertilizer@0"
+    },
+    {
+      "at": [
+        16,
+        -6,
+        29
+      ],
+      "block": "chisel:basalt2@7"
+    }
+  ],
+  "source": [
+    5,
+    -1,
+    22
+  ],
+  "basic_universal_cables": [
+    [
+      5,
+      -2,
+      22
+    ],
+    [
+      5,
+      -3,
+      22
+    ],
+    [
+      6,
+      -3,
+      22
+    ],
+    [
+      7,
+      -3,
+      22
+    ],
+    [
+      8,
+      -3,
+      22
+    ],
+    [
+      9,
+      -3,
+      22
+    ],
+    [
+      10,
+      -3,
+      22
+    ],
+    [
+      11,
+      -3,
+      22
+    ],
+    [
+      12,
+      -3,
+      22
+    ],
+    [
+      13,
+      -3,
+      22
+    ],
+    [
+      14,
+      -3,
+      22
+    ],
+    [
+      15,
+      -3,
+      22
+    ],
+    [
+      16,
+      -3,
+      22
+    ],
+    [
+      16,
+      -3,
+      23
+    ],
+    [
+      16,
+      -3,
+      24
+    ],
+    [
+      16,
+      -3,
+      25
+    ],
+    [
+      16,
+      -3,
+      26
+    ],
+    [
+      16,
+      -3,
+      27
+    ],
+    [
+      16,
+      -3,
+      28
+    ],
+    [
+      16,
+      -2,
+      28
+    ]
+  ],
+  "adult_cells": [
+    [
+      15,
+      0,
+      28
+    ],
+    [
+      16,
+      0,
+      28
+    ],
+    [
+      17,
+      0,
+      28
+    ]
+  ],
+  "keep_clear": [
+    [
+      16,
+      -6,
+      28
+    ],
+    [
+      16,
+      -5,
+      28
+    ],
+    [
+      16,
+      -4,
+      28
+    ]
+  ]
+}

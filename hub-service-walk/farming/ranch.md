@@ -1,6 +1,6 @@
 # Cattle court
 
-[Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md) · [Automatic slime collector](slime-collector.md)
+[Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md) · [Automatic slime collector](slime-collector.md) · [Service deck and fertilizer plan](compost.md)
 
 **Live setup** · Four pairs stay in the breeding pen. The separator sends calves to the one-block landing beside the Mob Slaughter Factory. Pink slime feeds the automatic collector. Liquid meat fills the east drum first. A fluid trash can above the conduit takes excess once the drum is full.
 
