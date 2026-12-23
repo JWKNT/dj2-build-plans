@@ -12,6 +12,16 @@ The origin is the aubergine Farming Station at crop height. North is up. Each ro
 | South bed | −7 to 7 | 25 to 39 | Timber for the shop and general storage |
 | Ranch | 10 to 22 | 25 to 39 | Breeding adults, baby separator and separate collection pen |
 
+### Timber ceiling and acacia feed
+
+Allow for the diagonal MV span beneath the north edge of the timber bed. The relay at **0, −2, 24** feeds the acacia relay at **−7, −2, 31**. The [clearance drawing](timber-wire.json) uses the same station origin as this plan. Check the actual cable sag from below before placing any ceiling trim.
+
+A block at **−2, −2, 25** clipped the wire at its corner and disconnected acacia while both larger beds kept running. Leave that cell open. Check the acacia station itself after any trim work. Confirm both its energy buffer and a new harvest, then check the other two stations.
+
+After the repair the station recharged to 50,000 FE. A newly grown tree was cut and replanted within five seconds. Place the revised trim one block lower and check the wires again after each column.
+
+### Gallery access
+
 Enter from the east end through the balcony. Both lanes now continue through the doorway. Leave east 23, south 10 and 11 clear at heights 0 and 1. The two lane entrances each measured block light 12. Use the southern lane when the northern lane is occupied. Before the branches opened, the gallery matched all 194 planned positions. The lowest measured block light on the two walking lanes was 12. The gallery floor takes 62 Black Granite, 50 Frozen Stone and 12 carved glowstone. One recovered stone block marks the axis opposite the lamp in front of the north bed. The sixteen other stone blocks form posts.
 
 The railings use 36 glass panes between the posts, five more lamps and twelve solid guards. Two guards close the west end. Leave the other ten in place until the connecting floors are ready. Open the three blocks immediately west of the center post on the north side for the Caelic bed. Open the three east of center on the south side for the workshop, and the four further east for the ranch.
