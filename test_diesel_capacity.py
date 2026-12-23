@@ -50,6 +50,8 @@ class DieselCapacity(unittest.TestCase):
 
     def test_standby_walk(self):
         b = self.plan['standby']
+        g = self.plan['generator']
+        self.assertEqual(b['transferCapacityMB'] * g['bucketTicks'] / 1000 / 20, 200)
         route = [b['tap'], b['transfer'], *b['path']]
         self.assertEqual(len(set(map(tuple, route))), 17)
         for left, right in zip(route, route[1:] + [[1, 0, 0]]):

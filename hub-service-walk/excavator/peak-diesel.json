@@ -1,5 +1,5 @@
 {
-  "status": "Fuel branch installed. Transfer and generator commissioning pending.",
+  "status": "Generator formed. Fuel reserve and zero-signal inhibit verified. Load test pending.",
   "axes": ["right when facing the output end", "up", "toward radiators"],
   "origin": "bottom center of output end",
   "keys": {
@@ -25,6 +25,9 @@
     "tap": [-4,3,-3],
     "transfer": [-3,3,-3],
     "transferPlan": "Ender IO pressurized fluid tank",
+    "transferCapacityMB": 32000,
+    "internalCapacityMB": 24000,
+    "requiresSignal": true,
     "conduit": "enderio:item_liquid_conduit@2",
     "path": [
       [-2,3,-3], [-2,3,-2], [-2,3,-1], [-2,3,0], [-2,3,1], [-2,3,2],

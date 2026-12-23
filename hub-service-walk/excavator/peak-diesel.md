@@ -2,7 +2,7 @@
 
 [Generator layers and production rates](peak-diesel.json) · [Works lift display](lift-display.md) · [Farm feed](../farming/aubergine-cutoff.md)
 
-**Installation in progress.** The fuel branch is in place. The standby unit has yet to run. Leave the first generator in charge of normal loads. During the charging check, it added about 65,700 FE per second to the cube with the rest of the base running. A second machine would help when that gain disappears under simultaneous heavy loads. It would also draw down the fuel reserve twice as fast while both machines run.
+**Installation in progress.** All 38 generator blocks are assembled. The new reserve filled successfully. The standby unit has yet to run. Leave the first generator in charge of normal loads. During the charging check, it added about 65,700 FE per second to the cube with the rest of the base running. A second machine would help when that gain disappears under simultaneous heavy loads. It would also draw down the fuel reserve twice as fast while both machines run.
 
 ## Shared fuel
 
@@ -24,9 +24,13 @@ The 180,000 mB tank alone holds 92.16 million FE of gross generation. With no ne
 
 Use the [path coordinates](peak-diesel.json) from the bottom center of the standby output end. Face west. Coordinates count blocks to the right, up and toward the radiators. The feed turns above the walk, follows the center of the generator and drops to its north inlet. Keep the west approach, the two blocks of aisle width, and both sensor positions clear. No panels cover the run.
 
-The first installation used 16 Ender Fluid Conduits. The old fluiduct did not make a direct connection at the new elbow. The plan reserves that elbow for a pressurized tank and keeps the other 15 conduits. Confirm that the tank fills, the original fuel supply holds and the new output stays disabled before enabling extraction.
+An Ender IO Pressurized Fluid Tank joins the existing fluiduct to 15 Ender Fluid Conduits. The two pipe types failed to connect directly. In the fill test the tank rose from 4,800 to 12,000 to 32,000 mB. The main tank read 179,992 of 180,000 mB at the final check. The new tank alone can supply 200 seconds of standby generation at 20 ticks per second.
+
+The extraction setting on the south face of the first conduit is **Never** during assembly. The generator end is set to insert only. Both ends show the magenta channel. Verify the installed controls and electrical connection before enabling flow. To isolate supply for service, return this extraction setting to Never. Fuel may remain inside the generator.
 
 ## Standby controls
+
+The redstone panel is on the north side of the machine. A single hammer tap inverted it. With zero signal the assembled unit reported disabled, inactive and 0 of 24,000 mB inside. Leave it in this configuration.
 
 The independent lamp test passed. The output went dark with the local lever off, the latch reset or the signal line disconnected. The planned latch sets with a bank comparator reading at or below 10 and resets at 12. For the 108 million FE bank this means a start below about 77.14 million and a stop near 84.86 million. The second sensor needs at least 3 for automatic operation. Leave the proposed manual restart off except during an attended recovery. Check these thresholds again on the installed controls.
 
