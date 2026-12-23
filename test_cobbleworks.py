@@ -13,7 +13,7 @@ class Cobbleworks(unittest.TestCase):
         self.assertEqual(p['controller'],[-1,2,0])
         self.assertEqual(p['bus'],[-1,3,0])
         self.assertEqual(p['servo_face'],'east')
-        self.assertEqual(sorted(p['itemduct']),[[-1,0,-1],[-1,0,0],[-1,0,1],[-1,1,0]])
+        self.assertEqual(sorted(p['itemduct']),[[-1,0,-2],[-1,0,-1],[-1,0,0],[-1,0,1],[-1,1,-1],[-1,1,0],[0,0,-2]])
         for z,m in enumerate(p['machines'],-1):
             self.assertEqual(m['at'],[0,0,z])
             self.assertEqual(m['front'],'east')
@@ -35,7 +35,7 @@ class Cobbleworks(unittest.TestCase):
             for mode in m['modes']:
                 stages.append(outputs[stages[-1],mode])
             self.assertLessEqual(len(stages),len(colors))
-            items=[stages[colors.index(c)]for c in m['west_colors']]
+            items=[stages[colors.index(c)]for c in m['west_colors']+m.get('north_colors',[])]
             self.assertEqual(items,[d['item']for d in m['drawers']])
             supply.update(items)
         self.assertEqual(supply,set(outputs.values())|{'minecraft:cobblestone@0'})
@@ -54,3 +54,18 @@ class Cobbleworks(unittest.TestCase):
         for m in p['machines']:
             for d in m['drawers']:
                 self.assertGreaterEqual(d['capacity'],cap['stock_per_item'])
+
+    def test_bulk_cobble(self):
+        p=self.p
+        m=p['machines'][0]
+        self.assertEqual(m['west_colors'],['YELLOW'])
+        self.assertEqual(m['north_colors'],['BLUE'])
+        a=p['servos']['north_branch']
+        b=p['bypass']
+        for outlet,target,face,item,offset in [(a,m['at'],'south',1,[0,0,1]),(b,m['drawers'][0]['at'],'east',0,[1,0,0])]:
+            self.assertEqual(outlet['face'],face)
+            self.assertEqual(outlet['item'],m['drawers'][item]['item'])
+            self.assertIn(outlet['at'],p['itemduct'])
+            self.assertEqual([i+j for i,j in zip(outlet['at'],offset)],target)
+        self.assertEqual(b['portal_target'],4*9**5)
+        self.assertGreaterEqual(m['drawers'][0]['capacity'],b['portal_target'])

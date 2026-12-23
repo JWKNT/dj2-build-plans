@@ -10,7 +10,7 @@
     "up",
     "south"
   ],
-  "status": "All three factories are installed and powered. All six products are available. The filter targets 128 of each product in the drawers.",
+  "status": "Three factories live. Five products limited to 128. Cobblestone accumulates separately for the Deep Dark.",
   "machine": "industrialforegoing:material_stonework_factory@0",
   "drawer": "storagedrawers:compdrawers@0",
   "controller": [
@@ -36,8 +36,7 @@
         "FURNACE"
       ],
       "west_colors": [
-        "YELLOW",
-        "BLUE"
+        "YELLOW"
       ],
       "drawers": [
         {
@@ -47,7 +46,8 @@
             -1
           ],
           "item": "minecraft:cobblestone@0",
-          "capacity": 82944
+          "capacity": 331776,
+          "upgrade": "Storage Upgrade II"
         },
         {
           "at": [
@@ -58,6 +58,9 @@
           "item": "minecraft:stone@0",
           "capacity": 1024
         }
+      ],
+      "north_colors": [
+        "BLUE"
       ]
     },
     {
@@ -157,6 +160,21 @@
       -1,
       1,
       0
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      0,
+      -2
+    ],
+    [
+      0,
+      0,
+      -2
     ]
   ],
   "servo_face": "east",
@@ -221,7 +239,16 @@
     "type": "thermaldynamics:servo@0",
     "control": "DISABLED",
     "amount": 8,
-    "delay_ticks": 60
+    "delay_ticks": 60,
+    "north_branch": {
+      "at": [
+        0,
+        0,
+        -2
+      ],
+      "face": "south",
+      "item": "minecraft:stone@0"
+    }
   },
   "power_inputs": [
     [
@@ -283,5 +310,15 @@
       "entries": [],
       "purpose": "Block the shortcut into gravel"
     }
-  ]
+  ],
+  "bypass": {
+    "at": [
+      -1,
+      1,
+      -1
+    ],
+    "face": "east",
+    "item": "minecraft:cobblestone@0",
+    "portal_target": 236196
+  }
 }
