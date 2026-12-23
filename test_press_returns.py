@@ -13,7 +13,17 @@ class PressReturns(unittest.TestCase):
         for number, row in enumerate(rows, 1):
             z = row['south']
             ports = {tuple(p['position']): p['item'] for p in row['ports']}
-            self.assertEqual(ports[50, 2, z], 'minecraft:hopper@0')
+            if number == 2:
+                self.assertEqual(ports[50, 2, z], 'enderio:block_conduit_bundle@0')
+                self.assertEqual(ports[50, 3, z], 'ironchest:iron_chest@0')
+                connector = next(p for p in row['ports'] if p['position'] == [50, 2, z])
+                self.assertEqual(connector['connections'], {'up':'extract', 'east':'insert',
+                                                            'north':'disabled', 'down':'disabled'})
+                self.assertEqual(connector['extract_mode'], 'Always Active')
+                self.assertEqual(row['tested_batches'][0],
+                                 {'input':[4,'iron ingot'], 'output':[1,'iron gear']})
+            else:
+                self.assertEqual(ports[50, 2, z], 'minecraft:hopper@0')
             self.assertEqual(ports[50, 1, z], ports[54, 2, z])
             self.assertEqual(row['output'], 'west')
             route = row['return_route']

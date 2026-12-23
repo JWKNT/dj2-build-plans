@@ -441,11 +441,26 @@
         {
           "position": [
             50,
+            3,
+            7
+          ],
+          "item": "ironchest:iron_chest@0",
+          "access": "west"
+        },
+        {
+          "position": [
+            50,
             2,
             7
           ],
-          "item": "minecraft:hopper@0",
-          "facing": "east"
+          "item": "enderio:block_conduit_bundle@0",
+          "connections": {
+            "up": "extract",
+            "east": "insert",
+            "north": "disabled",
+            "down": "disabled"
+          },
+          "extract_mode": "Always Active"
         },
         {
           "position": [
@@ -496,7 +511,18 @@
           ]
         }
       ],
-      "tested_batches": [],
+      "tested_batches": [
+        {
+          "input": [
+            4,
+            "iron ingot"
+          ],
+          "output": [
+            1,
+            "iron gear"
+          ]
+        }
+      ],
       "return_route": {
         "start": [
           54,
@@ -540,6 +566,20 @@
             0,
             7
           ]
+        ]
+      },
+      "input_label": {
+        "position": [
+          49,
+          3,
+          7
+        ],
+        "facing": "west",
+        "lines": [
+          "02 GEAR PRESS",
+          "BATCH INPUT",
+          "4 per gear",
+          "TEST FIRST"
         ]
       }
     },
