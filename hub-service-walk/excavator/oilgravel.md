@@ -2,7 +2,41 @@
 
 [Core samples and ore mixes](cores.json) · [68 parts, controls and temporary supports](oilgravel.json) · [Coal installation](README.md#coal-installation)
 
-**Wheel moved to [Magnetite](magnetite.md).** Keep the shale processor connected. The west chest, split drawer, storage bus, cutoff and timer stay in place for the next move.
+**Refit in progress.** Leave the Coal drive in place. Oilgravel has a separate 68-part frame on order. The oil feed is disconnected. Keep the manual stop on and preserve the west chest, its servo, the split drawer and the ME bus.
+
+## Assembly at the existing mill
+
+From the Coal wheel center count **11 west and 4 north** at the same height. Use the Oilgravel center as zero. Check the west chest at **−5, 0, 0** before placing any parts. The three blocks below it are permanent.
+
+| Code | Part | Installed quantity |
+| --- | --- | ---: |
+| s | Steel scaffolding | 26 |
+| T | Steel sheetmetal | 15 |
+| S | Block of steel | 9 |
+| L | Light engineering | 9 |
+| H | Heavy engineering | 5 |
+| A | Radiator | 3 |
+| R | Redstone engineering | 1 |
+| + | Temporary dirt | 12 to place and recover |
+
+Each row runs west to east from **−4 through +3**. A dot leaves the existing space untouched. The center column in the chart is the wheel plane. Build it before attaching either side.
+
+```text
+ Up   North −1    Center 0    South +1
+-3    ........    ++++S+++    ........
+-2    ........    ++SsssS+    ........
+-1    ATTsss..    T+sssss+    TLTsss..
++0    RTTLLL..    HSssSssS    TLTHHH..
++1    HAALLL..    T.sssss.    TLTTTT..
++2    ........    ..SsssS.    ........
++3    ........    ....S...    ........
+```
+
+1. Set the supports in three layers of seven, three and two. Assemble the 29 wheel blocks, then the three center blocks at the west end.
+2. Attach the lower two rows of each side to the center plane. Place the top rows on the side blocks beneath them.
+3. Count all 68 parts, remove the 12 supports and check both sides. The hammer face is west at **−4, 0, 0** beside the chest.
+4. Check the two machines separately. Each has 39 excavator parts and 29 wheel parts. Keep both manual stops engaged while testing the charge receiver.
+5. Test the 840-tick timer with the motor disconnected. Only link the insulated MV feed after the timer returns to idle and the manual stop is back on.
 
 ## Running a batch
 

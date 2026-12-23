@@ -1,6 +1,6 @@
 {
   "anchor": "Oilgravel wheel center",
-  "status": "Installed. The coal motor feed is disconnected.",
+  "status": "Refit in progress. Oilgravel feed disconnected. Coal retains its own drive.",
   "axes": [
     "east",
     "up",
