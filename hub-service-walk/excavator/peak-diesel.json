@@ -1,0 +1,24 @@
+{
+  "status": "planning",
+  "axes": ["right when facing the output end", "up", "toward radiators"],
+  "origin": "bottom center of output end",
+  "keys": {
+    "P": "IE fluid pipe",
+    "G": "generator block",
+    "S": "steel scaffolding",
+    "H": "heavy engineering block",
+    "R": "redstone engineering block",
+    "T": "radiator",
+    ".": "open"
+  },
+  "layers": [
+    ["PGP", "SPS", "SPS", "SPS", "TTT"],
+    ["GGG", "HHH", "HHR", "HHH", "TTT"],
+    ["...", ".H.", "HHH", ".H.", "TTT"]
+  ],
+  "generator": {"fePerTick":4096, "bucketTicks":125, "bufferMB":180000},
+  "fermenter": {"input":"aubergine", "yieldMB":80, "processTicks":80, "maximumParallel":8, "costFE":6400},
+  "squeezer": {"input":"aubergine seed", "yieldMB":140, "processTicks":80, "maximumParallel":8, "costFE":6400},
+  "refinery": {"ethanolMB":8, "oilMB":8, "yieldMB":16, "processTicks":1, "costFE":80},
+  "wheelTicks":840
+}

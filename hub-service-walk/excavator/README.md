@@ -226,7 +226,9 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 ## Works lift
 
-[Planned charge and diesel display](lift-display.md) · [Screen position and module settings](lift-display.json)
+[Live charge and diesel display](lift-display.md) · [Screen position and module settings](lift-display.json)
+
+[Standby generator study and fuel budget](peak-diesel.md)
 
 [ME route beside the lift](oilgravel.md#bitumen-supply-to-daybreak) · [Cable and facade positions](drawer-link.json)
 
