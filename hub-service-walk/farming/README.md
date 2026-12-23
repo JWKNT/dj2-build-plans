@@ -2,6 +2,36 @@
 
 [Main field irrigation](irrigation.md) · [Collection and storage](collector.md)
 
+## Farm services
+
+| Build | Where to check it |
+| --- | --- |
+| [Cattle court](ranch.md) | Count the eight breeders above the lower deck. The east drum holds liquid meat. |
+| [Pink slime collector](slime-collector.md) | Follow the blue floor south of the west drum to the glass tower. |
+| [Fertilizer return](compost.md) | Inspect the two sewage tanks and the spruce drawer on the lower catwalk. |
+| [Resin workshop](resin-shop.md) | Check the logs, latex and plastic return on the west side. |
+
+The coordinates for the cattle court, slime collector and composter all start at the **north Farming Station**. For the main field use the origin in its own plan.
+
+## Farm storage counter
+
+[Block and cover coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All four labels face east.
+
+| Blocks north | Drawer | Face |
+| ---: | --- | --- |
+| 5 | Fertilizer | East |
+| 6 | Pink slime balls | East |
+| 7 | Chorus fruit | East |
+| 8 | Birch logs | East |
+
+Leave all four drawers locked, including when empty. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
+
+Each drawer rests on a graphite Tyrian block. One more supports the drawer behind the north end. Leave the space under the access point at east 39, north 8 clear beside the pipe. Make six covers with one more graphite Tyrian block and one Structuralduct. Fit four to the east faces of the clear Itemducts above the drawers and two on the west faces above the fertilizer and pink slime. Leave the downward connections and the connections along the pipe untouched. The full blocks are at height −6, the drawers at −5 and the covers at −4.
+
+For a drawer move, check the main field absorption hopper before looking elsewhere for the packed drawer. Its pickup area includes the entire counter. Empty the packed item from the hopper, check the block beneath the opening and stand east of the opening to replace the drawer. Confirm both locks, the item count and the duct above. The fertilizer drawer retained all 128 items during the move and received a new delivery after installation.
+
+## Paired stations
+
 [Block coordinates and cable route](pilot.json) · Both station sprinklers are running alongside the four main field heads. The wheat station is powered and pushes east into its birch drawer. Both stations work independently of the old hopper cart, which has been recovered.
 
 Start with the west bed. The station is the origin at crop height. North is up and the central aisle is to the right.

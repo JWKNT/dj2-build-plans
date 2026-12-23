@@ -1,0 +1,132 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "drawers": [
+    {
+      "at": [
+        40,
+        -5,
+        -5
+      ],
+      "facing": "east",
+      "wood": "oak",
+      "lock": "industrialforegoing:fertilizer@0",
+      "void": false
+    },
+    {
+      "at": [
+        40,
+        -5,
+        -6
+      ],
+      "facing": "east",
+      "wood": "spruce",
+      "lock": "industrialforegoing:pink_slime@0",
+      "void": false
+    },
+    {
+      "at": [
+        40,
+        -5,
+        -7
+      ],
+      "facing": "east",
+      "wood": "birch",
+      "lock": "minecraft:chorus_fruit@0",
+      "void": false
+    },
+    {
+      "at": [
+        40,
+        -5,
+        -8
+      ],
+      "facing": "east",
+      "wood": "birch",
+      "lock": "minecraft:log@2",
+      "void": false
+    }
+  ],
+  "foot": [
+    [
+      40,
+      -6,
+      -8
+    ],
+    [
+      40,
+      -6,
+      -7
+    ],
+    [
+      40,
+      -6,
+      -6
+    ],
+    [
+      40,
+      -6,
+      -5
+    ],
+    [
+      39,
+      -6,
+      -7
+    ]
+  ],
+  "block": "chisel:tyrian@13",
+  "covers": [
+    {
+      "at": [
+        40,
+        -4,
+        -8
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        40,
+        -4,
+        -7
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        40,
+        -4,
+        -6
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        40,
+        -4,
+        -5
+      ],
+      "face": "east"
+    },
+    {
+      "at": [
+        40,
+        -4,
+        -6
+      ],
+      "face": "west"
+    },
+    {
+      "at": [
+        40,
+        -4,
+        -5
+      ],
+      "face": "west"
+    }
+  ]
+}

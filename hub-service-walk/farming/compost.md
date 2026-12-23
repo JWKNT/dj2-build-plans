@@ -23,7 +23,7 @@ Follow the 20 cable positions in the coordinate file from the existing workshop 
 
 ## Fertilizer return
 
-Use the **north Farming Station** as the origin for both ends. The spruce drawer at east 16, height −5, south 29 buffers the composter. The farm storage bus reads a second drawer at east 40, height −5, north 5. This oak drawer faces south. Keep both drawers locked to fertilizer even when empty. Neither drawer voids overflow.
+Use the **north Farming Station** as the origin for both ends. The spruce drawer at east 16, height −5, south 29 buffers the composter. The farm storage bus reads a second drawer at east 40, height −5, north 5. This oak drawer faces east, in line with the other three drawers. Keep both drawers locked to fertilizer even when empty. Neither drawer voids overflow.
 
 1. Put one clear Itemduct behind the spruce drawer at east 16, height −5, south 30. Fit a basic Servo to its north face. Leave it on high signal during setup.
 2. Set the whitelist using one Industrial Foregoing Fertilizer. Verify that the servo rejects pink slime balls, wheat, wheat seeds and coal. Leave the block above this duct empty to isolate the hopper.

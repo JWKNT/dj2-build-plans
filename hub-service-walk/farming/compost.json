@@ -390,7 +390,7 @@
     ],
     "lock": true,
     "void": false,
-    "front": "south",
+    "front": "east",
     "wood": "oak"
   }
 }
