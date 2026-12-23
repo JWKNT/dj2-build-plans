@@ -80,7 +80,9 @@ class SlimeCollector(unittest.TestCase):
                 self.assertIn(cover,p)
                 other=[v+i for v,i in zip(cover,direction)]
                 self.assertNotIn(other,p+[d['feed']['from_drum'],d['outlet']['at']])
-        self.assertEqual(len(d['covers']['west'])+len(d['covers']['down']),5)
+        run=[[14,5,z] for z in range(32,36)]
+        self.assertCountEqual(d['covers']['down'],run)
+        self.assertCountEqual(d['covers']['west'],[[14,4,31]]+run)
 
     def test_locked_drawer(self):
         r=self.unit['return']

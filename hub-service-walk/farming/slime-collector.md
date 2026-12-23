@@ -2,7 +2,7 @@
 
 [Layer coordinates](slime-collector.json) · [Cattle court](ranch.md)
 
-Follow the blue floor south from the **west** drum. Stand at east 14, south 34 and face diagonally southwest. Aim low through the gap across the aisle. The hopper is at the base of the tower between the dark feet. With the optional item return installed, collect from ME.
+Follow the blue floor south from the **west** drum. Stand at east 14, south 34 and face diagonally southwest. Aim low through the gap across the aisle. The hopper is at the base of the tower between the dark feet. With the item return installed, collect from ME.
 
 Use the north Farming Station as the origin. At crop level the hopper sits 13 blocks east and 37 south. Read each layer from the north row down, west on the left.
 
@@ -34,7 +34,7 @@ Floor    Rail    Hot     Glass   Lid
 4. The east lever stops the outlet when powered. The chamber can still contain an active source or a slime after stopping. Check through the glass before opening any part of the shell.
 5. A basic servo on the bottom face of the first Fluiduct draws from the pink drum. Leave the east meat drum on its own line. The feed climbs above the court, crosses the aisle and enters from the top.
 
-We used five white Chisel Marble covers on the Fluiducts. One faces west on the riser at height 4. Four face down on the straight run at height 5.
+Fit nine white Chisel Marble covers to the Fluiducts. One faces west on the riser at height 4. Each of the four pipes at east 14, height 5, south 32 through 35 has two covers, one facing west and one facing down.
 
 The first 39 calves in a timed run yielded 3,120 mB of pink slime. Each source uses 1,000 mB. A single slime can drop zero, one or two balls without Looting. Check several cycles before diagnosing an empty hopper.
 
@@ -62,6 +62,6 @@ The drawer kept its lock when the ME withdrawal brought it to zero. With extract
 
 The 2,048-ball drawer has no void upgrade. This trial covered one delivery to an empty drawer. Check free capacity periodically. If the drawer approaches capacity, stop new sources with the east lever before servicing the return. Leave space for the current slime and items already in transit.
 
-To service the servo, stand at east 14, south 34. Aim down through the dark feet toward the hopper. For direct hopper access, remove only the northwest corner's marble and basalt at east 12, south 36, heights 1 and 0. Leave the four blocks against the rail intact. Restore the corner after service.
+To service the servo, stand at east 14, south 34. Aim down through the dark feet toward the hopper. For direct hopper access, stand at east 12, south 35 and remove only the northwest corner's marble and basalt at east 12, south 36, heights 1 and 0. Leave the four blocks against the rail intact. Restore the corner after service.
 
 One fresh source produced a slime about a minute after the test ball left. After that slime cleared, the physical drawer rose from one to three balls. ME showed six in total, matching the three in the drawer and three already in storage elsewhere.
