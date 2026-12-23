@@ -82,3 +82,33 @@ class ResinShop(unittest.TestCase):
                 x,y,z=q
                 todo.extend((x+u,y,z+v) for u,v in [(1,0),(-1,0),(0,1),(0,-1)])
         self.assertFalse(free)
+
+    def test_bench_services(self):
+        root = Path(__file__).parent / 'hub-service-walk/farming'
+        bench = json.loads((root / 'east-bench.json').read_text())
+        self.assertEqual(bench['origin'], self.plan['origin'])
+        self.assertEqual(bench['axes'], self.plan['axes'])
+        cables = list(map(tuple, bench['power']['basic_universal_cable']))
+        ducts = list(map(tuple, bench['water']['clear_fluiduct']))
+        machines = [tuple(row[:3]) for row in bench['row']]
+        hydrogen = list(map(tuple, bench['hydrogen_tubes']))
+        self.assertEqual((len(cables),len(ducts),len(hydrogen)),(11,9,4))
+        self.assertEqual(set(cables) & self.floor.keys(), {(5,-1,z) for z in range(14,23)})
+        paths = [[tuple(bench['power']['connector'])] + cables,
+                 [tuple(bench['water']['tee'])] + ducts + [machines[0]],
+                 [machines[0]] + hydrogen + [machines[1]]]
+        for path in paths:
+            for a, b in zip(path, path[1:]):
+                self.assertEqual(sum(abs(i-j) for i,j in zip(a,b)),1)
+        for x,y,z in machines:
+            self.assertIn((x,y-1,z),cables)
+        self.assertEqual(bench['dosing_access'],[5,1,17])
+        positions = machines + cables + ducts + hydrogen
+        positions.extend(tuple(bench[k]) for k in ('landing','dosing_access'))
+        positions.append(tuple(bench['power']['connector']))
+        for key in ('front_aisle','rear_access','spare_bays'):
+            positions.extend(map(tuple,bench[key]))
+        self.assertEqual(len(positions),len(set(positions)))
+        for layer in self.plan['windows'].values():
+            self.assertFalse(set(positions) & cells(layer).keys())
+        self.assertEqual(bench['front_aisle'],[[4,0,z] for z in range(15,23)])

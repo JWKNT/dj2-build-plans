@@ -57,3 +57,24 @@ The extension and walls use another 50 diorite blocks, 48 lattice panes, 12 Neon
 All 103 new floor positions and 18 guards matched. The 118 clear standing positions across both wings and the original aisle measured at least 11 block light. The wire still followed its original curve after the crossing went in. The timber station held 2,500,000 FE and 2,000 mB of water. Its output drawer held 8,192 birch logs and 1,014 saplings, with another six stacks of logs inside the station.
 
 After glazing, all 118 new pieces matched. The lowest block light remained 11 at the 90 clear standing positions from the first window row through the crossing. The northern approach was outside this second sample.
+
+## East bench
+
+Apply the [east bench overlay](east-bench.json) after the floor and walls. It uses the same north Farming Station origin. The utility runs are installed. The table assigns positions for commissioning. Stand in the aisle at east 4, facing east. Machines face west.
+
+| South | East 5, crop height | East 6, crop height |
+| ---: | --- | --- |
+| 15 | Hydrogen tube | Hydrogen tube |
+| 16 | Electrolytic Separator | Hydrogen tube |
+| 17 | Pressurized Reaction Chamber | Hydrogen tube |
+| 18 | Rotary Condensentrator | Rear access |
+| 19 | Spare bay | Rear access |
+| 20 | Vat | Rear access |
+| 21 | Spare bay | Rear access |
+| 22 | Enrichment Chamber | Rear access |
+
+Keep the walkway at east 4 open. At east 5, south 14 through 22, the eleven Basic Universal Cables replace nine original floor blocks and continue one position north and one up. Place the MV connector above the raised end. One insulated span joins the gallery relay. The new diorite landing west of the connector provides access from the walk.
+
+Trace the nine clear Fluiducts from the irrigation tee at east 4, south 10, three blocks above crop height. Continue south six, east one, then down two. This leg supplies the Separator. Keep the top of the reaction chamber available for changing liquids. The short rear loop supplies hydrogen. Check the gas and liquid sides before switching between substrate and pellet production. Leave the line off between test batches until both modes are proven.
+
+The installation check found all eleven cables and all nine connected ducts. The three rows across the bench measured 11 to 13 block light before adding machines. Recheck the rear service area after placing the equipment.
