@@ -57,6 +57,10 @@ Both retained calves grew into breeding adults. The separator returned to Always
 
 All four original adults used the expanded pen. With all four still present, the west drum rose from 572 to 652 mB and the east drum rose from 1,695 to 1,745 mB. That matches one healthy calf. Use the same check after any change to the separator or the glass.
 
+Over the next 41 minutes and 58 seconds, the same four adults produced 17 calves. The pink drum climbed from 652 to 1,012 mB with one bucket removed along the way. The meat drum climbed from 1,745 to 2,595 mB. That works out to **1.94 buckets of pink slime per hour** on about 49 wheat per hour.
+
+Count fluid and balls separately. The slime loot table allows zero drops even with Looting I. When testing a new arrangement, record both drums after the ducts settle, add back any buckets removed, and check that every breeding adult is still present.
+
 ## South entrance
 
 The three neon lights mark the collection point. Approach along south 35 and turn north under the center light. The two dark feet at south 34 interrupt the previous crossing.
