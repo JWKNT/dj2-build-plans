@@ -111,3 +111,5 @@ The workshop end faces the south crossing. The westmost drawer holds finished pl
 Set the furnace to pull from the top and push west. Disable the four unused sides. Mount the lower Itemduct first and fit a basic Servo to its north arm against the processing unit. Connect the upper duct before setting the servo to ignore redstone. Access the servo from the crossing, one east of the duct.
 
 The trial started with 59 tiny dry rubber already in the processor. The furnace reached 20,000 FE, pulled dry rubber, and sent the first six plastic to the west drawer. Leave the crossing at south 22 open for collecting stock. At the end of the west aisle, step around the output drawer on its west side.
+
+[The cattle court](ranch.md) lies southeast of the workshop. Its three machines share one centerline.

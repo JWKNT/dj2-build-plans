@@ -1,0 +1,21 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": ["east", "up", "south"],
+  "floor_bounds": [[10,-1,25],[22,-1,39]],
+  "equipment": {
+    "feeder": {"at":[16,0,27], "id":"industrialforegoing:animal_stock_increaser", "facing":"north", "work":"pair"},
+    "separator": {"at":[16,0,29], "id":"industrialforegoing:animal_independence_selector", "facing":"south", "work":"pair", "landing":"calf"},
+    "factory": {"at":[16,0,31], "id":"industrialforegoing:mob_slaughter_factory", "facing":"south", "work":"calf"}
+  },
+  "cells": {
+    "pair": [[16,0,28],[16,1,28]],
+    "calf": [[16,0,30],[16,1,30]]
+  },
+  "addons": [],
+  "drums": {
+    "west": {"at":[14,0,31], "fluid":"pink_slime", "type":"Reinforced Drum"},
+    "east": {"at":[18,0,31], "fluid":"meat", "type":"Iron Drum"}
+  },
+  "reserve_for_fluid_connections": [[15,0,31],[17,0,31]],
+  "power_relay": [9,0,24]
+}
