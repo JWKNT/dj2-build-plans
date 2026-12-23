@@ -80,3 +80,20 @@ Trace the nine clear Fluiducts from the irrigation tee at east 4, south 10, thre
 The installation check found all eleven cables and all nine connected ducts. The three rows across the bench measured 11 to 13 block light before adding machines. Recheck the rear service area after placing the equipment.
 
 During substrate production, ethene passes directly into the Rotary Condensentrator. The Vat and Fluid Transposer share a separate pair of bays. Carry the HDPE pellets to the Enrichment Chamber on Press Road. Keep the final bay available for service.
+
+## West bench
+
+Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south 22 and turn north along the clear aisle four blocks west of the station axis. The two bays between the glass rail and this aisle carry the entire line.
+
+| South | West 3 | West 2 |
+| ---: | --- | --- |
+| 15 | Cable up to insulated MV | Access |
+| 16 | Access | Locked birch drawer |
+| 17 | Energy Acceptor | ME cable with bus and plane |
+| 18 | Access | Keep clear for the birch log |
+| 19 | Latex pickup | Tree Fluid Extractor |
+| 20 | Latex delivery | Latex Processing Unit |
+
+Branch the timber line two levels below the floor surface. Pass beneath the wire, then rise through the deck into the locked drawer. Keep the two-channel network separate from main storage. The north import bus reads the drawer. The south formation plane replaces each log as it breaks. The extractor faces south and works on the log to its north.
+
+The upper ducts carry water. The short pair at crop height carries latex. Fit the servo on the east arm of the first lower duct, next to the extractor. Check for water in the processor and a birch log in the gap before starting the servo. Check for tiny dry rubber before connecting output storage.
