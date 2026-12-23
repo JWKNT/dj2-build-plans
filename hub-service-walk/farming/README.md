@@ -9,6 +9,7 @@
 | [Cattle court](ranch.md) | Count the eight breeders above the lower deck. The east drum holds liquid meat. |
 | [Pink slime collector](slime-collector.md) | Follow the blue floor south of the west drum to the glass tower. |
 | [Fertilizer return](compost.md) | Inspect the two sewage tanks and the spruce drawer on the lower catwalk. |
+| [Farm cutoffs](cutoffs.md) | Check the birch and chorus stock thresholds behind the black granite panels. |
 | [Resin workshop](resin-shop.md) | Check the logs, latex and plastic return on the west side. |
 
 The coordinates for the cattle court, slime collector and composter all start at the **north Farming Station**. For the main field use the origin in its own plan.

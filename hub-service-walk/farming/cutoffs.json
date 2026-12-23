@@ -1,0 +1,142 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Installed and tested by BunnyGPT",
+  "independent": true,
+  "channelsPerNetwork": 2,
+  "stationMode": "Active without signal",
+  "emit": "at or above",
+  "bus": "extract only",
+  "filter": [],
+  "facadesPerNetwork": 6,
+  "finish": "black granite",
+  "serviceAccess": "top",
+  "networks": [
+    {
+      "name": "Birch",
+      "station": [
+        0,
+        0,
+        32
+      ],
+      "drawer": [
+        0,
+        0,
+        31
+      ],
+      "acceptor": [
+        -1,
+        -1,
+        32
+      ],
+      "powerRoute": [
+        [
+          0,
+          -1,
+          32
+        ]
+      ],
+      "cables": [
+        {
+          "at": [
+            -1,
+            0,
+            32
+          ],
+          "face": "east",
+          "part": "ME Level Emitter"
+        },
+        {
+          "at": [
+            -1,
+            0,
+            31
+          ],
+          "face": "east",
+          "part": "ME Storage Bus"
+        }
+      ],
+      "sample": "minecraft:log@2",
+      "threshold": 8192,
+      "runningFEt": 100,
+      "disabledFEt": 0,
+      "restart": {
+        "removed": 576,
+        "refillSeconds": 30,
+        "stoppedAgain": true
+      }
+    },
+    {
+      "name": "Chorus",
+      "station": [
+        17,
+        0,
+        18
+      ],
+      "drawer": [
+        16,
+        0,
+        18
+      ],
+      "acceptor": [
+        16,
+        -1,
+        19
+      ],
+      "powerRoute": [
+        [
+          16,
+          -3,
+          21
+        ],
+        [
+          16,
+          -3,
+          20
+        ],
+        [
+          16,
+          -3,
+          19
+        ],
+        [
+          16,
+          -2,
+          19
+        ]
+      ],
+      "cables": [
+        {
+          "at": [
+            17,
+            0,
+            19
+          ],
+          "face": "north",
+          "part": "ME Level Emitter"
+        },
+        {
+          "at": [
+            16,
+            0,
+            19
+          ],
+          "face": "north",
+          "part": "ME Storage Bus"
+        }
+      ],
+      "sample": "minecraft:chorus_fruit@0",
+      "threshold": 1536,
+      "runningFEt": 40,
+      "disabledFEt": 0,
+      "restart": {
+        "removedFruit": true,
+        "stoppedAgain": true
+      }
+    }
+  ]
+}

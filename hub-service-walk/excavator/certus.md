@@ -1,0 +1,35 @@
+# Certus gallery
+
+[Wheel, inspected floor and controls](certus.json) · [Other mining bays](README.md)
+
+**Deck ready. Wheel pending.** The locked test lamp occupies the future redstone engineering block. ES installed the insulated supply span to the new relay. The motor end remains open.
+
+## Finding the center
+
+From the foot of the lower flight, look west along the gallery. The wheel center is ten blocks west, three up and five north. An independent check starts at the lit test lamp. Count four west and one north at the same height. Both measurements must agree.
+
+The 17 × 13 floor map is a survey of the existing Tyrian deck. Leave it in place. Each schematic coordinate starts at the wheel center with east, up and south positive. The test lamp is the sole intersection between the proposed machine and the installed panel. Preserve the other controls and their wiring.
+
+| Position | East | Up | South |
+| --- | ---: | ---: | ---: |
+| Control lamp | 4 | 0 | 1 |
+| Start button | 3 | −1 | 3 |
+| Maintenance lock | 5 | 0 | 2 |
+| Enable lever | 7 | 0 | 2 |
+| Wireless receiver | 6 | −1 | 3 |
+| Hammer block | 4 | 0 | 0 |
+| Output drawer | 5 | 0 | 0 |
+| Motor connector | 3 | −1 | −2 |
+| Upper relay | −3 | 3 | −6 |
+
+## Assembly order
+
+1. Keep the lock on, enable off and motor disconnected. Verify the lamp is lit. Clear the service aisle below the foundry.
+2. Turn the [Oilgravel pattern](oilgravel.md#assembly-at-the-existing-mill) half a turn. The JSON already contains that rotation. Build the 29-block wheel and the back of the drive from the temporary supports. Fit the north side first.
+3. Recover the test lamp when ready to fit its redstone engineering block. Fit the south side. Remove all 12 supports and check each of the 68 positions.
+4. Use the hammer on the east face. Fit the east-facing drawer after formation. Leave its top free for the downward storage bus. Assign one locked slot each to ordinary Certus ore, charged Certus ore and black quartz ore. Keep the spare slot locked empty and leave voiding off.
+5. Test the stop controls with the motor disconnected. Leave the lock engaged while connecting the final insulated MV span. Keep all other drives parked during the first timed batch.
+
+## Control checks
+
+The wireless lamp test caught a real signal loss about 41 seconds into the 42-second interval. The lamp indicated lockout and stayed locked for 60 seconds after signal recovery. The observed loss was near the end of that interval. The lever tests covered earlier interruptions. Repeat the checks on the assembled drive before handing it over.
