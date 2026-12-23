@@ -95,6 +95,17 @@ The Hardened smelter first received one **Auxiliary Reception Coil** in the firs
 
 In a timed run with the coil installed, ME went from 168 to 191 iron ingots and returned to 16 raw ore. The last three ore above the reserve left the drawer in 14.82 seconds after our first observation. Two complete gaps between pulls measured 131 and 148 ticks. Those readings include the feed controls. They do not measure the smelter in isolation. Other players can also affect ME counts.
 
+### Copper with rich slag
+
+For a short batch of [excavated copper](../hub-service-walk/excavator/copper.md), use E36 when the iron line is clear. Each ore plus one rich slag gives **three copper ingots**. The mixed ore line gives two. The smelter can also return one ordinary slag per ore with a 75% chance.
+
+1. Coordinate with the Magnetite operator before starting. Check the iron tray and let any previous order finish.
+2. Power the feed lever. Verify the smelter has empty inputs and outputs. Leave sand in the upper drawer.
+3. Load equal amounts of copper ore and rich slag directly into the smelter. Up to 21 ore fit in one 64-ingot output stack.
+4. Remove the ordinary slag and copper by hand. Check both inputs and both outputs, then turn the feed lever off. Check the iron tray again before releasing the wheel.
+
+In a 17-ore run, ME copper rose from 55 to 106 ingots. We recovered 16 ordinary slag. The store still held 16 copper ore and 35 rich slag. The tray was back at 64 sand and zero iron ore, with automatic feed restored.
+
 ### Reinforced induction smelter
 
 E36 has **two Auxiliary Reception Coils** in the first two slots. The Reinforced machine reports **120 FE/t** and a full buffer of **120,000 FE**. Open the augment tab while the machine is idle. Leave the ore and sand controls in place.
