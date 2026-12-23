@@ -51,5 +51,13 @@
     "before_mB": {"pink_slime": 52, "meat": 745},
     "after_mB": {"pink_slime": 372, "meat": 945}
   },
+  "four_pairs": {
+    "breeders": 8,
+    "adults_after": 8,
+    "separator": "AlwaysActive",
+    "calves_transferred": 11,
+    "before_mB": {"pink_slime": 374, "meat": 3457},
+    "after_mB": {"pink_slime": 1254, "meat": 4007}
+  },
   "power_relay": [9,0,24]
 }

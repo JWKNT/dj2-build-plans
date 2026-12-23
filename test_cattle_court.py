@@ -79,6 +79,14 @@ class CattleCourt(unittest.TestCase):
             self.assertEqual(r['after_mB'][fluid]-r['before_mB'][fluid],
                              r['calves_transferred']*amount)
 
+    def test_four_pairs(self):
+        run=self.plan['four_pairs']
+        self.assertEqual(run['breeders'], self.plan['wheat']['limit'])
+        self.assertEqual(run['adults_after'], run['breeders'])
+        self.assertEqual(run['separator'], 'AlwaysActive')
+        for fluid, unit in [('pink_slime',80), ('meat',50)]:
+            self.assertEqual(run['after_mB'][fluid]-run['before_mB'][fluid], unit*run['calves_transferred'])
+
     def test_first_run(self):
         d=self.plan['first_run']
         self.assertEqual((d['adults_after'],d['calves']), (2,2))
@@ -156,6 +164,7 @@ class CourtDetail(unittest.TestCase):
         self.assertEqual(d['slime_cell'],[14,0,32])
         self.assertEqual(d['airlock'],[16,0,32])
         self.assertEqual(b[14,0,31],'W')
+        self.assertEqual(d['palette'][b[15,1,32]],'minecraft:stone_slab[half=top,variant=stone]')
         self.assertEqual(b[18,0,31],'E')
         for q in [(13,0,32),(14,0,33)]:
             self.assertEqual(b[q],'#')

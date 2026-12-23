@@ -16,7 +16,7 @@ south 27            F
 | Mark | Placement | Check before adding animals |
 | --- | --- | --- |
 | F | Animal Feeder, north | Fit one Range Addon +1. Check all three A spaces. |
-| A | Two breeding pairs | Three spaces, each two blocks high. Leave the middle open. |
+| A | Four breeding pairs | Three spaces, each two blocks high. Leave the middle open. |
 | Q | Two quartz stairs | Face both north with the top stair upside down. Access the separator here. |
 | S | Animal Baby Separator, south | Fit one Range Addon +1. Calves land one block south in C. |
 | g, G | Closed birch gate and Chisel glass | Face the gate north. Stack the glass two high. |
@@ -35,7 +35,7 @@ For a retrofit, leave the old stall shut. Fit and preview both upgrades, then cl
 
 All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Verify each duct against the drum on its side before enabling the servos.
 
-The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to eight for the planned four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
+The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
 ## West service window
 
@@ -68,6 +68,17 @@ Over the next 41 minutes and 58 seconds, the same four adults produced 17 calves
 
 Count fluid and balls separately. The slime loot table allows zero drops even with Looting I. When testing a new arrangement, record both drums after the ducts settle, add back any buckets removed, and check that every breeding adult is still present.
 
+### Four-pair check
+
+After expanding the wheat buffer to eight, we left the feeder running and paused only the separator. Four more calves grew into breeders. The closed pen now has **eight adults**. With all three machines back on Always Active, the younger calves cleared in under a minute.
+
+| Drum | Before restart | After restart | Gain |
+| --- | ---: | ---: | ---: |
+| Pink slime | 374 mB | 1,254 mB | 880 mB |
+| Liquid meat | 3,457 mB | 4,007 mB | 550 mB |
+
+Both readings represent 11 full-health calves. This batch includes calves held during the expansion. Use a fresh interval after the pen clears to measure ongoing production. Leave the selector running at eight adults.
+
 ## South entrance
 
 The three neon lights mark the collection point. Approach along south 35 and turn north under the center light. The two dark feet at south 34 interrupt the previous crossing.
@@ -87,11 +98,13 @@ The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read 
 
 Face north from east 16, south 34. Both drums can be read with an empty hand here. Check the drum messages for quantities. The colored bands identify the liquids.
 
-Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The next slime stayed under the new lid. Two later slimes crossed the gate during combat. Keep the outer gate shut. Check the whole airlock after each hit. A kill can yield zero balls.
+Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The next slime stayed under the new lid. Two later slimes crossed the gate during combat. Fit a top-half stone slab at east 15, height 1, south 32 over the west gate. It leaves a half-block opening for the bucket and tool. Keep both gates closed during conversion.
+
+The first trial with this slab produced **two pink slime balls**. We also paused the factory during the trial. We have yet to test the slab alone.
 
 1. Enter through the south gate and close it behind you. The west gate leads into the single slime cell directly south of the pink drum.
-2. Keep the west gate shut when placing fluid. Check the west drum for a full bucket first. Keep other players out of the airlock.
-3. Collect drops before reopening the south gate. Leave both gates shut. Leave the breeding and west service gates closed throughout.
+2. From the airlock, set only the Mob Slaughter Factory to Redstone On with no signal. Keep the west gate shut when placing fluid. Check the west drum for a full bucket first. Keep other players out of the airlock.
+3. After the source and slime disappear, collect the drops. Restore the factory to Always Active and check the calf landing clears. Exit to the south and close the gate behind you. Leave the breeding and west service gates closed throughout.
 
 ## Production check
 

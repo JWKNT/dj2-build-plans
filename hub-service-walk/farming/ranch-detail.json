@@ -35,7 +35,8 @@
     "m": "chisel:marble2@7",
     "g": "minecraft:birch_fence_gate",
     "q": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]",
-    "Q": "minecraft:quartz_stairs[facing=north,half=top,shape=straight]"
+    "Q": "minecraft:quartz_stairs[facing=north,half=top,shape=straight]",
+    "s": "minecraft:stone_slab[half=top,variant=stone]"
   },
   "layers": {
     "-2": [
@@ -78,7 +79,7 @@
       ".p.Q+G.p.",
       "...GGG.p.",
       ".pG.+..p.",
-      ".pI....p.",
+      ".pIs...p.",
       ".ppp.ppp.",
       ".m.....m."
     ],
