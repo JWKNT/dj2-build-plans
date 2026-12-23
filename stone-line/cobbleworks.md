@@ -32,6 +32,10 @@ The upper Itemduct has a Signalum Filter facing up into the drawer controller. L
 
 Without this pair, a continuous stream of cobblestone could keep silicon and glass waiting even while their machines held two full stacks. Both stone and glass reached 128 with the limit active. Avoid void upgrades here. A stopped line saves power when the buffers are full.
 
+**Return materials through ME.** Direct deposits into a drawer can put one product above the 128 limit while a delivery is in transit. That can stall both outputs from the same machine. If one drawer stops refilling, check the other drawer in the pair. Remove enough of the overstocked product to leave space for at least one eight-item delivery. Keep those items in hand until both drawer counts settle, then return the excess through ME.
+
+ES tested this with a full gravel stage and an overfilled silicon drawer. Once silicon fell below the limit, it rose from 117 to 128 in about 14 seconds. Gravel then rose from 95 to 128. Both counts held.
+
 ### Commissioning check
 
 With all three machines active, we took a stack each of stone and glass from ME. The stone listing climbed from 97 during refilling to 129 while the stack was still in hand. The glass listing held at 131 on both follow-up checks. For another test keep the withdrawal separate until the drawer count recovers.

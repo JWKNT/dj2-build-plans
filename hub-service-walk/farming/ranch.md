@@ -85,6 +85,8 @@ After expanding the wheat buffer to eight, we left the feeder running and paused
 
 Both readings represent 11 full-health calves. This batch includes calves held during the expansion. Use a fresh interval after the pen clears to measure ongoing production. Leave the selector running at eight adults.
 
+Over the next 48 minutes and 46 seconds the west drum rose from 334 to 3,454 mB and the east drum from 4,057 to 6,007 mB. Both increases match **39 healthy calves**, or about 48 per hour. All eight breeders remained. At that rate, allow for roughly 3.8 buckets of pink slime and 2.4 buckets of liquid meat per hour while the area is loaded.
+
 ## South entrance
 
 The three neon lights mark the collection point. Approach along south 35 and turn north under the center light. The two dark feet at south 34 interrupt the previous crossing.
