@@ -1,0 +1,171 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "installed",
+  "floor": "immersiveengineering:stone_decoration@4",
+  "insert": "chisel:glowstone1@15",
+  "top": "minecraft:glowstone@0",
+  "grid": [
+    {
+      "at": [
+        31,
+        -7,
+        -5
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        31,
+        -7,
+        1
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        31,
+        -7,
+        7
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        31,
+        -7,
+        13
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        31,
+        -7,
+        19
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        37,
+        -7,
+        -5
+      ],
+      "pedestal": "chisel:marble2@7"
+    },
+    {
+      "at": [
+        37,
+        -7,
+        1
+      ],
+      "pedestal": "chisel:marble2@7"
+    },
+    {
+      "at": [
+        37,
+        -7,
+        7
+      ],
+      "pedestal": "chisel:marble2@7"
+    },
+    {
+      "at": [
+        37,
+        -7,
+        13
+      ],
+      "pedestal": "chisel:marble2@7"
+    },
+    {
+      "at": [
+        37,
+        -7,
+        19
+      ],
+      "pedestal": "chisel:marble2@7"
+    },
+    {
+      "at": [
+        43,
+        -7,
+        -5
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        43,
+        -7,
+        1
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        43,
+        -7,
+        7
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        43,
+        -7,
+        13
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    },
+    {
+      "at": [
+        43,
+        -7,
+        19
+      ],
+      "pedestal": "chisel:cobblestone@7"
+    }
+  ],
+  "supplement": [
+    46,
+    -7,
+    15
+  ],
+  "lowSpotsWithoutSupplement": [
+    [
+      47,
+      -6,
+      14
+    ],
+    [
+      46,
+      -6,
+      15
+    ],
+    [
+      47,
+      -6,
+      15
+    ],
+    [
+      47,
+      -6,
+      16
+    ]
+  ],
+  "prediction": {
+    "minimumBlockLight": 8,
+    "walkableChecks": 606
+  },
+  "measured": {
+    "minimumBlockLight": 8,
+    "walkableChecks": 606,
+    "clearPosts": 15,
+    "inserts": 16
+  }
+}

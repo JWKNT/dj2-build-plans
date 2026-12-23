@@ -15,6 +15,20 @@
 
 The coordinates for the cattle court, slime collector and composter all start at the **north Farming Station**. For the main field use the origin in its own plan.
 
+## Lower gallery lighting
+
+[Recessed lamp coordinates](service-lamps.json) · Use the north Farming Station as the origin. The lamp tops sit flush with the hempcrete floor, seven blocks below the station. Leave the two blocks above each lamp empty for walking. The farm return pipes run overhead.
+
+| East | South | Work |
+| --- | --- | --- |
+| 31 and 43 | −5, 1, 7, 13, 19 | Remove the ten cobblestone posts and their glowstone. |
+| 37 | −5, 1, 7, 13, 19 | Remove the five marble posts and their glowstone. |
+| 46 | 15 | Light the narrow aisle east of the partition first. |
+
+**Installed and measured.** The 15 clear post locations and the extra lamp are all in place. We checked the floor, foot space and headroom at 606 walking positions. The lowest measured block light was 8.
+
+Use 16 Chisel glowstone blocks, variation 15. Keep each original lamp position in the floor. The extra lamp covers four spaces behind the partition where the projected light level fell below 8. Work from a neighboring tile and fill each opening before moving on. Keep the return pipes, drawer faces, deck rails and hatch clear.
+
 ## Farm storage counter
 
 [Block and cover coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All four labels face east.
