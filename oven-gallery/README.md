@@ -4,7 +4,7 @@
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Treated wood line below the tank](treated-wood.md)
 
 From the [steel walkway](../crusher-walk/) face east to use the ovens, then turn south to leave through the arch. The tank and the two complete ovens stay in place.
 Both doors were opened from the aisle before and after fitting the surrounds. The arch lights read 14. Keep the overhead [wire paths](../press-canopy/power.json) clear.

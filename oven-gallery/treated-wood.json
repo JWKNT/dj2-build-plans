@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "anchor": "Creosote tank between the two coke ovens",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "retained": [
+    "tank",
+    "supply",
+    "cable"
+  ],
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "role": "tank",
+      "block": "thermalexpansion:tank@0"
+    },
+    {
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "role": "supply",
+      "block": "mekanism:transmitter@0"
+    },
+    {
+      "at": [
+        3,
+        -2,
+        0
+      ],
+      "role": "cable",
+      "block": "appliedenergistics2:cable_bus@0"
+    },
+    {
+      "at": [
+        4,
+        -1,
+        0
+      ],
+      "role": "fluxduct",
+      "block": "thermaldynamics:duct_0@0"
+    },
+    {
+      "at": [
+        4,
+        -2,
+        0
+      ],
+      "role": "fluxduct",
+      "block": "thermaldynamics:duct_0@0"
+    },
+    {
+      "at": [
+        4,
+        -3,
+        0
+      ],
+      "role": "fluxduct",
+      "block": "thermaldynamics:duct_0@0"
+    },
+    {
+      "at": [
+        3,
+        -3,
+        0
+      ],
+      "role": "fluxduct",
+      "block": "thermaldynamics:duct_0@0"
+    },
+    {
+      "at": [
+        0,
+        -1,
+        0
+      ],
+      "role": "pipe",
+      "block": "mekanism:transmitter@1"
+    },
+    {
+      "at": [
+        0,
+        -2,
+        0
+      ],
+      "role": "pipe",
+      "block": "mekanism:transmitter@1"
+    },
+    {
+      "at": [
+        0,
+        -3,
+        0
+      ],
+      "role": "pipe",
+      "block": "mekanism:transmitter@1"
+    },
+    {
+      "at": [
+        1,
+        -3,
+        0
+      ],
+      "role": "pipe",
+      "block": "mekanism:transmitter@1"
+    },
+    {
+      "at": [
+        2,
+        -3,
+        0
+      ],
+      "role": "transposer",
+      "block": "thermalexpansion:machine@8"
+    },
+    {
+      "at": [
+        2,
+        -2,
+        0
+      ],
+      "role": "output",
+      "block": "storagedrawers:basicdrawers@0"
+    },
+    {
+      "at": [
+        2,
+        -3,
+        1
+      ],
+      "role": "input",
+      "block": "storagedrawers:basicdrawers@0"
+    }
+  ],
+  "pipeTier": "basic",
+  "tankOutput": "down",
+  "bus": {
+    "on": "cable",
+    "side": "west",
+    "part": "appliedenergistics2:part@220",
+    "channels": 1
+  },
+  "machine": {
+    "tier": "basic",
+    "front": "north",
+    "mode": "fill",
+    "autoInput": true,
+    "autoOutput": true,
+    "sides": {
+      "down": 0,
+      "up": 2,
+      "north": 0,
+      "south": 1,
+      "west": 1,
+      "east": 0
+    }
+  },
+  "drawers": {
+    "input": {
+      "front": "south",
+      "material": "spruce",
+      "item": "minecraft:planks@2",
+      "locked": true,
+      "void": false
+    },
+    "output": {
+      "front": "north",
+      "material": "spruce",
+      "item": "immersiveengineering:treated_wood@0",
+      "locked": true,
+      "void": false
+    }
+  },
+  "recipe": {
+    "planks": 1,
+    "creosote_mB": 100,
+    "RF": 2500,
+    "boards": 1
+  }
+}
