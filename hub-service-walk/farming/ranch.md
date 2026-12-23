@@ -7,23 +7,28 @@ The court uses the north Farming Station as its origin. At crop height, follow t
 ```text
       east   14 15 16 17 18
 south 27            F
-      28            A
-      29            S
+      28      g  A  A  A  G
+      29         G  S  G
       30            C
       31      P  –  M  –  L
 ```
 
 | Mark | Placement | Check before adding animals |
 | --- | --- | --- |
-| F | Animal Feeder, north | The work area covers only A. |
-| A | Two breeding pairs | Two clear blocks, closed gate and no access to C. |
-| S | Animal Baby Separator, south | The work area covers A. Calves land one block south in C. |
+| F | Animal Feeder, north | Fit one Range Addon +1. Check all three A spaces. |
+| A | Two breeding pairs | Three spaces, each two blocks high. Leave the middle open. |
+| S | Animal Baby Separator, south | Fit one Range Addon +1. Calves land one block south in C. |
+| g, G | Closed birch gate and Chisel glass | Face the gate north. Stack the glass two high. |
 | C | Calf landing | One clear block with a glass ceiling. Keep both side walls solid. |
 | M | Mob Slaughter Factory, south | The work area covers C and ends before S. |
 | P | Reinforced Drum | Only pink slime reaches the west drum. |
 | L | Iron Drum | Only liquid meat reaches the east drum. |
 
-The facing column uses the block state. In this version the work box extends opposite that direction. Keep range and adult filter slots empty. A range upgrade on the factory can extend its area into the breeding pair.
+The facing column uses the block state. In this version the work box extends opposite that direction. Leave the separator in baby mode. Keep the factory at its original range. Extending its reach could kill the breeders.
+
+The three-wide pen uses the overlap between the two range previews. The feeder reaches south 28–30 and the separator reaches south 26–28. Both cover east 15–17 at heights 0 and 1. The only shared row is south 28. The factory reaches east 16, south 30 at heights 0–2.
+
+For a retrofit, leave the old stall shut. Fit and preview both upgrades, then close the new west gate and install all six glass blocks. From above, clear the old east divider at east 17 and remove the old gate at east 15. Both are on south 28. Keep the two service paths either side of the separator clear.
 
 ## Feed and power
 
@@ -48,6 +53,10 @@ Both retained calves grew into breeding adults. The separator returned to Always
 | Pink slime | 52 mB | 372 mB | 80 mB |
 | Liquid meat | 745 mB | 945 mB | 50 mB |
 
+### Three-wide pen check
+
+All four original adults used the expanded pen. With all four still present, the west drum rose from 572 to 652 mB and the east drum rose from 1,695 to 1,745 mB. That matches one healthy calf. Use the same check after any change to the separator or the glass.
+
 ## South entrance
 
 The three neon lights mark the collection point. Approach along south 35 and turn north under the center light. The two dark feet at south 34 interrupt the previous crossing.
@@ -67,7 +76,7 @@ The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read 
 
 Face north from east 16, south 34. Both drums can be read with an empty hand here. Check the drum messages for quantities. The colored bands identify the liquids.
 
-Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The low lid is installed. Confirm containment during the next conversion.
+Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The next slime stayed under the new lid. Approach the closed gate to reach it with an axe. A kill can yield zero balls.
 
 1. Enter through the south gate and close it behind you. The west gate leads into the single slime cell directly south of the pink drum.
 2. Keep the west gate shut when placing fluid. Check the west drum for a full bucket first. Keep other players out of the airlock.

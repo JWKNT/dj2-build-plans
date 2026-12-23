@@ -14,7 +14,10 @@ class CattleCourt(unittest.TestCase):
         bench = json.loads((base / 'west-bench.json').read_text())
         for key in ('origin', 'axes'):
             self.assertEqual(plan[key], bench[key])
-        self.assertEqual(plan['addons'], [])
+        self.assertEqual([a['machine'] for a in plan['addons']], ['feeder','separator'])
+        for a in plan['addons']:
+            self.assertEqual((a['id'],a['radius']),('industrialforegoing:range_addon@0',1))
+        areas = {}
         cells = plan['cells']
         self.assertEqual(set(cells), {'pair', 'calf'})
         for name, machine in plan['equipment'].items():
@@ -22,10 +25,20 @@ class CattleCourt(unittest.TestCase):
             dz = {'north': -1, 'south': 1}[machine['facing']]
             work = 'calf' if name == 'factory' else 'pair'
             self.assertEqual(machine['work'], work)
-            self.assertEqual(cells[work], [[x,y+i,z-dz] for i in (0,1)])
+            lo,hi = plan['work_bounds_inclusive'][name]
+            radius = 0 if name=='factory' else 1
+            area = {(x+u,y+v,z-dz*w) for u in range(-radius, radius+1)
+                    for v in range(2 if radius else 3) for w in range(1,2+2*radius)}
+            self.assertEqual(area, {(a,b,c) for a in range(lo[0],hi[0]+1)
+                             for b in range(lo[1],hi[1]+1) for c in range(lo[2],hi[2]+1)})
+            areas[name] = area
+            self.assertTrue(set(map(tuple,cells[work])) <= area)
             if name == 'separator':
                 self.assertEqual(machine['landing'], 'calf')
                 self.assertEqual(cells['calf'][0], [x,y,z+dz])
+
+        self.assertEqual(areas['feeder'] & areas['separator'],set(map(tuple,cells['pair'])))
+        self.assertTrue(areas['factory'].isdisjoint(areas['separator']))
 
     def test_clearance(self):
         p = self.plan
@@ -34,7 +47,7 @@ class CattleCourt(unittest.TestCase):
         blocks += [row['at'] for row in p['drums'].values()]
         blocks += p['reserve_for_fluid_connections']
         blocks += sum(p['cells'].values(), [])
-        self.assertEqual(len(set(map(tuple,blocks))), 11)
+        self.assertEqual(len(set(map(tuple,blocks))), 15)
         for x,y,z in blocks:
             self.assertTrue(low[0]<x<high[0] and low[2]<z<high[2] and y>low[1])
         x,y,z = p['equipment']['factory']['at']
@@ -108,6 +121,25 @@ class CourtDetail(unittest.TestCase):
         landing,cover=p['cells']['calf']
         self.assertIsNone(b.get(tuple(landing)))
         self.assertEqual(b[tuple(cover)],'G')
+
+    def test_stalls(self):
+        b = self.blocks
+        for x in (15,16,17):
+            self.assertIn(b[x,-1,28], ('I','B','L'))
+            for h in (0,1):
+                self.assertNotIn((x,h,28),b)
+                if x!=16:
+                    self.assertEqual(b[x,h,29],'G')
+                    self.assertEqual(b[x,h,27],'p' if h else '#')
+                self.assertEqual(b[18,h,28],'G')
+        self.assertEqual(b[14,0,28],'g')
+        self.assertIn({'at':[14,0,28],'facing':'north'},self.d['normally_closed'])
+        for x in (14,18):
+            for z in (29,30):
+                for h in (0,1):
+                    self.assertNotIn((x,h,z),b)
+        for x in (15,17):
+            self.assertEqual([b[x,h,30] for h in (0,1)],['#','G'])
 
     def test_airlock(self):
         b,d=self.blocks,self.d

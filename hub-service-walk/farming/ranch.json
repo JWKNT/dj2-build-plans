@@ -8,11 +8,19 @@
     "factory": {"at":[16,0,31], "id":"industrialforegoing:mob_slaughter_factory", "facing":"south", "work":"calf"}
   },
   "cells": {
-    "pair": [[16,0,28],[16,1,28]],
+    "pair": [[15,0,28],[15,1,28],[16,0,28],[16,1,28],[17,0,28],[17,1,28]],
     "calf": [[16,0,30],[16,1,30]]
   },
   "calf_ceiling": {"at":[16,1,30], "block":"chisel:glass@4"},
-  "addons": [],
+  "addons": [
+    {"machine":"feeder","id":"industrialforegoing:range_addon@0","radius":1},
+    {"machine":"separator","id":"industrialforegoing:range_addon@0","radius":1}
+  ],
+  "work_bounds_inclusive": {
+    "feeder": [[15,0,28],[17,1,30]],
+    "separator": [[15,0,26],[17,1,28]],
+    "factory": [[16,0,30],[16,2,30]]
+  },
   "wheat": {
     "duct_count": 24,
     "attachment": "Reinforced Retriever",
