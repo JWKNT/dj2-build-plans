@@ -8,6 +8,19 @@ d = json.loads((folder / 'cinnabar-plan.json').read_text())
 
 
 class Cinnabar(unittest.TestCase):
+    def test_generator_readback(self):
+        check = d['chargeReadback']
+        line = check['generatorDust']
+        self.assertEqual(len(set(map(tuple, line))), 11)
+        self.assertEqual(line[0], [-35, 50, -56])
+        self.assertEqual(check['relayDust'], [-31, 49, -52])
+        self.assertNotIn(check['relayDust'], line)
+        for (x, y, z), (i, j, k) in zip(line, line[1:]):
+            self.assertEqual(abs(x-i) + abs(z-k), 1)
+            self.assertLessEqual(abs(y-j), 1)
+        self.assertEqual(check['minimumFirstDust'], 12)
+        self.assertEqual(check['enabledStrength'], 15)
+
     def test_geometry(self):
         cells = {tuple(v[:3]): v[3] for v in d['floor']}
         self.assertEqual(len(cells), 121)

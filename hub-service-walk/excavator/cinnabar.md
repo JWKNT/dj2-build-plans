@@ -4,7 +4,9 @@
 
 ## Running a batch
 
-Stand on the illuminated center of the landing. Confirm the lower cutoff torch is dark and the timer torch is lit. Wait for a steady charge reading of 12 or more on the dust line. Check drawer space, clear the wheel area, release the lever and press the button once. Watch the 840-tick timer reset and re-engage the lever. If the charge signal drops, engage the lever and wait for a full reset.
+1. **Generator room** · Read the first dust beside the cube comparator. From the Cinnabar wheel center it is 35 west, 50 up and 56 north. Wait for a steady **12 or higher**. Follow the eleven dust positions in [chargeReadback](cinnabar-plan.json). Each step should drop by one. The separate relay dust at 31 west, 49 up and 52 north should read 15. A teammate upstairs can call out both readings.
+2. **Wheel landing** · Stand on the lamp. The lower cutoff torch should be dark and the timer torch lit. A dark lower torch tells you the relay is powered. Read the numerical charge upstairs. Confirm drawer space, clear the wheel area and check that the other wheels are stopped.
+3. **One cycle** · Release the lever and press the button once. Watch the 840-tick timer reset and re-engage the lever. If the lower torch lights or the charge reading drops below 12, engage the lever and wait for a full reset. Recheck the readings before starting another batch.
 
 The upward storage bus is active in Extract Only mode. Eleven graphite facades cover the riser. Leave the upper east face clear at the cutoff torch. The cable through the deck replaced the temporary plug from the first lighting survey.
 
