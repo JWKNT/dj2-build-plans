@@ -16,7 +16,7 @@ Enter from the east end through the balcony. Before the branches opened, the gal
 
 The railings use 36 glass panes between the posts, five more lamps and twelve solid guards. Two guards close the west end. Leave the other ten in place until the connecting floors are ready. Open the three blocks immediately west of the center post on the north side for the Caelic bed. Open the three east of center on the south side for the workshop, and the four further east for the ranch.
 
-The new workshop aisle is three wide. It runs south from the gallery to the timber rim. Keep it clear for deliveries as the plastic shop grows around it. The center lamp in each of the three bands lines up with the route to the timber plot. The eleven rows use 24 Frozen Stone, six carved cobblestone and three lamps. The first block of the timber rim is one step beyond this walk. All 33 aisle blocks matched the drawing and the lowest measured block light was 11.
+The [resin workshop](resin-shop.md) now flanks the main aisle. This three-block strip runs south from the gallery to the timber rim. The western strip carries a glass rail over the timber duct for eight rows and a diorite post in the ninth. Keep the other two lanes clear. The three lamps point toward the timber plot. The eleven rows use 24 Frozen Stone, six carved cobblestone and three lamps. All 33 aisle blocks matched the drawing.
 
 The north rim matches all 64 positions, with a minimum measured block light of 12. Approach the station from the south. Access from the gallery is at the gap immediately west of the middle post. The solid guards in the initial construction layer are temporary. The JSON lists the guards that come out for the farm and workshop. The separate ranch entrance uses the next opening east.
 
