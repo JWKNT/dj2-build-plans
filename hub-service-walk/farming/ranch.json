@@ -59,5 +59,16 @@
     "before_mB": {"pink_slime": 374, "meat": 3457},
     "after_mB": {"pink_slime": 1254, "meat": 4007}
   },
+  "collector_with_refills": {
+    "seconds": 5543,
+    "same_adults": 8,
+    "meat_start_mB": 8407,
+    "meat_end_mB": 7007,
+    "refill_mB": 5000,
+    "calf_equivalents": 72,
+    "wheat_per_calf": 2,
+    "wheat_drawer": [33,-1,14],
+    "wheat_sample": 3744
+  },
   "power_relay": [9,0,24]
 }

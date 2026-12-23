@@ -87,6 +87,17 @@ class CattleCourt(unittest.TestCase):
         for fluid, unit in [('pink_slime',80), ('meat',50)]:
             self.assertEqual(run['after_mB'][fluid]-run['before_mB'][fluid], unit*run['calves_transferred'])
 
+    def test_refill_run(self):
+        r = self.plan['collector_with_refills']
+        produced = r['meat_end_mB'] - r['meat_start_mB'] + r['refill_mB']
+        pair = self.plan['first_run']
+        self.assertEqual(produced * pair['calves'],
+                         r['calf_equivalents'] * pair['millibuckets']['meat'])
+        self.assertEqual(r['same_adults'], self.plan['four_pairs']['adults_after'])
+        self.assertEqual(round(3600 * r['calf_equivalents'] / r['seconds'], 1), 46.8)
+        per_hour = self.plan['wheat']['target_pairs'] * 12 * r['wheat_per_calf']
+        self.assertEqual(r['wheat_sample'] / per_hour, 39)
+
     def test_first_run(self):
         d=self.plan['first_run']
         self.assertEqual((d['adults_after'],d['calves']), (2,2))

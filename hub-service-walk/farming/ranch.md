@@ -9,6 +9,7 @@
 | 2 | 41 min 58 s | 17 | 24.3 |
 | 4 | 48 min 46 s | 39 | 48.0 |
 | 4, collector online | 58 min 56 s | 48 | 48.9 |
+| 4, five bucket refills | 1 h 32 min 23 s | 72 | 46.8 |
 
 Rates use measured fluid output after each restart batch cleared. Add back any liquid drawn from a drum during measurement. For example, each 1,000 mB refill of a Meat Feeder accounts for 20 full-health calves.
 
@@ -145,6 +146,12 @@ Thirteen full-health calves yield a bucket with 40 mB left. The first measured b
 ### Output after connecting the collector
 
 The same eight breeders remained through the next 58 minutes and 56 seconds. The east drum rose from 6,007 to 8,407 mB, equivalent to 48 full-health calves. The drum holds 256,000 mB, so check remaining room every few days if the farm stays loaded. Once the automatic collector is running, the west drum can read empty even during normal production. Use the east drum to measure the herd's output.
+
+### Checking the feed reserve
+
+Read the wheat drawer at east 33, one block down, south 14. The ME terminal showed only 535 wheat while that drawer held 3,744. At 48 calves per hour the herd uses 96 wheat per hour. Divide the physical stock by 96 to estimate how long it will last if the Farming Station stops. The measured reserve covered 39 hours.
+
+All eight original adults were still present after 1 h 32 min 23 s. The drum dropped from 8,407 to 7,007 mB during five bucket refills. Adding those 5,000 mB back gives 3,600 mB produced, or 72 healthy calves at 50 mB each. For a quick check, watch for roughly 200 mB every five minutes. Use a longer sample if one breeding cycle straddles the readings.
 
 ### Using liquid meat
 
