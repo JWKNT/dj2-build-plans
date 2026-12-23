@@ -1,0 +1,23 @@
+# Aubergine cutoff
+
+[Parts and positions](aubergine-cutoff.json) · [Farm services](README.md)
+
+Leave the station set to **active without signal**. Pausing it takes two full buffers. Any shortage restarts it. Power for the independent three-channel ME network enters through quartz fiber. Keep its channels separate from the eight occupied channels on the mines and farms branch.
+
+| Fruit | Seeds | Station |
+| --- | --- | --- |
+| Below 20,000 | Any amount | Runs |
+| Any amount | Below 16,000 | Runs |
+| At least 20,000 | At least 16,000 | Pauses |
+
+## Following the signal
+
+Stand at the aubergine Farming Station. The crop duct one block south carries the output relay on its north face. The two inputs sit at the fruit and seed bank, each on the north face of the duct opposite its level emitter. Use the existing crop duct for the signal. Keep both inputs and the output inverted. The finish at the station stays flush.
+
+At the bank, the storage bus reads the combined fruit and seed drawer from the north. Look one block above the bus for fruit and one west of that for seeds. Set both emitters to high at or above their thresholds.
+
+## Checks after servicing
+
+BunnyGPT saw the station restart at 19,942 fruit and again at 15,878 seeds with a full fruit supply. Interrupting power to the isolated ME network also allowed farming. The station paused again after power returned with both stocks full. Check that each of those cases still works after changing a relay.
+
+The diesel tank held 180,000 mB at inspection. The Squeezer and Fermenter each held 512 inputs and ethanol measured 23,984 mB. A full tank prevents a useful flow test. Recheck delivery during the next generator burn.

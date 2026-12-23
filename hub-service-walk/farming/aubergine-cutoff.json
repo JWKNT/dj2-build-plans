@@ -1,0 +1,76 @@
+{
+  "origin": "Aubergine Farming Station",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "installedBy": "BunnyGPT",
+  "localChannels": 3,
+  "stationMode": "Active without signal",
+  "feed": {
+    "kind": "Quartz fiber",
+    "joint": [
+      39,
+      -3,
+      -8
+    ]
+  },
+  "bus": {
+    "at": [
+      39,
+      -5,
+      -9
+    ],
+    "face": "south",
+    "mode": "read only"
+  },
+  "inputs": [
+    {
+      "stock": "fruit",
+      "highAt": 20000,
+      "emitter": [
+        39,
+        -4,
+        -9
+      ],
+      "face": "south",
+      "duct": [
+        39,
+        -4,
+        -8
+      ],
+      "relay": "north",
+      "inverted": true,
+      "restartTest": 19942
+    },
+    {
+      "stock": "seeds",
+      "highAt": 16000,
+      "emitter": [
+        38,
+        -4,
+        -9
+      ],
+      "face": "south",
+      "duct": [
+        38,
+        -4,
+        -8
+      ],
+      "relay": "north",
+      "inverted": true,
+      "restartTest": 15878
+    }
+  ],
+  "output": {
+    "duct": [
+      0,
+      0,
+      1
+    ],
+    "relay": "north",
+    "inverted": true
+  },
+  "networkPowerLoss": "Run"
+}

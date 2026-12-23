@@ -42,3 +42,33 @@ class FarmCutoffs(TestCase):
         self.assertTrue(all(n['restart']['stoppedAgain'] for n in self.nets))
         self.assertEqual(sum(n['runningFEt'] - n['disabledFEt'] for n in self.nets) * 72000,
                          10080000)
+
+
+class AubergineCutoff(TestCase):
+    def setUp(self):
+        path = Path(__file__).parent / 'hub-service-walk' / 'farming' / 'aubergine-cutoff.json'
+        self.plan = json.loads(path.read_text())
+
+    def test_facing(self):
+        p = self.plan
+        self.assertEqual(p['localChannels'], 1 + len(p['inputs']))
+        self.assertEqual(p['output']['duct'], [0, 0, 1])
+        self.assertEqual(p['output']['relay'], 'north')
+        a, b = p['inputs']
+        self.assertTrue(adjacent(a['emitter'], b['emitter']))
+        self.assertTrue(adjacent(a['emitter'], p['bus']['at']))
+        for sensor in p['inputs']:
+            x, y, z = sensor['emitter']
+            self.assertEqual(sensor['duct'], [x, y, z+1])
+            self.assertEqual((sensor['face'], sensor['relay']), ('south', 'north'))
+
+    def test_diesel_restart(self):
+        p = self.plan
+        self.assertEqual(p['stationMode'], 'Active without signal')
+        self.assertEqual(p['networkPowerLoss'], 'Run')
+        for fruit, seeds, power, expected in [(20000,16000,True,False), (19942,16000,True,True),
+                (20000,15878,True,True), (20000,16000,False,True), (0,0,True,True)]:
+            levels = {'fruit': fruit, 'seeds': seeds}
+            duct = any((power and levels[t['stock']] >= t['highAt']) ^ t['inverted'] for t in p['inputs'])
+            running = not (duct ^ p['output']['inverted'])
+            self.assertEqual(running, expected)
