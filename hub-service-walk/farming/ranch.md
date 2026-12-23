@@ -131,3 +131,7 @@ Both servos are set to ignore redstone. After the first two calves, the west dru
 | 13 projected | 1,040 mB | 650 mB |
 
 Thirteen full-health calves yield a bucket with 40 mB left. The first measured bucket came from twelve healthy calves and a 9 HP adult, leaving 32 mB. After the slime escaped, the drums gained 20 mB of pink slime and 100 mB of meat. Check both drum readings when diagnosing lost drops.
+
+### Output after connecting the collector
+
+The same eight breeders remained through the next 58 minutes and 56 seconds. The east drum rose from 6,007 to 8,407 mB, equivalent to 48 full-health calves. The drum holds 256,000 mB, so check remaining room every few days if the farm stays loaded. Once the automatic collector is running, the west drum can read empty even during normal production. Use the east drum to measure the herd's output.

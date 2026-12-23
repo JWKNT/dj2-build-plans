@@ -49,3 +49,46 @@ class SlimeCollector(unittest.TestCase):
         self.assertEqual(path[-1],[13,5,37])
         self.assertEqual(self.grid[tuple(d['lever']['support'])],'F')
         self.assertNotIn(d['lever']['at'],path)
+
+    def test_item_return(self):
+        d=self.unit
+        pipe=d['return']
+        self.assertEqual(pipe['item'],'thermaldynamics:duct_32@0')
+        path=list(map(tuple,pipe['chain']))
+        self.assertEqual(len(path),14)
+        self.assertEqual(len(set(path)),len(path))
+        self.assertEqual(self.grid[path[0]],'.')
+        self.assertTrue(set(path[1:]).isdisjoint(self.grid))
+        self.assertTrue(set(path).isdisjoint(map(tuple,d['feed']['chain'])))
+        chain=[tuple(d['hopper']['at'])]+path+[tuple(pipe['tee'])]
+        for a,b in zip(chain,chain[1:]):
+            self.assertEqual(sum(abs(c-v) for c,v in zip(a,b)),1)
+        self.assertEqual(pipe['servo']['face'],'south')
+        self.assertEqual(tuple(pipe['servo']['at']),path[0])
+        x,y,z=path[0]
+        self.assertEqual([x,y,z+1],d['hopper']['at'])
+        self.assertTrue(all(y==-2 for x,y,z in path[2:]))
+        self.assertEqual(pipe['tee'],[11,-2,26])
+        self.assertTrue(pipe['lock'])
+        self.assertFalse(pipe['void'])
+
+    def test_covers(self):
+        d=self.unit
+        p=d['feed']['chain']
+        for side,direction in [('west',(-1,0,0)),('down',(0,-1,0))]:
+            for cover in d['covers'][side]:
+                self.assertIn(cover,p)
+                other=[v+i for v,i in zip(cover,direction)]
+                self.assertNotIn(other,p+[d['feed']['from_drum'],d['outlet']['at']])
+        self.assertEqual(len(d['covers']['west'])+len(d['covers']['down']),5)
+
+    def test_locked_drawer(self):
+        r=self.unit['return']
+        x,y,z=r['drawer']
+        self.assertEqual(r['inlet'],[x,y+1,z])
+        self.assertEqual(r['front'],'east')
+        self.assertEqual(r['product'],'industrialforegoing:pink_slime@0')
+        self.assertEqual(r['whitelist'],[r['product']])
+        self.assertNotIn('minecraft:wheat@0',r['whitelist'])
+        self.assertEqual(self.unit['hopper']['facing'],'down')
+        self.assertNotIn([13,-1,37],r['chain'])
