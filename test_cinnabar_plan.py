@@ -18,7 +18,11 @@ class Cinnabar(unittest.TestCase):
         for (x, y, z), (i, j, k) in zip(line, line[1:]):
             self.assertEqual(abs(x-i) + abs(z-k), 1)
             self.assertLessEqual(abs(y-j), 1)
-        self.assertEqual(check['minimumFirstDust'], 12)
+        self.assertEqual(check['minimumMonitorDust'], 12)
+        self.assertEqual(check['comparatorOutputDust'], [-36, 51, -56])
+        self.assertEqual(check['check']['firstDust'], check['check']['monitorDust'] + 1)
+        self.assertLess(check['check']['monitorDust'], check['minimumMonitorDust'])
+        self.assertEqual(check['check']['relayDust'], check['enabledStrength'])
         self.assertEqual(check['enabledStrength'], 15)
 
     def test_geometry(self):

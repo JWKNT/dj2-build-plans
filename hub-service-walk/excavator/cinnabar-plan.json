@@ -2029,12 +2029,22 @@
         -54
       ]
     ],
-    "minimumFirstDust": 12,
     "relayDust": [
       -31,
       49,
       -52
     ],
-    "enabledStrength": 15
+    "enabledStrength": 15,
+    "minimumMonitorDust": 12,
+    "comparatorOutputDust": [
+      -36,
+      51,
+      -56
+    ],
+    "check": {
+      "firstDust": 12,
+      "monitorDust": 11,
+      "relayDust": 15
+    }
   }
 }

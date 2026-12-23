@@ -4,9 +4,11 @@
 
 ## Running a batch
 
-1. **Generator room** · Read the first dust beside the cube comparator. From the Cinnabar wheel center it is 35 west, 50 up and 56 north. Wait for a steady **12 or higher**. Follow the eleven dust positions in [chargeReadback](cinnabar-plan.json). Each step should drop by one. The separate relay dust at 31 west, 49 up and 52 north should read 15. A teammate upstairs can call out both readings.
+1. **Generator room** · Read the **second** dust after the cube comparator, one step down from the output. From the Cinnabar wheel center it is 35 west, 50 up and 56 north. Wait for a steady **12 or higher here**, equivalent to at least 13 at the first dust. The eleven positions in [chargeReadback](cinnabar-plan.json) start at this lower monitoring point. Each step should drop by one. The separate relay dust at 31 west, 49 up and 52 north should read 15. A teammate upstairs can call out both readings.
 2. **Wheel landing** · Stand on the lamp. The lower cutoff torch should be dark and the timer torch lit. A dark lower torch tells you the relay is powered. Read the numerical charge upstairs. Confirm drawer space, clear the wheel area and check that the other wheels are stopped.
 3. **One cycle** · Release the lever and press the button once. Watch the 840-tick timer reset and re-engage the lever. If the lower torch lights or the charge reading drops below 12, engage the lever and wait for a full reset. Recheck the readings before starting another batch.
+
+For example, with the cube near 90 million FE the first dust read 12, the monitor 11 and the relay 15. The operator held the wheel at rest. If two players report different values, compare their positions before estimating how much power the wheel used.
 
 The upward storage bus is active in Extract Only mode. Eleven graphite facades cover the riser. Leave the upper east face clear at the cutoff torch. The cable through the deck replaced the temporary plug from the first lighting survey.
 
