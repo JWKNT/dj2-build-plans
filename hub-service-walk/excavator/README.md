@@ -226,6 +226,8 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 ## Works lift
 
+[Planned charge and diesel display](lift-display.md) · [Screen position and module settings](lift-display.json)
+
 [ME route beside the lift](oilgravel.md#bitumen-supply-to-daybreak) · [Cable and facade positions](drawer-link.json)
 
 The deck and Works are connected. Both glass stops measured light level 13 inside. The drawer cable occupies the southeast diagonal one block east and one south of the pad.

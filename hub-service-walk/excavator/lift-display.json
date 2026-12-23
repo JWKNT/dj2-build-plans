@@ -1,0 +1,32 @@
+{
+  "anchor": "Elevator block on mining deck",
+  "axes": ["east", "up", "south"],
+  "status": "planned",
+  "landing": [0, 60, 0],
+  "screen": {
+    "at": [3, 62, 0],
+    "support": [4, 62, 0],
+    "face": "west",
+    "block": "rftools:screen@0",
+    "size": 1,
+    "controllerRadius": 32,
+    "controller": null,
+    "rows": [
+      {"module": "text", "text": "WORKS", "color": "#C4E9ED"},
+      {"module": "energy", "text": "BANK", "color": "#4DE2DC", "percent": true, "target": "bank"},
+      {"module": "fluid", "text": "FUEL", "color": "#FFB449", "percent": false, "target": "diesel"},
+      {"module": "text", "text": "WAIT FOR 86%", "color": "#C4E9ED"}
+    ]
+  },
+  "targets": {
+    "bank": {"at": [-21, 55, -7], "capacityFE": 108000000, "range": 64},
+    "diesel": {"at": [-22, 48, -2], "capacityMB": 180000, "range": 64, "access": "west"}
+  },
+  "keepClear": [[0,61,0],[0,62,0],[1,61,0],[1,62,0],[2,61,0],[2,62,0]],
+  "excludeFooting": [[-22,47,-1]],
+  "advisoryPercent": 86,
+  "advisoryFE": 92880000,
+  "modulesFEPerTick": {"energy": 4, "fluid": 4, "text": 0},
+  "estimatedModuleLoadFEPerTick": 8,
+  "craft": {"screens": 2, "controllers": 1, "normalEnergy": 1, "normalFluid": 1, "text": 2}
+}
