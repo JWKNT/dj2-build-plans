@@ -88,17 +88,21 @@ Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south
 | South | West 3 | West 2 |
 | ---: | --- | --- |
 | 15 | Cable up to insulated MV | Access |
-| 16 | Access | Locked birch drawer |
+| 16 | Access | Locked log drawer |
 | 17 | Energy Acceptor | ME cable with bus and plane |
-| 18 | Second Tree Fluid Extractor | Keep clear for the birch log |
+| 18 | Second Tree Fluid Extractor | Keep clear for the shared log |
 | 19 | Latex pickup | Tree Fluid Extractor |
 | 20 | Latex delivery | Latex Processing Unit |
 
-Branch the timber line two levels below the floor surface. Pass beneath the wire, then rise through the deck into the locked drawer. Keep the two-channel network separate from main storage. The north import bus reads the drawer. The south formation plane replaces each log as it breaks. The south extractor faces south and the west extractor faces west. Both use the same birch log.
+Branch the timber line two levels below the floor surface. Pass beneath the wire, then rise through the deck into the locked drawer. Keep the two-channel network separate from main storage. The north import bus reads the drawer. The south formation plane replaces each log as it breaks. The south extractor faces south and the west extractor faces west. Both use the same log.
 
-The upper ducts carry water. The short pair at crop height carries latex. Fit two servos on the first lower duct, one on the east face and the other on the north face. Check for water in the processor and a birch log in the gap before starting the servo. Check for tiny dry rubber before connecting output storage.
+The upper ducts carry water. The short pair at crop height carries latex. Fit two servos on the first lower duct, one on the east face and the other on the north face. Check for water in the processor and a log in the gap before starting the servo. Check for tiny dry rubber before connecting output storage.
 
 Over 163 seconds, the two extractors supplied 8.4 mB of latex per second. The formation plane replaced the log as it broke, and the water tank stayed at 8,000 mB. At 75 mB per tiny dry rubber and nine per plastic, that rate projects to roughly 45 plastic per hour before downtime. The single extractor supplied about 21 per hour.
+
+### Acacia trial
+
+A separate locked slot holds acacia. Leave the birch feed connected so the formation plane can place birch when acacia runs out. The same two extractors gave estimated hourly rates of 43 plastic with birch and 122 with acacia. These are short trial results. Check the count at the plastic drawer before sizing a larger supply line. At about 16 acacia logs per hour, one stack lasts roughly four hours.
 
 ### Finishing the plastic
 
@@ -118,7 +122,7 @@ The trial started with 59 tiny dry rubber already in the processor. The furnace 
 
 The [west bench plan](west-bench.json) follows the birch line back to the farm controller. Both drawers must be locked to plastic. Keep the local drawer beside the furnace as a buffer.
 
-1. From the duct under the locked birch drawer, continue three blocks west at height −2. Pass under the power cable at west 3.
+1. From the duct under the locked log drawer, continue three blocks west at height −2. Pass under the power cable at west 3.
 2. At west 5, turn south for five blocks. Rise two blocks at south 21. The upper duct replaces the end of the aisle and its support replaces one diorite tile. Cover the rest of the trench. Leave the entire crossing at south 22 clear.
 3. Fit the servo facing east toward the plastic drawer. At the receiving end, put the second locked drawer on the south face of the Controller Access Point. Feed it from the duct directly above it. This inlet touches the main line on the east.
 4. Verify the receiving drawer in ME, then set the workshop servo to ignore redstone. A sheet in the receiving drawer checks the storage bus. To test transport, watch a fresh batch leave the workshop and compare both counts after it arrives.
