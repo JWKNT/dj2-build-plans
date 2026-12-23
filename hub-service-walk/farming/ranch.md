@@ -58,6 +58,8 @@ The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read 
 
 Face north from east 16, south 34. Both drums can be read with an empty hand here. Check the drum messages for quantities. The colored bands identify the liquids.
 
+Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The low lid is installed. Confirm containment during the next conversion.
+
 1. Enter through the south gate and close it behind you. The west gate leads into the single slime cell directly south of the pink drum.
 2. Keep the west gate shut when placing fluid. Check the west drum for a full bucket first. Keep other players out of the airlock.
 3. Collect drops before reopening the south gate. Leave both gates shut. Leave the breeding and west service gates closed throughout.
@@ -72,4 +74,4 @@ Both servos are set to ignore redstone. After the first two calves, the west dru
 | 2 observed | 160 mB | 100 mB |
 | 13 projected | 1,040 mB | 650 mB |
 
-The first bucket takes thirteen full-health calves. Removing that bucket leaves a 40 mB head start on the next one. Leave the two liquids separate when collecting.
+Thirteen full-health calves yield a bucket with 40 mB left. The first measured bucket came from twelve healthy calves and a 9 HP adult, leaving 32 mB. After the slime escaped, the drums gained 20 mB of pink slime and 100 mB of meat. Check both drum readings when diagnosing lost drops.

@@ -114,7 +114,11 @@ class CourtDetail(unittest.TestCase):
         for key in ['airlock','slime_cell','read_drums_from']:
             x,h,z=d[key]
             self.assertIn(b[x,h-1,z],('B','I','L'))
-            for u in (0,1):self.assertNotIn((x,h+u,z),b)
+            self.assertNotIn((x,h,z),b)
+            if key=='slime_cell':
+                self.assertEqual(b[x,h+1,z],'I')
+            else:
+                self.assertNotIn((x,h+1,z),b)
 
     def test_court_arch(self):
         b=self.blocks
