@@ -1,5 +1,5 @@
 {
-  "status": "Generator formed. Fuel reserve and zero-signal inhibit verified. Load test pending.",
+  "status": "Standby in automatic service. Manual output and high-charge inhibit verified. Awaiting the first low-charge cycle.",
   "axes": ["right when facing the output end", "up", "toward radiators"],
   "origin": "bottom center of output end",
   "keys": {
@@ -16,28 +16,199 @@
     ["GGG", "HHH", "HHR", "HHH", "TTT"],
     ["...", ".H.", "HHH", ".H.", "TTT"]
   ],
-  "generator": {"fePerTick":4096, "bucketTicks":125, "bufferMB":180000},
-  "fermenter": {"input":"aubergine", "yieldMB":80, "processTicks":80, "maximumParallel":8, "costFE":6400},
-  "squeezer": {"input":"aubergine seed", "yieldMB":140, "processTicks":80, "maximumParallel":8, "costFE":6400},
-  "refinery": {"ethanolMB":8, "oilMB":8, "yieldMB":16, "processTicks":1, "costFE":80},
+  "generator": {
+    "fePerTick": 4096,
+    "bucketTicks": 125,
+    "bufferMB": 180000
+  },
+  "fermenter": {
+    "input": "aubergine",
+    "yieldMB": 80,
+    "processTicks": 80,
+    "maximumParallel": 8,
+    "costFE": 6400
+  },
+  "squeezer": {
+    "input": "aubergine seed",
+    "yieldMB": 140,
+    "processTicks": 80,
+    "maximumParallel": 8,
+    "costFE": 6400
+  },
+  "refinery": {
+    "ethanolMB": 8,
+    "oilMB": 8,
+    "yieldMB": 16,
+    "processTicks": 1,
+    "costFE": 80
+  },
   "standby": {
     "orientation": "east output, looking west",
-    "tap": [-4,3,-3],
-    "transfer": [-3,3,-3],
+    "tap": [-4, 3, -3],
+    "transfer": [-3, 3, -3],
     "transferPlan": "Ender IO pressurized fluid tank",
     "transferCapacityMB": 32000,
     "internalCapacityMB": 24000,
     "requiresSignal": true,
     "conduit": "enderio:item_liquid_conduit@2",
     "path": [
-      [-2,3,-3], [-2,3,-2], [-2,3,-1], [-2,3,0], [-2,3,1], [-2,3,2],
-      [-1,3,2], [0,3,2], [1,3,2], [2,3,2], [2,3,1], [2,3,0],
-      [2,2,0], [2,1,0], [2,0,0]
+      [-2, 3, -3],
+      [-2, 3, -2],
+      [-2, 3, -1],
+      [-2, 3, 0],
+      [-2, 3, 1],
+      [-2, 3, 2],
+      [-1, 3, 2],
+      [0, 3, 2],
+      [1, 3, 2],
+      [2, 3, 2],
+      [2, 3, 1],
+      [2, 3, 0],
+      [2, 2, 0],
+      [2, 1, 0],
+      [2, 0, 0]
     ],
     "enableAtOrBelow": 10,
     "resetAtOrAbove": 12,
     "signalAliveFrom": 3,
-    "bankFE": 108000000
+    "bankFE": 108000000,
+    "channel": "magenta",
+    "extractSide": "south",
+    "serviceExtraction": "IGNORE",
+    "isolateExtraction": "NEVER"
   },
-  "wheelTicks":840
+  "wheelTicks": 840,
+  "panel": {
+    "material": "chisel:cobblestone@7",
+    "backing": [
+      [1, 1, 7],
+      [1, 2, 7],
+      [1, 3, 7],
+      [0, 1, 7],
+      [0, 2, 7],
+      [0, 3, 7],
+      [-1, 1, 7],
+      [-1, 2, 7],
+      [-1, 3, 7],
+      [1, 3, 5]
+    ],
+    "levers": {
+      "face": "east",
+      "enable": [-1, 2, 6],
+      "manual": [-1, 1, 6]
+    },
+    "signs": {
+      "face": "south",
+      "enable": [-2, 2, 7],
+      "manual": [-2, 1, 7]
+    },
+    "torch": {
+      "at": [1, 3, 6],
+      "face": "west"
+    },
+    "dust": [
+      [0, 1, 6],
+      [0, 1, 5],
+      [1, 1, 5],
+      [2, 1, 5],
+      [2, 1, 4],
+      [2, 1, 3]
+    ],
+    "lamp": [2, 1, 2],
+    "control": [1, 1, 2],
+    "signalConnectors": [
+      {
+        "at": [-4, 3, -9],
+        "mode": "input",
+        "channel": 0,
+        "attachment": "up"
+      },
+      {
+        "at": [-4, 3, -8],
+        "mode": "input",
+        "channel": 1,
+        "attachment": "up"
+      },
+      {
+        "at": [-2, 3, -7],
+        "mode": "input",
+        "channel": 2,
+        "attachment": "up"
+      },
+      {
+        "at": [0, 3, 5],
+        "mode": "output",
+        "channel": 0,
+        "attachment": "north"
+      },
+      {
+        "at": [-1, 3, 6],
+        "mode": "output",
+        "channel": 1,
+        "attachment": "up"
+      },
+      {
+        "at": [1, 2, 6],
+        "mode": "output",
+        "channel": 2,
+        "attachment": "west"
+      }
+    ],
+    "signalWireIndices": [
+      [0, 1],
+      [0, 2],
+      [1, 4],
+      [3, 4],
+      [4, 5]
+    ],
+    "gates": [
+      {
+        "at": [0, 3, 6],
+        "part": "ProjectRed RS latch",
+        "mount": "east",
+        "out": "down",
+        "inputs": {
+          "north": "set",
+          "south": "reset"
+        }
+      },
+      {
+        "at": [0, 2, 6],
+        "part": "ProjectRed AND",
+        "mount": "east",
+        "out": "down",
+        "inputs": {
+          "up": "latch",
+          "north": "sensor alive",
+          "south": "enable"
+        }
+      }
+    ],
+    "power": {
+      "generator": [1, 2, 0],
+      "through": [
+        [1, 3, -1],
+        [1, 4, -1],
+        [1, 5, -1]
+      ],
+      "relay": [1, 10, -2],
+      "cubeTap": [-1, 7, -3],
+      "cube": [-2, 7, -3],
+      "cubeSide": "north",
+      "spans": [
+        ["generator", "through"],
+        ["through", "relay"],
+        ["relay", "cubeTap"]
+      ],
+      "wire": "Insulated MV"
+    }
+  },
+  "manualTest": {
+    "isolatedStartMB": 24000,
+    "isolatedEndMB": 21608,
+    "grossFE": 1224704,
+    "bankStartFE": 88786716,
+    "bankEndFE": 89831953,
+    "bankObservationSeconds": 26
+  }
 }

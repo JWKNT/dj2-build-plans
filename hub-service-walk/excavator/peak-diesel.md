@@ -2,7 +2,7 @@
 
 [Generator layers and production rates](peak-diesel.json) · [Works lift display](lift-display.md) · [Farm feed](../farming/aubergine-cutoff.md)
 
-**Installation in progress.** All 38 generator blocks are assembled. The new reserve filled successfully. The standby unit has yet to run. Leave the first generator in charge of normal loads. During the charging check, it added about 65,700 FE per second to the cube with the rest of the base running. A second machine would help when that gain disappears under simultaneous heavy loads. It would also draw down the fuel reserve twice as fast while both machines run.
+**In service.** Leave the upper ENABLE lever on and the lower MANUAL RUN lever off. The primary generator covers normal demand. The second supplies extra power when the bank keeps falling under load. Both units share fuel. Keep the west approach open so a technician can reach both levers and inspect the connections.
 
 ## Shared fuel
 
@@ -22,23 +22,31 @@ The 180,000 mB tank alone holds 92.16 million FE of gross generation. With no ne
 
 ## Accessible fuel branch
 
-Use the [path coordinates](peak-diesel.json) from the bottom center of the standby output end. Face west. Coordinates count blocks to the right, up and toward the radiators. The feed turns above the walk, follows the center of the generator and drops to its north inlet. Keep the west approach, the two blocks of aisle width, and both sensor positions clear. No panels cover the run.
+Use the [path coordinates](peak-diesel.json) from the bottom center of the standby output end. Face west. Coordinates count blocks to the right, up and toward the radiators. The feed turns above the walk, follows the center of the generator and drops to its north inlet. Keep the west approach, the two blocks of aisle width, and all three sensor positions clear. No panels cover the run.
 
 An Ender IO Pressurized Fluid Tank joins the existing fluiduct to 15 Ender Fluid Conduits. The two pipe types failed to connect directly. In the fill test the tank rose from 4,800 to 12,000 to 32,000 mB. The main tank read 179,992 of 180,000 mB at the final check. The new tank alone can supply 200 seconds of standby generation at 20 ticks per second.
 
-The extraction setting on the south face of the first conduit is **Never** during assembly. The generator end is set to insert only. Both ends show the magenta channel. Verify the installed controls and electrical connection before enabling flow. To isolate supply for service, return this extraction setting to Never. Fuel may remain inside the generator.
+The first conduit extracts on its south face with redstone set to **Always active** (IGNORE). The generator end accepts fuel only. Both ends use the magenta channel. Set extraction to **Never** to isolate supply for service. The generator can still run on its own tank.
 
-## Standby controls
+## Panel and power
 
-The redstone panel is on the north side of the machine. A single hammer tap inverted it. With zero signal the assembled unit reported disabled, inactive and 0 of 24,000 mB inside. Leave it in this configuration.
+| Mode | Upper ENABLE | Lower MANUAL RUN | Effect |
+| --- | --- | --- | --- |
+| Automatic | On | Off | The bank controls the standby unit. |
+| Service | Off | Off | The control inhibits the engine. Confirm the lamp goes dark and the engine stops. |
+| Attended recovery | Off | On | Forces a run. Switch the lower lever off before restoring automatic control. |
 
-The independent lamp test passed. The output went dark with the local lever off, the latch reset or the signal line disconnected. The planned latch sets with a bank comparator reading at or below 10 and resets at 12. For the 108 million FE bank this means a start below about 77.14 million and a stop near 84.86 million. The second sensor needs at least 3 for automatic operation. Leave the proposed manual restart off except during an attended recovery. Check these thresholds again on the installed controls.
+The lamp shows a run request. Check fuel and the bank trend to confirm generation. Keep the redstone port on the north side inverted. That makes the generator stop when its input drops to zero.
 
+The ProjectRed latch sets at a comparator reading of 10 or lower and resets at 12. On the 108 million FE bank that corresponds to a start below about 77.14 million FE and a stop near 84.86 million. The AND gate requires the latch, ENABLE and a live sensor reading of at least 3. The plan lists all six signal connectors. Each wire links two zero-based indices in that list.
 
-- Give the second generator its own disable lever and a lower charge threshold. Leave the existing charge tap, wheel lockouts and primary generator controls intact.
-- Feed the storage cube directly. The installed MV connector accepts up to 8,192 FE per tick, equal to both generators at full output. Check for other input sources and verify the cube can accept the combined rate.
-- Test the control on a lamp first. Confirm an ordinary recharge leaves the standby machine disabled. Test a falling charge, a recovery and an interruption of the control signal. Require a way to hold the unit off manually.
-- Compare fuel levels at both ends of a run. Read the external buffer and the internal tanks separately. Retain the west maintenance approach and the existing guard around the vertical MV wire.
+Three insulated MV spans run from the output connector through a floor feedthrough to the upper relay and then to the north input of the cube. The primary still feeds the bottom. Keep the feedthrough accessible from both floors.
+
+## Commissioning record
+
+- The dry manual test took both the lamp and the control port from 0 to 10 and back to 0. Automatic mode held the engine idle at high charge with fuel available.
+- With extraction isolated and the primary idle, the manual run consumed 2,392 mB in 299 ticks. That represents 1,224,704 FE gross at the installed rate. The bank rose from 88,786,716 to 89,831,953 FE over 26 seconds including normal loads.
+- After extraction resumed, the engine returned to 24,000 mB, the transfer tank to 32,000 mB and the main reserve to 179,992 mB. The next check is the first automatic start and stop under normal demand.
 
 ## Generator layers
 

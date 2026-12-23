@@ -63,3 +63,64 @@ class DieselCapacity(unittest.TestCase):
                 self.assertGreaterEqual(y, 3)
         self.assertLess(b['signalAliveFrom'], b['enableAtOrBelow'])
         self.assertGreater(b['resetAtOrAbove'] - b['enableAtOrBelow'], 1)
+
+    def test_clearances(self):
+        p = self.plan['panel']
+        power = p['power']
+        b = self.plan['standby']
+        occupied = {(x-1, y, z)
+                    for y, layer in enumerate(self.plan['layers'])
+                    for z, row in enumerate(layer)
+                    for x, kind in enumerate(row) if kind != '.'}
+        self.assertIn(tuple(p['control']), occupied)
+        x, y, z = power['generator']
+        self.assertIn((x, y-1, z), occupied)
+        installed = [
+            *p['backing'], p['torch']['at'], *p['dust'], p['lamp'],
+            *(p[key][lever] for key in ('levers','signs') for lever in ('enable','manual')),
+            *(s['at'] for s in p['signalConnectors'] + p['gates']),
+            power['generator'], power['cube'], power['cubeTap'], power['relay'], *power['through'],
+            b['tap'], b['transfer'], *b['path']
+        ]
+        for pos in map(tuple, installed):
+            self.assertNotIn(pos, occupied)
+            occupied.add(pos)
+
+    def test_panel(self):
+        p = self.plan['panel']
+        self.assertEqual(len(p['dust']), 6)
+        path = [p['levers']['manual'], *p['dust'], p['lamp'], p['control']]
+        for a, b in zip(path, path[1:]):
+            self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
+        x,y,z = path[0]
+        self.assertEqual(p['levers']['enable'], [x,y+1,z])
+        self.assertEqual([g['at'] for g in p['gates']], [[x+1,y+2,z],[x+1,y+1,z]])
+        power = p['power']
+        x,y,z = power['cube']
+        self.assertEqual(power['cubeSide'], 'north')
+        self.assertEqual(power['cubeTap'], [x+1,y,z])
+        self.assertEqual(power['through'], [[1,h,-1] for h in (3,4,5)])
+
+    def test_signal_bus(self):
+        p = self.plan['panel']
+        connectors = p['signalConnectors']
+        self.assertCountEqual([(s['channel'],s['mode']) for s in connectors],
+                              [(c,m) for c in range(3) for m in ('input','output')])
+        wires = p['signalWireIndices']
+        self.assertEqual(len(wires), 5)
+        seen = {0}
+        for _ in wires:
+            for a,b in wires:
+                if a in seen or b in seen:
+                    seen.update([a,b])
+        self.assertEqual(seen, set(range(len(connectors))))
+
+    def test_manual_delivery(self):
+        test = self.plan['manualTest']
+        g = self.plan['generator']
+        ticks, remainder = divmod((test['isolatedStartMB'] - test['isolatedEndMB']) * g['bucketTicks'], 1000)
+        self.assertEqual(remainder, 0)
+        self.assertEqual(ticks * g['fePerTick'], test['grossFE'])
+        self.assertGreater(test['bankEndFE'], test['bankStartFE'])
+        self.assertLess(test['bankEndFE'] - test['bankStartFE'], test['grossFE'])
+        self.assertLess(test['bankEndFE'], self.plan['standby']['bankFE'])
