@@ -2,6 +2,16 @@
 
 [Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md) · [Automatic slime collector](slime-collector.md)
 
+**Live setup** · Four pairs stay in the breeding pen. The separator sends calves to the one-block landing beside the Mob Slaughter Factory. Pink slime feeds the automatic collector. Liquid meat fills the east drum.
+
+| Breeding pairs | Observation | Full-health calf equivalents | Rate per hour |
+| ---: | ---: | ---: | ---: |
+| 2 | 41 min 58 s | 17 | 24.3 |
+| 4 | 48 min 46 s | 39 | 48.0 |
+| 4, collector online | 58 min 56 s | 48 | 48.9 |
+
+Rates use measured fluid output after each restart batch cleared. Add back any liquid drawn from a drum during measurement. For example, each 1,000 mB refill of a Meat Feeder accounts for 20 full-health calves.
+
 The court uses the north Farming Station as its origin. At crop height, follow the center of the court south along column 16. Keep both long aisles open for service. Route power above the machines and feed wheat from below or from the north.
 
 ```text
@@ -49,15 +59,15 @@ The service gate opens onto the short passage west of the Animal Baby Separator.
 
 For a retrofit, start with the full glass columns. Pause the feeder and let the last calf clear. Add a temporary block above the west column at height 2, then replace the upper glass with the inverted stair. Check its orientation before replacing the lower glass. Remove the temporary block and verify both backs face the pen before resuming feed. Leave the glass above the calf landing in place.
 
-## Raising more breeders
+## Restoring the herd
+
+**Count the adults first.** Eight is the operating herd. With eight present, leave the feeder and separator running and the separator in baby mode.
 
 Leave the overhead cable intact and all four birch gates shut. A cow crossed the top of the machines during a chute transfer and dropped into the factory. Keep the glass above the calf landing in place.
 
-To raise two additional breeders in the adult pen, wait until the required slime is in storage. Pause only the Animal Baby Separator. Keep wheat flowing to the Animal Feeder. Check that young cows stay with the pair. After the first two calves mature, count four adults and restore the separator to its usual mode. Any younger calves can now pass through. Confirm the adult count again and check both drum levels.
+If rebuilding from a smaller herd, pause only the Animal Baby Separator and keep feeding wheat. For example, starting with six adults, retain two calves until both mature. Count eight adults, restore Always Active, then check that younger calves pass through and all eight adults stay put. Follow the east drum to check output while the slime collector is running.
 
-A healthy calf and a healthy adult both have 10 HP here. The factory yields 8 mB of pink slime and 5 mB of meat for each point of health removed. Growing out every calf would add a wait without increasing either yield. Use the extra adults for breeding.
-
-### Restart check
+### Initial two-pair trial
 
 Both retained calves grew into breeding adults. The separator returned to Always Active. Four younger calves passed through and the same four adults remained. The drum readings below measure the accumulated batch. Measure new births separately to estimate continuous production.
 
