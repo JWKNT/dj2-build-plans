@@ -32,3 +32,18 @@ class DieselCapacity(unittest.TestCase):
         self.assertEqual(g['bufferMB'] / (2 * consumption), 11250)
         self.assertEqual(2 * consumption * self.plan['wheelTicks'], 13440)
         self.assertEqual(g['bufferMB'] / consumption * g['fePerTick'], 92160000)
+
+    def test_workshop_order(self):
+        counts = Counter(''.join(sum(self.plan['layers'], [])))
+        h, g, t, s = (counts[k] for k in 'HGTS')
+        radiators = (t - 1 + 1) // 2  # one spare
+        scaffolds = (s + 1) // 2
+        mechanical = h * 2
+        steel = (4*h + 4*scaffolds, 2*mechanical + 10*g + 4*radiators, 4*scaffolds)
+        self.assertEqual(steel, (64, 108, 12))
+        self.assertEqual(sum(steel), 184)
+        self.assertEqual(4*radiators, 16)
+        self.assertEqual(h + 2*g, 21)
+        coils = g * 8 - 3  # three spare plain coils
+        self.assertEqual((coils, 4*coils, 2*coils), (29, 116, 58))
+        self.assertEqual(3*((counts['P']+2)//3) - counts['P'], 1)
