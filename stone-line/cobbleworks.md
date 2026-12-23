@@ -2,7 +2,9 @@
 
 [Machine coordinates](cobbleworks.json) · [Original stone line](README.md) · [Cattle court](../hub-service-walk/farming/ranch.md)
 
-The framed controller and the storage bus above it are connected. These instructions cover the planned drawer wall and factory settings. Test the first factory before committing all three.
+The six locked drawers are connected through a framed controller and an extract-only storage bus. The three open bays below them are ready for Material Stonework Factories. Test the first factory before fitting the other two.
+
+Eight Basic Universal Cables feed the bays from a separate insulated MV branch behind the south end of the wall. The cable buffer read 10,240 of 10,240 FE. The forge heater stayed at 32,000 FE during a five-block test. Check both readings again with the factories running.
 
 Stand in the forge aisle facing west. The old furnace and the roof spring remain in service. Count three blocks north and two down from the Cincinnasite forge to find the center machine bay.
 
@@ -17,11 +19,10 @@ Use Compacting Drawers throughout for a matching front. Sand and sandstone draw 
 
 ### Installation
 
-1. Keep the bus on extract only while fitting the drawers. Seed and lock each drawer. Leave void upgrades out so full drawers can stop production.
-2. Before closing the lower panel, recess three Itemducts across the back of the factory row. Rise one block at the center and terminate against the underside of the controller. Fit each servo on the east face of its duct. Leave extraction off.
-3. Bring power up from below. Keep the upper cable path clear above the coke oven. Check the aisle lighting after moving the panel lamps.
-4. Face the machines toward the aisle. Set only the listed operations, starting at the first transition. Leave subsequent steps idle. Confirm the actual output items in each column before enabling the two west outputs.
-5. Allow each downstream column to fill first. Enable one servo at a time. Verify that both products reach the intended drawers and that neither product starves the other. If the servo always takes the first product, review extraction settings before running unattended.
+1. Leave the drawers locked without void upgrades. The glass drawer retains its filter even at zero stock. If service access is needed, tape the gravel drawer before lifting it. Check its contents and locks again after refitting.
+2. The four Itemducts form a T. Three basic servos face east. Each ignores redstone and can transfer eight items per 60 ticks. Fit them before closing the bays. Keep output faces closed on the machines until each process is ready.
+3. Face each factory toward the aisle. Set the operations in order from the first transition and leave later steps idle. Check that the silicon matches the drawer.
+4. Allow the downstream stages to fill. Open the two listed colors on the west face of one machine at a time. Confirm both products reach the intended drawers. Watch for a servo taking the first product exclusively.
 
 ### Commissioning check
 

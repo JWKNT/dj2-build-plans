@@ -10,7 +10,7 @@
     "up",
     "south"
   ],
-  "status": "Controller and bus connected. Factory layout proposed. Test both outputs before enabling continuous operation.",
+  "status": "Power, drawers, bus and item transport installed. Three factory bays open. Test each pair of products separately.",
   "machine": "industrialforegoing:material_stonework_factory@0",
   "drawer": "storagedrawers:compdrawers@0",
   "controller": [
@@ -154,6 +154,69 @@
     ]
   ],
   "servo_face": "east",
+  "power": {
+    "cable": "mekanism:transmitter@0",
+    "path": [
+      [
+        -1,
+        2,
+        2
+      ],
+      [
+        -1,
+        1,
+        2
+      ],
+      [
+        -1,
+        0,
+        2
+      ],
+      [
+        -1,
+        -1,
+        2
+      ],
+      [
+        0,
+        -1,
+        2
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ]
+    ],
+    "connector": [
+      -1,
+      3,
+      2
+    ],
+    "relay": [
+      -8,
+      3,
+      -4
+    ],
+    "wire": "Insulated MV",
+    "idle_fe": 10240
+  },
+  "servos": {
+    "type": "thermaldynamics:servo@0",
+    "control": "DISABLED",
+    "amount": 8,
+    "delay_ticks": 60
+  },
   "power_inputs": [
     [
       0,
