@@ -32,6 +32,7 @@ class LiftDisplay(TestCase):
             if 'target' in row:
                 target = p['targets'][row['target']]
                 self.assertLess(math.dist(s['at'], target['at']),target['range'])
+        self.assertEqual(p['targets']['bank']['access'], 'up')
         self.assertEqual(s['rows'][1]['target'],'bank')
         self.assertTrue(s['rows'][1]['percent'])
         self.assertEqual(s['rows'][2]['target'],'diesel')

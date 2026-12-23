@@ -1,7 +1,7 @@
 {
   "anchor": "Elevator block on mining deck",
   "axes": ["east", "up", "south"],
-  "status": "planned",
+  "status": "commissioning",
   "landing": [0, 60, 0],
   "screen": {
     "at": [3, 62, 0],
@@ -14,7 +14,9 @@
       "at": [18, 56, -26],
       "block": "rftools:screen_controller@0",
       "powerBelow": [18, 55, -26],
-      "newCable": 0
+      "newCable": 0,
+      "initialFE": 60000,
+      "screensFound": 1
     },
     "rows": [
       {"module": "text", "text": "WORKS", "color": "#C4E9ED"},
@@ -24,7 +26,7 @@
     ]
   },
   "targets": {
-    "bank": {"at": [-21, 55, -7], "capacityFE": 108000000, "range": 64},
+    "bank": {"at": [-21, 55, -7], "capacityFE": 108000000, "range": 64, "access": "up"},
     "diesel": {"at": [-22, 48, -2], "capacityMB": 180000, "range": 64, "access": "west"}
   },
   "keepClear": [[0,61,0],[0,62,0],[1,61,0],[1,62,0],[2,61,0],[2,62,0]],

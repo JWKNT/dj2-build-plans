@@ -1,6 +1,6 @@
 # Works lift • charge and diesel
 
-**Planned.** The display lets a miner check the bank and fuel before taking the three rides down. [Coordinates and settings](lift-display.json) use the same origin as the [lift](lift.json). The screen and controller sites have been surveyed. Installation and live module checks are pending.
+**Commissioning.** The display lets a miner check the bank and fuel before taking the three rides down. [Coordinates and settings](lift-display.json) use the same origin as the [lift](lift.json). The controller filled to 60,000 FE and found one screen. The energy module is linked. The readings still need a live check.
 
 ## Placement
 
@@ -15,7 +15,7 @@ Set the screen controller directly on the universal cable above the machine row.
 | 3 | FUEL | Amber bar with biodiesel in mB |
 | 4 | WAIT FOR 86% | Center in pale blue |
 
-Use two ordinary sensor modules. The cube and the buffer both lie inside the 64-block range. Link the fluid module from the west side of the tank. Avoid the floor opening on the south side. Leave the fuel line and all redstone controls in service.
+Use two ordinary sensor modules. The cube and the buffer both lie inside the 64-block range. Link the energy module to the **top** of the cube. Its north and east faces rejected the link. Keep the existing side settings. Link the fluid module from the west side of the tank. Avoid the floor opening on the south side. Leave the fuel line and all redstone controls in service.
 
 ## Tank guard • installed
 
