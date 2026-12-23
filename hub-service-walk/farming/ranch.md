@@ -8,7 +8,7 @@ The court uses the north Farming Station as its origin. At crop height, follow t
       east   14 15 16 17 18
 south 27            F
       28      g  A  A  A  G
-      29         G  S  G
+      29         Q  S  G
       30            C
       31      P  –  M  –  L
 ```
@@ -17,6 +17,7 @@ south 27            F
 | --- | --- | --- |
 | F | Animal Feeder, north | Fit one Range Addon +1. Check all three A spaces. |
 | A | Two breeding pairs | Three spaces, each two blocks high. Leave the middle open. |
+| Q | Two quartz stairs | Face both north with the top stair upside down. Access the separator here. |
 | S | Animal Baby Separator, south | Fit one Range Addon +1. Calves land one block south in C. |
 | g, G | Closed birch gate and Chisel glass | Face the gate north. Stack the glass two high. |
 | C | Calf landing | One clear block with a glass ceiling. Keep both side walls solid. |
@@ -34,9 +35,15 @@ For a retrofit, leave the old stall shut. Fit and preview both upgrades, then cl
 
 All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Verify each duct against the drum on its side before enabling the servos.
 
-The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to four for two pairs. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
+The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to eight for the planned four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
-## Raising the second pair
+## West service window
+
+The service gate opens onto the short passage west of the Animal Baby Separator. Shut the gate behind you and face east from column 14, row 29. The two quartz stairs at column 15 form a solid back toward the cows and leave a recessed opening toward the south. Use the visible west face of the separator to change its mode.
+
+For a retrofit, start with the full glass columns. Pause the feeder and let the last calf clear. Add a temporary block above the west column at height 2, then replace the upper glass with the inverted stair. Check its orientation before replacing the lower glass. Remove the temporary block and verify both backs face the pen before resuming feed. Leave the glass above the calf landing in place.
+
+## Raising more breeders
 
 Leave the overhead cable intact and all four birch gates shut. A cow crossed the top of the machines during a chute transfer and dropped into the factory. Keep the glass above the calf landing in place.
 
@@ -80,7 +87,7 @@ The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read 
 
 Face north from east 16, south 34. Both drums can be read with an empty hand here. Check the drum messages for quantities. The colored bands identify the liquids.
 
-Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The next slime stayed under the new lid. Approach the closed gate to reach it with an axe. A kill can yield zero balls.
+Keep the Frozen Stone lid one block above the slime source at east 14, south 32. The first slime jumped a closed gate while the cell was open above. The next slime stayed under the new lid. Two later slimes crossed the gate during combat. Keep the outer gate shut. Check the whole airlock after each hit. A kill can yield zero balls.
 
 1. Enter through the south gate and close it behind you. The west gate leads into the single slime cell directly south of the pink drum.
 2. Keep the west gate shut when placing fluid. Check the west drum for a full bucket first. Keep other players out of the airlock.

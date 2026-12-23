@@ -25,7 +25,8 @@
     "duct_count": 24,
     "attachment": "Reinforced Retriever",
     "allow": ["minecraft:wheat@0"],
-    "limit": 4
+    "limit": 8,
+    "target_pairs": 4
   },
   "outlets": {
     "pink_slime": {"side":"west", "duct":[15,0,31]},

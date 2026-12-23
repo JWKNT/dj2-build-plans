@@ -33,7 +33,9 @@
     "I": "divinerpg:frozen_stone@0",
     "a": "chisel:basalt2@7",
     "m": "chisel:marble2@7",
-    "g": "minecraft:birch_fence_gate"
+    "g": "minecraft:birch_fence_gate",
+    "q": "minecraft:quartz_stairs[facing=north,half=bottom,shape=straight]",
+    "Q": "minecraft:quartz_stairs[facing=north,half=top,shape=straight]"
   },
   "layers": {
     "-2": [
@@ -62,7 +64,7 @@
       ".........",
       ".###F###.",
       ".#g...G#.",
-      ".#.GSG.#.",
+      ".#.qSG.#.",
       ".g.#.#.#.",
       ".#WTMTE#.",
       ".#.g...#.",
@@ -73,7 +75,7 @@
       ".........",
       ".mpp+ppm.",
       ".p....Gp.",
-      ".p.G+G.p.",
+      ".p.Q+G.p.",
       "...GGG.p.",
       ".pG.+..p.",
       ".pI....p.",

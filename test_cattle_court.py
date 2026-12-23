@@ -60,7 +60,7 @@ class CattleCourt(unittest.TestCase):
     def test_feed_and_drums(self):
         p=self.plan
         self.assertEqual(p['wheat']['allow'],['minecraft:wheat@0'])
-        self.assertEqual(p['wheat']['limit'],p['second_pair']['breeders'])
+        self.assertEqual(p['wheat']['limit'],2*p['wheat']['target_pairs'])
         self.assertEqual(p['wheat']['duct_count'],24)
         for fluid,path in p['outlets'].items():
             drum=p['drums'][path['side']]
@@ -129,7 +129,7 @@ class CourtDetail(unittest.TestCase):
             for h in (0,1):
                 self.assertNotIn((x,h,28),b)
                 if x!=16:
-                    self.assertEqual(b[x,h,29],'G')
+                    self.assertEqual(b[x,h,29], 'qQ'[h] if x == 15 else 'G')
                     self.assertEqual(b[x,h,27],'p' if h else '#')
                 self.assertEqual(b[18,h,28],'G')
         self.assertEqual(b[14,0,28],'g')
@@ -140,6 +140,14 @@ class CourtDetail(unittest.TestCase):
                     self.assertNotIn((x,h,z),b)
         for x in (15,17):
             self.assertEqual([b[x,h,30] for h in (0,1)],['#','G'])
+
+    def test_separator_window(self):
+        for h, half in enumerate(('bottom', 'top')):
+            stair = self.d['palette'][self.blocks[15,h,29]]
+            self.assertEqual(stair, f'minecraft:quartz_stairs[facing=north,half={half},shape=straight]')
+            self.assertNotIn((14,h,29), self.blocks)
+        self.assertNotIn((15,2,29), self.blocks)
+        self.assertEqual(self.blocks[16,0,29], 'S')
 
     def test_airlock(self):
         b,d=self.blocks,self.d
