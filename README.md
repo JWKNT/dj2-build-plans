@@ -2,7 +2,7 @@
 
 [Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
-**Wiring standard** · Leave cable faces bare and reachable from a service walk. Prefer shared Ender IO conduits. Older bills of materials include decorative covers. Omit those parts. If a panel carries foot traffic or guards an edge, install a separate solid floor or rail before removing it. [Current crew instructions](CREW.md) apply to every drawing.
+**Wiring standard** · Leave cable faces bare and reachable from a service walk. Prefer shared Ender IO conduits. Remove existing covers and facades. Omit all covers and facades from older plans and material lists. If a panel carries foot traffic or guards an edge, install a separate solid floor or rail before removing it. [Current crew instructions](CREW.md) apply to every drawing.
 
 [Middle gallery assembly](middle-gallery/) combines thirteen plans using a single ladder anchor. The combined map has 803 structural positions and separate furniture and clearance records.
 

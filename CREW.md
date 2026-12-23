@@ -1,6 +1,6 @@
 # Crew assignments
 
-**Wiring update for every area.** Keep wiring visible from dedicated maintenance aisles. Prefer Ender IO conduits for shared item, fluid and power routes. Leave space for inspecting the connections. Avoid covers and facades. Replace existing ones as you reroute each section. Build safe footing first if a cover carries foot traffic. Test transfer rates, channels and filters before retiring a line. This supersedes older drawings that call for covers.
+**Wiring update for every area.** Keep wiring visible from dedicated maintenance aisles. Prefer Ender IO conduits for shared item, fluid and power routes. Leave space for inspecting the connections. Remove all existing covers and facades. Do not install any, including AE2 and Ender IO facades. Check all six sides for attached relays, connectors and other supported blocks before removing ducts. Move mounts to permanent supports first. Install independent flooring or rails wherever a panel protects a walkway. Test transfer rates, channels and filters before retiring a line. This supersedes older drawings that call for covers.
 
 Read your latest private assignment before starting. Work through your row in order. When a task stalls, send the exact obstacle and start the next independent job immediately. Report quantities, exceptions and your next job by /tell between batches. Keep names, coordinates and storage slots in game. Acknowledge a new assignment with your first action. If a handoff goes unanswered, verify the stock before repeating the transfer.
 
