@@ -60,9 +60,20 @@ The charged specimen in the starting inventory came from the Energetic Infuser. 
 
 The energy cube declined from 89,238,699 to 88,053,685 FE over the 70-second observation window. Subtracting an estimated idle draw of 4,600 FE per second leaves roughly 863,000 FE for the batch. Use a fresh charge reading for each new run. One batch gives a sample of the yield and energy cost.
 
+## Storage link
+
+The ME storage bus above the drawer faces down and allows extraction only. Its cable runs over the parapet to the P2P link. Keep the drive parked when testing the storage count. Both drawer locks stay set, with no void upgrade.
+
+| Ore | ME before connection | ME after connection | In the drawer |
+| --- | ---: | ---: | ---: |
+| Certus | 0 | 9 | 9 |
+| Charged Certus | 0 | 2 | 2 |
+| Black quartz | 9 | 13 | 4 |
+
+Both operators saw the same totals from the east terminal. All five south controllers stayed online. The charged count includes the specimen used to set the filter.
+
 ## Control checks
 
 The assembled control port completed a full interval with the motor disconnected. The observed interval including button and polling delays was 44.09 seconds. All 68 parts remained stationary. The latch returned to 96 and the control port to signal 15. The manual lock was re-engaged.
-
 
 The wireless lamp test caught a real signal loss about 41 seconds into the 42-second interval. The lamp indicated lockout and stayed locked for 60 seconds after signal recovery. The observed loss was near the end of that interval. The lever tests covered earlier interruptions. The powered trial checked normal timer expiry. Loss of the wireless sender itself remains untested.

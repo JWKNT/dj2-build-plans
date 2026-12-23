@@ -98,3 +98,16 @@ class CertusBay(TestCase):
         e = result['energy']
         self.assertEqual(e['estimatedMachineFE'],
                          e['initialFE']-e['finalFE']-e['seconds']*e['estimatedIdlePerSecond'])
+
+    def test_storage_link(self):
+        out = self.plan['output']
+        link = out['storageLink']
+        self.assertTrue(link['online'])
+        self.assertEqual(link['mode'], 'extract only')
+        self.assertEqual(link['controllersOnline'], 5)
+        self.assertEqual(out['busFace'], 'down')
+        x, y, z = out['drawer']
+        self.assertEqual(out['bus'], [x, y+1, z])
+        counts = self.plan['formed']['poweredTest']['drawerAfter']
+        delta = [b-a for a, b in zip(link['meBefore'], link['meAfter'])]
+        self.assertEqual(delta + [0], counts)

@@ -577,7 +577,23 @@
     "lockedEmpty": true,
     "lockedPopulated": true,
     "material": "birch",
-    "key": "storagedrawers:basicdrawers@2"
+    "key": "storagedrawers:basicdrawers@2",
+    "storageLink": {
+      "type": "ME storage bus via ME P2P",
+      "mode": "extract only",
+      "online": true,
+      "meBefore": [
+        0,
+        0,
+        9
+      ],
+      "meAfter": [
+        9,
+        2,
+        13
+      ],
+      "controllersOnline": 5
+    }
   },
   "power": {
     "type": "insulated MV",
