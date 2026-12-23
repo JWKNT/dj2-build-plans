@@ -6,8 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Face east from the center aisle of [Aster Hall](../me-hub/). The right bank holds two powered drives in a vertical pair beside the magenta divider. The upper drive holds the original ten 1K cells. The lower drive holds three 1K cells.
-Both drives showed power and thirteen live cell indicators after the move. The [equipment map](network.json) lists the occupied positions, fourteen blanks, nineteen Fluix cable positions and both floor openings. The structure contains only the frame and blanks.
+Face east from the center aisle of [Aster Hall](../me-hub/). The right bank holds two powered drives in a vertical pair beside the magenta divider. The upper drive holds the original ten 1K cells. The lower drive holds five 1K cells. Its five remaining bays are empty.
+Both drives are powered. At the last check 801 of 945 type slots and 9,732 of 15,360 bytes were in use. The [equipment map](network.json) lists the occupied positions, fourteen blanks, nineteen Fluix cable positions and both floor openings. The structure contains only the frame and blanks.
 The branch leaves the north face of the second main controller. It passes under the floor at east 2, rises behind the drive and enters its back. Keep the transport network separate. Give the other bank its own eight-channel branch.
 
 ## Construction order

@@ -23,7 +23,9 @@
     "slots": [
       0,
       1,
-      2
+      2,
+      3,
+      4
     ]
   },
   "drives": [
@@ -39,7 +41,9 @@
       "slots": [
         0,
         1,
-        2
+        2,
+        3,
+        4
       ]
     },
     {
@@ -250,5 +254,22 @@
   "lit_slots": {
     "Original": 10,
     "Expansion": 3
+  },
+  "storageCheck": {
+    "before": {
+      "cells": 13,
+      "typesUsed": 807,
+      "typesTotal": 819,
+      "bytesUsed": 9780,
+      "bytesTotal": 13312
+    },
+    "after": {
+      "cells": 15,
+      "typesUsed": 801,
+      "typesTotal": 945,
+      "bytesUsed": 9732,
+      "bytesTotal": 15360
+    },
+    "emptyBays": 5
   }
 }
