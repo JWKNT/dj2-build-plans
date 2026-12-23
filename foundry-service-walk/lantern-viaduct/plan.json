@@ -440,6 +440,6 @@
   "notes": [
     "From the [Lantern Balcony](../lantern-balcony/), follow the center lights under the machines. The far end descends two blocks to the gold landing on the [tower stair](../../east-machine-gallery/spiral.json).",
     "The two new lanes line up with the west window at south 9 and 10. Keep the original spiral, both sills and the southwest pier. The eight changes below include the two panels already removed at the balcony.",
-    "Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid."
+    "Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Give the south edge of the landing its own solid guard. Keep a temporary barrier across the descent during the work and leave the cable accessible from the service side."
   ]
 }

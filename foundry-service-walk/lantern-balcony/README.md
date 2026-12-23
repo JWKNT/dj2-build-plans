@@ -7,7 +7,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 This raised balcony stands one block above the [steel service walk](../). At the junction, look south for the gold step. Continue through the three-block opening to the paired silver lanes.
-The graphite beam above the inner lane carries the [vault cable](../../east-machine-gallery/reliquary-feed.json). The outer lane gives access to the south covers. At the west end, use the space at east 27 to reach the return. Leave three clear blocks over both lanes.
+The graphite beam above the inner lane carries the [vault cable](../../east-machine-gallery/reliquary-feed.json). Inspect the exposed connections from the outer lane. At the west end, use the space at east 27 to reach the return. Leave three clear blocks over both lanes.
 The plan adds 68 floor tiles and 35 rail blocks. It keeps the existing lower walk intact. The windows between the blue posts face the rest of the base.
 
 The [upper rails and eaves](../lantern-viaduct/#upper-rails-and-eaves) fit over the existing glass. Leave the three-wide steel entrance open.

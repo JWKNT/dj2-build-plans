@@ -8,7 +8,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 From the [Lantern Balcony](../lantern-balcony/), follow the center lights under the machines. The far end descends two blocks to the gold landing on the [tower stair](../../east-machine-gallery/spiral.json).
 The two new lanes line up with the west window at south 9 and 10. Keep the original spiral, both sills and the southwest pier. The eight changes below include the two panels already removed at the balcony.
-Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Its covered vertical drop forms the south guard at the new landing. Keep a temporary barrier across the descent until that guard is solid.
+Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separately. Give the south edge of the landing its own solid guard. Keep a temporary barrier across the descent during the work and leave the cable accessible from the service side.
 
 The [Lantern stair](../../aster-foundry/#lantern-stair) now opens the north rail at east 43–44. Build the stair before the upper rails. The original structure below still contains the two rail blocks at the foot of the stair.
 
@@ -23,7 +23,7 @@ From the east exit of Aster Hall, follow the signs for the Lantern Viaduct. Turn
 Use the hub floor as height zero. On both elevations east runs to the right. Read the inset at S9 from E26 through E42. The two squares at E26 show S10 and S11. Keep the three-wide opening at E33–35 for the steel walk.
 
 1. Leave the lower rail in place. Match the post caps to the graphite or blue below. The northwest corner at E26 S9 takes one full gold-edged glass block so the two panes can meet it at right angles.
-2. Above the balcony, start at the existing frame at E46 and work west. Repeat Neon, silver, Neon, graphite to E26. Hang graphite and a lamp below each graphite joint. Fit a silver bracket one block inward. Keep the south covers on the Fluix cable.
+2. Above the balcony, start at the existing frame at E46 and work west. Repeat Neon, silver, Neon, graphite to E26. Hang graphite and a lamp below each graphite joint. Fit a silver bracket one block inward. Leave the Fluix cable accessible from the south lane.
 3. Alternate whole bays of gold-edged panes and Modern Fence. Fit each pane on top of the lower glass. At the tower, keep the sign and bring the short north post up to the last pane with two full glass blocks.
 4. Fit the east eaves between the existing frames. The first bay is four blocks wide, followed by two five-block bays. Fit Neon at the ends and silver in the middle. Keep both lanes open below.
 
@@ -33,7 +33,7 @@ All **300 blocks** match the plan. Both lanes were walked from east 72 to the fi
 
 The [field survey](progress.json) records 104 walking positions, including the two existing sills and the two tower treads. Measured block light ranges from 9 to 14. The [west span](west-span.svg) and [east span](east-span.svg) show readings by lane. See the [lighting plan](lighting.svg) for the eight Aqua Lamps.
 
-The ceiling beam carries the covered Fluix line. Four silver panels on the south side mark the floor lamps. The cable turns down along the tower pier to height −7. Keep the north cover at height −6 in place as a guard. The vault bus remains offline until the rest of the vertical run is built and checked.
+The Fluix line follows the ceiling beam and turns down along the tower pier. At east 76, south 11, the north facade at height −6 currently guards the landing. Fit an independent guard before removing that facade. Check both walking lanes and verify the vault connection after any change to the riser.
 
 ## Construction order
 

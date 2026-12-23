@@ -20,6 +20,10 @@ Keep the three-wide east cable route clear. Two graphite blocks hang beneath the
 
 ![Separate input and output on the capacitor between the hall and the two machine banks](east-buffer.svg)
 
+### Inspecting the lines
+
+Follow the bare Fluix cable above the silver lane. The eastern turn runs north to the Bindery. Keep the junction visible from below. At the crossing, inspect the lower branch separately from the overhead line. They serve different connections. Never fill the isolation gap at east 28, south 6, one block below the hall floor. See the [current junction](../east-machine-gallery/vault-junction.json).
+
 ## East feeder
 
 Use the [buffer layout](east-buffer.json) for the first span. The original power study shows the old direct connection for reference. Keep the two outgoing lines to ore and steel. Leave the storage and Daybreak feeds on the hall relay.
