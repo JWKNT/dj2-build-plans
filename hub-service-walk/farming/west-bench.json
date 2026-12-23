@@ -14,7 +14,8 @@
   },
   "machines": [
     [-2,0,19,"Tree Fluid Extractor","south"],
-    [-2,0,20,"Latex Processing Unit","west"]
+    [-2,0,20,"Latex Processing Unit","west"],
+    [-3,0,18,"Tree Fluid Extractor","west"]
   ],
   "power": {
     "relay": [0,2,9],
@@ -36,7 +37,9 @@
   },
   "latex": {
     "clear_fluiduct": [[-3,0,19],[-3,0,20]],
-    "servo": {"duct": [-3,0,19], "face": "east", "redstone": "ignored"}
+    "servo": {"duct": [-3,0,19], "face": "east", "redstone": "ignored"},
+    "second_servo": {"duct": [-3,0,19], "face": "north", "redstone": "ignored"},
+    "two_extractors": {"sample_seconds": 163, "latex_mB_per_second": 8.4, "tiny_rubber_mB": 75, "tiny_per_plastic": 9}
   },
   "finishing": {
     "itemduct": [[-2,0,21],[-2,1,21]],

@@ -125,20 +125,25 @@ class ResinShop(unittest.TestCase):
         self.assertEqual((b['origin'],b['axes']), (self.plan['origin'],self.plan['axes']))
         p, t, w, l = (b[k] for k in ('power','birch','water','latex'))
         cable = p['basic_universal_cable']
-        tree, processor = [row[:3] for row in b['machines']]
+        tree, processor, west = [row[:3] for row in b['machines']]
         paths = [[p['connector']] + cable,
                  [cable[-2], p['processor_branch'], processor],
                  [cable[5], t['energy_acceptor'], t['cable']],
                  [t['tee']] + t['itemduct'] + [t['locked_drawer'], t['cable'], t['log'], tree],
                  [tree] + l['clear_fluiduct'] + [processor],
+                 [t['log'], west, l['clear_fluiduct'][0]],
                  [w['tee']] + w['clear_fluiduct'] + [processor]]
         for path in paths:
             for a, z in zip(path, path[1:]):
                 self.assertEqual(sum(abs(i-j) for i,j in zip(a,z)),1)
         self.assertEqual(l['servo']['duct'],l['clear_fluiduct'][0])
+        self.assertEqual(l['second_servo']['duct'], l['servo']['duct'])
+        self.assertEqual(l['second_servo']['face'], 'north')
+        self.assertEqual(west,[t['log'][0]-1,*t['log'][1:]])
+        self.assertEqual(west,[l['servo']['duct'][0],0,l['servo']['duct'][2]-1])
         self.assertEqual(t['log'],[tree[0],tree[1],tree[2]-1])
         pts = {tuple(q) for path in paths for q in path}
-        placed = [p['connector'], *cable, p['processor_branch'], tree, processor,
+        placed = [p['connector'], *cable, p['processor_branch'], tree, processor, west,
                   t['energy_acceptor'], t['cable'], t['locked_drawer'], t['log'],
                   *t['itemduct'], *w['clear_fluiduct'], *l['clear_fluiduct']]
         self.assertEqual(len(pts),len(placed)+2)  # two existing tees
