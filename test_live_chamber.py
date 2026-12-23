@@ -33,3 +33,14 @@ class Production(unittest.TestCase):
             q=tuple(i+j for i,j in zip(v['pos'],p['bounds'][0]))
             seen[q]=data['palette'][v['state']]
         self.assertEqual(seen,{q:{'Name':p['palette'][c].split('@')[0],'Properties':p['states'][c]} for q,c in cells.items()})
+
+    def test_masher_service(self):
+        p=read('ninefold-live.json')
+        m=p['masher_service']
+        x,y,z=m['at']
+        self.assertIn([x,y,z,'M','masher'],p['blocks'])
+        self.assertEqual(m['rear_covers'],[[x,y,z-1],[x,y,z-2]])
+        self.assertEqual(m['stand'],[x,y-1,z-3])
+        self.assertEqual(m['material'],'undergroundbiomes:igneous_cobble@1')
+        self.assertEqual(m['slots'],[[0,'mob_grinding_utils:saw_upgrade@0',3,'Sharpness'],
+                                     [1,'mob_grinding_utils:saw_upgrade@1',2,'Looting']])

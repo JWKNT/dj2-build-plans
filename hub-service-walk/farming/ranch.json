@@ -12,10 +12,26 @@
     "calf": [[16,0,30],[16,1,30]]
   },
   "addons": [],
+  "wheat": {
+    "duct_count": 24,
+    "attachment": "Reinforced Retriever",
+    "allow": ["minecraft:wheat@0"],
+    "limit": 2
+  },
+  "outlets": {
+    "pink_slime": {"side":"west", "duct":[15,0,31]},
+    "meat": {"side":"east", "duct":[17,0,31]}
+  },
   "drums": {
     "west": {"at":[14,0,31], "fluid":"pink_slime", "type":"Reinforced Drum"},
     "east": {"at":[18,0,31], "fluid":"meat", "type":"Iron Drum"}
   },
   "reserve_for_fluid_connections": [[15,0,31],[17,0,31]],
+  "first_run": {
+    "adults_after": 2,
+    "calves": 2,
+    "wheat_refilled": true,
+    "millibuckets": {"pink_slime":160, "meat":100}
+  },
   "power_relay": [9,0,24]
 }

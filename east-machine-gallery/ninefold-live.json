@@ -1,6 +1,16 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
+  "masher_service": {
+    "at": [79,-121,25],
+    "slots": [
+      [0,"mob_grinding_utils:saw_upgrade@0",3,"Sharpness"],
+      [1,"mob_grinding_utils:saw_upgrade@1",2,"Looting"]
+    ],
+    "rear_covers": [[79,-121,24],[79,-121,23]],
+    "material": "undergroundbiomes:igneous_cobble@1",
+    "stand": [79,-122,22]
+  },
   "status": "In production",
   "anchor": "the center floor tile under the future main controller",
   "axes": [

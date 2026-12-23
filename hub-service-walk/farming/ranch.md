@@ -25,8 +25,28 @@ south 27            F
 
 The facing column uses the block state. In this version the work box extends opposite that direction. Keep range and adult filter slots empty. A range upgrade on the factory can extend its area into the breeding pair.
 
-## First cycle
+## Feed and power
 
-The feeder is in place. Its preview covers one column two blocks high in A. The separator and factory are planned. Keep the final power connection open until both previews pass.
+All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Verify each duct against the drum on its side before enabling the servos.
 
-Close both pens and connect power with the feeder empty. Bring in two adult cows, then add two wheat. Verify the pair remains, the calf transfers, and the fluids separate. With a full ten-health calf the expected first cycle is 80 mB of pink slime and 50 mB of liquid meat. Confirm both drums before enabling steady wheat delivery.
+The feed line uses 24 concealed Itemducts. At the feeder, set the Reinforced Retriever to allow only wheat and cap the inventory at two. The first test delivered exactly two wheat. The limit keeps the remaining wheat available for bread.
+
+## Loading the breeding pair
+
+Close the gate before releasing the second cow. Two adults in a single block can push each other through an open gate faster than the gate closes. The successful transfer used a temporary chute.
+
+1. Secure one adult in A. Keep both aisles clear.
+2. Lift one cable section above A. Use a temporary wall to guide the second cow into A from two blocks above the first. Leave headroom at the release point.
+3. Remove the guide and put the cable back. Check for two adults, a closed gate and a charged cable. All three checks passed.
+
+## Production check
+
+Both servos are set to ignore redstone. After the first two calves, the west drum held 160 mB of pink slime and the east drum held 100 mB of liquid meat. The breeding pair remained in A, the feeder refilled and neither drum contained the wrong fluid.
+
+| Calves | Pink slime, west | Liquid meat, east |
+| ---: | ---: | ---: |
+| 1 at full health | 80 mB | 50 mB |
+| 2 observed | 160 mB | 100 mB |
+| 13 projected | 1,040 mB | 650 mB |
+
+The first bucket takes thirteen full-health calves. Removing that bucket leaves a 40 mB head start on the next one. Leave the two liquids separate when collecting.

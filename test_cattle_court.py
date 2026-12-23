@@ -43,3 +43,22 @@ class CattleCourt(unittest.TestCase):
             self.assertEqual(p['drums'][side]['at'], [x+sign*2,y,z])
             self.assertEqual(p['drums'][side]['fluid'],fluid)
             self.assertIn([x+sign,y,z],p['reserve_for_fluid_connections'])
+
+    def test_feed_and_drums(self):
+        p=self.plan
+        self.assertEqual(p['wheat']['allow'],['minecraft:wheat@0'])
+        self.assertEqual(p['wheat']['limit'],2)
+        self.assertEqual(p['wheat']['duct_count'],24)
+        for fluid,path in p['outlets'].items():
+            drum=p['drums'][path['side']]
+            self.assertEqual(drum['fluid'],fluid)
+            self.assertIn(path['duct'],p['reserve_for_fluid_connections'])
+            self.assertEqual([2*v for v in path['duct']],
+                             [i+j for i,j in zip(drum['at'],p['equipment']['factory']['at'])])
+
+    def test_first_run(self):
+        d=self.plan['first_run']
+        self.assertEqual((d['adults_after'],d['calves']), (2,2))
+        self.assertTrue(d['wheat_refilled'])
+        self.assertEqual(d['millibuckets'],{'pink_slime':80*d['calves'],'meat':50*d['calves']})
+        self.assertEqual(set(d['millibuckets']),set(self.plan['outlets']))
