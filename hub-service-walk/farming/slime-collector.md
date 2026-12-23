@@ -63,3 +63,5 @@ The drawer kept its lock when the ME withdrawal brought it to zero. With extract
 The 2,048-ball drawer has no void upgrade. This trial covered one delivery to an empty drawer. Check free capacity periodically. If the drawer approaches capacity, stop new sources with the east lever before servicing the return. Leave space for the current slime and items already in transit.
 
 To service the servo, stand at east 14, south 34. Aim down through the dark feet toward the hopper. For direct hopper access, remove only the northwest corner's marble and basalt at east 12, south 36, heights 1 and 0. Leave the four blocks against the rail intact. Restore the corner after service.
+
+One fresh source produced a slime about a minute after the test ball left. After that slime cleared, the physical drawer rose from one to three balls. ME showed six in total, matching the three in the drawer and three already in storage elsewhere.

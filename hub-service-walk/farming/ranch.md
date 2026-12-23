@@ -135,3 +135,17 @@ Thirteen full-health calves yield a bucket with 40 mB left. The first measured b
 ### Output after connecting the collector
 
 The same eight breeders remained through the next 58 minutes and 56 seconds. The east drum rose from 6,007 to 8,407 mB, equivalent to 48 full-health calves. The drum holds 256,000 mB, so check remaining room every few days if the farm stays loaded. Once the automatic collector is running, the west drum can read empty even during normal production. Use the east drum to measure the herd's output.
+
+### Using liquid meat
+
+Face north at east 16, south 34. Right-click the east drum with an Industrial Foregoing Meat Feeder. Each interaction draws 1,000 mB when there is enough fluid and space. Keep the feeder in your inventory. Check its contents after a few seconds because it can feed you immediately.
+
+The pack recipe uses two Dark Steel Ingots, two Glass Bottles, one Plastic and two Steel Rods from the metal press. D is Dark Steel, P is Plastic, B is a bottle and R is a rod.
+
+```text
+.DP
+BRD
+RB.
+```
+
+In a five-bucket test, saturation rose from 2 to 10 and 3,400 mB remained in the feeder. The remaining drum stock was 3,857 mB. Add the full 5,000 mB back when calculating herd output across the test.
