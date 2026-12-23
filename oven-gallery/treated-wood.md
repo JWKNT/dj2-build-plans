@@ -28,3 +28,9 @@ three below   F  F  M  P  P
 ## Commissioning
 
 The output drawer started with one board. Four birch planks raised the count to five. The machine pulled from the input drawer and emptied both internal item slots. The ME bus reported one active channel.
+
+The next 96 planks brought the drawer to **101 boards** including the original seed. The input drawer and internal item slots were empty. After the run the transposer held 10,000 mB of creosote and 20,000 RF. The north and south drawer locks were still set.
+
+## Power duct finish
+
+Use twelve graphite Tyrian covers. Chisel two Tyrian blocks to variant 13 and craft each with one Structuralduct. Fit the west covers on the top two ducts first, beside the ME cable. Fit one on the north and south of each fluxduct, then cover the underside of both ducts in the bottom row. Leave the power connections clear.

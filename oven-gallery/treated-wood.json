@@ -183,5 +183,107 @@
     "creosote_mB": 100,
     "RF": 2500,
     "boards": 1
+  },
+  "covers": {
+    "item": "thermaldynamics:cover@0",
+    "finish": "chisel:tyrian@13",
+    "targets": [
+      {
+        "at": [
+          4,
+          -1,
+          0
+        ],
+        "face": "north"
+      },
+      {
+        "at": [
+          4,
+          -1,
+          0
+        ],
+        "face": "south"
+      },
+      {
+        "at": [
+          4,
+          -2,
+          0
+        ],
+        "face": "north"
+      },
+      {
+        "at": [
+          4,
+          -2,
+          0
+        ],
+        "face": "south"
+      },
+      {
+        "at": [
+          4,
+          -3,
+          0
+        ],
+        "face": "north"
+      },
+      {
+        "at": [
+          4,
+          -3,
+          0
+        ],
+        "face": "south"
+      },
+      {
+        "at": [
+          4,
+          -3,
+          0
+        ],
+        "face": "down"
+      },
+      {
+        "at": [
+          3,
+          -3,
+          0
+        ],
+        "face": "north"
+      },
+      {
+        "at": [
+          3,
+          -3,
+          0
+        ],
+        "face": "south"
+      },
+      {
+        "at": [
+          3,
+          -3,
+          0
+        ],
+        "face": "down"
+      },
+      {
+        "at": [
+          4,
+          -1,
+          0
+        ],
+        "face": "west"
+      },
+      {
+        "at": [
+          4,
+          -2,
+          0
+        ],
+        "face": "west"
+      }
+    ]
   }
 }

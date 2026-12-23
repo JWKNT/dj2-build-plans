@@ -25,6 +25,16 @@ class TreatedWood(unittest.TestCase):
             self.assertEqual([self.points[x, h, 0] for x, h in route], [part] * 4)
         self.assertEqual(self.points[2, -3, 0], 'transposer')
 
+    def test_cladding(self):
+        panel = self.plan['covers']
+        self.assertEqual(panel['finish'], 'chisel:tyrian@13')
+        self.assertEqual(len(panel['targets']), 12)
+        actual = {(tuple(t['at']), t['face']) for t in panel['targets']}
+        expected = {(p, f) for p, role in self.points.items() if role == 'fluxduct'
+                    for f in ('north', 'south', 'down') if f != 'down' or p[1] == -3}
+        expected.update({((4, -1, 0), 'west'), ((4, -2, 0), 'west')})
+        self.assertEqual(actual, expected)
+
     def test_ports(self):
         self.assertEqual(self.points[2, -3, 1], 'input')
         self.assertEqual(self.points[2, -2, 0], 'output')
