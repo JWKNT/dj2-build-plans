@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "planned",
+  "status": "commissioned",
   "floor_bounds": [
     [
       12,
@@ -43,6 +43,7 @@
         29
       ],
       "block": "industrialforegoing:animal_byproduct_recolector",
+      "facing": "south",
       "replaces": "undergroundbiomes:igneous_stone@1",
       "addon": "industrialforegoing:range_addon@0"
     },
@@ -65,7 +66,8 @@
         -3,
         29
       ],
-      "block": "industrialforegoing:sewage_composter_solidifier"
+      "block": "industrialforegoing:sewage_composter_solidifier",
+      "facing": "north"
     },
     {
       "at": [
@@ -92,8 +94,20 @@
         -6,
         29
       ],
-      "block": "chisel:basalt2@7"
+      "block": "chisel:tyrian@13"
     }
+  ],
+  "plinth_wings": [
+    [
+      15,
+      -6,
+      29
+    ],
+    [
+      17,
+      -6,
+      29
+    ]
   ],
   "source": [
     5,
@@ -235,5 +249,71 @@
       -4,
       28
     ]
+  ],
+  "sides": [
+    {
+      "at": [
+        15,
+        -5,
+        29
+      ],
+      "block": "chisel:factory@15"
+    },
+    {
+      "at": [
+        15,
+        -4,
+        29
+      ],
+      "block": "divinerpg:frozen_stone@0"
+    },
+    {
+      "at": [
+        15,
+        -3,
+        29
+      ],
+      "block": "chisel:glass@4"
+    },
+    {
+      "at": [
+        15,
+        -2,
+        29
+      ],
+      "block": "chisel:glass@4"
+    },
+    {
+      "at": [
+        17,
+        -5,
+        29
+      ],
+      "block": "chisel:factory@15"
+    },
+    {
+      "at": [
+        17,
+        -4,
+        29
+      ],
+      "block": "divinerpg:frozen_stone@0"
+    },
+    {
+      "at": [
+        17,
+        -3,
+        29
+      ],
+      "block": "chisel:glass@4"
+    },
+    {
+      "at": [
+        17,
+        -2,
+        29
+      ],
+      "block": "chisel:glass@4"
+    }
   ]
 }

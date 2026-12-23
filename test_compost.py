@@ -42,4 +42,14 @@ class CompostCourt(unittest.TestCase):
         self.assertTrue(all(v['at'] not in path for v in plan['column']))
         for x,h,z in path:
             if 12<=x<=20 and 26<=z<=34 and h>=-2:
-                self.assertEqual(ranch['layers'][str(h)][z-26][x-12],'.')
+                self.assertEqual(ranch['layers'][str(h)][z-26][x-12],'+')
+
+    def test_sides(self):
+        self.assertEqual(len(plan['sides']),8)
+        sides={tuple(v['at']):v['block'] for v in plan['sides']}
+        for h in range(-5,-1):
+            self.assertEqual(sides[15,h,29],sides[17,h,29])
+        for x in [15,17]:
+            self.assertEqual(ranch['layers']['-2'][3][x-12],'G')
+            self.assertEqual(ranch['layers']['-1'][3][x-12],'L')
+        self.assertEqual(ranch['layers']['-2'][3][4],'J')
