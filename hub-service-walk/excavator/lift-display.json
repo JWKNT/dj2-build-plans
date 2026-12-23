@@ -10,7 +10,12 @@
     "block": "rftools:screen@0",
     "size": 1,
     "controllerRadius": 32,
-    "controller": null,
+    "controller": {
+      "at": [18, 56, -26],
+      "block": "rftools:screen_controller@0",
+      "powerBelow": [18, 55, -26],
+      "newCable": 0
+    },
     "rows": [
       {"module": "text", "text": "WORKS", "color": "#C4E9ED"},
       {"module": "energy", "text": "BANK", "color": "#4DE2DC", "percent": true, "target": "bank"},
@@ -23,6 +28,13 @@
     "diesel": {"at": [-22, 48, -2], "capacityMB": 180000, "range": 64, "access": "west"}
   },
   "keepClear": [[0,61,0],[0,62,0],[1,61,0],[1,62,0],[2,61,0],[2,62,0]],
+  "guard": {
+    "status": "installed",
+    "block": "minecraft:nether_brick_fence@0",
+    "positions": [[-23,48,-1], [-23,48,0], [-22,48,0], [-21,48,0], [-21,48,-1]],
+    "wire": [[-22,47,-1], [-22,52,-1]],
+    "westApproach": [-23,48,-2]
+  },
   "excludeFooting": [[-22,47,-1]],
   "advisoryPercent": 86,
   "advisoryFE": 92880000,

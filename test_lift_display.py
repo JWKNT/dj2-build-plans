@@ -38,3 +38,25 @@ class LiftDisplay(TestCase):
         self.assertFalse(s['rows'][2]['percent'])
         self.assertEqual(p['targets']['bank']['capacityFE']*p['advisoryPercent'],100*p['advisoryFE'])
         self.assertIn(str(p['advisoryPercent'])+'%',s['rows'][3]['text'])
+
+    def test_controller_reach(self):
+        controller = self.screen['controller']
+        x,y,z = controller['at']
+        self.assertEqual([x,y-1,z],controller['powerBelow'])
+        self.assertEqual(controller['newCable'],0)
+        self.assertAlmostEqual(math.dist(self.screen['at'],controller['at']),30.61,places=2)
+        self.assertLess(math.dist(self.screen['at'],controller['at']),self.screen['controllerRadius'])
+
+    def test_guard(self):
+        p = self.plan
+        g = p['guard']
+        tank = tuple(p['targets']['diesel']['at'])
+        x,y,z = tank
+        self.assertEqual(g['westApproach'], [x-1,y,z])
+        fence = set(map(tuple,g['positions']))
+        self.assertEqual(fence, {(x+i,y,z+j) for i in (-1,0,1) for j in (1,2)
+                                 if i or j == 2})
+        self.assertEqual(g['wire'][0], p['excludeFooting'][0])
+        self.assertEqual(g['wire'], [[x,y-1,z+1],[x,y+4,z+1]])
+        self.assertNotIn((x,y,z+1),fence)
+        self.assertNotIn(tuple(g['westApproach']),fence)
