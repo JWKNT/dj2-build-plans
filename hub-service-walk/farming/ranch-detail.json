@@ -1,0 +1,142 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "first": [
+    12,
+    -2,
+    26
+  ],
+  "last": [
+    20,
+    2,
+    34
+  ],
+  "palette": {
+    "#": "chisel:cobblestone@7",
+    "G": "chisel:glass@4",
+    "p": "chisel:glasspane@4",
+    "+": "mekanism:transmitter@0",
+    "w": "thermaldynamics:duct_32@0",
+    "R": "immersiveengineering:connector@2",
+    "T": "thermaldynamics:duct_16@0",
+    "W": "extrautils2:drum@2",
+    "E": "extrautils2:drum@1",
+    "F": "industrialforegoing:animal_stock_increaser@2",
+    "S": "industrialforegoing:animal_independence_selector@3",
+    "M": "industrialforegoing:mob_slaughter_factory@3",
+    "B": "undergroundbiomes:igneous_stone@1",
+    "L": "chisel:glowstone1@15",
+    "I": "divinerpg:frozen_stone@0",
+    "g": "minecraft:birch_fence_gate"
+  },
+  "layers": {
+    "-2": [
+      "wwwww....",
+      "....w....",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    "-1": [
+      "IIIIIIIII",
+      "IBBBwBBBI",
+      "LBBBBBBBL",
+      "IBBLBLBBI",
+      "IBBBBBBBI",
+      "IBBLBLBBI",
+      "LBBBBBBBL",
+      "IBBBBBBBI",
+      "IIBBBBBII"
+    ],
+    "0": [
+      ".........",
+      ".###F###.",
+      ".#.g.#.#.",
+      ".#..S..#.",
+      ".g.#.#.#.",
+      ".#WTMTE#.",
+      ".#.g...#.",
+      ".###g###.",
+      "........."
+    ],
+    "1": [
+      ".........",
+      ".ppp+ppp.",
+      ".p...G.p.",
+      ".p..+..p.",
+      "...GGG.p.",
+      ".pG.+..p.",
+      ".p.....p.",
+      ".ppp.ppp.",
+      "........."
+    ],
+    "2": [
+      "....R....",
+      "....+....",
+      "....+....",
+      "....+....",
+      "....+....",
+      "....+....",
+      ".........",
+      ".........",
+      "........."
+    ]
+  },
+  "normally_closed": [
+    {
+      "at": [
+        15,
+        0,
+        28
+      ],
+      "facing": "east"
+    },
+    {
+      "at": [
+        13,
+        0,
+        30
+      ],
+      "facing": "west"
+    },
+    {
+      "at": [
+        15,
+        0,
+        32
+      ],
+      "facing": "west"
+    },
+    {
+      "at": [
+        16,
+        0,
+        33
+      ],
+      "facing": "south"
+    }
+  ],
+  "slime_cell": [
+    14,
+    0,
+    32
+  ],
+  "airlock": [
+    16,
+    0,
+    32
+  ],
+  "read_drums_from": [
+    16,
+    0,
+    34
+  ]
+}

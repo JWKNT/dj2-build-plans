@@ -11,6 +11,7 @@
     "pair": [[16,0,28],[16,1,28]],
     "calf": [[16,0,30],[16,1,30]]
   },
+  "calf_ceiling": {"at":[16,1,30], "block":"chisel:glass@4"},
   "addons": [],
   "wheat": {
     "duct_count": 24,

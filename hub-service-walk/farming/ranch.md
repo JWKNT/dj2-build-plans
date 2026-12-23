@@ -1,6 +1,6 @@
 # Cattle court
 
-[Machine layout](ranch.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md)
+[Machine layout](ranch.json) · [Five block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md)
 
 The court uses the north Farming Station as its origin. At crop height, follow the center of the court south along column 16. Keep both long aisles open for service. Route power above the machines and feed wheat from below or from the north.
 
@@ -18,7 +18,7 @@ south 27            F
 | F | Animal Feeder, north | The work area covers only A. |
 | A | Breeding pair | Two clear blocks, closed gate and no access to C. |
 | S | Animal Baby Separator, south | The work area covers A. Calves land one block south in C. |
-| C | Calf landing | Two clear blocks with no opening to either aisle. |
+| C | Calf landing | One clear block with a glass ceiling. Keep both side walls solid. |
 | M | Mob Slaughter Factory, south | The work area covers C and ends before S. |
 | P | Reinforced Drum | Only pink slime reaches the west drum. |
 | L | Iron Drum | Only liquid meat reaches the east drum. |
@@ -31,13 +31,23 @@ All three machines are in place. The feeder and separator previews cover the adu
 
 The feed line uses 24 concealed Itemducts. At the feeder, set the Reinforced Retriever to allow only wheat and cap the inventory at two. The first test delivered exactly two wheat. The limit keeps the remaining wheat available for bread.
 
-## Loading the breeding pair
+## Expanding the herd
 
-Close the gate before releasing the second cow. Two adults in a single block can push each other through an open gate faster than the gate closes. The successful transfer used a temporary chute.
+Leave the overhead cable intact and all four birch gates shut. A cow crossed the top of the machines during a chute transfer and dropped into the factory. Keep the glass above the calf landing in place.
 
-1. Secure one adult in A. Keep both aisles clear.
-2. Lift one cable section above A. Use a temporary wall to guide the second cow into A from two blocks above the first. Leave headroom at the release point.
-3. Remove the guide and put the cable back. Check for two adults, a closed gate and a charged cable. All three checks passed.
+To raise two additional breeders in the adult pen, wait until the required slime is in storage. Pause only the Animal Baby Separator. Keep wheat flowing to the Animal Feeder. Check that young cows stay with the pair. After the first two calves mature, count four adults and restore the separator to its usual mode. Any younger calves can now pass through. Confirm the adult count again and check both drum levels.
+
+A healthy calf and a healthy adult both have 10 HP here. The factory yields 8 mB of pink slime and 5 mB of meat for each point of health removed. Growing out every calf would add a wait without increasing either yield. Use the extra adults for breeding.
+
+## Slime cell and service aisle
+
+The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read rows north to south and characters west to east. Start at height −2. A dot is empty at that height. The feed duct enters from the west. Follow the cable up from each machine to the common line two blocks above crop height.
+
+Face north from east 16, south 34. Both drums can be read with an empty hand here. Check the drum messages for quantities. The colored bands identify the liquids.
+
+1. Enter through the south gate and close it behind you. The west gate leads into the single slime cell directly south of the pink drum.
+2. Keep the west gate shut when placing fluid. Check the west drum for a full bucket first. Keep other players out of the airlock.
+3. Collect drops before reopening the south gate. Leave both gates shut. Leave the breeding and west service gates closed throughout.
 
 ## Production check
 

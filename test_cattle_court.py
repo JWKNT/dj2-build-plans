@@ -62,3 +62,56 @@ class CattleCourt(unittest.TestCase):
         self.assertTrue(d['wheat_refilled'])
         self.assertEqual(d['millibuckets'],{'pink_slime':80*d['calves'],'meat':50*d['calves']})
         self.assertEqual(set(d['millibuckets']),set(self.plan['outlets']))
+
+class CourtDetail(unittest.TestCase):
+    def setUp(self):
+        self.plan=json.loads((base/'ranch.json').read_text())
+        d=self.d=json.loads((base/'ranch-detail.json').read_text())
+        self.blocks={}
+        x0,h0,z0=d['first']
+        x1,h1,z1=d['last']
+        self.assertEqual(set(map(int,d['layers'])),set(range(h0,h1+1)))
+        for h,layer in d['layers'].items():
+            self.assertEqual(len(layer),z1-z0+1)
+            for z,row in enumerate(layer,z0):
+                self.assertEqual(len(row),x1-x0+1)
+                for x,t in enumerate(row,x0):
+                    if t!='.':
+                        self.assertIn(t,d['palette'])
+                        self.blocks[x,int(h),z]=t
+
+    def test_services(self):
+        p,d,b=self.plan,self.d,self.blocks
+        self.assertEqual(d['origin'],p['origin'])
+        self.assertEqual(d['axes'],p['axes'])
+        for v in p['equipment'].values():
+            x,h,z=v['at']
+            self.assertEqual(d['palette'][b[x,h,z]].split('@')[0],v['id'])
+            self.assertEqual(b[x,h+1,z],'+')
+        for z in range(27,32):
+            self.assertEqual(b[16,2,z],'+')
+        self.assertEqual(b[16,2,26],'R')
+        for k in [(16,-1,27),(16,-2,27)]+[(x,-2,26) for x in range(12,17)]:
+            self.assertEqual(b[k],'w')
+        for q in p['cells']['pair']:
+            self.assertIsNone(b.get(tuple(q)))
+        landing,cover=p['cells']['calf']
+        self.assertIsNone(b.get(tuple(landing)))
+        self.assertEqual(b[tuple(cover)],'G')
+
+    def test_airlock(self):
+        b,d=self.blocks,self.d
+        self.assertEqual({k for k,v in b.items() if v=='g'}, {tuple(v['at'])for v in d['normally_closed']})
+        self.assertEqual(len(d['normally_closed']),4)
+        self.assertEqual(d['slime_cell'],[14,0,32])
+        self.assertEqual(d['airlock'],[16,0,32])
+        self.assertEqual(b[14,0,31],'W')
+        self.assertEqual(b[18,0,31],'E')
+        for q in [(13,0,32),(14,0,33)]:
+            self.assertEqual(b[q],'#')
+        for q in [(15,0,32),(16,0,33)]:
+            self.assertEqual(b[q],'g')
+        for key in ['airlock','slime_cell','read_drums_from']:
+            x,h,z=d[key]
+            self.assertIn(b[x,h-1,z],('B','I','L'))
+            for u in (0,1):self.assertNotIn((x,h+u,z),b)
