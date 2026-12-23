@@ -2,7 +2,7 @@
 
 [Generator layers and production rates](peak-diesel.json) · [Works lift display](lift-display.md) · [Farm feed](../farming/aubergine-cutoff.md)
 
-**Design study.** Leave the first generator in charge of normal loads. During the charging check, it added about 65,700 FE per second to the cube with the rest of the base running. A second machine would help when that gain disappears under simultaneous heavy loads. It would also draw down the fuel reserve twice as fast while both machines run.
+**Installation in progress.** The fuel branch is in place. The standby unit has yet to run. Leave the first generator in charge of normal loads. During the charging check, it added about 65,700 FE per second to the cube with the rest of the base running. A second machine would help when that gain disappears under simultaneous heavy loads. It would also draw down the fuel reserve twice as fast while both machines run.
 
 ## Shared fuel
 
@@ -20,7 +20,16 @@ The fermenter and refinery would have to run at their maximum rates to sustain t
 
 The 180,000 mB tank alone holds 92.16 million FE of gross generation. With no new fuel entering, it lasts 18 min 45 s on one machine or 9 min 22.5 s on two. A 42-second run with both generators active draws 13,440 mB before refills.
 
+## Accessible fuel branch
+
+Use the [path coordinates](peak-diesel.json) from the bottom center of the standby output end. Face west. Coordinates count blocks to the right, up and toward the radiators. The feed turns above the walk, follows the center of the generator and drops to its north inlet. Keep the west approach, the two blocks of aisle width, and both sensor positions clear. No panels cover the run.
+
+The first installation used 16 Ender Fluid Conduits. The old fluiduct did not make a direct connection at the new elbow. The plan reserves that elbow for a pressurized tank and keeps the other 15 conduits. Confirm that the tank fills, the original fuel supply holds and the new output stays disabled before enabling extraction.
+
 ## Standby controls
+
+The independent lamp test passed. The output went dark with the local lever off, the latch reset or the signal line disconnected. The planned latch sets with a bank comparator reading at or below 10 and resets at 12. For the 108 million FE bank this means a start below about 77.14 million and a stop near 84.86 million. The second sensor needs at least 3 for automatic operation. Leave the proposed manual restart off except during an attended recovery. Check these thresholds again on the installed controls.
+
 
 - Give the second generator its own disable lever and a lower charge threshold. Leave the existing charge tap, wheel lockouts and primary generator controls intact.
 - Feed the storage cube directly. The installed MV connector accepts up to 8,192 FE per tick, equal to both generators at full output. Check for other input sources and verify the cube can accept the combined rate.

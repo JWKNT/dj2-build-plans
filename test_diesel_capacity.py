@@ -47,3 +47,17 @@ class DieselCapacity(unittest.TestCase):
         coils = g * 8 - 3  # three spare plain coils
         self.assertEqual((coils, 4*coils, 2*coils), (29, 116, 58))
         self.assertEqual(3*((counts['P']+2)//3) - counts['P'], 1)
+
+    def test_standby_walk(self):
+        b = self.plan['standby']
+        route = [b['tap'], b['transfer'], *b['path']]
+        self.assertEqual(len(set(map(tuple, route))), 17)
+        for left, right in zip(route, route[1:] + [[1, 0, 0]]):
+            self.assertEqual(sum(abs(x-y) for x,y in zip(left,right)), 1)
+        self.assertEqual(self.plan['layers'][0][0][2], 'P')
+        for x, y, z in route:
+            self.assertFalse(-1 <= x <= 1 and 0 <= y <= 2 and 0 <= z <= 4)
+            if x <= -2:
+                self.assertGreaterEqual(y, 3)
+        self.assertLess(b['signalAliveFrom'], b['enableAtOrBelow'])
+        self.assertGreater(b['resetAtOrAbove'] - b['enableAtOrBelow'], 1)

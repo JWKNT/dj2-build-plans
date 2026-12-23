@@ -1,5 +1,5 @@
 {
-  "status": "planning",
+  "status": "Fuel branch installed. Transfer and generator commissioning pending.",
   "axes": ["right when facing the output end", "up", "toward radiators"],
   "origin": "bottom center of output end",
   "keys": {
@@ -20,5 +20,21 @@
   "fermenter": {"input":"aubergine", "yieldMB":80, "processTicks":80, "maximumParallel":8, "costFE":6400},
   "squeezer": {"input":"aubergine seed", "yieldMB":140, "processTicks":80, "maximumParallel":8, "costFE":6400},
   "refinery": {"ethanolMB":8, "oilMB":8, "yieldMB":16, "processTicks":1, "costFE":80},
+  "standby": {
+    "orientation": "east output, looking west",
+    "tap": [-4,3,-3],
+    "transfer": [-3,3,-3],
+    "transferPlan": "Ender IO pressurized fluid tank",
+    "conduit": "enderio:item_liquid_conduit@2",
+    "path": [
+      [-2,3,-3], [-2,3,-2], [-2,3,-1], [-2,3,0], [-2,3,1], [-2,3,2],
+      [-1,3,2], [0,3,2], [1,3,2], [2,3,2], [2,3,1], [2,3,0],
+      [2,2,0], [2,1,0], [2,0,0]
+    ],
+    "enableAtOrBelow": 10,
+    "resetAtOrAbove": 12,
+    "signalAliveFrom": 3,
+    "bankFE": 108000000
+  },
   "wheelTicks":840
 }
