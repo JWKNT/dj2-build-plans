@@ -60,7 +60,7 @@ After glazing, all 118 new pieces matched. The lowest block light remained 11 at
 
 ## East bench
 
-Apply the [east bench overlay](east-bench.json) after the floor and walls. It uses the same north Farming Station origin. The utility runs are installed. The table assigns positions for commissioning. Stand in the aisle at east 4, facing east. Machines face west.
+Apply the [east bench overlay](east-bench.json) after the floor and walls. It uses the same north Farming Station origin. The five machines below are installed. Stand in the aisle at east 4, facing east. Machines face west.
 
 | South | East 5, crop height | East 6, crop height |
 | ---: | --- | --- |
@@ -70,11 +70,13 @@ Apply the [east bench overlay](east-bench.json) after the floor and walls. It us
 | 18 | Rotary Condensentrator | Rear access |
 | 19 | Spare bay | Rear access |
 | 20 | Vat | Rear access |
-| 21 | Spare bay | Rear access |
-| 22 | Enrichment Chamber | Rear access |
+| 21 | Fluid Transposer | Rear access |
+| 22 | Spare bay | Rear access |
 
 Keep the walkway at east 4 open. At east 5, south 14 through 22, the eleven Basic Universal Cables replace nine original floor blocks and continue one position north and one up. Place the MV connector above the raised end. One insulated span joins the gallery relay. The new diorite landing west of the connector provides access from the walk.
 
-Trace the nine clear Fluiducts from the irrigation tee at east 4, south 10, three blocks above crop height. Continue south six, east one, then down two. This leg supplies the Separator. Keep the top of the reaction chamber available for changing liquids. The short rear loop supplies hydrogen. Check the gas and liquid sides before switching between substrate and pellet production. Leave the line off between test batches until both modes are proven.
+Trace the nine clear Fluiducts from the irrigation tee at east 4, south 10, three blocks above crop height. Continue south six, east one, then down two. This leg supplies the Separator. Leave the disabled servo on the south face of the last duct. It isolates the dosing tank above the reaction chamber even when the tank is removed and replaced. A wrench disconnect alone can reset during that swap. The short rear loop supplies hydrogen. Check the gas and liquid sides before switching between substrate and pellet production. Leave the line off between test batches until both modes are proven.
 
 The installation check found all eleven cables and all nine connected ducts. The three rows across the bench measured 11 to 13 block light before adding machines. Recheck the rear service area after placing the equipment.
+
+During substrate production, ethene passes directly into the Rotary Condensentrator. The Vat and Fluid Transposer share a separate pair of bays. Carry the HDPE pellets to the Enrichment Chamber on Press Road. Keep the final bay available for service.

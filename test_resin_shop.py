@@ -103,6 +103,12 @@ class ResinShop(unittest.TestCase):
         for x,y,z in machines:
             self.assertIn((x,y-1,z),cables)
         self.assertEqual(bench['dosing_access'],[5,1,17])
+        self.assertEqual(bench['row'][-2:], [[5,0,20,'Vat'],[5,0,21,'Fluid Transposer']])
+        isolation = bench['water_isolation']
+        self.assertEqual(tuple(isolation['duct']),ducts[-1])
+        self.assertEqual((isolation['face'],isolation['mode']),('south','disabled'))
+        x,y,z = ducts[-1]
+        self.assertEqual([x,y,z+1],bench['dosing_access'])
         positions = machines + cables + ducts + hydrogen
         positions.extend(tuple(bench[k]) for k in ('landing','dosing_access'))
         positions.append(tuple(bench['power']['connector']))

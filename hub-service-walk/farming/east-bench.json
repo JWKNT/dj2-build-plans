@@ -7,7 +7,7 @@
   ],
   "base": "resin-shop.json",
   "row_facing": "west",
-  "phase": "Utilities installed. Device assignments for commissioning.",
+  "phase": "Substrate commissioning. Use the existing foundry Enrichment Chamber.",
   "row": [
     [
       5,
@@ -36,8 +36,8 @@
     [
       5,
       0,
-      22,
-      "Enrichment Chamber"
+      21,
+      "Fluid Transposer"
     ]
   ],
   "hydrogen_tubes": [
@@ -71,9 +71,19 @@
     [
       5,
       0,
-      21
+      22
     ]
   ],
+  "water_isolation": {
+    "duct": [
+      5,
+      1,
+      16
+    ],
+    "face": "south",
+    "part": "Servo",
+    "mode": "disabled"
+  },
   "power": {
     "source": [
       8,
