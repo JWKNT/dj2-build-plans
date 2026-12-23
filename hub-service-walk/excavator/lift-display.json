@@ -1,7 +1,7 @@
 {
   "anchor": "Elevator block on mining deck",
   "axes": ["east", "up", "south"],
-  "status": "commissioning",
+  "status": "installed",
   "landing": [0, 60, 0],
   "screen": {
     "at": [3, 62, 0],
@@ -9,6 +9,7 @@
     "face": "west",
     "block": "rftools:screen@0",
     "size": 1,
+    "bright": true,
     "controllerRadius": 32,
     "controller": {
       "at": [18, 56, -26],
@@ -19,7 +20,7 @@
       "screensFound": 1
     },
     "rows": [
-      {"module": "text", "text": "WORKS", "color": "#C4E9ED"},
+      {"module": "text", "text": "WORKS", "large": true, "color": "#C4E9ED"},
       {"module": "energy", "text": "BANK", "color": "#4DE2DC", "percent": true, "target": "bank"},
       {"module": "fluid", "text": "FUEL", "color": "#FFB449", "percent": false, "target": "diesel"},
       {"module": "text", "text": "WAIT FOR 86%", "color": "#C4E9ED"}
@@ -29,6 +30,7 @@
     "bank": {"at": [-21, 55, -7], "capacityFE": 108000000, "range": 64, "access": "up"},
     "diesel": {"at": [-22, 48, -2], "capacityMB": 180000, "range": 64, "access": "west"}
   },
+  "observations": {"bankPercent": [82,81,80], "fuelMB": 180000, "walkLight": [10,11,12], "clients": 2},
   "keepClear": [[0,61,0],[0,62,0],[1,61,0],[1,62,0],[2,61,0],[2,62,0]],
   "guard": {
     "status": "installed",

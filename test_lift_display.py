@@ -40,6 +40,16 @@ class LiftDisplay(TestCase):
         self.assertEqual(p['targets']['bank']['capacityFE']*p['advisoryPercent'],100*p['advisoryFE'])
         self.assertIn(str(p['advisoryPercent'])+'%',s['rows'][3]['text'])
 
+    def test_installed_screen(self):
+        self.assertTrue(self.screen['bright'])
+        self.assertTrue(self.screen['rows'][0]['large'])
+        self.assertEqual(self.screen['controller']['screensFound'], 1)
+        observed = self.plan['observations']
+        self.assertGreaterEqual(min(observed['walkLight']), 8)
+        self.assertLessEqual(observed['fuelMB'], self.plan['targets']['diesel']['capacityMB'])
+        self.assertGreater(len(set(observed['bankPercent'])), 1)
+        self.assertEqual(observed['clients'], 2)
+
     def test_controller_reach(self):
         controller = self.screen['controller']
         x,y,z = controller['at']

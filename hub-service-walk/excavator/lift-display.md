@@ -1,6 +1,6 @@
 # Works lift • charge and diesel
 
-**Commissioning.** The display lets a miner check the bank and fuel before taking the three rides down. [Coordinates and settings](lift-display.json) use the same origin as the [lift](lift.json). The controller filled to 60,000 FE and found one screen. The energy module is linked. The readings still need a live check.
+**Installed.** The display lets a miner check the bank and fuel before taking the three rides down. [Coordinates and settings](lift-display.json) use the same origin as the [lift](lift.json). The controller filled to 60,000 FE and found one screen. Both modules are linked. Two clients saw the bank at 81% and the diesel buffer at 180,000 mB. The bank reading subsequently fell to 80% while the wheels remained parked.
 
 ## Placement
 
@@ -10,9 +10,9 @@ Set the screen controller directly on the universal cable above the machine row.
 
 | Row | Text | Setting |
 | --- | --- | --- |
-| 1 | WORKS | Center in pale blue |
-| 2 | BANK | Teal bar with the cube charge as a percentage |
-| 3 | FUEL | Amber bar with biodiesel in mB |
+| 1 | WORKS | Large, centered in pale blue |
+| 2 | BANK | Teal label with percentage on the built-in red bar |
+| 3 | FUEL | Amber label with mB on the built-in blue bar |
 | 4 | WAIT FOR 86% | Center in pale blue |
 
 Use two ordinary sensor modules. The cube and the buffer both lie inside the 64-block range. Link the energy module to the **top** of the cube. Its north and east faces rejected the link. Keep the existing side settings. Link the fluid module from the west side of the tank. Avoid the floor opening on the south side. Leave the fuel line and all redstone controls in service.
@@ -29,7 +29,13 @@ Five nether brick fence sections enclose the exposed vertical MV span. The tank 
 
 After installation, the five sections connected, the wire was intact and the buffer read 180,000 mB from the west approach.
 
-## Commissioning
+## Display refresh
+
+After editing, turn on **Bright**. We observed the larger title appear on a second client without reopening its editor. If a viewer still sees “Read me”, stand one block east of the elevator, sneak-right-click the display with an empty hand and close the editor. The four installed rows then appeared locally. Sneaking on the elevator itself takes you down.
+
+Light at foot level measured 10 on the elevator and 11 and 12 on the two clear spaces in front of the display. Both bars have a fixed height of 10. The large title uses 20. The bottom half remains available.
+
+## Operating checks
 
 - Compare the charge percentage with the cube GUI. The expected raw unit at the module is joules. Never label that raw value FE.
 - Verify the fluid reading against the 180,000 mB buffer by watching both during a burn. The generator has a smaller internal tank.
