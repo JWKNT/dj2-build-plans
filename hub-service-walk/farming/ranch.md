@@ -11,6 +11,9 @@
 | 4, collector online | 58 min 56 s | 48 | 48.9 |
 | 4, five bucket refills | 1 h 32 min 23 s | 72 | 46.8 |
 | 4, including overflow installation | 3 h 4 min 2 s | 145 | 47.3 |
+| 4, extended run | 8 h 24 min 38 s | 400 | 47.6 |
+
+**Long run** · The same eight adults remained throughout. The drum climbed from 8,407 to 23,407 mB while five bucket refills took another 5,000 mB. That puts output at 20,000 mB of liquid meat. Four pairs with a five-minute cooldown can produce 48 calves an hour. The direct route reached 99% of that rate. If demand rises, provide more wheat and breeding space before adding an adult transfer pen.
 
 Rates use measured fluid output after each restart batch cleared. Add back any liquid drawn from a drum during measurement. For example, each 1,000 mB refill of a Meat Feeder accounts for 20 full-health calves.
 

@@ -70,6 +70,15 @@
     "wheat_drawer": [33,-1,14],
     "wheat_sample": 3744
   },
+  "extended_run": {
+    "seconds": 30278,
+    "same_adults": 8,
+    "meat_start_mB": 8407,
+    "meat_end_mB": 23407,
+    "refill_mB": 5000,
+    "calf_equivalents": 400,
+    "cooldown_seconds": 300
+  },
   "meat_return": {
     "at": [17,0,31],
     "item": "enderio:item_liquid_conduit@2",

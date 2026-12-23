@@ -98,6 +98,18 @@ class CattleCourt(unittest.TestCase):
         per_hour = self.plan['wheat']['target_pairs'] * 12 * r['wheat_per_calf']
         self.assertEqual(r['wheat_sample'] / per_hour, 39)
 
+    def test_extended_run(self):
+        run = self.plan['extended_run']
+        self.assertEqual(run['same_adults'], self.plan['four_pairs']['adults_after'])
+        measured = run['meat_end_mB'] - run['meat_start_mB'] + run['refill_mB']
+        first = self.plan['first_run']
+        self.assertEqual(measured * first['calves'],
+                         run['calf_equivalents'] * first['millibuckets']['meat'])
+        hourly = 3600 * run['calf_equivalents'] / run['seconds']
+        limit = 3600 * self.plan['wheat']['target_pairs'] / run['cooldown_seconds']
+        self.assertEqual(round(hourly, 1), 47.6)
+        self.assertEqual(round(100 * hourly / limit), 99)
+
     def test_first_run(self):
         d=self.plan['first_run']
         self.assertEqual((d['adults_after'],d['calves']), (2,2))
