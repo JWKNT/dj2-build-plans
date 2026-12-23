@@ -1,6 +1,6 @@
 {
   "anchor": "Oilgravel wheel center",
-  "status": "Refit in progress. Oilgravel feed disconnected. Coal retains its own drive.",
+  "status": "Dedicated drive installed and connected. Coal retains its own drive. Use one at a time.",
   "axes": [
     "east",
     "up",
@@ -747,5 +747,60 @@
     "shale": 13,
     "gravel": 1,
     "manualStopReapplied": true
+  },
+  "refit": {
+    "retained": [
+      "output",
+      "outputPost",
+      "console",
+      "receiver",
+      "signalPost",
+      "signalSpan",
+      "shale.json"
+    ],
+    "steelBeforeFormation": "thermalfoundation:storage_alloy@0",
+    "hammerFeet": [
+      -5,
+      0,
+      2
+    ],
+    "hammerStandHeight": 3,
+    "temporarySupportsRecovered": 12,
+    "drive": {
+      "count": 39,
+      "facing": "east"
+    },
+    "wheel": {
+      "count": 29,
+      "facing": "north"
+    },
+    "drySeconds": 43.96,
+    "live": {
+      "ticks": 840,
+      "elapsedSecondsIncludingButton": 44.23,
+      "manualStopRestored": true,
+      "motorInactive": true,
+      "outputChestCleared": true,
+      "order": [
+        "gravel",
+        "bitumen",
+        "flint"
+      ],
+      "before": [
+        11,
+        0,
+        10
+      ],
+      "afterLock": [
+        14,
+        6,
+        12
+      ],
+      "afterProcessingSample": [
+        14,
+        30,
+        18
+      ]
+    }
   }
 }

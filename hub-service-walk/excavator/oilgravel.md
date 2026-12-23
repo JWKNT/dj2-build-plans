@@ -2,7 +2,7 @@
 
 [Core samples and ore mixes](cores.json) · [68 parts, controls and temporary supports](oilgravel.json) · [Coal installation](README.md#coal-installation)
 
-**Refit in progress.** Leave the Coal drive in place. Oilgravel has a separate 68-part frame on order. The oil feed is disconnected. Keep the manual stop on and preserve the west chest, its servo, the split drawer and the ME bus.
+**Dedicated wheel installed.** Oilgravel and Coal now each have a motor connected to the shared MV supply. Run one at a time. Keep both manual stops engaged between orders. The old west chest, servo, split drawer and ME bus remain in place.
 
 ## Assembly at the existing mill
 
@@ -34,7 +34,7 @@ Each row runs west to east from **−4 through +3**. A dot leaves the existing s
 
 1. Set the supports in three layers of seven, three and two. Assemble the 29 wheel blocks, then the three center blocks at the west end.
 2. Attach the lower two rows of each side to the center plane. Place the top rows on the side blocks beneath them.
-3. Count all 68 parts, remove the 12 supports and check both sides. The hammer face is west at **−4, 0, 0** beside the chest.
+3. Count all 68 parts, remove the 12 supports and check both sides. For the final hammer strike, build a temporary three-block step with feet at **−5, 0, +2**. Aim past the south edge of the chest at the west face of **−4, 0, 0**. Recover the step. This leaves the output line intact.
 4. Check the two machines separately. Each has 39 excavator parts and 29 wheel parts. Keep both manual stops engaged while testing the charge receiver.
 5. Test the 840-tick timer with the motor disconnected. Only link the insulated MV feed after the timer returns to idle and the manual stop is back on.
 
@@ -45,6 +45,20 @@ Use the wheel center as zero. Coordinates run east, up and south. Check the char
 With the lower charge torch dark and the upper timer torch lit, release the stop lever. The drive should remain still until the button is pressed. Press once. The timer is set to 840 ticks. At the end of the cycle, confirm the wheel has stopped, power the lever and inspect the drawers. Keep the lever powered if the charge drops or the output backs up. The storage bus cannot stop a full drawer. Keep space for gravel, flint and bitumen before you start.
 
 ![Nine deposits and a plan for the wheel, controls, access and power](oilgravel.svg)
+
+## Refit checks
+
+The drive formed facing east with 39 parts. Its 29 wheel blocks face north. We recovered all 12 dirt supports. Open the chest from **−5, −3, +2**. With the feed disconnected, the timer returned to idle in 43.96 seconds including the button press. All 68 parts stayed stationary.
+
+With power connected, the 840-tick cycle took **44.23 seconds** including button handling. The motor stopped and we restored the manual lock. The west chest cleared automatically. Check again after the mill processes the queue.
+
+| Locked drawer | Before | At shutdown | About 90 seconds later |
+| --- | ---: | ---: | ---: |
+| Gravel | 11 | 14 | 14 |
+| Bitumen | 0 | 6 | 30 |
+| Flint | 10 | 12 | 18 |
+
+These are inventory readings. Daybreak can draw bitumen while the Pulverizer is still running. The cube observer measured approximately 30,300 FE per second during the run and 11,000–12,000 otherwise. Allow about 0.8 million FE extra per batch, plus the normal load.
 
 ## First production run
 

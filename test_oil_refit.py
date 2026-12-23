@@ -45,3 +45,29 @@ class OilRefit(unittest.TestCase):
                 self.assertIn((x, y - 1, z), spine)
             elif z:
                 self.assertIn((x, y, 0), spine)
+
+    def test_formed_drive_and_chest_access(self):
+        proof = self.plan['refit']
+        self.assertEqual(proof['drive'], {'count': 39, 'facing': 'east'})
+        self.assertEqual(proof['wheel'], {'count': 29, 'facing': 'north'})
+        self.assertEqual(proof['temporarySupportsRecovered'], len(self.plan['supports']))
+        self.assertTrue(40 <= proof['drySeconds'] <= 49)
+        x, y, z = proof['hammerFeet']
+        stand = {(x, y + j, z) for j in range(-proof['hammerStandHeight'], 2)}
+        self.assertFalse(stand & self.oil)
+        self.assertFalse(stand & {tuple(row[:3]) for row in self.processor['installed']})
+        self.assertFalse(stand & {tuple(row) for row in self.plan['outputPost']})
+        self.assertEqual(self.plan['ports']['output'], [x, y, z - 2])
+        self.assertEqual(self.plan['hammerBlock'], [x + 1, y, z - 2])
+
+    def test_timed_return(self):
+        live = self.plan['refit']['live']
+        self.assertEqual(live['ticks'], self.plan['console']['ticks'])
+        self.assertTrue(40 <= live['elapsedSecondsIncludingButton'] <= 49)
+        for key in ('manualStopRestored', 'motorInactive', 'outputChestCleared'):
+            self.assertIs(live[key], True)
+        self.assertEqual(live['order'], ['gravel', 'bitumen', 'flint'])
+        self.assertGreater(live['afterLock'][0], live['before'][0])
+        for i in (1, 2):
+            self.assertGreater(live['afterLock'][i], live['before'][i])
+            self.assertGreater(live['afterProcessingSample'][i], live['afterLock'][i])
