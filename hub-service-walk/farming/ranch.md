@@ -2,7 +2,7 @@
 
 [Machine layout](ranch.json) · [Six block layers](ranch-detail.json) · [Farm origin](west-terraces.md) · [Plastic supply](resin-shop.md) · [Automatic slime collector](slime-collector.md)
 
-**Live setup** · Four pairs stay in the breeding pen. The separator sends calves to the one-block landing beside the Mob Slaughter Factory. Pink slime feeds the automatic collector. Liquid meat fills the east drum.
+**Live setup** · Four pairs stay in the breeding pen. The separator sends calves to the one-block landing beside the Mob Slaughter Factory. Pink slime feeds the automatic collector. Liquid meat fills the east drum first. A fluid trash can above the conduit takes excess once the drum is full.
 
 | Breeding pairs | Observation | Full-health calf equivalents | Rate per hour |
 | ---: | ---: | ---: | ---: |
@@ -10,6 +10,7 @@
 | 4 | 48 min 46 s | 39 | 48.0 |
 | 4, collector online | 58 min 56 s | 48 | 48.9 |
 | 4, five bucket refills | 1 h 32 min 23 s | 72 | 46.8 |
+| 4, including overflow installation | 3 h 4 min 2 s | 145 | 47.3 |
 
 Rates use measured fluid output after each restart batch cleared. Add back any liquid drawn from a drum during measurement. For example, each 1,000 mB refill of a Meat Feeder accounts for 20 full-health calves.
 
@@ -21,7 +22,7 @@ south 27            F
       28      g  A  A  A  G
       29         Q  S  G
       30            C
-      31      P  –  M  –  L
+      31      P  –  M  D  L
 ```
 
 | Mark | Placement | Check before adding animals |
@@ -34,6 +35,7 @@ south 27            F
 | C | Calf landing | One clear block with a glass ceiling. Keep both side walls solid. |
 | M | Mob Slaughter Factory, south | The work area covers C and ends before S. |
 | P | Reinforced Drum | Only pink slime reaches the west drum. |
+| D | Ender Fluid Conduit | The overflow can sits directly above D. |
 | L | Iron Drum | Only liquid meat reaches the east drum. |
 
 The facing column uses the block state. In this version the work box extends opposite that direction. Leave the separator in baby mode. Keep the factory at its original range. Extending its reach could kill the breeders.
@@ -50,7 +52,7 @@ Keep four pairs for normal production. When expanding, stop the separator briefl
 
 ## Feed and power
 
-All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Verify each duct against the drum on its side before enabling the servos.
+All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Check each outlet separately. The west Fluiduct still uses a servo. Follow the settings below for the east conduit.
 
 The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
@@ -133,7 +135,7 @@ The first trial with this slab produced **two pink slime balls**. We also paused
 
 ## Production check
 
-Both servos are set to ignore redstone. After the first two calves, the west drum held 160 mB of pink slime and the east drum held 100 mB of liquid meat. The breeding pair remained in A, the feeder refilled and neither drum contained the wrong fluid.
+The original test used two servos set to ignore redstone. After the first two calves, the west drum held 160 mB of pink slime and the east drum held 100 mB of liquid meat. The breeding pair remained in A, the feeder refilled and neither drum contained the wrong fluid.
 
 | Calves | Pink slime, west | Liquid meat, east |
 | ---: | ---: | ---: |
@@ -145,13 +147,31 @@ Thirteen full-health calves yield a bucket with 40 mB left. The first measured b
 
 ### Output after connecting the collector
 
-The same eight breeders remained through the next 58 minutes and 56 seconds. The east drum rose from 6,007 to 8,407 mB, equivalent to 48 full-health calves. The drum holds 256,000 mB, so check remaining room every few days if the farm stays loaded. Once the automatic collector is running, the west drum can read empty even during normal production. Use the east drum to measure the herd's output.
+The same eight breeders remained through the next 58 minutes and 56 seconds. The east drum rose from 6,007 to 8,407 mB, equivalent to 48 full-health calves. The drum holds 256,000 mB. Once it fills, use a measured withdrawal to make room for another timed sample. When the automatic collector is running, the west drum can read empty even during normal production. Use the east drum to measure the herd's output.
 
 ### Checking the feed reserve
 
 Read the wheat drawer at east 33, one block down, south 14. The ME terminal showed only 535 wheat while that drawer held 3,744. At 48 calves per hour the herd uses 96 wheat per hour. Divide the physical stock by 96 to estimate how long it will last if the Farming Station stops. The measured reserve covered 39 hours.
 
 All eight original adults were still present after 1 h 32 min 23 s. The drum dropped from 8,407 to 7,007 mB during five bucket refills. Adding those 5,000 mB back gives 3,600 mB produced, or 72 healthy calves at 50 mB each. For a quick check, watch for roughly 200 mB every five minutes. Use a longer sample if one breeding cycle straddles the readings.
+
+### Liquid meat overflow
+
+The factory exposes liquid meat on its east face. Keep the calf landing sealed and the factory range unchanged. The north Farming Station remains the origin.
+
+| Conduit face | Neighbor | Setting |
+| --- | --- | --- |
+| West | Factory | Extract only, always active, round robin off |
+| East | Iron Drum | Insert only, priority +1 |
+| Up | Fluid trash can | Insert only, priority −1 |
+
+Use one Ender Fluid Conduit at east 17, height 0, south 31. Use the same channel on all three faces. **Never extract from the drum.** Keep the light under the conduit. In the layer file, D marks the conduit and V marks the can at height 1.
+
+To test the route, use an empty portable tank above the conduit. Leave the can in your inventory. Face north from east 16, south 34 for the upper connector. The west and east controls are easiest to reach from east 17, south 32 inside the service gate. Close the gate after crossing.
+
+With the drum preferred, 1,750 mB reached the drum and the tank stayed empty. We then raised the test tank to +2 until one calf supplied 50 mB. Switching the tank to extract only sent all 50 mB back to the drum. We restored insert only and −1, checked a fresh batch, then replaced the empty test tank with the can. The drum received the next 150 mB while the test tank stayed empty. After the can went in, the next 50 mB reached the drum as well, bringing it to **10,657 mB**. Reopen the connection settings after swapping tanks. A new connection can reset the priority.
+
+The test verified the priority order without filling the entire drum. If the drum level stalls below capacity, remove the can and repeat the test with a portable tank.
 
 ### Using liquid meat
 

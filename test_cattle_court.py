@@ -160,6 +160,25 @@ class CourtDetail(unittest.TestCase):
         for x in (15,17):
             self.assertEqual([b[x,h,30] for h in (0,1)],['#','G'])
 
+    def test_meat_priority(self):
+        r=self.plan['meat_return']
+        self.assertEqual(r['at'],self.plan['outlets']['meat']['duct'])
+        self.assertEqual(self.blocks[tuple(r['at'])],'D')
+        self.assertEqual(r['item'],'enderio:item_liquid_conduit@2')
+        self.assertEqual(r['west'],dict(mode='INPUT',signal='IGNORE',round_robin=False))
+        self.assertEqual(r['east']['target'],self.plan['drums']['east']['at'])
+        x,h,z=r['at']
+        self.assertEqual(r['up']['target'],[x,h+1,z])
+        self.assertEqual(self.blocks[x,h+1,z],'V')
+        self.assertTrue(self.d['palette']['V'].startswith('extrautils2:trashcanfluid@'))
+        for side in ('east','up'):
+            self.assertEqual(r[side]['mode'],'OUTPUT')
+        self.assertGreater(r['east']['priority'],r['up']['priority'])
+        t=r['test']
+        self.assertEqual(t['recovered_mB'],t['primary_mB']+t['diverted_mB'])
+        self.assertGreater(t['final_mB'],t['recovered_mB'])
+        self.assertLessEqual(t['final_mB'],r['reserve_mB'])
+
     def test_separator_window(self):
         for h, half in enumerate(('bottom', 'top')):
             stair = self.d['palette'][self.blocks[15,h,29]]

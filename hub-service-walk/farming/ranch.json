@@ -70,5 +70,15 @@
     "wheat_drawer": [33,-1,14],
     "wheat_sample": 3744
   },
+  "meat_return": {
+    "at": [17,0,31],
+    "item": "enderio:item_liquid_conduit@2",
+    "west": {"mode":"INPUT","signal":"IGNORE","round_robin":false},
+    "east": {"mode":"OUTPUT","priority":1,"target":[18,0,31]},
+    "up": {"mode":"OUTPUT","priority":-1,"target":[17,1,31]},
+    "overflow_item": "extrautils2:trashcanfluid@0",
+    "reserve_mB": 256000,
+    "test": {"start_mB":8657,"primary_mB":10407,"diverted_mB":50,"recovered_mB":10457,"final_mB":10657}
+  },
   "power_relay": [9,0,24]
 }
