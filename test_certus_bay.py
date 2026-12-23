@@ -80,3 +80,21 @@ class CertusBay(TestCase):
         for control in ('latch', 'timer'):
             self.assertEqual(blocks[tuple(console[control])], 'forgemultipartcbe:multipart_block@0')
         self.assertNotIn(tuple(console['operator']), blocks)
+
+    def test_powered_cycle(self):
+        p = self.plan
+        result = p['formed']['poweredTest']
+        self.assertEqual(sum(p['formed'][k]['count'] for k in ('wheel','excavator')), 68)
+        self.assertEqual(result['timerTicks'], p['console']['periodTicks'])
+        self.assertTrue(result['manualLockRestored'] and result['allPartsIdle'])
+        self.assertEqual((result['signalAfter'], result['latchAfter']), (15, 96))
+        self.assertTrue(p['output']['lockedEmpty'] and p['output']['lockedPopulated'])
+        self.assertFalse(p['output']['void'])
+        self.assertEqual(p['output']['filters'][3], None)
+        self.assertEqual(len(set(p['output']['filters'])), 4)
+        mined = [b-a for a,b in zip(result['drawerBefore'],result['drawerAfter'])]
+        self.assertEqual(mined, result['yieldBySlot'])
+        self.assertEqual(mined, [9,1,4,0])
+        e = result['energy']
+        self.assertEqual(e['estimatedMachineFE'],
+                         e['initialFE']-e['finalFE']-e['seconds']*e['estimatedIdlePerSecond'])

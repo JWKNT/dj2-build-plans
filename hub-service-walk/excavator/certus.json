@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Formed and dry tested. East receiving drawer installed. Awaiting the live test.",
+  "status": "Commissioned. First batch complete, manual lock restored and all drawer slots locked.",
   "centerFromTestLamp": [
     -4,
     0,
@@ -573,7 +573,11 @@
     ],
     "void": false,
     "post": "g+g",
-    "postOrder": "bottom to top, deck palette"
+    "postOrder": "bottom to top, deck palette",
+    "lockedEmpty": true,
+    "lockedPopulated": true,
+    "material": "birch",
+    "key": "storagedrawers:basicdrawers@2"
   },
   "power": {
     "type": "insulated MV",
@@ -595,7 +599,8 @@
     "face": "north",
     "installed": [
       "source",
-      "relay"
+      "relay",
+      "connector"
     ]
   },
   "console": {
@@ -1074,6 +1079,39 @@
       "latchAfter": 96,
       "signalAfter": 15,
       "manualLockRestored": true
+    },
+    "poweredTest": {
+      "secondsObserved": 43.7,
+      "timerTicks": 840,
+      "latchAfter": 96,
+      "signalAfter": 15,
+      "manualLockRestored": true,
+      "allPartsIdle": true,
+      "drawerBefore": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "drawerAfter": [
+        9,
+        2,
+        4,
+        0
+      ],
+      "yieldBySlot": [
+        9,
+        1,
+        4,
+        0
+      ],
+      "energy": {
+        "seconds": 70,
+        "initialFE": 89238699,
+        "finalFE": 88053685,
+        "estimatedIdlePerSecond": 4600,
+        "estimatedMachineFE": 863014
+      }
     }
   }
 }

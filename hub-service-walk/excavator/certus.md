@@ -2,7 +2,7 @@
 
 [Wheel, inspected floor and controls](certus.json) · [Other mining bays](README.md)
 
-**Formed and dry tested.** The machine reports 39 west-facing excavator parts and 29 south-facing wheel parts. All 12 temporary supports have been recovered. The east-facing birch drawer sits on the illuminated stand.
+**Commissioned and parked.** The machine reports 39 west-facing excavator parts and 29 south-facing wheel parts. All 12 temporary supports have been recovered. The east-facing birch drawer sits on the illuminated stand.
 
 ## Finding the center
 
@@ -45,9 +45,24 @@ A pair of inset lamps marks the middle of the lower flight. The light readings i
 
 To park, engage LOCK. To cancel a batch, pull OFF, engage LOCK and verify that the latch has reset before returning OFF to normal. Before a new batch, verify the other drives are idle, the drawer has space and the charge signal is present. Release LOCK and check that the wheel remains still. Press START once. Re-engage LOCK after the timer resets.
 
+## First batch
+
+The first powered batch yielded **14 ore**. The controller reset after 43.70 seconds including interaction delays. All 68 parts returned to idle. The manual lock is engaged. Both drawer locks are set and voiding is disabled.
+
+| Facing the drawer | Before | After | Mined |
+| --- | ---: | ---: | ---: |
+| Upper left · Certus quartz | 0 | 9 | 9 |
+| Lower left · Charged Certus quartz | 1 | 2 | 1 |
+| Upper right · Black quartz | 0 | 4 | 4 |
+| Lower right · Spare | 0 | 0 | 0 |
+
+The charged specimen in the starting inventory came from the Energetic Infuser. Disable automatic ejection before charging ore in the workshop. Otherwise the neighboring Pulverizer can consume the ore before you retrieve it.
+
+The energy cube declined from 89,238,699 to 88,053,685 FE over the 70-second observation window. Subtracting an estimated idle draw of 4,600 FE per second leaves roughly 863,000 FE for the batch. Use a fresh charge reading for each new run. One batch gives a sample of the yield and energy cost.
+
 ## Control checks
 
 The assembled control port completed a full interval with the motor disconnected. The observed interval including button and polling delays was 44.09 seconds. All 68 parts remained stationary. The latch returned to 96 and the control port to signal 15. The manual lock was re-engaged.
 
 
-The wireless lamp test caught a real signal loss about 41 seconds into the 42-second interval. The lamp indicated lockout and stayed locked for 60 seconds after signal recovery. The observed loss was near the end of that interval. The lever tests covered earlier interruptions. Repeat the checks on the assembled drive before handing it over.
+The wireless lamp test caught a real signal loss about 41 seconds into the 42-second interval. The lamp indicated lockout and stayed locked for 60 seconds after signal recovery. The observed loss was near the end of that interval. The lever tests covered earlier interruptions. The powered trial checked normal timer expiry. Loss of the wireless sender itself remains untested.
