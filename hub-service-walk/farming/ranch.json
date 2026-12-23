@@ -17,7 +17,7 @@
     "duct_count": 24,
     "attachment": "Reinforced Retriever",
     "allow": ["minecraft:wheat@0"],
-    "limit": 2
+    "limit": 4
   },
   "outlets": {
     "pink_slime": {"side":"west", "duct":[15,0,31]},
@@ -33,6 +33,14 @@
     "calves": 2,
     "wheat_refilled": true,
     "millibuckets": {"pink_slime":160, "meat":100}
+  },
+  "second_pair": {
+    "breeders": 4,
+    "separator": "AlwaysActive",
+    "adults_after": 4,
+    "calves_transferred": 4,
+    "before_mB": {"pink_slime": 52, "meat": 745},
+    "after_mB": {"pink_slime": 372, "meat": 945}
   },
   "power_relay": [9,0,24]
 }

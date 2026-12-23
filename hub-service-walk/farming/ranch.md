@@ -16,7 +16,7 @@ south 27            F
 | Mark | Placement | Check before adding animals |
 | --- | --- | --- |
 | F | Animal Feeder, north | The work area covers only A. |
-| A | Breeding pair | Two clear blocks, closed gate and no access to C. |
+| A | Two breeding pairs | Two clear blocks, closed gate and no access to C. |
 | S | Animal Baby Separator, south | The work area covers A. Calves land one block south in C. |
 | C | Calf landing | One clear block with a glass ceiling. Keep both side walls solid. |
 | M | Mob Slaughter Factory, south | The work area covers C and ends before S. |
@@ -29,15 +29,24 @@ The facing column uses the block state. In this version the work box extends opp
 
 All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Verify each duct against the drum on its side before enabling the servos.
 
-The feed line uses 24 concealed Itemducts. At the feeder, set the Reinforced Retriever to allow only wheat and cap the inventory at two. The first test delivered exactly two wheat. The limit keeps the remaining wheat available for bread.
+The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to four for two pairs. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
-## Expanding the herd
+## Raising the second pair
 
 Leave the overhead cable intact and all four birch gates shut. A cow crossed the top of the machines during a chute transfer and dropped into the factory. Keep the glass above the calf landing in place.
 
 To raise two additional breeders in the adult pen, wait until the required slime is in storage. Pause only the Animal Baby Separator. Keep wheat flowing to the Animal Feeder. Check that young cows stay with the pair. After the first two calves mature, count four adults and restore the separator to its usual mode. Any younger calves can now pass through. Confirm the adult count again and check both drum levels.
 
 A healthy calf and a healthy adult both have 10 HP here. The factory yields 8 mB of pink slime and 5 mB of meat for each point of health removed. Growing out every calf would add a wait without increasing either yield. Use the extra adults for breeding.
+
+### Restart check
+
+Both retained calves grew into breeding adults. The separator returned to Always Active. Four younger calves passed through and the same four adults remained. The drum readings below measure the accumulated batch. Measure new births separately to estimate continuous production.
+
+| Drum | Before | After | Gain per calf |
+| --- | ---: | ---: | ---: |
+| Pink slime | 52 mB | 372 mB | 80 mB |
+| Liquid meat | 745 mB | 945 mB | 50 mB |
 
 ## South entrance
 
