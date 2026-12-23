@@ -53,3 +53,32 @@ class ResinShop(unittest.TestCase):
             reachable.add((x,y,z))
             todo.extend((x+a,y,z+b) for a,b in [(1,0),(-1,0),(0,1),(0,-1)])
         self.assertEqual(len(reachable),len(deck)-len(self.rails))
+
+    def test_window_frame(self):
+        frame = {q:k for layer in self.plan['windows'].values() for q,k in cells(layer).items()}
+        self.assertEqual(Counter(frame.values()),dict(G=8,D=50,L=12,V=48))
+        occupied = self.main.keys() | self.floor.keys() | self.rails.keys()
+        services = self.plan['timber_mv_clearance'] + self.plan['timber_duct_below_walk']
+        self.assertFalse(frame.keys() & (occupied | set(map(tuple,services))))
+        for (x,y,z),k in frame.items():
+            if y >= 0:
+                self.assertIn((x,y-1,z),self.floor.keys() | frame.keys())
+            if y == 0:
+                self.assertEqual(k,frame[x,1,z])
+                self.assertEqual(k=='D',frame[x,2,z]=='L')
+        for route in self.plan['passages'].values():
+            for x,y,z in route:
+                self.assertTrue(all((x,h,z) not in frame for h in range(y,y+3)))
+
+    def test_glazed_walk(self):
+        frame = {q for layer in self.plan['windows'].values() for q in cells(layer)}
+        deck = self.main.keys() | self.floor.keys() | {q for q in frame if q[1]==-1}
+        free = {(x,0,z) for x,y,z in deck if (x,0,z) not in frame | self.rails.keys()}
+        todo = [(2,0,13)]
+        while todo:
+            q = todo.pop()
+            if q in free:
+                free.remove(q)
+                x,y,z=q
+                todo.extend((x+u,y,z+v) for u,v in [(1,0),(-1,0),(0,1),(0,-1)])
+        self.assertFalse(free)

@@ -32,8 +32,28 @@ North is up. Each layer begins seven west and thirteen south of the north Farmin
 
 The timber wire descends from the gallery post through the slot between the two glass rails. Keep all seven floor positions directly under the slot open. At the diorite end posts the wire has dipped below the floor. The clear duct one block east of the wire carries birch to the storage bank. Keep both routes intact when connecting the machines.
 
-The drawing covers the deck and cable guards. The outer edges still need a perimeter. Leave machine positions free until the water, power and log feeds are tested.
+## Window walls
+
+Start one row south of the first deck row. Add the ten diorite blocks in the left column to the existing floor. The middle diagram repeats at crop height and one block higher. Cap both walls with the right diagram. The eight Black Granite blocks span the wider windows on the west side.
+
+```text
+    floor          both rows       upper band
+...............  DVVVVD.....DVVD  LGGGGL.....LDDL
+...............  V.............V  D.............D
+...............  V.............V  D.............D
+...............  D.............D  L.............L
+...............  V.............V  D.............D
+...............  V.............V  D.............D
+...............  D.............D  L.............L
+...............  V.............V  D.............D
+...............  V.............V  D.............D
+DDDDDD.....DDDD  DVVVVD.....DVVD  LGGGGL.....LDDL
+```
+
+The extension and walls use another 50 diorite blocks, 48 lattice panes, 12 Neon Glowstone and 8 Black Granite. For repairs, stand inside each bay. Set the two diorite blocks at each post first, then jump to place its lamp. Extend the upper band from the lamps and attach the panes to the floor and the underside of the band. Leave both inner faces open toward the crossing.
 
 ## Field check
 
 All 103 new floor positions and 18 guards matched. The 118 clear standing positions across both wings and the original aisle measured at least 11 block light. The wire still followed its original curve after the crossing went in. The timber station held 2,500,000 FE and 2,000 mB of water. Its output drawer held 8,192 birch logs and 1,014 saplings, with another six stacks of logs inside the station.
+
+After glazing, all 118 new pieces matched. The lowest block light remained 11 at the 90 clear standing positions from the first window row through the crossing. The northern approach was outside this second sample.
