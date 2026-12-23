@@ -1,0 +1,191 @@
+{
+  "origin": "Center machine bay in the three-wide panel north of the Cincinnasite forge",
+  "offset_from_forge": [
+    0,
+    -2,
+    -3
+  ],
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "status": "Controller and bus connected. Factory layout proposed. Test both outputs before enabling continuous operation.",
+  "machine": "industrialforegoing:material_stonework_factory@0",
+  "drawer": "storagedrawers:compdrawers@0",
+  "controller": [
+    -1,
+    2,
+    0
+  ],
+  "bus": [
+    -1,
+    3,
+    0
+  ],
+  "machines": [
+    {
+      "at": [
+        0,
+        0,
+        -1
+      ],
+      "front": "east",
+      "rear": "west",
+      "modes": [
+        "FURNACE"
+      ],
+      "west_colors": [
+        "YELLOW",
+        "BLUE"
+      ],
+      "drawers": [
+        {
+          "at": [
+            0,
+            1,
+            -1
+          ],
+          "item": "minecraft:cobblestone@0"
+        },
+        {
+          "at": [
+            0,
+            2,
+            -1
+          ],
+          "item": "minecraft:stone@0"
+        }
+      ]
+    },
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "front": "east",
+      "rear": "west",
+      "modes": [
+        "GRIND",
+        "GRIND",
+        "GRIND"
+      ],
+      "west_colors": [
+        "BLUE",
+        "ORANGE"
+      ],
+      "drawers": [
+        {
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "item": "minecraft:gravel@0"
+        },
+        {
+          "at": [
+            0,
+            2,
+            0
+          ],
+          "item": "appliedenergistics2:material@5"
+        }
+      ]
+    },
+    {
+      "at": [
+        0,
+        0,
+        1
+      ],
+      "front": "east",
+      "rear": "west",
+      "modes": [
+        "GRIND",
+        "GRIND",
+        "FURNACE"
+      ],
+      "west_colors": [
+        "GREEN",
+        "ORANGE"
+      ],
+      "drawers": [
+        {
+          "at": [
+            0,
+            1,
+            1
+          ],
+          "item": "minecraft:sand@0"
+        },
+        {
+          "at": [
+            0,
+            2,
+            1
+          ],
+          "item": "minecraft:glass@0"
+        }
+      ]
+    }
+  ],
+  "itemduct": [
+    [
+      -1,
+      0,
+      -1
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      0
+    ]
+  ],
+  "servo_face": "east",
+  "power_inputs": [
+    [
+      0,
+      -1,
+      -1
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      -1,
+      1
+    ]
+  ],
+  "keep_aisle_clear": [
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ]
+  ]
+}

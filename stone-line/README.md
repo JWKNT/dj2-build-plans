@@ -4,7 +4,7 @@
 
 Anchor at the Cincinnasite forge beneath the heater. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt)
+[Cobbleworks expansion](cobbleworks.md) · [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The [Roof Spring](../forge-terrace/roof-spring/) now feeds the roof buffer directly. Mine from the east through the marked opening.
 
