@@ -29,6 +29,22 @@ Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. S
 
 [Eight glass cable positions and terminal face](hall-terminal.json) · Count from the [Works split](../excavator/magnetite.md#mill-channel-repair). From the tap at west 27, level −1, south 27, move south three, down two, south one, down one and south one. Mount the terminal facing south. Keep the local cutoff networks separate.
 
+## Western farm walks
+
+![Western farm walks, including the sea, pump, timber and ranch routes](farm-walks.svg)
+
+From the farm hall, follow the black granite west. Turn south at the end of the sea walk. The crossing lamp at east 1, south 18 marks the turn toward the ranch. Head east there and then south for the composter. Continue straight from the crossing and turn west for timber.
+
+Use the [block plan](farm-walks.json) to place the three sections. Count east, up and south from the north Farming Station at crop height. Each structure starts at its northwest floor tile. The structures contain the deck, rails and corner posts only.
+
+| Section | First tile | Size in blocks | Pieces |
+| --- | --- | --- | ---: |
+| [Sea](walk-sea.nbt) | −1, −7, −2 | 27 × 2 × 13 | 224 |
+| [West](walk-west.nbt) | −19, −7, 11 | 23 × 2 × 23 | 364 |
+| [Ranch](walk-ranch.nbt) | 4, −7, 11 | 10 × 2 × 28 | 217 |
+
+All 323 walking tiles connect. Foot-level light measured 10–14. The 32 floor lights include the junctions shared by adjoining walks. Leave the 27 overhead conduit positions alone. Both rail openings are two blocks wide. Just outside the sea section, keep the extra Neon lamp at east 26, height −7, south −1 flush with the farm hall floor. Both lanes pass over the threshold. At the ranch end, leave the two tiles at east 12, south 29–30 open to the composter deck.
+
 ## Lower gallery lighting
 
 [Recessed lamp coordinates](service-lamps.json) · Use the north Farming Station as the origin. The lamp tops sit flush with the hempcrete floor, seven blocks below the station. Leave the two blocks above each lamp empty for walking. The farm return pipes run overhead.
