@@ -315,6 +315,18 @@
       "toHeight": -1,
       "channels": 2
     },
+    "landingGuard": {
+      "block": "chisel:glass@4",
+      "positions": [
+        [76, -7, 12],
+        [76, -6, 12],
+        [76, -5, 12],
+        [77, -7, 12],
+        [77, -6, 12],
+        [77, -5, 12]
+      ],
+      "keepOpen": [76, -6, 10]
+    },
     "steelSwitch": {
       "bracket": [
         33,

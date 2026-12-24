@@ -57,3 +57,20 @@ class VaultJunction(unittest.TestCase):
         self.assertEqual(switch['keepClear'], [[x, y - 1, z], [x + 1, y - 1, z]])
         self.assertEqual((switch['facing'], switch['half'], switch['leverFacing']), ('east', 'top', 'east'))
         self.assertFalse(switch['powered'])
+
+    def test_glass_guard(self):
+        site = Path(__file__).parent / 'east-machine-gallery'
+        link = json.loads((site / 'vault-junction.json').read_text())
+        guard = link['wiring']['landingGuard']
+        self.assertEqual(guard['block'], 'chisel:glass@4')
+        blocks = set(map(tuple, guard['positions']))
+        self.assertEqual(blocks, {(x, h, 12) for x in (76, 77) for h in (-7, -6, -5)})
+        self.assertTrue(blocks.isdisjoint(map(tuple, link['fullPath'])))
+        windows = json.loads((site / 'tower-windows.json').read_text())
+        pier = {tuple(row[:3]) for row in windows['blocks']}
+        self.assertTrue(all((77, h, 11) in pier for h in (-7, -6, -5)))
+        self.assertTrue(pier.isdisjoint(blocks))
+        walk = json.loads((site / 'spiral.json').read_text())
+        stairs = {(x, y + dy, z) for x, y, z, *_ in walk['blocks'] for dy in range(4)}
+        self.assertTrue(stairs.isdisjoint(blocks))
+        self.assertNotIn(tuple(guard['keepOpen']), blocks)
