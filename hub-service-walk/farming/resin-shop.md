@@ -83,7 +83,7 @@ During substrate production, ethene passes directly into the Rotary Condensentra
 
 ## West bench
 
-Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south 22 and turn north five blocks west of the station axis. The output drawer extends one block west of the two machine rows.
+Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south 22 and turn north six blocks west of the station axis. The output drawer extends one block west of the two machine rows.
 
 | South | West 3 | West 2 |
 | ---: | --- | --- |
@@ -96,7 +96,14 @@ Apply the [west bench overlay](west-bench.json) to the same deck. Cross at south
 
 Branch the timber line two levels below the floor surface. Pass beneath the wire, then rise through the deck into the locked drawer. Keep the two-channel network separate from main storage. The north import bus reads the drawer. The south formation plane replaces each log as it breaks. The south extractor faces south and the west extractor faces west. Both use the same log.
 
-The upper ducts carry water. The short pair at crop height carries latex. Fit two servos on the first lower duct, one on the east face and the other on the north face. Check for water in the processor and a log in the gap before starting the servo. Check for tiny dry rubber before connecting output storage.
+The west bench now uses three conduit spaces for latex and rubber. From the west aisle, reach the extractor ports at south 19. Set both the north and east faces of the Ender Fluid Conduit to extract with redstone ignored. Continue south one block to the processor. Its east plate has two tabs.
+
+| Tab at west 3, south 20 | East face | South face |
+| --- | --- | --- |
+| Ender Fluid Conduit | Insert latex only | Disconnected |
+| Item Conduit | Extract rubber, green, always active | Disabled at the furnace |
+
+Water enters the opposite side of the processor. Follow the underfloor line three levels below crop height from east 1, south 16. Turn west two, south four, then rise three at west 1, south 20. The last two pieces take the place of the old lamp and pane. Keep the water and latex pipes separate.
 
 Over 163 seconds, the two extractors supplied 8.4 mB of latex per second. The formation plane replaced the log as it broke, and the water tank stayed at 8,000 mB. At 75 mB per tiny dry rubber and nine per plastic, that rate projects to roughly 45 plastic per hour before downtime. The single extractor supplied about 21 per hour.
 
@@ -110,11 +117,13 @@ The workshop end faces the south crossing. The westmost drawer holds finished pl
 
 | Level at south 21 | West 4 | West 3 | West 2 |
 | --- | --- | --- | --- |
-| One above crop height | Open | Compacting Drawer | Itemduct |
-| Crop height | Plastic drawer | Redstone Furnace | Itemduct with north servo |
+| One above crop height | Open | Compacting Drawer | Open |
+| Crop height | Plastic drawer | Redstone Furnace | Open |
 | Floor | Existing floor | Basic Universal Cable | Existing floor |
 
-Set the furnace to pull from the top and push west. Disable the four unused sides. Mount the lower Itemduct first and fit a basic Servo to its north arm against the processing unit. Connect the upper duct before setting the servo to ignore redstone. Access the servo from the crossing, one east of the duct.
+Rise one Item Conduit from the shared bundle behind the furnace. Set its south face to insert on green into the compacting drawer. The furnace pulls from above and pushes west. Disable the other four sides. Check the lower bundle from the west aisle at south 19. Leave both spaces in front of the processor clear for direct access.
+
+After the change, stored Tiny Dry Rubber in the processor fell from 576 to zero. The furnace held 43 Dry Rubber during the run. Water and latex both refilled to 8,000 mB. Count the upper drawer in tiny pieces or full pieces, never both.
 
 The trial started with 59 tiny dry rubber already in the processor. The furnace reached 20,000 FE, pulled dry rubber, and sent the first six plastic to the west drawer. Leave the crossing at south 22 open for collecting stock. The plastic return occupies the tile just west of the output drawer. Approach both from the south.
 
@@ -122,10 +131,10 @@ The trial started with 59 tiny dry rubber already in the processor. The furnace 
 
 The [west bench plan](west-bench.json) follows the birch line back to the farm controller. Both drawers must be locked to plastic. Keep the local drawer beside the furnace as a buffer.
 
-1. From the duct under the locked log drawer, continue three blocks west at height −2. Pass under the power cable at west 3.
-2. At west 5, turn south for five blocks. Rise two blocks at south 21. The upper duct replaces the end of the aisle and its support replaces one diorite tile. Cover the rest of the trench. Leave the entire crossing at south 22 clear.
-3. Fit the servo facing east toward the plastic drawer. At the receiving end, put the second locked drawer on the south face of the Controller Access Point. Feed it from the duct directly above it. This inlet touches the main line on the east.
-4. Verify the receiving drawer in ME, then set the workshop servo to ignore redstone. A sheet in the receiving drawer checks the storage bus. To test transport, watch a fresh batch leave the workshop and compare both counts after it arrives.
+1. Follow the Item Conduit under the locked log drawer three blocks west at height −3. Power shares the first two spaces at west 2 and west 3.
+2. At west 5, turn south five blocks. Rise three at south 21, just west of the plastic drawer. Keep the crossing at south 22 clear.
+3. Extract from the east face on white with redstone ignored. At the controller end, follow the shared line down to east 39, level −5, north 6. Insert north on white into the locked plastic drawer. Its opposite side touches the Controller Access Point.
+4. Check the drawer and terminal after a fresh batch arrives. They count the same inventory.
 
 The first batch sat in the workshop until the direct inlet went in. The receiving drawer then rose from 1 to 9 to 13 sheets and the terminal showed 13. The two readings count the same stock. The furnace had 20,000 FE and the processor had 50,000 FE and 8,000 mB of water.
 

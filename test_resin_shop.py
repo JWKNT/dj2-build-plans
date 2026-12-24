@@ -129,51 +129,61 @@ class ResinShop(unittest.TestCase):
         paths = [[p['connector']] + cable,
                  [cable[-2], p['processor_branch'], processor],
                  [cable[5], t['energy_acceptor'], t['cable']],
-                 [t['tee']] + t['itemduct'] + [t['locked_drawer'], t['cable'], t['log'], tree],
-                 [tree] + l['clear_fluiduct'] + [processor],
-                 [t['log'], west, l['clear_fluiduct'][0]],
-                 [w['tee']] + w['clear_fluiduct'] + [processor]]
+                 [t['tee']] + t['item_conduit'] + [t['locked_drawer'], t['cable'], t['log'], tree],
+                 [tree] + l['ender_fluid_conduit'] + [processor],
+                 [t['log'], west, l['ender_fluid_conduit'][0]],
+                 [w['tee']] + w['fluid_conduit'] + [processor]]
         for path in paths:
             for a, z in zip(path, path[1:]):
                 self.assertEqual(sum(abs(i-j) for i,j in zip(a,z)),1)
-        self.assertEqual(l['servo']['duct'],l['clear_fluiduct'][0])
-        self.assertEqual(l['second_servo']['duct'], l['servo']['duct'])
-        self.assertEqual(l['second_servo']['face'], 'north')
+        self.assertEqual(l['extract']['at'],l['ender_fluid_conduit'][0])
+        self.assertEqual(l['extract']['faces'], ['east','north'])
+        self.assertEqual(l['insert'], dict(at=l['ender_fluid_conduit'][-1], face='east'))
+        self.assertEqual(t['tee'], w['tee'])
+        self.assertEqual(t['item_conduit'][:2], w['fluid_conduit'][:2])
         self.assertEqual(west,[t['log'][0]-1,*t['log'][1:]])
-        self.assertEqual(west,[l['servo']['duct'][0],0,l['servo']['duct'][2]-1])
+        self.assertEqual(west,[l['extract']['at'][0],0,l['extract']['at'][2]-1])
         self.assertEqual(t['log'],[tree[0],tree[1],tree[2]-1])
         pts = {tuple(q) for path in paths for q in path}
         placed = [p['connector'], *cable, p['processor_branch'], tree, processor, west,
                   t['energy_acceptor'], t['cable'], t['locked_drawer'], t['log'],
-                  *t['itemduct'], *w['clear_fluiduct'], *l['clear_fluiduct']]
-        self.assertEqual(len(pts),len(placed)+2)  # two existing tees
-        self.assertEqual((len(cable)+1,len(w['clear_fluiduct'])),(11,12))
-        self.assertFalse(pts & self.rails.keys())
+                  *t['item_conduit'], *w['fluid_conduit'], *l['ender_fluid_conduit']]
+        self.assertEqual(len(pts),len(placed)-1)  # common tee and two shared bundles
+        self.assertEqual((len(cable)+1,len(w['fluid_conduit'])),(11,9))
+        self.assertEqual(pts & self.rails.keys(), {(-1,0,20)})
+        for x,y,z,k in w['replaces']:
+            self.assertEqual((self.rails if y==0 else self.floor)[x,y,z], k)
+            self.assertIn([x,y,z], w['fluid_conduit'])
         self.assertFalse(pts & set(map(tuple,self.plan['timber_mv_clearance'])))
         for layer in self.plan['windows'].values():
             self.assertFalse(pts & cells(layer).keys())
         self.assertFalse({(-4,0,z) for z in range(15,23)} & pts)
-        for a in w['clear_fluiduct']:
-            for z in l['clear_fluiduct']:
+        for a in w['fluid_conduit']:
+            for z in l['ender_fluid_conduit']:
                 self.assertGreater(sum(abs(i-j) for i,j in zip(a,z)),1)
 
     def test_west_finishing(self):
         root = Path(__file__).parent / 'hub-service-walk/farming'
         b = json.loads((root / 'west-bench.json').read_text())
         p, f = b['power'], b['finishing']
-        line = [b['machines'][1][:3], *f['itemduct'], f['rubber_drawer'],
+        line = [b['machines'][1][:3], *f['item_conduit'], f['rubber_drawer'],
                 f['furnace'], f['plastic_drawer']]
         for a, z in zip(line, line[1:]):
             self.assertEqual(sum(abs(i-j) for i,j in zip(a,z)),1)
-        self.assertEqual(f['servo']['duct'],line[1])
-        self.assertEqual(f['servo']['face'],'north')
+        self.assertEqual(f['extract']['at'],line[1])
+        self.assertEqual(f['extract']['face'],'east')
+        self.assertEqual(f['extract']['disabled'],'south')
+        self.assertEqual(f['insert'], dict(at=line[2], face='south'))
+        self.assertEqual(line[1], b['latex']['insert']['at'])
+        self.assertFalse(set(map(tuple,f['clear'])) & set(map(tuple,line)))
+        self.assertLess(f['trial']['tiny_after'], f['trial']['tiny_before'])
         self.assertEqual((f['automatic_input'], f['automatic_output']), ('up','west'))
         x, y, z = f['furnace']
         self.assertEqual([x,y-1,z],p['basic_universal_cable'][-1])
         self.assertEqual(f['rubber_drawer'], [x,y+1,z])
         self.assertEqual(f['plastic_drawer'], [x-1,y,z])
         self.assertEqual(f['facing'],'south')
-        landing = {(x,y,z+1) for x,y,z in line[1:]}
+        landing = {(x,0,22) for x in (-4,-3,-2)}
         self.assertFalse(landing & self.rails.keys())
         self.assertFalse(landing & set(map(tuple,line)))
         self.assertTrue(all((x,-1,z) in self.floor for x,y,z in landing))
@@ -185,28 +195,28 @@ class ResinShop(unittest.TestCase):
         root = Path(__file__).parent / 'hub-service-walk/farming'
         b = json.loads((root / 'west-bench.json').read_text())
         r = b['plastic_return']
-        self.assertIn(r['tee'], b['birch']['itemduct'])
-        pipe = list(map(tuple,r['itemduct']))
-        self.assertEqual(len(pipe), 10)
-        self.assertEqual(len(set(pipe)), 10)
+        self.assertIn(r['tee'], b['birch']['item_conduit'])
+        pipe = list(map(tuple,r['item_conduit']))
+        self.assertEqual(len(pipe), 11)
+        self.assertEqual(len(set(pipe)), 11)
         route = [r['tee'], *pipe, b['finishing']['plastic_drawer']]
         for a,z in zip(route,route[1:]):
             self.assertEqual(sum(abs(i-j) for i,j in zip(a,z)),1)
         x,y,z = pipe[-1]
-        self.assertEqual(r['servo'], dict(duct=[x,y,z],face='east',redstone='ignored'))
+        self.assertEqual(r['extract'], dict(at=[x,y,z],face='east',redstone='ignored',channel='white'))
         self.assertEqual(route[-1],[x+1,y,z])
         self.assertEqual(set(pipe) & self.floor.keys(), {(x,-1,z)})
         self.assertEqual(self.floor[x,-1,z],'D')
         self.assertTrue(all(s < 22 for e,h,s in pipe))
         clear = set(map(tuple,self.plan['timber_mv_clearance']))
-        for line in (b['power']['basic_universal_cable'],b['finishing']['itemduct'],
-                     b['birch']['itemduct'], b['latex']['clear_fluiduct']):
+        for line in (b['power']['basic_universal_cable'],b['finishing']['item_conduit'],
+                     b['birch']['item_conduit'], b['latex']['ender_fluid_conduit']):
             clear.update(map(tuple,line))
         self.assertFalse(clear & set(pipe))
         self.assertFalse(set(pipe) & self.rails.keys())
         x,y,z = r['access_point']
         self.assertEqual(r['locked_drawer'],[x,y,z+1])
-        self.assertEqual(r['direct_inlet'], [x,y+1,z+1])
-        self.assertEqual(r['shared_inlet'], [x+1,y+1,z+1])
-        self.assertIn(r['shared_inlet'], self.service['timber_return']['shared'])
+        self.assertEqual(r['direct_inlet'], [x,y,z+2])
+        self.assertEqual(r['shared_inlet'], [x,y+1,z+2])
+        self.assertEqual(r['insert'], dict(face='north',channel=r['extract']['channel']))
         self.assertEqual(r['access_point'], self.service['timber_return']['receiver']['controller_access'])
