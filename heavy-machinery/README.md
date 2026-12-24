@@ -6,6 +6,8 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [Foundry road inlay](../aster-foundry/#road-to-the-presses) extends across the threshold. Fit it after both shells. Keep the graphite marker at east 44.
+
 ![Heavy machinery plan](machine-map.svg)
 Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.

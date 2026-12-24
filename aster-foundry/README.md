@@ -6,6 +6,18 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Road to the presses
+
+Three blue Tyrian diamonds frame the lamps at east 31, 37 and 43. The graphite tile beside each lamp marks the east side, toward the presses. Follow the arrows on the map. The floor itself uses solid blocks.
+
+![Foundry road with three diamonds and the original side lamps](road-inlay.svg)
+
+[Floor and 26 replacements](road-inlay.json) · [Java inlay structure](road-inlay.nbt)
+
+Apply the inlay after the Foundry and Heavy Machinery shells. Align the northwest corner of the 17 × 1 × 5 structure at east 29, height 0, north 2. Replace only silver Tyrian. Use 24 blue and two graphite blocks. Keep the existing graphite at east 44, the south bank sign and all 11 lamps. Two live cable sections run directly below the first diamond at east 30 and 32, south 1. Leave the service space below the road accessible.
+
+## Connections
+
 The [Demon Bath](demon-bath/) replaces one north rail tile at east 43, between the two machinery halls.
 
 [Cloud Walk](cloud-walk/) opens the north rail at east 22–24. The gold lamp at east 23 moves to the post at 25, one block higher.
@@ -25,7 +37,7 @@ See the [temporary guards](../me-hub/gates.json) and [completed work](progress.j
 
 Three silver plates hang below the first lantern at east 30. They leave five clear blocks over the road. The rear walks have one overhead lamp at each end, at east 31 and 38. The four spare lamps are for the studio.
 
-The graphite rail continues along the landing. Keep both south lamps, the north lamp at east 27 and the silver markers at 26. The silver center of the road stays clear.
+The graphite rail continues along the landing. Keep both south lamps, the north lamp at east 27 and the silver markers at 26. Keep the center aisle clear for through traffic.
 
 Both infusers are open to the crew. The first takes iron and the second takes enriched iron. Use the compacting drawer beside the smelter for finished steel only. When using the architectural shell, skip the five floor tiles at east 30–34, south 6. The first two carry the steel return. The last three carry power.
 
@@ -33,7 +45,7 @@ The two lantern arches now share a stepped frame. Leave the four by three openin
 
 **Live power** · Keep the [press feed](../heavy-machinery/press-power.json) at east 41, south 7. The column carries Universal Cable from height −1 through 2 and the MV connector at 3. Never fill it when restoring an older layer.
 
-The silver surface continues from the landing to the [press and furnace hall](../heavy-machinery/). All 128 former cyan shell positions use silver Tyrian. Keep both lamps at east 44 and the road between them clear. The seven temporary rail blocks there moved when the new hall opened.
+The silver surface continues from the landing to the [press and furnace hall](../heavy-machinery/). The original silver floor now carries the inlay shown above. Keep both lamps at east 44 and the road between them clear. The seven temporary rail blocks there moved when the new hall opened.
 
 Both lantern arches span the road. The [equipment list](equipment.json) records 23 installed positions, seven signs and two removable panels across both banks. Preserve the machine supports, floor connections and bit details.
 
