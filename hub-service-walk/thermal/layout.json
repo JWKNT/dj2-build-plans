@@ -2408,10 +2408,10 @@
         ],
         "face": "south",
         "lines": [
-          "WEST / IN",
+          "AUTO FEED",
           "- - - + - - -",
           "Coal + Bitumen",
-          "No oil blocks"
+          "Keep clear"
         ]
       },
       {
@@ -2424,8 +2424,8 @@
         "lines": [
           "DAYBREAK",
           "- - - + - - -",
-          "6 Coal",
-          "+ 2 Bitumen"
+          "Restocks below",
+          "64 dust"
         ]
       },
       {
@@ -2436,7 +2436,7 @@
         ],
         "face": "south",
         "lines": [
-          "EAST / OUT",
+          "ME PICKUP",
           "- - - + - - -",
           "Energized",
           "Dark Dust"

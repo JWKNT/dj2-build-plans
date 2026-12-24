@@ -261,7 +261,10 @@ class ThermalRoom(unittest.TestCase):
             self.assertEqual(sign['face'], 'south')
             self.assertEqual(len(sign['lines']), 4)
             self.assertTrue(all(len(line) <= 15 for line in sign['lines']))
-        self.assertEqual(signs[1]['lines'][-2:], ['6 Coal', '+ 2 Bitumen'])
+        self.assertEqual(signs[0]['lines'][::2], ['AUTO FEED', 'Coal + Bitumen'])
+        self.assertEqual(signs[1]['lines'][-2:], ['Restocks below', '64 dust'])
+        self.assertEqual(signs[2]['lines'][0], 'ME PICKUP')
+        self.assertEqual(signs[2]['lines'][-2:], ['Energized', 'Dark Dust'])
 
 
     def test_finishing_mill(self):

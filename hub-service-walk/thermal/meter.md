@@ -70,6 +70,10 @@ With 60 dust in ME, the automatic feed started and then stopped on the dust sign
 
 A second test withdrew four dust from a stock of 66. The count recovered from 62 to 63 and then 64 in 112 seconds without touching the lever. The four test pieces went back into ME afterward.
 
+### Conduit binder run
+
+Six dust went into 24 conduit binders. ME showed 64 dust before crafting, then 58, 62 and finally 65. The intake ran without anyone loading the chest or moving the lever. An extra dust can arrive after the feeder stops.
+
 ### Refilling both stocks
 
 We took all eight ingots from the [reserve drawer](README.md#taking-ingots) and confirmed it remained locked at zero. We then took 14 dust from a stock of 65. Without touching the feed or the redstone tabs, we saw ME stock rise through 53, 57 and 62 to 65 within 16 minutes. The drawer held eight ingots again. The finishing mill was empty and set to Ignored. Bitumen fell from 87 to 65, matching 14 dust and eight ingots.

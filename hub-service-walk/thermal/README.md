@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 20
+**Daybreak** · Automatic dust and Farming Station parts · Revision 21
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -174,8 +174,12 @@ Hang five Tyrian blocks under the canopy at level −2 on S8. Use blue at E11, E
 
 | West · E11 | Center · E13 | East · E15 |
 | --- | --- | --- |
-| Coal + Bitumen | 6 Coal | Energized |
-| No oil blocks | + 2 Bitumen | Dark Dust |
+| AUTO FEED | DAYBREAK | ME PICKUP |
+| - - - + - - - | - - - + - - - | - - - + - - - |
+| Coal + Bitumen | Restocks below | Energized |
+| Keep clear | 64 dust | Dark Dust |
+
+Use the ME terminal for dust. The west chest receives metered ingredients automatically. The [manual batch instructions](meter.md) explain how to pause the feeder before loading the chest.
 
 ### South row
 
