@@ -24,9 +24,11 @@ The 180,000 mB tank alone holds 92.16 million FE of gross generation. With no ne
 
 Use the [path coordinates](peak-diesel.json) from the bottom center of the standby output end. Face west. Coordinates count blocks to the right, up and toward the radiators. The feed turns above the walk, follows the center of the generator and drops to its north inlet. Keep the west approach, the two blocks of aisle width, and all three sensor positions clear. No panels cover the run.
 
-An Ender IO Pressurized Fluid Tank joins the existing fluiduct to 15 Ender Fluid Conduits. The two pipe types failed to connect directly. In the fill test the tank rose from 4,800 to 12,000 to 32,000 mB. The main tank read 179,992 of 180,000 mB at the final check. The new tank alone can supply 200 seconds of standby generation at 20 ticks per second.
+Nine basic Fluid Conduits lift biodiesel from the 180,000 mB tank. The bottom face of the first conduit extracts with redstone ignored. Use the north face of the seventh conduit to fill the standby transfer tank and the north face of the ninth to fill the primary generator. Set both outlets to insert only. Follow `primaryFeed` in the layer file.
 
-The first conduit extracts on its south face with redstone set to **Always active** (IGNORE). The generator end accepts fuel only. Both ends use the green channel. Set extraction to **Never** to isolate supply for service. The generator can still run on its own tank.
+The 32,000 mB Ender IO Pressurized Fluid Tank separates the primary line from 15 Ender Fluid Conduits. The tank alone can supply 200 seconds of standby generation at 20 ticks per second. A one-bucket withdrawal refilled in under three seconds. The primary generator started automatically and showed 24,000 mB in all 16 readings during the run.
+
+On the standby line, the first Ender Fluid Conduit extracts on its south face with redstone set to **Always active** (IGNORE). The generator end accepts fuel only. Both ends use the green channel. Set extraction to **Never** to isolate supply for service. The generator can still run on its own tank.
 
 ## Panel and power
 

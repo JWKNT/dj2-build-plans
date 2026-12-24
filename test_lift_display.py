@@ -53,8 +53,8 @@ class LiftDisplay(TestCase):
     def test_controller_reach(self):
         controller = self.screen['controller']
         x,y,z = controller['at']
-        self.assertEqual([x,y-1,z],controller['powerBelow'])
-        self.assertEqual(controller['newCable'],0)
+        self.assertEqual([x,y,z+1],controller['powerSouth'])
+        self.assertEqual(controller['feed'],'enderio:item_power_conduit@0')
         self.assertAlmostEqual(math.dist(self.screen['at'],controller['at']),30.61,places=2)
         self.assertLess(math.dist(self.screen['at'],controller['at']),self.screen['controllerRadius'])
 

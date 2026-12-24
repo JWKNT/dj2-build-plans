@@ -14,8 +14,8 @@
     "controller": {
       "at": [18, 56, -26],
       "block": "rftools:screen_controller@0",
-      "powerBelow": [18, 55, -26],
-      "newCable": 0,
+      "powerSouth": [18, 56, -25],
+      "feed": "enderio:item_power_conduit@0",
       "initialFE": 60000,
       "screensFound": 1
     },

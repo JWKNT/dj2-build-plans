@@ -6,7 +6,7 @@
 
 Stand on the Works elevator and face east. Leave the next two floor squares clear. Mount a single screen at eye height, three blocks east and two blocks above the elevator block. Use the west face of the existing lamp pillar. Keep the light, the return cable and the exit intact. Check the light level below the screen after mounting.
 
-Set the screen controller directly on the universal cable above the machine row. From the display, count 15 east, six down and 26 north. The straight line spans 30.61 blocks, inside the 32-block controller radius. Keep the machine fronts and chest clear. Scan for the screen after powering the controller. The modules draw an estimated 8 FE per tick at normal size.
+Connect the screen controller to the Energy Conduit on its south face. Bring power up the rear of the machine row and leave the space below the controller clear. From the display, count 15 east, six down and 26 north. The straight line spans 30.61 blocks, inside the 32-block controller radius. Keep the machine fronts and chest clear. Scan for the screen after powering the controller. The modules draw an estimated 8 FE per tick at normal size.
 
 | Row | Text | Setting |
 | --- | --- | --- |

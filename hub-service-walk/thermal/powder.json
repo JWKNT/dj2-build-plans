@@ -22,7 +22,7 @@
     "trim": "storagedrawers:customtrim@0",
     "controller": "framedcompactdrawers:framed_drawer_controller@0",
     "power": "mekanism:transmitter@0",
-    "xp": "thermaldynamics:duct_16@0",
+    "xp": "enderio:block_conduit_bundle@0",
     "water": "thermaldynamics:duct_16@0",
     "bowl": "roots:unending_bowl@0",
     "snow": "thermalexpansion:machine@14",
@@ -36,12 +36,6 @@
       -12,
       16,
       "output"
-    ],
-    [
-      10,
-      -12,
-      17,
-      "xp"
     ],
     [
       10,
@@ -87,21 +81,9 @@
     ],
     [
       11,
-      -12,
+      -11,
       17,
       "xp"
-    ],
-    [
-      11,
-      -11,
-      16,
-      "power"
-    ],
-    [
-      11,
-      -11,
-      17,
-      "power"
     ],
     [
       11,
@@ -159,12 +141,6 @@
     ],
     [
       12,
-      -12,
-      17,
-      "xp"
-    ],
-    [
-      12,
       -11,
       16,
       "transposer"
@@ -195,15 +171,15 @@
     ],
     [
       13,
-      -12,
-      17,
-      "xp"
+      -11,
+      16,
+      "trim"
     ],
     [
       13,
       -11,
-      16,
-      "trim"
+      17,
+      "xp"
     ],
     [
       13,
@@ -225,12 +201,6 @@
     ],
     [
       14,
-      -12,
-      17,
-      "xp"
-    ],
-    [
-      14,
       -11,
       16,
       "transposer"
@@ -261,21 +231,9 @@
     ],
     [
       15,
-      -12,
+      -11,
       17,
       "xp"
-    ],
-    [
-      15,
-      -11,
-      16,
-      "power"
-    ],
-    [
-      15,
-      -11,
-      17,
-      "power"
     ],
     [
       15,
@@ -298,6 +256,12 @@
     [
       15,
       -8,
+      16,
+      "power"
+    ],
+    [
+      15,
+      -8,
       17,
       "power"
     ],
@@ -306,12 +270,6 @@
       -12,
       16,
       "output"
-    ],
-    [
-      16,
-      -12,
-      17,
-      "xp"
     ],
     [
       16,
@@ -568,5 +526,76 @@
       "Blitz": 8,
       "Blaze": 4
     }
+  },
+  "xpSupply": {
+    "fluidConduit": "enderio:item_liquid_conduit@0",
+    "energyConduit": "enderio:item_power_conduit@0",
+    "fluid": "xpjuice",
+    "extract": {
+      "at": [
+        16,
+        -11,
+        17
+      ],
+      "face": "east",
+      "mode": "INPUT",
+      "signal": "IGNORE"
+    },
+    "outputs": [
+      {
+        "at": [
+          10,
+          -11,
+          17
+        ],
+        "face": "north",
+        "mode": "OUTPUT"
+      },
+      {
+        "at": [
+          12,
+          -11,
+          17
+        ],
+        "face": "north",
+        "mode": "OUTPUT"
+      },
+      {
+        "at": [
+          14,
+          -11,
+          17
+        ],
+        "face": "north",
+        "mode": "OUTPUT"
+      },
+      {
+        "at": [
+          16,
+          -11,
+          17
+        ],
+        "face": "north",
+        "mode": "OUTPUT"
+      }
+    ],
+    "powerFeeds": [
+      {
+        "at": [
+          11,
+          -11,
+          17
+        ],
+        "face": "up"
+      },
+      {
+        "at": [
+          15,
+          -11,
+          17
+        ],
+        "face": "up"
+      }
+    ]
   }
 }

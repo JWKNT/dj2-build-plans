@@ -102,8 +102,30 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(row[16]['front'], 'west')
         self.assertEqual(row[16]['chest']['at'], [16, -5, 16])
         power = self.plan['southPower']
-        wire = [power['cable'], *power['extensions']]
-        self.assertEqual(sorted(q['at'] for q in wire), [[x, -5, 16] for x in range(9, 16)])
+        stops = [power[k] for k in ('connector', 'ceilingRelay', 'junction', 'entrance')]
+        self.assertEqual(len(power['spans']), 3)
+        for span, start, end in zip(power['spans'], stops, stops[1:]):
+            self.assertEqual((span['start'], span['end']), (start, end))
+            for pos, pt in ((start, span['path'][0]), (end, span['path'][-1])):
+                self.assertTrue(all(i <= j < i + 1 for i, j in zip(pos, pt)))
+        cable = set(map(tuple, power['trunk']['at']))
+        conduit = set(map(tuple, power['conduits']['at']))
+        self.assertTrue(cable.isdisjoint(conduit))
+        self.assertEqual(power['conduits']['item'], 'enderio:item_power_conduit@0')
+        reached = {tuple(power['connector'])}
+        remaining = cable | conduit
+        while remaining:
+            found = {q for q in remaining if any(sum(abs(a-b) for a,b in zip(q,p)) == 1 for p in reached)}
+            self.assertTrue(found, remaining)
+            reached |= found
+            remaining -= found
+        self.assertFalse({(x,-5,16) for x in range(9,16)} & reached)
+        self.assertEqual(power['replaceFloor'], [[15,-7,16]])
+        self.assertEqual(len(power['machineInputs']), 9)
+        for m in power['machineInputs']:
+            x,y,z = m['at']
+            extend = (x,y-1,z) if m['face']=='down' else (x,y,z+1)
+            self.assertIn(extend, reached)
 
     def test_north_row(self):
         from xml.etree import ElementTree
@@ -258,3 +280,18 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(rear['smelterFilter']['maxPerItem'], 16)
         self.assertTrue(mill['autoOutput'])
         self.assertEqual(mill['machineRF'], 20000)
+
+    def test_powder_bundle(self):
+        d = json.loads((self.root / 'thermal/powder.json').read_text())
+        path = [q[:3] for q in d['installed'] if q[3] == 'xp']
+        self.assertEqual(path, [[x,-11,17] for x in range(10,17)])
+        self.assertEqual(d['materials']['xp'], 'enderio:block_conduit_bundle@0')
+        supply = d['xpSupply']
+        self.assertEqual(supply['extract'],dict(at=path[-1],face='east',mode='INPUT',signal='IGNORE'))
+        self.assertEqual(supply['energyConduit'], 'enderio:item_power_conduit@0')
+        self.assertEqual(supply['fluidConduit'], 'enderio:item_liquid_conduit@0')
+        self.assertEqual(supply['outputs'],[dict(at=q,face='north',mode='OUTPUT') for q in path[::2]])
+        self.assertEqual(supply['powerFeeds'],[dict(at=path[i],face='up') for i in (1,5)])
+        for port in supply['powerFeeds']:
+            x,y,z = port['at']
+            self.assertIn([x,y+1,z,'power'],d['installed'])

@@ -42,6 +42,83 @@
     "processTicks": 1,
     "costFE": 80
   },
+  "primaryFeed": {
+    "conduit": "enderio:item_liquid_conduit@0",
+    "path": [
+      [
+        -7,
+        1,
+        -2
+      ],
+      [
+        -7,
+        2,
+        -2
+      ],
+      [
+        -7,
+        3,
+        -2
+      ],
+      [
+        -7,
+        3,
+        -3
+      ],
+      [
+        -6,
+        3,
+        -3
+      ],
+      [
+        -5,
+        3,
+        -3
+      ],
+      [
+        -4,
+        3,
+        -3
+      ],
+      [
+        -4,
+        4,
+        -3
+      ],
+      [
+        -4,
+        5,
+        -3
+      ]
+    ],
+    "extract": {
+      "index": 0,
+      "face": "down",
+      "signal": "IGNORE"
+    },
+    "outputs": [
+      {
+        "index": 6,
+        "face": "north",
+        "mode": "OUTPUT"
+      },
+      {
+        "index": 8,
+        "face": "north",
+        "mode": "OUTPUT"
+      }
+    ],
+    "test": {
+      "samples": 16,
+      "primaryMB": 24000,
+      "transferMB": [
+        32000,
+        31000,
+        32000
+      ],
+      "refillSecondsUnder": 3
+    }
+  },
   "standby": {
     "orientation": "east output, looking west",
     "tap": [-4, 3, -3],

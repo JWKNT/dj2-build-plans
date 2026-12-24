@@ -124,3 +124,15 @@ class DieselCapacity(unittest.TestCase):
         self.assertGreater(test['bankEndFE'], test['bankStartFE'])
         self.assertLess(test['bankEndFE'] - test['bankStartFE'], test['grossFE'])
         self.assertLess(test['bankEndFE'], self.plan['standby']['bankFE'])
+
+    def test_shared_tank_feed(self):
+        feed = self.plan['primaryFeed']
+        self.assertEqual(feed['conduit'], 'enderio:item_liquid_conduit@0')
+        path = feed['path']
+        self.assertEqual(len(set(map(tuple, path))), 9)
+        for a, b in zip(path, path[1:]):
+            self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
+        self.assertEqual(feed['extract'], dict(index=0, face='down', signal='IGNORE'))
+        self.assertEqual(feed['outputs'], [dict(index=i, face='north', mode='OUTPUT') for i in (6,8)])
+        self.assertEqual(path[6], self.plan['standby']['tap'])
+        self.assertEqual(feed['test']['primaryMB'], self.plan['standby']['internalCapacityMB'])

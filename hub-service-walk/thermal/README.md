@@ -70,7 +70,8 @@ Each transposer takes two items from the top and 200 mB of XP from behind. The X
 1. Follow the 15 Fluix cables from E12, level −9, S9. The route goes south one block, east one, then south to the controller. Keep E13 S9 clear so the cable stays separate from the dust controls.
 2. The downward bus shares the cable at E13, level −9, S16. The controller is one block below it. Verify all eight locks and item types before reconnecting after service.
 3. Follow the remaining seven cables east and behind the row. The fluid tunnel faces west into the XP pipe at E16, level −11, S17. Preserve the overflow drain at the source.
-4. Keep the two power feeds between the machines clear. When replacing a drawer, copy the dark igneous stone and bone trim and fit a one-stack downgrade to each lower drawer.
+4. Share seven Ender IO bundles along S17 at level −11 from E10 through E16. Each contains both a Fluid Conduit and an Energy Conduit. Extract liquid XP on the east face of E16 with redstone ignored. Set the four north faces at E10, E12, E14 and E16 to insert only.
+5. Feed power from above at E11 and E15. Keep the level below free for access. When replacing a drawer, copy the dark igneous stone and bone trim and fit a one-stack downgrade to each lower drawer.
 
 ## Canopy
 
@@ -181,7 +182,7 @@ The **Alloy Smelter** at E10, level −6, S16 faces north into the aisle. The Oc
 
 Earlier tests used a different recipe. One Steel Ingot and one Silicon produced one Electrical Steel Ingot in 6.2 seconds with a Double-Layer Capacitor and 17.1 seconds with a Basic Capacitor.
 
-For the upgrade, let the original Simple Alloy Smelter finish and empty all four slots. Recover it with a pickaxe. Leave the overhead power connection in place. Craft the new machine using the pattern below. The recovered smelter may retain its charge and stay separate from the new one in your inventory.
+For the upgrade, let the original Simple Alloy Smelter finish and empty all four slots. Recover it with a pickaxe. Leave the conduit behind the smelter in place. Craft the new machine using the pattern below. The recovered smelter may retain its charge and stay separate from the new one in your inventory.
 
 | Left | Center | Right |
 | --- | --- | --- |
@@ -191,11 +192,21 @@ For the upgrade, let the original Simple Alloy Smelter finish and empty all four
 
 Use the metal press for the plates. For the SAG Mill, replace both smelters in the middle row with Simple SAG Mills.
 
-Fit one Basic Universal Cable above the smelter and an MV Wire Connector on top. Hang an MV Wire Relay from the silver ceiling tile at E10, level −1, S15. Use one insulated MV coil to link the connector to that relay and another to join it to the existing entrance relay. The measured wire paths are in `southPower` in the layout file.
+#### Power from the rear
 
-The **Soul Binder** at E11, level −6, S16 faces north beside the smelter. Extend the cable one block east across the top of the binder at level −5. Leave the downward connection on Normal. Fit a Basic Capacitor in the upgrade slot. The panel reached 100,000 of 100,000 RF.
+Leave the machine tops clear. The entrance relay feeds a second relay at E7 S15, level −3. Continue to the ceiling relay at E10 S15, level −2, then down to the connector at E11 S17, level −4. Use insulated MV wire for all three spans. See [southPower](layout.json) for the measured paths.
 
-Extend the overhead Basic Universal Cable through E14 along S16 at level −5. All three machines face north into the aisle.
+Use the existing Basic Universal Cable behind the **Soul Binder** as the junction. This cable also feeds the workshop below. At level −6 run Ender IO Energy Conduits west to E9 and east to E14 along S17. The Binder holds 100,000 RF with a Basic Capacitor.
+
+At E13 rise two blocks to the Works display controller. From the middle of this rise go east at level −5 to E17, then drop one block behind the charger. Leave both chests accessible. The Pulverizer takes power from underneath.
+
+Hang the display controller at E13 S16, level −4. For its ceiling mount, fit three Tyrian blocks across E12 through E14 at level −2. Use a blue center and graphite ends. Place one matching gold glowstone tile between the blue block and controller. Keep the controller’s south port accessible.
+
+The first run on the new feed turned six iron ingots and six Ender Pearls into six Pulsating Iron ingots at E9 in 19.47 seconds. The smelter held 500,000 FE at the final check.
+
+#### Machine settings
+
+The next three machines face north into the aisle.
 
 | Bay | Machine | Setup | Verified output |
 | --- | --- | --- | --- |
@@ -224,7 +235,7 @@ For diamond ore, load a **Soularium Grinding Ball** in the right slot and the or
 
 For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
 
-The **Alloy Smelters at E9 and E10** each hold 500,000 RF with an Octadic Capacitor. Use them in parallel. For example, run Electrical Steel at E9 and Vibrant Alloy at E10. Both face north and share the overhead power line.
+The **Alloy Smelters at E9 and E10** each hold 500,000 RF with an Octadic Capacitor. Use them in parallel. For example, run Electrical Steel at E9 and Vibrant Alloy at E10. Both face north and draw power from the rear conduits.
 
 | Job | Inputs | Output | Time from final input |
 | --- | --- | --- | --- |
@@ -233,7 +244,7 @@ The **Alloy Smelters at E9 and E10** each hold 500,000 RF with an Octadic Capaci
 
 The same Electrical Steel recipe at E9 took 6.25 seconds with a Double-Layer Capacitor and 17.51 seconds with a Basic Capacitor. The two jobs above were timed separately.
 
-Keep the **Pulverizer at E15** supplied from above with Basic Universal Cable. The north-facing chest at E16 sits on a west-facing hopper that feeds the Pulverizer. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
+The **Pulverizer at E15** has a chest behind it at S17. At level −8 branch one Basic Universal Cable north from the powder workshop supply to E15 S16. Replace the silver floor tile directly under the machine with an Energy Conduit at level −7. Keep the adjacent aisle tile solid. The north-facing chest at E16 sits on a west-facing hopper that feeds the Pulverizer. Keep the service lanes below clear. The deck, frame and canopy structures contain architecture only.
 
 ### Organic dyes for a Soul Machine Chassis
 
