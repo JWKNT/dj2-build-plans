@@ -22,7 +22,8 @@
     "+": "mekanism:transmitter@0",
     "w": "thermaldynamics:duct_32@0",
     "R": "immersiveengineering:connector@2",
-    "T": "thermaldynamics:duct_16@0",
+    "T": "enderio:item_liquid_conduit@0",
+    "P": "enderio:item_liquid_conduit@1",
     "W": "extrautils2:drum@2",
     "E": "extrautils2:drum@1",
     "F": "industrialforegoing:animal_stock_increaser@2",
@@ -71,7 +72,7 @@
       ".#g...G#.",
       ".#.qSG.#.",
       ".g.#.#.#.",
-      ".#WTMDE#.",
+      ".#WPMDE#.",
       ".#.g...#.",
       ".###g###.",
       ".a.....a."

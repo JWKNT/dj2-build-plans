@@ -55,9 +55,9 @@ Keep four pairs for normal production. When expanding, stop the separator briefl
 
 ## Feed and power
 
-All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Check each outlet separately. The west Fluiduct still uses a servo. Follow the settings below for the east conduit.
+All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Check each outlet separately. Fit one Pressurized Fluid Conduit between the factory and the west drum. Extract from the factory on the east face with redstone ignored. Insert only on the west face. The twelve basic Fluid Conduits above the drum form a separate line to the tower. Follow the settings below for the east conduit.
 
-The feed line uses 24 concealed Itemducts. The Reinforced Retriever under the feeder accepts wheat only. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
+The feeder now uses the Ender IO item line. Keep wheat on its own channel. The 24-duct run in the original trial is retired. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
 ## West service window
 

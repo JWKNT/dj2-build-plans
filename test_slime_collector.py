@@ -36,8 +36,8 @@ class SlimeCollector(unittest.TestCase):
         path=d['feed']['chain']
         self.assertEqual(len(set(map(tuple,path))),12)
         self.assertTrue(set(map(tuple,path)).isdisjoint(self.grid))
-        self.assertEqual(path[0],d['feed']['servo']['at'])
-        self.assertEqual(d['feed']['servo']['face'],'down')
+        self.assertEqual(path[0],d['feed']['extract']['at'])
+        self.assertEqual(d['feed']['extract']['face'],'down')
         run=[d['feed']['from_drum']]+path+[d['outlet']['at']]
         for a,b in zip(run,run[1:]):
             self.assertEqual(sum(abs(j-i) for i,j in zip(a,b)),1)
@@ -47,6 +47,10 @@ class SlimeCollector(unittest.TestCase):
             code=detail['layers'][str(h)][z-b][x-a]
             self.assertEqual(detail['palette'][code], d['feed']['item'])
         self.assertEqual(path[-1],[13,5,37])
+        self.assertEqual(d['feed']['insert'],dict(at=path[-1],face='down'))
+        self.assertEqual(d['feed']['extract']['signal'],'IGNORE')
+        self.assertEqual(d['feed']['item'],'enderio:item_liquid_conduit@0')
+        self.assertEqual(self.court['outlets']['pink_slime']['item'],'enderio:item_liquid_conduit@1')
         self.assertEqual(self.grid[tuple(d['lever']['support'])],'F')
         self.assertNotIn(d['lever']['at'],path)
 

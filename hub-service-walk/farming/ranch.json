@@ -22,6 +22,7 @@
     "factory": [[16,0,30],[16,2,30]]
   },
   "wheat": {
+    "status": "Historical wheat delivery test. Now served by Ender IO.",
     "duct_count": 24,
     "attachment": "Reinforced Retriever",
     "allow": ["minecraft:wheat@0"],
@@ -29,7 +30,7 @@
     "target_pairs": 4
   },
   "outlets": {
-    "pink_slime": {"side":"west", "duct":[15,0,31]},
+    "pink_slime": {"side":"west", "duct":[15,0,31], "item":"enderio:item_liquid_conduit@1", "east":"extract, ignore redstone", "west":"insert only"},
     "meat": {"side":"east", "duct":[17,0,31]}
   },
   "drums": {

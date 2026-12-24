@@ -32,7 +32,7 @@ Floor    Rail    Hot     Glass   Lid
 2. Test collection with one dirt dropped onto the magma. Switch off any item magnets. In the first trial the hopper held the test piece and two pieces from the scaffold. Empty construction debris before connecting the supply.
 3. Keep the middle of the glass layer empty. Surround the outlet with Frozen Stone on all four horizontal faces. The only opening for discharged fluid is the one-block cell below. The top accepts fluid.
 4. The east lever stops the outlet when powered. The chamber can still contain an active source or a slime after stopping. Check through the glass before opening any part of the shell.
-5. A basic servo on the bottom face of the first Fluiduct draws from the pink drum. Leave the east meat drum on its own line. The feed climbs above the court, crosses the aisle and enters from the top.
+5. Fit twelve basic Fluid Conduits. Extract through the bottom of the first conduit from the west drum with redstone ignored. Set the bottom face of the last conduit to insert only. Leave the east meat drum on its own line. The feed climbs above the court, crosses the aisle and enters from the top.
 
 Leave the west face of the riser at height 4 open. Reach the four pipes at east 14, height 5, south 32 through 35 from the west or below.
 
@@ -42,19 +42,13 @@ The first 39 calves in a timed run yielded 3,120 mB of pink slime. Each source u
 
 One source produced a slime in the sealed cell. We watched its health fall to 1 HP on the magma, then saw a fresh source in the same cell. The previously empty hopper held **two pink slime balls**. A follow-up check found three in total. The feeder, separator and slaughter factory stayed on throughout. All eight breeders remained in the pen.
 
-### Optional return to farm storage
+### Farm storage
+
+The Ender IO item line now carries the balls. Keep the wheat feed separate. In a four-calf test, the factory cleared within a second, sending 320 mB of pink slime toward the tower and 200 mB of meat to the east drum. All eight adults remained.
+
+### Original storage trial · retired itemducts
 
 Place a spruce 1×1 drawer facing east at east 40, height −5, south −6, beside chorus. Seed it with one Industrial Foregoing pink slime ball and lock it. Verify the pipe directly above has an arm pointing down. The drawer holds 2,048 balls without upgrades. Check storage before it fills. On the ranch side the item pipe follows the west aisle below the Frozen Stone. Keep the aisle level. At the tower the top pipe occupies the low opening directly north of the hopper.
-
-| From | Through | Blocks |
-|---|---|---:|
-| East 11, height −2, south 27 | South 35 | 9 |
-| East 12, height −2, south 35 | East 13 | 2 |
-| East 13, height −2, south 36 | Height 0 | 3 |
-
-1. Check the existing tee at east 11, height −2, south 26. Verify the feeder still requests wheat alone. Exclude unfiltered inventories from the item route.
-2. Leave the pipe at height −1 out until the end. Place the top pipe and fit a basic servo on its south arm facing the hopper. This leaves the hopper out of the list of destinations for other farm products.
-3. Use a pink slime ball to set the servo to whitelist mode. Check that it accepts the ball and rejects wheat and seeds. Verify that the hopper points down into solid stone. Connect the final pipe and set the servo to ignore redstone. Test with one ball and check the locked drawer count.
 
 ### Return test
 
@@ -62,6 +56,6 @@ The drawer kept its lock when the ME withdrawal brought it to zero. With extract
 
 The 2,048-ball drawer has no void upgrade. This trial covered one delivery to an empty drawer. Check free capacity periodically. If the drawer approaches capacity, stop new sources with the east lever before servicing the return. Leave space for the current slime and items already in transit.
 
-To service the servo, stand at east 14, south 34. Aim down through the dark feet toward the hopper. For direct hopper access, stand at east 12, south 35 and remove only the northwest corner's marble and basalt at east 12, south 36, heights 1 and 0. Leave the four blocks against the rail intact. Restore the corner after service.
+To inspect the hopper connection, stand at east 14, south 34. Aim down through the dark feet toward the hopper. For direct hopper access, stand at east 12, south 35 and remove only the northwest corner's marble and basalt at east 12, south 36, heights 1 and 0. Leave the four blocks against the rail intact. Restore the corner after service.
 
 One fresh source produced a slime about a minute after the test ball left. After that slime cleared, the physical drawer rose from one to three balls. ME showed six in total, matching the three in the drawer and three already in storage elsewhere.

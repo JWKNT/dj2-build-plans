@@ -1,5 +1,9 @@
 {
-  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
+  "wiring": {
+    "covers": [],
+    "facades": [],
+    "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."
+  },
   "origin": "North Farming Station at crop height",
   "axes": [
     "east",
@@ -87,7 +91,7 @@
     "stop": "powered"
   },
   "feed": {
-    "item": "thermaldynamics:duct_16@0",
+    "item": "enderio:item_liquid_conduit@0",
     "chain": [
       [
         14,
@@ -155,14 +159,28 @@
       0,
       31
     ],
-    "servo": {
+    "extract": {
       "at": [
         14,
         1,
         31
       ],
       "face": "down",
-      "item": "thermaldynamics:servo@0"
+      "signal": "IGNORE"
+    },
+    "insert": {
+      "at": [
+        13,
+        5,
+        37
+      ],
+      "face": "down"
+    },
+    "trial": {
+      "calves": 4,
+      "pink_mB": 320,
+      "meat_mB": 200,
+      "breeders": 8
     }
   },
   "lever": {
@@ -283,7 +301,8 @@
     ],
     "whitelist": [
       "industrialforegoing:pink_slime@0"
-    ]
+    ],
+    "status": "Historical itemduct trial only. Use the live Ender IO route along the west aisle."
   },
   "removed_covers": {
     "material": "chisel:marble2@7",
