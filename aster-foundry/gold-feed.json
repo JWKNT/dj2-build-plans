@@ -61,11 +61,6 @@
       -6
     ]
   ],
-  "servo": {
-    "item": "thermaldynamics:servo@0",
-    "face": "east",
-    "setting": "HIGH"
-  },
   "trial": {
     "trigger": 12,
     "ore": [
@@ -147,6 +142,15 @@
           true
         ]
       ]
+    ],
+    "equipment": "Original two itemducts"
+  },
+  "receiver": {
+    "item": "minecraft:hopper@3",
+    "facing": "south",
+    "inputs": [
+      "east",
+      "west"
     ]
   }
 }

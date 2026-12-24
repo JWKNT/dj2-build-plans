@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Preserve both machine trunks and apply the obsidian and carbon-feed overlays for the south branch. Each bank has its own itemduct run.",
+  "status": "Preserve both machine trunks and apply the obsidian and carbon-feed overlays for the south branch. The north intake uses a filtered Item Conduit feeding a hopper. Follow equipment.json for the two fittings.",
   "banks": {
     "ore": {
       "mv_connector": [

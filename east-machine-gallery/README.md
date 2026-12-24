@@ -175,7 +175,7 @@ The five original deck tiles listed in the JSON were recovered. Their replacemen
 
 [Installed overlay](redstone-flight.json) · [Java structure](redstone-flight.nbt)
 
-The last six new stairs connect the north window to the original return. Align the overlay at (79, −121, 5). The covers alternate between blue and silver. Keep the adjacent redstone, ladder and Realmite floor intact.
+The last six new stairs connect the north window to the original return. Align the overlay at (79, −121, 5). The solid Tyrian blocks alternate between blue and silver. Keep the adjacent redstone, ladder and Realmite floor intact.
 
 Walked in both directions. Foot light measured 13, 13, 14, 14, 13, 12, 14, 14, 13 from the first eastbound step to the return.
 
@@ -734,7 +734,7 @@ Service the drawers from the gallery. Keep the inner door shut to service the ch
 
 All three fans blow west from E85. Their levers sit one tile west and one higher. The eight conveyors run north at E79 from S33 through S26. The masher faces south at E79 S25. The empty landing at E80 S25 is only one tile from the blades. The machine panel showed **three Sharpness upgrades and two Looting upgrades** after service.
 
-The two Black Granite Cobblestone blocks behind the masher mark the service recess. They are at E79 S23 and S24, one above the floor of the airlock. We verified both blocks after closing the recess. The machine and its lever stayed in place. The production survey records the upgrades and covers separately from the structure file.
+The two Black Granite Cobblestone blocks behind the masher mark the service recess. They are at E79 S23 and S24, one above the floor of the airlock. We verified both blocks after closing the recess. The machine and its lever stayed in place. Check the production survey for the installed upgrades. Leave the wiring exposed inside the service recess.
 
 The machine structure starts at (79, −122, 25). It records the sixteen machine, conveyor and lever positions without the active soil. Use it for inspection only. Never paste it over the operating room.
 

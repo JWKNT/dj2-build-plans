@@ -7,20 +7,26 @@ DIR = Path(__file__).resolve().parent / 'aster-foundry'
 
 
 class OreReturn(unittest.TestCase):
-    def test_servo_samples(self):
+    def test_ore_filter_samples(self):
         bank = json.loads((DIR / 'equipment.json').read_text())['installed']
         unit, = (m for m in bank if m['position'] == [31, 1, -7])
-        servo = unit['servo']
+        mesh = unit['filter']
         recipes = json.loads((DIR / 'ore-recipes.json').read_text())['allow']
-        self.assertEqual(servo['item'], 'thermaldynamics:servo@4')
-        self.assertTrue(servo['matchMetadata'])
-        self.assertEqual(len(servo['allow']), 15)
-        self.assertEqual(set(servo['allow']), {r['item'] for r in recipes})
-        self.assertTrue(set(servo['allow']).isdisjoint(servo['rejected']))
-        self.assertIn('draconicevolution:draconium_ore@2', servo['rejected'])
-        self.assertIn('draconicevolution:draconium_ore@1', servo['allow'])
-        trial = servo['trial']
-        self.assertIn(trial['held'], servo['rejected'])
+        self.assertNotIn('servo', unit)
+        self.assertEqual(unit['conduit'], 'enderio:item_item_conduit@0')
+        self.assertEqual((unit['south'], unit['east']), ('INPUT', 'OUTPUT'))
+        self.assertEqual(mesh['item'], 'enderio:item_big_item_filter@0')
+        self.assertEqual(mesh['mode'], 'allowlist')
+        self.assertFalse(mesh['matchOreDictionary'])
+        self.assertEqual(mesh['redstone'], 'ignored')
+        self.assertTrue(mesh['matchMetadata'])
+        self.assertEqual(len(mesh['allow']), 15)
+        self.assertEqual(set(mesh['allow']), {r['item'] for r in recipes})
+        self.assertTrue(set(mesh['allow']).isdisjoint(mesh['rejected']))
+        self.assertIn('draconicevolution:draconium_ore@2', mesh['rejected'])
+        self.assertIn('draconicevolution:draconium_ore@1', mesh['allow'])
+        trial = mesh['legacyCopperTrial']
+        self.assertIn(trial['held'], mesh['rejected'])
         recipe, = (r for r in recipes if r['item'] == trial['ore'])
         self.assertEqual(trial['meCopperAfter'] - trial['meCopperBefore'],
                          recipe['enrichment']['yield_per_input'] * recipe['smelting']['yield_per_input'])
@@ -28,9 +34,12 @@ class OreReturn(unittest.TestCase):
     def test_gold_feed(self):
         gold = json.loads((DIR / 'gold-feed.json').read_text())
         bank = json.loads((DIR / 'equipment.json').read_text())['installed']
-        duct, = [r for r in bank if r['position'] == gold['path'][0]]
-        self.assertEqual(duct['servo'], gold['servo'])
-        self.assertEqual(gold['servo']['face'], 'east')
+        hopper, = [r for r in bank if r['position'] == gold['path'][0]]
+        self.assertNotIn('servo', hopper)
+        self.assertEqual(hopper['item'], 'minecraft:hopper@3')
+        self.assertEqual(hopper['item'], gold['receiver']['item'])
+        self.assertEqual(hopper['facing'], 'south')
+        self.assertEqual(gold['receiver']['inputs'], ['east', 'west'])
         self.assertEqual(gold['export']['face'], 'west')
         self.assertEqual(gold['port'], [33, 1, -7])
         self.assertEqual(gold['path'][0], [32, 1, -7])

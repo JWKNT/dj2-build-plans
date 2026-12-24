@@ -39,9 +39,9 @@ Both lantern arches span the road. The [equipment list](equipment.json) records 
 
 ## North bank
 
-![Ore intake, two itemducts, chamber, smelter, return and four Thermal machines](north-bank.svg)
+![Ore intake, filtered conduit, hopper, chamber, smelter, return and four Thermal machines](north-bank.svg)
 
-Face the crystal from the center road. The four blocks on the left are the **intake at 31, Basic Enriching Factory at 32, Basic Smelting Factory at 33 and return crate at 34**. Two itemducts run behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
+Face the crystal from the center road. The four blocks on the left are the **intake at 31, Basic Enriching Factory at 32, Basic Smelting Factory at 33 and return crate at 34**. A filtered Ender IO Item Conduit feeds a hopper behind the first pair. The four machines on the right operate independently. From west to east, these are the gear die compactor at 35, induction smelter at 36, sawmill with resin funnel at 37 and pulverizer at 38. All four share power with the ore line. Keep the graphite floor at 39 and 40 clear for the corner walk.
 
 ### Gear press
 
@@ -159,15 +159,15 @@ Stand in the rear aisle facing south. Service E33 from above or from the north. 
 
 | East | Height | North | Fitting |
 | --- | --- | --- | --- |
-| 32 | 1 | 7 | Basic Servo on the east face of the clear itemduct. Keep its default High setting. The bare duct did not take items from the bus. |
+| 32 | 1 | 7 | Point the hopper south into the enriching factory. The west side receives mixed ore, and the east side accepts gold from the export bus. |
 | 33 | 1 | 7 | Fluix glass cable with a west export bus and a downward level emitter. Keep the full Tyrian tile underneath. |
 | 33 | 1 | 7 | Fit one Redstone Card in the bus. Select ordinary gold ore on both parts. Emit at 18 or more and export only with a signal. |
 
-For the trial, we held one sample outside the network and temporarily set the trigger to 12. Ore fell from 12 to 10, and ingots rose from 228 to 232. The signal went dark before the two factories finished. We set the trigger to 18 and returned the sample. Check ME totals after the next timed wheel run. To suspend only gold processing, clear the filter slot on the export bus.
+For the original test with two itemducts, we held one sample outside the network and temporarily set the trigger to 12. Ore fell from 12 to 10, and ingots rose from 228 to 232. The signal went dark before the two factories finished. We set the trigger to 18 and returned the sample. Check ME totals after the next timed wheel run. To suspend only gold processing, clear the filter slot on the export bus.
 
 ### Other ores
 
-**Put mixed ores in ORE IN.** The Resonant Servo feeds only the entries below. Check the crate for leftovers after a delivery. The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
+**Put mixed ores in ORE IN.** The Big Item Filter admits only the entries below. Check the crate for leftovers after a delivery. The [recipe list](ore-recipes.json) gives exact item IDs and metadata. These 15 ores each give two dust and then two ingots in this pack.
 
 | Source | Accepted ores |
 | --- | --- |
@@ -177,22 +177,22 @@ For the trial, we held one sample outside the network and temporarily set the tr
 
 Keep nether quartz out unless you want quartz glass. Redstone, lapis, emerald, bloodgem and cincinnasite lack a second step. Cobalt, ardite and cinnabar lack the first step. Check any new ore against both recipes before including it.
 
-The Resonant Servo sits on the south face of the rear duct at E31. Set redstone control to Ignore. Select the allowlist and keep metadata matching on. Use all 15 entries from the [installed filter](equipment.json). Nether Draconium and Ender Draconium share an item ID and require different handling.
+Behind ORE IN at E31 N7, set the south face to extract only. Fit a Big Item Filter on extraction. Use all 15 entries from the [installed filter](equipment.json), keep metadata matching on and leave ore dictionary matching off. Nether Draconium and Ender Draconium share an item ID. Accept metadata 1 and exclude metadata 2. Drag the JEI entry into an empty filter slot if no sample is on hand.
 
-To replace the servo, use the Arc Furnace for four Enderium Base from one platinum, three lead and four Ender Pearls. Process two base at a time with one sand. Each pair uses 20,480 RF in the Arc Furnace. Press three ingots into three plates and save the last ingot. Craft the top row with a plate, RF Powder and another plate. Use Red Alloy, a plate and Red Alloy in the second row.
+Reach the south port from E30 N7. Set the east face to insert only and use green on both faces. Point the hopper at E32 south into the enriching factory. Verify the filter after reopening, then set extraction to Always Active. Keep the aisle at N8 clear.
 
 ## Ore return
 
 E32 enriches the accepted ores and E33 smelts the dust. The return crate at E34 feeds ME automatically. Leave space in that crate for ingots. The first live test put cobblestone in the first slot of ORE IN and copper ore in the second. The copper ore left first, ME gained two copper ingots and the cobblestone stayed available for pickup.
 
-[Routing and cover schedule](ore-return.json) · [Service walk](../foundry-service-walk/)
+[Return cable route](ore-return.json) · [Service walk](../foundry-service-walk/)
 
 1. Keep the existing line south to the vault intact. Branch east at `(28, -1, 4)` and continue to east 34 under the road.
 2. Turn north to `(34, -1, -7)`. Cross **below** the live power line at north 6. Leave all seven Basic Universal Cables in place.
 3. Replace the single graphite floor tile behind OUT with a Fluix core. Mount an import bus against the crate’s north face. Its port faces south. Fit the final core in the same space as the bus.
 4. Trace the bare cable under the road and check the return bus behind the crate. Keep both accessible from the service walk.
 
-The schedule lists all 19 new cores and 54 covers separately from the shell. The import bus used one channel during the transfer test. The crate emptied and the terminal count rose by one iron ingot. Both rear lanes stayed open. The service walk measured 12–14 block light across 18 positions.
+The return uses 19 bare cable cores. The 54 facades in the removal record are no longer installed. Leave every face accessible. The import bus used one channel during the transfer test. The crate emptied and the terminal count rose by one iron ingot. Both rear lanes stayed open. The service walk measured 12–14 block light across 18 positions.
 
 ## Lantern stair
 
@@ -290,7 +290,7 @@ Stand under the ingot emblem facing south. Place Netherrack in **LAVA / FEED**. 
 
 These times include walking to the Extruder and checking its output. A repeat test with the Pressurized Fluid Conduit produced one Obsidian in 9.83 s. The water tank refilled to 4,000 mB.
 
-The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. Only the west and south inputs are enabled. Keep the rear aisle at south 8 open and preserve the carbon servo at east 36.
+The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. Only the west and south inputs are enabled. Keep the rear aisle at south 8 open and preserve the carbon conduit at east 36.
 
 | Position | Machine | Connection |
 | --- | --- | --- |
@@ -306,7 +306,7 @@ When rebuilding, select **Obsidian** before admitting either fluid. Fit the Pres
 
 ![Steel line and underfloor power viewed from the center road](steel-bank.svg)
 
-Face the ingot emblem from the main road. The **carbon crate at 36** sits immediately left of the **iron hopper at 35**. The **steel drawer at 31** is on the far right. Read the matching signs above those three positions. Apply the [obsidian pair](#obsidian-pair) over the original blue panels at 37 and 38. Keep the carbon servo accessible from the back.
+Face the ingot emblem from the main road. The **carbon crate at 36** sits immediately left of the **iron hopper at 35**. The **steel drawer at 31** is on the far right. Read the matching signs above those three positions. Apply the [obsidian pair](#obsidian-pair) over the original blue panels at 37 and 38. Keep the carbon conduit accessible from the back.
 
 ### Automatic supply
 
@@ -396,7 +396,7 @@ Follow the [service walk](../foundry-service-walk/) to the north branch. The MV 
 | −1 | 6 | 31, 32 | Turn south and run east |
 | 0 | 6 | 32–38 | Feed the chamber and smelter, bridge the return and power the four manual machines |
 
-Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the two itemducts one block behind the intake and chamber.
+Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the Item Conduit and hopper behind the intake and enriching factory.
 
 Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add two Basic Universal Cables and four Ender IO Energy Conduits for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
 
