@@ -1,10 +1,36 @@
 """Keep retired fittings out of the construction lists."""
+import gzip
 import json
+import re
 from pathlib import Path
 import unittest
 
 
+# Match registry IDs in a palette, in block entity data or in a parts list.
+# The JSON walk skips historical removed_* records.
+FITTING = re.compile(r'[a-z0-9_.-]+:[a-z0-9_./-]*?(?:facade|cover)(?=[^a-z]|$)', re.I)
+
+
 class BareWiring(unittest.TestCase):
+    def test_fitting_ids(self):
+        for item in ('appliedenergistics2:facade@0', 'enderio:block_conduit_facade',
+                     'thermaldynamics:cover', 'integrateddynamics:facade_block'):
+            self.assertRegex(item, FITTING)
+        for block in ('chisel:tyrian@11', 'minecraft:stone', 'enderio:block_conduit_bundle'):
+            self.assertNotRegex(block, FITTING)
+
+    def test_structure_downloads(self):
+        root = Path(__file__).parent
+        for template in root.rglob('*.nbt'):
+            relative = template.relative_to(root)
+            if any(part.startswith('.') for part in relative.parts):
+                continue
+            with self.subTest(template=str(relative)):
+                raw = gzip.decompress(template.read_bytes())
+                self.assertIn(b'palette', raw)
+                # Registry names are ASCII. Preserve separators between NBT fields.
+                self.assertNotRegex(raw.decode('latin1'), FITTING)
+
     def test_fittings(self):
         root = Path(__file__).parent
         for name in (
@@ -58,6 +84,7 @@ class BareWiring(unittest.TestCase):
         def visit(value, path):
             if isinstance(value, dict):
                 for key, entry in value.items():
+                    self.assertNotRegex(key, FITTING, path)
                     if key.startswith('removed_'):
                         continue
                     here = f'{path}.{key}'
@@ -69,7 +96,7 @@ class BareWiring(unittest.TestCase):
                 for index, entry in enumerate(value):
                     visit(entry, f'{path}[{index}]')
             elif isinstance(value, str):
-                self.assertNotRegex(value.lower(), r'^[a-z0-9_]+:[a-z0-9_]*(?:facade|cover)(?:@|$)', path)
+                self.assertNotRegex(value, FITTING, path)
 
         for plan in root.rglob('*.json'):
             relative = plan.relative_to(root)

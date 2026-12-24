@@ -9,6 +9,16 @@ Anchor at the center floor tile under the future main controller. North is up. C
 The [Aster Foundry](../) and [Heavy Machinery](../../heavy-machinery/) share this small bath on the north edge of the road. Two gold lamps mark its side ledges. Use the front from the silver road.
 The structure file is dry. After checking the solid floor, four Nether bricks, guard and surrounding fire clearance, place a single lava source at east 43, up 1, north 5. Never remove a side or the floor while the bath is full.
 
+## Casting from the road
+
+Stand on the road at east 43, up 1, north 3. Face north through the opening. Check that the lava source is still surrounded by all four bricks and the guard is intact.
+
+1. Switch the item magnet off. Toss one gold ingot over the front brick into the center of the bath.
+2. Wait for the conversion. If the ingot lands out of reach, use the magnet from the road and switch it off again. An active magnet can pull the gold back before it reaches the lava.
+3. Check the item in your inventory before the next toss. Count only Demon Ingots. Leave the rim clear.
+
+The last batch returned 12 Demon Ingots from 12 gold without stepping onto the rim.
+
 ## Construction order
 
 1. **bed** (8) Span the gap between the two machine halls with two courses of black granite cobble flush with the road.
