@@ -101,7 +101,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
 | [Oven gallery](oven-gallery/) | 2 | Built. Twin coke ovens and a single dark beam above both mill entrances. | The center komatiite tread beside the waterwheel window |
-| [West arcade](west-arcade/) | 4 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
+| [West arcade](west-arcade/) | 5 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
 | [Harvest station](harvest-station/) | 6 | Built. A relocated post guards the ladder entrance beside two open lanes. | The crafting table at the field edge |
 | [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |
