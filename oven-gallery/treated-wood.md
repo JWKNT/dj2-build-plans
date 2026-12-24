@@ -36,6 +36,10 @@ The output drawer started with one board. Four birch planks raised the count to 
 
 The next 96 planks brought the drawer to **101 boards** including the original seed. The input drawer and internal item slots were empty. After the run the transposer held 10,000 mB of creosote and 20,000 RF. The north and south drawer locks were still set.
 
+### Full tank check
+
+The tank started the last three cycles at 78,754 mB. The south oven finished one coal and the north oven finished two. The tank reached 80,000 mB and both oven buffers emptied. Of the 1,500 mB produced, 1,246 mB went into storage and 254 mB went to overflow by mass balance. The client display can skip a 500 mB step near full. To save oil, use the sawmill and transposer before starting a large coke batch.
+
 ## Maintenance access
 
 Keep all four power conduits bare. Leave covers and facades off the fluid connections too. Inspect the vertical feed from either aisle and the elbow from below. The ME cable next to the upper turn carries the output drawer’s storage bus. Keep access to its west connection. Check that the bus is online and that the transposer has power after servicing either line.

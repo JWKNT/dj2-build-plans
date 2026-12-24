@@ -231,7 +231,20 @@
       }
     },
     "tank_test_mb": 1000,
-    "overflow_tested": false
+    "overflow_tested": true,
+    "overflow_run": {
+      "last_oven": "north",
+      "before_mb": 78754,
+      "cycles": 3,
+      "mb_per_coal": 500,
+      "produced_mb": 1500,
+      "after_mb": 80000,
+      "overflow_mb": 254,
+      "oven_buffers_mb": [
+        0,
+        0
+      ]
+    }
   },
   "conduit_trial": {
     "cobble": 8,

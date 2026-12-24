@@ -75,4 +75,12 @@ class StoneLine(unittest.TestCase):
         self.assertEqual(c['insert']['down'],dict(to='tank',priority=1))
         self.assertEqual(c['insert']['up'],dict(to='trash',priority=0))
         self.assertEqual(c['tank_test_mb'],1000)
+        self.assertTrue(c['overflow_tested'])
+        t=c['overflow_run']
+        self.assertEqual(t['oven_buffers_mb'],[0,0])
+        self.assertEqual(t['last_oven'],'north')
+        self.assertEqual(t['cycles']*t['mb_per_coal'],t['produced_mb'])
+        self.assertEqual(t['after_mb'],80000)
+        self.assertEqual(t['before_mb']+t['produced_mb']-t['after_mb'],t['overflow_mb'])
+        self.assertEqual(t['overflow_mb'],254)
         self.assertEqual(self.d['conduit_trial'],dict(cobble=8,stone=8))

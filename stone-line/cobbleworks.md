@@ -36,4 +36,4 @@ After both center drawers were emptied, silicon reached 64 in ten seconds. Grave
 
 ### Nearby services
 
-The [furnace and fluid routes](aisle.json) use the forge as their origin. The transposer held 20,000 FE while drawing 20 FE per tick. The creosote line sends fluid to the tank first and routes overflow upward. Keep round robin off. Toggle the connection after changing that setting. With one coal in each oven, all 1,000 mB reached the tank. Overflow with a full tank still needs a test.
+The [furnace and fluid routes](aisle.json) use the forge as their origin. The transposer held 20,000 FE while drawing 20 FE per tick. The creosote line sends fluid to the tank first and routes overflow upward. Keep round robin off. Toggle the connection after changing that setting. With one coal in each oven, all 1,000 mB reached the tank. A later [oven gallery](../oven-gallery/treated-wood.md) test confirmed that a partial final bucket drains cleanly. Three cycles raised the tank from 78,754 to 80,000 mB and left both ovens empty. The balance puts 254 mB through the overflow.
