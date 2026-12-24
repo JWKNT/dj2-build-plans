@@ -26,7 +26,16 @@ During diesel restart, the receiver signal dropped from 15 to 0 and returned to 
 
 ## Works split
 
-Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. Both ME tunnels share the same input. The south outlet feeds the local drawer and the mill. The west outlet feeds the mines and farms and uses all eight channels. Connect mill equipment on the south branch.
+Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. The two ME outlets use **separate controller inputs**. Match each outlet to its own input with a memory card. The controller inputs face up. Their positions use the same origin as the carrier in the diagram.
+
+| Outlet | Input offset (east, up, south) | Loads |
+| --- | --- | --- |
+| West | −4, +3, −13 | Mines and farms, all eight channels in use |
+| South | −5, +3, −13 | Local drawer, mill and processing equipment |
+
+Keep the cable gap open. After a restart or a network change, check the storage buses under Magnetite and Cinnabar. A powered bus can still lack a channel. Compare the drawer counts with the main terminal and confirm that each extra iron ore leaves for the foundry. Leave the wheel locked while testing the feed.
+
+The split brought both missing buses online. Copper and nickel reappeared with the Magnetite stock. Cinnabar and destabilized redstone ore returned at the same time. The farm bank remained accessible.
 
 Keep the one-block gap between outputs clear. Keep all eleven glass cables exposed underneath and reach the seven gallery cables from the north. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Verify the bus is live. The mill branch connects through the existing panel.
 

@@ -59,6 +59,9 @@ class Magnetite(unittest.TestCase):
         first, second = fork['original'], fork['new']
         self.assertEqual(first['face'], 'south')
         self.assertEqual(second['face'], 'west')
+        self.assertEqual(first['controllerInput'], {'at': [-5,3,-13], 'face':'up'})
+        self.assertEqual(second['controllerInput'], {'at': [-4,3,-13], 'face':'up'})
+        self.assertNotEqual(first['controllerInput'], second['controllerInput'])
         a = first['cable'] + [first['drawerBus']]
         b = second['cable'] + [second['join'],second['next']]
         self.assertEqual(len(second['cable']),11)
