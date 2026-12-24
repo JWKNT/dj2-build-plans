@@ -79,3 +79,35 @@ class AubergineCutoff(TestCase):
             duct = any((power and levels[t['stock']] >= t['highAt']) ^ t['inverted'] for t in p['inputs'])
             running = not (duct ^ p['output']['inverted'])
             self.assertEqual(running, expected)
+
+    def test_drawer_filters(self):
+        p = self.plan
+        self.assertEqual(p['wiring'], {'covers': [], 'facades': []})
+        bank = p['itemConnections']
+        seed, fruit, out = bank['row']
+        self.assertEqual([r['at'] for r in bank['row']],
+                         [p['inputs'][1]['duct'], p['inputs'][0]['duct'], p['output']['duct']])
+        self.assertEqual(bank['west'], [37, -4, -8])
+        self.assertTrue(adjacent(bank['west'], seed['at']))
+        self.assertEqual(seed['connections']['west'], 'TILE_CONNECTION')
+        for r in (seed, fruit):
+            self.assertEqual(r['below'], 'storagedrawers:controllerslave@0')
+            self.assertEqual(r['connections']['north'], 'DUCT')
+            self.assertEqual(r['connections']['down'], 'DUCT')
+            self.assertEqual(r['down']['allow'], ['mysticalworld:aubergine@0', 'mysticalworld:aubergine_seed@0'])
+            self.assertEqual((r['down']['tier'], r['down']['retain']), (0, 0))
+        self.assertIsNone(out['down'])
+        self.assertEqual(out['connections']['down'], 'TILE_CONNECTION')
+        self.assertEqual(out['below'], 'storagedrawers:basicdrawers@0')
+
+    def test_two_color_proposal(self):
+        from itertools import product
+        p = self.plan
+        a, b = p['inputs']
+        self.assertEqual((a['highAt'], b['highAt']), (20000, 16000))
+        for fruit, seed, power in product((0,19999,20000,20001), (0,15999,16000,16001), (False,True)):
+            values = (fruit, seed)
+            outputs = [(power and n >= t['highAt']) ^ t['inverted']
+                       for n, t in zip(values, p['inputs'])]
+            pause = any(outputs) ^ p['output']['inverted']
+            self.assertEqual(pause, power and fruit >= 20000 and seed >= 16000, (fruit, seed, power))
