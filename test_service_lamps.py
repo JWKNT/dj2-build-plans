@@ -43,9 +43,9 @@ class ServiceLamps(unittest.TestCase):
         self.assertEqual(rail['insert'], self.lamps['insert'])
         self.assertFalse(rail['covers'] or rail['facades'])
         posts = set(map(tuple, rail['positions']))
-        self.assertEqual(len(posts), 16)
+        self.assertEqual(len(posts), 22)
         self.assertIn((48,-6,10), posts)
-        self.assertTrue(all(y == -6 and (x in (26,48) or z in (23,26))
+        self.assertTrue(all(y == -6 and (x in (26,48) or z in (-27,23,26))
                             for x,y,z in posts))
         self.assertNotIn((26,-6,-1), posts)
         self.assertIn((26,-6,14), posts)
@@ -54,6 +54,25 @@ class ServiceLamps(unittest.TestCase):
         self.assertEqual(len(survey['removedTorches']), 2)
         self.assertEqual(sum(survey['blockLight'].values()), survey['count'])
         self.assertGreaterEqual(min(map(int, survey['blockLight'])), 8)
+
+    def test_north_corner(self):
+        import gzip
+        rail = self.lamps['rail']
+        corner = rail['northReturn']
+        expected = {(48, -6, z) for z in (-11, -15, -19, -23)}
+        expected.update({(42, -6, -27), (47, -6, -27)})
+        self.assertEqual(set(map(tuple, corner['positions'])), expected)
+        self.assertTrue(expected <= set(map(tuple, rail['positions'])))
+        self.assertEqual(set(map(tuple, corner['removeTorches'])),
+                         {(x, y+1, z) for x, y, z in expected})
+        self.assertEqual(corner['checked'], 1000)
+        self.assertEqual(sum(corner['blockLight'].values()), 141)
+        self.assertGreaterEqual(min(map(int, corner['blockLight'])), 8)
+        folder = Path(__file__).parent / 'hub-service-walk' / 'farming'
+        raw = gzip.decompress((folder / corner['template']).read_bytes())
+        self.assertEqual(raw.count(b'pos'), len(expected))
+        self.assertIn(b'chisel:glowstone1', raw)
+        self.assertNotIn(b'minecraft:air', raw)
 
     def test_loading_spur(self):
         survey = self.lamps['aisleCheck']

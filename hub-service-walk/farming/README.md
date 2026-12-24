@@ -122,9 +122,18 @@ The south balcony has two rows of seven blocks at height −7, east 34–40 and 
 | 37 | −5, 1, 7, 13, 19 | Remove the five marble posts and their glowstone. |
 | 46 | 15 | Light the narrow aisle east of the partition first. |
 
-**Current layout.** The 16 floor lamps and 16 raised rail lamps use Neon Glowstone, variation 15. Reach the two west entrances from the center aisle. Keep the sea threshold flush and the lamp beside the pump in the rail. Use a chisel in place when servicing that lamp to keep the water contained.
+**Current layout.** The 16 floor lamps and 22 raised rail lamps use Neon Glowstone, variation 15. Reach the two west entrances from the center aisle. Keep the sea threshold flush and the lamp beside the pump in the rail. Use a chisel in place when servicing that lamp to keep the water contained.
 
 The [layout and lighting survey](service-lamps.json) includes the rail positions. The four-block column at east 45, north 3 is gone. Leave the oak ceiling above it intact. The two wall torches east of the partition are gone too. We checked 621 clear floor tiles between east 27–47 and south −8 through 22. Block light ranged from 8 to 14. Recheck the two aisles beside the ladder after changing the rail.
+
+**North corner by the farm lift.** The [six-lamp template](gallery-north-rail.nbt) starts at east 42, height −6, south −27. The four lamps on the east rail continue the existing pattern at four-block intervals. Two turn the corner behind the machines.
+
+| East | Height | South |
+| ---: | ---: | --- |
+| 48 | −6 | −11, −15, −19, −23 |
+| 47 and 42 | −6 | −27 |
+
+Work from inside the rail. Take down one torch at a time, then replace the Big Tile block directly beneath it with Neon Glowstone. Leave the lower course, ladder and overhead lines intact. The template places just the six lamps. We checked 141 clear walking tiles around the corner and the lift. Their block light ranged from 9 to 14.
 
 ### East ladder
 
