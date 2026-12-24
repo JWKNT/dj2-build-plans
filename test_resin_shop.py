@@ -89,7 +89,7 @@ class ResinShop(unittest.TestCase):
         self.assertEqual(bench['origin'], self.plan['origin'])
         self.assertEqual(bench['axes'], self.plan['axes'])
         cables = list(map(tuple, bench['power']['basic_universal_cable']))
-        ducts = list(map(tuple, bench['water']['clear_fluiduct']))
+        ducts = list(map(tuple, bench['water']['fluid_conduit']))
         machines = [tuple(row[:3]) for row in bench['row']]
         hydrogen = list(map(tuple, bench['hydrogen_tubes']))
         self.assertEqual((len(cables),len(ducts),len(hydrogen)),(11,9,4))
@@ -104,8 +104,11 @@ class ResinShop(unittest.TestCase):
             self.assertIn((x,y-1,z),cables)
         self.assertEqual(bench['dosing_access'],[5,1,17])
         self.assertEqual(bench['row'][-2:], [[5,0,20,'Vat'],[5,0,21,'Fluid Transposer']])
+        self.assertEqual(bench['water']['item'],'enderio:item_liquid_conduit@0')
+        self.assertEqual(bench['water']['tee'],[6,-3,16])
+        self.assertEqual(ducts[2:6],[(6,h,14) for h in range(-2,2)])
         isolation = bench['water_isolation']
-        self.assertEqual(tuple(isolation['duct']),ducts[-1])
+        self.assertEqual(tuple(isolation['at']),ducts[-1])
         self.assertEqual((isolation['face'],isolation['mode']),('south','disabled'))
         x,y,z = ducts[-1]
         self.assertEqual([x,y,z+1],bench['dosing_access'])
@@ -115,8 +118,12 @@ class ResinShop(unittest.TestCase):
         for key in ('front_aisle','rear_access','spare_bays'):
             positions.extend(map(tuple,bench[key]))
         self.assertEqual(len(positions),len(set(positions)))
-        for layer in self.plan['windows'].values():
-            self.assertFalse(set(positions) & cells(layer).keys())
+        windows = {q:k for layer in self.plan['windows'].values() for q,k in cells(layer).items()}
+        changes = {(x,y,z):k for x,y,z,k in bench['water']['replaces']}
+        self.assertEqual(changes,{(6,-1,14):'G',(6,0,14):'V',(6,1,14):'V'})
+        self.assertEqual(set(positions) & windows.keys(),{(6,0,14),(6,1,14)})
+        shell = {**self.floor, **windows}
+        self.assertEqual({q:shell[q] for q in ducts if q in shell},changes)
         self.assertEqual(bench['front_aisle'],[[4,0,z] for z in range(15,23)])
 
     def test_west_bench(self):

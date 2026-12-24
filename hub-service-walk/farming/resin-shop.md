@@ -34,7 +34,7 @@ The timber wire descends from the gallery post through the slot between the two 
 
 ## Window walls
 
-Start one row south of the first deck row. Add the ten diorite blocks in the left column to the existing floor. The middle diagram repeats at crop height and one block higher. Cap both walls with the right diagram. The eight Black Granite blocks span the wider windows on the west side.
+These diagrams show the original shell. Leave the granite tile and both panes at east 6, south 14 out when building the [east bench](east-bench.json). The water riser uses all three spaces. Start one row south of the first deck row. Add the ten diorite blocks in the left column to the existing floor. The middle diagram repeats at crop height and one block higher. Cap both walls with the right diagram. The eight Black Granite blocks span the wider windows on the west side.
 
 ```text
     floor          both rows       upper band
@@ -75,9 +75,9 @@ Apply the [east bench overlay](east-bench.json) after the floor and walls. It us
 
 Keep the walkway at east 4 open. At east 5, south 14 through 22, the eleven Basic Universal Cables replace nine original floor blocks and continue one position north and one up. Place the MV connector above the raised end. One insulated span joins the gallery relay. The new diorite landing west of the connector provides access from the walk.
 
-Trace the nine clear Fluiducts from the irrigation tee at east 4, south 10, three blocks above crop height. Continue south six, east one, then down two. This leg supplies the Separator. Leave the disabled servo on the south face of the last duct. It isolates the dosing tank above the reaction chamber even when the tank is removed and replaced. A wrench disconnect alone can reset during that swap. The short rear loop supplies hydrogen. Check the gas and liquid sides before switching between substrate and pellet production. Leave the line off between test batches until both modes are proven.
+The Separator uses nine basic Ender IO Fluid Conduits. Start at the shared water and item junction at east 6, height −3, south 16. Rise one, turn north two, climb three, run south two and finish one block west above the machine. The outlet feeds water down. Keep extraction off and disable the south face to isolate the neighboring reaction chamber.
 
-The installation check found all eleven cables and all nine connected ducts. The three rows across the bench measured 11 to 13 block light before adding machines. Recheck the rear service area after placing the equipment.
+Keep the four hydrogen tubes separate. The service aisle is behind the last five bays. The three original deck rows measured block light 11–13 before machines went in.
 
 During substrate production, ethene passes directly into the Rotary Condensentrator. The Vat and Fluid Transposer share a separate pair of bays. Carry the HDPE pellets to the Enrichment Chamber on Press Road. Keep the final bay available for service.
 
@@ -110,6 +110,8 @@ Over 163 seconds, the two extractors supplied 8.4 mB of latex per second. The fo
 ### Acacia trial
 
 A separate locked slot holds acacia. Leave the birch feed connected so the formation plane can place birch when acacia runs out. The same two extractors gave estimated hourly rates of 43 plastic with birch and 122 with acacia. These are short trial results. Check the count at the plastic drawer before sizing a larger supply line. At about 16 acacia logs per hour, one stack lasts roughly four hours.
+
+A longer check with acacia showed 88 additional plastic in 41 minutes, about 129 per hour. One observed cycle took 28 seconds. The water tank stayed full while latex varied from 3 to 72 mB. Before expanding, check stock and look for a sustained shortfall.
 
 ### Finishing the plastic
 

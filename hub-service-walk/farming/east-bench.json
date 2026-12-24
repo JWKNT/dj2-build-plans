@@ -75,13 +75,12 @@
     ]
   ],
   "water_isolation": {
-    "duct": [
+    "at": [
       5,
       1,
       16
     ],
     "face": "south",
-    "part": "Servo",
     "mode": "disabled"
   },
   "power": {
@@ -155,55 +154,78 @@
   },
   "water": {
     "tee": [
-      4,
-      3,
-      10
+      6,
+      -3,
+      16
     ],
-    "clear_fluiduct": [
+    "fluid_conduit": [
       [
-        4,
-        3,
-        11
+        6,
+        -2,
+        16
       ],
       [
-        4,
-        3,
-        12
-      ],
-      [
-        4,
-        3,
-        13
-      ],
-      [
-        4,
-        3,
-        14
-      ],
-      [
-        4,
-        3,
+        6,
+        -2,
         15
       ],
       [
-        4,
-        3,
-        16
+        6,
+        -2,
+        14
       ],
       [
-        5,
-        3,
-        16
+        6,
+        -1,
+        14
       ],
       [
-        5,
-        2,
+        6,
+        0,
+        14
+      ],
+      [
+        6,
+        1,
+        14
+      ],
+      [
+        6,
+        1,
+        15
+      ],
+      [
+        6,
+        1,
         16
       ],
       [
         5,
         1,
         16
+      ]
+    ],
+    "item": "enderio:item_liquid_conduit@0",
+    "down": "Insert water without extracting",
+    "shared_tee": "Item conduit and fluid conduit in one block",
+    "replaces": [
+      [
+        6,
+        -1,
+        14,
+        "G"
+      ],
+      [
+        6,
+        0,
+        14,
+        "V"
+      ],
+      [
+        6,
+        1,
+        14,
+        "V"
       ]
     ]
   },
