@@ -23,6 +23,6 @@ class CrusherPorts(unittest.TestCase):
         steps = [design["millBus"],*cable]
         for a,b in zip(steps,steps[1:]):
             self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)),1)
-        for p in design["cladding"]:
+        for p in design["removed_cladding"]:
             self.assertIn(p["at"],cable)
-        self.assertEqual(len({(tuple(t["at"]),t["face"]) for t in design["cladding"]}),len(design["cladding"]))
+        self.assertEqual(len({(tuple(t["at"]),t["face"]) for t in design["removed_cladding"]}),len(design["removed_cladding"]))

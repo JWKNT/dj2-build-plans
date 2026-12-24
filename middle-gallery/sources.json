@@ -28,7 +28,7 @@
     "turbine-west": {
       "revision": 1,
       "path": "turbine-west/plan.json",
-      "sha256": "011f0cbd974cf7c9e60c7a2acb2cedc16b31537b5136b2c5dfcec0b56606a54f"
+      "sha256": "c7b110efab2a55e6f96afb1fab0831bf1a3066fb3787e1a10ce234295d529ab9"
     },
     "turbine-canopy": {
       "revision": 1,

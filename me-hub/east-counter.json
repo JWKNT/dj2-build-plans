@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "schema": 1,
   "revision": 4,
   "anchor": "the center floor tile under the future main controller",
@@ -303,7 +304,7 @@
     "steps": [
       "From the service walk extend the transport line north one block, then east nine. Leave the original junction and power feed intact.",
       "Recover the center cyan floor tile from the west. Fit an upward ME P2P output to the end of the transport line and link it to the existing input. Confirm a channel before attaching the riser.",
-      "Raise the three glass cables through the counter. Face the screen west. Fit graphite covers and confirm access to shared storage before setting the hood."
+      "Raise the three glass cables through the counter. Face the screen west. Leave the riser accessible and confirm access to shared storage before setting the hood."
     ]
   },
   "verified": {
@@ -372,7 +373,7 @@
       ]
     ],
     "finish": "chisel:tyrian@13",
-    "panels": [
+    "removed_panels": [
       {
         "at": [
           6,
@@ -882,7 +883,7 @@
         13
       ]
     ],
-    "cover_faces_at_screen": [
+    "removed_cover_faces_at_screen": [
       "north",
       "south",
       "west"

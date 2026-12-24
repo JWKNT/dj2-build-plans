@@ -10,10 +10,16 @@
 | [Pink slime collector](slime-collector.md) | Follow the blue floor south of the west drum to the glass tower. |
 | [Fertilizer return](compost.md) | Inspect the two sewage tanks and the spruce drawer on the lower catwalk. |
 | [Aubergine cutoff](aubergine-cutoff.md) | Check both diesel feedstocks and the three inverted relays. |
-| [Farm cutoffs](cutoffs.md) | Check the birch and chorus stock thresholds behind the black granite panels. |
+| [Farm cutoffs](cutoffs.md) | Check the birch and chorus stock thresholds from above the cables. |
 | [Resin workshop](resin-shop.md) | Check the logs, latex and plastic return on the west side. |
 
 The coordinates for the cattle court, slime collector and composter all start at the **north Farming Station**. For the main field use the origin in its own plan.
+
+## Hall crafting terminal
+
+Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. Search, withdrawal, deposit, crafting and clearing the grid all passed. The sand and board buses stayed online. Six of eight channels on the south mill branch are in use.
+
+[Eight glass cable positions and terminal face](hall-terminal.json) · Count from the [Works split](../excavator/magnetite.md#mill-channel-repair). From the tap at west 27, level −1, south 27, move south three, down two, south one, down one and south one. Mount the terminal facing south. Keep the local cutoff networks separate.
 
 ## Lower gallery lighting
 

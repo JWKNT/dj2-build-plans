@@ -26,3 +26,21 @@ class MillRoute(unittest.TestCase):
         self.assertEqual(spec["separate"][::2], spec["millCorner"][::2])
         self.assertLess(spec["separate"][1], spec["millCorner"][1])
         self.assertEqual(distance(spec["millBus"],spec["millCorner"]),6)
+
+    def test_hall_terminal(self):
+        folder = Path(__file__).parent / "hub-service-walk/farming"
+        d = json.loads((folder / "hall-terminal.json").read_text())
+        main = json.loads((folder / d["source"]).read_text())
+        for key in ("axes", "origin", "millBus"):
+            self.assertEqual(main[key], d[key])
+        self.assertEqual(d["cable"], main["glass"])
+        path = [d["millBus"], *d["via"], d["tap"], *d["path"]]
+        self.assertEqual(len(d["path"]), 8)
+        self.assertEqual(len(set(map(tuple, path))), len(path))
+        for a, b in zip(path, path[1:]):
+            self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
+        x, y, z = path[-1]
+        self.assertEqual([x, y-1, z], d["lamp"])
+        self.assertEqual(d["channels"] + d["spare"], 8)
+        self.assertEqual(d["face"], "south")
+        self.assertEqual(d["covers"] + d["facades"], [])

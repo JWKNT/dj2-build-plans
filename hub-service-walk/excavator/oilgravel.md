@@ -87,7 +87,7 @@ The energy cube dropped 956,589 FE during the run. Just before the start, other 
 
 ## Bitumen supply to Daybreak
 
-[All 130 new cable positions and facade faces](drawer-link.json) · [Automatic dust restock](../thermal/meter.md)
+[All 130 cable positions](drawer-link.json) · [Automatic dust restock](../thermal/meter.md)
 
 The split drawer is on ME. A west-facing Storage Bus on its east side uses one channel. Keep it in **Extract Only** mode. Bitumen and flint remain in the drawer until requested. The adjacent gravel drawer stays separate. During the connection test ME showed 172 bitumen before connection and 176 afterward, including the 4 in the drawer. Count that stock once.
 

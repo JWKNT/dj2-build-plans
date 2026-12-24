@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "anchor": "Wheel center, four blocks above the top layer of the deck",
   "axes": [
     "east",
@@ -961,7 +962,7 @@
       "access": "extract only"
     },
     "graphite": "chisel:tyrian@13",
-    "facades": [
+    "removed_facades": [
       [
         5,
         -3,

@@ -171,7 +171,7 @@
 <rect x="839" y="453" width="16" height="16" rx="2" fill="#455a72"/>
 <text x="864" y="467" text-anchor="start" fill="#eff6fa" font-family="Arial,sans-serif" font-size="17" font-weight="400">Solid rail</text>
 <rect x="56" y="495" width="1008" height="1" rx="0" fill="#455a72"/>
-<text x="56" y="537" text-anchor="start" fill="#eff6fa" font-family="Arial,sans-serif" font-size="24" font-weight="700">Cable covers</text>
+<text x="56" y="537" text-anchor="start" fill="#eff6fa" font-family="Arial,sans-serif" font-size="24" font-weight="700">Cable access</text>
 <text x="1056" y="535" text-anchor="end" fill="#adc2d2" font-family="Arial,sans-serif" font-size="17" font-weight="400">South 10   /   Height −1   /   Through east 57</text>
 <text x="96" y="576" text-anchor="end" fill="#adc2d2" font-family="Arial,sans-serif" font-size="15" font-weight="400">North</text>
 <rect x="103" y="557" width="54" height="27" rx="3" fill="#455a72"/>
@@ -224,5 +224,5 @@
 <rect x="857" y="625" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="915" y="625" width="54" height="27" rx="3" fill="#455a72"/>
 <rect x="973" y="625" width="54" height="27" rx="3" fill="#455a72"/>
-<text x="105" y="683" text-anchor="start" fill="#adc2d2" font-family="Arial,sans-serif" font-size="17" font-weight="400">Silver covers mark the floor lamps on the south side. All other fitted covers are graphite.</text>
+<text x="105" y="683" text-anchor="start" fill="#adc2d2" font-family="Arial,sans-serif" font-size="17" font-weight="400">Check the open cable from the south aisle beside the floor lamps.</text>
 </svg>

@@ -15,19 +15,19 @@ The CRUSHER sign is on the west face. Keep the approach beside the insulated MV 
 
 ## Automatic coal
 
-[Exact cable path and covers](coal-ports.json) · [Channel split](../hub-service-walk/excavator/magnetite.md#mill-channel-repair)
+[Cable route](coal-ports.json) · [Channel split](../hub-service-walk/excavator/magnetite.md#mill-channel-repair)
 
 The Crusher processes **all vanilla coal ore visible to ME**. The export bus feeds the north-facing hopper. The import bus takes only ordinary coal from the gold chest two blocks below. Other products stay in the chest. Keep both filters set. Disconnect the import bus before clearing its filter, as a blank import bus can take everything.
 
 Use the gold chest as the origin for this local plan. East, up and south are positive. The column sits one block east of the chest and hopper.
 
 1. Verify the mill drawer is on the south tunnel and the mining branch is separate. Confirm the hopper and crusher are empty. Record the contents of the gold chest.
-2. From below, run five glass cables under the oak floor from the drawer bus. Fit a graphite Tyrian panel beneath each. Keep clear of the redstone on the generator floor.
+2. From below, run five glass cables under the oak floor from the drawer bus. Leave each cable accessible from below. Keep clear of the redstone on the generator floor.
 3. Lift the oak tile east of the chest. Fit both west-facing buses against their respective inventories. Leave the upright cable out until both filters are verified.
 4. Set a single coal sample on the lower import bus and a single coal ore sample on the upper export bus. Leave redstone control at Ignore. Reopen each filter to check its registry name.
-5. Fit the four vertical glass cores from the floor up. Check the lower bus is active before inserting the last core. Fit the seven remaining panels and reopen both inventories from the aisle.
+5. Fit the four vertical glass cores from the floor up. Check the lower bus is active before inserting the last core. Reopen both inventories from the aisle.
 
-During the test, 56 coal ore yielded **224 coal**. ME coal rose from 150 to 374. Both pre-existing dust stacks retained their exact items and counts. The hopper and Crusher emptied, and both buses and the mill drawer had active channels after cladding.
+During the test, 56 coal ore yielded **224 coal**. ME coal rose from 150 to 374. Both pre-existing dust stacks retained their exact items and counts. The hopper and Crusher emptied, and both buses and the mill drawer had active channels.
 
 The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
 

@@ -40,7 +40,7 @@ class OreReturn(unittest.TestCase):
             self.assertEqual(gold[part]['mode'], 'HIGH_SIGNAL')
         self.assertEqual(gold['channels']['before'] + 2, gold['channels']['after'])
         self.assertLess(gold['channels']['after'], 8)
-        self.assertEqual(gold['facades'], dict(up='chisel:tyrian@15', north='chisel:tyrian@15'))
+        self.assertEqual(gold['removed_facades'], dict(up='chisel:tyrian@15', north='chisel:tyrian@15'))
         test = gold['trial']
         raw = test['ore'][0] - test['ore'][1]
         self.assertEqual(test['ingots'][1] - test['ingots'][0], raw * 2)
@@ -226,12 +226,12 @@ class OreReturn(unittest.TestCase):
         self.assertTrue(drawer['item_locked'])
         self.assertEqual(bus['filter'], [drawer['reserved_for']])
 
-    def test_covers(self):
+    def test_removed_covers(self):
         p = json.loads((DIR / 'ore-return.json').read_text())
-        covers = {tuple(q[:3]): q[3] for q in p['covers']}
+        covers = {tuple(q[:3]): q[3] for q in p['removed_covers']}
         self.assertEqual(list(covers), list(map(tuple, p['route'])))
         counts = Counter(k for row in covers.values() for k in row.values())
-        self.assertEqual(dict(counts), p['textures'])
+        self.assertEqual(dict(counts), p['removed_textures'])
         self.assertEqual(counts, {'chisel:tyrian@13': 49, 'chisel:tyrian@15': 5})
         self.assertEqual(set(covers[34, 1, -7]), {'west', 'east', 'up', 'north'})
         self.assertEqual(covers[34, -1, 4]['down'], 'chisel:tyrian@15')

@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "status": "Cinnabar drive commissioned. Use one timed batch per press and restore the manual stop after each batch.",
   "axes": [
     "east",
@@ -1894,7 +1895,7 @@
       0
     ],
     "temporarySupportsRemaining": 0,
-    "facades": 11
+    "removed_facades": 11
   },
   "enrichment": {
     "ducts": [

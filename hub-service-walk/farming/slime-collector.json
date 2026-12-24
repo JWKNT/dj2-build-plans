@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "origin": "North Farming Station at crop height",
   "axes": [
     "east",
@@ -284,7 +285,7 @@
       "industrialforegoing:pink_slime@0"
     ]
   },
-  "covers": {
+  "removed_covers": {
     "material": "chisel:marble2@7",
     "west": [
       [

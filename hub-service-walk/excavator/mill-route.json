@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "origin": "Carrier above the Works gallery, four blocks north of the original south-facing tunnel",
   "axes": [
     "east",
@@ -239,7 +240,7 @@
     0,
     5
   ],
-  "cover": "chisel:tyrian@13",
+  "removed_cover": "chisel:tyrian@13",
   "under": [
     [
       -5,

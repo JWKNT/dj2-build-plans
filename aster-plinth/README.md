@@ -7,7 +7,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 This five-by-five plinth supports the 44-block main frame in [Aster Hall](../me-hub/). The lower south edge has five live controllers. The other 39 positions remain available for expansion. Keep the subnet separate.
-See [access and connections](ports.json) for the six occupied cable positions and eight open spaces at the top of the well. The structure file contains finishes only. Preserve the live equipment. The three south panels are Tyrian facades on the transport line. The east panels hide the [drive branch](../aster-drive-bank/).
+See [access and connections](ports.json) for the six occupied cable positions and eight open spaces at the top of the well. The structure file contains finishes only. Preserve the live equipment. Leave the south transport line and the east [drive branch](../aster-drive-bank/) accessible from the well.
 For future connections from below, remove individual trim blocks under the relevant controller. Start at the magenta key for access from the north. Keep the four approaches clear.
 
 ![Paired stars on the outward faces](stars.svg)
@@ -20,7 +20,7 @@ On each outward side, cut 56 cyan concrete bits from the cap and 56 glowstone bi
 
 1. **inlay** (9) The central lamp lights the open well. The east cyan tile fits under the drive feed.
 2. **foot** (14) Start with the four lamps. Pair silver panels across each side. Keep both floor feeds intact.
-3. **rim** (13) Set cyan caps above the lamps. The magenta key faces north. The other three midpoints are graphite, including cable facades.
+3. **rim** (13) Set cyan caps above the lamps. The magenta key faces north. Use graphite on solid midpoints only. Keep the cable faces open.
 
 ## Target palette
 

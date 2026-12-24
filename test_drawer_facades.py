@@ -1,4 +1,4 @@
-"""Check the ME service covers against the actual cable path and service faces."""
+"""Check the removal records against the actual cable path and service faces."""
 from pathlib import Path
 import json
 import unittest
@@ -12,7 +12,7 @@ DIRECTIONS = {
 
 
 class DrawerFacades(unittest.TestCase):
-    def test_covered_faces(self):
+    def test_open_faces(self):
         plan = json.loads((ROOT / "drawer-facades.json").read_text())
         link = json.loads((ROOT / "drawer-link.json").read_text())
         for field in ("anchor", "axes"):
@@ -39,5 +39,6 @@ class DrawerFacades(unittest.TestCase):
             self.assertEqual(len(set(row["fitted"])), len(row["fitted"]))
             self.assertLessEqual(set(row["fitted"]), set(exposed))
         self.assertEqual(plan["panels"], 56)
+        self.assertEqual(plan["fitted"], 0)
         for count, field in [("panels", "faces"), ("fitted", "fitted")]:
             self.assertEqual(plan[count], sum(len(r[field]) for r in plan["runs"]))

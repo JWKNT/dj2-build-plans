@@ -14,7 +14,7 @@ Use the Magnetite chunk one west and two south of Oilgravel. From its northwest 
 
 The motor passed its original test here. Keep the manual stop engaged between batches. Wait for a settled charge signal of 12 or above and check that the drawer has space. Verify all 39 drive parts and 29 wheel parts before returning to service. The dry run reset after 43.35 seconds. The lower torch went dark with a signal of 15. The final span uses the motor connector and insulated wire recovered from the iron bay.
 
-The north-facing spruce drawer retains both ore types. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Eleven graphite facades cover the riser. Leave the top east face clear beside the cutoff torch.
+The north-facing spruce drawer retains both ore types. Iron is above gold in the left column. All four slots are locked, with a capacity of 1,024 per slot and no void upgrade. The upward bus reads Extract Only. The full cable path is in place. Inspect the bare riser from the aisle. Leave the top east face clear beside the cutoff torch.
 
 During commissioning the main terminal saw both samples. Iron ore rose from 15 to 16 and gold ore from 3 to 4. Bitumen, hemp and birch remained available.
 
@@ -28,7 +28,7 @@ During diesel restart, the receiver signal dropped from 15 to 0 and returned to 
 
 Use the [cable plan](works-split.json) for exact offsets from the carrier above the gallery. Both ME tunnels share the same input. The south outlet feeds the local drawer and the mill. The west outlet feeds the mines and farms and uses all eight channels. Connect mill equipment on the south branch.
 
-Keep the one-block gap between outputs clear. The eleven new glass cables have graphite covers underneath and the seven across the gallery also have north covers. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Check for a live connection before removing a cover. The mill branch connects through the existing panel.
+Keep the one-block gap between outputs clear. Keep all eleven glass cables exposed underneath and reach the seven gallery cables from the north. To replicate the split, pair the west tunnel and install the first ten cables. Then recover the old cable at the gap and use it as the eleventh section at the south end of the new run. Verify the bus is live. The mill branch connects through the existing panel.
 
 ## Operator landing
 
@@ -71,4 +71,6 @@ The [mill branch](mill-route.json) uses the same origin as the Works split. A ni
 1. Start under the west end of the south outlet’s cable. Keep the original gap open. Lay the 39 Fluix glass cables in order. Check continuity at each turn.
 2. Find the old riser directly below the mill corner. Recover the single glass cable at `separate`, one block below that corner. Leave this gap open too.
 3. Use the recovered cable at `close` to connect to the mill. Check the upward storage bus for an active channel. Check the terminal for Destabilized Redstone Ore, iron ore, bitumen and coal ore.
-4. Fit graphite Tyrian covers on the underside and the two south faces listed in the plan. The raised turn clears the central walkway.
+4. Keep the underside and both south faces open for service. The raised turn clears the central walkway.
+
+The [farm hall terminal](../farming/#hall-crafting-terminal) uses the sixth channel on the south branch. Leave the two remaining channels available for future local equipment.

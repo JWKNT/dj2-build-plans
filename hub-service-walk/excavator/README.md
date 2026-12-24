@@ -75,7 +75,7 @@ At height **−3**, build three blocks wide from **3 to 5 east**. Lay Black Gran
 
 The cable starts at the existing junction **5, −5, −16**. Run 16 Fluix glass cables south under the deck and four up to **5, −1, 0**. The storage bus on the top face of the last cable reads the underside of the drawer. Use **Extract Only**. Keep the east face clear for hand access.
 
-The graphite pedestal conceals the vertical run. Fit ten Tyrian facades to the exposed faces listed in [the parts file](parts.json). Leave the west and south faces of the top cable clear for the excavator and the cutoff torch.
+Follow the vertical run beside the graphite pedestal in [the parts file](parts.json). Leave the west and south faces of the top cable clear for the excavator and the cutoff torch.
 
 The locked drawer has a storage upgrade and no void upgrade. Leave the spare slot empty. On connection, ME stock increased by 25 nickel ore, 37 iron ore and 9 tin ore. Check available drawer capacity before each batch.
 
@@ -126,11 +126,11 @@ The manual stop held through a full timer cycle. The first powered batch produce
 
 ### Coal storage connection
 
-[Six cables and ten facade faces](fleet.json) · [Shared drawer line](drawer-link.json)
+[Six cable positions](fleet.json) · [Shared drawer line](drawer-link.json)
 
-Measure from the coal wheel center. The existing cable passes two west, five down and five north of center. Run two Fluix glass cables east below the deck. Turn up and place four more cables to the underside of the drawer. Fit an upward ME Storage Bus and set it to **Extract Only**. Reopen the panel before adding facades.
+Measure from the coal wheel center. The existing cable passes two west, five down and five north of center. Run two Fluix glass cables east below the deck. Turn up and place four more cables to the underside of the drawer. Fit an upward ME Storage Bus and set it to **Extract Only**. Reopen the panel and confirm the setting.
 
-Put a Neon light flush with the deck over the first new cable. Cover all four sides of the two lower exposed cables with graphite Tyrian. Cover only the north and west faces at the bus. The cutoff torch and excavator occupy the other two sides. The north face of the drawer remains clear.
+Put a Neon light flush with the deck over the first new cable. Leave both lower cables and the north and west faces of the bus accessible. The cutoff torch and excavator occupy the other two sides. The north face of the drawer remains clear.
 
 The locked drawer held 55 coal ore, 14 diamond ore and 1 emerald ore after four batches. The new bus was powered and active. The drawer stock counts toward the ME totals.
 
@@ -230,7 +230,7 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 [Standby generator study and fuel budget](peak-diesel.md)
 
-[ME route beside the lift](oilgravel.md#bitumen-supply-to-daybreak) · [Cable and facade positions](drawer-link.json)
+[ME route beside the lift](oilgravel.md#bitumen-supply-to-daybreak) · [Cable positions](drawer-link.json)
 
 The deck and Works are connected. Both glass stops measured light level 13 inside. The drawer cable occupies the southeast diagonal one block east and one south of the pad.
 

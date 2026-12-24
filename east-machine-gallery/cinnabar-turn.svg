@@ -40,7 +40,7 @@
 <rect x="193" y="369" width="94" height="26" rx="2" fill="#196b9c"/>
 <text x="240" y="386" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">BLUE</text>
 <rect x="193" y="398" width="94" height="26" rx="2" fill="#3d5262"/>
-<text x="240" y="415" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">COVER</text>
+<text x="240" y="415" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">OPEN</text>
 <rect x="193" y="427" width="94" height="26" rx="2" fill="#142e3d"/>
 <rect x="193" y="456" width="94" height="26" rx="2" fill="#142e3d"/>
 <rect x="199" y="465" width="82" height="8" rx="2" fill="#b489d4"/>
@@ -127,11 +127,11 @@
 <rect x="934" y="340" width="94" height="26" rx="2" fill="#142e3d"/>
 <rect x="934" y="369" width="94" height="26" rx="2" fill="#c8dbe6"/>
 <rect x="934" y="398" width="94" height="26" rx="2" fill="#3d5262"/>
-<text x="981" y="415" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">COVER</text>
+<text x="981" y="415" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">OPEN</text>
 <rect x="934" y="427" width="94" height="26" rx="2" fill="#142e3d"/>
 <rect x="934" y="456" width="94" height="26" rx="2" fill="#142e3d"/>
 <rect x="940" y="465" width="82" height="8" rx="2" fill="#b489d4"/>
-<text x="48" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Rest the stair support on the graphite cover.</text>
+<text x="48" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Keep the cable clear of the stair support.</text>
 <text x="595" y="514" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="600">Extend the silver beam one block beneath the landing.</text>
 <path d="M40 536L1070 536" fill="none" stroke="#385662" stroke-width="2"/>
 <rect x="40" y="556" width="30" height="21" rx="2" fill="#c8dbe6"/>
@@ -143,7 +143,7 @@
 <rect x="450" y="556" width="30" height="21" rx="2" fill="#668091"/>
 <text x="490" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Granite stair</text>
 <rect x="665" y="556" width="30" height="21" rx="2" fill="#3d5262"/>
-<text x="705" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Existing cover</text>
+<text x="705" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">Cable access</text>
 <rect x="891" y="556" width="30" height="21" rx="2" fill="#b489d4"/>
 <text x="931" y="573" text-anchor="start" fill="#f0fbff" font-size="16" font-weight="400">ME cable</text>
 </g></svg>

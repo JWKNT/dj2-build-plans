@@ -368,7 +368,7 @@ Align the 36 new blocks at (77, −116, 5). We walked both ways and measured 13,
 
 [Installed overlay](cinnabar-turn.json) · [Java structure](cinnabar-turn.nbt)
 
-The last stair beside the window leads to a gold floor lamp. Turn north onto the blue tile and look up to see the original cinnabar. The two short supports underneath the landing rest on the graphite cover over the ME cable. Keep the cover intact.
+The last stair beside the window leads to a gold floor lamp. Turn north onto the blue tile and look up to see the original cinnabar. Keep the landing supports independent of the bare ME cable.
 
 Align the 26 new blocks at (77, −113, 10). We walked the landing in both directions and measured 13, 14, 13 block light from the stair to the blue tile.
 

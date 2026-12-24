@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "schema": 1,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
@@ -7,7 +8,7 @@
     "south"
   ],
   "front": "north",
-  "status": "Eight graphite covers in place. Two terminals face north. Leave both chest lids clear.",
+  "status": "Leave all eight cable faces accessible. Two terminals face north. Leave both chest lids clear.",
   "palette": {
     "E": "chisel:tyrian@13",
     "S": "chisel:tyrian@15",
@@ -147,7 +148,7 @@
     "south": 7,
     "clearance": "Keep south 7 and 8 open for circulation. South 6 has a chest and a workbench."
   },
-  "installed_facades": [
+  "removed_facades": [
     {
       "cell": [
         5,

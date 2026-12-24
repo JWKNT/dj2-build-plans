@@ -13,12 +13,12 @@ The station buffers showed a combined idle reduction of 140 FE/t. At 20 ticks pe
 
 ## Service access
 
-Lift the upper black granite facade to reach the settings. Refit it after testing. Each station has two glass cables, one energy acceptor and six facades. Keep the glass cables separate from the main ME network. Both local networks use two channels each.
+Reach the settings from above. Each station has two bare glass cables and one energy acceptor. Keep the glass cables separate from the main ME network. Both local networks use two channels each.
 
 1. Aim an unfiltered, extract-only storage bus at the drawer. Check the cable on the other side of the joint for the level emitter.
 2. Set the emitter to the crop in the table and select **emit at or above**. It must point directly into the station. Set the station to **active without signal**.
 3. Check the paused state at the threshold. Withdraw stock from the drawer, watch the emitter go dark and confirm the station starts. Recheck the pause after the drawer refills.
-4. For chorus, inspect the short power branch below the plot. The composter shares the feed. Check it still receives power before closing the panels.
+4. For chorus, inspect the short power branch below the plot. The composter shares the feed. Check it still receives power after servicing the branch.
 
 ## Commissioning
 

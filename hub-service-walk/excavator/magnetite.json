@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "status": "Dedicated Magnetite wheel commissioned. Leave the independent Cinnabar drive stopped during iron and gold production.",
   "axes": [
     "east",
@@ -1387,7 +1388,7 @@
         -5
       ]
     ],
-    "facades": [
+    "removed_facades": [
       {
         "at": [
           0,

@@ -10,7 +10,7 @@
 
 For example, with the cube near 90 million FE the first dust read 12, the monitor 11 and the relay 15. The operator held the wheel at rest. If two players report different values, compare their positions before estimating how much power the wheel used.
 
-The upward storage bus is active in Extract Only mode. Eleven graphite facades cover the riser. Leave the upper east face clear at the cutoff torch. The cable through the deck replaced the temporary plug from the first lighting survey.
+The upward storage bus is active in Extract Only mode. Inspect the bare riser from the aisle. Leave the upper east face clear at the cutoff torch. The cable through the deck replaced the temporary plug from the first lighting survey.
 
 | Birch drawer | Left | Right |
 | --- | --- | --- |

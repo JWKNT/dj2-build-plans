@@ -1,0 +1,89 @@
+{
+  "origin": "Carrier above the Works gallery, four blocks north of the original south-facing tunnel",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "source": "../excavator/mill-route.json",
+  "millBus": [
+    -26,
+    -1,
+    26
+  ],
+  "via": [
+    [
+      -26,
+      -1,
+      27
+    ]
+  ],
+  "tap": [
+    -27,
+    -1,
+    27
+  ],
+  "cable": "appliedenergistics2:part@16",
+  "path": [
+    [
+      -27,
+      -1,
+      28
+    ],
+    [
+      -27,
+      -1,
+      29
+    ],
+    [
+      -27,
+      -1,
+      30
+    ],
+    [
+      -27,
+      -2,
+      30
+    ],
+    [
+      -27,
+      -3,
+      30
+    ],
+    [
+      -27,
+      -3,
+      31
+    ],
+    [
+      -27,
+      -4,
+      31
+    ],
+    [
+      -27,
+      -4,
+      32
+    ]
+  ],
+  "part": "appliedenergistics2:part@360",
+  "face": "south",
+  "lamp": [
+    -27,
+    -5,
+    32
+  ],
+  "channels": 6,
+  "spare": 2,
+  "covers": [],
+  "facades": [],
+  "checked": [
+    "search",
+    "take",
+    "deposit",
+    "craft",
+    "clear grid",
+    "sand bus",
+    "board bus"
+  ]
+}

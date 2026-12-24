@@ -56,7 +56,7 @@ class EastCounter(unittest.TestCase):
         for v in plan['palette'].values():
             self.assertIn(v.split('@')[0].encode(),raw)
 
-    def test_transport_covers(self):
+    def test_transport_access(self):
         kiosk = load('east-counter')
         v = kiosk['verified']
         self.assertTrue(v['paired_output'])
@@ -67,9 +67,9 @@ class EastCounter(unittest.TestCase):
         self.assertEqual(split['before_split'],split['original_terminal_feed']+split['east_counter_feed'])
         self.assertEqual(split['east_counter_feed'],1)
         self.assertEqual(v['finish'],kiosk['palette']['E'])
-        self.assertEqual([p['at'] for p in v['panels']], v['transport'])
-        self.assertEqual(sum(len(p['faces']) for p in v['panels']),29)
-        for p in v['panels']:
+        self.assertEqual([p['at'] for p in v['removed_panels']], v['transport'])
+        self.assertEqual(sum(len(p['faces']) for p in v['removed_panels']),29)
+        for p in v['removed_panels']:
             x, y, z = p['at']
             expected = {'down'}
             if x == 6:
@@ -92,8 +92,8 @@ class EastCounter(unittest.TestCase):
             self.assertIn(f'E{x}', labels)
             self.assertIn(f'S{z}', labels)
         self.assertIn(f'{len(wire)} glass cables',labels)
-        count = sum(len(p['faces']) for p in plan['verified']['panels'])
-        self.assertIn(f'{count} graphite covers',labels)
+        count = sum(len(p['faces']) for p in plan['verified']['removed_panels'])
+        self.assertIn(f'{count} open faces',labels)
         self.assertIn('West-facing screen',labels)
         self.assertIn('Upward P2P output',labels)
         self.assertIn('east-counter.svg',(home/'README.md').read_text())
@@ -108,7 +108,7 @@ class EastCounter(unittest.TestCase):
         self.assertTrue(all((x,y,z) in space for x in (13,14,15)
                             for y in (1,2) for z in range(-2,3)))
         self.assertGreaterEqual(min(l for (x,y,z),l in space.items() if y==1),8)
-        self.assertEqual(v['cover_faces_at_screen'],['north','south','west'])
+        self.assertEqual(v['removed_cover_faces_at_screen'],['north','south','west'])
 
     def test_installed_screen(self):
         d = load('east-counter')
@@ -120,4 +120,4 @@ class EastCounter(unittest.TestCase):
         self.assertLess(dist(screen['access'], screen['at']), 4)
         self.assertTrue(screen['powered'] and screen['storage_search'])
         self.assertEqual(screen['channels'], 1)
-        self.assertIn(screen['face'], d['verified']['cover_faces_at_screen'])
+        self.assertIn(screen['face'], d['verified']['removed_cover_faces_at_screen'])

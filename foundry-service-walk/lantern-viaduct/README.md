@@ -33,7 +33,7 @@ All **300 blocks** match the plan. Both lanes were walked from east 72 to the fi
 
 The [field survey](progress.json) records 104 walking positions, including the two existing sills and the two tower treads. Measured block light ranges from 9 to 14. The [west span](west-span.svg) and [east span](east-span.svg) show readings by lane. See the [lighting plan](lighting.svg) for the eight Aqua Lamps.
 
-The Fluix line follows the ceiling beam and turns down along the tower pier. At east 76, south 11, the north facade at height −6 currently guards the landing. Fit an independent guard before removing that facade. Check both walking lanes and verify the vault connection after any change to the riser.
+The Fluix line follows the ceiling beam and turns down along the tower pier. The landing uses a separate glass guard at east 76 and 77, south 12, from height −7 through −5. Keep the riser at south 11 accessible. Check both walking lanes and verify the vault connection after any change to the riser.
 
 ## Construction order
 

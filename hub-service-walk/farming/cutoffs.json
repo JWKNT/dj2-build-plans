@@ -1,4 +1,5 @@
 {
+  "wiring": {"covers": [], "facades": [], "note": "Use bare connections. Fields beginning with removed_ describe the old fittings for removal only."},
   "origin": "North Farming Station at crop height",
   "axes": [
     "east",
@@ -12,8 +13,9 @@
   "emit": "at or above",
   "bus": "extract only",
   "filter": [],
-  "facadesPerNetwork": 6,
-  "finish": "black granite",
+  "removed_facadesPerNetwork": 6,
+  "facadesPerNetwork": 0,
+  "removed_finish": "black granite",
   "serviceAccess": "top",
   "networks": [
     {

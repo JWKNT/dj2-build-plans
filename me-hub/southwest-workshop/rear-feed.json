@@ -50,7 +50,7 @@
         "material": "appliedenergistics2:material@5",
         "filter": false
       },
-      "south": "graphite facade if available",
+      "south": "open",
       "status": "Tested separately"
     },
     {
@@ -67,7 +67,7 @@
         "material": "minecraft:gold_ingot@0",
         "filter": false
       },
-      "south": "graphite facade if available",
+      "south": "open",
       "status": "Tested separately"
     },
     {
@@ -84,7 +84,7 @@
         "material": "appliedenergistics2:material@10",
         "filter": false
       },
-      "south": "graphite facade if available",
+      "south": "open",
       "status": "Tested separately"
     },
     {
@@ -101,7 +101,7 @@
         "material": "minecraft:diamond@0",
         "filter": false
       },
-      "south": "graphite facade if available",
+      "south": "open",
       "status": "Tested separately"
     }
   ],

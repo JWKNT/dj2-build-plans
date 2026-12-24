@@ -142,7 +142,7 @@
 <text x="794" y="181" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#ecf2f5">Silver cap</text>
 <text x="794" y="224" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#ecf2f5">Lamp and cyan back</text>
 <text x="794" y="267" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#bc9dff">West-facing screen</text>
-<text x="794" y="310" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#ecf2f5">Graphite cover</text>
+<text x="794" y="310" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#ecf2f5">Cable access</text>
 <text x="794" y="353" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#44d7d0">Three glass cables</text>
 <text x="794" y="395" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#ffcc72">Upward P2P output</text>
 <rect x="30" y="470" width="996" height="219" rx="14" fill="#122636" stroke="none"/>
@@ -186,7 +186,7 @@
 <text x="77" y="636" font-family="Menlo,monospace" font-weight="400" font-size="13" text-anchor="end" fill="#9ab6c7">S5</text>
 <text x="146" y="636" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="start" fill="#ecf2f5">Branch from the existing smart cable</text>
 <text x="727" y="557" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="17" text-anchor="start" fill="#bc9dff">10 glass cables</text>
-<text x="727" y="585" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="17" text-anchor="start" fill="#ecf2f5">29 graphite covers</text>
+<text x="727" y="585" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="17" text-anchor="start" fill="#ecf2f5">29 open faces</text>
 <text x="727" y="613" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="17" text-anchor="start" fill="#ffcc72">1 transport channel</text>
 <text x="52" y="670" font-family="Helvetica,Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start" fill="#9ab6c7">Keep the existing junction free. Pair the output before fitting the three cables above it.</text>
 </svg>

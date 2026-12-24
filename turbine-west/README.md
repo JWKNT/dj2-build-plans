@@ -11,7 +11,7 @@ Use the [west outlook](../west-outlook/) anchor. The row follows the existing fo
 ## Construction order
 
 1. **lintel** (10) Fit a bronze head under the oak above each stone base. Fill the intervals with pairs of blue Tyrian blocks.
-2. **columns** (12) Hang silver piers from the bronze heads. Reach around the generator from the north corner to fit the last silver block. Leave all covers in place.
+2. **columns** (12) Hang silver piers from the bronze heads. Reach around the generator from the north corner to fit the last silver block. Leave the wiring accessible from the north.
 3. **glass** (6) Suspend a pair of steel-framed panes below each blue span. Keep the view below them open.
 
 ## Target palette

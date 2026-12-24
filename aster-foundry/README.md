@@ -155,7 +155,7 @@ The mill leaves dust. Allow time for the separate smelting step.
 
 The north bank draws ordinary gold ore from ME when the total reaches **18**. Aim to keep about 16 raw ore. Two left ME in the controlled test. The separate Erebus ore stays in storage. Players can still load the mixed ore crate at E31.
 
-Stand in the rear aisle facing south. Remove the silver Tyrian covers on top and on the north face to service E33. Keep the existing east cable at E34 and its return bus. The branch uses seven of eight channels.
+Stand in the rear aisle facing south. Service E33 from above or from the north. Keep the existing east cable at E34 and its return bus. The branch uses seven of eight channels.
 
 | East | Height | North | Fitting |
 | --- | --- | --- | --- |
@@ -190,7 +190,7 @@ E32 enriches the accepted ores and E33 smelts the dust. The return crate at E34 
 1. Keep the existing line south to the vault intact. Branch east at `(28, -1, 4)` and continue to east 34 under the road.
 2. Turn north to `(34, -1, -7)`. Cross **below** the live power line at north 6. Leave all seven Basic Universal Cables in place.
 3. Replace the single graphite floor tile behind OUT with a Fluix core. Mount an import bus against the crate’s north face. Its port faces south. Fit the final core in the same space as the bus.
-4. Fit the sides before the underside. Use 49 graphite and five silver Tyrian facades. One silver face marks the turn below the road. The other four enclose the bus behind the crate.
+4. Trace the bare cable under the road and check the return bus behind the crate. Keep both accessible from the service walk.
 
 The schedule lists all 19 new cores and 54 covers separately from the shell. The import bus used one channel during the transfer test. The crate emptied and the terminal count rose by one iron ingot. Both rear lanes stayed open. The service walk measured 12–14 block light across 18 positions.
 

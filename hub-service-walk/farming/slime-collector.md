@@ -34,7 +34,7 @@ Floor    Rail    Hot     Glass   Lid
 4. The east lever stops the outlet when powered. The chamber can still contain an active source or a slime after stopping. Check through the glass before opening any part of the shell.
 5. A basic servo on the bottom face of the first Fluiduct draws from the pink drum. Leave the east meat drum on its own line. The feed climbs above the court, crosses the aisle and enters from the top.
 
-Fit nine white Chisel Marble covers to the Fluiducts. One faces west on the riser at height 4. Each of the four pipes at east 14, height 5, south 32 through 35 has two covers, one facing west and one facing down.
+Leave the west face of the riser at height 4 open. Reach the four pipes at east 14, height 5, south 32 through 35 from the west or below.
 
 The first 39 calves in a timed run yielded 3,120 mB of pink slime. Each source uses 1,000 mB. A single slime can drop zero, one or two balls without Looting. Check several cycles before diagnosing an empty hopper.
 

@@ -20,7 +20,7 @@
 <rect x="96" y="282" width="62" height="26" rx="2" fill="#c8dbe6"/>
 <text x="84" y="329" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−112</text>
 <rect x="96" y="311" width="62" height="26" rx="2" fill="#435162"/>
-<text x="127" y="328" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">COVER</text>
+<text x="127" y="328" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">OPEN</text>
 <text x="84" y="358" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−113</text>
 <rect x="96" y="340" width="62" height="26" rx="2" fill="#142e3d"/>
 <text x="84" y="387" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−114</text>
@@ -122,7 +122,7 @@
 <rect x="643" y="340" width="62" height="26" rx="2" fill="#c8dbe6"/>
 <text x="631" y="387" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−114</text>
 <rect x="643" y="369" width="62" height="26" rx="2" fill="#435162"/>
-<text x="674" y="386" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">COVER</text>
+<text x="674" y="386" text-anchor="middle" fill="#f0fbff" font-size="12" font-weight="700">OPEN</text>
 <text x="631" y="416" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−115</text>
 <rect x="643" y="398" width="62" height="26" rx="2" fill="#142e3d"/>
 <text x="631" y="445" text-anchor="end" fill="#acc4d3" font-size="14" font-weight="600">−116</text>

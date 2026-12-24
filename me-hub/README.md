@@ -13,9 +13,9 @@ Anchor at the center floor tile under the future main controller. North is up. C
 The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.
 [Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. The working hatch replaces the last temporary cover. All 1,870 structural positions have been checked during construction. Keep the permanent gallery doorway and three installed network ports as shown below. The [stepped roof](../hub-vault/) uses the same center and five materials. Check the floor in person before walking or replacing temporary blocks.
 
-## Drawer cable covers
+## Drawer cable access
 
-[Facade positions and progress](drawer-facades.json) · 56 of 56 graphite Tyrian panels fitted to the [drawer branch](drawer-link.json). Each position names the faces of an existing cable. Leave the smart junction, P2P tunnel and storage bus accessible. The last two south faces meet the existing frame. For repairs, fit side covers before the underside. The final inspection confirmed that all 21 cable positions retained the same connections, devices and channel counts.
+Follow the [drawer branch](drawer-link.json) and leave all 21 cable positions accessible, including the smart junction, P2P tunnel and storage bus. The [removal survey](drawer-facades.json) lists the 56 previous attachment points. Inspect them from below after servicing the line.
 
 ## Roof
 
@@ -93,7 +93,7 @@ Commission in stages. Start with the south entrance, spine and core, then open b
 
 The [east counter](east-counter.json) is live beside the foundry gate. Stand at east 13, south 4 and face east. From that tile you can open the crafting table on the left, search shared storage in the center and open the project chest on the right. All three worked after the last graphite cover went on.
 
-Ten glass cables run under the floor to an upward P2P output. It uses one channel and feeds a three-block riser behind the screen. The 29 graphite covers along the lower service walk leave the existing power connection clear. The final inspection checked 12 blocks and 50 clear spaces, including the approach to the gate. Light at foot level ranged from 11 to 14.
+Ten glass cables run under the floor to an upward P2P output. It uses one channel and feeds a three-block riser behind the screen. Reach the exposed cable and its power connection from the lower service walk. The final inspection checked 12 blocks and 50 clear spaces, including the approach to the gate. Light at foot level ranged from 11 to 14.
 
 Use the [structure](east-counter.nbt) for the shell only. Its lowest corner is east 15, up 1, south 3. Use the JSON for the cable route and the single floor change. Leave the space above the chest clear and keep the five-wide east gate open.
 
@@ -140,7 +140,7 @@ Each symbol stands one bit proud of the wall. The [four exact grids](intake.json
 | (12, 1, 5) | Gallery build stock |
 | (5, 1, −6) and (5, 2, −6) | [Two west-facing drives](../aster-drive-bank/), five cells below and ten above |
 
-The [six-wide fascia](console.json) has fourteen trim blocks and eight graphite facades. Face south from south 3 for access to the terminals. The eye-level `ME >` sign points right to the two panels. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
+The [six-wide fascia](console.json) has fourteen trim blocks with bare cables behind them. Face south from south 3 for access to the terminals. The eye-level `ME >` sign points right to the two panels. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
 
 The [rear workbench](workbench.json) puts two crafting tables at east 6 and 7, south 6. Approach from the south. The two openings on the right when facing north give access to the iron chests. Both lids open under the cyan and magenta lintel.
 
@@ -214,7 +214,7 @@ Silver Tyrian provides the light field, graphite frames it, cyan traces the aisl
 
 Use the [ordered cable positions](cable-paths.json) as a placement guide. Each triple is east, up and south relative to the center floor tile. The drawing shows two vertically separated layers from above. Diagram colors identify networks. Keep the five existing finishes on exposed faces.
 
-1. **First controller.** Place it at (0, 3, 2). The starter link takes 14 cable positions including the two floor ports. Run down through (0, 0, 2), south at level −1 to (0, −1, 5), east to (6, −1, 5), then up through (6, 0, 5) to the drive. Keep the drive connected to the terminal above. Leave the adjacent power column at east 7 clear. Fit matching graphite covers over the exposed ports when available. Keep the floor intact until each replacement is in hand.
+1. **First controller.** Place it at (0, 3, 2). The starter link takes 14 cable positions including the two floor ports. Run down through (0, 0, 2), south at level −1 to (0, −1, 5), east to (6, −1, 5), then up through (6, 0, 5) to the drive. Keep the drive connected to the terminal above. Leave the adjacent power column at east 7 clear. Route the ports beside the walking lane. Support the floor with full blocks.
 2. **Expansion.** Keep the starter run when the drive moves. Extend its riser through the vacated drive position to retain the terminal feed. The northeast branch can serve the new drive bank. The western branches end below the floor. Add a suitable interface before connecting a workstation. The four paths together reserve 53 positions, including the first 14.
 3. **P2P transport.** The second layer has 68 cable positions, with each arm ending at the edge of the hall. Its only planned controller contact is the top east corner of the lower ring at (1, −3, −4). The central column remains open. The two sets of routes share no faces. Test each tunnel pair separately and keep the transport network electrically isolated from the direct branches.
 

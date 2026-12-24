@@ -71,8 +71,8 @@ class Fleet(unittest.TestCase):
         port = route['port']
         self.assertEqual(port['at'], cable[-1])
         self.assertEqual((port['mode'], port['face'], port['active']), ('READ','up',True))
-        self.assertEqual(sum(len(v['faces']) for v in route['facades']), 10)
-        self.assertEqual(route['facades'][-1]['faces'], ['north','west'])
+        self.assertEqual(sum(len(v['faces']) for v in route['removed_facades']), 10)
+        self.assertEqual(route['removed_facades'][-1]['faces'], ['north','west'])
         self.assertEqual(sum(route['drawerAfterFourRuns']), 70)
         self.assertEqual(doc['coalTest']['after'], [13,0,1,0])
         self.assertTrue(doc['coalTest']['manualStop'])
