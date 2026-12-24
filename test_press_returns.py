@@ -1,4 +1,4 @@
-"""The four presses must deliver to the chest below the corresponding input."""
+"""Verify the shared gear and plate return, local wire pickup and isolated ME crossing."""
 import json
 from pathlib import Path
 import unittest
@@ -25,25 +25,56 @@ class PressReturns(unittest.TestCase):
             else:
                 self.assertEqual(ports[50, 2, z], 'minecraft:hopper@0')
             self.assertEqual(ports[50, 1, z], ports[54, 2, z])
-            self.assertEqual(row['output'], 'west')
+            self.assertEqual(row['output'], 'west' if number == 3 else 'ME')
             route = row['return_route']
             self.assertEqual(route['item'], 'enderio:block_conduit_bundle@0')
             if number in (1, 2):
-                self.assertEqual(route['channel'], ('brown', 'green')[number - 1])
+                self.assertEqual(route['channel'], 'green')
                 self.assertEqual(route['pickup_mode'], 'insert only')
                 self.assertEqual(route['extraction'], 'Always Active')
             if number == 1:
-                self.assertEqual(route['via'][1:-1], rows[1]['return_route']['via'])
+                self.assertEqual(route['via'][1:], rows[1]['return_route']['via'])
                 self.assertEqual(route['floor']['item'], 'chisel:tyrian@13')
                 self.assertEqual(route['floor']['positions'], [[x, 0, z] for x in range(51, 55)])
             path = [route['start'], *route['via'], route['pickup']]
-            self.assertEqual((path[0], path[-1]), ([54, 2, z], [50, 1, z]))
-            self.assertEqual(len(path), 10 if number == 1 else 8)
+            self.assertEqual((path[0], path[-1]), ([54, 2, z], [50, 1, 7 if number == 1 else z]))
+            self.assertEqual(len(path), 9 if number == 1 else 8)
             for start, end in zip(path, path[1:]):
                 self.assertEqual(sum(abs(a - b) for a, b in zip(start, end)), 1)
                 self.assertIn(start[2], (6, 7) if number == 1 else (z,))
             west, east = row['signs']
             self.assertEqual(west['position'], [49, 1, z])
             self.assertEqual(east['position'], [55, 2, z])
-            self.assertEqual(west['lines'][2], 'Plates in top' if number == 3 else 'Ingots in top')
-            self.assertEqual(east['lines'][-1], 'Collect west')
+            self.assertEqual(west['lines'][2], ['Ingots in top', '4 per gear', 'Plates in top', 'Ingots in top'][number-1])
+            self.assertEqual(east['lines'][-1], ['To ME via 02', 'To ME via 02', 'Collect west', 'To ME via 04'][number-1])
+            self.assertEqual(west['lines'][-1], 'Wire out here' if number == 3 else 'Collect in ME')
+
+    def test_press_storage(self):
+        bank = Path(__file__).parent / 'heavy-machinery'
+        drawing = json.loads((bank / 'equipment.json').read_text())
+        net = json.loads((bank / drawing['network']).read_text())
+        spine = [net['source']['position']] + net['feeder']
+        for extension in (net['terminalPost'], net['rodBranch']):
+            path = spine + extension
+            for a, b in zip(path, path[1:]):
+                self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
+        path = spine + net['terminalPost'] + net['rodBranch']
+        self.assertEqual(len(set(map(tuple, path))), 30)
+        self.assertEqual(net['covers'] + net['facades'], [])
+        anchor = net['isolation']
+        self.assertEqual(anchor['position'], [50, -1, 10])
+        self.assertEqual(anchor['face'], 'down')
+        self.assertNotIn(anchor['position'], path)
+        self.assertEqual(anchor['underpass'], [50, -2, 10])
+        self.assertIn(anchor['underpass'], net['rodBranch'])
+        returns = {}
+        for bus in net['devices']:
+            self.assertIn(bus['position'], path)
+            if bus['device'] == 'ME Import Bus':
+                x, y, z = bus['position']
+                self.assertEqual(bus['face'], 'north')
+                self.assertEqual(bus['chest'], [x, y, z - 1])
+                returns.update({i: bus['chest'] for i in bus['lines']})
+        self.assertEqual(set(returns), {1, 2, 4})
+        for i, row in enumerate(drawing['lines'], 1):
+            self.assertEqual(row['return_route']['pickup'], returns.get(i, net['localPickup']))

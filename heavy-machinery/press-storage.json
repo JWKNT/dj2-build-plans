@@ -1,0 +1,237 @@
+{
+  "anchor": "Main controller floor center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "cable": "appliedenergistics2:part@16",
+  "source": {
+    "position": [
+      34,
+      -1,
+      8
+    ],
+    "face": "east",
+    "device": "ME P2P output"
+  },
+  "feeder": [
+    [
+      35,
+      -1,
+      8
+    ],
+    [
+      36,
+      -1,
+      8
+    ],
+    [
+      37,
+      -1,
+      8
+    ],
+    [
+      38,
+      -1,
+      8
+    ],
+    [
+      39,
+      -1,
+      8
+    ],
+    [
+      40,
+      -1,
+      8
+    ],
+    [
+      41,
+      -1,
+      8
+    ],
+    [
+      42,
+      -1,
+      8
+    ],
+    [
+      43,
+      -1,
+      8
+    ],
+    [
+      44,
+      -1,
+      8
+    ],
+    [
+      45,
+      -1,
+      8
+    ],
+    [
+      45,
+      -1,
+      7
+    ],
+    [
+      46,
+      -1,
+      7
+    ],
+    [
+      47,
+      -1,
+      7
+    ],
+    [
+      48,
+      -1,
+      7
+    ],
+    [
+      49,
+      -1,
+      7
+    ],
+    [
+      49,
+      -1,
+      8
+    ],
+    [
+      50,
+      -1,
+      8
+    ]
+  ],
+  "terminalPost": [
+    [
+      50,
+      0,
+      8
+    ],
+    [
+      50,
+      1,
+      8
+    ],
+    [
+      50,
+      2,
+      8
+    ]
+  ],
+  "rodBranch": [
+    [
+      50,
+      -2,
+      8
+    ],
+    [
+      50,
+      -2,
+      9
+    ],
+    [
+      50,
+      -2,
+      10
+    ],
+    [
+      50,
+      -2,
+      11
+    ],
+    [
+      50,
+      -2,
+      12
+    ],
+    [
+      50,
+      -1,
+      12
+    ],
+    [
+      50,
+      0,
+      12
+    ],
+    [
+      50,
+      1,
+      12
+    ]
+  ],
+  "devices": [
+    {
+      "position": [
+        50,
+        2,
+        8
+      ],
+      "face": "west",
+      "device": "ME Terminal"
+    },
+    {
+      "position": [
+        50,
+        1,
+        8
+      ],
+      "face": "north",
+      "device": "ME Import Bus",
+      "chest": [
+        50,
+        1,
+        7
+      ],
+      "lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "position": [
+        50,
+        1,
+        12
+      ],
+      "face": "north",
+      "device": "ME Import Bus",
+      "chest": [
+        50,
+        1,
+        11
+      ],
+      "lines": [
+        4
+      ]
+    }
+  ],
+  "isolation": {
+    "position": [
+      50,
+      -1,
+      10
+    ],
+    "face": "down",
+    "device": "Cable Anchor",
+    "separateLine": "Ninefold",
+    "underpass": [
+      50,
+      -2,
+      10
+    ]
+  },
+  "localPickup": [
+    50,
+    1,
+    10
+  ],
+  "covers": [],
+  "facades": []
+}

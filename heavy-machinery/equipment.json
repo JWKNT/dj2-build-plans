@@ -6,7 +6,7 @@
     "south"
   ],
   "ranges": "inclusive",
-  "status": "All four presses feed and collect on the west. The arc furnace is assembled and charged.",
+  "status": "Load all four presses from the west. Collect wire below its hopper and all other products in ME. The arc furnace is assembled and charged.",
   "volumes": {
     "Arc Furnace, front south": [
       [
@@ -303,7 +303,7 @@
       "product": "plate",
       "mold": "immersiveengineering:mold@0",
       "feed": "west",
-      "output": "west",
+      "output": "ME",
       "ports": [
         {
           "position": [
@@ -342,10 +342,10 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS / 01",
+            "PRESS  /  01",
             "PLATES",
             "Ingots in top",
-            "Plates out here"
+            "Collect in ME"
           ]
         },
         {
@@ -356,10 +356,10 @@
           ],
           "facing": "east",
           "lines": [
-            "PRESS / 01",
+            "PRESS  /  01",
             "PLATES",
             "---------",
-            "Collect west"
+            "To ME via 02"
           ]
         }
       ],
@@ -394,7 +394,7 @@
         "pickup": [
           50,
           1,
-          6
+          7
         ],
         "item": "enderio:block_conduit_bundle@0",
         "via": [
@@ -432,14 +432,9 @@
             50,
             0,
             7
-          ],
-          [
-            50,
-            0,
-            6
           ]
         ],
-        "channel": "brown",
+        "channel": "green",
         "source_face": "up",
         "extraction": "Always Active",
         "pickup_face": "up",
@@ -468,6 +463,19 @@
               6
             ]
           ]
+        },
+        "unused": {
+          "conduit": [
+            50,
+            0,
+            6
+          ],
+          "channel": "brown",
+          "chest": [
+            50,
+            1,
+            6
+          ]
         }
       }
     },
@@ -476,7 +484,7 @@
       "product": "gear",
       "mold": "immersiveengineering:mold@1",
       "feed": "west",
-      "output": "west",
+      "output": "ME",
       "ports": [
         {
           "position": [
@@ -530,10 +538,10 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS / 02",
+            "PRESS  /  02",
             "GEARS",
-            "Ingots in top",
-            "Gears out here"
+            "4 per gear",
+            "Collect in ME"
           ]
         },
         {
@@ -544,10 +552,10 @@
           ],
           "facing": "east",
           "lines": [
-            "PRESS / 02",
+            "PRESS  /  02",
             "GEARS",
             "---------",
-            "Collect west"
+            "To ME via 02"
           ]
         }
       ],
@@ -672,7 +680,7 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS / 03",
+            "PRESS  /  03",
             "WIRE",
             "Plates in top",
             "Wire out here"
@@ -686,7 +694,7 @@
           ],
           "facing": "east",
           "lines": [
-            "PRESS / 03",
+            "PRESS  /  03",
             "WIRE",
             "---------",
             "Collect west"
@@ -756,7 +764,7 @@
       "product": "rod",
       "mold": "immersiveengineering:mold@2",
       "feed": "west",
-      "output": "west",
+      "output": "ME",
       "ports": [
         {
           "position": [
@@ -795,10 +803,10 @@
           ],
           "facing": "west",
           "lines": [
-            "PRESS / 04",
+            "PRESS  /  04",
             "RODS",
             "Ingots in top",
-            "Rods out here"
+            "Collect in ME"
           ]
         },
         {
@@ -809,10 +817,10 @@
           ],
           "facing": "east",
           "lines": [
-            "PRESS / 04",
+            "PRESS  /  04",
             "RODS",
             "---------",
-            "Collect west"
+            "To ME via 04"
           ]
         }
       ],
@@ -923,9 +931,10 @@
     "facing": "north",
     "lines": [
       "PRESS / OUT",
+      "01 02 04 to ME",
       "-----------",
-      "01-04 WEST",
-      "next to input"
+      "03 Wire WEST"
     ]
-  }
+  },
+  "network": "press-storage.json"
 }

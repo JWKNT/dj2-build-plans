@@ -12,7 +12,7 @@ The [Foundry road inlay](../aster-foundry/#road-to-the-presses) extends across t
 Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
-**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the upper west chest for gears and the west hoppers for all other parts. Collect from the lower west chests. The first pair share a return at south 7. Fit solid graphite Tyrian at floor level from east 51 to 54 on south 6. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
+**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the upper west chest for gears and the west hoppers for all other parts. Collect wire from the lower west chest on 03. The other three lines return to ME. The first pair share a return at south 7. Fit solid graphite Tyrian at floor level from east 51 to 54 on south 6. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
 The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.
 The Arc Furnace faces the press bank. Approach the cauldron from the road and use the stair on the right for top access.
 
@@ -26,18 +26,28 @@ After the scaffolding came down, all 119 road positions were open with block lig
 
 The north face of the first pickup chest carries the [feed directory](equipment.json). **Line 03 takes plates for wire.** Use ingots on lines 01, 02 and 04.
 
-**Load and collect on the west.** Use the hopper at E50, height +2 on lines 01, 03 and 04. Line 02 takes complete sets of four ingots in its upper chest at +3. Collect finished parts from the iron chest at +1. Each press discharges into its own east chest at E54. The [return lines](equipment.json) descend one block under that chest and turn west at floor level.
+### Press storage
 
-| Line | South | Feed | Product | Return |
+The west-facing ME terminal between the two pairs of presses serves all four lines. Load ingredients on the west. **Collect plates, gears and rods in ME.** Wire stays in the west chest below the hopper on 03.
+
+| Line | South | Load | Product | Destination |
 | --- | --- | --- | --- | --- |
-| 01 | 6 | Ingots | Plates | Brown conduit |
-| 02 | 7 | Four ingots per gear | Gears | Green conduit |
-| 03 | 10 | Plates | Wire | Item conduit |
-| 04 | 11 | Ingots | Rods | Item conduit |
+| 01 | 6 | Ingots in hopper | Plates | ME via chest 02 |
+| 02 | 7 | Four ingots per gear in upper chest | Gears | ME via chest 02 |
+| 03 | 10 | Plates in hopper | Wire | West chest 03 |
+| 04 | 11 | Ingots in hopper | Rods | ME via chest 04 |
+
+[Exact cable path and bus faces](press-storage.json) · [Ender IO connections, feeds and signs](equipment.json)
+
+The tunnel output at east 34, height −1, south 8 faces east. Its glass cable follows south 8, jogs north around a beam and returns to south 8 at east 49. At east 50 the post rises through the floor. The north-facing import bus at +1 serves the gear chest and the terminal above it faces west. The second import bus sits at south 12 and faces north toward the rods. These three devices use three of eight channels on the branch.
+
+Keep the Ninefold line independent at east 50, south 10. Fit a cable anchor on the underside of its cable at −1 **before** crossing below it at −2. Leave the surfaces accessible and bare. Match the tunnel output to the existing input with a saved card. Rewriting the input can disconnect the other branches.
+
+**Commissioning** · Eight iron ingots added eight plates to ME. Four more ingots added one gear. The final test returned twelve rods from six ingots in 29 seconds. A separate withdrawal and return of a silver Tyrian block confirmed two-way access to main storage.
 
 On **02** the old hopper fed one ingot per transfer. The gear mold needs all four together. Fit an Ender IO item conduit between the two west chests. Extract from above on Always Active and insert east into the press. Disable north toward 01 and down toward the pickup. A test batch of four iron ingots returned one iron gear to the lower chest.
 
-**Press returns 01 and 02** share the six conduits under 02. At E54 connect both east chests from below at height +1. At E50 connect the pickup chests from below at floor level. Each east end extracts on Always Active. Each west end inserts only. Set both plate endpoints to brown and both gear endpoints to green. Keep the gear feed above the pickup separate. Check each channel with a small order before leaving the bay.
+**Press returns 01 and 02** share the six conduits under 02. At east 54, both east chests extract down into green on Always Active. The west end below chest 02 inserts up on green. The old brown connection below 01 is idle. Keep the gear feed above 02 separate from the return. If plates arrive under 01, check the extraction color at the east end of 01.
 
 Keep the wire and rod returns separate. Preserve the ME cable one level below the wire line at S10. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 
