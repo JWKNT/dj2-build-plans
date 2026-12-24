@@ -57,6 +57,25 @@ In the first automatic test the chamber converted ten ordinary ores into 120 dus
 | ---: | --- | --- |
 | 65% | Redstone Ore | Enrich here for 12 dust per ore |
 | 20% | Cinnabar Ore | Keep separate for processing |
-| 15% | Destabilized Redstone Ore | Keep separate from plain redstone |
+| 15% | Destabilized Redstone Ore | [Melt in the plastic shop](#destabilized-redstone-at-the-plastic-shop) |
 
 Leave overflow visible and keep the void upgrade out. Check the charge and free drawer space before starting another timed batch.
+
+## Destabilized redstone at the plastic shop
+
+**Use the Crucible and Transposer beside the Vat.** From the center of the [north Farming Station](../farming/west-terraces.md), walk to the plastic shop between the two beds. Both machines face west. Looking east, the Vat is on the left, the Transposer in the middle and the Crucible on the right.
+
+| Ingredient | Put into | Result |
+| --- | --- | --- |
+| 1 Destabilized Redstone Ore | Magma Crucible | 1,000 mB destabilized redstone |
+| 4 Destabilized Clathrate | Magma Crucible | 1,000 mB destabilized redstone |
+| 2 Blizz powder, 1 snowball and 1 redstone | Crafting grid | 2 Cryotheum Dust |
+| 1 Cryotheum Dust with 1,000 mB from the Crucible | Fluid Transposer in fill mode | 10 redstone |
+
+1. Check both machine inputs, outputs and tank **amounts**. At zero the label can still show the previous fluid. Finish any earlier order first.
+2. Leave automatic ejection on at the Crucible. Its north face sends fluid directly to the Transposer. Turn off automatic ejection at the Transposer while collecting by hand.
+3. Melt whole ores directly. Pulverizing one first gives three clathrates, worth 750 mB. Process existing clathrates in groups of four so the machines drain completely.
+4. Feed the **dust** into the Transposer. Collect the output every six fills to keep the slot below a full stack.
+5. Empty both machines and restore the Transposer’s automatic ejection. Leave all side assignments intact.
+
+For 25 ores and 24 existing clathrates, prepare 32 Cryotheum Dust. This costs 32 Blizz powder, 16 snowballs and 16 redstone. The machines use 31 dust to return 310 redstone. That leaves 294 net redstone and one spare Cryotheum Dust.
