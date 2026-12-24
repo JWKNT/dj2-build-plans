@@ -1,6 +1,6 @@
 # Thermal processing room
 
-**Daybreak** · Automatic dust and Farming Station parts · Revision 19
+**Daybreak** · Automatic dust and Farming Station parts · Revision 20
 
 From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP room. The entrance sits between the two northern Aqua lamps on the left. Count east, up and south from the center floor tile in [Aster Hall](../../me-hub/).
 
@@ -96,7 +96,7 @@ A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 d
 
 For a chassis or a small batch of Dark Steel, take up to **eight Energized Dark Ingots** from the locked oak drawer behind the Fluid Transposer. It faces north at E14 S7, level −5. Approach from the west end of the north walk. Keep the drawer locked when empty.
 
-A Reinforced Filter on the upper face of the duct below limits the drawer to eight. The drawer refills the next time the line runs. Taking ingots alone does not trigger a batch. The ME level emitter watches dust. If the drawer holds six, the next two ingots refill it. The rest go to the finishing mill.
+A Limited Item Filter on the upper connection of the item conduit below limits the drawer to eight. The drawer refills the next time the line runs. Taking ingots alone does not trigger a batch. The ME level emitter watches dust. If the drawer holds six, the next two ingots refill it. The rest go to the finishing mill.
 
 To reproduce the test, start with one ingot in the drawer, pause automatic feed and stop the finishing mill. With 24 coal and eight bitumen, seven ingots went to the drawer and one reached the mill. We took the last ingot and restored both controls.
 
@@ -118,7 +118,7 @@ Stand in the center aisle facing north. The machines face south at S8, level −
 
 | East | Station | West | North | East port |
 | --- | --- | --- | --- | --- |
-| 9 | Intake chest | — | Bitumen servo | Coal pickup |
+| 9 | Intake chest | — | Bitumen extraction | Coal pickup |
 | 10 | Pulverizer | Input | Secondary output | Primary output |
 | 11 | Magma Crucible | Input | Off | All outputs |
 | 12 | Fractionating Still I | Input | Secondary output | Primary output |
@@ -134,12 +134,17 @@ Only the coal Pulverizer has automatic input enabled. Enable automatic output on
 
 The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. A second insulated span drops to the connector at E10, level −4, S8. Six Basic Universal Cables run above the machines at level −5. The last one powers the finishing Pulverizer from the west. Each machine showed 20,000 RF at rest except the Crucible, which showed 40,000 RF.
 
-1. Run eight clear itemducts along S7 at level −6, from E9 to E16. Raise the east end by one duct behind the finishing mill. The ME riser closes the east end at E17 S8. Access the back from the north service walk. Leave room for the west chest lid.
-2. Set the chest servo to allow only bitumen. Verify it rejects coal, sulfur, tar, pulverized coal and iron. Set redstone control to Ignored. The bridge reports this as `DISABLED`.
-3. Assign sulfur to the upper slot of the locked west drawer. Both the first Pulverizer and the second still send sulfur to this drawer.
-4. Set the smelter flux lock **off**. Fit a Reinforced Filter to the south face of the E15 duct, against the smelter. Set the maximum stock to **16 per item**. Reopen it and verify the limit. Both bitumen and tar must pass. This leaves room for both ingredients.
-5. Keep both east drawer slots locked. Assign the lower slot to tar. The shorter duct route supplies the smelter first. Once its 16-item limit is met, excess tar can take the longer route to the drawer and enter ME. The smelter sends the dark ingot west into the Transposer, which fills it with 100 mB of refined fuel. The energized ingot goes into the oak reserve at E14 first. Once the reserve holds eight, the rear ducts carry further ingots to the upper Pulverizer. It costs 2,000 RF to grind.
-6. On a new installation, take the first energized dark dust from the finishing mill. Assign it to the upper east drawer slot. Verify the next piece lands there automatically. The first commissioning batch delivered two pieces, including the sample.
+Run eight Ender IO item conduits across S7 at level −6, E9 through E16. Rise one block at E16 for the ninth segment. All faces in the table are on the conduits. Use **Always Active** for every extract, with no speed upgrades. Disable the south face at E11 so the Crucible receives only pulverized coal from its neighbor.
+
+| Channel | Extract south | Insert first · priority 1 | Insert at priority 0 |
+| --- | --- | --- | --- |
+| Green | E9 chest with bitumen allowlist, E12 tar | E15 south into the smelter | E16 south into locked tar storage |
+| Yellow | E10 and E13 sulfur | — | E9 up into the locked sulfur drawer |
+| Blue | E14 energized ingots | E14 up into the oak drawer | E16 at level −5 south into the finishing mill |
+
+Fit a Basic Item Filter to the chest extract. Use Limited Item Filters on both priority 1 inserts. Set the smelter to **16 bitumen and 16 tar** with flux lock off. Limit the oak drawer to **8 energized ingots**. Keep both east drawer slots locked with dust above tar. The Transposer takes 100 mB of refined fuel per ingot and the finishing mill takes 2,000 RF per dust.
+
+A batch of **30 coal and 10 bitumen** filled the reserve from five to eight, produced seven dust and brought ME to 72 dust. The smelter stopped at 16 tar and the rest reached storage. Automatic feed is on.
 
 ### ME return
 
@@ -149,13 +154,15 @@ Three outputs at **E14 S4, level −1** share the main controller input frequenc
 | --- | --- | ---: | ---: |
 | North | Two machine imports, vault storage, XP tunnel, iron ingot import and sand export | 6 | 2 reserved for iron |
 | East | Foundry terminal | 1 | 7 |
-| South | Dust import, feed controls, powder storage and XP tunnel | 7 | 1 |
+| South | Dust import, feed controls, powder storage, XP tunnel and crafting terminal | 8 | 0 |
 
 Keep **both anchors** on E15 S4 at level −1, facing north and south. Leave E16 S4 and E17 S5 open at this level. A solid graphite Tyrian block at E16 S4 on floor level replaces the old cable. Joining across these gaps would connect separate outputs. Use the terminal branch for future local tools.
 
-Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Set the bus to ignore redstone. The export bus, three level emitters, powder storage bus and XP tunnel use six more channels. Leave one free for service.
+Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. The last cable shares its block with the west-facing import bus on the drawer’s east side. Set the bus to ignore redstone. The export bus, three level emitters, powder storage bus and XP tunnel use six more channels.
 
-During maintenance, keep spare Fluix glass cable on hand. A wrench click on a narrow cover can also remove the cable behind it. Check all three outputs after a change. Verify the terminal opens, the vault contributes arrows and gunpowder, and the dust feeder starts below 64.
+Fit the ME Crafting Terminal to the **south face at E17 S8, level −5**, one block above the import bus. Access it from the central aisle at S10. The vertical cable carries eight channels above the terminal and seven below. The south branch is full. Use the east branch for future connections.
+
+After maintenance, verify both terminals open, the vault contributes arrows and gunpowder, and the dust feeder starts below 64. Keep the riser accessible without covers or facades.
 
 ### Signs and access
 

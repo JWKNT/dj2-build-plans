@@ -72,7 +72,7 @@
     "resetAtOrAbove": 12,
     "signalAliveFrom": 3,
     "bankFE": 108000000,
-    "channel": "magenta",
+    "channel": "green",
     "extractSide": "south",
     "serviceExtraction": "IGNORE",
     "isolateExtraction": "NEVER"

@@ -28,14 +28,14 @@ The north face of the first pickup chest carries the [feed directory](equipment.
 
 | Line | South | Feed | Product | Return |
 | --- | --- | --- | --- | --- |
-| 01 | 6 | Ingots | Plates | Light blue conduit |
-| 02 | 7 | Four ingots per gear | Gears | Magenta conduit |
+| 01 | 6 | Ingots | Plates | Brown conduit |
+| 02 | 7 | Four ingots per gear | Gears | Green conduit |
 | 03 | 10 | Plates | Wire | Item conduit |
 | 04 | 11 | Ingots | Rods | Item conduit |
 
 On **02** the old hopper fed one ingot per transfer. The gear mold needs all four together. Fit an Ender IO item conduit between the two west chests. Extract from above on Always Active and insert east into the press. Disable north toward 01 and down toward the pickup. A test batch of four iron ingots returned one iron gear to the lower chest.
 
-**Press returns 01 and 02** share the six conduits under 02. At E54 connect both east chests from below at height +1. At E50 connect the pickup chests from below at floor level. Each east end extracts on Always Active. Each west end inserts only. Set both plate endpoints to light blue and both gear endpoints to magenta. Keep the gear feed above the pickup separate. Check each channel with a small order before leaving the bay.
+**Press returns 01 and 02** share the six conduits under 02. At E54 connect both east chests from below at height +1. At E50 connect the pickup chests from below at floor level. Each east end extracts on Always Active. Each west end inserts only. Set both plate endpoints to brown and both gear endpoints to green. Keep the gear feed above the pickup separate. Check each channel with a small order before leaving the bay.
 
 Keep the wire and rod returns separate. Preserve the ME cable one level below the wire line at S10. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 

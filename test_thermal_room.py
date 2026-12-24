@@ -161,13 +161,28 @@ class ThermalRoom(unittest.TestCase):
                 if x < 9 and z >= 11:
                     self.assertGreaterEqual(y, -3)
 
-    def test_itemducts(self):
+    def test_shared_item_conduits(self):
         line = self.plan['returnLine']
-        self.assertEqual([r['at'] for r in line['ducts']], [[x, -6, 7] for x in range(9, 17)])
-        self.assertEqual(line['servo']['at'], line['ducts'][0]['at'])
-        self.assertEqual(line['servo']['control'], 'DISABLED')
-        self.assertEqual(line['servo']['allow'], [self.plan['recipes'][4]['inputs'][1]])
-        self.assertIn(self.plan['recipes'][0]['inputs'][0], line['servo']['rejected'])
+        self.assertEqual(line['path'], [[x, -6, 7] for x in range(9, 17)] + [[16, -5, 7]])
+        self.assertEqual(line['conduit'], 'enderio:item_item_conduit@0')
+        self.assertEqual(line['chestFilter']['at'], line['path'][0])
+        self.assertEqual(line['chestFilter']['allow'], [self.plan['recipes'][4]['inputs'][1]])
+        self.assertEqual(line['smelterFilter']['allow'], line['chestFilter']['allow'] + line['output']['slots'][1:])
+        self.assertEqual(line['ingotReserve']['filter']['allow'], line['ingotReserve']['slots'])
+        self.assertEqual(line['disabled'], [dict(at=[11,-6,7], face='south')])
+        routes = {r['color']: r for r in line['networks']}
+        self.assertEqual(set(routes), {'green','yellow','blue'})
+        for color, sources, targets in [
+            ('green', [0,3], [(6,'south',1),(7,'south',0)]),
+            ('yellow',[1,4], [(0,'up',0)]),
+            ('blue', [5], [(5,'up',1),(8,'south',0)])]:
+            r = routes[color]
+            self.assertEqual(r['extract'], [dict(at=line['path'][n],face='south',redstone='IGNORE') for n in sources])
+            self.assertEqual(r['insert'], [dict(at=line['path'][n],face=f,priority=p) for n,f,p in targets])
+        run = line['commissioning']
+        self.assertEqual(run['bitumen'], run['endIngots']-run['startIngots']+run['dustProduced'])
+        self.assertEqual(run['coal'], 3*run['bitumen'])
+        self.assertFalse(run['manualFeed'])
         self.assertEqual(line['byproducts']['at'], [9, -5, 7])
         self.assertEqual(line['byproducts']['slots'], [self.plan['recipes'][3]['secondary']['item'], None])
         self.assertTrue(line['byproducts']['locked'] and line['output']['locked'])
@@ -178,7 +193,7 @@ class ThermalRoom(unittest.TestCase):
         line = self.plan['returnLine']
         reserve = line['ingotReserve']
         valve = reserve['filter']
-        self.assertIn(valve['at'], [d['at'] for d in line['ducts']])
+        self.assertIn(valve['at'], line['path'])
         x, h, z = valve['at']
         self.assertEqual(reserve['at'], [x, h + 1, z])
         self.assertTrue(reserve['locked'])
@@ -227,10 +242,10 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(mill['recipe']['result'] + '@0', rear['output']['slots'][0])
         x, h, z = mill['at']
         self.assertEqual([x, h-1, z], rear['output']['at'])
-        self.assertEqual([x, h, z-1], mill['inputDuct']['at'])
-        self.assertEqual([x, h-1, z-1], rear['ducts'][-1]['at'])
+        self.assertEqual([x, h, z-1], rear['path'][-1])
+        self.assertEqual([x, h-1, z-1], rear['path'][-2])
         self.assertEqual([x-1, h, z], self.plan['power']['cables'][-1]['at'])
-        self.assertEqual(rear['smelterFilter']['at'], rear['ducts'][-2]['at'])
+        self.assertEqual(rear['smelterFilter']['at'], rear['path'][-3])
         self.assertEqual(rear['smelterFilter']['maxPerItem'], 16)
         self.assertTrue(mill['autoOutput'])
         self.assertEqual(mill['machineRF'], 20000)

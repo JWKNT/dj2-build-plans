@@ -26,7 +26,7 @@ Use the [path coordinates](peak-diesel.json) from the bottom center of the stand
 
 An Ender IO Pressurized Fluid Tank joins the existing fluiduct to 15 Ender Fluid Conduits. The two pipe types failed to connect directly. In the fill test the tank rose from 4,800 to 12,000 to 32,000 mB. The main tank read 179,992 of 180,000 mB at the final check. The new tank alone can supply 200 seconds of standby generation at 20 ticks per second.
 
-The first conduit extracts on its south face with redstone set to **Always active** (IGNORE). The generator end accepts fuel only. Both ends use the magenta channel. Set extraction to **Never** to isolate supply for service. The generator can still run on its own tank.
+The first conduit extracts on its south face with redstone set to **Always active** (IGNORE). The generator end accepts fuel only. Both ends use the green channel. Set extraction to **Never** to isolate supply for service. The generator can still run on its own tank.
 
 ## Panel and power
 

@@ -439,7 +439,7 @@
             6
           ]
         ],
-        "channel": "light_blue",
+        "channel": "brown",
         "source_face": "up",
         "extraction": "Always Active",
         "pickup_face": "up",
@@ -607,7 +607,7 @@
             7
           ]
         ],
-        "channel": "magenta",
+        "channel": "green",
         "source_face": "up",
         "extraction": "Always Active",
         "pickup_face": "up",

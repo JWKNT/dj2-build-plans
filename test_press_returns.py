@@ -29,7 +29,7 @@ class PressReturns(unittest.TestCase):
             route = row['return_route']
             self.assertEqual(route['item'], 'enderio:block_conduit_bundle@0')
             if number in (1, 2):
-                self.assertEqual(route['channel'], ('light_blue', 'magenta')[number - 1])
+                self.assertEqual(route['channel'], ('brown', 'green')[number - 1])
                 self.assertEqual(route['pickup_mode'], 'insert only')
                 self.assertEqual(route['extraction'], 'Always Active')
             if number == 1:

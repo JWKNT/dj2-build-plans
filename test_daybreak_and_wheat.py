@@ -25,7 +25,13 @@ class ServiceConnections(unittest.TestCase):
         north = branch["northSeparator"]
         self.assertEqual(north, dict(stop, face="north"))
         outputs = branch["outputs"]
-        self.assertEqual(outputs["south"]["load"], 7)
+        self.assertEqual(outputs["south"]["load"], 8)
+        terminal = branch["terminal"]
+        self.assertEqual(tuple(terminal["at"]), path[-2])
+        self.assertEqual(terminal["face"], "south")
+        self.assertEqual(terminal["part"], "appliedenergistics2:part@360")
+        self.assertEqual(terminal["up"], outputs["south"]["load"])
+        self.assertEqual(terminal["down"], terminal["up"] - 1)
         self.assertEqual(outputs["east"]["load"], 1)
         self.assertEqual(outputs["north"]["load"], 6)
         self.assertEqual(len(outputs["north"]["reserved"]), 2)

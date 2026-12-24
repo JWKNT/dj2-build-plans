@@ -2026,99 +2026,6 @@
     ]
   },
   "returnLine": {
-    "ducts": [
-      {
-        "at": [
-          9,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "DUCT"
-      },
-      {
-        "at": [
-          10,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      },
-      {
-        "at": [
-          11,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      },
-      {
-        "at": [
-          12,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      },
-      {
-        "at": [
-          13,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      },
-      {
-        "at": [
-          14,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      },
-      {
-        "at": [
-          15,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      },
-      {
-        "at": [
-          16,
-          -6,
-          7
-        ],
-        "block": "thermaldynamics:duct_32@0",
-        "south": "TILE_CONNECTION"
-      }
-    ],
-    "servo": {
-      "at": [
-        9,
-        -6,
-        7
-      ],
-      "face": "south",
-      "control": "DISABLED",
-      "allow": [
-        "thermalfoundation:material@892"
-      ],
-      "rejected": [
-        "minecraft:coal@0",
-        "thermalfoundation:material@771",
-        "thermalfoundation:material@833",
-        "thermalfoundation:material@768",
-        "minecraft:iron_ingot@0"
-      ]
-    },
     "byproducts": {
       "at": [
         9,
@@ -2153,8 +2060,13 @@
         7
       ],
       "face": "south",
-      "item": "thermaldynamics:filter@2",
-      "maxPerItem": 16
+      "item": "enderio:item_limited_item_filter@0",
+      "maxPerItem": 16,
+      "priority": 1,
+      "allow": [
+        "thermalfoundation:material@892",
+        "thermalfoundation:material@833"
+      ]
     },
     "ingotReserve": {
       "at": [
@@ -2176,8 +2088,12 @@
           7
         ],
         "face": "up",
-        "item": "thermaldynamics:filter@2",
-        "maxPerItem": 8
+        "item": "enderio:item_limited_item_filter@0",
+        "maxPerItem": 8,
+        "priority": 1,
+        "allow": [
+          "contenttweaker:energized_dark_ingot@0"
+        ]
       },
       "trial": {
         "coal": 24,
@@ -2202,6 +2118,199 @@
         "bitumenAfter": 65,
         "manualFeed": false
       }
+    },
+    "chestFilter": {
+      "at": [
+        9,
+        -6,
+        7
+      ],
+      "face": "south",
+      "allow": [
+        "thermalfoundation:material@892"
+      ],
+      "item": "enderio:item_basic_item_filter@0"
+    },
+    "conduit": "enderio:item_item_conduit@0",
+    "path": [
+      [
+        9,
+        -6,
+        7
+      ],
+      [
+        10,
+        -6,
+        7
+      ],
+      [
+        11,
+        -6,
+        7
+      ],
+      [
+        12,
+        -6,
+        7
+      ],
+      [
+        13,
+        -6,
+        7
+      ],
+      [
+        14,
+        -6,
+        7
+      ],
+      [
+        15,
+        -6,
+        7
+      ],
+      [
+        16,
+        -6,
+        7
+      ],
+      [
+        16,
+        -5,
+        7
+      ]
+    ],
+    "networks": [
+      {
+        "color": "green",
+        "extract": [
+          {
+            "at": [
+              9,
+              -6,
+              7
+            ],
+            "face": "south",
+            "redstone": "IGNORE"
+          },
+          {
+            "at": [
+              12,
+              -6,
+              7
+            ],
+            "face": "south",
+            "redstone": "IGNORE"
+          }
+        ],
+        "insert": [
+          {
+            "at": [
+              15,
+              -6,
+              7
+            ],
+            "face": "south",
+            "priority": 1
+          },
+          {
+            "at": [
+              16,
+              -6,
+              7
+            ],
+            "face": "south",
+            "priority": 0
+          }
+        ]
+      },
+      {
+        "color": "yellow",
+        "extract": [
+          {
+            "at": [
+              10,
+              -6,
+              7
+            ],
+            "face": "south",
+            "redstone": "IGNORE"
+          },
+          {
+            "at": [
+              13,
+              -6,
+              7
+            ],
+            "face": "south",
+            "redstone": "IGNORE"
+          }
+        ],
+        "insert": [
+          {
+            "at": [
+              9,
+              -6,
+              7
+            ],
+            "face": "up",
+            "priority": 0
+          }
+        ]
+      },
+      {
+        "color": "blue",
+        "extract": [
+          {
+            "at": [
+              14,
+              -6,
+              7
+            ],
+            "face": "south",
+            "redstone": "IGNORE"
+          }
+        ],
+        "insert": [
+          {
+            "at": [
+              14,
+              -6,
+              7
+            ],
+            "face": "up",
+            "priority": 1
+          },
+          {
+            "at": [
+              16,
+              -5,
+              7
+            ],
+            "face": "south",
+            "priority": 0
+          }
+        ]
+      }
+    ],
+    "disabled": [
+      {
+        "at": [
+          11,
+          -6,
+          7
+        ],
+        "face": "south"
+      }
+    ],
+    "commissioning": {
+      "coal": 30,
+      "bitumen": 10,
+      "tarLimit": 16,
+      "startIngots": 5,
+      "endIngots": 8,
+      "dustProduced": 7,
+      "dustAfter": 72,
+      "manualFeed": false
     }
   },
   "signboard": {
@@ -2318,14 +2427,6 @@
       -5,
       8
     ],
-    "inputDuct": {
-      "at": [
-        16,
-        -5,
-        7
-      ],
-      "block": "thermaldynamics:duct_32@0"
-    },
     "recipe": {
       "inputs": [
         "contenttweaker:energized_dark_ingot"
@@ -2733,7 +2834,7 @@
     "outputs": {
       "part": "appliedenergistics2:part@460",
       "south": {
-        "load": 7,
+        "load": 8,
         "consumers": [
           "dust import",
           "coal and bitumen export",
@@ -2741,7 +2842,8 @@
           "bitumen emitter",
           "dust emitter",
           "powder storage",
-          "XP fluid tunnel"
+          "XP fluid tunnel",
+          "Daybreak crafting terminal"
         ]
       },
       "east": {
@@ -2864,6 +2966,17 @@
         4
       ],
       "block": "chisel:tyrian@13"
+    },
+    "terminal": {
+      "at": [
+        17,
+        -5,
+        8
+      ],
+      "part": "appliedenergistics2:part@360",
+      "face": "south",
+      "up": 8,
+      "down": 7
     }
   }
 }
