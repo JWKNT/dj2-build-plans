@@ -17,6 +17,7 @@ Set all three outlets to insert only, extraction disabled, redstone Never. Leave
 | [Cattle court](ranch.md) | Count the eight breeders above the lower deck. The east drum holds liquid meat. |
 | [Pink slime collector](slime-collector.md) | Follow the blue floor south of the west drum to the glass tower. |
 | [Fertilizer return](compost.md) | Inspect the two sewage tanks and the spruce drawer on the lower catwalk. |
+| [Diesel feeds](../../harvest-flumes/) | Follow the brown seed line west and the purple fruit line east from the lower counter. |
 | [Aubergine cutoff](aubergine-cutoff.md) | Check both diesel feedstocks and the two input colors on the AND filter. |
 | [Farm cutoffs](cutoffs.md) | Check the birch and chorus stock thresholds from above the cables. |
 | [Resin workshop](resin-shop.md) | Check the logs, latex and plastic return on the west side. |

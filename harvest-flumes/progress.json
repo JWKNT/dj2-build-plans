@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "harvest-flumes",
   "completed_phases": [
-    "bridge",
     "soffit",
-    "fascia"
+    "fascia",
+    "posts"
   ],
   "checked": []
 }

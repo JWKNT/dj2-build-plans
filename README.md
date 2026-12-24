@@ -137,7 +137,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harbour stair](harbour-stair/) | 1 | Built. One gabbro lane between black granite treads. | The middle stair block level with the sandstone court, facing the nether gate |
 | [Harvest wings](harvest-wings/) | 2 | Built. Two turning stairs above the crop drawers. | The oak tile south of the middle machine hall step |
 | [Harvest counter](harvest-counter/) | 3 | Built. Nine drawers with separate wheat and seed filters under seven service panels. | The controller of the crop drawer bank |
-| [Harvest flumes](harvest-flumes/) | 2 | Built. Twin overhead itemducts and illuminated beams. | The controller of the crop drawer bank |
+| [Harvest flumes](harvest-flumes/) | 3 | Built. Lit posts and exposed Ender IO feeds for both diesel machines. | The controller of the crop drawer bank |
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
 | [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
 | [Harvest basins](harvest-basins/) | 3 | Built. Paired irrigated beds over the cart loop. | East lamp on the central glass strip |

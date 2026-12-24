@@ -1,0 +1,450 @@
+{
+  "schema": 1,
+  "revision": 3,
+  "anchor": "the central drawer controller of the lower harvest counter",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "item": "enderio:item_item_conduit@0",
+  "points": [
+    [
+      -9,
+      0,
+      -13
+    ],
+    [
+      -9,
+      1,
+      -13
+    ],
+    [
+      -9,
+      1,
+      -12
+    ],
+    [
+      -9,
+      1,
+      -11
+    ],
+    [
+      -9,
+      1,
+      -10
+    ],
+    [
+      -8,
+      1,
+      -10
+    ],
+    [
+      -8,
+      1,
+      -9
+    ],
+    [
+      -8,
+      1,
+      -8
+    ],
+    [
+      -8,
+      1,
+      -7
+    ],
+    [
+      -8,
+      1,
+      -6
+    ],
+    [
+      -8,
+      1,
+      -5
+    ],
+    [
+      -8,
+      1,
+      -4
+    ],
+    [
+      -8,
+      1,
+      -3
+    ],
+    [
+      -8,
+      1,
+      -2
+    ],
+    [
+      -8,
+      1,
+      -1
+    ],
+    [
+      -8,
+      1,
+      0
+    ],
+    [
+      -8,
+      1,
+      1
+    ],
+    [
+      -7,
+      1,
+      1
+    ],
+    [
+      -6,
+      1,
+      1
+    ],
+    [
+      -5,
+      1,
+      1
+    ],
+    [
+      -4,
+      1,
+      1
+    ],
+    [
+      -3,
+      1,
+      1
+    ],
+    [
+      -2,
+      1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      -1,
+      2,
+      2
+    ],
+    [
+      -1,
+      2,
+      3
+    ],
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      1
+    ],
+    [
+      6,
+      1,
+      1
+    ],
+    [
+      7,
+      1,
+      1
+    ],
+    [
+      8,
+      1,
+      -10
+    ],
+    [
+      8,
+      1,
+      -9
+    ],
+    [
+      8,
+      1,
+      -8
+    ],
+    [
+      8,
+      1,
+      -7
+    ],
+    [
+      8,
+      1,
+      -6
+    ],
+    [
+      8,
+      1,
+      -5
+    ],
+    [
+      8,
+      1,
+      -4
+    ],
+    [
+      8,
+      1,
+      -3
+    ],
+    [
+      8,
+      1,
+      -2
+    ],
+    [
+      8,
+      1,
+      -1
+    ],
+    [
+      8,
+      1,
+      0
+    ],
+    [
+      8,
+      1,
+      1
+    ],
+    [
+      9,
+      0,
+      -13
+    ],
+    [
+      9,
+      1,
+      -13
+    ],
+    [
+      9,
+      1,
+      -12
+    ],
+    [
+      9,
+      1,
+      -11
+    ],
+    [
+      9,
+      1,
+      -10
+    ]
+  ],
+  "links": "Connect all face-adjacent points. Preserve the continuation.",
+  "continuation": {
+    "at": [
+      -1,
+      2,
+      3
+    ],
+    "face": "south"
+  },
+  "ports": [
+    {
+      "at": [
+        -9,
+        0,
+        -13
+      ],
+      "face": "east",
+      "mode": "OUTPUT",
+      "color": "brown",
+      "signal": "NEVER"
+    },
+    {
+      "at": [
+        -3,
+        1,
+        1
+      ],
+      "face": "north",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        -2,
+        1,
+        1
+      ],
+      "face": "north",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        -1,
+        -1,
+        1
+      ],
+      "face": "north",
+      "mode": "INPUT",
+      "color": "brown",
+      "signal": "IGNORE"
+    },
+    {
+      "at": [
+        -1,
+        0,
+        1
+      ],
+      "face": "north",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        -1,
+        1,
+        1
+      ],
+      "face": "north",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        0,
+        -1,
+        1
+      ],
+      "face": "north",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        0,
+        -1,
+        1
+      ],
+      "face": "south",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        0,
+        1,
+        1
+      ],
+      "face": "north",
+      "mode": "DISABLED"
+    },
+    {
+      "at": [
+        0,
+        1,
+        2
+      ],
+      "face": "south",
+      "mode": "INPUT",
+      "color": "cyan",
+      "signal": "IGNORE"
+    },
+    {
+      "at": [
+        1,
+        -1,
+        1
+      ],
+      "face": "north",
+      "mode": "INPUT",
+      "color": "purple",
+      "signal": "IGNORE"
+    },
+    {
+      "at": [
+        9,
+        0,
+        -13
+      ],
+      "face": "west",
+      "mode": "OUTPUT",
+      "color": "purple",
+      "signal": "NEVER"
+    }
+  ],
+  "feeds": {
+    "brown": [
+      "mysticalworld:aubergine_seed@0",
+      "Squeezer"
+    ],
+    "purple": [
+      "mysticalworld:aubergine@0",
+      "Fermenter"
+    ]
+  },
+  "lift": [
+    9,
+    -2,
+    -1
+  ],
+  "covers": [],
+  "facades": [],
+  "light": {
+    "samples": 343,
+    "minimum": 8,
+    "maximum": 14,
+    "improved": 30
+  }
+}
