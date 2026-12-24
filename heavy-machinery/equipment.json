@@ -6,7 +6,7 @@
     "south"
   ],
   "ranges": "inclusive",
-  "status": "Load all four presses from the west. Collect wire below its hopper and all other products in ME. The arc furnace is assembled and charged.",
+  "status": "Load from the west. Collect all four products at the ME terminal between the presses. The arc furnace is assembled and charged.",
   "volumes": {
     "Arc Furnace, front south": [
       [
@@ -633,7 +633,7 @@
       "product": "wire",
       "mold": "immersiveengineering:mold@4",
       "feed": "west",
-      "output": "west",
+      "output": "ME",
       "ports": [
         {
           "position": [
@@ -675,7 +675,7 @@
             "PRESS  /  03",
             "WIRE",
             "Plates in top",
-            "Wire out here"
+            "Collect in ME"
           ]
         },
         {
@@ -689,7 +689,7 @@
             "PRESS  /  03",
             "WIRE",
             "---------",
-            "Collect west"
+            "To ME via 04"
           ]
         }
       ],
@@ -703,6 +703,16 @@
             14,
             "electrum wire"
           ]
+        },
+        {
+          "input": [
+            1,
+            "copper plate"
+          ],
+          "output": [
+            2,
+            "copper wire"
+          ]
         }
       ],
       "return_route": {
@@ -714,7 +724,7 @@
         "pickup": [
           50,
           1,
-          10
+          11
         ],
         "item": "enderio:block_conduit_bundle@0",
         "via": [
@@ -725,30 +735,70 @@
           ],
           [
             54,
+            1,
+            11
+          ],
+          [
+            54,
             0,
-            10
+            11
           ],
           [
             53,
             0,
-            10
+            11
           ],
           [
             52,
             0,
-            10
+            11
           ],
           [
             51,
             0,
-            10
+            11
           ],
           [
             50,
             0,
-            10
+            11
           ]
-        ]
+        ],
+        "channel": "green",
+        "source_face": "up",
+        "extraction": "Always Active",
+        "pickup_face": "up",
+        "pickup_mode": "insert only",
+        "floor": {
+          "item": "chisel:tyrian@13",
+          "positions": [
+            [
+              50,
+              0,
+              10
+            ],
+            [
+              51,
+              0,
+              10
+            ],
+            [
+              52,
+              0,
+              10
+            ],
+            [
+              53,
+              0,
+              10
+            ],
+            [
+              54,
+              0,
+              10
+            ]
+          ]
+        }
       }
     },
     {
@@ -816,7 +866,18 @@
           ]
         }
       ],
-      "tested_batches": [],
+      "tested_batches": [
+        {
+          "input": [
+            1,
+            "iron ingot"
+          ],
+          "output": [
+            1,
+            "iron rod"
+          ]
+        }
+      ],
       "return_route": {
         "start": [
           54,
@@ -860,7 +921,12 @@
             0,
             11
           ]
-        ]
+        ],
+        "channel": "green",
+        "source_face": "up",
+        "extraction": "Always Active",
+        "pickup_face": "up",
+        "pickup_mode": "insert only"
       }
     }
   ],
@@ -923,9 +989,9 @@
     "facing": "north",
     "lines": [
       "PRESS / OUT",
-      "01 02 04 to ME",
+      "All four to ME",
       "-----------",
-      "03 Wire WEST"
+      "Terminal WEST"
     ]
   },
   "network": "press-storage.json",

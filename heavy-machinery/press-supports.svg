@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 478" role="img" aria-labelledby="t d">
 <title id="t">Press supports</title>
-<desc id="d">Two top views share a common grid. New graphite is marked with a plus. At floor level a single graphite block completes the first row. Below it a five block beam and a four block beam straddle the Ninefold cable.</desc>
+<desc id="d">Two top views share a common grid. New graphite is marked with a plus. At floor level five graphite blocks close the wire run and one completes the plate row. Below it a five block beam and a four block beam straddle the Ninefold cable.</desc>
 <rect width="900" height="478" rx="18" fill="#102231"/>
 <g font-family="system-ui,sans-serif" fill="#e1f0f2">
 <text x="48" y="40" font-size="25" fill="#e1f0f2" text-anchor="start">Press supports</text>
@@ -43,16 +43,16 @@
 <rect x="285" y="238" width="57" height="35" rx="4" fill="#243948"/>
 <rect x="345" y="238" width="57" height="35" rx="4" fill="#243948"/>
 <text x="90" y="299" font-size="14" fill="#a9c8d3" text-anchor="end">S10</text>
-<rect x="105" y="276" width="57" height="35" rx="4" fill="#62d7b8"/>
-<text x="133.5" y="299" font-size="17" fill="#142539" text-anchor="middle">IO</text>
-<rect x="165" y="276" width="57" height="35" rx="4" fill="#62d7b8"/>
-<text x="193.5" y="299" font-size="17" fill="#142539" text-anchor="middle">IO</text>
-<rect x="225" y="276" width="57" height="35" rx="4" fill="#62d7b8"/>
-<text x="253.5" y="299" font-size="17" fill="#142539" text-anchor="middle">IO</text>
-<rect x="285" y="276" width="57" height="35" rx="4" fill="#62d7b8"/>
-<text x="313.5" y="299" font-size="17" fill="#142539" text-anchor="middle">IO</text>
-<rect x="345" y="276" width="57" height="35" rx="4" fill="#62d7b8"/>
-<text x="373.5" y="299" font-size="17" fill="#142539" text-anchor="middle">IO</text>
+<rect x="105" y="276" width="57" height="35" rx="4" fill="#0b151f"/>
+<text x="133.5" y="299" font-size="17" fill="#f6cd81" text-anchor="middle">+</text>
+<rect x="165" y="276" width="57" height="35" rx="4" fill="#0b151f"/>
+<text x="193.5" y="299" font-size="17" fill="#f6cd81" text-anchor="middle">+</text>
+<rect x="225" y="276" width="57" height="35" rx="4" fill="#0b151f"/>
+<text x="253.5" y="299" font-size="17" fill="#f6cd81" text-anchor="middle">+</text>
+<rect x="285" y="276" width="57" height="35" rx="4" fill="#0b151f"/>
+<text x="313.5" y="299" font-size="17" fill="#f6cd81" text-anchor="middle">+</text>
+<rect x="345" y="276" width="57" height="35" rx="4" fill="#0b151f"/>
+<text x="373.5" y="299" font-size="17" fill="#f6cd81" text-anchor="middle">+</text>
 <text x="90" y="337" font-size="14" fill="#a9c8d3" text-anchor="end">S11</text>
 <rect x="105" y="314" width="57" height="35" rx="4" fill="#62d7b8"/>
 <text x="133.5" y="337" font-size="17" fill="#142539" text-anchor="middle">IO</text>
@@ -137,7 +137,7 @@
 <rect x="694" y="352" width="57" height="35" rx="4" fill="#243948"/>
 <rect x="754" y="352" width="57" height="35" rx="4" fill="#243948"/>
 <rect x="45" y="421" width="24" height="22" rx="4" fill="#0b151f"/>
-<text x="79" y="438" font-size="16" fill="#e1f0f2" text-anchor="start">+  Graphite ×10</text>
+<text x="79" y="438" font-size="16" fill="#e1f0f2" text-anchor="start">+  Graphite ×15</text>
 <rect x="258" y="421" width="24" height="22" rx="4" fill="#354856"/>
 <text x="292" y="438" font-size="16" fill="#e1f0f2" text-anchor="start">Existing graphite</text>
 <rect x="465" y="421" width="24" height="22" rx="4" fill="#62d7b8"/>

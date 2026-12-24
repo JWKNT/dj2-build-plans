@@ -90,6 +90,41 @@
       11,
       "E",
       "support"
+    ],
+    [
+      50,
+      0,
+      10,
+      "E",
+      "support"
+    ],
+    [
+      51,
+      0,
+      10,
+      "E",
+      "support"
+    ],
+    [
+      52,
+      0,
+      10,
+      "E",
+      "support"
+    ],
+    [
+      53,
+      0,
+      10,
+      "E",
+      "support"
+    ],
+    [
+      54,
+      0,
+      10,
+      "E",
+      "support"
     ]
   ],
   "removeBeforePlacement": [
@@ -113,5 +148,37 @@
     "south": 11,
     "feet": -4,
     "lightMinimum": 9
-  }
+  },
+  "retireAfterTest": [
+    [
+      50,
+      0,
+      10,
+      "enderio:item_item_conduit@0"
+    ],
+    [
+      51,
+      0,
+      10,
+      "enderio:item_item_conduit@0"
+    ],
+    [
+      52,
+      0,
+      10,
+      "enderio:item_item_conduit@0"
+    ],
+    [
+      53,
+      0,
+      10,
+      "enderio:item_item_conduit@0"
+    ],
+    [
+      54,
+      0,
+      10,
+      "enderio:item_item_conduit@0"
+    ]
+  ]
 }
