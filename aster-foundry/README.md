@@ -288,7 +288,7 @@ Stand under the ingot emblem facing south. Place Netherrack in **LAVA / FEED**. 
 | 1 | 1 | 10.03 s |
 | 16 | 16 | 85.51 s |
 
-These times include walking to the Extruder and checking its output. Its water tank returned to 4,000 mB after the run.
+These times include walking to the Extruder and checking its output. A repeat test with the Pressurized Fluid Conduit produced one Obsidian in 9.83 s. The water tank refilled to 4,000 mB.
 
 The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. Only the west and south inputs are enabled. Keep the rear aisle at south 8 open and preserve the carbon servo at east 36.
 
@@ -296,11 +296,11 @@ The machines at E37 and E38 replace two blue panels. Both draw power from the ex
 | --- | --- | --- |
 | E37 S6 | Magma Crucible | Power from below. Send lava east into the Extruder. |
 | E38 S6 | Igneous Extruder | Power from below. Take lava from the west and water from the south. |
-| E38 S7 | Clear Fluiduct | Extract from the Unending Bowl above with a servo set to ignore redstone. |
+| E38 S7 | Pressurized Fluid Conduit | Extract from above with redstone ignored. Insert north only. |
 
 Face both machines north. Replace each floor tile behind the gold plates with one Basic Universal Cable. Leave both existing cables at level −1 in place. Finish the wiring beneath each machine before setting it down.
 
-When rebuilding, select **Obsidian** before admitting either fluid. Mount the clear Fluiduct behind the Extruder. Fit the Unending Bowl above it and the servo on the upper duct face. Choose Ignore for redstone, then check the water tank fills before loading Netherrack.
+When rebuilding, select **Obsidian** before admitting either fluid. Fit the Pressurized Fluid Conduit behind the Extruder, directly below the Unending Bowl. Reach the north port from E39 S7 and the upper port from E40 S8. Check for 1,000 mB of water in the conduit and 4,000 mB in the machine before loading Netherrack.
 
 ## Steel bank
 

@@ -23,7 +23,7 @@
     "controller": "framedcompactdrawers:framed_drawer_controller@0",
     "power": "mekanism:transmitter@0",
     "xp": "enderio:block_conduit_bundle@0",
-    "water": "thermaldynamics:duct_16@0",
+    "water": "enderio:block_conduit_bundle@0",
     "bowl": "roots:unending_bowl@0",
     "snow": "thermalexpansion:machine@14",
     "transposer": "thermalexpansion:machine@8",
@@ -374,14 +374,20 @@
       0
     ],
     "select": "minecraft:snowball@0",
-    "servoAt": [
-      10,
-      -9,
-      17
-    ],
-    "servoFace": "up",
-    "servo": "thermaldynamics:servo@0",
-    "redstone": "ignored"
+    "conduit": {
+      "at": [
+        10,
+        -9,
+        17
+      ],
+      "item": "enderio:item_liquid_conduit@0",
+      "up": "extract water, ignore redstone",
+      "north": "insert only",
+      "verified_mB": {
+        "conduit": 500,
+        "precipitator": 8000
+      }
+    }
   },
   "network": {
     "tap": [

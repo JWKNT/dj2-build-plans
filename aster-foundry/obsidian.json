@@ -111,14 +111,27 @@
         1,
         7
       ],
-      "item": "thermaldynamics:duct_16@0",
+      "item": "enderio:block_conduit_bundle@0",
       "replace": "minecraft:air@0",
-      "servo": {
-        "face": "up",
-        "redstone": "ignored",
-        "mode": "extract water"
-      },
-      "installed": true
+      "installed": true,
+      "conduit": {
+        "item": "enderio:item_liquid_conduit@1",
+        "up": "extract water, ignore redstone",
+        "north": "insert only",
+        "verified_mB": 1000,
+        "access": {
+          "north": [
+            39,
+            1,
+            7
+          ],
+          "up": [
+            40,
+            1,
+            8
+          ]
+        }
+      }
     },
     {
       "position": [
@@ -159,6 +172,16 @@
     ],
     [
       38,
+      1,
+      8
+    ],
+    [
+      39,
+      1,
+      7
+    ],
+    [
+      40,
       1,
       8
     ]
@@ -216,6 +239,12 @@
   "service": {
     "waterAfterRun_mB": 4000,
     "input": "manual",
-    "output": "manual"
+    "output": "manual",
+    "commissioning": {
+      "netherrack": 1,
+      "obsidian": 1,
+      "secondsToObservedOutput": 9.83,
+      "waterAfterRun_mB": 4000
+    }
   }
 }

@@ -72,6 +72,7 @@ Each transposer takes two items from the top and 200 mB of XP from behind. The X
 3. Follow the remaining seven cables east and behind the row. The fluid tunnel faces west into the XP pipe at E16, level −11, S17. Preserve the overflow drain at the source.
 4. Share seven Ender IO bundles along S17 at level −11 from E10 through E16. Each contains both a Fluid Conduit and an Energy Conduit. Extract liquid XP on the east face of E16 with redstone ignored. Set the four north faces at E10, E12, E14 and E16 to insert only.
 5. Feed power from above at E11 and E15. Keep the level below free for access. When replacing a drawer, copy the dark igneous stone and bone trim and fit a one-stack downgrade to each lower drawer.
+6. At E10, level −9, S17, place one Fluid Conduit under the Unending Bowl. Set the top to extract with redstone ignored and the north face to insert only. Leave the block below empty to separate water from XP. The line held 500 mB of water with the snow machine full at 8,000 mB.
 
 ## Canopy
 

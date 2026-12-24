@@ -286,6 +286,15 @@ class ThermalRoom(unittest.TestCase):
         path = [q[:3] for q in d['installed'] if q[3] == 'xp']
         self.assertEqual(path, [[x,-11,17] for x in range(10,17)])
         self.assertEqual(d['materials']['xp'], 'enderio:block_conduit_bundle@0')
+        water = d['snow']['conduit']
+        self.assertEqual(water['at'], [10, -9, 17])
+        self.assertEqual(water['item'], 'enderio:item_liquid_conduit@0')
+        self.assertEqual(water['up'], 'extract water, ignore redstone')
+        self.assertEqual(water['north'], 'insert only')
+        self.assertEqual(d['materials']['water'], d['materials']['xp'])
+        self.assertIn([*water['at'], 'water'], d['installed'])
+        self.assertNotIn([10, -10, 17], [q[:3] for q in d['installed']])
+        self.assertNotIn('servo', d['snow'])
         supply = d['xpSupply']
         self.assertEqual(supply['extract'],dict(at=path[-1],face='east',mode='INPUT',signal='IGNORE'))
         self.assertEqual(supply['energyConduit'], 'enderio:item_power_conduit@0')

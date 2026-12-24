@@ -178,7 +178,17 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(changes[38, 1, 6]['sides'], [0, 0, 0, 1, 1, 0])
         self.assertEqual(changes[37, 1, 6]['fluid']['east'], 'lava out')
         self.assertEqual(changes[38, 1, 6]['fluid'], {'west': 'lava in', 'south': 'water in'})
-        self.assertEqual(changes[38, 1, 7]['servo']['face'], 'up')
+        water = changes[38, 1, 7]
+        self.assertEqual(water['item'], 'enderio:block_conduit_bundle@0')
+        self.assertNotIn('servo', water)
+        line = water['conduit']
+        self.assertEqual(line['item'], 'enderio:item_liquid_conduit@1')
+        self.assertEqual(line['up'], 'extract water, ignore redstone')
+        self.assertEqual(line['north'], 'insert only')
+        for q in line['access'].values():
+            self.assertIn(q, plan['keepClear'])
+        run = plan['service']['commissioning']
+        self.assertEqual((run['netherrack'], run['obsidian'], run['waterAfterRun_mB']), (1, 1, 4000))
         self.assertEqual(changes[38, 2, 7]['item'], 'roots:unending_bowl@0')
 
         self.assertTrue(all(row['installed'] for row in changes.values()))
