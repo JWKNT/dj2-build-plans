@@ -45,6 +45,20 @@ Use the [block plan](farm-walks.json) to place the three sections. Count east, u
 
 All 323 walking tiles connect. Foot-level light measured 10–14. The 32 floor lights include the junctions shared by adjoining walks. Leave the 27 overhead conduit positions alone. Both rail openings are two blocks wide. Just outside the sea section, keep the extra Neon lamp at east 26, height −7, south −1 flush with the farm hall floor. Both lanes pass over the threshold. At the ranch end, leave the two tiles at east 12, south 29–30 open to the composter deck.
 
+## Lower gallery beams
+
+[Structure template](gallery-beams.nbt) · [Block list and openings](gallery-beams.json)
+
+Stand below the north Farming Station and count east, up and south. The template begins at **29, −4, −4**. It contains 64 solid Tyrian blocks and leaves the existing cables, lamps and glass in place. The floor is at height −7.
+
+| South | Beam at height −3 | Leave open |
+| ---: | --- | --- |
+| −4 and 2 | East 29 through 45 | East 39–40 for Ender IO and ME |
+| 8 | East 29 through 45 | East 31–32 and 41–42 for lights, 36–37 for glass, 39–40 for cables |
+| 20 | East 29 through 45 | The cables turn before this beam |
+
+Craft two batches of Tyrian from 16 stone and two iron ingots. Chisel 37 graphite blocks (13), 19 blue (11) and eight silver (15). Hang a silver bracket below the blue block at each end of every beam. On the north beam, extend west from east 32 so the last three pieces attach to the beam beside the soil. Keep the pump wire clear of the west brackets. Check both cable runs from the floor after placing the beams.
+
 ## Lower gallery lighting
 
 [Recessed lamp coordinates](service-lamps.json) · Use the north Farming Station as the origin. The lamp tops sit flush with the hempcrete floor, seven blocks below the station. Leave the two blocks above each lamp empty for walking. The farm return pipes run overhead.
@@ -55,7 +69,7 @@ All 323 walking tiles connect. Foot-level light measured 10–14. The 32 floor l
 | 37 | −5, 1, 7, 13, 19 | Remove the five marble posts and their glowstone. |
 | 46 | 15 | Light the narrow aisle east of the partition first. |
 
-**Current layout.** The 16 floor lamps and 15 raised rail lamps use Neon Glowstone, variation 15. Reach the two west entrances from the center aisle. Keep the sea threshold flush and the lamp beside the pump in the rail. Use a chisel in place when servicing that lamp to keep the water contained.
+**Current layout.** The 16 floor lamps and 16 raised rail lamps use Neon Glowstone, variation 15. Reach the two west entrances from the center aisle. Keep the sea threshold flush and the lamp beside the pump in the rail. Use a chisel in place when servicing that lamp to keep the water contained.
 
 The [layout and lighting survey](service-lamps.json) includes the rail positions. The four-block column at east 45, north 3 is gone. Leave the oak ceiling above it intact. The two wall torches east of the partition are gone too. We checked 616 clear floor tiles between east 27–47 and south −8 through 22. Block light ranged from 8 to 14. Recheck the two aisles beside the ladder after changing the rail.
 
