@@ -11,11 +11,11 @@ class TreatedWood(unittest.TestCase):
         self.points = {tuple(c['at']): c['role'] for c in self.plan['cells']}
 
     def test_clearance(self):
-        self.assertEqual(len(self.points), 14)
+        self.assertEqual(len(self.points), 16)
         self.assertEqual(len(self.plan['cells']), len(self.points))
         self.assertEqual(self.points[0, 0, 0], 'tank')
         self.assertEqual(Counter(self.points.values()), Counter(
-            pipe=4, power=4, supply=1, tank=1, transposer=1, input=1, output=1, cable=1))
+            pipe=4, power=4, coke=2, supply=1, tank=1, transposer=1, input=1, output=1, cable=1))
         self.assertGreaterEqual(min(h for x, h, z in self.points), -3)
 
     def test_routes(self):
@@ -35,6 +35,22 @@ class TreatedWood(unittest.TestCase):
         expected.update({((4, -1, 0), 'west'), ((4, -2, 0), 'west')})
         self.assertEqual(actual, expected)
 
+    def test_coke_and_boards(self):
+        cells = {tuple(c['at']): c for c in self.plan['cells']}
+        self.assertEqual(cells[2, -2, 0]['block'], 'storagedrawers:basicdrawers@1')
+        out = self.plan['drawers']['output']
+        self.assertEqual((out['front'], out['material']), ('north', 'birch'))
+        self.assertEqual(out['slots'], [
+            dict(position='top', item='immersiveengineering:treated_wood@0', capacity=1024),
+            dict(position='bottom', item='thermalfoundation:material@802', capacity=1024)])
+        for y, sides, mode, signal in [(0, ['north', 'south'], 'INPUT', 'IGNORE'),
+                                       (-1, ['down'], 'OUTPUT', 'NEVER')]:
+            line = cells[2, y, 0]
+            self.assertEqual(line['role'], 'coke')
+            self.assertEqual(line['item'], 'enderio:item_item_conduit@0')
+            self.assertEqual(line['ports'], [
+                dict(side=d, mode=mode, signal=signal, color='green', priority=0) for d in sides])
+
     def test_conduits(self):
         self.assertEqual(self.plan['facades'], [])
         for cell in self.plan['cells']:
@@ -52,7 +68,7 @@ class TreatedWood(unittest.TestCase):
         site = Path(__file__).parent / 'oven-gallery'
         svg = ET.parse(site / 'service.svg')
         labels = dict(overflow='X', insert='J', extract='I', tank='T', supply='E',
-                      power='F', cable='C', output='O', transposer='M', pipe='P')
+                      power='F', cable='C', output='O', transposer='M', pipe='P', coke='K')
         section = {(x, h): labels[row['role']] for row in self.plan['cells'] + self.plan['feed']
                    for x, h, z in [row['at']] if z == 0}
         draw = {(4 - (int(c.get('x')) - 573) // 66, 2 - (int(c.get('y')) - 204) // 66):

@@ -131,7 +131,7 @@
         0
       ],
       "role": "output",
-      "block": "storagedrawers:basicdrawers@0"
+      "block": "storagedrawers:basicdrawers@1"
     },
     {
       "at": [
@@ -141,6 +141,51 @@
       ],
       "role": "input",
       "block": "storagedrawers:basicdrawers@0"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "role": "coke",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_item_conduit@0",
+      "ports": [
+        {
+          "side": "north",
+          "mode": "INPUT",
+          "signal": "IGNORE",
+          "color": "green",
+          "priority": 0
+        },
+        {
+          "side": "south",
+          "mode": "INPUT",
+          "signal": "IGNORE",
+          "color": "green",
+          "priority": 0
+        }
+      ]
+    },
+    {
+      "at": [
+        2,
+        -1,
+        0
+      ],
+      "role": "coke",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_item_conduit@0",
+      "ports": [
+        {
+          "side": "down",
+          "mode": "OUTPUT",
+          "signal": "NEVER",
+          "color": "green",
+          "priority": 0
+        }
+      ]
     }
   ],
   "pipeTier": "basic",
@@ -176,10 +221,21 @@
     },
     "output": {
       "front": "north",
-      "material": "spruce",
-      "item": "immersiveengineering:treated_wood@0",
+      "material": "birch",
       "locked": true,
-      "void": false
+      "void": false,
+      "slots": [
+        {
+          "position": "top",
+          "item": "immersiveengineering:treated_wood@0",
+          "capacity": 1024
+        },
+        {
+          "position": "bottom",
+          "item": "thermalfoundation:material@802",
+          "capacity": 1024
+        }
+      ]
     }
   },
   "recipe": {

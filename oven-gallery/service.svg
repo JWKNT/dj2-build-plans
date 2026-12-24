@@ -2,7 +2,7 @@
 <title id="title">Oven gallery and wood treatment</title><desc id="desc">Face east to use the ovens. The section on the right looks south, with power descending on the left and creosote on the right. The plank input sits behind the transposer.</desc>
 <rect x="0" y="0" width="1040" height="710" fill="#0c1a28" rx="0" />
 <text x="36" y="50" font-family="Helvetica Neue, sans-serif" font-size="31" font-weight="700" fill="#f1f5fb" text-anchor="start">Oven gallery</text>
-<text x="1002" y="48" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="600" fill="#b2c5d6" text-anchor="end">CREOSOTE  /  TREATED WOOD</text>
+<text x="1002" y="48" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="600" fill="#b2c5d6" text-anchor="end">CREOSOTE  /  BOARDS  /  COKE</text>
 <path d="M36 74 H1004" stroke="#2b445c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <text x="36" y="114" font-family="Helvetica Neue, sans-serif" font-size="21" font-weight="600" fill="#f1f5fb" text-anchor="start">01    From the west aisle</text>
 <text x="36" y="143" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="400" fill="#b2c5d6" text-anchor="start">Look east. North is on your left.</text>
@@ -133,6 +133,7 @@
 <path d="M791 290 H857 V554 H725" stroke="#ffca70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <path d="M857 290 V224" stroke="#ffca70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <path d="M725 554 V488 H659" stroke="#77e6d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M725 356 V488" stroke="#77e6d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <rect x="837" y="336" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="T"/>
 <text x="857" y="363" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">T</text>
 <rect x="573" y="336" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ada6ff" stroke-width="2" data-service="E"/>
@@ -159,6 +160,10 @@
 <text x="725" y="561" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#f1f5fb" text-anchor="middle">M</text>
 <rect x="705" y="468" width="40" height="40" fill="#0c1a28" rx="6" stroke="#77e6d2" stroke-width="2" data-service="O"/>
 <text x="725" y="495" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#77e6d2" text-anchor="middle">O</text>
+<rect x="705" y="336" width="40" height="40" fill="#0c1a28" rx="6" stroke="#77e6d2" stroke-width="2" data-service="K"/>
+<text x="725" y="363" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#77e6d2" text-anchor="middle">K</text>
+<rect x="705" y="402" width="40" height="40" fill="#0c1a28" rx="6" stroke="#77e6d2" stroke-width="2" data-service="K"/>
+<text x="725" y="429" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#77e6d2" text-anchor="middle">K</text>
 <rect x="771" y="270" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="I"/>
 <text x="791" y="297" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">I</text>
 <rect x="837" y="270" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="J"/>
@@ -167,5 +172,5 @@
 <text x="857" y="231" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">X</text>
 <text x="559" y="618" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#ffca70" text-anchor="start">I → J   Fill T first. Excess rises to X.</text>
 <text x="559" y="645" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#ada6ff" text-anchor="start">E → F   Power enters M from the east.</text>
-<text x="559" y="672" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#77e6d2" text-anchor="start">M → O   Feed birch from behind. C links to ME.</text>
+<text x="559" y="672" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#77e6d2" text-anchor="start">K ↓ Coke and M ↑ boards share O via C.</text>
 </svg>

@@ -1244,10 +1244,10 @@
     },
     {
       "id": "harvest-counter",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the drawer controller in the middle of the seven crop drawers, facing north under the harvest tracks",
+      "anchor": "the central drawer controller of the lower harvest counter",
       "plan": "harvest-counter/plan.json",
       "structure": "harvest-counter/structure.nbt",
       "blocks": 23

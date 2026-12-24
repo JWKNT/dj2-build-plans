@@ -4,7 +4,7 @@
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
-[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Treated wood line below the tank](treated-wood.md)
+[Exact blocks](plan.json) · [Java structure](structure.nbt) · [Treated wood and automatic coke storage](treated-wood.md)
 
 Face east from the [steel walkway](../crusher-walk/). Both doors opened from the aisle after the lamps went in. Across the two lanes, all 18 walking positions measured 10 to 13 block light.
 Turn south toward the [farm stairs](../harvest-entrance/). Keep the east landing open. The machines and drawer at the west end occupy the former post positions. Keep the [overhead wire paths](../press-canopy/power.json) clear.
