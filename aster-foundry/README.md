@@ -312,7 +312,7 @@ Face the ingot emblem from the main road. The **carbon crate at 36** sits immedi
 
 ![Rear elevation of the birch feed](birch.svg)
 
-The [carbon feed](carbon-feed.json) sits behind the iron hopper. Face north from South 8. At E35, stack the smelter at +4 over the enrichment chamber at +3. Both accept items from above and eject down. Extend the existing power line vertically at E36. The front crate remains available for manual compressed carbon.
+The [carbon feed](carbon-feed.json) sits behind the iron hopper. Face north from South 8. At E35, stack the smelter at +4 over the enrichment chamber at +3. Both accept items from above and eject down. Turn west at E37, height +1, into the energy conduit at E36. Run that conduit up to +4. The two lowest segments share their blocks with the item line. The front crate remains available for manual compressed carbon.
 
 Keep the existing E34 control cable. Rise one block to +5 and turn east into E35. Place the level emitter facing north into the Tyrian panel and the export bus facing down. Use a Redstone Card and set both controls to High. Configure the filter with an actual birch log. Keep South 8 open. Face both machines south for service.
 
@@ -328,15 +328,17 @@ Both iron limits apply to new work. Ingots already in the machines can finish. T
 
 ### Rear filters
 
-Run the upper itemduct west from E35 through E34 to E33 at south 7, height +2. Drop one block at each infuser. Put a Reinforced Filter on each lower north face and set the inventory limit to **four**. Both infusers take carbon from the south. Leave their west item outputs enabled.
+At South 7, run item conduits west at +2 from E36 through E35 to E34. Drop to +1 at E34 and turn west to E33. Keep the cell behind the iron hopper at E35, +1, empty. The chamber extracts down through the top connection of the conduit at E35. Set extraction to ignore redstone.
+
+Use the left **Insert** slot on the north connections at E33 and E34, height +1. Each takes a Limited Item Filter with four compressed carbon on its allow list. Disable extraction on these two connections. Both infusers take carbon from the south and send products west.
 
 ### Manual service
 
-The front crate still accepts compressed carbon. Its servo ignores redstone and rejects loose coal. The adjacent hopper accepts iron. Check what's already queued before adding either ingredient. For eight steel starting from empty tanks, put one compressed carbon directly in each infuser. A pair sent through the crate may both go to the nearer one. Check the return at the drawer or ME terminal.
+Turn down at E36 and extract from the crate on the north face at +1. Enable extraction regardless of redstone and put a Basic Item Filter in the right **Extract** slot. Allow only compressed carbon. Keep the adjacent hopper for iron.
 
 ### Transfer check
 
-The closer infuser fills first. We saw it reach 970 units with three compressed carbon waiting. Once it held four, the second tank went from 480 to 640 units. On a cold start, let the second tank charge before loading iron. The filters limit each input slot. Extra output can wait in the chamber.
+Empty both input slots with the chamber connection paused. After restarting extraction the slots should refill to **four each**. We checked this twice, including an eight-item withdrawal with the new power line alone. The old branch at E37, +2 and +3, is clear.
 
 ### Iron intake
 
@@ -396,7 +398,7 @@ Follow the [service walk](../foundry-service-walk/) to the north branch. The MV 
 
 Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the two itemducts one block behind the intake and chamber.
 
-Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add the six cables for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
+Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add two Basic Universal Cables and four Ender IO Energy Conduits for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
 
 ## Room to expand
 

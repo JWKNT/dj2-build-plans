@@ -10,33 +10,49 @@
     {
       "position": [
         33,
-        2,
-        7
-      ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:chest@0"
-    },
-    {
-      "position": [
-        33,
         1,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:hopper@0",
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "replaces": "thermaldynamics:duct_32@0",
       "destination": [
         33,
         1,
         6
       ],
       "filter": {
-        "item": "thermaldynamics:filter@2",
+        "item": "enderio:item_limited_item_filter@0",
         "face": "north",
         "stock": 4,
         "deliveredItem": "mekanism:compressedcarbon@0",
-        "blacklist": []
+        "allow": [
+          "mekanism:compressedcarbon@0"
+        ]
+      }
+    },
+    {
+      "position": [
+        34,
+        1,
+        7
+      ],
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "replaces": "thermaldynamics:duct_32@0",
+      "destination": [
+        34,
+        1,
+        6
+      ],
+      "filter": {
+        "item": "enderio:item_limited_item_filter@0",
+        "face": "north",
+        "stock": 4,
+        "deliveredItem": "mekanism:compressedcarbon@0",
+        "allow": [
+          "mekanism:compressedcarbon@0"
+        ]
       }
     },
     {
@@ -45,30 +61,70 @@
         2,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:chest@0"
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "replaces": "thermaldynamics:duct_32@0"
     },
     {
       "position": [
-        34,
+        36,
         1,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:hopper@0",
-      "destination": [
-        34,
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "purpose": "carbon transfer",
+      "access": [
+        36,
         1,
-        6
+        9
       ],
-      "filter": {
-        "item": "thermaldynamics:filter@2",
+      "replaces": "thermaldynamics:duct_32@0",
+      "sharedWith": "enderio:item_power_conduit@0",
+      "extract": {
         "face": "north",
-        "stock": 4,
-        "deliveredItem": "mekanism:compressedcarbon@0",
-        "blacklist": []
+        "allow": [
+          "mekanism:compressedcarbon@0"
+        ],
+        "redstone": "ignored",
+        "filter": "enderio:item_basic_item_filter@0"
+      }
+    },
+    {
+      "position": [
+        36,
+        2,
+        7
+      ],
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "purpose": "carbon transfer",
+      "access": [
+        36,
+        1,
+        9
+      ],
+      "replaces": "thermaldynamics:duct_32@0",
+      "sharedWith": "enderio:item_power_conduit@0"
+    },
+    {
+      "position": [
+        35,
+        2,
+        7
+      ],
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "purpose": "carbon transfer",
+      "access": [
+        35,
+        1,
+        9
+      ],
+      "replaces": "thermaldynamics:duct_32@0",
+      "extract": {
+        "face": "up",
+        "redstone": "ignored"
       }
     },
     {
@@ -143,13 +199,13 @@
         7
       ],
       [
-        37,
-        2,
+        36,
+        1,
         7
       ],
       [
-        37,
-        3,
+        36,
+        2,
         7
       ],
       [
@@ -163,8 +219,26 @@
         7
       ]
     ],
-    "item": "mekanism:transmitter@0",
-    "tier": "Basic"
+    "materials": [
+      "mekanism:transmitter@0",
+      "mekanism:transmitter@0",
+      "enderio:item_power_conduit@0",
+      "enderio:item_power_conduit@0",
+      "enderio:item_power_conduit@0",
+      "enderio:item_power_conduit@0"
+    ],
+    "sharedWithItems": [
+      [
+        36,
+        1,
+        7
+      ],
+      [
+        36,
+        2,
+        7
+      ]
+    ]
   },
   "network": {
     "existing": [
@@ -246,8 +320,8 @@
         7
       ],
       [
-        33,
-        2,
+        34,
+        1,
         7
       ],
       [
@@ -311,7 +385,42 @@
       7
     ]
   ],
-  "trial": {
+  "birchTrial": {
+    "automatic": true,
+    "cutoffTest": true,
+    "offTest": 4100,
+    "birchReserve": 1024,
+    "smeltTicks": 200,
+    "front": "south"
+  },
+  "conversion": [
+    "minecraft:log@2",
+    "minecraft:coal@1",
+    "mekanism:compressedcarbon@0"
+  ],
+  "keepClearCells": [
+    [
+      33,
+      2,
+      7
+    ],
+    [
+      35,
+      1,
+      7
+    ],
+    [
+      37,
+      2,
+      7
+    ],
+    [
+      37,
+      3,
+      7
+    ]
+  ],
+  "originalTrial": {
     "orderedEast": [
       34,
       33
@@ -352,17 +461,20 @@
     ],
     "originalCoalEmitterAtRest": true
   },
-  "birchTrial": {
-    "automatic": true,
-    "cutoffTest": true,
-    "offTest": 4100,
-    "birchReserve": 1024,
-    "smeltTicks": 200,
-    "front": "south"
-  },
-  "conversion": [
-    "minecraft:log@2",
-    "minecraft:coal@1",
-    "mekanism:compressedcarbon@0"
-  ]
+  "commissioning": {
+    "infuserStocksBefore": [
+      0,
+      0
+    ],
+    "after": [
+      4,
+      4
+    ],
+    "afterSecondWithdrawal": [
+      4,
+      4
+    ],
+    "outputPerTest": 8,
+    "cyclesChecked": 2
+  }
 }

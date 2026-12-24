@@ -604,52 +604,46 @@
         1,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:hopper@0",
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "replaces": "thermaldynamics:duct_32@0",
       "destination": [
         33,
         1,
         6
       ],
       "filter": {
-        "item": "thermaldynamics:filter@2",
+        "item": "enderio:item_limited_item_filter@0",
         "face": "north",
         "stock": 4,
         "deliveredItem": "mekanism:compressedcarbon@0",
-        "blacklist": []
+        "allow": [
+          "mekanism:compressedcarbon@0"
+        ]
       }
     },
     {
       "position": [
-        33,
-        2,
-        7
-      ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:chest@0"
-    },
-    {
-      "position": [
         34,
         1,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:hopper@0",
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "replaces": "thermaldynamics:duct_32@0",
       "destination": [
         34,
         1,
         6
       ],
       "filter": {
-        "item": "thermaldynamics:filter@2",
+        "item": "enderio:item_limited_item_filter@0",
         "face": "north",
         "stock": 4,
         "deliveredItem": "mekanism:compressedcarbon@0",
-        "blacklist": []
+        "allow": [
+          "mekanism:compressedcarbon@0"
+        ]
       }
     },
     {
@@ -658,9 +652,9 @@
         2,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
-      "replaces": "minecraft:chest@0"
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
+      "replaces": "thermaldynamics:duct_32@0"
     },
     {
       "position": [
@@ -994,26 +988,23 @@
         1,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
       "purpose": "carbon transfer",
       "access": [
         36,
         1,
         9
       ],
-      "servo": {
-        "item": "thermaldynamics:servo@0",
+      "replaces": "thermaldynamics:duct_32@0",
+      "sharedWith": "enderio:item_power_conduit@0",
+      "extract": {
         "face": "north",
-        "redstone": "ignored",
         "allow": [
           "mekanism:compressedcarbon@0"
         ],
-        "access": [
-          37,
-          1,
-          7
-        ]
+        "redstone": "ignored",
+        "filter": "enderio:item_basic_item_filter@0"
       }
     },
     {
@@ -1022,14 +1013,16 @@
         2,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
       "purpose": "carbon transfer",
       "access": [
         36,
         1,
         9
-      ]
+      ],
+      "replaces": "thermaldynamics:duct_32@0",
+      "sharedWith": "enderio:item_power_conduit@0"
     },
     {
       "position": [
@@ -1037,14 +1030,19 @@
         2,
         7
       ],
-      "name": "Itemduct",
-      "item": "thermaldynamics:duct_32@0",
+      "name": "Item Conduit",
+      "item": "enderio:item_item_conduit@0",
       "purpose": "carbon transfer",
       "access": [
         35,
         1,
         9
-      ]
+      ],
+      "replaces": "thermaldynamics:duct_32@0",
+      "extract": {
+        "face": "up",
+        "redstone": "ignored"
+      }
     },
     {
       "position": [

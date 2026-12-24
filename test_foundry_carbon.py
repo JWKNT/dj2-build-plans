@@ -45,13 +45,14 @@ class FoundryTests(unittest.TestCase):
         for a, b in zip(path, path[1:]):
             self.assertEqual(sum(abs(i - j) for i, j in zip(a, b)), 1)
         for pos in path[1:-1]:
-            self.assertEqual(self.at[tuple(pos)]['name'], 'Itemduct')
-        servo = self.at[36, 1, 7]['servo']
+            self.assertEqual(self.at[tuple(pos)]['name'], 'Item Conduit')
+        servo = self.at[36, 1, 7]['extract']
+        self.assertEqual(servo['filter'], 'enderio:item_basic_item_filter@0')
         self.assertEqual(servo['face'], 'north')
         self.assertEqual(servo['allow'], ['mekanism:compressedcarbon@0'])
         self.assertEqual(servo['redstone'], 'ignored')
         for x in (33, 34):
-            self.assertEqual(self.at[x, 2, 7]['name'], 'Itemduct')
+            self.assertEqual(self.at[x, 1, 7]['name'], 'Item Conduit')
             self.assertEqual(self.at[x, 1, 7]['destination'], [x, 1, 6])
             self.assertEqual(self.at[x, 1, 6]['infusion_input'], 'south')
         for x in (32, 33, 34):
@@ -80,10 +81,10 @@ class FoundryTests(unittest.TestCase):
             self.assertEqual(path[:2], [[35, 3, 7], [35, 2, 7]])
             self.assertEqual(path[-2:], [[x, 1, 7], [x, 1, 6]])
             for q in path[1:-1]:
-                self.assertEqual(self.at[tuple(q)]['name'], 'Itemduct')
+                self.assertEqual(self.at[tuple(q)]['name'], 'Item Conduit')
             cap = self.at[x, 1, 7]['filter']
             self.assertEqual((cap['face'], cap['stock']), ('north', 4))
-            self.assertEqual(cap['item'], 'thermaldynamics:filter@2')
+            self.assertEqual(cap['item'], 'enderio:item_limited_item_filter@0')
         kiln = self.at[35, 4, 7]
         self.assertEqual(kiln['item'], 'mekanism:machineblock@10')
         self.assertEqual((kiln['input'], kiln['output'], kiln['autoEject']), ('up','down',True))
@@ -98,7 +99,17 @@ class FoundryTests(unittest.TestCase):
         self.assertEqual(power['cables'][0], power['replaceFloor'])
         self.assertEqual(len(power['cables']), 6)
         occupied = (self.shell - {tuple(power['replaceFloor'])}) | set(self.at) | set(self.trim)
+        self.assertEqual(power['sharedWithItems'], [[36,1,7],[36,2,7]])
+        self.assertEqual(power['materials'], ['mekanism:transmitter@0']*2+['enderio:item_power_conduit@0']*4)
+        self.assertEqual(overlay['commissioning']['afterSecondWithdrawal'], [4,4])
+        self.assertEqual(overlay['keepClearCells'], [[33,2,7],[35,1,7],[37,2,7],[37,3,7]])
+        for q in overlay['keepClearCells']:
+            self.assertNotIn(tuple(q), occupied)
         for q in power['cables'] + network['glassCable']:
+            if q in power['sharedWithItems']:
+                self.assertEqual(self.at[tuple(q)]['sharedWith'], 'enderio:item_power_conduit@0')
+                self.assertEqual(self.at[tuple(q)]['item'], 'enderio:item_item_conduit@0')
+                continue
             self.assertNotIn(tuple(q), occupied)
             occupied.add(tuple(q))
         for path in [*paths, overlay['manualEntry'],
