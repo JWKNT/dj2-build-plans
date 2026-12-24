@@ -20,7 +20,7 @@
     "G": "chisel:glass@4",
     "p": "chisel:glasspane@4",
     "+": "mekanism:transmitter@0",
-    "w": "thermaldynamics:duct_32@0",
+    "w": "enderio:item_item_conduit@0",
     "R": "immersiveengineering:connector@2",
     "T": "enderio:item_liquid_conduit@0",
     "P": "enderio:item_liquid_conduit@1",
@@ -41,19 +41,20 @@
     "D": "enderio:block_conduit_bundle@0",
     "V": "extrautils2:trashcanfluid@0",
     "U": "industrialforegoing:animal_byproduct_recolector@3",
-    "J": "enderio:block_conduit_bundle@0"
+    "J": "enderio:block_conduit_bundle@0",
+    "b": "undergroundbiomes:metamorphic_cobble@3"
   },
   "layers": {
     "-2": [
-      "wwwww....",
-      "....w....",
-      "....+....",
-      "...GJG...",
-      ".........",
-      ".........",
-      ".........",
-      ".........",
-      "........."
+      ".....b...",
+      "wwwwww...",
+      "w...+....",
+      "w..GJG...",
+      "wwww.....",
+      "w........",
+      "w........",
+      "w........",
+      "w........"
     ],
     "-1": [
       "IIIIIIIII",
@@ -159,5 +160,10 @@
     16,
     0,
     34
-  ]
+  ],
+  "wiring": {
+    "covers": [],
+    "facades": [],
+    "item": "The w positions show the complete local item conduit network, including the branch below the collector. The wheat input enters the bottom of the feeder. Do not connect adjoining machines to the wheat channel."
+  }
 }

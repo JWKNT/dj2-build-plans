@@ -317,6 +317,7 @@
     }
   ],
   "return": {
+    "status": "Historical itemduct trial. See ranch-lines.json for current fittings.",
     "item": "thermaldynamics:duct_32@0",
     "chain": [
       [

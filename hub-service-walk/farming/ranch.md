@@ -57,11 +57,22 @@ Keep four pairs for normal production. When expanding, stop the separator briefl
 
 All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Check each outlet separately. Fit one Pressurized Fluid Conduit between the factory and the west drum. Extract from the factory on the east face with redstone ignored. Insert only on the west face. The twelve basic Fluid Conduits above the drum form a separate line to the tower. Follow the settings below for the east conduit.
 
-The feeder now uses the Ender IO item line. Keep wheat on its own channel. The 24-duct run in the original trial is retired. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
+Use the [Ender IO routes and ports](ranch-lines.json). The four paths share 87 unique item conduit positions. The 24-duct wheat line has been retired. Count each shared position once. Leave all connections bare.
+
+| Channel | Source | Destination | Path length |
+| --- | --- | --- | ---: |
+| Yellow | Wheat drawer | Local buffer | 29 |
+| Lime | Local buffer | Animal Feeder | 6 |
+| White | Fertilizer drawer | Storage junction | 74 |
+| White | Pink slime hopper | Storage junction | 76 |
+
+The buffer connection at east 17, height −3, south 25 does two jobs. Insert yellow into the drawer and extract lime from it with redstone ignored. At the feeder, insert lime through the bottom. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
 ## West service window
 
-The service gate opens onto the short passage west of the Animal Baby Separator. Shut the gate behind you and face east from column 14, row 29. The two quartz stairs at column 15 form a solid back toward the cows and leave a recessed opening toward the south. Use the visible west face of the separator to change its mode.
+The west gate at east 13, south 30 opens onto the service passage. The breeding gate is around the corner at east 14, south 28. Keep one gate shut at all times. For separator adjustments, leave the breeding gate shut throughout. Keep the passage free of steps and temporary blocks. Check that the entire animal has cleared the gate before closing it.
+
+The passage is west of the Animal Baby Separator. Shut the gate behind you and face east from column 14, row 29. The two quartz stairs at column 15 form a solid back toward the cows and leave a recessed opening toward the south. Use the visible west face of the separator to change its mode.
 
 For a retrofit, start with the full glass columns. Pause the feeder and let the last calf clear. Add a temporary block above the west column at height 2, then replace the upper glass with the inverted stair. Check its orientation before replacing the lower glass. Remove the temporary block and verify both backs face the pen before resuming feed. Leave the glass above the calf landing in place.
 
@@ -124,7 +135,7 @@ The west drum now feeds the [slime collector](slime-collector.md) across the ais
 
 The original cell is a spare. For manual conversion, first stop extraction at the west drum and wait for a full bucket in the drum. The tower lever stops dispensing while the line can still draw fluid.
 
-The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read rows north to south and characters west to east. Start at height −2. A dot is empty at that height. The feed duct enters from the west. Follow the cable up from each machine to the common line two blocks above crop height.
+The [layer file](ranch-detail.json) covers east 12–20 and south 26–34. Read rows north to south and characters west to east. Start at height −2. A dot is empty at that height. The w tiles show Ender IO item conduits. The branch at south 27 rises one block under the feeder at east 16. The line at south 30 serves the collector below the pen. Keep the two routes on separate channels and leave their connections accessible. Follow the cable up from each machine to the common line two blocks above crop height.
 
 Face north from east 16, south 34. Both drums can be read with an empty hand here. Check the drum messages for quantities. The colored bands identify the liquids.
 

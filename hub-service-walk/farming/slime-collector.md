@@ -44,7 +44,7 @@ One source produced a slime in the sealed cell. We watched its health fall to 1 
 
 ### Farm storage
 
-The Ender IO item line now carries the balls. Keep the wheat feed separate. In a four-calf test, the factory cleared within a second, sending 320 mB of pink slime toward the tower and 200 mB of meat to the east drum. All eight adults remained.
+Use the [white Ender IO route](ranch-lines.json) for pink slime balls. Extract from the hopper on the south face at east 13, height 0, south 36 with redstone ignored. Keep the wheat feed separate. In a four-calf test, the factory cleared within a second, sending 320 mB of pink slime toward the tower and 200 mB of meat to the east drum. All eight adults remained.
 
 ### Original storage trial · retired itemducts
 

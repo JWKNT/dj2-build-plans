@@ -1,0 +1,360 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "block": "enderio:item_item_conduit@0",
+  "wiring": {
+    "covers": [],
+    "facades": []
+  },
+  "ports": [
+    {
+      "at": [
+        13,
+        0,
+        36
+      ],
+      "face": "south",
+      "extract": "white",
+      "redstone": "IGNORE"
+    },
+    {
+      "at": [
+        16,
+        -5,
+        30
+      ],
+      "face": "north",
+      "extract": "white",
+      "redstone": "IGNORE"
+    },
+    {
+      "at": [
+        16,
+        -1,
+        27
+      ],
+      "face": "up",
+      "insert": "lime"
+    },
+    {
+      "at": [
+        17,
+        -3,
+        25
+      ],
+      "face": "up",
+      "extract": "lime",
+      "insert": "yellow",
+      "redstone": "IGNORE"
+    },
+    {
+      "at": [
+        33,
+        -2,
+        14
+      ],
+      "face": "up",
+      "extract": "yellow",
+      "redstone": "IGNORE"
+    },
+    {
+      "at": [
+        39,
+        -5,
+        -6
+      ],
+      "face": "north",
+      "insert": "white"
+    },
+    {
+      "at": [
+        39,
+        -5,
+        -6
+      ],
+      "face": "east",
+      "insert": "white"
+    },
+    {
+      "at": [
+        39,
+        -4,
+        -5
+      ],
+      "face": "down",
+      "insert": "white"
+    }
+  ],
+  "uniquePositions": 87,
+  "paths": [
+    {
+      "product": "wheat",
+      "channel": "yellow",
+      "start": [
+        33,
+        -2,
+        14
+      ],
+      "end": [
+        17,
+        -3,
+        25
+      ],
+      "count": 29,
+      "points": [
+        [
+          33,
+          -2,
+          14
+        ],
+        [
+          33,
+          -3,
+          14
+        ],
+        [
+          17,
+          -3,
+          14
+        ],
+        [
+          17,
+          -3,
+          25
+        ]
+      ]
+    },
+    {
+      "product": "ration",
+      "channel": "lime",
+      "start": [
+        17,
+        -3,
+        25
+      ],
+      "end": [
+        16,
+        -1,
+        27
+      ],
+      "count": 6,
+      "points": [
+        [
+          17,
+          -3,
+          25
+        ],
+        [
+          17,
+          -3,
+          27
+        ],
+        [
+          17,
+          -2,
+          27
+        ],
+        [
+          16,
+          -2,
+          27
+        ],
+        [
+          16,
+          -1,
+          27
+        ]
+      ]
+    },
+    {
+      "product": "fertilizer",
+      "channel": "white",
+      "start": [
+        16,
+        -5,
+        30
+      ],
+      "end": [
+        39,
+        -5,
+        -6
+      ],
+      "count": 74,
+      "points": [
+        [
+          16,
+          -5,
+          30
+        ],
+        [
+          15,
+          -5,
+          30
+        ],
+        [
+          15,
+          -2,
+          30
+        ],
+        [
+          12,
+          -2,
+          30
+        ],
+        [
+          12,
+          -2,
+          27
+        ],
+        [
+          17,
+          -2,
+          27
+        ],
+        [
+          17,
+          -3,
+          27
+        ],
+        [
+          17,
+          -3,
+          14
+        ],
+        [
+          31,
+          -3,
+          14
+        ],
+        [
+          31,
+          -3,
+          12
+        ],
+        [
+          39,
+          -3,
+          12
+        ],
+        [
+          39,
+          -3,
+          -5
+        ],
+        [
+          39,
+          -4,
+          -5
+        ],
+        [
+          39,
+          -4,
+          -6
+        ],
+        [
+          39,
+          -5,
+          -6
+        ]
+      ]
+    },
+    {
+      "product": "pinkSlime",
+      "channel": "white",
+      "start": [
+        13,
+        0,
+        36
+      ],
+      "end": [
+        39,
+        -5,
+        -6
+      ],
+      "count": 76,
+      "points": [
+        [
+          13,
+          0,
+          36
+        ],
+        [
+          13,
+          -2,
+          36
+        ],
+        [
+          13,
+          -2,
+          35
+        ],
+        [
+          12,
+          -2,
+          35
+        ],
+        [
+          12,
+          -2,
+          27
+        ],
+        [
+          17,
+          -2,
+          27
+        ],
+        [
+          17,
+          -3,
+          27
+        ],
+        [
+          17,
+          -3,
+          14
+        ],
+        [
+          31,
+          -3,
+          14
+        ],
+        [
+          31,
+          -3,
+          12
+        ],
+        [
+          39,
+          -3,
+          12
+        ],
+        [
+          39,
+          -3,
+          -5
+        ],
+        [
+          39,
+          -4,
+          -5
+        ],
+        [
+          39,
+          -4,
+          -6
+        ],
+        [
+          39,
+          -5,
+          -6
+        ]
+      ]
+    }
+  ],
+  "directions": "Each path lists its two ends and every turn in order. Fill each straight segment, including both endpoints. A shared position uses a single item conduit. Face directions refer to the conduit.",
+  "storage": "The white line has two drawer destinations and a controller slave. Preserve the locked assignments and the receiver filters."
+}

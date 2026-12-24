@@ -22,7 +22,7 @@
     "factory": [[16,0,30],[16,2,30]]
   },
   "wheat": {
-    "status": "Historical wheat delivery test. Now served by Ender IO.",
+    "status": "Historical wheat delivery test. See ranch-lines.json for the Ender IO buffer and channels.",
     "duct_count": 24,
     "attachment": "Reinforced Retriever",
     "allow": ["minecraft:wheat@0"],

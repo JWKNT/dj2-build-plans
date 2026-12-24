@@ -145,8 +145,13 @@ class CourtDetail(unittest.TestCase):
         for z in range(27,32):
             self.assertEqual(b[16,2,z],'+')
         self.assertEqual(b[16,2,26],'R')
-        for k in [(16,-1,27),(16,-2,27)]+[(x,-2,26) for x in range(12,17)]:
-            self.assertEqual(b[k],'w')
+        feed = {(x,-2,27) for x in range(12,18)} | {(16,-1,27)}
+        trunk = {(12,-2,z) for z in range(28,35)}
+        collector = {(x,-2,30) for x in range(13,16)}
+        self.assertEqual(d['palette']['w'], 'enderio:item_item_conduit@0')
+        self.assertEqual({q for q,s in b.items() if s=='w'}, feed | trunk | collector)
+        self.assertEqual(b[17,-2,26], 'b')
+        self.assertIn({'at':[13,0,30],'facing':'west'}, d['normally_closed'])
         for q in p['cells']['pair']:
             self.assertIsNone(b.get(tuple(q)))
         landing,cover=p['cells']['calf']
@@ -232,3 +237,36 @@ class CourtDetail(unittest.TestCase):
                 self.assertIsNone(b.get((x,y,34)))
         self.assertEqual([b[x,3,34]for x in range(14,19)],list('aILIa'))
         self.assertEqual([b.get((x,2,34),'.')for x in range(13,20)],list('ILI.ILI'))
+
+    def test_ranch_conduits(self):
+        lines = json.loads((base/'ranch-lines.json').read_text())
+        self.assertEqual(lines['origin'], self.d['origin'])
+        self.assertEqual(lines['block'], self.d['palette']['w'])
+        paths = {}
+        for spec in lines['paths']:
+            pts = spec['points']
+            self.assertEqual([pts[0],pts[-1]], [spec['start'],spec['end']])
+            path = [tuple(pts[0])]
+            for start, end in zip(pts, pts[1:]):
+                delta = [b-a for a,b in zip(start,end)]
+                self.assertEqual(sum(v!=0 for v in delta),1)
+                span = max(map(abs,delta))
+                for n in range(1,span+1):
+                    path.append(tuple(a+n*v//span for a,v in zip(start,delta)))
+            self.assertEqual(len(path),spec['count'])
+            self.assertEqual(len(set(path)),len(path))
+            paths[spec['product']] = path
+        self.assertEqual(paths['wheat'][-1],paths['ration'][0])
+        self.assertEqual(paths['fertilizer'][-1], paths['pinkSlime'][-1])
+        self.assertEqual(paths['ration'][-1],(16,-1,27))
+        self.assertEqual(len(set().union(*paths.values())),lines['uniquePositions'])
+        self.assertEqual(lines['uniquePositions'],87)
+        local = {q for path in paths.values() for q in path
+                 if 12<=q[0]<=20 and -2<=q[1]<=3 and 26<=q[2]<=34}
+        self.assertEqual(local, {q for q,c in self.blocks.items() if c=='w'})
+        ports = {(tuple(p['at']),p['face']):p for p in lines['ports']}
+        self.assertEqual(ports[paths['wheat'][-1],'up']['insert'],'yellow')
+        self.assertEqual(ports[paths['ration'][0],'up']['extract'],'lime')
+        self.assertEqual(ports[paths['ration'][-1],'up']['insert'],'lime')
+        for name,side in [('fertilizer','north'),('pinkSlime','south')]:
+            self.assertEqual(ports[paths[name][0],side]['extract'],'white')

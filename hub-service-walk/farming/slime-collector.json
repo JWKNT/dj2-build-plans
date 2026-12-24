@@ -302,7 +302,7 @@
     "whitelist": [
       "industrialforegoing:pink_slime@0"
     ],
-    "status": "Historical itemduct trial only. Use the live Ender IO route along the west aisle."
+    "status": "Historical itemduct trial only. See ranch-lines.json for the Ender IO route along the west aisle."
   },
   "removed_covers": {
     "material": "chisel:marble2@7",
