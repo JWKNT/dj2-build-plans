@@ -240,7 +240,9 @@ Keep the two lanes at +21 and +22 open. Both were walked after installation. Lea
 
 ![Plan of the four rows of lights and the two wire posts, with the ME cable in green](south-aisle.svg)
 
-The twelve floor lights sit 6, 11 and 17 blocks east of center at south offsets 1, 7, 13 and 19. Keep the original light at east 11, south 1. The western column sits one block east of the ME cable. At south 20 the cable branches toward the rail. Leave that row intact.
+Set three columns of floor lights 6, 11 and 17 blocks east of center. Use south offsets 1, 7, 13 and 19, with one exception. Shift the northern light in the middle column two blocks north to **east 11, north 1**. The western column sits one block east of the ME cable. At south 20 the cable branches toward the rail. Leave that row intact.
+
+**Keep the eleven coral outlines solid.** The coal wheel can excavate a lamp beneath it. Four blocks below the hub, check the central 3 × 3 square and one extra tile at each end of the north–south centerline. Use Lignite for the northern four blocks and Blue Schist for the other seven. Check all eleven before unlocking and again after stopping the wheel.
 
 Each post has a blue Tyrian foot, a silver Tyrian band and a Neon Glowstone lamp. Preserve the top support and connector when working from below. Post A has four signal connections. Post B has three power connections. Both retained their original wire paths.
 
@@ -258,7 +260,7 @@ Approach from the north. At south 15, the tool chest sits at east 9 and the Tink
 
 ![Mining lift floor with inlaid lights and the east glass railing](landing-lights.svg)
 
-Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Leave the existing light under the wheel and the torch behind the mast in place. The 25 × 25 survey after finishing the south aisle found 576 clear walking positions with block light from 8 to 14.
+Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Keep the torch behind the mast. The relocated coal light sits 19 blocks due south of the lift pad. The 25 × 25 survey after moving the light found 576 clear walking positions with block light from 8 to 14.
 
 For repairs, work from a neighboring tile and replace one floor block at a time. The deck is one block thick. Check underneath for the ME line and above for the wheel before opening a tile. Keep the walkway clear of other players until the floor is solid again.
 

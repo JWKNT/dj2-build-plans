@@ -70,7 +70,7 @@
   "existingLight": [
     11,
     0,
-    1
+    -1
   ],
   "removedTorches": [
     [
@@ -452,10 +452,10 @@
     "clearPositions": 510,
     "lightCounts": {
       "8": 3,
-      "9": 24,
+      "9": 27,
       "10": 84,
-      "11": 153,
-      "12": 141,
+      "11": 154,
+      "12": 137,
       "13": 79,
       "14": 26
     }
@@ -493,5 +493,80 @@
     "stationBlock": "tconstruct:tooltables@0",
     "chestBlock": "minecraft:chest@4",
     "surveyBlocks": 2176
+  },
+  "coalWheel": {
+    "center": [
+      12,
+      4,
+      2
+    ],
+    "floor": [
+      [
+        11,
+        0,
+        1,
+        "undergroundbiomes:sedimentary_stone@4"
+      ],
+      [
+        11,
+        0,
+        2,
+        "undergroundbiomes:metamorphic_stone@4"
+      ],
+      [
+        11,
+        0,
+        3,
+        "undergroundbiomes:metamorphic_stone@4"
+      ],
+      [
+        12,
+        0,
+        0,
+        "undergroundbiomes:sedimentary_stone@4"
+      ],
+      [
+        12,
+        0,
+        1,
+        "undergroundbiomes:sedimentary_stone@4"
+      ],
+      [
+        12,
+        0,
+        2,
+        "undergroundbiomes:metamorphic_stone@4"
+      ],
+      [
+        12,
+        0,
+        3,
+        "undergroundbiomes:metamorphic_stone@4"
+      ],
+      [
+        12,
+        0,
+        4,
+        "undergroundbiomes:metamorphic_stone@4"
+      ],
+      [
+        13,
+        0,
+        1,
+        "undergroundbiomes:sedimentary_stone@4"
+      ],
+      [
+        13,
+        0,
+        2,
+        "undergroundbiomes:metamorphic_stone@4"
+      ],
+      [
+        13,
+        0,
+        3,
+        "undergroundbiomes:metamorphic_stone@4"
+      ]
+    ]
   }
 }

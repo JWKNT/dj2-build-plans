@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 780" width="910" height="780" role="img" aria-labelledby="t d">
-<title id="t">South aisle and wire posts</title><desc id="d">A three by four matrix of floor lights with an inset western row. Preserve the ME run below the floor. The signal post and power post share a three-block base and keep their separate caps.</desc>
+<title id="t">South aisle and wire posts</title><desc id="d">The middle light in the north row shifts two blocks north to clear the wheel. Coral outlines mark the eleven stone tiles underneath. Preserve the ME run below the floor. The signal post and power post share a three-block base and keep their separate caps.</desc>
 <rect x="0" y="0" width="910" height="780" rx="2" fill="#101e2c"/>
 <text x="49" y="48" fill="#e2ecf5" font-size="26" font-family="sans-serif" font-weight="700" text-anchor="start">Mining deck   /   South aisle</text>
 <text x="859" y="46" fill="#abc8d9" font-size="15" font-family="sans-serif" font-weight="700" text-anchor="end">NORTH   ↑</text>
@@ -381,12 +381,15 @@
 <rect x="233" y="132" width="13" height="4" rx="0" fill="#68e2cb"/>
 <rect x="224" y="132" width="13" height="4" rx="0" fill="#68e2cb"/>
 <rect x="225" y="146" width="20" height="20" rx="2" fill="#415c75"/>
-<rect x="225" y="168" width="20" height="20" rx="2" fill="#29405a"/>
+<rect x="225" y="168" width="20" height="20" rx="2" fill="#be883c"/>
+<rect x="230" y="173" width="10" height="10" rx="1" fill="#ffecbb"/>
 <rect x="225" y="190" width="20" height="20" rx="2" fill="#29405a"/>
-<rect x="225" y="212" width="20" height="20" rx="2" fill="#be883c"/>
-<rect x="230" y="217" width="10" height="10" rx="1" fill="#ffecbb"/>
+<rect x="225" y="212" width="20" height="20" rx="2" fill="#29405a"/>
+<rect x="226" y="213" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="225" y="234" width="20" height="20" rx="2" fill="#415c75"/>
+<rect x="226" y="235" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="225" y="256" width="20" height="20" rx="2" fill="#415c75"/>
+<rect x="226" y="257" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="225" y="278" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="225" y="300" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="225" y="322" width="20" height="20" rx="2" fill="#29405a"/>
@@ -420,10 +423,15 @@
 <rect x="247" y="146" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="247" y="168" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="247" y="190" width="20" height="20" rx="2" fill="#0a141f"/>
+<rect x="248" y="191" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="247" y="212" width="20" height="20" rx="2" fill="#0a141f"/>
+<rect x="248" y="213" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="247" y="234" width="20" height="20" rx="2" fill="#0a141f"/>
+<rect x="248" y="235" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="247" y="256" width="20" height="20" rx="2" fill="#0a141f"/>
+<rect x="248" y="257" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="247" y="278" width="20" height="20" rx="2" fill="#0a141f"/>
+<rect x="248" y="279" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="247" y="300" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="247" y="322" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="247" y="344" width="20" height="20" rx="2" fill="#29405a"/>
@@ -453,8 +461,11 @@
 <rect x="269" y="168" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="269" y="190" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="269" y="212" width="20" height="20" rx="2" fill="#29405a"/>
+<rect x="270" y="213" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="269" y="234" width="20" height="20" rx="2" fill="#415c75"/>
+<rect x="270" y="235" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="269" y="256" width="20" height="20" rx="2" fill="#415c75"/>
+<rect x="270" y="257" width="18" height="18" rx="2" fill="none" stroke="#ed9985" stroke-width="2"/>
 <rect x="269" y="278" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="269" y="300" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="269" y="322" width="20" height="20" rx="2" fill="#29405a"/>
@@ -831,6 +842,7 @@
 <text x="662" y="532" fill="#e2ecf5" font-size="15" font-family="sans-serif" font-weight="400" text-anchor="start">Blue Tyrian</text>
 <text x="556" y="604" fill="#e2ecf5" font-size="16" font-family="sans-serif" font-weight="400" text-anchor="start">A     Signal   ·   4 connections</text>
 <text x="556" y="631" fill="#e2ecf5" font-size="16" font-family="sans-serif" font-weight="400" text-anchor="start">B     Power   ·   3 connections</text>
+<text x="556" y="663" fill="#ed9985" font-size="15" font-family="sans-serif" font-weight="600" text-anchor="start">Coral outline   ·   Keep stone under wheel</text>
 <text x="556" y="691" fill="#abc8d9" font-size="14" font-family="sans-serif" font-weight="700" text-anchor="start">BLOCK LIGHT</text>
 <text x="556" y="729" fill="#ffbf58" font-size="28" font-family="sans-serif" font-weight="700" text-anchor="start">8 – 14</text>
 <text x="660" y="727" fill="#e2ecf5" font-size="16" font-family="sans-serif" font-weight="400" text-anchor="start">510 clear tiles</text>
