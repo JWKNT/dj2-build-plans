@@ -32,6 +32,14 @@ North is up. Each layer begins seven west and thirteen south of the north Farmin
 
 The timber wire descends from the gallery post through the slot between the two glass rails. Keep all seven floor positions directly under the slot open. At the diorite end posts the wire has dipped below the floor. The clear duct one block east of the wire carries birch to the storage bank. Keep both routes intact when connecting the machines.
 
+## Log drawer shortcut
+
+Apply the [access overlay](farm-access.json) to the original shell below. From the north Farming Station, go five west and twelve south. Walk south between the two glass guards to the log drawer. Both directions were walked after installation.
+
+1. Connect the gallery to the window with one Black Granite tile at west 5, height −1, south 13.
+2. Guard both sides with lattice glass panes at west 6 and west 4, height 0, south 13.
+3. Open the gallery rail at west 5, height 0, south 12. Remove both window panes at west 5, south 14, heights 0 and 1. Keep the granite lintel.
+
 ## Window walls
 
 These diagrams show the original shell. Leave the granite tile and both panes at east 6, south 14 out when building the [east bench](east-bench.json). The water riser uses all three spaces. Start one row south of the first deck row. Add the ten diorite blocks in the left column to the existing floor. The middle diagram repeats at crop height and one block higher. Cap both walls with the right diagram. The eight Black Granite blocks span the wider windows on the west side.

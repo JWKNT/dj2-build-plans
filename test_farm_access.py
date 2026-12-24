@@ -1,0 +1,41 @@
+import json
+from pathlib import Path
+import unittest
+
+FARM = Path(__file__).parent / 'hub-service-walk' / 'farming'
+
+
+class FarmAccess(unittest.TestCase):
+    def setUp(self):
+        self.plan = json.loads((FARM / 'farm-access.json').read_text())
+
+    def test_pump_column(self):
+        pump = self.plan['pump']
+        self.assertEqual(pump['item'], 'openblocks:elevator@0')
+        self.assertEqual(pump['pads'], [[25, -7, 12], [25, -1, 12]])
+        low, high = [y + 1 for _, y, _ in pump['pads']]
+        self.assertCountEqual(pump['rides'], [[low, high], [high, low]])
+        self.assertEqual(pump['lightAtFeet'], [12, 13])
+        self.assertFalse(self.plan['covers'] or self.plan['facades'])
+
+    def test_log_door(self):
+        route = self.plan['resin']
+        self.assertCountEqual(route['removePanes'], [[-5, 0, 12], [-5, 0, 14], [-5, 1, 14]])
+        tiles = {(x, y, z): k for x, y, z, k in route['add']}
+        self.assertEqual(tiles.pop((-5, -1, 13)), 'undergroundbiomes:igneous_stone@1')
+        self.assertEqual(tiles, {(x, 0, 13): 'chisel:glasspane@4' for x in (-6, -4)})
+        shell = json.loads((FARM / 'resin-shop.json').read_text())
+        frame = {}
+        for layer in shell['windows'].values():
+            x, y, z = layer['first']
+            for j, row in enumerate(layer['rows']):
+                for i, c in enumerate(row):
+                    if c != '.':
+                        frame[x+i, y, z+j] = c
+        self.assertEqual([frame[-5, h, 14] for h in (0, 1, 2)], ['V', 'V', 'G'])
+
+    def test_oak_lamps(self):
+        trim = self.plan['cornice']
+        self.assertEqual(trim['item'], 'chisel:glowstone1@15')
+        self.assertCountEqual(trim['positions'], [[26, -2, z] for z in (-4, 6, 16)] +
+                              [[30, -2, 23], [37, -2, 25], [44, -2, 23]])

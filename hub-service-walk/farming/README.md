@@ -29,6 +29,23 @@ Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. S
 
 [Eight glass cable positions and terminal face](hall-terminal.json) · Count from the [Works split](../excavator/magnetite.md#mill-channel-repair). From the tap at west 27, level −1, south 27, move south three, down two, south one, down one and south one. Mount the terminal facing south. Keep the local cutoff networks separate.
 
+## Farm shortcuts
+
+Use the [access overlay](farm-access.json) after the original walk and workshop plans. Start at the north Farming Station at crop height. The overlay takes precedence wherever it crosses an older floor or guard.
+
+**Pump lift.** Find the white pad beside the pair of potted daisies. Sneak on the pad to reach the lower gallery. Walk east through the opening beside the pump. To return, jump on the lower pad. Both rides and the west approach on each floor have been tested.
+
+| Pad | East | Height | South | Light at feet |
+| --- | ---: | ---: | ---: | ---: |
+| Gallery | 25 | −7 | 12 | 12 |
+| Flower boxes | 25 | −1 | 12 | 13 |
+
+Replace one Big Tile on each deck with a white OpenBlocks Elevator. Leave the five blocks between the pads clear. The two pads together take eight Open Ingots, eight white wool and two Blocks of Enderpearl. Each pearl block takes four pearls.
+
+**Resin workshop.** The [log drawer shortcut](resin-shop.md#log-drawer-shortcut) goes directly south from the gallery. It cuts the walk from 24 steps to six.
+
+**Cornice.** The six lamps in the oak band two blocks below the station now use Neon Glowstone. Use the overlay for their positions. Keep the floor and rail lamps in place.
+
 ## Western farm walks
 
 ![Western farm walks, including the sea, pump, timber and ranch routes](farm-walks.svg)

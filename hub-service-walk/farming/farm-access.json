@@ -1,0 +1,114 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "covers": [],
+  "facades": [],
+  "pump": {
+    "item": "openblocks:elevator@0",
+    "replaces": "chisel:cobblestone@7",
+    "pads": [
+      [
+        25,
+        -7,
+        12
+      ],
+      [
+        25,
+        -1,
+        12
+      ]
+    ],
+    "lightAtFeet": [
+      12,
+      13
+    ],
+    "rides": [
+      [
+        -6,
+        0
+      ],
+      [
+        0,
+        -6
+      ]
+    ]
+  },
+  "resin": {
+    "add": [
+      [
+        -5,
+        -1,
+        13,
+        "undergroundbiomes:igneous_stone@1"
+      ],
+      [
+        -6,
+        0,
+        13,
+        "chisel:glasspane@4"
+      ],
+      [
+        -4,
+        0,
+        13,
+        "chisel:glasspane@4"
+      ]
+    ],
+    "removePanes": [
+      [
+        -5,
+        0,
+        12
+      ],
+      [
+        -5,
+        0,
+        14
+      ],
+      [
+        -5,
+        1,
+        14
+      ]
+    ]
+  },
+  "cornice": {
+    "item": "chisel:glowstone1@15",
+    "positions": [
+      [
+        26,
+        -2,
+        -4
+      ],
+      [
+        26,
+        -2,
+        6
+      ],
+      [
+        26,
+        -2,
+        16
+      ],
+      [
+        30,
+        -2,
+        23
+      ],
+      [
+        37,
+        -2,
+        25
+      ],
+      [
+        44,
+        -2,
+        23
+      ]
+    ]
+  }
+}
