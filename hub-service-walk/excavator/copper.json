@@ -1086,8 +1086,7 @@
   "drawerCapacityPerSlot": 1024,
   "drawerUpgrade": "storagedrawers:upgrade_storage@0",
   "transfer": {
-    "item": "thermaldynamics:duct_32@0",
-    "servo": "thermaldynamics:servo@0",
+    "item": "enderio:item_item_conduit@0",
     "side": "down",
     "mode": "ignore redstone",
     "allowed": [
@@ -1097,7 +1096,23 @@
     ],
     "destination": "Magnetite",
     "void": false,
-    "locked": true
+    "locked": true,
+    "filter": "enderio:item_basic_item_filter@0",
+    "matchMetadata": true,
+    "oreDictionary": false,
+    "channel": "green",
+    "extract": [
+      0,
+      1,
+      -5
+    ],
+    "insert": [
+      -21,
+      1,
+      -5
+    ],
+    "insertFace": "down",
+    "intermediatePorts": []
   },
   "liveTest": {
     "observedSeconds": 44.09,
@@ -1106,5 +1121,33 @@
     "automaticStop": true,
     "minimumStartSignal": 12,
     "concurrency": 1
+  },
+  "conduitTrial": {
+    "drawerOrder": [
+      "minecraft:iron_ore@0",
+      "minecraft:gold_ore@0",
+      "thermalfoundation:ore@0",
+      "thermalfoundation:ore@5"
+    ],
+    "before": [
+      1,
+      0,
+      0,
+      2
+    ],
+    "after": [
+      1,
+      4,
+      2,
+      2
+    ],
+    "sourceAfter": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "manualStop": true,
+    "intermediatePorts": 0
   }
 }

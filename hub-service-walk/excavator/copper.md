@@ -22,9 +22,16 @@ Use the 68 permanent cells and 12 temporary supports in the [north-facing drive]
 
 ## Ore return
 
-One basic servo extracts from the top of the birch drawer into a straight line of 22 clear itemducts. The line runs west above the service walk into the spruce drawer at Magnetite. Its existing extract-only ME storage bus handles all four ores. This keeps the west outlet within its eight-channel limit.
+The birch drawer at Copper and the spruce drawer at Magnetite share one extract-only ME storage bus. It reads the spruce drawer from below. All eight channels on the west outlet are in use. Keep the three-wide service aisle clear and the drawer fronts accessible.
 
-Both north-facing drawers are locked, with a tier I storage upgrade and capacity for 1,024 items per compartment. Leave void upgrades out. The servo ignores redstone and accepts only the three copper-vein ores, with metadata matching enabled.
+Run **22 Ender IO item conduits** in one straight line above the walk. Follow the green channel from the birch drawer west to the spruce drawer. Both ends connect down to the top of a drawer. The twenty intermediate segments have no external ports.
+
+| Position from Copper | Conduit setting |
+| --- | --- |
+| −21, 1, −5 | Insert only into the spruce drawer. Set this end first. |
+| 0, 1, −5 | Extract from the birch drawer. Fit a Basic Item Filter before setting redstone to Always Active. |
+
+Allow copper ore, vanilla gold ore and nickel ore. Enable metadata matching and leave ore dictionary matching off. The two north-facing drawers each have a tier I storage upgrade. Keep all compartments locked, with room for 1,024 items apiece and no void upgrade.
 
 | Face viewed from the north | Copper | Magnetite |
 | --- | --- | --- |
@@ -32,6 +39,8 @@ Both north-facing drawers are locked, with a tier I storage upgrade and capacity
 | Lower left | Gold | Gold |
 | Upper right | Nickel | Copper |
 | Lower right | Locked empty | Nickel |
+
+**Transfer test.** During a short wheel run the birch drawer filled and cleared. The spruce drawer gained four gold ore and two copper ore. Its iron and nickel counts held at one and two. The drive was locked again after the test.
 
 ## Running an order
 
