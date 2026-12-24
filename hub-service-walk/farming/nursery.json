@@ -1,0 +1,286 @@
+{
+  "origin": "White elevator pad at the middle farm landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -14,
+      1,
+      1
+    ],
+    [
+      -3,
+      2,
+      3
+    ]
+  ],
+  "palette": {
+    "T": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      }
+    },
+    "S": {
+      "id": "roots:elemental_soil_air",
+      "meta": 0,
+      "properties": {
+        "air": "1"
+      }
+    },
+    "R": {
+      "id": "immersiveengineering:treated_wood_slab",
+      "meta": 0,
+      "properties": {
+        "slabtype": "0",
+        "type": "horizontal"
+      }
+    },
+    "C": {
+      "id": "actuallyadditions:block_coffee",
+      "meta": 0,
+      "properties": {
+        "age": "0"
+      }
+    },
+    "F": {
+      "id": "actuallyadditions:block_flax",
+      "meta": 0,
+      "properties": {
+        "age": "0"
+      }
+    },
+    "Y": {
+      "id": "actuallyadditions:block_canola",
+      "meta": 0,
+      "properties": {
+        "age": "0"
+      }
+    }
+  },
+  "blocks": [
+    [
+      -6,
+      1,
+      3,
+      "R",
+      "base"
+    ],
+    [
+      -5,
+      1,
+      3,
+      "R",
+      "base"
+    ],
+    [
+      -4,
+      1,
+      3,
+      "R",
+      "base"
+    ],
+    [
+      -7,
+      1,
+      2,
+      "T",
+      "base"
+    ],
+    [
+      -6,
+      1,
+      2,
+      "S",
+      "base"
+    ],
+    [
+      -5,
+      1,
+      2,
+      "S",
+      "base"
+    ],
+    [
+      -4,
+      1,
+      2,
+      "S",
+      "base"
+    ],
+    [
+      -3,
+      1,
+      2,
+      "T",
+      "base"
+    ],
+    [
+      -6,
+      1,
+      1,
+      "R",
+      "base"
+    ],
+    [
+      -5,
+      1,
+      1,
+      "R",
+      "base"
+    ],
+    [
+      -4,
+      1,
+      1,
+      "R",
+      "base"
+    ],
+    [
+      -4,
+      2,
+      2,
+      "Y",
+      "plant"
+    ],
+    [
+      -5,
+      2,
+      2,
+      "C",
+      "plant"
+    ],
+    [
+      -6,
+      2,
+      2,
+      "F",
+      "plant"
+    ],
+    [
+      -13,
+      1,
+      3,
+      "R",
+      "base"
+    ],
+    [
+      -12,
+      1,
+      3,
+      "R",
+      "base"
+    ],
+    [
+      -11,
+      1,
+      3,
+      "R",
+      "base"
+    ],
+    [
+      -14,
+      1,
+      2,
+      "T",
+      "base"
+    ],
+    [
+      -13,
+      1,
+      2,
+      "S",
+      "base"
+    ],
+    [
+      -12,
+      1,
+      2,
+      "S",
+      "base"
+    ],
+    [
+      -11,
+      1,
+      2,
+      "S",
+      "base"
+    ],
+    [
+      -10,
+      1,
+      2,
+      "T",
+      "base"
+    ],
+    [
+      -13,
+      1,
+      1,
+      "R",
+      "base"
+    ],
+    [
+      -12,
+      1,
+      1,
+      "R",
+      "base"
+    ],
+    [
+      -11,
+      1,
+      1,
+      "R",
+      "base"
+    ],
+    [
+      -13,
+      2,
+      2,
+      "Y",
+      "plant"
+    ],
+    [
+      -12,
+      2,
+      2,
+      "C",
+      "plant"
+    ],
+    [
+      -11,
+      2,
+      2,
+      "F",
+      "plant"
+    ]
+  ],
+  "materials": {
+    "chisel:tyrian@11": 4,
+    "roots:elemental_soil_air@0": 6,
+    "immersiveengineering:treated_wood_slab@0": 12,
+    "actuallyadditions:item_canola_seed@0": 2,
+    "actuallyadditions:item_coffee_seed@0": 2,
+    "actuallyadditions:item_flax_seed@0": 2
+  },
+  "keepClear": [
+    [
+      -9,
+      1,
+      -1
+    ],
+    [
+      -8,
+      2,
+      6
+    ]
+  ],
+  "floor": "undergroundbiomes:igneous_stone@1",
+  "covers": [],
+  "facades": []
+}

@@ -30,6 +30,20 @@ Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. S
 
 [Eight glass cable positions and terminal face](hall-terminal.json) · Count from the [Works split](../excavator/magnetite.md#mill-channel-repair). From the tap at west 27, level −1, south 27, move south three, down two, south one, down one and south one. Mount the terminal facing south. Keep the local cutoff networks separate.
 
+## Seed nursery
+
+[Plan and materials](nursery.json) · [Java structure](nursery.nbt)
+
+![Plan of the two raised beds and open central aisle](nursery.svg)
+
+Start at the **white elevator pad on the crop deck**. Use the pad itself as the origin. Both beds sit on the old Black Granite, with the nearest edge one block south of the pad row. The northwest corner of the template is 14 blocks west, one above and one south of the pad.
+
+The plots hold two of each Actually Additions crop for hand picking and seed propagation. **Coffee grows in the middle of each row.** Flax borders the central aisle and canola grows at the outer ends. Replant any empty spot after harvesting.
+
+For each bed, lay three bottom slabs of treated wood along the south edge. Between two blue Tyrian ends, place three Caelic Soil blocks. Finish the north edge with three more bottom slabs. Leave all four corners empty. Plant directly on the soil. Six treated planks yield all twelve slabs for both beds.
+
+Keep both lanes through the middle clear. Leave the granite, lower conduits, irrigation head and the older reed bed intact. No power or ME channels are needed. After planting, the crop light measured 10–11 and all 46 checked walking positions had at least 10.
+
 ## Farm shortcuts
 
 Use the [access overlay](farm-access.json) after the original walk and workshop plans. Start at the north Farming Station at crop height. The overlay takes precedence wherever it crosses an older floor or guard.
