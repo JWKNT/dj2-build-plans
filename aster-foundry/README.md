@@ -126,6 +126,12 @@ Increasing the power rating alone did little for the transfer rate. To check the
 
 For one Signalum Servo, press three Signalum Ingots into plates. Place RF Powder between two plates in the top row, then place the last plate between two Red Alloy Ingots in the next row.
 
+#### Why the last Thermal duct stays
+
+Keep the bare Signalum feed at E36. On a separate bench, a single Ender IO item conduit delivered one sand and one iron ore correctly in both single-ore runs. With two ore, it delivered the first pair. After we took that pair out, the last ore arrived alone. Three sand remained in the drawer and its minimum redstone signal had dropped to zero. The chest still held only ore when we checked again 184 ticks later in one run and 217 ticks later in the other.
+
+The [bench record](feed-trial.json) uses an unlocked birch drawer and an iron chest. It measures pairing only. The live spruce drawer has locks and a capacity limit. For the next trial, give sand its own route that can finish a pair after the ore slot empties. Verify the final pair, sand reserve, idle state and smelter throughput before replacing any live parts.
+
 #### Reinforced Upgrade Kit
 
 For one kit, keep three ProjectRed Red Alloy Ingots aside. Pause iron and smelt five more Red Alloy with five AE2 Silicon in E36. Collect all five Ender IO Redstone Alloy Ingots and restore the lever. At E10, add five Electrum Ingots and five Pyrotheum Dust to those five Redstone Alloy Ingots. The Alloy Smelter uses 16,000 RF per ingot. Press all five Fluxed Electrum Ingots into five plates with the plate die.

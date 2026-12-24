@@ -1,0 +1,16 @@
+{
+  "status": "bench removed",
+  "wiring": {"covers": [], "facades": []},
+  "rowWestToEast": ["ironchest:iron_chest@0", "enderio:item_item_conduit@0", "storagedrawers:basicdrawers@1"],
+  "drawer": {"wood": "birch", "front": "south", "locks": [], "upgrades": ["storagedrawers:upgrade_redstone@2"]},
+  "east": {"mode": "INPUT", "signal": "ON"},
+  "west": {"mode": "OUTPUT", "filter": "enderio:item_limited_item_filter@0", "stock": [1, 1]},
+  "countOrder": ["minecraft:sand@0", "minecraft:iron_ore@0"],
+  "method": "Start with sand and an empty chest. Add the ore. In each two-ore trial remove the first pair, then check for a second pair.",
+  "runs": [
+    {"start": [4, 2], "first": [1, 1], "removed": [1, 1], "drawer": [3, 0], "signal": 0, "chest": [0, 1], "recheckTicks": 184, "recheck": [0, 1]},
+    {"start": [3, 1], "first": [1, 1], "removed": [0, 0], "drawer": [2, 0], "signal": 0, "chest": [1, 1]},
+    {"start": [2, 1], "first": [1, 1], "removed": [0, 0], "drawer": [1, 0], "signal": 0, "chest": [1, 1]},
+    {"start": [4, 2], "first": [1, 1], "removed": [1, 1], "drawer": [3, 0], "signal": 0, "chest": [0, 1], "recheckTicks": 217, "recheck": [0, 1]}
+  ]
+}
