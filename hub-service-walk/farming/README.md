@@ -33,6 +33,18 @@ Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. S
 
 Use the [access overlay](farm-access.json) after the original walk and workshop plans. Start at the north Farming Station at crop height. The overlay takes precedence wherever it crosses an older floor or guard.
 
+**Farm ladder lift.** Stand on the white tile one block west and one block south of the ladder. Sneak once to descend one level or jump once to go up. Repeat on the middle pad to go all the way between the upper walk and the service hall.
+
+| Floor | East | Height of pad | South | Light at feet | Approach |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Upper walk | 46 | 5 | −12 | 13 | North |
+| Crop deck | 46 | −2 | −12 | 13 | North |
+| Service hall | 46 | −7 | −12 | 12 | East |
+
+Align the bottom of the [three-pad template](ladder-lift.nbt) with the service hall pad. It contains just the three white elevators. Replace one hempcrete tile below and one oak tile on each higher floor. Keep the marble beam at height −4, the item conduit one block west of it, the ladder and the sign. Both directions worked through the beam with two clear blocks above each pad.
+
+For all three pads, budget 12 Open Ingots, 12 white wool and three Blocks of Enderpearl (12 pearls).
+
 **Pump lift.** Find the white pad beside the pair of potted daisies. Sneak on the pad to reach the lower gallery. Walk east through the opening beside the pump. To return, jump on the lower pad. Both rides and the west approach on each floor have been tested.
 
 | Pad | East | Height | South | Light at feet |

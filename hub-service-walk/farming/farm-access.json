@@ -110,5 +110,68 @@
         23
       ]
     ]
+  },
+  "ladderLift": {
+    "item": "openblocks:elevator@0",
+    "template": "ladder-lift.nbt",
+    "pads": [
+      [
+        46,
+        -7,
+        -12
+      ],
+      [
+        46,
+        -2,
+        -12
+      ],
+      [
+        46,
+        5,
+        -12
+      ]
+    ],
+    "replaces": [
+      "immersiveengineering:stone_decoration@4",
+      "chisel:planks-oak@0",
+      "chisel:planks-oak@0"
+    ],
+    "lightAtFeet": [
+      12,
+      13,
+      13
+    ],
+    "rides": [
+      [
+        -6,
+        -1
+      ],
+      [
+        -1,
+        -6
+      ],
+      [
+        -1,
+        6
+      ],
+      [
+        6,
+        -1
+      ]
+    ],
+    "keep": [
+      [
+        46,
+        -4,
+        -12,
+        "chisel:marble2@7"
+      ],
+      [
+        45,
+        -4,
+        -12,
+        "enderio:block_conduit_bundle@0"
+      ]
+    ]
   }
 }

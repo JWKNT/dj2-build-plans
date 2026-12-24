@@ -39,3 +39,21 @@ class FarmAccess(unittest.TestCase):
         self.assertEqual(trim['item'], 'chisel:glowstone1@15')
         self.assertCountEqual(trim['positions'], [[26, -2, z] for z in (-4, 6, 16)] +
                               [[30, -2, 23], [37, -2, 25], [44, -2, 23]])
+
+    def test_ladder_lift(self):
+        import gzip
+        lift = self.plan['ladderLift']
+        self.assertEqual(lift['item'], 'openblocks:elevator@0')
+        self.assertEqual(lift['pads'], [[46, y, -12] for y in (-7, -2, 5)])
+        self.assertEqual(lift['replaces'], ['immersiveengineering:stone_decoration@4']
+                         + ['chisel:planks-oak@0'] * 2)
+        self.assertEqual(lift['lightAtFeet'], [12, 13, 13])
+        self.assertCountEqual(lift['rides'], [[-6, -1], [-1, -6], [-1, 6], [6, -1]])
+        self.assertEqual(lift['keep'], [[46, -4, -12, 'chisel:marble2@7'],
+                                       [45, -4, -12, 'enderio:block_conduit_bundle@0']])
+        raw = gzip.decompress((FARM / lift['template']).read_bytes())
+        self.assertEqual(raw.count(b'pos'), 3)
+        for text in (b'openblocks:elevator', b'white', b'xp_yp'):
+            self.assertIn(text, raw)
+        for text in (b'air', b'enderio:', b'chisel:'):
+            self.assertNotIn(text, raw)
