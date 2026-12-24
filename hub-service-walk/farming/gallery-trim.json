@@ -1,0 +1,141 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      26,
+      -6,
+      -9
+    ],
+    [
+      47,
+      -4,
+      25
+    ]
+  ],
+  "template": "gallery-trim.nbt",
+  "palette": {
+    "Y": {
+      "id": "chisel:sandstoneyellow1@1",
+      "properties": {
+        "variation": "1"
+      }
+    },
+    "F": {
+      "id": "chisel:planks-oak@2",
+      "properties": {
+        "variation": "2"
+      }
+    }
+  },
+  "counts": {
+    "Y": 8,
+    "F": 6
+  },
+  "covers": [],
+  "facades": [],
+  "blocks": [
+    [
+      26,
+      -5,
+      -9,
+      "Y",
+      "post"
+    ],
+    [
+      26,
+      -5,
+      1,
+      "Y",
+      "post"
+    ],
+    [
+      26,
+      -5,
+      11,
+      "Y",
+      "post"
+    ],
+    [
+      26,
+      -5,
+      21,
+      "Y",
+      "post"
+    ],
+    [
+      27,
+      -6,
+      -7,
+      "F",
+      "stair"
+    ],
+    [
+      27,
+      -6,
+      -6,
+      "F",
+      "stair"
+    ],
+    [
+      27,
+      -6,
+      -5,
+      "F",
+      "stair"
+    ],
+    [
+      27,
+      -5,
+      -7,
+      "F",
+      "stair"
+    ],
+    [
+      27,
+      -5,
+      -6,
+      "F",
+      "stair"
+    ],
+    [
+      27,
+      -5,
+      23,
+      "Y",
+      "post"
+    ],
+    [
+      27,
+      -4,
+      -7,
+      "F",
+      "stair"
+    ],
+    [
+      33,
+      -5,
+      25,
+      "Y",
+      "post"
+    ],
+    [
+      41,
+      -5,
+      25,
+      "Y",
+      "post"
+    ],
+    [
+      47,
+      -5,
+      23,
+      "Y",
+      "post"
+    ]
+  ]
+}

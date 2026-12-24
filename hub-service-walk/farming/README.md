@@ -45,6 +45,14 @@ Use the [block plan](farm-walks.json) to place the three sections. Count east, u
 
 All 323 walking tiles connect. Foot-level light measured 10–14. The 32 floor lights include the junctions shared by adjoining walks. Leave the 27 overhead conduit positions alone. Both rail openings are two blocks wide. Just outside the sea section, keep the extra Neon lamp at east 26, height −7, south −1 flush with the farm hall floor. Both lanes pass over the threshold. At the ranch end, leave the two tiles at east 12, south 29–30 open to the composter deck.
 
+## Lower gallery timber and stone
+
+[Fourteen fitted blocks](gallery-trim.json) · [Structure template](gallery-trim.nbt)
+
+Use the north Farming Station at crop height as zero. On the west and south walks, each spruce post rests on **Ornate Sandstone**. All eight bases are five blocks below zero. Find the wheat stair at east 27. Its six support blocks are **Fancy Oak**. The four original oak steps rise northward between the two signs.
+
+To repeat the finish, use an iron chisel to cut one sample, leave it in the input slot and close the chisel. Left-click each matching full block once. Recover the sample before changing finishes. Work from the east face of the stair. Leave the steps, signs, upper stonework and pump rim in place.
+
 ## Lower gallery beams
 
 [Structure template](gallery-beams.nbt) · [Block list and openings](gallery-beams.json)
