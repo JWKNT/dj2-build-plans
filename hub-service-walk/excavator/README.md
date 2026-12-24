@@ -234,6 +234,18 @@ Build on the white edge from −23 through +20. Set nine Neon Glowstone blocks a
 
 Keep the two lanes at +21 and +22 open. Both were walked after installation. Leave the corner light at +23 in the south row. All 44 positions just inside the rail measured 11 to 14 block light. Both surveys confirmed the existing wire paths.
 
+### South aisle and wire posts
+
+[Inlays, posts and protected cable positions](south-aisle.json) · Count from the same center block as the east rail. The landing drawing below uses the elevator as its origin.
+
+![Plan of the four rows of lights and the two wire posts, with the ME cable in green](south-aisle.svg)
+
+The twelve floor lights sit 6, 11 and 17 blocks east of center at south offsets 1, 7, 13 and 19. Keep the original light at east 11, south 1. The western column sits one block east of the ME cable. At south 20 the cable branches toward the rail. Leave that row intact.
+
+Each post has a blue Tyrian foot, a silver Tyrian band and a Neon Glowstone lamp. Preserve the top support and connector when working from below. Post A has four signal connections. Post B has three power connections. Both retained their original wire paths.
+
+Eleven new inlays replaced nine floor torches. The finished aisle measured 8 to 14 block light at 511 open positions. A separate check around the former torch positions included the outer approaches. All 457 open positions in that check measured at least 8.
+
 ## Works lift
 
 ### Landing lights
@@ -242,7 +254,7 @@ Keep the two lanes at +21 and +22 open. Both were walked after installation. Lea
 
 ![Mining lift floor with inlaid lights and the east glass railing](landing-lights.svg)
 
-Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Leave the existing light under the wheel and the torch behind the mast in place. The 25 × 25 survey after fitting the east rail found 576 clear walking positions with block light from 8 to 14.
+Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Leave the existing light under the wheel and the torch behind the mast in place. The 25 × 25 survey after finishing the south aisle found 576 clear walking positions with block light from 8 to 14.
 
 For repairs, work from a neighboring tile and replace one floor block at a time. The deck is one block thick. Check underneath for the ME line and above for the wheel before opening a tile. Keep the walkway clear of other players until the floor is solid again.
 

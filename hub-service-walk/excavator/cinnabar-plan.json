@@ -1601,7 +1601,16 @@
         -13
       ]
     ],
-    "mastBlock": "chisel:tyrian@13",
+    "mastBlocks": [
+      "chisel:tyrian@13",
+      "chisel:tyrian@13",
+      "chisel:tyrian@13",
+      "chisel:tyrian@13",
+      "chisel:tyrian@11",
+      "chisel:tyrian@15",
+      "chisel:glowstone1@15",
+      "chisel:tyrian@13"
+    ],
     "relayItem": "immersiveengineering:connector@3",
     "relays": [
       [

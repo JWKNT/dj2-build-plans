@@ -8,9 +8,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Moved the Resonator and Manual Mill to the [Grid Power bench](hub-east-link/lantern-crossing/twin-hearths/#grid-power-bench) | Check available loot samples against the [drawer map](east-machine-gallery/#drawer-assignments) | Check access to the drives and service lanes |
-| Pier crew | Completed [Roots Overlook](roots-overlook/) | Check signs and light at the next field expansion | Check lighting at field crossings |
-| North | Check the press aisle for obstructions | Propose a layout that keeps the machines and wiring accessible | Check the [Stone Line](cobble-spring/) pickup stock |
+| House lead | [South aisle lights and wire posts](hub-service-walk/excavator/#south-aisle-and-wire-posts) | Check stock and access to the Works | Verify the lift and nearby service lanes |
+| Pier crew | Restore the resin workshop lamp and rail the open edge | Check the ranch and resin drawers | Verify lighting at crossings |
+| North | Tend the gardens and check the timber and chorus stations | Plan service access that contains drops | Check the [Stone Line](cobble-spring/) pickup stock |
 | Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
@@ -49,7 +49,7 @@ Use the [roof map and material counts](hub-vault/) and [lists by section](hub-va
 
 The north stair is gone and the roof is sealed. Use the [light survey](hub-vault/light.svg) when changing lamps or raised edges. The [progress file](hub-vault/progress.json) lists verified positions. Check each work area in person before placing anything. Confirm each working surface has at least eight block light.
 
-The [east machine gallery](east-machine-gallery/) is open. Use the left crate for input and the right for output. Keep all four duct pairs separate and leave the access walk behind the machines clear.
+The [east machine gallery](east-machine-gallery/) is open. Use the left crate for input and the right for output. Keep all four Ender IO conduit pairs separate and leave the access walk behind the machines clear.
 
 The second pair of drawer banks is connected. Keep all six oak links. The [two elevations](hub-drawer-gallery/metals.svg) show 27 assignments and one reserve. Preserve the labels and locks.
 

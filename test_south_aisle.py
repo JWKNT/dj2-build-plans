@@ -1,0 +1,55 @@
+"""Cross-check the floor, wire posts and their parent diagrams."""
+import json
+from pathlib import Path
+import unittest
+import xml.etree.ElementTree as ET
+
+
+class SouthAisle(unittest.TestCase):
+    site = Path(__file__).parent / "hub-service-walk/excavator"
+
+    def read(self, name):
+        return json.loads((self.site / (name + ".json")).read_text())
+
+    def test_grid(self):
+        a = self.read("south-aisle")
+        edge = self.read("east-rail")
+        for key in ("anchor", "axes", "covers", "facades"):
+            self.assertEqual(a[key], edge[key])
+        for key, material in a["palette"].items():
+            self.assertEqual(material, edge["palette"][key])
+        floor = set(map(tuple, a["floorLights"]))
+        preserve = set(map(tuple, a["keepBelow"]))
+        self.assertEqual(len(floor), 11)
+        self.assertEqual(a["existingLight"], [11, 0, 1])
+        self.assertEqual(floor | {tuple(a["existingLight"])},
+                         {(x, 0, z) for x in (6, 11, 17) for z in (1, 7, 13, 19)})
+        self.assertTrue(all((x, -1, z) not in preserve for x, _, z in floor))
+        self.assertTrue(all((5, -1, z) in preserve for z in range(24)))
+        self.assertEqual(len(set(map(tuple, a["removedTorches"]))), 9)
+        self.assertGreaterEqual(a["perimeterCheck"]["minLight"], 8)
+        self.assertEqual(a["perimeterCheck"]["blocks"], 2100)
+        s = a["survey"]
+        self.assertEqual(s["clearPositions"], 511)
+        self.assertGreaterEqual(min(map(int, s["lightCounts"])), 8)
+        self.assertEqual(sum(s["lightCounts"].values()), s["clearPositions"])
+        svg = ET.parse(self.site / "south-aisle.svg")
+        tiles = svg.findall(".//{*}rect[@width='20'][@height='20']")
+        self.assertEqual(len(tiles), 21 * 28)
+        gold = {((int(t.get("x")) - 49)//22 + 3, 0, (int(t.get("y")) - 124)//22 - 3)
+                for t in tiles if t.get("fill") == "#ffbf58"}
+        self.assertEqual(gold, floor)
+
+    def test_posts(self):
+        a = self.read("south-aisle")
+        power = self.read("cinnabar-plan")["power"]
+        posts = a["posts"]
+        self.assertEqual(posts["signal"]["foot"], [19, 1, -3])
+        self.assertEqual(posts["power"]["foot"], [21, 1, 16])
+        self.assertEqual([posts[k]["connections"] for k in ("signal", "power")], [4, 3])
+        for p in posts.values():
+            self.assertEqual(p["layers"], list("BSL"))
+        self.assertEqual(len(power["masts"]), len(power["mastBlocks"]))
+        self.assertEqual(power["mastBlocks"][-4:], [a["palette"][k] for k in "BSL"] +
+                         [posts["power"]["support"]])
+        self.assertEqual(power["relayItem"], posts["power"]["connector"])
