@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "oven-gallery",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center komatiite tread beside the waterwheel window",
@@ -23,12 +23,12 @@
     ]
   ],
   "phases": {
-    "retained": "Keep the concealed grille behind the stone corner, the silver ends and the two bronze bases.",
-    "ovens": "Center each granite sill on its oven door between graphite feet. Keep the middle of the wall clear for the tank, duct and fluid outlet. Fit the granite cheeks beside the duct.",
-    "lights": "Set the two upright torches on the outer graphite feet. Preserve the open sightlines into both ovens.",
-    "crown": "Seat the blue shoulders against the existing stone above the ovens. Hang the graphite blocks from them and extend the blue headers out to the granite ends. Close the center over the tank with silver.",
-    "arch": "Recess the two entrance lights into the posts. Use the salvaged panels to build the hoods and the stepped arch. Keep the three stair lanes clear.",
-    "beam": "Unify both entrances with one continuous black beam. Refinish the exposed grilles and rusty panels in place. The solid stone corner hides the last grille."
+    "retained": "Leave the end grille in place and keep the two entrance lamps overhead.",
+    "ovens": "Set the two granite sills between graphite feet. Leave the center open for the tank, fluid conduit and overflow.",
+    "lights": "Fit Neon Glowstone on the two outer graphite feet. Keep both furnace mouths open.",
+    "crown": "Set the blue shoulders on the inner piers and span the tank with a silver cap.",
+    "arch": "Fit the pale brackets beside the two overhead lamps. Leave the landing and the machine stack below untouched.",
+    "beam": "Join both entrances with one continuous black beam."
   },
   "palette": {
     "B": {
@@ -61,15 +61,15 @@
       "properties": {
         "variation": "3"
       },
-      "count": 3
+      "count": 1
     },
-    "N": {
-      "id": "minecraft:torch",
-      "meta": 4,
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
       "properties": {
-        "facing": "north"
+        "variation": "15"
       },
-      "count": 0
+      "count": 4
     },
     "S": {
       "id": "chisel:tyrian",
@@ -79,21 +79,13 @@
       },
       "count": 1
     },
-    "T": {
-      "id": "minecraft:torch",
-      "meta": 5,
-      "properties": {
-        "facing": "up"
-      },
-      "count": 4
-    },
     "U": {
       "id": "chisel:factory1",
       "meta": 0,
       "properties": {
         "variation": "0"
       },
-      "count": 14
+      "count": 12
     },
     "V": {
       "id": "chisel:factory",
@@ -101,15 +93,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 4
-    },
-    "W": {
-      "id": "minecraft:torch",
-      "meta": 2,
-      "properties": {
-        "facing": "west"
-      },
-      "count": 0
+      "count": 2
     }
   },
   "blocks": [
@@ -119,29 +103,23 @@
     [7, 0, 7, "E", "ovens"],
     [7, 0, 8, "G", "ovens"],
     [7, 0, 9, "E", "ovens"],
-    [1, 0, 10, "K", "retained"],
-    [5, 0, 10, "K", "retained"],
-    [7, 1, 3, "T", "lights"],
+    [7, 1, 3, "L", "lights"],
     [7, 1, 5, "G", "ovens"],
     [7, 1, 7, "G", "ovens"],
-    [7, 1, 9, "T", "lights"],
-    [1, 1, 10, "T", "arch"],
-    [5, 1, 10, "T", "arch"],
+    [7, 1, 9, "L", "lights"],
     [7, 2, 3, "G", "ovens"],
     [7, 2, 4, "B", "ovens"],
     [7, 2, 5, "E", "ovens"],
     [7, 2, 7, "E", "ovens"],
     [7, 2, 8, "B", "ovens"],
     [7, 2, 9, "G", "ovens"],
-    [1, 2, 10, "U", "arch"],
-    [5, 2, 10, "U", "arch"],
     [7, 3, 5, "B", "crown"],
     [7, 3, 6, "S", "crown"],
     [7, 3, 7, "B", "crown"],
-    [1, 3, 10, "V", "retained"],
+    [1, 3, 10, "L", "retained"],
     [2, 3, 10, "V", "arch"],
     [4, 3, 10, "V", "arch"],
-    [5, 3, 10, "V", "retained"],
+    [5, 3, 10, "L", "retained"],
     [-5, 4, 10, "U", "beam"],
     [-4, 4, 10, "U", "beam"],
     [-3, 4, 10, "U", "beam"],
@@ -156,65 +134,15 @@
     [6, 4, 10, "U", "beam"],
     [7, 4, 10, "K", "retained"]
   ],
-  "changes": [
-    [
-      7,
-      1,
-      10,
-      "W",
-      "Recover the old wall torch once the recessed south light is in place."
-    ],
-    [
-      5,
-      1,
-      9,
-      "N",
-      "Move the projecting torch onto the grille base one block south."
-    ],
-    [
-      5,
-      1,
-      10,
-      "U",
-      "Raise the black panel one course to form a hood."
-    ],
-    [
-      5,
-      2,
-      10,
-      "V",
-      "Move the silver panel up and inward by one block to form the arch."
-    ],
-    [
-      1,
-      1,
-      9,
-      "N",
-      "Move the projecting torch onto the grille base one block south."
-    ],
-    [
-      1,
-      1,
-      10,
-      "U",
-      "Raise the black panel one course to form a hood."
-    ],
-    [
-      1,
-      2,
-      10,
-      "V",
-      "Move the silver panel up and inward by one block to form the arch."
-    ]
-  ],
+  "changes": [],
   "protect": [
     "Oven doors and casings",
-    "Tank, duct and fluid outlet",
-    "Stair treads and bridge",
+    "Tank, Ender Fluid Conduits and overflow",
+    "Open stair landing, west machines and drawer",
     "Power feeds and ceiling mounts"
   ],
   "notes": [
-    "From the [steel walkway](../crusher-walk/) face east to use the ovens, then turn south to leave through the arch. The tank and the two complete ovens stay in place.",
-    "Both doors were opened from the aisle before and after fitting the surrounds. The arch lights read 14. Keep the overhead [wire paths](../press-canopy/power.json) clear."
+    "Face east from the [steel walkway](../crusher-walk/). Both doors opened from the aisle after the lamps went in. Across the two lanes, all 18 walking positions measured 10 to 13 block light.",
+    "Turn south toward the [farm stairs](../harvest-entrance/). Keep the east landing open. The machines and drawer at the west end occupy the former post positions. Keep the [overhead wire paths](../press-canopy/power.json) clear."
   ]
 }

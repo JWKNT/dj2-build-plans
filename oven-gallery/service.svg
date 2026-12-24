@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 710" width="1040" height="710" role="img" aria-labelledby="title desc">
+<title id="title">Oven gallery and wood treatment</title><desc id="desc">Face east to use the ovens. The section on the right looks south, with power descending on the left and creosote on the right. The plank input sits behind the transposer.</desc>
+<rect x="0" y="0" width="1040" height="710" fill="#0c1a28" rx="0" />
+<text x="36" y="50" font-family="Helvetica Neue, sans-serif" font-size="31" font-weight="700" fill="#f1f5fb" text-anchor="start">Oven gallery</text>
+<text x="1002" y="48" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="600" fill="#b2c5d6" text-anchor="end">CREOSOTE  /  TREATED WOOD</text>
+<path d="M36 74 H1004" stroke="#2b445c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="36" y="114" font-family="Helvetica Neue, sans-serif" font-size="21" font-weight="600" fill="#f1f5fb" text-anchor="start">01    From the west aisle</text>
+<text x="36" y="143" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="400" fill="#b2c5d6" text-anchor="start">Look east. North is on your left.</text>
+<text x="559" y="114" font-family="Helvetica Neue, sans-serif" font-size="21" font-weight="600" fill="#f1f5fb" text-anchor="start">02    Through the tank</text>
+<text x="559" y="143" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="400" fill="#b2c5d6" text-anchor="start">Look south. East is on your left.</text>
+<rect x="36" y="402" width="60" height="60" fill="#304054" rx="5" data-tile="E"/>
+<rect x="42" y="408" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="100" y="402" width="60" height="60" fill="#ae786a" rx="5" data-tile="G"/>
+<rect x="106" y="408" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="164" y="402" width="60" height="60" fill="#304054" rx="5" data-tile="E"/>
+<rect x="170" y="408" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="292" y="402" width="60" height="60" fill="#304054" rx="5" data-tile="E"/>
+<rect x="298" y="408" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="356" y="402" width="60" height="60" fill="#ae786a" rx="5" data-tile="G"/>
+<rect x="362" y="408" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="420" y="402" width="60" height="60" fill="#304054" rx="5" data-tile="E"/>
+<rect x="426" y="408" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="36" y="338" width="60" height="60" fill="#dba342" rx="5" data-tile="L"/>
+<rect x="44" y="346" width="44" height="44" fill="#ffeab5" rx="4" />
+<rect x="51" y="353" width="30" height="30" fill="#ffca70" rx="3" />
+<rect x="164" y="338" width="60" height="60" fill="#ae786a" rx="5" data-tile="G"/>
+<rect x="170" y="344" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="292" y="338" width="60" height="60" fill="#ae786a" rx="5" data-tile="G"/>
+<rect x="298" y="344" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="420" y="338" width="60" height="60" fill="#dba342" rx="5" data-tile="L"/>
+<rect x="428" y="346" width="44" height="44" fill="#ffeab5" rx="4" />
+<rect x="435" y="353" width="30" height="30" fill="#ffca70" rx="3" />
+<rect x="36" y="274" width="60" height="60" fill="#ae786a" rx="5" data-tile="G"/>
+<rect x="42" y="280" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="100" y="274" width="60" height="60" fill="#275987" rx="5" data-tile="B"/>
+<rect x="106" y="280" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="164" y="274" width="60" height="60" fill="#304054" rx="5" data-tile="E"/>
+<rect x="170" y="280" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="292" y="274" width="60" height="60" fill="#304054" rx="5" data-tile="E"/>
+<rect x="298" y="280" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="356" y="274" width="60" height="60" fill="#275987" rx="5" data-tile="B"/>
+<rect x="362" y="280" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="420" y="274" width="60" height="60" fill="#ae786a" rx="5" data-tile="G"/>
+<rect x="426" y="280" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="164" y="210" width="60" height="60" fill="#275987" rx="5" data-tile="B"/>
+<rect x="170" y="216" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="228" y="210" width="60" height="60" fill="#b8ccd9" rx="5" data-tile="S"/>
+<rect x="234" y="216" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="292" y="210" width="60" height="60" fill="#275987" rx="5" data-tile="B"/>
+<rect x="298" y="216" width="48" height="48" fill="none" rx="3" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="100" y="338" width="60" height="60" fill="#1a2631" rx="5" />
+<rect x="106" y="345" width="48" height="45" fill="#10161a" rx="5" />
+<rect x="110" y="373" width="6" height="12" fill="#dc6840" rx="2" />
+<rect x="110" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="117" y="368" width="6" height="17" fill="#dc6840" rx="2" />
+<rect x="117" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="124" y="361" width="6" height="24" fill="#dc6840" rx="2" />
+<rect x="124" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="131" y="370" width="6" height="15" fill="#dc6840" rx="2" />
+<rect x="131" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="138" y="364" width="6" height="21" fill="#dc6840" rx="2" />
+<rect x="138" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="145" y="376" width="6" height="9" fill="#dc6840" rx="2" />
+<rect x="145" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="356" y="338" width="60" height="60" fill="#1a2631" rx="5" />
+<rect x="362" y="345" width="48" height="45" fill="#10161a" rx="5" />
+<rect x="366" y="373" width="6" height="12" fill="#dc6840" rx="2" />
+<rect x="366" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="373" y="368" width="6" height="17" fill="#dc6840" rx="2" />
+<rect x="373" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="380" y="361" width="6" height="24" fill="#dc6840" rx="2" />
+<rect x="380" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="387" y="370" width="6" height="15" fill="#dc6840" rx="2" />
+<rect x="387" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="394" y="364" width="6" height="21" fill="#dc6840" rx="2" />
+<rect x="394" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="401" y="376" width="6" height="9" fill="#dc6840" rx="2" />
+<rect x="401" y="380" width="6" height="5" fill="#ffca70" rx="1" />
+<rect x="228" y="402" width="60" height="60" fill="#604929" rx="5" />
+<text x="258" y="440" font-family="Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#ffca70" text-anchor="middle">T</text>
+<rect x="228" y="338" width="60" height="60" fill="#27394d" rx="5" />
+<text x="258" y="376" font-family="Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#ffca70" text-anchor="middle">J</text>
+<rect x="228" y="274" width="60" height="60" fill="#27394d" rx="5" />
+<text x="258" y="312" font-family="Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#ffca70" text-anchor="middle">X</text>
+<text x="36" y="501" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#f1f5fb" text-anchor="start">Two doors, one service column</text>
+<text x="36" y="533" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="400" fill="#b2c5d6" text-anchor="start">The two graphite piers carry the gold lamps.</text>
+<text x="36" y="560" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="400" fill="#b2c5d6" text-anchor="start">Keep both openings beside the column clear.</text>
+<text x="36" y="587" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="400" fill="#b2c5d6" text-anchor="start">Stand two blocks back to reach either oven.</text>
+<text x="36" y="641" font-family="Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#b2c5d6" text-anchor="start">18 WALKING POSITIONS</text>
+<text x="36" y="675" font-family="Helvetica Neue, sans-serif" font-size="24" font-weight="600" fill="#ffca70" text-anchor="start">10–13 block light</text>
+<text x="593" y="181" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="500" fill="#b2c5d6" text-anchor="middle">4</text>
+<rect x="563" y="194" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="563" y="260" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="563" y="326" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="563" y="392" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="563" y="458" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="563" y="524" width="60" height="60" fill="#16293a" rx="5" />
+<text x="659" y="181" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="500" fill="#b2c5d6" text-anchor="middle">3</text>
+<rect x="629" y="194" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="629" y="260" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="629" y="326" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="629" y="392" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="629" y="458" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="629" y="524" width="60" height="60" fill="#16293a" rx="5" />
+<text x="725" y="181" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="500" fill="#b2c5d6" text-anchor="middle">2</text>
+<rect x="695" y="194" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="695" y="260" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="695" y="326" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="695" y="392" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="695" y="458" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="695" y="524" width="60" height="60" fill="#16293a" rx="5" />
+<text x="791" y="181" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="500" fill="#b2c5d6" text-anchor="middle">1</text>
+<rect x="761" y="194" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="761" y="260" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="761" y="326" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="761" y="392" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="761" y="458" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="761" y="524" width="60" height="60" fill="#16293a" rx="5" />
+<text x="857" y="181" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="500" fill="#b2c5d6" text-anchor="middle">0</text>
+<rect x="827" y="194" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="827" y="260" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="827" y="326" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="827" y="392" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="827" y="458" width="60" height="60" fill="#16293a" rx="5" />
+<rect x="827" y="524" width="60" height="60" fill="#16293a" rx="5" />
+<text x="911" y="231" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="400" fill="#b2c5d6" text-anchor="start">+2</text>
+<text x="911" y="297" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="400" fill="#b2c5d6" text-anchor="start">+1</text>
+<text x="911" y="363" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="400" fill="#b2c5d6" text-anchor="start">Tank</text>
+<text x="911" y="429" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="400" fill="#b2c5d6" text-anchor="start">−1</text>
+<text x="911" y="495" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="400" fill="#b2c5d6" text-anchor="start">−2</text>
+<text x="911" y="561" font-family="Helvetica Neue, sans-serif" font-size="15" font-weight="400" fill="#b2c5d6" text-anchor="start">−3</text>
+<path d="M593 356 V554 H725" stroke="#ada6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M791 290 H857 V554 H725" stroke="#ffca70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M857 290 V224" stroke="#ffca70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M725 554 V488 H659" stroke="#77e6d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="837" y="336" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="T"/>
+<text x="857" y="363" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">T</text>
+<rect x="573" y="336" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ada6ff" stroke-width="2" data-service="E"/>
+<text x="593" y="363" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ada6ff" text-anchor="middle">E</text>
+<rect x="639" y="468" width="40" height="40" fill="#0c1a28" rx="6" stroke="#77e6d2" stroke-width="2" data-service="C"/>
+<text x="659" y="495" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#77e6d2" text-anchor="middle">C</text>
+<rect x="573" y="402" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ada6ff" stroke-width="2" data-service="F"/>
+<text x="593" y="429" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ada6ff" text-anchor="middle">F</text>
+<rect x="573" y="468" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ada6ff" stroke-width="2" data-service="F"/>
+<text x="593" y="495" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ada6ff" text-anchor="middle">F</text>
+<rect x="573" y="534" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ada6ff" stroke-width="2" data-service="F"/>
+<text x="593" y="561" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ada6ff" text-anchor="middle">F</text>
+<rect x="639" y="534" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ada6ff" stroke-width="2" data-service="F"/>
+<text x="659" y="561" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ada6ff" text-anchor="middle">F</text>
+<rect x="837" y="402" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="P"/>
+<text x="857" y="429" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">P</text>
+<rect x="837" y="468" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="P"/>
+<text x="857" y="495" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">P</text>
+<rect x="837" y="534" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="P"/>
+<text x="857" y="561" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">P</text>
+<rect x="771" y="534" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="P"/>
+<text x="791" y="561" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">P</text>
+<rect x="705" y="534" width="40" height="40" fill="#0c1a28" rx="6" stroke="#f1f5fb" stroke-width="2" data-service="M"/>
+<text x="725" y="561" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#f1f5fb" text-anchor="middle">M</text>
+<rect x="705" y="468" width="40" height="40" fill="#0c1a28" rx="6" stroke="#77e6d2" stroke-width="2" data-service="O"/>
+<text x="725" y="495" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#77e6d2" text-anchor="middle">O</text>
+<rect x="771" y="270" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="I"/>
+<text x="791" y="297" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">I</text>
+<rect x="837" y="270" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="J"/>
+<text x="857" y="297" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">J</text>
+<rect x="837" y="204" width="40" height="40" fill="#0c1a28" rx="6" stroke="#ffca70" stroke-width="2" data-service="X"/>
+<text x="857" y="231" font-family="Helvetica Neue, sans-serif" font-size="19" font-weight="600" fill="#ffca70" text-anchor="middle">X</text>
+<text x="559" y="618" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#ffca70" text-anchor="start">I → J   Fill T first. Excess rises to X.</text>
+<text x="559" y="645" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#ada6ff" text-anchor="start">E → F   Power enters M from the east.</text>
+<text x="559" y="672" font-family="Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#77e6d2" text-anchor="start">M → O   Feed birch from behind. C links to ME.</text>
+</svg>

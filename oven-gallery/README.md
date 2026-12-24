@@ -1,22 +1,24 @@
 # Oven Gallery
 
-**Built** · House lead · Revision 2
+**Built** · House lead · Revision 3
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt) · [Treated wood line below the tank](treated-wood.md)
 
-From the [steel walkway](../crusher-walk/) face east to use the ovens, then turn south to leave through the arch. The tank and the two complete ovens stay in place.
-Both doors were opened from the aisle before and after fitting the surrounds. The arch lights read 14. Keep the overhead [wire paths](../press-canopy/power.json) clear.
+Face east from the [steel walkway](../crusher-walk/). Both doors opened from the aisle after the lamps went in. Across the two lanes, all 18 walking positions measured 10 to 13 block light.
+Turn south toward the [farm stairs](../harvest-entrance/). Keep the east landing open. The machines and drawer at the west end occupy the former post positions. Keep the [overhead wire paths](../press-canopy/power.json) clear.
+
+![Oven doors, fluid connections and power supply](service.svg)
 
 ## Construction order
 
-1. **retained** (5) Keep the concealed grille behind the stone corner, the silver ends and the two bronze bases.
-2. **ovens** (14) Center each granite sill on its oven door between graphite feet. Keep the middle of the wall clear for the tank, duct and fluid outlet. Fit the granite cheeks beside the duct.
-3. **lights** (2) Set the two upright torches on the outer graphite feet. Preserve the open sightlines into both ovens.
-4. **crown** (3) Seat the blue shoulders against the existing stone above the ovens. Hang the graphite blocks from them and extend the blue headers out to the granite ends. Close the center over the tank with silver.
-5. **arch** (6) Recess the two entrance lights into the posts. Use the salvaged panels to build the hoods and the stepped arch. Keep the three stair lanes clear.
-6. **beam** (12) Unify both entrances with one continuous black beam. Refinish the exposed grilles and rusty panels in place. The solid stone corner hides the last grille.
+1. **retained** (3) Leave the end grille in place and keep the two entrance lamps overhead.
+2. **ovens** (14) Set the two granite sills between graphite feet. Leave the center open for the tank, fluid conduit and overflow.
+3. **lights** (2) Fit Neon Glowstone on the two outer graphite feet. Keep both oven doors open.
+4. **crown** (3) Set the blue shoulders on the inner piers and span the tank with a silver cap.
+5. **arch** (2) Fit the pale brackets beside the two overhead lamps. Leave the landing and the machine stack below untouched.
+6. **beam** (12) Join both entrances with one continuous black beam.
 
 ## Target palette
 
@@ -25,27 +27,11 @@ Both doors were opened from the aisle before and after fitting the surrounds. Th
 | B | `chisel:tyrian` | 11 | variation=11 | 4 |
 | E | `chisel:tyrian` | 13 | variation=13 | 6 |
 | G | `chisel:granite` | 7 | variation=7 | 6 |
-| K | `chisel:factory1` | 3 | variation=3 | 3 |
-| N | `minecraft:torch` | 4 | facing=north | 0 |
+| K | `chisel:factory1` | 3 | variation=3 | 1 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 4 |
 | S | `chisel:tyrian` | 15 | variation=15 | 1 |
-| T | `minecraft:torch` | 5 | facing=up | 4 |
-| U | `chisel:factory1` | 0 | variation=0 | 14 |
-| V | `chisel:factory` | 15 | variation=15 | 4 |
-| W | `minecraft:torch` | 2 | facing=west | 0 |
-
-## Changes to existing blocks
-
-Check the expected key at every location. Pause on a mismatch.
-
-| Offset (east, up, south) | Expected | Instruction |
-|---|---|---|
-| 7, 1, 10 | W | Recover the old wall torch once the recessed south light is in place. |
-| 5, 1, 9 | N | Move the projecting torch onto the grille base one block south. |
-| 5, 1, 10 | U | Raise the black panel one course to form a hood. |
-| 5, 2, 10 | V | Move the silver panel up and inward by one block to form the arch. |
-| 1, 1, 9 | N | Move the projecting torch onto the grille base one block south. |
-| 1, 1, 10 | U | Raise the black panel one course to form a hood. |
-| 1, 2, 10 | V | Move the silver panel up and inward by one block to form the arch. |
+| U | `chisel:factory1` | 0 | variation=0 | 12 |
+| V | `chisel:factory` | 15 | variation=15 | 2 |
 
 ## Layers
 

@@ -100,7 +100,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
 | [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
-| [Oven gallery](oven-gallery/) | 2 | Built. Twin coke ovens and a single dark beam above both mill entrances. | The center komatiite tread beside the waterwheel window |
+| [Oven gallery](oven-gallery/) | 3 | Built. Twin oven lamps and a continuous beam over the service aisle. | The center komatiite tread beside the waterwheel window |
 | [West arcade](west-arcade/) | 5 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
 | [Harvest station](harvest-station/) | 6 | Built. A relocated post guards the ladder entrance beside two open lanes. | The crafting table at the field edge |
@@ -153,7 +153,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster drive bank](aster-drive-bank/) | 3 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
 | [Lantern pier](lantern-pier/) | 3 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
 | [Tool wall](tool-wall/) | 3 | Built. Five linked tables with eight wood filters on the reverse. | The stencil table between the crafting station and part builder |
-| [Harvest entrance](harvest-entrance/) | 1 | Built. Two clear lanes and four overhead lamps with a separate sign at the Galley turn. | Foot of the komatiite stair on the coke oven aisle |
+| [Harvest entrance](harvest-entrance/) | 2 | Built. Four overhead lights with a clear east stair beside the machines. | Foot of the komatiite stair on the coke oven aisle |
 | [Harvest lanterns](harvest-lanterns/) | 1 | Built. Twin gold lights over the east walk. | North light on the stone wall |
 | [Harvest east stair](harvest-east-stair/) | 1 | Built. Seven granite steps turn over the east curb behind gold-edged glass. | The corner step one block north of the last gold lamp |
 | [Harvest west stair](harvest-west-stair/) | 2 | Built. Three inset lamps light the oak steps. Solid oak covers the edge of the crop bed. | The highest oak step on the west side of the crop walk |

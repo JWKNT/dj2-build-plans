@@ -823,13 +823,13 @@
     },
     {
       "id": "oven-gallery",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "oven-gallery/plan.json",
       "structure": "oven-gallery/structure.nbt",
-      "blocks": 42
+      "blocks": 36
     },
     {
       "id": "west-arcade",
@@ -1374,13 +1374,13 @@
     },
     {
       "id": "harvest-entrance",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House crew",
       "anchor": "the space directly above the oak floor at the foot of the komatiite stair aligned with the coke oven aisle",
       "plan": "harvest-entrance/plan.json",
       "structure": "harvest-entrance/structure.nbt",
-      "blocks": 10
+      "blocks": 4
     },
     {
       "id": "harvest-lanterns",

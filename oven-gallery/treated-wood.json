@@ -45,8 +45,9 @@
         -1,
         0
       ],
-      "role": "fluxduct",
-      "block": "thermaldynamics:duct_0@0"
+      "role": "power",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_power_conduit@0"
     },
     {
       "at": [
@@ -54,8 +55,9 @@
         -2,
         0
       ],
-      "role": "fluxduct",
-      "block": "thermaldynamics:duct_0@0"
+      "role": "power",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_power_conduit@0"
     },
     {
       "at": [
@@ -63,8 +65,9 @@
         -3,
         0
       ],
-      "role": "fluxduct",
-      "block": "thermaldynamics:duct_0@0"
+      "role": "power",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_power_conduit@0"
     },
     {
       "at": [
@@ -72,8 +75,9 @@
         -3,
         0
       ],
-      "role": "fluxduct",
-      "block": "thermaldynamics:duct_0@0"
+      "role": "power",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_power_conduit@0"
     },
     {
       "at": [
@@ -233,6 +237,38 @@
         "south",
         "down"
       ]
+    }
+  ],
+  "facades": [],
+  "feed": [
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "role": "extract",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_liquid_conduit@2"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "role": "insert",
+      "block": "enderio:block_conduit_bundle@0",
+      "item": "enderio:item_liquid_conduit@2"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "role": "overflow",
+      "block": "extrautils2:trashcanfluid@3"
     }
   ]
 }
