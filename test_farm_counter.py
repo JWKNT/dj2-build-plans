@@ -48,7 +48,7 @@ class FarmCounter(unittest.TestCase):
 
     def test_relay_and_clearance(self):
         relay = json.loads((root / 'aubergine-cutoff.json').read_text())['output']
-        self.assertEqual(counter['signal'], relay['duct'])
+        self.assertEqual(counter['signal'], relay['conduit'])
         above = {(x,y+1,z) for x,y,z in (r['at'] for r in counter['drawers'])}
         clear = set(map(tuple,counter['clearAbove']))
         self.assertEqual(clear, above - {tuple(counter['signal'])})

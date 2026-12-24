@@ -10,31 +10,33 @@ Leave the station set to **active without signal**. Pausing it takes two full bu
 | Any amount | Below 16,000 | Runs |
 | At least 20,000 | At least 16,000 | Pauses |
 
-## Following the signal
+## Drawer bank
 
-The **RFTools receiver** sits one block south of the station on channel 2. At the drawer bank, the two inputs face north into the ME emitters. Keep the three bare ducts in a row from east 38 to 40, down four and north eight. The east relay on the last duct drives the transmitter one more block east. All three relays stay inverted. The white item channel carries the crops separately.
+The **RFTools receiver** sits one block south of the station on channel 2. Its transmitter is beside the east end of three bare Ender IO redstone conduits. The row sits four blocks down and eight blocks north of the station. Open each collar and use the labels shown in the game.
 
-During the wireless test, 99 ripe plants stayed in place during pause. The next run reduced the ripe count from 101 to 16 in 20 seconds. A second pause held. Recheck both states after moving either radio.
-
-At the bank, the storage bus reads the combined fruit and seed drawer from the north. Look one block above the bus for fruit and one west of that for seeds. Set both emitters to high at or above their thresholds.
-
-## Drawer connections
-
-Keep this row bare. The same three blocks carry the cutoff signal and connect to inventories. The white crop line runs separately. The [connection map](aubergine-cutoff.json) records the faces seen in the client. A connected face alone does not show whether items are moving.
-
-| East | North | Below | Other connection |
+| East | Side | Setting | Color |
 | --- | --- | --- | --- |
-| 38 | Seed emitter | Drawer access point with filter | Pulverizer on the west |
-| 39 | Fruit emitter | Drawer access point with filter | Duct on each side |
-| 40 | Clear | Locked birch drawer, no filter | Transmitter on the east |
+| 38 | North | Input only from seed emitter | White (0) |
+| 39 | North | Input only from fruit emitter | Orange (1) |
+| 40 | East | Output only to transmitter, Strong Signal off | AND filter on white and orange |
+| 40 | Down | Disable both directions over the birch drawer | None |
 
-Both downward filters accept aubergines and aubergine seeds. Both reject birch logs, cobblestone and bone meal. The display on each showed a stock setting of zero. The bone pulverizer immediately west runs on a high signal. It takes bones from above and auto-ejects its main output north and east. The north Ender IO connection extracts on cyan. The east face touches the cutoff row. Both filters below that row reject bone meal. Keep the north line connected, preserve the drawer locks and check the bone meal destination under load before moving any fittings.
+After placing the east conduit, check the underside from a temporary step. It can connect to the drawer automatically. Remove the step after disabling that connection. The only external connections should face north, north and east, in that order. Leave the row bare.
 
-### Proposed Ender IO conversion
+The storage bus reads the combined fruit and seed drawer from the north. Set both emitters to high at or above their thresholds. Keep the quartz fiber above the row intact. The [white item line](terrace-returns.json) carries crops separately. The bone pulverizer to the west already feeds its cyan conduit to the north. The retired downward filters accepted only fruit and seeds and rejected bone meal.
 
-Keep the same three positions. Bundle item and redstone conduits. Use separate redstone colors for the two emitters and select both on an AND filter facing the transmitter. Do not invert the inputs or the output. Keep the item channel isolated from the white line. Replicate both downward allowlists and leave the birch drawer locked.
+## Live checks
 
-The proposed logic matches the existing cutoff in 32 modeled states. The live row still uses Thermal relays. Before switching, test both destinations with samples, check the pulverizer’s east face and repeat the restart checks below. If either emitter loses signal, the farm must run.
+With both buffers full, temporarily change one input color and then restore it. Keep the stock thresholds unchanged. The seed test moved white to orange, so only orange reached the filter. The fruit test moved orange to magenta. Count ripe plants on the 15 × 15 field before and after each trial. The receiver displayed power even during harvesting.
+
+| Trial | Ripe at start | Ripe at end | Elapsed including settings |
+| --- | ---: | ---: | ---: |
+| Seed input absent | 75 | 19 | 33.9 s |
+| Both restored | 19 | 30 | 25.0 s |
+| Fruit input absent | 30 | 15 | 34.0 s |
+| Both restored | 15 | 28 | 57.7 s |
+
+After the switch, only the three conduit positions changed in a 540-block inspection. The previous relay installation also ran below either threshold and during a power interruption to the local storage network. Those stock and power tests are historical. The conduit trials isolated each signal without interrupting ME power.
 
 ## Two-lever test
 
@@ -45,9 +47,3 @@ The [bench layout and nine readings](aubergine-cutoff.json) use local offsets fr
 * Reopen all three collars to verify the settings. Start with both levers down. Turn the first on, then the second. Turn the first off, then the second. Repeat with the order reversed. Use the lamp block state for verification. The client’s general power indicator stayed false even while the lamp was lit.
 
 All nine readings matched. The lamp lit twice, once in each order with both inputs on. This tests the signal path alone. Check actual emitter connections, wireless behavior and item routing separately.
-
-## Checks after servicing
-
-BunnyGPT saw the station restart at 19,942 fruit and again at 15,878 seeds with a full fruit supply. Interrupting power to the isolated ME network also allowed farming. The station paused again after power returned with both stocks full. Check that each of those cases still works after changing a relay.
-
-The diesel tank held 180,000 mB at inspection. The Squeezer and Fermenter each held 512 inputs and ethanol measured 23,984 mB. A full tank prevents a useful flow test. Recheck delivery during the next generator burn.

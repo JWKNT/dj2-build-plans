@@ -17,7 +17,7 @@ Set all three outlets to insert only, extraction disabled, redstone Never. Leave
 | [Cattle court](ranch.md) | Count the eight breeders above the lower deck. The east drum holds liquid meat. |
 | [Pink slime collector](slime-collector.md) | Follow the blue floor south of the west drum to the glass tower. |
 | [Fertilizer return](compost.md) | Inspect the two sewage tanks and the spruce drawer on the lower catwalk. |
-| [Aubergine cutoff](aubergine-cutoff.md) | Check both diesel feedstocks and the three inverted relays. |
+| [Aubergine cutoff](aubergine-cutoff.md) | Check both diesel feedstocks and the two input colors on the AND filter. |
 | [Farm cutoffs](cutoffs.md) | Check the birch and chorus stock thresholds from above the cables. |
 | [Resin workshop](resin-shop.md) | Check the logs, latex and plastic return on the west side. |
 
@@ -106,7 +106,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 Leave all four drawers locked, including when empty. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
-Keep the five graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. The three spaces above the fertilizer, slime and chorus drawers stay empty. Above the birch drawer, the inverted relay belongs to the [wireless cutoff](aubergine-cutoff.md).
+Keep the five graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. The three spaces above the fertilizer, slime and chorus drawers stay empty. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
 
 Follow the [white Ender IO line](ranch-lines.json) behind the drawers. All three outlets insert on white with extraction disabled. Leave the bundles bare and the aisle open.
 

@@ -55,62 +55,52 @@ class AubergineCutoff(TestCase):
         w = p['wireless']
         self.assertEqual(w['channel'], 2)
         self.assertEqual(w['receiver'], [0, 0, 1])
-        self.assertEqual(p['output']['relay'], 'east')
-        x,y,z = p['output']['duct']
+        self.assertEqual(p['output']['faceOnConduit'], 'east')
+        x,y,z = p['output']['conduit']
         self.assertEqual(w['transmitter'], [x+1,y,z])
-        self.assertEqual(w['checks']['runningRipe'], [101,16])
-        self.assertTrue(w['checks']['pausedAgain'])
+        self.assertEqual(w['priorRelayChecks']['runningRipe'], [101,16])
+        self.assertTrue(w['priorRelayChecks']['pausedAgain'])
         a, b = p['inputs']
         self.assertTrue(adjacent(a['emitter'], b['emitter']))
-        self.assertTrue(adjacent(a['duct'], p['output']['duct']))
+        self.assertTrue(adjacent(a['conduit'], p['output']['conduit']))
         self.assertTrue(adjacent(a['emitter'], p['bus']['at']))
         for sensor in p['inputs']:
             x, y, z = sensor['emitter']
-            self.assertEqual(sensor['duct'], [x, y, z+1])
-            self.assertEqual((sensor['face'], sensor['relay']), ('south', 'north'))
+            self.assertEqual(sensor['conduit'], [x, y, z+1])
+            self.assertEqual((sensor['face'], sensor['faceOnConduit']), ('south', 'north'))
 
-    def test_diesel_restart(self):
-        p = self.plan
-        self.assertEqual(p['stationMode'], 'Active without signal')
-        self.assertEqual(p['networkPowerLoss'], 'Run')
-        for fruit, seeds, power, expected in [(20000,16000,True,False), (19942,16000,True,True),
-                (20000,15878,True,True), (20000,16000,False,True), (0,0,True,True)]:
-            levels = {'fruit': fruit, 'seeds': seeds}
-            duct = any((power and levels[t['stock']] >= t['highAt']) ^ t['inverted'] for t in p['inputs'])
-            running = not (duct ^ p['output']['inverted'])
-            self.assertEqual(running, expected)
-
-    def test_drawer_filters(self):
-        p = self.plan
-        self.assertEqual(p['wiring'], {'covers': [], 'facades': []})
-        bank = p['itemConnections']
-        seed, fruit, out = bank['row']
-        self.assertEqual([r['at'] for r in bank['row']],
-                         [p['inputs'][1]['duct'], p['inputs'][0]['duct'], p['output']['duct']])
-        self.assertEqual(bank['west'], [37, -4, -8])
-        self.assertTrue(adjacent(bank['west'], seed['at']))
-        self.assertEqual(seed['connections']['west'], 'TILE_CONNECTION')
-        for r in (seed, fruit):
-            self.assertEqual(r['below'], 'storagedrawers:controllerslave@0')
-            self.assertEqual(r['connections']['north'], 'DUCT')
-            self.assertEqual(r['connections']['down'], 'DUCT')
-            self.assertEqual(r['down']['allow'], ['mysticalworld:aubergine@0', 'mysticalworld:aubergine_seed@0'])
-            self.assertEqual((r['down']['tier'], r['down']['retain']), (0, 0))
-        self.assertIsNone(out['down'])
-        self.assertEqual(out['connections']['down'], 'TILE_CONNECTION')
-        self.assertEqual(out['below'], 'storagedrawers:basicdrawers@0')
-
-    def test_two_color_proposal(self):
+    def test_two_color_cutoff(self):
         from itertools import product
         p = self.plan
         a, b = p['inputs']
         self.assertEqual((a['highAt'], b['highAt']), (20000, 16000))
+        self.assertEqual((a['colorIndex'], b['colorIndex']), (1, 0))
+        self.assertEqual(p['stationMode'], 'Active without signal')
+        self.assertEqual(p['networkPowerLoss'], 'Run')
+        out = p['output']
+        self.assertEqual(out['filter'], 'enderio:item_redstone_and_filter@0')
+        self.assertFalse(out['strong'] or out['inverted'])
+        self.assertEqual(out['colors'], [0, 1])
+        self.assertEqual(out['disabled'], ['down'])
         for fruit, seed, power in product((0,19999,20000,20001), (0,15999,16000,16001), (False,True)):
-            values = (fruit, seed)
-            outputs = [(power and n >= t['highAt']) ^ t['inverted']
-                       for n, t in zip(values, p['inputs'])]
-            pause = any(outputs) ^ p['output']['inverted']
-            self.assertEqual(pause, power and fruit >= 20000 and seed >= 16000, (fruit, seed, power))
+            colors = {t['colorIndex'] for n,t in zip((fruit,seed), p['inputs'])
+                      if (power and n >= t['highAt']) ^ t['inverted']}
+            pause = set(out['colors']) <= colors
+            self.assertEqual(pause, power and fruit >= 20000 and seed >= 16000)
+
+    def test_installed_row(self):
+        w = self.plan['wiring']
+        self.assertEqual(w['count'], 3)
+        self.assertEqual(w['material'], 'enderio:item_redstone_conduit@0')
+        for key in ('covers', 'facades', 'itemConnections'):
+            self.assertEqual(w[key], [])
+        checks = self.plan['commissioning']
+        self.assertEqual((checks['blocksChecked'], checks['blocksChanged']), (540, 3))
+        for tag in ('seedInputOff', 'fruitInputOff', 'bothRestored', 'finalPause'):
+            first, last = checks[tag]['ripe']
+            self.assertGreater(checks[tag]['seconds'], 0)
+            self.assertEqual(first > last, tag.endswith('Off'))
+            self.assertNotEqual(first, last)
 
     def test_lamp_bench(self):
         b = self.plan['benchTrial']

@@ -5,7 +5,6 @@
     "up",
     "south"
   ],
-  "installedBy": "BunnyGPT",
   "localChannels": 3,
   "stationMode": "Active without signal",
   "feed": {
@@ -35,14 +34,15 @@
         -9
       ],
       "face": "south",
-      "duct": [
+      "inverted": false,
+      "restartTest": 19942,
+      "conduit": [
         39,
         -4,
         -8
       ],
-      "relay": "north",
-      "inverted": true,
-      "restartTest": 19942
+      "faceOnConduit": "north",
+      "colorIndex": 1
     },
     {
       "stock": "seeds",
@@ -53,24 +53,34 @@
         -9
       ],
       "face": "south",
-      "duct": [
+      "inverted": false,
+      "restartTest": 15878,
+      "conduit": [
         38,
         -4,
         -8
       ],
-      "relay": "north",
-      "inverted": true,
-      "restartTest": 15878
+      "faceOnConduit": "north",
+      "colorIndex": 0
     }
   ],
   "output": {
-    "duct": [
+    "inverted": false,
+    "conduit": [
       40,
       -4,
       -8
     ],
-    "relay": "east",
-    "inverted": true
+    "faceOnConduit": "east",
+    "filter": "enderio:item_redstone_and_filter@0",
+    "colors": [
+      0,
+      1
+    ],
+    "strong": false,
+    "disabled": [
+      "down"
+    ]
   },
   "networkPowerLoss": "Run",
   "wireless": {
@@ -85,7 +95,9 @@
       0,
       1
     ],
-    "checks": {
+    "transmitterBlock": "rftools:redstone_transmitter_block@2",
+    "receiverBlock": "rftools:redstone_receiver_block@1",
+    "priorRelayChecks": {
       "pausedRipe": 99,
       "runningRipe": [
         101,
@@ -93,83 +105,16 @@
       ],
       "seconds": 20,
       "pausedAgain": true
-    },
-    "transmitterBlock": "rftools:redstone_transmitter_block@2",
-    "receiverBlock": "rftools:redstone_receiver_block@1"
+    }
   },
   "wiring": {
     "covers": [],
-    "facades": []
-  },
-  "itemConnections": {
-    "west": [
-      37,
-      -4,
-      -8
-    ],
-    "westBlock": "thermalexpansion:machine@1",
-    "row": [
-      {
-        "at": [
-          38,
-          -4,
-          -8
-        ],
-        "connections": {
-          "down": "DUCT",
-          "north": "DUCT",
-          "west": "TILE_CONNECTION",
-          "east": "DUCT"
-        },
-        "below": "storagedrawers:controllerslave@0",
-        "down": {
-          "tier": 0,
-          "allow": [
-            "mysticalworld:aubergine@0",
-            "mysticalworld:aubergine_seed@0"
-          ],
-          "retain": 0,
-          "countInTransit": true
-        }
-      },
-      {
-        "at": [
-          39,
-          -4,
-          -8
-        ],
-        "connections": {
-          "down": "DUCT",
-          "north": "DUCT",
-          "west": "DUCT",
-          "east": "DUCT"
-        },
-        "below": "storagedrawers:controllerslave@0",
-        "down": {
-          "tier": 0,
-          "allow": [
-            "mysticalworld:aubergine@0",
-            "mysticalworld:aubergine_seed@0"
-          ],
-          "retain": 0,
-          "countInTransit": true
-        }
-      },
-      {
-        "at": [
-          40,
-          -4,
-          -8
-        ],
-        "connections": {
-          "down": "TILE_CONNECTION",
-          "west": "DUCT",
-          "east": "DUCT"
-        },
-        "below": "storagedrawers:basicdrawers@0",
-        "down": null
-      }
-    ]
+    "facades": [],
+    "material": "enderio:item_redstone_conduit@0",
+    "count": 3,
+    "itemConnections": [],
+    "cropReturn": "white",
+    "boneMeal": "north, cyan"
   },
   "benchTrial": {
     "status": "Temporary bench removed. Live cutoff remains on Thermal relays.",
@@ -299,5 +244,38 @@
       ]
     ],
     "cellsRestored": 240
+  },
+  "commissioning": {
+    "blocksChecked": 540,
+    "blocksChanged": 3,
+    "test": "Change one input color, then restore it. Thresholds unchanged.",
+    "seedInputOff": {
+      "seconds": 33.9,
+      "ripe": [
+        75,
+        19
+      ]
+    },
+    "bothRestored": {
+      "seconds": 25.0,
+      "ripe": [
+        19,
+        30
+      ]
+    },
+    "fruitInputOff": {
+      "seconds": 34.0,
+      "ripe": [
+        30,
+        15
+      ]
+    },
+    "finalPause": {
+      "seconds": 57.7,
+      "ripe": [
+        15,
+        28
+      ]
+    }
   }
 }
