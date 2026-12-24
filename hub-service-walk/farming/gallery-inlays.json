@@ -1,0 +1,125 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      29,
+      -3,
+      -9
+    ],
+    [
+      44,
+      -3,
+      17
+    ]
+  ],
+  "template": "gallery-inlays.nbt",
+  "palette": {
+    "M": {
+      "id": "chisel:hardenedclay1@0",
+      "properties": {
+        "variation": "0"
+      }
+    },
+    "K": {
+      "id": "chisel:hardenedclay1@7",
+      "properties": {
+        "variation": "7"
+      }
+    }
+  },
+  "counts": {
+    "M": 64,
+    "K": 13
+  },
+  "sections": {
+    "west": 23,
+    "center": 27,
+    "south": 27
+  },
+  "covers": [],
+  "facades": [],
+  "blocks": [
+    [30, -3, -9, "M", "west"],
+    [31, -3, -9, "M", "west"],
+    [29, -3, -8, "M", "west"],
+    [30, -3, -8, "K", "west"],
+    [31, -3, -8, "M", "west"],
+    [29, -3, -7, "M", "west"],
+    [30, -3, -7, "M", "west"],
+    [31, -3, -7, "M", "west"],
+    [33, -3, -7, "K", "west"],
+    [29, -3, -6, "M", "west"],
+    [30, -3, -6, "M", "west"],
+    [31, -3, -6, "M", "west"],
+    [33, -3, -6, "K", "west"],
+    [29, -3, -5, "M", "west"],
+    [30, -3, -5, "K", "west"],
+    [31, -3, -5, "M", "west"],
+    [29, -3, -3, "M", "west"],
+    [30, -3, -3, "M", "west"],
+    [31, -3, -3, "M", "west"],
+    [33, -3, -3, "K", "west"],
+    [29, -3, -2, "M", "west"],
+    [30, -3, -2, "K", "west"],
+    [31, -3, -2, "M", "west"],
+    [29, -3, 5, "M", "center"],
+    [30, -3, 5, "M", "center"],
+    [31, -3, 5, "K", "center"],
+    [32, -3, 5, "M", "center"],
+    [33, -3, 5, "M", "center"],
+    [34, -3, 5, "M", "center"],
+    [35, -3, 5, "M", "center"],
+    [36, -3, 5, "M", "center"],
+    [37, -3, 5, "K", "center"],
+    [38, -3, 5, "M", "center"],
+    [41, -3, 5, "M", "center"],
+    [42, -3, 5, "M", "center"],
+    [43, -3, 5, "K", "center"],
+    [44, -3, 5, "M", "center"],
+    [29, -3, 6, "M", "center"],
+    [30, -3, 6, "M", "center"],
+    [31, -3, 6, "M", "center"],
+    [32, -3, 6, "M", "center"],
+    [33, -3, 6, "M", "center"],
+    [35, -3, 6, "M", "center"],
+    [36, -3, 6, "M", "center"],
+    [37, -3, 6, "M", "center"],
+    [38, -3, 6, "M", "center"],
+    [41, -3, 6, "M", "center"],
+    [42, -3, 6, "M", "center"],
+    [43, -3, 6, "M", "center"],
+    [44, -3, 6, "M", "center"],
+    [33, -3, 11, "M", "south"],
+    [30, -3, 12, "M", "south"],
+    [41, -3, 12, "M", "south"],
+    [42, -3, 12, "M", "south"],
+    [43, -3, 12, "M", "south"],
+    [30, -3, 13, "M", "south"],
+    [41, -3, 13, "M", "south"],
+    [42, -3, 13, "M", "south"],
+    [43, -3, 13, "M", "south"],
+    [42, -3, 14, "M", "south"],
+    [43, -3, 14, "M", "south"],
+    [30, -3, 15, "M", "south"],
+    [43, -3, 15, "M", "south"],
+    [30, -3, 16, "M", "south"],
+    [31, -3, 16, "M", "south"],
+    [33, -3, 16, "M", "south"],
+    [40, -3, 16, "M", "south"],
+    [42, -3, 16, "M", "south"],
+    [43, -3, 16, "M", "south"],
+    [30, -3, 17, "K", "south"],
+    [31, -3, 17, "M", "south"],
+    [32, -3, 17, "M", "south"],
+    [33, -3, 17, "K", "south"],
+    [40, -3, 17, "K", "south"],
+    [41, -3, 17, "M", "south"],
+    [42, -3, 17, "M", "south"],
+    [43, -3, 17, "K", "south"]
+  ]
+}

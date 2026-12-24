@@ -1,4 +1,4 @@
-# Paired farm stations
+# Farm gallery and stations
 
 [Crop and timber returns](west-terraces.md#crop-and-timber-returns) · [Storage counter](#farm-storage-counter) · [Irrigation](#live-sprinkler-line)
 
@@ -59,6 +59,22 @@ Stand below the north Farming Station and count east, up and south. The template
 
 Craft two batches of Tyrian from 16 stone and two iron ingots. Chisel 37 graphite blocks (13), 19 blue (11) and eight silver (15). Hang a silver bracket below the blue block at each end of every beam. On the north beam, extend west from east 32 so the last three pieces attach to the beam beside the soil. Keep the pump wire clear of the west brackets. Check both cable runs from the floor after placing the beams.
 
+## Gallery inlays
+
+[Structure template](gallery-inlays.nbt) · [Block coordinates](gallery-inlays.json)
+
+Start at east 29, height −3, north 9 from the north Farming Station. The 77 terracotta tiles sit against the underside of the beds. From the gallery floor, work along the central strip first. Use Chisel hardened clay variation 0 for the 64 plain tiles and variation 7 for the 13 knots.
+
+| Section | Tiles | Detail |
+| --- | ---: | --- |
+| Center | 27 | Follow the two rows at south 5 and 6. Preserve the lamp at east 34, south 6 and the two cable lanes at east 39 and 40. |
+| West | 23 | Start at the stair end. Work from the south side of the low power wire. |
+| South | 27 | Follow the two planting beds around the blue glass. Leave the pump branch, ladder and glass clear. |
+
+The template contains full blocks only. Keep the exposed cable connections reachable from below. The 972-position comparison across both layers showed exactly the 77 additions. The floor survey still measured at least 8 on all 616 walking tiles.
+
+The south balcony has two rows of seven blocks at height −7, east 34–40 and south 24–25. Use oak plank variation 0 around the flush Neon tile at east 37, south 24. Keep the rail in place.
+
 ## Lower gallery lighting
 
 [Recessed lamp coordinates](service-lamps.json) · Use the north Farming Station as the origin. The lamp tops sit flush with the hempcrete floor, seven blocks below the station. Leave the two blocks above each lamp empty for walking. The farm return pipes run overhead.
@@ -98,9 +114,26 @@ Follow the [white Ender IO line](ranch-lines.json) behind the drawers. All three
 
 The branch at 39, −4, −6 connects both outlet blocks. If a delivery stalls, check the drawer locks, remaining capacity and the three faces above. When moving a drawer, check the field absorption hopper for the packed item. Stand east of the opening to replace it, then verify the lock, contents and next delivery.
 
+## East herb bed
+
+The former east station now grows seven Pereskia, eight Spirit Herb and one Cloud Berry. The sprinkler uses the water line. There is no hopper or fertilizer crate here to refill. Follow the [three active heads](#live-sprinkler-line) for irrigation and the [north terrace](west-terraces.md#crop-and-timber-returns) for aubergines.
+
+Count from the north Farming Station. The northwest plant is east 40, down one and south 12. Read the four columns west to east and the six rows north to south.
+
+```text
+PPCP
+P.HP
+.~.P
+S..P
+H.HH
+HHHH
+```
+
+P marks Pereskia, H marks Spirit Herb and C marks Cloud Berry. Preserve the air elemental soil under C. The water source is at ~ and S marks the tile below the sprinkler. Leave the remaining tiles and the ladder on the east side clear.
+
 ## Paired stations
 
-[Block coordinates and cable route](pilot.json) · Both station sprinklers are running alongside the four main field heads. The wheat station is powered and pushes east into its birch drawer. Both stations work independently of the old hopper cart, which has been recovered.
+**Original installation.** The wheat station remains west of the herb bed. The following [pilot drawing](pilot.json), [east station plan](east.json), trial results and refill instructions document the former layout. Keep the east bed for herbs. The [ranch supply line](ranch.md) uses the west wheat drawer.
 
 Start with the west bed. The station is the origin at crop height. North is up and the central aisle is to the right.
 
@@ -125,19 +158,19 @@ Start with the west bed. The station is the origin at crop height. North is up a
 | # | Existing clay wall |
 | . | Outside the work or unchanged |
 
-## East station
+## Original east station
 
 [East station plan](east.json) · The second Farming Station is nine blocks east of the first. The birch drawer faces west across the same aisle. Both stations have unbreakable flint and paper mattocks, Basic Capacitors and four seeds per quadrant. The east station pushes west into its drawer. One insulated MV span from the wheat relay powers the second station. Both ends are reachable from the aisle.
 
 With the cart parked, the east drawer went from empty to 6 and then 18 aubergines. All 18 plants were replanted. The station reached 1,000,000 RF with no warnings. The wheat drawer advanced from 490 to 491 wheat and from 323 to 324 seeds during the trial.
 
-## Live checks
+## Original harvest checks
 
 The Basic Capacitor gives a three-block radius. The first harvest put 18 wheat into the drawer. After further harvests the drawer held 40, with regrowth visible and no loose drops. The relocated crop brings the bed back to 19 plants.
 
 The final span needs a relay at **3, 3, −1** under the glass rail. From the preceding relay, a straight wire to the station clips the clay frame. The pump supplies the sprinkler independently of the station tank.
 
-## Installation
+## Original installation procedure
 
 1. During conversion, keep the cart operating until independent pickup is verified. Verify the pump, both sprinkler levels and the water source. Bucket the source before taking out the clay immediately north of it. Keep the Tyrian floor beneath the clay.
 2. Fit the station and replace the water once all four sides are closed. Connect one Basic Universal Cable on top, then an MV connector. Leave the final span open while configuring the station.
@@ -157,11 +190,9 @@ We checked every exposed duct face. The only destinations are the east drawer an
 
 The wheat drawer has a void upgrade. It held 860 wheat and 1,024 seeds at the follow-up inspection. Each compartment holds 1,024 items. The station was pushing east with its full 1,000,000 RF and no warnings.
 
-## East sprinkler supply
+## Retired east sprinkler supply
 
-The [east station](east.json) has a **Small Storage Crate** directly above a west-facing hopper. The hopper points into the sprinkler. Keep the water supply connected from above. The other five sprinklers can continue to use water alone.
-
-To copy the retrofit, place a single chest on the hopper and sneak-use an Actually Additions Chest To Storage Crate Upgrade. Reopen the result and confirm its contents. The upgrade expanded the feeder from 27 to 117 slots in the same space. With the hopper and sprinkler, the whole line holds 8,384 bone meal. Water keeps flowing if fertilizer runs out.
+The original station used a Small Storage Crate above a west-facing hopper. The crate held the extra meal for this trial. Both fittings have since been removed.
 
 ### Refill check
 
