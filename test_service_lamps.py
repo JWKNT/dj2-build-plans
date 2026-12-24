@@ -54,3 +54,11 @@ class ServiceLamps(unittest.TestCase):
         self.assertEqual(len(survey['removedTorches']), 2)
         self.assertEqual(sum(survey['blockLight'].values()), survey['count'])
         self.assertGreaterEqual(min(map(int, survey['blockLight'])), 8)
+
+    def test_loading_spur(self):
+        survey = self.lamps['aisleCheck']
+        spur = {tuple(p) for p in survey['oldCartSpur']}
+        self.assertEqual(spur, {(45,-5,z) for z in range(8,13)} | {(45,-6,8)})
+        self.assertEqual(survey['ladderSteps'], [[45,-5,13],[45,-5,14],[45,-6,15]])
+        self.assertEqual(survey['count'], 621)
+        self.assertEqual(survey['count'], sum(survey['blockLight'].values()))

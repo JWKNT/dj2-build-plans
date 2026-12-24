@@ -71,7 +71,7 @@ Start at east 29, height −3, north 9 from the north Farming Station. The 77 te
 | West | 23 | Start at the stair end. Work from the south side of the low power wire. |
 | South | 27 | Follow the two planting beds around the blue glass. Leave the pump branch, ladder and glass clear. |
 
-The template contains full blocks only. Keep the exposed cable connections reachable from below. The 972-position comparison across both layers showed exactly the 77 additions. The floor survey still measured at least 8 on all 616 walking tiles.
+The template contains full blocks only. Keep the exposed cable connections reachable from below. The 972-position comparison across both layers showed exactly the 77 additions. The inlays leave three blocks of headroom above the walking surface.
 
 The south balcony has two rows of seven blocks at height −7, east 34–40 and south 24–25. Use oak plank variation 0 around the flush Neon tile at east 37, south 24. Keep the rail in place.
 
@@ -87,7 +87,11 @@ The south balcony has two rows of seven blocks at height −7, east 34–40 and 
 
 **Current layout.** The 16 floor lamps and 16 raised rail lamps use Neon Glowstone, variation 15. Reach the two west entrances from the center aisle. Keep the sea threshold flush and the lamp beside the pump in the rail. Use a chisel in place when servicing that lamp to keep the water contained.
 
-The [layout and lighting survey](service-lamps.json) includes the rail positions. The four-block column at east 45, north 3 is gone. Leave the oak ceiling above it intact. The two wall torches east of the partition are gone too. We checked 616 clear floor tiles between east 27–47 and south −8 through 22. Block light ranged from 8 to 14. Recheck the two aisles beside the ladder after changing the rail.
+The [layout and lighting survey](service-lamps.json) includes the rail positions. The four-block column at east 45, north 3 is gone. Leave the oak ceiling above it intact. The two wall torches east of the partition are gone too. We checked 621 clear floor tiles between east 27–47 and south −8 through 22. Block light ranged from 8 to 14. Recheck the two aisles beside the ladder after changing the rail.
+
+### East ladder
+
+Approach from the south at east 45, south 15. Climb north two steps to the landing at south 13. Use the ladder there to reach the herb bed. Keep south 8 through 12 clear at floor level. The six blocks of the former minecart loading platform have been removed. The five new walking spaces measured 11–12 block light.
 
 ## Farm storage counter
 
