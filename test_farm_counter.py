@@ -27,12 +27,30 @@ class FarmCounter(unittest.TestCase):
 
     def test_exposed_inlets(self):
         self.assertEqual(counter['covers'], [])
+        self.assertEqual(counter['facades'], [])
         ports = counter['inlets']
-        self.assertEqual(len(ports), len(counter['drawers']))
-        for inlet, drawer in zip(ports, counter['drawers']):
-            x,y,z = drawer['at']
-            self.assertEqual(inlet['at'], [x,y+1,z])
-            self.assertEqual(inlet['side'], 'down')
-            self.assertEqual(inlet['type'], 'thermaldynamics:duct_32@0')
-        self.assertEqual(ports[0]['at'], compost['inlet'])
-        self.assertEqual(ports[1]['at'], slime['inlet'])
+        self.assertEqual(len(ports), 3)
+        directions = {'down': (0,-1,0), 'east': (1,0,0), 'north': (0,0,-1)}
+        for inlet in ports:
+            offset = directions[inlet['face']]
+            self.assertEqual(inlet['target'], [a+b for a,b in zip(inlet['at'], offset)])
+            self.assertEqual(inlet['type'], 'enderio:item_item_conduit@0')
+            self.assertEqual(inlet['insert'], 'white')
+            self.assertFalse(inlet['extract'])
+            self.assertEqual(sum(abs(a-b) for a,b in zip(inlet['at'], counter['junction'])), 1)
+        self.assertEqual({p['face']:p['target'] for p in ports},
+                         {'east': slime['drawer'], 'north': [39,-5,-7], 'down': [39,-5,-5]})
+        for name in ('terrace-returns', 'ranch-lines'):
+            lines = json.loads((root / (name+'.json')).read_text())
+            outlets = {(tuple(p['at']),p['face']) for p in lines['ports']
+                       if p.get('mode') == 'OUTPUT' or p.get('insert') == 'white'}
+            self.assertEqual(outlets, {(tuple(p['at']),p['face']) for p in ports})
+
+    def test_relay_and_clearance(self):
+        relay = json.loads((root / 'aubergine-cutoff.json').read_text())['output']
+        self.assertEqual(counter['signal'], relay['duct'])
+        above = {(x,y+1,z) for x,y,z in (r['at'] for r in counter['drawers'])}
+        clear = set(map(tuple,counter['clearAbove']))
+        self.assertEqual(clear, above - {tuple(counter['signal'])})
+        self.assertEqual(len(clear), 3)
+        self.assertFalse(above & {tuple(p['at']) for p in counter['inlets']})

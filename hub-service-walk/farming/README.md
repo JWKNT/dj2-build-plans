@@ -1,6 +1,6 @@
 # Paired farm stations
 
-[Main field irrigation](irrigation.md) · [Collection and storage](collector.md)
+[Crop and timber returns](west-terraces.md#crop-and-timber-returns) · [Storage counter](#farm-storage-counter) · [Irrigation](#live-sprinkler-line)
 
 ## Live sprinkler line
 
@@ -72,9 +72,17 @@ Use 16 Chisel glowstone blocks, variation 15. Keep each original lamp position i
 
 Leave all four drawers locked, including when empty. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
-Each drawer rests on a graphite Tyrian block. One more supports the drawer behind the north end. Leave the space under the access point at east 39, north 8 clear beside the pipe. Keep all four Itemducts visible at height −4. Each has a downward connection to the drawer at −5 and the base blocks are at −6. All six covers have been removed. The main field absorption hopper picked up all six. After removal the four drawers retained their locks and the fertilizer count increased by four. If you reroute this run, verify the downward connections and check for new deliveries before removing the existing line.
+Keep the five graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. The three spaces above the fertilizer, slime and chorus drawers stay empty. Above the birch drawer, the inverted relay belongs to the [wireless cutoff](aubergine-cutoff.md).
 
-For a drawer move, check the main field absorption hopper before looking elsewhere for the packed drawer. Its pickup area includes the entire counter. Empty the packed item from the hopper, check the block beneath the opening and stand east of the opening to replace the drawer. Confirm both locks, the item count and the duct above. The fertilizer drawer retained all 128 items during the move and received a new delivery after installation.
+Follow the [white Ender IO line](ranch-lines.json) behind the drawers. All three outlets insert on white with extraction disabled. Leave the bundles bare and the aisle open.
+
+| East, height, south | Face | Destination |
+| --- | --- | --- |
+| 39, −5, −6 | North | Rear drawer |
+| 39, −5, −6 | East | Pink slime drawer |
+| 39, −4, −5 | Down | Controller Access Point |
+
+The branch at 39, −4, −6 connects both outlet blocks. If a delivery stalls, check the drawer locks, remaining capacity and the three faces above. When moving a drawer, check the field absorption hopper for the packed item. Stand east of the opening to replace it, then verify the lock, contents and next delivery.
 
 ## Paired stations
 
@@ -125,11 +133,11 @@ The final span needs a relay at **3, 3, −1** under the glass rail. From the pr
 
 [Main field collection and cart retirement](collector.md) covers the separate 16 × 15 aubergine bed on Roots water soil.
 
-## Fuel from the east station
+## East station return history
 
-After cart recovery, two reads of the east drawer showed **328 fruit and 207 seeds**, then **384 fruit and 232 seeds**. The [installed ceiling route](east-return.json) uses the main field origin from [the collector](collector.md). The return starts under the east station’s birch drawer and ends **above** the Controller Access Point. One basic servo faces up under the drawer. Its allowlist accepts aubergines and aubergine seeds. Set the redstone control to Ignored. Leave the last duct out while checking the filter.
+**Retired route.** For maintenance follow the [present conduit plan](west-terraces.md#crop-and-timber-returns) and [cutoff settings](aubergine-cutoff.md).
 
-Run 27 clear itemducts. From the source go down three blocks, north 22 and west two. Lift only the 25 marked supports and their rails, the marked lever and the dirt directly under the drawer. Keep the soil, the redstone blocks on either side of the run, and the existing sorter and export ducts. The old cart circuit will be open once the first rail comes out.
+After cart recovery, two reads of the east drawer showed **328 fruit and 207 seeds**, then **384 fruit and 232 seeds**. The [original ceiling route](east-return.json) uses the main field origin from [the collector](collector.md). The return starts under the east station’s birch drawer and ends **above** the Controller Access Point. The old route used an upward-facing servo and 27 clear Itemducts to carry fruit and seeds. It followed the former cart line.
 
 We checked every exposed duct face. The only destinations are the east drawer and the access point. The bank went from zero fruit to 42 with extraction still running. At the east drawer the fruit count dropped from 123 to 76 and later to zero. The second check found all 18 plants growing and 1,000,000 RF available. The seed count initially held at 312. In a later visit both slots were empty across eight readings, the station had no backed-up outputs and all 18 plants were growing. Both local sprinkler tanks held 49 of 50 mB.
 

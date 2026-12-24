@@ -1,6 +1,6 @@
-# Main field collector
+# Original main field collector
 
-[Block positions and settings](collector.json) · East return verified
+**Retired duct layout.** Use the [live crop return](west-terraces.md#crop-and-timber-returns) and [cutoff diagram](aubergine-cutoff.md) for service. The [original drawing](collector.json) and trial results below document the old servo settings.
 
 **Keep the upper export duct at (8, −4, 2) disconnected on its south face.** At the drawer controller the servo pulls items out. A hopper connected to that duct received 960 Dewgonia and 64 seeds from storage. The south arm is now disconnected. The sorter remains connected below.
 

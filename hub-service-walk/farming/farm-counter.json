@@ -83,39 +83,82 @@
   "inlets": [
     {
       "at": [
+        39,
+        -5,
+        -6
+      ],
+      "face": "north",
+      "target": [
+        39,
+        -5,
+        -7
+      ],
+      "block": "storagedrawers:basicdrawers@0",
+      "type": "enderio:item_item_conduit@0",
+      "insert": "white",
+      "extract": false
+    },
+    {
+      "at": [
+        39,
+        -5,
+        -6
+      ],
+      "face": "east",
+      "target": [
         40,
+        -5,
+        -6
+      ],
+      "block": "storagedrawers:basicdrawers@0",
+      "type": "enderio:item_item_conduit@0",
+      "insert": "white",
+      "extract": false
+    },
+    {
+      "at": [
+        39,
         -4,
         -5
       ],
-      "side": "down",
-      "type": "thermaldynamics:duct_32@0"
-    },
-    {
-      "at": [
-        40,
-        -4,
-        -6
+      "face": "down",
+      "target": [
+        39,
+        -5,
+        -5
       ],
-      "side": "down",
-      "type": "thermaldynamics:duct_32@0"
-    },
-    {
-      "at": [
-        40,
-        -4,
-        -7
-      ],
-      "side": "down",
-      "type": "thermaldynamics:duct_32@0"
-    },
-    {
-      "at": [
-        40,
-        -4,
-        -8
-      ],
-      "side": "down",
-      "type": "thermaldynamics:duct_32@0"
+      "block": "storagedrawers:controllerslave@0",
+      "type": "enderio:item_item_conduit@0",
+      "insert": "white",
+      "extract": false
     }
+  ],
+  "facades": [],
+  "clearAbove": [
+    [
+      40,
+      -4,
+      -5
+    ],
+    [
+      40,
+      -4,
+      -6
+    ],
+    [
+      40,
+      -4,
+      -7
+    ]
+  ],
+  "signal": [
+    40,
+    -4,
+    -8
+  ],
+  "junction": [
+    39,
+    -4,
+    -6
   ]
 }
