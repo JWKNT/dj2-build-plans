@@ -226,6 +226,16 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 ## Works lift
 
+### Landing lights
+
+[Floor coordinates and survey](landing-lights.json) · Each square is one block. Count east and south from the lift pad. The four western lights and the row in front of the coal wheel follow a six-block spacing.
+
+![Mining lift floor with inlaid lights and two rim torches](landing-lights.svg)
+
+Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Leave the existing light under the wheel, the torch behind the mast and the two east rim torches in place. The 25 × 25 survey found 599 clear walking positions with block light from 8 to 14.
+
+For repairs, work from a neighboring tile and replace one floor block at a time. The deck is one block thick. Check underneath for the ME line and above for the wheel before opening a tile. Keep the walkway clear of other players until the floor is solid again.
+
 ### Mining entrance
 
 [Positions and clearances](lift-gate.json) · Use the elevator floor block as zero. Walk three blocks south to the arch. The opening is five blocks wide and three blocks high. The full trip through both glass stops has been tested in both directions. Keep the first cable east and south of the elevator accessible from either side.
