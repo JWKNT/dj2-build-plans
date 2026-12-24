@@ -23,8 +23,8 @@
     ]
   ],
   "phases": {
-    "lights": "Fit the two long edges of each panel flush with the walkway. Pair the amber lights at the center of each edge. Build from the deck with the cart clear of the work area.",
-    "windows": "Set blue Tyrian against the center path and fired clay against the oak rim. Glaze each opening with eight full blocks of steel-framed glass. Check the cart on both sides after the first pair of blocks and again after closing each opening."
+    "lights": "Fit the two long edges of each panel flush with the walkway. Pair the amber lights at the center of each edge. Work from the deck.",
+    "windows": "Set blue Tyrian against the center path and fired clay against the oak rim. Glaze each opening with eight full blocks of steel-framed glass. Check the clearance below each opening."
   },
   "palette": {
     "B": {
@@ -115,11 +115,11 @@
     "center path",
     "east service ladder",
     "south ladder",
-    "all tracks below the deck",
+    "active farm services below the deck",
     "existing crop beds"
   ],
   "notes": [
-    "The two windows look onto the [collection loop](../harvest-track/). The middle four columns already form a blue glass path between clay borders. Leave those columns intact.",
-    "Both wings sit at deck height. The ordinary and powered rails run one level below. Keep the track, its power and both ladder entrances clear. Leave the remaining bays open for service and future growing beds."
+    "The two windows overlook the [former collection loop](../harvest-track/). The middle four columns already form a blue glass path between clay borders. Leave those columns intact.",
+    "Both wings sit at deck height. Preserve live services below and keep both ladder entrances clear. Leave the remaining bays open for service and future growing beds."
   ]
 }

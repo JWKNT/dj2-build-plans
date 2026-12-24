@@ -14,10 +14,10 @@ The [garden inspection](inspection.json) confirmed both water sources, 19 wheat 
 
 ## Construction order
 
-1. **base** (10) Build two blue crosses level with the deck. Each arm extends one block from the center. Check the cart passes below both foundations.
+1. **base** (10) Build two blue crosses level with the deck. Each arm extends one block from the center. Preserve the services below both foundations.
 2. **rim** (8) Above the four arms, put a lamp on the outside arm and fired clay on the other three. Leave the center empty.
 3. **soil** (38) Complete each rectangle with 19 dirt blocks. Leave both ladders, the outer paths and the glazed crossing open.
-4. **fill** (2) Check each bowl has a full solid bottom and four full solid sides. Add one source to the center of each bowl. Verify the cart still runs. Till the dirt, confirm hydration and light, then sow existing crops.
+4. **fill** (2) Check each bowl has a full solid bottom and four full solid sides. Add one source to the center of each bowl. Till the dirt, confirm hydration and light, then sow existing crops.
 
 ## Target palette
 

@@ -23,10 +23,10 @@
     ]
   ],
   "phases": {
-    "base": "Build two blue crosses level with the deck. Each arm extends one block from the center. Check the cart passes below both foundations.",
+    "base": "Build two blue crosses level with the deck. Each arm extends one block from the center. Preserve the services below both foundations.",
     "rim": "Above the four arms, put a lamp on the outside arm and fired clay on the other three. Leave the center empty.",
     "soil": "Complete each rectangle with 19 dirt blocks. Leave both ladders, the outer paths and the glazed crossing open.",
-    "fill": "Check each bowl has a full solid bottom and four full solid sides. Add one source to the center of each bowl. Verify the cart still runs. Till the dirt, confirm hydration and light, then sow existing crops."
+    "fill": "Check each bowl has a full solid bottom and four full solid sides. Add one source to the center of each bowl. Till the dirt, confirm hydration and light, then sow existing crops."
   },
   "palette": {
     "B": {
@@ -133,7 +133,7 @@
   ],
   "changes": [],
   "protect": [
-    "rails and returning cart",
+    "working farm equipment",
     "both ladder wells",
     "middle glass path",
     "overlook windows"

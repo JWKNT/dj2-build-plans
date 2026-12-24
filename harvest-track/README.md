@@ -1,8 +1,10 @@
-# Harvest loop · Repair sheet
+# Retired harvest loop
 
-Start at the northwest outer bend at rail height. Count east across the columns and south down the rows. The [complete loop](loop.json) records all 496 positions, including four east–west wooden dropper rails above the north hoppers. The target layout forms one closed circuit.
+The 496-position circuit is a historical survey. The [four unloading positions](../harvest-unloader/) have been cleared. Use the [live farm guide](../hub-service-walk/farming/) for maintenance. The separate slime collection track is still in service.
 
-**Repaired.** All 496 rail positions now connect, including all 53 powered rails with power on. In columns 0 and 4, two powered rails moved from row 21 to row 19. Both lanes still run north–south. The JSON reflects the repaired loop. After the repair, the hopper cart passed the same east inspection point twice, 60.35 seconds apart.
+## Former route
+
+The [archived drawing](loop.json) starts at the northwest outer bend at rail height. Count east across columns and south down rows. At commissioning, all 53 powered rails were live. The measured lap was 60.35 seconds.
 
 ## Original damage
 
@@ -27,5 +29,3 @@ The initial survey found 103 missing ordinary rails (R) and 24 missing powered r
 25   .RRRRRR.........
 26   .....R..........
 ```
-
-Check the current track before placing anything. Keep the cart parked. Work down one lane at a time, checking that previous rails stay straight. Verify power throughout the three central rows, including both dark rails. Recheck the return bends, restore the cart and watch it pass the unloader on two successive laps. Leave the planting beds and hoppers intact.

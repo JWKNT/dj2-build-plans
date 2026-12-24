@@ -6,15 +6,15 @@ Anchor at the flush lamp on the east side of the central blue glass strip, level
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-The two windows look onto the [collection loop](../harvest-track/). The middle four columns already form a blue glass path between clay borders. Leave those columns intact.
-Both wings sit at deck height. The ordinary and powered rails run one level below. Keep the track, its power and both ladder entrances clear. Leave the remaining bays open for service and future growing beds.
+The two windows overlook the [former collection loop](../harvest-track/). The middle four columns already form a blue glass path between clay borders. Leave those columns intact.
+Both wings sit at deck height. Preserve live services below and keep both ladder entrances clear. Leave the remaining bays open for service and future growing beds.
 
 The [commissioning check](inspection.json) covers both panels. All 24 ordinary rails and 24 powered rails matched their original states. The two glass rows were walked in opposite directions. Light at foot level ranged from 11 to 14. The cart passed both sides and returned to the same lane after about 60 seconds.
 
 ## Construction order
 
-1. **lights** (24) Fit the two long edges of each panel flush with the walkway. Pair the amber lights at the center of each edge. Build from the deck with the cart clear of the work area.
-2. **windows** (24) Set blue Tyrian against the center path and fired clay against the oak rim. Glaze each opening with eight full blocks of steel-framed glass. Check the cart on both sides after the first pair of blocks and again after closing each opening.
+1. **lights** (24) Fit the two long edges of each panel flush with the walkway. Pair the amber lights at the center of each edge. Work from the deck.
+2. **windows** (24) Set blue Tyrian against the center path and fired clay against the oak rim. Glaze each opening with eight full blocks of steel-framed glass. Check the clearance below each opening.
 
 ## Target palette
 

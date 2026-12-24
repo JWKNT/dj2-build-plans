@@ -19,6 +19,8 @@ The [Lookout Stair](lookout-stair/) is open in both directions. Use the south op
 
 ## Farm access
 
+**Retired cart** · Leave the [old unloader](harvest-unloader/) clear. Use the [nine crop drawers](harvest-counter/) and [brown and purple item lines](harvest-flumes/). The [oven output](oven-gallery/treated-wood.md) now shares a locked drawer and one storage bus for boards and coke.
+
 Follow the Ninefold sign above the workbench at the main terminal. Pass the three open windows of the [south arcade](east-machine-gallery/#south-arcade). Look for the [blue gable](east-machine-gallery/#hatch-tower-gable) on the east machine road. Read the farm signs on the left post and take the right aisle under three gold lamps. The far hatch leads to the [Ninefold gallery](east-machine-gallery/#ninefold-service-guide). Keep both hatches closed between trips.
 
 **[Ninefold is running](east-machine-gallery/#ninefold-service-guide).** Keep both doors closed during production. The gallery switch only controls the lights. The masher can kill players even with the work lights on. Keep loose gear out of the east chest and refill empty glass bottles through the [west return drawer](east-machine-gallery/#empty-bottle-return) at S15. The farm storage bus is set to Extract Only.

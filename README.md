@@ -38,7 +38,6 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Bank garden](bank-garden/) | 1 | Built. Three ascending beds of lilacs, peonies and sunflowers. | The center floor tile of pearl house |
 | [Mill soffit](mill-soffit/) | 1 | Built. Three metal bands beneath the five machine gates. | The ladder rung level with the middle gallery floor at foot height |
 | [Sandbar](sandbar/) | 2 | Built. Lamp walk to the south bay. | The center floor tile of pearl house |
-| [Harvest unloader](harvest-unloader/) | 1 | Built. Four wooden dropper rails behind the acacia canopy. | The westernmost hopper below the north return track |
 | [Bay teahouse](bay-teahouse/) | 2 | Built. Oak pavilion with a glazed ridge and a lakeside bench. | The center floor tile of pearl house |
 | [East bank lights](east-bank-lights/) | 1 | Built. Eight flush lamps and sixteen sunflowers. | The center floor tile of pearl house |
 | [Nursery](nursery/) | 4 | Built. The birch walk now serves the cactus court. | The soil directly beneath the oak |
@@ -139,8 +138,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest counter](harvest-counter/) | 4 | Built. A lit Tyrian beam above nine crop drawers with a clear service space behind. | The controller of the crop drawer bank |
 | [Harvest flumes](harvest-flumes/) | 3 | Built. Lit posts and exposed Ender IO feeds for both diesel machines. | The controller of the crop drawer bank |
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
-| [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the hopper cart. | East lamp on the central glass strip |
-| [Harvest basins](harvest-basins/) | 3 | Built. Paired irrigated beds over the cart loop. | East lamp on the central glass strip |
+| [Harvest overlook](harvest-overlook/) | 2 | Built. Two glazed crossings above the lower farm gallery. | East lamp on the central glass strip |
+| [Harvest basins](harvest-basins/) | 3 | Built. Paired irrigated beds above the lower farm gallery. | East lamp on the central glass strip |
 | [Harvest borders](harvest-borders/) | 2 | Built. Reused the blue arch glass beside the beds. | East lamp on the central glass strip |
 | [Amber gateway](amber-gateway/) | 2 | Built. Amber skylights and a fired clay crown over the route to the court. | Center plank between the flowerpots |
 | [Amber steps](amber-steps/) | 2 | Built. Five stairs from the beds to the pavilion. | Center plank between the flowerpots |
