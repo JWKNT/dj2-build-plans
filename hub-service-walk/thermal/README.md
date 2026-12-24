@@ -8,6 +8,16 @@ From the ME hatch, follow [Twin Lights](../twin-lights/) south toward the XP roo
 
 [Block positions, station assignments, service routes and pack recipes](layout.json)
 
+## Direct stair from the hub
+
+Stand beside the giant chest at E5 S13 or S14. Walk east down the white quartz steps between the lamps. Turn left on the lit landing and continue north to S10. The inside lane ends at E10 and the outside lane at E11. Both have been walked up and down without jumping. The west entrance and Hatch A remain available.
+
+[Placement and removal plan](shortcut.json) · [Java 1.12.2 structure](shortcut.nbt)
+
+Align the structure at E6, level −6, S11. The diagram uses hub coordinates. The structure includes 31 solid blocks and stairs. Handle removals, the MV relay and its two insulated leads separately. Mount the relay under the two graphite blocks at E7 S15. Its leads run north to S12 and east to E10 S15. Check that a machine recharges before closing the ceiling.
+
+Keep the two blocks below the landing and last south-facing steps free for machine access. Walk around the stair foot at E10–11 S11–12 and the trapdoor at E17 S10. The shortcut supersedes the original ceiling and floor tiles at the twelve removal positions.
+
 ## Installed deck
 
 The 11 × 13 deck sits one block below the service walk. Three black granite stairs rise west toward the two Aqua lamps. The lower floor keeps the center aisle clear of the overhead power wires.
