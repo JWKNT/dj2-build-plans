@@ -106,9 +106,21 @@ class Cinnabar(unittest.TestCase):
         ET.parse(folder / 'enrichment.svg')
         e = d['enrichment']
         ore, dust = d['output']['actualItems'][2:]
-        self.assertEqual(e['servo']['allow'], [ore])
-        self.assertEqual(e['servo']['face'], 'east')
+        self.assertEqual(e['extract']['allow'], [ore])
+        self.assertEqual(e['extract']['face'], 'east')
+        self.assertEqual(e['conduit'], 'enderio:item_item_conduit@0')
+        self.assertEqual(e['insert'], dict(duct=1, face='east'))
+        self.assertEqual(e['channel'], 'green')
+        self.assertEqual(e['extract']['item'], 'enderio:item_basic_item_filter@0')
+        self.assertEqual(e['extract']['mode'], 'ignored')
+        self.assertTrue(e['extract']['matchMetadata'])
+        self.assertFalse(e['extract']['matchOreDictionary'])
         self.assertEqual(e['recipe'], dict(input=ore, output=dust, count=12))
+        trial = e['conduitTrial']
+        self.assertTrue(trial['manualStop'])
+        self.assertEqual(trial['extracted'], trial['before'])
+        self.assertEqual(trial['loaded'], [*trial['before'][:2], 1, 0])
+        self.assertEqual(trial['after'], [*trial['before'][:2], 0, e['recipe']['count']])
         self.assertTrue(e['chamber']['autoEject'])
         self.assertEqual((e['chamber']['input'], e['chamber']['output']), ('west', 'down'))
         route = [d['output']['at'], *e['ducts'], e['chamber']['at']]

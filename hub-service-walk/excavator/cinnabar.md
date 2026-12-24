@@ -40,12 +40,14 @@ Read [the block list](cinnabar-plan.json) from the wheel center. The following b
 | East | Height | Block | Setting |
 | ---: | ---: | --- | --- |
 | 0 | 0 | Birch drawer | Lock the four samples, including dust at bottom right |
-| −1 | 0 | Itemduct | Basic Servo on the east face, ordinary redstone ore only |
-| −1 | 1 | Itemduct | Join the west side of the chamber |
+| −1 | 0 | Item Conduit | East, extract only on green. Fit a Basic Item Filter for ordinary redstone ore. |
+| −1 | 1 | Item Conduit | East, insert only on green into the west input of the chamber |
 | 0 | 1 | Enrichment Chamber | West input and automatic output down |
 | 0 | 2 | MV Wire Connector | Insulated MV wire from the second relay |
 
-Keep the manual stop engaged during service. Set the servo to ignore redstone only after verifying the filter and the four samples. Keep the motor on its own wire. The existing storage bus under the drawer exposes the finished dust to ME. One ordinary ore yields twelve dust. Allow room for the full batch before starting the wheel.
+Keep the manual stop engaged during service. Set the lower east face to Always Active after verifying the four drawer assignments. Keep metadata matching on, ore dictionary matching off and only ordinary redstone ore in the allowlist. Keep the motor on its own wire. The existing storage bus under the drawer exposes the finished dust to ME. One ordinary ore yields twelve dust. Allow room for the full batch before starting the wheel.
+
+With the wheel stopped, one ore left the third compartment and 12 dust arrived in the fourth. The first two compartments stayed at 20 destabilized ore and seven cinnabar ore.
 
 In the first automatic test the chamber converted ten ordinary ores into 120 dust. The drawer went from one dust to 121. All six destabilized ores and ten cinnabar ores remained in place.
 

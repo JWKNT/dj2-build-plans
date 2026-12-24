@@ -1910,11 +1910,15 @@
         -5
       ]
     ],
-    "itemduct": "thermaldynamics:duct_32@0",
-    "servo": {
+    "conduit": "enderio:item_item_conduit@0",
+    "channel": "green",
+    "insert": {"duct": 1, "face": "east"},
+    "extract": {
       "duct": 0,
       "face": "east",
-      "item": "thermaldynamics:servo@0",
+      "item": "enderio:item_basic_item_filter@0",
+      "matchMetadata": true,
+      "matchOreDictionary": false,
       "mode": "ignored",
       "allow": [
         "minecraft:redstone_ore@0"
@@ -1959,6 +1963,13 @@
       ],
       "length": 10.68,
       "item": "immersiveengineering:wirecoil@7"
+    },
+    "conduitTrial": {
+      "before": [20, 7, 0, 0],
+      "loaded": [20, 7, 1, 0],
+      "extracted": [20, 7, 0, 0],
+      "after": [20, 7, 0, 12],
+      "manualStop": true
     },
     "verification": {
       "reopen": true,

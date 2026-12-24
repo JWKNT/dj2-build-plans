@@ -43,14 +43,14 @@
 <path d="M353 298 L341 310 L353 322 M443 405 L455 393 L467 405" fill="none" stroke="#ffd079" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="333" y="439" width="43" height="46" rx="5" fill="#ffd079"/>
 <text x="355" y="469" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="20" font-weight="700">S</text>
-<text x="455" y="517" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Itemduct</text>
-<text x="455" y="288" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Itemduct</text>
+<text x="455" y="517" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Item Conduit</text>
+<text x="455" y="288" text-anchor="middle" fill="#b6cce1" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Item Conduit</text>
 <path d="M237 529 V582" fill="none" stroke="#d7affa" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="151" y="565" width="172" height="52" rx="6" fill="#d7affa"/>
 <text x="237" y="598" text-anchor="middle" fill="#0b2031" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="700">Storage bus</text>
 <text x="643" y="164" text-anchor="start" fill="#ffd079" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">01</text>
 <text x="690" y="164" text-anchor="start" fill="#ffd079" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="700">Take only redstone ore</text>
-<text x="644" y="200" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Fit the servo on the east face of the lower duct.</text>
+<text x="644" y="200" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Extract east below. Insert east above. Use green.</text>
 <text x="644" y="227" text-anchor="start" fill="#edf6ff" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="500">Use the ordinary ore as the only allowed item.</text>
 <path d="M645 256 h463" fill="none" stroke="#254358" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="643" y="295" text-anchor="start" fill="#ff907e" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700">02</text>
