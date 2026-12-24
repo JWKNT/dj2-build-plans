@@ -28,13 +28,23 @@ Keep this row bare. The same three blocks carry the cutoff signal and connect to
 | 39 | Fruit emitter | Drawer access point with filter | Duct on each side |
 | 40 | Clear | Locked birch drawer, no filter | Transmitter on the east |
 
-Both downward filters accept aubergines and aubergine seeds. Both reject birch logs, cobblestone and bone meal. The display on each showed a stock setting of zero. Preserve the locks and inspect the west machine’s output settings before changing this route.
+Both downward filters accept aubergines and aubergine seeds. Both reject birch logs, cobblestone and bone meal. The display on each showed a stock setting of zero. The bone pulverizer immediately west runs on a high signal. It takes bones from above and auto-ejects its main output north and east. The north Ender IO connection extracts on cyan. The east face touches the cutoff row. Both filters below that row reject bone meal. Keep the north line connected, preserve the drawer locks and check the bone meal destination under load before moving any fittings.
 
 ### Proposed Ender IO conversion
 
 Keep the same three positions. Bundle item and redstone conduits. Use separate redstone colors for the two emitters and select both on an AND filter facing the transmitter. Do not invert the inputs or the output. Keep the item channel isolated from the white line. Replicate both downward allowlists and leave the birch drawer locked.
 
 The proposed logic matches the existing cutoff in 32 modeled states. The live row still uses Thermal relays. Before switching, test both destinations with samples, check the pulverizer’s east face and repeat the restart checks below. If either emitter loses signal, the farm must run.
+
+## Two-lever test
+
+The [bench layout and nine readings](aubergine-cutoff.json) use local offsets from the west conduit. The temporary rig has been removed. For a repeat test, run three bare redstone conduits east in a straight line, put floor levers immediately north of the first two and place a lamp beside the east end.
+
+* Open each north collar. Enable Input only. Select color indices 0 and 1 respectively.
+* Open the east collar. Enable Output only, leave Strong Signal off and fit the AND filter with colors 0 and 1. Craft it with a torch directly above and below a Redstone Filter Base.
+* Reopen all three collars to verify the settings. Start with both levers down. Turn the first on, then the second. Turn the first off, then the second. Repeat with the order reversed. Use the lamp block state for verification. The client’s general power indicator stayed false even while the lamp was lit.
+
+All nine readings matched. The lamp lit twice, once in each order with both inputs on. This tests the signal path alone. Check actual emitter connections, wireless behavior and item routing separately.
 
 ## Checks after servicing
 

@@ -111,3 +111,20 @@ class AubergineCutoff(TestCase):
                        for n, t in zip(values, p['inputs'])]
             pause = any(outputs) ^ p['output']['inverted']
             self.assertEqual(pause, power and fruit >= 20000 and seed >= 16000, (fruit, seed, power))
+
+    def test_lamp_bench(self):
+        b = self.plan['benchTrial']
+        self.assertEqual(b['cellsRestored'], 8 * 6 * 5)
+        blocks = {(x,y,z): k for x,y,z,k in b['blocks']}
+        self.assertEqual(len(blocks), 6)
+        for index, link in enumerate(b['inputs']):
+            self.assertEqual(link, dict(at=[index,0,0], face='north', colorIndex=index))
+            self.assertEqual(blocks[index,0,-1], 'minecraft:lever')
+        self.assertEqual([blocks[x,0,0] for x in range(3)], ['enderio:item_redstone_conduit']*3)
+        self.assertEqual(blocks[3,0,0], 'minecraft:redstone_lamp')
+        self.assertEqual(b['output'], dict(at=[2,0,0], face='east', strong=False,
+                         colors=[0,1], filter='enderio:item_redstone_and_filter@0'))
+        self.assertEqual([(a,b) for a,b,c in b['readings']],
+                         [(0,0),(1,0),(1,1),(0,1),(0,0),(0,1),(1,1),(1,0),(0,0)])
+        for first, second, lit in b['readings']:
+            self.assertIs(lit, first and second)

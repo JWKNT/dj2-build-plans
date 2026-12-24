@@ -170,5 +170,134 @@
         "down": null
       }
     ]
+  },
+  "benchTrial": {
+    "status": "Temporary bench removed. Live cutoff remains on Thermal relays.",
+    "axes": [
+      "east",
+      "up",
+      "south"
+    ],
+    "origin": "West conduit on the test floor",
+    "blocks": [
+      [
+        0,
+        0,
+        -1,
+        "minecraft:lever"
+      ],
+      [
+        1,
+        0,
+        -1,
+        "minecraft:lever"
+      ],
+      [
+        3,
+        0,
+        0,
+        "minecraft:redstone_lamp"
+      ],
+      [
+        0,
+        0,
+        0,
+        "enderio:item_redstone_conduit"
+      ],
+      [
+        1,
+        0,
+        0,
+        "enderio:item_redstone_conduit"
+      ],
+      [
+        2,
+        0,
+        0,
+        "enderio:item_redstone_conduit"
+      ]
+    ],
+    "inputs": [
+      {
+        "at": [
+          0,
+          0,
+          0
+        ],
+        "face": "north",
+        "colorIndex": 0
+      },
+      {
+        "at": [
+          1,
+          0,
+          0
+        ],
+        "face": "north",
+        "colorIndex": 1
+      }
+    ],
+    "output": {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "face": "east",
+      "filter": "enderio:item_redstone_and_filter@0",
+      "colors": [
+        0,
+        1
+      ],
+      "strong": false
+    },
+    "readings": [
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "cellsRestored": 240
   }
 }

@@ -1,0 +1,339 @@
+{
+  "anchor": "Oilgravel chunk",
+  "axes": [
+    "chunks east",
+    "chunks south"
+  ],
+  "base": "cores.json",
+  "records": [
+    {
+      "position": [
+        1,
+        -5
+      ],
+      "name": "Opal",
+      "atSampling": 38400,
+      "mix": {
+        "oreOpal": 0.6,
+        "oreDark": 0.4
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        2,
+        -5
+      ],
+      "name": "Aluminum",
+      "atSampling": 38400,
+      "mix": {
+        "oreAluminum": 0.7,
+        "oreTin": 0.3
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        4,
+        -5
+      ],
+      "name": "Osmium",
+      "atSampling": 38400,
+      "mix": {
+        "oreOsmium": 0.8,
+        "oreIron": 0.2
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        5,
+        -5
+      ],
+      "name": "Magnetite",
+      "atSampling": 38400,
+      "mix": {
+        "oreIron": 0.85,
+        "oreGold": 0.15
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        0,
+        -4
+      ],
+      "name": "Coal",
+      "atSampling": 38400,
+      "mix": {
+        "oreCoal": 0.84,
+        "oreDiamond": 0.15,
+        "oreEmerald": 0.01
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        1,
+        -4
+      ],
+      "name": "Garnet",
+      "atSampling": 38400,
+      "mix": {
+        "oreGarnet": 0.5,
+        "oreRedstone": 0.25,
+        "oreAmethyst": 0.25
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        4,
+        -4
+      ],
+      "name": "Cassiterite",
+      "atSampling": 38400,
+      "mix": {
+        "oreTin": 1.0
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        5,
+        -4
+      ],
+      "name": "Opal",
+      "atSampling": 38400,
+      "mix": {
+        "oreOpal": 0.6,
+        "oreDark": 0.4
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        6,
+        -4
+      ],
+      "name": "Galena",
+      "atSampling": 38400,
+      "mix": {
+        "oreLead": 0.5,
+        "oreSilver": 0.5
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        -1,
+        -3
+      ],
+      "name": "Iron",
+      "atSampling": 38400,
+      "mix": {
+        "oreIron": 0.55,
+        "oreNickel": 0.25,
+        "oreTin": 0.2
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        1,
+        -3
+      ],
+      "name": "Magnetite",
+      "atSampling": 38400,
+      "mix": {
+        "oreIron": 0.85,
+        "oreGold": 0.15
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        2,
+        -3
+      ],
+      "name": "Oilgravel",
+      "atSampling": 38400,
+      "mix": {
+        "oreClathrateOilShale": 0.9,
+        "gravel": 0.1
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        3,
+        -3
+      ],
+      "name": "Copper",
+      "atSampling": 38400,
+      "mix": {
+        "oreCopper": 0.7,
+        "oreGold": 0.25,
+        "oreNickel": 0.05
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        4,
+        -3
+      ],
+      "name": "Nickel",
+      "atSampling": 38400,
+      "mix": {
+        "oreNickel": 0.85,
+        "oreIron": 0.15
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        5,
+        -3
+      ],
+      "name": "Garnet",
+      "atSampling": 38400,
+      "mix": {
+        "oreGarnet": 0.5,
+        "oreRedstone": 0.25,
+        "oreAmethyst": 0.25
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        6,
+        -3
+      ],
+      "name": "Oilgravel",
+      "atSampling": 38400,
+      "mix": {
+        "oreClathrateOilShale": 0.9,
+        "gravel": 0.1
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        3,
+        -2
+      ],
+      "name": "Coralium",
+      "atSampling": 38400,
+      "mix": {
+        "oreCoralium": 1.0
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        4,
+        -2
+      ],
+      "name": "Gold",
+      "atSampling": 38400,
+      "mix": {
+        "oreGold": 0.65,
+        "oreCopper": 0.25,
+        "oreNickel": 0.1
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        -3,
+        0
+      ],
+      "name": "Aluminum",
+      "atSampling": 38400,
+      "mix": {
+        "oreAluminum": 0.7,
+        "oreTin": 0.3
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        4,
+        0
+      ],
+      "name": "Nickel",
+      "atSampling": 38400,
+      "mix": {
+        "oreNickel": 0.85,
+        "oreIron": 0.15
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        -3,
+        1
+      ],
+      "name": "Galena",
+      "atSampling": 38400,
+      "mix": {
+        "oreLead": 0.5,
+        "oreSilver": 0.5
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        -4,
+        2
+      ],
+      "name": "Copper",
+      "atSampling": 38400,
+      "mix": {
+        "oreCopper": 0.7,
+        "oreGold": 0.25,
+        "oreNickel": 0.05
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        -3,
+        2
+      ],
+      "name": "Yellorium",
+      "atSampling": 38400,
+      "mix": {
+        "oreYellorium": 1.0
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        0,
+        3
+      ],
+      "name": "Inferium",
+      "atSampling": 38400,
+      "mix": {
+        "oreInferium": 0.6,
+        "oreProsperity": 0.4
+      },
+      "source": "Outer field survey"
+    },
+    {
+      "position": [
+        3,
+        -4
+      ],
+      "name": "Certus Quartz",
+      "mix": {
+        "oreCertusQuartz": 0.6,
+        "oreChargedCertusQuartz": 0.1,
+        "oreQuartzBlack": 0.3
+      },
+      "source": "Commissioned Certus gallery"
+    }
+  ]
+}

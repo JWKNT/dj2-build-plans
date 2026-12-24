@@ -114,7 +114,15 @@ Use chunk offsets from Oilgravel. North is up. The inner nine records have chest
 * For redstone, the Cinnabar deposit two chunks east and two south has a 65% redstone ore share. Allow separate slots for Cinnabar Ore and the redstone clathrate (`oreClathrateRedstone`). Follow the [Cinnabar deck and connection plan](cinnabar.md) before moving equipment.
 * For sulfur, the chunk two east between Osmium and Aluminum is Pyrite. It splits evenly between iron ore and sulfur dust.
 * For clay, salt and sand, use Silt two west and one south.
-* For Certus, survey outside this grid. Neither Certus Quartz nor Quartzite has been found in the sampled chunks. The first mix includes 60% ordinary Certus ore and 10% charged. The second includes 35% ordinary and 5% charged.
+* For Certus, use the [working wheel](certus.md) three chunks east and four north. The Certus deposit produces ordinary Certus, charged Certus and black quartz ore. For Nether Quartz, look for **Quartzite**. It has not turned up in this survey.
+
+### Outer survey
+
+![Fifty surveyed chunks including the Certus wheel and Yellorium](outer-survey.svg)
+
+The [outer index](outer-cores.json) adds 24 field reports and the operating Certus site to the original grid. Dotted cells have no recorded sample here. The new Yellorium sample lies three west and two south. The two new Magnetite samples lie one east and three north, and five east and five north.
+
+The outer field samples each showed 38,400 units at sampling. Check the current reserve before planning a move. The 24 new sites have ore reports only. The map does not imply a working wheel or access tunnel at those sites.
 
 The west edge runs from Nickel in the north through Osmium, Oilsand and Silt to Divine in the south. The western Osmium sample showed 36,070 units remaining. The western Oilsand deposit gives oil sand. The central Oilgravel processor takes oil shale. Check recipes before changing the oil supply.
 
