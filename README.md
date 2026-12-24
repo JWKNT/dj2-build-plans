@@ -150,7 +150,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [East machine gallery](east-machine-gallery/) | 4 | Built. Four independent machine counters and the east stair landing. | The center floor tile under the future main controller |
 | [Aster south landing](aster-south-landing/) | 2 | Built. Two lanes through the storage wall with paired lamp bands. | The center floor tile under the future main controller |
 | [Aster plinth](aster-plinth/) | 1 | Built. A five-wide illuminated base under the main ME controller. | The center floor tile under the future main controller |
-| [Aster drive bank](aster-drive-bank/) | 2 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
+| [Aster drive bank](aster-drive-bank/) | 3 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
 | [Lantern pier](lantern-pier/) | 3 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
 | [Tool wall](tool-wall/) | 3 | Built. Five linked tables with eight wood filters on the reverse. | The stencil table between the crafting station and part builder |
 | [Harvest entrance](harvest-entrance/) | 1 | Built. Two clear lanes and four overhead lamps with a separate sign at the Galley turn. | Foot of the komatiite stair on the coke oven aisle |
