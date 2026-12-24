@@ -10,14 +10,24 @@ class SmeltingFactory(unittest.TestCase):
         self.equipment = json.loads((GALLERY / "equipment.json").read_text())
         self.station = self.equipment["stations"][2]
 
+    def test_active_intakes(self):
+        for row in self.equipment["stations"]:
+            link = row["link"]
+            self.assertEqual(link["item"], "enderio:item_item_conduit@0")
+            self.assertEqual([link["extract"], link["insert"]], row["conduits"])
+            self.assertEqual((link["color"],link["redstone"],link["face"]), ("green","IGNORE","south"))
+            self.assertIsNone(link["filter"])
+            self.assertEqual(row["power_input"], "down")
+        self.assertEqual(self.equipment["jointTrial"]["outputs"], [32,32,32,2])
+
     def test_signalum_orders(self):
         stations = self.equipment["stations"]
         for each in stations:
-            servo = each["servo"]
+            servo = each["prior_servo"]
             self.assertEqual(servo["item"], "thermaldynamics:servo@3")
             self.assertEqual(servo["face"], "south")
             self.assertEqual(servo["redstone"], "ignore")
-            self.assertEqual(servo["position"], each["ducts"][0])
+            self.assertEqual(servo["position"], each["conduits"][0])
             self.assertEqual((servo["maxPerPull"], servo["delayTicks"], servo["speed"]), (64, 10, 2))
             order = each["signalum_trial"]
             self.assertLessEqual(order["count"], servo["maxPerPull"])
@@ -31,8 +41,8 @@ class SmeltingFactory(unittest.TestCase):
 
     def test_crusher_intake(self):
         crusher = self.equipment["stations"][1]
-        servo = crusher["servo"]
-        self.assertEqual(servo["position"], crusher["ducts"][0])
+        servo = crusher["prior_servo"]
+        self.assertEqual(servo["position"], crusher["conduits"][0])
         self.assertEqual(servo["redstone"], "ignore")
         self.assertEqual(servo["item"], "thermaldynamics:servo@3")
         trial = crusher["transfer_trial"]
@@ -52,7 +62,7 @@ class SmeltingFactory(unittest.TestCase):
         self.assertEqual(station["name"], "Basic Smelting Factory")
         self.assertEqual(station["parallel_slots"], 3)
         self.assertEqual(station["machine"], [74, 1, -6])
-        self.assertEqual(station["ducts"][-1], [74, 1, -7])
+        self.assertEqual(station["conduits"][-1], [74, 1, -7])
         self.assertEqual(station["item_faces"][station["item_input"]], "Input")
         self.assertEqual(station["item_faces"]["east"], "Output")
         self.assertTrue(station["auto_eject"])

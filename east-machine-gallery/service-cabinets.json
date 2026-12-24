@@ -477,12 +477,12 @@
   "checks": [
     {
       "east": 66,
-      "servo_access": [
+      "extract_access": [
         66,
         1,
         -10
       ],
-      "servo": "ignore redstone",
+      "extract": "ignore redstone",
       "front": "south",
       "north": "Input",
       "east_port": "Output",
@@ -491,12 +491,12 @@
     },
     {
       "east": 70,
-      "servo_access": [
+      "extract_access": [
         69,
         1,
         -10
       ],
-      "servo": "ignore redstone",
+      "extract": "ignore redstone",
       "front": "south",
       "north": "Input",
       "east_port": "Output",
@@ -505,12 +505,12 @@
     },
     {
       "east": 74,
-      "servo_access": [
+      "extract_access": [
         73,
         1,
         -10
       ],
-      "servo": "ignore redstone",
+      "extract": "ignore redstone",
       "front": "south",
       "north": "Input",
       "east_port": "Output",
@@ -519,12 +519,12 @@
     },
     {
       "east": 78,
-      "servo_access": [
+      "extract_access": [
         77,
         1,
         -10
       ],
-      "servo": "ignore redstone",
+      "extract": "ignore redstone",
       "front": "south",
       "north": "Input",
       "east_port": "Output",

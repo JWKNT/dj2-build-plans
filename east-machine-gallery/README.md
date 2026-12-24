@@ -23,7 +23,13 @@ Face north. Feed the crate on the left of each machine and collect from the righ
 | MEK 03 | Basic Smelting Factory | 8 | 8 | 20 |
 | MEK 04 | Osmium Compressor | 8 | 8 | 20 |
 
-All four intakes use **Signalum servos**. Each can pull a stack every ten ticks. The two crates at each station stay separate. These are the first timed orders after the refit. Times run from loading the intake to seeing the full output.
+**All four intakes now use Ender IO.** Install two item conduits behind each counter at north 7, height +1. Use east 65 and 66 for station 01, 69 and 70 for 02, 73 and 74 for 03, and 77 and 78 for 04. On each pair, set the western south connection to Extract, Always Active. Set the eastern south connection to Insert. Use green for both, with no filter. The four pairs stay separate. Power enters from below.
+
+**Simultaneous test.** The first three machines each delivered all 32 items within 64 seconds. The compressor made two refined glowstone ingots. All four ran at full power. Replenish the compressor’s osmium slot by hand.
+
+### Earlier transport tests
+
+These timings used the original Signalum servos. The recipes still apply.
 
 | Counter | Put in the left crate | Take from the right crate | Time |
 | --- | --- | --- | ---: |
@@ -41,10 +47,6 @@ For Osmium Dust, use **MEK 02**. A batch of four ingots gave four dust in 20.50 
 ![Two eight-ingot runs through the Crusher. Signalum brought the first dust forward by 4.29 seconds.](crusher-transport.svg)
 
 Eight Osmium Ingots gave eight Osmium Dust in each run. With a basic servo the first dust appeared at 8.288 seconds and the last at 15.575. With Signalum they appeared at 4.000 and 11.246 seconds. The interval from first to last barely changed. Expect the biggest benefit on short orders. These are two single runs, so server load and the phase of the pull cycle can affect a repeat.
-
-For a replacement, press three Signalum Ingots into plates. Put a plate in each top corner with RF Powder between them. Place the last plate in the middle with a Red Alloy Ingot on each side. Leave the bottom row empty.
-
-Check both crates and the machine are empty. Face south from E69 at north 10 and lower the right shutter. Mount the Signalum servo on the south arm at (69, 1, −7). Use an empty denylist, keep the stack limit at 64 and set redstone control to Ignored. Reopen to verify and raise the shutter. The [equipment record](equipment.json) includes both sets of crate timings.
 
 ## Counter canopy
 
@@ -76,11 +78,11 @@ The middle seven lanes have at least four clear blocks above the floor. After fi
 
 [Placement order](service-cabinets.json) · [Java structure](service-cabinets.nbt) · [Service guide](service-cabinets.svg)
 
-Take the east return behind the machine counters. Face south from the outer lane at north 10. Lower the right shutter of any cabinet to reach its intake servo. Raise it again when finished. All four servo panels opened from this lane and retained their setting to ignore redstone.
+Take the east return behind the machine counters. Face south from the outer lane at north 10. Lower the right shutter of any cabinet to reach its intake conduit. Check the south connection and raise the shutter after servicing the machine.
 
 ![Rear elevation and folding shutter detail](service-cabinets.svg)
 
-Install the dividers and sills along north 7, with one steel-framed glass block above each machine duct. Place the twelve Twilight Oak shutters on the floor at north 8 while facing south. Swing each upright against its cabinet. In the structure file, an upright shutter has `open=true`. The power riser occupies east 65, north 9. Approach the first cabinet from east 66 and aim diagonally at its right shutter. Leave the other 29 walking positions at north 9 and 10 clear.
+Install the dividers and sills along north 7, with one steel-framed glass block above each machine conduit. Place the twelve Twilight Oak shutters on the floor at north 8 while facing south. Swing each upright against its cabinet. In the structure file, an upright shutter has `open=true`. The power riser occupies east 65, north 9. Approach the first cabinet from east 66 and aim diagonally at its right shutter. Leave the other 29 walking positions at north 9 and 10 clear.
 
 ## Service hatch
 

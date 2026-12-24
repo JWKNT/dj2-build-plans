@@ -34,12 +34,12 @@ class ServiceCabinets(unittest.TestCase):
         for station, check in zip(read('equipment.json')['stations'], cases):
             e, h, s = station['machine']
             self.assertEqual(check['east'], e)
-            self.assertEqual(check['servo_access'], [max(66, e-1), 1, -10])
-            self.assertEqual(check['servo'], 'ignore redstone')
+            self.assertEqual(check['extract_access'], [max(66, e-1), 1, -10])
+            self.assertEqual(check['extract'], 'ignore redstone')
             self.assertTrue(check['auto_eject'])
             self.assertEqual((check['front'], check['north'], check['east_port']), ('south', 'Input', 'Output'))
-            self.assertEqual(station['ducts'], [[e-1, 1, -7], [e, 1, -7]])
-            taken = [station[k] for k in ('machine','intake','output','label')] + station['ducts']
+            self.assertEqual(station['conduits'], [[e-1, 1, -7], [e, 1, -7]])
+            taken = [station[k] for k in ('machine','intake','output','label')] + station['conduits']
             self.assertTrue(set(map(tuple,taken)).isdisjoint(self.blocks))
             for x in (e-1, e, e+1):
                 self.assertEqual(self.blocks[x, 1, -8], 'H')

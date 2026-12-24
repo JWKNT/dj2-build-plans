@@ -25,38 +25,13 @@
         1,
         -6
       ],
-      "ducts": [
-        [
-          65,
-          1,
-          -7
-        ],
-        [
-          66,
-          1,
-          -7
-        ]
-      ],
-      "extraction": "servo on rear face of intake",
+      "extraction": "Ender IO item conduit",
       "eject": "east",
       "label": [
         66,
         2,
         -5
       ],
-      "servo": {
-        "position": [
-          65,
-          1,
-          -7
-        ],
-        "face": "south",
-        "redstone": "ignore",
-        "item": "thermaldynamics:servo@3",
-        "speed": 2,
-        "delayTicks": 10,
-        "maxPerPull": 64
-      },
       "text": [
         "MEK  /  01",
         "ENRICHMENT",
@@ -95,6 +70,48 @@
         "output": "mekanism:compressedredstone@0",
         "count": 5,
         "seconds": 8.44
+      },
+      "conduits": [
+        [
+          65,
+          1,
+          -7
+        ],
+        [
+          66,
+          1,
+          -7
+        ]
+      ],
+      "prior_servo": {
+        "position": [
+          65,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
+      },
+      "link": {
+        "item": "enderio:item_item_conduit@0",
+        "extract": [
+          65,
+          1,
+          -7
+        ],
+        "insert": [
+          66,
+          1,
+          -7
+        ],
+        "face": "south",
+        "color": "green",
+        "redstone": "IGNORE",
+        "filter": null
       }
     },
     {
@@ -115,38 +132,13 @@
         1,
         -6
       ],
-      "ducts": [
-        [
-          69,
-          1,
-          -7
-        ],
-        [
-          70,
-          1,
-          -7
-        ]
-      ],
-      "extraction": "servo on rear face of intake",
+      "extraction": "Ender IO item conduit",
       "eject": "east",
       "label": [
         70,
         2,
         -5
       ],
-      "servo": {
-        "position": [
-          69,
-          1,
-          -7
-        ],
-        "face": "south",
-        "redstone": "ignore",
-        "item": "thermaldynamics:servo@3",
-        "speed": 2,
-        "delayTicks": 10,
-        "maxPerPull": 64
-      },
       "text": [
         "MEK  /  02",
         "CRUSHER",
@@ -291,6 +283,48 @@
         "output": "natura:materials@2",
         "count": 48,
         "seconds": 51.05
+      },
+      "conduits": [
+        [
+          69,
+          1,
+          -7
+        ],
+        [
+          70,
+          1,
+          -7
+        ]
+      ],
+      "prior_servo": {
+        "position": [
+          69,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
+      },
+      "link": {
+        "item": "enderio:item_item_conduit@0",
+        "extract": [
+          69,
+          1,
+          -7
+        ],
+        "insert": [
+          70,
+          1,
+          -7
+        ],
+        "face": "south",
+        "color": "green",
+        "redstone": "IGNORE",
+        "filter": null
       }
     },
     {
@@ -311,38 +345,13 @@
         1,
         -6
       ],
-      "ducts": [
-        [
-          73,
-          1,
-          -7
-        ],
-        [
-          74,
-          1,
-          -7
-        ]
-      ],
-      "extraction": "servo on rear face of intake",
+      "extraction": "Ender IO item conduit",
       "eject": "east",
       "label": [
         74,
         2,
         -5
       ],
-      "servo": {
-        "position": [
-          73,
-          1,
-          -7
-        ],
-        "face": "south",
-        "redstone": "ignore",
-        "item": "thermaldynamics:servo@3",
-        "speed": 2,
-        "delayTicks": 10,
-        "maxPerPull": 64
-      },
       "text": [
         "MEK  /  03",
         "SMELTER",
@@ -395,6 +404,48 @@
         "output": "minecraft:bread@0",
         "count": 48,
         "seconds": 18.9
+      },
+      "conduits": [
+        [
+          73,
+          1,
+          -7
+        ],
+        [
+          74,
+          1,
+          -7
+        ]
+      ],
+      "prior_servo": {
+        "position": [
+          73,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
+      },
+      "link": {
+        "item": "enderio:item_item_conduit@0",
+        "extract": [
+          73,
+          1,
+          -7
+        ],
+        "insert": [
+          74,
+          1,
+          -7
+        ],
+        "face": "south",
+        "color": "green",
+        "redstone": "IGNORE",
+        "filter": null
       }
     },
     {
@@ -415,38 +466,13 @@
         1,
         -6
       ],
-      "ducts": [
-        [
-          77,
-          1,
-          -7
-        ],
-        [
-          78,
-          1,
-          -7
-        ]
-      ],
-      "extraction": "servo on rear face of intake",
+      "extraction": "Ender IO item conduit",
       "eject": "east",
       "label": [
         78,
         2,
         -5
       ],
-      "servo": {
-        "position": [
-          77,
-          1,
-          -7
-        ],
-        "face": "south",
-        "redstone": "ignore",
-        "item": "thermaldynamics:servo@3",
-        "speed": 2,
-        "delayTicks": 10,
-        "maxPerPull": 64
-      },
       "text": [
         "MEK  /  04",
         "COMPRESSOR",
@@ -474,6 +500,48 @@
         "output": "mekanism:ingot@3",
         "count": 4,
         "seconds": 7.55
+      },
+      "conduits": [
+        [
+          77,
+          1,
+          -7
+        ],
+        [
+          78,
+          1,
+          -7
+        ]
+      ],
+      "prior_servo": {
+        "position": [
+          77,
+          1,
+          -7
+        ],
+        "face": "south",
+        "redstone": "ignore",
+        "item": "thermaldynamics:servo@3",
+        "speed": 2,
+        "delayTicks": 10,
+        "maxPerPull": 64
+      },
+      "link": {
+        "item": "enderio:item_item_conduit@0",
+        "extract": [
+          77,
+          1,
+          -7
+        ],
+        "insert": [
+          78,
+          1,
+          -7
+        ],
+        "face": "south",
+        "color": "green",
+        "redstone": "IGNORE",
+        "filter": null
       }
     }
   ],
@@ -723,5 +791,15 @@
       }
     ]
   },
-  "utility": "The cable occupies the floor beneath the four workstations. Install it before closing the counter. Do not stand on cable or cover it with structural blocks."
+  "utility": "The cable occupies the floor beneath the four workstations. Install it before closing the counter. Do not stand on cable or cover it with structural blocks.",
+  "jointTrial": {
+    "outputs": [
+      32,
+      32,
+      32,
+      2
+    ],
+    "firstThreeWithinSeconds": 64,
+    "doorsClosed": true
+  }
 }
