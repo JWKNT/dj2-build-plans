@@ -1740,9 +1740,9 @@
     "spans": [
       {
         "start": [
-          10,
-          -4,
-          8
+          12,
+          -5,
+          7
         ],
         "end": [
           10,
@@ -1751,89 +1751,89 @@
         ],
         "path": [
           [
-            10.5,
-            -3.45312,
-            8.5
+            12.5,
+            -4.45312,
+            7.5
           ],
           [
-            10.5,
-            -3.38097,
+            12.38235,
+            -4.33421,
+            7.61765
+          ],
+          [
+            12.26471,
+            -4.21059,
+            7.73529
+          ],
+          [
+            12.14706,
+            -4.08082,
+            7.85294
+          ],
+          [
+            12.02941,
+            -3.94478,
+            7.97059
+          ],
+          [
+            11.91176,
+            -3.80237,
+            8.08824
+          ],
+          [
+            11.79412,
+            -3.65345,
+            8.20588
+          ],
+          [
+            11.67647,
+            -3.4979,
+            8.32353
+          ],
+          [
+            11.55882,
+            -3.33558,
+            8.44118
+          ],
+          [
+            11.44118,
+            -3.16635,
             8.55882
           ],
           [
-            10.5,
-            -3.30472,
-            8.61765
-          ],
-          [
-            10.5,
-            -3.2242,
+            11.32353,
+            -2.99007,
             8.67647
           ],
           [
-            10.5,
-            -3.13926,
-            8.73529
-          ],
-          [
-            10.5,
-            -3.04974,
+            11.20588,
+            -2.80658,
             8.79412
           ],
           [
-            10.5,
-            -2.95547,
-            8.85294
-          ],
-          [
-            10.5,
-            -2.85628,
+            11.08824,
+            -2.61573,
             8.91176
           ],
           [
-            10.5,
-            -2.75197,
-            8.97059
-          ],
-          [
-            10.5,
-            -2.64234,
+            10.97059,
+            -2.41734,
             9.02941
           ],
           [
-            10.5,
-            -2.5272,
-            9.08824
-          ],
-          [
-            10.5,
-            -2.40631,
+            10.85294,
+            -2.21126,
             9.14706
           ],
           [
-            10.5,
-            -2.27946,
-            9.20588
-          ],
-          [
-            10.5,
-            -2.1464,
+            10.73529,
+            -1.99729,
             9.26471
           ],
           [
-            10.5,
-            -2.00688,
-            9.32353
-          ],
-          [
-            10.5,
-            -1.86063,
+            10.61765,
+            -1.77526,
             9.38235
-          ],
-          [
-            10.5,
-            -1.70738,
-            9.44118
           ],
           [
             10.5,
@@ -1951,68 +1951,111 @@
       {
         "at": [
           10,
-          -5,
-          8
+          -6,
+          7
         ],
-        "block": "mekanism:transmitter@0",
-        "tier": "BASIC",
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "south"
+        ],
         "machineRF": 20000
       },
       {
         "at": [
           11,
-          -5,
-          8
+          -6,
+          7
         ],
-        "block": "mekanism:transmitter@0",
-        "tier": "BASIC",
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "south"
+        ],
         "machineRF": 40000
       },
       {
         "at": [
           12,
-          -5,
-          8
+          -6,
+          7
         ],
-        "block": "mekanism:transmitter@0",
-        "tier": "BASIC",
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "up",
+          "south"
+        ],
         "machineRF": 20000
       },
       {
         "at": [
           13,
-          -5,
-          8
+          -6,
+          7
         ],
-        "block": "mekanism:transmitter@0",
-        "tier": "BASIC",
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "south"
+        ],
         "machineRF": 20000
       },
       {
         "at": [
           14,
-          -5,
-          8
+          -6,
+          7
         ],
-        "block": "mekanism:transmitter@0",
-        "tier": "BASIC",
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "south"
+        ],
         "machineRF": 20000
       },
       {
         "at": [
           15,
-          -5,
-          8
+          -6,
+          7
         ],
-        "block": "mekanism:transmitter@0",
-        "tier": "BASIC",
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "south"
+        ],
+        "machineRF": 20000
+      },
+      {
+        "at": [
+          16,
+          -6,
+          7
+        ],
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [],
+        "machineRF": null
+      },
+      {
+        "at": [
+          16,
+          -5,
+          7
+        ],
+        "block": "enderio:block_conduit_bundle@0",
+        "conduit": "enderio:item_power_conduit@0",
+        "ports": [
+          "south"
+        ],
         "machineRF": 20000
       }
     ],
     "connector": [
-      10,
-      -4,
-      8
+      12,
+      -5,
+      7
     ],
     "ceilingRelay": [
       10,
@@ -2423,9 +2466,9 @@
     "autoOutput": true,
     "machineRF": 20000,
     "powerFrom": [
-      15,
+      16,
       -5,
-      8
+      7
     ],
     "recipe": {
       "inputs": [

@@ -147,8 +147,16 @@ class ThermalRoom(unittest.TestCase):
     def test_power(self):
         power = self.plan['power']
         bars = power['cables']
-        self.assertEqual([r['at'] for r in bars], [[x, -5, 8] for x in range(10, 16)])
-        self.assertEqual([r['machineRF'] for r in bars], [20000, 40000] + [20000] * 4)
+        self.assertEqual([r['at'] for r in bars], self.plan['returnLine']['path'][1:])
+        self.assertEqual([r['machineRF'] for r in bars], [20000, 40000] + [20000] * 4 + [None, 20000])
+        self.assertEqual(power['connector'], [12, -5, 7])
+        for i, bar in enumerate(bars):
+            self.assertEqual(bar['block'], 'enderio:block_conduit_bundle@0')
+            self.assertEqual(bar['conduit'], 'enderio:item_power_conduit@0')
+            self.assertEqual('south' in bar['ports'], i != 6)
+            self.assertEqual('up' in bar['ports'], i == 2)
+            if i:
+                self.assertEqual(sum(abs(a-b) for a, b in zip(bars[i-1]['at'], bar['at'])), 1)
         self.assertEqual(power['existingRelay'], self.plan['inspection']['relayAbove'])
         points = [power[k] for k in ('connector', 'ceilingRelay', 'existingRelay')]
         self.assertEqual(len(power['spans']), 2)
@@ -244,7 +252,8 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual([x, h-1, z], rear['output']['at'])
         self.assertEqual([x, h, z-1], rear['path'][-1])
         self.assertEqual([x, h-1, z-1], rear['path'][-2])
-        self.assertEqual([x-1, h, z], self.plan['power']['cables'][-1]['at'])
+        self.assertEqual([x, h, z-1], self.plan['power']['cables'][-1]['at'])
+        self.assertEqual(mill['powerFrom'], rear['path'][-1])
         self.assertEqual(rear['smelterFilter']['at'], rear['path'][-3])
         self.assertEqual(rear['smelterFilter']['maxPerItem'], 16)
         self.assertTrue(mill['autoOutput'])

@@ -132,9 +132,11 @@ Only the coal Pulverizer has automatic input enabled. Enable automatic output on
 
 ### Wiring and routing
 
-The MV relay above the entrance feeds the ceiling relay at E10, level −2, S9. A second insulated span drops to the connector at E10, level −4, S8. Six Basic Universal Cables run above the machines at level −5. The last one powers the finishing Pulverizer from the west. Each machine showed 20,000 RF at rest except the Crucible, which showed 40,000 RF.
+The entrance relay feeds the ceiling relay at E10 S9, level −2. Drop one insulated MV span to a connector at **E12 S7, level −5**, on top of the conduit behind the first Still. Leave the tops of all six machines clear.
 
-Run eight Ender IO item conduits across S7 at level −6, E9 through E16. Rise one block at E16 for the ninth segment. All faces in the table are on the conduits. Use **Always Active** for every extract, with no speed upgrades. Disable the south face at E11 so the Crucible receives only pulverized coal from its neighbor.
+Add Energy Conduits to the item bundles behind the six machines at E10 through E15, level −6. Continue east under the finishing mill’s input, then rise one block at E16. All seven machines receive power from the north. The lower E16 bend and the chest at E9 have no external power connections. At rest, expect 40,000 RF in the Crucible and 20,000 RF in each of the other six machines.
+
+Run eight Ender IO item conduits across S7 at level −6, E9 through E16. Rise one block at E16 for the ninth segment. All faces in the table are on the conduits. Use **Always Active** for every extract, with no speed upgrades. Disable only the item connection on the south face at E11 so the Crucible receives only pulverized coal from its neighbor.
 
 | Channel | Extract south | Insert first · priority 1 | Insert at priority 0 |
 | --- | --- | --- | --- |
