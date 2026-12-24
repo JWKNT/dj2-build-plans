@@ -2,6 +2,14 @@
 
 [Main field irrigation](irrigation.md) · [Collection and storage](collector.md)
 
+## Live sprinkler line
+
+![Water route from the pump to three sprinkler heads](sprinkler-line.svg)
+
+[All 56 conduit positions and port settings](sprinkler-line.json) · Use the base of the Immersive Engineering water pump as zero. Coordinates run east, up, south. Join the existing water line one block north and two above the pump. Add basic Ender IO Fluid Conduits to the existing item bundles at 51 positions. The north branch needs five new positions.
+
+Set all three outlets to insert only, extraction disabled, redstone Never. Leave the filters and upgrades empty. The old northeast sprinkler at (13, 5, −22) served a dry patch and has been retired. With the old pipe disconnected, each working head kept spraying for 87–100 seconds, longer than its 50-second tank reserve.
+
 ## Farm services
 
 | Build | Where to check it |

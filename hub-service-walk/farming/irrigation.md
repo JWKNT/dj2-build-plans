@@ -1,4 +1,6 @@
-# Main field irrigation
+# Original main field irrigation
+
+**For current maintenance use the [live Ender IO line](README.md#live-sprinkler-line).** This drawing records the former installation. Keep the old pipe positions clear.
 
 [Coordinates and materials](irrigation.json) · [Crop collection](collector.md)
 

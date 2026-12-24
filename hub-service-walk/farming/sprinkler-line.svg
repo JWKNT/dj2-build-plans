@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 680" width="940" height="680" font-family="Helvetica Neue, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Pump to three sprinklers, viewed from above. East to the right and south down.</title>
+<rect width="940" height="680" fill="#102433" rx="16"/>
+<path d="M460 123V637" stroke="#355164"/>
+
+<text x="40" y="42" fill="#60dfd4" font-size="13" font-weight="700" text-anchor="start">FARM SERVICES    /    WATER</text>
+<text x="38" y="85" fill="#f4f6f7" font-size="33" font-weight="700" text-anchor="start">Three sprinklers, one shared run</text>
+<text x="897" y="80" fill="#a6c0ce" font-size="14" font-weight="600" text-anchor="end">PUMP AT  0, 0, 0</text>
+<path d="M75 151V610" stroke="#233e51"/>
+<text x="75" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">0</text>
+<path d="M99 151V610" stroke="#233e51"/>
+<path d="M123 151V610" stroke="#233e51"/>
+<text x="123" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">2</text>
+<path d="M147 151V610" stroke="#233e51"/>
+<path d="M171 151V610" stroke="#233e51"/>
+<text x="171" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">4</text>
+<path d="M195 151V610" stroke="#233e51"/>
+<path d="M219 151V610" stroke="#233e51"/>
+<text x="219" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">6</text>
+<path d="M243 151V610" stroke="#233e51"/>
+<path d="M267 151V610" stroke="#233e51"/>
+<text x="267" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">8</text>
+<path d="M291 151V610" stroke="#233e51"/>
+<path d="M315 151V610" stroke="#233e51"/>
+<text x="315" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">10</text>
+<path d="M339 151V610" stroke="#233e51"/>
+<path d="M363 151V610" stroke="#233e51"/>
+<text x="363" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">12</text>
+<path d="M387 151V610" stroke="#233e51"/>
+<path d="M411 151V610" stroke="#233e51"/>
+<text x="411" y="141" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">14</text>
+<path d="M63 172H422" stroke="#233e51"/>
+<text x="44" y="176" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−22</text>
+<path d="M63 191H422" stroke="#233e51"/>
+<path d="M63 210H422" stroke="#233e51"/>
+<text x="44" y="214" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−20</text>
+<path d="M63 229H422" stroke="#233e51"/>
+<path d="M63 248H422" stroke="#233e51"/>
+<text x="44" y="252" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−18</text>
+<path d="M63 267H422" stroke="#233e51"/>
+<path d="M63 286H422" stroke="#233e51"/>
+<text x="44" y="290" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−16</text>
+<path d="M63 305H422" stroke="#233e51"/>
+<path d="M63 324H422" stroke="#233e51"/>
+<text x="44" y="328" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−14</text>
+<path d="M63 343H422" stroke="#233e51"/>
+<path d="M63 362H422" stroke="#233e51"/>
+<text x="44" y="366" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−12</text>
+<path d="M63 381H422" stroke="#233e51"/>
+<path d="M63 400H422" stroke="#233e51"/>
+<text x="44" y="404" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−10</text>
+<path d="M63 419H422" stroke="#233e51"/>
+<path d="M63 438H422" stroke="#233e51"/>
+<text x="44" y="442" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−8</text>
+<path d="M63 457H422" stroke="#233e51"/>
+<path d="M63 476H422" stroke="#233e51"/>
+<text x="44" y="480" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−6</text>
+<path d="M63 495H422" stroke="#233e51"/>
+<path d="M63 514H422" stroke="#233e51"/>
+<text x="44" y="518" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−4</text>
+<path d="M63 533H422" stroke="#233e51"/>
+<path d="M63 552H422" stroke="#233e51"/>
+<text x="44" y="556" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">−2</text>
+<path d="M63 571H422" stroke="#233e51"/>
+<path d="M63 590H422" stroke="#233e51"/>
+<text x="44" y="594" fill="#a6c0ce" font-size="12" font-weight="500" text-anchor="middle">0</text>
+<text x="74" y="642" fill="#a6c0ce" font-size="14" font-weight="500" text-anchor="start">East →</text>
+<text x="406" y="642" fill="#a6c0ce" font-size="14" font-weight="500" text-anchor="end">South ↓</text>
+<path d="M363 457 L363 476" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 438 L363 457" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 419 L363 438" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 400 L363 419" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 381 L363 400" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 362 L363 381" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 343 L363 362" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 324 L363 343" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 305 L363 324" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 286 L363 305" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 267 L363 286" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 248 L363 267" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 229 L363 248" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 210 L363 229" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 191 L363 210" stroke="#60dfd4" stroke-width="4"/>
+<path d="M291 172 L291 191" stroke="#60dfd4" stroke-width="4"/>
+<path d="M291 191 L315 191" stroke="#60dfd4" stroke-width="4"/>
+<path d="M315 191 L339 191" stroke="#60dfd4" stroke-width="4"/>
+<path d="M339 191 L363 191" stroke="#60dfd4" stroke-width="4"/>
+<path d="M267 172 L291 172" stroke="#ffbb68" stroke-width="4"/>
+<path d="M243 172 L267 172" stroke="#ffbb68" stroke-width="4"/>
+<path d="M123 571 L147 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M291 533 L315 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M315 533 L339 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M99 571 L123 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M147 571 L171 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M171 571 L195 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M195 571 L219 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M219 571 L243 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M171 552 L171 571" stroke="#60dfd4" stroke-width="4"/>
+<path d="M171 533 L195 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M171 533 L171 552" stroke="#60dfd4" stroke-width="4"/>
+<path d="M195 533 L219 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M219 533 L243 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M243 533 L267 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M267 533 L291 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M339 533 L363 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 514 L363 533" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 495 L363 514" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 476 L363 495" stroke="#60dfd4" stroke-width="4"/>
+<path d="M243 571 L243 590" stroke="#60dfd4" stroke-width="4"/>
+<path d="M363 533 L363 552" stroke="#9ea6ff" stroke-width="4"/>
+<path d="M363 552 L363 571" stroke="#9ea6ff" stroke-width="4"/>
+<path d="M363 571 L363 590" stroke="#9ea6ff" stroke-width="4"/>
+<path d="M75 571 L99 571" stroke="#60dfd4" stroke-width="4"/>
+<circle cx="243" cy="172" r="5" fill="#ffbb68"/>
+<circle cx="243" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="243" cy="172" r="5" fill="#ffbb68"/>
+<circle cx="243" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="243" cy="172" r="5" fill="#ffbb68"/>
+<circle cx="243" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="457" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="438" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="419" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="400" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="381" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="362" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="343" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="324" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="305" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="286" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="267" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="248" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="229" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="210" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="191" r="5" fill="#60dfd4"/>
+<circle cx="291" cy="172" r="5" fill="#60dfd4"/>
+<circle cx="291" cy="191" r="5" fill="#60dfd4"/>
+<circle cx="315" cy="191" r="5" fill="#60dfd4"/>
+<circle cx="339" cy="191" r="5" fill="#60dfd4"/>
+<circle cx="267" cy="172" r="5" fill="#ffbb68"/>
+<circle cx="243" cy="172" r="5" fill="#ffbb68"/>
+<circle cx="123" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="243" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="291" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="315" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="590" r="5" fill="#60dfd4"/>
+<circle cx="99" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="147" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="171" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="195" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="219" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="171" cy="552" r="5" fill="#60dfd4"/>
+<circle cx="171" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="195" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="219" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="243" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="267" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="339" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="533" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="514" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="495" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="476" r="5" fill="#60dfd4"/>
+<circle cx="243" cy="571" r="5" fill="#60dfd4"/>
+<circle cx="363" cy="590" r="5" fill="#9ea6ff"/>
+<circle cx="363" cy="533" r="5" fill="#9ea6ff"/>
+<circle cx="363" cy="552" r="5" fill="#9ea6ff"/>
+<circle cx="363" cy="571" r="5" fill="#9ea6ff"/>
+<path d="M219 172H243" stroke="#f4f6f7" stroke-width="3"/>
+<circle cx="219" cy="172" r="9" fill="#f4f6f7"/>
+<circle cx="219" cy="172" r="4" fill="#102433"/>
+<circle cx="243" cy="172" r="9" fill="none" stroke="#f4f6f7" stroke-width="1.5"/>
+<path d="M219 590H243" stroke="#f4f6f7" stroke-width="3"/>
+<circle cx="219" cy="590" r="9" fill="#f4f6f7"/>
+<circle cx="219" cy="590" r="4" fill="#102433"/>
+<circle cx="243" cy="590" r="9" fill="none" stroke="#f4f6f7" stroke-width="1.5"/>
+<path d="M387 590H363" stroke="#f4f6f7" stroke-width="3"/>
+<circle cx="387" cy="590" r="9" fill="#f4f6f7"/>
+<circle cx="387" cy="590" r="4" fill="#102433"/>
+<circle cx="363" cy="590" r="9" fill="none" stroke="#f4f6f7" stroke-width="1.5"/>
+<text x="201" y="177" fill="#f4f6f7" font-size="14" font-weight="700" text-anchor="end">N</text>
+<text x="201" y="595" fill="#f4f6f7" font-size="14" font-weight="700" text-anchor="end">SW</text>
+<text x="401" y="595" fill="#f4f6f7" font-size="14" font-weight="700" text-anchor="start">SE</text>
+<rect x="69" y="565" width="12" height="12" fill="#60dfd4"/>
+<text x="88" y="553" fill="#60dfd4" font-size="14" font-weight="600" text-anchor="start">Tap</text>
+<text x="499" y="146" fill="#f4f6f7" font-size="27" font-weight="700" text-anchor="start">56 conduits</text>
+<text x="499" y="174" fill="#a6c0ce" font-size="17" font-weight="500" text-anchor="start">51 share blocks with the item line.</text>
+<rect x="499" y="209" width="13" height="13" rx="3" fill="#60dfd4"/>
+<text x="525" y="221" fill="#60dfd4" font-size="17" font-weight="700" text-anchor="start">Main run at +2</text>
+<text x="525" y="246" fill="#a6c0ce" font-size="15" font-weight="500" text-anchor="start">Start one east of the tap at (0, +2, −1).</text>
+<rect x="499" y="283" width="13" height="13" rx="3" fill="#9ea6ff"/>
+<text x="525" y="295" fill="#9ea6ff" font-size="17" font-weight="700" text-anchor="start">Low crossing at +1</text>
+<text x="525" y="320" fill="#a6c0ce" font-size="15" font-weight="500" text-anchor="start">Drop at east 12, south −3. Run south to 0.</text>
+<rect x="499" y="357" width="13" height="13" rx="3" fill="#ffbb68"/>
+<text x="525" y="369" fill="#ffbb68" font-size="17" font-weight="700" text-anchor="start">Five new positions</text>
+<text x="525" y="394" fill="#a6c0ce" font-size="15" font-weight="500" text-anchor="start">Extend west two, then climb three at N.</text>
+<text x="499" y="450" fill="#f4f6f7" font-size="21" font-weight="700" text-anchor="start">Risers to +5</text>
+<text x="499" y="479" fill="#a6c0ce" font-size="14" font-weight="500" text-anchor="start">Head</text>
+<text x="594" y="479" fill="#a6c0ce" font-size="14" font-weight="500" text-anchor="start">East</text>
+<text x="667" y="479" fill="#a6c0ce" font-size="14" font-weight="500" text-anchor="start">South</text>
+<text x="760" y="479" fill="#a6c0ce" font-size="14" font-weight="500" text-anchor="start">Insert face</text>
+<text x="499" y="508" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">N</text>
+<text x="594" y="508" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">7</text>
+<text x="667" y="508" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">−22</text>
+<text x="760" y="508" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">West</text>
+<text x="499" y="538" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">SW</text>
+<text x="594" y="538" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">7</text>
+<text x="667" y="538" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">0</text>
+<text x="760" y="538" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">West</text>
+<text x="499" y="568" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">SE</text>
+<text x="594" y="568" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">12</text>
+<text x="667" y="568" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">0</text>
+<text x="760" y="568" fill="#f4f6f7" font-size="16" font-weight="600" text-anchor="start">East</text>
+<text x="499" y="613" fill="#a6c0ce" font-size="15" font-weight="500" text-anchor="start">White circles mark the three working heads.</text>
+<text x="499" y="637" fill="#a6c0ce" font-size="15" font-weight="500" text-anchor="start">Each ran past its 50-second tank reserve.</text>
+</svg>
