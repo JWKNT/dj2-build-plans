@@ -224,15 +224,25 @@ Two timed runs before the retrofit yielded 22 coal ore and two diamond ore. We u
 
 Use [the installed route](mining-access.json) from the bottom stair. Its origin is the center floor block of the square platform. Walk coordinates mark feet. Block coordinates mark the lamps and supports. Follow the south aisle to the western bay, then step up twice onto the white border. Nine Neon lamps mark the south and west edges. Two more light the old iron bay. Its three drawers now stand on a Tyrian base with a central Neon light.
 
+### East rail and ruby crossing
+
+[Block positions and aisle light levels](east-rail.json) · Use the center floor block of the mining deck as zero. Look east from the deck. The silver cap marks the centerline. The last two blue caps mark the approach to the ruby wheel.
+
+![East rail with two low lights beneath the wire span and a two-block entrance at the south end](east-rail.svg)
+
+Build on the white edge from −23 through +20. Set nine Neon Glowstone blocks at foot level and fill the gaps with 35 gold-edged glass panes. Fit six blue Tyrian caps and one silver cap. Keep the lamps at +5 and +10 low for the overhead lines. The two previous rim torches have been recovered.
+
+Keep the two lanes at +21 and +22 open. Both were walked after installation. Leave the corner light at +23 in the south row. All 44 positions just inside the rail measured 11 to 14 block light. Both surveys confirmed the existing wire paths.
+
 ## Works lift
 
 ### Landing lights
 
 [Floor coordinates and survey](landing-lights.json) · Each square is one block. Count east and south from the lift pad. The four western lights and the row in front of the coal wheel follow a six-block spacing.
 
-![Mining lift floor with inlaid lights and two rim torches](landing-lights.svg)
+![Mining lift floor with inlaid lights and the east glass railing](landing-lights.svg)
 
-Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Leave the existing light under the wheel, the torch behind the mast and the two east rim torches in place. The 25 × 25 survey found 599 clear walking positions with block light from 8 to 14.
+Twelve full blocks of Neon Glowstone replaced thirteen standing torches. One inlay serves the former pair near the wheel. Leave the existing light under the wheel and the torch behind the mast in place. The 25 × 25 survey after fitting the east rail found 576 clear walking positions with block light from 8 to 14.
 
 For repairs, work from a neighboring tile and replace one floor block at a time. The deck is one block thick. Check underneath for the ME line and above for the wheel before opening a tile. Keep the walkway clear of other players until the floor is solid again.
 
