@@ -13,6 +13,7 @@ class BareWiring(unittest.TestCase):
             'aster-foundry/ore-return.json',
             'aster-plinth/ports.json',
             'crusher-walk/coal-ports.json',
+            'east-machine-gallery/counter-conduits.json',
             'hub-service-walk/excavator/cinnabar-plan.json',
             'hub-service-walk/excavator/drawer-link.json',
             'hub-service-walk/excavator/fleet.json',
@@ -31,6 +32,25 @@ class BareWiring(unittest.TestCase):
                 self.assertNotIn('installed_facades', plan)
                 self.assertNotIn('covers', plan)
                 self.assertNotIn('facades', plan)
+
+    def test_gallery_bundles(self):
+        folder = Path(__file__).parent / 'east-machine-gallery'
+        plan = json.loads((folder / 'counter-conduits.json').read_text())
+        machine = json.loads((folder / 'ninefold-equipment.json').read_text())
+        self.assertEqual(plan['anchor'], machine['anchor'])
+        self.assertEqual(plan['axes'], machine['axes'])
+        self.assertEqual(plan['block'], 'enderio:block_conduit_bundle@0')
+        actual = {tuple(r['at']): r['types'] for r in plan['fittings']}
+        self.assertEqual(len(actual), len(plan['fittings']))
+        expected = {(x, 1, -7): ['ItemConduit'] for start in (65, 69, 73, 77)
+                    for x in (start, start+1)}
+        for x in range(75, 80):
+            expected[x, -120, 22] = ['EnderLiquidConduit']
+            if x >= 77:
+                expected[x, -120, 22].append('ItemConduit')
+        for x, h in [(77, -121), (81, -121), (80, -119), (81, -119)]:
+            expected[x, h, 22] = ['ItemConduit']
+        self.assertEqual(actual, expected)
 
     def test_all_plan_records(self):
         """Historical fittings belong under removed_* even on superseded routes."""

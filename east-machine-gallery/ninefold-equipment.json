@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Operating. The original chamber geometry below is historical. Follow ninefold-live.json for the production bed and machine positions. The drawer assignments are current.",
+  "status": "Use ninefold-live.json for the production bed and counter-conduits.json for the south 22 section. This file preserves the original machinery and retired duct and servo settings alongside current drawer assignments.",
   "palette": {
     "B0": "ironchest:iron_chest@0",
     "C2": "mob_grinding_utils:entity_conveyor@2",
@@ -1557,7 +1557,7 @@
     "Reference geometry only. Configure machines separately. Do not import over existing machines.",
     "Keep the north landing at bed height clear. Leave both doors closed between crossings.",
     "Leave work lights on until servicing ends. Do not use a Drop of Evil.",
-    "The hopper sends items east to the iron chest. The servo above the chest returns matching drops to locked drawers. Only the lower and east trash servos use disposal allowlists.",
+    "The hopper sends items east to the iron chest. The original servo settings are historical. Inspect the current Ender IO filters before servicing the line.",
     "Keep both doors shut during production. The gallery switch only operates the work lights.",
     "The structure contains no inventories, servo attachments, upgrades or filter data. See the separate ceiling circuit."
   ]

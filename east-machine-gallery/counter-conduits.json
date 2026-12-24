@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "block": "enderio:block_conduit_bundle@0",
+  "scope": "Four upper intakes and the south 22 sorting section only. The port colors, filters and fluid overflow are separate settings.",
+  "fittings": [
+    {
+      "at": [
+        65,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        66,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        69,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        70,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        73,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        74,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        75,
+        -120,
+        22
+      ],
+      "types": [
+        "EnderLiquidConduit"
+      ]
+    },
+    {
+      "at": [
+        76,
+        -120,
+        22
+      ],
+      "types": [
+        "EnderLiquidConduit"
+      ]
+    },
+    {
+      "at": [
+        77,
+        -121,
+        22
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        77,
+        -120,
+        22
+      ],
+      "types": [
+        "EnderLiquidConduit",
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        77,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        78,
+        -120,
+        22
+      ],
+      "types": [
+        "EnderLiquidConduit",
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        78,
+        1,
+        -7
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        79,
+        -120,
+        22
+      ],
+      "types": [
+        "EnderLiquidConduit",
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        80,
+        -119,
+        22
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        81,
+        -121,
+        22
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    },
+    {
+      "at": [
+        81,
+        -119,
+        22
+      ],
+      "types": [
+        "ItemConduit"
+      ]
+    }
+  ],
+  "wiring": {
+    "covers": [],
+    "facades": []
+  }
+}

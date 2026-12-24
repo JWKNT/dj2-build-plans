@@ -27,6 +27,10 @@ Face north. Feed the crate on the left of each machine and collect from the righ
 
 **Simultaneous test.** The first three machines each delivered all 32 items within 64 seconds. The compressor made two refined glowstone ingots. All four ran at full power. Replenish the compressor’s osmium slot by hand.
 
+[Installed conduit positions](counter-conduits.json) include the four pairs here and a separate cross section through Ninefold. Leave all faces accessible. Use no covers or facades.
+
+**Pure Certus for calculation processors.** Pulverize eight Certus Quartz Crystals. Craft each dust with one sand to make two seeds. We put all 16 seeds in the left crate at MEK 01 and collected 16 Pure Certus Quartz Crystals on the right. The chamber also lists one pure crystal per Nether Quartz or Fluix seed. Those two recipes were checked in the machine recipe list only.
+
 ### Earlier transport tests
 
 These timings used the original Signalum servos. The recipes still apply.
@@ -791,13 +795,9 @@ At height −119, run two oak trim blocks from the existing trim up at E78 S21 a
 
 The absorption hopper sends **items east into the iron chest**. Its west and lower faces are set to fluid. The west line carries XP to the tank. The other three faces are off.
 
-To service the line, keep both doors closed. Stand on a temporary block at E81 S19 and use Silk Touch to lift the east lamp at E81 S21. Stand one block farther back at E81 S18 at the same height to reach both duct arms.
+Keep both doors closed during service. The [current item conduits](counter-conduits.json) at E80 and E81, height −119, south 22 run above the hopper and chest. Preserve the return to the locked drawers. Keep the hopper feeding the chest directly. Leave both conduits accessible and keep the chest lid clear.
 
-1. Use the Crescent Hammer to disconnect the bottom of the duct at E80 S22 from the hopper. Check that the arm is gone and both westward connections are intact.
-2. Mount a hardened servo under the E81 S22 duct, facing the chest. Confirm that the only destination is the drawer slave. Use an empty denylist and ignore redstone. Reopen to verify. **This servo feeds storage.** Keep the separate trash filters on their allowlists.
-3. Restore the lamp, remove the steps and check that the chest opens. Items without matching drawers stay in the chest for review.
-
-During production, the chest went from 857 items to 307 across five readings. After one potato went into a new drawer slot, the return line delivered the two remaining potatoes there.
+**Historical trial with the old sorter.** During production, the chest went from 857 items to 307 across five readings. After one potato went into a new drawer slot, the return line delivered the two remaining potatoes there.
 
 #### Drawer assignments
 
@@ -834,15 +834,9 @@ Use base Inferium Essence (variant 0) and the loose Red Heart from Baubley Heart
 
 #### Trash filters
 
-All six slots on the hardened servo under the east chest are in use. It sends plain bows, iron shovels, stone swords, iron swords, gold swords and gold boots to trash at any durability. Set redstone control to Ignored, ignore damage and match NBT. Keep personal gear out of the chest.
+The item conduit below the east chest is at E81, height −121, south 22. The former east arm at E82 is gone. The survey confirms the conduit positions only. Before changing any disposal settings, inspect the live filter and test with expendable samples. Keep named and enchanted equipment out of this chest.
 
-After reopening the servo, the filter accepted new and worn samples of each type. It rejected renamed and enchanted copies and a bone. In a separate test, the east chest held a plain iron shovel with 16 uses left in slot 0 and three dirt blocks in slot 1. The servo extracted only the shovel. We recovered all three blocks and reopened the empty chest. The other six gear types still need a physical test. Check the chest after startup for other armor, enchanted gear and new stackable drops that still need a drawer.
-
-A second itemduct at (82, −120, 22) takes plain, undamaged golden pickaxes from the east side of the iron chest. Fit its basic servo on the **west** arm and allow only a fresh golden pickaxe. Match damage and NBT. Set redstone control to Ignored after verifying the allowlist. Its only outlet leads down into the existing trash can.
-
-For service, first check the contents of the east drawer bank and preserve its assignments. Temporarily lift the oak trim at (82, −120, 21) and refit it after checking the servo. Keep the oil ore below and the overhead sorter untouched. The reopened filter accepted the fresh pick and rejected worn, named and enchanted picks, a diamond pick, a bone and a gold ingot.
-
-![Sorting and XP routes viewed from the chamber](ninefold-sorting.svg)
+[Retired sorter diagram](ninefold-sorting.svg) · The old servos and their filter settings in the equipment archive describe the previous installation.
 
 #### XP service line
 
@@ -898,9 +892,9 @@ The overlay begins at (79, −119, 20). Keep the ceramic above the lever. Lead s
 
 ### Upper gallery
 
-The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the ducts behind the counters.
+The new road measured 11–14 block light across all 147 walking positions. The 49 clear tiles on the south landing measured 12–14. The east return leads to the item conduits behind the counters.
 
-All four machines, eight crates and four pairs of ducts are installed. Refill osmium in the supply slot of the compressor. Reserve the left crate for the ingredient to process.
+All four machines, eight crates and four pairs of item conduits are installed. Refill osmium in the supply slot of the compressor. Reserve the left crate for the ingredient to process.
 
 **Shell complete.** The 614 permanent blocks include a pair of lattice lamps along the outer return rail. The original deck measured 11–14 block light. After fitting the [service cabinets](#rear-service-cabinets), the 29 walking positions in the two rear lanes measured 12–14. The five roof ribs leave the top open for service. The four signs number the stations from west to east.
 
@@ -930,7 +924,7 @@ When upgrading an older build, leave the lower span connected while adding the u
 
 ## Using the counters
 
-Stand on the road facing the signs. Put one recipe at a time in the left crate. Collect the result on the right. Allow a few seconds for the intake servo to cycle. If the item stays in the crate, check the recipe and the output space before adding more.
+Stand on the road facing the signs. Put one recipe at a time in the left crate. Collect the result on the right. Check that the green conduit extracts from the crate and inserts into the machine. If the item stays in the crate, check the recipe and the output space before adding more.
 
 | Station | Live trial | Result |
 |---|---|---|
@@ -939,7 +933,7 @@ Stand on the road facing the signs. Put one recipe at a time in the left crate. 
 | 03 · Smelting factory | 12 sand in two batches | 12 glass recovered |
 | 04 · Compressor | Supply and gas checked | Ready for an order |
 
-Station 03 now uses a three-lane Basic Smelting Factory. The rear item face points north toward the ducts. Set it to red Input. Keep the east face on blue Output with automatic ejection enabled. Power enters from the bottom. The factory read 300,000 of 300,000 energy at idle after the change. For service, take the east turn and follow the two blue tiles to the rear walk. The four duct pairs stay separate. The servos face south toward the intake crates with redstone set to Ignore. Machines take items from the north, receive power from below and eject east.
+Station 03 now uses a three-lane Basic Smelting Factory. The rear item face points north toward the item conduit. Set it to red Input. Keep the east face on blue Output with automatic ejection enabled. Power enters from the bottom. The factory read 300,000 of 300,000 energy at idle after the change. For service, take the east turn and follow the two blue tiles to the rear walk. Keep the four pairs separate. Set each south connection behind an intake crate to Extract and Always Active.Machines take items from the north, receive power from below and eject east.
 
 ## Construction order
 
