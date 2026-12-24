@@ -26,30 +26,6 @@
     ],
     [
       -6,
-      -3,
-      3,
-      "power"
-    ],
-    [
-      -6,
-      -2,
-      3,
-      "power"
-    ],
-    [
-      -6,
-      -1,
-      3,
-      "power"
-    ],
-    [
-      -6,
-      0,
-      3,
-      "connector"
-    ],
-    [
-      -6,
       -2,
       0,
       "items"
@@ -76,16 +52,22 @@
       -6,
       -2,
       2,
-      "items"
+      "shared"
+    ],
+    [
+      -6,
+      -1,
+      2,
+      "connector"
     ]
   ],
   "blocks": {
     "gravel": "storagedrawers:basicdrawers@0",
     "products": "storagedrawers:basicdrawers@1",
     "mill": "thermalexpansion:machine@1",
-    "power": "thermaldynamics:duct_0@0",
     "connector": "immersiveengineering:connector@2",
-    "items": "thermaldynamics:duct_32@0"
+    "items": "enderio:block_conduit_bundle@0",
+    "shared": "enderio:block_conduit_bundle@0"
   },
   "faces": {
     "gravel": "west",
@@ -94,17 +76,6 @@
     "connector": "down"
   },
   "connections": {
-    "servo": {
-      "at": [
-        -6,
-        0,
-        0
-      ],
-      "face": "east",
-      "redstone": "ignored",
-      "stack": 8,
-      "filter": []
-    },
     "filter": {
       "at": [
         -6,
@@ -114,13 +85,15 @@
       "face": "down",
       "allow": [
         "thermalfoundation:ore_fluid@1"
-      ]
+      ],
+      "mode": "insert",
+      "channel": "green"
     },
     "mvWire": [
       [
         -6,
-        0,
-        3
+        -1,
+        2
       ],
       [
         -6,
@@ -132,7 +105,46 @@
       -5,
       0,
       0
-    ]
+    ],
+    "extract": {
+      "at": [
+        -6,
+        0,
+        0
+      ],
+      "face": "east",
+      "redstone": "ignored",
+      "channel": "green"
+    },
+    "gravel": {
+      "at": [
+        -6,
+        -2,
+        0
+      ],
+      "face": "down",
+      "mode": "insert",
+      "channel": "green"
+    },
+    "products": {
+      "at": [
+        -6,
+        -2,
+        1
+      ],
+      "face": "down",
+      "mode": "disabled"
+    },
+    "coil": "immersiveengineering:wirecoil@7",
+    "power": {
+      "at": [
+        -6,
+        -2,
+        2
+      ],
+      "input": "up",
+      "output": "down"
+    }
   },
   "pulverizer": {
     "up": "input",
@@ -172,5 +184,35 @@
       "expectedDriveLoad": 860160,
       "oneMinuteLater": 88406276
     }
+  },
+  "conduits": {
+    "items": [
+      "enderio:item_item_conduit@0"
+    ],
+    "shared": [
+      "enderio:item_item_conduit@0",
+      "enderio:item_power_conduit@0"
+    ]
+  },
+  "conduitTrial": {
+    "manualStopRestored": true,
+    "before": [
+      25,
+      103,
+      66
+    ],
+    "after": [
+      26,
+      112,
+      67
+    ],
+    "order": [
+      "gravel",
+      "bitumen",
+      "flint"
+    ],
+    "energyBeforeFE": 20000,
+    "energyAfterFE": 20000,
+    "chestEmpty": true
   }
 }

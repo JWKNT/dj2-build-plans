@@ -31,8 +31,20 @@ class OilRefit(unittest.TestCase):
         self.assertFalse((works | installed) & coal)
         self.assertEqual(len(works | coal), 148)
         self.assertEqual(self.plan['ports']['output'], [-5, 0, 0])
-        self.assertEqual(self.processor['connections']['servo']['at'], [-6, 0, 0])
-        self.assertEqual(self.processor['connections']['servo']['face'], 'east')
+        self.assertEqual(self.processor['connections']['extract']['at'], [-6, 0, 0])
+        self.assertEqual(self.processor['connections']['extract']['face'], 'east')
+
+    def test_mill_path(self):
+        blocks = {tuple(r[:3]): r[3] for r in self.processor['installed']}
+        path = [(-6, 0, 0), (-6, -1, 0), (-6, -2, 0), (-6, -2, 1), (-6, -2, 2)]
+        self.assertEqual([blocks[q] for q in path], ['items'] * 4 + ['shared'])
+        c = self.processor['connections']
+        self.assertEqual(c['filter']['allow'], ['thermalfoundation:ore_fluid@1'])
+        self.assertEqual(c['products']['mode'], 'disabled')
+        self.assertEqual(c['power']['at'], c['filter']['at'])
+        self.assertEqual(tuple(c['power']['at']), path[-1])
+        self.assertEqual(blocks[tuple(c['mvWire'][0])], 'connector')
+        self.assertTrue(all((-6, level, 3) not in blocks for level in range(-3, 1)))
 
     def test_support_sequence(self):
         by_height = Counter(y for x, y, z in self.plan['supports'])

@@ -40,7 +40,7 @@ Each row runs west to east from **−4 through +3**. A dot leaves the existing s
 
 ## Running a batch
 
-Use the wheel center as zero. Coordinates run east, up and south. Check the charge, clear the wheel area and open the west chest from **−5, −3, 2** south of the ducts. Leave room for both shale and gravel. Return to the north panel. Use a single step at **−4, −3, −5** to reach both controls. Remove the step when finished.
+Use the wheel center as zero. Coordinates run east, up and south. Check the charge, clear the wheel area and open the west chest from **−5, −3, 2** south of the item line. Leave room for both shale and gravel. Return to the north panel. Use a single step at **−4, −3, −5** to reach both controls. Remove the step when finished.
 
 With the lower charge torch dark and the upper timer torch lit, release the stop lever. The drive should remain still until the button is pressed. Press once. The timer is set to 840 ticks. At the end of the cycle, confirm the wheel has stopped, power the lever and inspect the drawers. Keep the lever powered if the charge drops or the output backs up. The storage bus cannot stop a full drawer. Keep space for gravel, flint and bitumen before you start.
 
@@ -77,9 +77,15 @@ The west chest now feeds a Pulverizer on the mining deck. The chest may look emp
 | 0 | Single drawer | Gravel only |
 | 1 | Split drawer | Bitumen above flint, 1,024 of each |
 | 2 | Pulverizer | Input above, both outputs north, auto-output on |
-| 3 | Fluxduct | Rise to level −1 and place the downward-facing MV connector at level 0 |
+| 3 | Clear | Leave the full column open for maintenance |
 
-Keep all three drawer slots locked. The chest servo ignores redstone and sends up to eight items at a time. The filter above the Pulverizer admits only oil shale. We tested gravel alone, then gravel together with shale. The gravel bypassed the mill both times.
+Keep all three drawer slots locked. Looking east from the aisle, follow the five Ender IO item conduits from the west side of the chest down two blocks, then south two blocks. Extract on the east face, green channel, redstone ignored. Insert down at the gravel drawer. Disable the downward connection above the split drawer so only the Pulverizer can feed it. Above the mill, insert down with a Basic Item Filter allowing **only oil shale**.
+
+The last block carries an energy conduit alongside the item conduit. Fit a downward MV connector directly above the pair at **−6, −1, 2** and span to the relay at **−6, 1, 5** with insulated MV wire. Leave the drive lead in place. Stand at **−7, −3, 2** for chest access.
+
+**Conduit test.** One loose gravel went to the single drawer. A short wheel run then delivered one gravel, nine bitumen and one flint. The chest emptied and the Pulverizer returned to 20,000 FE. The manual stop is engaged.
+
+### Original production benchmark
 
 With the timer set to 840 ticks, the wheel stopped after 42.3 seconds. The operator re-engaged the manual stop. **17 shale and 2 gravel** yielded **51 bitumen and 13 flint**, plus the two gravel. We carried this batch of bitumen to ME. Allow time for the mill to finish before counting products.
 
@@ -95,7 +101,7 @@ The split drawer is on ME. A west-facing Storage Bus on its east side uses one c
 
 Use the white mining lift block as the origin for both views. The cable falls 60 blocks beside the lift. Just beneath the floor it runs two blocks west, 18 south and 14 west, then rises two blocks behind the drawer. The gallery pass leaves the service opening clear. Keep all lift pads and the space directly above them unobstructed.
 
-When moving the wheel, leave the Pulverizer, drawer and cable connected. Empty the chest and duct before removing the chest. Check that the drawer still appears in ME afterward.
+When moving the wheel, leave the Pulverizer, drawer and cable connected. Empty the chest and item line before removing the chest. Check that the drawer still appears in ME afterward.
 
 ## Core survey
 
