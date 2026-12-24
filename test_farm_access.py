@@ -57,3 +57,22 @@ class FarmAccess(unittest.TestCase):
             self.assertIn(text, raw)
         for text in (b'air', b'enderio:', b'chisel:'):
             self.assertNotIn(text, raw)
+
+    def test_grove_lights(self):
+        import gzip
+        grove = self.plan['grove']
+        self.assertEqual(grove['item'], 'chisel:glowstone1@15')
+        expected = [[54, 10, -15], [55, 10, -15], [54, 8, -3], [60, 8, -3]]
+        self.assertCountEqual(grove['positions'], expected)
+        self.assertEqual(grove['bounds'], [[54, 8, -15], [60, 10, -3]])
+        self.assertEqual(grove['wallAtFeet'], [54, 8, -12])
+        self.assertEqual(grove['wallLight'], [7, 10])
+        report = grove['penCheck']
+        self.assertEqual(report['belowEightBefore'], 9)
+        self.assertEqual(sum(report['blockLight'].values()), 164)
+        self.assertGreaterEqual(min(map(int, report['blockLight'])), 8)
+        raw = gzip.decompress((FARM / grove['template']).read_bytes())
+        self.assertEqual(raw.count(b'pos'), 4)
+        self.assertIn(b'chisel:glowstone1', raw)
+        for text in (b'minecraft:air', b'roots:', b'totemic:'):
+            self.assertNotIn(text, raw)

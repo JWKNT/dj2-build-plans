@@ -56,6 +56,15 @@ Replace one Big Tile on each deck with a white OpenBlocks Elevator. Leave the fi
 
 **Resin workshop.** The [log drawer shortcut](resin-shop.md#log-drawer-shortcut) goes directly south from the gallery. It cuts the walk from 24 steps to six.
 
+**Ritual grove.** The [four-lamp template](grove-lights.nbt) starts at east 54, height 8, south −15 relative to the north Farming Station. Use Chisel Neon Glowstone for all four lights. Each position was open before installation.
+
+| Location | East | Height | South | Attachment |
+| --- | --- | --- | --- | --- |
+| Walkway arch | 54, 55 | 10 | −15 | Below the limestone lintel |
+| Pen walls | 54, 60 | 8 | −3 | On the top course of stone brick |
+
+Fit the arch pair from the paved lane. Stand on the spruce aisle and jump to place each wall lamp from above. Keep the wind chimes and the pen paintings clear. The wall facing the arch went from 7 to 10 block light. Both cedar tops went from 6 to 11. Around the pens, all 164 sampled surfaces reached 8–14.
+
 **Cornice.** The six lamps in the oak band two blocks below the station now use Neon Glowstone. Use the overlay for their positions. Keep the floor and rail lamps in place.
 
 ## Western farm walks

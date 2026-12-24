@@ -173,5 +173,65 @@
         "enderio:block_conduit_bundle@0"
       ]
     ]
+  },
+  "grove": {
+    "item": "chisel:glowstone1@15",
+    "template": "grove-lights.nbt",
+    "positions": [
+      [
+        54,
+        8,
+        -3
+      ],
+      [
+        54,
+        10,
+        -15
+      ],
+      [
+        55,
+        10,
+        -15
+      ],
+      [
+        60,
+        8,
+        -3
+      ]
+    ],
+    "bounds": [
+      [
+        54,
+        8,
+        -15
+      ],
+      [
+        60,
+        10,
+        -3
+      ]
+    ],
+    "wallAtFeet": [
+      54,
+      8,
+      -12
+    ],
+    "wallLight": [
+      7,
+      10
+    ],
+    "penCheck": {
+      "samples": 164,
+      "belowEightBefore": 9,
+      "blockLight": {
+        "8": 5,
+        "9": 25,
+        "10": 36,
+        "11": 38,
+        "12": 31,
+        "13": 18,
+        "14": 11
+      }
+    }
   }
 }
