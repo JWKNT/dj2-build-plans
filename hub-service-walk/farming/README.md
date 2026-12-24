@@ -55,9 +55,9 @@ All 323 walking tiles connect. Foot-level light measured 10–14. The 32 floor l
 | 37 | −5, 1, 7, 13, 19 | Remove the five marble posts and their glowstone. |
 | 46 | 15 | Light the narrow aisle east of the partition first. |
 
-**Installed and measured.** The 15 clear post locations and the extra lamp are all in place. We checked the floor, foot space and headroom at 606 walking positions. The lowest measured block light was 8.
+**Current layout.** The 16 floor lamps and 15 raised rail lamps use Neon Glowstone, variation 15. Reach the two west entrances from the center aisle. Keep the sea threshold flush and the lamp beside the pump in the rail. Use a chisel in place when servicing that lamp to keep the water contained.
 
-Use 16 Chisel glowstone blocks, variation 15. Keep each original lamp position in the floor. The extra lamp covers four spaces behind the partition where the projected light level fell below 8. Work from a neighboring tile and fill each opening before moving on. Keep the return pipes, drawer faces, deck rails and hatch clear.
+The [layout and lighting survey](service-lamps.json) includes the rail positions. The four-block column at east 45, north 3 is gone. Leave the oak ceiling above it intact. The two wall torches east of the partition are gone too. We checked 616 clear floor tiles between east 27–47 and south −8 through 22. Block light ranged from 8 to 14. Recheck the two aisles beside the ladder after changing the rail.
 
 ## Farm storage counter
 

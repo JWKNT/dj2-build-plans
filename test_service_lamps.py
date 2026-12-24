@@ -37,3 +37,19 @@ class ServiceLamps(unittest.TestCase):
             self.assertEqual(done['inserts'], 16)
             self.assertEqual(done['walkableChecks'], p['prediction']['walkableChecks'])
             self.assertGreaterEqual(done['minimumBlockLight'], 8)
+
+    def test_rails_and_aisles(self):
+        rail = self.lamps['rail']
+        self.assertEqual(rail['insert'], self.lamps['insert'])
+        self.assertFalse(rail['covers'] or rail['facades'])
+        posts = set(map(tuple, rail['positions']))
+        self.assertEqual(len(posts), 15)
+        self.assertTrue(all(y == -6 and (x in (26,48) or z in (23,26))
+                            for x,y,z in posts))
+        self.assertNotIn((26,-6,-1), posts)
+        self.assertIn((26,-6,14), posts)
+        survey = self.lamps['aisleCheck']
+        self.assertEqual(len(survey['columnCleared']), 4)
+        self.assertEqual(len(survey['removedTorches']), 2)
+        self.assertEqual(sum(survey['blockLight'].values()), survey['count'])
+        self.assertGreaterEqual(min(map(int, survey['blockLight'])), 8)
