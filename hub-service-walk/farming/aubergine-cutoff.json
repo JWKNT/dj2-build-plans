@@ -65,12 +65,36 @@
   ],
   "output": {
     "duct": [
+      40,
+      -4,
+      -8
+    ],
+    "relay": "east",
+    "inverted": true
+  },
+  "networkPowerLoss": "Run",
+  "wireless": {
+    "channel": 2,
+    "transmitter": [
+      41,
+      -4,
+      -8
+    ],
+    "receiver": [
       0,
       0,
       1
     ],
-    "relay": "north",
-    "inverted": true
-  },
-  "networkPowerLoss": "Run"
+    "checks": {
+      "pausedRipe": 99,
+      "runningRipe": [
+        101,
+        16
+      ],
+      "seconds": 20,
+      "pausedAgain": true
+    },
+    "transmitterBlock": "rftools:redstone_transmitter_block@2",
+    "receiverBlock": "rftools:redstone_receiver_block@1"
+  }
 }

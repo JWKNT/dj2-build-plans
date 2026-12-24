@@ -1,6 +1,6 @@
 # West terraces
 
-[Block layers and material keys](west-terraces.json) · North farm and timber return, revision 12
+[Block layers and material keys](west-terraces.json) · North farm and timber return, revision 13
 
 The origin is the aubergine Farming Station at crop height. North is up. Each row runs east from the first position in its layer. A dot leaves the cell unassigned. The walking surface sits one block below crop height.
 
@@ -42,11 +42,17 @@ Four insulated MV spans feed the north station. The field relay still has both o
 
 The timber feed branches from the same post. It runs west of the workshop walk to the relay under the north edge of the timber plot. It then reaches the connector under the center. The removable granite under the machine gives way to Basic Universal Cable.
 
-### Fruit return
+### Crop and timber returns
 
-The north station pushes east into a south-facing birch drawer. The service route starts under the drawer, descends to four below crop height, then heads east to meet the existing duct at east 40. Keep the next row south clear of ducts where a timber support crosses. Fit a Reinforced Servo at the top, allow only aubergines and their seeds, and set it to ignore redstone. The Basic Servo let the seed backlog reach 996. After the swap, the drawer cleared in under two minutes.
+![Top view of the two shared item routes](terrace-returns.svg)
 
-The shared access point kept fruit moving while 21 test seeds waited over five minutes. A second Controller Access Point at east 39, down 5, north 8 cleared the test queue. The seed drawer was full and voiding overflow, so this verifies extraction only. Check receiving capacity and fuel use before upsizing the feed.
+[Live conduit positions and settings](terrace-returns.json) · [Wireless farm cutoff](aubergine-cutoff.md)
+
+From the north station drawer, extract upward from the conduit below it. At the timber drawer, extract west from the conduit on its east side. Both lines use white with extraction always active. Keep the drawer templates locked.
+
+The lines join one east, three down and sixteen south of the north station. Keep the west branch to the resin shop connected. Follow the 63 shared positions to storage. At the first outlet insert down into the Controller Access Point. At the last, insert north and east into the two drawers. Leave extraction off at those outlets.
+
+Of 101 item conduit positions, 78 also carry fluid. Preserve the fluid connections when servicing either line. The original servo layouts in the terrace file are historical.
 
 ### Caelic planting
 
@@ -80,7 +86,7 @@ Check all four seed slots. If the northwest section stays empty, inspect its pad
 
 ### Irrigation and harvest
 
-Run the clear fluiducts three blocks above crop level. Starting at the southeast sprinkler, follow the eastern row north eight blocks and turn west eight more. Put one short drop above each new sprinkler. Mount each head one above the crops on a Neon Glowstone support. All four held 49 of 50 mB during the test. From the midpoint of the northern pipe, bring three clear ducts south, then descend three blocks to the north face of the Farming Station. Leave the south face free for service. The branch brought the tank to 2,000 of 2,000 mB and cleared the warning. All 39 pipe positions within the rim are in the coordinate file.
+The original irrigation survey predates the change to Ender IO. Keep the current water conduits. The original line ran three blocks above crop level. Starting at the southeast sprinkler, follow the eastern row north eight blocks and turn west eight more. Put one short drop above each new sprinkler. Mount each head one above the crops on a Neon Glowstone support. All four held 49 of 50 mB during the test. From the midpoint of the northern pipe, the old line ran three blocks south, then descended three blocks to the north face of the Farming Station. Leave the south face free for service. The branch brought the tank to 2,000 of 2,000 mB and cleared the warning. All 39 pipe positions within the rim are in the coordinate file.
 
 With 193 Caelic blocks and the sprinklers running, the station showed 357 crop age resets across 193 distinct planting spaces in 207.8 seconds. This count measures harvest cycles. Check the receiving drawers separately for fruit and seeds. A growing seed queue at the station means the outlet needs attention even when the fruit moves freely.
 
@@ -111,19 +117,10 @@ The station at **0, 0, 32** feeds the drawer one block north. Storage Upgrade II
 
 ### Timber return to ME
 
-Keep the local drawer for saplings and overflow. Fit a servo on the **west face of the duct immediately east of the drawer**. Allow birch logs only. The 35 new ducts run under the walkway, beside the power connection. Use the reference point at the north Farming Station.
-
-| East | Height | South | Path |
-| --- | --- | --- | --- |
-| 1 | 0 down to −2 | 31 | Descend through the soil beside the drawer |
-| 1 | −2 | 30 to 7 | Run north along the east side of the insulated MV wire |
-| 0 | −2 | 7 to 1 | Turn west and continue north |
-| 1 | −2 | 1 | Turn east into the existing riser at south 0 |
-
-Follow the existing ducts down to height −4, east to 40 and north to south −8. Install a locked birch log drawer immediately below the last duct, facing east. Its west face touches the Controller Access Point. Keep this direct input. With the drawer below the access point instead, the count stayed at 129. After the move, it reached 233 in 41 seconds and ME later showed 512 additional logs.
+Keep the local drawer for saplings and overflow. Follow the [live return](#crop-and-timber-returns) to storage.
 
 ### Count the birch reserve
 
-The station drawer and the ME drawer are separate. The station holds up to 8,192 logs outside ME. Its duct feeds the smaller 2,048-log drawer, which **is included** in the terminal count. Add only the station drawer to the terminal total. In one crew check, ME showed 3,567 logs including 2,048 in the smaller drawer and 1,519 in cells. With 8,192 at the station, that gave 11,759 logs across the two stores.
+The station drawer and the ME drawer are separate. The station holds up to 8,192 logs outside ME. The shared line feeds the smaller 2,048-log drawer, which **is included** in the terminal count. Add only the station drawer to the terminal total. In one crew check, ME showed 3,567 logs including 2,048 in the smaller drawer and 1,519 in cells. With 8,192 at the station, that gave 11,759 logs across the two stores.
 
 The [steel line](../../aster-foundry/#automatic-supply) reads the ME count. It can use logs in the cells while the smaller drawer stays full. To check the farm itself, take four logs from the station drawer. In the last check the station felled trees, replanted and refilled the drawer within seven seconds.

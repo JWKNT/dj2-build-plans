@@ -12,7 +12,9 @@ Leave the station set to **active without signal**. Pausing it takes two full bu
 
 ## Following the signal
 
-Stand at the aubergine Farming Station. The crop duct one block south carries the output relay on its north face. The two inputs sit at the fruit and seed bank, each on the north face of the duct opposite its level emitter. Use the existing crop duct for the signal. Keep both inputs and the output inverted. The finish at the station stays flush.
+The **RFTools receiver** sits one block south of the station on channel 2. At the drawer bank, the two inputs face north into the ME emitters. Keep the three bare ducts in a row from east 38 to 40, down four and north eight. The east relay on the last duct drives the transmitter one more block east. All three relays stay inverted. The white item channel carries the crops separately.
+
+During the wireless test, 99 ripe plants stayed in place during pause. The next run reduced the ripe count from 101 to 16 in 20 seconds. A second pause held. Recheck both states after moving either radio.
 
 At the bank, the storage bus reads the combined fruit and seed drawer from the north. Look one block above the bus for fruit and one west of that for seeds. Set both emitters to high at or above their thresholds.
 

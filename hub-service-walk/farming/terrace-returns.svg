@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680" role="img" aria-labelledby="title desc">
+<title id="title">West terrace returns</title>
+<desc id="desc">Top view of the item conduits from both farm drawers. The double line carries both crops to storage.</desc>
+<rect width="800" height="680" fill="#f6f3eb"/>
+<g fill="#183334" font-family="system-ui,sans-serif">
+<text x="33" y="39" font-weight="700" font-size="23">West terraces   /   Crop returns</text>
+<text x="770" y="37" text-anchor="end" font-size="13">NORTH ↑     ·     1 square = 5 blocks</text>
+<path d="M85 48V633" stroke="#e0dfd5"/>
+<path d="M150 48V633" stroke="#e0dfd5"/>
+<path d="M215 48V633" stroke="#e0dfd5"/>
+<path d="M280 48V633" stroke="#e0dfd5"/>
+<path d="M345 48V633" stroke="#e0dfd5"/>
+<path d="M410 48V633" stroke="#e0dfd5"/>
+<path d="M475 48V633" stroke="#e0dfd5"/>
+<path d="M540 48V633" stroke="#e0dfd5"/>
+<path d="M605 48V633" stroke="#e0dfd5"/>
+<path d="M670 48V633" stroke="#e0dfd5"/>
+<path d="M85 48H670" stroke="#e0dfd5"/>
+<path d="M85 113H670" stroke="#e0dfd5"/>
+<path d="M85 178H670" stroke="#e0dfd5"/>
+<path d="M85 243H670" stroke="#e0dfd5"/>
+<path d="M85 308H670" stroke="#e0dfd5"/>
+<path d="M85 373H670" stroke="#e0dfd5"/>
+<path d="M85 438H670" stroke="#e0dfd5"/>
+<path d="M85 503H670" stroke="#e0dfd5"/>
+<path d="M85 568H670" stroke="#e0dfd5"/>
+<path d="M85 633H670" stroke="#e0dfd5"/>
+<text x="85" y="652" font-size="11" text-anchor="middle">0 E</text>
+<text x="150" y="652" font-size="11" text-anchor="middle">5 E</text>
+<text x="215" y="652" font-size="11" text-anchor="middle">10 E</text>
+<text x="280" y="652" font-size="11" text-anchor="middle">15 E</text>
+<text x="345" y="652" font-size="11" text-anchor="middle">20 E</text>
+<text x="410" y="652" font-size="11" text-anchor="middle">25 E</text>
+<text x="475" y="652" font-size="11" text-anchor="middle">30 E</text>
+<text x="540" y="652" font-size="11" text-anchor="middle">35 E</text>
+<text x="605" y="652" font-size="11" text-anchor="middle">40 E</text>
+<text x="670" y="652" font-size="11" text-anchor="middle">45 E</text>
+<text x="55" y="52" font-size="11" text-anchor="end">10 N</text>
+<text x="55" y="117" font-size="11" text-anchor="end">5 N</text>
+<text x="55" y="182" font-size="11" text-anchor="end">0 </text>
+<text x="55" y="247" font-size="11" text-anchor="end">5 S</text>
+<text x="55" y="312" font-size="11" text-anchor="end">10 S</text>
+<text x="55" y="377" font-size="11" text-anchor="end">15 S</text>
+<text x="55" y="442" font-size="11" text-anchor="end">20 S</text>
+<text x="55" y="507" font-size="11" text-anchor="end">25 S</text>
+<text x="55" y="572" font-size="11" text-anchor="end">30 S</text>
+<text x="55" y="637" font-size="11" text-anchor="end">35 S</text>
+<polyline points="98,178 98,178 98,178 98,191 98,204 98,217 98,230 98,243 98,256 98,269 98,282 98,295 98,308 98,321 98,334 98,347 98,360 98,373 98,386" stroke="#673e87" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="98,581 98,581 98,581 98,581 98,581 98,568 98,555 98,542 98,529 98,516 98,503 98,490 98,490 98,477 98,464 98,451 98,438 98,425 98,412 98,399 98,386" stroke="#b4511d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="98,386 111,386 124,386 137,386 150,386 163,386 176,386 189,386 202,386 215,386 228,386 241,386 254,386 267,386 280,386 293,386 306,386 306,373 306,360 319,360 332,360 345,360 358,360 371,360 384,360 397,360 410,360 423,360 436,360 449,360 462,360 475,360 488,360 488,347 488,334 501,334 514,334 527,334 540,334 553,334 566,334 579,334 592,334 592,321 592,308 592,295 592,282 592,269 592,256 592,243 592,230 592,217 592,204 592,191 592,178 592,165 592,152 592,139 592,126 592,113 592,113 592,100 592,100" stroke="#673e87" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="98,386 111,386 124,386 137,386 150,386 163,386 176,386 189,386 202,386 215,386 228,386 241,386 254,386 267,386 280,386 293,386 306,386 306,373 306,360 319,360 332,360 345,360 358,360 371,360 384,360 397,360 410,360 423,360 436,360 449,360 462,360 475,360 488,360 488,347 488,334 501,334 514,334 527,334 540,334 553,334 566,334 579,334 592,334 592,321 592,308 592,295 592,282 592,269 592,256 592,243 592,230 592,217 592,204 592,191 592,178 592,165 592,152 592,139 592,126 592,113 592,113 592,100 592,100" stroke="#b4511d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="98" cy="178" r="7" stroke="#673e87" stroke-width="4" fill="#fff"/>
+<circle cx="592" cy="100" r="7" stroke="#673e87" stroke-width="4" fill="#fff"/>
+<circle cx="98" cy="581" r="7" stroke="#b4511d" stroke-width="4" fill="#fff"/>
+<circle cx="592" cy="100" r="7" stroke="#b4511d" stroke-width="4" fill="#fff"/>
+<text x="125" y="176" font-size="17" font-weight="650">Aubergine</text>
+<text x="125" y="197" font-size="13" font-weight="450">Extract up · white</text>
+<text x="125" y="575" font-size="17" font-weight="650">Birch</text>
+<text x="125" y="596" font-size="13" font-weight="450">Extract west · white</text>
+<text x="127" y="347" font-size="14" font-weight="450">Both returns · 63 shared positions</text>
+<text x="370" y="86" font-size="15" font-weight="650">Storage</text>
+<text x="370" y="105" font-size="12" font-weight="450">Insert north, east and down</text>
+<text x="238" y="505" font-size="15" font-weight="650">Shared tray</text>
+<text x="238" y="527" font-size="13" font-weight="450">78 of 101 positions carry fluid too.</text>
+<text x="238" y="549" font-size="13" font-weight="450">Use bare Ender IO conduits throughout.</text>
+</g></svg>

@@ -52,10 +52,17 @@ class AubergineCutoff(TestCase):
     def test_facing(self):
         p = self.plan
         self.assertEqual(p['localChannels'], 1 + len(p['inputs']))
-        self.assertEqual(p['output']['duct'], [0, 0, 1])
-        self.assertEqual(p['output']['relay'], 'north')
+        w = p['wireless']
+        self.assertEqual(w['channel'], 2)
+        self.assertEqual(w['receiver'], [0, 0, 1])
+        self.assertEqual(p['output']['relay'], 'east')
+        x,y,z = p['output']['duct']
+        self.assertEqual(w['transmitter'], [x+1,y,z])
+        self.assertEqual(w['checks']['runningRipe'], [101,16])
+        self.assertTrue(w['checks']['pausedAgain'])
         a, b = p['inputs']
         self.assertTrue(adjacent(a['emitter'], b['emitter']))
+        self.assertTrue(adjacent(a['duct'], p['output']['duct']))
         self.assertTrue(adjacent(a['emitter'], p['bus']['at']))
         for sensor in p['inputs']:
             x, y, z = sensor['emitter']

@@ -9,7 +9,7 @@ class TimberReturn(unittest.TestCase):
         cls.service = cls.plan['service']
         cls.route = cls.service['timber_return']
 
-    def test_direct_log_return(self):
+    def test_retired_direct_log_return(self):
         branch = self.route['branch']
         shared = self.route['shared']
         self.assertEqual(len(branch), 35)
@@ -34,7 +34,7 @@ class TimberReturn(unittest.TestCase):
         grid = {(x+x0,y0,z+z0):k for z,row in enumerate(g['rows']) for x,k in enumerate(row)}
         self.assertEqual(sum(k=='T' for k in grid.values()), 203)
         self.assertEqual([q for q,k in grid.items() if k=='I'], [(1,-1,31)])
-        self.assertEqual(self.plan['palette']['I'],'thermaldynamics:duct_32@0')
+        self.assertEqual(self.plan['palette']['I'],'enderio:block_conduit_bundle@0')
         wires = {(0,-2,z) for z in range(24,33)}
         self.assertFalse(wires.intersection(map(tuple,self.route['branch'])))
         for k in self.service['insulated_mv_timber']:
@@ -44,3 +44,25 @@ class TimberReturn(unittest.TestCase):
         seen = self.route['observations']
         self.assertEqual(seen['initialME'], seen['otherStorage'] + seen['drawer'][0])
         self.assertGreater(seen['laterME'], seen['otherStorage'] + seen['drawer'][-1])
+
+class LiveReturns(unittest.TestCase):
+    def test_conduit_routes(self):
+        folder = Path(__file__).parent / 'hub-service-walk/farming'
+        d = json.loads((folder/'terrace-returns.json').read_text())
+        self.assertEqual(d['channel'], 'white')
+        self.assertEqual(d['shared'][0], [1,-3,16])
+        self.assertEqual(len(d['shared']), 63)
+        cells = d['aubergine'] + d['birch'] + d['shared']
+        self.assertEqual(len(cells), 101)
+        self.assertEqual(len(set(map(tuple,cells))), 101)
+        self.assertEqual(len(set(map(tuple,d['alsoFluid']))),78)
+        self.assertTrue(all(q in cells for q in d['alsoFluid']))
+        for branch in ('aubergine', 'birch'):
+            path = d[branch] + d['shared']
+            for a,b in zip(path,path[1:]):
+                self.assertEqual(sum(abs(i-j) for i,j in zip(a,b)),1)
+        self.assertEqual([(p['at'],p['face']) for p in d['ports']], [
+            (d['aubergine'][0],'up'),(d['birch'][0],'west'),
+            (d['shared'][-1],'north'),(d['shared'][-1],'east'),(d['shared'][-3],'down')])
+        self.assertEqual([(p['mode'],p['redstone']) for p in d['ports']],
+                         [('INPUT','IGNORE')]*2 + [('OUTPUT','NEVER')]*3)

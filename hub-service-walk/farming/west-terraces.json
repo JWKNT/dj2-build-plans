@@ -41,7 +41,7 @@
     "B": "chisel:cobblestone@7",
     "S": "enderio:block_farm_station@0",
     "W": "openblocks:sprinkler@0",
-    "I": "thermaldynamics:duct_32@0"
+    "I": "enderio:block_conduit_bundle@0"
   },
   "layers": {
     "gallery -1": {
@@ -1765,7 +1765,7 @@
       }
     },
     "north_return": {
-      "status": "operating",
+      "status": "Retired. Use terrace-returns.json for all active positions and ports.",
       "drawer": [
         1,
         0,
@@ -2030,7 +2030,7 @@
       }
     },
     "timber_return": {
-      "status": "operating",
+      "status": "Retired. Use terrace-returns.json for all active positions and ports.",
       "branch": [
         [
           1,
