@@ -226,6 +226,24 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 ## Works lift
 
+### Mining entrance
+
+[Positions and clearances](lift-gate.json) · Use the elevator floor block as zero. Walk three blocks south to the arch. The opening is five blocks wide and three blocks high. The full trip through both glass stops has been tested in both directions. Keep the first cable east and south of the elevator accessible from either side.
+
+Face the lift from the coal deck. Each letter denotes a full block. Read the top row at height five. Use Tyrian in blue (B), graphite (G) and silver (S), with Neon Glowstone (L). Place both columns first, then the shoulders and crown.
+
+```text
+.GBLBG.
+BS...SB
+L.....L
+S.....S
+B.....B
+```
+
+Move the center torch to the north face of the mast, one west, two up and two north of the elevator. The light at the northeast exit went from 7 to 10. All 136 open floor positions in the survey measured at least 8. Keep the center clear.
+
+### Lift and panel
+
 [Live charge and diesel display](lift-display.md) · [Screen position and module settings](lift-display.json)
 
 [Standby generator study and fuel budget](peak-diesel.md)
