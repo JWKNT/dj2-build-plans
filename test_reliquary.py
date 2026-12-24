@@ -107,7 +107,7 @@ class Reliquary(unittest.TestCase):
         section = ET.parse(self.root / d['section'])
         self.assertIn('Vault connection', ''.join(section.getroot().itertext()))
         self.assertIn(d['section'], guide)
-        covers = [r['covers'] for r in d['installed'][:4] + d['installed'][105:]]
+        covers = [r['removed_covers'] for r in d['installed'][:4] + d['installed'][105:]]
         self.assertEqual(covers[:4], [{'north':'chisel:tyrian@15'}]*2 + [{}, {}])
         self.assertEqual(covers[4], {'down': 'chisel:tyrian@13'})
         for x, panel in enumerate(covers[6:18], 17):

@@ -32,7 +32,7 @@ class PavilionPath(unittest.TestCase):
         self.assertEqual(Counter(solid.values()), dict(B=5, D=4))
         self.assertEqual(solid[77,-31,11], 'B')
         self.assertTrue(corridor.isdisjoint(solid))
-        cable = {tuple(b['position']): b['covers'] for b in foot['cables']}
+        cable = {tuple(b['position']): b['removed_covers'] for b in foot['cables']}
         self.assertEqual(set(cable), {(76, h, 11) for h in range(-34, -30)})
         self.assertFalse(set(cable) & (corridor | set(solid)))
         self.assertEqual(Counter(k for d in cable.values() for k in d.values()),

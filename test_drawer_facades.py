@@ -17,7 +17,7 @@ class DrawerFacades(unittest.TestCase):
         link = json.loads((ROOT / "drawer-link.json").read_text())
         for field in ("anchor", "axes"):
             self.assertEqual(plan[field], link[field])
-        self.assertEqual(plan["part"], "appliedenergistics2:facade@0")
+        self.assertEqual(plan["removed_part"], "appliedenergistics2:facade@0")
         self.assertEqual(plan["texture"], "chisel:tyrian@13")
         junction = link["branch_from"]
         tunnel = link["tunnel"]["at"]

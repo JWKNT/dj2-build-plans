@@ -8,7 +8,7 @@
     "south"
   ],
   "texture": "chisel:tyrian@13",
-  "part": "appliedenergistics2:facade@0",
+  "removed_part": "appliedenergistics2:facade@0",
   "panels": 56,
   "fitted": 0,
   "leave_open": [

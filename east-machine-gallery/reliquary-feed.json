@@ -245,7 +245,8 @@
         -119,
         21
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@15"
       }
     },
@@ -255,7 +256,8 @@
         -118,
         21
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@15"
       }
     },
@@ -265,7 +267,8 @@
         -117,
         21
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -273,7 +276,8 @@
         -116,
         21
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -281,7 +285,8 @@
         -116,
         21
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -289,7 +294,8 @@
         -116,
         20
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -297,7 +303,8 @@
         -116,
         19
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -305,7 +312,8 @@
         -116,
         18
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -313,7 +321,8 @@
         -116,
         17
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -321,7 +330,8 @@
         -116,
         16
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -329,7 +339,8 @@
         -116,
         15
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -337,7 +348,8 @@
         -116,
         14
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -345,7 +357,8 @@
         -116,
         13
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -353,7 +366,8 @@
         -116,
         12
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -361,7 +375,8 @@
         -116,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -369,7 +384,8 @@
         -116,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -377,7 +393,8 @@
         -116,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -385,7 +402,8 @@
         -116,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -393,7 +411,8 @@
         -116,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -401,7 +420,8 @@
         -115,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -409,7 +429,8 @@
         -114,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -417,7 +438,8 @@
         -113,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -425,7 +447,8 @@
         -112,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -433,7 +456,8 @@
         -111,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -441,7 +465,8 @@
         -110,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -449,7 +474,8 @@
         -109,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -457,7 +483,8 @@
         -108,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -465,7 +492,8 @@
         -107,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -473,7 +501,8 @@
         -106,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -481,7 +510,8 @@
         -105,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -489,7 +519,8 @@
         -104,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -497,7 +528,8 @@
         -103,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -505,7 +537,8 @@
         -102,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -513,7 +546,8 @@
         -101,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -521,7 +555,8 @@
         -100,
         10
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -529,7 +564,8 @@
         -100,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -537,7 +573,8 @@
         -99,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -545,7 +582,8 @@
         -98,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -553,7 +591,8 @@
         -97,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -561,7 +600,8 @@
         -96,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -569,7 +609,8 @@
         -95,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -577,7 +618,8 @@
         -94,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -585,7 +627,8 @@
         -93,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -593,7 +636,8 @@
         -92,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -601,7 +645,8 @@
         -91,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -609,7 +654,8 @@
         -90,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -617,7 +663,8 @@
         -89,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -625,7 +672,8 @@
         -88,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -633,7 +681,8 @@
         -87,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -641,7 +690,8 @@
         -86,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -649,7 +699,8 @@
         -85,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -657,7 +708,8 @@
         -84,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -665,7 +717,8 @@
         -83,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -673,7 +726,8 @@
         -82,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -681,7 +735,8 @@
         -81,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -689,7 +744,8 @@
         -80,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -697,7 +753,8 @@
         -79,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -705,7 +762,8 @@
         -78,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -713,7 +771,8 @@
         -77,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -721,7 +780,8 @@
         -76,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -729,7 +789,8 @@
         -75,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -737,7 +798,8 @@
         -74,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -745,7 +807,8 @@
         -73,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -753,7 +816,8 @@
         -72,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -761,7 +825,8 @@
         -71,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -769,7 +834,8 @@
         -70,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -777,7 +843,8 @@
         -69,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -785,7 +852,8 @@
         -68,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -793,7 +861,8 @@
         -67,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -801,7 +870,8 @@
         -66,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -809,7 +879,8 @@
         -65,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -817,7 +888,8 @@
         -64,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -825,7 +897,8 @@
         -63,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -833,7 +906,8 @@
         -62,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -841,7 +915,8 @@
         -61,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -849,7 +924,8 @@
         -60,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -857,7 +933,8 @@
         -59,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -865,7 +942,8 @@
         -58,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -873,7 +951,8 @@
         -57,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -881,7 +960,8 @@
         -56,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -889,7 +969,8 @@
         -55,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -897,7 +978,8 @@
         -54,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -905,7 +987,8 @@
         -53,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -913,7 +996,8 @@
         -52,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -921,7 +1005,8 @@
         -51,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -929,7 +1014,8 @@
         -50,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -937,7 +1023,8 @@
         -49,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -945,7 +1032,8 @@
         -48,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -953,7 +1041,8 @@
         -47,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -961,7 +1050,8 @@
         -46,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -969,7 +1059,8 @@
         -45,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -977,7 +1068,8 @@
         -44,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -985,7 +1077,8 @@
         -43,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -993,7 +1086,8 @@
         -42,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1001,7 +1095,8 @@
         -41,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1009,7 +1104,8 @@
         -40,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1017,7 +1113,8 @@
         -39,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1025,7 +1122,8 @@
         -38,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1033,7 +1131,8 @@
         -37,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1041,7 +1140,8 @@
         -36,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1049,7 +1149,8 @@
         -35,
         11
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1057,7 +1158,8 @@
         -34,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "east": "chisel:tyrian@15"
       }
     },
@@ -1067,7 +1169,8 @@
         -33,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "west": "chisel:tyrian@13",
         "east": "chisel:tyrian@13"
@@ -1079,7 +1182,8 @@
         -32,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "west": "chisel:tyrian@13",
         "east": "chisel:tyrian@13"
@@ -1091,7 +1195,8 @@
         -31,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@15",
         "west": "chisel:tyrian@15"
       }
@@ -1102,7 +1207,8 @@
         0,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13"
       }
     },
@@ -1112,7 +1218,8 @@
         0,
         4
       ],
-      "covers": {}
+      "covers": {},
+      "removed_covers": {}
     },
     {
       "position": [
@@ -1120,7 +1227,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
@@ -1133,7 +1241,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1145,7 +1254,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1157,7 +1267,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
       }
@@ -1168,7 +1279,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1180,7 +1292,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1192,7 +1305,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1204,7 +1318,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1216,7 +1331,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1228,7 +1344,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1240,7 +1357,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1252,7 +1370,8 @@
         -1,
         4
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "north": "chisel:tyrian@13"
@@ -1264,7 +1383,8 @@
         -1,
         5
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1276,7 +1396,8 @@
         -1,
         6
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1288,7 +1409,8 @@
         -1,
         7
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1300,7 +1422,8 @@
         -1,
         8
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1312,7 +1435,8 @@
         -1,
         9
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "east": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1324,7 +1448,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "south": "chisel:tyrian@15",
         "west": "chisel:tyrian@13"
@@ -1336,7 +1461,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1348,7 +1474,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1360,7 +1487,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1372,7 +1500,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1384,7 +1513,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1396,7 +1526,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1408,7 +1539,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1420,7 +1552,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1432,7 +1565,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1444,7 +1578,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1456,7 +1591,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1468,7 +1604,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1480,7 +1617,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1492,7 +1630,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1504,7 +1643,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1516,7 +1656,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1528,7 +1669,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1540,7 +1682,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1552,7 +1695,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1564,7 +1708,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1576,7 +1721,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1588,7 +1734,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1600,7 +1747,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1612,7 +1760,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1624,7 +1773,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1636,7 +1786,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1648,7 +1799,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1660,7 +1812,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1672,7 +1825,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1684,7 +1838,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1696,7 +1851,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1708,7 +1864,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1720,7 +1877,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1732,7 +1890,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1744,7 +1903,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1756,7 +1916,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1768,7 +1929,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1780,7 +1942,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1792,7 +1955,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1804,7 +1968,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@15"
@@ -1816,7 +1981,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1828,7 +1994,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1840,7 +2007,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1852,7 +2020,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1864,7 +2033,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1876,7 +2046,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1888,7 +2059,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
@@ -1900,7 +2072,8 @@
         -1,
         10
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "down": "chisel:tyrian@13",
         "north": "chisel:tyrian@13"
       }
@@ -1911,7 +2084,8 @@
         -1,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
       }
@@ -1922,7 +2096,8 @@
         -2,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1934,7 +2109,8 @@
         -3,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1946,7 +2122,8 @@
         -4,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -1958,7 +2135,8 @@
         -5,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13",
         "north": "chisel:tyrian@13"
@@ -1970,7 +2148,8 @@
         -6,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13"
       }
@@ -1981,7 +2160,8 @@
         -7,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "south": "chisel:tyrian@13"
       }
     },
@@ -1991,7 +2171,8 @@
         -8,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@15",
         "south": "chisel:tyrian@15",
         "west": "chisel:tyrian@15"
@@ -2003,7 +2184,8 @@
         -9,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2015,7 +2197,8 @@
         -10,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2027,7 +2210,8 @@
         -11,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2039,7 +2223,8 @@
         -12,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2051,7 +2236,8 @@
         -13,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2063,7 +2249,8 @@
         -14,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2075,7 +2262,8 @@
         -15,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2087,7 +2275,8 @@
         -16,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@15",
         "south": "chisel:tyrian@15",
         "west": "chisel:tyrian@15"
@@ -2099,7 +2288,8 @@
         -17,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2111,7 +2301,8 @@
         -18,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2123,7 +2314,8 @@
         -19,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2135,7 +2327,8 @@
         -20,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2147,7 +2340,8 @@
         -21,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2159,7 +2353,8 @@
         -22,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2171,7 +2366,8 @@
         -23,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2183,7 +2379,8 @@
         -24,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2195,7 +2392,8 @@
         -25,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2207,7 +2405,8 @@
         -26,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2219,7 +2418,8 @@
         -27,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2231,7 +2431,8 @@
         -28,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@15",
         "south": "chisel:tyrian@15",
         "west": "chisel:tyrian@15"
@@ -2243,7 +2444,8 @@
         -29,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
@@ -2255,7 +2457,8 @@
         -30,
         11
       ],
-      "covers": {
+      "covers": {},
+      "removed_covers": {
         "north": "chisel:tyrian@13",
         "south": "chisel:tyrian@13",
         "west": "chisel:tyrian@13"
