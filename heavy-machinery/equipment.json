@@ -443,6 +443,11 @@
           "item": "chisel:tyrian@13",
           "positions": [
             [
+              50,
+              0,
+              6
+            ],
+            [
               51,
               0,
               6
@@ -462,19 +467,6 @@
               0,
               6
             ]
-          ]
-        },
-        "unused": {
-          "conduit": [
-            50,
-            0,
-            6
-          ],
-          "channel": "brown",
-          "chest": [
-            50,
-            1,
-            6
           ]
         }
       }
@@ -936,5 +928,6 @@
       "03 Wire WEST"
     ]
   },
-  "network": "press-storage.json"
+  "network": "press-storage.json",
+  "supports": "press-supports.json"
 }

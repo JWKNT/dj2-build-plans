@@ -1,0 +1,117 @@
+{
+  "anchor": "Main controller floor center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      50,
+      -1,
+      6
+    ],
+    [
+      54,
+      0,
+      11
+    ]
+  ],
+  "palette": {
+    "E": "chisel:tyrian@13"
+  },
+  "blocks": [
+    [
+      50,
+      0,
+      6,
+      "E",
+      "support"
+    ],
+    [
+      50,
+      -1,
+      7,
+      "E",
+      "support"
+    ],
+    [
+      51,
+      -1,
+      7,
+      "E",
+      "support"
+    ],
+    [
+      52,
+      -1,
+      7,
+      "E",
+      "support"
+    ],
+    [
+      53,
+      -1,
+      7,
+      "E",
+      "support"
+    ],
+    [
+      54,
+      -1,
+      7,
+      "E",
+      "support"
+    ],
+    [
+      51,
+      -1,
+      11,
+      "E",
+      "support"
+    ],
+    [
+      52,
+      -1,
+      11,
+      "E",
+      "support"
+    ],
+    [
+      53,
+      -1,
+      11,
+      "E",
+      "support"
+    ],
+    [
+      54,
+      -1,
+      11,
+      "E",
+      "support"
+    ]
+  ],
+  "removeBeforePlacement": [
+    50,
+    0,
+    6,
+    "enderio:item_item_conduit@0",
+    "unused brown insert"
+  ],
+  "keepOpen": [
+    [
+      50,
+      -1,
+      11
+    ]
+  ],
+  "serviceWalk": {
+    "west": 48,
+    "east": 56,
+    "north": 9,
+    "south": 11,
+    "feet": -4,
+    "lightMinimum": 9
+  }
+}

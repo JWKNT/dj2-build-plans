@@ -12,7 +12,7 @@ The [Foundry road inlay](../aster-foundry/#road-to-the-presses) extends across t
 Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
-**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the upper west chest for gears and the west hoppers for all other parts. Collect wire from the lower west chest on 03. The other three lines return to ME. The first pair share a return at south 7. Fit solid graphite Tyrian at floor level from east 51 to 54 on south 6. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
+**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the upper west chest for gears and the west hoppers for all other parts. Collect wire from the lower west chest on 03. The other three lines return to ME. The first pair share a return at south 7. Fit solid graphite Tyrian at floor level from east 50 to 54 on south 6. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
 The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.
 The Arc Furnace faces the press bank. Approach the cauldron from the road and use the stair on the right for top access.
 
@@ -47,9 +47,23 @@ Keep the Ninefold line independent at east 50, south 10. Fit a cable anchor on t
 
 On **02** the old hopper fed one ingot per transfer. The gear mold needs all four together. Fit an Ender IO item conduit between the two west chests. Extract from above on Always Active and insert east into the press. Disable north toward 01 and down toward the pickup. A test batch of four iron ingots returned one iron gear to the lower chest.
 
-**Press returns 01 and 02** share the six conduits under 02. At east 54, both east chests extract down into green on Always Active. The west end below chest 02 inserts up on green. The old brown connection below 01 is idle. Keep the gear feed above 02 separate from the return. If plates arrive under 01, check the extraction color at the east end of 01.
+**Press returns 01 and 02** share the six conduits under 02. At east 54, both east chests extract down into green on Always Active. The west end below chest 02 inserts up on green. The old brown connection below 01 has been removed. Keep the gear feed above 02 separate from the return. If plates remain in the discharge chest, check the extraction color at the east end of 01.
 
 Keep the wire and rod returns separate. Preserve the ME cable one level below the wire line at S10. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
+
+### Press supports
+
+[Ten graphite blocks](press-supports.json) · [Java structure](press-supports.nbt)
+
+![Two plans for the floor and its underside](press-supports.svg)
+
+Place the northwest bottom corner at east 50, height −1, south 6. The structure adds ten solid graphite Tyrian blocks. Confirm that both outputs use the green return before removing the brown conduit under the plate chest. Keep all five floor blocks under line 01 solid.
+
+The gear beam runs below the return from east 50 to 54 at south 7. The rod beam starts at east 51 at south 11. Keep the space at east 50 open above the rod cable. The colored cells locate services on each level. Unmarked cells show context and should stay as found.
+
+Approach from the service walk via the step at east 35. The tunnel sits over the neighboring step at east 34. The three walking lanes between east 48 and 56 stay open, with block light of at least 9.
+
+### Power and furnace
 
 The [insulated supply](arc-power.json) runs straight across the road at east 51, from south 9 to north 6. The shorter span angles west to the rear relay at east 49, north 13. Its drop feeds the middle input. Keep the machine gallery branch on the rear relay. The two rear service lanes are open and measured 12–14 at foot level.
 

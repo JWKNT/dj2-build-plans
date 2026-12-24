@@ -35,7 +35,7 @@ class PressReturns(unittest.TestCase):
             if number == 1:
                 self.assertEqual(route['via'][1:], rows[1]['return_route']['via'])
                 self.assertEqual(route['floor']['item'], 'chisel:tyrian@13')
-                self.assertEqual(route['floor']['positions'], [[x, 0, z] for x in range(51, 55)])
+                self.assertEqual(route['floor']['positions'], [[x, 0, z] for x in range(50, 55)])
             path = [route['start'], *route['via'], route['pickup']]
             self.assertEqual((path[0], path[-1]), ([54, 2, z], [50, 1, 7 if number == 1 else z]))
             self.assertEqual(len(path), 9 if number == 1 else 8)
@@ -78,3 +78,20 @@ class PressReturns(unittest.TestCase):
         self.assertEqual(set(returns), {1, 2, 4})
         for i, row in enumerate(drawing['lines'], 1):
             self.assertEqual(row['return_route']['pickup'], returns.get(i, net['localPickup']))
+
+    def test_full_press_supports(self):
+        bank = Path(__file__).parent / 'heavy-machinery'
+        equipment = json.loads((bank / 'equipment.json').read_text())
+        supports = json.loads((bank / equipment['supports']).read_text())
+        storage = json.loads((bank / equipment['network']).read_text())
+        tiles = {(x, y, z) for x, y, z, k, phase in supports['blocks']}
+        self.assertEqual(tiles, {(50, 0, 6)} | {(x, -1, 7) for x in range(50, 55)}
+                         | {(x, -1, 11) for x in range(51, 55)})
+        self.assertEqual(len(tiles), len(supports['blocks']))
+        self.assertEqual(supports['palette'], {'E': 'chisel:tyrian@13'})
+        self.assertEqual(supports['keepOpen'], [[50, -1, 11]])
+        for path in ('feeder', 'terminalPost', 'rodBranch'):
+            self.assertTrue(tiles.isdisjoint(map(tuple, storage[path])))
+        for line in equipment['lines']:
+            self.assertTrue(tiles.isdisjoint(map(tuple, line['return_route']['via'])))
+        self.assertNotIn('unused', equipment['lines'][0]['return_route'])
