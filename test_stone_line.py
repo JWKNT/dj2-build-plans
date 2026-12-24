@@ -24,7 +24,9 @@ class StoneLine(unittest.TestCase):
         self.assertEqual(d['axes'],self.line['axes'])
         parts=Counter(r[3] for r in d['blocks'])
         west,east,north=d['ports']
-        parts[east['attachment']]+=1
+        self.assertEqual(parts.pop('enderio:block_conduit_bundle@0'),4)
+        parts['enderio:item_item_conduit@0']=4
+        self.assertEqual((east['mode'],north['mode']),('extract','insert'))
         self.assertEqual(parts,d['external_stock'])
         drawer,*riser=[r[:3] for r in d['blocks']]
         self.assertEqual(riser,[[-1,h,2] for h in range(-1,3)])
@@ -54,7 +56,7 @@ class StoneLine(unittest.TestCase):
             tile=self.line['palette'][self.built[x,y,z]]
             self.assertEqual(key,tile['id']+'@'+str(tile['meta']))
         self.assertEqual(len(self.built),11)
-        self.assertEqual(d['ports'][1]['signal'],'DISABLED')
+        self.assertEqual(d['ports'][1]['signal'],'ignore')
         self.assertEqual(d['connections_bottom_up'],[['up','east'],['down','up'],['down','up'],['down','north']])
         self.assertEqual([(t['input'],t['cobble'],t['stone_before'],t['stone_after']) for t in d['tests']],
                          [('aisle',8,0,8),('roof',8,8,16)])
@@ -62,3 +64,15 @@ class StoneLine(unittest.TestCase):
         self.assertEqual('Built',d['status'])
         svg=ElementTree.parse(ROOT/'stone-line/aisle.svg')
         self.assertIn('BOTH TESTED',list(svg.getroot().itertext()))
+
+    def test_forge_utilities(self):
+        p=self.d['transposer']
+        for a,b in zip(p['path'],p['path'][1:]):
+            self.assertEqual(sum(abs(i-j) for i,j in zip(a,b)),1)
+        self.assertGreater(p['limit_fe_tick'],p['observed_fe_tick'])
+        c=self.d['creosote']
+        self.assertFalse(c['extract']['round_robin'])
+        self.assertEqual(c['insert']['down'],dict(to='tank',priority=1))
+        self.assertEqual(c['insert']['up'],dict(to='trash',priority=0))
+        self.assertEqual(c['tank_test_mb'],1000)
+        self.assertEqual(self.d['conduit_trial'],dict(cobble=8,stone=8))

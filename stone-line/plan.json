@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "stone-line",
-  "revision": 6,
+  "revision": 7,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the Cincinnasite forge beneath the heater",
@@ -25,7 +25,7 @@
   "phases": {
     "pickup": "Seat an oak drawer facing east in the south recess. Recover the south grille. Install the outlet hopper pointing down from the furnace into the drawer.",
     "feed": "From the trench, direct the top hopper down into the furnace. Feed it from the west through an east-facing hopper. Place a down hopper above the elbow. Seat the buffer in the parapet with its face east toward the service walk.",
-    "aisle": "Recover the bare south bronze panel from the [forge apron](../forge-apron/). Fit four itemducts behind the replacement oak drawer. Disconnect the bottom west arm from the coke oven. Connect the top north arm to the eastbound hopper. Lock the drawer before enabling the east servo."
+    "aisle": "Recover the bronze panel. Install the oak drawer and lock it to cobblestone. Extract east at the foot of the riser with redstone ignored. Insert north into the hopper at the top. Disable every other external connection."
   },
   "palette": {
     "B": {
@@ -75,11 +75,9 @@
       "count": 3
     },
     "I": {
-      "id": "thermaldynamics:duct_32",
+      "id": "enderio:block_conduit_bundle",
       "meta": 0,
-      "properties": {
-        "meta": "0"
-      },
+      "properties": {},
       "count": 4
     },
     "J": {
@@ -102,17 +100,83 @@
     }
   },
   "blocks": [
-    [0, -1, 1, "P", "pickup"],
-    [-1, -1, 2, "I", "aisle"],
-    [0, -1, 2, "C", "aisle"],
-    [0, 0, 1, "H", "pickup"],
-    [-1, 0, 2, "I", "aisle"],
-    [-1, 1, 2, "I", "aisle"],
-    [-1, 2, 1, "E", "feed"],
-    [0, 2, 1, "H", "feed"],
-    [-1, 2, 2, "I", "aisle"],
-    [-1, 3, 1, "H", "feed"],
-    [-1, 4, 1, "B", "feed"]
+    [
+      0,
+      -1,
+      1,
+      "P",
+      "pickup"
+    ],
+    [
+      -1,
+      -1,
+      2,
+      "I",
+      "aisle"
+    ],
+    [
+      0,
+      -1,
+      2,
+      "C",
+      "aisle"
+    ],
+    [
+      0,
+      0,
+      1,
+      "H",
+      "pickup"
+    ],
+    [
+      -1,
+      0,
+      2,
+      "I",
+      "aisle"
+    ],
+    [
+      -1,
+      1,
+      2,
+      "I",
+      "aisle"
+    ],
+    [
+      -1,
+      2,
+      1,
+      "E",
+      "feed"
+    ],
+    [
+      0,
+      2,
+      1,
+      "H",
+      "feed"
+    ],
+    [
+      -1,
+      2,
+      2,
+      "I",
+      "aisle"
+    ],
+    [
+      -1,
+      3,
+      1,
+      "H",
+      "feed"
+    ],
+    [
+      -1,
+      4,
+      1,
+      "B",
+      "feed"
+    ]
   ],
   "changes": [
     [
@@ -138,7 +202,7 @@
   ],
   "notes": [
     "Face west at the forge. Put cobblestone in the left drawer and take stone from the drawer immediately to its right. The roof drawer still feeds the same furnace.",
-    "The [connection sheet](aisle.json) records the servo, locks, service clearance and tests. Apply these settings by hand after placing the blocks in the structure. The basic servo ignores redstone. Keep the four spaces south of the ducts free for the wrench.",
+    "Fit one Ender IO item conduit at each of the four bundle positions. The structure marks locations only. Use the [connection sheet](aisle.json) for directions and locks. Leave the four spaces south of the riser clear for service.",
     "Both inputs are locked to cobblestone. The pickup is locked to stone. Eight cobblestone through the aisle yielded eight stone. Eight more through the roof brought the total to sixteen.",
     "The south furnace is one block above and one south of the anchor. Leave the heater and both furnaces in place. The stone frame hangs on the east face of the bronze plate directly below the anchor."
   ]

@@ -98,18 +98,18 @@
 <text x="951" y="424" fill="white" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Connector</text>
 <text x="951" y="445" fill="#ffffff" font-size="14" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="middle">Keep clear</text>
 <rect x="628" y="530" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
-<text x="705" y="567" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<text x="705" y="567" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Conduit</text>
 <rect x="628" y="464" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
-<text x="705" y="501" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<text x="705" y="501" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Conduit</text>
 <rect x="628" y="398" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
-<text x="705" y="435" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<text x="705" y="435" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Conduit</text>
 <rect x="628" y="332" width="126" height="62" rx="5" fill="#c3e6df" stroke="none" stroke-width="1.6"/>
-<text x="705" y="383" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Itemduct</text>
+<text x="705" y="383" fill="#086c6c" font-size="15" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="middle">Conduit</text>
 <polyline points="653,561 653,349 744,349" fill="none" stroke="#086c6c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M734 339 L751 349 L734 359 Z" fill="#086c6c"/>
 <rect x="643" y="551" width="20" height="20" rx="4" fill="#086c6c" stroke="none" stroke-width="1.6"/>
 <text x="124" y="623" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Replace only the bare south bronze panel.</text>
-<text x="628" y="623" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Fit the servo on the bottom duct facing east.</text>
+<text x="628" y="623" fill="#546879" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Extract east at the base of the riser.</text>
 <rect x="42" y="655" width="1036" height="154" rx="12" fill="#e3eceb" stroke="none" stroke-width="1.6"/>
 <text x="70" y="689" fill="#142535" font-size="20" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">Service checks</text>
 <text x="70" y="720" fill="#086c6c" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">1</text>
@@ -117,5 +117,5 @@
 <text x="70" y="749" fill="#086c6c" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">2</text>
 <text x="101" y="749" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Lock the new drawer to cobblestone. Verify the only destination is the upper eastbound hopper.</text>
 <text x="70" y="778" fill="#086c6c" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="700" text-anchor="start">3</text>
-<text x="101" y="778" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Set the servo to ignore redstone. Both inputs passed the eight-block test.</text>
+<text x="101" y="778" fill="#142535" font-size="16" font-family="Helvetica,Arial,sans-serif" font-weight="400" text-anchor="start">Ignore redstone on extraction. Eight cobblestone yielded eight stone.</text>
 </svg>

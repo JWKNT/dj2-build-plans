@@ -157,7 +157,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Harvest lanterns](harvest-lanterns/) | 1 | Built. Twin gold lights over the east walk. | North light on the stone wall |
 | [Harvest east stair](harvest-east-stair/) | 1 | Built. Seven granite steps turn over the east curb behind gold-edged glass. | The corner step one block north of the last gold lamp |
 | [Harvest west stair](harvest-west-stair/) | 2 | Built. Three inset lamps light the oak steps. Solid oak covers the edge of the crop bed. | The highest oak step on the west side of the crop walk |
-| [Stone line](stone-line/) | 6 | Built. Roof and aisle cobble inputs with a shared stone pickup. | The cincinnasite forge beneath the heater |
+| [Stone line](stone-line/) | 7 | Built. Roof and aisle cobble inputs with a shared stone pickup. | The cincinnasite forge beneath the heater |
 | [North court](north-court/) | 1 | Built. Paired marble planters frame the walk from the north stairs. | The cincinnasite forge beneath the heater |
 | [Court canopy](court-canopy/) | 2 | Built. Marble walkway beneath the glass skylight. | The Cincinnasite forge beneath the heater |
 | [Court stair](court-stair/) | 2 | Built. Six steps from the garden to the loft with a lit pier under the landing. | The cincinnasite forge beneath the heater |

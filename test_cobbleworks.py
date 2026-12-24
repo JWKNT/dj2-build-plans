@@ -12,8 +12,12 @@ class Cobbleworks(unittest.TestCase):
         self.assertEqual(p['axes'],['east','up','south'])
         self.assertEqual(p['controller'],[-1,2,0])
         self.assertEqual(p['bus'],[-1,3,0])
-        self.assertEqual(p['servo_face'],'east')
-        self.assertEqual(sorted(p['itemduct']),[[-1,0,-2],[-1,0,-1],[-1,0,0],[-1,0,1],[-1,1,-1],[-1,1,0],[0,0,-2]])
+        self.assertEqual(p['item'],'enderio:item_item_conduit@0')
+        self.assertEqual(len(p['item_conduits']),10)
+        self.assertEqual(sorted(p['item_conduits']),[[-1,0,-2],[-1,0,-1],[-1,0,0],[-1,0,1],[-1,1,-1],[-1,1,0],[-1,1,1],[-1,2,-1],[-1,2,1],[0,0,-2]])
+        self.assertTrue(p['disable_unused_faces'])
+        self.assertTrue(all(t['redstone']=='ignore' for t in p['extract']))
+        self.assertEqual([(t['at'],t['face']) for t in p['extract'][:3]], [([-1,0,z],'east') for z in (-1,0,1)])
         for z,m in enumerate(p['machines'],-1):
             self.assertEqual(m['at'],[0,0,z])
             self.assertEqual(m['front'],'east')
@@ -42,30 +46,35 @@ class Cobbleworks(unittest.TestCase):
 
     def test_filter_path(self):
         p=self.p
-        cap,stop=p['outlet_filters']
-        self.assertEqual(cap['at'],stop['at'])
-        self.assertIn(cap['at'],p['itemduct'])
+        cap=p['controller_filter']
+        self.assertIn(cap['at'],p['item_conduits'])
         x,y,z=cap['at']
         self.assertEqual((cap['face'],[x,y+1,z]),('up',p['controller']))
-        self.assertEqual((stop['face'],[x+1,y,z]),('east',p['machines'][1]['drawers'][0]['at']))
-        self.assertEqual((stop['mode'],stop['entries']),('whitelist',[]))
-        self.assertEqual((cap['mode'],cap['entries']),('blacklist',[]))
-        self.assertEqual(cap['stock_per_item'],128)
-        for m in p['machines']:
-            for d in m['drawers']:
-                self.assertGreaterEqual(d['capacity'],cap['stock_per_item'])
+        self.assertEqual((cap['mode'],cap['entries']),('allow',['minecraft:gravel@0','appliedenergistics2:material@5']))
+        self.assertEqual(cap['stock_per_item'],64)
+        self.assertEqual(cap['filter'],'enderio:item_limited_item_filter@0')
+        targets={d['item']:d['at'] for m in p['machines'] for d in m['drawers']}
+        self.assertEqual({d['item'] for d in p['insert']},set(targets)-set(cap['entries']))
+        for d in p['insert']:
+            x,y,z=d['at']
+            self.assertIn(d['at'],p['item_conduits'])
+            self.assertEqual((d['face'],[x+1,y,z]),('east',targets[d['item']]))
 
     def test_bulk_cobble(self):
         p=self.p
         m=p['machines'][0]
         self.assertEqual(m['west_colors'],['YELLOW'])
         self.assertEqual(m['north_colors'],['BLUE'])
-        a=p['servos']['north_branch']
+        self.assertEqual(p['extract'][0]['speed_upgrades'],1)
+        rates=p['rates_per_second']
+        self.assertLess(rates['bare_conduit'],rates['cobble_with_stone_full'])
+        self.assertGreater(rates['one_extraction_upgrade'],rates['cobble_with_stone_full'])
+        a=p['extract'][-1]
         b=p['bypass']
         for outlet,target,face,item,offset in [(a,m['at'],'south',1,[0,0,1]),(b,m['drawers'][0]['at'],'east',0,[1,0,0])]:
             self.assertEqual(outlet['face'],face)
             self.assertEqual(outlet['item'],m['drawers'][item]['item'])
-            self.assertIn(outlet['at'],p['itemduct'])
+            self.assertIn(outlet['at'],p['item_conduits'])
             self.assertEqual([i+j for i,j in zip(outlet['at'],offset)],target)
         self.assertEqual(b['portal_target'],4*9**5)
         self.assertGreaterEqual(m['drawers'][0]['capacity'],b['portal_target'])

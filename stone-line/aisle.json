@@ -26,35 +26,34 @@
       -1,
       -1,
       2,
-      "thermaldynamics:duct_32@0",
+      "enderio:block_conduit_bundle@0",
       "riser"
     ],
     [
       -1,
       0,
       2,
-      "thermaldynamics:duct_32@0",
+      "enderio:block_conduit_bundle@0",
       "riser"
     ],
     [
       -1,
       1,
       2,
-      "thermaldynamics:duct_32@0",
+      "enderio:block_conduit_bundle@0",
       "riser"
     ],
     [
       -1,
       2,
       2,
-      "thermaldynamics:duct_32@0",
+      "enderio:block_conduit_bundle@0",
       "riser"
     ]
   ],
   "external_stock": {
     "storagedrawers:basicdrawers@0": 1,
-    "thermaldynamics:duct_32@0": 4,
-    "thermaldynamics:servo@0": 1
+    "enderio:item_item_conduit@0": 4
   },
   "service_clearance": [
     [
@@ -110,8 +109,8 @@
         2
       ],
       "face": "east",
-      "attachment": "thermaldynamics:servo@0",
-      "signal": "DISABLED"
+      "mode": "extract",
+      "signal": "ignore"
     },
     {
       "at": [
@@ -124,14 +123,15 @@
         -1,
         2,
         1
-      ]
+      ],
+      "mode": "insert"
     }
   ],
   "notes": [
     "The stone frame now sits on the north bronze plate. Retain the output drawer and rooftop feed.",
-    "Fit the bottom duct first. Disconnect the west arm from the coke oven with the wrench before installing the servo. Inspect from the south passage.",
+    "Place four item conduits behind the drawer. Keep all unused sides disconnected.",
     "Confirm the input drawer accepts only cobblestone. The only output is the eastbound hopper.",
-    "The servo ignores redstone. Keep both input drawers locked to cobblestone, including when empty.",
+    "Ignore redstone on the east extraction. Keep both inputs locked to cobblestone.",
     "Store the recovered bronze. Preserve the existing stone screen. Keep the four spaces behind it open for the wrench."
   ],
   "columns": [
@@ -172,5 +172,69 @@
       "down",
       "north"
     ]
-  ]
+  ],
+  "transposer": {
+    "item": "enderio:item_power_conduit@0",
+    "path": [
+      [
+        -1,
+        -4,
+        -1
+      ],
+      [
+        -1,
+        -5,
+        -1
+      ],
+      [
+        -1,
+        -6,
+        -1
+      ],
+      [
+        -2,
+        -6,
+        -1
+      ]
+    ],
+    "limit_fe_tick": 640,
+    "observed_fe_tick": 20,
+    "buffer_fe": 20000
+  },
+  "creosote": {
+    "type": "Ender Fluid Conduit",
+    "extract": {
+      "at": [
+        -4,
+        -2,
+        -1
+      ],
+      "faces": [
+        "north",
+        "south"
+      ],
+      "round_robin": false
+    },
+    "insert": {
+      "at": [
+        -5,
+        -2,
+        -1
+      ],
+      "down": {
+        "to": "tank",
+        "priority": 1
+      },
+      "up": {
+        "to": "trash",
+        "priority": 0
+      }
+    },
+    "tank_test_mb": 1000,
+    "overflow_tested": false
+  },
+  "conduit_trial": {
+    "cobble": 8,
+    "stone": 8
+  }
 }

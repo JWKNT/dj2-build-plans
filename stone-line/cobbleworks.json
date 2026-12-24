@@ -10,7 +10,7 @@
     "up",
     "south"
   ],
-  "status": "Three factories live. Five products limited to 128. Cobblestone accumulates separately for the Deep Dark.",
+  "status": "Three factories live. Dedicated lines serve four drawers. The controller stocks gravel and silicon to 64 each.",
   "machine": "industrialforegoing:material_stonework_factory@0",
   "drawer": "storagedrawers:compdrawers@0",
   "controller": [
@@ -140,44 +140,6 @@
       ]
     }
   ],
-  "itemduct": [
-    [
-      -1,
-      0,
-      -1
-    ],
-    [
-      -1,
-      0,
-      0
-    ],
-    [
-      -1,
-      0,
-      1
-    ],
-    [
-      -1,
-      1,
-      0
-    ],
-    [
-      -1,
-      1,
-      -1
-    ],
-    [
-      -1,
-      0,
-      -2
-    ],
-    [
-      0,
-      0,
-      -2
-    ]
-  ],
-  "servo_face": "east",
   "power": {
     "cable": "mekanism:transmitter@0",
     "path": [
@@ -235,21 +197,6 @@
     "wire": "Insulated MV",
     "idle_fe": 10240
   },
-  "servos": {
-    "type": "thermaldynamics:servo@0",
-    "control": "DISABLED",
-    "amount": 8,
-    "delay_ticks": 60,
-    "north_branch": {
-      "at": [
-        0,
-        0,
-        -2
-      ],
-      "face": "south",
-      "item": "minecraft:stone@0"
-    }
-  },
   "power_inputs": [
     [
       0,
@@ -284,33 +231,6 @@
       1
     ]
   ],
-  "outlet_filters": [
-    {
-      "at": [
-        -1,
-        1,
-        0
-      ],
-      "face": "up",
-      "item": "thermaldynamics:filter@3",
-      "mode": "blacklist",
-      "entries": [],
-      "stock_per_item": 128,
-      "count_in_transit": true
-    },
-    {
-      "at": [
-        -1,
-        1,
-        0
-      ],
-      "face": "east",
-      "item": "thermaldynamics:filter@0",
-      "mode": "whitelist",
-      "entries": [],
-      "purpose": "Block the shortcut into gravel"
-    }
-  ],
   "bypass": {
     "at": [
       -1,
@@ -320,5 +240,161 @@
     "face": "east",
     "item": "minecraft:cobblestone@0",
     "portal_target": 236196
+  },
+  "item_conduits": [
+    [
+      -1,
+      0,
+      -2
+    ],
+    [
+      0,
+      0,
+      -2
+    ],
+    [
+      -1,
+      0,
+      -1
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      0
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      -1,
+      2,
+      -1
+    ],
+    [
+      -1,
+      2,
+      1
+    ]
+  ],
+  "item": "enderio:item_item_conduit@0",
+  "extract": [
+    {
+      "at": [
+        -1,
+        0,
+        -1
+      ],
+      "face": "east",
+      "redstone": "ignore",
+      "speed_upgrades": 1
+    },
+    {
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "face": "east",
+      "redstone": "ignore",
+      "speed_upgrades": 0
+    },
+    {
+      "at": [
+        -1,
+        0,
+        1
+      ],
+      "face": "east",
+      "redstone": "ignore",
+      "speed_upgrades": 0
+    },
+    {
+      "at": [
+        0,
+        0,
+        -2
+      ],
+      "face": "south",
+      "item": "minecraft:stone@0",
+      "redstone": "ignore",
+      "speed_upgrades": 0
+    }
+  ],
+  "insert": [
+    {
+      "at": [
+        -1,
+        1,
+        -1
+      ],
+      "face": "east",
+      "item": "minecraft:cobblestone@0"
+    },
+    {
+      "at": [
+        -1,
+        2,
+        -1
+      ],
+      "face": "east",
+      "item": "minecraft:stone@0"
+    },
+    {
+      "at": [
+        -1,
+        1,
+        1
+      ],
+      "face": "east",
+      "item": "minecraft:sand@0"
+    },
+    {
+      "at": [
+        -1,
+        2,
+        1
+      ],
+      "face": "east",
+      "item": "minecraft:glass@0"
+    }
+  ],
+  "disable_unused_faces": true,
+  "controller_filter": {
+    "at": [
+      -1,
+      1,
+      0
+    ],
+    "face": "up",
+    "mode": "allow",
+    "filter": "enderio:item_limited_item_filter@0",
+    "stock_per_item": 64,
+    "entries": [
+      "minecraft:gravel@0",
+      "appliedenergistics2:material@5"
+    ]
+  },
+  "rates_per_second": {
+    "bare_conduit": 7.1,
+    "one_extraction_upgrade": 14.6,
+    "cobble_with_stone_full": 11.39,
+    "measurement_seconds": 25
   }
 }
