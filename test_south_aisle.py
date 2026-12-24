@@ -30,7 +30,12 @@ class SouthAisle(unittest.TestCase):
         self.assertGreaterEqual(a["perimeterCheck"]["minLight"], 8)
         self.assertEqual(a["perimeterCheck"]["blocks"], 2100)
         s = a["survey"]
-        self.assertEqual(s["clearPositions"], 511)
+        self.assertEqual(s["clearPositions"], 510)
+        bench = a["toolBench"]
+        self.assertEqual(bench["stationBlock"], "tconstruct:tooltables@0")
+        self.assertEqual(bench["chest"], [9, 1, 15])
+        self.assertEqual(bench["station"], [10, 1, 15])
+        self.assertEqual(bench["access"], [[9, 1, 14], [10, 1, 14], [8, 1, 15]])
         self.assertGreaterEqual(min(map(int, s["lightCounts"])), 8)
         self.assertEqual(sum(s["lightCounts"].values()), s["clearPositions"])
         svg = ET.parse(self.site / "south-aisle.svg")

@@ -244,7 +244,11 @@ The twelve floor lights sit 6, 11 and 17 blocks east of center at south offsets 
 
 Each post has a blue Tyrian foot, a silver Tyrian band and a Neon Glowstone lamp. Preserve the top support and connector when working from below. Post A has four signal connections. Post B has three power connections. Both retained their original wire paths.
 
-Eleven new inlays replaced nine floor torches. The finished aisle measured 8 to 14 block light at 511 open positions. A separate check around the former torch positions included the outer approaches. All 457 open positions in that check measured at least 8.
+Eleven new inlays replaced nine floor torches. The aisle measured 8 to 14 block light at 511 open positions before the crafting station went in. A separate check around the former torch positions included the outer approaches. All 457 open positions in that check measured at least 8.
+
+#### Tool chest and crafting station
+
+Approach from the north. At south 15, the tool chest sits at east 9 and the Tinkers’ Crafting Station at east 10. Open the station to use the chest inventory on the left of the crafting grid. Keep the chest lid clear, the west face accessible and the space above the station free for the wire span. All 510 remaining walking positions measured 8 to 14 block light.
 
 ## Works lift
 

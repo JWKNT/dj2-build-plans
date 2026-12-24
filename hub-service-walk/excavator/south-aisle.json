@@ -449,17 +449,49 @@
       1,
       24
     ],
-    "clearPositions": 511,
+    "clearPositions": 510,
     "lightCounts": {
       "8": 3,
       "9": 24,
       "10": 84,
-      "11": 154,
+      "11": 153,
       "12": 141,
       "13": 79,
       "14": 26
     }
   },
   "covers": [],
-  "facades": []
+  "facades": [],
+  "toolBench": {
+    "station": [
+      10,
+      1,
+      15
+    ],
+    "chest": [
+      9,
+      1,
+      15
+    ],
+    "access": [
+      [
+        9,
+        1,
+        14
+      ],
+      [
+        10,
+        1,
+        14
+      ],
+      [
+        8,
+        1,
+        15
+      ]
+    ],
+    "stationBlock": "tconstruct:tooltables@0",
+    "chestBlock": "minecraft:chest@4",
+    "surveyBlocks": 2176
+  }
 }

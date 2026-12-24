@@ -320,7 +320,8 @@
 <rect x="181" y="454" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="181" y="476" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="181" y="498" width="20" height="20" rx="2" fill="#29405a"/>
-<rect x="181" y="520" width="20" height="20" rx="2" fill="#0a141f"/>
+<rect x="181" y="520" width="20" height="20" rx="2" fill="#965945"/>
+<text x="191" y="535" fill="#fff" font-size="14" font-family="sans-serif" font-weight="700" text-anchor="middle">C</text>
 <rect x="181" y="542" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="181" y="564" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="181" y="586" width="20" height="20" rx="2" fill="#415c75"/>
@@ -360,7 +361,8 @@
 <rect x="203" y="454" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="203" y="476" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="203" y="498" width="20" height="20" rx="2" fill="#29405a"/>
-<rect x="203" y="520" width="20" height="20" rx="2" fill="#29405a"/>
+<rect x="203" y="520" width="20" height="20" rx="2" fill="#965945"/>
+<text x="213" y="535" fill="#fff" font-size="14" font-family="sans-serif" font-weight="700" text-anchor="middle">T</text>
 <rect x="203" y="542" width="20" height="20" rx="2" fill="#29405a"/>
 <rect x="203" y="564" width="20" height="20" rx="2" fill="#415c75"/>
 <rect x="203" y="586" width="20" height="20" rx="2" fill="#415c75"/>
@@ -808,7 +810,8 @@
 <text x="585" y="267" fill="#e2ecf5" font-size="15" font-family="sans-serif" font-weight="400" text-anchor="start">East rail</text>
 <rect x="555" y="284" width="17" height="17" rx="2" fill="#0a141f"/>
 <text x="585" y="298" fill="#e2ecf5" font-size="15" font-family="sans-serif" font-weight="400" text-anchor="start">Equipment or opening</text>
-<text x="555" y="343" fill="#abc8d9" font-size="14" font-family="sans-serif" font-weight="700" text-anchor="start">WIRE POSTS</text>
+<text x="555" y="329" fill="#f5b799" font-size="15" font-family="sans-serif" font-weight="600" text-anchor="start">C   Tool chest    ·    T   Crafting station</text>
+<text x="555" y="356" fill="#abc8d9" font-size="14" font-family="sans-serif" font-weight="700" text-anchor="start">WIRE POSTS</text>
 <rect x="564" y="378" width="17" height="25" rx="2" fill="#9ebfcb"/>
 <rect x="556" y="405" width="33" height="33" rx="2" fill="#78858e"/>
 <rect x="556" y="440" width="33" height="33" rx="2" fill="#ffbf58"/>
@@ -830,5 +833,5 @@
 <text x="556" y="631" fill="#e2ecf5" font-size="16" font-family="sans-serif" font-weight="400" text-anchor="start">B     Power   ·   3 connections</text>
 <text x="556" y="691" fill="#abc8d9" font-size="14" font-family="sans-serif" font-weight="700" text-anchor="start">BLOCK LIGHT</text>
 <text x="556" y="729" fill="#ffbf58" font-size="28" font-family="sans-serif" font-weight="700" text-anchor="start">8 – 14</text>
-<text x="660" y="727" fill="#e2ecf5" font-size="16" font-family="sans-serif" font-weight="400" text-anchor="start">511 clear tiles</text>
+<text x="660" y="727" fill="#e2ecf5" font-size="16" font-family="sans-serif" font-weight="400" text-anchor="start">510 clear tiles</text>
 </svg>
