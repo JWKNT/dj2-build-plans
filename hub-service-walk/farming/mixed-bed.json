@@ -1,0 +1,78 @@
+{
+  "origin": "West Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "north": "top",
+  "first": [
+    -3,
+    0,
+    -3
+  ],
+  "rows": [
+    "....W#.",
+    ".HHWW..",
+    ".HHNW..",
+    ".HHFE..",
+    ".WL~SP.",
+    ".WW#W..",
+    ".WWWW#."
+  ],
+  "key": {
+    ".": "Open",
+    "W": "Wheat",
+    "H": "Industrial hemp",
+    "F": "Farming Station",
+    "N": "North drawer",
+    "E": "East drawer",
+    "S": "Sprinkler above",
+    "~": "Water source",
+    "P": "Conduit bundle",
+    "L": "Lamp",
+    "#": "Solid trim"
+  },
+  "crops": {
+    "wheat": 12,
+    "hemp": 6,
+    "hydration": 7,
+    "light": [
+      11,
+      14
+    ]
+  },
+  "station": {
+    "range": 3,
+    "capacitor": "Basic",
+    "tool": "Flint-Paper Mattock",
+    "redstone": "IGNORE",
+    "push": [
+      "north",
+      "east"
+    ],
+    "seedSlots": {
+      "5": "wheat",
+      "6": "wheat",
+      "7": "hemp",
+      "8": "wheat"
+    }
+  },
+  "wheatDrawer": {
+    "at": [
+      1,
+      0,
+      0
+    ],
+    "slots": [
+      "wheat",
+      "wheat seeds"
+    ],
+    "capacityPerSlot": 4096,
+    "void": true
+  },
+  "wiring": {
+    "covers": [],
+    "facades": []
+  }
+}

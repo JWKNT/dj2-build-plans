@@ -1,0 +1,46 @@
+import json
+import unittest
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+
+FARM = Path(__file__).parent / 'hub-service-walk' / 'farming'
+
+
+class MixedBed(unittest.TestCase):
+    def setUp(self):
+        self.plan = json.loads((FARM / 'mixed-bed.json').read_text())
+        self.grid = {(x - 3, z - 3): c for z, row in enumerate(self.plan['rows'])
+                     for x, c in enumerate(row)}
+
+    def test_quadrants(self):
+        self.assertEqual(self.plan['first'], [-3, 0, -3])
+        self.assertEqual(self.plan['station']['range'], 3)
+        self.assertEqual(len(self.plan['rows']), 7)
+        self.assertTrue(all(len(row) == 7 for row in self.plan['rows']))
+        self.assertEqual(set(self.grid.values()), set(self.plan['key']))
+        hemp = {(x, z) for (x, z), c in self.grid.items() if c == 'H'}
+        self.assertEqual(hemp, {(x, z) for x in (-2, -1) for z in (-2, -1, 0)})
+        self.assertEqual(self.plan['station']['seedSlots']['7'], 'hemp')
+        self.assertEqual(self.plan['crops']['hemp'], len(hemp))
+        self.assertEqual(self.plan['crops']['wheat'], 12)
+        self.assertEqual(Counter(self.grid.values())['W'], 12)
+
+    def test_ports(self):
+        self.assertEqual(self.grid[0, 0], 'F')
+        self.assertEqual(self.grid[0, -1], 'N')
+        self.assertEqual(self.grid[1, 0], 'E')
+        self.assertEqual(self.plan['station']['push'], ['north', 'east'])
+        self.assertEqual(self.plan['wheatDrawer']['at'], [1, 0, 0])
+        self.assertEqual(self.plan['wheatDrawer']['capacityPerSlot'], 4096)
+        self.assertEqual(self.grid[0, 1], '~')
+        self.assertEqual(self.grid[1, 1], 'S')
+        self.assertEqual(self.grid[2, 1], 'P')
+        self.assertEqual(self.plan['wiring'], {'covers': [], 'facades': []})
+
+    def test_drawing_matches_rows(self):
+        root = ElementTree.parse(FARM / 'mixed-bed.svg')
+        symbols = {(int(e.get('x')), int(e.get('y'))): e.text
+                   for e in root.findall('.//{*}text') if e.get('font-size') == '20'}
+        self.assertEqual(symbols, {(91 + 55 * (x + 3), 145 + 55 * (z + 3)): c
+                                   for (x, z), c in self.grid.items() if c != '.'})

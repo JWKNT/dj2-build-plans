@@ -160,6 +160,18 @@ HHHH
 
 P marks Pereskia, H marks Spirit Herb and C marks Cloud Berry. Preserve the air elemental soil under C. The water source is at ~ and S marks the tile below the sprinkler. Leave the remaining tiles and the ladder on the east side clear.
 
+## West farm today
+
+![Wheat and hemp at the west Farming Station](mixed-bed.svg)
+
+[Planting grid and settings](mixed-bed.json) · [Cattle feed route](ranch.md#checking-the-feed-reserve)
+
+Stand on the glass path west of the station. Leave the six hemp plants in the northwest corner. Wheat grows in the other twelve cultivated spaces. All 18 plots measured hydration 7 and block light 11 to 14. The sprinkler sits one block above S, with the water source immediately west.
+
+Keep the Basic Capacitor and the Flint-Paper Mattock installed. Use a three-block radius, ignore redstone and push north and east. During inspection the three wheat seed slots and one hemp slot each held 16 seeds. A full seed drawer is normal. The east drawer holds 4,096 wheat and 4,096 seeds, with a void upgrade for overflow. Its yellow conduit leads to the local cattle feed buffer.
+
+Use the east drawer count to check the reserve. Look for ripe wheat returning to young crops, then check the drawer again. Cattle can withdraw wheat during a harvest. The timber and herb plots are separate.
+
 ## Paired stations
 
 **Original installation.** The wheat station remains west of the herb bed. The following [pilot drawing](pilot.json), [east station plan](east.json), trial results and refill instructions document the former layout. Keep the east bed for herbs. The [ranch supply line](ranch.md) uses the west wheat drawer.
