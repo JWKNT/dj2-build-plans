@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "priority": "Apply after the original reliquary-feed.json and the steel controls.",
+  "priority": "Use fullPath for the cable route. Omit all covers, facades and cable trim from earlier drawings.",
   "replace": [
     {
       "position": [
@@ -14,7 +14,8 @@
         6
       ],
       "before": "appliedenergistics2:part@16",
-      "after": "chisel:tyrian@13"
+      "after": "chisel:tyrian@13",
+      "covers": {}
     },
     {
       "position": [
@@ -24,10 +25,7 @@
       ],
       "before": "minecraft:air@0",
       "after": "appliedenergistics2:part@16",
-      "covers": {
-        "east": "chisel:tyrian@13",
-        "south": "chisel:tyrian@13"
-      }
+      "covers": {}
     }
   ],
   "keep": [
@@ -37,9 +35,7 @@
         -1,
         7
       ],
-      "covers": {
-        "east": "chisel:tyrian@13"
-      },
+      "covers": {},
       "connect": [
         "down",
         "south"
@@ -86,9 +82,7 @@
       2
     ],
     "tunnel": "appliedenergistics2:part@460",
-    "trim": {
-      "south": "chisel:tyrian@13"
-    },
+    "trim": {},
     "output": [
       14,
       -1,
@@ -310,5 +304,50 @@
     [80, -117, 21],
     [80, -118, 21],
     [80, -119, 21]
-  ]
+  ],
+  "wiring": {
+    "covers": [],
+    "facades": [],
+    "tower": {
+      "east": 76,
+      "south": 11,
+      "fromHeight": -34,
+      "toHeight": -1,
+      "channels": 2
+    },
+    "steelSwitch": {
+      "bracket": [
+        33,
+        2,
+        5
+      ],
+      "block": "undergroundbiomes:igneous_stone_stairs@1",
+      "facing": "east",
+      "half": "top",
+      "lever": [
+        34,
+        2,
+        5
+      ],
+      "leverFacing": "east",
+      "powered": false,
+      "keepClear": [
+        [
+          33,
+          1,
+          5
+        ],
+        [
+          34,
+          1,
+          5
+        ]
+      ],
+      "busAndEmitter": [
+        34,
+        2,
+        6
+      ]
+    }
+  }
 }

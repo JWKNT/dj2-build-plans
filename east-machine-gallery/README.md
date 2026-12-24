@@ -460,11 +460,11 @@ The five positions measured 13–14 block light after both posts were fitted. Th
 
 ### Pavilion path and tower footing
 
-[Path blocks](pavilion-path.json) · [Path structure](pavilion-path.nbt) · [Footing and facade plan](tower-foot.json) · [Footing structure](tower-foot.nbt)
+[Path blocks](pavilion-path.json) · [Path structure](pavilion-path.nbt) · [Footing survey](tower-foot.json) · [Footing structure](tower-foot.nbt)
 
 The path is open. Start one block south of the gold arch and turn west. The blue apron leads to a single descending step. Four Aqua Lamps mark the low stretch. Two granite steps rise to the terrace, where a fifth lamp marks the turn toward the chalk floor. The builder measured 11–14 block light along the walk.
 
-The footing is installed. The path turns at (77, −35, 11). The three blocks below the blue lintel are clear. The turn measured 12 block light. The two structures align at (73, −36, 11) for the path and (76, −34, 10) for the footing. Install the cable and nine facades separately. Keep the silver strip on the path side flush with the corner.
+The footing is installed. The path turns at (77, −35, 11). The three blocks below the blue lintel are clear. The turn measured 12 block light. The two structures align at (73, −36, 11) for the path and (76, −34, 10) for the footing. Keep all four cable cores bare. The nine face entries in the footing survey mark parts to remove.
 
 ### Summit approach
 
@@ -617,7 +617,7 @@ The table shows the number of clear blocks above the floor. Each pair of rows mi
 
 ### Facing cabinets
 
-[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Installed cable and covers](reliquary-feed.json)
+[Current wall layout](reliquary.json) · [Empty drawer structure](reliquary.nbt) · [Current cable route](vault-junction.json) · [Original fittings for removal](reliquary-feed.json)
 
 Apply the Reliquary after the original cabinet frames and end panels. The two banks now have 16 full-depth drawers each. The eight oak center cabinets stay in place. The 24 new cabinets have black granite sides and bone trim. The five-wide aisle has 40 clear walking positions with light levels from 12 to 14.
 
@@ -625,9 +625,9 @@ Align the structure at (77, −121, 13). It records all 32 units empty. In an ex
 
 **Current feed.** Apply the [vault junction](vault-junction.json) after the original route. The farm now shares the steel branch. Its storage bus and fluid tunnel use the last two channels. The ore branch is also full. Leave both outputs separate.
 
-1. At west 1 and south 2, replace the graphite block at height 2 with Fluix glass cable. Connect it east to the existing smart cable. Mount an upward ME P2P tunnel under the controller. Pair it to the east output at east 14, south 4, height −1 using a fresh memory card. Keep the adjacent north and south outputs on their original frequency. Restore the graphite facade on the south face of the new input.
+1. At west 1 and south 2, replace the graphite block at height 2 with Fluix glass cable. Connect it east to the existing smart cable. Mount an upward ME P2P tunnel under the controller. Pair it to the east output at east 14, south 4, height −1 using a fresh memory card. Keep the adjacent north and south outputs on their original frequency. Leave the new input bare.
 2. At east 28 and south 6, one block below floor level, remove the Fluix core and its covers. Fit a solid graphite Tyrian block in the gap.
-3. One block south at the same level, open the underside of the cable. Reuse the recovered core one block below it. It connects straight down to the steel cable at height −3. Cover the new core on its east and south faces.
+3. One block south at the same level, open the underside of the cable. Reuse the recovered core one block below it. It connects straight down to the steel cable at height −3. Leave both faces accessible.
 4. Verify that the south connection carries two channels. Check the Foundry ore devices, then retrieve a filled bottle from the main terminal. Keep the storage bus in Extract Only mode.
 
 The first check after moving the cable still showed a single XP bottle. After pairing the second input, the main terminal listed 317 bottles, 2,048 gunpowder, 2,047 bones and 15 Enderman heads. Withdrawing two bottles and returning them restored the total to 317.
@@ -638,9 +638,11 @@ The diagram records the original installation. Use the junction above at east 28
 
 The cable turns south under the apron at east 28 and runs east along south 10. It turns south at east 76, then down at south 11. The line follows the corner pier into the hillside. The first crossing spans four blocks from east 42 through 45 between two graphite edges. The second spans 16 blocks from east 60 through 75 to the tower.
 
-The west return and all exposed sides through east 76 along south 10 are covered. Three silver accents on the south face line up with the lamps at east 28, 34 and 40 on the [Lantern Balcony](../foundry-service-walk/lantern-balcony/). Four more mark the floor lamps at east 44, 52, 60 and 68 on the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/). The drop follows the southwest pier. The silver band at height −8 sits immediately below the bridge. The other two bands line up with the gold lights at −16 and −28. Graphite covers the remaining exposed faces. Keep the stair landing and the blue window sill clear.
+Use the 209 positions in `fullPath` for the current route. The exposed cable follows the [Lantern Viaduct](../foundry-service-walk/lantern-viaduct/) to the southwest corner of the stair tower. Keep its two channels connected through the vertical run at east 76, south 11. Leave all cable faces bare. The old silver bands and graphite trim in the survey record where to remove fittings.
 
-**Vault end, online.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Silver Tyrian facades cover the north faces of the bottom two cores. The cable turns west at the top and runs north above the drawer aisle. At south 10 it turns west for three blocks and rises at east 76. The line steps south at height −100 to clear the silver vein and continues to (76, −35, 11). Four cores at heights −34 through −31 link the two runs. Each showed power and one channel in both directions after the covers were fitted.
+**Steel cutoff.** The lever at (34, 2, 5) faces east on an upside-down Black Granite Stair at (33, 2, 5). The stair faces east and hangs below the sign. Keep the space under the stair and lever clear so both infusers open from the aisle. Leave the lever off after service. Check the export bus and level emitter behind it.
+
+**Vault end, online.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Keep the two north faces accessible from the vault. The cable turns west at the top and runs north above the drawer aisle. At south 10 it turns west for three blocks and rises at east 76. The line steps south at height −100 to clear the silver vein and continues to (76, −35, 11). Four cores at heights −34 through −31 link the two runs. Check for two channels on the tower after servicing the line.
 
 **Farm storage bus.** Set Input/Output Mode to **Extract Only** (`READ`) before fitting the east lamp. Close and reopen the bus to verify the setting. ME can retrieve loot and filled bottles. This setting keeps terminal deposits out of all 32 drawers with void upgrades. The hopper and the overhead itemducts still feed the drawers directly.
 

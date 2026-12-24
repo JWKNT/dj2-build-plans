@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Original bill of materials and installation order. Apply vault-junction.json for the current route. Keep east 28, south 6 at height -1 isolated.",
+  "status": "Historical survey. Current construction follows vault-junction.json. Omit every recorded cover and facade.",
   "currentRoute": "vault-junction.json",
   "source": [
     15,
@@ -235,12 +235,8 @@
     "to_fit": 0
   },
   "instructions": [
-    "The branch leaves the foundry terminal above the P2P tunnel. Follow south 4 east to the bend at (28, −1, 4). Match the silver accents to the aisle lamps at east 19 and 25.",
-    "The feeder reaches (76, −30, 11). The north, west and south faces match the graphite and silver trim of the viaduct. Silver bands at heights −8, −16 and −28 mark the upper landing and the two illuminated floors.",
-    "Four cables at east 76, south 11, heights −31 through −34 join the upper run to the buried line. See tower-foot.json for all nine covers.",
-    "The buried section begins at (76, −35, 11). At height −100 the line steps north one block to avoid the silver vein. Keep the packing and the illuminated windows intact.",
-    "At height −116 the route runs east to (79, −116, 10), then south to (79, −116, 21). Turn east once and descend three blocks to the storage bus.",
-    "Check the cable ports at the terminal and bus. Verify one drawer from each bank through the terminal."
+    "Use fullPath in vault-junction.json. The installed entries below record the original fittings for removal.",
+    "Keep the ore and steel outputs separate. Verify the drawer banks through the main terminal."
   ],
   "installed": [
     {

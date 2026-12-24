@@ -34,3 +34,26 @@ class VaultJunction(unittest.TestCase):
         self.assertEqual(feed['outputFace'], 'east')
         self.assertEqual(link['fullPath'][0], [x + 1, y, z])
         self.assertEqual(feed['unchangedFaces'], ['north', 'south'])
+
+    def test_service_clearance(self):
+        site = Path(__file__).parent / 'east-machine-gallery'
+        link = json.loads((site / 'vault-junction.json').read_text())
+        rule = link['wiring']
+        self.assertEqual(rule['covers'] + rule['facades'], [])
+        self.assertFalse(link['separateInput']['trim'])
+        for row in link['replace'] + link['keep']:
+            self.assertFalse(row['covers'])
+        tower = rule['tower']
+        column = [[tower['east'], y, tower['south']]
+                  for y in range(tower['toHeight'], tower['fromHeight'] - 1, -1)]
+        start = link['fullPath'].index(column[0])
+        self.assertEqual(link['fullPath'][start:start+len(column)], column)
+        steel = link['endpoints']['steel']
+        self.assertEqual(tower['channels'], steel['vaultFluidTunnel'] + steel['vaultStorage'])
+        switch = rule['steelSwitch']
+        x, y, z = switch['bracket']
+        self.assertEqual(switch['lever'], [x + 1, y, z])
+        self.assertEqual(switch['busAndEmitter'], [x + 1, y, z + 1])
+        self.assertEqual(switch['keepClear'], [[x, y - 1, z], [x + 1, y - 1, z]])
+        self.assertEqual((switch['facing'], switch['half'], switch['leverFacing']), ('east', 'top', 'east'))
+        self.assertFalse(switch['powered'])

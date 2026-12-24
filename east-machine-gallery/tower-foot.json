@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "The footing is installed. All four cores and nine covers are in place.",
+  "status": "Historical survey. Current construction follows vault-junction.json. Omit every recorded cover and facade.",
   "bounds": [
     [
       76,
@@ -97,8 +97,7 @@
   ],
   "notes": [
     "Fit the blue post at south 10 and the graphite post at south 12. The single blue lintel runs above the walkway.",
-    "The Java structure contains only solid blocks. Fit the four Fluix cores separately after the channel check. Verify power before adding the covers.",
-    "Use the east face beside the turn for the lower silver accent. The upper two silver panels line up beneath the blue sill."
+    "Use only the solid blocks in the structure. Verify two channels on the four bare Fluix cores. Keep the turn under the blue lintel clear."
   ],
   "cables": [
     {
