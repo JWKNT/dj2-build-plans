@@ -1,6 +1,6 @@
 # Heavy Machinery
 
-**Built** · House lead · Revision 4
+**Built** · House lead · Revision 5
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -10,7 +10,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Use the east road from [Aster Foundry](../aster-foundry/). This second section extends both banks four blocks deeper than the original expansion study. The road stays level. Its seven central lanes have at least seven blocks of headroom.
 [Reserved equipment volumes](equipment.json) · Coordinates start at the main hall center. The structure contains the shell. Fit the machines separately using the Engineer’s Manual.
 **North bank** · Put the five by five by five Arc Furnace at east 50–54, north 6–10, facing south. Hold two levels above it for feeds and the rear row for power and slag handling. Keep north 12–13 open for maintenance. The recessed center output faces the road.
-**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the upper west chest for gears and the west hoppers for all other parts. Collect from the lower west chests. Each return line replaces five floor tiles from east 50 through 54. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
+**South bank** · Run four presses east in two pairs. Use south 6 and 7 for plates and gears, south 10 and 11 for wire and rods. Use the upper west chest for gears and the west hoppers for all other parts. Collect from the lower west chests. The first pair share a return at south 7. Fit solid graphite Tyrian at floor level from east 51 to 54 on south 6. The three middle blocks carry the press. Leave three at either end for chests and conveyors. Route power above each head. Leave rows 8 and 9 clear all the way across.
 The silver beam at east 51 runs from south 6 through 13. Hang the [press relay](press-power.json) under it at south 9. Two blocks of the original steel bank rail now carry the cable up to the source connector. Keep them open for the cable.
 The Arc Furnace faces the press bank. Approach the cauldron from the road and use the stair on the right for top access.
 
@@ -28,14 +28,16 @@ The north face of the first pickup chest carries the [feed directory](equipment.
 
 | Line | South | Feed | Product | Return |
 | --- | --- | --- | --- | --- |
-| 01 | 6 | Ingots | Plates | Itemduct |
-| 02 | 7 | Four ingots per gear | Gears | Item conduit |
+| 01 | 6 | Ingots | Plates | Light blue conduit |
+| 02 | 7 | Four ingots per gear | Gears | Magenta conduit |
 | 03 | 10 | Plates | Wire | Item conduit |
 | 04 | 11 | Ingots | Rods | Item conduit |
 
 On **02** the old hopper fed one ingot per transfer. The gear mold needs all four together. Fit an Ender IO item conduit between the two west chests. Extract from above on Always Active and insert east into the press. Disable north toward 01 and down toward the pickup. A test batch of four iron ingots returned one iron gear to the lower chest.
 
-Keep the four runs separate. Preserve the ME cable one level below the wire line at S10. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
+**Press returns 01 and 02** share the six conduits under 02. At E54 connect both east chests from below at height +1. At E50 connect the pickup chests from below at floor level. Each east end extracts on Always Active. Each west end inserts only. Set both plate endpoints to light blue and both gear endpoints to magenta. Keep the gear feed above the pickup separate. Check each channel with a small order before leaving the bay.
+
+Keep the wire and rod returns separate. Preserve the ME cable one level below the wire line at S10. On test, an iron ingot yielded one plate. A second order of seven electrum plates yielded fourteen wires.
 
 The [insulated supply](arc-power.json) runs straight across the road at east 51, from south 9 to north 6. The shorter span angles west to the rear relay at east 49, north 13. Its drop feeds the middle input. Keep the machine gallery branch on the rear relay. The two rear service lanes are open and measured 12–14 at foot level.
 

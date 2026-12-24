@@ -396,7 +396,7 @@
           1,
           6
         ],
-        "item": "thermaldynamics:duct_32@0",
+        "item": "enderio:block_conduit_bundle@0",
         "via": [
           [
             54,
@@ -405,30 +405,70 @@
           ],
           [
             54,
+            1,
+            7
+          ],
+          [
+            54,
             0,
-            6
+            7
           ],
           [
             53,
             0,
-            6
+            7
           ],
           [
             52,
             0,
-            6
+            7
           ],
           [
             51,
             0,
-            6
+            7
+          ],
+          [
+            50,
+            0,
+            7
           ],
           [
             50,
             0,
             6
           ]
-        ]
+        ],
+        "channel": "light_blue",
+        "source_face": "up",
+        "extraction": "Always Active",
+        "pickup_face": "up",
+        "pickup_mode": "insert only",
+        "floor": {
+          "item": "chisel:tyrian@13",
+          "positions": [
+            [
+              51,
+              0,
+              6
+            ],
+            [
+              52,
+              0,
+              6
+            ],
+            [
+              53,
+              0,
+              6
+            ],
+            [
+              54,
+              0,
+              6
+            ]
+          ]
+        }
       }
     },
     {
@@ -566,7 +606,12 @@
             0,
             7
           ]
-        ]
+        ],
+        "channel": "magenta",
+        "source_face": "up",
+        "extraction": "Always Active",
+        "pickup_face": "up",
+        "pickup_mode": "insert only"
       },
       "input_label": {
         "position": [
