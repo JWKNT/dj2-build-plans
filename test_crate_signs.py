@@ -73,3 +73,25 @@ class CrateSigns(unittest.TestCase):
             for x,h,z,l in rear + self.p['verified']['walk']:
                 self.assertFalse(a<=x<=d and c<=z<=f and b<=2 and e>=1)
         self.assertTrue((hub/'project-counter.nbt').is_file())
+
+    def test_counter_labels_and_access(self):
+        layout = json.loads((hub/'gear-counter.json').read_text())
+        frame = json.loads((hub/layout['frame']).read_text())
+        self.assertEqual(layout['anchor'], frame['anchor'])
+        self.assertEqual(layout['axes'], frame['axes'])
+        self.assertEqual(layout['inlays'], 'crate-signs.json')
+        self.assertEqual([s['crate'] for s in layout['signs']], ['blocks', 'parts'])
+        self.assertEqual([s['lines'][0] for s in layout['signs']], ['BUILD STOCK', 'TOOLS + PARTS'])
+        for sign in layout['signs']:
+            x,h,z = sign['at']
+            self.assertEqual((h,z,sign['face'],sign['block']), (3,10,'north','minecraft:wall_sign@2'))
+            self.assertIn([x,h,z+1,'C','frame'],frame['blocks'])
+            self.assertEqual(frame['manual_crates'][sign['crate']], [x,1,z+1])
+            self.assertEqual(len(sign['lines']),4)
+            self.assertTrue(all(len(line)<=15 for line in sign['lines']))
+            self.assertEqual(len(layout['rows'][sign['crate']])*layout['columns'],self.p['crate_slots'])
+        self.assertEqual(layout['rows']['parts'],['Picks','Hand tools','Weapons','Armor']+['Parts']*5)
+        aisle = layout['aisle']
+        self.assertEqual((aisle['from_tile'],aisle['to_tile']),([4,1,7],[11,1,10]))
+        self.assertEqual(aisle['clear_height'],2)
+        self.assertGreaterEqual(aisle['light'][0],8)

@@ -125,7 +125,7 @@ The [skylight](repair-skylight.json) reuses all 11 recovered blocks. The blue si
 
 The [starter layout](starter.json) fits in the southeast storage row while the east wing is open. Face south toward the three finished walking lanes. Leave the center, overhead space and lower ring free. Use the [controller structures](equipment.nbt) for the final equipment envelope.
 
-Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The sign marks the left chest “Spare supplies” for use during outages. Use the right chest marked “Drop items” for manual deposits. Both opened with 54 slots. Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
+Two iron chests are ready for use. From the central aisle, face south toward the lit divider. The sign marks the left chest “Spare supplies” for use during outages. Use the right chest marked “Drop items” for manual deposits. Both opened with 54 slots. Leave the loan picks in Drop. Return other tools to the [gear crate behind the crafting tables](gear-counter.json). Keep both lids clear. The [starter plan](starter.json) records the installed equipment separately from the future ME positions.
 
 ![A crate for supplies and an arrow into a tray for deposits](intake.svg)
 
@@ -193,11 +193,13 @@ The [equipment plan](fit-out.json) reserves two banks of eight drives. They face
 
 ![Storage signs on the landing and behind the crafting tables](crate-signs.svg)
 
-Face south from the crafting tables. The brick symbol on the left marks building blocks, the gear on the right marks parts. Each manual crate holds 117 stacks. The counter now lines up with the two tables at east 6 and 7. Bulk drawers belong in the [north gallery](../hub-drawer-gallery/).
+Face south from the crafting tables. The brick on your left marks **Build Stock**. Use it for blocks and trim. The gear on your right marks **Tools + Parts**. Each crate has nine rows of 13 slots. Sort picks, hand tools, weapons and armor into the first four rows of the gear crate, one category per row. Keep the bottom five rows free for parts. Bulk drawers belong in the [north gallery](../hub-drawer-gallery/).
+
+Mount the [two signs](gear-counter.json) on the north faces of the cyan lintel, above the emblems. The signs occupy south 10 at level 3. Both crates open from the aisle.
 
 The [frame](project-counter.json) spans east 5–8 at south 11. The [structure](project-counter.nbt) includes the two graphite blanks. Install the crates separately. Use the [four grids](crate-signs.json) for the inlays here and on the [south landing](../aster-south-landing/). Each symbol replaces 64 bits on the outer face. When moving an existing symbol, retain the full carved panel and skip its blank.
 
-Leave south 7–10 open between the counter and the tables. The 32 floor positions across this aisle measured light 10–14. The 12 positions behind the counter at south 12–14 measured 11–14. Keep the floor lamp at east 6, south 10 exposed. Leave the rear power support intact.
+Leave south 7–10 open between the counter and the tables. All 32 aisle tiles have two clear blocks above them and measured light 11–14 after the signs went up. The 12 positions behind the counter at south 12–14 measured 11–14. Keep the floor lamp at east 6, south 10 exposed. Leave the rear power support intact.
 
 ## Network layout
 Reserve a 5 × 5 × 5 envelope at levels 3 through 7 above the center. The 44 edge positions form a hollow cubic frame. The separate 1 × 3 × 3 P2P ring uses eight controllers in a vertical plane below and north of the center. All five controllers on the lower south edge and the first subnet block are installed. Keep the other positions clear. Keep transport and main networks separate. Use isolated power transfer and label both ends of each tunnel before adding loads.

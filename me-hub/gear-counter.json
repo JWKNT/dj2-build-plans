@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "frame": "project-counter.json",
+  "inlays": "crate-signs.json",
+  "view": "Facing south from the crafting tables, left to right",
+  "signs": [
+    {
+      "at": [
+        7,
+        3,
+        10
+      ],
+      "block": "minecraft:wall_sign@2",
+      "face": "north",
+      "lines": [
+        "BUILD STOCK",
+        "- - - + - - -",
+        "Blocks",
+        "and trim"
+      ],
+      "crate": "blocks"
+    },
+    {
+      "at": [
+        6,
+        3,
+        10
+      ],
+      "block": "minecraft:wall_sign@2",
+      "face": "north",
+      "lines": [
+        "TOOLS + PARTS",
+        "- - - + - - -",
+        "Gear rows 1-4",
+        "Parts rows 5-9"
+      ],
+      "crate": "parts"
+    }
+  ],
+  "columns": 13,
+  "rows": {
+    "parts": [
+      "Picks",
+      "Hand tools",
+      "Weapons",
+      "Armor",
+      "Parts",
+      "Parts",
+      "Parts",
+      "Parts",
+      "Parts"
+    ],
+    "blocks": [
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim",
+      "Building blocks and trim"
+    ]
+  },
+  "aisle": {
+    "from_tile": [
+      4,
+      1,
+      7
+    ],
+    "to_tile": [
+      11,
+      1,
+      10
+    ],
+    "clear_height": 2,
+    "light": [
+      11,
+      14
+    ]
+  }
+}
