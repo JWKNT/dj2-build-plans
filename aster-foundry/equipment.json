@@ -799,6 +799,12 @@
         ],
         "mode": "allowlist",
         "matchOreDictionary": false,
+        "tinTrial": {
+          "ore": "thermalfoundation:ore@1",
+          "count": 2,
+          "held": "minecraft:torch@0",
+          "meIngots": [992, 996]
+        },
         "legacyCopperTrial": {
           "ore": "thermalfoundation:ore@0",
           "held": "minecraft:cobblestone@0",

@@ -25,6 +25,10 @@ class OreReturn(unittest.TestCase):
         self.assertTrue(set(mesh['allow']).isdisjoint(mesh['rejected']))
         self.assertIn('draconicevolution:draconium_ore@2', mesh['rejected'])
         self.assertIn('draconicevolution:draconium_ore@1', mesh['allow'])
+        tin = mesh['tinTrial']
+        self.assertIn(tin['ore'], mesh['allow'])
+        self.assertNotIn(tin['held'], mesh['allow'])
+        self.assertEqual(tin['meIngots'][1] - tin['meIngots'][0], 2 * tin['count'])
         trial = mesh['legacyCopperTrial']
         self.assertIn(trial['held'], mesh['rejected'])
         recipe, = (r for r in recipes if r['item'] == trial['ore'])
@@ -50,6 +54,11 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(gold['channels']['before'] + 2, gold['channels']['after'])
         self.assertLess(gold['channels']['after'], 8)
         self.assertEqual(gold['removed_facades'], dict(up='chisel:tyrian@15', north='chisel:tyrian@15'))
+        run = gold['hopperTrial']
+        self.assertEqual(run['restoredTrigger'], gold['emitter']['atLeast'])
+        self.assertEqual(run['channels'], gold['channels']['after'])
+        self.assertEqual(run['ingots'][1]-run['ingots'][0], 2*(run['ore'][0]-run['ore'][1]))
+        self.assertTrue(run['cleared'])
         test = gold['trial']
         raw = test['ore'][0] - test['ore'][1]
         self.assertEqual(test['ingots'][1] - test['ingots'][0], raw * 2)

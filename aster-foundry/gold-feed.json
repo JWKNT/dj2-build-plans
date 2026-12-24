@@ -61,6 +61,15 @@
       -6
     ]
   ],
+  "hopperTrial": {
+    "trigger": 15,
+    "seconds": 10,
+    "ore": [16, 14],
+    "ingots": [825, 829],
+    "restoredTrigger": 18,
+    "channels": 7,
+    "cleared": true
+  },
   "trial": {
     "trigger": 12,
     "ore": [

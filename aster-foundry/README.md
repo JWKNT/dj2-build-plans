@@ -163,7 +163,7 @@ Stand in the rear aisle facing south. Service E33 from above or from the north. 
 | 33 | 1 | 7 | Fluix glass cable with a west export bus and a downward level emitter. Keep the full Tyrian tile underneath. |
 | 33 | 1 | 7 | Fit one Redstone Card in the bus. Select ordinary gold ore on both parts. Emit at 18 or more and export only with a signal. |
 
-For the original test with two itemducts, we held one sample outside the network and temporarily set the trigger to 12. Ore fell from 12 to 10, and ingots rose from 228 to 232. The signal went dark before the two factories finished. We set the trigger to 18 and returned the sample. Check ME totals after the next timed wheel run. To suspend only gold processing, clear the filter slot on the export bus.
+We tested the hopper with the trigger at 15 for ten seconds. Gold ore fell from 16 to 14 and ingots rose from 825 to 829. The signal left the hopper free to feed the factory. We reopened the emitter to verify the normal trigger of 18. To suspend only gold processing, clear the filter slot on the export bus.
 
 ### Other ores
 
@@ -183,7 +183,7 @@ Reach the south port from E30 N7. Set the east face to insert only and use green
 
 ## Ore return
 
-E32 enriches the accepted ores and E33 smelts the dust. The return crate at E34 feeds ME automatically. Leave space in that crate for ingots. The first live test put cobblestone in the first slot of ORE IN and copper ore in the second. The copper ore left first, ME gained two copper ingots and the cobblestone stayed available for pickup.
+E32 enriches the accepted ores and E33 smelts the dust. The return crate at E34 feeds ME automatically. Leave space in that crate for ingots. In the conduit test, two tin ore left the crate within two seconds. ME tin ingots rose from 992 to 996 and a torch stayed in the crate. The original live test put cobblestone in the first slot of ORE IN and copper ore in the second. The copper ore left first, ME gained two copper ingots and the cobblestone stayed available for pickup.
 
 [Return cable route](ore-return.json) · [Service walk](../foundry-service-walk/)
 
