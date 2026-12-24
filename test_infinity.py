@@ -50,7 +50,8 @@ class Infinity(unittest.TestCase):
         self.assertIn('north=side', self.blocks[0, 3, 1][1])
 
     def test_materials(self):
-        parts = {'minecraft:lever@14': 'minecraft:lever@0',
+        parts = {'enderio:block_conduit_bundle@0': 'enderio:item_item_conduit@0',
+                 'minecraft:lever@14': 'minecraft:lever@0',
                  'minecraft:redstone_wire@0': 'minecraft:redstone@0',
                  'forgemultipartcbe:multipart_block@0': 'projectred-integration:gate@17'}
         self.assertEqual(Counter(parts.get(k, k) for k, _ in self.blocks.values()),
@@ -59,12 +60,16 @@ class Infinity(unittest.TestCase):
     def test_grain_return(self):
         r = self.plan['itemReturn']
         self.assertEqual((r['side'], r['xpSides']), ('south', []))
-        path = [(-1, 1, 0)] + list(map(tuple, r['ducts'])) + [tuple(r['destination'])]
+        path = [(-1, 1, 0)] + list(map(tuple, r['conduits'])) + [tuple(r['destination'])]
         self.assertEqual(len(set(path)), 8)
         for start, end in zip(path, path[1:]):
             self.assertEqual(sum(abs(x - y) for x, y in zip(start, end)), 1)
         for q in path[1:-1]:
-            self.assertEqual(self.blocks[q][0], 'thermaldynamics:duct_32@0')
+            self.assertEqual(self.blocks[q][0], 'enderio:block_conduit_bundle@0')
+        self.assertEqual(r['sourcePort'], dict(face='north',mode='INPUT',redstone='IGNORE'))
+        self.assertEqual(r['destinationPort'], dict(face='south',mode='OUTPUT',redstone='NEVER'))
+        self.assertEqual(r['otherPorts'], [])
+        self.assertEqual(r['drawerTrial'][1]-r['drawerTrial'][0], r['observedIncrease'])
         for q in r['floor']:
             self.assertEqual(self.blocks[tuple(q)][0], 'undergroundbiomes:igneous_stone@1')
         self.assertGreaterEqual(min(r['serviceLight']), 8)

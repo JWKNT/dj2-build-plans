@@ -1,4 +1,5 @@
 {
+  "status": "Retired. Use the controller and bottle chest route in README.md. The servo path and structure file are historical.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",

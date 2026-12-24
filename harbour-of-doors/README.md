@@ -42,7 +42,7 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **S3 has a clear landing for the Abyssal Wasteland.** Follow the limestone walk west beyond the Underworld bay. Turn south at the third marble stripe. Check the Gateway Key footprint separately before use. The arch is decorative and the opening remains empty.
 
-**S4 has a shared landing for the Deep Dark and Void.** Turn south at the next light beyond the Wasteland bay. Keep the marble stripe clear for two-way traffic. The landing reserves a space on either side for the future portal blocks. Neither portal is installed.
+**S4 has a shared landing for the Deep Dark and Void.** Turn south at the next light beyond the Wasteland bay. Keep the marble stripe clear for two-way traffic. The Deep Dark portal is installed in the west kiosk, between the two lit posts. Its marker is above the pad. Keep the east side open for the Void. Stay on the marble stripe to pass through the bay without stepping on the pad.
 
 **S5 is reserved for Ender Utilities.** The next lit arch west of the Deep Dark and Void landing leaves space for the linked frame and panel. Keep both sides clear for return travel.
 

@@ -4,7 +4,7 @@
 
 Take ladder B down to the service landing. Turn east at the first corner toward the rear path. The stop lever sits on the silver pedestal beyond the two dispensers. Keep this path open for fan maintenance.
 
-**Lever on stops the timer.** Turn it off to start a batch. The first pulse takes 36 seconds at full speed. To finish a batch, power the lever again. Let the last two fires die naturally, then check Grains of Infinity in ME. Leave the timer stopped between batches. Switch off any item magnet before testing collection.
+**Lever on stops the timer.** Turn it off to start a batch. The first pulse takes 36 seconds at full speed. To finish a batch, power the lever again. Let the last two fires die naturally, then check Grains of Infinity in ME. For automatic operation, leave the lever off and preserve the stock cutoff at 64 grains. Engage the lever for service. Switch off any item magnet before testing collection.
 
 ## Build from bedrock
 
@@ -26,10 +26,10 @@ Level              −1   0  +1
                     @   r   ·
 ```
 
-T is Tyrian, G is black granite, I is the first Itemduct, H is the Vacuum Hopper, and each star marks a fire chamber. D is a downward dispenser. L is the lever and C is the ProjectRed Timer. The two r positions are redstone dust. Stand at @ to use the lever and inspect the hopper. The JSON distinguishes required air from surrounding terrain.
+T is Tyrian, G is black granite, I is the first Ender IO Item Conduit, H is the Vacuum Hopper, and each star marks a fire chamber. D is a downward dispenser. L is the lever and C is the ProjectRed Timer. The two r positions are redstone dust. Stand at @ to use the lever and inspect the hopper. The JSON distinguishes required air from surrounding terrain.
 
 1. Set the two Tyrian columns on bedrock and fit both dispensers. From above, the dispensers initially face up. Use the Crescent Hammer twice on each west face to turn them through north to down. Check the direction before closing the path.
-2. Fit the Vacuum Hopper west of the northern fire chamber. Leave the top accessible. Run the itemducts under the service path before laying the three black granite tiles.
+2. Fit the Vacuum Hopper west of the northern fire chamber. Leave the top accessible. Run the item conduits under the service path before laying the three black granite tiles.
 3. Power the lever before fitting the timer. From one block west of @, set the timer to 720 ticks. Use a ProjectRed Screwdriver until the output faces west. The gate reads side 0, rotation 3 and shape 0.
 4. Put one flint and steel in the center of each dispenser. Sneak to place the two redstone dust on top. Confirm that the stop lever still works before leaving.
 
@@ -37,7 +37,7 @@ T is Tyrian, G is black granite, I is the first Itemduct, H is the Vacuum Hopper
 
 The Vacuum Hopper sends grains to the [east drawer wall](../../east-machine-gallery/README.md#drawer-assignments). Face east from the center aisle. Find the lower drawer nearest ladder B and use the top left compartment. Its existing storage bus lets ME withdraw grains. The drawer has a void upgrade. Check its free space before a long batch.
 
-All offsets below use the bedrock beneath the north dispenser. The six Itemducts form a continuous path. Keep their north end clear of the fire chambers.
+All offsets below use the bedrock beneath the north dispenser. The six Item Conduits form a continuous path. Keep their north end clear of the fire chambers.
 
 | Level above bedrock | East | South | Installation |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ All offsets below use the bedrock beneath the north dispenser. The six Itemducts
 | 2 and 3 | −2 | 3 | Rise two blocks and join the north face of the lower drawer |
 | 2 | −1 | 1 through 3 | Close the path with black granite |
 
-Open the hopper through the gap beside the north dispenser. Select **south** for item output only. Leave all XP outputs off. The hopper pushes directly into the ducts. No servo is required. To check the line, compare the drawer count before and after a short batch. After two pulses the hopper was empty and the drawer count had risen from one to two. The service aisle measured 12–13 block light.
+Open the service space below the path. On the first conduit, set the north face to extract from the hopper with redstone ignored. On the last conduit, use the south face for insertion only. Leave all other ports disabled. Keep the hopper XP outputs off. One grain placed into the hopper reached the drawer in under two seconds, raising its count from 59 to 60. This test verifies the return route independently of the ignition circuit.
 
 ## Service
 

@@ -846,13 +846,13 @@ For service, first check the contents of the east drawer bank and preserve its a
 
 #### XP service line
 
-Five fluiducts carry XP west into the top of a 16,000 mB OpenBlocks tank. Fit a servo to the east arm of the first duct beside the absorption hopper and set redstone control to Ignored. A 100 mB test stayed in the hopper until this servo was enabled. All 100 mB then reached the bottler. A separate servo underneath the tank feeds the bottler from the west. The bottler automatically pulls glass bottles from the east and ejects filled bottles to the east. The iron chest beside the bottler accepts empty bottles and receives filled bottles. A second ore sample brought the total to 180 mB. The bottler filled one bottle, sent it to the chest and kept 20 mB.
+Use the five **Ender Fluid Conduits** above the bottler. The three positions above the chest and east of it share space with the item return. The two OpenBlocks tanks are stacked. The bottler draws directly with Auto Drink enabled. Keep the north overflow connected. After the latest change the tank reached 16,000 mB, drained to 12,200 mB in nine seconds, shut off and refilled.
 
-The tank also has a drain on its north face. A comparator reads the tank against a redstone block on its south side. The expected threshold is 16,000 mB. From the comparator output, run two pieces of dust west and then north. Fit a one-tick repeater at (74, −121, 21). Its input faces west and its output points east at the drain duct. The servo sits on the south face of that duct and requires a high signal.
+A comparator reads the tank against a redstone block. Keep the 16,000 mB threshold, the two dust positions and the east-facing repeater at (74, −121, 21). The repeater powers the drain conduit. Keep extraction enabled only at high signal.
 
-The original third piece of dust formed a corner against the comparator and supplied zero power toward the duct. With the tank and hopper empty, a temporary lever powered the block beside the west dust input. The drain duct went from 0 to 15 and back to 0. The servo remained in High mode throughout.
+The original diagram and the three measurements below document the earlier drain and its signal path. The current fluid return uses Ender IO throughout.
 
-**Live overflow test** · With no bottles in the feed, the bottler stayed full at 160 mB. The drain switched on at 16,000 mB and off again in three consecutive cycles. The final column shows the first reading after each shutoff, which can vary with sampling time and incoming XP.
+**Original overflow test** · With no bottles in the feed, the bottler stayed full at 160 mB. The drain switched on at 16,000 mB and off again in three consecutive cycles. The final column shows the first reading after each shutoff, which can vary with sampling time and incoming XP.
 
 | Cycle | Before, signal 0 | Full, signal 15 | Off again, signal 0 |
 |---|---:|---:|---:|
@@ -866,19 +866,13 @@ The original third piece of dust formed a corner against the comparator and supp
 
 Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. For refills, stay in the drawer aisle facing west. Find the third column from the ladder at S15. Use the lower drawer, bottom right quadrant (slot 3, counting from zero). Check the empty glass bottle icon first. The return servo drew all 48 empties from this drawer in batches of eight, and filled bottles reached the XP drawer at S20. Leave both doors closed.
 
-Run two itemducts at E77, height −121. Install the hidden duct at S21 against the drawer first, then the one at S22 above the chest. Fit a basic servo on the lower face of the S22 duct. Exclude empty glass bottles before setting redstone control to Ignored. The servo tests passed for both bottle types. Keep the east trash filter separate.
-
-The first filled bottle reached slot 0 of the framed drawer at (77, −121, 20). The ME count increased by one and all 48 empty bottles stayed in the chest. Both drawer locks and the void upgrade are in place. Keep the zombie head in slot 2 and the two bottom slots locked.
+The west chest and drawer controller share one item conduit route. Empty glass goes toward the chest through a Limited Item Filter set to three. The Basic Item Filter lets filled bottles travel back to storage. Keep the green channel at both ends. The output drawer is at (77, −121, 20).
 
 #### Empty bottle return
 
-[Route and filter](bottle-return.json) · [Java structure](bottle-return.nbt)
+The drawer at (77, −121, 15) receives empty bottles from witches. The controller sends them to the chest. A test of twelve empties from the drawer delivered twelve filled bottles in 35 seconds. Dust, sticks and sugar stayed in their own compartments. When the drawer is empty, the bottler waits for more glass. Additional empties can go directly in the bottle chest.
 
-![Side views of the two bottle lines](bottle-return.svg)
-
-Witch drops supplement the refill chest. Behind the third west drawer, place a basic servo on the east arm of the itemduct at E76, height −121, S15. Allow only empty glass bottles. Verify the filter before setting redstone control to Ignored. Drop one level and run south through S21 to the north face of the bottler.
-
-Select north and east for automatic input, west for XP and east for automatic output. The test bottle left the drawer and raised the input from 15 to 16. The chest held 64 empties throughout both checks. Leave the solid separator at E77, height −122, S21 intact to keep the two lines apart.
+[Retired servo layout](bottle-return.json) · The original structure and diagram are historical. Leave the old path clear.
 
 [Original two-fan layout before activation](ninefold-equipment.svg)
 
