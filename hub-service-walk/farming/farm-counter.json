@@ -49,6 +49,22 @@
       "wood": "birch",
       "lock": "minecraft:log@2",
       "void": false
+    },
+    {
+      "at": [
+        40,
+        -5,
+        -4
+      ],
+      "facing": "east",
+      "wood": "birch",
+      "block": "storagedrawers:basicdrawers@1",
+      "lock": "minecraft:ender_pearl@0",
+      "slots": {
+        "top": "industrialforegoing:fertilizer@0",
+        "bottom": "minecraft:ender_pearl@0"
+      },
+      "void": false
     }
   ],
   "foot": [
@@ -76,6 +92,11 @@
       39,
       -6,
       -7
+    ],
+    [
+      40,
+      -6,
+      -4
     ]
   ],
   "block": "chisel:tyrian@13",
@@ -149,6 +170,11 @@
       40,
       -4,
       -7
+    ],
+    [
+      40,
+      -4,
+      -4
     ]
   ],
   "signal": [

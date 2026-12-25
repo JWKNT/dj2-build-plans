@@ -8,7 +8,7 @@
 
 Take the white lift down to the hempcrete floor. Follow the east railing south to the paired blue lamps. The raised bed sits between the two hanging lights. The four tiles west of the bed form the through aisle.
 
-The eight End Stone blocks are ready for planting. Leave the dark center free for service access. The bed has no machine or power draw. Leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+Plant on the eight End Stone pads. Two opposite corners carry the first Lillies. Take ripe pearls to the lower slot at the south end of the [farm counter](#farm-storage-counter). Leave the dark center free for service access. The bed has no machine or power draw. Leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
 
 From above, north at the top and east to the right, **L** marks a Workshop Lamp, **T** marks graphite Tyrian and **E** marks End Stone.
 
@@ -203,18 +203,19 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 ## Farm storage counter
 
-[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All four labels face east.
+[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All five cabinets face east.
 
 | Blocks north | Drawer | Face |
 | ---: | --- | --- |
+| 4 | Fertilizer overflow above, Ender Pearls below | East |
 | 5 | Fertilizer | East |
 | 6 | Pink slime balls | East |
 | 7 | Chorus fruit | East |
 | 8 | Birch logs | East |
 
-Leave all four drawers locked, including when empty. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
+Keep every slot locked, including when empty. The southern birch drawer keeps the two materials in separate compartments. Keep void upgrades out of this cabinet. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
-Keep the five graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. The three spaces above the fertilizer, slime and chorus drawers stay empty. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
+Keep the six graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. Keep the space above the southern four cabinets free for service. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
 
 Follow the [white Ender IO line](ranch-lines.json) behind the drawers. All three outlets insert on white with extraction disabled. Leave the bundles bare and the aisle open.
 
