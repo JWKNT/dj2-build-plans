@@ -1,6 +1,6 @@
 # Daybreak east · Empowerer
 
-**Under construction** · [Deck blocks](deck.json) · [Java structure](deck.nbt) · [Stations and conduit positions](equipment.json)
+**Open** · [Deck blocks](deck.json) · [Java structure](deck.nbt) · [Stations and conduit positions](equipment.json)
 
 ![Floor plan and power route with four connections](plan.svg)
 
@@ -10,7 +10,11 @@ Enter from the east side of the Reconstructor deck. The shallow steps face the g
 
 ## Site status
 
-The interior floor and all 29 energy conduits are in place. The original bundle uses basic Energy Conduit and Fluid Conduit. The Ender Energy branch connects on the south face. Keep the XP input on the east and output on the north. Leave the entrance closed until the guardrails and all four stands are secure.
+Both west steps are open. All 178 positions match the two plans. The 76 clear walking spaces measured light levels of 11–14.
+
+All four stands charged to 80,000 FE before the first craft. For an Empowered Enori Crystal, put an Iron Gear on the north stand, a pressed Steel Gear on the east, a snow block on the south and AE2 Silicon on the west. Set the Enori Crystal in the center last. The test produced one empowered crystal. All stands emptied and read 79,980 FE each afterward.
+
+The original bundle uses basic Energy Conduit and Fluid Conduit. The Ender Energy branch connects on the south face. Keep the XP input on the east and output on the north. The power line runs under the deck and needs no covers or facades.
 
 ## Installation
 
