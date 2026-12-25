@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | [South aisle lights and wire posts](hub-service-walk/excavator/#south-aisle-and-wire-posts) | Check stock and access to the Works | Verify the lift and nearby service lanes |
-| Pier crew | Restore the resin workshop lamp and rail the open edge | Check the ranch and resin drawers | Verify lighting at crossings |
-| North | Tend the gardens and check the timber and chorus stations | Plan service access that contains drops | Check the [Stone Line](cobble-spring/) pickup stock |
-| Supply | Check the galley reserve and pantry | Record any meals running low | Check for pending press orders |
+| House lead | [Daybreak landing and underfloor power](empowerer/) | Test the four stands, then check ore hall power and storage | Verify the lift and nearby service lanes |
+| Deck crew | [Ore hall](ore-hall/) bare conduit run and signs | Check 30 shared positions and aisle clearance | Verify guardrails and lights |
+| Machine crew | First SAG Mill and Alloy Smelter | Replenish steel, checking creosote capacity between batches | Check coke and fuel stock |
+| Supply | Thirteen matching compacting drawers for the east wall | Count filters, binder and controller stock | Check for pending press orders |
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
 
