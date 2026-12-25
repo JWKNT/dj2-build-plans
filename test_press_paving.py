@@ -48,3 +48,29 @@ class Paving(unittest.TestCase):
                 self.assertEqual(doc['revision'],rev)
             self.assertEqual(entry['blocks'],len(cells))
             self.assertEqual(set(progress['completed_phases']),set(plan['phases']))
+
+class WorkshopTreads(unittest.TestCase):
+    def test_stair_edges(self):
+        import xml.etree.ElementTree as xml
+        guide = root / 'press-parquet'
+        plan, paving = read('press-parquet')
+        stairs = json.loads((guide / 'treads.json').read_text())
+        self.assertEqual(stairs['anchor'], plan['anchor'])
+        self.assertEqual(stairs['axes'], plan['axes'])
+        positions = {tuple(b[:3]): b[3] for b in stairs['blocks']}
+        self.assertEqual(len(positions), 42)
+        self.assertEqual(len(stairs['blocks']), 42)
+        self.assertTrue(positions.keys().isdisjoint(paving))
+        self.assertEqual({p for p in positions if p[1] != 0}, {(9,-1,15), (10,-1,15)})
+        self.assertNotIn((8,0,6), positions)
+        self.assertNotIn((-4,0,11), positions)
+        self.assertEqual(positions[-5,0,11], 'S')
+        for code, facing, meta, count in [('S','south',2,19), ('N','north',3,20), ('E','east',0,3)]:
+            part = stairs['palette'][code]
+            self.assertEqual(part['id'], 'minecraft:stone_brick_stairs')
+            self.assertEqual(part['properties'], dict(facing=facing, half='bottom', shape='straight'))
+            self.assertEqual(part['meta'], meta)
+            self.assertEqual(part['count'], count)
+            self.assertEqual(list(positions.values()).count(code), count)
+        art = xml.parse(guide / 'treads.svg')
+        self.assertEqual(len(art.findall('.//{http://www.w3.org/2000/svg}path')), len(positions))

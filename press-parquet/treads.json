@@ -1,0 +1,357 @@
+{
+  "schema": 1,
+  "project": "press-parquet",
+  "supplement": "Workshop treads",
+  "revision": 1,
+  "anchor": "the center komatiite tread beside the waterwheel window",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -13,
+      -1,
+      1
+    ],
+    [
+      10,
+      0,
+      15
+    ]
+  ],
+  "palette": {
+    "N": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 3,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 20
+    },
+    "S": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 19
+    },
+    "E": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 3
+    }
+  },
+  "blocks": [
+    [
+      9,
+      -1,
+      15,
+      "N",
+      "flight"
+    ],
+    [
+      10,
+      -1,
+      15,
+      "N",
+      "flight"
+    ],
+    [
+      8,
+      0,
+      1,
+      "E",
+      "oven"
+    ],
+    [
+      8,
+      0,
+      2,
+      "E",
+      "oven"
+    ],
+    [
+      8,
+      0,
+      10,
+      "E",
+      "oven"
+    ],
+    [
+      -13,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -12,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -11,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -10,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -9,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -8,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -6,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -5,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -3,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -2,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      -1,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      0,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      1,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      2,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      3,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      4,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      5,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      6,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      7,
+      0,
+      11,
+      "S",
+      "press"
+    ],
+    [
+      9,
+      0,
+      14,
+      "N",
+      "flight"
+    ],
+    [
+      10,
+      0,
+      14,
+      "N",
+      "flight"
+    ],
+    [
+      -9,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -8,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -6,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -5,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -4,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -3,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -2,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      -1,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      0,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      1,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      2,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      3,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      4,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      5,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      6,
+      0,
+      15,
+      "N",
+      "farm"
+    ],
+    [
+      7,
+      0,
+      15,
+      "N",
+      "farm"
+    ]
+  ],
+  "protect": [
+    "Keep the two relay mounts at (-4, -1, 10) and (-4, 4, 10).",
+    "Keep the enclosed oven tread at (8, 0, 6), its tank and both conduits.",
+    "Keep the graphite above (-5, 0, 11) and the ME run below the press edge."
+  ]
+}
