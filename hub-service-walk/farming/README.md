@@ -8,11 +8,11 @@
 
 Take the white lift down to the hempcrete floor. Follow the east railing south to the paired blue lamps. The raised bed sits between the two hanging lights. The four tiles west of the bed form the through aisle.
 
-Plant on the eight End Stone pads. The first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. Four corners now have plants. Keep the dark center free for service access and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+Plant on the eight End Stone pads. The first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. The west-facing Farming Station sits on the graphite center. Keep the two lamp tops clear for maintenance and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
 
 **Harvesting by hand** — Stand on the east side to collect the three eastern pads. The lower absorption hopper covers the other five pad centers. Drops can move across that boundary. Check the hopper for missing plants before returning to the bed. Replant each occupied pad and use free pads for extras. Take loose pearls to the lower slot at the south end of the [farm counter](#farm-storage-counter).
 
-**Collection settings** — The hopper has six radius upgrades. Its center is shifted six blocks south with no vertical or sideways offset. The east port sends items into the drawer network. Keep the other ports disabled. Clear construction leftovers from the hopper after work above it. Leave room for a direct item conduit from a future station to the pearl drawer.
+**Collection settings** — The hopper has six radius upgrades. Its center is shifted six blocks south with no vertical or sideways offset. The east port sends items into the drawer network. Keep the other ports disabled. Clear construction leftovers from the hopper after work above it. The locked spruce drawer now accepts spare plants. A loose plant reached the drawer through the hopper, and the crew retrieved it through ME.
 
 From above, north at the top and east to the right, **L** marks a Workshop Lamp, **T** marks graphite Tyrian and **E** marks End Stone.
 
@@ -23,6 +23,15 @@ E T E
 E E E
 L T T
 ```
+
+### Station wiring
+
+[Exact paths and wire curve](lilly-station.json) · Start at the station and count east, up and south. The wiring is installed. A powered harvest and automatic replant still need a live test.
+
+- Run Ender Energy and Item Conduits up two blocks, west five, down one and west one more. Those nine blocks carry both services.
+- Continue power two blocks south. Mount an MV connector on the south face and run one insulated MV wire to the existing relay. The wire passes more than two blocks above the walking surface.
+- Extend the item line one block west to meet the underside of the farm return. Select white extraction on the down face above the station and set redstone to Ignore. The existing white output feeds the controller slave from above.
+- Reach the extraction panel from the southwest lamp. The two locked drawers are three blocks north of the station, six blocks west for pearls and seven for plants. Keep the four-block aisle clear.
 
 ## Live sprinkler line
 
@@ -207,7 +216,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 ## Farm storage counter
 
-[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. All five cabinets face east.
+[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. Five cabinets face east. The sixth faces south, one block west of the birch end cabinet.
 
 | Blocks north | Drawer | Face |
 | ---: | --- | --- |
@@ -219,7 +228,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 Keep every slot locked, including when empty. The southern birch drawer keeps the two materials in separate compartments. Keep void upgrades out of this cabinet. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
-Keep the six graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. Keep the space above the southern four cabinets free for service. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
+The south-facing spruce drawer at east 39, north 4 holds Ender Lillies. Keep the seven graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. Keep the space above the southern five cabinets free for service. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
 
 Follow the [white Ender IO line](ranch-lines.json) behind the drawers. All three outlets insert on white with extraction disabled. Leave the bundles bare and the aisle open.
 

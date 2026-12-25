@@ -65,6 +65,18 @@
         "bottom": "minecraft:ender_pearl@0"
       },
       "void": false
+    },
+    {
+      "at": [
+        39,
+        -5,
+        -4
+      ],
+      "facing": "south",
+      "wood": "spruce",
+      "block": "storagedrawers:basicdrawers@0",
+      "lock": "extrautils2:enderlilly@0",
+      "void": false
     }
   ],
   "foot": [
@@ -95,6 +107,11 @@
     ],
     [
       40,
+      -6,
+      -4
+    ],
+    [
+      39,
       -6,
       -4
     ]
@@ -173,6 +190,11 @@
     ],
     [
       40,
+      -4,
+      -4
+    ],
+    [
+      39,
       -4,
       -4
     ]

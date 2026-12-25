@@ -26,3 +26,34 @@ class LillyBed(unittest.TestCase):
             self.assertEqual(nbt['palette'][block['state']],
                              {'Name': item['id'], 'Properties': item['properties']})
         self.assertFalse(plan)
+
+    def test_station(self):
+        d = json.loads((farm / "lilly-station.json").read_text())
+        self.assertEqual(d["facing"], "west")
+        energy, harvest = d["energy"], d["harvest"]
+        a, b = energy["run"], harvest["run"]
+        self.assertEqual((len(a), len(b), len(d["shared"])), (11, 10, 9))
+        self.assertEqual(len(set(map(tuple, a+b))), 12)
+        self.assertEqual(a[:9], b[:9])
+        self.assertEqual(a[:9], d["shared"])
+        self.assertEqual((d["covers"], d["facades"]), ([], []))
+        for path in (a+[energy["connector"]], b+[harvest["join"]]+harvest["via"]+[harvest["inlet"], harvest["slave"]]):
+            self.assertEqual(path[0], [0, 1, 0])
+            for p, q in zip(path, path[1:]):
+                self.assertEqual(sum(abs(x-y) for x, y in zip(p, q)), 1)
+        self.assertEqual(harvest["channel"], "white")
+        self.assertEqual(harvest["signal"], "IGNORE")
+        self.assertGreater(min(v[1] for v in energy["wireFromConnector"]), 0)
+        self.assertEqual(energy["relay"], [-18, 2, 4])
+        self.assertEqual(energy["coil"], "immersiveengineering:wirecoil@7")
+
+    def test_storage(self):
+        d = json.loads((farm / "lilly-station.json").read_text())
+        counter = json.loads((farm / "farm-counter.json").read_text())
+        for name, key in [("plant", "extrautils2:enderlilly@0"), ("pearl", "minecraft:ender_pearl@0")]:
+            drawer, = [r for r in counter["drawers"] if r["lock"] == key]
+            self.assertFalse(drawer["void"])
+            self.assertEqual(drawer["at"], [v + offset for v, offset in zip(d["storage"][name], [46, -5, -1])])
+            if name == "plant":
+                self.assertEqual(drawer["facing"], "south")
+                self.assertEqual(drawer["wood"], "spruce")
