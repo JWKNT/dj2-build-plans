@@ -20,7 +20,7 @@ Keep separate input and output tanks at columns 13 and 14 on row 7. Run water th
 
 ### Isotope bench
 
-The infuser reached 80,000 J on direct solar power. The first gas batch is loaded. With the infuser facing north, the west port connects to the right tank on screen. Load deuterium into the left tank. The activator delivers tritium to the right tank directly. Put an empty gas tank in the center output slot. Check for daylight and rain if the lithium level holds steady. Leave the sky clear above both columns and keep the aisle at column 6 open for loading deuterium.
+The infuser reached 80,000 J on direct solar power. The first batch yielded 2,000 mB of D-T Fuel from 1,011 mB of lithium and 1,000 mB of deuterium. The right tank retained 11 mB of tritium. With the infuser facing north, the west port connects to the right tank on screen. Load deuterium into the left tank. The activator delivers tritium to the right tank directly. Put an empty gas tank in the center output slot. The first run paused through rain and started at dawn. If the lithium level holds steady, check the sky and weather before changing any ports. Leave the sky clear above both columns and keep the aisle at column 6 open for loading deuterium.
 
 | Position (east, up, south) | Part | Orientation |
 |---|---|---|

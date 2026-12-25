@@ -392,7 +392,7 @@
     }
   },
   "isotopes": {
-    "status": "Installed, full power verified, awaiting gas test",
+    "status": "First batch collected, automatic transfer verified",
     "parts": [
       {
         "at": [
@@ -462,6 +462,17 @@
         6,
         4
       ]
-    ]
+    ],
+    "firstBatchMb": {
+      "lithiumIn": 1011,
+      "deuteriumIn": 1000,
+      "fuelCollected": 2000,
+      "tritiumRemaining": 11
+    },
+    "infuserGui": {
+      "left": "deuterium",
+      "right": "tritium",
+      "output": "empty gas tank"
+    }
   }
 }
