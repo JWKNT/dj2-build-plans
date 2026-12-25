@@ -12,6 +12,12 @@ At the lower stair, turn east through the two-wide doorway at S43–44. Step one
 
 Build from the bridge out. Check the full footprint, including overhead lines and the S47 sill. Keep the bridge end guarded until the deck has a continuous floor, light and a closed perimeter. Reuse any matching tiles at the join. Remove the temporary barrier across W1 S44–46 last. Keep both lift exits and the sightline to the XP windows open.
 
+### Paving over open water
+
+Start each row from the lit silver lane. Place the next strip from the last complete row. Check every new tile against the floor plan before walking on it. Take straight runs and make turns at block centers. A diagonal shortcut can cross an unpaved corner even when both endpoints have a floor.
+
+Bring one row of material at a time. Store network cards and spare tools at the terminal. Use a temporary rail at the end of an unfinished run and leave the entrance barrier up when stepping away. Check the center walk, both service aisles and the north and east returns on foot before handing the hall over.
+
 | Material | Count | Use |
 |---|---:|---|
 | Big Tile | 140 | Main paving |
