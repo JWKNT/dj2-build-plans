@@ -183,6 +183,8 @@ class OreHall(unittest.TestCase):
         for p, sign in zip(lift['pads'], lift['signs']):
             shaft.update((x, p[1]+h, z) for h in (1, 2))
             self.assertNotIn(tuple(sign[:3]), shaft)
+            self.assertEqual(len(sign[4:]), 4)
+            self.assertTrue(all(len(line) <= 15 for line in sign[4:]))
         lights = json.loads((root / 'garden-lights.json').read_text())
         occupied = {tuple(r[:3]) for r in lights['blocks']} | self.slots | self.machines | self.wire
         for pad, (a, b, c) in zip(lift['pads'], lift['approaches']):

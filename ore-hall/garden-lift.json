@@ -9,8 +9,8 @@
     [7, 0, 44, "openblocks:elevator@8"]
   ],
   "signs": [
-    [7, -4, 44, "south", "GARDEN", "Lift up", "Jump"],
-    [7, 3, 44, "north", "ORE HALL", "Lift down", "Crouch"]
+    [7, -4, 44, "south", "GARDEN", "", "Lift up", "Jump"],
+    [7, 3, 44, "north", "ORE HALL", "", "Lift down", "Crouch"]
   ],
   "clear": [[7, -6, 44], [7, -5, 44]],
   "approaches": [[7, -6, 45], [7, 1, 43]]
