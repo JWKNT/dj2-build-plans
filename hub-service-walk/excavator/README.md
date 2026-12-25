@@ -226,6 +226,8 @@ Use [the installed route](mining-access.json) from the bottom stair. Its origin 
 
 ### East rail and ruby crossing
 
+**S4 connection installed.** The [Harbour stair](../../harbour-of-doors/s4-landing.json) replaces the first seven entries in the original east rail file. Leave E23 N23 through N18 open at rail height. Retain the post at N17 and the rest of the rail. Use the [route drawing](../../harbour-of-doors/s4-landing.svg) to reach the portal court from the Works lift.
+
 [Block positions and aisle light levels](east-rail.json) · Use the center floor block of the mining deck as zero. Look east from the deck. The silver cap marks the centerline. The last two blue caps mark the approach to the ruby wheel.
 
 ![East rail with two low lights beneath the wire span and a two-block entrance at the south end](east-rail.svg)

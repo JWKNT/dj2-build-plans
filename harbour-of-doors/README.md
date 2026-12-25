@@ -44,6 +44,14 @@ Use the [construction record](progress.json) for individual blocks. A full colum
 
 **S4 has a shared landing for the Deep Dark and Void.** Turn south at the next light beyond the Wasteland bay. Keep the marble stripe clear for two-way traffic. The Deep Dark portal is installed in the west kiosk, between the two lit posts. Its marker is above the pad. Keep the east side open for the Void. Stay on the marble stripe to pass through the bay without stepping on the pad.
 
+[S4 stair coordinates and removal order](s4-landing.json) · [Java structure](s4-landing.nbt)
+
+![New connection between the mining deck and S4](s4-landing.svg)
+
+From the lower Works lift go east 13 blocks, then turn north between the two blue lamps. Walk down the three-wide steps to the marble stripe. The lower tread occupies W36 through W34 at S11, the south edge of the original S4 clearance. Keep both kiosks, the stripe and headroom above the steps free.
+
+The overlay uses Harbour coordinates. Fit the 21 floors, close the new glass rail and light all three corners before opening the old edge. Remove just five panes and the northern two-block post. Keep the post at W36 S19. Install all six stairs from below facing south.
+
 **S5 is reserved for Ender Utilities.** The next lit arch west of the Deep Dark and Void landing leaves space for the linked frame and panel. Keep both sides clear for return travel.
 
 ## Second crossing
