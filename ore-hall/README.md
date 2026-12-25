@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**Nine ores · Ten metal drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**Nine ores · Ten metal drawers · Three batch lines** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -78,6 +78,32 @@ Hang the lever under graphite Tyrian at E12 S42, level −4. Both S40 and S41 st
 ![AE2 dust routing on the shared conduit](quartz.svg)
 
 The test batch converted eight Certus crystals into eight units of Certus dust. We collected the dust, checked that both chests and the mill were empty, and confirmed a full charge of 500,000 FE with the lever off. Fluix and Nether quartz match the installed recipes but have yet to be tested here.
+
+## North alloy station
+
+From the Garden lift, turn east past the dust mill. Follow the drawer wall north and turn west at the glass railing. Face south. The **left iron chest** sits at E14. The right chest sits at E12. The amber lamp marks the smelter.
+
+1. Check that the rear lever is off, both chests are empty and the machine is set to **Alloy only**. Use the west line for smelting dust to ingots.
+2. Put the exact ingredients for one recipe in the left chest. Multiple copies of the same recipe can run together. Keep unrelated items out. There is no ingredient filter.
+3. Walk around the east end to the service aisle. The lever hangs from graphite Tyrian above the cyan input. Turn it on to load the batch, then off once the left chest empties.
+4. Collect the finished ingots from the right chest. Check the smelter slots before changing recipes. If a partial batch stalls, leave the lever off and recover the unused ingredients first.
+
+| S43 dust mill | S38 alloy station |
+|---|---|
+| Face north | Face south |
+| Red in, purple out | Cyan in, silver out |
+| Two filters for crystals | One measured recipe per batch |
+
+The [batchAlloy section](layout.json) lists the two 54-slot iron chests, machine, signs, rear switch and Ender IO settings. Keep the Octadic Capacitor fitted. The existing shared bundle supplies power. Both machines leave the two blocks of service aisle open.
+
+### Commissioning batches
+
+| Ingredients | Right chest |
+|---|---|
+| 4 redstone, 4 gold ingots and 4 glowstone dust | 4 Energetic Alloy |
+| 2 of those Energetic Alloy and 2 ender pearls | 2 Vibrant Alloy |
+
+Both batches cleared the intake. The lever returned to off and the smelter reached 500,000 FE after each batch. Collecting the results left two Energetic Alloy and two Vibrant Alloy to store.
 
 ## Iron trials
 

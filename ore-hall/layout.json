@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 7,
-  "status": "Nine metal ores and ten metal drawers on the west line. AE2 dust mill to the east. Both intake levers off between batches.",
+  "revision": 8,
+  "status": "West metal line, east AE2 dust mill and east batch alloy station. The three intakes rest off.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -981,5 +981,136 @@
       "energy": 500000,
       "ballPermille": 915
     }
+  },
+  "batchAlloy": {
+    "front": "north",
+    "mode": "ALLOY",
+    "rest": "off",
+    "leverFacing": "down_z",
+    "parts": [
+      [
+        14,
+        -6,
+        38,
+        "ironchest:iron_chest@0",
+        "input"
+      ],
+      [
+        13,
+        -6,
+        38,
+        "enderio:block_alloy_smelter@0",
+        "smelter"
+      ],
+      [
+        12,
+        -6,
+        38,
+        "ironchest:iron_chest@0",
+        "output"
+      ],
+      [
+        14,
+        -4,
+        39,
+        "chisel:tyrian@13",
+        "support"
+      ],
+      [
+        14,
+        -5,
+        39,
+        "minecraft:lever@0",
+        "switch"
+      ]
+    ],
+    "signs": [
+      [
+        14,
+        -4,
+        37,
+        "north",
+        "ALLOY IN",
+        "One recipe",
+        "Exact counts",
+        "Lever at rear"
+      ],
+      [
+        12,
+        -4,
+        37,
+        "north",
+        "ALLOY 02 OUT",
+        "Collect here",
+        "Empty before",
+        "next recipe"
+      ]
+    ],
+    "capacitor": "enderio:item_basic_capacitor@2",
+    "portColumns": [
+      "east",
+      "up",
+      "south",
+      "conduitFace",
+      "mode",
+      "extractionRedstone",
+      "insert",
+      "extract"
+    ],
+    "ports": [
+      [
+        14,
+        -6,
+        39,
+        "north",
+        "INPUT",
+        "ON",
+        null,
+        "cyan"
+      ],
+      [
+        13,
+        -6,
+        39,
+        "north",
+        "IN_OUT",
+        "IGNORE",
+        "cyan",
+        "silver"
+      ],
+      [
+        12,
+        -6,
+        39,
+        "north",
+        "OUTPUT",
+        "NEVER",
+        "silver",
+        null
+      ]
+    ],
+    "trials": [
+      {
+        "inputs": {
+          "minecraft:redstone@0": 4,
+          "minecraft:gold_ingot@0": 4,
+          "minecraft:glowstone_dust@0": 4
+        },
+        "output": "enderio:item_alloy_ingot@1",
+        "count": 4,
+        "mode": "ALLOY",
+        "idleFE": 500000
+      },
+      {
+        "inputs": {
+          "enderio:item_alloy_ingot@1": 2,
+          "minecraft:ender_pearl@0": 2
+        },
+        "output": "enderio:item_alloy_ingot@2",
+        "count": 2,
+        "mode": "ALLOY",
+        "idleFE": 500000
+      }
+    ]
   }
 }

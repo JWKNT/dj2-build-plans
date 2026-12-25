@@ -3,7 +3,7 @@
 <g font-family="system-ui,sans-serif" fill="#eef4ed">
 <text x="60" y="46" text-anchor="start" font-size="31" fill="#eef4ed" font-weight="700">Ore hall</text>
 <text x="195" y="45" text-anchor="start" font-size="20" fill="#f3c16b" font-weight="450">01    /    Under the Works</text>
-<text x="790" y="44" text-anchor="start" font-size="16" fill="#96bdc9" font-weight="450">IRON TRIAL    •    NORTH UP</text>
+<text x="790" y="44" text-anchor="start" font-size="16" fill="#96bdc9" font-weight="450">BATCH LINES    •    NORTH UP</text>
 <text x="60" y="74" text-anchor="start" font-size="15" fill="#adc8d1" font-weight="450">Hub grid   ·   Deck seven blocks below the controller   ·   One square per block</text>
 <text x="76" y="100" text-anchor="middle" font-size="11" fill="#a9c6d0" font-weight="450">W1</text>
 <text x="48" y="131" text-anchor="end" font-size="12" fill="#a9c6d0" font-weight="450">S35</text>
@@ -317,9 +317,9 @@
 <rect x="230" y="383" width="32" height="32" fill="#efc069" rx="3"/>
 <text x="246" y="404" text-anchor="middle" font-size="14" fill="#102335" font-weight="700">IN</text>
 <rect x="264" y="383" width="32" height="32" fill="#f58969" rx="3"/>
-<text x="280" y="404" text-anchor="middle" font-size="14" fill="#102335" font-weight="700">M</text>
+<text x="280" y="404" text-anchor="middle" font-size="14" fill="#102335" font-weight="700">M1</text>
 <rect x="298" y="383" width="32" height="32" fill="#efc069" rx="3"/>
-<text x="314" y="404" text-anchor="middle" font-size="14" fill="#102335" font-weight="700">?</text>
+<text x="314" y="404" text-anchor="middle" font-size="14" fill="#102335" font-weight="700">BY</text>
 <rect x="264" y="213" width="32" height="32" fill="#f58969" rx="3"/>
 <text x="280" y="234" text-anchor="middle" font-size="14" fill="#102335" font-weight="700">F</text>
 <rect x="706" y="281" width="32" height="32" fill="#efc069" rx="3"/>
@@ -363,32 +363,73 @@
 <rect x="303" y="454" width="226" height="26" fill="#132738" rx="6"/>
 <text x="416" y="472" text-anchor="middle" font-size="15" fill="#d4e8eb" font-weight="550">Works bridge    /    3 wide</text>
 <path d="M66 467h82m-15 -9 15 9-15 9" fill="none" stroke="#f8cb71" stroke-width="4"/>
-<text x="811" y="132" text-anchor="start" font-size="20" fill="#eef4ed" font-weight="650">First installation</text>
-<rect x="812" y="153" width="17" height="17" fill="#efc069" rx="3"/>
-<text x="841" y="167" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">IN   Quarry buffer</text>
-<rect x="812" y="185" width="17" height="17" fill="#f58969" rx="3"/>
-<text x="841" y="199" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">M    SAG Mill</text>
-<rect x="812" y="217" width="17" height="17" fill="#f58969" rx="3"/>
-<text x="841" y="231" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">F     Alloy Smelter</text>
-<rect x="812" y="249" width="17" height="17" fill="#efc069" rx="3"/>
-<text x="841" y="263" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">?     Check byproducts</text>
-<rect x="812" y="281" width="17" height="17" fill="#97633a" rx="3"/>
-<text x="841" y="295" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">Compacting drawers</text>
-<rect x="812" y="313" width="17" height="17" fill="#efc069" rx="3"/>
-<text x="841" y="327" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">C     Drawer Controller</text>
-<rect x="812" y="345" width="17" height="17" fill="#8bcfd8" rx="3"/>
-<text x="841" y="359" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">B     ME Storage Bus</text>
-<rect x="812" y="377" width="17" height="17" fill="#fc997f" rx="3"/>
-<text x="841" y="391" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">L     Intake lever</text>
-<text x="811" y="411" text-anchor="start" font-size="20" fill="#eef4ed" font-weight="650">Service routes</text>
-<rect x="812" y="432" width="17" height="17" fill="#60d6c3" rx="3"/>
-<text x="841" y="446" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">Shared power and items</text>
-<rect x="812" y="464" width="17" height="17" fill="#f0f0ca" rx="3"/>
-<text x="841" y="478" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">Item tap or high crossing</text>
-<rect x="812" y="496" width="17" height="17" fill="#505889" rx="3"/>
-<text x="841" y="510" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="450">Future machine slots</text>
-<text x="60" y="601" text-anchor="start" font-size="17" fill="#f3c16b" font-weight="650">Initial run</text>
-<text x="175" y="601" text-anchor="start" font-size="16" fill="#eef4ed" font-weight="450">Test one ore at a time. Keep quarry input off until the output and reject routes both pass.</text>
+<rect x="502" y="213" width="32" height="32" rx="3" fill="#cfe6f3"/>
+<text x="518" y="234" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">OUT</text>
+<rect x="536" y="213" width="32" height="32" rx="3" fill="#66d9ef"/>
+<text x="552" y="234" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">A</text>
+<rect x="570" y="213" width="32" height="32" rx="3" fill="#cfe6f3"/>
+<text x="586" y="234" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">IN</text>
+<rect x="366" y="383" width="32" height="32" rx="3" fill="#78dfc2"/>
+<text x="382" y="404" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">P</text>
+<rect x="400" y="383" width="32" height="32" rx="3" fill="#78dfc2"/>
+<text x="416" y="404" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">Q</text>
+<rect x="502" y="383" width="32" height="32" rx="3" fill="#efc069"/>
+<text x="518" y="404" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">IN</text>
+<rect x="536" y="383" width="32" height="32" rx="3" fill="#c4acff"/>
+<text x="552" y="404" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">M2</text>
+<rect x="570" y="383" width="32" height="32" rx="3" fill="#efc069"/>
+<text x="586" y="404" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">OUT</text>
+<rect x="332" y="417" width="32" height="32" rx="3" fill="#78dfc2"/>
+<text x="348" y="438" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">G</text>
+<rect x="575" y="252" width="22" height="22" rx="3" fill="#fc997f"/>
+<text x="586" y="268" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">L</text>
+<rect x="507" y="354" width="22" height="22" rx="3" fill="#fc997f"/>
+<text x="518" y="370" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">L</text>
+<text x="810" y="128" text-anchor="start" font-size="20" fill="#eef4ed" font-weight="700">Stations</text>
+<rect x="811" y="138" width="28" height="21" rx="3" fill="#f58969"/>
+<text x="825" y="153" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">F</text>
+<text x="850" y="153" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Furnace only</text>
+<rect x="811" y="167" width="28" height="21" rx="3" fill="#f58969"/>
+<text x="825" y="182" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">M1</text>
+<text x="850" y="182" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Metal mill  /  BY side drops</text>
+<rect x="811" y="196" width="28" height="21" rx="3" fill="#66d9ef"/>
+<text x="825" y="211" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">A</text>
+<text x="850" y="211" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Alloy only</text>
+<rect x="811" y="225" width="28" height="21" rx="3" fill="#c4acff"/>
+<text x="825" y="240" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">M2</text>
+<text x="850" y="240" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">AE2 dust mill</text>
+<rect x="811" y="254" width="28" height="21" rx="3" fill="#78dfc2"/>
+<text x="825" y="269" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">P</text>
+<text x="850" y="269" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Receiver power + lever</text>
+<rect x="811" y="283" width="28" height="21" rx="3" fill="#78dfc2"/>
+<text x="825" y="298" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">Q</text>
+<text x="850" y="298" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Quarry return + crate</text>
+<rect x="811" y="312" width="28" height="21" rx="3" fill="#78dfc2"/>
+<text x="825" y="327" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">G</text>
+<text x="850" y="327" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Garden lift</text>
+<rect x="811" y="341" width="28" height="21" rx="3" fill="#fc997f"/>
+<text x="825" y="356" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">L</text>
+<text x="850" y="356" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Intake lever</text>
+<rect x="811" y="370" width="28" height="21" rx="3" fill="#efc069"/>
+<text x="825" y="385" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">C</text>
+<text x="850" y="385" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Drawer controller</text>
+<rect x="811" y="399" width="28" height="21" rx="3" fill="#88d1da"/>
+<text x="825" y="414" text-anchor="middle" font-size="13" fill="#102335" font-weight="700">B</text>
+<text x="850" y="414" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Storage bus</text>
+<rect x="811" y="428" width="28" height="21" rx="3" fill="#97633a"/>
+<text x="825" y="443" text-anchor="middle" font-size="13" fill="#102335" font-weight="700"></text>
+<text x="850" y="443" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Compacting drawers</text>
+<rect x="811" y="457" width="28" height="21" rx="3" fill="#60d6c3"/>
+<text x="825" y="472" text-anchor="middle" font-size="13" fill="#102335" font-weight="700"></text>
+<text x="850" y="472" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Energy and item conduits</text>
+<rect x="811" y="486" width="28" height="21" rx="3" fill="#f0f0ca"/>
+<text x="825" y="501" text-anchor="middle" font-size="13" fill="#102335" font-weight="700"></text>
+<text x="850" y="501" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Item branch</text>
+<rect x="811" y="515" width="28" height="21" rx="3" fill="#505889"/>
+<text x="825" y="530" text-anchor="middle" font-size="13" fill="#102335" font-weight="700"></text>
+<text x="850" y="530" text-anchor="start" font-size="15" fill="#eef4ed" font-weight="500">Free machine slot</text>
+<text x="60" y="599" text-anchor="start" font-size="17" fill="#f3c16b" font-weight="650">Batches</text>
+<text x="175" y="599" text-anchor="start" font-size="16" fill="#eef4ed" font-weight="500">Stand north of A or south of M2. Load on your left and collect on your right. Leave levers off.</text>
 <text x="60" y="636" text-anchor="start" font-size="17" fill="#f3c16b" font-weight="650">Expansion</text>
-<text x="175" y="636" text-anchor="start" font-size="16" fill="#eef4ed" font-weight="450">Reserve the next fifteen rows south for the second stage. Check the power reserve before adding loads.</text>
+<text x="175" y="636" text-anchor="start" font-size="16" fill="#eef4ed" font-weight="500">Reserve the next fifteen rows south. Keep both service lanes clear and leave fittings bare.</text>
 </g></svg>
