@@ -30,7 +30,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Parts counter](parts-counter/) | 1 | Built. Four compartments, a pickup chest and an illuminated worktop. | The flush lamp between the tool island and casting annex |
 | [Workshop turns](workshop-turns/) | 1 | Built. Matching lamps above the two turns past the tool racks. | The northern flush lamp in the factory strip west of the tool island |
 | [Press entry](press-entry/) | 1 | Built. Two low markers at the press hall entrance. | The third tread from the west on the bottom row of four stairs into the press hall, at foot height above the low landing |
-| [Press skylight](press-skylight/) | 2 | Built. Silver ribs and steel-framed glass continue through the gate. | The westernmost silver rib where it meets the first steel-framed window above the press walk |
+| [Press skylight](press-skylight/) | 3 | Built. A recessed lamp marks the west end of the glazed press walk. | The westernmost silver rib where it meets the first steel-framed window above the press walk |
 | [Harvest walks](harvest-walks/) | 1 | Built. Two level field crossings with four recessed lamps. | The crafting table at the field edge |
 | [Harvest ribs](harvest-ribs/) | 1 | Built. Three terracotta arches on the blue path. | The ladder rung level with the middle gallery floor at foot height |
 | [Roots Overlook](roots-overlook/) | 1 | Built. Paired glazed tiles above the rails and two field signs. | The ladder rung level with the middle gallery floor at foot height |

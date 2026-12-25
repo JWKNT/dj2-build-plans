@@ -1,4 +1,4 @@
-"""Check three adjoining walk templates and the four arch lamps."""
+"""Check walk templates, arch lamps and the press skylight."""
 import json
 from pathlib import Path
 import unittest
@@ -23,6 +23,7 @@ class WalkLights(unittest.TestCase):
         for name, revision, count, lamps in [
             ('upper-crossing', 3, 116, set()),
             ('west-practice-court', 4, 160, {(0, 4, -3), (0, 4, 3)}),
+            ('press-skylight', 3, 45, {(-1, 0, 2)}),
             ('wheel-walk', 4, 198, {(-1, 4, -13), (-1, 4, -17)}),
         ]:
             with self.subTest(name=name):

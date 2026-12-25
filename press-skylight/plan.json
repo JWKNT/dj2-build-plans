@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "press-skylight",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the westernmost silver rib where it meets the first steel-framed window above the press walk",
@@ -24,7 +24,7 @@
   ],
   "phases": {
     "ribs": "Run the three silver ribs across the walkway at four-block intervals. Preserve both relays and the wire between them.",
-    "beam": "Join their southern ends with graphite Tyrian. Set a single matching block against the western arch light.",
+    "beam": "Join the southern ends with graphite Tyrian. Finish the west end with a Workshop Lamp over the stair.",
     "gate": "Fit the corner brackets below the stone lintels. Frame the roof opening in silver above four dark shoulders.",
     "glass": "Fit the steel-framed glass flush with the ribs. Check the stair entrances and light at floor level."
   },
@@ -35,7 +35,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 19
+      "count": 18
     },
     "G": {
       "id": "chisel:glass",
@@ -52,6 +52,12 @@
         "variation": "15"
       },
       "count": 18
+    },
+    "W": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 1
     }
   },
   "blocks": [
@@ -90,7 +96,7 @@
     [8, 0, 1, "S", "ribs"],
     [12, 0, 1, "S", "gate"],
     [13, 0, 1, "S", "gate"],
-    [-1, 0, 2, "D", "beam"],
+    [-1, 0, 2, "W", "beam"],
     [0, 0, 2, "D", "beam"],
     [1, 0, 2, "D", "beam"],
     [2, 0, 2, "D", "beam"],
@@ -101,7 +107,15 @@
     [7, 0, 2, "D", "beam"],
     [8, 0, 2, "D", "beam"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      -1,
+      0,
+      2,
+      "D",
+      "Replace the end block from below and keep the relay connections clear."
+    ]
+  ],
   "protect": [
     "Both electrical relays and their wire paths",
     "Existing stone frame and lights at both ends of the gate",
@@ -109,6 +123,7 @@
   ],
   "notes": [
     "Two three-pane windows follow the walkway toward the library. The same frame returns over the two-pane window in the gate. Six silver blocks from the original roof remain in the ribs.",
-    "The first light in the arch is ten blocks east of the anchor. The structure starts one west, two down and two north of the anchor. The central path below the glazing has four clear blocks of headroom. Keep the conduit and cable runs accessible from below."
+    "The first light in the arch is ten blocks east of the anchor. The structure starts one west, two down and two north of the anchor. The central path below the glazing has four clear blocks of headroom. Keep the conduit and cable runs accessible from below.",
+    "Set the Workshop Lamp flush with the graphite at the western corner. The two blocks above this corner measured 14 and 13 block light."
   ]
 }
