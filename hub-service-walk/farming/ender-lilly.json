@@ -1,0 +1,159 @@
+{
+  "origin": "White elevator pad at the middle farm landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -1,
+      -4,
+      9
+    ],
+    [
+      1,
+      -4,
+      13
+    ]
+  ],
+  "palette": {
+    "T": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      }
+    },
+    "E": {
+      "id": "minecraft:end_stone",
+      "meta": 0,
+      "properties": {}
+    },
+    "L": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {}
+    }
+  },
+  "blocks": [
+    [
+      1,
+      -4,
+      9,
+      "T",
+      "bed"
+    ],
+    [
+      0,
+      -4,
+      9,
+      "T",
+      "bed"
+    ],
+    [
+      -1,
+      -4,
+      9,
+      "L",
+      "bed"
+    ],
+    [
+      1,
+      -4,
+      10,
+      "E",
+      "bed"
+    ],
+    [
+      0,
+      -4,
+      10,
+      "E",
+      "bed"
+    ],
+    [
+      -1,
+      -4,
+      10,
+      "E",
+      "bed"
+    ],
+    [
+      1,
+      -4,
+      11,
+      "E",
+      "bed"
+    ],
+    [
+      0,
+      -4,
+      11,
+      "T",
+      "bed"
+    ],
+    [
+      -1,
+      -4,
+      11,
+      "E",
+      "bed"
+    ],
+    [
+      1,
+      -4,
+      12,
+      "E",
+      "bed"
+    ],
+    [
+      0,
+      -4,
+      12,
+      "E",
+      "bed"
+    ],
+    [
+      -1,
+      -4,
+      12,
+      "E",
+      "bed"
+    ],
+    [
+      1,
+      -4,
+      13,
+      "T",
+      "bed"
+    ],
+    [
+      0,
+      -4,
+      13,
+      "T",
+      "bed"
+    ],
+    [
+      -1,
+      -4,
+      13,
+      "L",
+      "bed"
+    ]
+  ],
+  "counts": {
+    "T": 5,
+    "L": 2,
+    "E": 8
+  },
+  "westAisleLight": [
+    10,
+    14
+  ],
+  "plantLight": [
+    11,
+    13
+  ]
+}

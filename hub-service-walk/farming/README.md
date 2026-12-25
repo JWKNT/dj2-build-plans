@@ -2,6 +2,24 @@
 
 [Crop and timber returns](west-terraces.md#crop-and-timber-returns) · [Storage counter](#farm-storage-counter) · [Irrigation](#live-sprinkler-line)
 
+## Ender Lilly bed
+
+[Measured layout](ender-lilly.json) · [Java structure](ender-lilly.nbt)
+
+Take the white lift down to the hempcrete floor. Follow the east railing south to the paired blue lamps. The raised bed sits between the two hanging lights. The four tiles west of the bed form the through aisle.
+
+The eight End Stone blocks are ready for planting. Leave the dark center free for service access. The bed has no machine or power draw. Leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+
+From above, north at the top and east to the right, **L** marks a Workshop Lamp, **T** marks graphite Tyrian and **E** marks End Stone.
+
+```text
+L T T
+E E E
+E T E
+E E E
+L T T
+```
+
 ## Live sprinkler line
 
 ![Water route from the pump to three sprinkler heads](sprinkler-line.svg)
