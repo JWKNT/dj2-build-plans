@@ -1,8 +1,10 @@
 # Solar Court
 
-**Deck open · Two lithium batches collected** · [Deck](deck.json) · [Java structure](deck.nbt) · [Equipment and openings](equipment.json)
+**Deck open · Two lithium batches collected · Steam tested** · [Deck](deck.json) · [Java structure](deck.nbt) · [Equipment and openings](equipment.json)
 
-![Solar Court floor and middle course of the evaporation plant](plan.svg)
+![Solar Court service aisles, isotope pair, boiler and evaporation plant](service.svg)
+
+[Floor materials and rails](plan.svg) · [Boiler layers](boiler.svg)
 
 Stand at the [Empowerer](../empowerer/). Count six tiles east and one south at floor level. The new northwest post sits on that corner. All plan coordinates count east, up and south from its base. The court projects over open air.
 
@@ -18,7 +20,7 @@ Keep separate input and output tanks at columns 13 and 14 on row 7. Run water th
 
 ### Isotope bench
 
-The infuser reached 80,000 J on direct solar power. The first gas run is pending. Leave the sky clear above both columns and keep the aisle at column 6 open for loading deuterium.
+The infuser reached 80,000 J on direct solar power. The first gas batch is loaded. With the infuser facing north, the west port connects to the right tank on screen. Load deuterium into the left tank. The activator delivers tritium to the right tank directly. Put an empty gas tank in the center output slot. Check for daylight and rain if the lithium level holds steady. Leave the sky clear above both columns and keep the aisle at column 6 open for loading deuterium.
 
 | Position (east, up, south) | Part | Orientation |
 |---|---|---|
