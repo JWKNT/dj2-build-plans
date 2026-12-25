@@ -1,0 +1,568 @@
+{
+  "schema": 1,
+  "project": "cobbleworks-crossing",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -11,
+      0,
+      25
+    ],
+    [
+      -3,
+      0,
+      40
+    ]
+  ],
+  "phases": {
+    "turn": "Keep the paired gold lights and the metal corner next to the stairs.",
+    "bands": "Run a brick band across the narrow walk every fourth tile. Repeat the spacing of the Works bands across the wide junction.",
+    "stone": "Cut the remaining stone to Big Tile in single mode. Leave the stone in place throughout."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 25
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 2
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 47
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-10, 0, 25, "P", "stone"],
+    [-9, 0, 25, "P", "stone"],
+    [-8, 0, 25, "P", "stone"],
+    [-10, 0, 26, "A", "bands"],
+    [-9, 0, 26, "A", "bands"],
+    [-8, 0, 26, "A", "bands"],
+    [-10, 0, 27, "P", "stone"],
+    [-9, 0, 27, "P", "stone"],
+    [-8, 0, 27, "P", "stone"],
+    [-10, 0, 28, "P", "stone"],
+    [-9, 0, 28, "P", "stone"],
+    [-8, 0, 28, "P", "stone"],
+    [-10, 0, 29, "P", "stone"],
+    [-9, 0, 29, "P", "stone"],
+    [-8, 0, 29, "P", "stone"],
+    [-10, 0, 30, "A", "bands"],
+    [-9, 0, 30, "A", "bands"],
+    [-8, 0, 30, "A", "bands"],
+    [-11, 0, 31, "P", "stone"],
+    [-10, 0, 31, "P", "stone"],
+    [-9, 0, 31, "A", "bands"],
+    [-8, 0, 31, "P", "stone"],
+    [-7, 0, 31, "P", "stone"],
+    [-6, 0, 31, "P", "stone"],
+    [-5, 0, 31, "A", "bands"],
+    [-4, 0, 31, "P", "stone"],
+    [-3, 0, 31, "F", "turn"],
+    [-11, 0, 32, "P", "stone"],
+    [-10, 0, 32, "P", "stone"],
+    [-9, 0, 32, "A", "bands"],
+    [-8, 0, 32, "P", "stone"],
+    [-7, 0, 32, "L", "turn"],
+    [-6, 0, 32, "P", "stone"],
+    [-5, 0, 32, "A", "bands"],
+    [-4, 0, 32, "P", "stone"],
+    [-3, 0, 32, "L", "turn"],
+    [-10, 0, 33, "P", "stone"],
+    [-9, 0, 33, "A", "bands"],
+    [-8, 0, 33, "P", "stone"],
+    [-7, 0, 33, "P", "stone"],
+    [-6, 0, 33, "P", "stone"],
+    [-5, 0, 33, "A", "bands"],
+    [-4, 0, 33, "P", "stone"],
+    [-3, 0, 33, "P", "stone"],
+    [-10, 0, 34, "A", "bands"],
+    [-9, 0, 34, "A", "bands"],
+    [-8, 0, 34, "A", "bands"],
+    [-7, 0, 34, "A", "bands"],
+    [-6, 0, 34, "A", "bands"],
+    [-5, 0, 34, "A", "bands"],
+    [-4, 0, 34, "A", "bands"],
+    [-3, 0, 34, "A", "bands"],
+    [-10, 0, 35, "P", "stone"],
+    [-9, 0, 35, "A", "bands"],
+    [-8, 0, 35, "P", "stone"],
+    [-7, 0, 35, "P", "stone"],
+    [-6, 0, 35, "P", "stone"],
+    [-5, 0, 35, "A", "bands"],
+    [-4, 0, 35, "P", "stone"],
+    [-3, 0, 35, "P", "stone"],
+    [-10, 0, 36, "P", "stone"],
+    [-9, 0, 36, "P", "stone"],
+    [-8, 0, 36, "P", "stone"],
+    [-10, 0, 37, "P", "stone"],
+    [-9, 0, 37, "P", "stone"],
+    [-8, 0, 37, "P", "stone"],
+    [-10, 0, 38, "A", "bands"],
+    [-9, 0, 38, "A", "bands"],
+    [-8, 0, 38, "A", "bands"],
+    [-10, 0, 39, "P", "stone"],
+    [-9, 0, 39, "P", "stone"],
+    [-8, 0, 39, "P", "stone"],
+    [-10, 0, 40, "P", "stone"],
+    [-9, 0, 40, "P", "stone"],
+    [-8, 0, 40, "P", "stone"]
+  ],
+  "changes": [
+    [
+      -10,
+      0,
+      25,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      25,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      26,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      26,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      27,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      27,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      28,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      28,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      29,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      29,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      30,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      30,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -11,
+      0,
+      31,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      31,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      31,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      31,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      31,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      31,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -5,
+      0,
+      31,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      31,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -11,
+      0,
+      32,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      32,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      32,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      32,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      32,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      32,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      33,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      33,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      33,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      33,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      33,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -5,
+      0,
+      33,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      33,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      33,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      34,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      34,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      34,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      34,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      34,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      34,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      35,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      35,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -5,
+      0,
+      35,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      35,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      36,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      37,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      37,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      37,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      38,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      39,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      39,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      39,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      40,
+      "A",
+      "Re-cut in place."
+    ]
+  ],
+  "protect": [
+    "Stair opening and glass rails",
+    "Conduit bundle, stonework machines and drawers",
+    "Flush lamps and metal corner"
+  ],
+  "notes": [
+    "The three-wide walk runs south from the [Works](../works-stone-walk/) past the stonework machines. The paired lights mark the turn to the stairs.",
+    "A plain field of large tiles makes the darker bands easy to follow. The missing squares at the west edge belong to machinery. Keep the service faces accessible and use no covers or facades.",
+    "Inspected all 75 positions. The 57 changed stones took 71 single chisel strokes. Foot light ranges from 9 to 14."
+  ]
+}

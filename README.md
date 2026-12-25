@@ -21,6 +21,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
 | [Works stone walk](works-stone-walk/) | 1 | Built. Three groups of dark metal with simple stone borders at the farm turn. | The center floor tile under the future main controller |
+| [Cobbleworks crossing](cobbleworks-crossing/) | 1 | Built. Brick bands lead past the stonework machines to the stair lights. | The center floor tile under the future main controller |
 | [Workshop aisle](workshop-aisle/) | 1 | Built. Two metal bands beside the tool island. | The northern flush lamp in the factory strip west of the tool island |
 | [Parts counter](parts-counter/) | 1 | Built. Four compartments, a pickup chest and an illuminated worktop. | The flush lamp between the tool island and casting annex |
 | [Workshop turns](workshop-turns/) | 1 | Built. Matching lamps above the two turns past the tool racks. | The northern flush lamp in the factory strip west of the tool island |

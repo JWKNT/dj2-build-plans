@@ -1752,6 +1752,16 @@
       "plan": "works-stone-walk/plan.json",
       "structure": "works-stone-walk/structure.nbt",
       "blocks": 33
+    },
+    {
+      "id": "cobbleworks-crossing",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "cobbleworks-crossing/plan.json",
+      "structure": "cobbleworks-crossing/structure.nbt",
+      "blocks": 75
     }
   ],
   "assemblies": [
