@@ -1762,6 +1762,26 @@
       "plan": "cobbleworks-crossing/plan.json",
       "structure": "cobbleworks-crossing/structure.nbt",
       "blocks": 75
+    },
+    {
+      "id": "middle-hall-landing",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "middle-hall-landing/plan.json",
+      "structure": "middle-hall-landing/structure.nbt",
+      "blocks": 45
+    },
+    {
+      "id": "garden-lift-walk",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "garden-lift-walk/plan.json",
+      "structure": "garden-lift-walk/structure.nbt",
+      "blocks": 72
     }
   ],
   "assemblies": [

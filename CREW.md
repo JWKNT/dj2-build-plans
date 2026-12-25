@@ -8,12 +8,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [Works stone walk](works-stone-walk/) through the [Cobbleworks crossing](cobbleworks-crossing/) | Check the next approach toward the Garden lift | Inspect service access and lighting |
-| Deck crew | Measure actual drops near the mob farm | Inspect XP, trash and drawer capacity from the aisle | Check old workshop chests for spare glowstone and quartz |
-| Machine crew | Restock conduit binder and dark steel | Verify both coke ovens can drain and return their output | Verify spare filters and shared conduit stock |
+| House lead | Inspect the [four connected walks](garden-lift-walk/walks.svg) | Check the approach to the metalworking floor | Inspect service access and lighting |
+| Deck crew | Refill the west bottle chest at the mob farm | Verify the XP overflow and bottle count | Check old workshop chests for spare glowstone and quartz |
+| Machine crew | Restock Fluix crystals | Check whether the existing equipment can maintain the reserve | Verify spare filters and shared conduit stock |
 | Supply | Check lighting supplies | Confirm the ore filter and Silk Touch supplies are together | Verify iron, coal and redstone reserves |
 
-The crossing is paved. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
+Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 
 Leave the quarry off. The first trip to the Deep Dark and the Wither fights are reserved for the players. Keep the [ore intake](ore-hall/#iron-trials) off between attended batches. The [Empowerer](empowerer/) and four stands are in regular use. Check that all five positions are clear before loading a batch.
 

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "middle-hall-landing",
+  "completed_phases": [
+    "lamps",
+    "bands",
+    "stone"
+  ],
+  "checked": []
+}

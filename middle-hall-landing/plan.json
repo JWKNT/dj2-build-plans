@@ -1,0 +1,411 @@
+{
+  "schema": 1,
+  "project": "middle-hall-landing",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -11,
+      0,
+      41
+    ],
+    [
+      -2,
+      0,
+      45
+    ]
+  ],
+  "phases": {
+    "lamps": "Keep three lamps along the south side, four blocks apart.",
+    "bands": "Align the west band with the Cobbleworks. The middle band stops at the white lift and resumes on its far side.",
+    "stone": "Use the iron chisel in single mode to finish the large tiles. Keep the floor solid above the ME cables."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 8
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 34
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-11, 0, 41, "P", "stone"],
+    [-10, 0, 41, "P", "stone"],
+    [-9, 0, 41, "A", "bands"],
+    [-8, 0, 41, "P", "stone"],
+    [-7, 0, 41, "P", "stone"],
+    [-6, 0, 41, "P", "stone"],
+    [-5, 0, 41, "A", "bands"],
+    [-4, 0, 41, "P", "stone"],
+    [-3, 0, 41, "P", "stone"],
+    [-2, 0, 41, "P", "stone"],
+    [-11, 0, 42, "P", "stone"],
+    [-10, 0, 42, "P", "stone"],
+    [-9, 0, 42, "A", "bands"],
+    [-8, 0, 42, "P", "stone"],
+    [-7, 0, 42, "P", "stone"],
+    [-6, 0, 42, "P", "stone"],
+    [-4, 0, 42, "P", "stone"],
+    [-3, 0, 42, "P", "stone"],
+    [-11, 0, 43, "P", "stone"],
+    [-10, 0, 43, "P", "stone"],
+    [-9, 0, 43, "A", "bands"],
+    [-8, 0, 43, "P", "stone"],
+    [-7, 0, 43, "P", "stone"],
+    [-6, 0, 43, "P", "stone"],
+    [-5, 0, 43, "A", "bands"],
+    [-4, 0, 43, "P", "stone"],
+    [-3, 0, 43, "P", "stone"],
+    [-2, 0, 43, "P", "stone"],
+    [-11, 0, 44, "L", "lamps"],
+    [-10, 0, 44, "P", "stone"],
+    [-9, 0, 44, "A", "bands"],
+    [-8, 0, 44, "P", "stone"],
+    [-7, 0, 44, "L", "lamps"],
+    [-6, 0, 44, "P", "stone"],
+    [-5, 0, 44, "A", "bands"],
+    [-4, 0, 44, "P", "stone"],
+    [-3, 0, 44, "L", "lamps"],
+    [-2, 0, 44, "P", "stone"],
+    [-11, 0, 45, "P", "stone"],
+    [-10, 0, 45, "P", "stone"],
+    [-9, 0, 45, "A", "bands"],
+    [-8, 0, 45, "P", "stone"],
+    [-4, 0, 45, "P", "stone"],
+    [-3, 0, 45, "P", "stone"],
+    [-2, 0, 45, "P", "stone"]
+  ],
+  "changes": [
+    [
+      -9,
+      0,
+      41,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -5,
+      0,
+      41,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      41,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -11,
+      0,
+      42,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      42,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      42,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      42,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      42,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      42,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      42,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      42,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -11,
+      0,
+      43,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      43,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      43,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -5,
+      0,
+      43,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      43,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      44,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      44,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      44,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      44,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -5,
+      0,
+      44,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      44,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      44,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -11,
+      0,
+      45,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -10,
+      0,
+      45,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -9,
+      0,
+      45,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      45,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      45,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      45,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      45,
+      "A",
+      "Re-cut in place."
+    ]
+  ],
+  "protect": [
+    "White elevator and stairs",
+    "Altar, screen and adjacent signs",
+    "Original lamps and ME cables below the walk"
+  ],
+  "notes": [
+    "Walk south from the [Cobbleworks crossing](../cobbleworks-crossing/). The white lift is opposite the stairs to the Middle Hall. Continue east for the Garden lift.",
+    "The white lift at west 5, south 42 is already installed. Leave it out of the structure, along with the space below the screen and the three beneath the altar. Leave all five dotted positions intact. Stop at the existing stone border below the painting.",
+    "The crew shaped 40 stones in place with 54 single chisel strokes. All 45 positions have two clear blocks above them and foot light between 10 and 14. Keep wiring accessible from below and leave it free of covers and facades."
+  ]
+}

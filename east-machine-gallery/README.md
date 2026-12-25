@@ -652,7 +652,7 @@ Use the 209 positions in `fullPath` for the current route. The exposed cable fol
 
 **Vault end, online.** A downward-facing storage bus sits on the controller at (80, −119, 21). Four connected Fluix cable cores rise from the bus to height −116. Keep the two north faces accessible from the vault. The cable turns west at the top and runs north above the drawer aisle. At south 10 it turns west for three blocks and rises at east 76. The line steps south at height −100 to clear the silver vein and continues to (76, −35, 11). Four cores at heights −34 through −31 link the two runs. Check for two channels on the tower after servicing the line.
 
-**Farm storage bus.** Set Input/Output Mode to **Extract Only** (`READ`) before fitting the east lamp. Close and reopen the bus to verify the setting. ME can retrieve loot and filled bottles. This setting keeps terminal deposits out of all 32 drawers with void upgrades. The hopper and the overhead itemducts still feed the drawers directly.
+**Farm storage bus.** Set Input/Output Mode to **Extract Only** (`READ`) before fitting the east lamp. Close and reopen the bus to verify the setting. ME can retrieve loot and filled bottles. This setting keeps terminal deposits out of all 32 drawers with void upgrades. The overhead item routes use Ender IO. See the [installed conduit positions](counter-conduits.json) before working above the controller.
 
 To refill by hand, place **empty glass bottles** in the west airlock chest at (77, −122, 22). The [empty bottle return](#empty-bottle-return) also sends witch drops to the bottler. Depositing empties in ME leaves them in general storage.
 
@@ -858,7 +858,7 @@ The original diagram and the three measurements below document the earlier drain
 
 #### Bottle pickup
 
-Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. For refills, stay in the drawer aisle facing west. Find the third column from the ladder at S15. Use the lower drawer, bottom right quadrant (slot 3, counting from zero). Check the empty glass bottle icon first. The return servo drew all 48 empties from this drawer in batches of eight, and filled bottles reached the XP drawer at S20. Leave both doors closed.
+Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. For refills, stay in the drawer aisle facing west. Find the third column from the ladder at S15. Use the lower drawer, bottom right quadrant (slot 3, counting from zero). Check the empty glass bottle icon first. The current Ender IO return was tested with twelve empties. Filled bottles reached the XP drawer at S20. Leave both doors closed.
 
 The west chest and drawer controller share one item conduit route. Empty glass goes toward the chest through a Limited Item Filter set to three. The Basic Item Filter lets filled bottles travel back to storage. Keep the green channel at both ends. The output drawer is at (77, −121, 20).
 

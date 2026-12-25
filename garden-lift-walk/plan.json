@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "project": "garden-lift-walk",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -2,
+      0,
+      35
+    ],
+    [
+      8,
+      0,
+      44
+    ]
+  ],
+  "phases": {
+    "lamps": "Preserve the four lamps around the brewing lane and the lamp beside the Garden lift.",
+    "bands": "Cut two brick bands four blocks apart. The north band stops at the brewing stand. Leave space for the pillars.",
+    "stone": "Bring the remaining tiles to Big Tile in single mode. Keep the side opening at the bookshelves clear."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 13
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 54
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 0
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-2, 0, 35, "P", "stone"],
+    [-1, 0, 35, "P", "stone"],
+    [0, 0, 35, "P", "stone"],
+    [1, 0, 35, "P", "stone"],
+    [2, 0, 35, "P", "stone"],
+    [3, 0, 35, "P", "stone"],
+    [4, 0, 35, "P", "stone"],
+    [5, 0, 35, "P", "stone"],
+    [6, 0, 35, "P", "stone"],
+    [7, 0, 35, "P", "stone"],
+    [8, 0, 35, "P", "stone"],
+    [-2, 0, 36, "P", "stone"],
+    [-1, 0, 36, "P", "stone"],
+    [0, 0, 36, "P", "stone"],
+    [1, 0, 36, "L", "lamps"],
+    [2, 0, 36, "P", "stone"],
+    [3, 0, 36, "P", "stone"],
+    [4, 0, 36, "P", "stone"],
+    [5, 0, 36, "L", "lamps"],
+    [-2, 0, 37, "P", "stone"],
+    [0, 0, 37, "P", "stone"],
+    [1, 0, 37, "P", "stone"],
+    [2, 0, 37, "P", "stone"],
+    [3, 0, 37, "P", "stone"],
+    [4, 0, 37, "P", "stone"],
+    [-2, 0, 38, "A", "bands"],
+    [0, 0, 38, "A", "bands"],
+    [1, 0, 38, "A", "bands"],
+    [2, 0, 38, "A", "bands"],
+    [3, 0, 38, "A", "bands"],
+    [-2, 0, 39, "P", "stone"],
+    [0, 0, 39, "P", "stone"],
+    [1, 0, 39, "P", "stone"],
+    [2, 0, 39, "P", "stone"],
+    [3, 0, 39, "P", "stone"],
+    [4, 0, 39, "P", "stone"],
+    [-2, 0, 40, "P", "stone"],
+    [-1, 0, 40, "P", "stone"],
+    [0, 0, 40, "P", "stone"],
+    [1, 0, 40, "L", "lamps"],
+    [2, 0, 40, "P", "stone"],
+    [3, 0, 40, "P", "stone"],
+    [4, 0, 40, "P", "stone"],
+    [5, 0, 40, "L", "lamps"],
+    [-1, 0, 41, "P", "stone"],
+    [0, 0, 41, "P", "stone"],
+    [1, 0, 41, "P", "stone"],
+    [2, 0, 41, "P", "stone"],
+    [3, 0, 41, "P", "stone"],
+    [4, 0, 41, "P", "stone"],
+    [5, 0, 41, "P", "stone"],
+    [6, 0, 41, "P", "stone"],
+    [7, 0, 41, "P", "stone"],
+    [8, 0, 41, "P", "stone"],
+    [0, 0, 42, "A", "bands"],
+    [1, 0, 42, "A", "bands"],
+    [2, 0, 42, "A", "bands"],
+    [3, 0, 42, "A", "bands"],
+    [4, 0, 42, "A", "bands"],
+    [6, 0, 42, "A", "bands"],
+    [7, 0, 42, "A", "bands"],
+    [8, 0, 42, "A", "bands"],
+    [1, 0, 43, "P", "stone"],
+    [3, 0, 43, "P", "stone"],
+    [5, 0, 43, "P", "stone"],
+    [6, 0, 43, "P", "stone"],
+    [7, 0, 43, "P", "stone"],
+    [8, 0, 43, "P", "stone"],
+    [1, 0, 44, "P", "stone"],
+    [3, 0, 44, "P", "stone"],
+    [5, 0, 44, "L", "lamps"],
+    [6, 0, 44, "P", "stone"]
+  ],
+  "changes": [
+    [
+      -2,
+      0,
+      35,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -1,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      1,
+      0,
+      35,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      3,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      4,
+      0,
+      35,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      7,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      8,
+      0,
+      35,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      36,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      37,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      37,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      1,
+      0,
+      37,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      37,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      3,
+      0,
+      37,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      4,
+      0,
+      37,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      38,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      38,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      1,
+      0,
+      38,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      38,
+      "P",
+      "Re-cut in place."
+    ],
+    [
+      3,
+      0,
+      38,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      39,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      39,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      39,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      4,
+      0,
+      39,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      40,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      40,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      3,
+      0,
+      40,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      4,
+      0,
+      40,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      1,
+      0,
+      41,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      41,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      3,
+      0,
+      41,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      4,
+      0,
+      41,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      42,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      42,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      4,
+      0,
+      42,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      7,
+      0,
+      42,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      1,
+      0,
+      43,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      3,
+      0,
+      43,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      5,
+      0,
+      43,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      6,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      7,
+      0,
+      43,
+      "T",
+      "Re-cut in place."
+    ],
+    [
+      8,
+      0,
+      43,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      6,
+      0,
+      44,
+      "A",
+      "Re-cut in place."
+    ]
+  ],
+  "protect": [
+    "Gray elevator and approach",
+    "Enchanting table, brewing stand and bookshelves",
+    "Original lamps and ME cables below the walk"
+  ],
+  "notes": [
+    "From the [Middle Hall landing](../middle-hall-landing/), walk east past the Works screen and the enchanting table. Turn south at the last pillar for the gray Garden lift at east 7, south 44.",
+    "Keep the lift and both workstations in place. The structure leaves the bookshelves, dining floor and lift pad out. Stand beside the table to reach the stone in front of the shelves.",
+    "The crew shaped 45 stones with 64 single chisel strokes. All 72 positions have two clear blocks above them and foot light between 10 and 14. No covers or facades are needed."
+  ]
+}
