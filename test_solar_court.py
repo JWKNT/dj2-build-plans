@@ -69,3 +69,20 @@ class TestSolarCourt(unittest.TestCase):
             self.assertEqual(t['capacityMb'],32000)
         self.assertLessEqual(batch['initialWaterMb'],fittings[13,1,7]['capacityMb'])
         self.assertLessEqual(batch['initialWaterMb']//10,fittings[14,2,7]['capacityMb'])
+
+    def test_lithium_pass(self):
+        run = plant['lithiumPass']
+        bay = {tuple(item['at']): item for item in run['parts']}
+        self.assertEqual(set(bay), {(x,y,7) for x in (13,14) for y in (1,2)})
+        self.assertFalse(set(bay) & (cells.keys() | parts.keys()))
+        for x in (13,14):
+            self.assertIn((x,0,7),cells)
+            self.assertEqual(bay[x,1,7]['item'],'extrautils2:drum@2')
+        self.assertEqual(bay[13,2,7]['facing'],'south')
+        tank = bay[14,2,7]
+        self.assertEqual(tank['void'],'NEVER')
+        self.assertLessEqual(run['brineMb'],tank['capacityMb'])
+        self.assertLessEqual(run['liquidLithiumMb'],10000)
+        self.assertLessEqual(abs(run['brineMb']-10*run['liquidLithiumMb']),1)
+        self.assertEqual([(s['north'],s['down']) for s in run['outletStages']],
+                         [('PULL','NONE'),('PUSH','NONE'),('PULL','NONE'),('NONE','NONE'),('NONE','PUSH')])

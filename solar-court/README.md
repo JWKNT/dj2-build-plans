@@ -1,6 +1,6 @@
 # Solar Court
 
-**Deck open · Producing brine** · [Deck](deck.json) · [Java structure](deck.nbt) · [Evaporator and openings](equipment.json)
+**Deck open · First lithium collected** · [Deck](deck.json) · [Java structure](deck.nbt) · [Evaporator and openings](equipment.json)
 
 ![Solar Court floor and middle course of the evaporation plant](plan.svg)
 
@@ -12,7 +12,7 @@ The blue stripe leads from the west doorway to the north face of the evaporation
 
 The 164 floor tiles and 52 railing pieces match the deck file. Both doorway lanes are open. The framed glass at the old entrance broke during removal. Keep both lanes clear.
 
-The three courses are complete. The north-facing controller reports a formed plant. The two valves face the rear aisle. Leave the open center clear to the sky. The first water batch is running without auxiliary heat.
+The three courses are complete. The north-facing controller reports a formed plant. The two valves face the rear aisle. Leave the open center clear to the sky. The first batch yielded 2,843 mB of liquid lithium. The inlet tank, heater and drums are removable service equipment. The outlet tank stays on its valve.
 
 Keep separate input and output tanks at columns 13 and 14 on row 7. Run water through first. Shut off the feed and drain the plant before returning brine for liquid lithium. Keep the output isolated from the supply.
 
@@ -39,7 +39,24 @@ The drum sits on the deck under the inlet tank. The two tanks attach directly to
 | 13, 2, 7 | Water | Pull below and push north |
 | 14, 2, 7 | Brine | Pull north |
 
-Leave the aisle on row 8 clear. Wait for the inlet tank to fill before diagnosing a stalled start. Only reverse the pass after checking the drum, inlet tank and both controller gauges are empty. Keep the brine in the outlet tank until the other tank is ready to collect liquid lithium.
+Leave the aisle on row 8 clear. The inlet tank fills before the drum level starts dropping steadily. Check both levels. Keep the water batch below 320,000 mB so all the brine fits in the outlet tank.
+
+### Heat and lithium pass
+
+The [equipment plan](equipment.json) shows two configurations of the same four spaces. Seen from the rear aisle, facing north, column 13 is on the left.
+
+| Height | Column 13 | Column 14 |
+|---|---|---|
+| Deck +2 | Fuelwood Heater facing south | Pressurized Fluid Tank |
+| Deck +1 | Empty supply drum | Empty lithium drum |
+
+1. Once the water drum and inlet tank are empty, disconnect the inlet. Cycling the north connection can draw a little brine back. Transfer any residue east to the brine tank and check the inlet again before lifting it.
+2. Fit the heater directly against the exposed valve. One charcoal burned for 800 ticks and raised production from 0.171 to 15.72 mB per tick in the first trial. Keep the right drum disconnected while collecting brine.
+3. Check both controller gauges at zero before changing the right tank from north pull to north push. The first pass returned 28,429 mB of brine. Wait for all of it to enter the plant.
+4. Once the controller input is empty and the output shows liquid lithium, change the tank back to north pull. Confirm the amount matches the controller output before isolating the north face.
+5. Push down into the empty right drum. Verify its contents by hand. Lift the filled drum before resetting the lower connection, since cycling modes can pull liquid back. Restore north pull for the next water batch.
+
+Keep both drums accessible. Leave all fittings bare. The valves connect directly without ducts, covers or facades.
 
 ### Planned steam bay
 

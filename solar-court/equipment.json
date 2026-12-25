@@ -272,7 +272,7 @@
     ]
   ],
   "waterPass": {
-    "status": "Producing brine",
+    "status": "First batch complete",
     "initialWaterMb": 284300,
     "parts": [
       {
@@ -306,6 +306,80 @@
         "capacityMb": 32000,
         "north": "PULL",
         "void": "NEVER"
+      }
+    ],
+    "otherFaces": "NONE"
+  },
+  "lithiumPass": {
+    "status": "First batch collected",
+    "brineMb": 28429,
+    "liquidLithiumMb": 2843,
+    "parts": [
+      {
+        "at": [
+          13,
+          1,
+          7
+        ],
+        "item": "extrautils2:drum@2",
+        "capacityMb": 4096000
+      },
+      {
+        "at": [
+          13,
+          2,
+          7
+        ],
+        "item": "mekanism:machineblock3@6",
+        "facing": "south",
+        "fuel": "minecraft:coal@1",
+        "trialCount": 1
+      },
+      {
+        "at": [
+          14,
+          1,
+          7
+        ],
+        "item": "extrautils2:drum@2",
+        "capacityMb": 4096000
+      },
+      {
+        "at": [
+          14,
+          2,
+          7
+        ],
+        "item": "enderio:block_tank@1",
+        "capacityMb": 32000,
+        "void": "NEVER"
+      }
+    ],
+    "outletStages": [
+      {
+        "step": "Collect brine",
+        "north": "PULL",
+        "down": "NONE"
+      },
+      {
+        "step": "Feed brine",
+        "north": "PUSH",
+        "down": "NONE"
+      },
+      {
+        "step": "Collect lithium",
+        "north": "PULL",
+        "down": "NONE"
+      },
+      {
+        "step": "Isolate",
+        "north": "NONE",
+        "down": "NONE"
+      },
+      {
+        "step": "Fill drum",
+        "north": "NONE",
+        "down": "PUSH"
       }
     ],
     "otherFaces": "NONE"
