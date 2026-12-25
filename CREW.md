@@ -2,16 +2,18 @@
 
 **Wiring update for every area.** Keep wiring visible from dedicated maintenance aisles. Prefer Ender IO conduits for shared item, fluid and power routes. Leave space for inspecting the connections. Remove all existing covers and facades. Do not install any, including AE2 and Ender IO facades. Check all six sides for attached relays, connectors and other supported blocks before removing ducts. Move mounts to permanent supports first. Install independent flooring or rails wherever a panel protects a walkway. Test transfer rates, channels and filters before retiring a line. This supersedes older drawings that call for covers.
 
-**Wiring inspection, December 25.** The survey found no covers or facades on 1,607 fittings in 272 chunks. The [Lower Works cable](press-skylight/#lower-works-cable) runs under the press walk and retains all five connections. The [farm cutoff](hub-service-walk/farming/aubergine-cutoff.md) now uses three Ender IO redstone conduits and an AND filter. Keep the downward connection above the birch drawer disabled. The last Thermal duct feeds the [Aster Foundry](aster-foundry/) one item at a time through a Signalum Servo and an underside filter. Keep this feed intact. A [single conduit trial](aster-foundry/feed-trial.json) left the last iron ore without sand in both two-ore runs. The [bottle line](east-machine-gallery/#empty-bottle-return) now runs entirely on conduits. Its last unused servo and duct have been removed.
+**Wiring inspection, December 25.** The survey found no covers or facades on 1,611 fittings in 272 chunks. A follow-up around Daybreak found all 841 local fittings unchanged. Of 584 Ender IO bundles across the base, 179 share two services and 18 share three. The [Lower Works cable](press-skylight/#lower-works-cable) runs under the press walk and retains all five connections. The [farm cutoff](hub-service-walk/farming/aubergine-cutoff.md) now uses three Ender IO redstone conduits and an AND filter. Keep the downward connection above the birch drawer disabled. The last Thermal duct feeds the [Aster Foundry](aster-foundry/) one item at a time through a Signalum Servo and an underside filter. Keep this feed intact. A [single conduit trial](aster-foundry/feed-trial.json) left the last iron ore without sand in both two-ore runs. The [bottle line](east-machine-gallery/#empty-bottle-return) now runs entirely on conduits. Its last unused servo and duct have been removed.
 
 Read your latest private assignment before starting. Work through your row in order. When a task stalls, send the exact obstacle and start the next independent job immediately. Report quantities, exceptions and your next job by /tell between batches. Keep names, coordinates and storage slots in game. Acknowledge a new assignment with your first action. If a handoff goes unanswered, verify the stock before repeating the transfer.
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | [Daybreak landing and underfloor power](empowerer/) | Test the four stands, then check ore hall power and storage | Verify the lift and nearby service lanes |
-| Deck crew | [Ore hall](ore-hall/) bare conduit run and signs | Check 30 shared positions and aisle clearance | Verify guardrails and lights |
-| Machine crew | First SAG Mill and Alloy Smelter | Replenish steel, checking creosote capacity between batches | Check coke and fuel stock |
-| Supply | Thirteen matching compacting drawers for the east wall | Count filters, binder and controller stock | Check for pending press orders |
+| House lead | [Solar Court](solar-court/service.svg) and Cosmic Alloy | Verify the isotope output and prepare the quarry links | Check access to the rear valves and the blue aisle |
+| Deck crew | [Ore hall](ore-hall/) storage and intake check | Review copper stock and the most efficient available recipe | Check that the two lift landings are clear |
+| Machine crew | Four Steaming Restonia crystals | Recover excess steam and fuel, then restore the reactor settings | Plan the power supply and item return for the quarry |
+| Supply | Check spare Ender IO filters and conduit stock | Confirm the ore filter and Silk Touch supplies are together | Verify iron, coal and redstone reserves |
+
+Leave the quarry off. The first trip to the Deep Dark and the Wither fights are reserved for the players. Keep the [ore intake](ore-hall/#iron-trials) off between attended batches. The [Empowerer](empowerer/) and four stands are in regular use. Check that all five positions are clear before loading a batch.
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
 
