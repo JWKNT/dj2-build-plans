@@ -6,7 +6,7 @@
 
 Stand at the [Empowerer](../empowerer/). Count six tiles east and one south at floor level. The new northwest post sits on that corner. All plan coordinates count east, up and south from its base. The court projects over open air.
 
-The blue stripe leads from the west doorway to the north face of the evaporation plant. The silver corners mark the service bench. Reserve its five graphite tiles for equipment with sky access. Keep the underside accessible and route compatible Ender IO conduits together. Leave row eight open behind the valves.
+The blue stripe leads from the west doorway to the north face of the evaporation plant. The silver corners mark the service bench. Keep the western two graphite tiles open to the sky. The planned boiler sits on the east end of the bench. Keep the underside accessible and route compatible Ender IO conduits together. Leave row eight open behind the valves.
 
 ### Installation status
 
@@ -40,3 +40,29 @@ The drum sits on the deck under the inlet tank. The two tanks attach directly to
 | 14, 2, 7 | Brine | Pull north |
 
 Leave the aisle on row 8 clear. Wait for the inlet tank to fill before diagnosing a stalled start. Only reverse the pass after checking the drum, inlet tank and both controller gauges are empty. Keep the brine in the outlet tank until the other tank is ready to collect liquid lithium.
+
+### Planned steam bay
+
+The [boiler schematic](boiler.json) starts at **7 east, 1 up, 3 south** from the same deck origin. It leaves both entrance lanes and the aisle behind both machines open. The edge frame outlines a clear front window. The heater and stacked tanks face the rear service aisle.
+
+Read each course from north to south, looking down. Build from left to right in the diagram, one course at a time.
+
+```text
+ Deck +1   Deck +2   Deck +3   Deck +4
+   CCC       CGC       CGC       CCC
+   CGC       GHG       GPG       CGC
+   CCC       CWC       CSC       CCC
+```
+
+| Mark | Part | Count |
+|---|---|---:|
+| C | Boiler Casing | 24 |
+| G | Structural Glass | 8 |
+| W | Boiler Valve beside the heating element, water in | 1 |
+| S | Boiler Valve beside the disperser, steam out | 1 |
+| H | Superheating Element | 1 |
+| P | Pressure Disperser | 1 |
+
+Craft 32 casings in eight batches. Keep 24 for the frame and turn eight into two valves. The casing recipes use 32 lithium ingots, 32 Dark Steel ingots and eight Elevatium ingots. The two valves and two interior parts need four Cosmic Alloy in total.
+
+At the back, the Fuelwood Heater sits on the deck against the southeast corner casing. The two Pressurized Fluid Tanks touch the valves directly. Use separate tanks with voiding disabled. Check that the structure forms before feeding water or fuel. Collect at least 4,000 mB of steam for four Steaming Restonia crafts. Keep the gas containers for D-T Fuel separate.
