@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 6,
-  "status": "Nine raw ores. Ten locked metal drawers. Intake off between batches.",
+  "revision": 7,
+  "status": "Nine metal ores and ten metal drawers on the west line. AE2 dust mill to the east. Both intake levers off between batches.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -874,21 +874,112 @@
     ],
     "block": "minecraft:chest@0",
     "front": "south",
-    "ports": "INPUT:NEVER",
-    "millSpace": [
+    "ports": [
+      [
+        12,
+        "INPUT",
+        "ON",
+        null,
+        "red"
+      ],
+      [
+        13,
+        "IN_OUT",
+        "IGNORE",
+        "red",
+        "purple"
+      ],
+      [
+        14,
+        "OUTPUT",
+        "NEVER",
+        "purple",
+        null
+      ]
+    ],
+    "mill": [
       13,
       -6,
       43
     ],
-    "plannedSupport": [
+    "support": [
       12,
       -4,
       42
     ],
-    "plannedSwitch": [
+    "switch": [
       12,
       -5,
       42
-    ]
+    ],
+    "model": "enderio:block_sag_mill@0",
+    "capacitor": "enderio:item_basic_capacitor@2",
+    "ball": "enderio:item_alloy_ball@7",
+    "supportBlock": "chisel:tyrian@13",
+    "leverFacing": "down_z",
+    "rest": "off",
+    "signs": [
+      [
+        [
+          12,
+          -4,
+          44
+        ],
+        [
+          "CRYSTALS IN",
+          "Certus + Fluix",
+          "Nether quartz",
+          "Lever at rear"
+        ]
+      ],
+      [
+        [
+          14,
+          -4,
+          44
+        ],
+        [
+          "MILL 02 OUT",
+          "AE2 dusts",
+          "Ores go to",
+          "MEK 01 or 02"
+        ]
+      ]
+    ],
+    "portColumns": [
+      "east",
+      "conduitMode",
+      "extractionRedstone",
+      "insert",
+      "extract"
+    ],
+    "portFace": "south",
+    "portLevel": -6,
+    "portSouth": 42,
+    "filters": [
+      [
+        12,
+        "extract"
+      ],
+      [
+        13,
+        "insert"
+      ]
+    ],
+    "filterType": "enderio:item_basic_item_filter@0",
+    "matchMetadata": true,
+    "whitelist": [
+      "appliedenergistics2:material@0",
+      "appliedenergistics2:material@7",
+      "minecraft:quartz@0"
+    ],
+    "trial": {
+      "input": "appliedenergistics2:material@0",
+      "count": 8,
+      "out": "appliedenergistics2:material@2",
+      "amount": 8,
+      "energy": 500000,
+      "ballPermille": 915
+    }
   }
 }

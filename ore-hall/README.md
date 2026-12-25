@@ -59,11 +59,25 @@ The home Entangloporter is installed and **unpaired**. Power enters from the wes
 3. Fit the remote unit below the stopped Builder. Set power to output up and items to input up. Disable unused sides. Pair the two units on a new frequency accessible to both operators.
 4. Test one item through the remote input. Verify arrival in the raw crate and no movement at the mill. Check power delivery separately before authorizing a small attended cut. No live transfer has been tested yet.
 
-## East mill bay
+## East AE2 dust mill
 
-Look right of the quarry sign. The two south-facing chests at E12 and E14 on S43 are installed, empty and disabled. Keep the center space under the lamp open for a second SAG Mill. The Ender IO connections behind the chests have extraction set to Never. The existing item and energy lines continue west to east.
+Face north from the silver aisle and look for the lamp between two signs, just right of the quarry receiver. Put **crystals** in the left chest, walk around the east end to the rear lever and switch it on. Switch it back off once the intake clears. Collect the dust from the right chest by hand. Check that both chests and the four mill outputs are empty before leaving.
 
-The control will hang under a graphite support at E12 S42, level −4. Keep S40 and S41 clear for maintenance. Check the [layout](layout.json) before fitting the mill. Keep the original metal line on green, brown and blue.
+| Front at S43 | Fitting at S42 | Channel | Control |
+|---|---|---|---|
+| E12 intake chest | Extract through a Basic Item Filter | Red | Lever above conduit |
+| E13 SAG Mill | Insert through a matching filter, extract every output | Red in, purple out | Always extract |
+| E14 collection chest | Insert only | Purple | Never extract |
+
+Use the [eastBay section of the layout](layout.json) for exact IDs, metadata and tested results. Each filter accepts ordinary Certus crystals, Fluix crystals and Nether quartz. Keep charged crystals for crafting.
+
+**Take quartz ore to MEK 01 or 02.** Enrichment returns four crystals per Certus ore, four charged crystals per charged ore, or six quartz per Nether ore. Use the west line for metals. The two mills share the existing Ender IO bundle. Red and purple have no route into the green, brown or blue metal channels.
+
+Hang the lever under graphite Tyrian at E12 S42, level −4. Both S40 and S41 stay clear for maintenance. Leave the fittings bare. The mill has an Octadic Capacitor and a Soularium Grinding Ball. Both chests should be empty between jobs.
+
+![AE2 dust routing on the shared conduit](quartz.svg)
+
+The test batch converted eight Certus crystals into eight units of Certus dust. We collected the dust, checked that both chests and the mill were empty, and confirmed a full charge of 500,000 FE with the lever off. Fluix and Nether quartz match the installed recipes but have yet to be tested here.
 
 ## Iron trials
 

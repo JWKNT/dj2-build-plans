@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 408" role="img" aria-label="AE2 dust mill from the silver aisle. Left chest to SAG via red, SAG to right chest via purple.">
+<defs>
+  <g id="chest" stroke="#101e2a" stroke-width="4" stroke-linejoin="round">
+    <rect x="-44" y="-36" width="88" height="72" rx="5" fill="#bd4144"/>
+    <path d="M-42 -12H42"/>
+    <path d="M-7 -34H7V34H-7Z" fill="#ffce71" stroke="none"/>
+    <rect x="-9" y="-17" width="18" height="25" rx="2" fill="#ffe3a0"/>
+  </g>
+</defs>
+<rect width="1000" height="408" rx="18" fill="#101e2a"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle" fill="#f0f6ff">
+<text x="500" y="44" font-size="26" font-weight="700">Mill 02  /  AE2 dust</text>
+<text x="500" y="74" font-size="17" fill="#aec5d7">Face north from the silver aisle. The lever is behind the left chest.</text>
+<rect x="35" y="102" width="930" height="229" rx="12" fill="#192f40"/>
+<path d="M35 163H965" stroke="#325064"/>
+<g font-size="18" font-weight="600">
+<text x="176" y="140">E12 · Crystals</text>
+<text x="500" y="140">E13 · SAG Mill</text>
+<text x="824" y="140">E14 · Collection</text>
+</g>
+<use href="#chest" x="176" y="226"/><use href="#chest" x="824" y="226"/>
+<g stroke="#101e2a" stroke-width="4" fill="#557180">
+<rect x="456" y="185" width="88" height="82" rx="5"/>
+<path d="M469 203H531M469 225H531M469 247H531" stroke-width="10"/>
+</g>
+<g stroke-width="6" fill="none">
+<path d="M241 225H428 M414 211L428 225L414 239" stroke="#ff7878"/>
+<path d="M568 225H755 M741 211L755 225L741 239" stroke="#c699ff"/>
+</g>
+<g font-weight="700" font-size="16">
+<text x="334" y="206" fill="#ff9c9c">RED</text>
+<text x="661" y="206" fill="#d7b5ff">PURPLE</text>
+</g>
+<g font-size="16" fill="#cee0ee">
+<text x="176" y="302">Extract on signal</text>
+<text x="500" y="302">Octadic · Soularium ball</text>
+<text x="824" y="302">Insert only</text>
+</g>
+<text x="500" y="367" font-size="17">Feed ordinary Certus crystals, Fluix crystals or Nether quartz. Take ores to MEK 01 or 02.</text>
+<text x="500" y="391" font-size="16" fill="#aec5d7">Turn the lever off after each batch. Collect the dust on the right.</text>
+</g>
+</svg>

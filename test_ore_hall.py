@@ -77,19 +77,45 @@ class OreHall(unittest.TestCase):
 
     def test_east_clearance(self):
         east = self.d['eastBay']
-        self.assertEqual(east['ports'], 'INPUT:NEVER')
+        self.assertEqual(east['rest'], 'off')
         self.assertEqual(east['front'], 'south')
         left, right = east['buffers']
-        mx,my,mz = east['millSpace']
+        mx,my,mz = east['mill']
         self.assertEqual((left,right),([mx-1,my,mz],[mx+1,my,mz]))
-        for p in [left,east['millSpace'],right]:
+        for p in [left,east['mill'],right]:
             self.assertIn(p+['south'],self.d['slots'])
             self.assertIn([p[0],my,mz-1,'item + energy'],self.d['conduits'])
-        self.assertEqual(east['plannedSwitch'],[left[0],my+1,mz-1])
-        self.assertEqual(east['plannedSupport'],[left[0],my+2,mz-1])
+        self.assertEqual(east['switch'],[left[0],my+1,mz-1])
+        self.assertEqual(east['support'],[left[0],my+2,mz-1])
         walks=set().union(*map(cells,self.d['walk'].values()))
-        for tag in ('plannedSwitch','plannedSupport'):
+        for tag in ('switch','support'):
             self.assertNotIn(tuple(east[tag]),walks | self.wire | self.grid.keys() | self.slots)
+
+    def test_crystal_channels(self):
+        east = self.d['eastBay']
+        self.assertEqual(east['ports'], [
+            [12, 'INPUT', 'ON', None, 'red'],
+            [13, 'IN_OUT', 'IGNORE', 'red', 'purple'],
+            [14, 'OUTPUT', 'NEVER', 'purple', None]])
+        self.assertEqual(east['filters'], [[12,'extract'], [13,'insert']])
+        self.assertTrue(east['matchMetadata'])
+        self.assertEqual(east['portFace'], 'south')
+        self.assertEqual((east['portSouth'],east['portLevel']),(42,-6))
+        west={row[3] for row in self.d['ports']}
+        self.assertFalse({'red','purple'} & west)
+        self.assertEqual([v[0] for v in east['signs']], [[12,-4,44],[14,-4,44]])
+        for pos,lines in east['signs']:
+            self.assertEqual(len(lines),4)
+            self.assertTrue(all(len(line)<=15 for line in lines))
+            self.assertIn((pos[0],pos[1],pos[2]-1),self.grid)
+        self.assertEqual(east['whitelist'], [
+            'appliedenergistics2:material@0','appliedenergistics2:material@7','minecraft:quartz@0'])
+        sample = east['trial']
+        self.assertEqual(sample['input'],east['whitelist'][0])
+        self.assertEqual(sample['energy'],500000)
+        self.assertEqual(sample['out'],'appliedenergistics2:material@2')
+        self.assertGreaterEqual(sample['amount'],sample['count'])
+        ElementTree.parse(Path(__file__).parent / 'ore-hall' / 'quartz.svg')
 
     def test_controls(self):
         controls = self.d['controls']
