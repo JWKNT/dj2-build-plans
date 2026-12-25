@@ -26,6 +26,14 @@ After the scaffolding came down, all 119 road positions were open with block lig
 
 The north face of the first pickup chest carries the [feed directory](equipment.json). **Line 03 takes plates for wire.** Use ingots on lines 01, 02 and 04.
 
+### Arc Furnace skylight
+
+![Glass and lamp pattern above the press road](road-glass.svg)
+
+The [glass roof](road-glass.json) closes the gap between the furnace and the presses. The two lit ribs at east 49 and 53 frame a window of 21 Light Glass blocks. Run Steel Glass along both outer edges and across the ends of the window, 24 blocks in total. Use the [Foundry skylight](../aster-foundry/#foundry-skylight) as the reference for the two finishes.
+
+Align the [glass layer](road-glass.nbt) at east 48, up 8, north 4. Keep the [insulated line](arc-power.json) free below the center of the window at east 51. Leave the existing ribs and lamps in place. All seven lanes remain open with block light 11–14 at foot level.
+
 ### Press storage
 
 The west-facing ME terminal between the two pairs of presses serves all four lines. **Load the upper container on the west and collect all four products in ME.** Follow the label under each hopper. On the gear line use the upper chest instead.
