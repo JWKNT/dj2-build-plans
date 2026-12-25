@@ -327,5 +327,18 @@
       1,
       0
     ]
-  ]
+  ],
+  "equipment": {
+    "tool": "tconstruct:mattock@0",
+    "toolSlot": 0,
+    "materials": [
+      "paper",
+      "flint"
+    ],
+    "unbreakable": true,
+    "capacitor": "enderio:item_basic_capacitor@0",
+    "capacitorSlot": 15,
+    "radius": 3,
+    "capacityFE": 1000000
+  }
 }

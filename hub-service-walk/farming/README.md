@@ -44,7 +44,9 @@ B S S B S S B
 
 ### Station wiring
 
-[Exact paths and wire curve](lilly-station.json) · Start at the station and count east, up and south. The wiring is installed. A powered harvest and automatic replant still need a live test.
+[Exact paths and wire curve](lilly-station.json) · Start at the station and count east, up and south. The installed Basic Capacitor gives a three-block radius. The station charged to 1,000,000 FE with the Unbreakable Paper-Flint Mattock in the first tool slot.
+
+Five plants occupy the four corners and the west pad. The station shows **No Seeds** while the supply slots are empty. Leave these plants for the first automatic harvest. Verify both the next pearl arriving and a new plant appearing on the harvested pad. The earlier hopper test only checked loose drops.
 
 - Run Ender Energy and Item Conduits up two blocks, west five, down one and west one more. Those nine blocks carry both services.
 - Continue power two blocks south. Mount an MV connector on the south face and run one insulated MV wire to the existing relay. The wire passes more than two blocks above the walking surface.
