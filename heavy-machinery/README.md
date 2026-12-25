@@ -26,6 +26,14 @@ After the scaffolding came down, all 119 road positions were open with block lig
 
 The north face of the first pickup chest carries the [feed directory](equipment.json). **Line 03 takes plates for wire.** Use ingots on lines 01, 02 and 04.
 
+### Press road windows
+
+Two three-block windows join the [Foundry roof](../aster-foundry/#foundry-skylight) to the Arc Furnace bay. The three lamps in the crossbeam at east 43 mark the center and the two edges of the walking lanes. Keep the sign at east 42, south 3 in place.
+
+![Twin press road windows and lamp beam from above](press-road.svg)
+
+Start at east 46 against the existing beam and work west. Place the outer Steel Glass first in each strip, then fill toward the middle with Light Glass. The [placement list](press-road.json) covers 63 blocks. The [Java structure](press-road.nbt) starts at east 40, up 8, north 4. The road measured 10–14 block light. The top of the roof measured 11–14.
+
 ### Arc Furnace skylight
 
 ![Glass and lamp pattern above the press road](road-glass.svg)
