@@ -30,6 +30,18 @@ Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. S
 
 [Eight glass cable positions and terminal face](hall-terminal.json) · Count from the [Works split](../excavator/magnetite.md#mill-channel-repair). From the tap at west 27, level −1, south 27, move south three, down two, south one, down one and south one. Mount the terminal facing south. Keep the local cutoff networks separate.
 
+## West stair garden
+
+[Plan and materials](west-garden.json) · [Java structure](west-garden.nbt) · [Stair and guards](../../harvest-west-stair/)
+
+![Two garden plots with an open stair aisle](west-garden.svg)
+
+Use the same white elevator pad as the seed nursery. The northwest tile is 18 blocks west and three south of the pad at the same height. Keep both lanes along the stair open. The 18 walking positions measured 9 to 11 block light with three blocks of headroom.
+
+The two beds share the original sprinkler. Plant 12 aubergines on the west and 12 sugar canes on the east, each on Aqueous Soil. The template shows new plants. A pair of Workshop Lamps sits flush with the oak path between them. The sprinkler, its water line and the nursery edging stay in place.
+
+The deck uses 46 oak tiles, including the existing floor. Preserve the powered rail under the north landing and the relay below it. The collection hopper downstairs can pick up loose parts from both beds. Check there before replacing missing materials.
+
 ## Seed nursery
 
 [Plan and materials](nursery.json) · [Java structure](nursery.nbt)

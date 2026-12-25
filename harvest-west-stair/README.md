@@ -9,7 +9,7 @@ Anchor at the highest oak step on the west side of the crop walk. North is up. C
 This stair descends south from the western crop walk to the wheat floor. Keep the hatch panels upright. Each guard projects three sixteenths of a block into the stair opening.
 The five steps measured 10, 12, 14, 12 and 10 block light in descending order. The lower landing measured 12. The new oak ceiling leaves three clear blocks over the hempcrete.
 
-We walked all five steps down to the hempcrete floor and back up without jumping. The open guards leave a clear path up the middle. Keep the duct column one block east and one north of the top step intact.
+We walked all five steps down to the hempcrete floor and back up without jumping. The open guards leave a clear path up the middle. The [west stair garden](../hub-service-walk/farming/#west-stair-garden) leaves two clear lanes beside the stair. Keep the guard and the powered rail under the landing intact.
 
 ### Upper sign
 
