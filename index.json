@@ -1782,6 +1782,26 @@
       "plan": "garden-lift-walk/plan.json",
       "structure": "garden-lift-walk/structure.nbt",
       "blocks": 72
+    },
+    {
+      "id": "west-works-turn",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "west-works-turn/plan.json",
+      "structure": "west-works-turn/structure.nbt",
+      "blocks": 48
+    },
+    {
+      "id": "harvest-causeway",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "harvest-causeway/plan.json",
+      "structure": "harvest-causeway/structure.nbt",
+      "blocks": 90
     }
   ],
   "assemblies": [

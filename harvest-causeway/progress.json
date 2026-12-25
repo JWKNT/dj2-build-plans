@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "harvest-causeway",
+  "completed_phases": [
+    "arch",
+    "field",
+    "gate"
+  ],
+  "checked": []
+}

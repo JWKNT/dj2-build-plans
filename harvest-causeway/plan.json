@@ -1,0 +1,514 @@
+{
+  "schema": 1,
+  "project": "harvest-causeway",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -42,
+      0,
+      43
+    ],
+    [
+      -12,
+      0,
+      45
+    ]
+  ],
+  "phases": {
+    "arch": "Use paired brick bands at the four-way crossing. Leave the sign and the blue corner beside the farm intact.",
+    "field": "Preserve the Tyrian rails and silver edging beside the wheat. The dotted square on the north edge belongs to the glass wall.",
+    "gate": "Finish at the signs above the two stairheads. Leave the two south treads and all four directions in place."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 20
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 13
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 7
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 42
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 2
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 6
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-42, 0, 43, "P", "arch"],
+    [-41, 0, 43, "P", "arch"],
+    [-40, 0, 43, "A", "arch"],
+    [-39, 0, 43, "P", "arch"],
+    [-38, 0, 43, "A", "arch"],
+    [-37, 0, 43, "P", "arch"],
+    [-36, 0, 43, "P", "arch"],
+    [-35, 0, 43, "P", "arch"],
+    [-34, 0, 43, "P", "arch"],
+    [-33, 0, 43, "A", "arch"],
+    [-32, 0, 43, "B", "arch"],
+    [-31, 0, 43, "P", "arch"],
+    [-30, 0, 43, "P", "arch"],
+    [-29, 0, 43, "A", "arch"],
+    [-28, 0, 43, "P", "arch"],
+    [-26, 0, 43, "S", "field"],
+    [-25, 0, 43, "B", "field"],
+    [-24, 0, 43, "B", "field"],
+    [-23, 0, 43, "B", "field"],
+    [-22, 0, 43, "S", "field"],
+    [-21, 0, 43, "B", "field"],
+    [-20, 0, 43, "B", "field"],
+    [-19, 0, 43, "B", "field"],
+    [-18, 0, 43, "S", "field"],
+    [-17, 0, 43, "P", "gate"],
+    [-16, 0, 43, "A", "gate"],
+    [-15, 0, 43, "R", "gate"],
+    [-14, 0, 43, "P", "gate"],
+    [-13, 0, 43, "P", "gate"],
+    [-12, 0, 43, "A", "gate"],
+    [-42, 0, 44, "P", "arch"],
+    [-41, 0, 44, "P", "arch"],
+    [-40, 0, 44, "A", "arch"],
+    [-39, 0, 44, "L", "arch"],
+    [-38, 0, 44, "A", "arch"],
+    [-37, 0, 44, "P", "arch"],
+    [-36, 0, 44, "P", "arch"],
+    [-35, 0, 44, "L", "arch"],
+    [-34, 0, 44, "P", "arch"],
+    [-33, 0, 44, "A", "arch"],
+    [-32, 0, 44, "P", "arch"],
+    [-31, 0, 44, "L", "arch"],
+    [-30, 0, 44, "P", "arch"],
+    [-29, 0, 44, "A", "arch"],
+    [-28, 0, 44, "P", "arch"],
+    [-27, 0, 44, "L", "arch"],
+    [-26, 0, 44, "P", "field"],
+    [-25, 0, 44, "A", "field"],
+    [-24, 0, 44, "P", "field"],
+    [-23, 0, 44, "L", "field"],
+    [-22, 0, 44, "P", "field"],
+    [-21, 0, 44, "A", "field"],
+    [-20, 0, 44, "P", "field"],
+    [-19, 0, 44, "L", "field"],
+    [-18, 0, 44, "P", "field"],
+    [-17, 0, 44, "P", "gate"],
+    [-16, 0, 44, "A", "gate"],
+    [-15, 0, 44, "L", "gate"],
+    [-14, 0, 44, "P", "gate"],
+    [-13, 0, 44, "P", "gate"],
+    [-12, 0, 44, "A", "gate"],
+    [-42, 0, 45, "P", "arch"],
+    [-41, 0, 45, "P", "arch"],
+    [-40, 0, 45, "A", "arch"],
+    [-39, 0, 45, "P", "arch"],
+    [-38, 0, 45, "A", "arch"],
+    [-37, 0, 45, "P", "arch"],
+    [-36, 0, 45, "P", "arch"],
+    [-35, 0, 45, "P", "arch"],
+    [-34, 0, 45, "P", "arch"],
+    [-33, 0, 45, "A", "arch"],
+    [-32, 0, 45, "P", "arch"],
+    [-31, 0, 45, "P", "arch"],
+    [-30, 0, 45, "P", "arch"],
+    [-29, 0, 45, "A", "arch"],
+    [-28, 0, 45, "P", "arch"],
+    [-27, 0, 45, "P", "arch"],
+    [-26, 0, 45, "S", "field"],
+    [-25, 0, 45, "B", "field"],
+    [-24, 0, 45, "B", "field"],
+    [-23, 0, 45, "B", "field"],
+    [-22, 0, 45, "S", "field"],
+    [-21, 0, 45, "B", "field"],
+    [-20, 0, 45, "B", "field"],
+    [-19, 0, 45, "B", "field"],
+    [-18, 0, 45, "S", "field"],
+    [-17, 0, 45, "P", "gate"],
+    [-16, 0, 45, "A", "gate"],
+    [-15, 0, 45, "R", "gate"],
+    [-12, 0, 45, "A", "gate"]
+  ],
+  "changes": [
+    [
+      -42,
+      0,
+      43,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -41,
+      0,
+      43,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -39,
+      0,
+      43,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -37,
+      0,
+      43,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -36,
+      0,
+      43,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -35,
+      0,
+      43,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -34,
+      0,
+      43,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -33,
+      0,
+      43,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -31,
+      0,
+      43,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -30,
+      0,
+      43,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -29,
+      0,
+      43,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -28,
+      0,
+      43,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -17,
+      0,
+      43,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -14,
+      0,
+      43,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -13,
+      0,
+      43,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -42,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -36,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -34,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -33,
+      0,
+      44,
+      "P",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -32,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -30,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -29,
+      0,
+      44,
+      "P",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -28,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -26,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -25,
+      0,
+      44,
+      "P",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -24,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -22,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -21,
+      0,
+      44,
+      "P",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -20,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -18,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -14,
+      0,
+      44,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -42,
+      0,
+      45,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -41,
+      0,
+      45,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -39,
+      0,
+      45,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -37,
+      0,
+      45,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -36,
+      0,
+      45,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -35,
+      0,
+      45,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -34,
+      0,
+      45,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -33,
+      0,
+      45,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -32,
+      0,
+      45,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -31,
+      0,
+      45,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -30,
+      0,
+      45,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -29,
+      0,
+      45,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -28,
+      0,
+      45,
+      "A",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -27,
+      0,
+      45,
+      "R",
+      "Chisel in place with the iron chisel in single mode."
+    ],
+    [
+      -17,
+      0,
+      45,
+      "T",
+      "Chisel in place with the iron chisel in single mode."
+    ]
+  ],
+  "protect": [
+    "Five direction signs",
+    "Glass rail and stair openings",
+    "Lamps and silver trim"
+  ],
+  "notes": [
+    "From the [white lift](../middle-hall-landing/), walk west toward the lookout. The signposts mark the [Harvest stairs](../harvest-switchback/). At the four-way crossing, turn north onto the silver path or continue west through the stone arch.",
+    "Seven gold lamps run down the middle at four-block intervals. The two short bands around the westernmost lamp mark the crossing. Keep all five signs overhead and the service space free of covers and facades.",
+    "The walk is 31 blocks long. We recut 46 stones in 63 single strokes. Foot light ranges from 11 to 14 across all 90 floor positions."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "project": "west-works-turn",
+  "completed_phases": [
+    "lamps",
+    "crossing",
+    "stair"
+  ],
+  "checked": []
+}

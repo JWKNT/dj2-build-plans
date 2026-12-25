@@ -21,7 +21,9 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Sunset terrace](sunset-terrace/) | 2 | Built. West deck with two benches. | The center floor tile of pearl house |
 | [North stair](north-stair/) | 1 | Built. Dolomite flight with marble sides and six gold lights. | The bottom center tread going up to the north roof |
 | [Works stone walk](works-stone-walk/) | 1 | Built. Three groups of dark metal with simple stone borders at the farm turn. | The center floor tile under the future main controller |
+| [West Works turn](west-works-turn/) | 1 | Built. Three lamps connect the Works walk to the gabbro stair. | The center floor tile under the future main controller |
 | [Cobbleworks crossing](cobbleworks-crossing/) | 1 | Built. Brick bands lead past the stonework machines to the stair lights. | The center floor tile under the future main controller |
+| [Harvest causeway](harvest-causeway/) | 1 | Built. Seven lamps mark the long walk to the lookout. | The center floor tile under the future main controller |
 | [Middle Hall landing](middle-hall-landing/) | 1 | Built. Three lamps and a brick band mark the white lift. | The center floor tile under the future main controller |
 | [Garden lift walk](garden-lift-walk/) | 1 | Built. Two brick bands connect the brewing lane to the enchanting table and Garden lift. | The center floor tile under the future main controller |
 | [Workshop aisle](workshop-aisle/) | 1 | Built. Two metal bands beside the tool island. | The northern flush lamp in the factory strip west of the tool island |

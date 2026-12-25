@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "project": "west-works-turn",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -23,
+      0,
+      22
+    ],
+    [
+      -9,
+      0,
+      28
+    ]
+  ],
+  "phases": {
+    "lamps": "Start at the western lamp. Keep the silver lane continuous to the east.",
+    "crossing": "Align the two brick bands with the Works walk. Preserve the black center tile.",
+    "stair": "Follow the silver strip south. Cut matching bands beside the top of the gabbro stair."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 6
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 10
+    },
+    "E": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 2
+    },
+    "F": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 1
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 10
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 16
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 8,
+      "properties": {
+        "variation": "8"
+      },
+      "count": 0
+    }
+  },
+  "blocks": [
+    [-22, 0, 22, "S", "lamps"],
+    [-21, 0, 22, "L", "lamps"],
+    [-20, 0, 22, "S", "lamps"],
+    [-19, 0, 22, "S", "lamps"],
+    [-18, 0, 22, "S", "lamps"],
+    [-17, 0, 22, "L", "lamps"],
+    [-16, 0, 22, "S", "lamps"],
+    [-15, 0, 22, "S", "lamps"],
+    [-14, 0, 22, "S", "lamps"],
+    [-13, 0, 22, "L", "crossing"],
+    [-12, 0, 22, "S", "crossing"],
+    [-11, 0, 22, "S", "crossing"],
+    [-10, 0, 22, "P", "crossing"],
+    [-9, 0, 22, "A", "crossing"],
+    [-22, 0, 23, "B", "lamps"],
+    [-21, 0, 23, "S", "lamps"],
+    [-20, 0, 23, "B", "lamps"],
+    [-19, 0, 23, "E", "lamps"],
+    [-18, 0, 23, "B", "lamps"],
+    [-17, 0, 23, "B", "lamps"],
+    [-16, 0, 23, "B", "lamps"],
+    [-15, 0, 23, "E", "lamps"],
+    [-14, 0, 23, "B", "lamps"],
+    [-13, 0, 23, "B", "crossing"],
+    [-12, 0, 23, "B", "crossing"],
+    [-11, 0, 23, "P", "crossing"],
+    [-10, 0, 23, "F", "crossing"],
+    [-9, 0, 23, "A", "crossing"],
+    [-22, 0, 24, "B", "lamps"],
+    [-21, 0, 24, "S", "lamps"],
+    [-20, 0, 24, "B", "lamps"],
+    [-13, 0, 24, "A", "crossing"],
+    [-12, 0, 24, "P", "crossing"],
+    [-11, 0, 24, "P", "crossing"],
+    [-10, 0, 24, "P", "crossing"],
+    [-9, 0, 24, "A", "crossing"],
+    [-22, 0, 25, "P", "stair"],
+    [-21, 0, 25, "S", "stair"],
+    [-20, 0, 25, "P", "stair"],
+    [-22, 0, 26, "A", "stair"],
+    [-21, 0, 26, "S", "stair"],
+    [-20, 0, 26, "A", "stair"],
+    [-23, 0, 27, "P", "stair"],
+    [-22, 0, 27, "S", "stair"],
+    [-21, 0, 27, "S", "stair"],
+    [-20, 0, 27, "P", "stair"],
+    [-23, 0, 28, "S", "stair"],
+    [-22, 0, 28, "P", "stair"]
+  ],
+  "changes": [
+    [
+      -10,
+      0,
+      22,
+      "A",
+      "Chisel the stone in place."
+    ],
+    [
+      -11,
+      0,
+      23,
+      "T",
+      "Chisel the stone in place."
+    ],
+    [
+      -12,
+      0,
+      24,
+      "R",
+      "Chisel the stone in place."
+    ],
+    [
+      -11,
+      0,
+      24,
+      "A",
+      "Chisel the stone in place."
+    ],
+    [
+      -10,
+      0,
+      24,
+      "A",
+      "Chisel the stone in place."
+    ],
+    [
+      -22,
+      0,
+      25,
+      "A",
+      "Chisel the stone in place."
+    ],
+    [
+      -20,
+      0,
+      25,
+      "R",
+      "Chisel the stone in place."
+    ],
+    [
+      -20,
+      0,
+      26,
+      "R",
+      "Chisel the stone in place."
+    ],
+    [
+      -23,
+      0,
+      27,
+      "T",
+      "Chisel the stone in place."
+    ],
+    [
+      -20,
+      0,
+      27,
+      "R",
+      "Chisel the stone in place."
+    ],
+    [
+      -22,
+      0,
+      28,
+      "T",
+      "Chisel the stone in place."
+    ]
+  ],
+  "protect": [
+    "Rail and gabbro stair",
+    "Three lamps and the metal runner",
+    "Service aisle and all controls"
+  ],
+  "notes": [
+    "At the north end of the [Cobbleworks crossing](../cobbleworks-crossing/), turn west. The three lamps lead to the gabbro stair. Turn south at the last lamp and follow the silver strip.",
+    "The brick bands meet the [Works stone walk](../works-stone-walk/) every fourth block. Keep the edges of the stair open and the lower service aisle accessible. Use no covers or facades.",
+    "All 48 positions have two clear blocks overhead. Foot light ranges from 10 to 14. We changed eleven stones in fourteen single strokes."
+  ]
+}
