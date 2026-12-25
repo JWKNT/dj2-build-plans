@@ -1,31 +1,40 @@
 # Press Skylight
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
-Anchor at the west oak joint above the press approach, directly south of the first silver rib. North is up. Count east from the left and south from the top.
+Anchor at the westernmost silver rib where it meets the first steel-framed window above the press walk. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Stand in the press passage and face east toward the library. Two three-block strips of blue glass follow the walkway. The ribs attach to the existing komatiite on the left. Leave the side facing the farm open. All 16 blocks were checked in place. Four blocks remain clear below and the lowest aisle reading was 12.
-To find the anchor from the arch, follow its line west for ten blocks at the same height. Before placing anything, confirm three solid supports three blocks north of the joint line at east offsets 0, 4 and 8. The structure file starts two blocks north of the anchor.
+Two three-pane windows follow the walkway toward the library. The same frame returns over the two-pane window in the gate. Six silver blocks from the original roof remain in the ribs.
+The first light in the arch is ten blocks east of the anchor. The structure starts one west, two down and two north of the anchor. The central path below the glazing has four clear blocks of headroom. Keep the conduit and cable runs accessible from below.
 
 ## Construction order
 
-1. **ribs** (6) Extend two silver Tyrian blocks south from each support. Keep the relay and wires clear.
-2. **joints** (4) Place oak at the three tips and at the east join to the arch.
-3. **glass** (6) Set three blue stained glass blocks between each pair of oak tips. Verify both stair approaches and the light on the field edge.
+1. **ribs** (12) Run the three silver ribs across the walkway at four-block intervals. Preserve both relays and the wire between them.
+2. **beam** (11) Join their southern ends with graphite Tyrian. Set a single matching block against the western arch light.
+3. **gate** (14) Fit the corner brackets below the stone lintels. Frame the roof opening in silver above four dark shoulders.
+4. **glass** (8) Fit the steel-framed glass flush with the ribs. Check the stair entrances and light at floor level.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `minecraft:stained_glass` | 11 | color=blue | 6 |
-| P | `minecraft:planks` | 0 | variant=oak | 4 |
-| S | `chisel:tyrian` | 15 | variation=15 | 6 |
+| D | `chisel:tyrian` | 13 | variation=13 | 19 |
+| G | `chisel:glass` | 9 | variation=9 | 8 |
+| S | `chisel:tyrian` | 15 | variation=15 | 18 |
 
 ## Layers
 
 Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+
+### Y -2
+
+![Layer -2](layer--2.svg)
+
+### Y -1
+
+![Layer -1](layer--1.svg)
 
 ### Y +0
 

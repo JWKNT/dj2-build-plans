@@ -1134,13 +1134,13 @@
     },
     {
       "id": "press-skylight",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "Workshop",
-      "anchor": "the west oak joint above the press approach, directly south of the first silver rib",
+      "anchor": "the westernmost silver rib where it meets the first steel-framed window above the press walk",
       "plan": "press-skylight/plan.json",
       "structure": "press-skylight/structure.nbt",
-      "blocks": 16
+      "blocks": 45
     },
     {
       "id": "harbour-of-doors",

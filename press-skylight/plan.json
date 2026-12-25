@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "press-skylight",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Workshop",
-  "anchor": "the west oak joint above the press approach, directly south of the first silver rib",
+  "anchor": "the westernmost silver rib where it meets the first steel-framed window above the press walk",
   "axes": [
     "east",
     "up",
@@ -12,37 +12,38 @@
   ],
   "bounds": [
     [
-      0,
-      0,
+      -1,
+      -2,
       -2
     ],
     [
-      9,
+      15,
       0,
-      0
+      2
     ]
   ],
   "phases": {
-    "ribs": "Extend two silver Tyrian blocks south from each support. Keep the relay and wires clear.",
-    "joints": "Place oak at the three tips and at the east join to the arch.",
-    "glass": "Set three blue stained glass blocks between each pair of oak tips. Verify both stair approaches and the light on the field edge."
+    "ribs": "Run the three silver ribs across the walkway at four-block intervals. Preserve both relays and the wire between them.",
+    "beam": "Join their southern ends with graphite Tyrian. Set a single matching block against the western arch light.",
+    "gate": "Fit the corner brackets below the stone lintels. Frame the roof opening in silver above four dark shoulders.",
+    "glass": "Fit the steel-framed glass flush with the ribs. Check the stair entrances and light at floor level."
   },
   "palette": {
-    "A": {
-      "id": "minecraft:stained_glass",
-      "meta": 11,
+    "D": {
+      "id": "chisel:tyrian",
+      "meta": 13,
       "properties": {
-        "color": "blue"
+        "variation": "13"
       },
-      "count": 6
+      "count": 19
     },
-    "P": {
-      "id": "minecraft:planks",
-      "meta": 0,
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
       "properties": {
-        "variant": "oak"
+        "variation": "9"
       },
-      "count": 4
+      "count": 8
     },
     "S": {
       "id": "chisel:tyrian",
@@ -50,35 +51,64 @@
       "properties": {
         "variation": "15"
       },
-      "count": 6
+      "count": 18
     }
   },
   "blocks": [
+    [10, -2, -2, "D", "gate"],
+    [15, -2, -2, "D", "gate"],
+    [10, -2, 2, "D", "gate"],
+    [15, -2, 2, "D", "gate"],
+    [11, -1, -1, "D", "gate"],
+    [14, -1, -1, "D", "gate"],
+    [11, -1, 1, "D", "gate"],
+    [14, -1, 1, "D", "gate"],
     [0, 0, -2, "S", "ribs"],
     [4, 0, -2, "S", "ribs"],
     [8, 0, -2, "S", "ribs"],
     [0, 0, -1, "S", "ribs"],
     [4, 0, -1, "S", "ribs"],
     [8, 0, -1, "S", "ribs"],
-    [0, 0, 0, "P", "joints"],
-    [1, 0, 0, "A", "glass"],
-    [2, 0, 0, "A", "glass"],
-    [3, 0, 0, "A", "glass"],
-    [4, 0, 0, "P", "joints"],
-    [5, 0, 0, "A", "glass"],
-    [6, 0, 0, "A", "glass"],
-    [7, 0, 0, "A", "glass"],
-    [8, 0, 0, "P", "joints"],
-    [9, 0, 0, "P", "joints"]
+    [12, 0, -1, "S", "gate"],
+    [13, 0, -1, "S", "gate"],
+    [0, 0, 0, "S", "ribs"],
+    [1, 0, 0, "G", "glass"],
+    [2, 0, 0, "G", "glass"],
+    [3, 0, 0, "G", "glass"],
+    [4, 0, 0, "S", "ribs"],
+    [5, 0, 0, "G", "glass"],
+    [6, 0, 0, "G", "glass"],
+    [7, 0, 0, "G", "glass"],
+    [8, 0, 0, "S", "ribs"],
+    [9, 0, 0, "D", "beam"],
+    [11, 0, 0, "S", "gate"],
+    [12, 0, 0, "G", "glass"],
+    [13, 0, 0, "G", "glass"],
+    [14, 0, 0, "S", "gate"],
+    [0, 0, 1, "S", "ribs"],
+    [4, 0, 1, "S", "ribs"],
+    [8, 0, 1, "S", "ribs"],
+    [12, 0, 1, "S", "gate"],
+    [13, 0, 1, "S", "gate"],
+    [-1, 0, 2, "D", "beam"],
+    [0, 0, 2, "D", "beam"],
+    [1, 0, 2, "D", "beam"],
+    [2, 0, 2, "D", "beam"],
+    [3, 0, 2, "D", "beam"],
+    [4, 0, 2, "D", "beam"],
+    [5, 0, 2, "D", "beam"],
+    [6, 0, 2, "D", "beam"],
+    [7, 0, 2, "D", "beam"],
+    [8, 0, 2, "D", "beam"]
   ],
   "changes": [],
   "protect": [
-    "Press power relay and all connected wires",
-    "Komatiite anchor blocks",
-    "Open farm edge and field stair"
+    "Both electrical relays and their wire paths",
+    "Existing stone frame and lights at both ends of the gate",
+    "Farm edge and both stair approaches"
   ],
   "notes": [
-    "Stand in the press passage and face east toward the library. Two three-block strips of blue glass follow the walkway. The ribs attach to the existing komatiite on the left. Leave the side facing the farm open. All 16 blocks were checked in place. Four blocks remain clear below and the lowest aisle reading was 12.",
-    "To find the anchor from the arch, follow its line west for ten blocks at the same height. Before placing anything, confirm three solid supports three blocks north of the joint line at east offsets 0, 4 and 8. The structure file starts two blocks north of the anchor."
+    "Two three-pane windows follow the walkway toward the library. The same frame returns over the two-pane window in the gate. Six silver blocks from the original roof remain in the ribs.",
+    "The first light in the arch is ten blocks east of the anchor. The structure starts one west, two down and two north of the anchor. The central path below the glazing has four clear blocks of headroom. Keep the conduit and cable runs accessible from below."
   ]
 }
