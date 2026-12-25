@@ -12,6 +12,16 @@ Anchor at the center floor tile under the future main controller. North is up. C
 Walk east from [Heavy Machinery](../heavy-machinery/). Face north at the blue dividers. From left to right the four stations handle enrichment, crushing, smelting and osmium compression. Each has its own input on the left and output on the right. Keep osmium in the compressor supply slot.
 [Equipment and cable positions](equipment.json) · The four machines face south. Keep both access lanes around the east end clear.
 
+## West arch
+
+The arch marks the entrance from the [Arc Furnace road](../heavy-machinery/#arc-furnace-skylight). Look for a gold lamp above each shoulder of the arch and a third above the center lane. The two outer lanes have four blocks of headroom. All 35 walking positions measured 11–14 block light.
+
+![West arch and stepped windows, viewed from the press road](west-arch.svg)
+
+Fit the east strip of glass against the existing arch at east 64. Use the two lamp posts at east 62 for the feet of the new arch. Hang its upper courses from the glass, then work west one strip at a time. Alternate Light Glass and Steel Glass from the center out. Keep all seven lanes open.
+
+The [block list](west-arch.json) follows placement order. The [Java structure](west-arch.nbt) starts at east 59, up 4, north 4 from the controller floor center.
+
 ## Station upgrades
 
 Face north. Feed the crate on the left of each machine and collect from the right. The Osmium Compressor takes a separate supply of Osmium Ingots in its lower slot. Keep the supply slot stocked. Before the latest upgrade, four Glowstone Dust in the top slot took 13.46 seconds to process. Collect the four Glowstone Ingots from the right crate.
