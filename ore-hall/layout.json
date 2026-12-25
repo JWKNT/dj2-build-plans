@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 5,
-  "status": "Five raw ores. Seven metals to locked drawers. Intake off between batches.",
+  "revision": 6,
+  "status": "Nine raw ores. Ten locked metal drawers. Intake off between batches.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -775,7 +775,11 @@
     "thermalfoundation:ore@1",
     "thermalfoundation:ore@0",
     "thermalfoundation:ore@2",
-    "thermalfoundation:ore@3"
+    "thermalfoundation:ore@3",
+    "thermalfoundation:ore@4",
+    "mekanism:oreblock@0",
+    "minecraft:gold_ore@0",
+    "thermalfoundation:ore@5"
   ],
   "tinTest": {
     "ore": 8,
@@ -783,5 +787,108 @@
     "tinIngots": 16,
     "ironIngots": 1,
     "overflow": []
+  },
+  "upperTrials": [
+    {
+      "ore": "thermalfoundation:ore@4",
+      "count": 4,
+      "other": [],
+      "delta": {
+        "minecraft:iron_ingot@0": 2,
+        "thermalfoundation:material@132": 8
+      },
+      "otherDrawerChanges": {}
+    },
+    {
+      "ore": "mekanism:oreblock@0",
+      "count": 4,
+      "other": [
+        [
+          "minecraft:cobblestone@0",
+          1
+        ]
+      ],
+      "delta": {
+        "mekanism:ingot@1": 12
+      },
+      "otherDrawerChanges": {
+        "minecraft:iron_ingot@0": -2
+      }
+    },
+    {
+      "ore": "minecraft:gold_ore@0",
+      "count": 3,
+      "other": [
+        [
+          "thermalfoundation:material@866",
+          1
+        ]
+      ],
+      "delta": {
+        "minecraft:gold_ingot@0": 6
+      },
+      "otherDrawerChanges": {}
+    },
+    {
+      "ore": "thermalfoundation:ore@5",
+      "count": 3,
+      "other": [
+        [
+          "minecraft:cobblestone@0",
+          2
+        ]
+      ],
+      "delta": {
+        "thermalfoundation:material@133": 8
+      },
+      "otherDrawerChanges": {}
+    }
+  ],
+  "platinumTrial": {
+    "input": [
+      "thermalfoundation:material@70",
+      2
+    ],
+    "buffer": "hold",
+    "intake": false,
+    "drawer": [
+      18,
+      -5,
+      43
+    ],
+    "before": 1,
+    "after": 3
+  },
+  "eastBay": {
+    "buffers": [
+      [
+        12,
+        -6,
+        43
+      ],
+      [
+        14,
+        -6,
+        43
+      ]
+    ],
+    "block": "minecraft:chest@0",
+    "front": "south",
+    "ports": "INPUT:NEVER",
+    "millSpace": [
+      13,
+      -6,
+      43
+    ],
+    "plannedSupport": [
+      12,
+      -4,
+      42
+    ],
+    "plannedSwitch": [
+      12,
+      -5,
+      42
+    ]
   }
 }

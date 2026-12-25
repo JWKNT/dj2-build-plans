@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 505" role="img" aria-label="Ore hall filter settings, dust recovery and extraction-only storage">
-<rect width="1060" height="505" rx="18" fill="#101e2a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 547" role="img" aria-label="Ore hall filter settings, dust recovery and extraction-only storage">
+<rect width="1060" height="547" rx="18" fill="#101e2a"/>
 <g font-family="system-ui, sans-serif" text-anchor="middle">
 <text x="530" y="43" fill="#f0f6ff" font-size="26" font-weight="700">Ore hall  /  Ender IO routing</text>
 <text x="530" y="75" fill="#aec5d7" font-size="17" font-weight="500">The lever controls the intake. Leave it off between batches.</text>
 <rect x="21.0" y="143" width="184" height="102" rx="8" stroke="#84da8c" stroke-width="2" fill="#172c3d"/>
 <text x="113" y="174" fill="#84da8c" font-size="19" font-weight="700">Intake</text>
-<text x="113" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Iron · Tin · Copper</text>
-<text x="113" y="224" fill="#f0f6ff" font-size="16" font-weight="500">Silver · Lead</text>
+<text x="113" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Nine ores</text>
+<text x="113" y="224" fill="#f0f6ff" font-size="16" font-weight="500">Exact matches</text>
 <rect x="285.0" y="143" width="176" height="102" rx="8" stroke="#84da8c" stroke-width="2" fill="#172c3d"/>
 <text x="373" y="174" fill="#84da8c" font-size="19" font-weight="700">SAG Mill</text>
 <text x="373" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Green in</text>
@@ -18,7 +18,7 @@
 <rect x="795.0" y="143" width="242" height="102" rx="8" stroke="#70baff" stroke-width="2" fill="#172c3d"/>
 <text x="916" y="174" fill="#70baff" font-size="19" font-weight="700">Drawer Controller</text>
 <text x="916" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Insert from above</text>
-<text x="916" y="224" fill="#f0f6ff" font-size="16" font-weight="500">13 locked drawers</text>
+<text x="916" y="224" fill="#f0f6ff" font-size="16" font-weight="500">10 assigned drawers</text>
 <path d="M 205 191 H 280" fill="none" stroke="#84da8c" stroke-width="4"/><path d="M 285 191 l -12 -8 v 16 Z" fill="#84da8c"/>
 <text x="245.0" y="173" fill="#84da8c" font-size="15" font-weight="700">Ore</text>
 <path d="M 461 191 H 529" fill="none" stroke="#e3a369" stroke-width="4"/><path d="M 534 191 l -12 -8 v 16 Z" fill="#e3a369"/>
@@ -28,10 +28,10 @@
 <rect x="260.0" y="313" width="226" height="103" rx="8" stroke="#e3a369" stroke-width="2" fill="#172c3d"/>
 <text x="373" y="344" fill="#e3a369" font-size="19" font-weight="700">Overflow chest</text>
 <text x="373" y="372" fill="#f0f6ff" font-size="16" font-weight="500">Priority 0</text>
-<text x="373" y="394" fill="#f0f6ff" font-size="16" font-weight="500">Retain unlisted drops</text>
+<text x="373" y="394" fill="#f0f6ff" font-size="16" font-weight="500">Cinnabar and cobble</text>
 <rect x="534.0" y="313" width="200" height="103" rx="8" stroke="#e3a369" stroke-width="2" fill="#172c3d"/>
 <text x="634" y="344" fill="#e3a369" font-size="19" font-weight="700">Dust retry</text>
-<text x="634" y="372" fill="#f0f6ff" font-size="16" font-weight="500">Seven dust types</text>
+<text x="634" y="372" fill="#f0f6ff" font-size="16" font-weight="500">Ten dust types</text>
 <text x="634" y="394" fill="#f0f6ff" font-size="16" font-weight="500">Match metadata</text>
 <path d="M373 245 V302 M634 313 V256" fill="none" stroke="#e3a369" stroke-width="4"/><path d="M373 313 l-8 -12 h16 Z M634 245 l-8 12 h16 Z" fill="#e3a369"/>
 <path d="M 486 365 H 529" fill="none" stroke="#e3a369" stroke-width="4"/><path d="M 534 365 l -12 -8 v 16 Z" fill="#e3a369"/>
@@ -46,5 +46,5 @@
 <text x="121" y="368" fill="#84da8c" font-size="16" font-weight="500">Green · ore</text>
 <text x="121" y="390" fill="#e3a369" font-size="16" font-weight="500">Brown · mill output</text>
 <text x="121" y="412" fill="#70baff" font-size="16" font-weight="500">Blue · ingots</text>
-<text x="530" y="465" fill="#aec5d7" font-size="17" font-weight="500">Dust and ingot filters    /    Copper · Silver · Tin · Iron · Nickel · Lead · Gold</text>
-</g></svg>
+<text x="530" y="505" fill="#aec5d7" font-size="17" font-weight="500">Copper · Silver · Tin · Iron · Nickel · Lead · Gold · Osmium · Aluminum · Platinum</text>
+<text x="530" y="461" fill="#84da8c" font-size="17" text-anchor="middle"><tspan>Iron · Tin · Copper</tspan> · <tspan>Silver · Lead</tspan> · <tspan>Aluminum · Osmium · Gold · Nickel</tspan></text></g></svg>

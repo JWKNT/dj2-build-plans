@@ -163,19 +163,19 @@
       18,
       -5,
       41,
-      null
+      "mekanism:ingot@1"
     ],
     [
       18,
       -5,
       42,
-      null
+      "thermalfoundation:material@132"
     ],
     [
       18,
       -5,
       43,
-      null
+      "thermalfoundation:material@134"
     ]
   ],
   "locked": true,
@@ -188,7 +188,10 @@
     "thermalfoundation:material@64",
     "thermalfoundation:material@66",
     "thermalfoundation:material@67",
-    "thermalfoundation:material@1"
+    "thermalfoundation:material@1",
+    "mekanism:dust@2",
+    "thermalfoundation:material@68",
+    "thermalfoundation:material@70"
   ],
   "retryDusts": [
     "thermalfoundation:material@0",
@@ -197,7 +200,10 @@
     "thermalfoundation:material@64",
     "thermalfoundation:material@66",
     "thermalfoundation:material@67",
-    "thermalfoundation:material@1"
+    "thermalfoundation:material@1",
+    "mekanism:dust@2",
+    "thermalfoundation:material@68",
+    "thermalfoundation:material@70"
   ],
   "ingots": [
     "minecraft:iron_ingot@0",
@@ -206,13 +212,20 @@
     "thermalfoundation:material@128",
     "thermalfoundation:material@130",
     "thermalfoundation:material@131",
-    "minecraft:gold_ingot@0"
+    "minecraft:gold_ingot@0",
+    "mekanism:ingot@1",
+    "thermalfoundation:material@132",
+    "thermalfoundation:material@134"
   ],
   "rawOres": [
     "minecraft:iron_ore@0",
     "thermalfoundation:ore@1",
     "thermalfoundation:ore@0",
     "thermalfoundation:ore@2",
-    "thermalfoundation:ore@3"
+    "thermalfoundation:ore@3",
+    "thermalfoundation:ore@4",
+    "mekanism:oreblock@0",
+    "minecraft:gold_ore@0",
+    "thermalfoundation:ore@5"
   ]
 }

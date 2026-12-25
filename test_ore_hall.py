@@ -75,6 +75,22 @@ class OreHall(unittest.TestCase):
             q = tuple(a+b for a,b in zip(self.d['equipment'][name],dirs[face]))
             self.assertIn(q,power if name in ('mill','furnace') else self.wire)
 
+    def test_east_clearance(self):
+        east = self.d['eastBay']
+        self.assertEqual(east['ports'], 'INPUT:NEVER')
+        self.assertEqual(east['front'], 'south')
+        left, right = east['buffers']
+        mx,my,mz = east['millSpace']
+        self.assertEqual((left,right),([mx-1,my,mz],[mx+1,my,mz]))
+        for p in [left,east['millSpace'],right]:
+            self.assertIn(p+['south'],self.d['slots'])
+            self.assertIn([p[0],my,mz-1,'item + energy'],self.d['conduits'])
+        self.assertEqual(east['plannedSwitch'],[left[0],my+1,mz-1])
+        self.assertEqual(east['plannedSupport'],[left[0],my+2,mz-1])
+        walks=set().union(*map(cells,self.d['walk'].values()))
+        for tag in ('plannedSwitch','plannedSupport'):
+            self.assertNotIn(tuple(east[tag]),walks | self.wire | self.grid.keys() | self.slots)
+
     def test_controls(self):
         controls = self.d['controls']
         lever = tuple(controls['intakeLever'])
@@ -112,8 +128,10 @@ class OreHall(unittest.TestCase):
         labels = set(doc.getroot().itertext())
         self.assertIn('Iron · Tin · Copper', labels)
         self.assertIn('Silver · Lead', labels)
-        self.assertIn('Seven dust types', labels)
-        self.assertTrue(any(label.endswith('Copper · Silver · Tin · Iron · Nickel · Lead · Gold')
+        self.assertIn('Ten dust types', labels)
+        self.assertIn('Aluminum · Osmium · Gold · Nickel', labels)
+        self.assertIn('Nine ores', labels)
+        self.assertTrue(any(label.endswith('Copper · Silver · Tin · Iron · Nickel · Lead · Gold · Osmium · Aluminum · Platinum')
                             for label in labels))
         for key in ['thermalfoundation:material@0', 'thermalfoundation:material@65']:
             self.assertIn(key, wall['dusts'])
@@ -154,13 +172,32 @@ class OreHall(unittest.TestCase):
         self.assertEqual(wall['retryDusts'], wall['dusts'])
         self.assertEqual(self.d['intakeWhitelist'], wall['rawOres'])
         self.assertEqual(wall['rawOres'], ['minecraft:iron_ore@0'] +
-                         ['thermalfoundation:ore@' + str(i) for i in (1, 0, 2, 3)])
+                         ['thermalfoundation:ore@' + str(i) for i in (1, 0, 2, 3, 4)] +
+                         ['mekanism:oreblock@0', 'minecraft:gold_ore@0', 'thermalfoundation:ore@5'])
         self.assertEqual(wall['dusts'], ['thermalfoundation:material@' + str(i)
-                                         for i in (0, 65, 69, 64, 66, 67, 1)])
+                                         for i in (0, 65, 69, 64, 66, 67, 1)] +
+                         ['mekanism:dust@2','thermalfoundation:material@68','thermalfoundation:material@70'])
         self.assertEqual(wall['ingots'], ['minecraft:iron_ingot@0'] +
                          ['thermalfoundation:material@' + str(i) for i in (129, 133, 128, 130, 131)]
-                         + ['minecraft:gold_ingot@0'])
-        self.assertEqual({q for q, v in drawers.items() if v}, {(18,-6,z) for z in range(37,44)})
+                         + ['minecraft:gold_ingot@0', 'mekanism:ingot@1',
+                            'thermalfoundation:material@132','thermalfoundation:material@134'])
+        self.assertEqual({q for q, v in drawers.items() if v}, {(18,-6,z) for z in range(37,44)}
+                         | {(18,-5,z) for z in range(41,44)})
+        self.assertEqual([drawers[18,-5,z] for z in range(41,44)], wall['ingots'][-3:])
+        new = self.d['upperTrials']
+        self.assertEqual([r['ore'] for r in new], wall['rawOres'][-4:])
+        for r,i in zip(new, [8,7,6,2]):
+            self.assertGreaterEqual(r['delta'][wall['ingots'][i]], 2*r['count'])
+            self.assertTrue(all(k in wall['ingots'] for k in r['delta']))
+            for k,n in r['other']:
+                self.assertIn(k, ['minecraft:cobblestone@0','thermalfoundation:material@866'])
+                self.assertGreater(n,0)
+        trial = self.d['platinumTrial']
+        self.assertFalse(trial['intake'])
+        self.assertEqual(trial['buffer'],'hold')
+        self.assertEqual(trial['input'],[wall['retryDusts'][-1],2])
+        self.assertEqual(drawers[tuple(trial['drawer'])],wall['ingots'][-1])
+        self.assertEqual(trial['after']-trial['before'],trial['input'][1])
         self.assertEqual(wall['smelterMode'], 'FURNACE')
         self.assertTrue(wall['locked'])
         self.assertFalse(wall['void'])

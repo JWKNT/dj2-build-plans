@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**Five ores · Seven metal drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**Nine ores · Ten metal drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -59,6 +59,12 @@ The home Entangloporter is installed and **unpaired**. Power enters from the wes
 3. Fit the remote unit below the stopped Builder. Set power to output up and items to input up. Disable unused sides. Pair the two units on a new frequency accessible to both operators.
 4. Test one item through the remote input. Verify arrival in the raw crate and no movement at the mill. Check power delivery separately before authorizing a small attended cut. No live transfer has been tested yet.
 
+## East mill bay
+
+Look right of the quarry sign. The two south-facing chests at E12 and E14 on S43 are installed, empty and disabled. Keep the center space under the lamp open for a second SAG Mill. The Ender IO connections behind the chests have extraction set to Never. The existing item and energy lines continue west to east.
+
+The control will hang under a graphite support at E12 S42, level −4. Keep S40 and S41 clear for maintenance. Check the [layout](layout.json) before fitting the mill. Keep the original metal line on green, brown and blue.
+
 ## Iron trials
 
 Both machines used Octadic Capacitors. The mill had no grinding ball. Each batch started with the lever off and the raw ore in the intake chest.
@@ -90,25 +96,31 @@ All 13 compacting drawers are installed. The framed Drawer Controller faces west
 
 ## East wall
 
-![Seven metals below the controller with six spare drawers above](east-wall.svg)
+![Ten metals around the controller and three unassigned drawers at upper left](east-wall.svg)
 
 Use the Hand Framing Tool on the 13 compacting drawers. Set blue Tyrian sides, graphite trim and silver fronts. Reverse blue and silver on the controller so it stands out above iron. These materials belong to the drawer blocks themselves. Leave the overhead conduit exposed and the aisle clear. Use no covers or facades.
 
 The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
 
-Read the bottom row from left to right while facing east. Copper and gold mark the ends. Iron sits below the blue controller, flanked by tin and nickel. Leave the six upper drawers unassigned until the next set of outputs is tested.
+Read the bottom row from left to right while facing east. Copper and gold mark the ends. Iron sits below the blue controller, flanked by tin and nickel. Osmium, aluminum and platinum sit in the three upper drawers to the right. Keep the upper left three locked and empty.
 
 ## Ore routing
 
-| Feed | Possible extra metal | Drawer |
+| Ore | Possible extra drops | Main drawer |
 |---|---|---|
-| Copper | Gold | S37 |
-| Silver | Lead | S38 |
-| Tin | Iron | S39 |
-| Iron | Tin and nickel | S40 |
-| Lead | Silver | S42 |
+| Copper | Gold | Lower S37 |
+| Silver | Lead | Lower S38 |
+| Tin | Iron | Lower S39 |
+| Iron | Tin and nickel | Lower S40 |
+| Nickel | Platinum and cobblestone | Lower S41 |
+| Lead | Silver | Lower S42 |
+| Gold | Cinnabar | Lower S43 |
+| Osmium | More osmium and cobblestone | Upper S41 |
+| Aluminum | Iron | Upper S42 |
 
-Use the **Furnace only** setting. The brown dust filters and blue ingot filter include all five primary metals plus nickel at S41 and gold at S43. Nickel and gold can arrive as secondary dusts. Keep their raw ores out of the intake until platinum, cobblestone and cinnabar have destinations.
+Keep the Alloy Smelter in **Furnace only** mode. Use the same ten exact dust IDs on both brown filters. The blue filter passes the corresponding ten ingots. Platinum from nickel goes to upper S43.
+
+Empty the right chest after processing nickel, gold or osmium. Return cobblestone to building stock and save cinnabar for the induction smelter. The recovery filter only retries listed dusts. Check that the brown route clears before adding more ore. The quarry receiver has its own crate and the two intakes are separate.
 
 ![Four filters and the return path for blocked dust](flow.svg)
 
@@ -128,12 +140,29 @@ Each row is a separate batch of four. The counts are changes at the drawers. The
 
 For copper, take rich slag and copper ore to the induction smelter when available. The ten-ore test there used ten rich slag and produced 30 copper ingots and nine ordinary slag. Restore the regular iron feed after clearing both outputs.
 
+## Upper drawer trials
+
+The intake was switched off after each batch. The mill and smelter each returned to 500,000 FE. Results include random extras and exclude the ingots used to assign the drawers.
+
+| Batch | Drawer increases | Right chest |
+|---|---|---|
+| 4 aluminum ore | 2 iron, 8 aluminum | Empty |
+| 4 osmium ore | 12 osmium | 1 cobblestone |
+| 3 gold ore | 6 gold | 1 cinnabar |
+| 3 nickel ore | 8 nickel | 2 cobblestone |
+
+The iron drawer fell by 2 during the osmium test. This separate stock change is excluded from the table.
+
+Nickel produced no bonus platinum in this batch. With the intake off, we put two pulverized platinum in the right chest. The chest emptied, the furnace recharged, and upper S43 went from one to three ingots.
+
+When cinnabar is available, check the [induction smelter](../aster-foundry/) before milling copper or nickel. A separate batch of 14 copper ore and 14 cinnabar produced 42 copper and 14 gold. Restore the iron feed after that batch.
+
 ## Rebuilding the line
 
 Fit 35 Item Conduits. Add Energy Conduits to the 30 positions marked for both. Rise at E15 to level −3 to cross the service aisle. Carry the item branch east over the walk and descend onto the top of the Drawer Controller. Leave all faces bare. The 13 compacting drawer positions surround the controller on the east wall. Install and lock one drawer per tested product. Put a single extract-only ME Storage Bus behind the controller.
 
 1. Use green from the intake to the mill. Enable extraction by lever. Fit a large item filter and allow one tested ore at a time.
-2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the same seven dust IDs as the smelter input. Leave other drops in the chest. Keep green separate.
+2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the same ten dust IDs as the smelter input. Leave other drops in the chest. Keep green separate.
 3. Use blue for finished ingots. Send only assigned outputs to the drawer controller. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
 4. Check one complete batch against [Daybreak records](../hub-service-walk/thermal/). Keep coal ore on the existing Crusher route. Test gems separately and divert them around the furnace before admitting them. Leave unfamiliar ores in the buffer.
 5. Check the energy bank before and after a loaded run with the other workshops active. Add the next pair only if reserves recover between runs.
