@@ -44,11 +44,13 @@ Both machines used Octadic Capacitors. The mill had no grinding ball. Each batch
 
 Both machines returned to 500,000 FE after each run. All 14 ingots reached the smelter output. The intake and mill emptied, and the secondary drops stayed in the right chest. Bonus yields vary.
 
-Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest receives secondary drops. Keep smelter extraction disabled until the drawer connection is tested. Leave the quarry disconnected.
+A separate two-ore test checked the line with smelter extraction disabled. Two ingots filled the output, one tin dust waited in the smelter and the other two iron dust went to the right chest. Check that chest before reporting production totals. A priority of +1 by itself cannot keep dust moving when another metal occupies the output.
+
+Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest catches unlisted items and overflow. Keep smelter extraction disabled until the drawer connection is tested. Leave the quarry disconnected.
 
 All 35 item and 30 energy links match the plan. An insulated MV line enters the east riser at E16, level −3, S39 from a west-facing connector. It feeds both machines. The final five conduit segments to storage carry items only. Leave these runs bare.
 
-All 13 compacting drawers are installed. Fit the storage bus through the opening behind the middle of the upper row before setting the framed Drawer Controller. Its top connects to the item branch. Reserve one spare ME channel and configure the bus for extraction only.
+All 13 compacting drawers are installed. Keep access to the back of the framed Drawer Controller until the storage bus is configured. Its top connects to the item branch. Reserve one spare ME channel and configure the bus for extraction only.
 
 | Lane | Connection |
 |---|---|
@@ -57,6 +59,14 @@ All 13 compacting drawers are installed. Fit the storage bus through the opening
 | S40–41 | Two clear blocks across and three high, walkable from either end |
 | S42 | Back of mill, shared item and energy lines |
 | S43 | South-facing intake at E4, mill at E5 and byproduct chest at E6 |
+
+## East wall
+
+![Tin, iron and nickel assignments below the controller](east-wall.svg)
+
+The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. The controller position in the drawing is reserved for the ME connection. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
+
+Tin and nickel from the first six-ore run were smelted separately. They seeded the drawers on either side of iron. The smelter is now set to **Furnace only**. Its brown input accepts pulverized iron, tin and nickel. Its blue output accepts only the corresponding ingots. Leave the green filter on iron ore until another ore has been tested.
 
 ## Rebuilding the line
 

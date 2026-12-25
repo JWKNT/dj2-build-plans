@@ -105,6 +105,23 @@ class OreHall(unittest.TestCase):
                 if x != 16 or j != z:
                     self.assertEqual(pattern[x, -1, j], 'chisel:tyrian@11' if x != 16 and j != z else 'chisel:tyrian@13')
 
+    def test_wall(self):
+        root = Path(__file__).parent / 'ore-hall'
+        ElementTree.parse(root / 'east-wall.svg')
+        wall = json.loads((root / 'east-wall.json').read_text())
+        drawers = {tuple(row[:3]):row[3] for row in wall['drawers']}
+        self.assertEqual(set(drawers), self.drawers)
+        self.assertEqual({k for k in drawers.values() if k}, set(wall['ingots']))
+        self.assertEqual(len(wall['dusts']), len(wall['ingots']))
+        self.assertEqual(wall['smelterMode'], 'FURNACE')
+        self.assertTrue(wall['locked'])
+        self.assertFalse(wall['void'])
+        trim = {tuple(row[:3]):row[3] for row in wall['trim']}
+        self.assertEqual(len(trim),12)
+        self.assertFalse(trim.keys() & (self.drawers | self.grid.keys() | self.wire | self.machines | self.slots))
+        self.assertTrue(all(trim[x,y,80-z]==k for (x,y,z),k in trim.items()))
+        self.assertFalse(trim.keys() & set().union(*map(cells,self.d['walk'].values())))
+
     def test_light(self):
         # Conservative path estimate. Count even glass and the future bays as opaque.
         free = cells([[-1,-6,35],[19,-2,47]]) - self.grid.keys() - self.wire - self.machines - self.slots - self.drawers
