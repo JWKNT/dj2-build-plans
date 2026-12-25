@@ -105,6 +105,22 @@ class OreHall(unittest.TestCase):
                 if x != 16 or j != z:
                     self.assertEqual(pattern[x, -1, j], 'chisel:tyrian@11' if x != 16 and j != z else 'chisel:tyrian@13')
 
+    def test_tin_path(self):
+        root = Path(__file__).parent / 'ore-hall'
+        wall = json.loads((root / 'east-wall.json').read_text())
+        doc = ElementTree.parse(root / 'flow.svg')
+        labels = set(doc.getroot().itertext())
+        self.assertIn('Iron ore · Tin ore', labels)
+        self.assertIn('Iron · Tin · Nickel', labels)
+        self.assertEqual(self.d['intakeWhitelist'], ['minecraft:iron_ore@0', 'thermalfoundation:ore@1'])
+        for key in ['thermalfoundation:material@0', 'thermalfoundation:material@65']:
+            self.assertIn(key, wall['dusts'])
+        self.assertEqual(self.d['tinTest']['ore'], 8)
+        self.assertEqual(self.d['tinTest']['tinIngots'], 16)
+        self.assertEqual(self.d['tinTest']['ironIngots'], 1)
+        self.assertEqual(self.d['tinTest']['overflow'], [])
+        self.assertEqual(self.d['controls']['rest'], 'off')
+
     def test_storage_spur(self):
         root = Path(__file__).parent / 'ore-hall'
         spur = json.loads((root / 'storage-spur.json').read_text())

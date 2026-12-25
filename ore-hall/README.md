@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**Iron to drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**Iron and tin to drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -68,7 +68,17 @@ All 13 compacting drawers are installed. The framed Drawer Controller faces west
 
 The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
 
-Tin and nickel from the first six-ore run were smelted separately. They seeded the drawers on either side of iron. The smelter is now set to **Furnace only**. Its brown input accepts pulverized iron, tin and nickel. Its blue output accepts only the corresponding ingots. Leave the green filter on iron ore until another ore has been tested.
+Tin and nickel from the first six-ore run were smelted separately. They seeded the drawers on either side of iron. The smelter is now set to **Furnace only**. Its brown input accepts pulverized iron, tin and nickel. Its blue output accepts only the corresponding ingots. The green intake accepts iron ore and tin ore. Nickel dust can use this line. Keep nickel ore separate until platinum has its own route.
+
+## Tin and iron routing
+
+![Four filters and the return path for blocked dust](flow.svg)
+
+For the first tin run, we fitted a Soularium Grinding Ball in the right slot of the empty SAG Mill. Eight tin ore produced 16 tin ingots and one iron ingot. The ball had 54.4% life left. Both chests emptied and both machines returned to 500,000 FE. The lever was off at the end. Bonus yields vary.
+
+Use exact item IDs and metadata on all four filters. The extraction filter on the right chest matches the smelter input. This allows the chest to retry a blocked dust without sending it through the mill again. The live ME check showed all three assigned metals. Temporarily removing the controller dropped the tin count by three ingots and nickel by two. Replacing it restored both counts.
+
+For copper, take rich slag and copper ore to the induction smelter when available. The ten-ore test there used ten rich slag and produced 30 copper ingots and nine ordinary slag. Restore the regular iron feed after clearing both outputs.
 
 ## Rebuilding the line
 

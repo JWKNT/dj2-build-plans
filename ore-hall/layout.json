@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 3,
-  "status": "Iron tested through the controller with automatic dust recovery. Intake off between batches.",
+  "revision": 4,
+  "status": "Iron and tin tested to locked drawers. Intake off between batches.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -769,5 +769,16 @@
     "grindingBall": null,
     "smelterPriority": 1,
     "holdPriority": 0
+  },
+  "intakeWhitelist": [
+    "minecraft:iron_ore@0",
+    "thermalfoundation:ore@1"
+  ],
+  "tinTest": {
+    "ore": 8,
+    "ball": "enderio:item_alloy_ball@7",
+    "tinIngots": 16,
+    "ironIngots": 1,
+    "overflow": []
   }
 }

@@ -4,7 +4,7 @@
 
 [Daybreak east](empowerer/) · Working Empowerer with four stands powered from below.
 
-[Ore hall under the Works](ore-hall/) · Octadic mill and smelter tested on iron, with separate intake and byproduct chests.
+[Ore hall under the Works](ore-hall/) · Iron and tin tested through to ME, with filtered overflow recovery and a 13-drawer bank.
 
 **Wiring standard** · Leave cable faces bare and reachable from a service walk. Prefer shared Ender IO conduits. Remove existing covers and facades. Omit all covers and facades from older plans and material lists. If a panel carries foot traffic or guards an edge, install a separate solid floor or rail before removing it. [Current crew instructions](CREW.md) apply to every drawing.
 
