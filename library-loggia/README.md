@@ -145,8 +145,18 @@ The frame holds 20 Light Glass and 10 Steel Glass blocks. Two lamps mark the lan
 
 ![Paired sunflower beds on the workshop terrace](sunflowers.svg)
 
-The [as-built plan](sunflowers.json) starts at the eastern Aqua Lamp. Follow the two blue lights west between the beds to reach the furnace feed drawer. Keep that lane clear for deliveries.
+The [original plan](sunflowers.json) starts at the eastern Aqua Lamp. Follow the two blue lights west between the beds to reach the furnace feed drawer. Keep that lane clear for deliveries.
 
-The beds use 16 marble blocks. Four more form a white crown above the drawer. Replace the old cobblestone marker with marble, add a shoulder to each side and center the fourth block on top. Leave the drawer facing east and the hoppers in place.
+The drawing shows the original marble trim. Silver Tyrian now surrounds most of the beds, and the drawer surround has changed. Leave the live trim, drawer and hoppers in place.
 
 The terrace survey covered 495 positions. The 58 open floor tiles measured 10 to 14 block light. A separate check covered 60 positions around the drawer and its feed.
+
+## Window garden
+
+![Diamond paving and the planted window ledge beside the bedroom door](window-garden.svg)
+
+[Exact layout](window-garden.json) · [Java structure](window-garden.nbt)
+
+Start at the same eastern Aqua Lamp. The structure begins one block east and one north, level with the paving. Carve the thirteen marked tiles in place. The blank squares retain their existing blocks.
+
+Set two marble blocks under the window between two lamps. Add the third lamp beyond the door. Place acacia leaves on the marble and the far lamp. The new lights replace two floor torches. All 67 walking tiles measured at least 9 block light after the torches came down.
