@@ -39,3 +39,17 @@ Each cell shows the target block. A dot means to leave the position alone unless
 ### Y +0
 
 ![Layer 0](layer-0.svg)
+
+## Lower Works cable
+
+The [19 Fluix cable positions](lower-works.json) use the same anchor. Install these by hand below the press walk. The structure file contains the roof and gate only.
+
+Face north from the lower aisle. Both rows are two blocks north of the anchor. Each column is one block. The western end is on the left.
+
+```text
+East offset    02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17
+Six below       .  .  +  +  +  +  +  +  +  +  +  +  +  +  +  +
+Seven below     +  +  +  .  .  .  .  .  .  .  .  +  .  .  .  +
+```
+
+A plus marks a glass cable. Leave the lower gaps open. Keep the five original connections at offsets 2, 3, 4, 13 and 17. Check both storage buses, both export buses, the import bus and the terminal after maintenance. Keep the quartz fiber in place and all cable faces accessible.

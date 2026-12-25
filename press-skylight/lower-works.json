@@ -1,0 +1,35 @@
+{
+  "project": "press-skylight",
+  "revision": 2,
+  "anchor": "Same origin as plan.json",
+  "axes": [
+    "east",
+    "up",
+    "south",
+    "connected faces"
+  ],
+  "part": "appliedenergistics2:part@16",
+  "name": "Fluix ME Glass Cable",
+  "count": 19,
+  "installed": [
+    [2, -7, -2, ["east", "north"]],
+    [3, -7, -2, ["east", "south", "west"]],
+    [4, -7, -2, ["north", "up", "west"]],
+    [13, -7, -2, ["north", "up"]],
+    [17, -7, -2, ["down", "up"]],
+    [4, -6, -2, ["down", "east"]],
+    [5, -6, -2, ["east", "west"]],
+    [6, -6, -2, ["east", "west"]],
+    [7, -6, -2, ["east", "west"]],
+    [8, -6, -2, ["east", "west"]],
+    [9, -6, -2, ["east", "west"]],
+    [10, -6, -2, ["east", "west"]],
+    [11, -6, -2, ["east", "west"]],
+    [12, -6, -2, ["east", "west"]],
+    [13, -6, -2, ["down", "east", "west"]],
+    [14, -6, -2, ["east", "west"]],
+    [15, -6, -2, ["east", "west"]],
+    [16, -6, -2, ["east", "west"]],
+    [17, -6, -2, ["down", "west"]]
+  ]
+}
