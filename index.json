@@ -597,13 +597,13 @@
     },
     {
       "id": "press-parquet",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
-      "owner": "House lead",
+      "owner": "Workshop",
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "press-parquet/plan.json",
       "structure": "press-parquet/structure.nbt",
-      "blocks": 24,
+      "blocks": 163,
       "reservations": "press-lamps/keep.json"
     },
     {
@@ -792,13 +792,13 @@
     },
     {
       "id": "crusher-walk",
-      "revision": 4,
+      "revision": 5,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center komatiite tread beside the waterwheel window",
       "plan": "crusher-walk/plan.json",
       "structure": "crusher-walk/structure.nbt",
-      "blocks": 55,
+      "blocks": 54,
       "reservations": "press-canopy/power.json"
     },
     {

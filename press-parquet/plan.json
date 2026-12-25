@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "project": "press-parquet",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
-  "owner": "House lead",
+  "owner": "Workshop",
   "anchor": "the center komatiite tread beside the waterwheel window",
   "axes": [
     "east",
@@ -17,253 +17,233 @@
       1
     ],
     [
-      -11,
+      7,
       -1,
       10
     ]
   ],
   "phases": {
-    "spine": "Carve the center lane to Planked between the four lamps.",
-    "panels": "Set a Nailed Panel opposite each lantern. Align all four with the same walking lane.",
-    "edges": "Frame the open section with two strips of Fancy oak. Stop where the press floor markings begin."
+    "lighting": "Keep the five flush lattice lamps in place. Check the light on both sides of the machines.",
+    "trim": "Align the graphite strips with the edge of the press bay. Keep the silver joints next to the machines.",
+    "paving": "Fit arrayed stone around the machine footprints. Stand on the adjacent tile and close each opening before moving on.",
+    "inlay": "Follow the blue Tyrian line ten blocks along the west aisle. Check the view from the upper crossing."
   },
   "palette": {
-    "F": {
-      "id": "chisel:planks-oak",
-      "meta": 2,
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
       "properties": {
-        "variation": "2"
+        "variation": "6"
       },
-      "count": 14
+      "count": 85
     },
-    "N": {
-      "id": "chisel:planks-oak",
-      "meta": 3,
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
       "properties": {
-        "variation": "3"
+        "variation": "11"
+      },
+      "count": 17
+    },
+    "G": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 52
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 5
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
       },
       "count": 4
-    },
-    "O": {
-      "id": "chisel:planks-oak",
-      "meta": 0,
-      "properties": {
-        "variation": "0"
-      },
-      "count": 0
-    },
-    "P": {
-      "id": "chisel:planks-oak",
-      "meta": 1,
-      "properties": {
-        "variation": "1"
-      },
-      "count": 6
     }
   },
   "blocks": [
-    [-13, -1, 1, "F", "edges"],
-    [-12, -1, 1, "N", "panels"],
-    [-11, -1, 1, "F", "edges"],
-    [-13, -1, 2, "F", "edges"],
-    [-12, -1, 2, "P", "spine"],
-    [-11, -1, 2, "F", "edges"],
-    [-13, -1, 3, "F", "edges"],
-    [-12, -1, 3, "P", "spine"],
-    [-11, -1, 3, "F", "edges"],
-    [-13, -1, 4, "F", "edges"],
-    [-12, -1, 4, "N", "panels"],
-    [-11, -1, 4, "F", "edges"],
-    [-13, -1, 5, "F", "edges"],
-    [-12, -1, 5, "P", "spine"],
-    [-11, -1, 5, "F", "edges"],
-    [-13, -1, 6, "F", "edges"],
-    [-12, -1, 6, "P", "spine"],
-    [-11, -1, 6, "F", "edges"],
-    [-13, -1, 7, "F", "edges"],
-    [-12, -1, 7, "N", "panels"],
-    [-11, -1, 7, "F", "edges"],
-    [-12, -1, 8, "P", "spine"],
-    [-12, -1, 9, "P", "spine"],
-    [-12, -1, 10, "N", "panels"]
+    [-13, -1, 1, "G", "trim"],
+    [-12, -1, 1, "A", "paving"],
+    [-11, -1, 1, "A", "paving"],
+    [-10, -1, 1, "A", "paving"],
+    [-9, -1, 1, "B", "inlay"],
+    [-8, -1, 1, "A", "paving"],
+    [-7, -1, 1, "A", "paving"],
+    [-6, -1, 1, "G", "trim"],
+    [-5, -1, 1, "G", "trim"],
+    [-4, -1, 1, "G", "trim"],
+    [-3, -1, 1, "G", "trim"],
+    [-2, -1, 1, "G", "trim"],
+    [-1, -1, 1, "G", "trim"],
+    [0, -1, 1, "L", "lighting"],
+    [5, -1, 1, "A", "paving"],
+    [6, -1, 1, "A", "paving"],
+    [7, -1, 1, "A", "paving"],
+    [-13, -1, 2, "G", "trim"],
+    [-12, -1, 2, "A", "paving"],
+    [-11, -1, 2, "A", "paving"],
+    [-10, -1, 2, "A", "paving"],
+    [-9, -1, 2, "B", "inlay"],
+    [-8, -1, 2, "A", "paving"],
+    [-7, -1, 2, "A", "paving"],
+    [-6, -1, 2, "G", "trim"],
+    [-5, -1, 2, "A", "paving"],
+    [-4, -1, 2, "A", "paving"],
+    [-3, -1, 2, "G", "trim"],
+    [-2, -1, 2, "A", "paving"],
+    [-1, -1, 2, "A", "paving"],
+    [1, -1, 2, "B", "inlay"],
+    [5, -1, 2, "G", "trim"],
+    [6, -1, 2, "B", "inlay"],
+    [7, -1, 2, "G", "trim"],
+    [-13, -1, 3, "G", "trim"],
+    [-12, -1, 3, "A", "paving"],
+    [-11, -1, 3, "A", "paving"],
+    [-10, -1, 3, "A", "paving"],
+    [-9, -1, 3, "B", "inlay"],
+    [-8, -1, 3, "A", "paving"],
+    [-7, -1, 3, "A", "paving"],
+    [-6, -1, 3, "G", "trim"],
+    [-5, -1, 3, "A", "paving"],
+    [-4, -1, 3, "A", "paving"],
+    [-3, -1, 3, "G", "trim"],
+    [-2, -1, 3, "G", "trim"],
+    [-1, -1, 3, "G", "trim"],
+    [0, -1, 3, "G", "trim"],
+    [1, -1, 3, "B", "inlay"],
+    [2, -1, 3, "G", "trim"],
+    [3, -1, 3, "G", "trim"],
+    [4, -1, 3, "G", "trim"],
+    [5, -1, 3, "S", "trim"],
+    [6, -1, 3, "B", "inlay"],
+    [-13, -1, 4, "G", "trim"],
+    [-12, -1, 4, "A", "paving"],
+    [-11, -1, 4, "A", "paving"],
+    [-10, -1, 4, "A", "paving"],
+    [-9, -1, 4, "B", "inlay"],
+    [-8, -1, 4, "A", "paving"],
+    [-7, -1, 4, "A", "paving"],
+    [-6, -1, 4, "G", "trim"],
+    [-5, -1, 4, "A", "paving"],
+    [1, -1, 4, "A", "paving"],
+    [5, -1, 4, "G", "trim"],
+    [6, -1, 4, "S", "trim"],
+    [-13, -1, 5, "G", "trim"],
+    [-12, -1, 5, "A", "paving"],
+    [-11, -1, 5, "A", "paving"],
+    [-10, -1, 5, "A", "paving"],
+    [-9, -1, 5, "B", "inlay"],
+    [-8, -1, 5, "A", "paving"],
+    [-7, -1, 5, "A", "paving"],
+    [-6, -1, 5, "G", "trim"],
+    [-5, -1, 5, "A", "paving"],
+    [1, -1, 5, "A", "paving"],
+    [6, -1, 5, "B", "inlay"],
+    [-13, -1, 6, "G", "trim"],
+    [-12, -1, 6, "A", "paving"],
+    [-11, -1, 6, "A", "paving"],
+    [-10, -1, 6, "A", "paving"],
+    [-9, -1, 6, "B", "inlay"],
+    [-8, -1, 6, "A", "paving"],
+    [-7, -1, 6, "A", "paving"],
+    [-6, -1, 6, "G", "trim"],
+    [-5, -1, 6, "A", "paving"],
+    [1, -1, 6, "A", "paving"],
+    [5, -1, 6, "G", "trim"],
+    [6, -1, 6, "S", "trim"],
+    [-13, -1, 7, "G", "trim"],
+    [-12, -1, 7, "A", "paving"],
+    [-11, -1, 7, "A", "paving"],
+    [-10, -1, 7, "A", "paving"],
+    [-9, -1, 7, "B", "inlay"],
+    [-8, -1, 7, "A", "paving"],
+    [-7, -1, 7, "A", "paving"],
+    [-6, -1, 7, "G", "trim"],
+    [-5, -1, 7, "A", "paving"],
+    [-4, -1, 7, "A", "paving"],
+    [-3, -1, 7, "A", "paving"],
+    [0, -1, 7, "G", "trim"],
+    [1, -1, 7, "G", "trim"],
+    [2, -1, 7, "G", "trim"],
+    [3, -1, 7, "G", "trim"],
+    [4, -1, 7, "G", "trim"],
+    [5, -1, 7, "S", "trim"],
+    [6, -1, 7, "B", "inlay"],
+    [-13, -1, 8, "G", "trim"],
+    [-12, -1, 8, "A", "paving"],
+    [-11, -1, 8, "L", "lighting"],
+    [-10, -1, 8, "A", "paving"],
+    [-9, -1, 8, "B", "inlay"],
+    [-8, -1, 8, "A", "paving"],
+    [-7, -1, 8, "A", "paving"],
+    [-6, -1, 8, "L", "lighting"],
+    [-5, -1, 8, "A", "paving"],
+    [-4, -1, 8, "A", "paving"],
+    [-3, -1, 8, "A", "paving"],
+    [-2, -1, 8, "A", "paving"],
+    [-1, -1, 8, "A", "paving"],
+    [0, -1, 8, "A", "paving"],
+    [1, -1, 8, "A", "paving"],
+    [2, -1, 8, "A", "paving"],
+    [3, -1, 8, "A", "paving"],
+    [4, -1, 8, "A", "paving"],
+    [5, -1, 8, "G", "trim"],
+    [6, -1, 8, "B", "inlay"],
+    [-13, -1, 9, "G", "trim"],
+    [-12, -1, 9, "A", "paving"],
+    [-11, -1, 9, "L", "lighting"],
+    [-10, -1, 9, "A", "paving"],
+    [-9, -1, 9, "B", "inlay"],
+    [-8, -1, 9, "A", "paving"],
+    [-7, -1, 9, "A", "paving"],
+    [-6, -1, 9, "L", "lighting"],
+    [-5, -1, 9, "A", "paving"],
+    [-4, -1, 9, "A", "paving"],
+    [-3, -1, 9, "A", "paving"],
+    [-2, -1, 9, "G", "trim"],
+    [-1, -1, 9, "G", "trim"],
+    [0, -1, 9, "G", "trim"],
+    [1, -1, 9, "G", "trim"],
+    [2, -1, 9, "G", "trim"],
+    [3, -1, 9, "G", "trim"],
+    [4, -1, 9, "G", "trim"],
+    [5, -1, 9, "A", "paving"],
+    [6, -1, 9, "A", "paving"],
+    [-13, -1, 10, "G", "trim"],
+    [-12, -1, 10, "A", "paving"],
+    [-11, -1, 10, "A", "paving"],
+    [-10, -1, 10, "A", "paving"],
+    [-9, -1, 10, "B", "inlay"],
+    [-8, -1, 10, "A", "paving"],
+    [-7, -1, 10, "A", "paving"],
+    [-6, -1, 10, "G", "trim"],
+    [-2, -1, 10, "G", "trim"],
+    [-1, -1, 10, "G", "trim"],
+    [0, -1, 10, "G", "trim"],
+    [2, -1, 10, "G", "trim"],
+    [4, -1, 10, "A", "paving"],
+    [5, -1, 10, "A", "paving"],
+    [6, -1, 10, "A", "paving"],
+    [7, -1, 10, "A", "paving"]
   ],
-  "changes": [
-    [
-      -12,
-      -1,
-      1,
-      "O",
-      "Carve in place with 3 forward steps."
-    ],
-    [
-      -12,
-      -1,
-      2,
-      "O",
-      "Carve in place with 1 forward step."
-    ],
-    [
-      -12,
-      -1,
-      3,
-      "O",
-      "Carve in place with 1 forward step."
-    ],
-    [
-      -12,
-      -1,
-      4,
-      "O",
-      "Carve in place with 3 forward steps."
-    ],
-    [
-      -12,
-      -1,
-      5,
-      "O",
-      "Carve in place with 1 forward step."
-    ],
-    [
-      -12,
-      -1,
-      6,
-      "O",
-      "Carve in place with 1 forward step."
-    ],
-    [
-      -12,
-      -1,
-      7,
-      "O",
-      "Carve in place with 3 forward steps."
-    ],
-    [
-      -12,
-      -1,
-      8,
-      "O",
-      "Carve in place with 1 forward step."
-    ],
-    [
-      -12,
-      -1,
-      9,
-      "O",
-      "Carve in place with 1 forward step."
-    ],
-    [
-      -12,
-      -1,
-      10,
-      "O",
-      "Carve in place with 3 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      1,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      2,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      3,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      4,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      5,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      6,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -13,
-      -1,
-      7,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      1,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      2,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      3,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      4,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      5,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      6,
-      "O",
-      "Carve in place with 2 forward steps."
-    ],
-    [
-      -11,
-      -1,
-      7,
-      "O",
-      "Carve in place with 2 forward steps."
-    ]
-  ],
+  "changes": [],
   "protect": [
-    "Factory markings",
-    "Press controls and window wall",
-    "Lamp window and both stairways"
+    "The two MV relay mounts at (-4, -1, 10) and (-4, 4, 10) and the wires south of them",
+    "The ME cable at (-1, -1, 7)",
+    "Machine footprints, inventories and waterwheel access"
   ],
   "notes": [
-    "Follow the [west lamps](../press-lamps/) between the two stairways. The long edges repeat the [crusher walk](../crusher-walk/) pattern.",
-    "Use a single-mode iron chisel. Work from the adjacent board to keep the walkway intact."
+    "The blue stripe continues from the [upper crossing](../upper-crossing/) to the waterwheel window. Four [floor lights](../press-floor-lights/) flank the stair landing. A fifth marks the east turn.",
+    "This revision replaces the exposed parquet. Dots leave room for machines, supports, cable, storage and the stair openings. Leave those positions untouched. Keep the oak support behind the lower relay and the support under the water bowl. The [crusher walk](../crusher-walk/) shows the inspection glass and east return.",
+    "The inspection found 159 positions with two clear blocks above the paving. The lowest light reading at foot level was 9."
   ]
 }

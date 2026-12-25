@@ -69,7 +69,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Forge front](forge-front/) | 1 | Built. Lattice lamps, vent panels and a continuous dark plinth. | The cincinnasite forge beneath the heater |
 | [Grand stair frame](grand-stair-frame/) | 1 | Built. Blue glass set in bronze with lattice lights on the lower approach. | The cincinnasite forge beneath the heater |
 | [Press lamps](press-lamps/) | 1 | Built. Four recessed lamps along the west wall. | The center komatiite tread beside the waterwheel window |
-| [Press parquet](press-parquet/) | 1 | Built. Paired oak borders and four panels aligned to the pillar lamps. | The center komatiite tread beside the waterwheel window |
+| [Press parquet](press-parquet/) | 2 | Built. Stone paving and blue Tyrian link the stair to the waterwheel window. | The center komatiite tread beside the waterwheel window |
 | [Upper crossing](upper-crossing/) | 2 | Built. A forty-block stone runner with blue and silver inlays under the press skylight. | The westernmost lattice light on the upper bridge |
 | [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
 | [Cobble spring](cobble-spring/) | 3 | Lit display. The [Roof Spring](forge-terrace/roof-spring/) now feeds the Stone Line. | The andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp |
@@ -101,7 +101,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [East machine canopy](east-machine-canopy/) | 4 | Built. Two illuminated floor windows and a pendant above the machine gallery. | The ladder rung level with the middle gallery floor at foot height |
 | [Loft stair](loft-stair/) | 4 | Built. Lit stair facing, paired markers and roof guardrail. | The cincinnasite forge beneath the heater |
 | [Furnace beam](furnace-beam/) | 2 | Built. Paired grille brackets and a silver-banded east jamb. | The connector above the blast furnace on the service side |
-| [Crusher walk](crusher-walk/) | 4 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
+| [Crusher walk](crusher-walk/) | 5 | Built. Steel inspection windows and a two-lane return around the machine. | The center komatiite tread beside the waterwheel window |
 | [Roof walk](roof-walk/) | 2 | Built. A continuous roof walk above a three-sided stone cornice. | The cincinnasite forge beneath the heater |
 | [Oven gallery](oven-gallery/) | 3 | Built. Twin oven lamps and a continuous beam over the service aisle. | The center komatiite tread beside the waterwheel window |
 | [West arcade](west-arcade/) | 5 | Built. Silver arches and dark rails framing the practice court. | The westernmost lattice light on the upper bridge |

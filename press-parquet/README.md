@@ -1,61 +1,31 @@
 # Press Parquet
 
-**Built** · House lead · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Follow the [west lamps](../press-lamps/) between the two stairways. The long edges repeat the [crusher walk](../crusher-walk/) pattern.
-Use a single-mode iron chisel. Work from the adjacent board to keep the walkway intact.
-
-The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
+The blue stripe continues from the [upper crossing](../upper-crossing/) to the waterwheel window. Four [floor lights](../press-floor-lights/) flank the stair landing. A fifth marks the east turn.
+This revision replaces the exposed parquet. Dots leave room for machines, supports, cable, storage and the stair openings. Leave those positions untouched. Keep the oak support behind the lower relay and the support under the water bowl. The [crusher walk](../crusher-walk/) shows the inspection glass and east return.
+The inspection found 159 positions with two clear blocks above the paving. The lowest light reading at foot level was 9.
 
 ## Construction order
 
-1. **spine** (6) Carve the center lane to Planked between the four lamps.
-2. **panels** (4) Set a Nailed Panel opposite each lantern. Align all four with the same walking lane.
-3. **edges** (14) Frame the open section with two strips of Fancy oak. Stop where the press floor markings begin.
+1. **lighting** (5) Keep the five flush lattice lamps in place. Check the light on both sides of the machines.
+2. **trim** (56) Align the graphite strips with the edge of the press bay. Keep the silver joints next to the machines.
+3. **paving** (85) Fit arrayed stone around the machine footprints. Stand on the adjacent tile and close each opening before moving on.
+4. **inlay** (17) Follow the blue Tyrian line ten blocks along the west aisle. Check the view from the upper crossing.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| F | `chisel:planks-oak` | 2 | variation=2 | 14 |
-| N | `chisel:planks-oak` | 3 | variation=3 | 4 |
-| O | `chisel:planks-oak` | 0 | variation=0 | 0 |
-| P | `chisel:planks-oak` | 1 | variation=1 | 6 |
-
-## Changes to existing blocks
-
-Check the expected key at every location. Pause on a mismatch.
-
-| Offset (east, up, south) | Expected | Instruction |
-|---|---|---|
-| -12, -1, 1 | O | Carve in place with 3 forward steps. |
-| -12, -1, 2 | O | Carve in place with 1 forward step. |
-| -12, -1, 3 | O | Carve in place with 1 forward step. |
-| -12, -1, 4 | O | Carve in place with 3 forward steps. |
-| -12, -1, 5 | O | Carve in place with 1 forward step. |
-| -12, -1, 6 | O | Carve in place with 1 forward step. |
-| -12, -1, 7 | O | Carve in place with 3 forward steps. |
-| -12, -1, 8 | O | Carve in place with 1 forward step. |
-| -12, -1, 9 | O | Carve in place with 1 forward step. |
-| -12, -1, 10 | O | Carve in place with 3 forward steps. |
-| -13, -1, 1 | O | Carve in place with 2 forward steps. |
-| -13, -1, 2 | O | Carve in place with 2 forward steps. |
-| -13, -1, 3 | O | Carve in place with 2 forward steps. |
-| -13, -1, 4 | O | Carve in place with 2 forward steps. |
-| -13, -1, 5 | O | Carve in place with 2 forward steps. |
-| -13, -1, 6 | O | Carve in place with 2 forward steps. |
-| -13, -1, 7 | O | Carve in place with 2 forward steps. |
-| -11, -1, 1 | O | Carve in place with 2 forward steps. |
-| -11, -1, 2 | O | Carve in place with 2 forward steps. |
-| -11, -1, 3 | O | Carve in place with 2 forward steps. |
-| -11, -1, 4 | O | Carve in place with 2 forward steps. |
-| -11, -1, 5 | O | Carve in place with 2 forward steps. |
-| -11, -1, 6 | O | Carve in place with 2 forward steps. |
-| -11, -1, 7 | O | Carve in place with 2 forward steps. |
+| A | `chisel:cobblestone` | 6 | variation=6 | 85 |
+| B | `chisel:tyrian` | 11 | variation=11 | 17 |
+| G | `chisel:tyrian` | 13 | variation=13 | 52 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 5 |
+| S | `chisel:tyrian` | 15 | variation=15 | 4 |
 
 ## Layers
 
