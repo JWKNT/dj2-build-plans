@@ -182,7 +182,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Studio entrance](studio-entrance/) | 2 | Built. Recessed light and graphite paving along the workshop crossing. | The center of the nine seared floor tiles in the former casting bay |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |
-| [Mill stair](mill-stair/) | 2 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
+| [Mill stair](mill-stair/) | 3 | Open. Three lanes and an inset floor lamp. | Center tread beside the waterwheel window |
 | [Fishing court](fishing-court/) | 2 | Two-block glass rail complete. Reference only. | Center floor lamp |
 | [Pearl house](pearl-house/) | 3 | Open. Tea room and sleeping loft furnished. | Center ground tile |
 | [Pearl piers](pearl-piers/) | 3 | Walk and east crossing built. Footings under review. | Same as Pearl house |

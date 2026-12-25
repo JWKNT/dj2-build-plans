@@ -1,6 +1,6 @@
 # Mill Stair
 
-**Built** · Lead builder · Revision 2
+**Built** · Lead builder · Revision 3
 
 Anchor at the center komatiite tread beside the waterwheel window. North is up. Count east from the left and south from the top.
 
@@ -9,7 +9,7 @@ Anchor at the center komatiite tread beside the waterwheel window. North is up. 
 Two ceiling relays carry the press and mill supply across three overhead spans with two short insulated drops. Keep their path clear when building. Use `python3 lookup.py mill-stair X Y Z --reserved` with the stair anchor to locate every occupied cell.
 
 The stair joins the press hall to the upper workshop. A glass landing reveals the gallery below. Keep three blocks of headroom above the landing.
-The lamp at the foot of the stair lights both the oak approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.
+The lamp at the foot of the stair lights both the paved approach and the gallery below. A coral cross marks removal. The structure file contains only the finished blocks. Check the change list for replacements.
 
 The [crusher bypass](../press-canopy/#crusher-bypass) carries power behind the two clear lanes. The oak tile at `(-4, -1, 10)` and the Factory grille at `(-4, 4, 10)` support the relays on their south faces. Keep both in place.
 
@@ -40,18 +40,18 @@ The 13 positions in `walk` have three clear blocks overhead. Measured block ligh
 1. **retain** (1) Keep the original north-facing tread. Check the two stone supports on the east and both blocks under the upper sill.
 2. **deck** (6) Fit five steel-framed glass panels over the open drop and a flush lamp at the north return. Verify hidden cells from below first.
 3. **guard** (1) Close the open northwest corner against the existing glass partition with a dark Tyrian rail.
-4. **lintel** (4) Set the center light and dark crown. Take down the column and reuse its two brass end caps on either side of the light.
+4. **lintel** (4) Set the center light and dark crown. Frame the light with two graphite Tyrian blocks matching the crown.
 5. **stair** (2) Open the three-wide passage. Fit both outer treads facing north and clear the upper sill last. Test both directions and light levels.
-6. **threshold** (2) Place the glass backing from the lower gallery. In the press hall, recess one light in the oak floor on the center line. Verify lighting before removing temporary torches.
+6. **threshold** (2) Place the glass backing from the lower gallery. In the press hall, recess one light in the paving on the center line. Verify lighting before removing temporary torches.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| E | `chisel:tyrian` | 13 | variation=13 | 2 |
+| E | `chisel:tyrian` | 13 | variation=13 | 4 |
 | I | `undergroundbiomes:igneous_stone_stairs_north` | 14 | facing=north, half=top, shape=straight, type=komatiite | 0 |
 | J | `chisel:cobblestone2` | 0 | variation=0 | 0 |
-| K | `chisel:factory1` | 3 | variation=3 | 2 |
+| K | `chisel:factory1` | 3 | variation=3 | 0 |
 | L | `chisel:glowstone1` | 15 | variation=15 | 3 |
 | N | `undergroundbiomes:igneous_stone_stairs_north` | 6 | facing=north, half=bottom, shape=straight, type=komatiite | 3 |
 | O | `chisel:planks-oak` | 0 | variation=0 | 0 |
@@ -68,13 +68,13 @@ Check the expected key at every location. Pause on a mismatch.
 | Offset (east, up, south) | Expected | Instruction |
 |---|---|---|
 | 1, 1, 2 | Y | Recover after the lintel lamp is live |
-| 1, 4, 1 | K | Reuse both end caps in the lintel and store the other panels |
-| 1, 3, 1 | V | Reuse both end caps in the lintel and store the other panels |
-| 1, 2, 1 | V | Reuse both end caps in the lintel and store the other panels |
-| 1, 1, 1 | U | Reuse both end caps in the lintel and store the other panels |
-| 1, 0, 1 | K | Reuse both end caps in the lintel and store the other panels |
-| -1, 4, 0 | J | Exchange for a recovered cap |
-| 1, 4, 0 | J | Exchange for a recovered cap |
+| 1, 4, 1 | K | Recover the old trim and store the panels |
+| 1, 3, 1 | V | Recover the old trim and store the panels |
+| 1, 2, 1 | V | Recover the old trim and store the panels |
+| 1, 1, 1 | U | Recover the old trim and store the panels |
+| 1, 0, 1 | K | Recover the old trim and store the panels |
+| -1, 4, 0 | J | Fit graphite Tyrian beside the light |
+| 1, 4, 0 | J | Fit graphite Tyrian beside the light |
 | -1, 3, 0 | J | Open only over a finished deck and fit the stair immediately after lifting the foot |
 | 1, 3, 0 | J | Open only over a finished deck and fit the stair immediately after lifting the foot |
 | -1, 2, 0 | J | Open only over a finished deck and fit the stair immediately after lifting the foot |
