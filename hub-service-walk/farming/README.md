@@ -24,6 +24,24 @@ E E E
 L T T
 ```
 
+### Viewing floor
+
+[Block coordinates](lilly-walk.json) · [Java structure](lilly-walk.nbt)
+
+From the white elevator on the middle level, walk eight blocks south. The two windows look down on the Ender Lilly bed. The blue strip runs above the shared conduits. The existing lamp is directly above the station.
+
+Stand on the center strip to service the windows. Leave the lamp and every conduit in place. Count 14 blue Tyrian blocks **B**, 14 silver Tyrian blocks **S** and 20 steel glass blocks **G**. **L** is the original Neon Glowstone. All 49 walking positions have two blocks of clearance and light levels of 9–14.
+
+```text
+B S S B S S B
+S G G G G G S
+B G G G G G B
+S B B B B L S
+B G G G G G B
+S G G G G G S
+B S S B S S B
+```
+
 ### Station wiring
 
 [Exact paths and wire curve](lilly-station.json) · Start at the station and count east, up and south. The wiring is installed. A powered harvest and automatic replant still need a live test.

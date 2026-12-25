@@ -57,3 +57,26 @@ class LillyBed(unittest.TestCase):
             if name == "plant":
                 self.assertEqual(drawer["facing"], "south")
                 self.assertEqual(drawer["wood"], "spruce")
+
+    def test_viewing_floor(self):
+        doc = json.loads((farm / "lilly-walk.json").read_text())
+        bed = json.loads((farm / "ender-lilly.json").read_text())
+        self.assertEqual(doc["origin"], bed["origin"])
+        self.assertEqual(doc["counts"], dict(B=14, S=14, G=20, L=1))
+        self.assertGreaterEqual(min(doc["light"]), 8)
+        tiles = {(x, y, z): code for x, y, z, code, phase in doc["blocks"]}
+        self.assertEqual(len(tiles), 49)
+        self.assertEqual(tiles[0, 0, 11], "L")
+        self.assertIn([0, -4, 11, "T", "bed"], bed["blocks"])
+        self.assertEqual([(x, z) for (x, y, z), k in sorted(tiles.items()) if k == "G"],
+                         [(x, z) for x in range(-4, 1) for z in (9, 10, 12, 13)])
+        nbt = structure(farm / "lilly-walk.nbt")
+        self.assertEqual(nbt["size"], [7, 1, 7])
+        self.assertFalse(nbt["entities"])
+        for block in nbt["blocks"]:
+            x, y, z = block["pos"]
+            key = tiles.pop((x - 5, y, z + 8))
+            tile = doc["palette"][key]
+            self.assertEqual(nbt["palette"][block["state"]],
+                             {"Name": tile["id"], "Properties": tile["properties"]})
+        self.assertFalse(tiles)
