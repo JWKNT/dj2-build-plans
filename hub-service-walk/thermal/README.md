@@ -282,6 +282,19 @@ Pulverize 16 Nether Quartz and 4 lapis in the upper foundry. Both yield one powd
 * **Soul Attuned Dye Blend** uses Organic Brown Dye in all four corners.
 
 
+### Eight Grains of Piezallity
+
+Use **two Diamatine Crystals** as the centers. This batch costs 16 pearls, 16 iron ingots and two diamonds. The plain diamond recipe would consume 64 pearls, 64 iron ingots and eight diamonds for the same output.
+
+1. At the lower Reconstructor, check that the floor under the lens is clear. Release the stop lever, drop both diamonds onto the lit tile, step back and watch them convert. Restore the lever and collect both crystals.
+2. In either south Alloy Smelter, combine 16 iron ingots and 16 Ender Pearls. The E10 test returned 16 Pulsating Iron in 53 seconds.
+3. Surround one Diamatine Crystal with eight Pulsating Iron. Make this grid twice to obtain eight Pulsating Crystals.
+4. At E14, mill the eight crystals together. The SAG Mill returned eight Grains of Piezallity. Leave the ball slot free for this recipe.
+
+For an Enhanced Machine Chassis, use the [press batch](../../heavy-machinery/#press-storage) for the starting frame. Apply both dye upgrades in the table below. The next grid takes four End Steel ingots in the corners, four End Steel Bars along the edges and the Soul Machine Chassis in the center.
+
+Make two grids with four grains in the corners, four Nether Quartz Dust on the edges and one Organic Black Dye in the center. Each gives two portions. Use all four portions along the edges of the final grid, with four Melodic Alloy in the corners and the upgraded chassis in the center.
+
 ### Farming Station parts
 
 Use the south smelter for Dark Steel. The pack lists 20,000 RF per ingot here and 204,800 RF per ingot in the Arc Furnace. Both take one Energized Dark Ingot, one Steel Ingot and one Refined Obsidian Ingot. The Osmium Compressor makes the Refined Obsidian.

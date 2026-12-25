@@ -8,6 +8,16 @@ For ingots, maintenance or manual batches, **power the lever at E10, level −8,
 
 ## Service deck
 
+![Silver route from the ladder to the Empowerer](daybreak-floor.svg)
+
+[Finished floor](daybreak-floor.json) · [Java floor structure](daybreak-floor.nbt)
+
+**From the ladder** step west onto E16, head south along the silver pair and turn east at S13. Both steps at S12 and S13 lead to the [Empowerer](../../empowerer/). To reach the powder drawers, continue to the south end of the silver loop.
+
+The two construction stages below show the original floor. Once joined, use the finished floor plan for repairs. To match the current pattern, load a silver Tyrian panel into a single-block chisel and change the 22 graphite positions listed under `inlay`. The original silver tile under the ladder stays in place. All 28 lights remain in their sockets. The new silver tiles measured block light 12–13.
+
+### North section
+
 [Installed blocks](service.json) · [Java 1.12.2 structure](service.nbt)
 
 Open the hatch beside the east return at E17, level −7, S10. Approach from the west. The five ladder rungs and the top half of the trapdoor all face west. Close the hatch after crossing. Leave the landing immediately west of the ladder clear on both floors.
