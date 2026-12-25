@@ -105,6 +105,26 @@ class OreHall(unittest.TestCase):
                 if x != 16 or j != z:
                     self.assertEqual(pattern[x, -1, j], 'chisel:tyrian@11' if x != 16 and j != z else 'chisel:tyrian@13')
 
+    def test_storage_spur(self):
+        root = Path(__file__).parent / 'ore-hall'
+        spur = json.loads((root / 'storage-spur.json').read_text())
+        path = [tuple(spur['existing'])]
+        for turn in spur['bendsAndEnd']:
+            self.assertEqual(sum(a != b for a, b in zip(path[-1], turn)), 1)
+            while path[-1] != tuple(turn):
+                path.append(tuple(a + (a < b) - (a > b) for a, b in zip(path[-1], turn)))
+        self.assertEqual(len(path)-1, spur['count'])
+        self.assertEqual(len(set(path)), len(path))
+        self.assertEqual(set(path) & (self.wire | self.machines | self.drawers | self.grid.keys()), {path[-1]})
+        self.assertEqual(spur['bus']['at'], self.d['equipment']['storage bus'])
+        self.assertEqual(spur['bus']['access'], 'Extract Only')
+        self.assertEqual(spur['bus']['face'], 'west')
+        x, y, z = path[-1]
+        self.assertEqual([x-1, y, z], self.d['equipment']['drawer controller'])
+        self.assertEqual(spur['controller'], [x-1, y, z])
+        self.assertEqual([r[2:4] for r in self.d['ports'] if r[0] == 'hold'],
+                         [['insert', 'brown'], ['extract', 'brown']])
+
     def test_wall(self):
         root = Path(__file__).parent / 'ore-hall'
         ElementTree.parse(root / 'east-wall.svg')

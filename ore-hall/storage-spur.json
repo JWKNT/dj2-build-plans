@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "anchor": "central hub floor",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "existing": [
+    -9,
+    -3,
+    42
+  ],
+  "bendsAndEnd": [
+    [
+      -9,
+      -3,
+      44
+    ],
+    [
+      -8,
+      -3,
+      44
+    ],
+    [
+      -8,
+      -1,
+      44
+    ],
+    [
+      -8,
+      -1,
+      45
+    ],
+    [
+      -1,
+      -1,
+      45
+    ],
+    [
+      -1,
+      -1,
+      40
+    ],
+    [
+      19,
+      -1,
+      40
+    ],
+    [
+      19,
+      -5,
+      40
+    ]
+  ],
+  "cable": "Fluix Glass Cable",
+  "count": 42,
+  "channels": 1,
+  "bus": {
+    "at": [
+      19,
+      -5,
+      40
+    ],
+    "face": "west",
+    "access": "Extract Only"
+  },
+  "controller": [
+    18,
+    -5,
+    40
+  ]
+}

@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**Iron trial · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**Iron to drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -44,13 +44,15 @@ Both machines used Octadic Capacitors. The mill had no grinding ball. Each batch
 
 Both machines returned to 500,000 FE after each run. All 14 ingots reached the smelter output. The intake and mill emptied, and the secondary drops stayed in the right chest. Bonus yields vary.
 
-A separate two-ore test checked the line with smelter extraction disabled. Two ingots filled the output, one tin dust waited in the smelter and the other two iron dust went to the right chest. Check that chest before reporting production totals. A priority of +1 by itself cannot keep dust moving when another metal occupies the output.
+A separate two-ore test checked the line with smelter extraction disabled. Two ingots filled the output, one tin dust waited in the smelter and the other two iron dust went to the right chest. We added a fourth Big Item Filter to the right chest and enabled the blue output. The line recovered both iron dust automatically. The drawers went from 15 iron and 2 tin to 19 iron and 3 tin. Nickel stayed at 2.
 
-Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest catches unlisted items and overflow. Keep smelter extraction disabled until the drawer connection is tested. Leave the quarry disconnected.
+With all four filters enabled, four more iron ore raised the iron drawer from 19 to 27 ingots. Both chests and both machine inventories were clear of materials. Each machine recharged to 500,000 FE. The intake lever was off at the end of the run.
+
+Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest catches unlisted items and overflow. Keep smelter extraction enabled on blue. Leave the quarry disconnected.
 
 All 35 item and 30 energy links match the plan. An insulated MV line enters the east riser at E16, level −3, S39 from a west-facing connector. It feeds both machines. The final five conduit segments to storage carry items only. Leave these runs bare.
 
-All 13 compacting drawers are installed. Keep access to the back of the framed Drawer Controller until the storage bus is configured. Its top connects to the item branch. Reserve one spare ME channel and configure the bus for extraction only.
+All 13 compacting drawers are installed. The framed Drawer Controller faces west. Its top connects to the item branch. The [storage cable plan](storage-spur.json) uses 42 Fluix Glass Cables and one channel. Start at the existing cable at W9, level −3, S42. Count each bend once. Leave the first new cable out until the bus is set to **Extract Only**. Run the cable between the two ceiling lights and down behind the drawers. Mount the bus on the west face of the final cable core and check its settings before placing the controller.
 
 | Lane | Connection |
 |---|---|
@@ -64,7 +66,7 @@ All 13 compacting drawers are installed. Keep access to the back of the framed D
 
 ![Tin, iron and nickel assignments below the controller](east-wall.svg)
 
-The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. The controller position in the drawing is reserved for the ME connection. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
+The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
 
 Tin and nickel from the first six-ore run were smelted separately. They seeded the drawers on either side of iron. The smelter is now set to **Furnace only**. Its brown input accepts pulverized iron, tin and nickel. Its blue output accepts only the corresponding ingots. Leave the green filter on iron ore until another ore has been tested.
 
@@ -73,7 +75,7 @@ Tin and nickel from the first six-ore run were smelted separately. They seeded t
 Fit 35 Item Conduits. Add Energy Conduits to the 30 positions marked for both. Rise at E15 to level −3 to cross the service aisle. Carry the item branch east over the walk and descend onto the top of the Drawer Controller. Leave all faces bare. The 13 compacting drawer positions surround the controller on the east wall. Install and lock one drawer per tested product. Put a single extract-only ME Storage Bus behind the controller.
 
 1. Use green from the intake to the mill. Enable extraction by lever. Fit a large item filter and allow one tested ore at a time.
-2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Keep the chest out of the intake loop.
+2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the exact same three dust IDs as the smelter input. Leave other drops in the chest. Keep green separate.
 3. Use blue for finished ingots. Send only assigned outputs to the drawer controller. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
 4. Check one complete batch against [Daybreak records](../hub-service-walk/thermal/). Keep coal ore on the existing Crusher route. Test gems separately and divert them around the furnace before admitting them. Leave unfamiliar ores in the buffer.
 5. Check the energy bank before and after a loaded run with the other workshops active. Add the next pair only if reserves recover between runs.

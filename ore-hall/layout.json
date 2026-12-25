@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 2,
-  "status": "Iron tested to smelter output. Leave intake off pending storage tests.",
+  "revision": 3,
+  "status": "Iron tested through the controller with automatic dust recovery. Intake off between batches.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -680,6 +680,13 @@
       "insert",
       "brown",
       "lowest priority"
+    ],
+    [
+      "hold",
+      "north",
+      "extract",
+      "brown",
+      "retry exact dust list only"
     ]
   ],
   "access": {
