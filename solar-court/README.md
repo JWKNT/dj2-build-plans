@@ -12,7 +12,7 @@ The blue stripe leads from the west doorway to the north face of the evaporation
 
 The 164 floor tiles and 52 railing pieces match the deck file. Both doorway lanes are open. The framed glass at the old entrance broke during removal. Keep both lanes clear.
 
-The three courses are complete. The north-facing controller reports a formed plant. The two valves face the rear aisle. Leave the open center clear to the sky. The first batch yielded 2,843 mB of liquid lithium. The inlet tank, heater and drums are removable service equipment. The outlet tank stays on its valve.
+The three courses are complete. The north-facing controller reports a formed plant. The two valves face the rear aisle. Leave the open center clear to the sky. The first batch yielded 2,843 mB of liquid lithium. The inlet tank, heater and drums are removable service equipment. The outlet tank doubles as a steam collector when the evaporator is drained and idle. Empty it and reset all six faces before switching duties.
 
 Keep separate input and output tanks at columns 13 and 14 on row 7. Run water through first. Shut off the feed and drain the plant before returning brine for liquid lithium. Keep the output isolated from the supply.
 
@@ -78,7 +78,7 @@ Keep both drums accessible. Leave all fittings bare. The valves connect directly
 
 The [boiler schematic](boiler.json) starts at **7 east, 1 up, 3 south** from the same deck origin. It leaves both entrance lanes and the aisle behind both machines open. The edge frame outlines a clear front window. The heater and stacked tanks face the rear service aisle.
 
-The 36 blocks match the plan. The boiler formed with one Superheating Element. Water and steam tests are pending. Read each course from north to south, looking down. To keep access from the north aisle, install the base first, then the rear wall, middle and front. Close the front window after checking the core.
+The 36 blocks match the plan. The boiler formed with one Superheating Element. The first cold start converted 8,600 mB of water into 8,600 mB of steam using one charcoal. Read each course from north to south, looking down. To keep access from the north aisle, install the base first, then the rear wall, middle and front. Close the front window after checking the core.
 
 ```text
  Deck +1   Deck +2   Deck +3   Deck +4
@@ -99,3 +99,10 @@ The 36 blocks match the plan. The boiler formed with one Superheating Element. W
 Craft 32 casings in eight batches. Keep 24 for the frame and turn eight into two valves. The casing recipes use 32 lithium ingots, 32 Dark Steel ingots and eight Elevatium ingots. The two valves and two interior parts need four Cosmic Alloy in total.
 
 At the back, the Fuelwood Heater sits on the deck against the southeast corner casing. The two Pressurized Fluid Tanks touch the valves directly. Use separate tanks with voiding disabled. Check that the structure forms before feeding water or fuel. Collect at least 4,000 mB of steam for four Steaming Restonia crafts. Keep the gas containers for D-T Fuel separate.
+
+#### Starting a batch
+
+1. Check that the heater and boiler are empty. Fit the empty steam tank above the water tank. Leave voiding off on both.
+2. Set the north face of the top tank to Pull, then the north face of the lower tank to Push. Leave all other faces at None.
+3. Confirm the boiler shows the full water charge. Load one charcoal into the heater. The steam gauge can stay empty while the upper tank collects the output.
+4. Compare the collected steam against the original water charge. Reset both north faces to None before removing the upper tank for transport. Leave the rear aisle open and the valves accessible.

@@ -10,7 +10,7 @@
     -12,
     13
   ],
-  "status": "Formed with one heating element, awaiting water and steam tests",
+  "status": "Tested with one heating element and one charcoal. Water in 8600 mB, steam out 8600 mB.",
   "palette": {
     "C": "mekanism:basicblock2@7",
     "G": "mekanism:basicblock@10",
