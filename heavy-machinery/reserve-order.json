@@ -1,0 +1,222 @@
+{
+  "pressOrder": [
+    {
+      "press": "01",
+      "input": [
+        "minecraft:iron_ingot@0",
+        8
+      ],
+      "output": [
+        "thermalfoundation:material@32",
+        8
+      ]
+    },
+    {
+      "press": "02",
+      "input": [
+        "thermalfoundation:material@129",
+        24
+      ],
+      "output": [
+        "thermalfoundation:material@257",
+        6
+      ]
+    },
+    {
+      "press": "04",
+      "input": [
+        "minecraft:iron_ingot@0",
+        8
+      ],
+      "output": [
+        "immersiveengineering:material@1",
+        8
+      ]
+    },
+    {
+      "press": "04",
+      "input": [
+        "thermalfoundation:material@160",
+        12
+      ],
+      "output": [
+        "immersiveengineering:material@2",
+        12
+      ]
+    },
+    {
+      "press": "01",
+      "input": [
+        "thermalfoundation:material@160",
+        12
+      ],
+      "output": [
+        "thermalfoundation:material@352",
+        12
+      ]
+    }
+  ],
+  "elapsedSeconds": 107,
+  "workbench": [
+    {
+      "crafts": 4,
+      "grid": [
+        [
+          "minecraft:planks@2",
+          "minecraft:planks@2",
+          "minecraft:planks@2"
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "output": [
+        "minecraft:wooden_slab@2",
+        24
+      ]
+    },
+    {
+      "crafts": 8,
+      "grid": [
+        [
+          "minecraft:wooden_slab@2",
+          "minecraft:wooden_slab@2",
+          "minecraft:wooden_slab@2"
+        ],
+        [
+          "minecraft:redstone@0",
+          "immersiveengineering:material@1",
+          "minecraft:redstone@0"
+        ],
+        [
+          "minecraft:stone@0",
+          "thermalfoundation:material@32",
+          "minecraft:stone@0"
+        ]
+      ],
+      "output": [
+        "minecraft:piston@0",
+        8
+      ]
+    },
+    {
+      "crafts": 3,
+      "grid": [
+        [
+          "thermalfoundation:material@352",
+          "immersiveengineering:material@2",
+          "thermalfoundation:material@352"
+        ],
+        [
+          "immersiveengineering:material@2",
+          "contenttweaker:energized_osmium_ingot@0",
+          "immersiveengineering:material@2"
+        ],
+        [
+          "thermalfoundation:material@352",
+          "immersiveengineering:material@2",
+          "thermalfoundation:material@352"
+        ]
+      ],
+      "output": [
+        "mekanism:basicblock@8",
+        3
+      ]
+    },
+    {
+      "crafts": 3,
+      "grid": [
+        [
+          "extrautils2:decorativesolid@3",
+          "extrautils2:decorativesolid@3",
+          "extrautils2:decorativesolid@3"
+        ],
+        [
+          "mekanism:atomicalloy@0",
+          "mekanism:basicblock@8",
+          "mekanism:atomicalloy@0"
+        ],
+        [
+          "extrautils2:decorativesolid@3",
+          "extrautils2:decorativesolid@3",
+          "extrautils2:decorativesolid@3"
+        ]
+      ],
+      "output": [
+        "extrautils2:machine@0",
+        3
+      ]
+    },
+    {
+      "crafts": 3,
+      "grid": [
+        [
+          "tconstruct:materials@0",
+          "thermalfoundation:material@257",
+          "tconstruct:materials@0"
+        ],
+        [
+          "contenttweaker:rf_powder@0",
+          "extrautils2:machine@0",
+          "contenttweaker:rf_powder@0"
+        ],
+        [
+          "tconstruct:materials@0",
+          "thermalfoundation:material@257",
+          "tconstruct:materials@0"
+        ]
+      ],
+      "output": [
+        "thermalexpansion:frame@0",
+        3
+      ]
+    },
+    {
+      "crafts": 3,
+      "grid": [
+        [
+          "contenttweaker:energized_dark_ingot@0",
+          "enderio:item_material@20",
+          "contenttweaker:energized_dark_ingot@0"
+        ],
+        [
+          "enderio:item_material@20",
+          "thermalexpansion:frame@0",
+          "enderio:item_material@20"
+        ],
+        [
+          "contenttweaker:energized_dark_ingot@0",
+          "enderio:item_material@20",
+          "contenttweaker:energized_dark_ingot@0"
+        ]
+      ],
+      "output": [
+        "enderio:item_material@0",
+        3
+      ]
+    }
+  ],
+  "additionalInputs": {
+    "minecraft:planks@2": 12,
+    "minecraft:redstone@0": 16,
+    "minecraft:stone@0": 16,
+    "contenttweaker:energized_osmium_ingot@0": 3,
+    "extrautils2:decorativesolid@3": 18,
+    "mekanism:atomicalloy@0": 6,
+    "tconstruct:materials@0": 12,
+    "contenttweaker:rf_powder@0": 6,
+    "contenttweaker:energized_dark_ingot@0": 12,
+    "enderio:item_material@20": 12
+  },
+  "result": {
+    "minecraft:piston@0": 8,
+    "enderio:item_material@0": 3
+  }
+}

@@ -57,7 +57,7 @@ Face the crystal from the center road. The four blocks on the left are the **int
 
 ### Gear press
 
-Use the **Hardened Compactor at E35**. Keep the gear die installed. Four Tin Ingots make one Tin Gear for 4,000 RF. Load 32 Tin Ingots for the eight gears in a four-frame order. The machine is ready for individual batches from the road.
+Use the [upper chest of press 02](../heavy-machinery/#press-storage) for tin gears. If that line is busy, use the **Hardened Compactor at E35**. Keep the gear die installed. Four Tin Ingots make one Tin Gear for 4,000 RF. Load 32 Tin Ingots for the eight gears in a four-frame order. The machine is ready for individual batches from the road.
 
 | Tier | Rating | Eight ingots to two gears |
 | --- | --- | --- |
@@ -74,6 +74,8 @@ Use the **Hardened Pulverizer** at the east end of the north row for small order
 | --- | --- | --- | --- | --- |
 | Basic | 20 RF/t | 20,000 RF | 211 | 10.52 s |
 | Hardened | 30 RF/t | 30,000 RF | 152 | 7.63 s |
+
+**Recovering quartz** · Six spare plain Blocks of Quartz yielded 24 Nether Quartz in 32 seconds at E38. Take all of the quartz out before loading a second batch for dust. For an eight-dust order, put eight quartz back into the input and return the other 16 to ME.
 
 For a spare upgrade kit, press five Invar Ingots into plates. Use E35 to shape four Mithril Ingots into one gear for 4,000 RF. Place the gear in the center of the crafting grid and three Red Alloy Ingots along the bottom. Fill the other five positions with the plates.
 
@@ -268,10 +270,10 @@ For **four frames**, set aside 32 steel ingots, 4 Energized Osmium Ingots, 48 st
 | --- | --- | --- |
 | Press 01 and press 04 | Send 16 steel ingots to each press | 16 plates from 01 and 16 rods from 04 |
 | Resonator at E22 S3 | Surround one GP Powder with eight stone per craft. Run all six crafts together through the Resonator. | 24 Stoneburnt from 24 Polished Stone |
-| Compactor at E35 S−6 | Select the gear die and feed 32 tin ingots while the Resonator runs | 8 tin gears |
+| Press 02 | Load 32 tin ingots into the upper chest while the Resonator runs | 8 tin gears |
 | MEK03 at E74 S−6 | Mix one clay ball, one sand and one gravel eight times. Load the 16 Grout into the west crate. | 16 individual Seared Bricks from the east crate |
 
-Craft each row four times, working from the top down. Keep the other two presses and the main ore return free.
+Craft each row four times, working from the top down. Keep the wire press and the main ore return free.
 
 | Result | Four corners | Top and bottom center | Left and right center | Center |
 | --- | --- | --- | --- | --- |

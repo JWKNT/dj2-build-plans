@@ -20,7 +20,7 @@ The Arc Furnace faces the press bank. Approach the cauldron from the road and us
 
 **Open road** · The [machine gallery](../east-machine-gallery/) continues east. Omit the seven rail blocks at east 62, up 1, south −3 to +3 from the original shell. Leave the two lamps at −4 and +4 in place. The new end stop is at east 84.
 
-The shell is complete. Both road arches connect the press room to the furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. The plate and wire presses have run production batches.
+The shell is complete. Both road arches connect the press room to the furnace bay. The silver beam carries the central relay above the presses. All five press spans are connected. All four presses have run production batches.
 
 After the scaffolding came down, all 119 road positions were open with block light 11–14. Keep the seven lanes through the arches open.
 
@@ -44,6 +44,12 @@ The lower west chest on 04 feeds the ME Import Bus. Putting steel there bypasses
 The tunnel output at east 34, height −1, south 8 faces east. Its glass cable follows south 8, jogs north around a beam and returns to south 8 at east 49. At east 50 the post rises through the floor. The north-facing import bus at +1 serves the gear chest and the terminal above it faces west. The second import bus sits at south 12 and faces north toward the rods. These three devices use three of eight channels on the branch.
 
 Keep the Ninefold line independent at east 50, south 10. Fit a cable anchor on the underside of its cable at −1 **before** crossing below it at −2. Leave the surfaces accessible and bare. Match the tunnel output to the existing input with a saved card. Rewriting the input can disconnect the other branches.
+
+**Eight pistons and three Simple Machine Chassis** · [Batch quantities and crafting grids](reserve-order.json)
+
+Split 16 iron ingots equally between 01 and 04. Put 24 tin ingots in the upper chest of 02. Once each iron stack clears, send 12 steel ingots to 04 and 12 to 01. At the west terminal, check for eight iron plates, eight iron rods, six tin gears, twelve steel plates and twelve steel rods above the starting counts. The five deliveries took 107 seconds from the first stock check to the last return.
+
+Saw two birch logs at E37 for twelve planks. Make 24 slabs and use all the iron parts for pistons. The steel parts make three casings. Turn those into machine blocks, use the tin gears for Thermal Machine Frames, then finish the chassis. The batch file lists the other ingredients under `additionalInputs`. Each grid shows one craft and the output count covers the whole row of crafts.
 
 **Commissioning** · Eight iron ingots added eight plates to ME. Four more ingots added one gear. After joining the south pair, one copper plate returned two wires and one iron ingot added one rod. Use one ingot per iron rod in this pack. A separate withdrawal and return of a silver Tyrian block confirmed two-way access to main storage.
 
