@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the [four connected walks](garden-lift-walk/walks.svg) | Check the approach to the metalworking floor | Inspect service access and lighting |
-| Deck crew | Refill the west bottle chest at the mob farm | Verify the XP overflow and bottle count | Check old workshop chests for spare glowstone and quartz |
-| Machine crew | Restock Fluix crystals | Check whether the existing equipment can maintain the reserve | Verify spare filters and shared conduit stock |
-| Supply | Check lighting supplies | Confirm the ore filter and Silk Touch supplies are together | Verify iron, coal and redstone reserves |
+| House lead | Finish the [workshop terrace](library-loggia/#window-garden) | Inspect the lower farm collection route | Check service access and lighting |
+| Deck crew | Finish the west cane arcade | Inspect both arcades from the stairs and compare the drawer frames | Check the transition to the stone walkway |
+| Machine crew | Keep the existing plastic line running | Check field hopper contents after harvest | Verify spare filters and shared conduit stock |
+| Supply | Gather grass drops and check local quartz sources | Harvest and replant ripe [Ender Lillies](hub-service-walk/farming/#ender-lilly-bed) | Tend the herb beds |
 
 Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 

@@ -160,3 +160,15 @@ The terrace survey covered 495 positions. The 58 open floor tiles measured 10 to
 Start at the same eastern Aqua Lamp. The structure begins one block east and one north, level with the paving. Carve the thirteen marked tiles in place. The blank squares retain their existing blocks.
 
 Set two marble blocks under the window between two lamps. Add the third lamp beyond the door. Place acacia leaves on the marble and the far lamp. The new lights replace two floor torches. All 67 walking tiles measured at least 9 block light after the torches came down.
+
+## South overlook
+
+![The glazed five and seven block openings above the terrace rail](overlook.svg)
+
+[Measured layout](overlook.json) · [Java structure](overlook.nbt)
+
+Face south from the diamond. The seven-block opening frames the view from the window garden. A band of Steel Glass spans the top of the smaller opening beside the sunflowers. Keep the stone rail and its Aqua Lamp in place.
+
+Measure from the same eastern Aqua Lamp in the floor. The outer posts sit six west and eight east, both seven south. The center post is directly south of the lamp. The structure starts at the west end two blocks up from floor level. Place the three posts first, join their caps, then work down from the beam to fill the shoulders and glass.
+
+All 29 open tiles along the rail and all 15 positions above the beam measured 10 to 14 block light.

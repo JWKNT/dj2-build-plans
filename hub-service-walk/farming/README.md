@@ -8,7 +8,11 @@
 
 Take the white lift down to the hempcrete floor. Follow the east railing south to the paired blue lamps. The raised bed sits between the two hanging lights. The four tiles west of the bed form the through aisle.
 
-Plant on the eight End Stone pads. Two opposite corners carry the first Lillies. Take ripe pearls to the lower slot at the south end of the [farm counter](#farm-storage-counter). Leave the dark center free for service access. The bed has no machine or power draw. Leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+Plant on the eight End Stone pads. The first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. Four corners now have plants. Keep the dark center free for service access and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+
+**Harvesting by hand** — Stand on the east side to collect the three eastern pads. The lower absorption hopper covers the other five pad centers. Drops can move across that boundary. Check the hopper for missing plants before returning to the bed. Replant each occupied pad and use free pads for extras. Take loose pearls to the lower slot at the south end of the [farm counter](#farm-storage-counter).
+
+**Collection settings** — The hopper has six radius upgrades. Its center is shifted six blocks south with no vertical or sideways offset. The east port sends items into the drawer network. Keep the other ports disabled. Clear construction leftovers from the hopper after work above it. Leave room for a direct item conduit from a future station to the pearl drawer.
 
 From above, north at the top and east to the right, **L** marks a Workshop Lamp, **T** marks graphite Tyrian and **E** marks End Stone.
 
