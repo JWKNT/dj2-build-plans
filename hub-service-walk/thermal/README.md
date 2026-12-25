@@ -146,6 +146,8 @@ Run eight Ender IO item conduits across S7 at level −6, E9 through E16. Rise o
 | Yellow | E10 and E13 sulfur | — | E9 up into the locked sulfur drawer |
 | Blue | E14 energized ingots | E14 up into the oak drawer | E16 at level −5 south into the finishing mill |
 
+The birch drawer at **E9 S7, level −5** holds 1,024 sulfur above an empty locked slot. Keep both slots locked and the Void Upgrade installed. It discards new overflow so sulfur from E10 and Still II can always leave the machines. If refined fuel stops, check the sulfur slot in Still II and the yellow conduit under the drawer before adding coal.
+
 Fit a Basic Item Filter to the chest extract. Use Limited Item Filters on both priority 1 inserts. Set the smelter to **16 bitumen and 16 tar** with flux lock off. Limit the oak drawer to **8 energized ingots**. Keep both east drawer slots locked with dust above tar. The Transposer takes 100 mB of refined fuel per ingot and the finishing mill takes 2,000 RF per dust.
 
 A batch of **30 coal and 10 bitumen** filled the reserve from five to eight, produced seven dust and brought ME to 72 dust. The smelter stopped at 16 tar and the rest reached storage. Automatic feed is on.

@@ -2070,6 +2070,8 @@
   },
   "returnLine": {
     "byproducts": {
+      "upgrade": "storagedrawers:upgrade_void@0",
+      "sulfurReserve": 1024,
       "at": [
         9,
         -5,

@@ -219,6 +219,17 @@ class ThermalRoom(unittest.TestCase):
         self.assertEqual(line['output']['at'], self.plan['stations'][7]['at'])
         self.assertEqual(line['output']['slots'], ['contenttweaker:energized_dark_dust@0', 'thermalfoundation:material@833'])
 
+    def test_sulfur_overflow(self):
+        line = self.plan['returnLine']
+        drawer = line['byproducts']
+        self.assertEqual(drawer['slots'], ['thermalfoundation:material@771', None])
+        self.assertTrue(drawer['locked'])
+        self.assertEqual(drawer['upgrade'], 'storagedrawers:upgrade_void@0')
+        self.assertEqual(drawer['sulfurReserve'], 16 * 64)
+        yellow, = [n for n in line['networks'] if n['color']=='yellow']
+        x, y, z = drawer['at']
+        self.assertEqual(yellow['insert'], [dict(at=[x,y-1,z], face='up', priority=0)])
+
     def test_ingot_reserve(self):
         line = self.plan['returnLine']
         reserve = line['ingotReserve']
