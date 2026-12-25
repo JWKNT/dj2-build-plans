@@ -39,6 +39,19 @@ Check light at foot level after construction, then repeat with the machines in p
 
 Two [ceiling lights](garden-lights.json) sit directly under the garden beds. Keep the soil above them. Each uses a DivineRPG Workshop Lamp with four graphite Tyrian blocks around it and blue Tyrian corners. The two rows between the fixtures leave space for the network cable. The lights are separate from the deck structure.
 
+## Quarry return bay
+
+Face north from the silver aisle, just east of the lift. The [return bay](quarry-bay.json) sits between the two silver posts at E7 and E11, S43. The middle lamp marks the raw ore crate. Keep that crate separate from the mill intake.
+
+| Level | E8 | E9 | E10 |
+|---|---|---|---|
+| −5 | Lever on west post | Small Storage Crate, 117 slots | Spare |
+| −6 | Basic Energy Cell | Reserved for the home Entangloporter | Spare |
+
+The cell draws from the existing bundle behind it and supplies only its east face. Both limits are 1,000 FE/t. The switch was tested off, on and off with the receiver disconnected. Leave it off. The item connection behind the cell has extraction set to Never.
+
+For the home receiver, allow power from the west and send items straight up. Disable the back face to prevent the conduits bypassing the cell or feeding the ore line. At the far end, the Builder sits above its Entangloporter. Leave the Builder off until the team has checked the card, filter, return path and chunk loading. The cell lever controls charging. The Builder needs its own stop switch because the wireless link stores energy.
+
 ## Iron trials
 
 Both machines used Octadic Capacitors. The mill had no grinding ball. Each batch started with the lever off and the raw ore in the intake chest.
