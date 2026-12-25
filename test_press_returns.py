@@ -44,7 +44,7 @@ class PressReturns(unittest.TestCase):
             west, east = row['signs']
             self.assertEqual(west['position'], [49, 1, z])
             self.assertEqual(east['position'], [55, 2, z])
-            self.assertEqual(west['lines'][2], ['Ingots in top', '4 per gear', 'Plates in top', 'Ingots in top'][number-1])
+            self.assertEqual(west['lines'][2], ['Ingots / Hopper', '4 / Upper chest', 'Plates / Hopper', 'Ingots / Hopper'][number-1])
             self.assertEqual(east['lines'][-1], ['To ME via 02', 'To ME via 02', 'To ME via 04', 'To ME via 04'][number-1])
             self.assertEqual(west['lines'][-1], 'Collect in ME')
 

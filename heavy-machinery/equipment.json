@@ -344,7 +344,7 @@
           "lines": [
             "PRESS  /  01",
             "PLATES",
-            "Ingots in top",
+            "Ingots / Hopper",
             "Collect in ME"
           ]
         },
@@ -532,7 +532,7 @@
           "lines": [
             "PRESS  /  02",
             "GEARS",
-            "4 per gear",
+            "4 / Upper chest",
             "Collect in ME"
           ]
         },
@@ -674,7 +674,7 @@
           "lines": [
             "PRESS  /  03",
             "WIRE",
-            "Plates in top",
+            "Plates / Hopper",
             "Collect in ME"
           ]
         },
@@ -847,7 +847,7 @@
           "lines": [
             "PRESS  /  04",
             "RODS",
-            "Ingots in top",
+            "Ingots / Hopper",
             "Collect in ME"
           ]
         },

@@ -1,6 +1,6 @@
 # Heavy Machinery
 
-**Built** · House lead · Revision 5
+**Built** · House lead · Revision 6
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -28,7 +28,9 @@ The north face of the first pickup chest carries the [feed directory](equipment.
 
 ### Press storage
 
-The west-facing ME terminal between the two pairs of presses serves all four lines. Load ingredients on the west. **Collect plates, gears, wire and rods in ME.**
+The west-facing ME terminal between the two pairs of presses serves all four lines. **Load the upper container on the west and collect all four products in ME.** Follow the label under each hopper. On the gear line use the upper chest instead.
+
+The lower west chest on 04 feeds the ME Import Bus. Putting steel there bypasses the rod press. Load the hopper one block above the chest at E50, level +2, S11. One steel ingot through that hopper added one steel rod to ME.
 
 | Line | South | Load | Product | Destination |
 | --- | --- | --- | --- | --- |
