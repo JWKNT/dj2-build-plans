@@ -130,6 +130,16 @@ The west edge runs from Nickel in the north through Osmium, Oilsand and Silt to 
 
 Stand facing north with the core chest open. The first three columns of its top three rows are a map. Each step is one chunk. Oilgravel is in the middle. Slot 18 is the southwest Coralium sample, confirmed by the drill operator. The 38,400 ore estimates were recorded when the samples were taken. Later excavation has already drawn down the iron and coal deposits.
 
+## Console labels
+
+[Label coordinates and wording](oil-controls.json) · [Java structure](oil-controls.nbt)
+
+![Button on the left and manual lock on the right](oil-controls.svg)
+
+Face south from the raised step. Read the three signs from east to west. Each attaches to the north face of a graphite Tyrian block directly below the controls. Leave the block at the operator’s feet open.
+
+Check that the other wheels are parked and the power cutoff is clear. Release the lever on the right, press the button on the left once, and watch the timer. The pulse lasts 840 ticks. Restore the manual lock and verify the wheel is stationary. Allow the mill to finish the queued shale before counting bitumen.
+
 ## When to move
 
 Check the stocks of energized dark dust, bitumen and coal together. [Daybreak](../thermal/meter.md) starts an order below 64 dust if at least 65 coal and 9 bitumen are on hand. Allow three coal and one bitumen per piece of dust plus those starting reserves when planning a run. Process stored oil sand or shale before scheduling a move.

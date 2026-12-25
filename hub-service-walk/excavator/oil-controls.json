@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "Oilgravel wheel center",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -5,
+      -2,
+      -4
+    ],
+    [
+      -3,
+      -2,
+      -4
+    ]
+  ],
+  "palette": {
+    "plate53": "minecraft:wall_sign@2"
+  },
+  "blocks": [
+    [
+      -3,
+      -2,
+      -4,
+      "plate53",
+      "label"
+    ],
+    [
+      -4,
+      -2,
+      -4,
+      "plate53",
+      "label"
+    ],
+    [
+      -5,
+      -2,
+      -4,
+      "plate53",
+      "label"
+    ]
+  ],
+  "signs": [
+    {
+      "at": [
+        -3,
+        -2,
+        -4
+      ],
+      "face": "north",
+      "lines": [
+        "RUN",
+        "Button above",
+        "One press",
+        "840 ticks"
+      ]
+    },
+    {
+      "at": [
+        -4,
+        -2,
+        -4
+      ],
+      "face": "north",
+      "lines": [
+        "OILGRAVEL",
+        "- - - + - - -",
+        "One wheel only",
+        "Check power"
+      ]
+    },
+    {
+      "at": [
+        -5,
+        -2,
+        -4
+      ],
+      "face": "north",
+      "lines": [
+        "LOCK",
+        "Lever above",
+        "ON  /  locked",
+        "Relock at rest"
+      ]
+    }
+  ]
+}

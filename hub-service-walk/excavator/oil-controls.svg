@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 304" width="820" height="304" role="img" aria-label="Oilgravel control labels viewed from the north">
+<rect width="820" height="304" rx="12" fill="#101e2c"/>
+<g text-anchor="middle" font-family="system-ui, sans-serif">
+<text x="410" y="39" font-size="21" fill="#cddfea">Oilgravel   /   Face south from the operator step</text>
+<text x="155" y="78" font-size="16" fill="#6de5ca">Timed button</text>
+<rect x="38" y="95" height="139" width="234" rx="5" fill="#20344b" stroke="#6de5ca"/>
+<text x="155" y="128" font-size="19" fill="#6de5ca">RUN</text>
+<text x="155" y="157" font-size="16" fill="#f3f6fa">Button above</text>
+<text x="155" y="186" font-size="16" fill="#f3f6fa">One press</text>
+<text x="155" y="215" font-size="16" fill="#f3f6fa">840 ticks</text>
+<text x="155" y="263" font-size="14" fill="#cddfea">W3    /    down 2    /    N4</text>
+<text x="410" y="78" font-size="16" fill="#c3cbff">Latch</text>
+<rect x="293" y="95" height="139" width="234" rx="5" fill="#20344b" stroke="#c3cbff"/>
+<text x="410" y="128" font-size="19" fill="#c3cbff">OILGRAVEL</text>
+<text x="410" y="157" font-size="16" fill="#f3f6fa">- - - + - - -</text>
+<text x="410" y="186" font-size="16" fill="#f3f6fa">One wheel only</text>
+<text x="410" y="215" font-size="16" fill="#f3f6fa">Check power</text>
+<text x="410" y="263" font-size="14" fill="#cddfea">W4    /    down 2    /    N4</text>
+<text x="665" y="78" font-size="16" fill="#ffb084">Manual lock</text>
+<rect x="548" y="95" height="139" width="234" rx="5" fill="#20344b" stroke="#ffb084"/>
+<text x="665" y="128" font-size="19" fill="#ffb084">LOCK</text>
+<text x="665" y="157" font-size="16" fill="#f3f6fa">Lever above</text>
+<text x="665" y="186" font-size="16" fill="#f3f6fa">ON  /  locked</text>
+<text x="665" y="215" font-size="16" fill="#f3f6fa">Relock at rest</text>
+<text x="665" y="263" font-size="14" fill="#cddfea">W5    /    down 2    /    N4</text>
+</g></svg>
