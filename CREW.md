@@ -15,7 +15,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 
-Leave the quarry off. The first trip to the Deep Dark and the Wither fights are reserved for the players. Keep the [ore intake](ore-hall/#iron-trials) off between attended batches. The [Empowerer](empowerer/) and four stands are in regular use. Check that all five positions are clear before loading a batch.
+Leave the quarry off. The [S4 west pad](harbour-of-doors/#s4-pad-check) is installed. Do not order a second portal. The first trip to the Deep Dark and the Wither fights are reserved for the players. Keep the [ore intake](ore-hall/#iron-trials) off between attended batches. The [Empowerer](empowerer/) and four stands are in regular use. Check that all five positions are clear before loading a batch.
 
 The glass guards at the [top of the Grand Stair](harbour-stair/#upper-landing) and the [southeast corner of Aster Hall](me-hub/#southeast-guard) are installed. Preserve the lamps and sill below them.
 

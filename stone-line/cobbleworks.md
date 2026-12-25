@@ -26,7 +26,7 @@ Use the [relative positions](cobbleworks.json) with the center factory as zero. 
 1. Extract east from the three rear connections. Put one Extract Speed Upgrade behind the cobblestone factory. Each extraction ignores redstone.
 2. Branch north one block behind that factory, then east. Extract south for stone.
 3. Feed the four outside drawers directly from the west. Leave the center gravel drawer disconnected. On the connection below the controller, insert up with a Limited Item Filter allowing 64 gravel and 64 silicon.
-4. Keep the lower north drawer for the Deep Dark portal. Four quintuple blocks require **236,196 cobblestone**.
+4. Use the lower north drawer for bulk cobblestone. Four quintuple blocks hold **236,196 cobblestone**. The [Deep Dark portal](../harbour-of-doors/#s4-pad-check) is already installed. Leave the reserve available for other jobs.
 
 ### Checks under load
 

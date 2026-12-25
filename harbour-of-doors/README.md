@@ -52,6 +52,10 @@ From the lower Works lift go east 13 blocks, then turn north between the two blu
 
 The overlay uses Harbour coordinates. Fit the 21 floors, close the new glass rail and light all three corners before opening the old edge. Remove just five panes and the northern two-block post. Keep the post at W36 S19. Install all six stairs from below facing south.
 
+<a id="s4-pad-check"></a>
+
+**S4 pad check, December 25.** From the lower Works lift we confirmed one installed portal in the west kiosk, with block light 13. Verify the block property `type=deep_dark` from the landing. The placed block reads `extrautils2:teleporter@3` and the recipe output reads `extrautils2:teleporter@1`. An empty ME search is expected while the pad is installed. Leave the first trip to the players.
+
 **S5 is reserved for Ender Utilities.** The next lit arch west of the Deep Dark and Void landing leaves space for the linked frame and panel. Keep both sides clear for return travel.
 
 ## Second crossing
