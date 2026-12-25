@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 1,
-  "status": "Proposed. Check the bridge, guard and power connection before placing equipment.",
+  "revision": 2,
+  "status": "Iron tested to smelter output. Leave intake off pending storage tests.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -731,5 +731,36 @@
       -5,
       47
     ]
-  ]
+  ],
+  "controls": {
+    "intakeLever": [
+      3,
+      -6,
+      42
+    ],
+    "rest": "off",
+    "powerConnector": [
+      16,
+      -3,
+      39
+    ],
+    "feedFace": "west"
+  },
+  "firstBatch": {
+    "capacitor": "enderio:item_basic_capacitor@2",
+    "capacityEachFE": 500000,
+    "input": [
+      "minecraft:iron_ore@0",
+      1
+    ],
+    "dustFilter": "thermalfoundation:material@0",
+    "output": [
+      "minecraft:iron_ingot@0",
+      2
+    ],
+    "bonus": [],
+    "grindingBall": null,
+    "smelterPriority": 1,
+    "holdPriority": 0
+  }
 }

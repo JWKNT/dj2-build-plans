@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**First stage · Deck and conduits installed** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**Iron trial · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -31,11 +31,13 @@ Check light at foot level after construction, then repeat with the machines in p
 
 ## First run
 
-The bridge, deck and perimeter are complete. All 35 item connections and 30 energy connections match the plan. The lines have no external connections yet. Keep the quarry off until the machines pass local batch tests.
+One iron ore produced two iron ingots at the Alloy Smelter. Both Octadic machines recharged to 500,000 FE. The empty intake and mill were checked after the run. No bonus material appeared in this test, so the byproduct route still needs a live check.
 
-The first SAG Mill, Alloy Smelter and 13 plain compacting drawers have been made. Check storage before crafting more. Reserve the center position in the east wall for the framed Drawer Controller. Leave its top open to the item line and its rear face open for the storage bus.
+Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest receives secondary drops. Keep smelter extraction disabled until the drawer connection is tested. Leave the quarry disconnected.
 
-Start with one SAG Mill and one Alloy Smelter. Leave the remaining positions open. Put an intake buffer and a byproduct chest beside the mill. Feed the intake from the quarry receiver only after local tests. Leave the receiver and upstream power tap out until their supply routes are confirmed.
+All 35 item and 30 energy links match the plan. An insulated MV line enters the east riser at E16, level −3, S39 from a west-facing connector. It feeds both machines. The final five conduit segments to storage carry items only. Leave these runs bare.
+
+All 13 compacting drawers are installed. Fit the storage bus through the opening behind the middle of the upper row before setting the framed Drawer Controller. Its top connects to the item branch. Reserve one spare ME channel and configure the bus for extraction only.
 
 | Lane | Connection |
 |---|---|
@@ -45,10 +47,12 @@ Start with one SAG Mill and one Alloy Smelter. Leave the remaining positions ope
 | S42 | Back of mill, shared item and energy lines |
 | S43 | South-facing intake at E4, mill at E5 and byproduct chest at E6 |
 
+## Rebuilding the line
+
 Fit 35 Item Conduits. Add Energy Conduits to the 30 positions marked for both. Rise at E15 to level −3 to cross the service aisle. Carry the item branch east over the walk and descend onto the top of the Drawer Controller. Leave all faces bare. The 13 compacting drawer positions surround the controller on the east wall. Install and lock one drawer per tested product. Put a single extract-only ME Storage Bus behind the controller.
 
 1. Use green from the intake to the mill. Enable extraction by lever. Fit a large item filter and allow one tested ore at a time.
-2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Give the byproduct chest lower priority so every other drop has a destination. Keep the chest out of the intake loop.
+2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Keep the chest out of the intake loop.
 3. Use blue for finished ingots. Send only assigned outputs to the drawer controller. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
 4. Check one complete batch against [Daybreak records](../hub-service-walk/thermal/). Keep coal ore on the existing Crusher route. Test gems separately and divert them around the furnace before admitting them. Leave unfamiliar ores in the buffer.
 5. Check the energy bank before and after a loaded run with the other workshops active. Add the next pair only if reserves recover between runs.

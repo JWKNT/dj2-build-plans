@@ -75,6 +75,23 @@ class OreHall(unittest.TestCase):
             q = tuple(a+b for a,b in zip(self.d['equipment'][name],dirs[face]))
             self.assertIn(q,power if name in ('mill','furnace') else self.wire)
 
+    def test_controls(self):
+        controls = self.d['controls']
+        lever = tuple(controls['intakeLever'])
+        feed = tuple(controls['powerConnector'])
+        walks = set().union(*map(cells,self.d['walk'].values()))
+        for pos in (lever, feed):
+            self.assertNotIn(pos, self.grid.keys() | self.wire | self.slots | walks | self.drawers)
+        x, y, z = self.d['equipment']['receive']
+        self.assertEqual(lever, (x-1, y, z-1))
+        self.assertIn((x,y,z-1), self.wire)
+        self.assertIn((x-1,y-1,z-1), self.grid)
+        self.assertEqual(controls['rest'], 'off')
+        self.assertEqual(controls['feedFace'], 'west')
+        x, y, z = feed
+        self.assertIn([x-1,y,z,'item + energy'], self.d['conduits'])
+        self.assertGreater(self.d['firstBatch']['smelterPriority'], self.d['firstBatch']['holdPriority'])
+
     def test_light(self):
         # Conservative path estimate. Count even glass and the future bays as opaque.
         free = cells([[-1,-6,35],[19,-2,47]]) - self.grid.keys() - self.wire - self.machines - self.slots - self.drawers
