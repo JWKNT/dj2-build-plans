@@ -1,12 +1,16 @@
 # Daybreak east · Empowerer
 
-**Proposed** · [Deck blocks](deck.json) · [Java structure](deck.nbt) · [Stations and conduit positions](equipment.json)
+**Under construction** · [Deck blocks](deck.json) · [Java structure](deck.nbt) · [Stations and conduit positions](equipment.json)
 
 ![Floor plan and power route with four connections](plan.svg)
 
 Use the silver tile directly beneath the Empowerer as zero. It sits 23 east, 12 down and 12 south of the [central hub floor](../me-hub/) anchor. Count east, up and south in both files. North is up on the drawing.
 
 Enter from the east side of the Reconstructor deck. The shallow steps face the gap just south of the ladder. Leave the ladder, hatch landing and lever clear. The elevated floor keeps the new power line below the walking surface. The underside stays open for maintenance.
+
+## Site status
+
+The interior floor and all 29 energy conduits are in place. The original bundle uses basic Energy Conduit and Fluid Conduit. The Ender Energy branch connects on the south face. Keep the XP input on the east and output on the north. Leave the entrance closed until the guardrails and all four stands are secure.
 
 ## Installation
 

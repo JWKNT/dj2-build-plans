@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**Proposed · First stage** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**First stage · Deck and conduits installed** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -30,6 +30,10 @@ Bring one row of material at a time. Store network cards and spare tools at the 
 Check light at foot level after construction, then repeat with the machines in place. The drawing reserves two rows with three bays each. Each bay takes three machines across and two high. The west and east ends remain walkable.
 
 ## First run
+
+The bridge, deck and perimeter are complete. All 35 item connections and 30 energy connections match the plan. The lines have no external connections yet. Keep the quarry off until the machines pass local batch tests.
+
+The first SAG Mill, Alloy Smelter and 13 plain compacting drawers have been made. Check storage before crafting more. Reserve the center position in the east wall for the framed Drawer Controller. Leave its top open to the item line and its rear face open for the storage bus.
 
 Start with one SAG Mill and one Alloy Smelter. Leave the remaining positions open. Put an intake buffer and a byproduct chest beside the mill. Feed the intake from the quarry receiver only after local tests. Leave the receiver and upstream power tap out until their supply routes are confirmed.
 
