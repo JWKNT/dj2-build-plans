@@ -1,0 +1,210 @@
+{
+  "origin": "White elevator pad at the middle farm landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -21,
+      -5,
+      -14
+    ],
+    [
+      -20,
+      -4,
+      -9
+    ]
+  ],
+  "palette": {
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "T": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      }
+    },
+    "P": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "G": {
+      "id": "minecraft:stained_glass",
+      "meta": 9,
+      "properties": {
+        "color": "cyan"
+      }
+    }
+  },
+  "blocks": [
+    [
+      -21,
+      -5,
+      -14,
+      "T",
+      "footing"
+    ],
+    [
+      -21,
+      -5,
+      -13,
+      "S",
+      "footing"
+    ],
+    [
+      -21,
+      -5,
+      -12,
+      "S",
+      "footing"
+    ],
+    [
+      -21,
+      -5,
+      -11,
+      "S",
+      "footing"
+    ],
+    [
+      -21,
+      -5,
+      -10,
+      "S",
+      "footing"
+    ],
+    [
+      -21,
+      -5,
+      -9,
+      "T",
+      "footing"
+    ],
+    [
+      -21,
+      -4,
+      -14,
+      "P",
+      "rail"
+    ],
+    [
+      -21,
+      -4,
+      -13,
+      "G",
+      "rail"
+    ],
+    [
+      -21,
+      -4,
+      -12,
+      "G",
+      "rail"
+    ],
+    [
+      -21,
+      -4,
+      -11,
+      "G",
+      "rail"
+    ],
+    [
+      -21,
+      -4,
+      -10,
+      "G",
+      "rail"
+    ],
+    [
+      -21,
+      -4,
+      -9,
+      "P",
+      "rail"
+    ],
+    [
+      -20,
+      -5,
+      -14,
+      "S",
+      "footing"
+    ],
+    [
+      -20,
+      -5,
+      -13,
+      "S",
+      "footing"
+    ],
+    [
+      -20,
+      -5,
+      -12,
+      "S",
+      "footing"
+    ],
+    [
+      -20,
+      -5,
+      -11,
+      "S",
+      "footing"
+    ],
+    [
+      -20,
+      -5,
+      -10,
+      "S",
+      "footing"
+    ],
+    [
+      -20,
+      -5,
+      -9,
+      "S",
+      "footing"
+    ],
+    [
+      -20,
+      -4,
+      -14,
+      "L",
+      "rail"
+    ],
+    [
+      -20,
+      -4,
+      -9,
+      "L",
+      "rail"
+    ]
+  ],
+  "counts": {
+    "T": 2,
+    "S": 10,
+    "P": 2,
+    "G": 4,
+    "L": 2
+  },
+  "walkLight": [
+    12,
+    14
+  ]
+}

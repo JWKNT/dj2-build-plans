@@ -24,6 +24,14 @@ Set all three outlets to insert only, extraction disabled, redstone Never. Leave
 
 The coordinates for the cattle court, slime collector and composter all start at the **north Farming Station**. For the main field use the origin in its own plan.
 
+## Diesel observation window
+
+[Block positions](diesel-window.json) · [Java structure](diesel-window.nbt)
+
+Descend the west stair and turn north along the generator aisle. At the squeezer the outer lane runs between the two lamps. The cyan glass gives a view west, with a Tyrian post at each end. The inner lane stays open to the switches. Leave both signs, the machine port and the overhead conduit where they are.
+
+Use the **white elevator pad at the middle farm landing** as zero. The two rows start 21 blocks west, five down and 14 north. The template includes the existing stone edge and both lamps. When extending the old walk, move the four stones between the lamps one block west and one block down, one at a time. Put glass on each new footing before moving to the next section. At each end, place the Tyrian foot and cap before closing the adjacent glass section.
+
 ## Hall crafting terminal
 
 Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. Search, withdrawal, deposit, crafting and clearing the grid all passed. The sand and board buses stayed online. Six of eight channels on the south mill branch are in use.
