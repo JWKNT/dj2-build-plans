@@ -18,7 +18,7 @@
 <rect x="795.0" y="143" width="242" height="102" rx="8" stroke="#70baff" stroke-width="2" fill="#172c3d"/>
 <text x="916" y="174" fill="#70baff" font-size="19" font-weight="700">Drawer Controller</text>
 <text x="916" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Insert from above</text>
-<text x="916" y="224" fill="#f0f6ff" font-size="16" font-weight="500">10 assigned drawers</text>
+<text x="916" y="224" fill="#f0f6ff" font-size="16" font-weight="500">10 metal drawers</text>
 <path d="M 205 191 H 280" fill="none" stroke="#84da8c" stroke-width="4"/><path d="M 285 191 l -12 -8 v 16 Z" fill="#84da8c"/>
 <text x="245.0" y="173" fill="#84da8c" font-size="15" font-weight="700">Ore</text>
 <path d="M 461 191 H 529" fill="none" stroke="#e3a369" stroke-width="4"/><path d="M 534 191 l -12 -8 v 16 Z" fill="#e3a369"/>
@@ -28,7 +28,7 @@
 <rect x="260.0" y="313" width="226" height="103" rx="8" stroke="#e3a369" stroke-width="2" fill="#172c3d"/>
 <text x="373" y="344" fill="#e3a369" font-size="19" font-weight="700">Overflow chest</text>
 <text x="373" y="372" fill="#f0f6ff" font-size="16" font-weight="500">Priority 0</text>
-<text x="373" y="394" fill="#f0f6ff" font-size="16" font-weight="500">Cinnabar and cobble</text>
+<text x="373" y="394" fill="#f0f6ff" font-size="16" font-weight="500">Excess and unknowns</text>
 <rect x="534.0" y="313" width="200" height="103" rx="8" stroke="#e3a369" stroke-width="2" fill="#172c3d"/>
 <text x="634" y="344" fill="#e3a369" font-size="19" font-weight="700">Dust retry</text>
 <text x="634" y="372" fill="#f0f6ff" font-size="16" font-weight="500">Ten dust types</text>
@@ -42,9 +42,12 @@
 <text x="916" y="372" fill="#f0f6ff" font-size="16" font-weight="500">West face · 1 channel</text>
 <text x="916" y="394" fill="#f0f6ff" font-size="16" font-weight="500">Extract Only</text>
 <path d="M916 245 V303" stroke="#ceb2ff" stroke-width="4"/><path d="M916 313 l-8 -12 h16 Z" fill="#ceb2ff"/>
-<text x="121" y="341" fill="#aec5d7" font-size="17" font-weight="700">Channel key</text>
-<text x="121" y="368" fill="#84da8c" font-size="16" font-weight="500">Green · ore</text>
-<text x="121" y="390" fill="#e3a369" font-size="16" font-weight="500">Brown · mill output</text>
-<text x="121" y="412" fill="#70baff" font-size="16" font-weight="500">Blue · ingots</text>
+<rect x="21" y="313" width="202" height="103" rx="8" stroke="#e3a369" stroke-width="2" fill="#172c3d"/>
+<text x="122" y="344" fill="#e3a369" font-size="19" font-weight="700">Locked pair</text>
+<text x="122" y="372" fill="#f0f6ff" font-size="16">Cinnabar and cobble</text>
+<text x="122" y="394" fill="#f0f6ff" font-size="16">Priority +1</text>
+<path d="M373 261 H122 V303" fill="none" stroke="#e3a369" stroke-width="4"/>
+<path d="M122 313 l-8 -12 h16 Z" fill="#e3a369"/>
+<text x="184" y="285" fill="#e3a369" font-size="15">Byproducts</text>
 <text x="530" y="505" fill="#aec5d7" font-size="17" font-weight="500">Copper · Silver · Tin · Iron · Nickel · Lead · Gold · Osmium · Aluminum · Platinum</text>
 <text x="530" y="461" fill="#84da8c" font-size="17" text-anchor="middle"><tspan>Iron · Tin · Copper</tspan> · <tspan>Silver · Lead</tspan> · <tspan>Aluminum · Osmium · Gold · Nickel</tspan></text></g></svg>

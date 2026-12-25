@@ -237,10 +237,44 @@ class OreHall(unittest.TestCase):
         self.assertEqual([controller[k] for k in ('front', 'trim', 'sides')],
                          [drawer[k] for k in ('sides', 'trim', 'front')])
         trim = {tuple(row[:3]):row[3] for row in wall['trim']}
-        self.assertEqual(len(trim),12)
+        self.assertEqual(len(trim),10)
+        pair = wall['recovery']
+        self.assertEqual(len(trim) + len(pair['drawers']),12)
+        self.assertEqual(pair['drawers'], [[18,-4,39,'thermalfoundation:material@866'],
+                                           [18,-4,41,'minecraft:cobblestone@0']])
+        self.assertEqual(pair['finish'],dict(drawer,block='storagedrawers:customdrawers@0'))
+        self.assertTrue(pair['locked'])
+        self.assertFalse(pair['void'])
+        self.assertEqual(pair['capacityEach'],2048)
+        for x,y,z,material in pair['drawers']:
+            self.assertNotIn((x,y,z),trim)
+            trim[x,y,z]=pair['finish']['block']
+            self.assertIn((x,y-1,z),self.drawers)
+            self.assertEqual(trim[x,y,z+(-1 if z<40 else 1)],'divinerpg:workshop_lamp@0')
         self.assertFalse(trim.keys() & (self.drawers | self.grid.keys() | self.wire | self.machines | self.slots))
         self.assertTrue(all(trim[x,y,80-z]==k for (x,y,z),k in trim.items()))
         self.assertFalse(trim.keys() & set().union(*map(cells,self.d['walk'].values())))
+
+    def test_recovery_ports(self):
+        pair = self.d['recovery']
+        x,y,z = pair['conduit']
+        self.assertIn((x,y,z),self.wire)
+        self.assertEqual([x,y-1,z], self.d['equipment']['drawer controller'])
+        self.assertEqual((x,y,z),(18,-4,40))
+        self.assertEqual(pair['extraChannels'],0)
+        self.assertEqual(pair['overflow'],'hold')
+        self.assertEqual(set(pair['ports']),{'north','south','down'})
+        for side in ('north','south'):
+            self.assertEqual(pair['ports'][side],dict(color='brown',priority=1,mode='insert',extract=False))
+        down = pair['ports']['down']
+        self.assertEqual((down['color'],down['mode'],down['extract']),('blue','insert',False))
+        sample = pair['trial']
+        self.assertEqual(sample['ore'],'thermalfoundation:ore@5')
+        self.assertEqual(sample['count'],3)
+        self.assertGreaterEqual(sample['nickel'],2*sample['count'])
+        self.assertGreater(sample['cobbleDelta'],0)
+        self.assertEqual(sample['cinnabarDelta'],0)
+        self.assertEqual(sample['overflow'],[])
 
     def test_garden_lift(self):
         root = Path(__file__).parent / 'ore-hall'

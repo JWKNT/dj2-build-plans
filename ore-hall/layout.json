@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 8,
+  "revision": 9,
   "status": "West metal line, east AE2 dust mill and east batch alloy station. The three intakes rest off.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
@@ -1112,5 +1112,41 @@
         "idleFE": 500000
       }
     ]
+  },
+  "recovery": {
+    "conduit": [
+      18,
+      -4,
+      40
+    ],
+    "ports": {
+      "north": {
+        "mode": "insert",
+        "color": "brown",
+        "priority": 1,
+        "extract": false
+      },
+      "south": {
+        "mode": "insert",
+        "color": "brown",
+        "priority": 1,
+        "extract": false
+      },
+      "down": {
+        "mode": "insert",
+        "color": "blue",
+        "extract": false
+      }
+    },
+    "overflow": "hold",
+    "extraChannels": 0,
+    "trial": {
+      "ore": "thermalfoundation:ore@5",
+      "count": 3,
+      "nickel": 8,
+      "cobbleDelta": 1,
+      "cinnabarDelta": 0,
+      "overflow": []
+    }
   }
 }

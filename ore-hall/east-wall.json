@@ -70,18 +70,6 @@
     [
       18,
       -4,
-      39,
-      "chisel:tyrian@13"
-    ],
-    [
-      18,
-      -4,
-      41,
-      "chisel:tyrian@13"
-    ],
-    [
-      18,
-      -4,
       42,
       "divinerpg:workshop_lamp@0"
     ],
@@ -227,5 +215,30 @@
     "mekanism:oreblock@0",
     "minecraft:gold_ore@0",
     "thermalfoundation:ore@5"
-  ]
+  ],
+  "recovery": {
+    "drawers": [
+      [
+        18,
+        -4,
+        39,
+        "thermalfoundation:material@866"
+      ],
+      [
+        18,
+        -4,
+        41,
+        "minecraft:cobblestone@0"
+      ]
+    ],
+    "finish": {
+      "block": "storagedrawers:customdrawers@0",
+      "sides": "chisel:tyrian@11",
+      "trim": "chisel:tyrian@13",
+      "front": "chisel:tyrian@15"
+    },
+    "capacityEach": 2048,
+    "locked": true,
+    "void": false
+  }
 }

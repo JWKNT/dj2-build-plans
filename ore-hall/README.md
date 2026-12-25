@@ -124,7 +124,7 @@ Leave the lever **off** behind the west intake post at E3, level −6, S42. It c
 
 All 35 item and 30 energy links match the plan. An insulated MV line enters the east riser at E16, level −3, S39 from a west-facing connector. It feeds both machines. The final five conduit segments to storage carry items only. Leave these runs bare.
 
-All 13 compacting drawers are installed. The framed Drawer Controller faces west. Its top connects to the item branch. The [storage cable plan](storage-spur.json) uses 42 Fluix Glass Cables and one channel. Start at the existing cable at W9, level −3, S42. Count each bend once. Leave the first new cable out until the bus is set to **Extract Only**. Run the cable between the two ceiling lights and down behind the drawers. Mount the bus on the west face of the final cable core and check its settings before placing the controller.
+The wall has 13 compacting drawers and two single drawers for mill byproducts. The framed Drawer Controller faces west. Its top connects to the item branch. The [storage cable plan](storage-spur.json) uses 42 Fluix Glass Cables and one channel. Start at the existing cable at W9, level −3, S42. Count each bend once. Leave the first new cable out until the bus is set to **Extract Only**. Run the cable between the two ceiling lights and down behind the drawers. Mount the bus on the west face of the final cable core and check its settings before placing the controller.
 
 | Lane | Connection |
 |---|---|
@@ -136,13 +136,28 @@ All 13 compacting drawers are installed. The framed Drawer Controller faces west
 
 ## East wall
 
-![Ten metals around the controller and three unassigned drawers at upper left](east-wall.svg)
+![Two byproduct drawers above the controller, ten assigned metal drawers and three spare drawers](east-wall.svg)
 
-Use the Hand Framing Tool on the 13 compacting drawers. Set blue Tyrian sides, graphite trim and silver fronts. Reverse blue and silver on the controller so it stands out above iron. These materials belong to the drawer blocks themselves. Leave the overhead conduit exposed and the aisle clear. Use no covers or facades.
+Use the Hand Framing Tool on all 15 drawers. Set blue Tyrian sides, graphite trim and silver fronts. Reverse blue and silver on the controller so it stands out above iron. These materials belong to the drawer blocks themselves. Leave the overhead conduit exposed and the aisle clear. Use no covers or facades.
 
-The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
+The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 15 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
 
 Read the bottom row from left to right while facing east. Copper and gold mark the ends. Iron sits below the blue controller, flanked by tin and nickel. Osmium, aluminum and platinum sit in the three upper drawers to the right. Keep the upper left three locked and empty.
+
+### Byproduct drawers
+
+The two silver drawers between the lamps share the conduit over the controller. Both open west. Keep the blue connection pointing down into the controller for ingots.
+
+| Position at E18, level −4 | Drawer contents | Conduit face | Insert |
+|---|---|---|---|
+| S39 | Thermal cinnabar | North | Brown +1 |
+| S41 | Cobblestone | South | Brown +1 |
+
+Replace the two graphite blocks at S39 and S41 with full-depth **1×1 Framed Drawers**. Turn the empty drawers from above with a Crescent Hammer until they face west. Apply the finish before inserting a sample. An unfinished drawer ignores the click and a placeable sample can land in the aisle.
+
+With all intakes off, insert a single sample in each drawer, lock it, then check its icon and 2,048-item capacity. Leave extraction and voiding disabled. Set both ports to insert only and reopen each connection to verify the settings. The existing ME Storage Bus serves both drawers.
+
+The first recorded recovery batch sent **8 nickel ingots** and **1 cobblestone** to their respective drawers from three nickel ore. The right chest stayed empty. The cinnabar drawer retained its sample. Bonus drops vary.
 
 ## Ore routing
 
@@ -160,7 +175,7 @@ Read the bottom row from left to right while facing east. Copper and gold mark t
 
 Keep the Alloy Smelter in **Furnace only** mode. Use the same ten exact dust IDs on both brown filters. The blue filter passes the corresponding ten ingots. Platinum from nickel goes to upper S43.
 
-Empty the right chest after processing nickel, gold or osmium. Return cobblestone to building stock and save cinnabar for the induction smelter. The recovery filter only retries listed dusts. Check that the brown route clears before adding more ore. The quarry receiver has its own crate and the two intakes are separate.
+Check the right chest for overflow when a drawer is full. Use the collected cinnabar at the induction smelter. The recovery filter only retries listed dusts. Check that the brown route clears before adding more ore. The quarry receiver has its own crate and the two intakes are separate.
 
 ![Four filters and the return path for blocked dust](flow.svg)
 
@@ -180,7 +195,7 @@ Each row is a separate batch of four. The counts are changes at the drawers. The
 
 For copper, take rich slag and copper ore to the induction smelter when available. The ten-ore test there used ten rich slag and produced 30 copper ingots and nine ordinary slag. Restore the regular iron feed after clearing both outputs.
 
-## Upper drawer trials
+## Upper drawer trials before byproduct routing
 
 The intake was switched off after each batch. The mill and smelter each returned to 500,000 FE. Results include random extras and exclude the ingots used to assign the drawers.
 
@@ -202,7 +217,7 @@ When cinnabar is available, check the [induction smelter](../aster-foundry/) bef
 Fit 35 Item Conduits. Add Energy Conduits to the 30 positions marked for both. Rise at E15 to level −3 to cross the service aisle. Carry the item branch east over the walk and descend onto the top of the Drawer Controller. Leave all faces bare. The 13 compacting drawer positions surround the controller on the east wall. Install and lock one drawer per tested product. Put a single extract-only ME Storage Bus behind the controller.
 
 1. Use green from the intake to the mill. Enable extraction by lever. Fit a large item filter and allow one tested ore at a time.
-2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the same ten dust IDs as the smelter input. Leave other drops in the chest. Keep green separate.
+2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the same ten dust IDs as the smelter input. The locked pair takes cinnabar and cobblestone first. Full drawers and unassigned drops fall back to the chest. Keep green separate.
 3. Use blue for finished ingots. Send only assigned outputs to the drawer controller. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
 4. Check one complete batch against [Daybreak records](../hub-service-walk/thermal/). Keep coal ore on the existing Crusher route. Test gems separately and divert them around the furnace before admitting them. Leave unfamiliar ores in the buffer.
 5. Check the energy bank before and after a loaded run with the other workshops active. Add the next pair only if reserves recover between runs.
