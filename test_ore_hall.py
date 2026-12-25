@@ -1,0 +1,85 @@
+from pathlib import Path
+from collections import Counter
+from itertools import product
+from xml.etree import ElementTree
+import json
+import unittest
+
+
+def cells(box):
+    return set(product(*(range(a, b + 1) for a, b in zip(*box))))
+
+
+def next_to(pos):
+    for dim in range(3):
+        for n in (-1, 1):
+            q = list(pos)
+            q[dim] += n
+            yield tuple(q)
+
+
+def reachable(points, start):
+    touched = {start}
+    queue = [start]
+    while queue:
+        for v in next_to(queue.pop()):
+            if v in points and v not in touched:
+                touched.add(v)
+                queue.append(v)
+    return touched
+
+
+class OreHall(unittest.TestCase):
+    def setUp(self):
+        root = Path(__file__).parent / 'ore-hall'
+        self.d = json.loads((root / 'layout.json').read_text())
+        self.shell = json.loads((root / 'deck.json').read_text())
+        self.grid = {tuple(r[:3]):r[3] for r in self.shell['blocks']}
+        self.slots = {tuple(r[:3]) for r in self.d['slots']}
+        self.wire = {tuple(r[:3]) for r in self.d['conduits']}
+        self.machines = set(map(tuple, self.d['equipment'].values()))
+        self.drawers = set(map(tuple, self.d['drawers']))
+        ElementTree.parse(root / 'plan.svg')
+
+    def test_envelope(self):
+        self.assertEqual(len(self.grid), len(self.shell['blocks']))
+        self.assertEqual(Counter(self.grid.values()), self.shell['counts'])
+        self.assertEqual(len(self.slots),36)
+        self.assertEqual(len(self.drawers),13)
+        self.assertFalse(self.grid.keys() & (self.machines | self.slots | self.wire | self.drawers))
+        self.assertFalse(self.wire & (self.slots | self.machines | self.drawers))
+        self.assertEqual(len(self.slots & self.machines),4)
+        self.assertTrue(cells(self.d['deck']) <= self.grid.keys())
+        self.assertEqual(len([1 for x,y,z in self.grid if y==-7]), 273)
+
+    def test_traffic(self):
+        walks = set().union(*map(cells,self.d['walk'].values()))
+        self.assertFalse(walks & (self.grid.keys() | self.slots | self.wire | self.machines | self.drawers))
+        self.assertTrue(all((x,-7,z) in self.grid for x,y,z in walks))
+        path = walks.union(*map(cells,self.d['access'].values()))
+        feet = {p for p in path if p[1]==-6}
+        self.assertEqual(reachable(feet,(-8,-6,43)),feet)
+        for x,y,z,face in self.d['slots']:
+            self.assertIn((x,-6,z + (-1 if face=='north' else 1)),feet)
+        for x,y,z in self.drawers:
+            self.assertIn((x-1,-6,z),feet)
+
+    def test_ports(self):
+        self.assertEqual(len(self.wire),35)
+        self.assertEqual(reachable(self.wire,next(iter(self.wire))),self.wire)
+        power = {tuple(r[:3]) for r in self.d['conduits'] if 'energy' in r[3]}
+        self.assertEqual(len(power),30)
+        self.assertEqual(reachable(power,next(iter(power))),power)
+        dirs = {'south':(0,0,1),'north':(0,0,-1),'up':(0,1,0)}
+        for name,face,*_ in self.d['ports']:
+            q = tuple(a+b for a,b in zip(self.d['equipment'][name],dirs[face]))
+            self.assertIn(q,power if name in ('mill','furnace') else self.wire)
+
+    def test_light(self):
+        # Conservative path estimate. Count even glass and the future bays as opaque.
+        free = cells([[-1,-6,35],[19,-2,47]]) - self.grid.keys() - self.wire - self.machines - self.slots - self.drawers
+        seen = {p for p,c in self.grid.items() if c=='L'}
+        for _ in range(7):
+            seen.update({q for p in seen for q in next_to(p) if q in free})
+        walk = set().union(*map(cells,self.d['walk'].values()))
+        self.assertEqual({p for p in walk if p[1]==-6}-seen,set())
