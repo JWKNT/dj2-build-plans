@@ -2,7 +2,7 @@
 
 **Built** · House crew · Revision 2
 
-Anchor at the space directly above the oak floor at the foot of the komatiite stair aligned with the coke oven aisle. North is up. Count east from the left and south from the top.
+Anchor at the space directly above the oak floor at the foot of the stone brick stair aligned with the coke oven aisle. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 

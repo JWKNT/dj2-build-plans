@@ -33,11 +33,11 @@
 <text x="23" y="122">0</text>
 <rect x="48" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="63" y="122" fill="#fff">.</text>
 <rect x="80" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="95" y="122" fill="#fff">.</text>
-<rect x="112" y="102" width="30" height="30" rx="3" fill="#9296a8"/><text x="127" y="122" fill="#102330">F</text>
+<rect x="112" y="102" width="30" height="30" rx="3" fill="#a6bac3"/><text x="127" y="122" fill="#102330">F</text>
 <rect x="144" y="102" width="30" height="30" rx="3" fill="#226081"/><text x="159" y="122" fill="#fff">B</text>
 <rect x="176" y="102" width="30" height="30" rx="3" fill="#213443" stroke="#ffd463" stroke-width="3"/><text x="191" y="122" fill="#fff">.</text>
 <rect x="208" y="102" width="30" height="30" rx="3" fill="#226081"/><text x="223" y="122" fill="#fff">B</text>
-<rect x="240" y="102" width="30" height="30" rx="3" fill="#9296a8"/><text x="255" y="122" fill="#102330">G</text>
+<rect x="240" y="102" width="30" height="30" rx="3" fill="#a6bac3"/><text x="255" y="122" fill="#102330">G</text>
 <rect x="272" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="287" y="122" fill="#fff">.</text>
 <rect x="304" y="102" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="122" fill="#fff">.</text>
 </g></svg>

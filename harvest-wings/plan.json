@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "harvest-wings",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the uncut center oak tile between the two new stairs, one block south of the middle machine hall step and directly north of the center light above the harvest drawers",
@@ -23,11 +23,11 @@
     ]
   ],
   "phases": {
-    "foot": "Mirror the two Tyrian bases. Set the pale marble landing at the outside of each turn.",
-    "approach": "Face south and climb two komatiite steps to each landing.",
-    "turn": "Face the middle of the span. Fit two black granite steps and the backing for the final step. Keep the middle five columns open at ground level.",
-    "shoulder": "Work on one side at a time. Recover the two northern steps. Fit the marble and blue stone, then project a lamp south from the blue shoulder.",
-    "gate": "Fit each north-facing step against the marble. Keep the oak walkway one block farther south intact.",
+    "foot": "Mirror the two Tyrian bases. Set the silver Tyrian landing at the outside of each turn.",
+    "approach": "Face south and climb two stone brick steps to each landing.",
+    "turn": "Face the middle of the span. Fit two stone brick steps and the backing for the final step. Keep the middle five columns open at ground level.",
+    "shoulder": "Work on one side at a time. Recover the two northern steps. Fit the silver Tyrian and blue stone, then project a lamp south from the blue shoulder.",
+    "gate": "Fit each north-facing step against the silver Tyrian. Keep the oak walkway one block farther south intact.",
     "bridge": "Remove the oak below the lamp first, then the tile under the projecting step. Open the two remaining positions from the outside in. Stand on the backing to collect the planks and return to the walkway. Face the center to set the last stair.",
     "signs": "Mount a sign on the south face of each inner post. Both labels point away from the center. Test both flights in both directions."
   },
@@ -41,46 +41,42 @@
       "count": 16
     },
     "F": {
-      "id": "undergroundbiomes:igneous_stone_stairs_east",
-      "meta": 1,
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 0,
       "properties": {
         "facing": "east",
         "half": "bottom",
-        "shape": "straight",
-        "type": "black_granite"
+        "shape": "straight"
       },
       "count": 2
     },
     "G": {
-      "id": "undergroundbiomes:igneous_stone_stairs_west",
+      "id": "minecraft:stone_brick_stairs",
       "meta": 1,
       "properties": {
         "facing": "west",
         "half": "bottom",
-        "shape": "straight",
-        "type": "black_granite"
+        "shape": "straight"
       },
       "count": 2
     },
     "J": {
-      "id": "undergroundbiomes:igneous_stone_stairs_east",
-      "meta": 6,
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 0,
       "properties": {
         "facing": "east",
         "half": "bottom",
-        "shape": "straight",
-        "type": "komatiite"
+        "shape": "straight"
       },
       "count": 1
     },
     "K": {
-      "id": "undergroundbiomes:igneous_stone_stairs_west",
-      "meta": 6,
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 1,
       "properties": {
         "facing": "west",
         "half": "bottom",
-        "shape": "straight",
-        "type": "komatiite"
+        "shape": "straight"
       },
       "count": 1
     },
@@ -93,21 +89,20 @@
       "count": 2
     },
     "M": {
-      "id": "chisel:marble2",
-      "meta": 7,
+      "id": "chisel:tyrian",
+      "meta": 15,
       "properties": {
-        "variation": "7"
+        "variation": "15"
       },
       "count": 4
     },
     "N": {
-      "id": "undergroundbiomes:igneous_stone_stairs_north",
-      "meta": 6,
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 3,
       "properties": {
         "facing": "north",
         "half": "bottom",
-        "shape": "straight",
-        "type": "komatiite"
+        "shape": "straight"
       },
       "count": 2
     },
@@ -119,14 +114,24 @@
       },
       "count": 0
     },
-    "S": {
-      "id": "undergroundbiomes:igneous_stone_stairs_south",
+    "R": {
+      "id": "undergroundbiomes:igneous_stone_stairs_north",
       "meta": 6,
       "properties": {
-        "facing": "south",
+        "facing": "north",
         "half": "bottom",
         "shape": "straight",
         "type": "komatiite"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
       },
       "count": 4
     },
@@ -189,8 +194,8 @@
       -4,
       1,
       -1,
-      "N",
-      "Recover for the wing and gate"
+      "R",
+      "Recover the old north step"
     ],
     [
       -3,
@@ -203,8 +208,8 @@
       -3,
       1,
       -1,
-      "N",
-      "Recover for the wing and gate"
+      "R",
+      "Recover the old north step"
     ],
     [
       -2,
@@ -245,8 +250,8 @@
       3,
       1,
       -1,
-      "N",
-      "Recover for the wing and gate"
+      "R",
+      "Recover the old north step"
     ],
     [
       4,
@@ -259,8 +264,8 @@
       4,
       1,
       -1,
-      "N",
-      "Recover for the wing and gate"
+      "R",
+      "Recover the old north step"
     ]
   ],
   "protect": [
@@ -272,11 +277,11 @@
   ],
   "notes": [
     "A pair of stairs frames the crop drawers. From the lower hall, climb toward the fields, turn in toward the middle and cross the oak bridge to the machine hall. The original ladder stays open.",
-    "Bring two oak signs, 16 blue Tyrian blocks, four marble blocks, two lamps, four black granite stairs and four komatiite stairs. Recover the other four komatiite stairs from the two side gates. Keep the eight oak tiles for reuse.",
-    "The two northern steps overhang the lower landings. A full block or top slab under either one would obstruct the turn. The light above each dark stair marks the low side of the opening.",
-    "The plan includes the new blocks only. Use the change table to identify the eight oak tiles and four existing stairs. Check the live gallery before opening the deck.",
+    "Bring two oak signs, 16 blue Tyrian blocks, four silver Tyrian blocks, two lamps and twelve stone brick stairs. Keep the eight oak tiles and four original komatiite stairs for reuse.",
+    "The two northern steps overhang the lower landings. A full block or top slab under either one would obstruct the turn. The light above each stair marks the low side of the opening.",
+    "The change table records the original cutouts. At the finished landing leave both signs and the center oak bridge in place.",
     "",
-    "**Walk test** \u00b7 Both flights and both side gates passed in each direction. Light levels across the 15 stair and landing positions ranged from 11 to 14. All eight oak tiles were recovered. The five-block opening serves the crop drawers. The cross aisle runs four blocks north of the anchor.",
+    "**Field check** \u00b7 All twelve stone brick stairs match the facing and height in the drawing. Both lamps remain in place. Four silver Tyrian tiles mark the landings and shoulders. The cross aisle runs four blocks north of the anchor.",
     "",
     "| West sign | East sign |",
     "|---|---|",

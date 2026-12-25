@@ -140,7 +140,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Spring hood](spring-hood/) | 1 | Built. Blue and gold trim above the former spring with two recessed lights. | The andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp |
 | [Fluix mixer](fluix-mixer/) | 2 | Built. Two clear lanes run between the presses and the lit trough. | The water source above the recessed lamp beside the inscribers |
 | [Harbour stair](harbour-stair/) | 1 | Built. One gabbro lane between black granite treads. | The middle stair block level with the sandstone court, facing the nether gate |
-| [Harvest wings](harvest-wings/) | 2 | Built. Two turning stairs above the crop drawers. | The oak tile south of the middle machine hall step |
+| [Harvest wings](harvest-wings/) | 3 | Built. Two turning stairs above the crop drawers. | The oak tile south of the middle machine hall step |
 | [Harvest counter](harvest-counter/) | 4 | Built. A lit Tyrian beam above nine crop drawers with a clear service space behind. | The controller of the crop drawer bank |
 | [Harvest flumes](harvest-flumes/) | 3 | Built. Lit posts and exposed Ender IO feeds for both diesel machines. | The controller of the crop drawer bank |
 | [Harvest pantry](harvest-pantry/) | 2 | Built. Four serving drawers under a gold wheat and bread relief. | The center floor tile of Aster Hall |
@@ -158,7 +158,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Aster drive bank](aster-drive-bank/) | 3 | Built. Paired ME drives in a sixteen-position rack. | The center floor tile under the future main controller |
 | [Lantern pier](lantern-pier/) | 3 | Built. Three lanes to the beach and a lantern lookout at the bend. | The deck midway between the two harbour lamps at west 23, north 4 from the middle stair |
 | [Tool wall](tool-wall/) | 3 | Built. Five linked tables with eight wood filters on the reverse. | The stencil table between the crafting station and part builder |
-| [Harvest entrance](harvest-entrance/) | 2 | Built. Four overhead lights with a clear east stair beside the machines. | Foot of the komatiite stair on the coke oven aisle |
+| [Harvest entrance](harvest-entrance/) | 2 | Built. Four overhead lights with a clear east stair beside the machines. | Foot of the stone brick stair on the coke oven aisle |
 | [Harvest lanterns](harvest-lanterns/) | 1 | Built. Twin gold lights over the east walk. | North light on the stone wall |
 | [Harvest east stair](harvest-east-stair/) | 1 | Built. Seven granite steps turn over the east curb behind gold-edged glass. | The corner step one block north of the last gold lamp |
 | [Harvest west stair](harvest-west-stair/) | 2 | Built. Three inset lamps light the oak steps. Solid oak covers the edge of the crop bed. | The highest oak step on the west side of the crop walk |

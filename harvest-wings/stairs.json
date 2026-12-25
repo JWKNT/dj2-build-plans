@@ -1,0 +1,360 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the uncut center oak tile between the two new stairs, one block south of the middle machine hall step and directly north of the center light above the harvest drawers",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      -4,
+      -9
+    ],
+    [
+      11,
+      1,
+      0
+    ]
+  ],
+  "blocks": [
+    [
+      -8,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -7,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -7,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      -6,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -5,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -4,
+      -4,
+      -2,
+      "S",
+      "wings"
+    ],
+    [
+      -4,
+      -3,
+      -1,
+      "S",
+      "wings"
+    ],
+    [
+      -4,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -4,
+      1,
+      0,
+      "N",
+      "wings"
+    ],
+    [
+      -3,
+      -2,
+      0,
+      "E",
+      "wings"
+    ],
+    [
+      -3,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -2,
+      -1,
+      0,
+      "E",
+      "wings"
+    ],
+    [
+      -2,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -1,
+      0,
+      0,
+      "E",
+      "wings"
+    ],
+    [
+      -1,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      -1,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      0,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      0,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      1,
+      0,
+      0,
+      "W",
+      "wings"
+    ],
+    [
+      1,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      1,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      2,
+      -1,
+      0,
+      "W",
+      "wings"
+    ],
+    [
+      2,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      3,
+      -2,
+      0,
+      "W",
+      "wings"
+    ],
+    [
+      3,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      4,
+      -4,
+      -2,
+      "S",
+      "wings"
+    ],
+    [
+      4,
+      -3,
+      -1,
+      "S",
+      "wings"
+    ],
+    [
+      4,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      4,
+      1,
+      0,
+      "N",
+      "wings"
+    ],
+    [
+      5,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      6,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      7,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      7,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      8,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      8,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      9,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      9,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      10,
+      1,
+      -5,
+      "S",
+      "walk"
+    ],
+    [
+      10,
+      1,
+      -1,
+      "N",
+      "entrance"
+    ],
+    [
+      11,
+      1,
+      -9,
+      "E",
+      "oven"
+    ],
+    [
+      11,
+      1,
+      -8,
+      "E",
+      "oven"
+    ],
+    [
+      11,
+      1,
+      -7,
+      "E",
+      "oven"
+    ]
+  ],
+  "palette": {
+    "E": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 0,
+      "properties": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 6
+    },
+    "W": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 1,
+      "properties": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 3
+    },
+    "S": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 2,
+      "properties": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 23
+    },
+    "N": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 3,
+      "properties": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "count": 10
+    }
+  }
+}
