@@ -125,11 +125,21 @@ Each cell shows the target block. A dot means to leave the position alone unless
 
 ## The floating stair
 
-![Oak steps with a silver handrail and blue Tyrian panels](flight.svg)
+![Stone brick stairs in two lanes with a shorter west rail](flight.svg)
 
-The [workshop stair](flight.json) climbs south to the terrace. The two stone posts under the top landing are gone. All three lanes between the workshop and the compass cross under the flight.
+The [workshop stair](flight.json) climbs south to the terrace. Its anchor is the carved glowstone at the center of the rosette between the tool racks and the library. For a template of the twelve stone brick steps, use the [Kiln Bench stair](../kiln-bench/#kiln-stairs) with its own forge anchor.
 
-Keep the twelve oak steps. The silver edges follow the rise, with blue panels beneath and a graphite underside. Two lamps mark the first step. Four more light the crossing. The 168 checked positions include the original steps, floor, headroom and ceiling. The twelve walking tiles measured 11 to 14 block light.
+Keep the west rail short so the kiln passage stays open. Preserve the sign under the top step. The two lanes have three clear blocks overhead and measured 11 to 13 block light at foot height.
+
+## Stair canopy
+
+![Two skylights with a lit beam between them](canopy.svg)
+
+[Exact layout](canopy.json) · [Java structure](canopy.nbt)
+
+The canopy uses the same rosette anchor as the rails. Its northwest corner is eleven west, six up and four north. The three gaps on the west edge fit around the loft rim. Start at both sides, then glaze inward. Keep the sunflower beds open to the sky.
+
+The frame holds 20 Light Glass and 10 Steel Glass blocks. Two lamps mark the landing and a third lights the southwest corner. Block light measured 11 to 13 across the landing and 11 to 14 on top of the canopy.
 
 ## Sunflower court
 

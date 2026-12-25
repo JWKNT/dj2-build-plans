@@ -18,17 +18,31 @@ class Workshop(unittest.TestCase):
         self.assertEqual(set(blocks.values()), set(palette))
         if data['status'] == 'Built':
             self.assertTrue(all(8 <= row[3] <= 15 for row in data['walking']))
-            self.assertEqual(len(data['walking']), 8 if name == 'guard' else 12)
+            self.assertEqual(len(data['walking']), {'guard':8, 'flight':12, 'canopy':18}[name])
         return data, blocks
 
     def test_flight(self):
         data, blocks = self.read('library-loggia', 'flight')
-        self.assertEqual(Counter(blocks.values()), dict(S=8, L=6, B=12, E=14))
+        self.assertEqual(data['revision'], 2)
+        self.assertEqual(Counter(blocks.values()), dict(S=6, L=5, B=10, E=10))
+        cut = set(map(tuple, data['openWestRail']))
+        self.assertEqual(cut, {(-10, -4, z) for z in (-7, -6, -5)} |
+                         {(-10, -3, z) for z in (-7, -6, -5)} |
+                         {(-10, -2, z) for z in (-6, -5, -4)})
+        self.assertTrue(cut.isdisjoint(blocks))
         for x, y, z in blocks:
-            self.assertEqual(blocks[x, y, z], blocks[-17-x, y, z])
+            mirror = (-17-x, y, z)
+            if mirror not in cut:
+                self.assertEqual(blocks[x, y, z], blocks[mirror])
         removed = {tuple(row[:3]) for row in data['clear']}
-        self.assertEqual(len(removed), 16)
+        self.assertEqual(len(removed), 15)
         self.assertTrue(removed.isdisjoint(blocks))
+        self.assertEqual(data['protect'], [[-8, -1, -2, 'minecraft:wall_sign@3']])
+        self.assertNotIn((-8, -1, -2), removed | blocks.keys())
+        self.assertTrue(all(r[3] == 'minecraft:stone_brick_stairs@2' for r in data['treads']))
+        kiln = json.loads((Path(__file__).parent / 'kiln-bench' / 'flight.json').read_text())
+        self.assertEqual({(x-13,y-2,z+6) for x,y,z,_,_ in kiln['blocks']},
+                         {tuple(r[:3]) for r in data['treads']})
         treads = {tuple(row[:3]) for row in data['treads']}
         self.assertEqual(treads, {(x, i-4, i-7) for i in range(6) for x in (-9, -8)})
         self.assertTrue(treads.isdisjoint(removed | blocks.keys()))
@@ -36,6 +50,26 @@ class Workshop(unittest.TestCase):
             for z in range(-4, -1):
                 for y in [-4, -3]:
                     self.assertNotIn((x, y, z), blocks)
+
+    def test_workshop_canopy(self):
+        from test_tower_windows import structure
+        d, cells = self.read('library-loggia', 'canopy')
+        self.assertEqual(d['bounds'], [[-11,6,-4], [-5,6,2]])
+        self.assertEqual(d['counts'], dict(G=10,C=20,B=8,S=5,L=3))
+        self.assertEqual(Counter(cells.values()), d['counts'])
+        expected = [' GCCCCG',' GCCCCG',' GCCCCG','BBSLLSB','SGCCCCG','BGCCCCG','LBSBBSB']
+        self.assertEqual([''.join(cells.get((x,6,z),' ') for x in range(-11,-4))
+                          for z in range(-4,3)], expected)
+        self.assertGreaterEqual(min(d['landingLight']+d['topLight']), 8)
+        nbt = structure(Path(__file__).parent / 'library-loggia' / 'canopy.nbt')
+        self.assertEqual(nbt['size'], [7,1,7])
+        self.assertFalse(nbt['entities'])
+        for block in nbt['blocks']:
+            x,y,z = block['pos']
+            tile = d['palette'][cells.pop((x-11,y+6,z-4))]
+            state = nbt['palette'][block['state']]
+            self.assertEqual((state['Name'],state['Properties']), (tile['id'],tile['properties']))
+        self.assertFalse(cells)
 
     def test_guard(self):
         data, blocks = self.read('hub-service-walk', 'guard')
