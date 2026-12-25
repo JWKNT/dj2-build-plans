@@ -1,14 +1,15 @@
 {
   "anchor": "the center floor tile under the future main controller",
   "axes": ["east", "up", "south"],
-  "status": "Crate and cell fitted. Switch tested off, on, off. Receiver pending.",
+  "status": "Home receiver fitted and unpaired. Switch off. Remote unit in storage.",
   "parts": [
     {"at": [8,-6,43], "item": "thermalexpansion:cell@0", "tier": "Basic", "north": "input", "east": "output", "maxFEPerTick": 1000, "redstone": "HIGH"},
     {"at": [8,-5,43], "item": "minecraft:lever@0", "support": [7,-5,43], "powered": false},
-    {"at": [9,-6,43], "item": "mekanism:machineblock3@0", "west": "energy input", "up": "item output", "north": "disabled"},
+    {"at": [9,-6,43], "item": "mekanism:machineblock3@0", "west": "energy input", "up": "item output", "north": "disabled", "autoEject": ["item"], "frequency": null},
     {"at": [9,-5,43], "item": "actuallyadditions:block_giant_chest@0", "slots": 117}
   ],
   "existingFeed": [8,-6,42],
+  "sign": {"at": [10,-4,44], "support": [10,-4,43], "facing": "south", "lines": ["QUARRY","Raw ore left","Feed 1k FE/t","Stop on site"]},
   "otherPorts": "disabled",
   "outsideBase": "Builder above second Entangloporter. Keep off pending player commissioning."
 }

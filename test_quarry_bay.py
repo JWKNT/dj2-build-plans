@@ -19,3 +19,19 @@ class TestQuarryBay(unittest.TestCase):
         self.assertEqual(pts,[[x,y,z+1],[x,y+1,z+1],[x+1,y,z+1],[x+1,y+1,z+1]])
         self.assertEqual(bay['parts'][2]['north'],'disabled')
         self.assertFalse(bay['parts'][1]['powered'])
+
+    def test_stopped_receiver(self):
+        bay=json.loads((Path(__file__).parent/'ore-hall/quarry-bay.json').read_text())
+        cell,lever,link,crate=bay['parts']
+        self.assertEqual((cell['east'],link['west']),('output','energy input'))
+        self.assertEqual((cell['redstone'],cell['maxFEPerTick']),('HIGH',1000))
+        self.assertEqual(link['up'],'item output')
+        self.assertEqual(link['autoEject'],['item'])
+        self.assertIsNone(link['frequency'])
+        self.assertEqual(bay['otherPorts'],'disabled')
+        x,y,z=crate['at']
+        sign=bay['sign']
+        self.assertEqual(sign['at'],[x+1,y+1,z+1])
+        self.assertEqual(sign['support'],[x+1,y+1,z])
+        self.assertEqual(len(sign['lines']),4)
+        self.assertTrue(all(len(line)<=15 for line in sign['lines']))

@@ -8,9 +8,9 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | [Solar Court](solar-court/service.svg) and Cosmic Alloy | Verify the isotope output and prepare the quarry links | Check access to the rear valves and the blue aisle |
+| House lead | [Solar Court](solar-court/service.svg) and Cosmic Alloy | Verify the [quarry return bay](ore-hall/#quarry-return-bay) and leave the link unpaired | Check access to the rear valves and the blue aisle |
 | Deck crew | [Ore hall](ore-hall/) storage and intake check | Review copper stock and the most efficient available recipe | Check that the two lift landings are clear |
-| Machine crew | Four Steaming Restonia crystals | Recover excess steam and fuel, then restore the reactor settings | Plan the power supply and item return for the quarry |
+| Machine crew | Cinnabar for the copper run | Check nickel and platinum reserves | Verify spare machine parts |
 | Supply | Check spare Ender IO filters and conduit stock | Confirm the ore filter and Silk Touch supplies are together | Verify iron, coal and redstone reserves |
 
 Leave the quarry off. The first trip to the Deep Dark and the Wither fights are reserved for the players. Keep the [ore intake](ore-hall/#iron-trials) off between attended batches. The [Empowerer](empowerer/) and four stands are in regular use. Check that all five positions are clear before loading a batch.

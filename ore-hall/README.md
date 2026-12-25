@@ -46,11 +46,18 @@ Face north from the silver aisle, just east of the lift. The [return bay](quarry
 | Level | E8 | E9 | E10 |
 |---|---|---|---|
 | −5 | Lever on west post | Small Storage Crate, 117 slots | Spare |
-| −6 | Basic Energy Cell | Reserved for the home Entangloporter | Spare |
+| −6 | Basic Energy Cell | Home Entangloporter | Spare |
 
 The cell draws from the existing bundle behind it and supplies only its east face. Both limits are 1,000 FE/t. The switch was tested off, on and off with the receiver disconnected. Leave it off. The item connection behind the cell has extraction set to Never.
 
-For the home receiver, allow power from the west and send items straight up. Disable the back face to prevent the conduits bypassing the cell or feeding the ore line. At the far end, the Builder sits above its Entangloporter. Leave the Builder off until the team has checked the card, filter, return path and chunk loading. The cell lever controls charging. The Builder needs its own stop switch because the wireless link stores energy.
+The home Entangloporter is installed and **unpaired**. Power enters from the west. Items eject up into the crate. Every other port is disabled, including heat, gas and liquid. The rear bundle runs straight through with no item or power connection to the receiver. The sign on the right marks the crate and the charging limit. Leave the space beneath it open to inspect the bundle.
+
+### Before the first run
+
+1. Leave the second Entangloporter in storage until the team surveys the site. Check the quarry bounds, offset, ore whitelist and loaded chunks at both ends. The current filter has 14 ores. Lapis is missing a sample.
+2. Give the Builder its own stop switch. The home lever only controls charging. Stored energy can keep the Builder running after charging stops.
+3. Fit the remote unit below the stopped Builder. Set power to output up and items to input up. Disable unused sides. Pair the two units on a new frequency accessible to both operators.
+4. Test one item through the remote input. Verify arrival in the raw crate and no movement at the mill. Check power delivery separately before authorizing a small attended cut. No live transfer has been tested yet.
 
 ## Iron trials
 
