@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "upper-crossing",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the westernmost lattice light on the upper bridge",
@@ -23,9 +23,10 @@
     ]
   ],
   "phases": {
-    "axis": "Retain the ten lattice lights and ten plain center stones. Keep the blue turn marker at east offset 15 in the north lane. It lines up with the blue forge floor tiles leading to the water wall.",
-    "runner": "Follow the four-block repeat in stone on both sides of the press hall. Preserve the south stair opening.",
-    "borders": "Fit the two blue Tyrian borders from east offsets 21 to 29. The silver joints at 21, 25 and 29 line up with the ribs overhead."
+    "axis": "Keep all ten original lamps and the blue turn tile in the north lane.",
+    "runner": "Preserve the original floor at the stair posts and under the altar.",
+    "borders": "Fit the two blue Tyrian borders from east offsets 21 to 29. The silver joints at 21, 25 and 29 line up with the ribs overhead.",
+    "paving": "Repeat the narrow bands from the Harvest causeway through to the white lift."
   },
   "palette": {
     "B": {
@@ -42,7 +43,7 @@
       "properties": {
         "variation": "5"
       },
-      "count": 15
+      "count": 3
     },
     "K": {
       "id": "chisel:cobblestone",
@@ -50,7 +51,7 @@
       "properties": {
         "variation": "6"
       },
-      "count": 47
+      "count": 25
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -66,7 +67,7 @@
       "properties": {
         "variation": "8"
       },
-      "count": 15
+      "count": 1
     },
     "S": {
       "id": "chisel:tyrian",
@@ -82,25 +83,25 @@
       "properties": {
         "variation": "7"
       },
-      "count": 10
+      "count": 58
     }
   },
   "blocks": [
-    [5, 0, -1, "K", "runner"],
-    [6, 0, -1, "M", "runner"],
+    [5, 0, -1, "T", "paving"],
+    [6, 0, -1, "T", "paving"],
     [7, 0, -1, "K", "runner"],
-    [8, 0, -1, "H", "runner"],
+    [8, 0, -1, "T", "paving"],
     [9, 0, -1, "K", "runner"],
-    [10, 0, -1, "M", "runner"],
-    [11, 0, -1, "K", "runner"],
-    [12, 0, -1, "H", "runner"],
-    [13, 0, -1, "K", "runner"],
-    [14, 0, -1, "M", "runner"],
+    [10, 0, -1, "T", "paving"],
+    [11, 0, -1, "T", "paving"],
+    [12, 0, -1, "T", "paving"],
+    [13, 0, -1, "T", "paving"],
+    [14, 0, -1, "K", "paving"],
     [15, 0, -1, "B", "axis"],
-    [16, 0, -1, "H", "runner"],
-    [17, 0, -1, "K", "runner"],
-    [18, 0, -1, "M", "runner"],
-    [19, 0, -1, "K", "runner"],
+    [16, 0, -1, "T", "paving"],
+    [17, 0, -1, "T", "paving"],
+    [18, 0, -1, "K", "paving"],
+    [19, 0, -1, "T", "paving"],
     [20, 0, -1, "H", "runner"],
     [21, 0, -1, "S", "borders"],
     [22, 0, -1, "B", "borders"],
@@ -111,77 +112,77 @@
     [27, 0, -1, "B", "borders"],
     [28, 0, -1, "B", "borders"],
     [29, 0, -1, "S", "borders"],
-    [30, 0, -1, "M", "runner"],
+    [30, 0, -1, "T", "paving"],
     [31, 0, -1, "K", "runner"],
     [32, 0, -1, "H", "runner"],
-    [33, 0, -1, "K", "runner"],
-    [34, 0, -1, "M", "runner"],
+    [33, 0, -1, "T", "paving"],
+    [34, 0, -1, "T", "paving"],
     [35, 0, -1, "K", "runner"],
-    [36, 0, -1, "H", "runner"],
-    [37, 0, -1, "K", "runner"],
-    [38, 0, -1, "M", "runner"],
-    [39, 0, -1, "K", "runner"],
-    [40, 0, -1, "H", "runner"],
-    [41, 0, -1, "K", "runner"],
-    [42, 0, -1, "M", "runner"],
-    [43, 0, -1, "K", "runner"],
-    [44, 0, -1, "H", "runner"],
-    [5, 0, 0, "K", "runner"],
+    [36, 0, -1, "T", "paving"],
+    [37, 0, -1, "T", "paving"],
+    [38, 0, -1, "K", "paving"],
+    [39, 0, -1, "T", "paving"],
+    [40, 0, -1, "T", "paving"],
+    [41, 0, -1, "T", "paving"],
+    [42, 0, -1, "K", "paving"],
+    [43, 0, -1, "T", "paving"],
+    [44, 0, -1, "T", "paving"],
+    [5, 0, 0, "T", "paving"],
     [6, 0, 0, "T", "axis"],
     [7, 0, 0, "K", "runner"],
     [8, 0, 0, "L", "axis"],
     [9, 0, 0, "K", "runner"],
     [10, 0, 0, "T", "axis"],
-    [11, 0, 0, "K", "runner"],
+    [11, 0, 0, "T", "paving"],
     [12, 0, 0, "L", "axis"],
-    [13, 0, 0, "K", "runner"],
-    [14, 0, 0, "T", "axis"],
-    [15, 0, 0, "K", "runner"],
+    [13, 0, 0, "T", "paving"],
+    [14, 0, 0, "K", "paving"],
+    [15, 0, 0, "T", "paving"],
     [16, 0, 0, "L", "axis"],
-    [17, 0, 0, "K", "runner"],
-    [18, 0, 0, "T", "axis"],
-    [19, 0, 0, "K", "runner"],
+    [17, 0, 0, "T", "paving"],
+    [18, 0, 0, "K", "paving"],
+    [19, 0, 0, "T", "paving"],
     [20, 0, 0, "L", "axis"],
-    [21, 0, 0, "K", "runner"],
-    [22, 0, 0, "T", "axis"],
-    [23, 0, 0, "K", "runner"],
+    [21, 0, 0, "T", "paving"],
+    [22, 0, 0, "K", "paving"],
+    [23, 0, 0, "T", "paving"],
     [24, 0, 0, "L", "axis"],
-    [25, 0, 0, "K", "runner"],
-    [26, 0, 0, "T", "axis"],
-    [27, 0, 0, "K", "runner"],
+    [25, 0, 0, "T", "paving"],
+    [26, 0, 0, "K", "paving"],
+    [27, 0, 0, "T", "paving"],
     [28, 0, 0, "L", "axis"],
-    [29, 0, 0, "K", "runner"],
+    [29, 0, 0, "T", "paving"],
     [30, 0, 0, "T", "axis"],
     [31, 0, 0, "K", "runner"],
     [32, 0, 0, "L", "axis"],
-    [33, 0, 0, "K", "runner"],
+    [33, 0, 0, "T", "paving"],
     [34, 0, 0, "T", "axis"],
     [35, 0, 0, "K", "runner"],
     [36, 0, 0, "L", "axis"],
-    [37, 0, 0, "K", "runner"],
-    [38, 0, 0, "T", "axis"],
-    [39, 0, 0, "K", "runner"],
+    [37, 0, 0, "T", "paving"],
+    [38, 0, 0, "K", "paving"],
+    [39, 0, 0, "T", "paving"],
     [40, 0, 0, "L", "axis"],
-    [41, 0, 0, "K", "runner"],
-    [42, 0, 0, "T", "axis"],
-    [43, 0, 0, "K", "runner"],
+    [41, 0, 0, "T", "paving"],
+    [42, 0, 0, "K", "paving"],
+    [43, 0, 0, "T", "paving"],
     [44, 0, 0, "L", "axis"],
-    [5, 0, 1, "K", "runner"],
-    [6, 0, 1, "M", "runner"],
+    [5, 0, 1, "T", "paving"],
+    [6, 0, 1, "T", "paving"],
     [7, 0, 1, "K", "runner"],
-    [8, 0, 1, "H", "runner"],
+    [8, 0, 1, "T", "paving"],
     [9, 0, 1, "K", "runner"],
-    [10, 0, 1, "M", "runner"],
-    [11, 0, 1, "K", "runner"],
-    [12, 0, 1, "H", "runner"],
-    [13, 0, 1, "K", "runner"],
-    [14, 0, 1, "M", "runner"],
-    [15, 0, 1, "K", "runner"],
-    [16, 0, 1, "H", "runner"],
-    [17, 0, 1, "K", "runner"],
-    [18, 0, 1, "M", "runner"],
-    [19, 0, 1, "K", "runner"],
-    [20, 0, 1, "H", "runner"],
+    [10, 0, 1, "T", "paving"],
+    [11, 0, 1, "T", "paving"],
+    [12, 0, 1, "T", "paving"],
+    [13, 0, 1, "T", "paving"],
+    [14, 0, 1, "K", "paving"],
+    [15, 0, 1, "T", "paving"],
+    [16, 0, 1, "T", "paving"],
+    [17, 0, 1, "T", "paving"],
+    [18, 0, 1, "K", "paving"],
+    [19, 0, 1, "T", "paving"],
+    [20, 0, 1, "T", "paving"],
     [21, 0, 1, "S", "borders"],
     [22, 0, 1, "B", "borders"],
     [23, 0, 1, "B", "borders"],
@@ -191,144 +192,487 @@
     [27, 0, 1, "B", "borders"],
     [28, 0, 1, "B", "borders"],
     [29, 0, 1, "S", "borders"],
-    [30, 0, 1, "M", "runner"],
+    [30, 0, 1, "T", "paving"],
     [31, 0, 1, "K", "runner"],
-    [36, 0, 1, "H", "runner"],
-    [37, 0, 1, "K", "runner"],
-    [38, 0, 1, "M", "runner"],
-    [39, 0, 1, "K", "runner"],
+    [36, 0, 1, "T", "paving"],
+    [37, 0, 1, "T", "paving"],
+    [38, 0, 1, "K", "paving"],
+    [39, 0, 1, "T", "paving"],
     [40, 0, 1, "H", "runner"],
     [41, 0, 1, "K", "runner"],
     [42, 0, 1, "M", "runner"],
-    [43, 0, 1, "K", "runner"],
-    [44, 0, 1, "H", "runner"]
+    [43, 0, 1, "T", "paving"],
+    [44, 0, 1, "T", "paving"]
   ],
   "changes": [
     [
-      21,
+      5,
       0,
       -1,
       "K",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      6,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      8,
+      0,
+      -1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      10,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      11,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      12,
+      0,
+      -1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      13,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      14,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      16,
+      0,
+      -1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      17,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      18,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      19,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      30,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      33,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      34,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      36,
+      0,
+      -1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      37,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      38,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      39,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      40,
+      0,
+      -1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      41,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      42,
+      0,
+      -1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      43,
+      0,
+      -1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      44,
+      0,
+      -1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      5,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      11,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      13,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      14,
+      0,
+      0,
+      "T",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      15,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      17,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      18,
+      0,
+      0,
+      "T",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      19,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      21,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
     ],
     [
       22,
       0,
-      -1,
-      "M",
-      "Replace from the center lane, one edge tile at a time."
+      0,
+      "T",
+      "Use the installed finish shown on this plan."
     ],
     [
       23,
       0,
-      -1,
-      "K",
-      "Replace from the center lane, one edge tile at a time."
-    ],
-    [
-      24,
       0,
-      -1,
-      "H",
-      "Replace from the center lane, one edge tile at a time."
+      "K",
+      "Use the installed finish shown on this plan."
     ],
     [
       25,
       0,
-      -1,
+      0,
       "K",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
       26,
       0,
-      -1,
-      "M",
-      "Replace from the center lane, one edge tile at a time."
+      0,
+      "T",
+      "Use the installed finish shown on this plan."
     ],
     [
       27,
       0,
-      -1,
-      "K",
-      "Replace from the center lane, one edge tile at a time."
-    ],
-    [
-      28,
       0,
-      -1,
-      "H",
-      "Replace from the center lane, one edge tile at a time."
+      "K",
+      "Use the installed finish shown on this plan."
     ],
     [
       29,
       0,
-      -1,
+      0,
       "K",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      21,
+      33,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      37,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      38,
+      0,
+      0,
+      "T",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      39,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      41,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      42,
+      0,
+      0,
+      "T",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      43,
+      0,
+      0,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      5,
       0,
       1,
       "K",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      22,
+      6,
       0,
       1,
       "M",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      23,
-      0,
-      1,
-      "K",
-      "Replace from the center lane, one edge tile at a time."
-    ],
-    [
-      24,
+      8,
       0,
       1,
       "H",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      25,
-      0,
-      1,
-      "K",
-      "Replace from the center lane, one edge tile at a time."
-    ],
-    [
-      26,
+      10,
       0,
       1,
       "M",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      27,
+      11,
       0,
       1,
       "K",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      28,
+      12,
       0,
       1,
       "H",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
     ],
     [
-      29,
+      13,
       0,
       1,
       "K",
-      "Replace from the center lane, one edge tile at a time."
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      14,
+      0,
+      1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      15,
+      0,
+      1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      16,
+      0,
+      1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      17,
+      0,
+      1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      18,
+      0,
+      1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      19,
+      0,
+      1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      20,
+      0,
+      1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      30,
+      0,
+      1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      36,
+      0,
+      1,
+      "H",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      37,
+      0,
+      1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      38,
+      0,
+      1,
+      "M",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      39,
+      0,
+      1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      43,
+      0,
+      1,
+      "K",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      44,
+      0,
+      1,
+      "H",
+      "Use the installed finish shown on this plan."
     ]
   ],
   "protect": [
@@ -337,8 +681,9 @@
     "Access to both production wings"
   ],
   "notes": [
-    "Follow the [practice court](../west-practice-court/) runner east to the library. Each four-block repeat leads to the next pool of light.",
+    "Follow the [practice court](../west-practice-court/) runner east to the library. The seven western lamps also appear on the [Harvest causeway](../harvest-causeway/) with the hub as its anchor.",
     "Leave the four gaps in the south lane at east offsets 32 through 35 untouched. They belong to the stair entrance.",
-    "The [press skylight](../press-skylight/) begins five blocks above the center lane at east offset 21. Keep the existing supports intact and leave the ME cable accessible from the lower aisle."
+    "The [press skylight](../press-skylight/) begins five blocks above the center lane at east offset 21. Keep the existing supports intact and leave the ME cable accessible from the lower aisle.",
+    "Leave the glass at east 20 on the north edge and the altar at east 40 through 42 on the south edge in place. Use the open center lane."
   ]
 }

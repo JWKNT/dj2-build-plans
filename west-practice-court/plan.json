@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "west-practice-court",
-  "revision": 3,
+  "revision": 4,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the westernmost lattice light on the upper bridge",
@@ -31,7 +31,8 @@
     "rail": "Alternate pink granite with andesite along the outside. Close the west end last. Leave the full three-wide route open to the east.",
     "runner": "Carve the center walk in place. Pair braids with the lattice lights and place small tiles halfway between them. Leave the fittings and both practice stations clear.",
     "windows": "Frame each silver post on both inward faces with a blue plinth, steel glass and a dark cap. Set the third glass block above the torch.",
-    "lintels": "Tie each pair of lamps together over the valley view. Center a dark projecting block above the opening on the inside."
+    "lintels": "Link the lantern posts above each bay. Keep the blue strips either side of the central graphite tile.",
+    "lamps": "Mount one Workshop Lamp on the inward face of each lintel at the center of the window."
   },
   "palette": {
     "A": {
@@ -40,7 +41,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 13
+      "count": 7
     },
     "B": {
       "id": "chisel:tyrian",
@@ -64,7 +65,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 36
+      "count": 56
     },
     "F": {
       "id": "chisel:factory",
@@ -72,7 +73,7 @@
       "properties": {
         "variation": "14"
       },
-      "count": 18
+      "count": 0
     },
     "G": {
       "id": "chisel:granite",
@@ -80,7 +81,7 @@
       "properties": {
         "variation": "7"
       },
-      "count": 8
+      "count": 4
     },
     "H": {
       "id": "chisel:cobblestone",
@@ -96,7 +97,7 @@
       "properties": {
         "variation": "6"
       },
-      "count": 12
+      "count": 28
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -136,7 +137,13 @@
       "properties": {
         "variation": "15"
       },
-      "count": 14
+      "count": 4
+    },
+    "W": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {},
+      "count": 2
     }
   },
   "blocks": [
@@ -147,28 +154,28 @@
     [2, 0, -5, "E", "north"],
     [-3, 0, -4, "E", "north"],
     [-2, 0, -4, "B", "north"],
-    [-1, 0, -4, "V", "north"],
-    [0, 0, -4, "F", "north"],
-    [1, 0, -4, "V", "north"],
+    [-1, 0, -4, "K", "north"],
+    [0, 0, -4, "E", "north"],
+    [1, 0, -4, "K", "north"],
     [2, 0, -4, "B", "north"],
     [3, 0, -4, "E", "north"],
     [-4, 0, -3, "E", "north"],
     [-3, 0, -3, "B", "north"],
-    [-2, 0, -3, "F", "north"],
-    [-1, 0, -3, "F", "north"],
-    [0, 0, -3, "V", "north"],
-    [1, 0, -3, "F", "north"],
-    [2, 0, -3, "F", "north"],
+    [-2, 0, -3, "E", "north"],
+    [-1, 0, -3, "E", "north"],
+    [0, 0, -3, "K", "north"],
+    [1, 0, -3, "E", "north"],
+    [2, 0, -3, "E", "north"],
     [3, 0, -3, "B", "north"],
     [4, 0, -3, "E", "north"],
     [-4, 0, -2, "E", "north"],
-    [-3, 0, -2, "F", "north"],
-    [-2, 0, -2, "V", "north"],
-    [-1, 0, -2, "F", "north"],
+    [-3, 0, -2, "E", "north"],
+    [-2, 0, -2, "K", "north"],
+    [-1, 0, -2, "E", "north"],
     [0, 0, -2, "B", "north"],
-    [1, 0, -2, "F", "north"],
-    [2, 0, -2, "V", "north"],
-    [3, 0, -2, "F", "north"],
+    [1, 0, -2, "E", "north"],
+    [2, 0, -2, "K", "north"],
+    [3, 0, -2, "E", "north"],
     [4, 0, -2, "E", "north"],
     [-4, 0, -1, "T", "bridge"],
     [-3, 0, -1, "K", "runner"],
@@ -198,28 +205,28 @@
     [3, 0, 1, "K", "runner"],
     [4, 0, 1, "H", "runner"],
     [-4, 0, 2, "E", "south"],
-    [-3, 0, 2, "F", "south"],
-    [-2, 0, 2, "V", "south"],
-    [-1, 0, 2, "F", "south"],
+    [-3, 0, 2, "E", "south"],
+    [-2, 0, 2, "K", "south"],
+    [-1, 0, 2, "E", "south"],
     [0, 0, 2, "B", "south"],
-    [1, 0, 2, "F", "south"],
-    [2, 0, 2, "V", "south"],
-    [3, 0, 2, "F", "south"],
+    [1, 0, 2, "E", "south"],
+    [2, 0, 2, "K", "south"],
+    [3, 0, 2, "E", "south"],
     [4, 0, 2, "E", "south"],
     [-4, 0, 3, "E", "south"],
     [-3, 0, 3, "B", "south"],
-    [-2, 0, 3, "F", "south"],
-    [-1, 0, 3, "F", "south"],
-    [0, 0, 3, "V", "south"],
-    [1, 0, 3, "F", "south"],
-    [2, 0, 3, "F", "south"],
+    [-2, 0, 3, "E", "south"],
+    [-1, 0, 3, "E", "south"],
+    [0, 0, 3, "K", "south"],
+    [1, 0, 3, "E", "south"],
+    [2, 0, 3, "E", "south"],
     [3, 0, 3, "B", "south"],
     [4, 0, 3, "E", "south"],
     [-3, 0, 4, "E", "south"],
     [-2, 0, 4, "B", "south"],
-    [-1, 0, 4, "V", "south"],
-    [0, 0, 4, "F", "south"],
-    [1, 0, 4, "V", "south"],
+    [-1, 0, 4, "K", "south"],
+    [0, 0, 4, "E", "south"],
+    [1, 0, 4, "K", "south"],
     [2, 0, 4, "B", "south"],
     [3, 0, 4, "E", "south"],
     [-2, 0, 5, "E", "south"],
@@ -239,27 +246,27 @@
     [-4, 1, -3, "A", "rail"],
     [-3, 1, -3, "B", "windows"],
     [3, 1, -3, "B", "windows"],
-    [4, 1, -3, "A", "rail"],
+    [4, 1, -3, "K", "rail"],
     [-4, 1, -2, "G", "rail"],
-    [4, 1, -2, "G", "rail"],
+    [4, 1, -2, "E", "rail"],
     [-4, 1, -1, "A", "rail"],
     [-4, 1, 0, "A", "rail"],
     [-4, 1, 1, "A", "rail"],
     [-4, 1, 2, "G", "rail"],
-    [4, 1, 2, "G", "rail"],
-    [-4, 1, 3, "A", "rail"],
+    [4, 1, 2, "E", "rail"],
+    [-4, 1, 3, "K", "rail"],
     [-3, 1, 3, "B", "windows"],
     [3, 1, 3, "B", "windows"],
-    [4, 1, 3, "A", "rail"],
+    [4, 1, 3, "K", "rail"],
     [-3, 1, 4, "V", "posts"],
     [-2, 1, 4, "B", "windows"],
     [2, 1, 4, "B", "windows"],
     [3, 1, 4, "V", "posts"],
-    [-2, 1, 5, "G", "rail"],
-    [-1, 1, 5, "A", "rail"],
-    [0, 1, 5, "A", "rail"],
-    [1, 1, 5, "A", "rail"],
-    [2, 1, 5, "G", "rail"],
+    [-2, 1, 5, "E", "rail"],
+    [-1, 1, 5, "K", "rail"],
+    [0, 1, 5, "K", "rail"],
+    [1, 1, 5, "K", "rail"],
+    [2, 1, 5, "E", "rail"],
     [-3, 2, -4, "R", "lights"],
     [-2, 2, -4, "C", "windows"],
     [2, 2, -4, "C", "windows"],
@@ -291,8 +298,8 @@
     [1, 4, -4, "B", "lintels"],
     [2, 4, -4, "B", "lintels"],
     [3, 4, -4, "E", "lintels"],
-    [0, 4, -3, "E", "lintels"],
-    [0, 4, 3, "E", "lintels"],
+    [0, 4, -3, "W", "lamps"],
+    [0, 4, 3, "W", "lamps"],
     [-3, 4, 4, "E", "lintels"],
     [-2, 4, 4, "B", "lintels"],
     [-1, 4, 4, "B", "lintels"],
@@ -303,144 +310,284 @@
   ],
   "changes": [
     [
-      -3,
-      0,
       -1,
-      "T",
-      "Carve the pattern in place."
+      0,
+      -4,
+      "V",
+      "Use the installed finish shown on this plan."
     ],
     [
-      -3,
       0,
+      0,
+      -4,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
       1,
-      "T",
-      "Carve the pattern in place."
+      0,
+      -4,
+      "V",
+      "Use the installed finish shown on this plan."
     ],
     [
       -2,
       0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      -2,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
+      -3,
+      "F",
+      "Use the installed finish shown on this plan."
     ],
     [
       -1,
       0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      -1,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
+      -3,
+      "F",
+      "Use the installed finish shown on this plan."
     ],
     [
       0,
       0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      0,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
+      -3,
+      "V",
+      "Use the installed finish shown on this plan."
     ],
     [
       1,
       0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      1,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
+      -3,
+      "F",
+      "Use the installed finish shown on this plan."
     ],
     [
       2,
       0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      2,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      3,
-      0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      3,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      4,
-      0,
-      -1,
-      "T",
-      "Carve the pattern in place."
-    ],
-    [
-      4,
-      0,
-      1,
-      "T",
-      "Carve the pattern in place."
+      -3,
+      "F",
+      "Use the installed finish shown on this plan."
     ],
     [
       -3,
       0,
+      -2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -2,
       0,
-      "T",
-      "Carve the pattern in place."
+      -2,
+      "V",
+      "Use the installed finish shown on this plan."
     ],
     [
       -1,
       0,
-      0,
-      "T",
-      "Carve the pattern in place."
+      -2,
+      "F",
+      "Use the installed finish shown on this plan."
     ],
     [
       1,
       0,
+      -2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      2,
       0,
-      "T",
-      "Carve the pattern in place."
+      -2,
+      "V",
+      "Use the installed finish shown on this plan."
     ],
     [
       3,
       0,
+      -2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -3,
       0,
-      "T",
-      "Carve the pattern in place."
+      2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -2,
+      0,
+      2,
+      "V",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -1,
+      0,
+      2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      1,
+      0,
+      2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      2,
+      0,
+      2,
+      "V",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      3,
+      0,
+      2,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -2,
+      0,
+      3,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -1,
+      0,
+      3,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      0,
+      0,
+      3,
+      "V",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      1,
+      0,
+      3,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      2,
+      0,
+      3,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -1,
+      0,
+      4,
+      "V",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      0,
+      0,
+      4,
+      "F",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      1,
+      0,
+      4,
+      "V",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      4,
+      1,
+      -3,
+      "A",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      4,
+      1,
+      -2,
+      "G",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      4,
+      1,
+      2,
+      "G",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -4,
+      1,
+      3,
+      "A",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      4,
+      1,
+      3,
+      "A",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -2,
+      1,
+      5,
+      "G",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      -1,
+      1,
+      5,
+      "A",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      0,
+      1,
+      5,
+      "A",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      1,
+      1,
+      5,
+      "A",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      2,
+      1,
+      5,
+      "G",
+      "Use the installed finish shown on this plan."
+    ],
+    [
+      0,
+      4,
+      -3,
+      "E",
+      "Fit the Workshop Lamp from below."
+    ],
+    [
+      0,
+      4,
+      3,
+      "E",
+      "Fit the Workshop Lamp from below."
     ]
   ],
   "protect": [
@@ -450,6 +597,7 @@
   ],
   "notes": [
     "Face west from the press hall. A straight view of the sunset runs between the two practice bays. Count from the last light, four blocks before the tip.",
-    "Place two unarmored practice dummies facing east at offsets (-2, 1, -2) and (-2, 1, 2) after the rail is complete. The structure contains the blocks only. See [placement and access](keep.json)."
+    "Place two unarmored practice dummies facing east at offsets (-2, 1, -2) and (-2, 1, 2) after the rail is complete. The structure contains the blocks only. See [placement and access](keep.json).",
+    "Both beams have a Workshop Lamp. All sixteen positions above them measured 10 to 14 block light. This revision also records the installed graphite and brick edging around the training bays."
   ]
 }

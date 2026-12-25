@@ -78,8 +78,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Grand stair frame](grand-stair-frame/) | 1 | Built. Blue glass set in bronze with lattice lights on the lower approach. | The cincinnasite forge beneath the heater |
 | [Press lamps](press-lamps/) | 1 | Built. Four recessed lamps along the west wall. | The center komatiite tread beside the waterwheel window |
 | [Press parquet](press-parquet/) | 2 | Built. Stone paving and blue Tyrian link the stair to the waterwheel window. | The center komatiite tread beside the waterwheel window |
-| [Upper crossing](upper-crossing/) | 2 | Built. A forty-block stone runner with blue and silver inlays under the press skylight. | The westernmost lattice light on the upper bridge |
-| [West practice court](west-practice-court/) | 3 | Built. Four glass lanterns and two training bays framing the sunset. | The westernmost lattice light on the upper bridge |
+| [Upper crossing](upper-crossing/) | 3 | Built. Forty blocks of walkway link the practice court, fields and library. | The westernmost lattice light on the upper bridge |
+| [West practice court](west-practice-court/) | 4 | Built. Two blue Workshop Lamps light the lintels above the training bays. | The westernmost lattice light on the upper bridge |
 | [Cobble spring](cobble-spring/) | 3 | Lit display. The [Roof Spring](forge-terrace/roof-spring/) now feeds the Stone Line. | The andesite block that replaced the hopper, one block down and one south of the north Aqua Lamp |
 | [Relay bay](relay-bay/) | 2 | Built. Glazed relay cabinets and hanging Aqua Lamps above the machine stairs. | The ladder rung level with the middle gallery floor at foot height |
 | [Cactus entry](cactus-entry/) | 2 | Built. Three entrances and a blue cap over the harvest drawers. | The westernmost lattice light on the upper bridge |
@@ -91,7 +91,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Power room](power-room/) | 2 | Built. A circuit bolt and two pairs of Aqua Lamps above the former furnace bay. | The ladder rung level with the middle gallery floor at foot height |
 | [Lookout stair](lookout-stair/) | 2 | Built. A black granite stair wraps around the lookout and crosses the farm skylight. | The ladder rung level with the middle gallery floor at foot height |
 | [Press balcony](press-balcony/) | 3 | Built. Amber glass along the back of the press wall. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
-| [Wheel walk](wheel-walk/) | 3 | Built. A two-lane loop with a stair between the waterwheels. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
+| [Wheel walk](wheel-walk/) | 4 | Built. Two Workshop Lamps mark the approach from the press balcony. | The eastern graphite floor tile in the north doorway of the west arcade opposite the lookout stair |
 | [Aster Iris](aster-iris/) | 3 | Built. A five-lane west gate opens onto a diamond overlook above the mill. | The center floor tile under the future main controller in aster hall |
 | [Cedar Span](cedar-span/) | 3 | Built. Three illuminated frames on the ridge approach. | The center floor tile under the future main controller in Aster Hall |
 | [Granite Descent](granite-descent/) | 3 | Built. Three steps down to the ridge garden landing. | The center floor tile under the future main controller in Aster Hall |

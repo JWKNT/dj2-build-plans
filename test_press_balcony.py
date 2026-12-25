@@ -28,7 +28,7 @@ class PressBalcony(unittest.TestCase):
         walk = plan('wheel-walk')
         g = {tuple(r[:3]):r[3] for r in walk['blocks']}
         self.assertEqual(len(g),198)
-        self.assertEqual(Counter(g.values()),dict(B=88,S=54,F=15,L=8,V=32,N=1))
+        self.assertEqual(Counter(g.values()),dict(B=88,S=52,E=8,K=7,L=8,V=32,N=1,W=2))
         self.assertEqual(g[9,0,-17],'N')
         self.assertEqual(walk['palette']['N']['properties']['facing'],'north')
         narrows = {(x+39,y,z-42):k for x,y,z,k,_ in plan('wheel-narrows')['blocks']}

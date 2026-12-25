@@ -608,7 +608,7 @@
     },
     {
       "id": "upper-crossing",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the westernmost lattice light on the upper bridge",
@@ -618,7 +618,7 @@
     },
     {
       "id": "west-practice-court",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the westernmost lattice light on the upper bridge",
@@ -1635,7 +1635,7 @@
     },
     {
       "id": "wheel-walk",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the eastern graphite floor tile in the north doorway of the West Arcade opposite the lookout stair",

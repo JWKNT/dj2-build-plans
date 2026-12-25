@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "project": "upper-crossing",
   "completed_phases": [
     "axis",
     "runner",
-    "borders"
+    "borders",
+    "paving"
   ],
   "checked": []
 }
