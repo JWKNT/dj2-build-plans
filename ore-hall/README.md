@@ -29,9 +29,20 @@ Bring one row of material at a time. Store network cards and spare tools at the 
 
 Check light at foot level after construction, then repeat with the machines in place. The drawing reserves two rows with three bays each. Each bay takes three machines across and two high. The west and east ends remain walkable.
 
-## First run
+## Lights beneath the garden
 
-One iron ore produced two iron ingots at the Alloy Smelter. Both Octadic machines recharged to 500,000 FE. The empty intake and mill were checked after the run. No bonus material appeared in this test, so the byproduct route still needs a live check.
+Two [ceiling lights](garden-lights.json) sit directly under the garden beds. Keep the soil above them. Each uses a DivineRPG Workshop Lamp with four graphite Tyrian blocks around it and blue Tyrian corners. The two rows between the fixtures leave space for the network cable. The lights are separate from the deck structure.
+
+## Iron trials
+
+Both machines used Octadic Capacitors. The mill had no grinding ball. Each batch started with the lever off and the raw ore in the intake chest.
+
+| Ore fed | Iron ingots added | Byproduct chest |
+|---:|---:|---|
+| 1 | 2 | Empty |
+| 6 | 12 | 2 Pulverized Tin and 2 Pulverized Nickel |
+
+Both machines returned to 500,000 FE after each run. All 14 ingots reached the smelter output. The intake and mill emptied, and the secondary drops stayed in the right chest. Bonus yields vary.
 
 Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest receives secondary drops. Keep smelter extraction disabled until the drawer connection is tested. Leave the quarry disconnected.
 

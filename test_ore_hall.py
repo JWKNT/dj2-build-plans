@@ -92,6 +92,19 @@ class OreHall(unittest.TestCase):
         self.assertIn([x-1,y,z,'item + energy'], self.d['conduits'])
         self.assertGreater(self.d['firstBatch']['smelterPriority'], self.d['firstBatch']['holdPriority'])
 
+    def test_garden(self):
+        path = Path(__file__).parent / 'ore-hall' / 'garden-lights.json'
+        blocks = json.loads(path.read_text())['blocks']
+        pattern = {tuple(r[:3]):r[3] for r in blocks}
+        self.assertEqual(len(blocks), 18)
+        self.assertEqual(len(pattern), 18)
+        self.assertFalse(pattern.keys() & (self.wire | self.grid.keys() | self.slots | self.drawers))
+        for z in (38, 43):
+            self.assertEqual(pattern[16, -1, z], 'divinerpg:workshop_lamp@0')
+            for x, j in product(range(15, 18), range(z-1, z+2)):
+                if x != 16 or j != z:
+                    self.assertEqual(pattern[x, -1, j], 'chisel:tyrian@11' if x != 16 and j != z else 'chisel:tyrian@13')
+
     def test_light(self):
         # Conservative path estimate. Count even glass and the future bays as opaque.
         free = cells([[-1,-6,35],[19,-2,47]]) - self.grid.keys() - self.wire - self.machines - self.slots - self.drawers
