@@ -1742,6 +1742,16 @@
       "plan": "works-silver-deck/plan.json",
       "structure": "works-silver-deck/structure.nbt",
       "blocks": 30
+    },
+    {
+      "id": "works-stone-walk",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "works-stone-walk/plan.json",
+      "structure": "works-stone-walk/structure.nbt",
+      "blocks": 33
     }
   ],
   "assemblies": [

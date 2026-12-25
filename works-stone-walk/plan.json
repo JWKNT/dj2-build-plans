@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "project": "works-stone-walk",
+  "revision": 1,
+  "status": "Built",
+  "owner": "House lead",
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      0,
+      22
+    ],
+    [
+      2,
+      0,
+      24
+    ]
+  ],
+  "phases": {
+    "line": "Keep the three dark metal groups and the turn toward the farm stairs. Use the three floor lamps to check alignment.",
+    "bands": "Keep the two rows of Arrayed Bricks crossing the full width at west 5 and west 1.",
+    "stone": "Use the iron chisel in single mode. Move Arrayed Bricks forward one step and Braid forward two steps to Big Tile. Work from the metal strip."
+  },
+  "palette": {
+    "A": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      },
+      "count": 6
+    },
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 1
+    },
+    "C": {
+      "id": "chisel:factory",
+      "meta": 10,
+      "properties": {
+        "variation": "10"
+      },
+      "count": 3
+    },
+    "D": {
+      "id": "chisel:factory1",
+      "meta": 0,
+      "properties": {
+        "variation": "0"
+      },
+      "count": 6
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 3
+    },
+    "P": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 13
+    },
+    "R": {
+      "id": "chisel:cobblestone",
+      "meta": 5,
+      "properties": {
+        "variation": "5"
+      },
+      "count": 0
+    },
+    "S": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      },
+      "count": 1
+    }
+  },
+  "blocks": [
+    [-8, 0, 22, "P", "stone"],
+    [-7, 0, 22, "P", "stone"],
+    [-6, 0, 22, "P", "stone"],
+    [-5, 0, 22, "A", "bands"],
+    [-4, 0, 22, "P", "stone"],
+    [-3, 0, 22, "P", "stone"],
+    [-2, 0, 22, "P", "stone"],
+    [-1, 0, 22, "A", "bands"],
+    [0, 0, 22, "P", "stone"],
+    [1, 0, 22, "P", "stone"],
+    [2, 0, 22, "P", "stone"],
+    [-8, 0, 23, "D", "line"],
+    [-7, 0, 23, "C", "line"],
+    [-6, 0, 23, "D", "line"],
+    [-5, 0, 23, "A", "bands"],
+    [-4, 0, 23, "D", "line"],
+    [-3, 0, 23, "C", "line"],
+    [-2, 0, 23, "D", "line"],
+    [-1, 0, 23, "A", "bands"],
+    [0, 0, 23, "D", "line"],
+    [1, 0, 23, "C", "line"],
+    [2, 0, 23, "D", "line"],
+    [-8, 0, 24, "P", "stone"],
+    [-7, 0, 24, "L", "line"],
+    [-6, 0, 24, "P", "stone"],
+    [-5, 0, 24, "A", "bands"],
+    [-4, 0, 24, "B", "line"],
+    [-3, 0, 24, "L", "line"],
+    [-2, 0, 24, "S", "line"],
+    [-1, 0, 24, "A", "bands"],
+    [0, 0, 24, "P", "stone"],
+    [1, 0, 24, "L", "line"],
+    [2, 0, 24, "P", "stone"]
+  ],
+  "changes": [
+    [
+      -8,
+      0,
+      22,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -7,
+      0,
+      22,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      22,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -4,
+      0,
+      22,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -3,
+      0,
+      22,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      -2,
+      0,
+      22,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      22,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      1,
+      0,
+      22,
+      "R",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      22,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -8,
+      0,
+      24,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      -6,
+      0,
+      24,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      0,
+      0,
+      24,
+      "A",
+      "Re-cut in place."
+    ],
+    [
+      2,
+      0,
+      24,
+      "A",
+      "Re-cut in place."
+    ]
+  ],
+  "protect": [
+    "The farm stairs sign",
+    "The lamps and the metal center strip",
+    "The colored floor toward the hub"
+  ],
+  "notes": [
+    "From the [hub](../me-hub/), head south to the storage crates and face west. The [workshop aisle](../workshop-aisle/) turns south at the middle gold lamp. The blue and silver inlays mark that turn.",
+    "Three plain stone tiles alternate with one narrow brick band. Center the darker strips on the lamps. Keep the floor solid and access to the underside open. Use no covers or facades.",
+    "All 33 positions were inspected from the aisle. Foot light ranges from 11 to 14. The farm stairs sign remains overhead."
+  ]
+}
