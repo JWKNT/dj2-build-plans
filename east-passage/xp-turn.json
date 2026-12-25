@@ -1,0 +1,203 @@
+{
+  "origin": "North tread of the two lower east-facing steps at the Works landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      4,
+      0,
+      -11
+    ],
+    [
+      10,
+      4,
+      -10
+    ]
+  ],
+  "palette": {
+    "D": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      }
+    },
+    "M": {
+      "id": "chisel:tyrian",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "P": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "B": {
+      "id": "chisel:cobblestone",
+      "meta": 6,
+      "properties": {
+        "variation": "6"
+      }
+    },
+    "F": {
+      "id": "chisel:factory",
+      "meta": 14,
+      "properties": {
+        "variation": "14"
+      }
+    },
+    "L": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {}
+    }
+  },
+  "blocks": [
+    [
+      4,
+      0,
+      -11,
+      "M",
+      "floor"
+    ],
+    [
+      5,
+      0,
+      -11,
+      "M",
+      "floor"
+    ],
+    [
+      6,
+      0,
+      -11,
+      "F",
+      "floor"
+    ],
+    [
+      7,
+      0,
+      -11,
+      "B",
+      "floor"
+    ],
+    [
+      8,
+      0,
+      -11,
+      "B",
+      "floor"
+    ],
+    [
+      9,
+      0,
+      -11,
+      "B",
+      "floor"
+    ],
+    [
+      10,
+      0,
+      -11,
+      "F",
+      "floor"
+    ],
+    [
+      4,
+      0,
+      -10,
+      "D",
+      "floor"
+    ],
+    [
+      5,
+      0,
+      -10,
+      "D",
+      "floor"
+    ],
+    [
+      6,
+      0,
+      -10,
+      "B",
+      "floor"
+    ],
+    [
+      7,
+      0,
+      -10,
+      "B",
+      "floor"
+    ],
+    [
+      8,
+      0,
+      -10,
+      "B",
+      "floor"
+    ],
+    [
+      9,
+      0,
+      -10,
+      "B",
+      "floor"
+    ],
+    [
+      10,
+      0,
+      -10,
+      "B",
+      "floor"
+    ],
+    [
+      4,
+      4,
+      -11,
+      "P",
+      "crown"
+    ],
+    [
+      5,
+      4,
+      -11,
+      "P",
+      "crown"
+    ],
+    [
+      6,
+      4,
+      -11,
+      "L",
+      "crown"
+    ],
+    [
+      10,
+      4,
+      -11,
+      "L",
+      "crown"
+    ]
+  ],
+  "counts": {
+    "M": 2,
+    "F": 2,
+    "B": 8,
+    "D": 2,
+    "P": 2,
+    "L": 2
+  },
+  "clearHeight": 3,
+  "walkLight": [
+    11,
+    14
+  ]
+}

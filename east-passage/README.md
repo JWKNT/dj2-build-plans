@@ -11,6 +11,16 @@ The [Shower Steps](shower-steps/) give the XP bank a direct route to the raised 
 The straight route connects the lower landing to the XP deck. Both lanes passed in both directions. Walk north before the second rise for the side aisle.
 The sill, silver walk and blue border are existing surfaces. Use four stone brick stairs. The high sides face the XP deck.
 
+## XP turn
+
+[Deck and lights](xp-turn.json) · [Java structure](xp-turn.nbt)
+
+Follow the dark floor north past the three steps to the XP drains. The route turns east at the glass rail. Walk under either Aqua Lamp to pass another player, or take the silver bridge north between them.
+
+Keep the three steps and all tank faces in place. Raise both Aqua Lamps two blocks to the underside of the canopy. Open the space beneath them and the two adjoining bays on the west, stopping at the existing glass guard. Retain the silver lintel, the bridge posts one block farther north and the cable above the crossing.
+
+The two lanes run seven blocks with three clear blocks overhead. Light levels at the 14 walking positions ranged from 11 to 14. The new route leaves all 18 tanks and 12 drains in place.
+
 ## West landing
 
 [Landing blocks](west-landing.json) · [Java structure](west-landing.nbt)
