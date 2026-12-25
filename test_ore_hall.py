@@ -167,6 +167,30 @@ class OreHall(unittest.TestCase):
         self.assertTrue(all(trim[x,y,80-z]==k for (x,y,z),k in trim.items()))
         self.assertFalse(trim.keys() & set().union(*map(cells,self.d['walk'].values())))
 
+    def test_garden_lift(self):
+        root = Path(__file__).parent / 'ore-hall'
+        lift = json.loads((root / 'garden-lift.json').read_text())
+        lower, upper = lift['pads']
+        self.assertEqual(lower[3], upper[3])
+        self.assertEqual(lower[3], 'openblocks:elevator@8')
+        self.assertEqual(self.shell['palette'][self.grid[tuple(lower[:3])]], lift['replace'])
+        x, y, z = lower[:3]
+        self.assertEqual(upper[:3], [x, y + 7, z])
+        shaft = cells(lift['clear'])
+        self.assertEqual(shaft, {(x, y + h, z) for h in (1, 2)})
+        self.assertEqual([r[:4] for r in lift['signs']],
+                         [[x, y+3, z, 'south'], [x, upper[1]+3, z, 'north']])
+        for p, sign in zip(lift['pads'], lift['signs']):
+            shaft.update((x, p[1]+h, z) for h in (1, 2))
+            self.assertNotIn(tuple(sign[:3]), shaft)
+        lights = json.loads((root / 'garden-lights.json').read_text())
+        occupied = {tuple(r[:3]) for r in lights['blocks']} | self.slots | self.machines | self.wire
+        for pad, (a, b, c) in zip(lift['pads'], lift['approaches']):
+            self.assertIn((a, b, c), next_to((x, pad[1] + 1, z)))
+            self.assertEqual(b, pad[1] + 1)
+            shaft.update([(a, b, c), (a, b+1, c)])
+        self.assertFalse(shaft & (occupied | self.grid.keys() | self.drawers))
+
     def test_light(self):
         # Conservative path estimate. Count even glass and the future bays as opaque.
         free = cells([[-1,-6,35],[19,-2,47]]) - self.grid.keys() - self.wire - self.machines - self.slots - self.drawers

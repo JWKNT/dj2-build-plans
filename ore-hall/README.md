@@ -6,6 +6,12 @@
 
 Use the [hub](../me-hub/) controller floor center as zero. Coordinates run east, up, south. The structure begins at W1, level −7, S35. Its 392 blocks include the temporary southern edge. The bridge and machinery are separate.
 
+## Garden lift
+
+From the garden aisle, turn south at E7 toward the oak bench. **Crouch on the light-gray pad** to descend. Step south onto the silver lane. To return, jump on the same pad beside the blue post and step north at the bench.
+
+Install the [two pads and signs](garden-lift.json) after the bare deck. Replace the Big Tile at E7 S44 on levels −7 and 0. The lower tile is over water, so stand on the silver lane while fitting that pad. Mount the signs three blocks above each pad, on the post below and the trunk above. Keep both landing spaces clear and test both directions.
+
 ## Walk from the Works
 
 At the lower stair, turn east through the two-wide doorway at S43–44. Step one block south at the elbow and continue east along the silver lane at S45. The opening is three blocks high. The stair remains intact.
