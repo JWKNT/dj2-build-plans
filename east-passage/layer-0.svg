@@ -12,7 +12,7 @@
 <text x="320" y="24">7</text>
 <text x="23" y="58">0</text>
 <rect x="48" y="38" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="58" fill="#102330">×</text>
-<rect x="80" y="38" width="30" height="30" rx="3" fill="#d9b975" stroke="#ffd463" stroke-width="3"/><text x="95" y="58" fill="#102330">K</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#a6bac3" stroke="#ffd463" stroke-width="3"/><text x="95" y="58" fill="#102330">K</text>
 <rect x="112" y="38" width="30" height="30" rx="3" fill="#bcbcb5"/><text x="127" y="58" fill="#102330">V</text>
 <rect x="144" y="38" width="30" height="30" rx="3" fill="#bcbcb5"/><text x="159" y="58" fill="#102330">V</text>
 <rect x="176" y="38" width="30" height="30" rx="3" fill="#bcbcb5"/><text x="191" y="58" fill="#102330">V</text>
@@ -22,7 +22,7 @@
 <rect x="304" y="38" width="30" height="30" rx="3" fill="#213443"/><text x="319" y="58" fill="#fff">.</text>
 <text x="23" y="90">1</text>
 <rect x="48" y="70" width="30" height="30" rx="3" fill="#ff8974"/><text x="63" y="90" fill="#102330">×</text>
-<rect x="80" y="70" width="30" height="30" rx="3" fill="#d9b975"/><text x="95" y="90" fill="#102330">K</text>
+<rect x="80" y="70" width="30" height="30" rx="3" fill="#a6bac3"/><text x="95" y="90" fill="#102330">K</text>
 <rect x="112" y="70" width="30" height="30" rx="3" fill="#bcbcb5"/><text x="127" y="90" fill="#102330">V</text>
 <rect x="144" y="70" width="30" height="30" rx="3" fill="#bcbcb5"/><text x="159" y="90" fill="#102330">V</text>
 <rect x="176" y="70" width="30" height="30" rx="3" fill="#bcbcb5"/><text x="191" y="90" fill="#102330">V</text>

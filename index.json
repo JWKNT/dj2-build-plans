@@ -863,10 +863,10 @@
     },
     {
       "id": "east-passage",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "anchor": "the northern of the two lower east-facing stone brick steps at the grand stair landing",
       "plan": "east-passage/plan.json",
       "structure": "east-passage/structure.nbt",
       "blocks": 18
@@ -896,7 +896,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "anchor": "the northern of the two lower east-facing stone brick steps at the grand stair landing",
       "plan": "passage-windows/plan.json",
       "structure": "passage-windows/structure.nbt",
       "blocks": 35
@@ -906,7 +906,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "anchor": "the northern of the two lower east-facing stone brick steps at the grand stair landing",
       "plan": "dawn-corner/plan.json",
       "structure": "dawn-corner/structure.nbt",
       "blocks": 18
@@ -916,7 +916,7 @@
       "revision": 1,
       "status": "Built",
       "owner": "Workshop",
-      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "anchor": "the northern of the two lower east-facing stone brick steps at the grand stair landing",
       "plan": "north-gallery/plan.json",
       "structure": "north-gallery/structure.nbt",
       "blocks": 20
@@ -946,7 +946,7 @@
       "revision": 2,
       "status": "Built",
       "owner": "House lead",
-      "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+      "anchor": "the northern of the two lower east-facing stone brick steps at the grand stair landing",
       "plan": "east-lights/plan.json",
       "structure": "east-lights/structure.nbt",
       "blocks": 14

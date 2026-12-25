@@ -5,7 +5,7 @@
 <text x="96" y="24">9</text>
 <text x="128" y="24">10</text>
 <text x="23" y="58">-4</text>
-<rect x="48" y="38" width="30" height="30" rx="3" fill="#565353"/><text x="63" y="58" fill="#102330">K</text>
-<rect x="80" y="38" width="30" height="30" rx="3" fill="#565353"/><text x="95" y="58" fill="#102330">K</text>
-<rect x="112" y="38" width="30" height="30" rx="3" fill="#565353"/><text x="127" y="58" fill="#102330">K</text>
+<rect x="48" y="38" width="30" height="30" rx="3" fill="#a6bac3"/><text x="63" y="58" fill="#102330">K</text>
+<rect x="80" y="38" width="30" height="30" rx="3" fill="#a6bac3"/><text x="95" y="58" fill="#102330">K</text>
+<rect x="112" y="38" width="30" height="30" rx="3" fill="#a6bac3"/><text x="127" y="58" fill="#102330">K</text>
 </g></svg>

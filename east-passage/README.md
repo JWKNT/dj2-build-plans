@@ -1,20 +1,39 @@
 # East Passage
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
-Anchor at the northern of the two lower east-facing komatiite steps at the grand stair landing. North is up. Count east from the left and south from the top.
+Anchor at the northern of the two lower east-facing stone brick steps at the grand stair landing. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 The [Shower Steps](shower-steps/) give the XP bank a direct route to the raised room through the north side aisle. The [Shower Window](shower-window/) guards the drop at the east end of the steps.
 
 The straight route connects the lower landing to the XP deck. Both lanes passed in both directions. Walk north before the second rise for the side aisle.
-The sill, silver walk and blue border are existing surfaces. The four new stairs take komatiite stair items with metadata 6.
+The sill, silver walk and blue border are existing surfaces. Use four stone brick stairs. The high sides face the XP deck.
+
+## Grand stair and kiln
+
+[All 54 stair positions](stairs.json) · [Java structure](stairs.nbt)
+
+Stand on the northern step of the lower east-facing pair. The main flight climbs south. The workshop and kiln flights share a footprint six blocks apart vertically. Keep the two kiln lights below the third row. Leave the factory floor under the three tank-side treads intact.
+
+| Flight | Stairs | Uphill |
+|---|---:|---|
+| Main | 14 | South |
+| West | 10 | South for four, then west for six |
+| Lower landing | 4 | Two north and two east |
+| Workshop | 6 | South |
+| Kiln | 12 | South |
+| Upper passage | 2 | East |
+| Shower | 3 | South |
+| Tank side | 3 | East |
+
+The combined structure includes the stairs shown in this passage, the [shower](shower-steps/) and the [kiln](../kiln-bench/#kiln-stairs). Count those positions once. Each stair sits in the bottom half. The letters N, E, S and W give the uphill direction. Preserve the torches under the west flight.
 
 ## Construction order
 
 1. **threshold** (2) Retain both masonry sill blocks under the old glass.
-2. **rise** (2) Face both komatiite steps east. Each spans an open drop.
+2. **rise** (2) Face both stone brick steps east. Each spans an open drop.
 3. **span** (10) Preserve both rows of silver Tyrian and the north turn at the far end.
 4. **deck** (4) Keep the blue border. Fit both steps against it and walk both lanes each way.
 
@@ -26,7 +45,7 @@ The sill, silver walk and blue border are existing surfaces. The four new stairs
 | E | `chisel:tyrian` | 13 | variation=13 | 0 |
 | F | `minecraft:torch` | 2 | facing=west | 0 |
 | G | `minecraft:glass` | 0 |  | 0 |
-| K | `undergroundbiomes:igneous_stone_stairs_east` | 6 | facing=east, half=bottom, shape=straight, type=komatiite | 4 |
+| K | `minecraft:stone_brick_stairs` | 0 | facing=east, half=bottom, shape=straight | 4 |
 | Q | `chisel:tyrian` | 0 | variation=0 | 0 |
 | T | `chisel:cobblestone` | 7 | variation=7 | 2 |
 | V | `chisel:tyrian` | 7 | variation=7 | 10 |

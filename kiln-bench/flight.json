@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "anchor": "the Cincinnasite forge beneath the heater",
   "axes": [
@@ -21,27 +21,16 @@
     ]
   ],
   "palette": {
-    "G": {
-      "item": "undergroundbiomes:igneous_stone_stairs@1",
-      "id": "undergroundbiomes:igneous_stone_stairs_south",
+    "S": {
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 2,
       "properties": {
         "facing": "south",
         "half": "bottom",
-        "shape": "straight",
-        "type": "black_granite"
+        "shape": "straight"
       },
-      "count": 4
-    },
-    "C": {
-      "item": "undergroundbiomes:sedimentary_stone_stairs@7",
-      "id": "undergroundbiomes:sedimentary_stone_stairs_south",
-      "properties": {
-        "facing": "south",
-        "half": "bottom",
-        "shape": "straight",
-        "type": "chert"
-      },
-      "count": 8
+      "count": 12,
+      "item": "minecraft:stone_brick_stairs@0"
     }
   },
   "blocks": [
@@ -49,88 +38,91 @@
       4,
       -2,
       -13,
-      "G",
+      "S",
       "west"
     ],
     [
       4,
       -1,
       -12,
-      "C",
+      "S",
       "west"
     ],
     [
       4,
       0,
       -11,
-      "C",
+      "S",
       "west"
     ],
     [
       4,
       1,
       -10,
-      "C",
+      "S",
       "west"
     ],
     [
       4,
       2,
       -9,
-      "C",
+      "S",
       "west"
     ],
     [
       4,
       3,
       -8,
-      "G",
+      "S",
       "west"
     ],
     [
       5,
       -2,
       -13,
-      "G",
+      "S",
       "east"
     ],
     [
       5,
       -1,
       -12,
-      "C",
+      "S",
       "east"
     ],
     [
       5,
       0,
       -11,
-      "C",
+      "S",
       "east"
     ],
     [
       5,
       1,
       -10,
-      "C",
+      "S",
       "east"
     ],
     [
       5,
       2,
       -9,
-      "C",
+      "S",
       "east"
     ],
     [
       5,
       3,
       -8,
-      "G",
+      "S",
       "east"
     ]
   ],
-  "previous": "minecraft:oak_stairs[facing=south,half=bottom,shape=straight]",
+  "previous": {
+    "black granite": 4,
+    "chert": 8
+  },
   "existing_supports": [
     [
       4,

@@ -108,15 +108,15 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Press pickup](press-pickup/) | 2 | Built. Closed pickup bay with continuous graphite and silver panels. | The graphite block two spaces west of the West Dispatch chest |
 | [Harvest station](harvest-station/) | 6 | Built. A relocated post guards the ladder entrance beside two open lanes. | The crafting table at the field edge |
 | [Press bands](press-bands/) | 1 | Built. Three dark horizontal bands on the press wall. | The center komatiite tread beside the waterwheel window |
-| [East passage](east-passage/) | 1 | Built. Two straight lanes from the grand stair to the XP deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [East passage](east-passage/) | 2 | Built. Two straight lanes from the grand stair to the XP deck. | The northern of the two lower east-facing stone brick steps at the grand stair landing |
 | [Press spares](press-spares/) | 2 | Built. Open clearance beneath the output row. | The iron output chest of the metal press |
 | [Ridge bank](ridge-bank/) | 3 | Built. Stepped granite and planted gabbro returns along the climb. | The center floor tile of pearl house |
-| [Passage windows](passage-windows/) | 1 | Built. Two steel-framed windows beside the east passage. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
-| [Dawn corner](dawn-corner/) | 1 | Built. Wraparound steel glazing at the sunrise corner of the XP deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
-| [North gallery](north-gallery/) | 1 | Built. Level graphite rails and two recessed lights around the north turn. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [Passage windows](passage-windows/) | 1 | Built. Two steel-framed windows beside the east passage. | The northern of the two lower east-facing stone brick steps at the grand stair landing |
+| [Dawn corner](dawn-corner/) | 1 | Built. Wraparound steel glazing at the sunrise corner of the XP deck. | The northern of the two lower east-facing stone brick steps at the grand stair landing |
+| [North gallery](north-gallery/) | 1 | Built. Level graphite rails and two recessed lights around the north turn. | The northern of the two lower east-facing stone brick steps at the grand stair landing |
 | [Press floor lights](press-floor-lights/) | 1 | Built. Two pairs of flush lamps at the ends of the press aisle. | The center komatiite tread beside the waterwheel window |
 | [Lagoon walk](lagoon-walk/) | 3 | Built. A two-wide jetty, a low bridge and twin seats by the water. | The center floor tile of pearl house |
-| [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing komatiite steps at the grand stair landing |
+| [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing stone brick steps at the grand stair landing |
 | [Me hub](me-hub/) | 3 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 3 | Built. Two lanes from casting and a four-wide entrance to storage. | The center floor tile under the future main controller |
 | [WORKS canopy](works-canopy/) | 1 | Built. Silver ribs and two gold stripes over the four clear workshop lanes. | The center floor tile under the future main controller |

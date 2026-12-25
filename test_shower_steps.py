@@ -13,6 +13,8 @@ class ShowerSteps(unittest.TestCase):
         changes = {tuple(b[:3]): b[3] for b in plan['changes']}
         self.assertEqual(grid, {(x, 1, -4): 'K' for x in (8, 9, 10)})
         self.assertEqual(changes, {(8, 1, -4): 'R', (9, 1, -4): 'F', (10, 1, -4): 'R'})
+        self.assertEqual(plan['palette']['K']['id'], 'minecraft:stone_brick_stairs')
+        self.assertEqual(plan['palette']['K']['meta'], 2)
         self.assertEqual(plan['palette']['K']['properties'], dict(
-            facing='south', half='bottom', type='black_granite', shape='straight'))
+            facing='south', half='bottom', shape='straight'))
         self.assertFalse(set(grid) & {tuple(b[:3]) for b in route['blocks']})

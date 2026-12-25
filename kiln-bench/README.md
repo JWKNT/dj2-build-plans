@@ -25,15 +25,9 @@ Lift the silver, blue and graphite blocks below the rail on the east side of the
 
 [Exact steps and supports](flight.json) · [Java structure](flight.nbt)
 
-The black granite thresholds mark the change of floor. Four paired rows of warm chert fill the run between them. The structure starts four east, two down and thirteen north of the forge. It contains only the twelve steps.
+The two lanes climb six rows of stone brick stairs. Start four east, two down and thirteen north of the forge. Both lanes face south. The first row is at south offset −13 and the last at −8. Each row rises one block.
 
-| South offset | Height | Both lanes |
-|---:|---:|---|
-| −13 | −2 | Black granite |
-| −12 to −9 | −1 to +2 | Chert |
-| −8 | +3 | Black granite |
-
-Work uphill from the workshop, facing south. Stand on the row below and fit each stair on the top face of the existing support. Leave the light blocks under the third row in place. Finish the west lane at east offset +4 before starting the east lane at +5. Return twelve oak stairs to shared stock.
+Fit one lane at a time so the bedroom remains accessible. Leave the two lamps under the third row in place. The structure contains only the twelve steps.
 
 Both lanes passed a walk up and down. All sixteen standing positions including the landings had three clear blocks and foot light from 11 to 14.
 

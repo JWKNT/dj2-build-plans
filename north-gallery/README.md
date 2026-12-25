@@ -2,7 +2,7 @@
 
 **Built** · Workshop · Revision 1
 
-Anchor at the northern of the two lower east-facing komatiite steps at the grand stair landing. North is up. Count east from the left and south from the top.
+Anchor at the northern of the two lower east-facing stone brick steps at the grand stair landing. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 

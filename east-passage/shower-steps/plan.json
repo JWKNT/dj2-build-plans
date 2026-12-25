@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "shower-steps",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
-  "anchor": "the northern of the two lower east-facing komatiite steps at the grand stair landing",
+  "anchor": "the northern of the two lower east-facing stone brick steps at the grand stair landing",
   "axes": [
     "east",
     "up",
@@ -23,7 +23,7 @@
     ]
   ],
   "phases": {
-    "rise": "Face south with the shower behind you. Set each black granite stair on the rust floor with the high side against the blue edge of the raised room."
+    "rise": "Face south with the shower behind you. Set each stone brick stair on the rust floor with the high side against the blue edge of the raised room."
   },
   "palette": {
     "F": {
@@ -35,13 +35,12 @@
       "count": 0
     },
     "K": {
-      "id": "undergroundbiomes:igneous_stone_stairs_south",
-      "meta": 1,
+      "id": "minecraft:stone_brick_stairs",
+      "meta": 2,
       "properties": {
         "facing": "south",
         "half": "bottom",
-        "shape": "straight",
-        "type": "black_granite"
+        "shape": "straight"
       },
       "count": 3
     },
@@ -55,9 +54,27 @@
     }
   },
   "blocks": [
-    [8, 1, -4, "K", "rise"],
-    [9, 1, -4, "K", "rise"],
-    [10, 1, -4, "K", "rise"]
+    [
+      8,
+      1,
+      -4,
+      "K",
+      "rise"
+    ],
+    [
+      9,
+      1,
+      -4,
+      "K",
+      "rise"
+    ],
+    [
+      10,
+      1,
+      -4,
+      "K",
+      "rise"
+    ]
   ],
   "changes": [
     [

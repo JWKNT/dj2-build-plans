@@ -1,8 +1,8 @@
 # Shower Steps
 
-**Built** · House lead · Revision 1
+**Built** · House lead · Revision 2
 
-Anchor at the northern of the two lower east-facing komatiite steps at the grand stair landing. North is up. Count east from the left and south from the top.
+Anchor at the northern of the two lower east-facing stone brick steps at the grand stair landing. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
@@ -11,14 +11,14 @@ All three lanes were walked both ways. Only the three divider positions changed 
 
 ## Construction order
 
-1. **rise** (3) Face south with the shower behind you. Set each black granite stair on the rust floor with the high side against the blue edge of the raised room.
+1. **rise** (3) Face south with the shower behind you. Set each stone brick stair on the rust floor with the high side against the blue edge of the raised room.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
 | F | `chisel:factory` | 15 | variation=15 | 0 |
-| K | `undergroundbiomes:igneous_stone_stairs_south` | 1 | facing=south, half=bottom, shape=straight, type=black_granite | 3 |
+| K | `minecraft:stone_brick_stairs` | 2 | facing=south, half=bottom, shape=straight | 3 |
 | R | `chisel:tyrian` | 13 | variation=13 | 0 |
 
 ## Changes to existing blocks
