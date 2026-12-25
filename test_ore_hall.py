@@ -152,6 +152,15 @@ class OreHall(unittest.TestCase):
         self.assertEqual(wall['smelterMode'], 'FURNACE')
         self.assertTrue(wall['locked'])
         self.assertFalse(wall['void'])
+        self.assertEqual(wall['controller'], self.d['equipment']['drawer controller'])
+        self.assertEqual(wall['front'], 'west')
+        drawer, controller = wall['drawerFinish'], wall['controllerFinish']
+        self.assertEqual(drawer['block'], 'framedcompactdrawers:framed_compact_drawer@0')
+        self.assertEqual(controller['block'], 'framedcompactdrawers:framed_drawer_controller@2')
+        self.assertEqual([drawer[k] for k in ('sides', 'trim', 'front')],
+                         ['chisel:tyrian@11', 'chisel:tyrian@13', 'chisel:tyrian@15'])
+        self.assertEqual([controller[k] for k in ('front', 'trim', 'sides')],
+                         [drawer[k] for k in ('sides', 'trim', 'front')])
         trim = {tuple(row[:3]):row[3] for row in wall['trim']}
         self.assertEqual(len(trim),12)
         self.assertFalse(trim.keys() & (self.drawers | self.grid.keys() | self.wire | self.machines | self.slots))

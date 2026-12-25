@@ -66,6 +66,8 @@ All 13 compacting drawers are installed. The framed Drawer Controller faces west
 
 ![Tin, iron and nickel assignments below the controller](east-wall.svg)
 
+Use the Hand Framing Tool on the 13 compacting drawers. Set blue Tyrian sides, graphite trim and silver fronts. Reverse blue and silver on the controller so it stands out above iron. These materials belong to the drawer blocks themselves. Leave the overhead conduit exposed and the aisle clear. Use no covers or facades.
+
 The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
 
 Tin and nickel from the first six-ore run were smelted separately. They seeded the drawers on either side of iron. The smelter is now set to **Furnace only**. Its brown input accepts pulverized iron, tin and nickel. Its blue output accepts only the corresponding ingots. The green intake accepts iron ore and tin ore. Nickel dust can use this line. Keep nickel ore separate until platinum has its own route.

@@ -7,6 +7,23 @@
     "south"
   ],
   "front": "west",
+  "drawerFinish": {
+    "block": "framedcompactdrawers:framed_compact_drawer@0",
+    "sides": "chisel:tyrian@11",
+    "trim": "chisel:tyrian@13",
+    "front": "chisel:tyrian@15"
+  },
+  "controllerFinish": {
+    "block": "framedcompactdrawers:framed_drawer_controller@2",
+    "sides": "chisel:tyrian@15",
+    "trim": "chisel:tyrian@13",
+    "front": "chisel:tyrian@11"
+  },
+  "controller": [
+    18,
+    -5,
+    40
+  ],
   "trim": [
     [
       18,
