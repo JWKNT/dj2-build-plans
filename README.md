@@ -2,6 +2,8 @@
 
 [Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
+[Solar Court](solar-court/) · Planned evaporation plant and open-air service deck east of the Empowerer.
+
 [Daybreak east](empowerer/) · Working Empowerer with four stands powered from below.
 
 [Ore hall under the Works](ore-hall/) · Iron and tin tested through to ME, with filtered overflow recovery and a 13-drawer bank.
