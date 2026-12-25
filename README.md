@@ -2,6 +2,8 @@
 
 [Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
+[Daybreak east](empowerer/) · Proposed Empowerer bay and four underfloor power connections.
+
 [Ore hall under the Works](ore-hall/) · Proposed deck, overhead conduits and first processing line.
 
 **Wiring standard** · Leave cable faces bare and reachable from a service walk. Prefer shared Ender IO conduits. Remove existing covers and facades. Omit all covers and facades from older plans and material lists. If a panel carries foot traffic or guards an edge, install a separate solid floor or rail before removing it. [Current crew instructions](CREW.md) apply to every drawing.

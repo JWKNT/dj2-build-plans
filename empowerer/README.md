@@ -1,0 +1,34 @@
+# Daybreak east · Empowerer
+
+**Proposed** · [Deck blocks](deck.json) · [Java structure](deck.nbt) · [Stations and conduit positions](equipment.json)
+
+![Floor plan and power route with four connections](plan.svg)
+
+Use the silver tile directly beneath the Empowerer as zero. It sits 23 east, 12 down and 12 south of the [central hub floor](../me-hub/) anchor. Count east, up and south in both files. North is up on the drawing.
+
+Enter from the east side of the Reconstructor deck. The shallow steps face the gap just south of the ladder. Leave the ladder, hatch landing and lever clear. The elevated floor keeps the new power line below the walking surface. The underside stays open for maintenance.
+
+## Installation
+
+1. Confirm the existing power connection at W7, up one, S5. Check the mixed bundle without disconnecting the fluid line. Verify the power tier and source under load before extending it. Preserve the adjacent ME riser.
+2. Install a temporary work platform and edge protection first. Keep the room closed to through traffic. Extend the power branch south one block, then east three blocks and down two. Take it north one block, east four and north again to the southern arm. Leave every conduit bare.
+3. Build the cross one block below the walking floor. Run three blocks from the middle in each cardinal direction. Turn upward at all four endpoints. Each upper connection occupies a floor position directly under a stand. Keep those positions guarded until occupied. The deck structure leaves these four positions empty.
+4. Complete the perimeter, lights and deck in straight rows. Check every walking tile. At the west entrance, replace two iron bars at W5 S0 and W5 S1 with lower stone slabs once the new landing is secure.
+5. Install four Display Stands over the upward connections and the Empowerer on the middle silver tile. Each stand is three blocks from the center, with two blocks clear between them. Check all four charge readings, walk around both sides of each station and verify the light level before opening the entrance.
+
+## Materials
+
+| Material | Count |
+|---|---:|
+| Big Tile | 56 |
+| Graphite Tyrian | 29 |
+| Blue Tyrian | 15 |
+| Silver Tyrian | 5 |
+| Neon Glowstone | 15 |
+| Steel-Framed Glass | 22 |
+| Stone slab | 2 |
+| Ender Energy Conduit | 29 |
+| Display Stand | 4 |
+| Empowerer | 1 |
+
+The structure contains the deck, rails and steps. Use the separate equipment file for hand placement of machines and power. The existing feed is the green point on the right and is excluded from the material count.
