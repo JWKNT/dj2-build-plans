@@ -1715,13 +1715,13 @@
     },
     {
       "id": "workshop-crossing",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "Workshop",
       "anchor": "the center floor tile under the future main controller",
       "plan": "workshop-crossing/plan.json",
       "structure": "workshop-crossing/structure.nbt",
-      "blocks": 50
+      "blocks": 130
     },
     {
       "id": "studio-entrance",

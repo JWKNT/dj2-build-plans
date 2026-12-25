@@ -1,45 +1,74 @@
 # Workshop Crossing
 
-**Built** · Workshop · Revision 1
+**Built** · Workshop · Revision 2
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Walk south from the [hub approach](../hub-approach/) between the [tool wall](../tool-wall/) and the [Foundry Studio](../foundry-studio/). The blue pattern mirrors the purple and copper floor toward the library. Their centers are eight blocks apart.
+From the [hub approach](../hub-approach/), walk south between the [tool wall](../tool-wall/) and [Foundry Studio](../foundry-studio/). A single band of Arrayed Bricks links the tool racks to the studio. South of the band, the silver ring and blue corners lead to the [Garden lift walk](../garden-lift-walk/).
 
-Keep the lamp at east 5, south 24 and the two at east 5 and 9, south 28. The plan shows the 50 changed tiles. North is up and all offsets use the hub origin.
+Revision 2 includes all 50 positions in the original inlay and 80 surrounding positions. The existing metal, lamps and hardware remain in place. The change list starts from the installed first revision and its surroundings.
 
-## Materials and access
-
-Start with 17 Tyrian blanks, two graphite panels, one silver panel and two glowstone blocks. Cut the blanks into eight blue, five silver and four graphite. Of the 13 old gray panels, recut six into graphite and two into silver. Return the other five and 17 stone pavers to storage.
-
-Some sections are only one block thick. Keep every stone tile over the open tank aisle in place and use the iron chisel in single mode. From Big Tile, step back once for Arrayed Bricks or twice for Braid. Step forward once for Small Tiles.
-
-The [walk survey](walk.json) covers all 68 positions in the four-wide aisle. Each has two clear blocks above the floor and foot light from 10 to 14. On the studio side at east 10, south 23 the light rose from 8 to 13.
+We recut 27 stones in 33 chisel strokes, keeping the floor intact above the tank aisle. All 130 positions have two clear blocks above them and foot light from 10 to 14. The [walk survey](walk.json) also covers the four-wide approach from the hub. Keep service connections accessible without covers or facades.
 
 ## Construction order
 
-1. **center** (14) Face south from the hub. Two blue tiles mark the nose of the pattern. The next three rows alternate blue and silver around a blue center.
-2. **edge** (13) Fit graphite along the north edge and around the western corner by the XP drain. Match the west lamp with a second one on the studio side.
-3. **crossing** (3) Follow the line between the two existing lamps. Inlay two silver panels around one recessed amber light.
-4. **carve** (20) Carve the two bands above the XP aisle in place. Use arrayed brick at both ends of the pattern. A pair of braids points toward the library.
+1. **north** (31) Keep the original blue and silver crossing and the shared edge of the studio.
+2. **south** (54) Keep the metal motifs and recessed lamps below the tool racks.
+3. **band** (12) Run one continuous row of bricks from west 1 to east 10 at south 29. Use single mode.
+4. **stone** (33) Chisel the stone on either side to Big Tile. Keep the walkway solid.
 
 ## Target palette
 
 | Key | Block | Meta | State | Total |
 |---|---|---:|---|---:|
-| A | `chisel:cobblestone` | 6 | variation=6 | 12 |
-| B | `chisel:tyrian` | 11 | variation=11 | 8 |
-| E | `chisel:tyrian` | 13 | variation=13 | 12 |
-| F | `chisel:cobblestone` | 5 | variation=5 | 2 |
-| L | `chisel:glowstone1` | 15 | variation=15 | 2 |
-| P | `chisel:cobblestone` | 8 | variation=8 | 6 |
-| S | `chisel:tyrian` | 15 | variation=15 | 8 |
+| A | `chisel:cobblestone` | 6 | variation=6 | 16 |
+| B | `chisel:tyrian` | 11 | variation=11 | 16 |
+| E | `chisel:tyrian` | 13 | variation=13 | 36 |
+| F | `chisel:cobblestone` | 5 | variation=5 | 0 |
+| L | `chisel:glowstone1` | 15 | variation=15 | 7 |
+| P | `chisel:cobblestone` | 8 | variation=8 | 0 |
+| S | `chisel:tyrian` | 15 | variation=15 | 22 |
+| T | `chisel:cobblestone` | 7 | variation=7 | 33 |
+
+## Changes to existing blocks
+
+Check the expected key at every location. Pause on a mismatch.
+
+| Offset (east, up, south) | Expected | Instruction |
+|---|---|---|
+| 5, 0, 26 | P | Re-cut the stone in place. |
+| 6, 0, 26 | A | Re-cut the stone in place. |
+| 7, 0, 26 | F | Re-cut the stone in place. |
+| 8, 0, 26 | F | Re-cut the stone in place. |
+| 9, 0, 26 | A | Re-cut the stone in place. |
+| 10, 0, 26 | P | Re-cut the stone in place. |
+| 5, 0, 27 | A | Re-cut the stone in place. |
+| 6, 0, 27 | A | Re-cut the stone in place. |
+| 7, 0, 27 | P | Re-cut the stone in place. |
+| 8, 0, 27 | P | Re-cut the stone in place. |
+| 9, 0, 27 | A | Re-cut the stone in place. |
+| 10, 0, 27 | A | Re-cut the stone in place. |
+| 1, 0, 29 | F | Re-cut the stone in place. |
+| 4, 0, 29 | P | Re-cut the stone in place. |
+| 5, 0, 29 | P | Re-cut the stone in place. |
+| 10, 0, 29 | P | Re-cut the stone in place. |
+| 4, 0, 30 | A | Re-cut the stone in place. |
+| 6, 0, 30 | A | Re-cut the stone in place. |
+| 9, 0, 30 | A | Re-cut the stone in place. |
+| 5, 0, 31 | A | Re-cut the stone in place. |
+| 10, 0, 31 | A | Re-cut the stone in place. |
+| 10, 0, 32 | F | Re-cut the stone in place. |
+| 5, 0, 33 | A | Re-cut the stone in place. |
+| 10, 0, 33 | A | Re-cut the stone in place. |
+| 4, 0, 34 | A | Re-cut the stone in place. |
+| 6, 0, 34 | A | Re-cut the stone in place. |
+| 9, 0, 34 | A | Re-cut the stone in place. |
 
 ## Layers
 
-Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The gold outline marks the anchor column.
+Each cell shows the target block. A dot means to leave the position alone unless it appears in the change list. The controller center is north of this drawing.
 
 ### Y +0
 

@@ -184,7 +184,7 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [Kiln road](kiln-road/) | 1 | Built. Two open lanes past dispatch and a carved road from the west stair to the forge. | The cincinnasite forge beneath the heater |
 | [Kiln bench](kiln-bench/) | 1 | Built. Staggered birch drawers and a raised quern under blue ceiling plates. | The cincinnasite forge beneath the heater |
 | [Mill turn](mill-turn/) | 1 | Built. Two-lane landing with a checkerboard turn and level edge by the preheater. | The cincinnasite forge beneath the heater |
-| [Workshop crossing](workshop-crossing/) | 1 | Built. Blue and silver inlay between the tools and Foundry Studio. | The center floor tile under the future main controller |
+| [Workshop crossing](workshop-crossing/) | 2 | Built. A continuous brick band connects the tool racks and Foundry Studio between the metal inlays. | The center floor tile under the future main controller |
 | [Studio entrance](studio-entrance/) | 2 | Built. Recessed light and graphite paving along the workshop crossing. | The center of the nine seared floor tiles in the former casting bay |
 | [Furnace stair](furnace-stair/) | 2 | Built. Recessed rail lights and open stair head. | Furnace drawer |
 | [Foundry lantern](foundry-lantern/) | 1 | Built. Steel-framed skylights and a raised light well. | Furnace hopper |

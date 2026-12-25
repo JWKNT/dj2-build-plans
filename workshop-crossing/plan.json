@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "workshop-crossing",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "Workshop",
   "anchor": "the center floor tile under the future main controller",
@@ -12,21 +12,21 @@
   ],
   "bounds": [
     [
-      4,
+      -2,
       0,
       21
     ],
     [
       10,
       0,
-      29
+      34
     ]
   ],
   "phases": {
-    "center": "Face south from the hub. Two blue tiles mark the nose of the pattern. The next three rows alternate blue and silver around a blue center.",
-    "edge": "Fit graphite along the north edge and around the western corner by the XP drain. Match the west lamp with a second one on the studio side.",
-    "crossing": "Follow the line between the two existing lamps. Inlay two silver panels around one recessed amber light.",
-    "carve": "Carve the two bands above the XP aisle in place. Use arrayed brick at both ends of the pattern. A pair of braids points toward the library."
+    "north": "Keep the original blue and silver crossing and the shared edge of the studio.",
+    "south": "Keep the metal motifs and recessed lamps below the tool racks.",
+    "band": "Run one continuous row of bricks from west 1 to east 10 at south 29. Use single mode.",
+    "stone": "Chisel the stone on either side to Big Tile. Keep the walkway solid."
   },
   "palette": {
     "A": {
@@ -35,7 +35,7 @@
       "properties": {
         "variation": "6"
       },
-      "count": 12
+      "count": 16
     },
     "B": {
       "id": "chisel:tyrian",
@@ -43,7 +43,7 @@
       "properties": {
         "variation": "11"
       },
-      "count": 8
+      "count": 16
     },
     "E": {
       "id": "chisel:tyrian",
@@ -51,7 +51,7 @@
       "properties": {
         "variation": "13"
       },
-      "count": 12
+      "count": 36
     },
     "F": {
       "id": "chisel:cobblestone",
@@ -59,7 +59,7 @@
       "properties": {
         "variation": "5"
       },
-      "count": 2
+      "count": 0
     },
     "L": {
       "id": "chisel:glowstone1",
@@ -67,7 +67,7 @@
       "properties": {
         "variation": "15"
       },
-      "count": 2
+      "count": 7
     },
     "P": {
       "id": "chisel:cobblestone",
@@ -75,7 +75,7 @@
       "properties": {
         "variation": "8"
       },
-      "count": 6
+      "count": 0
     },
     "S": {
       "id": "chisel:tyrian",
@@ -83,79 +83,350 @@
       "properties": {
         "variation": "15"
       },
-      "count": 8
+      "count": 22
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      },
+      "count": 33
     }
   },
   "blocks": [
-    [5, 0, 21, "A", "carve"],
-    [6, 0, 21, "A", "carve"],
-    [7, 0, 21, "E", "edge"],
-    [8, 0, 21, "E", "edge"],
-    [9, 0, 21, "A", "carve"],
-    [10, 0, 21, "A", "carve"],
-    [4, 0, 22, "E", "edge"],
-    [5, 0, 22, "E", "edge"],
-    [6, 0, 22, "E", "edge"],
-    [7, 0, 22, "B", "center"],
-    [8, 0, 22, "B", "center"],
-    [9, 0, 22, "E", "edge"],
-    [10, 0, 22, "E", "edge"],
-    [4, 0, 23, "E", "edge"],
-    [5, 0, 23, "E", "edge"],
-    [6, 0, 23, "B", "center"],
-    [7, 0, 23, "S", "center"],
-    [8, 0, 23, "S", "center"],
-    [9, 0, 23, "B", "center"],
-    [10, 0, 23, "E", "edge"],
-    [6, 0, 24, "S", "center"],
-    [7, 0, 24, "B", "center"],
-    [8, 0, 24, "B", "center"],
-    [9, 0, 24, "S", "center"],
-    [10, 0, 24, "L", "edge"],
-    [5, 0, 25, "E", "edge"],
-    [6, 0, 25, "B", "center"],
-    [7, 0, 25, "S", "center"],
-    [8, 0, 25, "S", "center"],
-    [9, 0, 25, "B", "center"],
-    [10, 0, 25, "E", "edge"],
-    [5, 0, 26, "P", "carve"],
-    [6, 0, 26, "A", "carve"],
-    [7, 0, 26, "F", "carve"],
-    [8, 0, 26, "F", "carve"],
-    [9, 0, 26, "A", "carve"],
-    [10, 0, 26, "P", "carve"],
-    [5, 0, 27, "A", "carve"],
-    [6, 0, 27, "A", "carve"],
-    [7, 0, 27, "P", "carve"],
-    [8, 0, 27, "P", "carve"],
-    [9, 0, 27, "A", "carve"],
-    [10, 0, 27, "A", "carve"],
-    [6, 0, 28, "S", "crossing"],
-    [7, 0, 28, "L", "crossing"],
-    [8, 0, 28, "S", "crossing"],
-    [5, 0, 29, "P", "carve"],
-    [6, 0, 29, "A", "carve"],
-    [9, 0, 29, "A", "carve"],
-    [10, 0, 29, "P", "carve"]
+    [5, 0, 21, "A", "north"],
+    [6, 0, 21, "A", "north"],
+    [7, 0, 21, "E", "north"],
+    [8, 0, 21, "E", "north"],
+    [9, 0, 21, "A", "north"],
+    [10, 0, 21, "A", "north"],
+    [4, 0, 22, "E", "north"],
+    [5, 0, 22, "E", "north"],
+    [6, 0, 22, "E", "north"],
+    [7, 0, 22, "B", "north"],
+    [8, 0, 22, "B", "north"],
+    [9, 0, 22, "E", "north"],
+    [10, 0, 22, "E", "north"],
+    [4, 0, 23, "E", "north"],
+    [5, 0, 23, "E", "north"],
+    [6, 0, 23, "B", "north"],
+    [7, 0, 23, "S", "north"],
+    [8, 0, 23, "S", "north"],
+    [9, 0, 23, "B", "north"],
+    [10, 0, 23, "E", "north"],
+    [6, 0, 24, "S", "north"],
+    [7, 0, 24, "B", "north"],
+    [8, 0, 24, "B", "north"],
+    [9, 0, 24, "S", "north"],
+    [10, 0, 24, "L", "north"],
+    [5, 0, 25, "E", "north"],
+    [6, 0, 25, "B", "north"],
+    [7, 0, 25, "S", "north"],
+    [8, 0, 25, "S", "north"],
+    [9, 0, 25, "B", "north"],
+    [10, 0, 25, "E", "north"],
+    [5, 0, 26, "T", "stone"],
+    [6, 0, 26, "T", "stone"],
+    [7, 0, 26, "T", "stone"],
+    [8, 0, 26, "T", "stone"],
+    [9, 0, 26, "T", "stone"],
+    [10, 0, 26, "T", "stone"],
+    [5, 0, 27, "T", "stone"],
+    [6, 0, 27, "T", "stone"],
+    [7, 0, 27, "T", "stone"],
+    [8, 0, 27, "T", "stone"],
+    [9, 0, 27, "T", "stone"],
+    [10, 0, 27, "T", "stone"],
+    [-1, 0, 28, "T", "stone"],
+    [0, 0, 28, "T", "stone"],
+    [1, 0, 28, "L", "south"],
+    [2, 0, 28, "T", "stone"],
+    [3, 0, 28, "T", "stone"],
+    [4, 0, 28, "T", "stone"],
+    [5, 0, 28, "L", "south"],
+    [6, 0, 28, "S", "south"],
+    [7, 0, 28, "L", "south"],
+    [8, 0, 28, "S", "south"],
+    [9, 0, 28, "L", "south"],
+    [10, 0, 28, "T", "stone"],
+    [-1, 0, 29, "A", "band"],
+    [0, 0, 29, "A", "band"],
+    [1, 0, 29, "A", "band"],
+    [2, 0, 29, "A", "band"],
+    [3, 0, 29, "A", "band"],
+    [4, 0, 29, "A", "band"],
+    [5, 0, 29, "A", "band"],
+    [6, 0, 29, "A", "band"],
+    [7, 0, 29, "A", "band"],
+    [8, 0, 29, "A", "band"],
+    [9, 0, 29, "A", "band"],
+    [10, 0, 29, "A", "band"],
+    [-1, 0, 30, "E", "south"],
+    [0, 0, 30, "E", "south"],
+    [1, 0, 30, "S", "south"],
+    [2, 0, 30, "E", "south"],
+    [3, 0, 30, "E", "south"],
+    [4, 0, 30, "T", "stone"],
+    [5, 0, 30, "T", "stone"],
+    [6, 0, 30, "T", "stone"],
+    [7, 0, 30, "B", "south"],
+    [8, 0, 30, "B", "south"],
+    [9, 0, 30, "T", "stone"],
+    [10, 0, 30, "T", "stone"],
+    [-2, 0, 31, "E", "south"],
+    [-1, 0, 31, "S", "south"],
+    [0, 0, 31, "S", "south"],
+    [1, 0, 31, "S", "south"],
+    [2, 0, 31, "S", "south"],
+    [3, 0, 31, "S", "south"],
+    [4, 0, 31, "E", "south"],
+    [5, 0, 31, "T", "stone"],
+    [6, 0, 31, "B", "south"],
+    [7, 0, 31, "E", "south"],
+    [8, 0, 31, "E", "south"],
+    [9, 0, 31, "B", "south"],
+    [10, 0, 31, "T", "stone"],
+    [-2, 0, 32, "E", "south"],
+    [-1, 0, 32, "S", "south"],
+    [0, 0, 32, "E", "south"],
+    [1, 0, 32, "L", "south"],
+    [2, 0, 32, "E", "south"],
+    [3, 0, 32, "S", "south"],
+    [4, 0, 32, "E", "south"],
+    [5, 0, 32, "L", "south"],
+    [6, 0, 32, "E", "south"],
+    [7, 0, 32, "E", "south"],
+    [8, 0, 32, "E", "south"],
+    [9, 0, 32, "E", "south"],
+    [10, 0, 32, "T", "stone"],
+    [-2, 0, 33, "E", "south"],
+    [-1, 0, 33, "S", "south"],
+    [0, 0, 33, "S", "south"],
+    [1, 0, 33, "S", "south"],
+    [2, 0, 33, "S", "south"],
+    [3, 0, 33, "S", "south"],
+    [4, 0, 33, "E", "south"],
+    [5, 0, 33, "T", "stone"],
+    [6, 0, 33, "B", "south"],
+    [7, 0, 33, "E", "south"],
+    [8, 0, 33, "E", "south"],
+    [9, 0, 33, "B", "south"],
+    [10, 0, 33, "T", "stone"],
+    [-1, 0, 34, "E", "south"],
+    [0, 0, 34, "E", "south"],
+    [1, 0, 34, "S", "south"],
+    [2, 0, 34, "E", "south"],
+    [3, 0, 34, "E", "south"],
+    [4, 0, 34, "T", "stone"],
+    [5, 0, 34, "T", "stone"],
+    [6, 0, 34, "T", "stone"],
+    [7, 0, 34, "B", "south"],
+    [8, 0, 34, "B", "south"],
+    [9, 0, 34, "T", "stone"],
+    [10, 0, 34, "T", "stone"]
   ],
-  "changes": [],
+  "changes": [
+    [
+      5,
+      0,
+      26,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      6,
+      0,
+      26,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      7,
+      0,
+      26,
+      "F",
+      "Re-cut the stone in place."
+    ],
+    [
+      8,
+      0,
+      26,
+      "F",
+      "Re-cut the stone in place."
+    ],
+    [
+      9,
+      0,
+      26,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      10,
+      0,
+      26,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      5,
+      0,
+      27,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      6,
+      0,
+      27,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      7,
+      0,
+      27,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      8,
+      0,
+      27,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      9,
+      0,
+      27,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      10,
+      0,
+      27,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      1,
+      0,
+      29,
+      "F",
+      "Re-cut the stone in place."
+    ],
+    [
+      4,
+      0,
+      29,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      5,
+      0,
+      29,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      10,
+      0,
+      29,
+      "P",
+      "Re-cut the stone in place."
+    ],
+    [
+      4,
+      0,
+      30,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      6,
+      0,
+      30,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      9,
+      0,
+      30,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      5,
+      0,
+      31,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      10,
+      0,
+      31,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      10,
+      0,
+      32,
+      "F",
+      "Re-cut the stone in place."
+    ],
+    [
+      5,
+      0,
+      33,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      10,
+      0,
+      33,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      4,
+      0,
+      34,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      6,
+      0,
+      34,
+      "A",
+      "Re-cut the stone in place."
+    ],
+    [
+      9,
+      0,
+      34,
+      "A",
+      "Re-cut the stone in place."
+    ]
+  ],
   "protect": [
-    "XP drain and tank column",
-    "All service blocks under the floor",
-    "Tinkers\u2019 tables and both timber drawers",
-    "Existing floor lamps and library paving"
+    "Tank aisle below",
+    "Recessed lights and metal inlays",
+    "Studio and tool counters"
   ],
   "notes": [
-    "Walk south from the [hub approach](../hub-approach/) between the [tool wall](../tool-wall/) and the [Foundry Studio](../foundry-studio/). The blue pattern mirrors the purple and copper floor toward the library. Their centers are eight blocks apart.",
+    "From the [hub approach](../hub-approach/), walk south between the [tool wall](../tool-wall/) and [Foundry Studio](../foundry-studio/). A single band of Arrayed Bricks links the tool racks to the studio. South of the band, the silver ring and blue corners lead to the [Garden lift walk](../garden-lift-walk/).",
     "",
-    "Keep the lamp at east 5, south 24 and the two at east 5 and 9, south 28. The plan shows the 50 changed tiles. North is up and all offsets use the hub origin.",
+    "Revision 2 includes all 50 positions in the original inlay and 80 surrounding positions. The existing metal, lamps and hardware remain in place. The change list starts from the installed first revision and its surroundings.",
     "",
-    "## Materials and access",
-    "",
-    "Start with 17 Tyrian blanks, two graphite panels, one silver panel and two glowstone blocks. Cut the blanks into eight blue, five silver and four graphite. Of the 13 old gray panels, recut six into graphite and two into silver. Return the other five and 17 stone pavers to storage.",
-    "",
-    "Some sections are only one block thick. Keep every stone tile over the open tank aisle in place and use the iron chisel in single mode. From Big Tile, step back once for Arrayed Bricks or twice for Braid. Step forward once for Small Tiles.",
-    "",
-    "The [walk survey](walk.json) covers all 68 positions in the four-wide aisle. Each has two clear blocks above the floor and foot light from 10 to 14. On the studio side at east 10, south 23 the light rose from 8 to 13."
+    "We recut 27 stones in 33 chisel strokes, keeping the floor intact above the tank aisle. All 130 positions have two clear blocks above them and foot light from 10 to 14. The [walk survey](walk.json) also covers the four-wide approach from the hub. Keep service connections accessible without covers or facades."
   ]
 }
