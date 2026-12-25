@@ -6,6 +6,16 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Foundry skylight
+
+![The glazed vault above the steel and ore counters](skylight.svg)
+
+[Glass positions](skylight.json) · [Java structure](skylight.nbt)
+
+Stand between the steel and ore counters and look up. Twelve Light Glass blocks form a single window between the paired lamps. Two rows of five Steel Glass blocks follow the outer ribs. All three windows sit at height +8. Align the northwest corner of the template at east 31, height +8, north 2.
+
+Use the existing roof as the frame. The template adds only the 22 glass blocks. The ten by nine section over the road has continuous overhead coverage. The aisle below has four clear blocks of headroom and measured block light of 11–14 at foot level.
+
 ## Road to the presses
 
 Three blue Tyrian diamonds frame the lamps at east 31, 37 and 43. The graphite tile beside each lamp marks the east side, toward the presses. Follow the arrows on the map. The floor itself uses solid blocks.
