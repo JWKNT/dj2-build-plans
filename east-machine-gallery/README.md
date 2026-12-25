@@ -22,6 +22,14 @@ Fit the east strip of glass against the existing arch at east 64. Use the two la
 
 The [block list](west-arch.json) follows placement order. The [Java structure](west-arch.nbt) starts at east 59, up 4, north 4 from the controller floor center.
 
+### Gallery brackets
+
+The beam at east 58 carries two stepped brackets. Each one meets all four steps of the glass on the west side of the arch. The center lamp stays visible from the press road.
+
+![Pair of brackets on the existing beam and the three new glass strips](brackets.svg)
+
+Hang each [bracket](brackets.json) from the beam, working from the outer ends toward the center. Fit the flat window between the beam and the [Arc Furnace skylight](../heavy-machinery/#arc-furnace-skylight). Align the [structure](brackets.nbt) at east 55, up 5, north 4. It contains both brackets and the 27 glass blocks. All 28 walking positions below measured 11–14 block light.
+
 ## Station upgrades
 
 Face north. Feed the crate on the left of each machine and collect from the right. The Osmium Compressor takes a separate supply of Osmium Ingots in its lower slot. Keep the supply slot stocked. Before the latest upgrade, four Glowstone Dust in the top slot took 13.46 seconds to process. Collect the four Glowstone Ingots from the right crate.
