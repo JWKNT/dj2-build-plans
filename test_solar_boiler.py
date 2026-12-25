@@ -61,3 +61,11 @@ class TestSolarBoiler(unittest.TestCase):
         for x,y,z in bench['openSkyFrom']:
             self.assertFalse(any(i==x and k==z and j>=y for i,j,k in occupied))
         self.assertNotRegex(str(bench),'facade|cover|thermaldynamics')
+
+    def test_boiler_diagram(self):
+        from xml.etree import ElementTree
+        svg = ElementTree.parse(Path(__file__).parent/'solar-court/boiler.svg')
+        tiles = [e for e in svg.iter() if 'data-pos' in e.attrib]
+        self.assertEqual(len(tiles),39)
+        self.assertEqual({tuple(map(int,e.attrib['data-pos'].split())):e.attrib['data-part']
+                          for e in tiles},{**body,**service})

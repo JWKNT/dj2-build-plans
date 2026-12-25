@@ -6,7 +6,7 @@
 
 Stand at the [Empowerer](../empowerer/). Count six tiles east and one south at floor level. The new northwest post sits on that corner. All plan coordinates count east, up and south from its base. The court projects over open air.
 
-The blue stripe leads from the west doorway to the north face of the evaporation plant. The silver corners mark the service bench. Keep the western two graphite tiles open to the sky. The planned boiler sits on the east end of the bench. Keep the underside accessible and route compatible Ender IO conduits together. Leave row eight open behind the valves.
+The blue stripe leads from the west doorway to the north face of the evaporation plant. The silver corners mark the service bench. Keep the western two graphite tiles open to the sky. The boiler sits on the east end of the bench. Keep the underside accessible and route compatible Ender IO conduits together. Leave row eight open behind the valves.
 
 ### Installation status
 
@@ -72,11 +72,13 @@ The [equipment plan](equipment.json) shows two configurations of the same four s
 
 Keep both drums accessible. Leave all fittings bare. The valves connect directly without ducts, covers or facades.
 
-### Planned steam bay
+### Steam bay
+
+![Four levels of the boiler with the service tanks and heater on the south face](boiler.svg)
 
 The [boiler schematic](boiler.json) starts at **7 east, 1 up, 3 south** from the same deck origin. It leaves both entrance lanes and the aisle behind both machines open. The edge frame outlines a clear front window. The heater and stacked tanks face the rear service aisle.
 
-Read each course from north to south, looking down. Build from left to right in the diagram, one course at a time.
+The 36 blocks match the plan. The boiler formed with one Superheating Element. Water and steam tests are pending. Read each course from north to south, looking down. To keep access from the north aisle, install the base first, then the rear wall, middle and front. Close the front window after checking the core.
 
 ```text
  Deck +1   Deck +2   Deck +3   Deck +4
