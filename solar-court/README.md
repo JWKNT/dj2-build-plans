@@ -1,6 +1,6 @@
 # Solar Court
 
-**Planned** · [Deck](deck.json) · [Java structure](deck.nbt) · [Evaporator and openings](equipment.json)
+**Deck open · Plant planned** · [Deck](deck.json) · [Java structure](deck.nbt) · [Evaporator and openings](equipment.json)
 
 ![Solar Court floor and middle course of the evaporation plant](plan.svg)
 
@@ -8,12 +8,13 @@ Stand at the [Empowerer](../empowerer/). Count six tiles east and one south at f
 
 The blue stripe leads from the west doorway to the north face of the evaporation plant. The silver corners mark the service bench. Reserve its five graphite tiles for equipment with sky access. Keep the underside accessible and route compatible Ender IO conduits together. Leave row eight open behind the valves.
 
-### Build order
+### Installation status
 
-1. Coordinate with the deck builder. Close the old east approach to traffic. Keep a solid barrier between the public walkway and the drop until the landing has a floor and guards. The two existing steel-framed panes to recover are listed as openings in the equipment file.
-2. Place the 164 floor blocks, then finish the clipped corners, framed glass and ten capped lights. Light the deck as you advance. Walk both entrance lanes and check the lighting around equipment before opening.
-3. Lay a solid 4 × 4 foundation one block up from the deck, starting at column 12, row 3. Build a hollow course with a north-facing controller and two valves to the south. Finish with an open ring of twelve blocks. Leave the center clear to the sky. Check formation before connecting fluids.
-4. Keep separate input and output tanks at columns 13 and 14 on row 7. Use the first pass for brine. Close the water feed and drain the plant before returning brine as feed for liquid lithium. Keep the output isolated from the supply.
+The 164 floor tiles and 52 railing pieces match the deck file. Both doorway lanes are open. The framed glass at the old entrance broke during removal. Keep both lanes clear.
+
+The plant footprint starts at column 12, row 3. Place a solid 4 × 4 foundation, then a hollow course with the north-facing controller and two rear valves. Finish with an open ring. Check formation before connecting fluids.
+
+Keep separate input and output tanks at columns 13 and 14 on row 7. Run water through first. Shut off the feed and drain the plant before returning brine for liquid lithium. Keep the output isolated from the supply.
 
 ### Bill of materials
 
