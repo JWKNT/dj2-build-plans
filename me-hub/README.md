@@ -13,6 +13,24 @@ Anchor at the center floor tile under the future main controller. North is up. C
 The [plan](plan.json) uses one shared origin for every team. For example, run `python3 lookup.py me-hub X Y Z --phase west` from the repository root with the floor center. Use `--reserved` to see the ducts, bays and access lanes. Coordinates in both JSON files are relative to that center. Structure imports start at their own minimum corners.
 [Construction progress](progress.json) records verified blocks by phase and position. The `temporary` list gives east, up and south offsets followed by the current and intended finishes. The working hatch replaces the last temporary cover. All 1,870 structural positions have been checked during construction. Keep the permanent gallery doorway and three installed network ports as shown below. The [stepped roof](../hub-vault/) uses the same center and five materials. Check the floor in person before walking or replacing temporary blocks.
 
+## Certus charger
+
+[Exact positions and settings](certus.json) · [Java structure for alignment](certus.nbt)
+
+Stand just south of the controller and look south. Put plain Certus Quartz Crystals in the **upper wooden chest**. Collect Charged Certus from the **lower wooden chest** on its right. The iron chest belongs to the adjacent counter.
+
+| Height above floor | W3 S5 | W3 S6 | W4 S5 | W4 S6 |
+| --- | --- | --- | --- | --- |
+| 3 | Open | Lid clearance | Sign | Existing backing |
+| 2 | Open | Input | Open | Lid clearance |
+| 1 | Charger | Hopper facing north | Item Conduit | Output |
+
+Keep the floor power connection under the charger. Move the old hopper out of the W2 aisle and crouch-place it against the back of the charger. Crouch-place the upper chest on the hopper from the north. Leave both lids clear. Keep the five columns from W2 through E2 free for walking.
+
+The structure shows machine positions. Set the charger facing north and configure the Ender IO Item Conduit by hand. Extract on the east face with redstone ignored, then insert on the south face. Use green on both and disconnect the remaining faces. Leave fittings exposed without covers or facades.
+
+For Fluix, feed equal amounts of charged crystals, Nether Quartz and redstone into the south mixer. A test with 12 of each yielded 24 Fluix Crystals. The eastern MEK 01 Enrichment Chamber converts Fluix Seeds into Pure Fluix Crystals one for one.
+
 ## Drawer cable access
 
 Follow the [drawer branch](drawer-link.json) and leave all 21 cable positions accessible, including the smart junction, P2P tunnel and storage bus. The [removal survey](drawer-facades.json) lists the 56 previous attachment points. Inspect them from below after servicing the line.

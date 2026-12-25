@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      1,
+      5
+    ],
+    [
+      -3,
+      3,
+      6
+    ]
+  ],
+  "palette": {
+    "power": "appliedenergistics2:charger@0",
+    "draw": "enderio:block_conduit_bundle@0",
+    "bin": "minecraft:chest@2",
+    "feed": "minecraft:hopper@2",
+    "label": "minecraft:wall_sign@2"
+  },
+  "blocks": [
+    [
+      -3,
+      1,
+      5,
+      "power",
+      "keep"
+    ],
+    [
+      -4,
+      1,
+      5,
+      "draw",
+      "keep"
+    ],
+    [
+      -4,
+      1,
+      6,
+      "bin",
+      "keep"
+    ],
+    [
+      -3,
+      1,
+      6,
+      "feed",
+      "move"
+    ],
+    [
+      -3,
+      2,
+      6,
+      "bin",
+      "add"
+    ],
+    [
+      -4,
+      3,
+      5,
+      "label",
+      "letter"
+    ]
+  ],
+  "label": [
+    "CERTUS",
+    "CHARGER",
+    "IN   /  upper",
+    "OUT  /  lower"
+  ],
+  "clear": [
+    [
+      -2,
+      1,
+      5
+    ],
+    [
+      -3,
+      3,
+      6
+    ],
+    [
+      -4,
+      2,
+      6
+    ]
+  ],
+  "keep": [
+    [
+      -3,
+      0,
+      5,
+      "power from below"
+    ],
+    [
+      -4,
+      3,
+      6,
+      "sign backing"
+    ]
+  ],
+  "directions": {
+    "power": "north",
+    "bin": "north",
+    "feed": "north",
+    "label": "north"
+  },
+  "conduit": {
+    "kind": "enderio:item_item_conduit@0",
+    "east": [
+      "extract",
+      "green",
+      "ignore redstone"
+    ],
+    "south": [
+      "insert",
+      "green"
+    ],
+    "other": "disconnected"
+  },
+  "route": [
+    "Upper chest",
+    "Hopper",
+    "Charger",
+    "Item Conduit",
+    "Lower chest"
+  ]
+}
