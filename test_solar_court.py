@@ -52,3 +52,20 @@ class TestSolarCourt(unittest.TestCase):
                 break
             connected.update(around & walking)
         self.assertEqual(walking,connected)
+
+    def test_water_pass(self):
+        batch = plant['waterPass']
+        fittings = {tuple(item['at']):item for item in batch['parts']}
+        self.assertEqual(set(fittings), {(13,1,7),(13,2,7),(14,2,7)})
+        self.assertFalse(set(fittings) & (cells.keys() | parts.keys()))
+        self.assertIn((13,0,7),cells)
+        self.assertEqual(batch['otherFaces'],'NONE')
+        self.assertEqual(fittings[13,2,7]['down'],'PULL')
+        for x,mode in ((13,'PUSH'),(14,'PULL')):
+            t = fittings[x,2,7]
+            self.assertEqual(t['north'],mode)
+            self.assertEqual(t['void'],'NEVER')
+            self.assertEqual(t['item'],'enderio:block_tank@1')
+            self.assertEqual(t['capacityMb'],32000)
+        self.assertLessEqual(batch['initialWaterMb'],fittings[13,1,7]['capacityMb'])
+        self.assertLessEqual(batch['initialWaterMb']//10,fittings[14,2,7]['capacityMb'])

@@ -270,5 +270,44 @@
       1,
       2
     ]
-  ]
+  ],
+  "waterPass": {
+    "status": "Producing brine",
+    "initialWaterMb": 284300,
+    "parts": [
+      {
+        "at": [
+          13,
+          1,
+          7
+        ],
+        "item": "extrautils2:drum@2",
+        "capacityMb": 4096000
+      },
+      {
+        "at": [
+          13,
+          2,
+          7
+        ],
+        "item": "enderio:block_tank@1",
+        "capacityMb": 32000,
+        "north": "PUSH",
+        "down": "PULL",
+        "void": "NEVER"
+      },
+      {
+        "at": [
+          14,
+          2,
+          7
+        ],
+        "item": "enderio:block_tank@1",
+        "capacityMb": 32000,
+        "north": "PULL",
+        "void": "NEVER"
+      }
+    ],
+    "otherFaces": "NONE"
+  }
 }
