@@ -383,5 +383,78 @@
       }
     ],
     "otherFaces": "NONE"
+  },
+  "isotopes": {
+    "status": "Installed, full power verified, awaiting gas test",
+    "parts": [
+      {
+        "at": [
+          4,
+          1,
+          4
+        ],
+        "item": "mekanism:machineblock3@1",
+        "face": "east",
+        "feed": "lithium",
+        "output": "tritium"
+      },
+      {
+        "at": [
+          5,
+          1,
+          4
+        ],
+        "item": "mekanism:machineblock2@2",
+        "face": "north",
+        "west": "tritium",
+        "east": "deuterium",
+        "output": "D-T Fuel"
+      },
+      {
+        "at": [
+          5,
+          2,
+          4
+        ],
+        "item": "solarflux:solar_panel_5@0",
+        "powerTo": "down"
+      }
+    ],
+    "automatic": [
+      {
+        "at": [
+          4,
+          2,
+          4
+        ],
+        "block": "mekanism:boundingblock@0"
+      }
+    ],
+    "openSkyFrom": [
+      [
+        4,
+        3,
+        4
+      ],
+      [
+        5,
+        3,
+        4
+      ]
+    ],
+    "walkways": [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ]
   }
 }

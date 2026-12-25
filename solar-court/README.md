@@ -1,6 +1,6 @@
 # Solar Court
 
-**Deck open · First lithium collected** · [Deck](deck.json) · [Java structure](deck.nbt) · [Evaporator and openings](equipment.json)
+**Deck open · First lithium collected** · [Deck](deck.json) · [Java structure](deck.nbt) · [Equipment and openings](equipment.json)
 
 ![Solar Court floor and middle course of the evaporation plant](plan.svg)
 
@@ -15,6 +15,18 @@ The 164 floor tiles and 52 railing pieces match the deck file. Both doorway lane
 The three courses are complete. The north-facing controller reports a formed plant. The two valves face the rear aisle. Leave the open center clear to the sky. The first batch yielded 2,843 mB of liquid lithium. The inlet tank, heater and drums are removable service equipment. The outlet tank stays on its valve.
 
 Keep separate input and output tanks at columns 13 and 14 on row 7. Run water through first. Shut off the feed and drain the plant before returning brine for liquid lithium. Keep the output isolated from the supply.
+
+### Isotope bench
+
+The infuser reached 80,000 J on direct solar power. The first gas run is pending. Leave the sky clear above both columns and keep the aisle at column 6 open for loading deuterium.
+
+| Position (east, up, south) | Part | Orientation |
+|---|---|---|
+| 4, 1, 4 | Solar Neutron Activator | Face east into the infuser. Its upper block installs automatically. |
+| 5, 1, 4 | Chemical Infuser | Face north toward the blue stripe. Receive tritium from the west and deuterium from the east. |
+| 5, 2, 4 | Solar Panel V | Place directly on the infuser. |
+
+Install the activator first while standing east of it. Approach from the north for the infuser and crouch to mount the panel. Leave the front clear for collecting D-T Fuel. The three parts need no external wiring.
 
 ### Bill of materials
 

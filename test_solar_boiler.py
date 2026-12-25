@@ -39,3 +39,25 @@ class TestSolarBoiler(unittest.TestCase):
         for _ in range(len(free)):
             reached.update({(x+i,z+j) for x,z in reached for i,j in [(1,0),(-1,0),(0,1),(0,-1)]} & free)
         self.assertEqual(reached,free)
+
+    def test_isotope_bench(self):
+        bench = plant['isotopes']
+        build = {tuple(p['at']):p for p in bench['parts']}
+        self.assertEqual(set(build),{(4,1,4),(5,1,4),(5,2,4)})
+        self.assertEqual(build[4,1,4]['face'],'east')
+        self.assertEqual(build[4,1,4]['output'],build[5,1,4]['west'])
+        self.assertEqual(build[5,1,4]['face'],'north')
+        self.assertEqual(build[5,2,4]['powerTo'],'down')
+        auto = {tuple(p['at']) for p in bench['automatic']}
+        self.assertEqual(auto,{(4,2,4)})
+        water = {tuple(p['at']) for p in plant['waterPass']['parts']}
+        occupied = body.keys() | service.keys() | cells.keys() | parts.keys() | water
+        self.assertFalse((build.keys() | auto) & occupied)
+        occupied |= build.keys() | auto
+        for x,z in bench['walkways']:
+            self.assertIn((x,0,z),cells)
+            self.assertFalse({(x,1,z),(x,2,z)} & occupied)
+        self.assertEqual(bench['openSkyFrom'],[[x,3,z] for x,z in plan['keepSky']])
+        for x,y,z in bench['openSkyFrom']:
+            self.assertFalse(any(i==x and k==z and j>=y for i,j,k in occupied))
+        self.assertNotRegex(str(bench),'facade|cover|thermaldynamics')
