@@ -86,3 +86,13 @@ class TestSolarCourt(unittest.TestCase):
         self.assertLessEqual(abs(run['brineMb']-10*run['liquidLithiumMb']),1)
         self.assertEqual([(s['north'],s['down']) for s in run['outletStages']],
                          [('PULL','NONE'),('PUSH','NONE'),('PULL','NONE'),('NONE','NONE'),('NONE','PUSH')])
+
+    def test_second_batch(self):
+        run = plant['lithiumPass']
+        sample = run['secondRun']
+        tank, = (p for p in run['parts'] if p['at']==[14,2,7])
+        self.assertTrue(sample['emptyOutletRequired'])
+        self.assertEqual(sample['initialWaterMb'],10*sample['brineMb'])
+        self.assertEqual(sample['brineMb'],10*sample['liquidLithiumMb'])
+        self.assertEqual(tank['capacityMb']-sample['brineMb'],240)
+        self.assertLess(sample['liquidLithiumMb'],10000)

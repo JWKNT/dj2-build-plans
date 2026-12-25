@@ -382,7 +382,14 @@
         "down": "PUSH"
       }
     ],
-    "otherFaces": "NONE"
+    "otherFaces": "NONE",
+    "secondRun": {
+      "initialWaterMb": 317600,
+      "brineMb": 31760,
+      "liquidLithiumMb": 3176,
+      "charcoal": 1,
+      "emptyOutletRequired": true
+    }
   },
   "isotopes": {
     "status": "Installed, full power verified, awaiting gas test",

@@ -1,6 +1,6 @@
 # Solar Court
 
-**Deck open · First lithium collected** · [Deck](deck.json) · [Java structure](deck.nbt) · [Equipment and openings](equipment.json)
+**Deck open · Two lithium batches collected** · [Deck](deck.json) · [Java structure](deck.nbt) · [Equipment and openings](equipment.json)
 
 ![Solar Court floor and middle course of the evaporation plant](plan.svg)
 
@@ -52,6 +52,8 @@ The drum sits on the deck under the inlet tank. The two tanks attach directly to
 | 14, 2, 7 | Brine | Pull north |
 
 Leave the aisle on row 8 clear. The inlet tank fills before the drum level starts dropping steadily. Check both levels. Keep the water batch below 320,000 mB so all the brine fits in the outlet tank.
+
+The second run used 317,600 mB of water. It yielded 31,760 mB of brine, leaving just 240 mB free in the outlet tank. One charcoal supplied enough heat to finish both passes after filling the plant. The controller and recovered drum each showed 3,176 mB of liquid lithium. Use this batch size only with an empty outlet and no other supply connected.
 
 ### Heat and lithium pass
 
