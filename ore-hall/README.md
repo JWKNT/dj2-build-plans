@@ -77,7 +77,14 @@ Hang the lever under graphite Tyrian at E12 S42, level −4. Both S40 and S41 st
 
 ![AE2 dust routing on the shared conduit](quartz.svg)
 
-The test batch converted eight Certus crystals into eight units of Certus dust. We collected the dust, checked that both chests and the mill were empty, and confirmed a full charge of 500,000 FE with the lever off. Fluix and Nether quartz match the installed recipes but have yet to be tested here.
+Both tests ended with the intake lever off, the mill and both chests empty, and 500,000 FE in the machine. The Fluix route still needs a live trial.
+
+| Mill 02 input | Collected dust | Grinding ball remaining |
+| --- | --- | --- |
+| 8 Certus crystals | 8 Certus | 91.5% |
+| 12 Nether Quartz | 16 Nether Quartz | 57.8% |
+
+Bonus dust varies. For a Farming Station, start with 12 Nether Quartz and keep four aside. Count the dust in the output chest, then grind only the shortfall to 16. Use eight dust for four Industrial Dye and eight for four Soul Attuned Dye.
 
 ## North alloy station
 

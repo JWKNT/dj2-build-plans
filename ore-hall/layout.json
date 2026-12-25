@@ -980,6 +980,14 @@
       "amount": 8,
       "energy": 500000,
       "ballPermille": 915
+    },
+    "netherTrial": {
+      "input": "minecraft:quartz@0",
+      "count": 12,
+      "out": "appliedenergistics2:material@3",
+      "amount": 16,
+      "energy": 500000,
+      "ballPermille": 578
     }
   },
   "batchAlloy": {

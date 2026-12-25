@@ -117,6 +117,15 @@ class OreHall(unittest.TestCase):
         self.assertGreaterEqual(sample['amount'],sample['count'])
         ElementTree.parse(Path(__file__).parent / 'ore-hall' / 'quartz.svg')
 
+    def test_nether_quartz_trial(self):
+        mill = self.d['eastBay']
+        trial = mill['netherTrial']
+        self.assertEqual(trial['input'], mill['whitelist'][2])
+        self.assertEqual(trial['out'], 'appliedenergistics2:material@3')
+        self.assertEqual((trial['count'], trial['amount']), (12, 16))
+        self.assertEqual(trial['energy'], 500000)
+        self.assertTrue(0 < trial['ballPermille'] <= 1000)
+
     def test_controls(self):
         controls = self.d['controls']
         lever = tuple(controls['intakeLever'])
