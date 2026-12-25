@@ -11,6 +11,16 @@ The [Shower Steps](shower-steps/) give the XP bank a direct route to the raised 
 The straight route connects the lower landing to the XP deck. Both lanes passed in both directions. Walk north before the second rise for the side aisle.
 The sill, silver walk and blue border are existing surfaces. Use four stone brick stairs. The high sides face the XP deck.
 
+## West landing
+
+[Landing blocks](west-landing.json) · [Java structure](west-landing.nbt)
+
+At the bottom of the grand stair, look west between the two Workshop Lamps. The Aqua Lamp sits flush with the wall, leaving a clear three-by-four turning space next to the passage. Keep the graphite mark in the floor and the cable overhead.
+
+Use the same anchor as the East Passage. Lift the two plain glass caps with a Glass Cutter. Recover the torch behind the southern cap before fitting its lamp. Take out the remaining glass beside the Aqua Lamp and move that lamp one block west into the stone wall. Keep the steel glass behind it intact.
+
+The comparison covered 3,240 positions. Six blocks changed. Light measured 10–14 across 15 floor spaces and 24 stair and landing positions.
+
 ## Grand stair and kiln
 
 [All 54 stair positions](stairs.json) · [Java structure](stairs.nbt)

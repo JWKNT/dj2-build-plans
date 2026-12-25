@@ -1,0 +1,227 @@
+{
+  "origin": "North tread of the two lower east-facing steps at the Works landing",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -8,
+      -1,
+      -2
+    ],
+    [
+      -4,
+      1,
+      2
+    ]
+  ],
+  "palette": {
+    "S": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "T": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      }
+    },
+    "P": {
+      "id": "chisel:tyrian",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "L": {
+      "id": "divinerpg:workshop_lamp",
+      "meta": 0,
+      "properties": {}
+    },
+    "A": {
+      "id": "divinerpg:aqua_lamp",
+      "meta": 0,
+      "properties": {}
+    }
+  },
+  "blocks": [
+    [
+      -7,
+      -1,
+      -1,
+      "S",
+      "floor"
+    ],
+    [
+      -7,
+      -1,
+      0,
+      "S",
+      "floor"
+    ],
+    [
+      -7,
+      -1,
+      1,
+      "S",
+      "floor"
+    ],
+    [
+      -7,
+      -1,
+      2,
+      "S",
+      "floor"
+    ],
+    [
+      -6,
+      -1,
+      -1,
+      "S",
+      "floor"
+    ],
+    [
+      -6,
+      -1,
+      0,
+      "S",
+      "floor"
+    ],
+    [
+      -6,
+      -1,
+      1,
+      "S",
+      "floor"
+    ],
+    [
+      -6,
+      -1,
+      2,
+      "S",
+      "floor"
+    ],
+    [
+      -5,
+      -1,
+      -1,
+      "S",
+      "floor"
+    ],
+    [
+      -5,
+      -1,
+      0,
+      "S",
+      "floor"
+    ],
+    [
+      -5,
+      -1,
+      1,
+      "S",
+      "floor"
+    ],
+    [
+      -5,
+      -1,
+      2,
+      "S",
+      "floor"
+    ],
+    [
+      -4,
+      -1,
+      -1,
+      "S",
+      "floor"
+    ],
+    [
+      -4,
+      -1,
+      0,
+      "T",
+      "floor"
+    ],
+    [
+      -4,
+      -1,
+      1,
+      "S",
+      "floor"
+    ],
+    [
+      -4,
+      0,
+      -2,
+      "P",
+      "sill"
+    ],
+    [
+      -4,
+      0,
+      2,
+      "T",
+      "sill"
+    ],
+    [
+      -8,
+      0,
+      0,
+      "A",
+      "sill"
+    ],
+    [
+      -8,
+      0,
+      -1,
+      "S",
+      "sill"
+    ],
+    [
+      -8,
+      0,
+      1,
+      "P",
+      "sill"
+    ],
+    [
+      -8,
+      0,
+      2,
+      "T",
+      "sill"
+    ],
+    [
+      -4,
+      1,
+      2,
+      "L",
+      "posts"
+    ],
+    [
+      -4,
+      1,
+      -2,
+      "L",
+      "posts"
+    ]
+  ],
+  "counts": {
+    "S": 15,
+    "T": 3,
+    "P": 2,
+    "A": 1,
+    "L": 2
+  },
+  "walkLight": [
+    10,
+    14
+  ]
+}
