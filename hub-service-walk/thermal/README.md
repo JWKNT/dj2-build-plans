@@ -238,6 +238,19 @@ E13 runs at **20 ticks per item**. For eight Enriched Alloy, load one Compressed
 | 6 | 35 | 20.77 s |
 | 8 | 20 | 16.21 s |
 
+**Reinforced and Atomic Alloy at E13**
+
+Prepare compressed ingredients in the MEK 01 Enrichment Chamber. Each supplies 80 infusion units. The recipes use 10 units per alloy. For a smaller order, use one compressed ingredient for eight pieces.
+
+| Charge | Material | Collect | Time including loading and collection |
+| --- | --- | --- | ---: |
+| 2 Compressed Diamond | 16 Enriched Alloy | 16 Reinforced Alloy | 20.16 s |
+| 2 Compressed Obsidian | 16 Reinforced Alloy | 16 Atomic Alloy | 19.56 s |
+
+For the second row, compress two **Refined Obsidian Dust** in MEK 01. Collect the first batch and wait for the infusion gauge to reach zero before changing materials. Both runs finished with all four slots clear and 200,000 J stored.
+
+**SAG Mill at E14**
+
 For diamond ore, load a **Soularium Grinding Ball** in the right slot and the ore in the top slot. Check the wear gauge first. The ball leaves its slot when it starts working. Our earlier Basic Capacitor test yielded 32 diamonds and one pulverized coal from 12 ore in 91 seconds. With a Double-Layer Capacitor, four more ore yielded 11 diamonds in 11.4 seconds. That batch used the same grinding ball, taking it from 32% to 9.3% remaining. Bonus drops vary. The previous Simple mill took about 13 seconds for a single ore and gave two diamonds.
 
 For coal ore, use the west Crusher for four ordinary coal per block. The SAG recipe gives only three ordinary coal, plus possible byproducts.
