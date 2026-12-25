@@ -110,9 +110,11 @@ class OreHall(unittest.TestCase):
         wall = json.loads((root / 'east-wall.json').read_text())
         doc = ElementTree.parse(root / 'flow.svg')
         labels = set(doc.getroot().itertext())
-        self.assertIn('Iron ore · Tin ore', labels)
-        self.assertIn('Iron · Tin · Nickel', labels)
-        self.assertEqual(self.d['intakeWhitelist'], ['minecraft:iron_ore@0', 'thermalfoundation:ore@1'])
+        self.assertIn('Iron · Tin · Copper', labels)
+        self.assertIn('Silver · Lead', labels)
+        self.assertIn('Seven dust types', labels)
+        self.assertTrue(any(label.endswith('Copper · Silver · Tin · Iron · Nickel · Lead · Gold')
+                            for label in labels))
         for key in ['thermalfoundation:material@0', 'thermalfoundation:material@65']:
             self.assertIn(key, wall['dusts'])
         self.assertEqual(self.d['tinTest']['ore'], 8)
@@ -149,6 +151,16 @@ class OreHall(unittest.TestCase):
         self.assertEqual(set(drawers), self.drawers)
         self.assertEqual({k for k in drawers.values() if k}, set(wall['ingots']))
         self.assertEqual(len(wall['dusts']), len(wall['ingots']))
+        self.assertEqual(wall['retryDusts'], wall['dusts'])
+        self.assertEqual(self.d['intakeWhitelist'], wall['rawOres'])
+        self.assertEqual(wall['rawOres'], ['minecraft:iron_ore@0'] +
+                         ['thermalfoundation:ore@' + str(i) for i in (1, 0, 2, 3)])
+        self.assertEqual(wall['dusts'], ['thermalfoundation:material@' + str(i)
+                                         for i in (0, 65, 69, 64, 66, 67, 1)])
+        self.assertEqual(wall['ingots'], ['minecraft:iron_ingot@0'] +
+                         ['thermalfoundation:material@' + str(i) for i in (129, 133, 128, 130, 131)]
+                         + ['minecraft:gold_ingot@0'])
+        self.assertEqual({q for q, v in drawers.items() if v}, {(18,-6,z) for z in range(37,44)})
         self.assertEqual(wall['smelterMode'], 'FURNACE')
         self.assertTrue(wall['locked'])
         self.assertFalse(wall['void'])

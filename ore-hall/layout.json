@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 4,
-  "status": "Iron and tin tested to locked drawers. Intake off between batches.",
+  "revision": 5,
+  "status": "Five raw ores. Seven metals to locked drawers. Intake off between batches.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -772,7 +772,10 @@
   },
   "intakeWhitelist": [
     "minecraft:iron_ore@0",
-    "thermalfoundation:ore@1"
+    "thermalfoundation:ore@1",
+    "thermalfoundation:ore@0",
+    "thermalfoundation:ore@2",
+    "thermalfoundation:ore@3"
   ],
   "tinTest": {
     "ore": 8,

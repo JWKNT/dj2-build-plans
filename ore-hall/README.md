@@ -1,6 +1,6 @@
 # Ore hall under the Works
 
-**Iron and tin to drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
+**Five ores · Seven metal drawers · Intake off** · [Deck and frame](deck.json) · [Java structure](deck.nbt) · [Equipment, clearance and ports](layout.json)
 
 ![Machine rows and service lanes beneath the Works](plan.svg)
 
@@ -70,21 +70,41 @@ All 13 compacting drawers are installed. The framed Drawer Controller faces west
 
 ## East wall
 
-![Tin, iron and nickel assignments below the controller](east-wall.svg)
+![Seven metals below the controller with six spare drawers above](east-wall.svg)
 
 Use the Hand Framing Tool on the 13 compacting drawers. Set blue Tyrian sides, graphite trim and silver fronts. Reverse blue and silver on the controller so it stands out above iron. These materials belong to the drawer blocks themselves. Leave the overhead conduit exposed and the aisle clear. Use no covers or facades.
 
 The [wall plan](east-wall.json) lists the trim, drawer assignments and both smelter filters. Use the opening in the center to fit the bus before placing the controller. Keep all 13 drawers locked and voiding disabled. Count ingots once, since the block and nugget views show the same stock.
 
-Tin and nickel from the first six-ore run were smelted separately. They seeded the drawers on either side of iron. The smelter is now set to **Furnace only**. Its brown input accepts pulverized iron, tin and nickel. Its blue output accepts only the corresponding ingots. The green intake accepts iron ore and tin ore. Nickel dust can use this line. Keep nickel ore separate until platinum has its own route.
+Read the bottom row from left to right while facing east. Copper and gold mark the ends. Iron sits below the blue controller, flanked by tin and nickel. Leave the six upper drawers unassigned until the next set of outputs is tested.
 
-## Tin and iron routing
+## Ore routing
+
+| Feed | Possible extra metal | Drawer |
+|---|---|---|
+| Copper | Gold | S37 |
+| Silver | Lead | S38 |
+| Tin | Iron | S39 |
+| Iron | Tin and nickel | S40 |
+| Lead | Silver | S42 |
+
+Use the **Furnace only** setting. The brown dust filters and blue ingot filter include all five primary metals plus nickel at S41 and gold at S43. Nickel and gold can arrive as secondary dusts. Keep their raw ores out of the intake until platinum, cobblestone and cinnabar have destinations.
 
 ![Four filters and the return path for blocked dust](flow.svg)
 
 For the first tin run, we fitted a Soularium Grinding Ball in the right slot of the empty SAG Mill. Eight tin ore produced 16 tin ingots and one iron ingot. The ball had 54.4% life left. Both chests emptied and both machines returned to 500,000 FE. The lever was off at the end. Bonus yields vary.
 
-Use exact item IDs and metadata on all four filters. The extraction filter on the right chest matches the smelter input. This allows the chest to retry a blocked dust without sending it through the mill again. The live ME check showed all three assigned metals. Temporarily removing the controller dropped the tin count by three ingots and nickel by two. Replacing it restored both counts.
+Use exact item IDs and metadata on all four filters. The extraction filter on the right chest matches the smelter input. This allows the chest to retry a blocked dust without sending it through the mill again. The first ME check covered the three original drawers. Temporarily removing the controller dropped the tin count by three ingots and nickel by two. Replacing it restored both counts.
+
+### Four-ore trials
+
+Each row is a separate batch of four. The counts are changes at the drawers. The initial ingot in each new drawer is excluded. Both chests emptied, both machines recharged to 500,000 FE, and the lever returned to off after each batch.
+
+| Ore | Main ingots | Bonus ingots |
+|---|---:|---:|
+| Copper | 8 copper | 2 gold |
+| Silver | 8 silver | 3 lead |
+| Lead | 8 lead | 1 silver |
 
 For copper, take rich slag and copper ore to the induction smelter when available. The ten-ore test there used ten rich slag and produced 30 copper ingots and nine ordinary slag. Restore the regular iron feed after clearing both outputs.
 
@@ -93,7 +113,7 @@ For copper, take rich slag and copper ore to the induction smelter when availabl
 Fit 35 Item Conduits. Add Energy Conduits to the 30 positions marked for both. Rise at E15 to level −3 to cross the service aisle. Carry the item branch east over the walk and descend onto the top of the Drawer Controller. Leave all faces bare. The 13 compacting drawer positions surround the controller on the east wall. Install and lock one drawer per tested product. Put a single extract-only ME Storage Bus behind the controller.
 
 1. Use green from the intake to the mill. Enable extraction by lever. Fit a large item filter and allow one tested ore at a time.
-2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the exact same three dust IDs as the smelter input. Leave other drops in the chest. Keep green separate.
+2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the same seven dust IDs as the smelter input. Leave other drops in the chest. Keep green separate.
 3. Use blue for finished ingots. Send only assigned outputs to the drawer controller. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
 4. Check one complete batch against [Daybreak records](../hub-service-walk/thermal/). Keep coal ore on the existing Crusher route. Test gems separately and divert them around the furnace before admitting them. Leave unfamiliar ores in the buffer.
 5. Check the energy bank before and after a loaded run with the other workshops active. Add the next pair only if reserves recover between runs.
