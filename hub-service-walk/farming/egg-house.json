@@ -1,0 +1,280 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      12,
+      0,
+      22
+    ],
+    [
+      15,
+      2,
+      25
+    ]
+  ],
+  "palette": {
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      }
+    },
+    "D": {
+      "id": "chisel:basalt2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "W": {
+      "id": "minecraft:hopper",
+      "meta": 4,
+      "properties": {
+        "enabled": "true",
+        "facing": "west"
+      }
+    },
+    "N": {
+      "id": "minecraft:hopper",
+      "meta": 2,
+      "properties": {
+        "enabled": "true",
+        "facing": "north"
+      }
+    },
+    "B": {
+      "id": "storagedrawers:basicdrawers",
+      "meta": 0,
+      "properties": {
+        "block": "full1",
+        "facing": "west",
+        "variant": "birch"
+      }
+    }
+  },
+  "counts": {
+    "B": 1,
+    "W": 2,
+    "D": 2,
+    "N": 2,
+    "M": 8,
+    "G": 8,
+    "L": 2
+  },
+  "blocks": [
+    [
+      12,
+      0,
+      23,
+      "B",
+      "collector"
+    ],
+    [
+      13,
+      0,
+      23,
+      "W",
+      "collector"
+    ],
+    [
+      14,
+      0,
+      23,
+      "W",
+      "collector"
+    ],
+    [
+      15,
+      0,
+      23,
+      "D",
+      "collector"
+    ],
+    [
+      13,
+      0,
+      24,
+      "N",
+      "collector"
+    ],
+    [
+      14,
+      0,
+      24,
+      "N",
+      "collector"
+    ],
+    [
+      15,
+      0,
+      24,
+      "D",
+      "collector"
+    ],
+    [
+      12,
+      1,
+      22,
+      "M",
+      "windows"
+    ],
+    [
+      13,
+      1,
+      22,
+      "G",
+      "windows"
+    ],
+    [
+      14,
+      1,
+      22,
+      "G",
+      "windows"
+    ],
+    [
+      15,
+      1,
+      22,
+      "M",
+      "windows"
+    ],
+    [
+      12,
+      1,
+      23,
+      "G",
+      "windows"
+    ],
+    [
+      15,
+      1,
+      23,
+      "G",
+      "windows"
+    ],
+    [
+      12,
+      1,
+      24,
+      "G",
+      "windows"
+    ],
+    [
+      15,
+      1,
+      24,
+      "G",
+      "windows"
+    ],
+    [
+      12,
+      1,
+      25,
+      "M",
+      "windows"
+    ],
+    [
+      13,
+      1,
+      25,
+      "G",
+      "windows"
+    ],
+    [
+      14,
+      1,
+      25,
+      "G",
+      "windows"
+    ],
+    [
+      15,
+      1,
+      25,
+      "M",
+      "windows"
+    ],
+    [
+      13,
+      2,
+      22,
+      "M",
+      "ridge"
+    ],
+    [
+      14,
+      2,
+      22,
+      "M",
+      "ridge"
+    ],
+    [
+      13,
+      2,
+      23,
+      "L",
+      "ridge"
+    ],
+    [
+      14,
+      2,
+      23,
+      "L",
+      "ridge"
+    ],
+    [
+      13,
+      2,
+      24,
+      "M",
+      "ridge"
+    ],
+    [
+      14,
+      2,
+      24,
+      "M",
+      "ridge"
+    ]
+  ],
+  "replace": [
+    [
+      12,
+      0,
+      23,
+      "chisel:glasspane@4"
+    ]
+  ],
+  "configure": {
+    "drawer": [
+      12,
+      0,
+      23
+    ],
+    "face": "west",
+    "material": "birch",
+    "filter": "minecraft:egg@0",
+    "locked": true
+  }
+}

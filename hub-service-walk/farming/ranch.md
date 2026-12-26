@@ -127,6 +127,25 @@ The three neon lights mark the collection point. Approach along south 35 and tur
 
 Use Chisel Basalt for **a**, Chisel Marble for **m**, Frozen Stone for **I** and neon Glowstone for **L**. The dark base and white uprights frame a clear five-block entrance. The two side beams follow the top of the glass north to south 27, where marble replaces the corner panes. The lowest block light measured above the beams was 9 and above the arch was 11.
 
+## Egg house
+
+[Block list and settings](egg-house.json) · [Java structure](egg-house.nbt)
+
+Collect eggs for organic dyes from the birch drawer facing the west aisle. The house occupies the gap between the chorus bed and the ranch. It uses four hoppers and no power or ME channels.
+
+| South | Collector | Windows +1 | Ridge +2 |
+| ---: | :---: | :---: | :---: |
+| 22 | `....` | `MGGM` | `.MM.` |
+| 23 | `BWWD` | `G..G` | `.LL.` |
+| 24 | `.NND` | `G..G` | `.MM.` |
+| 25 | `....` | `MGGM` | `....` |
+
+Read each row west to east from 12 to 15. Dots preserve the existing site. Keep the south edge above the glass clear for the wire. Use the same marble (M), basalt (D), Steel Glass (G) and Neon (L) as the arcade.
+
+1. Recover one lattice pane at east 12, south 23 with Silk Touch. Fit a birch Basic Drawer (B) facing west.
+2. Point W hoppers west and N hoppers north. Feed one egg through the southeast hopper. Check the drawer and lock it to eggs.
+3. Fit the windows and ridge, leaving the west lamp out. Lower a chicken through the hatch with a Soul Vial, then close it with the lamp. The structure file contains block states only. Set the drawer and add the bird by hand.
+
 ## Ranch arcade
 
 [Block list](ranch-arcade.json) · [Java structure](ranch-arcade.nbt)
