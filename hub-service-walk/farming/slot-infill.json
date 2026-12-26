@@ -1,0 +1,201 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      -4,
+      -1,
+      13
+    ],
+    [
+      0,
+      -1,
+      20
+    ]
+  ],
+  "palette": {
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      }
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "T": {
+      "id": "chisel:cobblestone",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    }
+  },
+  "counts": {
+    "T": 4,
+    "G": 6,
+    "L": 2
+  },
+  "aisle": {
+    "positions": 20,
+    "minimum": 11,
+    "maximum": 14
+  },
+  "blocks": [
+    [
+      -4,
+      -1,
+      13,
+      "T",
+      "infill"
+    ],
+    [
+      -3,
+      -1,
+      13,
+      "T",
+      "infill"
+    ],
+    [
+      -2,
+      -1,
+      13,
+      "T",
+      "infill"
+    ],
+    [
+      -1,
+      -1,
+      13,
+      "T",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      13,
+      "G",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      14,
+      "G",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      15,
+      "G",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      16,
+      "G",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      17,
+      "L",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      18,
+      "G",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      19,
+      "G",
+      "infill"
+    ],
+    [
+      0,
+      -1,
+      20,
+      "L",
+      "infill"
+    ]
+  ],
+  "removeAfterPaving": [
+    [
+      1,
+      0,
+      13,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      14,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      15,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      16,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      17,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      18,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      19,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      20,
+      "chisel:glasspane@4"
+    ],
+    [
+      0,
+      0,
+      21,
+      "chisel:glasspane@4"
+    ],
+    [
+      1,
+      0,
+      21,
+      "chisel:cobblestone@6"
+    ]
+  ]
+}

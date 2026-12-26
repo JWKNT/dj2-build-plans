@@ -2,7 +2,11 @@
 
 [Floor and rail coordinates](resin-shop.json) · [Station origin and main aisle](west-terraces.md)
 
-Follow the three lamps south from the farm gallery. The east bench sits to the left of the walk. For the larger room on the right, pass the end of the glass and cross at the last lamp. Two paths remain open along the length of the aisle, with a two-wide turn over the low point of the wire.
+Follow the three lamps south from the farm gallery. The east bench is on the left. On the right, a strip of Steel Glass and two lamps looks into the service floor. Turn along the row of Big Tiles at the north end of the strip to see the extractor through the window. For the log drawer, use the cyan aisle one bay farther west.
+
+## Original shell
+
+The drawing below shows the original wire guards. Use the [finished floor](#finished-floor) for current paving and the [service instructions](#service-access) for the rail changes.
 
 ```text
    floor           guards
@@ -39,20 +43,20 @@ The two cyan tiles between the lamps mark the west work aisle. To update an olde
 
 ```text
 South   Floor −1
-   13   --T-----IIIBP--
-   14   LTTLTTT-TLTLPEL
-   15   TBBBPBT-IIITPBT
-   16   TBBBPEL-IIITPBT
-   17   TBLBPBT-IIITPBT
-   18   LBCBPBB-TLTTPBL
-   19   TBCBPBT-IIITPBT
-   20   TBLBPPE-IIITPBT
+   13   --TTTTTGIIIBP--
+   14   LTTLTTTGTLTLPEL
+   15   TBBBPBTGIIITPBT
+   16   TBBBPELGIIITPBT
+   17   TBLBPBTLIIITPBT
+   18   LBCBPBBGTLTTPBL
+   19   TBCBPBTGIIITPBT
+   20   TBLBPPELIIITPBT
    21   TBEBPBBTIIITPBT
    22   LTTLTTTLTLTLPTL
    23   BBBBBBTTIIIBBBB
 ```
 
-**T** marks Big Tiles and **B** marks bricks, both cut from cobblestone. **I** marks Frozen Stone. **L** and **C** follow the key above. Preserve every **P** power cable, **E** Ender IO bundle and `-` opening. The conduit beneath the stripe passes two blocks below the paving with one block of air between them.
+**T** marks Big Tiles and **B** marks bricks, both cut from cobblestone. **I** marks Frozen Stone. **G** marks Steel Glass in this diagram. **L** and **C** follow the key above. Preserve every **P** power cable, **E** Ender IO bundle and `-` opening. The conduit beneath the stripe passes two blocks below the paving with one block of air between them.
 
 ## West skylight
 
@@ -107,7 +111,15 @@ The 12 aisle positions measured block light 11–14. The 44 exposed roof positio
 
 ## Service access
 
-The original timber wire ran between the glass rails. Its two underfloor relays are gone. The [new timber route](timber-feed.json) joins the station from below. Leave the guard rails around the open slot until the floor is continuous. Keep the return one block east of the slot intact.
+[Twelve floor placements and ten removals](slot-infill.json) · [Floor structure](slot-infill.nbt)
+
+The [replacement timber feed](timber-feed.json) joins the station from below. Confirm the obsolete wire and its two lower relays are gone before closing the opening. Keep the existing services and the rail beside the machines.
+
+1. From below, fit six Steel Glass blocks and two Neon Glowstone blocks along the center line, south 13 through 20. The lamps sit at south 17 and 20, aligned with the canopy.
+2. At south 13, continue west with four Big Tiles. The structure begins at west 4, height −1, south 13. It places only the floor.
+3. Check all twelve tiles from above. Take down the eight panes at east 1, south 13 through 20. Recover the post at east 1 and the pane on the center line at south 21. Use Silk Touch on the glass.
+
+The center line and the lane immediately east measured block light 11–14 over twenty positions. The walk test covered the new strip, the north turn and the crossing back to the main aisle.
 
 ## Log drawer shortcut
 

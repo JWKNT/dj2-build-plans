@@ -49,9 +49,40 @@ class ResinShop(unittest.TestCase):
         self.assertEqual(set(d['counts']), set(d['floor']) | set(d['preserve']))
         deck = cells(d)
         self.assertEqual([deck[-5,-1,i] for i in range(17,21)], list("LCCL"))
-        self.assertTrue(all(deck[0,-1,s] == '-' for s in range(14,21)))
+        self.assertEqual("".join(deck[0,-1,s] for s in range(13,21)), "GGGGLGGL")
+        self.assertTrue(all(deck[x,-1,13] == 'T' for x in range(-4,0)))
         self.assertEqual(d['counts']['P'], 18)
         self.assertEqual(d['counts']['E'], 4)
+
+    def test_infill(self):
+        from test_tower_windows import structure
+        root = Path(__file__).parent / 'hub-service-walk/farming'
+        d = json.loads((root / 'slot-infill.json').read_text())
+        deck = json.loads((root / 'resin-deck.json').read_text())
+        old = json.loads((root / 'timber-wire.json').read_text())
+        self.assertEqual(old['status'], 'retired')
+        active = json.loads((root / old['replacement']).read_text())
+        floor = cells(deck)
+        grid = {(x,y,z):k for x,y,z,k,_ in d['blocks']}
+        self.assertEqual(len(grid), 12)
+        self.assertEqual(Counter(grid.values()), dict(G=6,L=2,T=4))
+        self.assertTrue(all(floor[p] == k for p,k in grid.items()))
+        for branch in ['trunk','gathererBranch','sowerBranch','stationBranch','birchCable','acaciaCable']:
+            self.assertFalse(grid.keys() & set(map(tuple,active[branch])))
+        self.assertFalse(grid.keys() & set(map(tuple,self.plan['timber_duct_below_walk'])))
+        self.assertEqual({(x,y,z) for x,y,z,k in d['removeAfterPaving']},
+                         {p for p in self.rails if p[0] >= 0})
+        self.assertGreaterEqual(d['aisle']['minimum'],8)
+        t = structure(root / 'slot-infill.nbt')
+        self.assertEqual(t['size'], [5,1,8])
+        self.assertFalse(t['entities'])
+        for block in t['blocks']:
+            x,y,z = block['pos']
+            k = grid.pop((x-4,y-1,z+13))
+            name,meta = deck['floor'][k].split('@')
+            self.assertEqual(t['palette'][block['state']],
+                             dict(Name=name, Properties=dict(variation=meta)))
+        self.assertFalse(grid)
 
     def test_services(self):
         wire = set(map(tuple,self.plan['timber_mv_clearance']))

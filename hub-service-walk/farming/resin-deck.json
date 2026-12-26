@@ -15,7 +15,8 @@
     "B": "chisel:cobblestone@6",
     "L": "chisel:glowstone1@15",
     "I": "divinerpg:frozen_stone@0",
-    "C": "minecraft:concrete@9"
+    "C": "minecraft:concrete@9",
+    "G": "chisel:glass@9"
   },
   "preserve": {
     "P": "mekanism:transmitter@0",
@@ -23,25 +24,26 @@
     "-": "minecraft:air@0"
   },
   "rows": [
-    "--T-----IIIBP--",
-    "LTTLTTT-TLTLPEL",
-    "TBBBPBT-IIITPBT",
-    "TBBBPEL-IIITPBT",
-    "TBLBPBT-IIITPBT",
-    "LBCBPBB-TLTTPBL",
-    "TBCBPBT-IIITPBT",
-    "TBLBPPE-IIITPBT",
+    "--TTTTTGIIIBP--",
+    "LTTLTTTGTLTLPEL",
+    "TBBBPBTGIIITPBT",
+    "TBBBPELGIIITPBT",
+    "TBLBPBTLIIITPBT",
+    "LBCBPBBGTLTTPBL",
+    "TBCBPBTGIIITPBT",
+    "TBLBPPELIIITPBT",
     "TBEBPBBTIIITPBT",
     "LTTLTTTLTLTLPTL",
     "BBBBBBTTIIIBBBB"
   ],
   "counts": {
-    "-": 16,
-    "T": 43,
+    "-": 4,
+    "T": 47,
+    "G": 6,
     "I": 24,
     "B": 41,
     "P": 18,
-    "L": 17,
+    "L": 19,
     "E": 4,
     "C": 2
   }
