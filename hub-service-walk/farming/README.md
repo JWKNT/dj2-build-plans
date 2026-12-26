@@ -2,6 +2,22 @@
 
 [Crop and timber returns](west-terraces.md#crop-and-timber-returns) · [Storage counter](#farm-storage-counter) · [Irrigation](#live-sprinkler-line)
 
+## Farm market
+
+[Arcade and sign positions](market-arcade.json) · [Java structure with lettering](market-arcade.nbt)
+
+From the Works, take the steps beside the silver posts. Turn right under the striped awning for the crop chest and workbench. Turn left for the white elevator. Sneak on the pad to descend.
+
+Measure from the **upper** white pad. The template begins ten blocks west, two up and three north. Fit the silver posts on the two existing lamps and the blue caps on the outer supports. Leave the chest lid, workbench, elevator and ladder clear. Hang the five signs last.
+
+Run both rows of the awning west to east in this order.
+
+| Blue clay | White clay | Graphite Tyrian | Plain clay | White clay | Graphite Tyrian | Pink clay | White clay |
+|---|---|---|---|---|---|---|---|
+| U | W | G | T | W | G | P | W |
+
+Light at foot level measured 11–14 across the 16 spaces below the awning.
+
 ## Ender Lilly bed
 
 [Measured layout](ender-lilly.json) · [Java structure](ender-lilly.nbt)
