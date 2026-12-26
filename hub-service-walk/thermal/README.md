@@ -220,6 +220,12 @@ Hang the display controller at E13 S16, level −4. For its ceiling mount, fit t
 
 The first run on the new feed turned six iron ingots and six Ender Pearls into six Pulsating Iron ingots at E9 in 19.47 seconds. The smelter held 500,000 FE at the final check.
 
+#### Soul Sand and Soularium
+
+Use the lower Atomic Reconstructor with its standard lens and a clear pad. Test one ordinary sand first. Restore the lever, collect the Soul Sand and check that the buffer recharges. A second batch of 15 gave 16 Soul Sand in total, with the buffer returning to 8 million FE after each batch.
+
+For Soularium, feed matching counts of gold ingots and Soul Sand into an idle Alloy Smelter. E10 produced eight ingots in 26.6 seconds with the Octadic Capacitor. Check both input slots and collect the output before leaving the bench.
+
 #### Machine settings
 
 The next three machines face north into the aisle.

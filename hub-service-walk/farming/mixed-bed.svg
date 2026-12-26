@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 556" width="860" height="556" role="img" aria-labelledby="t d">
-<title id="t">West farm at crop height</title><desc id="d">North at top. Six hemp plants northwest and twelve wheat plants around the two drawers. East drawer feeds the ranch.</desc>
+<title id="t">West farm at crop height</title><desc id="d">North at top. Twelve hemp plants in the west half and six wheat plants beside the drawers. East drawer feeds the ranch.</desc>
 <rect width="860" height="556" fill="#f8f7f2" rx="16"/>
 <g font-family="Verdana, sans-serif">
 <text x="34" y="44" text-anchor="start" font-size="27" font-weight="700" fill="#233d44">West farm</text>
@@ -59,8 +59,8 @@
 <text x="311" y="104" text-anchor="middle" font-size="14" font-weight="400" fill="#233d44">1</text>
 <text x="41" y="363" text-anchor="middle" font-size="14" font-weight="400" fill="#233d44">1</text>
 <rect x="65" y="332" width="51" height="51" fill="#e4e8e6" rx="5"/>
-<rect x="120" y="332" width="51" height="51" fill="#efd08a" rx="5"/>
-<text x="146" y="365" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
+<rect x="120" y="332" width="51" height="51" fill="#acceb6" rx="5"/>
+<text x="146" y="365" text-anchor="middle" font-size="20" font-weight="700" fill="#204533">H</text>
 <rect x="175" y="332" width="51" height="51" fill="#fff0c7" rx="5"/>
 <text x="201" y="365" text-anchor="middle" font-size="20" font-weight="700" fill="#6f510c">L</text>
 <rect x="230" y="332" width="51" height="51" fill="#90d1dc" rx="5"/>
@@ -73,10 +73,10 @@
 <text x="366" y="104" text-anchor="middle" font-size="14" font-weight="400" fill="#233d44">2</text>
 <text x="41" y="418" text-anchor="middle" font-size="14" font-weight="400" fill="#233d44">2</text>
 <rect x="65" y="387" width="51" height="51" fill="#e4e8e6" rx="5"/>
-<rect x="120" y="387" width="51" height="51" fill="#efd08a" rx="5"/>
-<text x="146" y="420" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
-<rect x="175" y="387" width="51" height="51" fill="#efd08a" rx="5"/>
-<text x="201" y="420" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
+<rect x="120" y="387" width="51" height="51" fill="#acceb6" rx="5"/>
+<text x="146" y="420" text-anchor="middle" font-size="20" font-weight="700" fill="#204533">H</text>
+<rect x="175" y="387" width="51" height="51" fill="#acceb6" rx="5"/>
+<text x="201" y="420" text-anchor="middle" font-size="20" font-weight="700" fill="#204533">H</text>
 <rect x="230" y="387" width="51" height="51" fill="#79858b" rx="5"/>
 <text x="256" y="420" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">#</text>
 <rect x="285" y="387" width="51" height="51" fill="#efd08a" rx="5"/>
@@ -86,12 +86,12 @@
 <text x="421" y="104" text-anchor="middle" font-size="14" font-weight="400" fill="#233d44">3</text>
 <text x="41" y="473" text-anchor="middle" font-size="14" font-weight="400" fill="#233d44">3</text>
 <rect x="65" y="442" width="51" height="51" fill="#e4e8e6" rx="5"/>
-<rect x="120" y="442" width="51" height="51" fill="#efd08a" rx="5"/>
-<text x="146" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
-<rect x="175" y="442" width="51" height="51" fill="#efd08a" rx="5"/>
-<text x="201" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
-<rect x="230" y="442" width="51" height="51" fill="#efd08a" rx="5"/>
-<text x="256" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
+<rect x="120" y="442" width="51" height="51" fill="#acceb6" rx="5"/>
+<text x="146" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#204533">H</text>
+<rect x="175" y="442" width="51" height="51" fill="#acceb6" rx="5"/>
+<text x="201" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#204533">H</text>
+<rect x="230" y="442" width="51" height="51" fill="#acceb6" rx="5"/>
+<text x="256" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#204533">H</text>
 <rect x="285" y="442" width="51" height="51" fill="#efd08a" rx="5"/>
 <text x="311" y="475" text-anchor="middle" font-size="20" font-weight="700" fill="#694015">W</text>
 <rect x="340" y="442" width="51" height="51" fill="#79858b" rx="5"/>
@@ -129,6 +129,6 @@
 <text x="538" y="444" text-anchor="start" font-size="16" font-weight="400" fill="#233d44">Solid trim</text>
 <rect x="493" y="460" width="31" height="30" fill="#e4e8e6" rx="5"/>
 <text x="538" y="481" text-anchor="start" font-size="16" font-weight="400" fill="#233d44">Open</text>
-<text x="65" y="531" text-anchor="start" font-size="15" font-weight="700" fill="#233d44">12 wheat   /   6 hemp   /   18 hydrated planting tiles</text>
+<text x="65" y="531" text-anchor="start" font-size="15" font-weight="700" fill="#233d44">6 wheat   /   12 hemp   /   18 hydrated planting tiles</text>
 <text x="493" y="531" text-anchor="start" font-size="15" font-weight="700" fill="#233d44">E feeds the cattle court</text>
 </g></svg>

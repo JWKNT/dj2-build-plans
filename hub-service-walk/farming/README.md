@@ -40,6 +40,16 @@ Follow the east wall south from the viewing floor. Two flush lamps mark the ladd
 
 The walk uses 32 Big Tiles, nine bricks and two Neon Glowstone blocks. The four brick bands line up with the east approach. Foot light on the new paving measured 11–14. At the south wall, turn west beside the glass floor.
 
+#### Lower gallery beam
+
+[Tyrian trim](herb-beam.json) · [Java structure](herb-beam.nbt)
+
+![Beam, steps and ladder support relative to the white lift](herb-beam.svg)
+
+Look up from the service aisle below the south herb walk. Five silver blocks under the lamps divide the beam into four bays. The blue ends turn toward the stair. A second blue pair marks the sides of the ladder opening.
+
+Align the northwest corner of the template 19 west and 22 south of the middle white elevator at pad height. Replace one oak block at a time from below. Use 20 blue, 14 graphite and nine silver Tyrian. Keep the original oak ladder support between the two lamps. Leave the blocks behind the stone posts and the stair treads intact. The template contains only the new trim.
+
 ### Viewing floor
 
 [Block coordinates](lilly-walk.json) · [Java structure](lilly-walk.nbt)
@@ -301,9 +311,9 @@ P marks Pereskia, H marks Spirit Herb and C marks Cloud Berry. Preserve the air 
 
 [Planting grid and settings](mixed-bed.json) · [Cattle feed route](ranch.md#checking-the-feed-reserve)
 
-Stand on the glass path west of the station. Leave the six hemp plants in the northwest corner. Wheat grows in the other twelve cultivated spaces. All 18 plots measured hydration 7 and block light 11 to 14. The sprinkler sits one block above S, with the water source immediately west.
+From the glass path, face east toward the station. The west half holds 12 hemp plants. Six wheat plants grow beside the station and its drawers. All 18 plots measured hydration 7 and block light 11 to 14. The sprinkler sits one block above S, with the water source immediately west.
 
-Keep the Basic Capacitor and the Flint-Paper Mattock installed. Use a three-block radius, ignore redstone and push north and east. During inspection the three wheat seed slots and one hemp slot each held 16 seeds. A full seed drawer is normal. The east drawer holds 4,096 wheat and 4,096 seeds, with a void upgrade for overflow. Its yellow conduit leads to the local cattle feed buffer.
+Keep the Basic Capacitor and the Flint-Paper Mattock installed. Use a three-block radius and push north and east. The north drawer holds 2,048 hemp fiber and 2,048 hemp seeds. Its underside connects to ME. The east drawer holds 4,096 wheat and 4,096 seeds. Its yellow conduit feeds the cattle buffer. Both drawers void overflow, so check the two crops directly when estimating reserves. The seed slots can stay full even when the cattle are short of feed.
 
 Use the east drawer count to check the reserve. Look for ripe wheat returning to young crops, then check the drawer again. Cattle can withdraw wheat during a harvest. The timber and herb plots are separate.
 

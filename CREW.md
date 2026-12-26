@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review Soul Sand supply for Soularium | Inspect remaining oak paving beyond the east farm | Check [machine dye stocks](hub-service-walk/thermal/#organic-dyes-for-a-soul-machine-chassis) |
-| Deck crew | Finish the west farm arcade | Check lighting and wire clearance under each rib | Keep both sides of the herb walk open |
-| Machine crew | Bring Simple Machine Chassis to six | Bring Machine Frames to eight | Keep E9 and E12 clear after each job |
-| Supply | Compare farm cutoffs with local drawer capacities | Check the [chorus cutoff](hub-service-walk/farming/cutoffs.md) under load | Harvest cocoa on herb rounds |
+| House lead | Review the [gallery beam](hub-service-walk/farming/#lower-gallery-beam) and stair access | Check component reserves for the machine benches | Inspect the lower service aisle for unfinished trim |
+| Deck crew | Carry the west arcade to the ranch openings | Check night lighting and views toward the sea | Walk the full arcade in both directions |
+| Machine crew | Refill Stoneburnt at E22 S3 | Restock three Machine Frames | Leave the Resonator and press trays clear |
+| Supply | Build a separate [wheat and hemp](hub-service-walk/farming/#west-farm-today) cutoff | Verify that each crop can restart the station independently | Check cattle feed and leave both seed drawers locked |
 
 **Egg collection** · The [ranch](hub-service-walk/farming/ranch.md#egg-house) now sends eggs to the farm counter over the white item line. Look for the south-facing spruce drawer immediately west of the Ender Lilly drawer. Leave the local chorus cable separate. A low count at the henhouse is normal while extraction is running.
 

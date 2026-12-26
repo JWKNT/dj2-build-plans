@@ -16,9 +16,9 @@
     ".HHWW..",
     ".HHNW..",
     ".HHFE..",
-    ".WL~SP.",
-    ".WW#W..",
-    ".WWWW#."
+    ".HL~SP.",
+    ".HH#W..",
+    ".HHHW#."
   ],
   "key": {
     ".": "Open",
@@ -34,8 +34,8 @@
     "#": "Solid trim"
   },
   "crops": {
-    "wheat": 12,
-    "hemp": 6,
+    "wheat": 6,
+    "hemp": 12,
     "hydration": 7,
     "light": [
       11,
@@ -52,7 +52,7 @@
       "east"
     ],
     "seedSlots": {
-      "5": "wheat",
+      "5": "hemp",
       "6": "wheat",
       "7": "hemp",
       "8": "wheat"
@@ -69,6 +69,19 @@
       "wheat seeds"
     ],
     "capacityPerSlot": 4096,
+    "void": true
+  },
+  "hempDrawer": {
+    "at": [
+      0,
+      0,
+      -1
+    ],
+    "slots": [
+      "hemp fiber",
+      "hemp seeds"
+    ],
+    "capacityPerSlot": 2048,
     "void": true
   },
   "wiring": {
