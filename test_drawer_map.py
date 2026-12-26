@@ -44,11 +44,19 @@ class DrawerMap(unittest.TestCase):
     def test_capacity(self):
         bank = read('ninefold-equipment.json')['settings']['drawer_bank']
         extra = bank['capacity_upgrades']
-        self.assertEqual(extra['item'], 'Storage Upgrade II')
-        self.assertEqual(extra['positions'], [[77, -121, z] for z in (13,14,16,17)])
-        self.assertEqual(extra['stacks_per_slot'], 8 * extra['multiplier'])
-        self.assertEqual(extra['stacks_per_slot'] * 64, 2048)
-        self.assertEqual(bank['void_upgrades'], bank['locked'])
+        self.assertEqual((bank['void_upgrades'], bank['locked']), (32, 32))
         samples = {tuple(t[:3]):t[3] for t in bank['templates']}
-        for q in extra['positions']:
-            self.assertEqual(len(samples[tuple(q)]), extra['slots_per_drawer'])
+        rows = extra['installed']
+        self.assertEqual(len(rows), 5)
+        doc = ET.parse(SITE / 'ninefold-drawers.svg')
+        marks = {(int(r.get('x')), int(r.get('y'))): int(r.get('data-stacks'))
+                 for r in doc.findall('.//*[@data-stacks]')}
+        self.assertEqual(len(marks), 5)
+        self.assertEqual([r['stacks_per_slot'] for r in rows], [32, 32, 96, 96, 64])
+        for row, z in zip(rows, (13, 14, 16, 17, 18)):
+            x, h, south = row['at']
+            self.assertEqual((x, h, south), (77, -120 if z == 18 else -121, z))
+            self.assertEqual(len(samples[x, h, z]), extra['slots_per_drawer'])
+            factor = sum(extra['tier_multipliers'][str(t)] for t in row['tiers'])
+            self.assertEqual(row['stacks_per_slot'], extra['base_stacks_per_slot'] * factor)
+            self.assertEqual(marks[46 + (20-z)*177, 206 + (-120-h)*168], row['stacks_per_slot'])

@@ -5,7 +5,7 @@
 <g font-family="Helvetica, Arial, sans-serif">
 <text x="45" y="58" font-size="39" fill="#f4f8ff" text-anchor="start" font-weight="700">West drawers</text>
 <text x="1456" y="55" font-size="18" fill="#85deef" text-anchor="end" font-weight="600">NINEFOLD    /    STORAGE</text>
-<text x="46" y="99" font-size="22" fill="#b9d0dc" text-anchor="start" font-weight="400">Face west from the center aisle. Column labels give the distance south of the hub.</text>
+<text x="46" y="99" font-size="22" fill="#b9d0dc" text-anchor="start" font-weight="400">Face west from the center aisle. Gold outlines mark upgraded drawers. Numbers beside the column labels give stacks per slot.</text>
 <text x="46" y="152" font-size="17" fill="#ffd17d" text-anchor="start" font-weight="700">←  AIRLOCK</text>
 <text x="1454" y="152" font-size="17" fill="#ffd17d" text-anchor="end" font-weight="700">LADDER  →</text>
 <text x="130" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S20</text>
@@ -87,7 +87,7 @@
 <text x="347.5" y="489.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">Corrupted</text>
 <text x="347.5" y="507.0" font-size="13" fill="#f4f8ff" text-anchor="middle" font-weight="600">shards</text>
 </g>
-<text x="484" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S18</text>
+<text x="484" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S18  ·  64 upper</text>
 <rect x="400" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
 <g data-position="77,-120,18,0" data-item="divinerpg:arlemite_ingot@0">
 <rect x="405" y="211" width="77" height="73" rx="6" fill="#275465" stroke="none" stroke-width="2"/>
@@ -129,7 +129,7 @@
 <text x="524.5" y="488" font-size="14" fill="#efffff" text-anchor="middle" font-weight="600">Heart of</text>
 <text x="524.5" y="506" font-size="14" fill="#efffff" text-anchor="middle" font-weight="600">Diamond</text>
 </g>
-<text x="661" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S17</text>
+<text x="661" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S17  ·  96 lower</text>
 <rect x="577" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#708896" stroke-width="2"/>
 <g data-position="77,-120,17,0" data-item="thermalfoundation:material@2052">
 <rect x="582" y="211" width="77" height="73" rx="6" fill="#205560" stroke="none" stroke-width="2"/>
@@ -170,7 +170,7 @@
 <text x="701.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Ender</text>
 <text x="701.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">shards</text>
 </g>
-<text x="838" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S16</text>
+<text x="838" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S16  ·  96 lower</text>
 <rect x="754" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
 <g data-position="77,-120,16,0" data-item="minecraft:web@0">
 <rect x="759" y="211" width="77" height="73" rx="6" fill="#195058"/>
@@ -247,7 +247,7 @@
 <text x="1055.5" y="489" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">Glass</text>
 <text x="1055.5" y="507" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">bottle</text>
 </g>
-<text x="1192" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S14</text>
+<text x="1192" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S14  ·  32 lower</text>
 <rect x="1108" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
 <g data-position="77,-120,14,0" data-item="-">
 <rect x="1113" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
@@ -284,7 +284,7 @@
 <rect x="1194" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
 <text x="1232.5" y="498" font-size="14" fill="#f4f8ff" text-anchor="middle" font-weight="600">Redstone</text>
 </g>
-<text x="1369" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S13</text>
+<text x="1369" y="190" font-size="18" fill="#85deef" text-anchor="middle" font-weight="600">S13  ·  32 lower</text>
 <rect x="1285" y="206" width="168" height="160" rx="6" fill="#223b4a" stroke="#345061" stroke-width="2"/>
 <g data-position="77,-120,13,0" data-item="-">
 <rect x="1290" y="211" width="77" height="73" rx="6" fill="#182d3c" stroke="none" stroke-width="2"/>
@@ -320,6 +320,11 @@
 <rect x="1371" y="456" width="77" height="73" rx="6" fill="#274e62" stroke="none" stroke-width="2"/>
 <text x="1409.5" y="498" font-size="15" fill="#f4f8ff" text-anchor="middle" font-weight="600">String</text>
 </g>
+<rect data-stacks="32" x="1285" y="374" width="168" height="160" rx="6" fill="none" stroke="#ffd17d" stroke-width="2"/>
+<rect data-stacks="32" x="1108" y="374" width="168" height="160" rx="6" fill="none" stroke="#ffd17d" stroke-width="2"/>
+<rect data-stacks="96" x="754" y="374" width="168" height="160" rx="6" fill="none" stroke="#ffd17d" stroke-width="2"/>
+<rect data-stacks="96" x="577" y="374" width="168" height="160" rx="6" fill="none" stroke="#ffd17d" stroke-width="2"/>
+<rect data-stacks="64" x="400" y="206" width="168" height="160" rx="6" fill="none" stroke="#ffd17d" stroke-width="2"/>
 <path d="M46 564 H1454" stroke="#395467" stroke-width="2"/>
 <text x="47" y="610" font-size="19" fill="#f4f8ff" text-anchor="start" font-weight="700">Slot order</text>
 <text x="166" y="610" font-size="19" fill="#b9d0dc" text-anchor="start" font-weight="400">0 over 1 on the left, 2 over 3 on the right.</text>

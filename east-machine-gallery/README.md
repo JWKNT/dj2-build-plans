@@ -825,7 +825,15 @@ Face west with the ladder on your right. The XP bottle drawer is closest to the 
 
 The 32 drawers have 51 different assignments, 46 on the west wall and five on the east. Each drawer has both locks and a void upgrade. The remaining 77 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
 
-The lower west drawers at S13, S14, S16 and S17 each have a Storage Upgrade II alongside the void upgrade. Each slot holds 32 stacks, or 2,048 items for a 64-stack drop. Keep the locks on when servicing them. The glass feed at S15 sits between the two upgraded pairs.
+Five west drawers have extra capacity. Keep the void upgrade and both locks on each one. The two upgrades in each of the S16 and S17 drawers add together. Count stacks separately for each quadrant.
+
+| South | Row | Main drops | Storage upgrades | Stacks per slot | Items at 64 per stack |
+| --- | --- | --- | --- | ---: | ---: |
+| 13 and 14 | Lower | Bones, string, gunpowder, pearls | II | 32 | 2,048 |
+| 16 and 17 | Lower | Solidified XP, iron, Inferium, shards | II and III | 96 | 6,144 |
+| 18 | Upper | Arlemite, Realmite, Rupee, diamond | III | 64 | 4,096 |
+
+The glass feed at S15 retains its original eight stacks per slot.
 
 ![East drawers from the center aisle](ninefold-east-drawers.svg)
 
