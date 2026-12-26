@@ -277,8 +277,8 @@
               -6
             ],
             "tier": "Hardened",
-            "chargedRF": 30000,
-            "ratedRFPerTick": 30,
+            "chargedRF": 60000,
+            "ratedRFPerTick": 60,
             "quartzTest": {
               "input": "minecraft:quartz@0",
               "output": "appliedenergistics2:material@3",
@@ -286,7 +286,14 @@
               "basicTicks": 211,
               "hardenedTicks": 152,
               "basicSeconds": 10.52,
-              "hardenedSeconds": 7.63
+              "hardenedSeconds": 7.63,
+              "coilTicks": 85,
+              "coilSeconds": 4.22
+            },
+            "augment": "thermalexpansion:augment@128",
+            "blackQuartzTest": {
+              "ore": 2,
+              "crystals": 4
             }
           }
         ]

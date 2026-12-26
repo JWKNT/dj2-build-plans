@@ -71,11 +71,15 @@ class OreReturn(unittest.TestCase):
             mill, = (m for m in rows if m['position'] == [38, 1, -6])
             self.assertEqual(mill['item'], 'thermalexpansion:machine@1')
             self.assertEqual(mill['tier'], 'Hardened')
-            self.assertEqual(mill['ratedRFPerTick'], 30)
-            self.assertEqual(mill['chargedRF'], 30000)
+            self.assertEqual(mill['ratedRFPerTick'], 60)
+            self.assertEqual(mill['chargedRF'], 60000)
+            self.assertEqual(mill['augment'], 'thermalexpansion:augment@128')
+            self.assertEqual(mill['blackQuartzTest'], {'ore': 2, 'crystals': 4})
             trial = mill['quartzTest']
             self.assertEqual(trial['count'], 2)
             self.assertEqual(trial['output'], 'appliedenergistics2:material@3')
+            self.assertLess(trial['coilTicks'], trial['hardenedTicks'])
+            self.assertLess(trial['coilSeconds'], trial['hardenedSeconds'])
             self.assertLess(trial['hardenedTicks'], trial['basicTicks'])
             self.assertLess(trial['hardenedSeconds'], trial['basicSeconds'])
 

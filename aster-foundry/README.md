@@ -78,12 +78,13 @@ Both trials used the same die and input quantity. The machine returned to 30,000
 
 ### Pulverizer at E38
 
-Use the **Hardened Pulverizer** at the east end of the north row for small orders. Leave its input and both output slots empty between jobs. For Nether Quartz Dust, each quartz takes 2,000 RF and gives one dust. Both tests below used two quartz. Timings include the transfer and the delay before reading the result.
+Use the **Hardened Pulverizer with one Auxiliary Reception Coil** at the east end of the north row for small orders. Leave its input and both output slots empty between jobs. Black Quartz Ore yields two Black Quartz per ore. For Nether Quartz Dust, feed loose Nether Quartz. Each test below used two quartz and returned two dust. Timings include the transfer and the delay before reading the result.
 
 | Tier | Rating | Stored at full charge | Game ticks | Elapsed |
 | --- | --- | --- | --- | --- |
 | Basic | 20 RF/t | 20,000 RF | 211 | 10.52 s |
 | Hardened | 30 RF/t | 30,000 RF | 152 | 7.63 s |
+| Hardened with coil | 60 RF/t | 60,000 RF | 85 | 4.22 s |
 
 **Recovering quartz** · Six spare plain Blocks of Quartz yielded 24 Nether Quartz in 32 seconds at E38. Take all of the quartz out before loading a second batch for dust. For an eight-dust order, put eight quartz back into the input and return the other 16 to ME.
 
