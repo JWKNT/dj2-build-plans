@@ -54,6 +54,37 @@ South   Floor −1
 
 **T** marks Big Tiles and **B** marks bricks, both cut from cobblestone. **I** marks Frozen Stone. **L** and **C** follow the key above. Preserve every **P** power cable, **E** Ender IO bundle and `-` opening. The conduit beneath the stripe passes two blocks below the paving with one block of air between them.
 
+## West skylight
+
+[48 placements](resin-roof.json) · [Java structure](resin-roof.nbt)
+
+The lights line up with the cyan stripe. The middle pair shine directly over its ends. Look up from the log drawer shortcut to see the three square windows.
+
+Start at west 7, south 14, height +3. Each row reads from west 7 to west 4. Keep the whole east side open beyond west 4 so the power cable can rise above the extractor and meet the insulated line.
+
+```text
+South   +4     +3
+   14   DMLD   M..M
+   15   MGGM   ....
+   16   MGGM   ....
+   17   DMLD   M..M
+   18   MGGM   ....
+   19   MGGM   ....
+   20   DMLD   M..M
+   21   MGGM   ....
+   22   MGGM   ....
+   23   DMLD   M..M
+```
+
+| Key | Material | Quantity |
+| --- | --- | ---: |
+| M | Marble Big Tile | 24 |
+| D | Basalt Big Tile | 8 |
+| G | Steel Glass | 12 |
+| L | Neon Glowstone | 4 |
+
+Stand on temporary scaffolding to set the two end frames on the window lintels. Remove the scaffolding, then work from below to connect the frames. Hang the four interior marble brackets last. Leave the dots empty. The 22 open aisle positions measured block light 11–14 and all 40 roof positions measured 11–14.
+
 ## Service access
 
 The timber wire descends from the gallery post through the slot between the two glass rails. Keep all seven floor positions directly under the slot open. At the diorite end posts the wire has dipped below the floor. The timber return one block east of the wire carries birch to the storage bank. Keep both routes intact when connecting the machines.
