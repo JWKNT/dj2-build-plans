@@ -127,10 +127,10 @@ Face east. The cabinet nearest the hall is on your right. These three cabinets a
 | North | Row | Top left | Top right | Bottom left | Bottom right | Per slot |
 | --- | --- | --- | --- | --- | --- | --- |
 | 20 | 1 | Black Granite Cobblestone | Quartzite Cobblestone | Black Granite | Quartzite | 4,096 |
-| 21 | 1 | Granite | Andesite | Diorite | Stone | 2,048 |
+| 21 | 1 | Granite | Andesite | Diorite | Stone | 6,144 |
 | 23 | 2 | Iron Rod | Aluminium Rod | Steel Rod | Treated Stick | 512 |
 
-Press 04 returns rods to ME. The first row keeps the two Underground Biomes cobbles directly above their matching stone. See the [live assignments](storage.json) under east 1 for exact item names.
+The stone cabinet at north 21 holds one Storage Upgrade II and one Storage Upgrade III. Keep both installed. Press 04 returns rods to ME. The first row keeps the two Underground Biomes cobbles directly above their matching stone. See the [live assignments](storage.json) under east 1 for exact item names.
 
 ## First pair of bays
 

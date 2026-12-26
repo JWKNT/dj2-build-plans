@@ -3,6 +3,7 @@ from collections import Counter
 import json
 from pathlib import Path
 import unittest
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).parent
 GALLERY = ROOT / 'hub-drawer-gallery'
@@ -70,7 +71,6 @@ class NorthGallery(unittest.TestCase):
         self.assertEqual(len({k for row in (old, new) for k in row['front_view'].values()}), 8)
 
     def test_entry_timber(self):
-        import xml.etree.ElementTree as ET
         west = next(b for b in read(GALLERY / 'storage.json')['banks'] if b['bay'] == 'west 1')
         timber, = west['sorted']
         self.assertEqual(timber['at'], [-4, 4, -22])
@@ -96,11 +96,14 @@ class NorthGallery(unittest.TestCase):
         self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23]])
         raw, stone, rods = [row['front_view'] for row in sorted_rows]
         self.assertEqual(len(set(raw.values()) | set(stone.values()) | set(rods.values())), 12)
-        for row, capacity in zip(sorted_rows, (4096, 2048, 512)):
+        for row, capacity in zip(sorted_rows, (4096, 6144, 512)):
             self.assertIn(row['at'], east['drawers'])
             self.assertFalse(row['void'])
             self.assertEqual(capacity, row['capacity_per_slot'])
-            self.assertEqual(capacity, 512 * max(1, row['storage_II'] * 4))
+            multiplier = row['storage_II'] * 4 + row.get('storage_III', 0) * 8
+            self.assertEqual(capacity, 512 * max(1, multiplier))
+        labels = [n.text for n in ET.parse(GALLERY / 'first-bay.svg').findall('.//{*}text')]
+        self.assertEqual(labels.count('6,144 per slot'), 1)
         for side in ['left', 'right']:
             self.assertEqual(raw['top_'+side].replace('_cobble', '_stone'), raw['bottom_'+side])
         self.assertEqual([int(rods[q].split('@')[1]) for q in ('top_left','top_right','bottom_left','bottom_right')], [1, 3, 2, 0])

@@ -658,8 +658,9 @@
             "bottom_right": "minecraft:stone@0"
           },
           "storage_II": 1,
-          "capacity_per_slot": 2048,
-          "void": false
+          "capacity_per_slot": 6144,
+          "void": false,
+          "storage_III": 1
         },
         {
           "at": [
