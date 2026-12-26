@@ -272,6 +272,10 @@ For coal ore, use the west Crusher for four ordinary coal per block. The SAG rec
 
 The **Alloy Smelters at E9 and E10** each hold 500,000 RF with an Octadic Capacitor. Use them in parallel. For example, run Electrical Steel at E9 and Vibrant Alloy at E10. Both face north and draw power from the rear conduits.
 
+**Collect E9 orders from the chest above the machine.** Reach below the sign from the north aisle. Keep the top on Push and all other faces on None. The adjacent Thermal furnace has its east output disabled so it cannot mix products into this chest. Leave E10 manual and collect from its output slot.
+
+The first test sent one Conductive Iron to the first chest slot from one iron ingot and one redstone. Empty the chest before each new order.
+
 | Job | Inputs | Output | Time from final input |
 | --- | --- | --- | --- |
 | E9 | 1 Steel Ingot and 1 Silicon | 1 Electrical Steel Ingot | 4.33 s |

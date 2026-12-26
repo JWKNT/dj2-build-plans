@@ -1348,6 +1348,46 @@
         "reportedSeconds": 6.25,
         "testedInput": "1 Steel Ingot and 1 Silicon",
         "testedOutput": "1 Electrical Steel Ingot"
+      },
+      "output": {
+        "mode": "PUSH",
+        "face": "up",
+        "otherFaces": "NONE",
+        "block": "minecraft:chest@2",
+        "front": "north",
+        "at": [
+          9,
+          -5,
+          16
+        ],
+        "label": [
+          9,
+          -5,
+          15
+        ],
+        "keepLidClear": [
+          9,
+          -4,
+          16
+        ],
+        "neighbor": {
+          "at": [
+            8,
+            -5,
+            16
+          ],
+          "block": "thermalexpansion:machine@0",
+          "east": "NONE"
+        },
+        "trial": {
+          "inputs": [
+            "minecraft:iron_ingot@0",
+            "minecraft:redstone@0"
+          ],
+          "chestSlot": 0,
+          "product": "Conductive Iron",
+          "count": 1
+        }
       }
     },
     {
@@ -1390,6 +1430,10 @@
         "enderPearls": 4,
         "vibrantAlloy": 4,
         "seconds": 14.68
+      },
+      "output": {
+        "mode": "manual",
+        "slot": 3
       }
     },
     {

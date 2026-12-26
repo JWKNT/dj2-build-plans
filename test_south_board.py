@@ -23,3 +23,16 @@ class SouthBoard(TestCase):
             self.assertEqual(support['block'], 'chisel:tyrian@11')
             self.assertEqual(item['lines'], [expected[0], '- - - + - - -', *expected[1:]])
             self.assertTrue(all(len(line) <= 15 for line in item['lines']))
+
+    def test_separate_alloy_outputs(self):
+        room = json.loads((Path(__file__).parent / 'hub-service-walk/thermal/layout.json').read_text())
+        machines = {tuple(m['at']): m for m in room['stations']}
+        tray = machines[9, -6, 16]['output']
+        self.assertEqual((tray['face'], tray['mode'], tray['otherFaces']), ('up', 'PUSH', 'NONE'))
+        self.assertEqual(tray['at'], [9, -5, 16])
+        self.assertEqual(tray['label'], [9, -5, 15])
+        self.assertEqual(tray['keepLidClear'], [9, -4, 16])
+        self.assertEqual(tray['neighbor']['at'], [8, -5, 16])
+        self.assertEqual(tray['neighbor']['east'], 'NONE')
+        self.assertEqual(tray['trial']['chestSlot'], 0)
+        self.assertEqual(machines[10, -6, 16]['output'], {'mode': 'manual', 'slot': 3})

@@ -48,4 +48,4 @@ Each cell shows the target block. A dot means to leave the position alone unless
 
 ![Layer 1](layer-1.svg)
 
-Follow the [WORKS canopy](../works-canopy/) west along the storage wall. Both gold panels mark the center of a storage bay.
+Follow the [WORKS canopy](../works-canopy/) west along the storage wall. Two blue stripes mark the storage bays. The outer drawers opposite the bays hold building supplies.

@@ -1,0 +1,63 @@
+{
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "drawers": [
+    {
+      "offset": [
+        0,
+        1,
+        26
+      ],
+      "block": "storagedrawers:customdrawers@2",
+      "front": "north",
+      "slots": [
+        "chisel:tyrian@0",
+        "chisel:tyrian@13",
+        "chisel:tyrian@15",
+        "chisel:tyrian@11"
+      ],
+      "refill": 32,
+      "lockEmpty": true,
+      "lockPopulated": true
+    },
+    {
+      "offset": [
+        3,
+        1,
+        26
+      ],
+      "block": "storagedrawers:customdrawers@2",
+      "front": "north",
+      "slots": [
+        "chisel:cobblestone@7",
+        "chisel:glowstone1@15",
+        "chisel:cobblestone@6",
+        "chisel:glass@9"
+      ],
+      "refill": 32,
+      "lockEmpty": true,
+      "lockPopulated": true
+    }
+  ],
+  "slotOrder": [
+    "upper left",
+    "lower left",
+    "upper right",
+    "lower right"
+  ],
+  "keepTimber": [
+    [
+      1,
+      1,
+      26
+    ],
+    [
+      2,
+      1,
+      26
+    ]
+  ]
+}

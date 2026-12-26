@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "works-canopy",
-  "revision": 1,
+  "revision": 2,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -23,11 +23,19 @@
     ]
   ],
   "phases": {
-    "ribs": "Keep the six silver end plates and join each pair across the aisle.",
-    "centers": "Center a pair of gold hazard panels above each storage bay. Set the four salvaged vents on either side.",
-    "edges": "Fit a graphite tile beside every vent on both edges. Fill the remaining gaps with silver."
+    "ribs": "Match the three silver ribs to the ends of the counter and its controller.",
+    "stripe": "Replace the two groups of Factory vents and hazard panels with four blue Tyrian blocks each.",
+    "edges": "Keep the graphite pairs and the silver infill on both sides."
   },
   "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 8
+    },
     "E": {
       "id": "chisel:tyrian",
       "meta": 13,
@@ -36,14 +44,6 @@
       },
       "count": 8
     },
-    "P": {
-      "id": "chisel:factory",
-      "meta": 13,
-      "properties": {
-        "variation": "13"
-      },
-      "count": 4
-    },
     "S": {
       "id": "chisel:tyrian",
       "meta": 15,
@@ -51,14 +51,6 @@
         "variation": "15"
       },
       "count": 17
-    },
-    "Y": {
-      "id": "chisel:factory",
-      "meta": 6,
-      "properties": {
-        "variation": "6"
-      },
-      "count": 4
     }
   },
   "blocks": [
@@ -74,15 +66,15 @@
     [3, 5, 22, "E", "edges"],
     [4, 5, 22, "S", "ribs"],
     [-6, 5, 23, "S", "ribs"],
-    [-5, 5, 23, "P", "centers"],
-    [-4, 5, 23, "Y", "centers"],
-    [-3, 5, 23, "Y", "centers"],
-    [-2, 5, 23, "P", "centers"],
+    [-5, 5, 23, "B", "stripe"],
+    [-4, 5, 23, "B", "stripe"],
+    [-3, 5, 23, "B", "stripe"],
+    [-2, 5, 23, "B", "stripe"],
     [-1, 5, 23, "S", "ribs"],
-    [0, 5, 23, "P", "centers"],
-    [1, 5, 23, "Y", "centers"],
-    [2, 5, 23, "Y", "centers"],
-    [3, 5, 23, "P", "centers"],
+    [0, 5, 23, "B", "stripe"],
+    [1, 5, 23, "B", "stripe"],
+    [2, 5, 23, "B", "stripe"],
+    [3, 5, 23, "B", "stripe"],
     [4, 5, 23, "S", "ribs"],
     [-6, 5, 24, "S", "ribs"],
     [-5, 5, 24, "E", "edges"],
@@ -98,14 +90,22 @@
   ],
   "changes": [],
   "protect": [
-    "All drawer faces, giant chests and labels",
-    "Drawer controller and floor wiring",
-    "Basalt beam along south 21",
-    "Four free blocks above the aisle"
+    "Drawer faces and labels",
+    "Giant chests, controller and floor wiring",
+    "Two timber drawers"
   ],
   "notes": [
-    "Look up from the [workshop entrance](../hub-approach/). The three silver ribs align with the ends of the storage wall and its central controller. Count east from the hub anchor. Negative east offsets lie west of it.",
-    "The panel is one block deep. Its northwest corner is six west, five up and 22 south of the anchor. The [clearance map](clearance.json) covers all four lanes, including the one beneath the adjoining basalt beam.",
-    "When updating the former ceiling, recover the six hanging brackets first. At east offsets \u22126, \u22121 and 4 remove only the Tyrian 11 at south 22 and Factory 14 at south 21, all at height 4. Reuse the Tyrian for three silver tiles. The two gold pairs include the three reclaimed Factory blocks. Leave the signs and their backing in place."
+    "The [workshop entrance](../hub-approach/) leads to the silver ribs above the storage wall. Each blue stripe spans one bay. The [clearance map](clearance.json) includes the two projecting signs. Walk along the middle lanes at south 22 and 23.",
+    "",
+    "## Builders\u2019 Court",
+    "",
+    "Face south at the [stock drawers](station.json). The two middle drawers still hold wood. Use the outer drawers for building supplies. Leave both locks engaged and refill each compartment to 32. The wall signs, the XP tank at the east end and the anvil behind the wall stay in place.",
+    "",
+    "| Drawer | Upper left | Upper right | Lower left | Lower right |",
+    "|---|---|---|---|---|",
+    "| Left, east 3 | Big Tile | Arrayed Bricks | Neon | Steel glass |",
+    "| Right, east 0 | Plain Tyrian | Silver Tyrian | Graphite Tyrian | Blue Tyrian |",
+    "",
+    "The [crossing lantern](../crossing-lantern/) continues the blue stripe beyond the tool wall."
   ]
 }

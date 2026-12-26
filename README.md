@@ -127,7 +127,8 @@ Use [measure.py](measure.py) for a local distance check. Refresh the companion s
 | [East lights](east-lights/) | 2 | Built. Six lattice lights for the passage and the sunrise deck. | The northern of the two lower east-facing stone brick steps at the grand stair landing |
 | [Me hub](me-hub/) | 3 | In progress. Aster Hall, the main ME hub with four work bays. | The center floor tile under the future main controller |
 | [Hub approach](hub-approach/) | 3 | Built. Two lanes from casting and a four-wide entrance to storage. | The center floor tile under the future main controller |
-| [WORKS canopy](works-canopy/) | 1 | Built. Silver ribs and two gold stripes over the four clear workshop lanes. | The center floor tile under the future main controller |
+| [WORKS canopy](works-canopy/) | 2 | Built. Two blue stripes over the storage bays and eight locked compartments for building stock. | The center floor tile under the future main controller |
+| [Crossing lantern](crossing-lantern/) | 1 | Built. A blue and glazed frame links the four corner lamps over the workshop crossing. | The center floor tile under the future main controller |
 | [Works silver deck](works-silver-deck/) | 1 | Built. A three-wide crossing beside the lever wall with a silver lane and three recessed lights. | The center floor tile under the future main controller |
 | [Hub east link](hub-east-link/) | 1 | Built. Three lanes from the east gate to the foundry landing. | The center floor tile under the future main controller |
 | [Lantern Crossing](hub-east-link/lantern-crossing/) | 2 | Built. Seven walking lanes and a lit arch. Apply over the east link and Foundry. | The center floor tile under the future main controller |

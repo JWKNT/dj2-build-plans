@@ -10,7 +10,7 @@ From the [hub approach](../hub-approach/), walk south between the [tool wall](..
 
 Revision 2 includes all 50 positions in the original inlay and 80 surrounding positions. The existing metal, lamps and hardware remain in place. The change list starts from the installed first revision and its surroundings.
 
-We recut 27 stones in 33 chisel strokes, keeping the floor intact above the tank aisle. All 130 positions have two clear blocks above them and foot light from 10 to 14. The [walk survey](walk.json) also covers the four-wide approach from the hub. Keep service connections accessible without covers or facades.
+We recut 27 stones in 33 chisel strokes, keeping the floor intact above the tank aisle. All 130 positions have two clear blocks above them and foot light from 10 to 14. See the [crossing lantern](../crossing-lantern/) for the overhead frame and the latest readings below it. The [walk survey](walk.json) also covers the four-wide approach from the hub. Keep service connections accessible without covers or facades.
 
 ## Construction order
 

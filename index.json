@@ -1124,13 +1124,23 @@
     },
     {
       "id": "works-canopy",
-      "revision": 1,
+      "revision": 2,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
       "plan": "works-canopy/plan.json",
       "structure": "works-canopy/structure.nbt",
       "blocks": 33
+    },
+    {
+      "id": "crossing-lantern",
+      "revision": 1,
+      "status": "Built",
+      "owner": "House lead",
+      "anchor": "the center floor tile under the future main controller",
+      "plan": "crossing-lantern/plan.json",
+      "structure": "crossing-lantern/structure.nbt",
+      "blocks": 174
     },
     {
       "id": "press-skylight",
