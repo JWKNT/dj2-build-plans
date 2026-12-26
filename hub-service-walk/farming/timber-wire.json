@@ -1,11 +1,33 @@
 {
   "origin": "north Farming Station at crop height",
-  "axes": ["east", "up", "south"],
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
   "service": "acacia",
   "wire": "bare electrum MV",
-  "from": [0, -2, 24],
-  "to": [-7, -2, 31],
-  "knownObstruction": [-2, -2, 25],
+  "from": [
+    0,
+    -2,
+    24
+  ],
+  "to": [
+    -7,
+    -2,
+    31
+  ],
+  "knownObstruction": [
+    -2,
+    -2,
+    25
+  ],
   "ceilingRule": "Leave the obstruction cell empty. Check the actual hanging line for additional clearance.",
-  "verification": ["relay continuity", "station recharging", "harvest"]
+  "verification": [
+    "relay continuity",
+    "station recharging",
+    "harvest"
+  ],
+  "status": "retired",
+  "replacement": "timber-feed.json"
 }

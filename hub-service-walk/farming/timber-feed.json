@@ -1,0 +1,239 @@
+{
+  "origin": "north Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "branch": "terrace-returns.json",
+  "historical": "timber-wire.json",
+  "gatherer": {
+    "at": [
+      -17,
+      0,
+      32
+    ],
+    "item": "industrialforegoing:crop_recolector@5",
+    "state": "industrialforegoing:crop_recolector[facing=east]"
+  },
+  "sower": {
+    "at": [
+      -19,
+      -2,
+      32
+    ],
+    "item": "industrialforegoing:crop_sower@3",
+    "state": "industrialforegoing:crop_sower[facing=south]"
+  },
+  "lamp": {
+    "at": [
+      -19,
+      -1,
+      32
+    ],
+    "item": "chisel:glowstone1@15",
+    "state": "chisel:glowstone1[variation=15]"
+  },
+  "station": {
+    "at": [
+      0,
+      0,
+      32
+    ],
+    "item": "enderio:block_farm_station@0",
+    "state": "enderio:block_farm_station[render=auto]"
+  },
+  "connector": {
+    "at": [
+      -16,
+      -2,
+      32
+    ],
+    "item": "immersiveengineering:connector@2",
+    "state": "immersiveengineering:connector[_0multiblockslave=false,boolean0=false,boolean1=false,facing=north,type=connector_mv]"
+  },
+  "planting": [
+    [
+      -20,
+      -1,
+      31
+    ],
+    [
+      -18,
+      -1,
+      33
+    ]
+  ],
+  "trunk": [
+    [
+      1,
+      -4,
+      31
+    ],
+    [
+      0,
+      -4,
+      31
+    ],
+    [
+      -1,
+      -4,
+      31
+    ],
+    [
+      -2,
+      -4,
+      31
+    ],
+    [
+      -3,
+      -4,
+      31
+    ],
+    [
+      -4,
+      -4,
+      31
+    ],
+    [
+      -5,
+      -4,
+      31
+    ],
+    [
+      -6,
+      -4,
+      31
+    ],
+    [
+      -7,
+      -4,
+      31
+    ],
+    [
+      -8,
+      -4,
+      31
+    ],
+    [
+      -9,
+      -4,
+      31
+    ],
+    [
+      -10,
+      -4,
+      31
+    ],
+    [
+      -11,
+      -4,
+      31
+    ],
+    [
+      -12,
+      -4,
+      31
+    ],
+    [
+      -13,
+      -4,
+      31
+    ],
+    [
+      -14,
+      -4,
+      31
+    ],
+    [
+      -15,
+      -4,
+      31
+    ],
+    [
+      -16,
+      -4,
+      31
+    ],
+    [
+      -17,
+      -4,
+      31
+    ]
+  ],
+  "gathererBranch": [
+    [
+      -17,
+      -3,
+      31
+    ],
+    [
+      -17,
+      -2,
+      31
+    ],
+    [
+      -17,
+      -1,
+      31
+    ],
+    [
+      -17,
+      0,
+      31
+    ]
+  ],
+  "sowerBranch": [
+    [
+      -18,
+      -2,
+      31
+    ],
+    [
+      -19,
+      -2,
+      31
+    ]
+  ],
+  "stationBranch": [
+    [
+      0,
+      -4,
+      32
+    ],
+    [
+      0,
+      -3,
+      32
+    ],
+    [
+      0,
+      -2,
+      32
+    ]
+  ],
+  "acaciaCable": [
+    [
+      -18,
+      -2,
+      32
+    ],
+    [
+      -17,
+      -2,
+      32
+    ],
+    [
+      -17,
+      -1,
+      32
+    ]
+  ],
+  "birchCable": [
+    [
+      0,
+      -1,
+      32
+    ]
+  ]
+}

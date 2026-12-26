@@ -14,11 +14,21 @@ The origin is the aubergine Farming Station at crop height. North is up. Each ro
 
 ### Timber ceiling and acacia feed
 
-Allow for the diagonal MV span beneath the north edge of the timber bed. The relay at **0, −2, 24** feeds the acacia relay at **−7, −2, 31**. The [clearance drawing](timber-wire.json) uses the same station origin as this plan. Check the actual cable sag from below before placing any ceiling trim.
+[Measured cable and machine positions](timber-feed.json) · [Original MV span, retired](timber-wire.json)
 
-A block at **−2, −2, 25** clipped the wire at its corner and disconnected acacia while both larger beds kept running. Leave that cell open. Check the acacia station itself after any trim work. Confirm both its energy buffer and a new harvest, then check the other two stations.
+The birch Farming Station sits at south 32. The acacia plot is 19 blocks west on the same line. Find the Neon Glowstone between the two planting spots. The sower sits directly under that lamp. Check the Plant Gatherer two blocks east of the lamp before opening the floor.
 
-After the repair the station recharged to 50,000 FE. A newly grown tree was cut and replanted within five seconds. Place the revised trim one block lower and check the wires again after each column.
+| Part | East | Up | South |
+| --- | ---: | ---: | ---: |
+| Birch Farming Station | 0 | 0 | 32 |
+| Acacia Plant Gatherer | −17 | 0 | 32 |
+| Acacia Plant Sower | −19 | −2 | 32 |
+| Northwest planting soil | −20 | −1 | 31 |
+| Southeast planting soil | −18 | −1 | 33 |
+
+The Ender IO bundles run west from the birch return at east 1, down 4, south 31. At west 17 a branch rises four blocks to the gatherer. Halfway up, follow two more bundles west to the sower. The Basic Universal Cables on the next row connect the two machines. Preserve the MV connector at west 16 under the rim. Check its connections before changing it.
+
+The two old relay positions under the timber bed are now empty. The original diagonal line once clipped the ceiling at west 2, down 2, south 25. Keep the old drawing for repair history. Follow the measured route above for new work.
 
 ### Gallery access
 
@@ -40,7 +50,7 @@ Each Octadic bed fits within a single chunk. Build the granite perimeter first a
 
 Four insulated MV spans feed the north station. The field relay still has both of its earlier links. From there the new line reaches the hanging balcony relay, then the first gallery lamp and the branch lamp at east 0, south 9. The longest span measures 15.56 blocks against a limit of 16. A nine-block wire reaches the connector above the north station. Both stations are charging.
 
-The timber feed branches from the same post. It runs west of the workshop walk to the relay under the north edge of the timber plot. It then reaches the connector under the center. The removable granite under the machine gives way to Basic Universal Cable.
+The timber station takes power through a Basic Universal Cable immediately under its center. Three Ender IO bundles descend from the cable and turn north into the shared run. The [timber feed](timber-feed.json) records each position, including the branch to acacia.
 
 ### Crop and timber returns
 
