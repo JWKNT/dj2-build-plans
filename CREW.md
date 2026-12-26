@@ -8,10 +8,12 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Restock Simple Machine Chassis | Maintain three spare [machine frames](aster-foundry/#stock-four-thermal-machine-frames) | Check [storage capacity](aster-drive-bank/#capacity-and-access) |
-| Deck crew | Glaze the west farm gallery | Match the silver ribs and recessed lamps | Check irrigation and relay supports |
-| Machine crew | Map open positions in the [third drawer pair](hub-drawer-gallery/) | Check stock and upgrades before moving materials | Keep both rear paths clear |
-| Supply | Check Oilgravel yield and wheel locks | Compare shale processing routes | Bank a spare [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) |
+| House lead | Restock [organic dyes and machine chassis](hub-service-walk/thermal/#organic-dyes-for-a-soul-machine-chassis) | Survey the south machine row for labels and access | Check [storage capacity](aster-drive-bank/#capacity-and-access) |
+| Deck crew | Finish the west farm arcade | Check lighting and wire clearance under each rib | Keep both sides of the herb walk open |
+| Machine crew | Restock item conduits and binder | Check stock before making more machine parts | Keep E9 and E12 clear after each job |
+| Supply | Stock a second Octadic Capacitor | Check the [chorus cutoff](hub-service-walk/farming/cutoffs.md) under load | Harvest cocoa on herb rounds |
+
+**Egg collection** · The [ranch](hub-service-walk/farming/ranch.md#egg-house) now sends eggs to the farm counter over the white item line. Look for the south-facing spruce drawer immediately west of the Ender Lilly drawer. Leave the local chorus cable separate. A low count at the henhouse is normal while extraction is running.
 
 Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 
