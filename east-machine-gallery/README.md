@@ -181,6 +181,14 @@ The second hatch at (80, 1, 7) serves the hillside. Use the original south hatch
 
 Approach from the north. The hatch sits above the opening left by the silver tile at (80, 0, 7). The 33 rungs run down to (80, −32, 7), just above the tall grass. The landing is one block higher than the south landing. Both the descent and the return climb have been tested. Jump from the grass to catch the lowest rung.
 
+### Tower B lift
+
+**Under construction. Leave hatch B shut.** Use the spiral stair to reach Ninefold. A still serves the hillside. This update supersedes the B ladder directions elsewhere in this guide.
+
+The [shaft plan](lift-b.json) lists every block between the gallery and the deck. Use the controller floor as height zero. Each row in the drawing gives the height of the white elevator block. Stand one block higher. The three stair exits face south. Each unused stair opening gets a glass guard.
+
+![Tower B proposed stops and sightlines](lift-b.svg)
+
 ### Spiral stair
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)

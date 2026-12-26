@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="760" viewBox="0 0 980 760" role="img" aria-labelledby="title about">
+<title id="title">Tower B lift</title><desc id="about">Eight planned white pads in the former ladder shaft. Elevations are relative to the main controller floor.</desc>
+<rect width="980" height="760" rx="18" fill="#112433"/><g font-family="Helvetica,Arial,sans-serif">
+<text x="42" y="55" font-size="32" font-weight="700" fill="#f9fbff">Tower B lift</text>
+<text x="670" y="51" font-size="15" font-weight="600" fill="#9cdeeb">NINEFOLD    /    EAST 80    SOUTH 9</text>
+<text x="42" y="94" font-size="19" font-weight="600" fill="#ffd685">Under construction. Use the spiral stair until the lift opens.</text>
+<text x="42" y="145" font-size="14" font-weight="700" fill="#9cdeeb">HEIGHT</text>
+<text x="195" y="145" font-size="14" font-weight="700" fill="#9cdeeb">LANDING</text>
+<text x="506" y="145" font-size="14" font-weight="700" fill="#9cdeeb">DOWN</text>
+<text x="690" y="145" font-size="14" font-weight="700" fill="#9cdeeb">BLOCKS IN THE SHAFT BELOW</text>
+<rect x="134" y="176" width="24" height="508" rx="4" fill="#244353"/>
+<rect x="121" y="669" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="598" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="527" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="456" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="388" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="321" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="250" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="121" y="183" width="50" height="10" fill="#f9fbff" rx="1"/>
+<rect x="134" y="645" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="641" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="566" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="562" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="558" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="436" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="432" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="428" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="341" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="337" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="333" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="298" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="294" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="290" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="203" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="199" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="195" width="24" height="3" fill="#75cbe5" rx="1"/>
+<rect x="134" y="661" width="24" height="3" fill="#ffd685" rx="1"/>
+<rect x="134" y="590" width="24" height="3" fill="#ffd685" rx="1"/>
+<rect x="134" y="519" width="24" height="3" fill="#ffd685" rx="1"/>
+<rect x="134" y="448" width="24" height="3" fill="#ffd685" rx="1"/>
+<rect x="134" y="381" width="24" height="3" fill="#ffd685" rx="1"/>
+<rect x="134" y="309" width="24" height="3" fill="#ffd685" rx="1"/>
+<rect x="134" y="242" width="24" height="3" fill="#ffd685" rx="1"/>
+<text x="42" y="194" font-size="19" font-weight="600" fill="#fff">0</text>
+<text x="195" y="194" font-size="20" font-weight="600" fill="#fff">Machine Road</text>
+<text x="506" y="194" font-size="17" font-weight="400" fill="#c7d8e2">17 blocks</text>
+<text x="690" y="194" font-size="17" font-weight="400" fill="#ffd685">1 lamp + 3 glass</text>
+<path d="M190 221 H932" stroke="#304959"/>
+<text x="42" y="261" font-size="19" font-weight="600" fill="#fff">-17</text>
+<text x="195" y="261" font-size="20" font-weight="600" fill="#fff">Glass tower</text>
+<text x="506" y="261" font-size="17" font-weight="400" fill="#c7d8e2">18 blocks</text>
+<text x="690" y="261" font-size="17" font-weight="400" fill="#ffd685">1 lamp + 3 glass</text>
+<path d="M190 288 H932" stroke="#304959"/>
+<text x="42" y="332" font-size="19" font-weight="600" fill="#fff">-35</text>
+<text x="195" y="332" font-size="20" font-weight="600" fill="#fff">Hillside</text>
+<text x="506" y="332" font-size="17" font-weight="400" fill="#c7d8e2">17 blocks</text>
+<text x="690" y="332" font-size="17" font-weight="400" fill="#ffd685">1 lamp + 3 glass</text>
+<path d="M190 359 H932" stroke="#304959"/>
+<text x="42" y="399" font-size="19" font-weight="600" fill="#fff">-52</text>
+<text x="195" y="399" font-size="20" font-weight="600" fill="#fff">Upper spiral</text>
+<text x="506" y="399" font-size="17" font-weight="400" fill="#c7d8e2">17 blocks</text>
+<text x="690" y="399" font-size="17" font-weight="400" fill="#ffd685">1 lamp + 3 glass</text>
+<path d="M190 426 H932" stroke="#304959"/>
+<text x="42" y="467" font-size="19" font-weight="600" fill="#fff">-69</text>
+<text x="195" y="467" font-size="20" font-weight="600" fill="#fff">Upper lantern</text>
+<text x="506" y="467" font-size="17" font-weight="400" fill="#c7d8e2">18 blocks</text>
+<text x="690" y="467" font-size="17" font-weight="400" fill="#ffd685">1 lamp</text>
+<path d="M190 494 H932" stroke="#304959"/>
+<text x="42" y="538" font-size="19" font-weight="600" fill="#fff">-87</text>
+<text x="195" y="538" font-size="20" font-weight="600" fill="#fff">Lower spiral</text>
+<text x="506" y="538" font-size="17" font-weight="400" fill="#c7d8e2">18 blocks</text>
+<text x="690" y="538" font-size="17" font-weight="400" fill="#ffd685">1 lamp + 3 glass</text>
+<path d="M190 565 H932" stroke="#304959"/>
+<text x="42" y="609" font-size="19" font-weight="600" fill="#fff">-105</text>
+<text x="195" y="609" font-size="20" font-weight="600" fill="#fff">Lower lantern</text>
+<text x="506" y="609" font-size="17" font-weight="400" fill="#c7d8e2">18 blocks</text>
+<text x="690" y="609" font-size="17" font-weight="400" fill="#ffd685">1 lamp + 2 glass</text>
+<path d="M190 636 H932" stroke="#304959"/>
+<text x="42" y="680" font-size="19" font-weight="600" fill="#fff">-123</text>
+<text x="195" y="680" font-size="20" font-weight="600" fill="#fff">Ninefold</text>
+<text x="42" y="727" font-size="16" font-weight="600" fill="#fff">White pads</text>
+<text x="194" y="727" font-size="16" font-weight="600" fill="#ffd685">Lattice lights</text>
+<text x="365" y="727" font-size="16" font-weight="600" fill="#75cbe5">Light Glass</text>
+<text x="690" y="727" font-size="15" font-weight="400" fill="#c7d8e2">Heights relative to hub floor</text>
+</g></svg>
