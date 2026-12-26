@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project": "harvest-west-stair",
-  "revision": 2,
+  "revision": 3,
   "status": "Built",
   "owner": "House crew",
-  "anchor": "the highest oak step on the west side of the crop walk",
+  "anchor": "the highest stone brick step on the west side of the crop walk",
   "axes": [
     "east",
     "up",
@@ -24,12 +24,28 @@
   ],
   "phases": {
     "lining": "Inset a pair of gold lamps above the existing light in the silver wall. Preserve the slab at the top.",
-    "backing": "Fit the oak supports on the hempcrete floor. Preserve the duct beside the stair head.",
-    "treads": "Work from the bottom up. Face every oak stair north and check for bottom half placement before the next rise.",
+    "backing": "Use three blue Tyrian blocks directly under the middle three steps. Fill the three remaining spaces with graphite Tyrian. Keep both wall signs visible.",
+    "treads": "Place five Stone Brick Stairs facing north, bottom half. Work upward from the hempcrete. Fit the highest step against the landing to keep the gap below it open.",
     "guard": "Open the three oak trapdoors against the east edge of the stair. Set a silver end post on the south side. Keep the planted aisle clear.",
     "soffit": "Fit nine solid oak planks under the walkway. Leave the rail bed on their east side intact."
   },
   "palette": {
+    "B": {
+      "id": "chisel:tyrian",
+      "meta": 11,
+      "properties": {
+        "variation": "11"
+      },
+      "count": 3
+    },
+    "D": {
+      "id": "chisel:tyrian",
+      "meta": 13,
+      "properties": {
+        "variation": "13"
+      },
+      "count": 3
+    },
     "H": {
       "id": "minecraft:trapdoor",
       "meta": 6,
@@ -54,7 +70,7 @@
       "properties": {
         "variant": "oak"
       },
-      "count": 15
+      "count": 9
     },
     "R": {
       "id": "minecraft:trapdoor",
@@ -75,33 +91,33 @@
       "count": 15
     },
     "T": {
-      "id": "minecraft:oak_stairs",
+      "id": "minecraft:stone_brick_stairs",
       "meta": 3,
       "properties": {
-        "facing": "north",
         "half": "bottom",
-        "shape": "straight"
+        "shape": "straight",
+        "facing": "north"
       },
       "count": 5
     }
   },
   "blocks": [
-    [0, -4, 1, "O", "backing"],
-    [0, -4, 2, "O", "backing"],
-    [0, -4, 3, "O", "backing"],
+    [0, -4, 1, "D", "backing"],
+    [0, -4, 2, "D", "backing"],
+    [0, -4, 3, "B", "backing"],
     [0, -4, 4, "T", "treads"],
     [-1, -3, 0, "S", "lining"],
     [-1, -3, 1, "S", "lining"],
-    [0, -3, 1, "O", "backing"],
+    [0, -3, 1, "D", "backing"],
     [-1, -3, 2, "S", "lining"],
-    [0, -3, 2, "O", "backing"],
+    [0, -3, 2, "B", "backing"],
     [-1, -3, 3, "S", "lining"],
     [0, -3, 3, "T", "treads"],
     [-1, -3, 4, "S", "lining"],
     [-1, -3, 5, "S", "lining"],
     [-1, -2, 0, "S", "lining"],
     [-1, -2, 1, "S", "lining"],
-    [0, -2, 1, "O", "backing"],
+    [0, -2, 1, "B", "backing"],
     [-1, -2, 2, "L", "lining"],
     [0, -2, 2, "T", "treads"],
     [-1, -2, 3, "S", "lining"],
@@ -136,6 +152,7 @@
   ],
   "notes": [
     "This stair descends south from the western crop walk to the wheat floor. Keep the hatch panels upright. Each guard projects three sixteenths of a block into the stair opening.",
-    "The five steps measured 10, 12, 14, 12 and 10 block light in descending order. The lower landing measured 12. The new oak ceiling leaves three clear blocks over the hempcrete."
+    "The blue band follows the underside of the stone brick steps. Graphite Tyrian fills the triangle below it. From the top step down, block light measured 10, 12, 14, 12, 10. The bottom landing measured 11.",
+    "We tested the full flight in both directions. Leave the two [garden lanes](../hub-service-walk/farming/#west-stair-garden) open at the top."
   ]
 }

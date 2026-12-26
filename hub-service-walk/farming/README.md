@@ -8,7 +8,7 @@
 
 Take the white lift down to the hempcrete floor. Follow the east railing south to the paired blue lamps. The raised bed sits between the two hanging lights. The four tiles west of the bed form the through aisle.
 
-Plant on the eight End Stone pads. The first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. The west-facing Farming Station sits on the graphite center. Keep the two lamp tops clear for maintenance and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+Seven of the eight End Stone pads were planted at the last check. The pearl drawer held four pearls. Leave mature plants for the station. Before the station was installed, the first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. The west-facing Farming Station sits on the graphite center. Keep the two lamp tops clear for maintenance and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
 
 **Harvesting by hand** — Stand on the east side to collect the three eastern pads. The lower absorption hopper covers the other five pad centers. Drops can move across that boundary. Check the hopper for missing plants before returning to the bed. Replant each occupied pad and use free pads for extras. Take loose pearls to the lower slot at the south end of the [farm counter](#farm-storage-counter).
 
@@ -191,9 +191,9 @@ All 323 walking tiles connect. Foot-level light measured 10–14. The 32 floor l
 
 [Fourteen fitted blocks](gallery-trim.json) · [Structure template](gallery-trim.nbt)
 
-Use the north Farming Station at crop height as zero. On the west and south walks, each spruce post rests on **Ornate Sandstone**. All eight bases are five blocks below zero. Find the wheat stair at east 27. Its six support blocks are **Fancy Oak**. The four original oak steps rise northward between the two signs.
+Use the north Farming Station at crop height as zero. On the west and south walks, each spruce post rests on **Ornate Sandstone**. All eight bases are five blocks below zero. Find the wheat stair at east 27. A blue band follows the five stone brick steps. Graphite Tyrian fills the lower triangle. See the [stair plan](../../harvest-west-stair/) for the treads, three lamps and open guards.
 
-To repeat the finish, use an iron chisel to cut one sample, leave it in the input slot and close the chisel. Left-click each matching full block once. Recover the sample before changing finishes. Work from the east face of the stair. Leave the steps, signs, upper stonework and pump rim in place.
+To repeat the sandstone finish on the posts, use an iron chisel to cut one sample, leave it in the input slot and close the chisel. Left-click each matching full block once. Recover the sample before changing finishes. Keep the signs, upper stonework and pump rim in place.
 
 ## Lower gallery beams
 

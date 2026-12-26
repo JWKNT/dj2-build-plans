@@ -25,16 +25,23 @@
         "variation": "1"
       }
     },
-    "F": {
-      "id": "chisel:planks-oak@2",
+    "B": {
+      "id": "chisel:tyrian@11",
       "properties": {
-        "variation": "2"
+        "variation": "11"
+      }
+    },
+    "D": {
+      "id": "chisel:tyrian@13",
+      "properties": {
+        "variation": "13"
       }
     }
   },
   "counts": {
     "Y": 8,
-    "F": 6
+    "D": 3,
+    "B": 3
   },
   "covers": [],
   "facades": [],
@@ -71,35 +78,35 @@
       27,
       -6,
       -7,
-      "F",
+      "D",
       "stair"
     ],
     [
       27,
       -6,
       -6,
-      "F",
+      "D",
       "stair"
     ],
     [
       27,
       -6,
       -5,
-      "F",
+      "B",
       "stair"
     ],
     [
       27,
       -5,
       -7,
-      "F",
+      "D",
       "stair"
     ],
     [
       27,
       -5,
       -6,
-      "F",
+      "B",
       "stair"
     ],
     [
@@ -113,7 +120,7 @@
       27,
       -4,
       -7,
-      "F",
+      "B",
       "stair"
     ],
     [

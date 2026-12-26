@@ -274,6 +274,8 @@ Before balancing the line, eight iron and two compressed carbon returned eight s
 
 For **four frames**, set aside 32 steel ingots, 4 Energized Osmium Ingots, 48 stone, 6 GP Powder, 32 tin ingots, 8 clay balls, 8 sand, 8 gravel, 8 Atomic Alloys and 8 RF Powder. Check each machine and its output before loading.
 
+**Energized Osmium** · Check the terminal for finished ingots first. For a batch of eight, surround one bucket of biodiesel with eight Osmium Ingots. Use the full buffer at the diesel bank and return the empty bucket to ME. The recipe returns eight Energized Osmium Ingots, enough for two four-frame orders.
+
 **Stone selection** · Underground Biomes Black Granite, Shale and Quartzite all pass the Polished Stone recipe. Vanilla Granite fails. In the Shale run, six crafts yielded 24 Polished Stone and the Resonator turned all 24 into Stoneburnt. Start the Resonator before visiting the east gallery.
 
 | Station | Batch | Collect |

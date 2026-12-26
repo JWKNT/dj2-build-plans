@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Restore the steel reserve | Inspect the [herb walk](hub-service-walk/farming/#herb-walk) from the south | Extend the planting plan as new seeds arrive |
-| Deck crew | Continue west of the herb walk | Check the rim beside the irrigation line | Check the transition to the stone walkway |
-| Machine crew | Check Cobbleworks bulk storage | Replenish stone and wood gears | Check field hopper contents after paving |
-| Supply | Harvest the pair beside the chorus bed | Save a spare [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) for the station | Tend the herb beds |
+| House lead | Keep a reserve of three [machine frames](aster-foundry/#stock-four-thermal-machine-frames) | Check the west stair from both levels | Inspect the next service aisle |
+| Deck crew | Restock Basic Capacitors | Inspect the hemp rows and glass walk | Check the irrigation rim for light gaps |
+| Machine crew | Replenish Vibrant Alloy at the batch smelter | Check the input and output chests | Keep the return channels separate |
+| Supply | Fill the last [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) pad | Bank a spare plant | Verify the pearl return after harvest |
 
 Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 

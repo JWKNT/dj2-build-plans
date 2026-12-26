@@ -1344,10 +1344,10 @@
     },
     {
       "id": "harvest-west-stair",
-      "revision": 2,
+      "revision": 3,
       "status": "Built",
       "owner": "House crew",
-      "anchor": "the highest oak step on the west side of the crop walk",
+      "anchor": "the highest stone brick step on the west side of the crop walk",
       "plan": "harvest-west-stair/plan.json",
       "structure": "harvest-west-stair/structure.nbt",
       "blocks": 41
