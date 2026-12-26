@@ -121,6 +121,14 @@ Keep the local drawer for saplings and overflow. Follow the [live return](#crop-
 
 ### Count the birch reserve
 
-The station drawer and the ME drawer are separate. The station holds up to 8,192 logs outside ME. The shared line feeds the smaller 2,048-log drawer, which **is included** in the terminal count. Add only the station drawer to the terminal total. In one crew check, ME showed 3,567 logs including 2,048 in the smaller drawer and 1,519 in cells. With 8,192 at the station, that gave 11,759 logs across the two stores.
+Two drawers now hold 8,192 birch logs each at the farm. Only the receiver is included in the main ME terminal. The [timber cabinet by the hall](../../hub-drawer-gallery/#west-wall-by-the-hall) shares the existing gallery bus.
 
-The [steel line](../../aster-foundry/#automatic-supply) reads the ME count. It can use logs in the cells while the smaller drawer stays full. To check the farm itself, take four logs from the station drawer. In the last check the station felled trees, replanted and refilled the drawer within seven seconds.
+| Location | Upgrade | Log capacity | Included in main ME |
+| --- | --- | ---: | --- |
+| Station output beside the trees | One gold III | 8,192 | No |
+| Receiver beside the controller access point | One iron II | 8,192 | Yes |
+| First gallery, west wall, north 22 | Two gold III | 8,192 | Yes |
+
+Add the log count in the station output to the main terminal count. The terminal already includes the receiver, gallery and cells. For example, before the gallery transfer the terminal showed 14,751 logs, with 8,192 at the receiver and 6,559 in cells. With another 8,192 at the station, these stores held 22,943 logs.
+
+The [steel line](../../aster-foundry/#automatic-supply) reads the main ME count. The [independent cutoff](cutoffs.md) reads the local station drawer. Keep the sapling slot, the resin feed and both drawer locks in service. Neither farm drawer has a void upgrade.

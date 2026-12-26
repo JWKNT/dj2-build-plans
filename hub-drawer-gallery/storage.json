@@ -114,7 +114,26 @@
         "bus",
         "cable_drop"
       ],
-      "shared_link": "north-service/link.json"
+      "shared_link": "north-service/link.json",
+      "sorted": [
+        {
+          "at": [
+            -4,
+            4,
+            -22
+          ],
+          "title": "Timber",
+          "front_view": {
+            "top_left": "minecraft:log@2",
+            "bottom_left": "minecraft:log@1",
+            "top_right": "minecraft:log@3",
+            "bottom_right": "minecraft:log2@1"
+          },
+          "storage_III": 2,
+          "capacity_per_slot": 8192,
+          "void": false
+        }
+      ]
     },
     {
       "bay": "west 2",

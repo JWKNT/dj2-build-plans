@@ -69,6 +69,26 @@ class NorthGallery(unittest.TestCase):
             self.assertFalse(row['void'])
         self.assertEqual(len({k for row in (old, new) for k in row['front_view'].values()}), 8)
 
+    def test_entry_timber(self):
+        import xml.etree.ElementTree as ET
+        west = next(b for b in read(GALLERY / 'storage.json')['banks'] if b['bay'] == 'west 1')
+        timber, = west['sorted']
+        self.assertEqual(timber['at'], [-4, 4, -22])
+        self.assertIn(timber['at'], west['drawers'])
+        self.assertEqual(timber['front_view'], {
+            'top_left': 'minecraft:log@2', 'top_right': 'minecraft:log@3',
+            'bottom_left': 'minecraft:log@1', 'bottom_right': 'minecraft:log2@1',
+        })
+        self.assertEqual(timber['storage_III'], 2)
+        self.assertEqual(timber['capacity_per_slot'], 512 * 8 * timber['storage_III'])
+        self.assertFalse(timber['void'])
+        tree = ET.parse(GALLERY / 'first-bay.svg')
+        labels = [n.text for n in tree.findall('.//{*}text')]
+        for caption in ('Birch', 'Spruce', 'Jungle', 'Dark oak', '8,192 per slot'):
+            self.assertEqual(labels.count(caption), 1)
+        for key in 'ABCD':
+            self.assertEqual(labels.count(key), 2)
+
     def test_entry_materials(self):
         banks = read(GALLERY / 'storage.json')['banks']
         east = next(b for b in banks if b['bay'] == 'east 1')
