@@ -52,6 +52,23 @@ class NorthGallery(unittest.TestCase):
             self.assertEqual(len(set(bank['samples']['front_view'].values())), 4)
             self.assertEqual(set(bank['omit']), {'controller', 'bus', 'cable_drop'})
 
+    def test_bulk_storage(self):
+        banks = read(GALLERY / 'storage.json')['banks']
+        west = next(b for b in banks if b['bay'] == 'west 3')
+        old, new = west['bulk_storage']
+        self.assertEqual(old['front_view'], west['samples']['front_view'])
+        self.assertEqual(new['front_view'], {
+            'top_left': 'minecraft:netherrack@0', 'top_right': 'minecraft:end_stone@0',
+            'bottom_left': 'minecraft:soul_sand@0', 'bottom_right': 'minecraft:nether_brick@0',
+        })
+        for row, depth in [(old, 30), (new, 31)]:
+            self.assertEqual(row['at'], [-4, 1, -depth])
+            self.assertIn(row['at'], west['drawers'])
+            self.assertEqual(row['upgrade'], 'storagedrawers:upgrade_storage@1')
+            self.assertEqual(row['capacity_per_slot'], 2048)
+            self.assertFalse(row['void'])
+        self.assertEqual(len({k for row in (old, new) for k in row['front_view'].values()}), 8)
+
     def test_metals(self):
         overlay = read(GALLERY / 'metals.json')
         shell = read(GALLERY / 'plan.json')

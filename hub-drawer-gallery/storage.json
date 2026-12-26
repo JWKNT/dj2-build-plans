@@ -364,7 +364,41 @@
           "bottom_left": "minecraft:dirt@1",
           "bottom_right": "minecraft:gravel@0"
         }
-      }
+      },
+      "bulk_storage": [
+        {
+          "at": [
+            -4,
+            1,
+            -30
+          ],
+          "front_view": {
+            "top_left": "minecraft:sand@0",
+            "bottom_left": "minecraft:dirt@1",
+            "top_right": "appliedenergistics2:sky_stone_block@0",
+            "bottom_right": "minecraft:gravel@0"
+          },
+          "upgrade": "storagedrawers:upgrade_storage@1",
+          "capacity_per_slot": 2048,
+          "void": false
+        },
+        {
+          "at": [
+            -4,
+            1,
+            -31
+          ],
+          "front_view": {
+            "top_left": "minecraft:netherrack@0",
+            "bottom_left": "minecraft:soul_sand@0",
+            "top_right": "minecraft:end_stone@0",
+            "bottom_right": "minecraft:nether_brick@0"
+          },
+          "upgrade": "storagedrawers:upgrade_storage@1",
+          "capacity_per_slot": 2048,
+          "void": false
+        }
+      ]
     },
     {
       "bay": "west 4",

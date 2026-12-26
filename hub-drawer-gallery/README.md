@@ -50,6 +50,19 @@ Connecting each side added one of each sample to the network. A separate transfe
 
 The far row at north 33 is eleven blocks north of the shared controller. Its configured reach is twelve blocks. Plan a separate connection for the fourth bay before putting items there.
 
+### West wall bulk storage
+
+Stand in the center aisle facing west. The first two cabinets in the bottom row share the existing storage bus. Each slot holds 2,048 blocks with one Storage Upgrade II per cabinet. Keep both locks on and leave void upgrades out.
+
+| Facing west | North 30, left cabinet | North 31, right cabinet |
+| --- | --- | --- |
+| Top left | Sand | Netherrack |
+| Top right | Sky Stone | End Stone |
+| Bottom left | Coarse Dirt | Soul Sand |
+| Bottom right | Gravel | Nether Bricks |
+
+Use the full Nether Bricks block. Glowstone belongs in the compacting bank. See the `bulk_storage` entries in [the equipment drawing](storage.json) for the registry names.
+
 ## North Star
 
 The [compass rose](north-star.json) hangs over the silver rail at north 34. Face north toward the end of the aisle. The limestone tips align with the center stripe and the two illuminated piers.
