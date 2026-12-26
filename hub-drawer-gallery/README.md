@@ -39,7 +39,7 @@ The [checked shell](progress.json) reaches north 34. The five new rows contain 8
 
 The third pair has 32 framed cabinets and 128 compartments. All cabinets face the aisle and have both locks set. The [equipment drawing](storage.json) gives the exact positions of the six oak trim blocks behind the third row. They connect the new banks to the metals aisle. Leave the two blocks below each trim clear.
 
-Stand in the center aisle facing the bank. Use the bottom cabinet nearest the hall. These are the eight assigned compartments. Keep all other slots locked.
+Stand in the center aisle facing the bank. Use the bottom cabinet nearest the hall. These are the original eight assignments. The second west cabinet is listed below. Keep all slots locked.
 
 | Bank | Top left | Top right | Bottom left | Bottom right |
 | --- | --- | --- | --- | --- |
@@ -91,6 +91,18 @@ For the first two banks, put the most frequently used materials closest to the h
 | 1 | Concrete | Stone, cobble, sand and gravel |
 
 The table gives the sorting plan. Check the live label and contents before moving any supplies. Keep the existing network connected and lock every empty compartment.
+
+### East wall by the hall
+
+Face east. The cabinet nearest the hall is on your right. These three cabinets are sorted and connected. Keep both locks set. Rows count up from the floor.
+
+| North | Row | Top left | Top right | Bottom left | Bottom right | Per slot |
+| --- | --- | --- | --- | --- | --- | --- |
+| 20 | 1 | Black Granite Cobblestone | Quartzite Cobblestone | Black Granite | Quartzite | 4,096 |
+| 21 | 1 | Granite | Andesite | Diorite | Stone | 2,048 |
+| 23 | 2 | Iron Rod | Aluminium Rod | Steel Rod | Treated Stick | 512 |
+
+Press 04 returns rods to ME. The first row keeps the two Underground Biomes cobbles directly above their matching stone. See the [live assignments](storage.json) under east 1 for exact item names.
 
 ## First pair of bays
 

@@ -69,6 +69,22 @@ class NorthGallery(unittest.TestCase):
             self.assertFalse(row['void'])
         self.assertEqual(len({k for row in (old, new) for k in row['front_view'].values()}), 8)
 
+    def test_entry_materials(self):
+        banks = read(GALLERY / 'storage.json')['banks']
+        east = next(b for b in banks if b['bay'] == 'east 1')
+        sorted_rows = east['sorted']
+        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23]])
+        raw, stone, rods = [row['front_view'] for row in sorted_rows]
+        self.assertEqual(len(set(raw.values()) | set(stone.values()) | set(rods.values())), 12)
+        for row, capacity in zip(sorted_rows, (4096, 2048, 512)):
+            self.assertIn(row['at'], east['drawers'])
+            self.assertFalse(row['void'])
+            self.assertEqual(capacity, row['capacity_per_slot'])
+            self.assertEqual(capacity, 512 * max(1, row['storage_II'] * 4))
+        for side in ['left', 'right']:
+            self.assertEqual(raw['top_'+side].replace('_cobble', '_stone'), raw['bottom_'+side])
+        self.assertEqual([int(rods[q].split('@')[1]) for q in ('top_left','top_right','bottom_left','bottom_right')], [1, 3, 2, 0])
+
     def test_metals(self):
         overlay = read(GALLERY / 'metals.json')
         shell = read(GALLERY / 'plan.json')

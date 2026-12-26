@@ -606,7 +606,60 @@
         "bus",
         "cable_drop"
       ],
-      "shared_link": "north-service/link.json"
+      "shared_link": "north-service/link.json",
+      "sorted": [
+        {
+          "at": [
+            4,
+            1,
+            -20
+          ],
+          "title": "Black granite and quartzite",
+          "front_view": {
+            "top_left": "undergroundbiomes:igneous_cobble@1",
+            "bottom_left": "undergroundbiomes:igneous_stone@1",
+            "top_right": "undergroundbiomes:metamorphic_cobble@3",
+            "bottom_right": "undergroundbiomes:metamorphic_stone@3"
+          },
+          "storage_II": 2,
+          "capacity_per_slot": 4096,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            1,
+            -21
+          ],
+          "title": "Stone",
+          "front_view": {
+            "top_left": "minecraft:stone@1",
+            "bottom_left": "minecraft:stone@3",
+            "top_right": "minecraft:stone@5",
+            "bottom_right": "minecraft:stone@0"
+          },
+          "storage_II": 1,
+          "capacity_per_slot": 2048,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            2,
+            -23
+          ],
+          "title": "Rods and sticks",
+          "front_view": {
+            "top_left": "immersiveengineering:material@1",
+            "bottom_left": "immersiveengineering:material@2",
+            "top_right": "immersiveengineering:material@3",
+            "bottom_right": "immersiveengineering:material@0"
+          },
+          "storage_II": 0,
+          "capacity_per_slot": 512,
+          "void": false
+        }
+      ]
     },
     {
       "bay": "east 2",
