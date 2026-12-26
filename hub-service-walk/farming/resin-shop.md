@@ -10,10 +10,10 @@ Follow the three lamps south from the farm gallery. The east bench sits to the l
 LGGLGGG....LGGL  ......V.V......
 GDDDDDG....GDDG  ......V.V......
 GDDDLDL....GLDG  ......V.V......
-GDDDDDG....GDDG  ......V.V......
-LDDDDDD....GDDL  ......V.V......
-GDDDDDG....GDDG  ......V.V......
-GDDDLDL....GLDG  ......V.V......
+GDLDDDG....GDDG  ......V.V......
+LDCDDDD....GDDL  ......V.V......
+GDCDDDG....GDDG  ......V.V......
+GDLDLDL....GLDG  ......V.V......
 GDDDDDDG...GDDG  ......DVD......
 LGGLGGGL...LGGL  ...............
 ......GG.......  ...............
@@ -24,13 +24,39 @@ North is up. Each layer begins seven west and thirteen south of the north Farmin
 | Key | Material | Floor | Guards |
 | --- | --- | ---: | ---: |
 | G | Black Granite | 39 | 0 |
-| D | Chiseled diorite | 47 | 2 |
-| L | Neon Glowstone | 17 | 0 |
+| D | Chiseled diorite | 43 | 2 |
+| L | Neon Glowstone | 19 | 0 |
+| C | Cyan Concrete | 2 | 0 |
 | V | Lattice glass pane | 0 | 16 |
+
+## Resin aisle
+
+The two cyan tiles between the lamps mark the west work aisle. To update an older floor, follow the log drawer shortcut south along west 5. Replace four cobblestone bricks on the refitted floor or the four corresponding diorite tiles on the original deck at height −1, south 17 through 20. Place Neon Glowstone at both ends and cyan concrete in the middle. The [four-block structure](resin-stripe.nbt) starts at the north lamp. The shell diagram includes the stripe. Use the surveyed floor below for the final finish.
+
+## Finished floor
+
+[Measured deck](resin-deck.json) · Each row runs from west 7 to east 7. The first row includes the shortcut and the last row meets the timber plot.
+
+```text
+South   Floor −1
+   13   --T-----IIIBP--
+   14   LTTLTTT-TLTLPEL
+   15   TBBBPBT-IIITPBT
+   16   TBBBPEL-IIITPBT
+   17   TBLBPBT-IIITPBT
+   18   LBCBPBB-TLTTPBL
+   19   TBCBPBT-IIITPBT
+   20   TBLBPPE-IIITPBT
+   21   TBEBPBBTIIITPBT
+   22   LTTLTTTLTLTLPTL
+   23   BBBBBBTTIIIBBBB
+```
+
+**T** marks Big Tiles and **B** marks bricks, both cut from cobblestone. **I** marks Frozen Stone. **L** and **C** follow the key above. Preserve every **P** power cable, **E** Ender IO bundle and `-` opening. The conduit beneath the stripe passes two blocks below the paving with one block of air between them.
 
 ## Service access
 
-The timber wire descends from the gallery post through the slot between the two glass rails. Keep all seven floor positions directly under the slot open. At the diorite end posts the wire has dipped below the floor. The clear duct one block east of the wire carries birch to the storage bank. Keep both routes intact when connecting the machines.
+The timber wire descends from the gallery post through the slot between the two glass rails. Keep all seven floor positions directly under the slot open. At the diorite end posts the wire has dipped below the floor. The timber return one block east of the wire carries birch to the storage bank. Keep both routes intact when connecting the machines.
 
 ## Log drawer shortcut
 

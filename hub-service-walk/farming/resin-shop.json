@@ -10,7 +10,8 @@
     "G": "undergroundbiomes:igneous_stone@1",
     "L": "chisel:glowstone1@15",
     "D": "chisel:diorite@7",
-    "V": "chisel:glasspane@4"
+    "V": "chisel:glasspane@4",
+    "C": "minecraft:concrete@9"
   },
   "layers": {
     "floor": {
@@ -24,10 +25,10 @@
         "LGGLGGG....LGGL",
         "GDDDDDG....GDDG",
         "GDDDLDL....GLDG",
-        "GDDDDDG....GDDG",
-        "LDDDDDD....GDDL",
-        "GDDDDDG....GDDG",
-        "GDDDLDL....GLDG",
+        "GDLDDDG....GDDG",
+        "LDCDDDD....GDDL",
+        "GDCDDDG....GDDG",
+        "GDLDLDL....GLDG",
         "GDDDDDDG...GDDG",
         "LGGLGGGL...LGGL",
         "......GG......."

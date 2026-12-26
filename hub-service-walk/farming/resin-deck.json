@@ -1,0 +1,48 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "first": [
+    -7,
+    -1,
+    13
+  ],
+  "floor": {
+    "T": "chisel:cobblestone@7",
+    "B": "chisel:cobblestone@6",
+    "L": "chisel:glowstone1@15",
+    "I": "divinerpg:frozen_stone@0",
+    "C": "minecraft:concrete@9"
+  },
+  "preserve": {
+    "P": "mekanism:transmitter@0",
+    "E": "enderio:block_conduit_bundle@0",
+    "-": "minecraft:air@0"
+  },
+  "rows": [
+    "--T-----IIIBP--",
+    "LTTLTTT-TLTLPEL",
+    "TBBBPBT-IIITPBT",
+    "TBBBPEL-IIITPBT",
+    "TBLBPBT-IIITPBT",
+    "LBCBPBB-TLTTPBL",
+    "TBCBPBT-IIITPBT",
+    "TBLBPPE-IIITPBT",
+    "TBEBPBBTIIITPBT",
+    "LTTLTTTLTLTLPTL",
+    "BBBBBBTTIIIBBBB"
+  ],
+  "counts": {
+    "-": 16,
+    "T": 43,
+    "I": 24,
+    "B": 41,
+    "P": 18,
+    "L": 17,
+    "E": 4,
+    "C": 2
+  }
+}

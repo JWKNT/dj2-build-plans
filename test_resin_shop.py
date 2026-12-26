@@ -20,11 +20,38 @@ class ResinShop(unittest.TestCase):
         cls.rails = cells(cls.plan['layers']['guards'])
 
     def test_materials(self):
-        self.assertEqual(Counter(self.floor.values()),dict(G=39,D=47,L=17))
+        self.assertEqual(Counter(self.floor.values()),dict(G=39,D=43,L=19,C=2))
         self.assertEqual(Counter(self.rails.values()),dict(V=16,D=2))
         self.assertFalse(self.floor.keys() & self.main.keys())
         self.assertEqual(len(self.main),33)
         self.assertEqual(set(self.plan['palette']),set(self.floor.values()) | set(self.rails.values()))
+
+    def test_resin_stripe(self):
+        from test_tower_windows import structure
+        stripe = structure(Path(__file__).parent / "hub-service-walk/farming/resin-stripe.nbt")
+        self.assertEqual(stripe['size'], [1, 1, 4])
+        self.assertEqual([self.floor[-5,-1,i] for i in range(17,21)], list('LCCL'))
+        self.assertEqual([b['pos'] for b in stripe['blocks']], [[0,0,i] for i in range(4)])
+        for i, block in enumerate(stripe['blocks']):
+            actual = stripe['palette'][block['state']]
+            k = self.floor[-5,-1,i+17]
+            self.assertEqual(actual['Name'], self.plan['palette'][k].split('@')[0])
+            self.assertEqual(actual['Properties'], {'color':'cyan'} if k=='C' else {'variation':'15'})
+
+    def test_installed_deck(self):
+        root = Path(__file__).parent / 'hub-service-walk/farming'
+        d = json.loads((root / 'resin-deck.json').read_text())
+        self.assertEqual(d['origin'], self.plan['origin'])
+        self.assertEqual(d['first'], [-7,-1,13])
+        self.assertEqual(len(d['rows']), 11)
+        self.assertTrue(all(len(row) == 15 for row in d['rows']))
+        self.assertEqual(Counter(''.join(d['rows'])), d['counts'])
+        self.assertEqual(set(d['counts']), set(d['floor']) | set(d['preserve']))
+        deck = cells(d)
+        self.assertEqual([deck[-5,-1,i] for i in range(17,21)], list("LCCL"))
+        self.assertTrue(all(deck[0,-1,s] == '-' for s in range(14,21)))
+        self.assertEqual(d['counts']['P'], 18)
+        self.assertEqual(d['counts']['E'], 4)
 
     def test_services(self):
         wire = set(map(tuple,self.plan['timber_mv_clearance']))
