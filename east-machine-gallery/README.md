@@ -88,7 +88,7 @@ All four signs matched the recorded station labels after installation. The 68 wa
 
 [Placement order](skylight.json) · [Java structure](skylight.nbt) · [Cross sections](skylight.svg)
 
-Follow the center lamps east toward the ladder tower. The three glass bays span the road from the machine counters to the south arcade. Four arches line up with the silver tips on the counter canopy.
+Follow the center lamps east toward the lift tower. The three glass bays span the road from the machine counters to the south arcade. Four arches line up with the silver tips on the counter canopy.
 
 ![Looking east at one arch and one glazed section](skylight.svg)
 
@@ -108,13 +108,13 @@ Install the dividers and sills along north 7, with one steel-framed glass block 
 
 ## Service hatch
 
-Face south from the main road. For **A, the hillside**, walk straight to the near hatch. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Pass the shallow recess. Turn left at the three floor lamps beside the glass lookout, then face back toward the road. Close the hatch after the last climber.
+Face south from the main road. For **A, the hillside**, walk straight to the near hatch and close it behind you. The spiral stair starts on your left just before A. For **B, the farm**, take the right aisle under three gold lamps. Pass the shallow recess. Turn left at the three floor lamps beside the glass lookout, then face back toward the road. Step onto the white pad. [Lift controls and stops](#tower-b-lift)
 
-![Two hatch routes viewed from the road](hatch-arcade.svg)
+![The hatch and lift viewed from the road](hatch-arcade.svg)
 
 [Beam and post positions](hatch-arcade.json) · [Java structure](hatch-arcade.nbt) · [Tower signs](hatch-labels.json) · [Signs with lettering](hatch-labels.nbt)
 
-The entrance beam spans nine blocks. Install the 23 blocks in the listed order using eight blue Tyrian, eleven silver Tyrian and four gold lattice lamps. Start at the lookout. Finish the east post and step back over the rail before joining the beam above the glass. All 21 sampled walking positions had three clear blocks and light levels of 12–14. The stairs, glass, rail and both hatches remain in place.
+The entrance beam spans nine blocks. Install the 23 blocks in the listed order using eight blue Tyrian, eleven silver Tyrian and four gold lattice lamps. Start at the lookout. Finish the east post and step back over the rail before joining the beam above the glass. All 21 sampled walking positions had three clear blocks and light levels of 12–14. The stairs, glass, rail and both entrances remain in place.
 
 
 ### South arcade
@@ -131,7 +131,7 @@ Leave the seven road lanes clear. All 91 walking positions had at least three bl
 
 [Placement order](north-gable.json) · [Java structure](north-gable.nbt) · [Elevation](north-gable.svg)
 
-Face north with the hatches behind you. The right opening leads to the rear machine cabinets. The clear glass down the middle lines up with the matching glass over the hatches.
+Face north with the entrances behind you. The right opening leads to the rear machine cabinets. The clear glass down the middle lines up with the matching glass over the entrances.
 
 ![North gable with existing supports dimmed](north-gable.svg)
 
@@ -141,13 +141,13 @@ Keep the graphite ends and the silver tip over the fourth machine. Fit the glass
 
 [Installed gable](hatch-gable.json) · [Java structure](hatch-gable.nbt) · [Farm signs](farm-directory.json) · [Signs with lettering](farm-directory.nbt)
 
-Walk east toward the [sunrise window](#sunrise-window). The two signs on its right post explain the [Ninefold light switch](#ninefold-lighting-control). Turn south toward the blue peak over the two hatches. Follow the three lamps on the right to reach the farm ladder.
+Walk east toward the [sunrise window](#sunrise-window). The two signs on its right post explain the [Ninefold light switch](#ninefold-lighting-control). Turn south toward the blue peak over the two entrances. Follow the three lamps on the right to reach the farm lift.
 
 ![Gable seen from the road with the existing beam dimmed](hatch-gable.svg)
 
 Align the gable at (76, 5, 5), on the nine-block beam. Set the two outside silver blocks first and work inward on each course. The five Light glass blocks frame the older tower lights. The three new lamps each measured 15. Block light above the nine roof steps ranged from 10 to 11.
 
-Both signs face west over the rail. Mount the lower one against silver and the upper one against graphite. Keep the approach to the hatches clear.
+Both signs face west over the rail. Mount the lower one against silver and the upper one against graphite. Keep the approach to the entrances clear.
 
 ### Rail markers and directions
 
@@ -157,55 +157,55 @@ Two blue caps mark the turns on the upper approach. Stand on the centerline at e
 
 [Stair and viaduct signs](fork-signs.json) · [Java structure with lettering](fork-signs.nbt)
 
-The first blue cap marks A as the near hatch to the hill and B as the far hatch to the farm. The upper sign on the tower identifies A and the stair. The lower sign identifies B. Add the local heights after HILL and FARM on the second lines. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
+The first blue cap marks A as the near hatch to the hill and B as the far lift to the farm. The upper sign on the tower identifies A and the stair. The lower sign identifies B. Add the local heights after HILL and FARM on the second lines. At the lower fork, follow the viaduct west or turn north and descend to Ninefold. Step one block west to read all four lines clear of the glass seam. The first line uses the walking height relative to the controller floor. Substitute the local height when building.
 
 [Exact overlay](hatch.json) · [Java structure](hatch.nbt) · [Spiral and lower rooms](depths.json)
 
-Stand on the south side of the tower for B. The oak hatch at east 80, up 1, south 9 opens against the west post. Keep it closed between uses. The 35 rope ladder sections reach the hillside. The full climb and descent have been tested. Face north on the rope and slide along the east post as you step backward onto the south landing. The rope meets a wooden ladder at the hillside. Keep the hatch open for a climber and close it after the last person exits.
+The original hatch overlay records the frame and its former rope. When building from scratch, omit the hatch and rope at east 80, south 9. Install the [lift column](lift-b.json) last. Preserve the north rope at south 7 and the gold divider at south 8.
 
 The initial hillside survey used four temporary torches. The hillside turn replaces the two eastern markers with permanent lights. The 49 readings one block above the surface features in the seven by seven stair footprint ranged from 9 to 13 block light. The ground falls away to the southeast. Check for mobs outside the lit area. The torch coordinates are in the overlay, separate from the permanent structure.
 
-Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the ladder anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
+Apply this overlay after the gallery shell. It replaces one silver tile at east 80, up 0, south 9. Keep the center lamp at south 8 as the north rope anchor. The four lamps over the landing each measured 15. All 40 open walking positions around the tower measured 12–14.
 
 ### Four points
 
 [Roof lights](four-points.json) · [Java structure](four-points.nbt)
 
-Four gold lattice lights mark the stair from the road. Place one graphite block above each of the four original corner posts, then fit the lights. The two western tips are at east 79 and the two eastern tips are at east 81. Keep the central lamp and both hatches in place. All four tips measured 15 block light.
+Four gold lattice lights mark the stair from the road. Place one graphite block above each of the four original corner posts, then fit the lights. The two western tips are at east 79 and the two eastern tips are at east 81. Keep the central lamp and both entrances in place. All four tips measured 15 block light.
 
 ### North hatch
 
 [North ladder and hatch](north-hatch.json) · [Java structure](north-hatch.nbt)
 
-The second hatch at (80, 1, 7) serves the hillside. Use the original south hatch to reach the lower gallery. Close both hatches between trips. The two ropes hang from opposite sides of the gold lamp.
+The north hatch at (80, 1, 7) serves the hillside. Close it between trips. Use the white pad at (80, 0, 9) for the lower gallery.
 
 Approach from the north. The hatch sits above the opening left by the silver tile at (80, 0, 7). The 33 rungs run down to (80, −32, 7), just above the tall grass. The landing is one block higher than the south landing. Both the descent and the return climb have been tested. Jump from the grass to catch the lowest rung.
 
 ### Tower B lift
 
-**Under construction. Leave hatch B shut.** Use the spiral stair to reach Ninefold. A still serves the hillside. This update supersedes the B ladder directions elsewhere in this guide.
+**Open in both directions.** Stand on the white pad and tap sneak once to descend or jump once to climb. Release the key between stops. Seven hops connect Machine Road and Ninefold. At the bottom, step south toward the drawers. At the top, step south and turn right for the main aisle.
 
-The [shaft plan](lift-b.json) lists every block between the gallery and the deck. Use the controller floor as height zero. Each row in the drawing gives the height of the white elevator block. Stand one block higher. The three stair exits face south. Each unused stair opening gets a glass guard.
+The [shaft plan](lift-b.json) covers the whole column between Ninefold and the deck, including the empty spaces. Apply it after the original stair and tower overlays. Keep two clear blocks above every pad. The numbers in the drawing give pad heights relative to the controller floor. The player stands one block higher. Each hop crosses 17 or 18 blocks with one lamp and up to three glass guards in between. The two lantern stops have no exit. The other six pads open to the south. The [Java structure](lift-b.nbt) includes all 93 air blocks in the shaft. Align its base at (80, −123, 9).
 
-![Tower B proposed stops and sightlines](lift-b.svg)
+![Tower B stops and sightlines](lift-b.svg)
 
 ### Spiral stair
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
 
-**The stair now connects the deck to the gallery.** Both ladders remain available. At the double lamp below the stepped glass, turn east and follow the alternating wall lights. At the floor lamp, turn south. The Realmite floor marks the last turn west.
+**The stair now connects the deck to the gallery.** The lift runs beside the stair. At the double lamp below the stepped glass, turn east and follow the alternating wall lights. At the floor lamp, turn south. The Realmite floor marks the last turn west.
 
-The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). Keep the original granite at (80, −123, 10) as a flat exit between the last step and the ladder. Both end tiles appear in the structure for alignment.
+The descent starts on the blue tile at (80, 0, 6). Walk east and turn clockwise. The structure starts at (77, −123, 6). The lattice lamp at (80, −123, 10) replaces the granite in the original stair plan. Keep this flat exit between the last step and the lift. Both end tiles appear in the structure for alignment.
 
 Use 123 black granite stairs, 27 blue Tyrian blocks and 27 lamps. Each stair faces uphill with the full side level with the approach. The intermediate landings at heights −29 and −64 sit on the south side of the tower. Keep the natural iron at height −74, lead at −94 and Realmite at −122. Measure each flight in the world and supplement the corners with wall lights wherever needed.
 
-The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both ladder routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
+The five original deck tiles listed in the JSON were recovered. Their replacements are the top flight and its opening. Keep both routes available. Keep all seven lower shaft panels intact. The structure covers the walking surface alone.
 
 ### Redstone flight
 
 [Installed overlay](redstone-flight.json) · [Java structure](redstone-flight.nbt)
 
-The last six new stairs connect the north window to the original return. Align the overlay at (79, −121, 5). The solid Tyrian blocks alternate between blue and silver. Keep the adjacent redstone, ladder and Realmite floor intact.
+The last six new stairs connect the north window to the original return. Align the overlay at (79, −121, 5). The solid Tyrian blocks alternate between blue and silver. Keep the adjacent redstone, lift and Realmite floor intact.
 
 Walked in both directions. Foot light measured 13, 13, 14, 14, 13, 12, 14, 14, 13 from the first eastbound step to the return.
 
@@ -213,7 +213,7 @@ Walked in both directions. Foot light measured 13, 13, 14, 14, 13, 12, 14, 14, 1
 
 [Installed frame and foot lighting](lower-return.json) · [Java structure](lower-return.nbt)
 
-At the bottom of the ladder, turn east for the first stair. A vein of Realmite forms the floor and continues up the wall. Leave it in place. The stair sits directly on the original granite. The blue jambs flank the ladder, each with a lattice light and a silver cap. There are three blocks of headroom above each of the last three walking positions.
+At the bottom of the lift, turn east for the first stair. A vein of Realmite forms the floor and continues up the wall. Leave it in place. The stair sits directly on the original granite. The blue jambs flank the lift, each with a lattice light and a silver cap. There are three blocks of headroom above each of the last three walking positions.
 
 ### Hillside turn
 
@@ -221,15 +221,15 @@ At the bottom of the ladder, turn east for the first stair. A vein of Realmite f
 
 Follow the granite steps east from the hillside. Turn south at the floor lamp, then walk between the two pairs of wall lights. The blue landing at (82, −39, 10) ends this flight. Both directions were tested. The seven new walking positions have three blocks of headroom and measured 12–14 block light.
 
-Align the overlay at (80, −39, 5). It includes the five steps and two landings already shown in the long spiral plan. Count these only once. Place a silver support beneath each step. The silver center of the arch ties the two blue caps together. Retain both ladder shafts, the north rope footing and the passage under the hillside arch.
+Align the overlay at (80, −39, 5). It includes the five steps and two landings already shown in the long spiral plan. Count these only once. Place a silver support beneath each step. The silver center of the arch ties the two blue caps together. Retain both shafts, the north rope footing and the passage under the hillside arch.
 
-### South ladder crossing
+### South shaft crossing
 
 [Stair, lights and lining](south-crossing.json) · [Java structure](south-crossing.nbt)
 
-Continue west from the blue landing. The open ladder is on your right, opposite the silver panel with the graphite stripe. Three steps lead to the west floor lamp at (78, −42, 10). Use the ladder for the remaining descent.
+Continue west from the blue landing. The glass guard is on your right, opposite the silver panel with the graphite stripe. Three steps lead to the west floor lamp at (78, −42, 10).
 
-The four new walking positions measured 13–14 block light in both directions. The flight has three blocks of clear height. The ten nearby ladder sections and their backing passed inspection. Keep the ladder on south 9 and its supports on south 8 clear of the wall works.
+The four new walking positions measured 13–14 block light in both directions. The flight has three blocks of clear height. Keep the glass guard and the wall at south 8 intact.
 
 The 28-block overlay begins at (78, −42, 9). It includes the four walking positions already in the full spiral. The three stair blocks face east. Position a silver support underneath each and follow the stepped ceiling shown below.
 
@@ -242,11 +242,11 @@ The 28-block overlay begins at (78, −42, 9). It includes the four walking posi
 From the floor lamp at the south crossing, turn north. The stair makes one full turn below the hillside. Three granite steps lead into each corner. The blue landings mark the northwest and southeast turns. Gold lamps mark the other two corners.
 
 ![Downhill route and repeating lamp panels](granite-stair.svg)
-The south ladder opens onto the **middle step of the westbound flight**. To descend to the machine gallery, turn north toward the ladder. Keep the rungs at east 80, south 9 and their backing at south 8 clear of the new lining. The [ladder lamp](pilot.json) at (81, −50, 9) lights the opening. Leave it in place.
+Upper Spiral opens onto the middle step of the westbound flight. Step north onto the white pad to descend to the machine gallery. Keep the wall at south 8 clear of the new lining. Leave the [shaft lamp](pilot.json) at (81, −50, 9) in place.
 
 Align the 119-block structure at (77, −54, 5). The high sides face south, west, north and east in walking order. Silver Tyrian supports each of the twelve steps. The sixteen walking positions also appear in the long spiral plan. Count each once. Leave the next three blocks above each position open.
 
-Foot-level readings ranged from 12 to 14 on both walks. All eight recessed lamps and both floor lamps measured 15 at the source. The ladder and its backing matched the survey before the crossing was cut.
+Foot-level readings ranged from 12 to 14 on both walks. All eight recessed lamps and both floor lamps measured 15 at the source. The shaft and its backing matched the survey before the crossing was cut.
 
 ### Ore bend
 
@@ -264,9 +264,9 @@ Both walks measured 12–14 block light at foot level. Leave three clear blocks 
 
 ![Blue crossing and ladder opening](blue-crossing.svg)
 
-From the ore bend, walk south down three steps and turn west. The blue tile between the two westbound steps opens onto the south ladder. From the ladder, step south onto the blue tile. Turn right for the southwest floor lamp or left to climb toward the hub.
+From the ore bend, walk south down three steps and turn west. The blue tile between the two westbound steps faces the glass guard. Turn right for the southwest floor lamp or left to climb toward the hub.
 
-Align the 63-block overlay at (77, −65, 7). Its five black granite steps rest on silver Tyrian. Four lattice lamps sit between graphite panels. The silver ceiling follows the stair profile. The blue bands on either side of the ladder line up with the blue panel opposite it. Preserve the ladder at east 80, south 9 and its backing at south 8. The eight walking positions overlap the full spiral plan. Both walks measured 12–14 block light with three clear blocks overhead.
+Align the 63-block overlay at (77, −65, 7). Its five black granite steps rest on silver Tyrian. Four lattice lamps sit between graphite panels. The silver ceiling follows the stair profile. The blue bands on either side of the lift line up with the blue panel opposite it. Preserve the lift at east 80, south 9 and its backing at south 8. The eight walking positions overlap the full spiral plan. Both walks measured 12–14 block light with three clear blocks overhead.
 
 ### Coal seam
 
@@ -312,7 +312,7 @@ Air lies immediately below the landing. Place the floor from the last step, exte
 
 At the first window, turn east and descend three granite steps to the floor lamp. Five blue sills carry the north windows and the glass around the east corner. Align this 43-block overlay at (79, −83, 5). The diagram shows the first window as a reference.
 
-Leave the ladder and its backing in place. Attach the silver braces to the front of the existing wall. Temporary footholds let you fit the supports from below before placing the stairs. Both walks measured 12–14 block light at foot level.
+Leave the lift and its backing in place. Attach the silver braces to the front of the existing wall. Temporary footholds let you fit the supports from below before placing the stairs. Both walks measured 12–14 block light at foot level.
 
 ![North window elevation and stair supports](cavern-span.svg)
 
@@ -330,7 +330,7 @@ Align the 30 blocks at (81, −86, 7). Install the four glass blocks at E84 S9 b
 
 [Installed overlay](ladder-arch.json) · [Java structure](ladder-arch.nbt)
 
-Turn west beneath the marble arch. The center of the three new steps passes the south ladder. The light on the opposite wall marks the opening. Leave all rungs, the wall supporting them and the existing shaft lamp intact.
+Turn west beneath the marble arch. The center of the three new steps passes the lift shaft. The light on the opposite wall marks the opening. Keep the shaft lining and lamp intact.
 
 Start the overlay at (77, −89, 9). The blue stripe on the south wall steps down with the stairs. At the low end, the floor lamp marks the next turn. We walked both ways and measured foot light of 13, 13, 13, 14 from east to west.
 
@@ -342,7 +342,7 @@ Start the overlay at (77, −89, 9). The blue stripe on the south wall steps dow
 
 Turn north at the floor lamp. Two black quartz faces on the left sit below a marble lintel. On the right, a lamp separates a low quartz seam from a band of coal. Look up at the two middle steps for the exposed seams in the ceiling.
 
-Align this 23-block overlay at (77, −92, 5). The floor lamp and the east light at the top belong to the ladder arch. Remove the temporary stop in the arch when opening this flight. The last blue tile marks the east turn. We walked both directions and measured 13, 13, 13, 13 block light from south to north.
+Align this 23-block overlay at (77, −92, 5). The floor lamp and the east light at the top belong to the lift arch. Remove the temporary stop in the arch when opening this flight. The last blue tile marks the east turn. We walked both directions and measured 13, 13, 13, 13 block light from south to north.
 
 ![Wall elevations and retained ore at the north turn](quartz-pass.svg)
 
@@ -360,9 +360,9 @@ Align the overlay at (79, −94, 5). It includes the 20 placed blocks. Keep all 
 
 [Installed overlay](south-turn.json) · [Java structure](south-turn.nbt)
 
-Follow the paired wall lamps south from the lead corner. Turn right at the floor lamp, pass the ladder on your right and follow the silver ceiling to the iron seam. The blue tiles on either side of the next lamp mark the west landing.
+Follow the paired wall lamps south from the lead corner. Turn right at the floor lamp, pass the lift on your right and follow the silver ceiling to the iron seam. The blue tiles on either side of the next lamp mark the west landing.
 
-Align the 46 new blocks at (77, −98, 7). Keep the ladder, its backing and the ore beneath the west landing in place. We walked both ways. Block light measured 13, 13, 13, 14, 13, 13, 13, 14, 13 in descent order.
+Align the 46 new blocks at (77, −98, 7). Keep the lift, its backing and the ore beneath the west landing in place. We walked both ways. Block light measured 13, 13, 13, 14, 13, 13, 13, 14, 13 in descent order.
 
 ![Two stair sections and the ladder crossing](south-turn.svg)
 
@@ -390,7 +390,7 @@ Align the 40 blocks at (78, −105, 5). Attach the third silver support at (80, 
 
 [Installed overlay](north-window.json) · [Java structure](north-window.nbt)
 
-Descend four granite steps beside the ladder. The glass steps down with the ceiling on the west side. The blue sill rests on natural granite. Leave the graphite casing and the iron below the window intact.
+Descend four granite steps beside the lift. The glass steps down with the ceiling on the west side. The blue sill rests on natural granite. Leave the graphite casing and the iron below the window intact.
 
 Align the 36 new blocks at (77, −116, 5). We walked both ways and measured 13, 13, 13, 13, 14 block light from the first stair to the lamp.
 
@@ -442,7 +442,7 @@ Align the 41 blocks at (83, −105, 5). Install the three ceiling lights before 
 
 All 29 silver Tyrian supports are installed, including the support under the west-facing entrance step. Each sits immediately under a black granite step. The blue corners and gold lamps interrupt the silver line at each turn. Align at (78, −31, 6).
 
-The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Keep both ladders available.
+The two granite steps at the hillside crossing already have supports. Leave these intact. The separate west support at (78, −31, 9) belongs to the step leading down from the hillside lamp. Start the climb toward the deck from the blue landing at (82, −28, 10). Leave the rope and lift accessible.
 
 ### East frame
 
@@ -458,7 +458,7 @@ Looking east from the road, north is left. The bottom row shows the existing rai
 
 [Installed blocks](sunrise.json) · [Java structure](sunrise.nbt) · [Elevation](sunrise.svg)
 
-Follow the center stripe east. The lamp at the foot of the window lines up with the lamps in the road. The rail marks the edge of the deck. Turn right before the window for the two hatches.
+Follow the center stripe east. The lamp at the foot of the window lines up with the lamps in the road. The rail marks the edge of the deck. Turn right before the window for the two entrances.
 
 ![Window and stepped crown from the road, with the original structure shown in outline](sunrise.svg)
 
@@ -470,17 +470,17 @@ The nine positions above the crown measured 9–14 block light. The 20 clear pos
 
 [Guard positions](upper-guards.json) · [Java structure](upper-guards.nbt)
 
-Installed along both upper turns and the approach to the deck. Align at (79, −30, 7). A clear central column of 30 Light glass blocks separates the ladders. Another 50 blocks follow the inside of the flights. The glass ends at the existing gold posts over the hillside arch. The four intermediate ladder openings are listed in the plan.
+Installed along both upper turns and the approach to the deck. Align at (79, −30, 7). A clear central column of 30 Light glass blocks separates the rope and lift. Another 50 blocks follow the inside of the flights. The glass ends at the existing gold posts over the hillside arch. The four original openings are listed in the plan.
 
-Both ropes and hatches were tested. Use the west aisle to move between them. Keep the ladder openings in the glass clear.
+Use the west aisle to move between the rope and the lift. Keep the south exits clear at the white pads. The glass guards close the gaps at other heights.
 
 ### Deck screen
 
 [Glass screen](deck-screen.json) · [Java structure](deck-screen.nbt)
 
-The installed screen rises three blocks above the deck. Align at (81, 1, 5). Two Tyrian uprights flank the inner lamp and take the place of glass. From the road, turn south at east 78 and follow the west aisle to the south hatch. The blue tile at (80, 0, 6) keeps the north hatch and stair entrance side by side.
+The installed screen rises three blocks above the deck. Align at (81, 1, 5). Two Tyrian uprights flank the inner lamp and take the place of glass. From the road, turn south at east 78 and follow the west aisle to the lift. The blue tile at (80, 0, 6) keeps the north hatch and stair entrance side by side.
 
-All 24 glass blocks are in place. We walked the west aisle between hatches in both directions. The blue landing opens east onto the finished flight.
+All 24 glass blocks are in place. We walked the west aisle between entrances in both directions. The blue landing opens east onto the finished flight.
 
 ### Stair crossing
 
@@ -488,7 +488,7 @@ All 24 glass blocks are in place. We walked the west aisle between hatches in bo
 
 The first five walking blocks sit on the hillside arch. Align this structure at (78, −30, 9). It includes two east-facing granite steps, three flat blocks, six supports and two illuminated posts. Count the walking blocks only once when combining this layer with the spiral.
 
-The five positions measured 13–14 block light after both posts were fitted. The rope passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are complete. Continue to use the ladder for travel and keep the upper deck intact.
+The five positions measured 13–14 block light after both posts were fitted. The shaft passes between the posts. The south window protects the outside edge of all five blocks. The east and west returns are complete. Continue to use the lift for travel and keep the upper deck intact.
 
 ### Pavilion path and tower footing
 
@@ -522,7 +522,7 @@ Align the northwest lower corner at (75, −36, 13) from the same hall tile. Fin
 
 [Block list](south-lookout.json) · [Java structure](south-lookout.nbt)
 
-Stand at east 77, south 11 on the upper deck and look down through the rail toward the summit walk. The canopy has three blocks of headroom. The two end lamps and both hatch approaches stay in place.
+Stand at east 77, south 11 on the upper deck and look down through the rail toward the summit walk. The canopy has three blocks of headroom. The two end lamps and both tower approaches stay in place.
 
 Apply this overlay after the gallery shell. Align the lower northwest corner at (76, 0, 10). At south 12, replace the two rows of graphite between the lamps with six full blocks of gold glass. Close one column at a time from the deck. The other six glass blocks form the roof between the silver and graphite edges.
 
@@ -561,7 +561,7 @@ Align the lowest northwest block at (77, −30, 5). The combined file shows the 
 | [West](west-windows.json) | (77, −30, 5) | 6 | 108 | 39 | 27 | 6 | [West](west-windows.nbt) |
 | [North](north-windows.json) | (78, −30, 5) | 5 | 108 | 20 | 19 | 3 | [North](north-windows.nbt) |
 
-Both walls are complete. The final survey matched all 720 exterior blocks. All 24 lamps measured 15 block light. The two ladders are still the route between floors.
+Both walls are complete. The final survey matched all 720 exterior blocks. All 24 lamps measured 15 block light. Use the lift or spiral stair between floors.
 
 To repair the west corner from the north rope, start each row at south 10 before working from south 5 through 9. The block at south 9 would otherwise hide the underside of the corner. On the north face, the six acacia leaves listed in `inspect_acacia` were in the wall. A seventh leaf at (82, −29, 6) had to come out to reach the corner.
 
@@ -598,23 +598,23 @@ Two temporary silver Tyrian blocks at (81, −32, 9) and (82, −32, 9) form a w
 
 [15 blocks and clearance](hillside.json) · [Java structure](hillside.nbt)
 
-At the foot of the rope, step south onto the blue tile between two floor lamps. Leave the earth under the west post in place. The east post has a graphite foundation over the slope. The opening is three blocks wide and three high. Block light measured 13–14 across all nine open cells.
+At the hillside pad, step south onto the blue tile between two floor lamps. Leave the earth under the west post in place. The east post has a graphite foundation over the slope. The opening is three blocks wide and three high. Block light measured 13–14 across all nine open cells.
 
 The top of the arch sits at −31. The next flight crosses at −30 through −28. The short side of the stair lands directly on the west post. Keep the opening clear as the landings expand.
 
 ### Below the hillside
 
-[Installed ladder and lamps](pilot.json) · [Java structure](pilot.nbt)
+[Original lamp and ladder plan](pilot.json) · [Original structure](pilot.nbt) · [Current lift column](lift-b.nbt)
 
-The rope changes to a wooden ladder just below the hillside. Stay facing north. The 88 wooden rungs continue down to height −122 relative to the controller floor. This is a service route for builders. The bottom rung stands on the reserved floor at −123. Leave that floor intact.
+From the hillside, stand on the white pad. Two jumps take you to Machine Road. Five taps of sneak take you to Ninefold. The former wooden ladder and its granite footing have been recovered.
 
-Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before placing rungs. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place. The lower flight now passes one block farther south. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86, −96, −104, −112, −120. The wooden ladder measured 9–14 block light. Protect the open lane and the wall behind the ladder when fitting the stairs.
+Keep the north wall solid at east 80, south 8. Tyrian supports bridge the gaps at −82, −83, −84, −107, −108. Fit these blocks before installing the pads. Seven Tyrian panels and an east lamp enclose the lower crossing at −111 through −113. Keep the upper south panel at (80, −111, 10) in place. The lower flight now passes one block farther south. The lamps sit flush with the east wall at heights −41, −50, −59, −68, −77, −86, −96, −104, −112, −120. Protect the open lane and the wall behind the lift when fitting the stairs.
 
 ### Lower passage
 
 [Floor, clearance and lighting](passage.json) · [Java structure](passage.nbt)
 
-At the bottom, turn south. The original granite at south 10 is the level landing between the last stair and the ladder. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 22. With both doors closed, the fourteen walking positions measured 12–14 block light.
+At the bottom, turn south. The lattice lamp at south 10 is the level landing between the last stair and the lift. The dark Tyrian strip beyond it has four gold lamps at south 12, 16, 20 and 22. With both doors closed, the fourteen walking positions measured 12–14 block light.
 
 The floor schematic starts at (80, −123, 11). It places only the strip. Leave three blocks clear above it except at the two doors. Follow the landing overlay for the wider entrance.
 
@@ -622,7 +622,7 @@ The floor schematic starts at (80, −123, 11). It places only the strip. Leave 
 
 [Placement, opening and light](landing.json) · [Java structure](landing.nbt)
 
-Use the same origin as the passage. The overlay begins at (78, −123, 11). Include the two center floor tiles from the passage. At south 11, build the two posts from graphite, gold light, silver and blue, working from the floor up. The passage is three blocks wide. The ceiling steps down from four clear blocks under the twin lamps to three at the center lamp. All six walking positions measured 13–14 block light. Leave the ladder and last stair at south 10 clear.
+Use the same origin as the passage. The overlay begins at (78, −123, 11). Include the two center floor tiles from the passage. At south 11, build the two posts from graphite, gold light, silver and blue, working from the floor up. The passage is three blocks wide. The ceiling steps down from four clear blocks under the twin lamps to three at the center lamp. All six walking positions measured 13–14 block light. Leave the lift and last stair at south 10 clear.
 
 ![Two elevations of the illuminated lower landing](landing.svg)
 
@@ -688,7 +688,7 @@ To refill by hand, place **empty glass bottles** in the west airlock chest at (7
 
 **Riser chamber.** [Exact blocks](riser-chamber.json) · [Java structure](riser-chamber.nbt)
 
-Align the template at (74, −115, 8). The 33 blocks include a graphite ceiling, two illuminated windows and three recessed gold lamps. Each window faces a torch on a granite shelf. Fit the torches before the glass. The cable is a separate layer. Keep the granite at (75, −116, 10) in place to hold back the water. Keep the approach from the ladder clear.
+Align the template at (74, −115, 8). The 33 blocks include a graphite ceiling, two illuminated windows and three recessed gold lamps. Each window faces a torch on a granite shelf. Fit the torches before the glass. The cable is a separate layer. Keep the granite at (75, −116, 10) in place to hold back the water. Keep the approach from the lift clear.
 
 The upper run follows the southwest corner pier at east 76, south 11 beside the tower windows. The two lanes of the viaduct reuse the silver and blue sills at south 9 and 10. The opening spans three blocks above each sill. Below the tower it steps north at height −100 to avoid the silver vein. Leave the granite packing in place behind the cable.
 
@@ -741,7 +741,7 @@ Both doors were opened, closed and checked in place. Cross one at a time. The do
 
 [Service labels](ninefold-signs.json) · [Signs with lettering](ninefold-signs.nbt)
 
-The upstairs [directory](farm-directory.json) marks the live masher at hatch B. Downstairs, face the oak door from the drawer aisle. The left sign points up to the light switch. The right sign warns that the masher stays live when the room is lit. Leave both lamps behind the signs in place. They still emit block light 15.
+The upstairs [directory](farm-directory.json) marks the live masher beside lift B. Downstairs, face the oak door from the drawer aisle. The left sign points up to the light switch. The right sign warns that the masher stays live when the room is lit. Leave both lamps behind the signs in place. They still emit block light 15.
 
 The **GLASS / IN** sign is on the west wall above the empty bottle slot. Use the lower drawer directly below that sign, bottom right quadrant. Keep the drawer controller above the airlock clear.
 
@@ -768,14 +768,14 @@ The two Black Granite Cobblestone blocks behind the masher mark the service rece
 
 The machine structure starts at (79, −122, 25). It records the sixteen machine, conveyor and lever positions without the active soil. Use it for inspection only. Never paste it over the operating room.
 
-At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above the workbench. Follow the east road between the fires to the blue gable. Take hatch B down to the bottom landing, closing the hatch behind you. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
+At the main ME terminal, look for the [Ninefold sign](ninefold-turn.json) above the workbench. Follow the east road between the fires to the blue gable. Take lift B down seven stops. Walk south between the drawers. For chest access, enter the airlock and close the outer door. Keep the inner door shut.
 
 [Hub sign with lettering](ninefold-turn.nbt) · [Tower signs with lettering](hatch-labels.nbt)
 
 | Task | Where to go | What to check |
 |---|---|---|
 | [Work lights](#ninefold-lighting-control) | Face the closed airlock from the drawer aisle. Look up above the left gold lamp. | Both levers off for production. Turn on the gallery lever for work lighting. |
-| Refill bottles | Face west, third drawer from the ladder, lower row | Use the bottom right glass bottle slot. Keep both doors closed. |
+| Refill bottles | Face west, third drawer from the lift, lower row | Use the bottom right glass bottle slot. Keep both doors closed. |
 | Collect loot and filled bottles | Main ME terminal | Keep the farm bus on Extract Only. Depositing glass bottles at the terminal will leave them upstairs. |
 | Check for new drops | Turn left to the east chest | Take out rare and enchanted items. Keep personal gear out of this chest. |
 | Assign a new stackable drop | [Drawer map](#drawer-assignments) | Check for an existing slot first. Use one sample in one free slot, then verify both locks and the void upgrade. |
@@ -829,7 +829,7 @@ Keep both doors closed during service. The [current item conduits](counter-condu
 
 ![West drawers viewed from the center aisle](ninefold-drawers.svg)
 
-Face west with the ladder on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the ladder. Refill the bottler through the bottom right slot of the glass bottle drawer.
+Face west with the lift on your right. The XP bottle drawer is closest to the airlock. The glass bottle drawer is three columns in from the lift. Refill the bottler through the bottom right slot of the glass bottle drawer.
 
 The 32 drawers have 51 different assignments, 46 on the west wall and five on the east. Each drawer has both locks and a void upgrade. The remaining 77 slots stay locked until a new drop needs a home. Unmatched items go to the east chest for review.
 
@@ -845,7 +845,7 @@ The glass feed at S15 retains its original eight stacks per slot.
 
 ![East drawers from the center aisle](ninefold-east-drawers.svg)
 
-Face east with the ladder on your left. The top left slot of the lower drawer at S13 holds [Grains of Infinity](../hub-service-walk/thermal/infinity.md). At S20, height −121, the left column holds Bewitchment ectoplasm over potatoes. The right column holds sulfur over raw porkchops.
+Face east with the lift on your left. The top left slot of the lower drawer at S13 holds [Grains of Infinity](../hub-service-walk/thermal/infinity.md). At S20, height −121, the left column holds Bewitchment ectoplasm over potatoes. The right column holds sulfur over raw porkchops.
 
 Face west to read this chart. The two hearts share the right column at S18. The Heart of Diamond is a Stoneling drop from Quark.
 
@@ -892,7 +892,7 @@ The original diagram and the three measurements below document the earlier drain
 
 #### Bottle pickup
 
-Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. For refills, stay in the drawer aisle facing west. Find the third column from the ladder at S15. Use the lower drawer, bottom right quadrant (slot 3, counting from zero). Check the empty glass bottle icon first. The current Ender IO return was tested with twelve empties. Filled bottles reached the XP drawer at S20. Leave both doors closed.
+Keep the west iron chest exclusively for bottles. The bottler draws empty glass from it and returns filled bottles. Collect **Bottle o’ Enchanting** from the ME terminal. For refills, stay in the drawer aisle facing west. Find the third column from the lift at S15. Use the lower drawer, bottom right quadrant (slot 3, counting from zero). Check the empty glass bottle icon first. The current Ender IO return was tested with twelve empties. Filled bottles reached the XP drawer at S20. Leave both doors closed.
 
 The west chest and drawer controller share one item conduit route. Empty glass goes toward the chest through a Limited Item Filter set to three. The Basic Item Filter lets filled bottles travel back to storage. Keep the green channel at both ends. The output drawer is at (77, −121, 20).
 
@@ -1047,7 +1047,7 @@ Each cell shows the target block. A dot means to leave the position alone unless
 
 Follow the three pairs of amber lights east from the workshop. Each graphite post rests on a light in the existing rail. Keep the space between the rails clear for carts and foot traffic.
 
-At the tower, **A** is the near hatch to the hillside. Walk around the right side of the frame for **B**, the far hatch to the farm. Close the hatch after crossing. Use ladder B for the full descent while the lower stair is under construction.
+At the tower, **A** is the near hatch to the hillside. Walk around the right side of the frame for **B**, the white lift to the farm. The spiral stair begins east of A.
 
 The two signs on the south face of the post mark the stair exit and the gallery. The sign structure uses heights relative to the controller tile and distances south from it. On site, use local coordinates. Keep the inner airlock door shut during service.
 

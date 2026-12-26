@@ -5,7 +5,7 @@
     "up",
     "south"
   ],
-  "status": "Under construction. Use the spiral stair.",
+  "status": "Open. All seven hops tested in both directions.",
   "palette": {
     "E": "openblocks:elevator@0",
     "L": "chisel:glowstone1@15",
@@ -829,5 +829,30 @@
       9,
       "-"
     ]
-  ]
+  ],
+  "bounds": [
+    [
+      80,
+      -123,
+      9
+    ],
+    [
+      80,
+      1,
+      9
+    ]
+  ],
+  "properties": {
+    "E": {
+      "color": "white",
+      "orientation": "xp_yp"
+    },
+    "-": {},
+    "L": {
+      "variation": "15"
+    },
+    "G": {
+      "variation": "4"
+    }
+  }
 }

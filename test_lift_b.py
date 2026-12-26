@@ -46,3 +46,21 @@ class TowerLift(unittest.TestCase):
         for landing in self.plan['landings']:
             self.assertIn(landing['name'], labels)
             self.assertIn(str(landing['at'][1]), labels)
+
+    def test_overlay(self):
+        from test_tower_windows import structure
+        template = structure(GALLERY / 'lift-b.nbt')
+        self.assertEqual(template['size'], [1, 125, 1])
+        self.assertEqual(template['entities'], [])
+        self.assertEqual(len(template['blocks']), len(self.column))
+        self.assertEqual(self.plan['bounds'], [[80, -123, 9], [80, 1, 9]])
+        for index, row in enumerate(template['blocks']):
+            self.assertEqual(row['pos'], [0, index, 0])
+            code = self.column[index - 123]
+            target = {'Name': self.plan['palette'][code].split('@')[0],
+                      'Properties': self.plan['properties'][code]}
+            self.assertEqual(template['palette'][row['state']], target)
+        original = json.loads((GALLERY / 'hatch.json').read_text())
+        replaced = {h for x, h, z, *_ in original['blocks'] if (x, z) == (80, 9)}
+        self.assertTrue(set(range(-34, 2)).issubset(replaced))
+        self.assertIn('both directions', self.plan['status'])
