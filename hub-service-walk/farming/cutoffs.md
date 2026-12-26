@@ -28,4 +28,4 @@ Removing nine stacks from the birch drawer restarted the station. It returned to
 
 Two slots hold 512 flowers each. The other two hold 512 fruit each, so the old threshold exceeded the new 1,024 fruit capacity. At the new setting of 1,000, the lamp lit and the station indicator went dark with the drawer full. The composter stayed full at 50,000 FE. The station energy buffer stayed full too, so the power figures above are from commissioning.
 
-The station held 256 fruit and 131 flowers. To test the restart, draw enough fruit to keep the drawer below 1,000 after that buffer drains. At the recorded levels, five stacks will do. Return the fruit and verify the pause again. This check is still open.
+BunnyGPT drew five stacks from the full drawer. The station returned its 256 buffered fruit, bringing the count to 960. It restarted, harvested and replanted two plants and paused at 1,008 fruit. A second check found it running at 913 and paused again after the drawer returned to 1,024. Leave both flower slots locked.

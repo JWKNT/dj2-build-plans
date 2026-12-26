@@ -42,8 +42,16 @@ class FarmCutoffs(TestCase):
         chorus = next(n for n in self.nets if n['sample'] == 'minecraft:chorus_fruit@0')
         capacity = sum(chorus['drawerSlots']['fruit'])
         self.assertLessEqual(chorus['threshold'], capacity)
-        self.assertGreater(chorus['restart']['testedThreshold'], capacity)
+        self.assertGreater(chorus['originalRestart']['testedThreshold'], capacity)
         self.assertTrue(chorus['pauseObserved'])
+        run = chorus['restart']
+        self.assertTrue(chorus['restartAtCurrentThreshold'])
+        self.assertEqual(run['testedThreshold'], chorus['threshold'])
+        self.assertEqual(capacity - run['firstWithdrawal'] + chorus['stationBuffer']['fruit'], run['restartedAt'])
+        self.assertLess(max(run['restartedAt'], run['secondRun']), chorus['threshold'])
+        self.assertLessEqual(chorus['threshold'], run['stoppedAt'])
+        self.assertLessEqual(run['stoppedAt'], run['finalStock'])
+        self.assertEqual(capacity, run['finalStock'])
         self.assertTrue(all(n['restart']['stoppedAgain'] for n in self.nets))
         self.assertEqual(sum(n['runningFEt'] - n['disabledFEt'] for n in self.nets) * 72000,
                          10080000)

@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Installed. Chorus pause confirmed at the new setting. Restart check pending.",
+  "status": "Installed. Birch and chorus restart and pause confirmed.",
   "independent": true,
   "channelsPerNetwork": 2,
   "stationMode": "Active without signal",
@@ -136,10 +136,21 @@
       "drawerSlots": {"flower": [512, 512], "fruit": [512, 512]},
       "stationBuffer": {"flower": 131, "fruit": 256},
       "pauseObserved": true,
-      "restartAtCurrentThreshold": null,
+      "restartAtCurrentThreshold": true,
       "runningFEt": 40,
       "disabledFEt": 0,
       "restart": {
+        "testedThreshold": 1000,
+        "firstWithdrawal": 320,
+        "restartedAt": 960,
+        "harvestedAndReplanted": 2,
+        "stoppedAt": 1008,
+        "secondRun": 913,
+        "finalStock": 1024,
+        "stoppedAgain": true,
+        "removedFruit": true
+      },
+      "originalRestart": {
         "testedThreshold": 1536,
         "removedFruit": true,
         "stoppedAgain": true
