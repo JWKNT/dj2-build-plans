@@ -141,6 +141,18 @@ The wall has 13 compacting drawers and two single drawers for mill byproducts. T
 | S42 | Back of mill, shared item and energy lines |
 | S43 | South-facing intake at E4, mill at E5 and byproduct chest at E6 |
 
+### Arches above the service aisle
+
+[Block positions](aisle-arches.json) · [Java structure](aisle-arches.nbt)
+
+![Overhead pattern and eastward view](aisle-arches.svg)
+
+Face east between the mill and furnace. Three silver crossbeams line up with the paired lamps over the machine fronts. Two rails join the beams above the conduits. Both switches are accessible from the aisle.
+
+Start the template at E5, level −4, S39. Put a blue Tyrian bracket on the inner face of each of the six lamps. Set a second blue block above each bracket. Bridge the center of each arch with two silver blocks. Join neighboring arches along each side with steel-framed glass, silver, then steel-framed glass.
+
+Use 12 blue Tyrian, 10 silver Tyrian and 8 steel-framed glass. Leave the gap above each beam clear for the AE cable. Stop at E13 before the east conduit riser. Both lanes measured 11–14 at foot level after installation.
+
 ## East wall
 
 ![Two byproduct drawers above the controller, ten assigned metal drawers and three spare drawers](east-wall.svg)

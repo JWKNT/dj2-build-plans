@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 976 460" role="img" aria-labelledby="heading desc">
+<title id="heading">Ore hall service arches</title>
+<desc id="desc">An overhead map of three frames linked by glass, with the cross section through a silver tie on the right.</desc>
+<rect width="976" height="460" rx="18" fill="#101e2c"/>
+<g font-family="system-ui, sans-serif" font-size="15" fill="#e0eef8">
+<text x="36" y="46" font-size="24" font-weight="700">Ore hall  /  Service arches</text>
+<text x="36" y="88" font-size="17" fill="#87d5ed">Overhead · level −3</text>
+<text x="595" y="88" font-size="17" fill="#87d5ed">Looking east · E5, E9 and E13</text>
+<path d="M552 88 V347" stroke="#384e63"/>
+
+<text x="113" y="129" text-anchor="middle" fill="#c2dbe6">E5</text>
+<rect x="91" y="144" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="113" y="171" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="91" y="190" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="113" y="217" text-anchor="middle" fill="#102030">S</text>
+<rect x="91" y="236" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="113" y="263" text-anchor="middle" fill="#102030">S</text>
+<rect x="91" y="282" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="113" y="309" text-anchor="middle" fill="#ffffff">B</text>
+<text x="159" y="129" text-anchor="middle" fill="#c2dbe6">E6</text>
+<rect x="137" y="144" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M142 165 l16 -16 M164 183 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="159" y="171" text-anchor="middle" fill="#ffffff">G</text>
+<rect x="137" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="137" y="236" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="137" y="282" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M142 303 l16 -16 M164 321 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="159" y="309" text-anchor="middle" fill="#ffffff">G</text>
+<text x="205" y="129" text-anchor="middle" fill="#c2dbe6">E7</text>
+<rect x="183" y="144" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="205" y="171" text-anchor="middle" fill="#102030">S</text>
+<rect x="183" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="183" y="236" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="183" y="282" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="205" y="309" text-anchor="middle" fill="#102030">S</text>
+<text x="251" y="129" text-anchor="middle" fill="#c2dbe6">E8</text>
+<rect x="229" y="144" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M234 165 l16 -16 M256 183 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="251" y="171" text-anchor="middle" fill="#ffffff">G</text>
+<rect x="229" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="229" y="236" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="229" y="282" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M234 303 l16 -16 M256 321 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="251" y="309" text-anchor="middle" fill="#ffffff">G</text>
+<text x="297" y="129" text-anchor="middle" fill="#c2dbe6">E9</text>
+<rect x="275" y="144" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="297" y="171" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="275" y="190" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="297" y="217" text-anchor="middle" fill="#102030">S</text>
+<rect x="275" y="236" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="297" y="263" text-anchor="middle" fill="#102030">S</text>
+<rect x="275" y="282" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="297" y="309" text-anchor="middle" fill="#ffffff">B</text>
+<text x="343" y="129" text-anchor="middle" fill="#c2dbe6">E10</text>
+<rect x="321" y="144" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M326 165 l16 -16 M348 183 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="343" y="171" text-anchor="middle" fill="#ffffff">G</text>
+<rect x="321" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="321" y="236" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="321" y="282" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M326 303 l16 -16 M348 321 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="343" y="309" text-anchor="middle" fill="#ffffff">G</text>
+<text x="389" y="129" text-anchor="middle" fill="#c2dbe6">E11</text>
+<rect x="367" y="144" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="389" y="171" text-anchor="middle" fill="#102030">S</text>
+<rect x="367" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="367" y="236" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="367" y="282" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="389" y="309" text-anchor="middle" fill="#102030">S</text>
+<text x="435" y="129" text-anchor="middle" fill="#c2dbe6">E12</text>
+<rect x="413" y="144" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M418 165 l16 -16 M440 183 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="435" y="171" text-anchor="middle" fill="#ffffff">G</text>
+<rect x="413" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="413" y="236" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="413" y="282" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M418 303 l16 -16 M440 321 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="435" y="309" text-anchor="middle" fill="#ffffff">G</text>
+<text x="481" y="129" text-anchor="middle" fill="#c2dbe6">E13</text>
+<rect x="459" y="144" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="481" y="171" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="459" y="190" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="481" y="217" text-anchor="middle" fill="#102030">S</text>
+<rect x="459" y="236" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="481" y="263" text-anchor="middle" fill="#102030">S</text>
+<rect x="459" y="282" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="481" y="309" text-anchor="middle" fill="#ffffff">B</text>
+<text x="57" y="171" text-anchor="middle" fill="#c2dbe6">S39</text>
+<text x="57" y="217" text-anchor="middle" fill="#c2dbe6">S40</text>
+<text x="57" y="263" text-anchor="middle" fill="#c2dbe6">S41</text>
+<text x="57" y="309" text-anchor="middle" fill="#c2dbe6">S42</text>
+<text x="650" y="129" text-anchor="middle" fill="#c2dbe6">S38</text>
+<rect x="628" y="144" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="628" y="190" width="44" height="44" rx="4" fill="#fbc566" stroke="#506879"/>
+<text x="650" y="217" text-anchor="middle" fill="#102030">L</text>
+<text x="696" y="129" text-anchor="middle" fill="#c2dbe6">S39</text>
+<rect x="674" y="144" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="696" y="171" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="674" y="190" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="696" y="217" text-anchor="middle" fill="#ffffff">B</text>
+<text x="742" y="129" text-anchor="middle" fill="#c2dbe6">S40</text>
+<rect x="720" y="144" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="742" y="171" text-anchor="middle" fill="#102030">S</text>
+<rect x="720" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<text x="788" y="129" text-anchor="middle" fill="#c2dbe6">S41</text>
+<rect x="766" y="144" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="788" y="171" text-anchor="middle" fill="#102030">S</text>
+<rect x="766" y="190" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<text x="834" y="129" text-anchor="middle" fill="#c2dbe6">S42</text>
+<rect x="812" y="144" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="834" y="171" text-anchor="middle" fill="#ffffff">B</text>
+<rect x="812" y="190" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="834" y="217" text-anchor="middle" fill="#ffffff">B</text>
+<text x="880" y="129" text-anchor="middle" fill="#c2dbe6">S43</text>
+<rect x="858" y="144" width="44" height="44" rx="4" fill="#122334" stroke="#506879"/>
+<rect x="858" y="190" width="44" height="44" rx="4" fill="#fbc566" stroke="#506879"/>
+<text x="880" y="217" text-anchor="middle" fill="#102030">L</text>
+<text x="601" y="171" text-anchor="middle" fill="#c2dbe6">−3</text>
+<text x="601" y="217" text-anchor="middle" fill="#c2dbe6">−4</text>
+<text x="765" y="269" text-anchor="middle" fill="#c2dbe6">Keep the two lanes below the silver</text>
+<text x="765" y="291" text-anchor="middle" fill="#c2dbe6">blocks clear for machine access.</text>
+<path d="M36 358 H940" stroke="#384e63"/>
+<rect x="37" y="384" width="44" height="44" rx="4" fill="#21668a" stroke="#506879"/>
+<text x="59" y="411" text-anchor="middle" fill="#ffffff">B</text>
+<text x="93" y="412" text-anchor="start" fill="#c2dbe6">12 blue Tyrian</text>
+<rect x="256" y="384" width="44" height="44" rx="4" fill="#ccdce3" stroke="#506879"/>
+<text x="278" y="411" text-anchor="middle" fill="#102030">S</text>
+<text x="312" y="412" text-anchor="start" fill="#c2dbe6">10 silver Tyrian</text>
+<rect x="489" y="384" width="44" height="44" rx="4" fill="#244254" stroke="#506879"/>
+<path d="M494 405 l16 -16 M516 423 l12 -12" fill="none" stroke="#82dded" stroke-width="2"/>
+<text x="511" y="411" text-anchor="middle" fill="#ffffff">G</text>
+<text x="545" y="412" text-anchor="start" fill="#c2dbe6">8 steel-framed glass</text>
+<rect x="760" y="384" width="44" height="44" rx="4" fill="#fbc566" stroke="#506879"/>
+<text x="782" y="411" text-anchor="middle" fill="#102030">L</text>
+<text x="816" y="412" text-anchor="start" fill="#c2dbe6">Existing lamp</text>
+</g></svg>
