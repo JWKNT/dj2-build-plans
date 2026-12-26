@@ -268,15 +268,27 @@ The **Pulverizer at E15** has a chest behind it at S17. At level −8 branch one
 
 ### Organic dyes for a Soul Machine Chassis
 
-Run these batches separately in the south smelter. Empty the output between colors. The quantities below made enough dye for one chassis.
+For a wood-based batch, smelt 26 birch logs in MEK 03. Reserve two charcoal for black dye and grind the other 24. The E14 SAG Mill takes both blocks and loose charcoal. For a larger order, compact nine charcoal per block first.
 
-| Organic dye | Pulverized coal | Slimeballs | Third ingredient | Output |
+| E14 test without a grinding ball | Recovered | Elapsed |
+| --- | --- | ---: |
+| 6 blocks of charcoal | 54 pulverized charcoal | 6.27 s |
+| 1 lapis block | 9 crushed lapis | 3.03 s |
+| 30 loose Nether Quartz | 35 Nether Quartz Dust | 25.47 s |
+
+These times include input transfer and the final idle check. The extra quartz dust varies. Keep 16 dust and 4 crushed lapis per chassis.
+
+Run each color separately in the south Alloy Smelter at E10. Empty the output between colors. These batches made enough for one chassis.
+
+| Organic dye | Pulverized charcoal | Slimeballs | Third ingredient | Output |
 | --- | ---: | ---: | --- | ---: |
-| Black | 12 | 2 | 2 coal | 4 |
+| Black | 12 | 2 | 2 charcoal | 4 |
 | Green | 4 | 2 | 4 cactus green | 4 |
 | Brown | 8 | 4 | 8 cocoa beans | 8 |
 
-Pulverize 16 Nether Quartz and 4 lapis in the upper foundry. Both yield one powder per item. Craft each pattern twice for four portions of each blend. Put Nether Quartz Dust in all four edge slots and Organic Black Dye in the center every time.
+For a batch with fewer slimeballs, use four [ranch eggs](../farming/ranch.md#egg-house) in place of the two slimeballs in the green recipe. At E10, four cactus green, four eggs and four pulverized charcoal produced four Organic Green Dye. Keep slimeballs for black dye to get two dyes per piece of whole charcoal.
+
+Craft each pattern twice for four portions of each blend. Put Nether Quartz Dust in all four edge slots and Organic Black Dye in the center every time.
 
 * **Industrial Dye Blend** uses Crushed Lapis in the top left and bottom right corners. Fill the other two corners with Organic Green Dye.
 * **Soul Attuned Dye Blend** uses Organic Brown Dye in all four corners.

@@ -149,7 +149,7 @@ class CourtDetail(unittest.TestCase):
         trunk = {(12,-2,z) for z in range(28,35)}
         collector = {(x,-2,30) for x in range(13,16)}
         self.assertEqual(d['palette']['w'], 'enderio:item_item_conduit@0')
-        self.assertEqual({q for q,s in b.items() if s=='w'}, feed | trunk | collector)
+        self.assertEqual({q for q,s in b.items() if s=='w'}, feed | trunk | collector | {(12,-2,26)})
         self.assertEqual(b[17,-2,26], 'b')
         self.assertIn({'at':[13,0,30],'facing':'west'}, d['normally_closed'])
         for q in p['cells']['pair']:
@@ -260,7 +260,10 @@ class CourtDetail(unittest.TestCase):
         self.assertEqual(paths['fertilizer'][-1], paths['pinkSlime'][-1])
         self.assertEqual(paths['ration'][-1],(16,-1,27))
         self.assertEqual(len(set().union(*paths.values())),lines['uniquePositions'])
-        self.assertEqual(lines['uniquePositions'],87)
+        self.assertEqual(lines['uniquePositions'],92)
+        self.assertEqual(paths['eggs'][:6], [(12,-1,23)] + [(12,-2,z) for z in range(23,28)])
+        self.assertEqual(paths['eggs'][-1], (39,-4,-5))
+        self.assertTrue(set(paths['eggs'][5:]) <= set(paths['fertilizer']))
         local = {q for path in paths.values() for q in path
                  if 12<=q[0]<=20 and -2<=q[1]<=3 and 26<=q[2]<=34}
         self.assertEqual(local, {q for q,c in self.blocks.items() if c=='w'})
@@ -268,5 +271,5 @@ class CourtDetail(unittest.TestCase):
         self.assertEqual(ports[paths['wheat'][-1],'up']['insert'],'yellow')
         self.assertEqual(ports[paths['ration'][0],'up']['extract'],'lime')
         self.assertEqual(ports[paths['ration'][-1],'up']['insert'],'lime')
-        for name,side in [('fertilizer','north'),('pinkSlime','south')]:
+        for name,side in [('fertilizer','north'),('pinkSlime','south'),('eggs','up')]:
             self.assertEqual(ports[paths[name][0],side]['extract'],'white')

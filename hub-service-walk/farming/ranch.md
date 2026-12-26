@@ -57,7 +57,7 @@ Keep four pairs for normal production. When expanding, stop the separator briefl
 
 All three machines are in place. The feeder and separator previews cover the adult cell. The factory preview covers only the calf column. Set the west outlet to pink slime only and the east outlet to liquid meat only. Check each outlet separately. Fit one Pressurized Fluid Conduit between the factory and the west drum. Extract from the factory on the east face with redstone ignored. Insert only on the west face. The twelve basic Fluid Conduits above the drum form a separate line to the tower. Follow the settings below for the east conduit.
 
-Use the [Ender IO routes and ports](ranch-lines.json). The four paths share 87 unique item conduit positions. The 24-duct wheat line has been retired. Count each shared position once. Leave all connections bare.
+Use the [Ender IO routes and ports](ranch-lines.json). The five paths share 92 unique item conduit positions. The 24-duct wheat line has been retired. Count each shared position once. Leave all connections bare.
 
 | Channel | Source | Destination | Path length |
 | --- | --- | --- | ---: |
@@ -65,6 +65,7 @@ Use the [Ender IO routes and ports](ranch-lines.json). The four paths share 87 u
 | Lime | Local buffer | Animal Feeder | 6 |
 | White | Fertilizer drawer | Storage junction | 74 |
 | White | Pink slime hopper | Storage junction | 76 |
+| White | Egg drawer | Controller access point | 67 |
 
 The buffer connection at east 17, height −3, south 25 does two jobs. Insert yellow into the drawer and extract lime from it with redstone ignored. At the feeder, insert lime through the bottom. Set the cap to eight for four pairs. The feeder reached eight after a refill. Each breeding uses two wheat. A cap of two left the other pair waiting during the long refill.
 
@@ -131,7 +132,7 @@ Use Chisel Basalt for **a**, Chisel Marble for **m**, Frozen Stone for **I** and
 
 [Block list and settings](egg-house.json) · [Java structure](egg-house.nbt)
 
-Collect eggs for organic dyes from the birch drawer facing the west aisle. The house occupies the gap between the chorus bed and the ranch. It uses four hoppers and no power or ME channels.
+Collect eggs from ME or the south-facing spruce drawer at the [farm counter](README.md#farm-storage-counter). The west-facing birch drawer collects eggs from the hoppers. The house occupies the gap between the chorus bed and the ranch. It uses four hoppers and no power or ME channels.
 
 | South | Collector | Windows +1 | Ridge +2 |
 | ---: | :---: | :---: | :---: |
@@ -145,6 +146,12 @@ Read each row west to east from 12 to 15. Dots preserve the existing site. Keep 
 1. Recover one lattice pane at east 12, south 23 with Silk Touch. Fit a birch Basic Drawer (B) facing west.
 2. Point W hoppers west and N hoppers north. Feed one egg through the southeast hopper. Check the drawer and lock it to eggs.
 3. Fit the windows and ridge, leaving the west lamp out. Lower a chicken through the hatch with a Soul Vial, then close it with the lamp. The structure file contains block states only. Set the drawer and add the bird by hand.
+
+The drawer rose from one test egg to six with one hen inside. Four eggs went into [green dye](../thermal/README.md#organic-dyes-for-a-soul-machine-chassis) before the automatic return was connected.
+
+**Egg return** · Lock the spruce drawer at (38, −5, −4) to eggs first. Under the birch drawer, replace the one stone block at (12, −1, 23) with an item conduit. Drop to −2 and run straight south to the existing bend at south 27. These five new pieces share the white line. On the upper face beneath the drawer, choose extract only, white, redstone ignored. The controller access point receives on its top face. No new ME channel is needed.
+
+The receiving drawer rose from one egg to four after the line started. Keep the nearby [chorus cutoff](cutoffs.md) separate. Its local storage bus only serves the farm controls.
 
 ## Ranch arcade
 

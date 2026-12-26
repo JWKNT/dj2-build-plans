@@ -11,7 +11,7 @@ slime = json.loads((root / 'slime-collector.json').read_text())['return']
 class FarmCounter(unittest.TestCase):
     def test_receivers(self):
         drawers = counter['drawers']
-        self.assertEqual(len(set(d['lock'] for d in drawers)), 6)
+        self.assertEqual(len(set(d['lock'] for d in drawers)), 7)
         for d, product in zip(drawers, (compost, slime)):
             self.assertEqual(d['at'], product['drawer'])
             self.assertEqual(d['lock'], product['whitelist'][0])
@@ -19,7 +19,7 @@ class FarmCounter(unittest.TestCase):
             self.assertFalse(d['void'])
 
     def test_pearl_receiver(self):
-        receiver = counter['drawers'][-2]
+        receiver, = [d for d in counter['drawers'] if d['lock'] == 'minecraft:ender_pearl@0']
         self.assertEqual(receiver['at'], [40, -5, -4])
         self.assertEqual(receiver['block'], 'storagedrawers:basicdrawers@1')
         self.assertEqual((receiver['wood'], receiver['facing']), ('birch', 'east'))
@@ -28,9 +28,23 @@ class FarmCounter(unittest.TestCase):
         self.assertEqual(receiver['slots']['bottom'], receiver['lock'])
         self.assertFalse(receiver['void'])
 
+    def test_egg_return(self):
+        egg, = [d for d in counter['drawers'] if d['lock'] == 'minecraft:egg@0']
+        self.assertEqual(egg['at'], [38, -5, -4])
+        self.assertEqual((egg['wood'], egg['facing'], egg['void']), ('spruce', 'south', False))
+        route = json.loads((root / 'ranch-lines.json').read_text())
+        line, = [s for s in route['paths'] if s['product'] == 'eggs']
+        house = json.loads((root / 'egg-house.json').read_text())
+        x,y,z = house['configure']['drawer']
+        self.assertEqual(line['start'], [x,y-1,z])
+        self.assertEqual(line['count'], 67)
+        port, = [p for p in route['ports'] if p['at'] == line['start']]
+        self.assertEqual((port['face'], port['extract'], port['redstone']), ('up', 'white', 'IGNORE'))
+        self.assertIn(line['end'], [p['at'] for p in counter['inlets'] if p['face']=='down'])
+
     def test_feet(self):
         base = {tuple(p) for p in counter['foot']}
-        self.assertEqual(len(base), 7)
+        self.assertEqual(len(base), 8)
         for d in counter['drawers']:
             x,y,z = d['at']
             self.assertIn((x,y-1,z), base)
@@ -62,5 +76,5 @@ class FarmCounter(unittest.TestCase):
         above = {(x,y+1,z) for x,y,z in (r['at'] for r in counter['drawers'])}
         clear = set(map(tuple,counter['clearAbove']))
         self.assertEqual(clear, above - {tuple(counter['signal'])})
-        self.assertEqual(len(clear), 5)
+        self.assertEqual(len(clear), 6)
         self.assertFalse(above & {tuple(p['at']) for p in counter['inlets']})

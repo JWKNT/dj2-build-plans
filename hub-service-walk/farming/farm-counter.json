@@ -77,6 +77,18 @@
       "block": "storagedrawers:basicdrawers@0",
       "lock": "extrautils2:enderlilly@0",
       "void": false
+    },
+    {
+      "at": [
+        38,
+        -5,
+        -4
+      ],
+      "facing": "south",
+      "wood": "spruce",
+      "block": "storagedrawers:basicdrawers@0",
+      "lock": "minecraft:egg@0",
+      "void": false
     }
   ],
   "foot": [
@@ -112,6 +124,11 @@
     ],
     [
       39,
+      -6,
+      -4
+    ],
+    [
+      38,
       -6,
       -4
     ]
@@ -195,6 +212,11 @@
     ],
     [
       39,
+      -4,
+      -4
+    ],
+    [
+      38,
       -4,
       -4
     ]

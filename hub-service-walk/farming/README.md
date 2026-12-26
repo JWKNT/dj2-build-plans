@@ -254,7 +254,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 ## Farm storage counter
 
-[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. Five cabinets face east. The sixth faces south, one block west of the birch end cabinet.
+[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. Five cabinets face east. Two spruce drawers face south. From the birch end cabinet, move one block west for Ender Lillies and two for eggs.
 
 | Blocks north | Drawer | Face |
 | ---: | --- | --- |
@@ -266,7 +266,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 Keep every slot locked, including when empty. The southern birch drawer keeps the two materials in separate compartments. Keep void upgrades out of this cabinet. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
-The south-facing spruce drawer at east 39, north 4 holds Ender Lillies. Keep the seven graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. Keep the space above the southern five cabinets free for service. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
+The south-facing spruce drawer at east 39, north 4 holds Ender Lillies. Keep the eight graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. Keep the space above the southern six cabinets free for service. Above the birch drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
 
 Follow the [white Ender IO line](ranch-lines.json) behind the drawers. All three outlets insert on white with extraction disabled. Leave the bundles bare and the aisle open.
 
