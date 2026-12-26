@@ -121,9 +121,17 @@ When moving a strip, fill each hole with Black Granite or match the adjoining pa
 
 ### Timber access
 
-The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The walkway leaves a clear path to the north-facing output drawer at south 31. The return line occupies one additional dirt position, leaving 203 growing spaces. The birch trial yielded 55 logs. The station should refill saplings internally before exporting excess. Separate logs and saplings in the drawer.
+The south foundation was checked against all 289 positions before adding the aisle. From the north rim of the timber plot run two lanes of granite at east 0 and 1 for south 25 through 30. The walkway leaves a clear path to the north-facing output drawer at south 31. The return line occupies one additional dirt position, leaving 203 growing spaces. The birch trial yielded 55 logs. Keep birch logs in the upper drawer and birch saplings in the lower drawer. Lock both assignments.
 
 The station at **0, 0, 32** feeds the drawer one block north. Storage Upgrade III raises the log slot to 8,192. Leave the slot capped to stop cutting when the buffer fills. During the full-drawer test, taking three logs restarted harvesting without a redstone signal. After the upgrade, the crew counted 2,600 logs and 136 saplings and confirmed another harvest and replant.
+
+#### Automatic sapling refill
+
+Set the **north** face of the birch Farming Station to **Push/Pull**. The drawer touches that face. Logs move out through it and saplings come back through it. Keep the east conduit on the drawer for the log return to storage.
+
+Load a birch sapling into each of the four planting slots before locking them. If a locked slot is empty, unlock it, add a sapling and lock it again. Check that all four stacks refill. Leave the other five faces unchanged.
+
+The four slots held 22, 7, 5 and 17 saplings with output only. Switching to Push/Pull filled every slot to 64 and reduced the drawer from 1,547 to 1,342. During a second check, the log drawer fell from 8,192 to 8,191 twice and refilled both times.
 
 ### Timber return to ME
 

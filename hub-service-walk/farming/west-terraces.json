@@ -2021,6 +2021,38 @@
       ],
       "output": "north",
       "onFull": "pause",
+      "saplingReturn": {
+        "face": "north",
+        "mode": "PUSH_PULL",
+        "item": "minecraft:sapling@2",
+        "lockedSlots": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "before": [
+          22,
+          7,
+          5,
+          17
+        ],
+        "after": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "drawerBefore": 1547,
+        "drawerAfter": 1342,
+        "logCounts": [
+          8192,
+          8191,
+          8192,
+          8191,
+          8192
+        ]
+      },
       "restart": "automatic",
       "observed": {
         "logsRemovedToRestart": 3,

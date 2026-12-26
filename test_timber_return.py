@@ -9,6 +9,23 @@ class TimberReturn(unittest.TestCase):
         cls.service = cls.plan['service']
         cls.route = cls.service['timber_return']
 
+    def test_saplings_return_through_station_face(self):
+        timber = self.service['timber']
+        drawer = self.service['timber_drawer']
+        cycle = timber['saplingReturn']
+        x, y, z = timber['at']
+        self.assertEqual(drawer['at'], [x, y, z - 1])
+        self.assertEqual(cycle['face'], 'north')
+        self.assertEqual(timber['output'], cycle['face'])
+        self.assertEqual(cycle['mode'], 'PUSH_PULL')
+        self.assertEqual(cycle['item'], 'minecraft:sapling@2')
+        self.assertEqual(cycle['lockedSlots'], [5, 6, 7, 8])
+        self.assertEqual(cycle['after'], [64] * 4)
+        self.assertEqual(sum(cycle['after']) - sum(cycle['before']), 205)
+        self.assertEqual(cycle['drawerBefore'] - cycle['drawerAfter'], 205)
+        full = drawer['logCapacity']
+        self.assertEqual(cycle['logCounts'], [full, full - 1, full, full - 1, full])
+
     def test_retired_direct_log_return(self):
         branch = self.route['branch']
         shared = self.route['shared']
