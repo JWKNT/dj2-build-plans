@@ -50,3 +50,28 @@ class MixedBed(unittest.TestCase):
                    for e in root.findall('.//{*}text') if e.get('font-size') == '20'}
         self.assertEqual(symbols, {(91 + 55 * (x + 3), 145 + 55 * (z + 3)): c
                                    for (x, z), c in self.grid.items() if c != '.'})
+
+    def test_cutoff(self):
+        plan = self.plan['cutoff']
+        self.assertEqual(self.plan['station']['redstone'], 'ACTIVE_WITHOUT_SIGNAL')
+        self.assertEqual(plan['channels'], len(plan['inputs']) * 2)
+        self.assertEqual(plan['access'], 'extract only')
+        self.assertEqual(plan['emitToward'], 'south')
+        path = plan['redstonePath']
+        self.assertEqual(len(path), 7)
+        for i, entry in enumerate(plan['inputs']):
+            drawer = self.plan[entry['drawer']]
+            self.assertEqual(entry['item'], drawer['slots'][0])
+            self.assertLess(entry['limit'], drawer['capacityPerSlot'])
+            self.assertIn(entry['bus'], plan['cable'])
+            self.assertIn(entry['emitter'], plan['cable'])
+            x, y, z = entry['bus']
+            self.assertEqual(drawer['at'], {'down': [x,y-1,z], 'west': [x-1,y,z]}[entry['port']])
+            x, y, z = entry['emitter']
+            self.assertEqual(path[i], [x,y,z+1])
+        self.assertEqual(plan['output'], dict(face='west', strong=True, filter='AND', through=[0,-1,0]))
+        for chain in (path + [plan['output']['through']], plan['cable'][:2] + [plan['acceptor']] + plan['cable'][2:]):
+            for a, b in zip(chain, chain[1:]):
+                self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
+        for trial in plan['trials']:
+            self.assertEqual(trial['running'], not (trial['white'] and trial['orange']))

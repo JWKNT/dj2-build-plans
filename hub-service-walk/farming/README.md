@@ -315,6 +315,10 @@ From the glass path, face east toward the station. The west half holds 12 hemp p
 
 Keep the Basic Capacitor and the Flint-Paper Mattock installed. Use a three-block radius and push north and east. The north drawer holds 2,048 hemp fiber and 2,048 hemp seeds. Its underside connects to ME. The east drawer holds 4,096 wheat and 4,096 seeds. Its yellow conduit feeds the cattle buffer. Both drawers void overflow, so check the two crops directly when estimating reserves. The seed slots can stay full even when the cattle are short of feed.
 
+**Automatic stop** · The [four-channel circuit](mixed-bed.json) reads the local drawers independently of main ME. Use two extract-only storage buses and two south-facing level emitters. Set white to 1,900 hemp fiber and orange to 3,500 wheat. Exclude seeds. Route both colors through the same seven Ender IO redstone conduits and send a strong AND output west through the blue Tyrian block under the station.
+
+Set the station to Active without signal. With both drawers above their limits the station paused. Disconnecting either input by itself restarted it. Restoring both paused it again. The cattle feed and seed slots stayed in service.
+
 Use the east drawer count to check the reserve. Look for ripe wheat returning to young crops, then check the drawer again. Cattle can withdraw wheat during a harvest. The timber and herb plots are separate.
 
 ## Paired stations

@@ -15,6 +15,20 @@ Face the west bank east and the east bank west. Use the shared link for the firs
 
 The [Ridge Arcade](ridge-arcade/) ties the outer edges of the gallery to the ridge. See the [exterior elevations](ridge-arcade/profile.svg) for all six footings.
 
+## Gallery banners
+
+[Pattern layers and supports](banners.json) · [Java structure](banners.nbt)
+
+Look north from the landing. Read the banners in pairs, leaving the compass visible between them. All six face south at height +6, two blocks either side of center.
+
+| North | Mark | Bank |
+| --- | --- | --- |
+| 18 | Violet cross with a white center | Parts |
+| 23 | Blue diamond with a white center | Metals |
+| 28 | Green peak over brown ground | Building supplies |
+
+Use 36 white wool and six sticks for six blanks. Make one of each design in the order listed in the pattern file, then copy each onto a spare blank. Mount them on the south faces of the arches one block farther north. The installation changed six of 3,300 surveyed blocks. Each hanging position has five clear blocks below and light level 12 underneath.
+
 ## North service walk
 
 The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [installed shared controller](north-service/link.json) replaces the separate rear hookups for west 1 and east 1. Skip their rear controllers, buses and cable drops. The two granite tiles at east offsets −4 and +4, height 0, north 22 are now oak trim. Apply this change over the architectural structure. Leave the drawer faces and rear service lanes clear. Both banks passed [individual transfer tests](north-service/link.json). All 32 drawer blocks in the first pair now have both locks set. Keep unused slots locked. Sort the mixed stock before assigning new bulk items and keep the shared storage bus at priority 1, above the hall drive at 0.

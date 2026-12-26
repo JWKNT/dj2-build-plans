@@ -1,0 +1,206 @@
+{
+  "origin": "Center floor tile of Aster Hall",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "facing": "south",
+  "corner": [
+    -2,
+    6,
+    -28
+  ],
+  "flags": [
+    {
+      "bank": "Parts",
+      "position": [
+        -2,
+        6,
+        -18
+      ],
+      "support": [
+        -2,
+        6,
+        -19
+      ],
+      "block": "chisel:tyrian@15",
+      "base": 15,
+      "patterns": [
+        {
+          "Pattern": "ts",
+          "Color": 5
+        },
+        {
+          "Pattern": "bs",
+          "Color": 5
+        },
+        {
+          "Pattern": "cr",
+          "Color": 5
+        },
+        {
+          "Pattern": "mc",
+          "Color": 15
+        }
+      ]
+    },
+    {
+      "bank": "Parts",
+      "position": [
+        2,
+        6,
+        -18
+      ],
+      "support": [
+        2,
+        6,
+        -19
+      ],
+      "block": "chisel:tyrian@15",
+      "base": 15,
+      "patterns": [
+        {
+          "Pattern": "ts",
+          "Color": 5
+        },
+        {
+          "Pattern": "bs",
+          "Color": 5
+        },
+        {
+          "Pattern": "cr",
+          "Color": 5
+        },
+        {
+          "Pattern": "mc",
+          "Color": 15
+        }
+      ]
+    },
+    {
+      "bank": "Metals",
+      "position": [
+        -2,
+        6,
+        -23
+      ],
+      "support": [
+        -2,
+        6,
+        -24
+      ],
+      "block": "atum:limestone@0",
+      "base": 15,
+      "patterns": [
+        {
+          "Pattern": "ts",
+          "Color": 4
+        },
+        {
+          "Pattern": "bs",
+          "Color": 4
+        },
+        {
+          "Pattern": "mr",
+          "Color": 4
+        },
+        {
+          "Pattern": "mc",
+          "Color": 15
+        }
+      ]
+    },
+    {
+      "bank": "Metals",
+      "position": [
+        2,
+        6,
+        -23
+      ],
+      "support": [
+        2,
+        6,
+        -24
+      ],
+      "block": "atum:limestone@0",
+      "base": 15,
+      "patterns": [
+        {
+          "Pattern": "ts",
+          "Color": 4
+        },
+        {
+          "Pattern": "bs",
+          "Color": 4
+        },
+        {
+          "Pattern": "mr",
+          "Color": 4
+        },
+        {
+          "Pattern": "mc",
+          "Color": 15
+        }
+      ]
+    },
+    {
+      "bank": "Building",
+      "position": [
+        -2,
+        6,
+        -28
+      ],
+      "support": [
+        -2,
+        6,
+        -29
+      ],
+      "block": "atum:limestone@0",
+      "base": 15,
+      "patterns": [
+        {
+          "Pattern": "ts",
+          "Color": 2
+        },
+        {
+          "Pattern": "bt",
+          "Color": 2
+        },
+        {
+          "Pattern": "bs",
+          "Color": 3
+        }
+      ]
+    },
+    {
+      "bank": "Building",
+      "position": [
+        2,
+        6,
+        -28
+      ],
+      "support": [
+        2,
+        6,
+        -29
+      ],
+      "block": "atum:limestone@0",
+      "base": 15,
+      "patterns": [
+        {
+          "Pattern": "ts",
+          "Color": 2
+        },
+        {
+          "Pattern": "bt",
+          "Color": 2
+        },
+        {
+          "Pattern": "bs",
+          "Color": 3
+        }
+      ]
+    }
+  ]
+}

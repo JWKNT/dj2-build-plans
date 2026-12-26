@@ -46,7 +46,7 @@
     "range": 3,
     "capacitor": "Basic",
     "tool": "Flint-Paper Mattock",
-    "redstone": "IGNORE",
+    "redstone": "ACTIVE_WITHOUT_SIGNAL",
     "push": [
       "north",
       "east"
@@ -87,5 +87,142 @@
   "wiring": {
     "covers": [],
     "facades": []
+  },
+  "cutoff": {
+    "channels": 4,
+    "acceptor": [
+      1,
+      1,
+      0
+    ],
+    "cable": [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "inputs": [
+      {
+        "drawer": "hempDrawer",
+        "item": "hemp fiber",
+        "limit": 1900,
+        "color": "white",
+        "bus": [
+          0,
+          1,
+          -1
+        ],
+        "port": "down",
+        "emitter": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "drawer": "wheatDrawer",
+        "item": "wheat",
+        "limit": 3500,
+        "color": "orange",
+        "bus": [
+          2,
+          0,
+          0
+        ],
+        "port": "west",
+        "emitter": [
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "access": "extract only",
+    "emitToward": "south",
+    "redstonePath": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        -1,
+        1
+      ],
+      [
+        2,
+        -2,
+        1
+      ],
+      [
+        2,
+        -2,
+        0
+      ],
+      [
+        1,
+        -2,
+        0
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "output": {
+      "face": "west",
+      "strong": true,
+      "filter": "AND",
+      "through": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "trials": [
+      {
+        "white": true,
+        "orange": true,
+        "running": false
+      },
+      {
+        "white": false,
+        "orange": true,
+        "running": true
+      },
+      {
+        "white": true,
+        "orange": false,
+        "running": true
+      },
+      {
+        "white": true,
+        "orange": true,
+        "running": false
+      }
+    ]
   }
 }
