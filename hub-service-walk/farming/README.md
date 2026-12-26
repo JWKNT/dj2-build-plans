@@ -8,7 +8,7 @@
 
 Take the white lift down to the hempcrete floor. Follow the east railing south to the paired blue lamps. The raised bed sits between the two hanging lights. The four tiles west of the bed form the through aisle.
 
-Seven of the eight End Stone pads were planted at the last check. The pearl drawer held four pearls. Leave mature plants for the station. Before the station was installed, the first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. The west-facing Farming Station sits on the graphite center. Keep the two lamp tops clear for maintenance and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
+All eight End Stone pads are planted. The pearl drawer held four pearls at the previous check. Leave mature plants for the station. Before the station was installed, the first pair produced two pearls that went into storage automatically. The hopper kept both plants until the crew retrieved them for replanting. The west-facing Farming Station sits on the graphite center. Keep the two lamp tops clear for maintenance and leave the nearby chorus controls alone. Light at planting height measured 11–13 and the aisle measured 10–14.
 
 **Harvesting by hand** — Stand on the east side to collect the three eastern pads. The lower absorption hopper covers the other five pad centers. Drops can move across that boundary. Check the hopper for missing plants before returning to the bed. Replant each occupied pad and use free pads for extras. Take loose pearls to the lower slot at the south end of the [farm counter](#farm-storage-counter).
 

@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Keep a reserve of three [machine frames](aster-foundry/#stock-four-thermal-machine-frames) | Check the west stair from both levels | Inspect the next service aisle |
-| Deck crew | Restock Basic Capacitors | Inspect the hemp rows and glass walk | Check the irrigation rim for light gaps |
-| Machine crew | Replenish Vibrant Alloy at the batch smelter | Check the input and output chests | Keep the return channels separate |
-| Supply | Fill the last [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) pad | Bank a spare plant | Verify the pearl return after harvest |
+| House lead | Verify the [ranch arcade](hub-service-walk/farming/ranch.md#ranch-arcade) | Maintain three spare [machine frames](aster-foundry/#stock-four-thermal-machine-frames) | Inspect the next service aisle |
+| Deck crew | Check the diesel tanks and feed buffers | Trace low fuel to the first stalled machine | Check farm cutoffs |
+| Machine crew | Restock Seared Brick | Check capacitor and chassis stocks | Keep the return channels separate |
+| Supply | Check the rubber and plastic lines | Bank a spare [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) | Verify the pearl return after harvest |
 
 Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 

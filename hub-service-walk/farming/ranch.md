@@ -127,6 +127,38 @@ The three neon lights mark the collection point. Approach along south 35 and tur
 
 Use Chisel Basalt for **a**, Chisel Marble for **m**, Frozen Stone for **I** and neon Glowstone for **L**. The dark base and white uprights frame a clear five-block entrance. The two side beams follow the top of the glass north to south 27, where marble replaces the corner panes. The lowest block light measured above the beams was 9 and above the arch was 11.
 
+## Ranch arcade
+
+[Block list](ranch-arcade.json) · [Java structure](ranch-arcade.nbt)
+
+Walk south on either side of the cattle court. The paired strips of glass meet over the liquid meat refill point. Stand at east 16, south 34 to reach the drum without opening a gate.
+
+The plan looks north with east increasing to the right. Each row runs from east 10 to 22. Dots leave the existing build untouched.
+
+```text
+South   Roof +4         Supports +3
+   27   DLD.......DLD   M.MM.....MM.M
+   28   MGG.......GGM   .............
+   29   MGG.......GGM   .............
+   30   MGM.......MGM   M...........M
+   31   DLD.......DLD   M.M.......M.M
+   32   MGG.......GGM   .............
+   33   MGG.......GGM   .............
+   34   MGMM.....MMGM   M.MM.....MM.M
+   35   DLDDMMLMMDDLD   M.M.......M.M
+```
+
+| Key | Chisel block | Total |
+| --- | --- | ---: |
+| M | Marble Big Tile | 44 |
+| D | Basalt Big Tile | 18 |
+| G | Steel Glass | 24 |
+| L | Neon Glowstone | 7 |
+
+Build the four posts on the existing stone rails at east 10 and 22, south 30 and 35. Stack basalt at +1, glass at +2 and marble at +3. The totals include the posts. Keep the five cells over the south lintel open at east 14–18, south 34, height +4. Leave the center open to reach the pink conduit and power connections.
+
+After installation, all 48 walking positions had two clear blocks of headroom. Light measured 11–14 on the walk and on the 62 exposed roof positions. Both gates were shut, all eight adult cows remained in the pen and the three machines stayed active.
+
 ## Automatic collection
 
 The west drum now feeds the [slime collector](slime-collector.md) across the aisle. The three T blocks over the drum in the layer file are the start of its 12-block line. Count those once. Keep all four gates closed for normal collection. Leave all three ranch machines running.
