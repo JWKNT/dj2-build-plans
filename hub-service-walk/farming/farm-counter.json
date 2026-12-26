@@ -89,6 +89,38 @@
       "block": "storagedrawers:basicdrawers@0",
       "lock": "minecraft:egg@0",
       "void": false
+    },
+    {
+      "at": [
+        40,
+        -5,
+        -3
+      ],
+      "facing": "east",
+      "wood": "birch",
+      "block": "storagedrawers:basicdrawers@1",
+      "lock": "actuallyadditions:item_food@16",
+      "slots": {
+        "top": "actuallyadditions:item_food@16",
+        "bottom": "actuallyadditions:item_rice_seed@0"
+      },
+      "void": false
+    },
+    {
+      "at": [
+        40,
+        -5,
+        -2
+      ],
+      "facing": "east",
+      "wood": "birch",
+      "block": "storagedrawers:basicdrawers@1",
+      "lock": "minecraft:coal@1",
+      "slots": {
+        "top": "minecraft:coal@1",
+        "bottom": "thermalfoundation:material@769"
+      },
+      "void": false
     }
   ],
   "foot": [
@@ -131,6 +163,21 @@
       38,
       -6,
       -4
+    ],
+    [
+      40,
+      -6,
+      -3
+    ],
+    [
+      40,
+      -6,
+      -2
+    ],
+    [
+      40,
+      -6,
+      -1
     ]
   ],
   "block": "chisel:tyrian@13",
@@ -219,6 +266,16 @@
       38,
       -4,
       -4
+    ],
+    [
+      40,
+      -4,
+      -3
+    ],
+    [
+      40,
+      -4,
+      -2
     ]
   ],
   "signal": [
@@ -230,5 +287,38 @@
     39,
     -4,
     -6
-  ]
+  ],
+  "kiln": {
+    "at": [
+      40,
+      -5,
+      -1
+    ],
+    "block": "mekanism:machineblock@10",
+    "facing": "east",
+    "power": "up",
+    "items": {
+      "up": "input",
+      "north": "output"
+    },
+    "autoEject": true,
+    "product": "minecraft:coal@1",
+    "overhead": {
+      "at": [
+        40,
+        -4,
+        -1
+      ],
+      "face": "down",
+      "insert": "white",
+      "extract": false,
+      "priority": -1,
+      "filter": "enderio:item_basic_item_filter@0",
+      "whitelist": [
+        "minecraft:log@2"
+      ],
+      "matchMeta": true,
+      "oreDict": false
+    }
+  }
 }

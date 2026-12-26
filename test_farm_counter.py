@@ -11,7 +11,7 @@ slime = json.loads((root / 'slime-collector.json').read_text())['return']
 class FarmCounter(unittest.TestCase):
     def test_receivers(self):
         drawers = counter['drawers']
-        self.assertEqual(len(set(d['lock'] for d in drawers)), 7)
+        self.assertEqual(len(set(d['lock'] for d in drawers)), 9)
         for d, product in zip(drawers, (compost, slime)):
             self.assertEqual(d['at'], product['drawer'])
             self.assertEqual(d['lock'], product['whitelist'][0])
@@ -44,7 +44,7 @@ class FarmCounter(unittest.TestCase):
 
     def test_feet(self):
         base = {tuple(p) for p in counter['foot']}
-        self.assertEqual(len(base), 8)
+        self.assertEqual(len(base), 11)
         for d in counter['drawers']:
             x,y,z = d['at']
             self.assertIn((x,y-1,z), base)
@@ -76,5 +76,28 @@ class FarmCounter(unittest.TestCase):
         above = {(x,y+1,z) for x,y,z in (r['at'] for r in counter['drawers'])}
         clear = set(map(tuple,counter['clearAbove']))
         self.assertEqual(clear, above - {tuple(counter['signal'])})
-        self.assertEqual(len(clear), 6)
+        self.assertEqual(len(clear), 8)
         self.assertFalse(above & {tuple(p['at']) for p in counter['inlets']})
+
+    def test_kiln(self):
+        kiln = counter['kiln']
+        x,y,z = kiln['at']
+        self.assertIn([x,y-1,z], counter['foot'])
+        self.assertEqual(kiln['items'], {'up':'input','north':'output'})
+        self.assertTrue(kiln['autoEject'])
+        drawers = {tuple(d['at']):d for d in counter['drawers']}
+        self.assertEqual(len(drawers), 9)
+        charcoal = drawers[x,y,z-1]
+        self.assertFalse(charcoal['void'])
+        self.assertEqual(charcoal['slots'], {'top':kiln['product'],'bottom':'thermalfoundation:material@769'})
+        self.assertEqual(kiln['product'], 'minecraft:coal@1')
+        self.assertEqual(drawers[x,y,z-2]['slots']['bottom'], 'actuallyadditions:item_rice_seed@0')
+        feed = kiln['overhead']
+        self.assertEqual(feed['at'], [x,y+1,z])
+        self.assertEqual((feed['face'], feed['insert'], feed['priority']), ('down','white',-1))
+        self.assertEqual(feed['whitelist'], ['minecraft:log@2'])
+        self.assertTrue(feed['matchMeta'])
+        self.assertFalse(feed['extract'] or feed['oreDict'])
+        lilly = json.loads((root/'lilly-station.json').read_text())
+        for service in ('harvest','energy'):
+            self.assertIn([x-46,y+6,z+1], lilly[service]['run'])

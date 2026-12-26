@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review the [ridge windows](hub-drawer-gallery/#ridge-windows) and [west machine pads](hub-service-walk/farming/resin-shop.md#finished-floor) | Check component reserves | Plan the next batch of machine parts |
-| Deck crew | Inspect the stonework outputs, light and access at the Cobbleworks | Verify drawer priorities | Check the service lane for obstructions |
-| Machine crew | Stock two Advanced Control Circuits | Check Energetic Alloy cost | Press four copper gears if each takes four ingots |
-| Supply | Bring baffle caps and wildewheet to 64 each | Check terra moss | Inspect the herb beds and leave each variety planted |
+| House lead | Check the [charcoal kiln](hub-service-walk/farming/#farm-storage-counter) and plan the casting terminal | Connect the screen to the main network | Verify access to all casting equipment |
+| Deck crew | Consolidate tool benches and racks by the [smeltery](me-hub/northwest-casting/) | Relocate the anvil | Check every tool and casting supply |
+| Machine crew | Measure energy reserves and diesel | Stock 28 Fluix glass cables | Check charger supplies |
+| Supply | Prepare a pair of terminal cores | Stock ten logic processors | Check processor ingredients |
 
 **Egg collection** · The [ranch](hub-service-walk/farming/ranch.md#egg-house) now sends eggs to the farm counter over the white item line. Look for the south-facing spruce drawer immediately west of the Ender Lilly drawer. Leave the local chorus cable separate. A low count at the henhouse is normal while extraction is running.
 
