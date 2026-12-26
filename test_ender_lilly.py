@@ -80,3 +80,45 @@ class LillyBed(unittest.TestCase):
             self.assertEqual(nbt["palette"][block["state"]],
                              {"Name": tile["id"], "Properties": tile["properties"]})
         self.assertFalse(tiles)
+
+    def test_farm_station_equipment(self):
+        station = json.loads((farm / "lilly-station.json").read_text())
+        kit = station["equipment"]
+        self.assertEqual((kit["capacitorSlot"], kit["toolSlot"]), (15, 0))
+        self.assertEqual(kit["capacitor"], "enderio:item_basic_capacitor@0")
+        self.assertEqual((kit["radius"], kit["capacityFE"]), (3, 1000000))
+        self.assertEqual(kit["tool"], "tconstruct:mattock@0")
+        self.assertTrue(kit["unbreakable"])
+        self.assertCountEqual(kit["materials"], ["paper", "flint"])
+
+    def test_east_paving(self):
+        d = json.loads((farm / "east-paving.json").read_text())
+        window = json.loads((farm / "lilly-walk.json").read_text())
+        self.assertEqual(d["origin"], window["origin"])
+        self.assertEqual(d["bounds"], [[-7, 0, -2], [1, 0, 16]])
+        self.assertGreaterEqual(min(d["light"]), 8)
+        self.assertEqual(d["counts"], {"T": 55, "B": 22})
+        plan = {(x, y, z): k for x, y, z, k, _ in d["blocks"]}
+        self.assertEqual(len(plan), 77)
+        self.assertNotIn((0, 0, 0), plan)
+        self.assertFalse(plan.keys() & {tuple(b[:3]) for b in window["blocks"]})
+        for (x, y, z), k in plan.items():
+            self.assertEqual(y, 0)
+            self.assertEqual(k, "B" if z in (3, 7, 11, 15) else "T")
+            self.assertEqual(d["palette"][k]["meta"], 6 if k == "B" else 7)
+        for x in (-7, -6):
+            for z in range(6, 17):
+                self.assertIn((x, 0, z), plan)
+        for x in (-1, 0):
+            for z in range(1, 8):
+                self.assertIn((x, 0, z), plan)
+        nbt = structure(farm / "east-paving.nbt")
+        self.assertEqual(nbt["size"], [9, 1, 19])
+        self.assertFalse(nbt["entities"])
+        for block in nbt["blocks"]:
+            x, y, z = block["pos"]
+            key = plan.pop((x - 7, y, z - 2))
+            tile = d["palette"][key]
+            self.assertEqual(nbt["palette"][block["state"]],
+                             {"Name": tile["id"], "Properties": tile["properties"]})
+        self.assertFalse(plan)

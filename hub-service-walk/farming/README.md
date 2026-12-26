@@ -24,6 +24,14 @@ E E E
 L T T
 ```
 
+### East approach
+
+[77 paving blocks](east-paving.json) · [Java structure](east-paving.nbt)
+
+From the white lift on the middle floor, follow the two-wide lane south. At the first window, turn west along the brick band. The walk wraps around the west edge of the glass and rejoins the east wall beyond the second window.
+
+Use 55 Big Tiles and 22 bricks, both cut from cobblestone. The bands cross the walk at 3, 7, 11 and 15 blocks south of the lift. Preserve the lamps, lift pad and the [viewing floor](#viewing-floor). Each new tile has two clear blocks above it and light levels of 8–14. The west return passes over ME cable and the item line. Work from the side and replace one tile at a time.
+
 ### Viewing floor
 
 [Block coordinates](lilly-walk.json) · [Java structure](lilly-walk.nbt)
@@ -46,7 +54,9 @@ B S S B S S B
 
 [Exact paths and wire curve](lilly-station.json) · Start at the station and count east, up and south. The installed Basic Capacitor gives a three-block radius. The station charged to 1,000,000 FE with the Unbreakable Paper-Flint Mattock in the first tool slot.
 
-Five plants occupy the four corners and the west pad. The station shows **No Seeds** while the supply slots are empty. Leave these plants for the first automatic harvest. Verify both the next pearl arriving and a new plant appearing on the harvested pad. The earlier hopper test only checked loose drops.
+**First automatic harvest verified.** Five plants occupy the four corners and the west pad. Over a 13-second observation window, the southwest plant went from stage six to a new stage-one plant and the pearl drawer rose from zero to one. The other four plants held their stages. The station was fully charged and its output slots were empty when checked.
+
+The station still displayed **No Seeds** with its supply slots empty. It harvested and replanted successfully in that state. Leave the five plants in place. Use new seed drops to fill the north, east and south pads.
 
 - Run Ender Energy and Item Conduits up two blocks, west five, down one and west one more. Those nine blocks carry both services.
 - Continue power two blocks south. Mount an MV connector on the south face and run one insulated MV wire to the existing relay. The wire passes more than two blocks above the walking surface.

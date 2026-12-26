@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Continue the stone paving east of the [viewing floor](hub-service-walk/farming/#viewing-floor) | Verify the first automatic pearl harvest | Check service access and lighting |
+| House lead | Align the [east paving](hub-service-walk/farming/#east-approach) with the west lanes | Check service access and lighting | Extend the planting plan as new seeds arrive |
 | Deck crew | Continue the stone paving at the west stair | Inspect both arcades from the stairs and compare the drawer frames | Check the transition to the stone walkway |
-| Machine crew | Keep the existing plastic line running | Check field hopper contents after harvest | Verify spare filters and shared conduit stock |
-| Supply | Replenish Nether Quartz | Save a spare [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) for the station | Tend the herb beds |
+| Machine crew | Verify diesel reserves and the aubergine cutoff | Inspect the timber approach | Check field hopper contents after paving |
+| Supply | Replenish Item Conduits and Conduit Binder | Save a spare [Ender Lilly](hub-service-walk/farming/#ender-lilly-bed) for the station | Tend the herb beds |
 
 Follow the [paving map](garden-lift-walk/) to the two lifts. The white pad sits opposite the Middle Hall stairs. The light gray pad serves the Garden. Carry the brick bands across general corridors every fourth block. Leave the ME hub, bedrooms and gardens distinct. Keep both lamps and the glass stair rail in place. Leave the west side open for machine access.
 
