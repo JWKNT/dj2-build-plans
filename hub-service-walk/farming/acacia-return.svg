@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="550" viewBox="0 0 840 550" role="img" aria-labelledby="title desc">
+<title id="title">Acacia sapling return</title>
+<desc id="desc">Looking north through the gatherer and sower. Both machines touch the white item line one block behind them. The sower has first choice, followed by a locked drawer east of the upper bundle.</desc>
+<rect width="840" height="550" fill="#f6f3eb"/>
+<g font-family="Helvetica, sans-serif" fill="#183334">
+<text x="30" y="41" font-weight="bold" font-size="25">Acacia sapling return</text>
+<text x="808" y="39" font-size="14" text-anchor="end">LOOKING NORTH   /   SOUTH 31</text>
+<path d="M30 62H810 M30 478H810" stroke="#a1b6b4"/>
+<g text-anchor="middle" font-size="14">
+<text x="119" y="95">W 19</text><text x="189" y="95">W 18</text><text x="259" y="95">W 17</text><text x="329" y="95">W 16</text>
+<text x="46" y="151">0</text><text x="46" y="221">−1</text><text x="46" y="291">−2</text><text x="46" y="361">−3</text><text x="46" y="431">−4</text>
+</g>
+<path d="M84 111H364V461H84Z M154 111V461 M224 111V461 M294 111V461 M84 181H364 M84 251H364 M84 321H364 M84 391H364" stroke="#dddace" fill="none"/>
+<path d="M259 146V426H370 M119 286H259 M259 146H313" stroke="#235c61" stroke-width="18" fill="none"/>
+<path d="M259 146V426H370 M119 286H259 M259 146H313" stroke="white" stroke-width="5" fill="none"/>
+<path d="M245 205L259 228L273 205Z M204 272L181 286L204 300Z" fill="#e49c47"/>
+<g stroke="#235c61" stroke-width="4" fill="white"><circle cx="119" cy="286" r="11"/><circle cx="259" cy="146" r="11"/><circle cx="259" cy="286" r="8"/></g>
+<rect x="303" y="120" width="52" height="52" rx="5" fill="#a75327"/>
+<rect x="310" y="127" width="38" height="38" rx="2" fill="#f5bb71"/>
+<path d="M329 158V143Q329 134 341 134Q341 146 329 146Q317 146 317 136Q329 136 329 146" fill="#235c46" stroke="#235c46" stroke-width="3"/>
+<g transform="translate(413 113)" font-size="16">
+<text font-size="13" font-weight="bold" fill="#235c61">01   /   EXTRACT</text>
+<text y="27" font-size="20" font-weight="bold">Plant Gatherer</text>
+<text y="53">One block south of the upper junction.</text>
+<text y="76">North face · white · always active</text>
+<text y="112" font-size="13" font-weight="bold" fill="#235c61">02   /   INSERT FIRST</text>
+<text y="139" font-size="20" font-weight="bold">Plant Sower</text>
+<text y="165">Below the lamp, south of the west end.</text>
+<text y="188">North face · white · priority 0</text>
+<text y="224" font-size="13" font-weight="bold" fill="#a75327">03   /   INSERT SURPLUS</text>
+<text y="251" font-size="20" font-weight="bold">Locked drawer</text>
+<text y="277">Face south. Lock to acacia saplings.</text>
+<text y="300">West face · white · priority −1</text>
+</g>
+<text x="30" y="517" font-size="15">One square per block. The lower line runs east toward birch. Keep log storage on the same channel.</text>
+</g></svg>

@@ -235,5 +235,28 @@
       -1,
       32
     ]
-  ]
+  ],
+  "saplings": {
+    "channel": "white",
+    "extract": "always active",
+    "sowerPriority": 0,
+    "drawerPriority": -1,
+    "at": [
+      -16,
+      0,
+      31
+    ],
+    "block": "storagedrawers:basicdrawers@0",
+    "wood": "birch",
+    "front": "south",
+    "lock": "minecraft:sapling@4",
+    "capacity": 2048,
+    "void": true,
+    "trial": {
+      "prime": 4,
+      "surplus": 66,
+      "stored": 70,
+      "planted": 2
+    }
+  }
 }

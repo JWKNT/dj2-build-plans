@@ -28,6 +28,31 @@ The birch Farming Station sits at south 32. The acacia plot is 19 blocks west on
 
 The Ender IO bundles run west from the birch return at east 1, down 4, south 31. At west 17 a branch rises four blocks to the gatherer. Halfway up, follow two more bundles west to the sower. The Basic Universal Cables on the next row connect the two machines. Preserve the MV connector at west 16 under the rim. Check its connections before changing it.
 
+#### Acacia walk
+
+From the main farm aisle, walk west past the aubergine field. Turn left just after the two silver posts. Follow the lights south for 19 blocks. Turn right on the timber bridge to reach the sapling drawer. Its handle faces the two open lanes.
+
+[Deck and rails](acacia-walk.json) · [Java structure](acacia-walk.nbt)
+
+![Two lanes with blue edges, six floor lights and a glass rail on both sides](acacia-walk.svg)
+
+The west aisle meets the new turn at W8 S10–11. Connect to the timber bridge at W10–11 S30. The 21 rows of deck sit one block below crop height. Keep the original bridge closed until both rails reach it. The structure includes only the additions. The four glass blocks and panes to recover are listed separately in the drawing.
+
+Bring 42 blue Tyrian, 36 Diorite, six Neon Glowstone and 40 Steel-Framed Glass. Recover the two steel glass blocks from the old west end to finish the rails. The two panes from the south exit are spare. The 42 walking positions measured block light 12–14 with the entrance open.
+
+#### Acacia sapling overflow
+
+![White channel from the gatherer to the sower and drawer](acacia-return.svg)
+
+Fit one **birch 1×1 drawer** at W16 S31, level 0. Its front faces south. Leave the two walking lanes in front of it open. The MV connector sits one block south and two levels below the drawer.
+
+1. Prime the drawer with acacia saplings and lock it before enabling insertion.
+2. Keep the Plant Gatherer on always-active white extraction and the Plant Sower on white insertion at priority 0. Connect the drawer to the existing bundle directly west. Set the drawer to white insertion at priority −1.
+3. Check that both planting spots replant automatically and the gatherer clears its surplus. Fit the Void Upgrade last. The first 2,048 saplings stay available in the drawer.
+
+At commissioning, four saplings in the drawer rose to 70 when the line transferred the 66 left in the gatherer. Only logs remained in the gatherer. Both soils replanted and the count held at 70 after the upgrade.
+
+
 The two old relay positions under the timber bed are now empty. The original diagonal line once clipped the ceiling at west 2, down 2, south 25. Keep the old drawing for repair history. Follow the measured route above for new work.
 
 ### Gallery access
