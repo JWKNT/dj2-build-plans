@@ -2,7 +2,7 @@
 
 [Block positions, wiring and clearances](infinity.json) · [Machine hall](README.md#processing)
 
-Take ladder B down to the service landing. Turn east at the first corner toward the rear path. The stop lever sits on the silver pedestal beyond the two dispensers. Keep this path open for fan maintenance.
+Take the [white lift at B](../../east-machine-gallery/README.md#tower-b-lift) down seven stops to the service landing. Turn east at the first corner toward the rear path. The stop lever sits on the silver pedestal beyond the two dispensers. Keep this path open for fan maintenance.
 
 **Lever on stops the timer.** Turn it off to start a batch. The first pulse takes 36 seconds at full speed. To finish a batch, power the lever again. Let the last two fires die naturally, then check Grains of Infinity in ME. For automatic operation, leave the lever off and preserve the stock cutoff at 64 grains. Engage the lever for service. Switch off any item magnet before testing collection.
 
@@ -35,7 +35,7 @@ T is Tyrian, G is black granite, I is the first Ender IO Item Conduit, H is the 
 
 ## Item return
 
-The Vacuum Hopper sends grains to the [east drawer wall](../../east-machine-gallery/README.md#drawer-assignments). Face east from the center aisle. Find the lower drawer nearest ladder B and use the top left compartment. Its existing storage bus lets ME withdraw grains. The drawer has a void upgrade. Check its free space before a long batch.
+The Vacuum Hopper sends grains to the [east drawer wall](../../east-machine-gallery/README.md#drawer-assignments). Face east from the center aisle. Find the lower drawer nearest lift B and use the top left compartment. Its existing storage bus lets ME withdraw grains. The drawer has a void upgrade. Check its free space before a long batch.
 
 All offsets below use the bedrock beneath the north dispenser. The six Item Conduits form a continuous path. Keep their north end clear of the fire chambers.
 

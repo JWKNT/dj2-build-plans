@@ -183,6 +183,8 @@ Approach from the north. The hatch sits above the opening left by the silver til
 
 ### Tower B lift
 
+[Bottom sign](lift-return.json) · [Sign with lettering](lift-return.nbt)
+
 **Open in both directions.** Stand on the white pad and tap sneak once to descend or jump once to climb. Release the key between stops. Seven hops connect Machine Road and Ninefold. At the bottom, step south toward the drawers. At the top, step south and turn right for the main aisle.
 
 The [shaft plan](lift-b.json) covers the whole column between Ninefold and the deck, including the empty spaces. Apply it after the original stair and tower overlays. Keep two clear blocks above every pad. The numbers in the drawing give pad heights relative to the controller floor. The player stands one block higher. Each hop crosses 17 or 18 blocks with one lamp and up to three glass guards in between. The two lantern stops have no exit. The other six pads open to the south. The [Java structure](lift-b.nbt) includes all 93 air blocks in the shaft. Align its base at (80, −123, 9).

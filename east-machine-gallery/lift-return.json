@@ -1,0 +1,56 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      -121,
+      10
+    ],
+    [
+      79,
+      -121,
+      10
+    ]
+  ],
+  "palette": {
+    "P": "minecraft:wall_sign@3"
+  },
+  "properties": {
+    "P": {
+      "facing": "south"
+    }
+  },
+  "inventory": {
+    "minecraft:sign@0": 1
+  },
+  "labels": [
+    [
+      79,
+      -121,
+      10,
+      [
+        "LIFT B UP",
+        "STAND ON WHITE",
+        "JUMP 7 TIMES",
+        "DECK +1"
+      ]
+    ]
+  ],
+  "blocks": [
+    [
+      79,
+      -121,
+      10,
+      "P",
+      "lift return"
+    ]
+  ],
+  "notes": [
+    "Place against the blue pillar left of the pad. Replace +1 on the last line with the deck walking height in your world."
+  ]
+}

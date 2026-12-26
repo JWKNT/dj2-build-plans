@@ -52,7 +52,7 @@ class HatchArcade(unittest.TestCase):
     def test_directions(self):
         labels = {tuple(q[:3]): q[3] for f in ("fork-signs", "hatch-labels")
                   for q in read(f + ".json")["labels"]}
-        self.assertEqual(labels[77,2,3], ["HATCH TOWER", "A  NEAR / HILL", "B  FAR / FARM", "CLOSE HATCHES"])
+        self.assertEqual(labels[77,2,3], ["HATCH TOWER", "A NEAR HILL", "B FAR FARM", "CLOSE HATCH A"])
         self.assertEqual(labels[79,3,6], ["A", "HILL", "THIS SIDE", "STAIRS EAST"])
         self.assertEqual(labels[79,2,6], ["B FARM", "RIGHT AISLE", "PASS RECESS", "LEFT AT LAMPS"])
         svg = ET.parse(SITE / "hatch-arcade.svg")

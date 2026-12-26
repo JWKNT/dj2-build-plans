@@ -240,7 +240,7 @@ At E12, place **one item in each slot**. The top row takes Soularium, a Zombie H
 
 At E13, one Compressed Diamond supplies enough infusion for eight Pulverized Obsidian. Take the dust to MEK04, the Osmium Compressor. Eight dust and eight Osmium Ingots produced eight Refined Obsidian Ingots. Keeping diamond separate lets the steel line keep its carbon.
 
-The [Grains of Infinity station](infinity.md) below ladder B supplies the machine chassis and bimetal gears. Its timer runs independently of the power grid.
+The [Grains of Infinity station](infinity.md) beside lift B supplies the machine chassis and bimetal gears. Its timer runs independently of the power grid.
 
 The E14 cable connects west to the one over the Infuser. The [upgrade pattern](#south-row) matches E10.
 

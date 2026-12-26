@@ -64,3 +64,18 @@ class TowerLift(unittest.TestCase):
         replaced = {h for x, h, z, *_ in original['blocks'] if (x, z) == (80, 9)}
         self.assertTrue(set(range(-34, 2)).issubset(replaced))
         self.assertIn('both directions', self.plan['status'])
+
+    def test_return_directions(self):
+        from test_tower_windows import structure
+        plan = json.loads((GALLERY / 'lift-return.json').read_text())
+        self.assertEqual(plan['anchor'], self.plan['anchor'])
+        self.assertEqual(plan['bounds'], [[79, -121, 10], [79, -121, 10]])
+        self.assertEqual(plan['inventory'], {'minecraft:sign@0': 1})
+        data = structure(GALLERY / 'lift-return.nbt')
+        block, = data['blocks']
+        self.assertEqual(block['pos'], [0, 0, 0])
+        self.assertEqual(data['palette'][block['state']],
+                         dict(Name='minecraft:wall_sign', Properties=dict(facing='south')))
+        text = [json.loads(block['nbt']['Text' + str(line)])['text'] for line in range(1, 5)]
+        self.assertEqual(plan['labels'], [[79, -121, 10, text]])
+        self.assertEqual(text, ['LIFT B UP', 'STAND ON WHITE', 'JUMP 7 TIMES', 'DECK +1'])

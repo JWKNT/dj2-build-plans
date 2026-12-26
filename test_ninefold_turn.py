@@ -12,7 +12,7 @@ class NinefoldTurn(unittest.TestCase):
         self.assertEqual(plan['anchor'], read('hatch-labels.json')['anchor'])
         self.assertEqual(plan['bounds'], [[15, 2, 3], [15, 2, 3]])
         self.assertEqual(plan['inventory'], {'minecraft:sign@0': 1})
-        lines = ['NINEFOLD', 'EAST ROAD 63m', 'BETWEEN FIRES', 'FARM HATCH B']
+        lines = ['NINEFOLD', 'EAST ROAD 63m', 'BETWEEN FIRES', 'FARM LIFT B']
         self.assertEqual(plan['labels'], [[15, 2, 3, lines]])
         nbt = structure(SITE / 'ninefold-turn.nbt')
         self.assertEqual(nbt['size'], [1, 1, 1])

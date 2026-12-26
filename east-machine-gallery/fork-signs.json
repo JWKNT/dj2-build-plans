@@ -80,14 +80,14 @@
       3,
       [
         "HATCH TOWER",
-        "A  NEAR / HILL",
-        "B  FAR / FARM",
-        "CLOSE HATCHES"
+        "A NEAR HILL",
+        "B FAR FARM",
+        "CLOSE HATCH A"
       ]
     ]
   ],
   "notes": [
     "Use the local walking height on the first line at the fork. The plan gives that height relative to the controller floor.",
-    "Read the lower sign from one step west of the fork. Keep both hatch lids shut between trips."
+    "Read the lower sign from one step west of the fork. Close hatch A after use."
   ]
 }

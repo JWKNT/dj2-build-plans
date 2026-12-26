@@ -105,10 +105,10 @@
       3,
       10,
       [
-        "HATCH B",
-        "STAIR EXIT -63",
-        "GALLERY -122",
-        "SOUTH TO LOCK"
+        "LIFT B",
+        "SNEAK = DOWN",
+        "JUMP = UP",
+        "7 HOPS TO FARM"
       ]
     ]
   ]
