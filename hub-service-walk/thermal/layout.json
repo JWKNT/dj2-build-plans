@@ -2446,6 +2446,94 @@
       }
     ]
   },
+  "southSignboard": {
+    "backing": [
+      {
+        "at": [
+          11,
+          -2,
+          16
+        ],
+        "block": "chisel:tyrian@11"
+      },
+      {
+        "at": [
+          12,
+          -2,
+          16
+        ],
+        "block": "chisel:tyrian@13"
+      },
+      {
+        "at": [
+          13,
+          -2,
+          16
+        ],
+        "block": "chisel:tyrian@11"
+      },
+      {
+        "at": [
+          14,
+          -2,
+          16
+        ],
+        "block": "chisel:tyrian@13"
+      },
+      {
+        "at": [
+          15,
+          -2,
+          16
+        ],
+        "block": "chisel:tyrian@11"
+      }
+    ],
+    "signs": [
+      {
+        "at": [
+          11,
+          -2,
+          15
+        ],
+        "face": "north",
+        "lines": [
+          "ALLOYS",
+          "- - - + - - -",
+          "9-10 Smelters",
+          "11 Soul Binder"
+        ]
+      },
+      {
+        "at": [
+          13,
+          -2,
+          15
+        ],
+        "face": "north",
+        "lines": [
+          "ASSEMBLY",
+          "- - - + - - -",
+          "12 Splicer",
+          "13 Infuser"
+        ]
+      },
+      {
+        "at": [
+          15,
+          -2,
+          15
+        ],
+        "face": "north",
+        "lines": [
+          "MILLING",
+          "- - - + - - -",
+          "14 SAG Mill",
+          "15 Pulverizer"
+        ]
+      }
+    ]
+  },
   "finishingMill": {
     "at": [
       16,

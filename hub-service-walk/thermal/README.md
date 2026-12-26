@@ -185,6 +185,15 @@ Use the ME terminal for dust. The west chest receives metered ingredients automa
 
 ### South row
 
+Facing south from the aisle, the station numbers decrease from left to right. The signs face north on S15 at level −2. Extend the existing display support at S16 with two blue Tyrian blocks at E11 and E15. Leave the E10 power lead and the stair clear. All 23 nearby wire paths matched after installation.
+
+| Left · E15 | Center · E13 | Right · E11 |
+| --- | --- | --- |
+| MILLING | ASSEMBLY | ALLOYS |
+| - - - + - - - | - - - + - - - | - - - + - - - |
+| 14 SAG Mill | 12 Splicer | 9-10 Smelters |
+| 15 Pulverizer | 13 Infuser | 11 Soul Binder |
+
 The **Alloy Smelter** at E10, level −6, S16 faces north into the aisle. The Octadic Capacitor holds 500,000 RF. A test with gold, redstone and glowstone produced Energetic Alloy in **3.54–3.69 seconds** from the last input click. Wait for the machine to charge after changing capacitors.
 
 Earlier tests used a different recipe. One Steel Ingot and one Silicon produced one Electrical Steel Ingot in 6.2 seconds with a Double-Layer Capacitor and 17.1 seconds with a Basic Capacitor.

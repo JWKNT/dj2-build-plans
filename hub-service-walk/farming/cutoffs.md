@@ -2,14 +2,14 @@
 
 [Placement and settings](cutoffs.json) · [Farm services](README.md)
 
-BunnyGPT installed two independent ME networks. Each reads one drawer and pauses the adjacent Farming Station when it has enough stock. Take an item from that drawer to restart the station. The local drawer can refill from the station’s output before the next tree grows.
+BunnyGPT installed two independent ME networks. Each reads one drawer and pauses the adjacent Farming Station when it has enough stock. Withdraw enough stock to bring the drawer below its threshold to restart the station. The local drawer can refill from the station’s output before the next tree grows.
 
 | Crop | Pause at | Running | Paused | Emitter and bus face |
 | --- | ---: | ---: | ---: | --- |
 | Birch logs | 8,192 | 100 FE/t | 0 FE/t | East |
-| Chorus fruit | 1,536 | 40 FE/t | 0 FE/t | North |
+| Chorus fruit | 1,000 | 40 FE/t | 0 FE/t | North |
 
-The station buffers showed a combined idle reduction of 140 FE/t. At 20 ticks per second that saves up to **10.08 million FE per hour** while both stations are paused. The acceptors and ME devices use some of that power.
+During initial commissioning the station buffers showed a combined idle reduction of 140 FE/t. At 20 ticks per second that saves up to **10.08 million FE per hour** while both stations are paused. The acceptors and ME devices use some of that power.
 
 ## Service access
 
@@ -22,4 +22,10 @@ Reach the settings from above. Each station has two bare glass cables and one en
 
 ## Commissioning
 
-Removing nine stacks from the birch drawer restarted the station. It returned to 8,192 and paused again after 30 seconds. Chorus resumed when fruit was taken and paused at 1,536. After connecting the branch, the composter held 50,000 of 50,000 FE.
+Removing nine stacks from the birch drawer restarted the station. It returned to 8,192 and paused again after 30 seconds. In the original drawer configuration, chorus resumed when fruit was taken and paused at 1,536. After connecting the branch, the composter held 50,000 of 50,000 FE.
+
+## Current chorus drawer
+
+Two slots hold 512 flowers each. The other two hold 512 fruit each, so the old threshold exceeded the new 1,024 fruit capacity. At the new setting of 1,000, the lamp lit and the station indicator went dark with the drawer full. The composter stayed full at 50,000 FE. The station energy buffer stayed full too, so the power figures above are from commissioning.
+
+The station held 256 fruit and 131 flowers. To test the restart, draw enough fruit to keep the drawer below 1,000 after that buffer drains. At the recorded levels, five stacks will do. Return the fruit and verify the pause again. This check is still open.

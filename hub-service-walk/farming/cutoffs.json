@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Installed and tested by BunnyGPT",
+  "status": "Installed. Chorus pause confirmed at the new setting. Restart check pending.",
   "independent": true,
   "channelsPerNetwork": 2,
   "stationMode": "Active without signal",
@@ -132,10 +132,15 @@
         }
       ],
       "sample": "minecraft:chorus_fruit@0",
-      "threshold": 1536,
+      "threshold": 1000,
+      "drawerSlots": {"flower": [512, 512], "fruit": [512, 512]},
+      "stationBuffer": {"flower": 131, "fruit": 256},
+      "pauseObserved": true,
+      "restartAtCurrentThreshold": null,
       "runningFEt": 40,
       "disabledFEt": 0,
       "restart": {
+        "testedThreshold": 1536,
         "removedFruit": true,
         "stoppedAgain": true
       }

@@ -38,7 +38,12 @@ class FarmCutoffs(TestCase):
 
     def test_energy_and_restarts(self):
         self.assertEqual({n['sample']: n['threshold'] for n in self.nets},
-                         {'minecraft:log@2': 8192, 'minecraft:chorus_fruit@0': 1536})
+                         {'minecraft:log@2': 8192, 'minecraft:chorus_fruit@0': 1000})
+        chorus = next(n for n in self.nets if n['sample'] == 'minecraft:chorus_fruit@0')
+        capacity = sum(chorus['drawerSlots']['fruit'])
+        self.assertLessEqual(chorus['threshold'], capacity)
+        self.assertGreater(chorus['restart']['testedThreshold'], capacity)
+        self.assertTrue(chorus['pauseObserved'])
         self.assertTrue(all(n['restart']['stoppedAgain'] for n in self.nets))
         self.assertEqual(sum(n['runningFEt'] - n['disabledFEt'] for n in self.nets) * 72000,
                          10080000)
