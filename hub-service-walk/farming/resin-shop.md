@@ -60,7 +60,7 @@ South   Floor −1
 
 The lights line up with the cyan stripe. The middle pair shine directly over its ends. Look up from the log drawer shortcut to see the three square windows.
 
-Start at west 7, south 14, height +3. Each row reads from west 7 to west 4. Keep the whole east side open beyond west 4 so the power cable can rise above the extractor and meet the insulated line.
+Start at west 7, south 14, height +3. Each row reads from west 7 to west 4. Leave west 3 open at south 15 for the riser and insulated connection. The new crossing begins two rows farther south.
 
 ```text
 South   +4     +3
@@ -85,9 +85,29 @@ South   +4     +3
 
 Stand on temporary scaffolding to set the two end frames on the window lintels. Remove the scaffolding, then work from below to connect the frames. Hang the four interior marble brackets last. Leave the dots empty. The 22 open aisle positions measured block light 11–14 and all 40 roof positions measured 11–14.
 
+## Crossbeam windows
+
+[50 placements](resin-crossing.json) · [Java structure](resin-crossing.nbt)
+
+Two ribs continue east from the middle lamps of the west skylight. The three windows look down on the log, the Frozen Stone aisle and the east bench. Keep the openings to the north and south free for the risers and service access.
+
+Read from west 3 to east 7. Use the same material key as the west skylight. The extension takes 22 marble, 6 basalt, 16 Steel Glass and 6 Neon Glowstone.
+
+```text
+South   +4            +3
+   17   MLMDMLMDMLD   ...M...M..M
+   18   GGGMGGGMGGM   ...........
+   19   GGGMGGGMGGM   ...........
+   20   MLMDMLMDMLD   ...M...M..M
+```
+
+Start at the east wall. Place the marble feet on the lamps at east 7, then the four blocks above. Work west over the bench. From the south crossing, extend the lower edge of the drawing from the west skylight to the middle aisle. Fill toward the north and hang the four inner brackets last.
+
+The 12 aisle positions measured block light 11–14. The 44 exposed roof positions measured 11–14.
+
 ## Service access
 
-The timber wire descends from the gallery post through the slot between the two glass rails. Keep all seven floor positions directly under the slot open. At the diorite end posts the wire has dipped below the floor. The timber return one block east of the wire carries birch to the storage bank. Keep both routes intact when connecting the machines.
+The original timber wire ran between the glass rails. Its two underfloor relays are gone. The [new timber route](timber-feed.json) joins the station from below. Leave the guard rails around the open slot until the floor is continuous. Keep the return one block east of the slot intact.
 
 ## Log drawer shortcut
 

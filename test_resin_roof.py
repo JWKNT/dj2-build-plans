@@ -38,3 +38,39 @@ class ResinRoof(unittest.TestCase):
             self.assertEqual(nbt['palette'][voxel['state']],
                              {'Name':spec['id'], 'Properties':spec['properties']})
         self.assertFalse(self.grid)
+
+class CrossbeamWindows(unittest.TestCase):
+    def setUp(self):
+        self.p = json.loads((farm / 'resin-crossing.json').read_text())
+        self.cells = {(x,y,z):k for x,y,z,k,stage in self.p['blocks']}
+
+    def test_connect(self):
+        w = json.loads((farm / self.p['joins']).read_text())
+        for field in ('origin','axes','palette'):
+            self.assertEqual(self.p[field], w[field])
+        old = {(x,y,z):k for x,y,z,k,stage in w['blocks']}
+        self.assertFalse(set(old) & set(self.cells))
+        self.assertEqual(len(self.cells), 50)
+        self.assertEqual(self.p['counts'], dict(M=22, D=6, G=16, L=6))
+        self.assertEqual(Counter(self.cells.values()), self.p['counts'])
+        for z in range(17,21):
+            self.assertIn((-4,4,z), old)
+            self.assertEqual(''.join(self.cells[x,4,z] for x in range(-3,8)),
+                             'MLMDMLMDMLD' if z in (17,20) else 'GGGMGGGMGGM')
+        self.assertEqual({(x,z) for x,y,z in self.cells if y==3},
+                         {(x,z) for x in (0,4,7) for z in (17,20)})
+        for area, count in [('aisle',12),('roof',44)]:
+            self.assertGreaterEqual(self.p[area]['minimum'], 8)
+            self.assertEqual(self.p[area]['positions'], count)
+
+    def test_template(self):
+        t = structure(farm / 'resin-crossing.nbt')
+        self.assertEqual(t['size'], [11,2,4])
+        self.assertFalse(t['entities'])
+        for block in t['blocks']:
+            x,y,z = block['pos']
+            k = self.cells.pop((x-3,y+3,z+17))
+            state = self.p['palette'][k]
+            self.assertEqual(t['palette'][block['state']],
+                             dict(Name=state['id'], Properties=state['properties']))
+        self.assertFalse(self.cells)
