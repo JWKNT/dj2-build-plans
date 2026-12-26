@@ -16,7 +16,13 @@ The lower drive gained 9,216 bytes and 189 type slots. The first seven cells sta
 
 At the final check there were 11,260 free bytes and 238 unused type slots across both drives. These are separate limits. A new item needs both a free type slot and room for its data on the same cell. Hover over individual cells to diagnose a failed deposit. The first check was taken after removing the spare component for crafting.
 
-For the next expansion, fit a third drive behind one of the fourteen graphite blanks. Check the channel count first. The [equipment map](network.json) shows the cell order, cable positions and both floor openings. The structure contains only the frame and blanks.
+### Reserved drive pair
+
+Stand in the central aisle facing east. Use the two graphite blocks immediately to the **right of the powered drives**, at E5 S−5 on levels 1 and 2. Both blocks are still in place. Keep the two walking lanes clear and leave the magenta divider intact.
+
+Two inspections traced the entire branch from the north face of the controller to the lower drive. All 19 glass cables carried two channels each on the same route. The west spur at E5 S−5 on level −1 carried zero. That leaves six of eight channels available on this branch, enough for both new drives. The [equipment map](network.json) lists each reading in path order.
+
+Check the channel load again before installing. Replace the bottom blank first. The live cable already touches its east face. Confirm that all three drives come online before replacing the upper blank. Expect four channels in use after the second drive comes online. Keep the other bank on a separate branch.
 
 ## Cell order
 

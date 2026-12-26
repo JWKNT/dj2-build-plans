@@ -41,3 +41,21 @@ class Capacity(unittest.TestCase):
                 self.assertIn(f"{m[unit+'Used']:,} / {m[unit+'Total']:,}", labels)
         for item in ('progress.json', 'plan.json'):
             self.assertEqual(json.loads((root / item).read_text())['revision'], net['revision'])
+
+    def test_reserved_pair(self):
+        net = json.loads((Path(__file__).parent / 'aster-drive-bank/network.json').read_text())
+        pair = net['futurePair']
+        self.assertEqual(pair['status'], 'reserved')
+        self.assertEqual(pair['front'], net['direction'])
+        self.assertEqual(pair['tap'], net['path'][-2])
+        x, y, z = pair['tap']
+        self.assertEqual(pair['positions'], [[x-1, y, z], [x-1, y+1, z]])
+        for q in pair['positions']:
+            self.assertIn(q, net['blank_panels'])
+            self.assertNotIn(q, [d['at'] for d in net['drives']])
+        route = [net['controller'], *net['path'], net['drive']]
+        for a, b in zip(route, route[1:]):
+            self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
+        self.assertEqual(pair['channelsByPath'], [len(net['drives'])]*len(net['path']))
+        self.assertEqual(pair['secondaryPorts'], [[net['path'][14], 'west', 0]])
+        self.assertEqual(pair['branchLimit']-max(pair['channelsByPath'])-len(pair['positions']), 4)

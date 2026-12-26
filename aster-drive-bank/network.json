@@ -314,5 +314,60 @@
       "typesTotal": 1260
     },
     "emptyBays": 0
+  },
+  "futurePair": {
+    "status": "reserved",
+    "positions": [
+      [
+        5,
+        1,
+        -5
+      ],
+      [
+        5,
+        2,
+        -5
+      ]
+    ],
+    "front": "west",
+    "existing": "chisel:tyrian@13",
+    "tap": [
+      6,
+      1,
+      -5
+    ],
+    "channelsByPath": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "branchLimit": 8,
+    "secondaryPorts": [
+      [
+        [
+          5,
+          -1,
+          -5
+        ],
+        "west",
+        0
+      ]
+    ]
   }
 }
