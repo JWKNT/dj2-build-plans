@@ -156,7 +156,7 @@ Each symbol stands one bit proud of the wall. The [four exact grids](intake.json
 | (7, 0, 5) | Power input |
 | (8, 1, 5) and (10, 1, 5) | Manual drop-off and physical fallback chest |
 | (12, 1, 5) | Gallery build stock |
-| (5, 1, −6) and (5, 2, −6) | [Two west-facing drives](../aster-drive-bank/), seven cells below and ten above |
+| (5, 1, −6) and (5, 2, −6) | [Two west-facing drives](../aster-drive-bank/), ten cells per drive, 26K total |
 
 The [six-wide fascia](console.json) has fourteen trim blocks with bare cables behind them. Face south from south 3 for access to the terminals. The eye-level `ME >` sign points right to the two panels. Keep the clipboard below the west terminal, the access hatch to its west and both chest lids clear. Use the rear aisle at south 7 or 8.
 

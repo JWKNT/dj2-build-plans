@@ -1,18 +1,28 @@
 # Aster Drive Bank
 
-**Built** · House lead · Revision 3
+**Built** · House lead · Revision 4
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
-Face east from the center aisle of [Aster Hall](../me-hub/). The right bank holds two powered drives in a vertical pair beside the magenta divider. The upper drive holds the original ten 1K cells. The lower drive holds seven 1K cells with three bays still available. Both drives are powered.
+Face east from the center aisle of [Aster Hall](../me-hub/). The right bank holds two powered drives in a vertical pair beside the magenta divider. The upper drive holds ten 1K cells. The lower drive holds eight 1K and two 4K cells. Both drives are powered. All twenty bays are occupied.
 
-![Slot map and capacity at the latest expansion](capacity.svg)
+![Slot map and storage capacity](capacity.svg)
 
-At installation, the cells had 225 unused type slots and 6,141 bytes free in total. Each cell has its own limits. A cell with all 63 type slots occupied can still accept more of the same items if space remains. A cell out of bytes cannot take another item type even if a type slot is unused.
+## Capacity and access
 
-Open each drive and hover over each cell to check both limits. Use the [equipment map](network.json) for bay assignments, fourteen blanks, nineteen Fluix cable positions and both floor openings. The structure contains only the frame and blanks.
+The lower drive gained 9,216 bytes and 189 type slots. The first seven cells stayed in place. From the top left, read each pair of bays left to right. Bays 8 and 9 now hold 4K cells. Bay 10 holds a 1K cell.
+
+At the final check there were 11,260 free bytes and 238 unused type slots across both drives. These are separate limits. A new item needs both a free type slot and room for its data on the same cell. Hover over individual cells to diagnose a failed deposit. The first check was taken after removing the spare component for crafting.
+
+For the next expansion, fit a third drive behind one of the fourteen graphite blanks. Check the channel count first. The [equipment map](network.json) shows the cell order, cable positions and both floor openings. The structure contains only the frame and blanks.
+
+## Cell order
+
+Use the 4K item component for the first cell. To supply the other two cells from scratch, make five 1K components using 20 Certus Quartz Crystals, 20 Conductive Iron Ingots and five Logic Processors. Combine four of those components with four more Conductive Iron Ingots and one Calculation Processor to make the second 4K component. Reserve the last 1K component for its own cell.
+
+Pulverize 15 Certus Quartz Crystals and combine the dust with 12 glass for six Quartz Glass. For each cell, put two Quartz Glass in the upper corners, three steel ingots along the bottom and the component in the center. Fill the three remaining slots with redstone.
 
 The branch leaves the north face of the second main controller. It passes under the floor at east 2, rises behind the drive and enters its back. Keep the transport network separate. Give the other bank its own eight-channel branch.
 

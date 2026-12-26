@@ -11,23 +11,28 @@ class Capacity(unittest.TestCase):
         lower, upper = net['drives']
         self.assertEqual(lower['at'], net['drive'])
         self.assertEqual(lower['slots'],net['cells']['slots'])
-        self.assertEqual(lower['slots'], list(range(7)))
+        self.assertEqual(lower['slots'], list(range(10)))
         self.assertEqual(upper['slots'], list(range(10)))
-        self.assertTrue(all(d['cells']==net['cells']['item'] for d in net['drives']))
+        small = "appliedenergistics2:storage_cell_1k@0"
+        large = "appliedenergistics2:storage_cell_4k@0"
+        self.assertEqual(upper['cells'], [small]*10)
+        self.assertEqual(lower['cells'], [small]*7 + [large, large, small])
+        self.assertEqual(net['cells']['itemBySlot'], lower['cells'])
+        self.assertEqual(net['lit_slots'], {'Expansion': 10, 'Original': 10})
         s = net['storageCheck']
-        n = sum(len(d['slots']) for d in net['drives'])
-        self.assertEqual(s['after']['cells'],n)
-        self.assertEqual(s['emptyBays'],20-n)
-        for phase,free in [('before',99),('after',225)]:
-            a = s[phase]
-            self.assertEqual(a['typesTotal'],63*a['cells'])
-            self.assertEqual(a['bytesTotal'],1024*a['cells'])
-            self.assertEqual(a['typesTotal']-a['typesUsed'],free)
-            self.assertLess(a['bytesUsed'],a['bytesTotal'])
-
-        self.assertEqual(net['lit_slots'], {'Expansion': len(lower['slots']), 'Original': len(upper['slots'])})
-        self.assertEqual(s['after']['cells'] - s['before']['cells'], 2)
-        self.assertEqual(s['after']['bytesTotal'] - s['after']['bytesUsed'], 6141)
+        self.assertEqual(s['emptyBays'], 0)
+        self.assertEqual(s['before'], dict(cells=17, typesUsed=1015, typesTotal=1071,
+                                           bytesUsed=15123, bytesTotal=17408))
+        capacities = {small: 1024, large: 4096}
+        items = lower['cells'] + upper['cells']
+        self.assertEqual(s['after']['cells'], len(items))
+        self.assertEqual(s['after']['bytesTotal'], sum(capacities[i] for i in items))
+        self.assertEqual(s['after']['typesTotal'], 63*len(items))
+        self.assertEqual(s['after']['typesTotal'] - s['before']['typesTotal'], 189)
+        self.assertEqual(s['after']['bytesTotal'] - s['before']['bytesTotal'], 9216)
+        for key in ('bytes', 'types'):
+            self.assertLess(s['after'][key+'Used'], s['after'][key+'Total'])
+            self.assertGreater(s['after'][key+'Used'], 0)
         chart = ET.parse(root / 'capacity.svg')
         labels = [v.text for v in chart.findall('.//{*}text')]
         for phase in ('before', 'after'):

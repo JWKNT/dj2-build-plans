@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -19,7 +19,6 @@
   ],
   "direction": "west",
   "cells": {
-    "item": "appliedenergistics2:storage_cell_1k@0",
     "slots": [
       0,
       1,
@@ -27,7 +26,22 @@
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8,
+      9
+    ],
+    "itemBySlot": [
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_1k@0",
+      "appliedenergistics2:storage_cell_4k@0",
+      "appliedenergistics2:storage_cell_4k@0",
+      "appliedenergistics2:storage_cell_1k@0"
     ]
   },
   "drives": [
@@ -39,7 +53,18 @@
       ],
       "front": "west",
       "item": "appliedenergistics2:drive@0",
-      "cells": "appliedenergistics2:storage_cell_1k@0",
+      "cells": [
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_4k@0",
+        "appliedenergistics2:storage_cell_4k@0",
+        "appliedenergistics2:storage_cell_1k@0"
+      ],
       "slots": [
         0,
         1,
@@ -47,7 +72,10 @@
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
@@ -58,7 +86,18 @@
       ],
       "front": "west",
       "item": "appliedenergistics2:drive@0",
-      "cells": "appliedenergistics2:storage_cell_1k@0",
+      "cells": [
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0",
+        "appliedenergistics2:storage_cell_1k@0"
+      ],
       "slots": [
         0,
         1,
@@ -257,23 +296,23 @@
   ],
   "lit_slots": {
     "Original": 10,
-    "Expansion": 7
+    "Expansion": 10
   },
   "storageCheck": {
     "before": {
-      "cells": 15,
-      "bytesUsed": 11271,
-      "bytesTotal": 15360,
-      "typesUsed": 846,
-      "typesTotal": 945
-    },
-    "after": {
       "cells": 17,
-      "bytesUsed": 11267,
+      "bytesUsed": 15123,
       "bytesTotal": 17408,
-      "typesUsed": 846,
+      "typesUsed": 1015,
       "typesTotal": 1071
     },
-    "emptyBays": 3
+    "after": {
+      "cells": 20,
+      "bytesUsed": 15364,
+      "bytesTotal": 26624,
+      "typesUsed": 1022,
+      "typesTotal": 1260
+    },
+    "emptyBays": 0
   }
 }

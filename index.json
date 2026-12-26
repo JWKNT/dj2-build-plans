@@ -1194,7 +1194,7 @@
     },
     {
       "id": "aster-drive-bank",
-      "revision": 3,
+      "revision": 4,
       "status": "Built",
       "owner": "House lead",
       "anchor": "the center floor tile under the future main controller",
