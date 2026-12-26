@@ -53,6 +53,8 @@ All 28 cabinets face the center and have both locks set. Three oak links run beh
 
 The west link added exactly the iron, gold, coal and bone meal shown on the drawers. The east link matched the live glowstone count. Yellorium, Realmite, Ironwood and Relic passed a separate test. After one ingot of each moved from ME into its drawer, all four terminal counts returned to their starting values.
 
+**Nether Quartz** is at west 4, north 26, level 3. Count crystals once. With 37 crystals, the terminal also listed nine blocks. Withdrawing four crystals changed the displays to 33 crystals and eight blocks. Returning them restored both counts. The linked Glowstone drawer also uses four dust per block.
+
 Read the stored item in each drawer before inserting a new material. The displayed block, ingot and nugget counts refer to the same stock. A single ingot can show as nine nuggets. Keep unassigned positions locked until a new sample is ready. Keep Red Alloy and HOP Graphite in ME storage. Neither returned a conversion in the recipe test. Check both directions with one sample before moving shared stock.
 
 ## Third bay

@@ -86,7 +86,9 @@ Use the **Hardened Pulverizer with one Auxiliary Reception Coil** at the east en
 | Hardened | 30 RF/t | 30,000 RF | 152 | 7.63 s |
 | Hardened with coil | 60 RF/t | 60,000 RF | 85 | 4.22 s |
 
-**Recovering quartz** · Six spare plain Blocks of Quartz yielded 24 Nether Quartz in 32 seconds at E38. Take all of the quartz out before loading a second batch for dust. For an eight-dust order, put eight quartz back into the input and return the other 16 to ME.
+**Recovering quartz** · Check where the blocks came from. The [compacting drawer in the metals aisle](../hub-drawer-gallery/#metals-aisle) exposes the same stock as crystals and blocks. Withdraw crystals directly. We took four blocks out of the network, pulverized them to 16 crystals and returned all 16. The network had 37 crystals before and after.
+
+For loose building blocks from outside the network, E38 turns six blocks into 24 Nether Quartz in 32 seconds. Clear the output before loading a second batch for dust. For fresh Nether Quartz Ore, the pack recipe for the Mekanism Enrichment Chamber gives six crystals per ore.
 
 For a spare upgrade kit, press five Invar Ingots into plates. Use E35 to shape four Mithril Ingots into one gear for 4,000 RF. Place the gear in the center of the crafting grid and three Red Alloy Ingots along the bottom. Fill the other five positions with the plates.
 

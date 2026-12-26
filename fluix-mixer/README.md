@@ -8,6 +8,8 @@ Anchor at the water source above the recessed lamp beside the inscribers. North 
 
 From the [workshop](../me-hub/southwest-workshop/), line the water source up with west 6, south 11. The two lanes on the press side run along south 8 and 9. Stand at south 13 to open the hopper.
 
+Use the loose Nether Quartz count from the [metals aisle](../hub-drawer-gallery/#metals-aisle) to size a batch. Blocks and crystals share one drawer.
+
 Feed equal counts of **Charged Certus Quartz**, **Nether Quartz** and **Redstone** through the hopper. For a single batch, place one in each of three slots. Stand on the south aisle while the crystals form. Step into the water to collect the purple output.
 
 One test batch yielded two Fluix Crystals. Two cyan powder blocks also hardened at the east end. Both now form the lower stem of the feed support.
