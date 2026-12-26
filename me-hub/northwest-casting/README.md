@@ -6,6 +6,20 @@ Anchor at the center floor tile under the future main controller. North is up. C
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Tool benches and ME terminal
+
+[Bench positions and cable route](service.json) · [Java structure for the service walk](service.nbt)
+
+Face west across the casting aisle. The purple screen above the stencil table opens ME storage. Use the crafting station beside it for recipes. The six stations share tabs. From north to south the row holds the pattern chest, part builder, stencil table, crafting station and Tool Forge. The part chest stands one block east of the pattern chest. Six racks hang above the west casting tables. The anvil sits two blocks north of the tables at (−7, 1, −10).
+
+The screen uses one channel. The drive branch starts at (5, −1, −5). Follow 21 Fluix glass cables west under the floor, then turn up three blocks at (−16, −1, −5). Fit the terminal facing east on the last cable. Keep the gap at (1, −2, −5) clear to separate this line from tunnel transport. Before installing an eighth drive on this branch, give the screen a separate feed. Leave all cables bare.
+
+The maintenance walk opens at (−6, −5, −5). Remove the single graphite guard there and keep its footing. The structure file starts at (−16, −6, −6) and contains the 51 walkway blocks only. Leave the two blocks above the walking surface clear. The recessed lights sit at west 8 and west 13. Walking light measured 12–14. The screen and cables need separate placement.
+
+A transfer test moved three graphite Tyrian blocks from this terminal. The main desk showed zero remaining and then three after the blocks went back. The terminal reported one channel after use. Some intermediate glass cables continued to display zero.
+
+## Casting floor
+
 The [field inspection](inspection.json) confirmed clearance for all 82 equipment blocks before lighting. The pendant raised four readings above the vessel walls from 7 to 10. The aisle measured 11–14 and the plinth 9–12 before lighting. The north-facing corner hopper now sits directly under the west worklight. Recheck light after each wall course.
 
 ![Casting bay by layer](assembly.svg)

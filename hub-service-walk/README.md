@@ -14,6 +14,10 @@ The [hall](../me-hub/) service entrance follows the lower gallery. The fourteen 
 Leave the new doorway at (4, −5, 6) open. The temporary end rail has been removed and the guarded gallery is accessible. The original gallery opening is at (4, −5, 21).
 The five-block graphite post takes a west-facing ladder at (4, −5 through −1, 3). The ladder, hatch and insulated wiring are equipment. The working hatch and ladder have passed a round trip. Close the hatch after use.
 
+## West access to the casting benches
+
+Follow the west side of the service ring to the [casting walk](../me-hub/northwest-casting/#tool-benches-and-me-terminal). The guard at (−6, −5, −5) now opens onto a lit maintenance aisle under the casting tables. Keep the rail across the far end and leave the central lane open.
+
 ## Construction order
 
 1. **walk** (14) From the old gallery, lay the first lattice lamp and continue north. Check the light before every step.

@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Check the [charcoal kiln](hub-service-walk/farming/#farm-storage-counter) and plan the casting terminal | Connect the screen to the main network | Verify access to all casting equipment |
-| Deck crew | Consolidate tool benches and racks by the [smeltery](me-hub/northwest-casting/) | Relocate the anvil | Check every tool and casting supply |
-| Machine crew | Measure energy reserves and diesel | Stock 28 Fluix glass cables | Check charger supplies |
-| Supply | Prepare a pair of terminal cores | Stock ten logic processors | Check processor ingredients |
+| House lead | Verify the [casting terminal and service walk](me-hub/northwest-casting/#tool-benches-and-me-terminal) | Review tool access and lighting | Check active storage capacity |
+| Deck crew | Finish glazing the former tool wall | Check timber drawer access | Identify overflowing bulk storage |
+| Machine crew | Check the [mixed bed](hub-service-walk/farming/mixed-bed.json) cutoffs | Check the rice and aubergine drawers | Check the charcoal reserve |
+| Supply | Inspect the resin shop and passive plastic supply | Check wood buffer and throughput | Keep spare processors in stock |
 
 **Egg collection** · The [ranch](hub-service-walk/farming/ranch.md#egg-house) now sends eggs to the farm counter over the white item line. Look for the south-facing spruce drawer immediately west of the Ender Lilly drawer. Leave the local chorus cable separate. A low count at the henhouse is normal while extraction is running.
 
