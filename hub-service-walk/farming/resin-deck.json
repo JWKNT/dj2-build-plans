@@ -16,7 +16,8 @@
     "L": "chisel:glowstone1@15",
     "I": "divinerpg:frozen_stone@0",
     "C": "minecraft:concrete@9",
-    "G": "chisel:glass@9"
+    "G": "chisel:glass@9",
+    "A": "chisel:tyrian@13"
   },
   "preserve": {
     "P": "mekanism:transmitter@0",
@@ -26,25 +27,26 @@
   "rows": [
     "--TTTTTGIIIBP--",
     "LTTLTTTGTLTLPEL",
-    "TBBBPBTGIIITPBT",
-    "TBBBPELGIIITPBT",
-    "TBLBPBTLIIITPBT",
-    "LBCBPBBGTLTTPBL",
-    "TBCBPBTGIIITPBT",
-    "TBLBPPELIIITPBT",
-    "TBEBPBBTIIITPBT",
+    "TTTTPBTGIIITPBT",
+    "TATTPELGIIITPBT",
+    "TALTPBTLIIITPBT",
+    "LACTPBBGTLTTPBL",
+    "TACTPBTGIIITPBT",
+    "TALTPPELIIITPBT",
+    "TTETPBBTIIITPBT",
     "LTTLTTTLTLTLPTL",
     "BBBBBBTTIIIBBBB"
   ],
   "counts": {
     "-": 4,
-    "T": 47,
+    "T": 58,
     "G": 6,
     "I": 24,
-    "B": 41,
+    "B": 25,
     "P": 18,
     "L": 19,
     "E": 4,
+    "A": 5,
     "C": 2
   }
 }

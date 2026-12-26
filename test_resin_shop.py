@@ -53,6 +53,10 @@ class ResinShop(unittest.TestCase):
         self.assertTrue(all(deck[x,-1,13] == 'T' for x in range(-4,0)))
         self.assertEqual(d['counts']['P'], 18)
         self.assertEqual(d['counts']['E'], 4)
+        self.assertEqual({q for q, k in deck.items() if k == 'A'},
+                         {(-6,-1,z) for z in range(16,21)})
+        self.assertEqual(d['floor']['A'], 'chisel:tyrian@13')
+        self.assertTrue(all(deck[-4,-1,z] == 'T' for z in range(15,22)))
 
     def test_infill(self):
         from test_tower_windows import structure

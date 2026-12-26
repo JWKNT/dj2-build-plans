@@ -29,6 +29,14 @@ Look north from the landing. Read the banners in pairs, leaving the compass visi
 
 Use 36 white wool and six sticks for six blanks. Make one of each design in the order listed in the pattern file, then copy each onto a spare blank. Mount them on the south faces of the arches one block farther north. The installation changed six of 3,300 surveyed blocks. Each hanging position has five clear blocks below and light level 12 underneath.
 
+## Ridge windows
+
+[Installed glass](ridge.json) · [Java structure](ridge.nbt)
+
+The three bays have twelve narrow skylights. Look up between each banner pair and the next arch. At height +7, fit Steel Glass, Light Glass and Steel Glass on each side of the central ridge at north 20, 23, 25, 28, 30 and 33. Leave the lamps and center stripe in place.
+
+The two surveys matched at 3,264 of 3,300 positions. The only changes were 24 Steel Glass and 12 Light Glass blocks in the openings. Light along the aisle ranges from 11 to 14.
+
 ## North service walk
 
 The [north service walk](north-service/) is open under both banks. All 25 walking positions have two blocks of clearance and block light of at least 12. The [installed shared controller](north-service/link.json) replaces the separate rear hookups for west 1 and east 1. Skip their rear controllers, buses and cable drops. The two granite tiles at east offsets −4 and +4, height 0, north 22 are now oak trim. Apply this change over the architectural structure. Leave the drawer faces and rear service lanes clear. Both banks passed [individual transfer tests](north-service/link.json). All 32 drawer blocks in the first pair now have both locks set. Keep unused slots locked. Sort the mixed stock before assigning new bulk items and keep the shared storage bus at priority 1, above the hall drive at 0.

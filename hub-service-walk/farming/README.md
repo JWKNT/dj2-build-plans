@@ -72,9 +72,9 @@ B S S B S S B
 
 [Exact paths and wire curve](lilly-station.json) · Start at the station and count east, up and south. The installed Basic Capacitor gives a three-block radius. The station charged to 1,000,000 FE with the Unbreakable Paper-Flint Mattock in the first tool slot.
 
-**First automatic harvest verified.** Five plants occupy the four corners and the west pad. Over a 13-second observation window, the southwest plant went from stage six to a new stage-one plant and the pearl drawer rose from zero to one. The other four plants held their stages. The station was fully charged and its output slots were empty when checked.
+**First automatic harvest verified.** At the first test, five plants occupied the four corners and the west pad. Over a 13-second observation window, the southwest plant went from stage six to a new stage-one plant and the pearl drawer rose from zero to one. The other four plants held their stages. The station was fully charged and its output slots were empty when checked.
 
-The station still displayed **No Seeds** with its supply slots empty. It harvested and replanted successfully in that state. Leave the five plants in place. Use new seed drops to fill the north, east and south pads.
+The station still displayed **No Seeds** with its supply slots empty. It harvested and replanted successfully in that state. The crew has since planted the remaining north, east and south pads. Leave all eight plants for the station.
 
 - Run Ender Energy and Item Conduits up two blocks, west five, down one and west one more. Those nine blocks carry both services.
 - Continue power two blocks south. Mount an MV connector on the south face and run one insulated MV wire to the existing relay. The wire passes more than two blocks above the walking surface.

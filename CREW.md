@@ -8,10 +8,10 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Inspect the [banner aisle](hub-drawer-gallery/#gallery-banners) and its roof | Fit the skylight strips | Check component reserves at the machine benches |
-| Deck crew | Fit five machine pads and the west resin floor | Verify access from the crossing and report spare bays | Keep both marble roofs intact |
-| Machine crew | Bring the piston reserve to twelve | Review circuit and gear stocks | Leave the Resonator and press trays clear |
-| Supply | Recheck the [wheat and hemp cutoff](hub-service-walk/farming/#west-farm-today) after removing the unused branch | Check herbs and farm drawer space | Check cattle feed and leave both seed drawers locked |
+| House lead | Review the [ridge windows](hub-drawer-gallery/#ridge-windows) and [west machine pads](hub-service-walk/farming/resin-shop.md#finished-floor) | Check component reserves | Plan the next batch of machine parts |
+| Deck crew | Inspect the stonework outputs, light and access at the Cobbleworks | Verify drawer priorities | Check the service lane for obstructions |
+| Machine crew | Stock two Advanced Control Circuits | Check Energetic Alloy cost | Press four copper gears if each takes four ingots |
+| Supply | Bring baffle caps and wildewheet to 64 each | Check terra moss | Inspect the herb beds and leave each variety planted |
 
 **Egg collection** · The [ranch](hub-service-walk/farming/ranch.md#egg-house) now sends eggs to the farm counter over the white item line. Look for the south-facing spruce drawer immediately west of the Ender Lilly drawer. Leave the local chorus cable separate. A low count at the henhouse is normal while extraction is running.
 

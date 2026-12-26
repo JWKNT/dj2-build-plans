@@ -45,18 +45,20 @@ The two cyan tiles between the lamps mark the west work aisle. To update an olde
 South   Floor −1
    13   --TTTTTGIIIBP--
    14   LTTLTTTGTLTLPEL
-   15   TBBBPBTGIIITPBT
-   16   TBBBPELGIIITPBT
-   17   TBLBPBTLIIITPBT
-   18   LBCBPBBGTLTTPBL
-   19   TBCBPBTGIIITPBT
-   20   TBLBPPELIIITPBT
-   21   TBEBPBBTIIITPBT
+   15   TTTTPBTGIIITPBT
+   16   TATTPELGIIITPBT
+   17   TALTPBTLIIITPBT
+   18   LACTPBBGTLTTPBL
+   19   TACTPBTGIIITPBT
+   20   TALTPPELIIITPBT
+   21   TTETPBBTIIITPBT
    22   LTTLTTTLTLTLPTL
    23   BBBBBBTTIIIBBBB
 ```
 
 **T** marks Big Tiles and **B** marks bricks, both cut from cobblestone. **I** marks Frozen Stone. **G** marks Steel Glass in this diagram. **L** and **C** follow the key above. Preserve every **P** power cable, **E** Ender IO bundle and `-` opening. The conduit beneath the stripe passes two blocks below the paving with one block of air between them.
+
+**A** marks five spare Graphite Tyrian machine pads along the west windows. They lie six west, south 16–20. Each has four blocks of headroom. Keep the two lanes at west 5 and west 4 open. The power cable at west 3 can feed a future branch under the aisle at height −2. The east bench already holds seven machines at east 5, south 16–22.
 
 ## West skylight
 
