@@ -32,6 +32,14 @@ From the white lift on the middle floor, follow the two-wide lane south. At the 
 
 Use 55 Big Tiles and 22 bricks, both cut from cobblestone. The bands cross the walk at 3, 7, 11 and 15 blocks south of the lift. Preserve the lamps, lift pad and the [viewing floor](#viewing-floor). Each new tile has two clear blocks above it and light levels of 8–14. The west return passes over ME cable and the item line. Work from the side and replace one tile at a time.
 
+### Herb walk
+
+[43 paving blocks](herb-walk.json) · [Java structure](herb-walk.nbt)
+
+Follow the east wall south from the viewing floor. Two flush lamps mark the ladder to the lower service aisle. The oak tile between the lamps supports the west-facing ladder. Keep that tile, both rungs, the wall sign and the two stone guards in place. The ladder and the stair below it were tested in both directions.
+
+The walk uses 32 Big Tiles, nine bricks and two Neon Glowstone blocks. The four brick bands line up with the east approach. Foot light on the new paving measured 11–14. At the south wall, turn west beside the glass floor.
+
 ### Viewing floor
 
 [Block coordinates](lilly-walk.json) · [Java structure](lilly-walk.nbt)
@@ -107,9 +115,9 @@ Face north at the crop sign. The **ME Crafting Terminal** sits above the lamp. S
 
 Use the same white elevator pad as the seed nursery. The northwest tile is 18 blocks west and three south of the pad at the same height. Keep both lanes along the stair open. The 18 walking positions measured 9 to 11 block light with three blocks of headroom.
 
-The two beds share the original sprinkler. Plant 12 aubergines on the west and 12 sugar canes on the east, each on Aqueous Soil. The template shows new plants. A pair of Workshop Lamps sits flush with the oak path between them. The sprinkler, its water line and the nursery edging stay in place.
+The two beds share the original sprinkler. Plant 12 aubergines on the west and 12 sugar canes on the east, each on Aqueous Soil. The template shows new plants. A pair of Workshop Lamps sits flush with the stone path between them. The sprinkler, its water line and the nursery edging stay in place.
 
-The deck uses 46 oak tiles, including the existing floor. Preserve the powered rail under the north landing and the relay below it. The collection hopper downstairs can pick up loose parts from both beds. Check there before replacing missing materials.
+The deck uses 32 Big Tiles and 14 brick tiles cut from cobblestone. Preserve the powered rail under the north landing and the relay below it. The collection hopper downstairs can pick up loose parts from both beds. Check there before replacing missing materials.
 
 ## Seed nursery
 
