@@ -131,6 +131,12 @@ For a short batch of [excavated copper](../hub-service-walk/excavator/copper.md)
 
 In a 17-ore run, ME copper rose from 55 to 106 ingots. We recovered 16 ordinary slag. The store still held 16 copper ore and 35 rich slag. The tray was back at 64 sand and zero iron ore, with automatic feed restored.
 
+#### Triple iron with rich slag
+
+For a hand-mined batch, pause the automatic feed and wait until both input slots are empty. Load equal amounts of ordinary iron ore and rich slag into E36. Leave the import bus connected while it takes the iron. Collect **ordinary slag** from the second output. Check both inputs and outputs before switching the lever back off.
+
+Ten ore and ten rich slag produced 30 iron ingots and nine ordinary slag in the trial. The steel line was running. By the final count, the network held one more iron ingot and 29 more steel ingots. The tray had returned to 64 sand and no ore. Use sand for the regular automatic supply when there is no rich slag.
+
 ### Reinforced induction smelter
 
 E36 has **two Auxiliary Reception Coils** in the first two slots. The Reinforced machine reports **120 FE/t** and a full buffer of **120,000 FE**. Open the augment tab while the machine is idle. Leave the ore and sand controls in place.

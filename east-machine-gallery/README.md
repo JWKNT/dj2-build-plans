@@ -610,6 +610,14 @@ At the hillside pad, step south onto the blue tile between two floor lamps. Leav
 
 The top of the arch sits at −31. The next flight crosses at −30 through −28. The short side of the stair lands directly on the west post. Keep the opening clear as the landings expand.
 
+#### West stair and signs
+
+[Landing and west lamp](lift-b-slope.json) · [Structure with signs](lift-b-slope.nbt)
+
+Face north from the pavilion steps. The white lift is to the right. Two jumps reach Machine Road and five taps of sneak reach Ninefold. To climb the slope, turn west from the pad. The black granite stair rises between the blue tiles.
+
+Start at (74, −35, 8). Recess both Neon Glowstone blocks so the uphill path stays flat. Remove the old torches at (78, −33, 8) and (79, −34, 9) once the lights work. Keep the bare cable south of the path clear. On the north-facing sign, replace the height offset with the walking height in your world.
+
 ### Below the hillside
 
 [Original lamp and ladder plan](pilot.json) · [Original structure](pilot.nbt) · [Current lift column](lift-b.nbt)

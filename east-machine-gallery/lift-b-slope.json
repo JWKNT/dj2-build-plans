@@ -1,0 +1,156 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      74,
+      -35,
+      8
+    ],
+    [
+      80,
+      -33,
+      11
+    ]
+  ],
+  "palette": {
+    "S": "chisel:tyrian@15",
+    "G": "chisel:tyrian@13",
+    "B": "chisel:tyrian@11",
+    "L": "chisel:glowstone1@15",
+    "T": "undergroundbiomes:igneous_stone_stairs_west@1",
+    "P": "minecraft:wall_sign@3",
+    "N": "minecraft:wall_sign@2"
+  },
+  "properties": {
+    "S": {
+      "variation": "15"
+    },
+    "G": {
+      "variation": "13"
+    },
+    "B": {
+      "variation": "11"
+    },
+    "L": {
+      "variation": "15"
+    },
+    "T": {
+      "facing": "west",
+      "half": "bottom",
+      "shape": "straight",
+      "type": "black_granite"
+    },
+    "P": {
+      "facing": "south"
+    },
+    "N": {
+      "facing": "north"
+    }
+  },
+  "inventory": {
+    "chisel:tyrian@15": 1,
+    "chisel:tyrian@13": 1,
+    "chisel:tyrian@11": 2,
+    "chisel:glowstone1@15": 2,
+    "undergroundbiomes:igneous_stone_stairs@1": 1,
+    "minecraft:sign@0": 2
+  },
+  "labels": [
+    [
+      78,
+      -33,
+      11,
+      [
+        "LIFT B  -->",
+        "JUMP 2: ROAD",
+        "SNEAK 5: FARM",
+        ""
+      ]
+    ],
+    [
+      80,
+      -33,
+      11,
+      [
+        "HILLSIDE \u221234",
+        "PAVILION -->",
+        "Down the steps",
+        "SLOPE: WEST"
+      ]
+    ]
+  ],
+  "blocks": [
+    [
+      80,
+      -35,
+      8,
+      "S",
+      "landing"
+    ],
+    [
+      79,
+      -35,
+      9,
+      "G",
+      "landing"
+    ],
+    [
+      78,
+      -34,
+      8,
+      "B",
+      "landing"
+    ],
+    [
+      79,
+      -34,
+      8,
+      "L",
+      "lighting"
+    ],
+    [
+      74,
+      -34,
+      9,
+      "L",
+      "lighting"
+    ],
+    [
+      77,
+      -34,
+      9,
+      "B",
+      "landing"
+    ],
+    [
+      78,
+      -34,
+      9,
+      "T",
+      "landing"
+    ],
+    [
+      78,
+      -33,
+      11,
+      "P",
+      "signs"
+    ],
+    [
+      80,
+      -33,
+      11,
+      "N",
+      "signs"
+    ]
+  ],
+  "notes": [
+    "Set the hillside sign to your local walking height. The offset is relative to the controller floor.",
+    "Remove the two old torches after the lights work. Clear the grass above the stair and the west light. Keep the white lift clear."
+  ]
+}
