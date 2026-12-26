@@ -1,0 +1,197 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      79,
+      -122,
+      8
+    ],
+    [
+      81,
+      -35,
+      10
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "S": "chisel:tyrian@15",
+    "G": "chisel:tyrian@13"
+  },
+  "properties": {
+    "B": {
+      "variation": "11"
+    },
+    "S": {
+      "variation": "15"
+    },
+    "G": {
+      "variation": "13"
+    }
+  },
+  "inventory": {
+    "chisel:tyrian@11": 11,
+    "chisel:tyrian@13": 5,
+    "chisel:tyrian@15": 6
+  },
+  "blocks": [
+    [
+      80,
+      -122,
+      8,
+      "G",
+      "landing"
+    ],
+    [
+      80,
+      -121,
+      8,
+      "B",
+      "landing"
+    ],
+    [
+      79,
+      -104,
+      9,
+      "B",
+      "landing"
+    ],
+    [
+      80,
+      -104,
+      8,
+      "G",
+      "landing"
+    ],
+    [
+      80,
+      -104,
+      10,
+      "B",
+      "landing"
+    ],
+    [
+      79,
+      -103,
+      9,
+      "S",
+      "landing"
+    ],
+    [
+      80,
+      -103,
+      8,
+      "B",
+      "landing"
+    ],
+    [
+      80,
+      -103,
+      10,
+      "S",
+      "landing"
+    ],
+    [
+      81,
+      -103,
+      9,
+      "S",
+      "landing"
+    ],
+    [
+      80,
+      -86,
+      8,
+      "G",
+      "landing"
+    ],
+    [
+      80,
+      -85,
+      8,
+      "B",
+      "landing"
+    ],
+    [
+      79,
+      -68,
+      9,
+      "B",
+      "landing"
+    ],
+    [
+      80,
+      -68,
+      8,
+      "G",
+      "landing"
+    ],
+    [
+      80,
+      -68,
+      10,
+      "B",
+      "landing"
+    ],
+    [
+      79,
+      -67,
+      9,
+      "S",
+      "landing"
+    ],
+    [
+      80,
+      -67,
+      8,
+      "B",
+      "landing"
+    ],
+    [
+      80,
+      -67,
+      10,
+      "S",
+      "landing"
+    ],
+    [
+      81,
+      -67,
+      9,
+      "S",
+      "landing"
+    ],
+    [
+      80,
+      -51,
+      8,
+      "B",
+      "landing"
+    ],
+    [
+      81,
+      -51,
+      9,
+      "B",
+      "landing"
+    ],
+    [
+      80,
+      -50,
+      8,
+      "G",
+      "landing"
+    ],
+    [
+      81,
+      -35,
+      9,
+      "B",
+      "landing"
+    ]
+  ]
+}

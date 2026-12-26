@@ -78,4 +78,34 @@ class TowerLift(unittest.TestCase):
                          dict(Name='minecraft:wall_sign', Properties=dict(facing='south')))
         text = [json.loads(block['nbt']['Text' + str(line)])['text'] for line in range(1, 5)]
         self.assertEqual(plan['labels'], [[79, -121, 10, text]])
-        self.assertEqual(text, ['LIFT B UP', 'STAND ON WHITE', 'JUMP 7 TIMES', 'DECK +1'])
+        self.assertEqual(text, ['LIFT B  UP', 'STAND ON WHITE', 'JUMP 7 TIMES', 'DECK +1'])
+
+    def test_interiors(self):
+        plan = json.loads((GALLERY / 'lift-interior.json').read_text())
+        self.assertEqual(self.plan['anchor'], plan['anchor'])
+        self.assertEqual(self.plan['axes'], plan['axes'])
+        from test_tower_windows import structure
+        tpl = structure(GALLERY / 'lift-interior.nbt')
+        self.assertEqual(tpl['size'], [3, 88, 3])
+        self.assertEqual(tpl['entities'], [])
+        self.assertEqual(len(tpl['blocks']), 22)
+        self.assertEqual(len(plan['blocks']), 22)
+        cells = {(x, y, z): k for x, y, z, k, _ in plan['blocks']}
+        self.assertEqual(len(cells), 22)
+        self.assertEqual(Counter(cells.values()), {'B': 11, 'S': 6, 'G': 5})
+        self.assertTrue(all(abs(x - 80) + abs(z - 9) == 1 for x, _, z in cells))
+        self.assertEqual(cells[81, -35, 9], 'B')
+        for y in (-105, -69):
+            self.assertNotIn((81, y + 1, 9), cells)
+            self.assertEqual(cells[80, y + 1, 8], 'G')
+            self.assertEqual(cells[80, y + 2, 8], 'B')
+            for x, z in ((81, 9), (79, 9), (80, 10)):
+                self.assertEqual(cells[x, y + 2, z], 'S')
+        for x, y, z, *_ in self.stair['blocks']:
+            self.assertFalse(any((x, y + n, z) in cells for n in (0, 1, 2)))
+        for entry in tpl['blocks']:
+            pos = tuple(a + b for a, b in zip(plan['bounds'][0], entry['pos']))
+            code = cells.pop(pos)
+            self.assertEqual(tpl['palette'][entry['state']],
+                             dict(Name='chisel:tyrian', Properties=plan['properties'][code]))
+        self.assertFalse(cells)

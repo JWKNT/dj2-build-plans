@@ -191,6 +191,12 @@ The [shaft plan](lift-b.json) covers the whole column between Ninefold and the d
 
 ![Tower B stops and sightlines](lift-b.svg)
 
+#### Landing interiors
+
+[Tyrian positions](lift-interior.json) · [Java structure](lift-interior.nbt)
+
+Apply the trim after the shaft. The structure starts at (79, −122, 8). Only the 22 listed tiles change. Keep the east lamp and the overhead light at each enclosed stop. Fit blue panels below the silver band and turn the band down to graphite on the north wall. At the hillside, one blue floor tile fills the recess east of the pad. Leave the ground beside the north rope clear.
+
 ### Spiral stair
 
 [Ordered blocks, headroom and deck changes](spiral.json) · [Java structure](spiral.nbt)
