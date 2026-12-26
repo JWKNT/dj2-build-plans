@@ -42,6 +42,16 @@ The [glass roof](road-glass.json) closes the gap between the furnace and the pre
 
 Align the [glass layer](road-glass.nbt) at east 48, up 8, north 4. Keep the [insulated line](arc-power.json) free below the center of the window at east 51. Leave the existing ribs and lamps in place. All seven lanes remain open with block light 11–14 at foot level.
 
+### South press skylight
+
+![Ceiling layout above the four metal presses](rack-glass.svg)
+
+[Block list](rack-glass.json) · [Java structure](rack-glass.nbt) · [Power connections](press-power.json)
+
+Use east 48, height +8, south 5 as the northwest corner. Fit the eight Steel Glass blocks along south 5 between the existing arches. Keep the full beam at south 6. The remaining windows run south 7–12. Their widths are three, two and three blocks from west to east.
+
+The beam at east 51 supports the relay at south 9. Leave that beam and every cable in place. The new silver rib at east 54 has a lamp at south 8 and another at south 11. The two outer windows light the loading and return aisles. Block light measured 11–14 along the walks and 11–14 over the new roof.
+
 ### Press storage
 
 The west-facing ME terminal between the two pairs of presses serves all four lines. **Load the upper container on the west and collect all four products in ME.** Follow the label under each hopper. On the gear line use the upper chest instead.
