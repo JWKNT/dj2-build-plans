@@ -117,3 +117,26 @@ class WestFeed(unittest.TestCase):
             self.assertEqual(r['jobs']['thermalfoundation:material@160'], count * 2)
             self.assertEqual(r['jobs']['enderio:item_alloy_ingot@0'], count * 2)
             self.assertEqual(r['received'], r['jobs'][r['item']])
+
+    def test_methodology_connections(self):
+        rear = json.loads((folder / 'rear-feed.json').read_text())
+        west = json.loads((folder / 'west-feed.json').read_text())
+        lower = json.loads((folder / 'assembly-feed.json').read_text())
+        cell = rear['methodology']
+        x, y, z = cell['machine']['at']
+        self.assertEqual([x, y, z], [-11, 0, 7])
+        self.assertEqual([x, y-1, z], cell['power']['at'])
+        self.assertEqual(cell['power']['at'], lower['path'][-1])
+        self.assertEqual(cell['power']['item'], lower['cable'])
+        self.assertEqual(cell['power']['additionalChannels'], 0)
+        port = cell['itemPort']
+        self.assertEqual(port['at'], [x-1, y, z])
+        self.assertEqual(port['at'], west['return']['conduit'])
+        self.assertEqual([port[k] for k in ('face', 'insert', 'extract')], ['east', 'red', 'blue'])
+        self.assertEqual(port['filter']['allow'], ['plustic:osmiridiumingot@0'])
+        self.assertEqual(cell['above'], dict(at=[x, y+1, z], face='down', mode='INPUT', signal='NEVER'))
+        self.assertEqual(cell['above']['at'], rear['line'][1]['position'])
+        self.assertIn(cell['circuit'], rear['assembly']['line']['ports'][1]['filter']['allow'])
+        self.assertIn(cell['circuit'], rear['containers'][1]['filter']['allow'])
+        self.assertEqual(cell['access']['at'], [x, y-2, z+1])
+        self.assertEqual(cell['access']['connectorAt'], [x-1, y-2, z+1])

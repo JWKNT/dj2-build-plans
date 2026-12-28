@@ -32,6 +32,14 @@ The [assembly feed](assembly-feed.json) branches east from the last glass cable 
 
 Keep the crate off storage buses. The three filters around the Inscriber send the ingredients to its top, bottom and side. The blue channel returns the result to the east chest. The wall switch sends the finished processor through the shared filter into the west interface. This path also returns intermediate prints to ME, where the CPU reserves them for assembly.
 
+### Methodology station
+
+At W11, S7, replace the charcoal floor tile beneath the Logic feed with an upright Inscriber. The smart cable immediately below it powers the machine. Keep the extra connection above it set to extraction disabled. The north face of the conduit above still serves the Logic press.
+
+The existing return conduit at W12, S7 has two independent faces. The **west face** still sends finished items into ME on green. On the **east face**, insert only Osmiridium on red and extract prints on blue. Use metadata matching and disable ore dictionary matching. The green assembly filter above the lower Inscriber now accepts four printed circuits. Keep Printed Silicon on the bottom.
+
+For service, approach from S8 below the counter. Stand on temporary steps two blocks above the raised rail at W11 to open the Inscriber, or W12 to adjust the connector. Remove the steps after use. [Port positions and item IDs](rear-feed.json) use the hall origin.
+
 ### Test orders
 
 With both prints stocked, each of the three processors took 12 bytes and arrived in ME. A 63-byte order for three Logic Processors used two stocked circuits and one stocked Printed Silicon. The CPU made the missing circuit and two more Printed Silicon. With both print bins empty, a 60-byte order made two Logic Processors from two gold, two silicon and two redstone.

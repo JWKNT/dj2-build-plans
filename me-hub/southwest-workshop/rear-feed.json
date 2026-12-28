@@ -529,9 +529,10 @@
             "slot": "insert",
             "item": "enderio:item_basic_item_filter@0",
             "allow": [
+              "contenttweaker:printed_methodolgy_circuit@0",
+              "appliedenergistics2:material@18",
               "appliedenergistics2:material@16",
-              "appliedenergistics2:material@17",
-              "appliedenergistics2:material@18"
+              "appliedenergistics2:material@17"
             ],
             "matchMetadata": true,
             "oreDictionary": false
@@ -605,6 +606,70 @@
       "assembly_seconds": [
         24.35,
         11.02
+      ]
+    }
+  },
+  "methodology": {
+    "machine": {
+      "at": [
+        -11,
+        0,
+        7
+      ],
+      "item": "appliedenergistics2:inscriber@0",
+      "replaces": "chisel:tyrian@13"
+    },
+    "power": {
+      "at": [
+        -11,
+        -1,
+        7
+      ],
+      "item": "appliedenergistics2:part@56",
+      "additionalChannels": 0
+    },
+    "itemPort": {
+      "at": [
+        -12,
+        0,
+        7
+      ],
+      "face": "east",
+      "insert": "red",
+      "extract": "blue",
+      "redstone": "always active",
+      "filter": {
+        "slot": "insert",
+        "item": "enderio:item_basic_item_filter@0",
+        "allow": [
+          "plustic:osmiridiumingot@0"
+        ],
+        "matchMetadata": true,
+        "oreDictionary": false
+      }
+    },
+    "above": {
+      "at": [
+        -11,
+        1,
+        7
+      ],
+      "face": "down",
+      "mode": "INPUT",
+      "signal": "NEVER"
+    },
+    "plate": "contenttweaker:inscriber_methodology_press@0",
+    "circuit": "contenttweaker:printed_methodolgy_circuit@0",
+    "access": {
+      "at": [
+        -11,
+        -2,
+        8
+      ],
+      "connectorAt": [
+        -12,
+        -2,
+        8
       ]
     }
   }
