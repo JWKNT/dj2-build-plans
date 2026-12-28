@@ -12,11 +12,31 @@ Stand in the south aisle facing north. The left lever hangs on the wall over the
 
 **Never switch both on.** Before manual use, check that the CPU is idle and ask others to hold new orders. After collection, turn the floor lever off first, then restore the wall lever.
 
-The [ME feed and return](west-feed.json) includes the four exact patterns and tested orders. The green return starts at the east chest on the west side. Fit an Advanced Item Filter on extraction. Allow the four prints, the three standard processors, the printed Methodology circuit and the Methodology Processor. Match metadata and NBT. Redstone stays in the tray. This filter determines what can return to ME. Only the four print patterns are installed so far. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
+The [ME feed and return](west-feed.json) includes the four exact patterns and tested orders. The green return starts at the east chest on the west side. Fit an Advanced Item Filter on extraction. Allow the four prints, the three standard processors, the printed Methodology circuit and the Methodology Processor. Match metadata and NBT. Redstone stays in the tray. This filter determines what can return to ME. The west interface supplies four prints. The second interface supplies three finished processors. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
 
 ### Request a print from ME
 
-Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. The assembly step still uses the manual procedure below.
+Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. To request a finished processor instead, search for **Logic Processor**, **Calculation Processor** or **Engineering Processor**. Use the same switch positions. Leave the east chest empty so it can collect the outputs.
+
+### How the assembly order moves
+
+The [assembly feed](assembly-feed.json) branches east from the last glass cable below the west interface. All the positions here are at S7, one block below the floor.
+
+| Position | Part | Function |
+| --- | --- | --- |
+| W13 | Existing Fluix glass cable | Keep the connection above to the print interface |
+| W12 and W11 | Two Fluix smart cables | One channel east to the assembly interface |
+| W10 | ME Interface | Processing patterns in order, Logic, Calculation and Engineering |
+| W9 | Wooden Storage Crate | Buffer one printed circuit, one Printed Silicon and one redstone per unit |
+| W8 | Existing item conduit | Extract from the west on green, always active |
+
+Keep the crate off storage buses. The three filters around the Inscriber send the ingredients to its top, bottom and side. The blue channel returns the result to the east chest. The wall switch sends the finished processor through the shared filter into the west interface. This path also returns intermediate prints to ME, where the CPU reserves them for assembly.
+
+### Test orders
+
+With both prints stocked, each of the three processors took 12 bytes and arrived in ME. A 63-byte order for three Logic Processors used two stocked circuits and one stocked Printed Silicon. The CPU made the missing circuit and two more Printed Silicon. With both print bins empty, a 60-byte order made two Logic Processors from two gold, two silicon and two redstone.
+
+In the [order records](assembly-feed.json), withdrawals come from the CPU confirmation. Observed values are the change in shared stock during each test. Silicon stock recovered during the run, while the redstone count fell by more than the order used. Use the CPU quantities for planning.
 
 ### Manual orders
 

@@ -38,6 +38,17 @@ The recipient confirmed the four-pattern delivery. The terminal showed the three
 
 With both cores, Industrial Machine Chassis and Industrial Dye Blend at zero, one ME Interface used **95 bytes**. The assembler ran six crafts, including two batches of dye blend. The network received one interface. The ingredient totals matched the CPU quote. Stocking any of the four intermediate products reduces the work for a repeat order.
 
-The current chain still needs stocked processors, metals, a Simple Machine Chassis, powders, organic dyes and crystals. For two chassis, a useful dye batch is 8 cactus green, 20 pulverized charcoal, 4 charcoal and 12 eggs. Smelt 8 cactus green with 8 eggs and 8 pulverized charcoal for 8 Organic Green Dye. Separately smelt 4 charcoal with the remaining 4 eggs and 12 pulverized charcoal for 4 Organic Black Dye. Keep the two feeds separate until the machine is empty.
+### Starting without steel
+
+E9 makes two steel ingots from one iron ingot and one coke dust. It can then turn those ingots into Electrical Steel. These two orders started with both alloys at zero.
+
+| Delivered | Iron ingots | Coke dust | Silicon | Steel produced | Electrical Steel produced | CPU bytes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 ME Interface | 2 | 2 | 4 | 4 | 4 | 155 |
+| 3 Blank Patterns | 9 | 9 | 18 | 18 | 18 | 441 |
+
+The interface order included both cores, the chassis and both batches of dye blend. The pattern order included both glass recipes. See [steelBatches](autocrafting.json) for the complete lists of ingredients and jobs.
+
+The current chain still needs stocked Methodology Processors, metals, a Simple Machine Chassis, powders, organic dyes and crystals. For two chassis, a useful dye batch is 8 cactus green, 20 pulverized charcoal, 4 charcoal and 12 eggs. Smelt 8 cactus green with 8 eggs and 8 pulverized charcoal for 8 Organic Green Dye. Separately smelt 4 charcoal with the remaining 4 eggs and 12 pulverized charcoal for 4 Organic Black Dye. Keep the two feeds separate until the machine is empty.
 
 Reserve the last two channels of this branch for the drive expansion. Put processing interfaces on independent feeds and return the finished products to ME. Keep intermediate chests isolated from storage buses that could expose unfinished orders.

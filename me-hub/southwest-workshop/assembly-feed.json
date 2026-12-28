@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "anchor": "Center floor tile under the main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "covers": [],
+  "facades": [],
+  "tap": [
+    -13,
+    -1,
+    7
+  ],
+  "cable": "appliedenergistics2:part@56",
+  "path": [
+    [
+      -12,
+      -1,
+      7
+    ],
+    [
+      -11,
+      -1,
+      7
+    ]
+  ],
+  "interface": {
+    "at": [
+      -10,
+      -1,
+      7
+    ],
+    "item": "appliedenergistics2:interface@0",
+    "blocking": false
+  },
+  "intake": {
+    "at": [
+      -9,
+      -1,
+      7
+    ],
+    "item": "immersiveengineering:wooden_device0@0"
+  },
+  "extract": {
+    "at": [
+      -8,
+      -1,
+      7
+    ],
+    "face": "west",
+    "color": "green",
+    "signal": "always"
+  },
+  "returnVia": "west-feed.json",
+  "wall": true,
+  "floor": false,
+  "patterns": [
+    {
+      "slot": 1,
+      "inputs": {
+        "appliedenergistics2:material@18": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "outputs": {
+        "appliedenergistics2:material@22": 1
+      }
+    },
+    {
+      "slot": 2,
+      "inputs": {
+        "appliedenergistics2:material@16": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "outputs": {
+        "appliedenergistics2:material@23": 1
+      }
+    },
+    {
+      "slot": 3,
+      "inputs": {
+        "appliedenergistics2:material@17": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "outputs": {
+        "appliedenergistics2:material@24": 1
+      }
+    }
+  ],
+  "orders": [
+    {
+      "item": "appliedenergistics2:material@22",
+      "count": 1,
+      "bytes": 12,
+      "jobs": {
+        "appliedenergistics2:material@22": 1
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@18": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "observed": {
+        "appliedenergistics2:material@18": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "received": 1
+    },
+    {
+      "item": "appliedenergistics2:material@23",
+      "count": 1,
+      "bytes": 12,
+      "jobs": {
+        "appliedenergistics2:material@23": 1
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@16": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "observed": {
+        "appliedenergistics2:material@16": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "received": 1
+    },
+    {
+      "item": "appliedenergistics2:material@24",
+      "count": 1,
+      "bytes": 12,
+      "jobs": {
+        "appliedenergistics2:material@24": 1
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@17": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "observed": {
+        "appliedenergistics2:material@17": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "received": 1
+    },
+    {
+      "item": "appliedenergistics2:material@22",
+      "count": 3,
+      "bytes": 63,
+      "jobs": {
+        "appliedenergistics2:material@18": 1,
+        "appliedenergistics2:material@20": 2,
+        "appliedenergistics2:material@22": 3
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@18": 2,
+        "appliedenergistics2:material@20": 1,
+        "appliedenergistics2:material@5": 2,
+        "minecraft:gold_ingot@0": 1,
+        "minecraft:redstone@0": 3
+      },
+      "observed": {
+        "appliedenergistics2:material@18": 2,
+        "appliedenergistics2:material@20": 1,
+        "appliedenergistics2:material@5": 0,
+        "minecraft:gold_ingot@0": 1,
+        "minecraft:redstone@0": 11
+      },
+      "received": 3
+    },
+    {
+      "item": "appliedenergistics2:material@22",
+      "count": 2,
+      "bytes": 60,
+      "jobs": {
+        "appliedenergistics2:material@18": 2,
+        "appliedenergistics2:material@20": 2,
+        "appliedenergistics2:material@22": 2
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 2,
+        "minecraft:gold_ingot@0": 2,
+        "minecraft:redstone@0": 2
+      },
+      "observed": {
+        "appliedenergistics2:material@5": 0,
+        "minecraft:gold_ingot@0": 2,
+        "minecraft:redstone@0": 2
+      },
+      "received": 2
+    }
+  ]
+}

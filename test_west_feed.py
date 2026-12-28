@@ -79,3 +79,41 @@ class WestFeed(unittest.TestCase):
         for o in order['orders']:
             self.assertGreater(o['bytes'],0)
             self.assertEqual(o['received'],o['units'])
+
+    def test_assembly_spur(self):
+        d = json.loads((folder / 'assembly-feed.json').read_text())
+        w = json.loads((folder / d['returnVia']).read_text())
+        self.assertEqual(d['tap'], w['path'][-1])
+        chain = [d['tap'], *d['path'], d['interface']['at'], d['intake']['at'], d['extract']['at']]
+        self.assertEqual(chain, [[x, -1, 7] for x in range(-13, -7)])
+        self.assertEqual(d['interface']['item'], w['interface']['item'])
+        self.assertEqual(d['cable'], 'appliedenergistics2:part@56')
+        self.assertEqual(d['intake']['item'], 'immersiveengineering:wooden_device0@0')
+        self.assertEqual(d['extract'], dict(at=[-8, -1, 7], face='west', color='green', signal='always'))
+        self.assertEqual((d['wall'], d['floor']), (True, False))
+        self.assertFalse(d['covers'] or d['facades'])
+        printed = [next(iter(p['outputs'])) for p in w['interface']['patterns']]
+        finished = ['appliedenergistics2:material@' + str(i) for i in range(22, 25)]
+        for i, key in enumerate(finished, 1):
+            self.assertEqual(d['patterns'][i-1], dict(slot=i, inputs={
+                printed[0]: 1, printed[i]: 1, 'minecraft:redstone@0': 1}, outputs={key: 1}))
+        self.assertEqual(set(r['item'] for r in d['orders']), set(finished))
+        for r in d['orders']:
+            n = r['received']
+            self.assertEqual(n, r['count'])
+            self.assertEqual(n, r['jobs'][r['item']])
+            for ingredient in d['patterns'][finished.index(r['item'])]['inputs']:
+                self.assertEqual(r['jobs'].get(ingredient, 0) + r['withdrawals'].get(ingredient, 0), n)
+        self.assertTrue(any(r['jobs'].get(printed[0]) == r['jobs'].get(printed[1]) == r['count']
+                            for r in d['orders'] if r['item'] == finished[0]))
+
+    def test_steel_orders(self):
+        drive = folder.parents[1] / 'aster-drive-bank' / 'autocrafting.json'
+        orders = json.loads(drive.read_text())['steelBatches']
+        self.assertEqual([r['bytes'] for r in orders], [155, 441])
+        for r, count in zip(orders, (2, 9)):
+            self.assertEqual(r['withdrawals']['minecraft:iron_ingot@0'], count)
+            self.assertEqual(r['withdrawals']['immersiveengineering:material@17'], count)
+            self.assertEqual(r['jobs']['thermalfoundation:material@160'], count * 2)
+            self.assertEqual(r['jobs']['enderio:item_alloy_ingot@0'], count * 2)
+            self.assertEqual(r['received'], r['jobs'][r['item']])
