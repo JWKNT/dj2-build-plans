@@ -696,6 +696,31 @@
       "ingredients": {
         "projectred-core:resource_item@251": 1
       }
+    },
+    "mekanism:machineblock3@5": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "mekanism:controlcircuit@0": 2,
+        "minecraft:crafting_table@0": 2,
+        "mekanism:basicblock@8": 1
+      }
+    },
+    "appliedenergistics2:molecular_assembler@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "contenttweaker:methodology_processor@0": 2,
+        "appliedenergistics2:material@44": 1,
+        "mekanism:machineblock3@5": 1,
+        "appliedenergistics2:material@43": 1
+      }
+    },
+    "contenttweaker:energized_osmium_ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:ingot@1": 1
+      }
     }
   },
   "receipts": [
@@ -2631,6 +2656,53 @@
       },
       "received": 2,
       "remainder": {}
+    },
+    {
+      "item": "appliedenergistics2:molecular_assembler@0",
+      "count": 1,
+      "bytes": 465,
+      "jobs": {
+        "actuallyadditions:item_misc@5": 2,
+        "appliedenergistics2:material@0": 4,
+        "appliedenergistics2:material@18": 2,
+        "appliedenergistics2:material@20": 4,
+        "appliedenergistics2:material@22": 2,
+        "appliedenergistics2:material@43": 1,
+        "appliedenergistics2:material@44": 1,
+        "appliedenergistics2:material@8": 2,
+        "appliedenergistics2:molecular_assembler@0": 1,
+        "contenttweaker:energized_osmium_ingot@0": 1,
+        "contenttweaker:methodology_processor@0": 2,
+        "contenttweaker:printed_methodolgy_circuit@0": 2,
+        "enderio:item_alloy_ingot@0": 4,
+        "immersiveengineering:material@17": 6,
+        "immersiveengineering:material@2": 4,
+        "mekanism:basicblock@8": 1,
+        "mekanism:machineblock3@5": 1,
+        "thermalfoundation:material@160": 12,
+        "thermalfoundation:material@352": 4
+      },
+      "withdrawals": {
+        "actuallyadditions:block_misc@3": 1,
+        "appliedenergistics2:material@5": 8,
+        "appliedenergistics2:material@7": 2,
+        "appliedenergistics2:quartz_ore@0": 1,
+        "mekanism:controlcircuit@0": 2,
+        "mekanism:ingot@1": 1,
+        "minecraft:crafting_table@0": 2,
+        "minecraft:gold_ingot@0": 2,
+        "minecraft:iron_ingot@0": 6,
+        "minecraft:redstone@0": 6,
+        "plustic:osmiridiumingot@0": 2,
+        "projectred-core:resource_item@103": 4,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 6
+      },
+      "received": 1,
+      "remainder": {
+        "thermalfoundation:material@160": 1,
+        "appliedenergistics2:material@0": 2
+      }
     }
   ],
   "previousGlassRecipe": {

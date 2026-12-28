@@ -66,9 +66,16 @@
       -7,
       "I",
       "north interface"
+    ],
+    [
+      7,
+      1,
+      -7,
+      "A",
+      "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 8 on the north interface",
+  "status": "36 patterns on the original interface, 10 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1108,7 +1115,7 @@
       -7
     ],
     "access": "east",
-    "enabled": 9,
+    "enabled": 18,
     "sharesAssemblerAt": [
       7,
       2,
@@ -1258,7 +1265,55 @@
           "minecraft:redstone@0",
           "minecraft:redstone@0"
         ]
+      },
+      {
+        "slot": 8,
+        "result": "mekanism:machineblock3@5",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "projectred-core:resource_item@103",
+          "mekanism:controlcircuit@0",
+          "projectred-core:resource_item@103",
+          "minecraft:crafting_table@0",
+          "mekanism:basicblock@8",
+          "minecraft:crafting_table@0",
+          "projectred-core:resource_item@103",
+          "mekanism:controlcircuit@0",
+          "projectred-core:resource_item@103"
+        ]
+      },
+      {
+        "slot": 9,
+        "result": "appliedenergistics2:molecular_assembler@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "enderio:item_alloy_ingot@0",
+          "contenttweaker:methodology_processor@0",
+          "enderio:item_alloy_ingot@0",
+          "appliedenergistics2:material@44",
+          "mekanism:machineblock3@5",
+          "appliedenergistics2:material@43",
+          "enderio:item_alloy_ingot@0",
+          "contenttweaker:methodology_processor@0",
+          "enderio:item_alloy_ingot@0"
+        ]
       }
-    ]
+    ],
+    "upgrades": [
+      {
+        "socket": 1,
+        "item": "appliedenergistics2:material@58"
+      }
+    ],
+    "secondAssemblerAt": [
+      7,
+      1,
+      -7
+    ],
+    "accelerationCards": 0
   }
 }

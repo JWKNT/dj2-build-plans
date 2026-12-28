@@ -74,14 +74,22 @@ class Capacity(unittest.TestCase):
         self.assertEqual((bay['cpuBytes'], bay['cards']), (1024, 2))
         self.assertEqual({row[4]:row[:4] for row in bay['blocks']}, {
             'interface':[7,1,-6,'I'], 'storage':[7,1,-5,'C'], 'assembler':[7,2,-6,'A'],
-            'north interface':[7,2,-7,'I']})
+            'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
+        self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
+        self.assertEqual(bay['north']['upgrades'], [dict(socket=1,item='appliedenergistics2:material@58')])
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(10)))
+        formulaic, assembler = bay['north']['patterns'][8:10]
+        self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
+        self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)
+        self.assertEqual(assembler['grid'][4], formulaic['result'])
+        self.assertEqual(assembler['result'], 'appliedenergistics2:molecular_assembler@0')
         for x,y,z,k,name in bay['blocks']:
             if name in ('interface','storage'):
                 self.assertIn([x-1,y,z],net['path'])
         north = bay['north']
         self.assertEqual(north['at'], [7,2,-7])
         self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])
-        self.assertEqual(north['enabled'], 9)
+        self.assertEqual(north['enabled'], 18)
         self.assertNotIn([7,2,-5], [r[:3] for r in bay['blocks']])
         first = north['patterns'][0]
         self.assertEqual((first['slot'], first['count'], first['result']), (0,6,'appliedenergistics2:part@16'))

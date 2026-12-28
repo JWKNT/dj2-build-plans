@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## North interface
 
-The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the assembler.
+The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the center assembler. The second assembler sits directly below the north interface. Fit a Pattern Expansion Card in its first upgrade socket to enable slots 10 through 18.
 
 | Slot | Output | Grid |
 | --- | --- | --- |
@@ -15,9 +15,15 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 5 | 1 Stone Axe | Two cobblestone in the upper left, one below the first and two sticks down the middle. |
 | 6 | 1 Crafting Base | Two birch planks above two birch logs. |
 | 7 | 1 Crafting Table | One Stone Pickaxe and one Stone Axe above two Crafting Bases. |
+| 8 | 1 Red Iron Compound | Eight redstone around one iron ingot. Smelt in slot three of the Redstone Furnace interface. |
+| 9 | 1 Formulaic Assemblicator | Four Red Alloy Ingots in the corners, two Basic Control Circuits above and below, two Crafting Tables beside the Steel Casing. |
+| 10 | 1 Molecular Assembler | Four Electrical Steel Ingots in the corners, Methodology Processors above and below, an Annihilation Core on the left and a Formation Core on the right of the Formulaic Assemblicator. |
 
 A 135-byte request for two Crafting Tables started without picks, axes or Crafting Bases. ME made two of each tool from cobblestone and sticks, built four bases from birch and delivered both tables.
-| 8 | 1 Red Iron Compound | Eight redstone around one iron ingot. Smelt in slot three of the Redstone Furnace interface. |
+
+Two Red Alloy Ingots cost two iron and sixteen redstone. The 54-byte job made both compounds and returned both ingots through the Redstone Furnace.
+
+A 465-byte order delivered one Molecular Assembler. ME made the Formulaic Assemblicator, its Steel Casing, both cores, two Methodology Processors and four Electrical Steel Ingots. Two Crafting Tables, four Red Alloy Ingots and two Basic Control Circuits came from stock. The separate tests above cover the tables and Red Alloy.
 
 A request for four Smart Cables ran both steps in 88 bytes. It used four of each raw input including four Glass Cables.
 
