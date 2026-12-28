@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-drive-bank",
-  "revision": 4,
+  "revision": 5,
   "status": "Built",
   "owner": "House lead",
   "anchor": "the center floor tile under the future main controller",
@@ -23,7 +23,7 @@
     ]
   ],
   "phases": {
-    "cheeks": "Maintain the two ends and keep east 7 clear for maintenance.",
+    "cheeks": "Use east 8 and 9 for maintenance. The first autocrafting equipment occupies two places along east 7.",
     "face": "Keep the lit outer uprights, magenta center and continuous lintel. The divider is at south \u22127.",
     "blanks": "Each of the fourteen graphite blanks marks one spare drive position. Replace one at a time from the west aisle after checking channels."
   },

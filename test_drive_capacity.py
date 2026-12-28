@@ -56,6 +56,42 @@ class Capacity(unittest.TestCase):
         route = [net['controller'], *net['path'], net['drive']]
         for a, b in zip(route, route[1:]):
             self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
-        self.assertEqual(pair['channelsByPath'], [len(net['drives'])]*len(net['path']))
-        self.assertEqual(pair['secondaryPorts'], [[net['path'][14], 'west', 0]])
-        self.assertEqual(pair['branchLimit']-max(pair['channelsByPath'])-len(pair['positions']), 4)
+        self.assertEqual(pair['channelsByPath'], [3]*15+[2]*4)
+        self.assertEqual(pair['secondaryPorts'], [[net['path'][14], 'west', 1]])
+        self.assertEqual(pair['branchLimit']-max(pair['channelsByPath'])-len(pair['positions'])-len(pair['additionalLoads']), 0)
+
+    def test_first_crafting_bay(self):
+        root = Path(__file__).parent / 'aster-drive-bank'
+        net = json.loads((root / 'network.json').read_text())
+        bay = json.loads((root / net['autocrafting']).read_text())
+        self.assertEqual(bay['branchLoadsBefore'], net['futurePair']['channelsByPath'])
+        self.assertEqual(bay['requestedChannels'], 3)
+        self.assertEqual(bay['terminal']['at'], [6,2,-5])
+        self.assertEqual(bay['terminal']['channels'], 1)
+        self.assertEqual(bay['patterns'][0]['result'], 'appliedenergistics2:interface@0')
+        self.assertEqual((bay['cpuBytes'], bay['cards']), (1024, 2))
+        self.assertEqual({row[3]:row[:3] for row in bay['blocks']}, {'I':[7,1,-6], 'C':[7,1,-5], 'A':[7,2,-6]})
+        for x,y,z,k,_ in bay['blocks']:
+            if k in ('I','C'):
+                self.assertIn([x-1,y,z],net['path'])
+        self.assertEqual(max(bay['branchLoadsBefore'])+bay['requestedChannels'], 6)
+
+    def test_tower_routes(self):
+        root = Path(__file__).parent / 'aster-drive-bank'
+        d = json.loads((root / 'tower-module.json').read_text())
+        loc = {tuple(row[:3]): row[3:] for row in d['blocks']}
+        self.assertEqual(len(loc),64)
+        for j,tap in enumerate(d['smartTaps'],1):
+            wing={q:k for q,(k,g) in loc.items() if g=='wing-'+str(j)}
+            self.assertEqual(sorted(wing.values()),sorted('IA'*8))
+            def near(a,b):
+                return sum(abs(i-j) for i,j in zip(a,b))==1
+            self.assertTrue(near(tap,d['denseFeed']))
+            self.assertEqual(sum(near(q,tap) for q in wing),1)
+            for q,k in wing.items():
+                around=[v for v in loc if near(q,v)]
+                self.assertGreaterEqual(len(around),3)
+                self.assertTrue(all(v in wing and wing[v]!=k for v in around))
+        centers=[x for x,y,z in d['centers']]
+        self.assertEqual(centers,[-10,0,10])
+        self.assertEqual(d['footprint'],[[-14,-1,-4],[14,5,4]])

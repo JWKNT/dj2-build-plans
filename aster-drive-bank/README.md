@@ -1,6 +1,6 @@
 # Aster Drive Bank
 
-**Built** · House lead · Revision 4
+**Built** · House lead · Revision 5
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -20,9 +20,15 @@ At the final check there were 11,260 free bytes and 238 unused type slots across
 
 Stand in the central aisle facing east. Use the two graphite blocks immediately to the **right of the powered drives**, at E5 S−5 on levels 1 and 2. Both blocks are still in place. Keep the two walking lanes clear and leave the magenta divider intact.
 
-Two inspections traced the entire branch from the north face of the controller to the lower drive. All 19 glass cables carried two channels each on the same route. The west spur at E5 S−5 on level −1 carried zero. That leaves six of eight channels available on this branch, enough for both new drives. The [equipment map](network.json) lists each reading in path order.
+Before the first crafting machines went in, the controller supplied the two drives and a terminal on the west spur. The [equipment map](network.json) records those readings. Allow three additional channels for the interface, CPU and Pattern Terminal. That leaves two of eight on this branch. The two reserved drives would use both. Recheck at the controller before expanding. Glass cable readings can stay stale until a block update.
 
-Check the channel load again before installing. Replace the bottom blank first. The live cable already touches its east face. Confirm that all three drives come online before replacing the upper blank. Expect four channels in use after the second drive comes online. Keep the other bank on a separate branch.
+## First autocrafting bay
+
+Stand on the east side of the drive wall. The 1k CPU sits on the left and the ME Interface on the right. The Molecular Assembler sits directly above the interface. Both machines reported active and powered. Two Acceleration Cards are in the assembler. Leave east 8 and 9 open for service. The first slot holds an encoded ME Interface recipe. The Pattern Terminal is recessed above the CPU. Its smart cable reads one channel.
+
+[Equipment positions](autocrafting.json) · [Machine overlay](autocrafting.nbt) · [Future tower plan](towers.md)
+
+The machine overlay starts at east 7, up 1, north 6. Fit one Fluix smart cable at east 6, up 2, north 5. Mount the Pattern Terminal on its east face. Supply the cards and encoded patterns separately. The two existing cable ends behind the machines also serve the drives. Leave them connected. The two graphite blanks on the west face remain available.
 
 ## Cell order
 
@@ -34,7 +40,7 @@ The branch leaves the north face of the second main controller. It passes under 
 
 ## Construction order
 
-1. **cheeks** (15) Maintain the two ends and keep east 7 clear for maintenance.
+1. **cheeks** (15) Use east 8 and 9 for maintenance. The first autocrafting equipment occupies two places along east 7.
 2. **face** (24) Keep the lit outer uprights, magenta center and continuous lintel. The divider is at south −7.
 3. **blanks** (14) Each of the fourteen graphite blanks marks one spare drive position. Replace one at a time from the west aisle after checking channels.
 

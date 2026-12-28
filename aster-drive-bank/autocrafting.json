@@ -1,0 +1,108 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      7,
+      1,
+      -6
+    ],
+    [
+      7,
+      2,
+      -5
+    ]
+  ],
+  "palette": {
+    "A": {
+      "block": "appliedenergistics2:molecular_assembler",
+      "properties": {
+        "powered": "false"
+      }
+    },
+    "C": {
+      "block": "appliedenergistics2:crafting_storage_1k",
+      "properties": {
+        "formed": "false",
+        "powered": "false"
+      }
+    },
+    "I": {
+      "block": "appliedenergistics2:interface",
+      "properties": {
+        "omnidirectional": "true"
+      }
+    }
+  },
+  "blocks": [
+    [
+      7,
+      1,
+      -6,
+      "I",
+      "interface"
+    ],
+    [
+      7,
+      1,
+      -5,
+      "C",
+      "storage"
+    ],
+    [
+      7,
+      2,
+      -6,
+      "A",
+      "assembler"
+    ]
+  ],
+  "status": "First ME Interface pattern installed",
+  "cards": 2,
+  "cpuBytes": 1024,
+  "access": "East face, leave E8 and E9 open",
+  "branchLoadsBefore": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+  ],
+  "requestedChannels": 3,
+  "terminal": {
+    "at": [
+      6,
+      2,
+      -5
+    ],
+    "face": "east",
+    "cable": "appliedenergistics2:part@56",
+    "part": "appliedenergistics2:part@340",
+    "channels": 1
+  },
+  "patterns": [
+    {
+      "slot": 0,
+      "result": "appliedenergistics2:interface@0",
+      "count": 1
+    }
+  ]
+}

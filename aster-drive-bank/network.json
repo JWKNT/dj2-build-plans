@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -337,21 +337,21 @@
       -5
     ],
     "channelsByPath": [
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
       2,
       2,
       2,
@@ -366,8 +366,15 @@
           -5
         ],
         "west",
-        0
+        1
       ]
+    ],
+    "readingStage": "Before installing the first interface and 1k crafting storage",
+    "additionalLoads": [
+      "ME Interface",
+      "1k Crafting Storage",
+      "ME Pattern Terminal"
     ]
-  }
+  },
+  "autocrafting": "autocrafting.json"
 }
