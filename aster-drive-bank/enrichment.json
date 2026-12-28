@@ -1,0 +1,85 @@
+{
+  "machine": "MEK 01",
+  "access": "south",
+  "interface": "above input crate",
+  "upgrades": [
+    {
+      "socket": 1,
+      "item": "appliedenergistics2:material@58"
+    }
+  ],
+  "slotBase": 1,
+  "enabled": 18,
+  "process": [
+    {
+      "slot": 1,
+      "input": "minecraft:diamond@0",
+      "take": 1,
+      "output": "mekanism:compresseddiamond@0",
+      "make": 1
+    },
+    {
+      "slot": 2,
+      "input": "appliedenergistics2:quartz_ore@0",
+      "take": 1,
+      "output": "appliedenergistics2:material@0",
+      "make": 4
+    },
+    {
+      "slot": 3,
+      "input": "minecraft:quartz_ore@0",
+      "take": 1,
+      "output": "minecraft:quartz@0",
+      "make": 6
+    },
+    {
+      "slot": 4,
+      "input": "minecraft:obsidian@0",
+      "take": 1,
+      "output": "thermalfoundation:material@770",
+      "make": 4
+    },
+    {
+      "slot": 5,
+      "input": "mekanism:otherdust@5",
+      "take": 1,
+      "output": "mekanism:compressedobsidian@0",
+      "make": 1
+    },
+    {
+      "slot": 6,
+      "input": "minecraft:redstone@0",
+      "take": 1,
+      "output": "mekanism:compressedredstone@0",
+      "make": 1
+    },
+    {
+      "slot": 7,
+      "input": "actuallyadditions:block_misc@3",
+      "take": 1,
+      "output": "actuallyadditions:item_misc@5",
+      "make": 2
+    },
+    {
+      "slot": 8,
+      "input": "minecraft:redstone_ore@0",
+      "take": 1,
+      "output": "minecraft:redstone@0",
+      "make": 12
+    },
+    {
+      "slot": 9,
+      "input": "minecraft:lapis_ore@0",
+      "take": 1,
+      "output": "minecraft:dye@4",
+      "make": 12
+    },
+    {
+      "slot": 10,
+      "input": "appliedenergistics2:material@0",
+      "take": 1,
+      "output": "appliedenergistics2:material@10",
+      "make": 1
+    }
+  ]
+}

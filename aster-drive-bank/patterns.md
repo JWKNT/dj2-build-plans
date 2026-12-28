@@ -49,6 +49,8 @@ The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity 
 
 **Pistons.** Request two to use all six slabs from a single recipe. The 92-byte test started with no slabs, rods or iron plates. It used one birch log, one stored birch plank, four redstone, four stone and four Iron Ingots. The sawmill made six planks. ME scheduled six slabs, two Iron Rods and two Iron Plates. Both pistons arrived. The recipe balance leaves four planks for the next job. Press 01 uses slot two of nine for one Iron Plate per ingot.
 
+**Press 01.** The first four slots press Steel, Iron, Tin and Constantan Plates in that order. Load one ingot per plate. The tin test returned two plates and the constantan test returned one.
+
 **Furnaces.** The first furnace took 35 bytes and nine loose Coal. The next five took 231 bytes and 45 Coal. With only five Iron Rods and five Cobblestone Slabs left, ME made another five rods and six slabs. One slab remained. Each order used stored Compressed Cobblestone. The batch of six supplies both Simple Alloy Smelters for one Alloy Smelter.
 
 **Alloy Smelter.** Request the finished machine on the west CPU. The first order took 2,781 bytes and arrived in 3 minutes 19 seconds. It consumed the six stored furnaces from the two runs above. Allow for extra CPU space, 54 loose Coal and other furnace inputs when none are available.
@@ -122,6 +124,18 @@ At the time of this job the ninth E9 slot made Cactus Green. This job used one s
 
 For a repeat order, check the [withdrawals](recursive-orders.json). The trial started with stocked Stoneburnt, Atomic Alloys, Refined Obsidian, Tin Gears, Steel Rods, RF Powder and Energized Osmium. Separate tests returned four Crushed Lapis from four lapis and four Certus Quartz Crystals from one ore. Black Quartz is a different input. Reserve two per Annihilation Core.
 
+### MEK 01 enrichment
+
+[Processing patterns in slot order](enrichment.json) · [Full-size diagram](enrichment.svg)
+
+![MEK 01 processing patterns and yields](enrichment.svg)
+
+The first expansion card takes the interface from nine to eighteen slots on the same channel. Each pattern takes one input item. Slots two and ten work together for Pure Certus Quartz. The direct route uses one crystal and one operation for a single immediate order. For bulk supply, milling a crystal to dust and crafting it with sand yields two seeds. Each seed can be enriched into one Pure Certus Quartz Crystal. Keep that batch separate until a seed pattern and its output tags are tested.
+
+With one Certus Quartz Crystal and two Printed Calculation Circuits in storage, a request for four Calculation Processors used 129 bytes. ME enriched one ore into four crystals. It made two pure crystals and two more circuits, printed four silicon and delivered all four processors.
+
+Slot nine returned twelve Lapis Lazuli from one ore. The stock rose from five to seventeen. The order used 21 bytes. Use the processed lapis for Industrial Dye Blend.
+
 ### Black Quartz from ore
 
 At MEK 01, open the south face of the interface above the input crate. Slot seven is a processing pattern for one Black Quartz Ore into two Black Quartz. The return behind the output crate uses the existing conduit. The [Certus gallery](../hub-service-walk/excavator/certus.md) supplies the ore.
@@ -141,6 +155,8 @@ The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin
 ## Expansion card
 
 The first three upgrade sockets hold Pattern Expansion Cards. After the third card went in, the interface reopened with all 27 recipes in place and nine empty slots in row four. The three cards share the existing interface channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
+
+**First machine expansion.** The MEK 01 interface uses a separate card. Starting from a stored Advanced Card, the west CPU made the Pattern Expansion Card in 130 seconds. With no ME Interface or Blank Patterns in storage, the request used 1,676 bytes and 44 products. It scheduled one interface, two blanks, 30 Steel Ingots and the full Machine Frame. Two Nether Quartz, one Certus Quartz Crystal and one RF Powder remained in the recipe balance. The [order record](recursive-orders.json) includes the starting materials.
 
 ### Ordering the cards
 
