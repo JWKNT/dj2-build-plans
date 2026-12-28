@@ -222,6 +222,7 @@
 <rect x="345" y="542" width="16" height="16" fill="#f6c570" stroke="#e4a131" stroke-width="2" rx="3"/>
 <rect x="278" y="155" width="22" height="22" fill="#101b2c" stroke="#96efe4" stroke-width="3" rx="3"/>
 <rect x="149" y="538" width="24" height="24" fill="#101b2c" stroke="#efbe65" stroke-width="4" rx="3"/>
+<rect x="341" y="538" width="24" height="24" fill="#101b2c" stroke="#efbe65" stroke-width="4" rx="3"/>
 <text x="512" y="164" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="22" fill="#96efe4">01    /    Enrichment Chamber</text>
 <text x="512" y="200" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" fill="#e9f4ff">Use the underside of the cable at E66 N6.</text>
 <text x="512" y="228" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" fill="#e9f4ff">Keep the east, west and upper connections.</text>
@@ -232,7 +233,7 @@
 <text x="512" y="492" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" fill="#e9f4ff">From the junction at S6, add four conduits west</text>
 <text x="512" y="520" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" fill="#e9f4ff">and two east. Keep the E65 floor intact.</text>
 <text x="512" y="265" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" fill="#ffcd79">Upper conduit face    /    Extract only</text>
-<text x="512" y="551" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" fill="#ffcd79">Gold square    /    Basic Capacitor Bank at E62 S6</text>
+<text x="512" y="551" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" fill="#ffcd79">Gold squares    /    Capacitor banks at E62 and E68, S6</text>
 <text x="512" y="586" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" fill="#ffcd79">19 Ender Energy Conduits     /     0 ME channels</text>
 <text x="55" y="625" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" fill="#c1d6e9">Plan view at height −1. The blue line shows the original cable one level above.</text>
 </svg>

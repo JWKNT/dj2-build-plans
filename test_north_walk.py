@@ -88,7 +88,7 @@ class NorthWalk(unittest.TestCase):
         for (x,y,z), tile in path.items():
             expected = {k for k,(i,j,h) in vec.items() if (x+i,y+j,z+h) in path}
             self.assertEqual(set(tile['conduits']), expected)
-            self.assertEqual(tile['external'], ['up'] if (x,y,z) in {(66,-1,-6), (62,-1,6)} else [])
+            self.assertEqual(tile['external'], ['up'] if (x,y,z) in {(66,-1,-6), (62,-1,6), (68,-1,6)} else [])
 
         self.assertEqual(path[66, -1, -6]['up_mode'], 'INPUT')
         self.assertEqual(path[62, -1, 6]['up_mode'], 'IN_OUT')
@@ -103,6 +103,11 @@ class NorthWalk(unittest.TestCase):
         self.assertEqual(shell[tuple(bank['at'])], bank['replaced'])
         self.assertEqual(bank['replaced'], 'chisel:tyrian@15')
         self.assertNotIn((62, 1, 6), shell)
+        east = doc['east_buffer']
+        self.assertEqual(east, dict(bank, at=[68,0,6], verified_fe=1000000))
+        self.assertEqual(path[68, -1, 6]['up_mode'], 'IN_OUT')
+        self.assertEqual(shell[tuple(east['at'])], east['replaced'])
+        self.assertNotIn((68, 1, 6), shell)
         ElementTree.parse(folder / 'bay-power.svg')
 
     def test_induction_station(self):

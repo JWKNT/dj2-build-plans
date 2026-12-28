@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -256,12 +256,27 @@
       "conduits": [
         "west"
       ],
-      "external": []
+      "external": [
+        "up"
+      ],
+      "up_mode": "IN_OUT"
     }
   ],
   "buffer": {
     "at": [
       62,
+      0,
+      6
+    ],
+    "id": "enderio:block_cap_bank@1",
+    "replaced": "chisel:tyrian@15",
+    "input": "down",
+    "capacity_fe": 1000000,
+    "verified_fe": 1000000
+  },
+  "east_buffer": {
+    "at": [
+      68,
       0,
       6
     ],
