@@ -8,7 +8,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Commission [automatic processor assembly](me-hub/southwest-workshop/rear-feed.md) | Time the underfloor machine with upgrades | Check stock and replenish the east cabinet |
+| House lead | Prepare Empowered Restonia in Daybreak | Survey a serviceable bay for a Laser Base and four drills | Verify the [automatic processor assembly](me-hub/southwest-workshop/rear-feed.md) reserves |
 | Deck crew | Add eight Basic Capacitors to the reserve | Top up conduit binder to 128 | Stock 16 Vibrant Alloy |
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |

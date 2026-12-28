@@ -138,3 +138,14 @@ class InscriberFeed(unittest.TestCase):
         label = self.d["south_labels"]["signs"][-1]["lines"]
         self.assertIn("OFF",label[1])
         self.assertIn("ON",label[2])
+
+    def test_lower_acceleration(self):
+        kit = self.d["assembly"]["acceleration"]
+        self.assertEqual(kit["card"],self.d["acceleration"]["card"])
+        self.assertEqual(kit["slots"],[0,1])
+        before, after = kit["assembly_seconds"]
+        self.assertGreater(before,after)
+        self.assertGreater(after,0)
+        notes = (folder / "rear-feed.md").read_text().split("### Automatic assembly speed")[-1]
+        for seconds in (before, after):
+            self.assertIn(f"{seconds:.2f} seconds", notes)

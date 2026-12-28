@@ -160,7 +160,7 @@
       7
     ]
   ],
-  "revision": 6,
+  "revision": 7,
   "previous_single_trials": [
     {
       "input": "appliedenergistics2:material@5",
@@ -569,6 +569,17 @@
         1,
         1,
         1
+      ]
+    },
+    "acceleration": {
+      "card": "appliedenergistics2:material@30",
+      "slots": [
+        0,
+        1
+      ],
+      "assembly_seconds": [
+        24.35,
+        11.02
       ]
     }
   }

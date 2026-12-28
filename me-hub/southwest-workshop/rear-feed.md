@@ -63,3 +63,9 @@ The six item conduits form a loop around three sides of the Inscriber at S7. Fol
 Keep metadata matching on and ore dictionary matching off. The floor lever needs the solid silver Tyrian tile at W7, S7 to carry its signal to the conduit under the chest. Both aisles remain open. Light measured 10–13 on the main floor and 11–14 on the service deck.
 
 The first complete test yielded six loose prints with the lever off. With three redstone added and the lever on, all three finished processors returned to the east chest. The team stored the processors in ME and reset the lever.
+
+### Automatic assembly speed
+
+Reach the sixth Inscriber from the service deck on its west side. Fit two Acceleration Cards in the first two upgrade slots. Leave the third slot free.
+
+For one processor of each type, the wait from switching on to seeing all three outputs fell from **24.35 seconds** to **11.02 seconds**. Each test started with all six prints and three redstone in the east chest. These two observations exclude printing and collection. Both orders ended with three finished processors in ME and no loose parts left over.
