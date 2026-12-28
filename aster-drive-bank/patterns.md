@@ -50,7 +50,7 @@ The tank above the Fluid Transposer was filled to about 40,000 mB. That supplies
 
 **GP Powder return circuit**
 
-Three Fluix cables run east above the machines at E14 through E16. The E17 interface sits between the GP crafter below and the reserved RF position above. Slot 1 requests the four powders and expects one GP Powder. Keep the backup seed in the tool chest.
+Three Fluix cables run east above the machines at E14 through E16. The E17 interface sits between the GP crafter below and the RF crafter above. Slot 1 requests the four powders and expects one GP Powder. Keep the backup seed in the tool chest.
 
 | North connection on rear conduit | Extract | Insert | Setting |
 | --- | --- | --- | --- |
@@ -58,9 +58,15 @@ Three Fluix cables run east above the machines at E14 through E16. The E17 inter
 | GP crafter | Orange | Green | Always active, insert priority 1, Limited Item Filter set to 1 GP Powder |
 | ME Interface | Disabled | Green | Insert priority 0 |
 
-The bottom two item conduits share blocks with power. For a cold start, check that the crafter and buffer are empty and no order is running. Put one GP Powder in the buffer. Verify that the buffer empties and the crafter holds one powder. Leave the template in place. A single order raised stock from 15 to 16. The output held two powders, then one returned to the first slot. A batch of four raised ME stock from 16 to 20 and ended with one seed and nine empty slots.
+The rear item conduits share blocks with power. For a cold start, check that the crafter and buffer are empty and no order is running. Put one GP Powder in the buffer. Verify that the buffer empties and the crafter holds one powder. Leave the template in place. A single order raised stock from 15 to 16. The output held two powders, then one returned to the first slot. A batch of four raised ME stock from 16 to 20 and ended with one seed and nine empty slots.
 
 The next order started with no Diamond Dust or Crushed Black Quartz. ME used 31 bytes to mill one diamond and one Black Quartz, then combined both products with one redstone and one glowstone dust. GP Powder reached 21. Both intermediate powders returned to zero.
+
+**RF Powder and the reusable rod**
+
+Slot 2 of the same interface sends one GP Powder, one Bronze Blend and one Bottle o’ Enchanting to the upper crafter. Expect two RF Powder. The Thermal Conductor Rod stays inside the station. Use green self-feed with higher insertion priority than the interface. Allow only the rod on the inlet and ignore wear. The inlet must keep GP Powder out of the RF crafter when the lower station recycles its seed.
+
+Orders for two and four RF Powder raised stock from 7 to 13. GP stock fell from 21 to 18. Rod wear increased from 60 to 63, and the rod returned to the crafter. Check wear before large runs.
 
 ### Parallel crafting
 
@@ -94,7 +100,7 @@ The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin
 
 ## Expansion card
 
-Fit one Pattern Expansion Card in the top upgrade slot of the ME Interface. We confirmed two rows of nine active pattern slots after reopening the interface. The card uses no extra channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
+Fit Pattern Expansion Cards in the top two upgrade slots of the ME Interface. The reopened interface showed three rows of nine active slots with the original 17 patterns intact. Neither card requires an extra channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
 
 ## Repeating larger orders
 

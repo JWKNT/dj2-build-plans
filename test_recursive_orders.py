@@ -74,7 +74,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+1, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+10, bay['patternExpansion']['enabled'])
         grout, powder = bay['patterns'][16], bay['inactivePowderTrial']
         self.assertCountEqual([k for k in grout['grid'] if k],
                               ['minecraft:gravel@0', 'minecraft:clay_ball@0', 'minecraft:sand@0'])
@@ -90,7 +90,7 @@ class RecursiveOrders(unittest.TestCase):
         root = Path(__file__).parent / "aster-drive-bank"
         bay = json.loads((root / "autocrafting.json").read_text())
         card = bay["patternExpansion"]
-        self.assertEqual((card["slot"], card["enabled"], card["extraChannels"]), (0, 18, 0))
+        self.assertEqual((card["slots"], card["enabled"], card["extraChannels"]), ([0,1], 27, 0))
         self.assertLessEqual(len(bay["patterns"]), card["enabled"])
         blank = bay["patterns"][7]["result"]
         interface = bay["patterns"][0]["result"]

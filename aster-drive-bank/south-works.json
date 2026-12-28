@@ -101,6 +101,14 @@
         16
       ],
       "appliedenergistics2:interface@0"
+    ],
+    [
+      [
+        17,
+        -2,
+        16
+      ],
+      "enderio:block_simple_crafter@0"
     ]
   ],
   "circuit": {
@@ -147,6 +155,11 @@
         17,
         -4,
         17
+      ],
+      [
+        17,
+        -3,
+        17
       ]
     ],
     "filter": "enderio:item_limited_item_filter@0",
@@ -161,11 +174,6 @@
     "interface": [
       17,
       -3,
-      16
-    ],
-    "reservedForRF": [
-      17,
-      -2,
       16
     ],
     "cable": [
@@ -184,11 +192,6 @@
         -3,
         16
       ]
-    ],
-    "reservedRFReturn": [
-      17,
-      -2,
-      17
     ],
     "connections": [
       {
@@ -246,5 +249,53 @@
         ]
       }
     ]
+  },
+  "rf": {
+    "interface": [
+      17,
+      -3,
+      16
+    ],
+    "slot": 2,
+    "slotBase": 1,
+    "crafter": [
+      17,
+      -2,
+      16
+    ],
+    "rear": [
+      17,
+      -2,
+      17
+    ],
+    "inputs": [
+      "contenttweaker:gp_powder@0",
+      "thermalfoundation:material@99",
+      "minecraft:experience_bottle@0"
+    ],
+    "output": "contenttweaker:rf_powder@0",
+    "count": 2,
+    "reusableTool": "Thermal Conductor Rod",
+    "insertFilter": "Rod only, ignore wear",
+    "color": "green",
+    "selfFeed": true,
+    "trial": {
+      "requests": [
+        2,
+        4
+      ],
+      "GP": [
+        21,
+        18
+      ],
+      "RF": [
+        7,
+        13
+      ],
+      "wear": [
+        60,
+        63
+      ]
+    }
   }
 }

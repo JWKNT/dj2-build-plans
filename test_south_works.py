@@ -18,7 +18,20 @@ class SouthWorks(unittest.TestCase):
         self.assertEqual(len(placements), len(set(map(tuple, placements))))
         self.assertNotIn([16, -4, 16], placements + gp['cable'])
         self.assertIn(gp['interface'], placements)
-        self.assertNotIn(gp['reservedForRF'], placements + gp['cable'])
+        rf = data['rf']
+        self.assertIn(rf['crafter'], placements)
+        self.assertNotIn(rf['crafter'], gp['cable'])
+        self.assertEqual(rf['interface'], gp['interface'])
+        self.assertEqual(rf['crafter'][1], gp['interface'][1]+1)
+        self.assertEqual(rf['rear'][2], rf['crafter'][2]+1)
+        self.assertIn(gp['output'], rf['inputs'])
+        self.assertEqual(len(rf['inputs']), 3)
+        self.assertTrue(rf['selfFeed'])
+        trial = rf['trial']
+        cycles = trial['GP'][0]-trial['GP'][1]
+        self.assertEqual(cycles, trial['wear'][1]-trial['wear'][0])
+        self.assertEqual(cycles * rf['count'], sum(trial['requests']))
+        self.assertEqual(cycles * rf['count'], trial['RF'][1]-trial['RF'][0])
         for run in [gp['behind'], gp['cable'] + [gp['interface']]]:
             for a, b in zip(run, run[1:]):
                 self.assertEqual(sum(abs(u-v) for u, v in zip(a,b)), 1)

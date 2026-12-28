@@ -610,7 +610,7 @@
   "patternExpansion": {
     "item": "appliedenergistics2:material@58",
     "slot": 0,
-    "enabled": 18,
+    "enabled": 27,
     "grid": [
       "appliedenergistics2:material@52",
       "thermalfoundation:material@160",
@@ -622,7 +622,11 @@
       "thermalfoundation:material@160",
       null
     ],
-    "extraChannels": 0
+    "extraChannels": 0,
+    "slots": [
+      0,
+      1
+    ]
   },
   "frameTrial": {
     "item": "thermalexpansion:frame@0",
