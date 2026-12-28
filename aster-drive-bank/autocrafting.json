@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 29 of 36 on the north interface",
+  "status": "36 patterns on the original interface, 32 of 36 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1638,6 +1638,60 @@
           "minecraft:redstone@0",
           "minecraft:snowball@0",
           null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 29,
+        "result": "thermalfoundation:material@1026",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "thermalfoundation:material@2051",
+          "thermalfoundation:material@2051",
+          "minecraft:redstone@0",
+          "thermalfoundation:material@772",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 30,
+        "result": "thermalfoundation:material@1027",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "thermalfoundation:material@2053",
+          "thermalfoundation:material@2053",
+          "minecraft:redstone@0",
+          "thermalfoundation:material@770",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 31,
+        "result": "thermalfoundation:material@1028",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "contenttweaker:rf_powder@0",
+          "thermalfoundation:material@1024",
+          "thermalfoundation:material@1025",
+          "thermalfoundation:material@1026",
+          "thermalfoundation:material@1027",
           null,
           null,
           null,

@@ -77,7 +77,7 @@ class Capacity(unittest.TestCase):
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
         self.assertEqual(bay['north']['upgrades'], [dict(socket=i,item='appliedenergistics2:material@58') for i in (1,2,3)])
-        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(29)))
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(32)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
         self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)

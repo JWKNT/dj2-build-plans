@@ -38,7 +38,7 @@
 <text x="477" y="367" fill="#9fd4ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">Molecular</text>
 <text x="477" y="392" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">Assembler</text>
 <text x="477" y="422" fill="#a7c2dc" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle">E7   /   level 1</text>
-<text x="614" y="142" fill="#6be1c4" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">NORTH INTERFACE     /     29 OF 36</text>
+<text x="614" y="142" fill="#6be1c4" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">NORTH INTERFACE     /     32 OF 36</text>
 <rect x="614" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
 <text x="637" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
 <rect x="664" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
@@ -97,12 +97,12 @@
 <text x="637" y="224" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">28</text>
 <rect x="664" y="212" width="46" height="16" fill="#6be1c4" rx="3"/>
 <text x="687" y="224" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">29</text>
-<rect x="714" y="212" width="46" height="16" fill="#203b56" rx="3"/>
-<text x="737" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">30</text>
-<rect x="764" y="212" width="46" height="16" fill="#203b56" rx="3"/>
-<text x="787" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">31</text>
-<rect x="814" y="212" width="46" height="16" fill="#203b56" rx="3"/>
-<text x="837" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">32</text>
+<rect x="714" y="212" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="737" y="224" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">30</text>
+<rect x="764" y="212" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="787" y="224" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">31</text>
+<rect x="814" y="212" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="837" y="224" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">32</text>
 <rect x="864" y="212" width="46" height="16" fill="#203b56" rx="3"/>
 <text x="887" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">33</text>
 <rect x="914" y="212" width="46" height="16" fill="#203b56" rx="3"/>
@@ -198,6 +198,15 @@
 <text x="615" y="727" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">29</text>
 <text x="662" y="727" fill="#edf5ff" font-family="sans-serif" font-size="16" font-weight="600" text-anchor="start">2 Cryotheum Dust</text>
 <text x="1055" y="727" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">DUST</text>
+<text x="615" y="744" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">30</text>
+<text x="662" y="744" fill="#edf5ff" font-family="sans-serif" font-size="16" font-weight="600" text-anchor="start">2 Aerotheum Dust</text>
+<text x="1055" y="744" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">DUST</text>
+<text x="615" y="761" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">31</text>
+<text x="662" y="761" fill="#edf5ff" font-family="sans-serif" font-size="16" font-weight="600" text-anchor="start">2 Petrotheum Dust</text>
+<text x="1055" y="761" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">DUST</text>
+<text x="615" y="778" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">32</text>
+<text x="662" y="778" fill="#edf5ff" font-family="sans-serif" font-size="16" font-weight="600" text-anchor="start">Mana Dust</text>
+<text x="1055" y="778" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">DUST</text>
 <text x="42" y="482" fill="#a7c2dc" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="start">The two assemblers can work in parallel.</text>
 <text x="42" y="537" fill="#ffd383" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">MACHINE CASE</text>
 <text x="42" y="572" fill="#edf5ff" font-family="sans-serif" font-size="18" font-weight="600" text-anchor="start">Fire four Chiseled Stone in the E8 furnace.</text>

@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 10, 10, 11, 13, 13, 17, 20, 20, 20, 21, 21, 21, 35, 39, 40, 40, 42, 42, 54, 56, 63, 65, 76, 88, 92, 101, 101, 115, 123, 126, 129, 133, 135, 138, 147, 173, 189, 209, 215, 220, 227, 231, 231, 255, 257, 257, 257, 257, 266, 295, 324, 339, 356, 385, 406, 406, 406, 406, 408, 432, 465, 471, 476, 486, 494, 502, 514, 514, 523, 629, 687, 744, 780, 812, 1019, 1037, 1136, 1182, 1350, 1389, 1486, 1676, 1862, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 10, 10, 11, 13, 13, 17, 20, 20, 20, 21, 21, 21, 35, 39, 40, 40, 42, 42, 54, 56, 63, 65, 76, 88, 92, 101, 101, 106, 115, 123, 126, 129, 133, 135, 138, 147, 152, 172, 173, 189, 209, 215, 220, 227, 231, 231, 255, 257, 257, 257, 257, 266, 295, 324, 339, 356, 385, 406, 406, 406, 406, 408, 432, 465, 471, 476, 486, 494, 502, 514, 514, 523, 629, 687, 744, 780, 812, 1019, 1037, 1136, 1182, 1350, 1389, 1486, 1676, 1862, 2781])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -116,7 +116,21 @@ class RecursiveOrders(unittest.TestCase):
             self.assertEqual(receipt["count"], receipt["received"])
             required = Counter({receipt["item"]: receipt["received"]})
             jobs = receipt["jobs"]
+            coproducts = set()
+            for group in records["jointProducts"]:
+                output = group["outputs"]
+                if not jobs.keys() & output.keys():
+                    continue
+                main = next(iter(output))
+                batches, spare = divmod(jobs[main], output[main])
+                self.assertEqual(spare, 0)
+                for k, n in output.items():
+                    self.assertEqual(jobs[k], batches * n)
+                    self.assertEqual(rules[k]["ingredients"], group["inputs"])
+                coproducts.update(set(output) - {main})
             for product, units in jobs.items():
+                if product in coproducts:
+                    continue
                 if product == "appliedenergistics2:quartz_glass@0" and receipt.get("patternVersion") == "previousGlassPattern":
                     recipe = records["previousGlassRecipe"]
                 else:
@@ -131,7 +145,10 @@ class RecursiveOrders(unittest.TestCase):
             for material, n in receipt["remainder"].items():
                 self.assertIn(material, jobs)
                 self.assertGreater(n, 0)
-                self.assertLess(n, rules[material]["yieldPerOperation"])
+                if material in coproducts:
+                    self.assertLessEqual(n, jobs[material])
+                else:
+                    self.assertLess(n, rules[material]["yieldPerOperation"])
             if receipt["item"] == "enderio:block_alloy_smelter@0":
                 self.assertEqual(receipt["remainder"], {
                     "minecraft:stick@0": 2, "minecraft:planks@2": 4, "minecraft:quartz@0": 3,

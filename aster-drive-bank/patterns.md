@@ -43,10 +43,15 @@ The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone,
 | 27 | 2 Solar Panels IV | Three Photovoltaic Cells II across the top. Flank each Dark Bimetal Gear with Solar Panels III. |
 | 28 | 2 Pyrotheum Dust | Two Blaze Powder, Redstone and Sulfur. |
 | 29 | 2 Cryotheum Dust | Two Blizz Powder, Redstone and a Snowball. |
+| 30 | 2 Aerotheum Dust | Two Blitz Powder, Redstone and Niter. |
+| 31 | 2 Petrotheum Dust | Two Basalz Powder, Redstone and Pulverized Obsidian. |
+| 32 | 1 Mana Dust | One RF Powder and one of each dust in slots 28 through 31. |
 
 **Solar Panel I.** The first eight arrived in one 220-byte request. ME made 12 Mirrors, 12 Birch Planks, four Electrical Steel and four Steel. Those eight panels feed one batch of four Tier II panels. Keep the panels in storage until their upgrade to preserve the item state tested here.
 
 **Solar Panel II and III.** The 21-byte order used eight Tier I panels and a Piston to make four Tier II panels. A subsequent 356-byte order made four Tier III panels. With no Tier I panels in storage, ME made eight from scratch and upgraded those to four more Tier II panels. It combined all eight Tier II panels with six newly crafted Photovoltaic Cells I and four stored Invar Gears. The job used 18 Mirrors, six Mana Dust and six Light Blue Stained Glass. Use the gear mold with four Invar Ingots for each gear.
+
+**Iridium for Blank Patterns.** An order for one blank took 106 bytes when no Osmiridium was stored. One Iridium Ore and one Cinnabar yielded three Iridium Ingots and one Platinum Ingot together. One Iridium and one Osmium gave two Osmiridium. After the order, one Osmiridium, two Iridium and one Platinum remained. Count both smelter products against the same input batch in [the order ledger](recursive-orders.json).
 
 **Solar supply plan.** Two Tier VI panels starting from scratch require 64 Tier I panels. Their mirrors use 32 Mana Dust. The photovoltaic cells consume 45 additional mirrors, or 15 more Mana Dust. Budget 47 Mana Dust in total. The first test drew its Mana Dust from storage. Each subsequent craft of Mana Dust takes RF Powder and one each of Pyrotheum, Cryotheum, Aerotheum and Petrotheum Dust.
 

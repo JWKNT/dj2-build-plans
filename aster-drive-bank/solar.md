@@ -27,6 +27,12 @@ Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To c
 | Mirrors | 141 | 108 |
 | Mana Dust | 47 | 36 |
 
+## Mana Dust
+
+North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. Slot 32 combines one of each with RF Powder for one Mana Dust. Order in pairs. Each component recipe produces two.
+
+A 152-byte request delivered four Mana Dust. ME scheduled four of each component dust, using eight Redstone, four each of Blaze, Blizz, Blitz and Basalz Powder and two each of Sulfur, Snowballs, Niter and Pulverized Obsidian. This trial drew four RF Powder from storage.
+
 ## Power checks
 
 Each Tier VI panel peaks at 2,048 RF/t and holds 32 million RF. One diesel generator supplies 4,096 RF/t while running. The two panels only match it at full intensity. Keep the sky clear above the panels. Check source output, cable throughput and battery charge separately. Record the minimum charge overnight and compare consecutive dawn readings under normal load before changing the diesel cutoff.
