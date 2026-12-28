@@ -76,7 +76,7 @@ For repairs, the new walk takes 28 blue Tyrian, 29 silver Tyrian, seven Neon and
 
 ![Octagonal chamber floor with a central laser base, north drill and three future drill positions](laser-chamber.svg)
 
-The site is under the road. Keep the north guard at S4 until the floor and outer guard are in place. The shell starts at E61, height −5, N6. It adds 165 blocks and reuses the five blue sill tiles and two glass pier bases. Keep the existing E66 energy conduit overhead. Leave the three central glass blocks at S4 out of the finished entrance.
+The site is under the road. Keep the north guard at S4 until the floor and outer guard are in place. The shell starts at E61, height −5, N6. It adds 169 blocks and reuses the five blue sill tiles and two glass pier bases. Keep the existing E66 energy conduit overhead. Four graphite ribs at E64 and E68, N5 and S3, connect the ceiling lights to the piers. Install the north ribs first so the trim can attach without touching the Mekanism line above. Leave the three central glass blocks at S4 out of the finished entrance.
 
 Place the Laser Base at E66, N1 and the first Laser Drill at E66, N3. Both sit one block above the floor. Face the drill north so its back points to the base. Reserve the other three pads and keep the beam paths open. Feed each drill from above with Ender Energy Conduits. Check power and output space before enabling a drill.
 

@@ -163,7 +163,9 @@ class NorthWalk(unittest.TestCase):
         deck = {tuple(row[:3]) for row in walk['blocks']}
         keep = set(map(tuple,d['keep']))
         gates = set(map(tuple,d['open_after_rails']))
-        self.assertEqual(len(build),165)
+        self.assertEqual(len(build),169)
+        ribs = {(x,-1,z) for x in (64,68) for z in (-5,3)}
+        self.assertTrue(ribs <= {tuple(row[:3]) for row in d['blocks'] if row[3]=='K'})
         self.assertFalse(build & deck)
         self.assertEqual(gates,{(x,-4,4) for x in range(65,68)})
         self.assertTrue((keep|gates)<=deck)
