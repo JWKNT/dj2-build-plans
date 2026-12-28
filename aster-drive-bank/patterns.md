@@ -22,6 +22,23 @@ Face the interface from the service aisle and count from the left. These are cra
 
 The ninth slot uses a Machine Frame at the center, Energized Dark Ingots in the corners and Grains of Infinity along the edges. One live order used 18 bytes and delivered one chassis. Machine Frames still need a reserve. The earlier interface test below used a stored chassis.
 
+## Expansion card
+
+Fit one Pattern Expansion Card in the top upgrade slot of the ME Interface. We confirmed two rows of nine active pattern slots after reopening the interface. The card uses no extra channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
+
+## Repeating larger orders
+
+[Recipes and four job receipts](recursive-orders.json) list the actual ingredients, intermediate jobs and delivered quantities. Each request ran on the same 1k crafting CPU. The byte count depends on the ingredients already in storage.
+
+| Order | Bytes | What ME supplied during the order |
+| --- | ---: | --- |
+| 2 ME Interfaces | 502 | 4 Methodology Processors, 2 Logic Processors, 6 Printed Silicon and both types of core for each interface |
+| 2 Blank Patterns | 339 | Both processors and their prints, 4 Steel, 12 Electrical Steel, the missing Nether Quartz Dust and both kinds of glass |
+| 44 Steel | 408 | 16 portions of Coke Dust from Coal Coke in MEK 02, combined with 6 stored portions for E9 |
+| 1 ME Interface | 385 | Both processor types from unprinted material, both cores, Dark Steel and Electrical Steel, Industrial Dye Blend, the industrial chassis, Fluix Dust and Nether Quartz Dust |
+
+We used one stored Simple Machine Chassis per interface in these runs. Check the balance of Fluix Crystals, Certus Quartz Crystals, organic dyes and Osmiridium before repeating the jobs. Each receipt lists items taken from ME under `withdrawals`. The quantities under `jobs` count items produced, including those consumed later in the order.
+
 ## Blank patterns
 
 Request a Blank Pattern before setting up another machine. With both kinds of quartz glass depleted, one pattern used **57 bytes**. ME made two Quartz Glass in one operation and then two Vibrant Quartz Glass in separate operations. The last step consumed both pieces. The live stock changes matched the CPU quote. Four glass returned to stock within eleven seconds, so a later inventory check alone can miss the withdrawal.

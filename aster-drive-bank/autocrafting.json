@@ -461,5 +461,22 @@
       "thermalfoundation:material@160": 12
     },
     "received": 2
+  },
+  "patternExpansion": {
+    "item": "appliedenergistics2:material@58",
+    "slot": 0,
+    "enabled": 18,
+    "grid": [
+      "appliedenergistics2:material@52",
+      "thermalfoundation:material@160",
+      null,
+      "appliedenergistics2:interface@0",
+      "appliedenergistics2:material@28",
+      "thermalfoundation:material@160",
+      "appliedenergistics2:material@52",
+      "thermalfoundation:material@160",
+      null
+    ],
+    "extraChannels": 0
   }
 }

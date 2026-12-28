@@ -82,7 +82,9 @@ The chamber opens off the north side of the service walk at E65–67, S4. The sh
 
 Four graphite ribs at E64 and E68, N5 and S3, connect the ceiling lights to the piers. Install the north ribs first so the trim can attach without touching the Mekanism line above. Keep the three-wide entrance clear.
 
-**The north drill is running.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1 and holds three white lenses at depth 150. Check its 18 output slots, especially before leaving the drill running for a long period. The output stays in the base for manual collection.
+**The north drill is running.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1 and holds three white lenses at depth 150. The [green item conduit return](laser-return.json) sends ores to ME. Keep lens access disabled on the top face of the Laser Base. Before enabling extraction, verify the top face exposes only ores and all three lenses remain in the machine.
+
+Start above the base at E66, up −3, N1. Rise to up −1 and turn south to S6. Turn west to E61 and insert upward. E62’s existing output joins this run at E63, S6 from above. Use extract only, always active, on the downward connection to the Laser Base. Use insert only at the west end. During the first transfer five iridium ores and two Nether Quartz ores left the base. The laser retained all three lenses and ME received the ores.
 
 [Machine positions, settings and first output](laser-machines.json) · [Machine placement overlay](laser-machines.nbt)
 
@@ -90,7 +92,7 @@ The overlay shares the shell origin. It shows the lever off for assembly and ind
 
 During the first run with one white lens, the drill charged to 50,000 FE with the lever off. The first output appeared between 146.8 and 149.5 seconds after startup and yielded 1 × `minecraft:quartz_ore@0`. The generator monitor read 12 across 50 samples. The second output was one iridium ore. Two more white lenses are now fitted to favor iridium. Other ores can still appear.
 
-For Methodology processors, use the E62 induction smelter twice. One iridium ore and one Thermal Foundation cinnabar yielded three iridium ingots and one platinum ingot. The three iridium ingots plus three osmium ingots yielded six Osmiridium. Use the front Inscriber in the southwest workshop with the Methodology Press. Return the press to the gold chest after printing. Assemble each print with one redstone and one printed silicon.
+For Methodology processors, use the E62 induction smelter twice. One iridium ore and one Thermal Foundation cinnabar yielded three iridium ingots and one platinum ingot. The three iridium ingots plus three osmium ingots yielded six Osmiridium. Request Methodology Processors through ME. The dedicated press under the Logic station in the southwest workshop makes the prints. Assembly also needs one redstone and one printed silicon per processor.
 
 Keep the three other graphite pads free. Check power and collection capacity before adding drills.
 
