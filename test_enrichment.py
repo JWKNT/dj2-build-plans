@@ -94,3 +94,19 @@ class Enrichment(unittest.TestCase):
             "appliedenergistics2:part@140": 2, "appliedenergistics2:material@2": 3,
             "appliedenergistics2:material@0": 4})
         self.assertEqual(job["remainder"], {"appliedenergistics2:material@0": 2})
+
+    def test_smart_cable(self):
+        bay = json.loads((self.root / "autocrafting.json").read_text())
+        slots = bay["north"]["patterns"]
+        names = ["appliedenergistics2:part@" + str(m) for m in (16,36,56)]
+        self.assertEqual([s["result"] for s in slots], names)
+        self.assertEqual([s["slot"] for s in slots], [0,1,2])
+        self.assertEqual(slots[1]["grid"], ["minecraft:wool@0",names[0]]+[None]*7)
+        self.assertEqual(slots[2]["grid"], [names[1],"minecraft:redstone@0","minecraft:glowstone_dust@0"]+[None]*6)
+        job, = [r for r in self.book["receipts"] if r["item"] == names[2] and r["bytes"] == 88]
+        self.assertEqual(job["received"],4)
+        self.assertEqual(job["jobs"],{names[1]:4,names[2]:4})
+        self.assertEqual(job["withdrawals"],{names[0]:4,"minecraft:wool@0":4,"minecraft:glowstone_dust@0":4,"minecraft:redstone@0":4})
+        labels = [t.text for t in ElementTree.parse(self.root / "bay.svg").findall(".//{*}text")]
+        self.assertIn(f"NORTH INTERFACE     /     {len(slots)} OF {bay['north']['enabled']}", labels)
+        self.assertIn(f"BRANCH BUDGET     /     {max(bay['branchLoadsBefore'])+bay['requestedChannels']} OF 8", labels)

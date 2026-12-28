@@ -68,7 +68,7 @@
       "north interface"
     ]
   ],
-  "status": "36 patterns on the original interface, 1 on the north interface",
+  "status": "36 patterns on the original interface, 3 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1131,6 +1131,42 @@
           "appliedenergistics2:material@12",
           "appliedenergistics2:material@12",
           "appliedenergistics2:material@12"
+        ]
+      },
+      {
+        "slot": 1,
+        "result": "appliedenergistics2:part@36",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:wool@0",
+          "appliedenergistics2:part@16",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 2,
+        "result": "appliedenergistics2:part@56",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "appliedenergistics2:part@36",
+          "minecraft:redstone@0",
+          "minecraft:glowstone_dust@0",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
         ]
       }
     ]

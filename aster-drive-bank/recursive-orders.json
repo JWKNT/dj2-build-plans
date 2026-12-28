@@ -639,6 +639,21 @@
         "appliedenergistics2:material@12": 6,
         "appliedenergistics2:part@140": 3
       }
+    },
+    "appliedenergistics2:part@36": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:wool@0": 1,
+        "appliedenergistics2:part@16": 1
+      }
+    },
+    "appliedenergistics2:part@56": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:part@36": 1,
+        "minecraft:redstone@0": 1,
+        "minecraft:glowstone_dust@0": 1
+      }
     }
   },
   "receipts": [
@@ -2452,6 +2467,57 @@
       "remainder": {
         "appliedenergistics2:material@0": 2
       }
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 2,
+      "bytes": 514,
+      "jobs": {
+        "appliedenergistics2:material@0": 8,
+        "appliedenergistics2:material@2": 10,
+        "appliedenergistics2:material@20": 2,
+        "appliedenergistics2:material@52": 2,
+        "appliedenergistics2:quartz_glass@0": 4,
+        "appliedenergistics2:quartz_vibrant_glass@0": 4,
+        "contenttweaker:methodology_processor@0": 2,
+        "contenttweaker:printed_methodolgy_circuit@0": 2,
+        "enderio:item_alloy_ingot@0": 12,
+        "immersiveengineering:material@17": 6,
+        "thermalfoundation:material@160": 12
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@0": 2,
+        "appliedenergistics2:material@5": 14,
+        "appliedenergistics2:quartz_ore@0": 2,
+        "minecraft:glass@0": 8,
+        "minecraft:glowstone_dust@0": 8,
+        "minecraft:iron_ingot@0": 6,
+        "minecraft:redstone@0": 2,
+        "plustic:osmiridiumingot@0": 2,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 6
+      },
+      "received": 2,
+      "remainder": {
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "appliedenergistics2:part@56",
+      "count": 4,
+      "bytes": 88,
+      "jobs": {
+        "appliedenergistics2:part@36": 4,
+        "appliedenergistics2:part@56": 4
+      },
+      "withdrawals": {
+        "appliedenergistics2:part@16": 4,
+        "minecraft:glowstone_dust@0": 4,
+        "minecraft:redstone@0": 4,
+        "minecraft:wool@0": 4
+      },
+      "received": 4,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

@@ -9,6 +9,10 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | Slot | Output | Grid |
 | --- | --- | --- |
 | 1 | 6 ME Glass Cable, Fluix | Three Pure Fluix Crystals across both the top and bottom. Three Quartz Fiber across the middle. |
+| 2 | 1 ME Covered Cable, Fluix | One white wool and one ME Glass Cable. Used in slot 3. |
+| 3 | 1 ME Smart Cable, Fluix | One ME Covered Cable, one redstone and one glowstone dust. |
+
+A request for four Smart Cables ran both steps in 88 bytes. It used four of each raw input including four Glass Cables.
 
 A request for 12 cables used 173 bytes. With eight Pure Fluix Crystals and four Quartz Fiber already in stock, ME made another four crystals via fresh seeds and two fiber from milled Certus. The job used two regular Fluix Crystals, two sand, six glass, one Certus Quartz Crystal and one Certus Quartz Ore in addition to the stored parts. Both batches arrived in ME.
 
