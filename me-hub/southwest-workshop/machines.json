@@ -61,7 +61,7 @@
         6
       ]
     ],
-    "status": "Five north-facing inscribers. All five processed one item successfully through the manual controls. Feed all four printing stations from the west chest. Collect prints on the east and assemble at the front of the fifth machine. See rear-feed.json for filters and channels.",
+    "status": "Five machines face north on the main floor. Four print and one assembles by hand. See rear-feed.json for the additional automatic assembly Inscriber under the east chest.",
     "roles_west_to_east": [
       "silicon",
       "logic",

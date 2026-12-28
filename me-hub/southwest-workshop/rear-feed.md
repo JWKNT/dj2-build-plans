@@ -1,8 +1,14 @@
-# Mixed input for the four Inscribers
+# Printing and assembling processors
 
 [Port settings and test counts](rear-feed.json) · [Machine positions](machines.json)
 
-Load the **west chest** on the back of the Southwest Workshop. The four materials can go in together. Collect prints in the **east chest**. Leave the connector controls alone.
+Face north from the south aisle. The lever to the right of the **east chest** controls the assembly machine underneath it. Leave the lever **off** between orders.
+
+1. Start with both chests empty and the lever off. Put three silicon, one gold ingot, one pure Certus crystal and one diamond into the **west chest**.
+2. Wait for all six prints in the east chest. For loose parts, collect them now.
+3. For finished processors, add three redstone to the **east chest** and flip the lever on. Wait for one Logic, one Calculation and one Engineering Processor to appear in that same chest. Take all three and switch off.
+
+For a custom order, count one silicon and one redstone per circuit. Only the silicon and circuit ingredients go in the west chest. An unbalanced batch can leave an ingredient in the machine below the floor.
 
 | Press, west to east | Load | Collect |
 | --- | --- | --- |
@@ -11,7 +17,7 @@ Load the **west chest** on the back of the Southwest Workshop. The four material
 | Calculation | Pure Certus Quartz Crystal | Printed Calculation Circuit |
 | Engineering | Diamond | Printed Engineering Circuit |
 
-For three processors, use three silicon, one gold ingot, one **pure** Certus crystal and one diamond. Keep the redstone for assembly. Use the fifth Inscriber from the front, with the circuit above the redstone and printed silicon below it.
+The fifth machine on the main floor still works for manual assembly. From the front, put a printed circuit in the top slot, redstone in the middle and printed silicon in the bottom slot.
 
 ![Mixed input example from the south aisle](rear-feed.svg)
 
@@ -22,10 +28,10 @@ Work from the south aisle. Facing north, west is on the left. Keep the four plat
 | South offset | West 13 | West 12 | West 11 | West 10 | West 9 | West 8 | West 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 6 | Pier | Silicon | Logic | Calculation | Engineering | Assembly | Pier |
-| 7 | Input | Conduit | Conduit | Conduit | Conduit | Output | Clear |
+| 7 | Input | Conduit | Conduit | Conduit | Conduit | East chest | Lever |
 | 8 | Walk | Walk | Walk | Walk | Walk | Walk | Walk |
 
-Both rows are one block above the floor. The west chest extracts on red. Each north connection inserts on red and extracts on blue. The east chest receives blue. Set all extractors to Always Active.
+Both rows are one block above the floor. The four press connections and the assembly loop use separate conduits. The west chest extracts on red. Each north connection inserts on red and extracts on blue. The east chest receives blue. Set all four press extractors to Always Active. The connection under the east chest requires a redstone signal.
 
 Install one Basic Item Filter on the **insert** side of each press connection. Allow only the input in its row of the table. Match metadata and leave ore dictionary matching off. Leave all four extraction slots unfiltered. Use the existing four conduits without covers or facades.
 
@@ -40,3 +46,20 @@ Fit two Acceleration Cards to the silicon press at W12 and two to the assembly m
 The six-print order took 30.65 seconds before the upgrade and 16.81 seconds afterward. Each time includes loading the chest and checking delivery. These are individual runs, so server load and conduit timing can affect the result. We added three redstone at the front station to finish one Logic, one Calculation and one Engineering Processor.
 
 The three signs face the south aisle. Mount them on the graphite beam at W13, W10 and W7, height +4. The middle sign gives the ingredients for this order. The chests open below the beam. The fourteen walking positions directly behind the row measured light 11 to 13.
+
+## Below the east chest
+
+The sixth Inscriber faces west at W8, S7, height −2. A single Fluix glass cable behind it connects north to the supply at S6. The existing feed stays intact. Leave the two walking blocks above the service floor clear.
+
+The six item conduits form a loop around three sides of the Inscriber at S7. Follow the lower half of the diagram from the chest down to height −1, east to W7, down to height −3 and west under the machine. The exact faces and filters are in the assembly section of [the port settings](rear-feed.json).
+
+| Connection | Input to adjacent inventory | Extraction | Control |
+| --- | --- | --- | --- |
+| Bottom of the chest | Blue | Green | Requires signal |
+| Top of the machine | Green, printed circuits | Disabled | Basic Item Filter |
+| East side | Green, redstone | Blue | Always active |
+| Bottom of the machine | Green, printed silicon | Disabled | Basic Item Filter |
+
+Keep metadata matching on and ore dictionary matching off. The floor lever needs the solid silver Tyrian tile at W7, S7 to carry its signal to the conduit under the chest. Both aisles remain open. Light measured 10–13 on the main floor and 11–14 on the service deck.
+
+The first complete test yielded six loose prints with the lever off. With three redstone added and the lever on, all three finished processors returned to the east chest. The team stored the processors in ME and reset the lever.

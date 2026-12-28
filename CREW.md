@@ -8,7 +8,7 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Sort the small mixed cabinets in the [first bay](hub-drawer-gallery/first-bay.svg) | Check the mixed component drawers | Audit the remaining bulk materials |
+| House lead | Commission [automatic processor assembly](me-hub/southwest-workshop/rear-feed.md) | Time the underfloor machine with upgrades | Check stock and replenish the east cabinet |
 | Deck crew | Add eight Basic Capacitors to the reserve | Top up conduit binder to 128 | Stock 16 Vibrant Alloy |
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |
@@ -18,6 +18,8 @@ Read your latest private assignment before starting. Work through your row in or
 **Powders** · Facing east in the [first bay](hub-drawer-gallery/#east-wall-by-the-hall), look at the third row on the right. Silicon sits above gunpowder and Blizz Powder sits above sulfur. Leave the matching farm and machine buffers connected for extraction.
 
 **Farm storage** · The cactus chest opens from the nursery aisle, two blocks north of the latch. The [automatic return](cactus-court/#cactus-return) sends only cactus to the new spruce drawer west of eggs. Clear other items by hand. Preserve the lock and void upgrade on this drawer. On the mixed field, check both the hemp and wheat signals before treating an idle station as a fault.
+
+**AE2 processors** · Use the [southwest workshop](me-hub/southwest-workshop/rear-feed.md). Load silicon and circuit ingredients in the west chest. Leave the lever off for loose prints. To assemble, add one redstone per pair in the east chest and switch on. Collect there and switch off.
 
 **Batch alloys** · The [west bay smelter](foundry-service-walk/lantern-viaduct/#batch-induction-smelter) accepts both ingredients in the left chest. Clear the output on the right before changing recipes. Use [Cinnabar](hub-service-walk/excavator/cinnabar.md#thermal-cinnabar-at-the-plastic-shop) and nickel ore for platinum. The [Chargepad](foundry-service-walk/lantern-viaduct/#chargepad) is in the second bay. Leave room to walk onto it.
 

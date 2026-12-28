@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="648" viewBox="0 0 1120 648" role="img"><title>Southwest Workshop, mixed Inscriber feed and manual assembly</title><desc>North is up. Start at the left chest and collect prints on the right. Complete each processor with redstone in the front aisle.</desc>
-<rect x="0" y="0" width="1120" height="648" rx="4" fill="#101d30" stroke="none" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="928" viewBox="0 0 1120 928" role="img"><title>Southwest Workshop, mixed Inscriber feed and switchable assembly</title><desc>North is up. Start at the left chest and collect prints on the right. Leave the lever off for prints. Add redstone to the right chest and switch on for processors.</desc>
+<rect x="0" y="0" width="1120" height="928" rx="4" fill="#101d30" stroke="none" stroke-width="2"/>
 <text x="45" y="44" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="start" fill="#85eadb">SOUTHWEST WORKSHOP    /    AE2</text>
 <text x="43" y="91" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="37" text-anchor="start" fill="#f4f8ff">Mixed Inscriber feed</text>
 <text x="1075" y="44" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="end" fill="#85eadb">PLAN    /    NORTH UP</text>
@@ -9,30 +9,30 @@
 <rect x="64" y="183" width="104" height="84" rx="4" fill="none" stroke="#465c74" stroke-width="2"/>
 <text x="116" y="231" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">Pier</text>
 <text x="264" y="145" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">W12</text>
-<rect x="196" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#476480" stroke-width="2"/>
+<rect x="196" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#479280" stroke-width="2"/>
 <text x="264" y="195" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#85eadb">SILICON</text>
 <text x="264" y="227" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" text-anchor="middle" fill="#f4f8ff">Silicon</text>
 <text x="264" y="260" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">3 pieces</text>
 <text x="412" y="145" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">W11</text>
-<rect x="344" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#476480" stroke-width="2"/>
+<rect x="344" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#479280" stroke-width="2"/>
 <text x="412" y="195" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#85eadb">LOGIC</text>
 <text x="412" y="227" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" text-anchor="middle" fill="#f4f8ff">Gold ingot</text>
 <text x="412" y="260" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">1 ingot</text>
 <text x="560" y="145" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">W10</text>
-<rect x="492" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#476480" stroke-width="2"/>
+<rect x="492" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#479280" stroke-width="2"/>
 <text x="560" y="195" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#85eadb">CALCULATION</text>
 <text x="560" y="227" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" text-anchor="middle" fill="#f4f8ff">Pure Certus</text>
 <text x="560" y="260" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">1 crystal</text>
 <text x="708" y="145" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">W9</text>
-<rect x="640" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#476480" stroke-width="2"/>
+<rect x="640" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#479280" stroke-width="2"/>
 <text x="708" y="195" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#85eadb">ENGINEERING</text>
 <text x="708" y="227" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" text-anchor="middle" fill="#f4f8ff">Diamond</text>
 <text x="708" y="260" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">1 gem</text>
 <text x="856" y="145" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">W8</text>
 <rect x="788" y="167" width="136" height="116" rx="4" fill="#223950" stroke="#85eadb" stroke-width="2"/>
-<text x="856" y="195" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#85eadb">ASSEMBLY</text>
+<text x="856" y="195" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#85eadb">MANUAL</text>
 <text x="856" y="227" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="18" text-anchor="middle" fill="#f4f8ff">Redstone</text>
-<text x="856" y="260" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">1 per set</text>
+<text x="856" y="260" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">Optional</text>
 <text x="1004" y="145" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">W7</text>
 <rect x="936" y="167" width="136" height="116" rx="4" fill="#2a3c52" stroke="none" stroke-width="2"/>
 <rect x="952" y="183" width="104" height="84" rx="4" fill="none" stroke="#465c74" stroke-width="2"/>
@@ -72,11 +72,13 @@
 <text x="116" y="382" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="middle" fill="#f4f8ff">West chest</text>
 <text x="116" y="406" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#ffd592">6 inputs</text>
 <rect x="788" y="323" width="136" height="99" rx="4" fill="#543e36" stroke="#ffd592" stroke-width="2"/>
-<text x="856" y="353" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#ffd592">02   COLLECT</text>
+<text x="856" y="353" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#ffd592">02   ASSEMBLE</text>
 <text x="856" y="382" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="middle" fill="#f4f8ff">East chest</text>
 <text x="856" y="406" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#ffd592">6 prints</text>
-<text x="1004" y="365" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">Open</text>
-<text x="1004" y="388" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">aisle</text>
+<rect x="948" y="325" width="112" height="96" rx="4" fill="#193e41" stroke="#85eadb" stroke-width="2"/>
+<text x="1004" y="353" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#85eadb">LEVER</text>
+<text x="1004" y="381" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#f4f8ff">OFF  Prints</text>
+<text x="1004" y="405" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#f4f8ff">ON  Finish</text>
 <text x="448" y="457" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="middle" fill="#aec2d9">SOUTH AISLE     /     FACE THE CHESTS</text>
 <path d="M48 451 L87 451" fill="none" stroke="#ff887d" stroke-width="4"/>
 <path d="M-8 -7 L6 0 L-8 7Z" transform="translate(87 451) rotate(0)" fill="#ff887d"/>
@@ -85,16 +87,55 @@
 <path d="M-8 -7 L6 0 L-8 7Z" transform="translate(911 451) rotate(0)" fill="#79bdff"/>
 <text x="930" y="457" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="start" fill="#79bdff">Prints</text>
 <path d="M46 483 L1074 483" fill="none" stroke="#354a62" stroke-width="1"/>
-<text x="46" y="522" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="start" fill="#85eadb">03    /    ASSEMBLE AT THE FRONT</text>
-<text x="46" y="560" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="25" text-anchor="start" fill="#f4f8ff">Make one processor of each type</text>
-<text x="46" y="598" font-family="Helvetica,Arial,sans-serif" font-weight="400" font-size="17" text-anchor="start" fill="#aec2d9">Use the fifth machine from the north aisle. Load one set at a time.</text>
-<rect x="735" y="497" width="339" height="34" rx="4" fill="#23384f" stroke="none" stroke-width="2"/>
-<text x="751" y="520" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="start" fill="#85eadb">TOP</text>
-<text x="852" y="520" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="start" fill="#f4f8ff">Printed circuit</text>
-<rect x="735" y="536" width="339" height="34" rx="4" fill="#23384f" stroke="none" stroke-width="2"/>
-<text x="751" y="559" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="start" fill="#85eadb">MIDDLE</text>
-<text x="852" y="559" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="start" fill="#f4f8ff">Redstone</text>
-<rect x="735" y="575" width="339" height="34" rx="4" fill="#23384f" stroke="none" stroke-width="2"/>
-<text x="751" y="598" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="start" fill="#85eadb">BOTTOM</text>
-<text x="852" y="598" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="start" fill="#f4f8ff">Printed Silicon</text>
+<text x="46" y="526" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="start" fill="#85eadb">UNDER THE EAST CHEST     /     LOOK NORTH</text>
+<text x="46" y="565" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="29" text-anchor="start" fill="#f4f8ff">Automatic assembly</text>
+<text x="46" y="601" font-family="Helvetica,Arial,sans-serif" font-weight="400" font-size="18" text-anchor="start" fill="#aec2d9">Leave the lever off until all six prints arrive.</text>
+<text x="46" y="629" font-family="Helvetica,Arial,sans-serif" font-weight="400" font-size="18" text-anchor="start" fill="#aec2d9">Add three redstone to the east chest. Switch on.</text>
+<text x="46" y="657" font-family="Helvetica,Arial,sans-serif" font-weight="400" font-size="18" text-anchor="start" fill="#aec2d9">Take one of each processor, then switch off.</text>
+<rect x="46" y="696" width="505" height="132" rx="4" fill="#1b3048" stroke="none" stroke-width="2"/>
+<text x="68" y="730" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#85eadb">GREEN    /    INTO THE INSCRIBER</text>
+<text x="68" y="762" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="start" fill="#f4f8ff">Top · Circuit     |     Side · Redstone     |     Base · Silicon</text>
+<text x="68" y="797" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start" fill="#79bdff">BLUE       /    BACK TO THE EAST CHEST</text>
+<text x="46" y="880" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="start" fill="#aec2d9">For loose prints, keep the lever off and skip the redstone.</text>
+<text x="762" y="526" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#aec2d9">WEST 8</text>
+<text x="948" y="526" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="14" text-anchor="middle" fill="#aec2d9">WEST 7</text>
+<text x="635" y="575" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">+1</text>
+<path d="M663 602 L1044 602" fill="none" stroke="#314962" stroke-width="1"/>
+<text x="635" y="643" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">0</text>
+<path d="M663 670 L1044 670" fill="none" stroke="#314962" stroke-width="1"/>
+<text x="635" y="711" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">−1</text>
+<path d="M663 738 L1044 738" fill="none" stroke="#314962" stroke-width="1"/>
+<text x="635" y="779" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">−2</text>
+<path d="M663 806 L1044 806" fill="none" stroke="#314962" stroke-width="1"/>
+<text x="635" y="847" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">−3</text>
+<path d="M663 874 L1044 874" fill="none" stroke="#314962" stroke-width="1"/>
+<rect x="687" y="545" width="150" height="50" rx="4" fill="#253a50" stroke="#ffd592" stroke-width="2"/>
+<text x="762" y="576" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="middle" fill="#ffd592">East chest</text>
+<rect x="873" y="545" width="150" height="50" rx="4" fill="#253a50" stroke="#85eadb" stroke-width="2"/>
+<text x="948" y="576" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="middle" fill="#85eadb">Lever</text>
+<rect x="873" y="613" width="150" height="50" rx="4" fill="#253a50" stroke="#aec2d9" stroke-width="2"/>
+<text x="948" y="644" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="middle" fill="#aec2d9">Silver tile</text>
+<rect x="687" y="749" width="150" height="50" rx="4" fill="#253a50" stroke="#85eadb" stroke-width="2"/>
+<text x="762" y="780" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="17" text-anchor="middle" fill="#85eadb">Inscriber</text>
+<rect x="737" y="613" width="50" height="50" rx="4" fill="#263c54" stroke="none" stroke-width="2"/>
+<rect x="737" y="681" width="50" height="50" rx="4" fill="#263c54" stroke="none" stroke-width="2"/>
+<rect x="923" y="681" width="50" height="50" rx="4" fill="#263c54" stroke="none" stroke-width="2"/>
+<rect x="923" y="749" width="50" height="50" rx="4" fill="#263c54" stroke="none" stroke-width="2"/>
+<rect x="923" y="817" width="50" height="50" rx="4" fill="#263c54" stroke="none" stroke-width="2"/>
+<rect x="737" y="817" width="50" height="50" rx="4" fill="#263c54" stroke="none" stroke-width="2"/>
+<path d="M754 596 L754 748" fill="none" stroke="#85eadb" stroke-width="5"/>
+<path d="M754 714 L940 714" fill="none" stroke="#85eadb" stroke-width="5"/>
+<path d="M940 714 L940 842" fill="none" stroke="#85eadb" stroke-width="5"/>
+<path d="M940 842 L762 842" fill="none" stroke="#85eadb" stroke-width="5"/>
+<path d="M762 842 L762 801" fill="none" stroke="#85eadb" stroke-width="5"/>
+<path d="M940 774 L837 774" fill="none" stroke="#85eadb" stroke-width="5"/>
+<path d="M837 758 L956 758" fill="none" stroke="#79bdff" stroke-width="5"/>
+<path d="M956 758 L956 698" fill="none" stroke="#79bdff" stroke-width="5"/>
+<path d="M956 698 L770 698" fill="none" stroke="#79bdff" stroke-width="5"/>
+<path d="M770 698 L770 596" fill="none" stroke="#79bdff" stroke-width="5"/>
+<path d="M-8 -7 L6 0 L-8 7Z" transform="translate(754 743) rotate(90)" fill="#85eadb"/>
+<path d="M-8 -7 L6 0 L-8 7Z" transform="translate(845 774) rotate(180)" fill="#85eadb"/>
+<path d="M-8 -7 L6 0 L-8 7Z" transform="translate(762 810) rotate(-90)" fill="#85eadb"/>
+<path d="M-8 -7 L6 0 L-8 7Z" transform="translate(770 604) rotate(-90)" fill="#79bdff"/>
+<text x="854" y="902" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="16" text-anchor="middle" fill="#aec2d9">Six item conduits at south 7</text>
 </svg>

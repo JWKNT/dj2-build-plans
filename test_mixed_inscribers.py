@@ -87,3 +87,54 @@ class InscriberFeed(unittest.TestCase):
             self.assertIn([x,y,z-1,"E","beam"],beam)
             self.assertEqual(len(row["lines"]),4)
             self.assertTrue(all(0<len(line)<=15 for line in row["lines"]))
+
+    def test_underfloor_geometry(self):
+        spec = self.d["assembly"]
+        machine = spec["machine"]["at"]
+        power, switch = spec["power"], spec["switch"]
+        line = spec["line"]["positions"]
+        east = self.d["containers"][1]["position"]
+        self.assertEqual(machine, [-8,-2,7])
+        self.assertEqual(line, [[-8,0,7],[-8,-1,7],[-7,-1,7],[-7,-2,7],[-7,-3,7],[-8,-3,7]])
+        self.assertEqual(switch["rest"], "off")
+        self.assertEqual(switch["at"], [-7,1,7])
+        self.assertEqual(switch["support"], [-7,0,7])
+        self.assertEqual(spec["machine"]["facing"], "west")
+        self.assertEqual(power["at"], [-8,-2,6])
+        for path in ([east]+line, [switch["at"],switch["support"],line[0]],
+                     [power["tap"],power["at"],machine]):
+            for a,b in zip(path,path[1:]):
+                self.assertEqual(sum(abs(v-w) for v,w in zip(a,b)), 1)
+        cells = line + [machine, power["at"], switch["at"], switch["support"]]
+        self.assertEqual(len(set(map(tuple,cells))),len(cells))
+        for x,y,z in cells:
+            self.assertGreaterEqual(y,-3)
+            self.assertLess(z,8)
+            self.assertNotIn([x,y,z], [row["position"] for row in self.d["line"]])
+            self.assertNotIn([x,y,z], [row["position"] for row in self.d["containers"]])
+
+    def test_assembly_routing(self):
+        assembly = self.d["assembly"]
+        chest, top, side, bottom = assembly["line"]["ports"]
+        self.assertEqual((chest["insert"],chest["extract"],chest["redstone"]),
+                         ("blue","green","requires signal"))
+        self.assertEqual((side["extract"],side["redstone"]), ("blue","always active"))
+        self.assertEqual([p["position"] for p in (chest, top, side, bottom)],
+                         [assembly["line"]["positions"][i] for i in (0,1,3,5)])
+        self.assertEqual([p["face"] for p in (chest, top, side, bottom)],
+                         ["up","down","west","up"])
+        outputs = [row["output"] for row in self.d["mixed_trial"]]
+        for port, allowed in [(top, outputs[1:]),(side,["minecraft:redstone@0"]),(bottom,outputs[:1])]:
+            self.assertEqual(port["insert"],"green")
+            self.assertEqual(port["filter"]["slot"],"insert")
+            self.assertCountEqual(port["filter"]["allow"],allowed)
+            self.assertTrue(port["filter"]["matchMetadata"])
+            self.assertFalse(port["filter"]["oreDictionary"])
+        trial = assembly["trial"]
+        self.assertEqual(trial["prints"], [3,1,1,1])
+        self.assertEqual(trial["redstone"], sum(trial["quantities"]))
+        self.assertEqual(trial["quantities"],[1,1,1])
+        self.assertEqual(trial["outputs"],["appliedenergistics2:material@"+str(i) for i in (22,23,24)])
+        label = self.d["south_labels"]["signs"][-1]["lines"]
+        self.assertIn("OFF",label[1])
+        self.assertIn("ON",label[2])

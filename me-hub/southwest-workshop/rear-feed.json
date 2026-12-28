@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Add the four materials together to the west chest. Leave the red feed and blue return connected.",
+  "status": "Collect loose prints with the lever off. To assemble, add one redstone per pair of prints in the east chest and switch on. Switch off after collection.",
   "containers": [
     {
       "position": [
@@ -160,7 +160,7 @@
       7
     ]
   ],
-  "revision": 5,
+  "revision": 6,
   "previous_single_trials": [
     {
       "input": "appliedenergistics2:material@5",
@@ -398,12 +398,178 @@
           7
         ],
         "lines": [
-          "02 / COLLECT",
-          "East chest",
-          "Add redstone",
-          "at front / 05"
+          "02 / EAST",
+          "OFF   Prints",
+          "ON  Processors",
+          "+1 Redstone ea"
         ]
       }
     ]
+  },
+  "assembly": {
+    "machine": {
+      "item": "appliedenergistics2:inscriber@0",
+      "at": [
+        -8,
+        -2,
+        7
+      ],
+      "facing": "west",
+      "up": "up"
+    },
+    "power": {
+      "item": "appliedenergistics2:part@16",
+      "at": [
+        -8,
+        -2,
+        6
+      ],
+      "tap": [
+        -8,
+        -1,
+        6
+      ]
+    },
+    "switch": {
+      "item": "minecraft:lever",
+      "at": [
+        -7,
+        1,
+        7
+      ],
+      "facing": "up_z",
+      "rest": "off",
+      "support": [
+        -7,
+        0,
+        7
+      ],
+      "block": "chisel:tyrian@15"
+    },
+    "line": {
+      "item": "enderio:item_item_conduit@0",
+      "positions": [
+        [
+          -8,
+          0,
+          7
+        ],
+        [
+          -8,
+          -1,
+          7
+        ],
+        [
+          -7,
+          -1,
+          7
+        ],
+        [
+          -7,
+          -2,
+          7
+        ],
+        [
+          -7,
+          -3,
+          7
+        ],
+        [
+          -8,
+          -3,
+          7
+        ]
+      ],
+      "ports": [
+        {
+          "position": [
+            -8,
+            0,
+            7
+          ],
+          "face": "up",
+          "insert": "blue",
+          "extract": "green",
+          "redstone": "requires signal"
+        },
+        {
+          "position": [
+            -8,
+            -1,
+            7
+          ],
+          "face": "down",
+          "insert": "green",
+          "filter": {
+            "slot": "insert",
+            "item": "enderio:item_basic_item_filter@0",
+            "allow": [
+              "appliedenergistics2:material@16",
+              "appliedenergistics2:material@17",
+              "appliedenergistics2:material@18"
+            ],
+            "matchMetadata": true,
+            "oreDictionary": false
+          }
+        },
+        {
+          "position": [
+            -7,
+            -2,
+            7
+          ],
+          "face": "west",
+          "insert": "green",
+          "filter": {
+            "slot": "insert",
+            "item": "enderio:item_basic_item_filter@0",
+            "allow": [
+              "minecraft:redstone@0"
+            ],
+            "matchMetadata": true,
+            "oreDictionary": false
+          },
+          "extract": "blue",
+          "redstone": "always active"
+        },
+        {
+          "position": [
+            -8,
+            -3,
+            7
+          ],
+          "face": "up",
+          "insert": "green",
+          "filter": {
+            "slot": "insert",
+            "item": "enderio:item_basic_item_filter@0",
+            "allow": [
+              "appliedenergistics2:material@20"
+            ],
+            "matchMetadata": true,
+            "oreDictionary": false
+          }
+        }
+      ]
+    },
+    "trial": {
+      "prints": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "redstone": 3,
+      "outputs": [
+        "appliedenergistics2:material@22",
+        "appliedenergistics2:material@23",
+        "appliedenergistics2:material@24"
+      ],
+      "quantities": [
+        1,
+        1,
+        1
+      ]
+    }
   }
 }
