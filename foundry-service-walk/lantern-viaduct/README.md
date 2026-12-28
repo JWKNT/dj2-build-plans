@@ -76,7 +76,7 @@ For repairs, the new walk takes 28 blue Tyrian, 29 silver Tyrian, seven Neon and
 
 [Relative block list and machine centers](laser-chamber.json) · [Shell structure](laser-chamber.nbt)
 
-![Octagonal chamber floor with a central laser base, north drill and three future drill positions](laser-chamber.svg)
+![Octagonal chamber floor with a central laser base, north and east drills and two open positions](laser-chamber.svg)
 
 The chamber opens off the north side of the service walk at E65–67, S4. The shell starts at E61, height −5, N6. All 169 additions match the plan. Five sill tiles, two glass pier bases and eleven overhead conduit sections stayed in place. One central glass block from S4 was reused in the outer rail. The last two were recovered after the rail closed. Before machine installation, all 72 clear floor positions measured light 10–14.
 
@@ -94,7 +94,11 @@ During the first run with one white lens, the drill charged to 50,000 FE with th
 
 For Methodology processors, use the E62 induction smelter twice. One iridium ore and one Thermal Foundation cinnabar yielded three iridium ingots and one platinum ingot. The three iridium ingots plus three osmium ingots yielded six Osmiridium. Request Methodology Processors through ME. The dedicated press under the Logic station in the southwest workshop makes the prints. Assembly also needs one redstone and one printed silicon per processor.
 
-Keep the three other graphite pads free. Check power and collection capacity before adding drills.
+**East drill extension** · [Six placements and test readings](laser-east.json) · [Extension structure](laser-east.nbt)
+
+The installer mounted the east drill facing east at E68, N1, level −4. Leave E67 clear at beam height. Fit a floor lever at E69 on the same row, oriented east–west. Require a high signal. The extension shares the north installation’s origin and base. Fit Ender Energy Conduits by hand from the ceiling tap at E66, N1 on level −1, across to E68 and down to level −3. The overlay shows the lever off. All six placements were checked in the chamber. Both beam paths were clear. The 64 open, two-block-high spaces surveyed over the tiled floor measured light 11–14. Keep the south and west pads free.
+
+The operator timed one ore every 149 seconds with one drill and 75.1 seconds with two. That works out to about 48 ores per hour combined if the measured rate holds. Both energy buffers stayed full at 50,000 FE. The generator refilled the bank from 92.5 to 100.2 million FE. Biodiesel measured 180,000 mB at both ends of the trial. Check the return and fuel trend after a full cycle under any new machine load.
 
 ## Upper rails and eaves
 

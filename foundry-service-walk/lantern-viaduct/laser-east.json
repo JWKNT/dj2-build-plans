@@ -1,0 +1,113 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      61,
+      -5,
+      -6
+    ],
+    [
+      71,
+      -1,
+      4
+    ]
+  ],
+  "conduitItem": "enderio:item_power_conduit@2",
+  "control": "RedstoneOn",
+  "palette": {
+    "E": {
+      "block": "industrialforegoing:laser_drill",
+      "properties": {
+        "facing": "east"
+      }
+    },
+    "U": {
+      "block": "minecraft:lever",
+      "properties": {
+        "facing": "up_x",
+        "powered": "false"
+      }
+    },
+    "C": {
+      "block": "enderio:block_conduit_bundle",
+      "properties": {}
+    }
+  },
+  "blocks": [
+    [
+      68,
+      -4,
+      -1,
+      "E",
+      "east drill"
+    ],
+    [
+      69,
+      -4,
+      -1,
+      "U",
+      "switch"
+    ],
+    [
+      67,
+      -1,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      68,
+      -1,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      68,
+      -2,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      68,
+      -3,
+      -1,
+      "C",
+      "power"
+    ]
+  ],
+  "sharedTap": [
+    66,
+    -1,
+    -1
+  ],
+  "beamAir": [
+    67,
+    -4,
+    -1
+  ],
+  "extends": "laser-machines.json",
+  "observation": {
+    "source": "Installer report",
+    "oneDrillSeconds": 149,
+    "twoDrillSeconds": 75.1,
+    "drillBuffersFE": [
+      50000,
+      50000
+    ],
+    "bankCycleFE": [
+      92500000,
+      100200000
+    ],
+    "fuelBeforeAfterMB": [
+      180000,
+      180000
+    ]
+  }
+}

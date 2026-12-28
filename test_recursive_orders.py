@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [11, 13, 17, 20, 35, 40, 40, 56, 63, 65, 76, 133, 138, 227, 231, 255, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 629, 687, 744, 780, 1136, 1350, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 17, 20, 35, 40, 40, 56, 63, 65, 76, 126, 133, 138, 227, 231, 231, 255, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 629, 687, 744, 780, 1019, 1136, 1350, 2781])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -104,6 +104,27 @@ class RecursiveOrders(unittest.TestCase):
             self.assertNotIn(nether, r["withdrawals"])
             self.assertNotIn(nether, r["jobs"])
 
+    def test_fourth_row(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        bay = json.loads((root / "autocrafting.json").read_text())
+        basic, advanced, expansion, capacity, chest = bay["patterns"][27:32]
+        self.assertEqual([p["result"] for p in (basic, advanced, expansion, capacity)],
+                         [f"appliedenergistics2:material@{i}" for i in (25, 28, 58, 27)])
+        self.assertEqual(expansion["grid"], bay["patternExpansion"]["grid"])
+        self.assertEqual(advanced["grid"][4], basic["result"])
+        self.assertEqual(capacity["grid"][4], basic["result"])
+        self.assertEqual(capacity["grid"][3], chest["result"])
+        self.assertEqual(chest["result"], "minecraft:chest@0")
+        log, plank = "minecraft:log@2", "minecraft:planks@2"
+        self.assertEqual(chest["grid"], [log, plank, log, plank, "minecraft:iron_nugget@0",
+                                         plank, log, plank, log])
+        receipts = json.loads((root / "recursive-orders.json").read_text())["receipts"]
+        order, = [r for r in receipts if r["bytes"] == 1019]
+        self.assertEqual(order["received"], 4)
+        self.assertEqual(order["withdrawals"]["appliedenergistics2:quartz_ore@0"], 5)
+        self.assertEqual(order["remainder"], {"appliedenergistics2:material@0": 3,
+                                               "thermalfoundation:material@160": 1})
+
     def test_furnace_lots(self):
         root = Path(__file__).parent / "aster-drive-bank"
         data = json.loads((root / "recursive-orders.json").read_text())
@@ -182,7 +203,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+9, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+4, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

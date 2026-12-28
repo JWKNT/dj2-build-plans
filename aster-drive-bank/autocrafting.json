@@ -584,6 +584,96 @@
         "enderio:item_alloy_ingot@0",
         "enderio:item_material@73"
       ]
+    },
+    {
+      "slot": 27,
+      "result": "appliedenergistics2:material@25",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@165",
+        "thermalfoundation:material@160",
+        null,
+        "mekanism:enrichedalloy@0",
+        "appliedenergistics2:material@23",
+        "thermalfoundation:material@160",
+        "thermalfoundation:material@165",
+        "thermalfoundation:material@160",
+        null
+      ]
+    },
+    {
+      "slot": 28,
+      "result": "appliedenergistics2:material@28",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@165",
+        "thermalfoundation:material@160",
+        null,
+        "mekanism:reinforcedalloy@0",
+        "appliedenergistics2:material@25",
+        "thermalfoundation:material@160",
+        "thermalfoundation:material@165",
+        "thermalfoundation:material@160",
+        null
+      ]
+    },
+    {
+      "slot": 29,
+      "result": "appliedenergistics2:material@58",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "appliedenergistics2:material@52",
+        "thermalfoundation:material@160",
+        null,
+        "appliedenergistics2:interface@0",
+        "appliedenergistics2:material@28",
+        "thermalfoundation:material@160",
+        "appliedenergistics2:material@52",
+        "thermalfoundation:material@160",
+        null
+      ]
+    },
+    {
+      "slot": 30,
+      "result": "appliedenergistics2:material@27",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "appliedenergistics2:material@0",
+        "thermalfoundation:material@160",
+        null,
+        "minecraft:chest@0",
+        "appliedenergistics2:material@25",
+        "thermalfoundation:material@160",
+        "appliedenergistics2:material@0",
+        "thermalfoundation:material@160",
+        null
+      ]
+    },
+    {
+      "slot": 31,
+      "result": "minecraft:chest@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:log@2",
+        "minecraft:planks@2",
+        "minecraft:log@2",
+        "minecraft:planks@2",
+        "minecraft:iron_nugget@0",
+        "minecraft:planks@2",
+        "minecraft:log@2",
+        "minecraft:planks@2",
+        "minecraft:log@2"
+      ]
     }
   ],
   "order": {

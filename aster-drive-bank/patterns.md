@@ -35,6 +35,11 @@ Face the interface from the service aisle and count from the left. These are cra
 | 25 | 1 Furnace | 4 Compressed Cobblestone, 2 Cobblestone Slabs, 2 Iron Rods and 1 Block of Coal |
 | 26 | 1 Simple Alloy Smelter | 3 Steel Plates, 3 Furnaces, 1 Simple Machine Chassis and 2 Infinity Bimetal Gears |
 | 27 | 1 Alloy Smelter | 3 Steel Plates, 2 Simple Alloy Smelters, 1 Industrial Machine Chassis, 2 Dark Bimetal Gears and 1 Electrical Steel Ingot |
+| 28 | 1 Basic Card | 2 Signalum, 3 Steel, 1 Enriched Alloy and 1 Calculation Processor |
+| 29 | 1 Advanced Card | 2 Signalum, 3 Steel, 1 Reinforced Alloy and 1 Basic Card |
+| 30 | 1 Pattern Expansion Card | 2 Blank Patterns, 3 Steel, 1 ME Interface and 1 Advanced Card |
+| 31 | 1 Capacity Card | 2 regular Certus Quartz Crystals, 3 Steel, 1 Chest and 1 Basic Card |
+| 32 | 1 Chest | 4 birch logs at the corners, 4 birch planks on the edges, 1 iron nugget in the center |
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
@@ -70,6 +75,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | --- | --- | --- | --- |
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
+| 9 | 4 Signalum Ingots | 3 Copper Ingots, 1 Silver Ingot and 10 Redstone per batch | Slot 11 of 18, blocking enabled. Four ordered and four returned. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
 | 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
@@ -152,6 +158,8 @@ We used one stored Simple Machine Chassis per interface in these runs. Check the
 **Current recipe.** Slot 6 uses Certus Quartz Dust for Quartz Glass. Keep Nether Quartz Dust for the Industrial Dye Blend in slot 5. The first two blanks on the new recipe took 406 bytes with ten Certus Quartz Dust available.
 
 A three-pattern order on the 1k CPU used 780 bytes. There were no loose crystals, dust, Quartz Glass or Vibrant Quartz Glass in ME. MEK 01 processed four Certus Quartz Ore into 16 crystals. The [South Works](#south-works) milled 15 into dust. That left one spare crystal. Six Quartz Glass and six Vibrant Quartz Glass went into the three patterns. The two dust set aside for the test were returned.
+
+A four-pattern test used 1,019 bytes. With two dust, one crystal and one steel ingot on hand, ME used five Certus ore and made 20 crystals. Three crystals and one steel ingot remained. Check the quote each time. Five more bytes would fill the smaller CPU.
 
 **Earlier Nether Quartz runs.** The measurements below and the earlier batch table use the previous glass recipe. The [order record](recursive-orders.json) marks those receipts with `previousGlassPattern`.
 

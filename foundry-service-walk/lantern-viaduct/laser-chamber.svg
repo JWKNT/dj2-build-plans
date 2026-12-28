@@ -137,8 +137,8 @@
 <rect x="399" y="289" width="45" height="45" rx="4" fill="#ffca69" stroke="none" stroke-width="2"/>
 <rect x="399" y="337" width="45" height="45" rx="4" fill="#315b82" stroke="none" stroke-width="2"/>
 <rect x="399" y="385" width="45" height="45" rx="4" fill="#263346" stroke="none" stroke-width="2"/>
-<rect x="402" y="388" width="39" height="39" rx="16" fill="#101e31" stroke="#7fe7dc" stroke-width="2"/>
-<text x="421" y="414" fill="#7fe7dc" text-anchor="middle" font-size="17" font-weight="700">E</text>
+<rect x="402" y="388" width="39" height="39" rx="16" fill="#7fe7dc" stroke="#7fe7dc" stroke-width="2"/>
+<text x="421" y="414" fill="#101e31" text-anchor="middle" font-size="17" font-weight="700">E</text>
 <rect x="399" y="433" width="45" height="45" rx="4" fill="#315b82" stroke="none" stroke-width="2"/>
 <rect x="399" y="481" width="45" height="45" rx="4" fill="#ffca69" stroke="none" stroke-width="2"/>
 <rect x="399" y="529" width="45" height="45" rx="4" fill="#acbfce" stroke="none" stroke-width="2"/>
@@ -187,15 +187,15 @@
 <text x="565" y="509" fill="#edf5ff" text-anchor="middle" font-size="15" font-weight="700">P</text>
 <text x="324" y="705" fill="#7fe7dc" text-anchor="middle" font-size="16" font-weight="700">FROM THE NORTH SERVICE WALK</text>
 <rect x="628" y="121" width="448" height="249" rx="9" fill="#1b3047" stroke="none" stroke-width="2"/>
-<text x="653" y="156" fill="#7fe7dc" text-anchor="start" font-size="15" font-weight="700">FIRST DRILL    /    INSTALLED</text>
-<text x="653" y="194" fill="#edf5ff" text-anchor="start" font-size="27" font-weight="700">Base and north drill</text>
+<text x="653" y="156" fill="#7fe7dc" text-anchor="start" font-size="15" font-weight="700">TWO DRILLS    /    INSTALLED</text>
+<text x="653" y="194" fill="#edf5ff" text-anchor="start" font-size="27" font-weight="700">North and east drills</text>
 <text x="653" y="229" fill="#edf5ff" text-anchor="start" font-size="18" font-weight="400">B   Base at E66, N1, height −4.</text>
-<text x="653" y="256" fill="#edf5ff" text-anchor="start" font-size="18" font-weight="400">N   Drill at E66, N3 facing north.</text>
-<text x="653" y="283" fill="#edf5ff" text-anchor="start" font-size="18" font-weight="400">V   Floor switch at E66, N4.</text>
+<text x="653" y="256" fill="#edf5ff" text-anchor="start" font-size="18" font-weight="400">North at E66, N3  ·  East at E68, N1</text>
+<text x="653" y="283" fill="#edf5ff" text-anchor="start" font-size="18" font-weight="400">V   Switches at E66, N4 and E69, N1.</text>
 <text x="653" y="310" fill="#b1c6db" text-anchor="start" font-size="18" font-weight="400">Use high signal mode and overhead power.</text>
 <text x="653" y="337" fill="#b1c6db" text-anchor="start" font-size="18" font-weight="400">Three white lenses at depth 150.</text>
 <text x="641" y="420" fill="#edf5ff" text-anchor="start" font-size="25" font-weight="700">Expansion</text>
-<text x="641" y="454" fill="#b1c6db" text-anchor="start" font-size="18" font-weight="400">Keep the three outlined pads clear for drills.</text>
+<text x="641" y="454" fill="#b1c6db" text-anchor="start" font-size="18" font-weight="400">Keep the west and south pads clear.</text>
 <text x="641" y="481" fill="#b1c6db" text-anchor="start" font-size="18" font-weight="400">Their fronts face away from the base.</text>
 <text x="641" y="533" fill="#7fe7dc" text-anchor="start" font-size="15" font-weight="700">FLOOR AND GUARD</text>
 <rect x="642" y="555" width="25" height="25" rx="4" fill="#315b82" stroke="none" stroke-width="2"/>
@@ -212,4 +212,5 @@
 <text x="903" y="662" fill="#edf5ff" text-anchor="start" font-size="17" font-weight="400">Pier</text>
 <text x="641" y="705" fill="#b1c6db" text-anchor="start" font-size="16" font-weight="400">Lit floor and guard checked before startup.</text>
 <rect x="310" y="248" width="31" height="31" rx="8" fill="#ffca69"/><text x="325" y="270" font-size="18" font-weight="700" fill="#101e31" text-anchor="middle">V</text>
-<path d="M325 332 V388" stroke="#7fe7dc" stroke-width="6" stroke-linecap="round"/></svg>
+<path d="M325 332 V388" stroke="#7fe7dc" stroke-width="6" stroke-linecap="round"/><rect x="454" y="392" width="31" height="31" rx="8" fill="#ffca69"/><text x="469" y="414" font-size="18" font-weight="700" fill="#101e31" text-anchor="middle">V</text>
+<path d="M345 408 H402" stroke="#7fe7dc" stroke-width="6" stroke-linecap="round"/></svg>
