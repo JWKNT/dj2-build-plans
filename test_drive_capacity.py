@@ -101,7 +101,10 @@ class Capacity(unittest.TestCase):
         from collections import Counter
         order = bay[which]
         patterns = {p['result']: p for p in bay['patterns']}
-        self.assertEqual([p['slot'] for p in patterns.values()], list(range(9)))
+        self.assertEqual([p['slot'] for p in patterns.values()], list(range(12)))
+        if which == 'chassisOrder':
+            self.assertEqual(order['availablePatterns'], 9)
+            patterns = {k:v for k,v in patterns.items() if v['slot'] < 9}
         if which == 'order':
             self.assertEqual(order['availablePatterns'], 8)
             patterns = {k:v for k,v in patterns.items() if v['slot'] < 8}

@@ -17,10 +17,19 @@ Face the interface from the service aisle and count from the left. These are cra
 | 7 | 1 Vibrant Quartz Glass | 2 Glowstone Dust and 1 Quartz Glass |
 | 8 | 1 Blank Pattern | 6 Electrical Steel, 2 Vibrant Quartz Glass and 1 Methodology Processor |
 | 9 | 1 Simple Machine Chassis | 4 Energized Dark Ingots, 4 Grains of Infinity and 1 Machine Frame |
+| 10 | 1 Steel Casing | 4 Steel Plates, 4 Steel Rods and 1 Energized Osmium Ingot |
+| 11 | 1 Machine Block | 6 Stoneburnt, 2 Atomic Alloys and 1 Steel Casing |
+| 12 | 1 Machine Frame | 4 Seared Bricks, 2 Tin Gears, 2 RF Powder and 1 Machine Block |
 
 ### Simple Machine Chassis
 
-The ninth slot uses a Machine Frame at the center, Energized Dark Ingots in the corners and Grains of Infinity along the edges. One live order used 18 bytes and delivered one chassis. Machine Frames still need a reserve. The earlier interface test below used a stored chassis.
+The ninth slot uses a Machine Frame at the center, Energized Dark Ingots in the corners and Grains of Infinity along the edges. One live order used 18 bytes and delivered one chassis. The first order used a stored Machine Frame. The second row now supplies the frame recipe and its two nested crafting steps. The earlier interface test below used a stored chassis.
+
+### Machine Frame trial
+
+The 61-byte request started with zero Steel Casings and zero Machine Blocks available to ME. Three Steel Plates were in stock. The press formed the fourth plate from one steel ingot. ME then assembled the casing, the block and the frame in order. Frame stock rose from nine to ten. We returned the spare casing that had been set aside for this test.
+
+The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin Gears, four Seared Bricks, four Steel Rods and one Energized Osmium Ingot. See `frameTrial` in the [slot map](autocrafting.json) for the full accounting. Check RF Powder before repeating.
 
 ## Expansion card
 
@@ -28,7 +37,7 @@ Fit one Pattern Expansion Card in the top upgrade slot of the ME Interface. We c
 
 ## Repeating larger orders
 
-[Recipes and four job receipts](recursive-orders.json) list the actual ingredients, intermediate jobs and delivered quantities. Each request ran on the same 1k crafting CPU. The byte count depends on the ingredients already in storage.
+[Recipes and six job receipts](recursive-orders.json) list the actual ingredients, intermediate jobs and delivered quantities. Each request ran on the same 1k crafting CPU. The byte count depends on the ingredients already in storage.
 
 | Order | Bytes | What ME supplied during the order |
 | --- | ---: | --- |
@@ -36,6 +45,8 @@ Fit one Pattern Expansion Card in the top upgrade slot of the ME Interface. We c
 | 2 Blank Patterns | 339 | Both processors and their prints, 4 Steel, 12 Electrical Steel, the missing Nether Quartz Dust and both kinds of glass |
 | 44 Steel | 408 | 16 portions of Coke Dust from Coal Coke in MEK 02, combined with 6 stored portions for E9 |
 | 1 ME Interface | 385 | Both processor types from unprinted material, both cores, Dark Steel and Electrical Steel, Industrial Dye Blend, the industrial chassis, Fluix Dust and Nether Quartz Dust |
+| 1 ME Interface | 494 | 3 Organic Green Dyes using cactus green, eggs and pulverized charcoal, plus 4 Coke Dust, 8 Steel and both processor types |
+| 3 Blank Patterns | 744 | 6 Nether Quartz from one ore, 14 Nether Quartz Dust, 9 Coke Dust, 18 Steel, 18 Electrical Steel and 3 Methodology Processors |
 
 We used one stored Simple Machine Chassis per interface in these runs. Check the balance of Fluix Crystals, Certus Quartz Crystals, organic dyes and Osmiridium before repeating the jobs. Each receipt lists items taken from ME under `withdrawals`. The quantities under `jobs` count items produced, including those consumed later in the order.
 

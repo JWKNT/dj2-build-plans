@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [339,385,408,502])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [339,385,408,494,502,744])
         for receipt in records["receipts"]:
             self.assertLessEqual(receipt["bytes"], bay["cpuBytes"])
             self.assertEqual(receipt["count"], receipt["received"])
@@ -31,7 +31,10 @@ class RecursiveOrders(unittest.TestCase):
                     required[material] += n * runs
             supplied = Counter(receipt["withdrawals"]) + Counter(jobs)
             self.assertEqual(supplied, required + Counter(receipt["remainder"]))
-            self.assertEqual(receipt["remainder"], {})
+            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (494, 744) else {}
+            if receipt["bytes"] == 744:
+                expected["minecraft:quartz@0"] = 1
+            self.assertEqual(receipt["remainder"], expected)
 
     def test_expansion(self):
         root = Path(__file__).parent / "aster-drive-bank"
@@ -65,3 +68,23 @@ class RecursiveOrders(unittest.TestCase):
         self.assertIn(lane["join"], path)
         for a, b in list(zip(path, path[1:])) + [(lane["join"], lane["e62Return"])]:
             self.assertEqual(sum(abs(i-j) for i, j in zip(a,b)), 1)
+
+    def test_frame_order(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        bay = json.loads((root / "autocrafting.json").read_text())
+        order = bay["frameTrial"]
+        self.assertTrue(order["spareCasingRestored"])
+        self.assertEqual(order["received"], 1)
+        self.assertEqual(order["item"], "thermalexpansion:frame@0")
+        self.assertLessEqual(order["bytes"], bay["cpuBytes"])
+        plate = "thermalfoundation:material@352"
+        steel = "thermalfoundation:material@160"
+        patterns = bay["patterns"][9:12]
+        case, block, frame = (row["result"] for row in patterns)
+        self.assertEqual(order["jobs"], {frame:1, block:1, case:1, plate:1})
+        self.assertEqual(order["remainder"], {})
+        inputs = Counter(x for row in patterns for x in row["grid"] if x)
+        inputs[steel] += 1
+        outputs = Counter(order["jobs"])
+        self.assertEqual(inputs + Counter({frame:1}), Counter(order["withdrawals"]) + outputs)
+        self.assertEqual(order["withdrawals"][plate], 3)
