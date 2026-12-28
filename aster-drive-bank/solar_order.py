@@ -5,9 +5,19 @@ import json
 from pathlib import Path
 
 
-def order(tier, amount, stock=None):
+def order(tier, amount, stock=None, upstream=False):
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
+    joint = {}
+    if upstream:
+        data = json.loads(Path(__file__).with_name("recursive-orders.json").read_text())
+        for key, row in data["recipes"].items():
+            by_item.setdefault(key, {"count": row["yieldPerOperation"], "inputs": row["ingredients"]})
+        for row in records["plannedBranch"]:
+            by_item.setdefault(row["result"], row)
+        for group in data["jointProducts"]:
+            for product in group["outputs"]:
+                joint[product] = group["outputs"]
     inventory = Counter(stock or {})
     jobs, costs = Counter(), Counter()
     if not 1 <= tier <= len(records["tiers"]) or amount <= 0:
@@ -31,10 +41,13 @@ def order(tier, amount, stock=None):
         pattern = by_item[key]
         size = pattern["count"]
         times = (remaining + size - 1) // size
-        for part, n in Counter(i for i in pattern["grid"] if i).items():
+        inputs = pattern.get("inputs") or Counter(i for i in pattern["grid"] if i)
+        for part, n in inputs.items():
             get(part, times * n, stack + (key,))
-        jobs[key] += size * times
-        inventory[key] += size * times - remaining
+        for product, units in joint.get(key, {key: size}).items():
+            jobs[product] += units * times
+            inventory[product] += units * times
+        inventory[key] -= remaining
 
     get(panel, amount, ())
     return {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
@@ -45,6 +58,8 @@ if __name__ == "__main__":
     parser.add_argument("tier", type=int, choices=range(1, 14))
     parser.add_argument("amount", type=int)
     parser.add_argument("--stock", type=Path)
+    parser.add_argument("--upstream", action="store_true",
+                        help="Include ME recipes and planned glass and dye patterns")
     args = parser.parse_args()
     stock = json.loads(args.stock.read_text()) if args.stock else {}
-    print(json.dumps(order(args.tier, args.amount, stock), indent=2))
+    print(json.dumps(order(args.tier, args.amount, stock, args.upstream), indent=2))

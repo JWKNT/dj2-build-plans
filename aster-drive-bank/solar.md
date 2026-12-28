@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through IV passed live ME orders.** The north interface also makes Mirrors and Photovoltaic Cells I and II. Each installed grid has a one-based `northSlot` in the JSON. The other grids match the recipes shown by JEI in this pack. Check the required machines and available technology before installing those.
+**Panels I through V passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The other grids match the recipes shown by JEI in this pack. Check the required machines and available technology before installing those.
 
 ## Repeat the first run
 
@@ -10,12 +10,27 @@
 2. Request four Solar Panels II. One Piston and all eight Tier I panels went into that batch.
 3. Request four Solar Panels III. ME used the four stored Tier II panels, made another four from eight new Tier I panels and built six Photovoltaic Cells I. The first order drew four stored Invar Gears. Press 02 now supplies those from slot 7.
 4. Request two Solar Panels IV. The 471-byte job used all four Tier III panels and eight Dark Steel Ingots. It made three cells of each of the first two tiers, eight Stone Gears, two Infinity Bimetal Gears and two Dark Bimetal Gears.
+5. Request two Solar Panels V. The 1,091-byte order on the 4k CPU consumed two stored Panels IV and made two more. It made 16 Panels I, eight II, four III, 36 Mirrors and three Mana Dust. The glass colors were already in storage.
 
 Keep freshly crafted panels in ME until they reach their intended tier. Check the stored item tags before using a previously installed panel in a pattern.
 
 ## Budget the upgrade
 
-Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Use [ME receipts](recursive-orders.json) for the separate upstream recipes.
+Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and the **planned** dye and glass patterns. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
+
+## Next workbench
+
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Reserve one interface and one assembler. Fit the three expansion cards as needed.
+
+| Slots | Purpose |
+| --- | --- |
+| 1–5 | Light Blue Dye, Cyan Dye, Light Blue Glass, Cyan Glass and Blue Glass |
+| 6–9 | Cell V, Panel VII, Cell VI and Panel VIII |
+| 10–16 | Lime, Green, Magenta, Red, Black, Gray and White Glass |
+| 17–26 | Alternating cells and panels from Wyvern through Infinity |
+| 27–36 | Open for ingredients |
+
+The current recipes consume dyes or colored glass in whole batches. With no stock, a pair of Tier VI panels needs 48 Light Blue Glass, 24 Cyan Glass and 16 Blue Glass after rounding. The same order would make 48 RF Powder, leaving one spare.
 
 | Two Tier VI panels | From scratch | With two Tier IV in storage |
 | --- | ---: | ---: |

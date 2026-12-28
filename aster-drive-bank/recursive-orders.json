@@ -1071,6 +1071,38 @@
         "thermalfoundation:ore@7": 1,
         "thermalfoundation:material@866": 1
       }
+    },
+    "solarflux:photovoltaic_cell_3@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@11": 3,
+        "integrateddynamics:crystalized_menril_chunk@0": 3,
+        "solarflux:photovoltaic_cell_2@0": 3
+      }
+    },
+    "solarflux:solar_panel_5@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "solarflux:photovoltaic_cell_3@0": 3,
+        "solarflux:solar_panel_4@0": 4,
+        "contenttweaker:crystalline_brown_slime_ingot@0": 2
+      }
+    },
+    "solarflux:photovoltaic_cell_4@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@11": 3,
+        "actuallyadditions:item_crystal_empowered@1": 3,
+        "solarflux:photovoltaic_cell_3@0": 3
+      }
+    },
+    "solarflux:solar_panel_6@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "solarflux:photovoltaic_cell_4@0": 3,
+        "solarflux:solar_panel_5@0": 4,
+        "actuallyadditions:item_crystal_empowered@2": 2
+      }
     }
   },
   "receipts": [
@@ -3851,6 +3883,137 @@
         "thermalfoundation:material@1024": 1,
         "thermalfoundation:material@1025": 1,
         "thermalfoundation:material@1027": 1
+      }
+    },
+    {
+      "item": "appliedenergistics2:material@3",
+      "count": 20,
+      "bytes": 236,
+      "jobs": {
+        "appliedenergistics2:material@3": 20,
+        "minecraft:quartz@0": 24
+      },
+      "withdrawals": {
+        "minecraft:quartz_ore@0": 4
+      },
+      "received": 20,
+      "remainder": {
+        "minecraft:quartz@0": 4
+      }
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 4,
+      "bytes": 296,
+      "jobs": {
+        "appliedenergistics2:material@20": 4,
+        "appliedenergistics2:material@52": 4,
+        "appliedenergistics2:quartz_vibrant_glass@0": 8,
+        "contenttweaker:methodology_processor@0": 4,
+        "contenttweaker:printed_methodolgy_circuit@0": 4,
+        "plustic:osmiridiumingot@0": 4
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 4,
+        "appliedenergistics2:quartz_glass@0": 8,
+        "enderio:item_alloy_ingot@0": 24,
+        "mekanism:ingot@1": 2,
+        "minecraft:glowstone_dust@0": 16,
+        "minecraft:redstone@0": 4,
+        "plustic:osmiridiumingot@0": 1,
+        "thermalfoundation:material@135": 2
+      },
+      "received": 4,
+      "remainder": {
+        "plustic:osmiridiumingot@0": 1
+      }
+    },
+    {
+      "item": "minecraft:dye@2",
+      "count": 1,
+      "bytes": 10,
+      "jobs": {
+        "minecraft:dye@2": 1
+      },
+      "withdrawals": {
+        "minecraft:cactus@0": 1
+      },
+      "received": 1,
+      "remainder": {}
+    },
+    {
+      "item": "solarflux:solar_panel_5@0",
+      "count": 2,
+      "bytes": 1091,
+      "jobs": {
+        "contenttweaker:energized_dark_ingot@0": 2,
+        "enderio:item_alloy_ingot@4": 12,
+        "enderio:item_alloy_ingot@6": 2,
+        "enderio:item_material@11": 2,
+        "enderio:item_material@73": 2,
+        "mekanism:ingot@0": 2,
+        "mekanism:otherdust@5": 2,
+        "minecraft:planks@2": 24,
+        "minecraft:stick@0": 30,
+        "solarflux:mirror@0": 36,
+        "solarflux:photovoltaic_cell_1@0": 12,
+        "solarflux:photovoltaic_cell_2@0": 6,
+        "solarflux:photovoltaic_cell_3@0": 3,
+        "solarflux:solar_panel_1@0": 16,
+        "solarflux:solar_panel_2@0": 8,
+        "solarflux:solar_panel_3@0": 4,
+        "solarflux:solar_panel_4@0": 2,
+        "solarflux:solar_panel_5@0": 2,
+        "thermalfoundation:material@1024": 2,
+        "thermalfoundation:material@1025": 2,
+        "thermalfoundation:material@1026": 4,
+        "thermalfoundation:material@1027": 2,
+        "thermalfoundation:material@1028": 3,
+        "thermalfoundation:material@23": 8,
+        "thermalfoundation:material@290": 2
+      },
+      "withdrawals": {
+        "contenttweaker:crystalline_brown_slime_ingot@0": 2,
+        "contenttweaker:energized_dark_dust@0": 2,
+        "contenttweaker:rf_powder@0": 3,
+        "enderio:item_alloy_ingot@0": 14,
+        "enderio:item_alloy_ingot@6": 6,
+        "enderio:item_material@20": 2,
+        "integrateddynamics:crystalized_menril_chunk@0": 3,
+        "minecraft:blaze_powder@0": 2,
+        "minecraft:cobblestone@0": 32,
+        "minecraft:glass@0": 36,
+        "minecraft:iron_ingot@0": 12,
+        "minecraft:log@2": 4,
+        "minecraft:piston@0": 2,
+        "minecraft:planks@2": 2,
+        "minecraft:redstone@0": 25,
+        "minecraft:snowball@0": 1,
+        "minecraft:stained_glass@11": 3,
+        "minecraft:stained_glass@3": 12,
+        "minecraft:stained_glass@9": 6,
+        "minecraft:stick@0": 4,
+        "minecraft:stone@0": 16,
+        "solarflux:solar_panel_4@0": 2,
+        "thermalfoundation:material@1024": 1,
+        "thermalfoundation:material@1025": 1,
+        "thermalfoundation:material@1027": 1,
+        "thermalfoundation:material@1028": 9,
+        "thermalfoundation:material@160": 10,
+        "thermalfoundation:material@162": 8,
+        "thermalfoundation:material@2049": 2,
+        "thermalfoundation:material@2051": 4,
+        "thermalfoundation:material@2053": 2,
+        "thermalfoundation:material@290": 2,
+        "thermalfoundation:material@770": 3,
+        "thermalfoundation:material@771": 1,
+        "thermalfoundation:material@772": 2
+      },
+      "received": 2,
+      "remainder": {
+        "minecraft:planks@2": 5,
+        "minecraft:stick@0": 2,
+        "thermalfoundation:material@1026": 1
       }
     }
   ],

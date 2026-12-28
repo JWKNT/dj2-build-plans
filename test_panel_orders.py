@@ -45,3 +45,33 @@ class SolarChain(unittest.TestCase):
             plan = self.order(tier, r["count"], r["withdrawals"])
             for key, amount in plan["make"].items():
                 self.assertEqual(r["jobs"][key], amount)
+
+    def test_future_slots(self):
+        future = self.db["plannedBranch"]
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 27)))
+        rows = {row["result"]: row for row in future}
+        self.assertEqual(len(rows), len(future))
+        glass = {k for row in self.db["patterns"] for k in row["grid"]
+                 if k and k.startswith("minecraft:stained_glass@")}
+        self.assertEqual(len(glass), 10)
+        for product in glass:
+            self.assertEqual(rows[product]["count"], 8)
+            self.assertEqual(rows[product]["grid"].count("minecraft:glass@0"), 8)
+            color = int(product.split("@")[1])
+            self.assertEqual(rows[product]["grid"][4], f"minecraft:dye@{15-color}")
+        for row in self.db["patterns"]:
+            if row["result"] in rows:
+                for attr in ("grid", "count"):
+                    self.assertEqual(row[attr], rows[row["result"]][attr])
+
+    def test_upstream_batches(self):
+        for tier in range(1, 14):
+            plan = self.order(tier, 2, upstream=True)
+            self.assertFalse(set(plan["make"]) & set(plan["supply"]))
+        quote = self.order(6, 2, upstream=True)
+        self.assertEqual(quote["make"]["contenttweaker:rf_powder@0"], 48)
+        self.assertEqual(quote["remaining"]["contenttweaker:rf_powder@0"], 1)
+        self.assertEqual(quote["supply"]["minecraft:blaze_powder@0"], 48)
+        self.assertEqual(quote["make"]["minecraft:stained_glass@3"], 48)
+        self.assertEqual(quote["make"]["minecraft:stained_glass@9"], 24)
+        self.assertEqual(quote["make"]["minecraft:stained_glass@11"], 16)

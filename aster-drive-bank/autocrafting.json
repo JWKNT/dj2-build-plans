@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 32 of 36 on the north interface",
+  "status": "36 patterns on the original interface, 36 of 36 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1696,6 +1696,78 @@
           null,
           null,
           null
+        ]
+      },
+      {
+        "slot": 32,
+        "result": "solarflux:photovoltaic_cell_3@0",
+        "count": 3,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:stained_glass@11",
+          "minecraft:stained_glass@11",
+          "minecraft:stained_glass@11",
+          "integrateddynamics:crystalized_menril_chunk@0",
+          "integrateddynamics:crystalized_menril_chunk@0",
+          "integrateddynamics:crystalized_menril_chunk@0",
+          "solarflux:photovoltaic_cell_2@0",
+          "solarflux:photovoltaic_cell_2@0",
+          "solarflux:photovoltaic_cell_2@0"
+        ]
+      },
+      {
+        "slot": 33,
+        "result": "solarflux:solar_panel_5@0",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "solarflux:photovoltaic_cell_3@0",
+          "solarflux:photovoltaic_cell_3@0",
+          "solarflux:photovoltaic_cell_3@0",
+          "solarflux:solar_panel_4@0",
+          "contenttweaker:crystalline_brown_slime_ingot@0",
+          "solarflux:solar_panel_4@0",
+          "solarflux:solar_panel_4@0",
+          "contenttweaker:crystalline_brown_slime_ingot@0",
+          "solarflux:solar_panel_4@0"
+        ]
+      },
+      {
+        "slot": 34,
+        "result": "solarflux:photovoltaic_cell_4@0",
+        "count": 3,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:stained_glass@11",
+          "minecraft:stained_glass@11",
+          "minecraft:stained_glass@11",
+          "actuallyadditions:item_crystal_empowered@1",
+          "actuallyadditions:item_crystal_empowered@1",
+          "actuallyadditions:item_crystal_empowered@1",
+          "solarflux:photovoltaic_cell_3@0",
+          "solarflux:photovoltaic_cell_3@0",
+          "solarflux:photovoltaic_cell_3@0"
+        ]
+      },
+      {
+        "slot": 35,
+        "result": "solarflux:solar_panel_6@0",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "solarflux:photovoltaic_cell_4@0",
+          "solarflux:photovoltaic_cell_4@0",
+          "solarflux:photovoltaic_cell_4@0",
+          "solarflux:solar_panel_5@0",
+          "actuallyadditions:item_crystal_empowered@2",
+          "solarflux:solar_panel_5@0",
+          "solarflux:solar_panel_5@0",
+          "actuallyadditions:item_crystal_empowered@2",
+          "solarflux:solar_panel_5@0"
         ]
       }
     ],

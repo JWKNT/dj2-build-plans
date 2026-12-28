@@ -46,6 +46,10 @@ The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone,
 | 30 | 2 Aerotheum Dust | Two Blitz Powder, Redstone and Niter. |
 | 31 | 2 Petrotheum Dust | Two Basalz Powder, Redstone and Pulverized Obsidian. |
 | 32 | 1 Mana Dust | One RF Powder and one of each dust in slots 28 through 31. |
+| 33 | 3 Photovoltaic Cells III | Three Blue Stained Glass, three Crystallized Menril Chunks and three Cells II in horizontal rows. |
+| 34 | 2 Solar Panels V | Three Cells III on top. Flank each Crystalline Brown Slime Ingot with Panels IV. |
+| 35 | 3 Photovoltaic Cells IV | Three Blue Stained Glass, three Empowered Palis Crystals and three Cells III in horizontal rows. |
+| 36 | 2 Solar Panels VI | Three Cells IV on top. Flank each Empowered Diamatine Crystal with Panels V. |
 
 **Solar Panel I.** The first eight arrived in one 220-byte request. ME made 12 Mirrors, 12 Birch Planks, four Electrical Steel and four Steel. Those eight panels feed one batch of four Tier II panels. Keep the panels in storage until their upgrade to preserve the item state tested here.
 
