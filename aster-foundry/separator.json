@@ -1,0 +1,58 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "changes": [
+    {
+      "position": [
+        39,
+        0,
+        -6
+      ],
+      "item": "mekanism:transmitter@0",
+      "name": "Basic Universal Cable",
+      "connect": [
+        "west",
+        "up"
+      ],
+      "replace": "chisel:tyrian@13",
+      "installed": true
+    },
+    {
+      "position": [
+        39,
+        1,
+        -6
+      ],
+      "item": "thermalexpansion:machine@10",
+      "name": "Centrifugal Separator",
+      "facing": "south",
+      "west": "disabled",
+      "autoInput": false,
+      "autoOutput": false,
+      "replace": "chisel:tyrian@13",
+      "installed": true
+    }
+  ],
+  "keep": [
+    [
+      39,
+      2,
+      -6
+    ],
+    [
+      40,
+      1,
+      -6
+    ],
+    [
+      39,
+      1,
+      -5
+    ]
+  ],
+  "status": "Installed. Load and collect by hand."
+}

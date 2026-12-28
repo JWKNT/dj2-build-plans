@@ -874,6 +874,26 @@
         "enderio:item_material@39": 2,
         "minecraft:sand@0": 1
       }
+    },
+    "thermalfoundation:material@166": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@129": 3,
+        "thermalfoundation:material@130": 1,
+        "minecraft:glowstone_dust@0": 4
+      }
+    },
+    "thermalfoundation:material@294": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@166": 4
+      }
+    },
+    "thermalfoundation:material@262": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@134": 4
+      }
     }
   },
   "receipts": [

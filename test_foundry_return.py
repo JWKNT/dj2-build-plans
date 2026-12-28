@@ -311,3 +311,20 @@ class OreReturn(unittest.TestCase):
         for a, b in p['exchange_pairs']:
             self.assertEqual((faces[a]['base'], faces[b]['base']), ('E','L'))
             self.assertEqual((faces[a]['inlay'], faces[b]['inlay']), ('L','E'))
+
+    def test_manual_separator(self):
+        bank = json.loads((DIR / 'equipment.json').read_text())
+        overlay = json.loads((DIR / 'separator.json').read_text())
+        cable, unit = overlay['changes']
+        self.assertEqual(cable['position'], [39, 0, -6])
+        self.assertEqual(cable['connect'], ['west', 'up'])
+        self.assertEqual(unit['position'], [39, 1, -6])
+        machine, = (m for m in bank['installed'] if m['position'] == unit['position'])
+        self.assertEqual(machine['power'], cable['position'])
+        self.assertEqual(machine['item'], 'thermalexpansion:machine@10')
+        self.assertEqual(machine['sides'][4], 0)
+        self.assertFalse(machine['autoInput'] or machine['autoOutput'])
+        self.assertEqual([r['magmaCream'] for r in machine['trials']], [1, 11])
+        for run in machine['trials']:
+            n = run['magmaCream']
+            self.assertEqual(run['outputs'], {'minecraft:slime_ball@0': n, 'minecraft:blaze_powder@0': n})

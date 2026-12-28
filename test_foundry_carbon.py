@@ -21,6 +21,16 @@ class FoundryTests(unittest.TestCase):
         self.assertEqual(len(self.trim), len(equipment['trim']))
 
     def test_power_and_access(self):
+        # The E39 installation replaces two graphite tiles from the original shell.
+        changes = read('separator')['changes']
+        self.assertEqual([row['position'] for row in changes], [[39, 0, -6], [39, 1, -6]])
+        original = read('plan')
+        cells = {tuple(v[:3]): v[3] for v in original['blocks']}
+        for row in changes:
+            q = tuple(row['position'])
+            block = original['palette'][cells[q]]
+            self.assertEqual(row['replace'], f"{block['id']}@{block['meta']}")
+            self.shell.remove(q)
         occupied = self.shell | set(self.at) | set(self.trim)
         self.assertEqual(len(occupied), len(self.shell) + len(self.at) + len(self.trim))
         for bank in self.routes.values():
@@ -31,12 +41,13 @@ class FoundryTests(unittest.TestCase):
             for field in ['access', 'keep_clear']:
                 if field in r:
                     self.assertNotIn(tuple(r[field]), occupied)
-        for x in range(32, 39):
+        for x in range(32, 40):
             self.assertIn([x, 0, -6], self.routes['ore']['installed']['cable_cells'])
-        for x in range(35, 39):
+        for x in range(35, 40):
             self.assertEqual(self.at[x, 1, -6]['power'], [x, 0, -6])
-        for x in (39, 40):
-            self.assertIn((x, 0, -6), self.shell)
+        self.assertIn((40, 0, -6), self.shell)
+        self.assertNotIn((40, 1, -6), occupied)
+        self.assertIn((39, 2, -6), self.shell)
 
     def test_carbon_route(self):
         bank = self.routes['steel']

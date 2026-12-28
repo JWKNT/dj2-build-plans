@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "aster-foundry",
-  "revision": 23,
+  "revision": 24,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -428,6 +428,12 @@
       5,
       7,
       "ME control"
+    ],
+    [
+      39,
+      1,
+      -6,
+      "manual centrifugal separator"
     ]
   ],
   "installed": [
@@ -803,7 +809,10 @@
           "ore": "thermalfoundation:ore@1",
           "count": 2,
           "held": "minecraft:torch@0",
-          "meIngots": [992, 996]
+          "meIngots": [
+            992,
+            996
+          ]
         },
         "legacyCopperTrial": {
           "ore": "thermalfoundation:ore@0",
@@ -1106,6 +1115,57 @@
         "energy": 4
       },
       "capacityJ": 63245.55
+    },
+    {
+      "position": [
+        39,
+        1,
+        -6
+      ],
+      "name": "Centrifugal Separator",
+      "item": "thermalexpansion:machine@10",
+      "tier": "Basic",
+      "access": [
+        39,
+        1,
+        -4
+      ],
+      "power": [
+        39,
+        0,
+        -6
+      ],
+      "facing": "south",
+      "sides": [
+        3,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "autoInput": false,
+      "autoOutput": false,
+      "chargedRF": 20000,
+      "ratedRFPerTick": 20,
+      "trials": [
+        {
+          "magmaCream": 1,
+          "outputs": {
+            "minecraft:slime_ball@0": 1,
+            "minecraft:blaze_powder@0": 1
+          },
+          "observedTicks": 129
+        },
+        {
+          "magmaCream": 11,
+          "outputs": {
+            "minecraft:slime_ball@0": 11,
+            "minecraft:blaze_powder@0": 11
+          },
+          "observedTicks": 1109
+        }
+      ]
     }
   ],
   "press_feed": "../heavy-machinery/press-power.json",
@@ -1298,6 +1358,7 @@
   },
   "overlays": [
     "obsidian.json",
-    "carbon-feed.json"
+    "carbon-feed.json",
+    "separator.json"
   ]
 }

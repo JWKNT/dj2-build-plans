@@ -147,9 +147,12 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 9 | 3 Invar Ingots | 2 Iron and 1 Nickel Ingot | Slot 13. All three returned. |
 | 9 | 4 Enderium Base | 3 Lead Ingots, 1 Platinum Ingot and 4 Ender Pearls | Slot 14. The test started with no base. |
 | 9 | 2 Enderium Ingots | 2 Enderium Base and 1 Sand | Slot 15. Two ingots returned first, followed by 32 more. |
+| 9 | 4 Lumium Ingots | 3 Tin Ingots, 1 Silver Ingot and 4 Glowstone Dust | Slot 16. Four ingots returned. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
 | 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
+
+At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Leave the gear mold fitted. Both gears passed individual orders. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
 The tank above the Fluid Transposer was filled to about 40,000 mB. That supplies about 400 ingots per refill. Check it before ordering a large batch.
 

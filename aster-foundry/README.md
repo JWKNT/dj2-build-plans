@@ -76,9 +76,17 @@ Use the [upper chest of press 02](../heavy-machinery/#press-storage) for tin gea
 
 Both trials used the same die and input quantity. The machine returned to 30,000 RF after the second batch.
 
+### Centrifugal Separator at E39
+
+The last machine on the north row splits each Magma Cream into one Slimeball and one Blaze Powder. Load the left slot by hand and collect both products on the right. The first test used one Magma Cream. A follow-up batch of eleven brought both totals to twelve.
+
+[Two-block installation](separator.json) · [Side settings and trials](equipment.json)
+
+Extend the existing Basic Universal Cable one block east under the floor. Seat the machine above it facing south. Leave the silver cap in place and the E40 corner open. Disable the west face and both automatic transfers so the Pulverizer can keep its existing output settings. The ore branch uses all eight channels.
+
 ### Pulverizer at E38
 
-Use the **Hardened Pulverizer with one Auxiliary Reception Coil** at the east end of the north row for small orders. Leave its input and both output slots empty between jobs. Black Quartz Ore yields two Black Quartz per ore. For Nether Quartz Dust, feed loose Nether Quartz. Each test below used two quartz and returned two dust. Timings include the transfer and the delay before reading the result.
+Use the **Hardened Pulverizer with one Auxiliary Reception Coil** beside the Centrifugal Separator for small orders. Leave its input and both output slots empty between jobs. Black Quartz Ore yields two Black Quartz per ore. For Nether Quartz Dust, feed loose Nether Quartz. Each test below used two quartz and returned two dust. Timings include the transfer and the delay before reading the result.
 
 | Tier | Rating | Stored at full charge | Game ticks | Elapsed |
 | --- | --- | --- | --- | --- |
@@ -429,15 +437,15 @@ The two illuminated overhangs and their silver front edges are installed. Keep t
 
 ## Underfloor power
 
-Follow the [service walk](../foundry-service-walk/) to the north branch. The MV connector at east 31, north 7 sits two blocks below floor level. The ten Basic Universal Cables form one continuous line.
+Follow the [service walk](../foundry-service-walk/) to the north branch. The MV connector at east 31, north 7 sits two blocks below floor level. The eleven Basic Universal Cables form one continuous line.
 
 | Height from floor | North offset | East offsets | Function |
 | --- | --- | --- | --- |
 | −1 | 7 | 31 | Inlet above the connector |
 | −1 | 6 | 31, 32 | Turn south and run east |
-| 0 | 6 | 32–38 | Feed the chamber and smelter, bridge the return and power the four manual machines |
+| 0 | 6 | 32–39 | Feed the chamber and smelter, bridge the return and power the five manual machines |
 
-Keep the floor cable continuous underneath the return crate. When using older plans, skip the five graphite tiles at 34–38. Preserve the Item Conduit and hopper behind the intake and enriching factory.
+Keep the floor cable continuous underneath the return crate. When using older plans, skip the six graphite tiles at 34–39. Preserve the Item Conduit and hopper behind the intake and enriching factory.
 
 Keep the eleven original steel cables. Apply the two obsidian floor connections first, then add two Basic Universal Cables and four Ender IO Energy Conduits for the [carbon feed](carbon-feed.json). The rear riser shares the lava machine’s floor connection.
 

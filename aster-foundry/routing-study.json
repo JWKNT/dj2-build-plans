@@ -106,6 +106,11 @@
             38,
             0,
             -6
+          ],
+          [
+            39,
+            0,
+            -6
           ]
         ],
         "bottom_inputs": [
@@ -138,9 +143,14 @@
             38,
             0,
             -6
+          ],
+          [
+            39,
+            0,
+            -6
           ]
         ],
-        "connection_check": "A continuous line runs from 32 to 38 at floor height. Cable under the return at 34 bridges the ore machines and four independent Thermal stations.",
+        "connection_check": "A continuous line runs from 32 to 39 at floor height. Cable under the return at 34 bridges the ore machines and five independent Thermal stations.",
         "machines": [
           {
             "position": [
@@ -295,6 +305,57 @@
               "ore": 2,
               "crystals": 4
             }
+          },
+          {
+            "position": [
+              39,
+              1,
+              -6
+            ],
+            "name": "Centrifugal Separator",
+            "item": "thermalexpansion:machine@10",
+            "tier": "Basic",
+            "access": [
+              39,
+              1,
+              -4
+            ],
+            "power": [
+              39,
+              0,
+              -6
+            ],
+            "facing": "south",
+            "sides": [
+              3,
+              1,
+              2,
+              0,
+              0,
+              2
+            ],
+            "autoInput": false,
+            "autoOutput": false,
+            "chargedRF": 20000,
+            "ratedRFPerTick": 20,
+            "trials": [
+              {
+                "magmaCream": 1,
+                "outputs": {
+                  "minecraft:slime_ball@0": 1,
+                  "minecraft:blaze_powder@0": 1
+                },
+                "observedTicks": 129
+              },
+              {
+                "magmaCream": 11,
+                "outputs": {
+                  "minecraft:slime_ball@0": 11,
+                  "minecraft:blaze_powder@0": 11
+                },
+                "observedTicks": 1109
+              }
+            ]
           }
         ]
       },
