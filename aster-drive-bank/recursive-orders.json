@@ -4165,6 +4165,59 @@
         "thermalfoundation:material@162": 2,
         "thermalfoundation:material@770": 3
       }
+    },
+    {
+      "item": "minecraft:stained_glass@9",
+      "count": 24,
+      "bytes": 113,
+      "jobs": {
+        "minecraft:dye@2": 2,
+        "minecraft:dye@6": 4,
+        "minecraft:stained_glass@9": 24
+      },
+      "withdrawals": {
+        "minecraft:cactus@0": 2,
+        "minecraft:dye@4": 2,
+        "minecraft:glass@0": 24
+      },
+      "received": 24,
+      "remainder": {
+        "minecraft:dye@6": 1
+      }
+    },
+    {
+      "item": "minecraft:stained_glass@3",
+      "count": 48,
+      "bytes": 189,
+      "jobs": {
+        "minecraft:dye@12": 6,
+        "minecraft:dye@4": 12,
+        "minecraft:stained_glass@3": 48
+      },
+      "withdrawals": {
+        "minecraft:dye@15": 3,
+        "minecraft:dye@4": 2,
+        "minecraft:glass@0": 48,
+        "minecraft:lapis_ore@0": 1
+      },
+      "received": 48,
+      "remainder": {
+        "minecraft:dye@4": 11
+      }
+    },
+    {
+      "item": "minecraft:stained_glass@11",
+      "count": 16,
+      "bytes": 50,
+      "jobs": {
+        "minecraft:stained_glass@11": 16
+      },
+      "withdrawals": {
+        "minecraft:dye@4": 2,
+        "minecraft:glass@0": 16
+      },
+      "received": 16,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

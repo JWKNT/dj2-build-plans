@@ -58,6 +58,18 @@ North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. S
 
 A 152-byte request delivered four Mana Dust. ME scheduled four of each component dust, using eight Redstone, four each of Blaze, Blizz, Blitz and Basalz Powder and two each of Sulfur, Snowballs, Niter and Pulverized Obsidian. This trial drew four RF Powder from storage.
 
+## Glass orders
+
+ME ran all five west patterns in three orders. The cyan order started with no green or cyan dye. The light blue order started with no light blue dye and two lapis.
+
+| Requested | ME processing and crafting | CPU bytes |
+| --- | --- | ---: |
+| 24 Cyan Stained Glass | Smelt two cactus, make four Cyan Dye, use three | 113 |
+| 48 Light Blue Stained Glass | Process one lapis ore for 12 lapis, make six Light Blue Dye | 189 |
+| 16 Blue Stained Glass | Combine two lapis with 16 glass | 50 |
+
+These amounts cover the glass for two new Tier VI panels from scratch. ME also needs regular glass for the mirrors.
+
 ## Generator hall roof
 
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. Both installed panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
