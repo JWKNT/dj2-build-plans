@@ -66,6 +66,8 @@ For the last row, save `{"solarflux:solar_panel_6@0": 4}` in `stock.json` and ru
 
 In Solar Flux Reborn 12.4.11, crouching during pickup retains energy and inventory data. The exact ME patterns expect plain items. To recover a crafting ingredient, empty the upgrade and charging slots, drain its energy into the network, then mine it while standing. Check one item against the pattern before lifting the others. Ordinary pickup discards remaining charge.
 
+**Recovery test.** One of eight fresh Tier I panels was placed indoors, with no sky exposure and no upgrades. After normal pickup with an amethyst pickaxe, it stacked with the other seven in ME. A 21-byte order consumed all eight and one piston, delivering four Tier II panels. Verify one discharged rooftop panel the same way before committing the rest.
+
 ## Mana Dust
 
 North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. Slot 32 combines one of each with RF Powder for one Mana Dust. Order in pairs. Each component recipe produces two.
@@ -94,6 +96,12 @@ These amounts cover the glass for two new Tier VI panels from scratch. ME also n
 | South | Planned | Planned | Planned |
 
 Keep the glass strip south of the second row clear. The 22 Ender Energy Conduits start at the south input of the cube, turn west around the two MV lines, then climb the inside wall. Keep the adjacent diesel output disconnected from this conduit. Leave the generator cutoff in service.
+
+## First overnight test
+
+Both drills ran with the excavators stopped. The panels supplied 557 and 561 FE/t from their buffers at night. By dawn each held about 15 million FE, the 108 million FE bank was full and the diesel generators were idle. Later that morning, both panels had reached 22.4 million FE each. Their combined charge was rising by about 3,216 FE/t.
+
+At the measured night load, the 30 million FE left in the panels at dawn would cover another 22 minutes at 20 ticks per second. That estimate excludes the main bank and assumes a steady load. Retain the diesel cutoff for heavy loads and poor weather. Run a fresh test after adding machines.
 
 ## Power checks
 

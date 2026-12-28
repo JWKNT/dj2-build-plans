@@ -157,5 +157,31 @@
   "observedDaylightFEperTick": [
     2048,
     2048
-  ]
+  ],
+  "observations": {
+    "bankCapacityFE": 108000000,
+    "night": {
+      "drills": 2,
+      "wheels": 0,
+      "diesel": false,
+      "bankFE": 108000000,
+      "dischargeFEperTick": [
+        557,
+        561
+      ],
+      "endPanelFE": [
+        15000000,
+        15000000
+      ]
+    },
+    "morning": {
+      "diesel": false,
+      "bankFE": 108000000,
+      "panelFE": [
+        22400000,
+        22400000
+      ],
+      "combinedNetFEperTick": 3216
+    }
+  }
 }

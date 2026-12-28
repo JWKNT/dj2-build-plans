@@ -118,3 +118,14 @@ class SolarChain(unittest.TestCase):
                          {(x, 13, z) for x in range(-1, 2) for z in (-3, -2)})
         peak = self.db["tiers"][plan["tier"] - 1]["peakRFperTick"]
         self.assertEqual(plan["observedDaylightFEperTick"], [peak, peak])
+
+    def test_overnight_reserve(self):
+        obs = json.loads((self.folder / "solar-roof.json").read_text())["observations"]
+        night, day = obs["night"], obs["morning"]
+        self.assertFalse(night["diesel"] or day["diesel"])
+        self.assertEqual(night["bankFE"], day["bankFE"])
+        self.assertEqual(day["bankFE"], obs["bankCapacityFE"])
+        load = sum(night["dischargeFEperTick"])
+        self.assertEqual(sum(night["endPanelFE"]) // (load * 20 * 60), 22)
+        self.assertGreater(sum(day["panelFE"]), sum(night["endPanelFE"]))
+        self.assertGreater(day["combinedNetFEperTick"], 0)
