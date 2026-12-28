@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 10, 10, 10, 11, 13, 13, 17, 20, 20, 20, 21, 21, 21, 35, 39, 40, 40, 42, 42, 54, 56, 63, 65, 76, 88, 92, 101, 101, 106, 115, 123, 126, 129, 133, 135, 138, 147, 152, 172, 173, 189, 209, 215, 220, 227, 231, 231, 236, 255, 257, 257, 257, 257, 266, 295, 296, 324, 339, 356, 385, 406, 406, 406, 406, 408, 432, 465, 471, 476, 486, 494, 502, 514, 514, 523, 629, 687, 744, 780, 812, 1019, 1037, 1091, 1136, 1182, 1350, 1389, 1486, 1676, 1862, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 10, 10, 10, 11, 13, 13, 17, 20, 20, 20, 21, 21, 21, 35, 39, 40, 40, 42, 42, 54, 56, 63, 65, 76, 88, 92, 101, 101, 106, 115, 123, 126, 129, 133, 135, 138, 147, 152, 172, 173, 189, 209, 215, 220, 227, 231, 231, 236, 255, 257, 257, 257, 257, 266, 295, 296, 324, 339, 356, 385, 406, 406, 406, 406, 408, 432, 465, 471, 476, 486, 494, 502, 514, 514, 523, 629, 687, 744, 780, 812, 1019, 1037, 1091, 1136, 1182, 1207, 1350, 1389, 1486, 1676, 1862, 2781, 3335])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -92,6 +92,18 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(receipt["jobs"]["solarflux:mirror@0"], 12)
                 self.assertEqual(receipt["jobs"]["enderio:item_alloy_ingot@0"], 4)
                 self.assertEqual(receipt["jobs"]["minecraft:planks@2"], 12)
+            elif receipt["item"] == "thermalfoundation:material@1028" and receipt["bytes"] == 1207:
+                self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])
+                self.assertEqual(receipt["jobs"]["contenttweaker:rf_powder@0"], 10)
+                self.assertEqual(receipt["jobs"]["contenttweaker:gp_powder@0"], 5)
+                self.assertEqual(receipt["received"], 24)
+            elif receipt["item"] == "solarflux:solar_panel_6@0" and receipt["bytes"] == 3335:
+                self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])
+                self.assertEqual(receipt["withdrawals"]["thermalfoundation:material@1028"], 24)
+                self.assertEqual(receipt["withdrawals"]["solarflux:solar_panel_5@0"], 2)
+                self.assertEqual(receipt["jobs"]["solarflux:mirror@0"], 72)
+                self.assertEqual(receipt["jobs"]["solarflux:solar_panel_1@0"], 32)
+                self.assertEqual(receipt["received"], 2)
             elif receipt["item"] == "solarflux:solar_panel_5@0" and receipt["bytes"] == 1091:
                 self.assertGreater(receipt["bytes"], bay["cpuBytes"])
                 self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])

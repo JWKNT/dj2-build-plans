@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through V passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The other grids match the recipes shown by JEI in this pack. Check the required machines and available technology before installing those.
+**Panels I through VI passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The other grids match the recipes shown by JEI in this pack. Check the required machines and available technology before installing those.
 
 ## Repeat the first run
 
@@ -11,6 +11,14 @@
 3. Request four Solar Panels III. ME used the four stored Tier II panels, made another four from eight new Tier I panels and built six Photovoltaic Cells I. The first order drew four stored Invar Gears. Press 02 now supplies those from slot 7.
 4. Request two Solar Panels IV. The 471-byte job used all four Tier III panels and eight Dark Steel Ingots. It made three cells of each of the first two tiers, eight Stone Gears, two Infinity Bimetal Gears and two Dark Bimetal Gears.
 5. Request two Solar Panels V. The 1,091-byte order on the 4k CPU consumed two stored Panels IV and made two more. It made 16 Panels I, eight II, four III, 36 Mirrors and three Mana Dust. The glass colors were already in storage.
+6. Request two Solar Panels VI. With the two Tier V panels from step 5 and no Mana Dust in storage, the first quote needed 4,518 bytes. The largest CPU had 4,096 bytes. Request 24 Mana Dust first, then submit the panel order again after the dust arrives.
+
+| Completed order | Bytes | What ME made |
+| --- | ---: | --- |
+| 24 Mana Dust | 1,207 | Five GP Powder, ten RF Powder, and 24 of each component dust |
+| Two Panels VI | 3,335 | 72 Mirrors, 32 Panels I, 16 II, eight III, four IV, two V and two VI |
+
+The second order also made 24 Cells I, 12 II, six III and three IV. It used the two stored Tier V panels alongside the two new ones. All three glass colors, three Empowered Palis and two Empowered Diamatine were in storage. Job size depends on what is already in ME. Refresh the quote if stock changes.
 
 Keep freshly crafted panels in ME until they reach their intended tier. Check the stored item tags before using a previously installed panel in a pattern.
 
