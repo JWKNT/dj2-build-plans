@@ -74,6 +74,19 @@ North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. S
 
 A 152-byte request delivered four Mana Dust. ME scheduled four of each component dust, using eight Redstone, four each of Blaze, Blizz, Blitz and Basalz Powder and two each of Sulfur, Snowballs, Niter and Pulverized Obsidian. This trial drew four RF Powder from storage.
 
+## Brown slime for Tier V
+
+E9 now has 27 slots. The last three occupied slots supply Crystalline Brown Slime Ingots, the Tier V core material.
+
+| Machine | Slot | Inputs | Output |
+| --- | ---: | --- | --- |
+| E9 Alloy Smelter | 17 | Pink Slime and Mithril Ingot | Pink Slime Ingot |
+| E14 SAG Mill | 3 | Pulsating Crystal | Grains of Piezallity |
+| E9 Alloy Smelter | 18 | Pink Slime Ingot and Grains of Piezallity | Crystalline Pink Slime Ingot |
+| E9 Alloy Smelter | 19 | Crystalline Pink Slime Ingot and Fertilizer | Two Crystalline Brown Slime Ingots |
+
+A test order delivered four brown ingots from two Mithril Ingots with grains available. With neither grains nor crystals stocked, ME uses eight iron and eight ender pearls for Pulsating Iron, then adds one Diamatine Crystal to make four Pulsating Crystals. A Tier VI pair consumes two of them for the four brown ingots and leaves the other two for the next pair.
+
 ## Glass orders
 
 ME ran all five west patterns in three orders. The cyan order started with no green or cyan dye. The light blue order started with no light blue dye and two lapis.

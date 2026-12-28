@@ -105,6 +105,21 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(quote["make"]["minecraft:stained_glass@9"], 24)
         self.assertEqual(quote["make"]["minecraft:stained_glass@11"], 16)
 
+    def test_slime_metals(self):
+        pair = self.order(6, 2, upstream=True)
+        jobs = pair["make"]
+        self.assertEqual(jobs["contenttweaker:crystalline_brown_slime_ingot@0"], 4)
+        self.assertEqual(jobs["enderio:item_alloy_endergy_ingot@4"], 2)
+        self.assertEqual(jobs["industrialforegoing:pink_slime_ingot@0"], 2)
+        self.assertEqual(jobs["enderio:item_material@36"], 2)
+        # Four crystals per operation. Only two go into the SAG mill.
+        self.assertEqual(jobs["enderio:item_material@14"], 4)
+        self.assertEqual(pair["remaining"]["enderio:item_material@14"], 2)
+        self.assertEqual(jobs["enderio:item_alloy_ingot@5"], 8)
+        for key in ("industrialforegoing:fertilizer@0", "industrialforegoing:pink_slime@0",
+                    "thermalfoundation:material@136"):
+            self.assertEqual(pair["supply"][key], 2)
+
     def test_roof(self):
         plan = json.loads((self.folder / "solar-roof.json").read_text())
         panels = plan["panels"]

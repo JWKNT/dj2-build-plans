@@ -1138,6 +1138,33 @@
         "minecraft:glass@0": 8,
         "minecraft:dye@4": 1
       }
+    },
+    "industrialforegoing:pink_slime_ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "industrialforegoing:pink_slime@0": 1,
+        "thermalfoundation:material@136": 1
+      }
+    },
+    "enderio:item_alloy_endergy_ingot@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@36": 1,
+        "industrialforegoing:pink_slime_ingot@0": 1
+      }
+    },
+    "contenttweaker:crystalline_brown_slime_ingot@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@4": 1,
+        "industrialforegoing:fertilizer@0": 1
+      }
+    },
+    "enderio:item_material@36": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@14": 1
+      }
     }
   },
   "receipts": [
