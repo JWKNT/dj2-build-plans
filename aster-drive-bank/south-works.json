@@ -1,0 +1,209 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "positions": [
+    [
+      [
+        8,
+        -5,
+        16
+      ],
+      "thermalexpansion:machine@0"
+    ],
+    [
+      [
+        8,
+        -4,
+        16
+      ],
+      "appliedenergistics2:interface@0"
+    ],
+    [
+      [
+        9,
+        -6,
+        16
+      ],
+      "enderio:block_alloy_smelter@0"
+    ],
+    [
+      [
+        9,
+        -7,
+        16
+      ],
+      "appliedenergistics2:interface@0"
+    ],
+    [
+      [
+        10,
+        -6,
+        16
+      ],
+      "enderio:block_alloy_smelter@0"
+    ],
+    [
+      [
+        10,
+        -5,
+        16
+      ],
+      "thermalexpansion:machine@8"
+    ],
+    [
+      [
+        10,
+        -4,
+        16
+      ],
+      "thermalexpansion:tank@0"
+    ],
+    [
+      [
+        11,
+        -5,
+        16
+      ],
+      "appliedenergistics2:interface@0"
+    ],
+    [
+      [
+        17,
+        -6,
+        16
+      ],
+      "thermalexpansion:machine@9"
+    ],
+    [
+      [
+        17,
+        -5,
+        16
+      ],
+      "immersiveengineering:wooden_device0@0"
+    ],
+    [
+      [
+        17,
+        -4,
+        16
+      ],
+      "enderio:block_simple_crafter@0"
+    ],
+    [
+      [
+        17,
+        -3,
+        16
+      ],
+      "appliedenergistics2:interface@0"
+    ]
+  ],
+  "circuit": {
+    "status": "Uncommissioned",
+    "crafterFacing": "north",
+    "template": [
+      "contenttweaker:gp_powder@0",
+      "mekanism:otherdust@0",
+      "minecraft:glowstone_dust@0",
+      "minecraft:redstone@0",
+      "actuallyadditions:item_dust@7",
+      null,
+      null,
+      null,
+      null
+    ],
+    "seed": "contenttweaker:gp_powder@0",
+    "gross": 2,
+    "net": 1,
+    "behind": [
+      [
+        17,
+        -5,
+        17
+      ],
+      [
+        17,
+        -4,
+        17
+      ],
+      [
+        17,
+        -3,
+        17
+      ]
+    ],
+    "sharedWithPower": [
+      [
+        17,
+        -5,
+        17
+      ],
+      [
+        17,
+        -4,
+        17
+      ]
+    ],
+    "plannedCable": [
+      [
+        14,
+        -3,
+        16
+      ],
+      [
+        15,
+        -3,
+        16
+      ],
+      [
+        15,
+        -3,
+        17
+      ],
+      [
+        15,
+        -2,
+        17
+      ],
+      [
+        16,
+        -2,
+        17
+      ],
+      [
+        17,
+        -2,
+        17
+      ],
+      [
+        17,
+        -2,
+        16
+      ]
+    ],
+    "filter": "enderio:item_limited_item_filter@0",
+    "limit": 1,
+    "inputs": [
+      "mekanism:otherdust@0",
+      "minecraft:glowstone_dust@0",
+      "minecraft:redstone@0",
+      "actuallyadditions:item_dust@7"
+    ],
+    "output": "contenttweaker:gp_powder@0",
+    "interface": [
+      17,
+      -3,
+      16
+    ],
+    "reservedForRF": [
+      16,
+      -3,
+      16
+    ]
+  }
+}

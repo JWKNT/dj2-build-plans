@@ -35,6 +35,21 @@ Request Seared Brick directly. The Redstone Furnace takes one Grout per brick th
 
 MEK 02 holds six of nine patterns, including Bronze Blend. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
 
+### South Works
+
+The [machine layout and recipe file](south-works.json) uses the same anchor as the drive bank. Approach the four stations from the north at south offset 16. Leave the charger and the front of the E10 Alloy Smelter accessible. Avoid putting a solid block on the chest at E16.
+
+| East | Request | Ingredients per item | Proof |
+| --- | --- | --- | --- |
+| 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
+| 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
+| 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
+| 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | Crafter installed, awaiting return circuit tests |
+
+The tank above the Fluid Transposer was filled to about 40,000 mB. That supplies about 400 ingots per refill. Check it before ordering a large batch.
+
+**GP Powder is still manual.** The powered Simple Crafter above the charger holds a recipe template. Its interface sits directly above it. The planned cable path leaves room for an RF Powder crafter over the adjacent chest. The lower crate is a return buffer. The item conduits behind both blocks share their route with power. Extraction is disabled. Keep one GP Powder inside the machine when commissioning. Send its two outputs to the crate. Return one through a Limited Item Filter with higher priority and pass the surplus to the interface. Only encode the four consumed ingredients and a single net output. Test one request, four queued and a restart before relying on this circuit.
+
 ### Parallel crafting
 
 The first CPU built the second in a 295-byte order. ME made both components, all eight Electrical Steel, two Methodology Processors and one Logic Processor. The order used a stored Cosmic Alloy, four Conductive Iron and three Energetic Alloy. The component recipe uses **pure** Certus. Keep the regular crystals for other recipes.
@@ -45,7 +60,7 @@ The second CPU sits on the [west processor cable](../me-hub/southwest-workshop/w
 
 One **687-byte** ME Interface order produced 24 distinct items, including the finished interface. We set aside eight Machine Frames for the test. No Steel Casing or Machine Block was available. The order pressed all four plates, assembled the casing, block, frame, both chassis and both cores, and returned one interface. All eight original frames went back into storage.
 
-The ninth E9 processing slot converts one cactus into one Cactus Green. This job used one stored green and made the other three. E9 also smelted eight Energized Dark Ingots from dust. Keep E9 in blocking mode so different recipes wait for the previous inputs to clear.
+At the time of this job the ninth E9 slot made Cactus Green. This job used one stored green and made the other three. The recipe has since moved to the Redstone Furnace. E9 also smelted eight Energized Dark Ingots from dust. Keep E9 in blocking mode so different recipes wait for the previous inputs to clear.
 
 For a repeat order, check the [withdrawals](recursive-orders.json). The trial started with stocked Stoneburnt, Atomic Alloys, Refined Obsidian, Tin Gears, Steel Rods, RF Powder and Energized Osmium. Separate tests returned four Crushed Lapis from four lapis and four Certus Quartz Crystals from one ore. Black Quartz is a different input. Reserve two per Annihilation Core.
 
