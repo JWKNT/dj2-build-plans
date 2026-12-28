@@ -1,5 +1,5 @@
 {
-  "schema": 2,
+  "schema": 3,
   "anchor": "Creosote tank between the two coke ovens",
   "axes": [
     "east",
@@ -196,9 +196,10 @@
           },
           "extractFilter": {
             "item": "minecraft:coal@0",
-            "type": "enderio:item_basic_item_filter@0",
+            "type": "enderio:item_limited_item_filter@0",
             "matchMeta": true,
-            "matchNBT": false
+            "matchNBT": true,
+            "limit": 64
           }
         }
       ]
@@ -355,8 +356,9 @@
   ],
   "fuelReserve": {
     "item": "minecraft:coal@0",
-    "count": 128,
-    "location": "separate ME storage outside the conduit route",
-    "automaticRefill": false
+    "count": 64,
+    "location": "output drawer, slot index 1",
+    "automaticRefill": false,
+    "scope": "oven extraction"
   }
 }

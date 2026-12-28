@@ -42,7 +42,7 @@ class TreatedWood(unittest.TestCase):
         self.assertEqual((out['front'], out['material']), ('north', 'birch'))
         keys = ['thermalfoundation:material@802', 'minecraft:coal@0', 'immersiveengineering:treated_wood@0', None]
         self.assertEqual(out['slots'], [dict(index=i, item=k, capacity=512) for i, k in enumerate(keys)])
-        self.assertEqual(self.plan['fuelReserve']['count'], 128)
+        self.assertEqual(self.plan['fuelReserve']['count'], 64)
         self.assertFalse(self.plan['fuelReserve']['automaticRefill'])
         for y, sides, extract, insert in [(0, ['north', 'south'], 'green', 'orange'),
                                          (-1, ['down'], 'orange', 'green')]:
@@ -56,8 +56,12 @@ class TreatedWood(unittest.TestCase):
         plate = cells[2, -1, 0]['ports'][0]
         self.assertEqual(plate['insertFilter'], dict(item=keys[0], type='enderio:item_limited_item_filter@0',
                                                      limit=64, matchMeta=True, matchNBT=True))
-        self.assertEqual(plate['extractFilter'], dict(item=keys[1], type='enderio:item_basic_item_filter@0',
-                                                      matchMeta=True, matchNBT=False))
+        self.assertEqual(plate['extractFilter'], dict(item=keys[1], type='enderio:item_limited_item_filter@0',
+                                                      limit=64, matchMeta=True, matchNBT=True))
+        fuel = self.plan['fuelReserve']
+        self.assertEqual(fuel['item'], out['slots'][1]['item'])
+        self.assertEqual(fuel['count'], plate['extractFilter']['limit'])
+        self.assertEqual(fuel['scope'], 'oven extraction')
 
     def test_conduits(self):
         self.assertEqual(self.plan['facades'], [])

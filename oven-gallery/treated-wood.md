@@ -35,7 +35,14 @@ three below   F  F  M  P  P
 
 Lock the populated and empty slots. Each holds 512 items. In drawer index order, assign coal coke, regular coal and treated wood. Leave the fourth slot empty and locked.
 
-Fit a basic whitelist filter on extraction from the drawer. Match regular coal with metadata 0. On insertion into the drawer, use a limited whitelist filter for 64 coal coke, matching metadata and NBT. The cap applies to the coke in the drawer. The transposer feeds boards directly. Leave at least 128 loose coal in the separate ME store. The conduits can reach only the drawer. Restock its coal slot when needed. Do not count a compacted block and its loose equivalent twice.
+Fit Limited Item Filters on both sides of the lower connection. Set the following limits separately.
+
+| Direction at drawer | Whitelisted item | Quantity | Match metadata | Match NBT |
+| --- | --- | --- | --- | --- |
+| Extract on orange | Coal, metadata 0 | Keep 64 | Yes | Yes |
+| Insert on green | Coal Coke | Store up to 64 | Yes | Yes |
+
+The coal reserve applies only to oven extraction. Players and ME recipes can still take coal below that level. The [dust feeder](../hub-service-walk/thermal/meter.md) checks total ME stock on its own. Check the physical drawer when diagnosing a stalled feed. The transposer sends boards directly to the drawer.
 
 ## Original transposer test
 
@@ -53,6 +60,10 @@ Keep all four power conduits bare. Leave covers and facades off the fluid connec
 
 The power and fluid lines enter opposite sides of the transposer. Keep both elbows accessible from below.
 
-## Automatic feed test
+## Coal reserve test
+
+The drawer held 134 coal with 50 in each oven. After enabling extraction, both ovens held 64 and the drawer held 106. With the drawer temporarily reduced to 58 coal, both ovens continued burning for nearly two minutes. Coke rose from 59 to 61 while the drawer stayed at 58 coal. The 46 coal removed for testing went back into the same drawer.
+
+## Earlier test with the basic extraction filter
 
 Both ovens were active with the tank at 80,000 mB. The south oven finished and restarted as the drawer changed from 25 to 24 coal and from one to two coke. The 195 boards stayed in place. The fourth slot stayed empty. A second test captured both ovens completing and restarting. The drawer went from 24 coal and 16 coke to 22 coal and 18 coke. The board count and the empty slot were unchanged. Both oven fluid buffers drained even with the main tank full.
