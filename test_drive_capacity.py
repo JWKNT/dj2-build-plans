@@ -76,7 +76,7 @@ class Capacity(unittest.TestCase):
             'interface':[7,1,-6,'I'], 'storage':[7,1,-5,'C'], 'assembler':[7,2,-6,'A'],
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
-        self.assertEqual(bay['north']['upgrades'], [dict(socket=1,item='appliedenergistics2:material@58')])
+        self.assertEqual(bay['north']['upgrades'], [dict(socket=i,item='appliedenergistics2:material@58') for i in (1,2)])
         self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(18)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
@@ -109,7 +109,7 @@ class Capacity(unittest.TestCase):
         north = bay['north']
         self.assertEqual(north['at'], [7,2,-7])
         self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])
-        self.assertEqual(north['enabled'], 18)
+        self.assertEqual(north['enabled'], 27)
         self.assertNotIn([7,2,-5], [r[:3] for r in bay['blocks']])
         first = north['patterns'][0]
         self.assertEqual((first['slot'], first['count'], first['result']), (0,6,'appliedenergistics2:part@16'))

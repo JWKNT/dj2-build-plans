@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 18 on the north interface",
+  "status": "36 patterns on the original interface, 18 of 27 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1115,7 +1115,7 @@
       -7
     ],
     "access": "east",
-    "enabled": 18,
+    "enabled": 27,
     "sharesAssemblerAt": [
       7,
       2,
@@ -1450,6 +1450,10 @@
     "upgrades": [
       {
         "socket": 1,
+        "item": "appliedenergistics2:material@58"
+      },
+      {
+        "socket": 2,
         "item": "appliedenergistics2:material@58"
       }
     ],

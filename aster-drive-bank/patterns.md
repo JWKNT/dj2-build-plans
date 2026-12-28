@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## North interface
 
-The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the center assembler. The second assembler sits directly below the north interface. Fit a Pattern Expansion Card in its first upgrade socket to enable slots 10 through 18.
+The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the center assembler. The second assembler sits directly below the north interface. Fit Pattern Expansion Cards in the first two sockets. The first opens slots 10 through 18 and the second opens slots 19 through 27.
 
 | Slot | Output | Grid |
 | --- | --- | --- |
@@ -28,6 +28,8 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 18 | 1 Machine Case | Fired blocks in the corners, Enhanced Machine Parts at each edge and a Block of Steel in the middle. |
 
 The repeat Vibrant Crystal test took 189 bytes. With both alloy stocks depleted, ME made eight Energetic Alloy Ingots, upgraded all eight and delivered four crystals.
+
+The second expansion card arrived in one 1,486-byte order on the west CPU. ME scheduled 46 products, including a new ME Interface and a Machine Frame. It used one blank from storage and made the other. After installation the interface showed all 18 existing patterns and nine free slots.
 
 The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone, fired blocks or steel blocks. Six stone yielded twelve slabs. The assembler used eight of them to make four double slabs and the E8 furnace fired all four. One stored steel ingot and eight fresh ones supplied the steel block. The case arrived with four slabs left over. Keep four Enhanced Machine Parts in stock per case until that recipe is automated.
 

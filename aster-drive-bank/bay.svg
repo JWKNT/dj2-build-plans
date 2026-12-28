@@ -38,43 +38,61 @@
 <text x="477" y="367" fill="#9fd4ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">Molecular</text>
 <text x="477" y="392" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">Assembler</text>
 <text x="477" y="422" fill="#a7c2dc" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle">E7   /   level 1</text>
-<text x="614" y="142" fill="#6be1c4" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">NORTH INTERFACE     /     18 OF 18</text>
-<rect x="614" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="624.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
-<rect x="639" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="649.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
-<rect x="664" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="674.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
-<rect x="689" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="699.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">4</text>
-<rect x="714" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="724.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">5</text>
-<rect x="739" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="749.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">6</text>
-<rect x="764" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="774.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">7</text>
-<rect x="789" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="799.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">8</text>
-<rect x="814" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="824.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">9</text>
-<rect x="839" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="849.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">10</text>
-<rect x="864" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="874.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">11</text>
-<rect x="889" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="899.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">12</text>
-<rect x="914" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="924.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">13</text>
-<rect x="939" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="949.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">14</text>
-<rect x="964" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="974.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">15</text>
-<rect x="989" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="999.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">16</text>
-<rect x="1014" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="1024.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">17</text>
-<rect x="1039" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
-<text x="1049.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">18</text>
+<text x="614" y="142" fill="#6be1c4" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">NORTH INTERFACE     /     18 OF 27</text>
+<rect x="614" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="637" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
+<rect x="664" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="687" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">2</text>
+<rect x="714" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="737" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">3</text>
+<rect x="764" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="787" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">4</text>
+<rect x="814" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="837" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">5</text>
+<rect x="864" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="887" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">6</text>
+<rect x="914" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="937" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">7</text>
+<rect x="964" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="987" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">8</text>
+<rect x="1014" y="155" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="1037" y="167" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">9</text>
+<rect x="614" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="637" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">10</text>
+<rect x="664" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="687" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">11</text>
+<rect x="714" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="737" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">12</text>
+<rect x="764" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="787" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">13</text>
+<rect x="814" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="837" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">14</text>
+<rect x="864" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="887" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">15</text>
+<rect x="914" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="937" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">16</text>
+<rect x="964" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="987" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">17</text>
+<rect x="1014" y="174" width="46" height="16" fill="#6be1c4" rx="3"/>
+<text x="1037" y="186" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">18</text>
+<rect x="614" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="637" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">19</text>
+<rect x="664" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="687" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">20</text>
+<rect x="714" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="737" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">21</text>
+<rect x="764" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="787" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">22</text>
+<rect x="814" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="837" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">23</text>
+<rect x="864" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="887" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">24</text>
+<rect x="914" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="937" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">25</text>
+<rect x="964" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="987" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">26</text>
+<rect x="1014" y="193" width="46" height="16" fill="#203b56" rx="3"/>
+<text x="1037" y="205" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">27</text>
 <text x="615" y="230" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">01</text>
 <text x="662" y="230" fill="#edf5ff" font-family="sans-serif" font-size="18" font-weight="600" text-anchor="start">6 Glass Cables</text>
 <text x="1055" y="230" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">CABLE</text>
