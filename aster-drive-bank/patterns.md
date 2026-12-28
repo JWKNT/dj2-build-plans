@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## North interface
 
-The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the center assembler. The second assembler sits directly below the north interface. Fit Pattern Expansion Cards in the first two sockets. The first opens slots 10 through 18 and the second opens slots 19 through 27.
+The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the center assembler. The second assembler sits directly below the north interface. Fit Pattern Expansion Cards in the first three sockets. Each enables another nine slots. See [Solar Flux recipes and batch sizes](solar.md) for the panel upgrades.
 
 | Slot | Output | Grid |
 | --- | --- | --- |
@@ -40,6 +40,9 @@ The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone,
 | 24 | 3 Photovoltaic Cells I | Fill the rows with Light Blue Stained Glass, Conductive Iron and Mirrors, in that order. |
 | 25 | 2 Solar Panels III | Three Photovoltaic Cells I across the top. Flank each of two Invar Gears with Solar Panels II. |
 | 26 | 3 Photovoltaic Cells II | Fill the rows with Cyan Stained Glass, Electrical Steel and Photovoltaic Cells I. |
+| 27 | 2 Solar Panels IV | Three Photovoltaic Cells II across the top. Flank each Dark Bimetal Gear with Solar Panels III. |
+| 28 | 2 Pyrotheum Dust | Two Blaze Powder, Redstone and Sulfur. |
+| 29 | 2 Cryotheum Dust | Two Blizz Powder, Redstone and a Snowball. |
 
 **Solar Panel I.** The first eight arrived in one 220-byte request. ME made 12 Mirrors, 12 Birch Planks, four Electrical Steel and four Steel. Those eight panels feed one batch of four Tier II panels. Keep the panels in storage until their upgrade to preserve the item state tested here.
 
@@ -168,7 +171,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
 | 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
 
-At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Leave the gear mold fitted. Both gears passed individual orders. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
+At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. The insert filter is now full. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
 The tank above the Fluid Transposer was filled to about 40,000 mB. That supplies about 400 ingots per refill. Check it before ordering a large batch.
 

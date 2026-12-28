@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 26 of 27 on the north interface",
+  "status": "36 patterns on the original interface, 29 of 36 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1115,7 +1115,7 @@
       -7
     ],
     "access": "east",
-    "enabled": 27,
+    "enabled": 36,
     "sharesAssemblerAt": [
       7,
       2,
@@ -1589,6 +1589,60 @@
           "solarflux:photovoltaic_cell_1@0",
           "solarflux:photovoltaic_cell_1@0"
         ]
+      },
+      {
+        "slot": 26,
+        "result": "solarflux:solar_panel_4@0",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "solarflux:photovoltaic_cell_2@0",
+          "solarflux:photovoltaic_cell_2@0",
+          "solarflux:photovoltaic_cell_2@0",
+          "solarflux:solar_panel_3@0",
+          "enderio:item_material@73",
+          "solarflux:solar_panel_3@0",
+          "solarflux:solar_panel_3@0",
+          "enderio:item_material@73",
+          "solarflux:solar_panel_3@0"
+        ]
+      },
+      {
+        "slot": 27,
+        "result": "thermalfoundation:material@1024",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:blaze_powder@0",
+          "minecraft:blaze_powder@0",
+          "minecraft:redstone@0",
+          "thermalfoundation:material@771",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 28,
+        "result": "thermalfoundation:material@1025",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "thermalfoundation:material@2049",
+          "thermalfoundation:material@2049",
+          "minecraft:redstone@0",
+          "minecraft:snowball@0",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
       }
     ],
     "upgrades": [
@@ -1598,6 +1652,10 @@
       },
       {
         "socket": 2,
+        "item": "appliedenergistics2:material@58"
+      },
+      {
+        "socket": 3,
         "item": "appliedenergistics2:material@58"
       }
     ],

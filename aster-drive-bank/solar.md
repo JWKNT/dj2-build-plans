@@ -1,0 +1,34 @@
+# Solar Flux orders
+
+[Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
+
+**Panels I through IV passed live ME orders.** The north interface also makes Mirrors and Photovoltaic Cells I and II. Each installed grid has a one-based `northSlot` in the JSON. The other grids match the recipes shown by JEI in this pack. Check the required machines and available technology before installing those.
+
+## Repeat the first run
+
+1. Request eight Solar Panels I. The first order made 12 Mirrors, four Electrical Steel and 12 Birch Planks. It drew four Mana Dust from storage.
+2. Request four Solar Panels II. One Piston and all eight Tier I panels went into that batch.
+3. Request four Solar Panels III. ME used the four stored Tier II panels, made another four from eight new Tier I panels and built six Photovoltaic Cells I. The first order drew four stored Invar Gears. Press 02 now supplies those from slot 7.
+4. Request two Solar Panels IV. The 471-byte job used all four Tier III panels and eight Dark Steel Ingots. It made three cells of each of the first two tiers, eight Stone Gears, two Infinity Bimetal Gears and two Dark Bimetal Gears.
+
+Keep freshly crafted panels in ME until they reach their intended tier. Check the stored item tags before using a previously installed panel in a pattern.
+
+## Budget the upgrade
+
+Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Use [ME receipts](recursive-orders.json) for the separate upstream recipes.
+
+| Two Tier VI panels | From scratch | With two Tier IV in storage |
+| --- | ---: | ---: |
+| Tier I panels to make | 64 | 48 |
+| Tier II panels to make | 32 | 24 |
+| Tier III panels to make | 16 | 12 |
+| Tier IV panels to make | 8 | 6 |
+| Tier V panels to make | 4 | 4 |
+| Mirrors | 141 | 108 |
+| Mana Dust | 47 | 36 |
+
+## Power checks
+
+Each Tier VI panel peaks at 2,048 RF/t and holds 32 million RF. One diesel generator supplies 4,096 RF/t while running. The two panels only match it at full intensity. Keep the sky clear above the panels. Check source output, cable throughput and battery charge separately. Record the minimum charge overnight and compare consecutive dawn readings under normal load before changing the diesel cutoff.
+
+Use the Fluid Transposer for Energized Osmium and Energized Certus. One bucket of biodiesel covers ten items at 100 mB each. The crafting grid makes eight per bucket.

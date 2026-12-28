@@ -1,0 +1,50 @@
+"""Count solar parts for one ME order. Pass an optional JSON map of stocked item IDs to quantities."""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+
+
+def order(tier, amount, stock=None):
+    records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
+    by_item = {r["result"]: r for r in records["patterns"]}
+    inventory = Counter(stock or {})
+    jobs, costs = Counter(), Counter()
+    if not 1 <= tier <= len(records["tiers"]) or amount <= 0:
+        raise ValueError("Choose tier 1 through 13 and a positive number of panels")
+    panel = records["tiers"][tier - 1]["item"]
+    if any(type(n) is not int or n < 0 for n in inventory.values()):
+        raise ValueError("Use nonnegative integer stock counts")
+
+    def get(key, count, stack):
+        if key in stack:
+            raise ValueError(f"Circular ingredient for {key}")
+        # The request is for new panels. Only intermediate stock offsets demand.
+        available = min(count, inventory[key]) if stack else 0
+        inventory[key] -= available
+        remaining = count - available
+        if not remaining:
+            return
+        if key not in by_item:
+            costs[key] += remaining
+            return
+        pattern = by_item[key]
+        size = pattern["count"]
+        times = (remaining + size - 1) // size
+        for part, n in Counter(i for i in pattern["grid"] if i).items():
+            get(part, times * n, stack + (key,))
+        jobs[key] += size * times
+        inventory[key] += size * times - remaining
+
+    get(panel, amount, ())
+    return {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("tier", type=int, choices=range(1, 14))
+    parser.add_argument("amount", type=int)
+    parser.add_argument("--stock", type=Path)
+    args = parser.parse_args()
+    stock = json.loads(args.stock.read_text()) if args.stock else {}
+    print(json.dumps(order(args.tier, args.amount, stock), indent=2))

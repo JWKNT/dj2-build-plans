@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 10, 10, 11, 13, 13, 17, 20, 20, 20, 21, 21, 21, 35, 39, 40, 40, 42, 42, 54, 56, 63, 65, 76, 88, 92, 101, 101, 115, 123, 126, 129, 133, 135, 138, 147, 173, 189, 209, 215, 220, 227, 231, 231, 255, 257, 257, 257, 257, 266, 295, 324, 339, 356, 385, 406, 406, 406, 408, 432, 465, 476, 486, 494, 502, 514, 514, 523, 629, 687, 744, 780, 812, 1019, 1037, 1136, 1182, 1350, 1389, 1486, 1676, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 10, 10, 11, 13, 13, 17, 20, 20, 20, 21, 21, 21, 35, 39, 40, 40, 42, 42, 54, 56, 63, 65, 76, 88, 92, 101, 101, 115, 123, 126, 129, 133, 135, 138, 147, 173, 189, 209, 215, 220, 227, 231, 231, 255, 257, 257, 257, 257, 266, 295, 324, 339, 356, 385, 406, 406, 406, 406, 408, 432, 465, 471, 476, 486, 494, 502, 514, 514, 523, 629, 687, 744, 780, 812, 1019, 1037, 1136, 1182, 1350, 1389, 1486, 1676, 1862, 2781])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -51,6 +51,12 @@ class RecursiveOrders(unittest.TestCase):
                     self.assertEqual(jobs[product], 1)
                 self.assertEqual(receipt["withdrawals"]["appliedenergistics2:material@52"], 2)
                 self.assertEqual(jobs["thermalfoundation:material@160"], 26)
+            elif receipt["item"] == "appliedenergistics2:material@58" and receipt["bytes"] == 1862:
+                self.assertGreater(receipt["bytes"], bay["cpuBytes"])
+                self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])
+                self.assertEqual(len(receipt["jobs"]), 51)
+                self.assertEqual(receipt["jobs"]["appliedenergistics2:material@52"], 2)
+                self.assertEqual(receipt["jobs"]["appliedenergistics2:interface@0"], 1)
             elif receipt["item"] == "appliedenergistics2:material@58" and receipt["bytes"] == 1486:
                 self.assertGreater(receipt["bytes"], bay["cpuBytes"])
                 self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])

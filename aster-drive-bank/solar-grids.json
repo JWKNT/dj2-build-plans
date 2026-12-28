@@ -1,0 +1,453 @@
+{
+  "tiers": [
+    {
+      "name": "I",
+      "item": "solarflux:solar_panel_1@0",
+      "peakRFperTick": 1
+    },
+    {
+      "name": "II",
+      "item": "solarflux:solar_panel_2@0",
+      "peakRFperTick": 8
+    },
+    {
+      "name": "III",
+      "item": "solarflux:solar_panel_3@0",
+      "peakRFperTick": 32
+    },
+    {
+      "name": "IV",
+      "item": "solarflux:solar_panel_4@0",
+      "peakRFperTick": 128
+    },
+    {
+      "name": "V",
+      "item": "solarflux:solar_panel_5@0",
+      "peakRFperTick": 512
+    },
+    {
+      "name": "VI",
+      "item": "solarflux:solar_panel_6@0",
+      "peakRFperTick": 2048
+    },
+    {
+      "name": "VII",
+      "item": "solarflux:solar_panel_7@0",
+      "peakRFperTick": 8192
+    },
+    {
+      "name": "VIII",
+      "item": "solarflux:solar_panel_8@0",
+      "peakRFperTick": 32768
+    },
+    {
+      "name": "Wyvern",
+      "item": "solarflux:solar_panel_wyvern@0",
+      "peakRFperTick": 65536
+    },
+    {
+      "name": "Draconic",
+      "item": "solarflux:solar_panel_draconic@0",
+      "peakRFperTick": 262144
+    },
+    {
+      "name": "Chaotic",
+      "item": "solarflux:solar_panel_chaotic@0",
+      "peakRFperTick": 524288
+    },
+    {
+      "name": "Neutronium",
+      "item": "solarflux:solar_panel_neutronium@0",
+      "peakRFperTick": 8388608
+    },
+    {
+      "name": "Infinity",
+      "item": "solarflux:solar_panel_infinity@0",
+      "peakRFperTick": 16777216
+    }
+  ],
+  "patterns": [
+    {
+      "result": "solarflux:mirror@0",
+      "count": 3,
+      "grid": [
+        "minecraft:glass@0",
+        "minecraft:glass@0",
+        "minecraft:glass@0",
+        null,
+        "thermalfoundation:material@1028",
+        null,
+        null,
+        null,
+        null
+      ],
+      "northSlot": 21
+    },
+    {
+      "result": "solarflux:solar_panel_1@0",
+      "count": 2,
+      "grid": [
+        "solarflux:mirror@0",
+        "solarflux:mirror@0",
+        "solarflux:mirror@0",
+        "minecraft:planks@2",
+        "minecraft:redstone@0",
+        "minecraft:planks@2",
+        "minecraft:stone@0",
+        "enderio:item_alloy_ingot@0",
+        "minecraft:stone@0"
+      ],
+      "northSlot": 22
+    },
+    {
+      "result": "solarflux:solar_panel_2@0",
+      "count": 4,
+      "grid": [
+        "solarflux:solar_panel_1@0",
+        "solarflux:solar_panel_1@0",
+        "solarflux:solar_panel_1@0",
+        "solarflux:solar_panel_1@0",
+        "minecraft:piston@0",
+        "solarflux:solar_panel_1@0",
+        "solarflux:solar_panel_1@0",
+        "solarflux:solar_panel_1@0",
+        "solarflux:solar_panel_1@0"
+      ],
+      "northSlot": 23
+    },
+    {
+      "result": "solarflux:photovoltaic_cell_1@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@3",
+        "minecraft:stained_glass@3",
+        "minecraft:stained_glass@3",
+        "enderio:item_alloy_ingot@4",
+        "enderio:item_alloy_ingot@4",
+        "enderio:item_alloy_ingot@4",
+        "solarflux:mirror@0",
+        "solarflux:mirror@0",
+        "solarflux:mirror@0"
+      ],
+      "northSlot": 24
+    },
+    {
+      "result": "solarflux:solar_panel_3@0",
+      "count": 2,
+      "grid": [
+        "solarflux:photovoltaic_cell_1@0",
+        "solarflux:photovoltaic_cell_1@0",
+        "solarflux:photovoltaic_cell_1@0",
+        "solarflux:solar_panel_2@0",
+        "thermalfoundation:material@290",
+        "solarflux:solar_panel_2@0",
+        "solarflux:solar_panel_2@0",
+        "thermalfoundation:material@290",
+        "solarflux:solar_panel_2@0"
+      ],
+      "northSlot": 25
+    },
+    {
+      "result": "solarflux:photovoltaic_cell_2@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@9",
+        "minecraft:stained_glass@9",
+        "minecraft:stained_glass@9",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@0",
+        "solarflux:photovoltaic_cell_1@0",
+        "solarflux:photovoltaic_cell_1@0",
+        "solarflux:photovoltaic_cell_1@0"
+      ],
+      "northSlot": 26
+    },
+    {
+      "result": "solarflux:solar_panel_4@0",
+      "count": 2,
+      "grid": [
+        "solarflux:photovoltaic_cell_2@0",
+        "solarflux:photovoltaic_cell_2@0",
+        "solarflux:photovoltaic_cell_2@0",
+        "solarflux:solar_panel_3@0",
+        "enderio:item_material@73",
+        "solarflux:solar_panel_3@0",
+        "solarflux:solar_panel_3@0",
+        "enderio:item_material@73",
+        "solarflux:solar_panel_3@0"
+      ],
+      "northSlot": 27
+    },
+    {
+      "result": "solarflux:photovoltaic_cell_3@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@11",
+        "minecraft:stained_glass@11",
+        "minecraft:stained_glass@11",
+        "integrateddynamics:crystalized_menril_chunk@0",
+        "integrateddynamics:crystalized_menril_chunk@0",
+        "integrateddynamics:crystalized_menril_chunk@0",
+        "solarflux:photovoltaic_cell_2@0",
+        "solarflux:photovoltaic_cell_2@0",
+        "solarflux:photovoltaic_cell_2@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_5@0",
+      "count": 2,
+      "grid": [
+        "solarflux:photovoltaic_cell_3@0",
+        "solarflux:photovoltaic_cell_3@0",
+        "solarflux:photovoltaic_cell_3@0",
+        "solarflux:solar_panel_4@0",
+        "contenttweaker:crystalline_brown_slime_ingot@0",
+        "solarflux:solar_panel_4@0",
+        "solarflux:solar_panel_4@0",
+        "contenttweaker:crystalline_brown_slime_ingot@0",
+        "solarflux:solar_panel_4@0"
+      ]
+    },
+    {
+      "result": "solarflux:photovoltaic_cell_4@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@11",
+        "minecraft:stained_glass@11",
+        "minecraft:stained_glass@11",
+        "actuallyadditions:item_crystal_empowered@1",
+        "actuallyadditions:item_crystal_empowered@1",
+        "actuallyadditions:item_crystal_empowered@1",
+        "solarflux:photovoltaic_cell_3@0",
+        "solarflux:photovoltaic_cell_3@0",
+        "solarflux:photovoltaic_cell_3@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_6@0",
+      "count": 2,
+      "grid": [
+        "solarflux:photovoltaic_cell_4@0",
+        "solarflux:photovoltaic_cell_4@0",
+        "solarflux:photovoltaic_cell_4@0",
+        "solarflux:solar_panel_5@0",
+        "actuallyadditions:item_crystal_empowered@2",
+        "solarflux:solar_panel_5@0",
+        "solarflux:solar_panel_5@0",
+        "actuallyadditions:item_crystal_empowered@2",
+        "solarflux:solar_panel_5@0"
+      ]
+    },
+    {
+      "result": "solarflux:photovoltaic_cell_5@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@5",
+        "minecraft:stained_glass@5",
+        "minecraft:stained_glass@5",
+        "alchemistry:ingot@3",
+        "alchemistry:ingot@3",
+        "alchemistry:ingot@3",
+        "solarflux:photovoltaic_cell_4@0",
+        "solarflux:photovoltaic_cell_4@0",
+        "solarflux:photovoltaic_cell_4@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_7@0",
+      "count": 2,
+      "grid": [
+        "solarflux:photovoltaic_cell_5@0",
+        "solarflux:photovoltaic_cell_5@0",
+        "solarflux:photovoltaic_cell_5@0",
+        "solarflux:solar_panel_6@0",
+        "actuallyadditions:item_crystal_empowered@4",
+        "solarflux:solar_panel_6@0",
+        "solarflux:solar_panel_6@0",
+        "actuallyadditions:item_crystal_empowered@4",
+        "solarflux:solar_panel_6@0"
+      ]
+    },
+    {
+      "result": "solarflux:photovoltaic_cell_6@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@13",
+        "minecraft:stained_glass@13",
+        "minecraft:stained_glass@13",
+        "enderutilities:enderpart@1",
+        "enderutilities:enderpart@1",
+        "enderutilities:enderpart@1",
+        "solarflux:photovoltaic_cell_5@0",
+        "solarflux:photovoltaic_cell_5@0",
+        "solarflux:photovoltaic_cell_5@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_8@0",
+      "count": 2,
+      "grid": [
+        "solarflux:photovoltaic_cell_6@0",
+        "solarflux:photovoltaic_cell_6@0",
+        "solarflux:photovoltaic_cell_6@0",
+        "solarflux:solar_panel_7@0",
+        "enderutilities:enderpart@16",
+        "solarflux:solar_panel_7@0",
+        "solarflux:solar_panel_7@0",
+        "enderutilities:enderpart@16",
+        "solarflux:solar_panel_7@0"
+      ]
+    },
+    {
+      "result": "contenttweaker:photovoltaic_cell_vii@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@2",
+        "minecraft:stained_glass@2",
+        "minecraft:stained_glass@2",
+        "draconicevolution:wyvern_energy_core@0",
+        "draconicevolution:wyvern_energy_core@0",
+        "draconicevolution:wyvern_energy_core@0",
+        "solarflux:photovoltaic_cell_6@0",
+        "solarflux:photovoltaic_cell_6@0",
+        "solarflux:photovoltaic_cell_6@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_wyvern@0",
+      "count": 2,
+      "grid": [
+        "contenttweaker:photovoltaic_cell_vii@0",
+        "contenttweaker:photovoltaic_cell_vii@0",
+        "contenttweaker:photovoltaic_cell_vii@0",
+        "solarflux:solar_panel_8@0",
+        "draconicevolution:wyvern_core@0",
+        "solarflux:solar_panel_8@0",
+        "solarflux:solar_panel_8@0",
+        "draconicevolution:wyvern_core@0",
+        "solarflux:solar_panel_8@0"
+      ]
+    },
+    {
+      "result": "contenttweaker:photovoltaic_cell_viii@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@14",
+        "minecraft:stained_glass@14",
+        "minecraft:stained_glass@14",
+        "draconicevolution:draconic_energy_core@0",
+        "draconicevolution:draconic_energy_core@0",
+        "draconicevolution:draconic_energy_core@0",
+        "contenttweaker:photovoltaic_cell_vii@0",
+        "contenttweaker:photovoltaic_cell_vii@0",
+        "contenttweaker:photovoltaic_cell_vii@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_draconic@0",
+      "count": 2,
+      "grid": [
+        "contenttweaker:photovoltaic_cell_viii@0",
+        "contenttweaker:photovoltaic_cell_viii@0",
+        "contenttweaker:photovoltaic_cell_viii@0",
+        "solarflux:solar_panel_wyvern@0",
+        "draconicevolution:awakened_core@0",
+        "solarflux:solar_panel_wyvern@0",
+        "solarflux:solar_panel_wyvern@0",
+        "draconicevolution:awakened_core@0",
+        "solarflux:solar_panel_wyvern@0"
+      ]
+    },
+    {
+      "result": "contenttweaker:photovoltaic_cell_ix@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@15",
+        "minecraft:stained_glass@15",
+        "minecraft:stained_glass@15",
+        "draconicadditions:chaotic_energy_core@0",
+        "draconicadditions:chaotic_energy_core@0",
+        "draconicadditions:chaotic_energy_core@0",
+        "contenttweaker:photovoltaic_cell_viii@0",
+        "contenttweaker:photovoltaic_cell_viii@0",
+        "contenttweaker:photovoltaic_cell_viii@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_chaotic@0",
+      "count": 2,
+      "grid": [
+        "contenttweaker:photovoltaic_cell_ix@0",
+        "contenttweaker:photovoltaic_cell_ix@0",
+        "contenttweaker:photovoltaic_cell_ix@0",
+        "solarflux:solar_panel_draconic@0",
+        "draconicevolution:chaotic_core@0",
+        "solarflux:solar_panel_draconic@0",
+        "solarflux:solar_panel_draconic@0",
+        "draconicevolution:chaotic_core@0",
+        "solarflux:solar_panel_draconic@0"
+      ]
+    },
+    {
+      "result": "contenttweaker:photovoltaic_cell_x@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@7",
+        "minecraft:stained_glass@7",
+        "minecraft:stained_glass@7",
+        "avaritia:resource@4",
+        "avaritia:resource@4",
+        "avaritia:resource@4",
+        "contenttweaker:photovoltaic_cell_ix@0",
+        "contenttweaker:photovoltaic_cell_ix@0",
+        "contenttweaker:photovoltaic_cell_ix@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_neutronium@0",
+      "count": 2,
+      "grid": [
+        "contenttweaker:photovoltaic_cell_x@0",
+        "contenttweaker:photovoltaic_cell_x@0",
+        "contenttweaker:photovoltaic_cell_x@0",
+        "solarflux:solar_panel_chaotic@0",
+        "contenttweaker:neutronium_singularity@0",
+        "solarflux:solar_panel_chaotic@0",
+        "solarflux:solar_panel_chaotic@0",
+        "contenttweaker:neutronium_singularity@0",
+        "solarflux:solar_panel_chaotic@0"
+      ]
+    },
+    {
+      "result": "contenttweaker:photovoltaic_cell_xi@0",
+      "count": 3,
+      "grid": [
+        "minecraft:stained_glass@0",
+        "minecraft:stained_glass@0",
+        "minecraft:stained_glass@0",
+        "avaritia:resource@6",
+        "avaritia:resource@6",
+        "avaritia:resource@6",
+        "contenttweaker:photovoltaic_cell_x@0",
+        "contenttweaker:photovoltaic_cell_x@0",
+        "contenttweaker:photovoltaic_cell_x@0"
+      ]
+    },
+    {
+      "result": "solarflux:solar_panel_infinity@0",
+      "count": 2,
+      "grid": [
+        "contenttweaker:photovoltaic_cell_xi@0",
+        "contenttweaker:photovoltaic_cell_xi@0",
+        "contenttweaker:photovoltaic_cell_xi@0",
+        "solarflux:solar_panel_neutronium@0",
+        "contenttweaker:infinite_singularity@0",
+        "solarflux:solar_panel_neutronium@0",
+        "solarflux:solar_panel_neutronium@0",
+        "contenttweaker:infinite_singularity@0",
+        "solarflux:solar_panel_neutronium@0"
+      ]
+    }
+  ]
+}
