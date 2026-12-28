@@ -21,6 +21,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 **AE2 processors** · Use the [southwest workshop](me-hub/southwest-workshop/rear-feed.md). Load silicon and circuit ingredients in the west chest. Leave the lever off for loose prints. To assemble, add one redstone per pair in the east chest and switch on. Collect there and switch off.
 
+**Laser chamber** · Use the [north service walk](foundry-service-walk/lantern-viaduct/#laser-chamber) under the Viaduct. Keep the five graphite machine pads and the beam paths clear during installation.
+
 **Batch alloys** · The [west bay smelter](foundry-service-walk/lantern-viaduct/#batch-induction-smelter) accepts both ingredients in the left chest. Clear the output on the right before changing recipes. Use [Cinnabar](hub-service-walk/excavator/cinnabar.md#thermal-cinnabar-at-the-plastic-shop) and nickel ore for platinum. The [Chargepad](foundry-service-walk/lantern-viaduct/#chargepad) is in the second bay. Leave room to walk onto it.
 
 **Ninefold access** · Take all supplies down with you. The gallery has no ME terminal. The storage bus connects to the main terminal for withdrawals only. Both Foundry branches are using all eight channels. Leave the ladder and spiral clear while the crew services the drawers.

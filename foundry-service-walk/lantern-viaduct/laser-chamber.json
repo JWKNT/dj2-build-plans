@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 2,
-  "status": "Proposed",
+  "revision": 3,
+  "status": "Shell installed",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -1424,5 +1424,18 @@
       -1
     ]
   ],
-  "walkable": 67
+  "walkable": 67,
+  "inspection": {
+    "checked": 1785,
+    "added": 169,
+    "recovered": 3,
+    "retained": 7,
+    "overhead": 11,
+    "clearFloor": 72,
+    "lightRange": [
+      10,
+      14
+    ],
+    "unplannedChanges": 0
+  }
 }

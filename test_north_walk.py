@@ -151,12 +151,20 @@ class NorthWalk(unittest.TestCase):
         self.assertEqual(run['outputs'], {'enderio:item_alloy_ingot@3':14})
         self.assertIn(f"{run['observed_seconds']:.2f} seconds", (folder/'README.md').read_text())
 
-    def test_chamber_proposal(self):
+    def test_chamber_shell(self):
         import gzip
         folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
         d = json.loads((folder/'laser-chamber.json').read_text())
         walk = json.loads((folder/'north-walk.json').read_text())
-        self.assertEqual(d['status'],'Proposed')
+        self.assertEqual(d['status'],'Shell installed')
+        result = d['inspection']
+        self.assertEqual(result['unplannedChanges'], 0)
+        self.assertEqual(result['added'], len(d['blocks']))
+        self.assertEqual(result['recovered'], len(d['open_after_rails']))
+        self.assertEqual(result['retained'], len(d['keep']))
+        self.assertEqual(result['overhead'], len(d['keep_power']))
+        self.assertEqual(result['clearFloor'], d['walkable'] + len(d['machine_centers']))
+        self.assertGreaterEqual(result['lightRange'][0], 8)
         self.assertEqual(d['anchor'],walk['anchor'])
         self.assertEqual(Counter(row[3] for row in d['blocks']), d['counts'])
         build = {tuple(row[:3]) for row in d['blocks']}

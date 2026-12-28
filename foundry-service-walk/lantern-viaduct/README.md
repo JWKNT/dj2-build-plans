@@ -70,13 +70,17 @@ For repairs, the new walk takes 28 blue Tyrian, 29 silver Tyrian, seven Neon and
 
 **These openings supersede the original rails below.** At S8, leave out the four panes and four glass blocks at the entrance pairs. Keep the rest of the rail intact. When rebuilding, finish the deck and guard before opening the entrances.
 
-### Proposed laser chamber
+<a id="proposed-laser-chamber"></a>
+
+### Laser chamber
 
 [Relative block list and machine centers](laser-chamber.json) · [Shell structure](laser-chamber.nbt)
 
 ![Octagonal chamber floor with a central laser base, north drill and three future drill positions](laser-chamber.svg)
 
-The site is under the road. Keep the north guard at S4 until the floor and outer guard are in place. The shell starts at E61, height −5, N6. It adds 169 blocks and reuses the five blue sill tiles and two glass pier bases. Keep the existing E66 energy conduit overhead. Four graphite ribs at E64 and E68, N5 and S3, connect the ceiling lights to the piers. Install the north ribs first so the trim can attach without touching the Mekanism line above. Leave the three central glass blocks at S4 out of the finished entrance.
+The chamber opens off the north side of the service walk at E65–67, S4. The shell starts at E61, height −5, N6. All 169 additions match the plan. Five sill tiles, two glass pier bases and eleven overhead conduit sections stayed in place. One central glass block from S4 was reused in the outer rail. The last two were recovered after the rail closed. Before machine installation, all 72 clear floor positions measured light 10–14.
+
+Four graphite ribs at E64 and E68, N5 and S3, connect the ceiling lights to the piers. Install the north ribs first so the trim can attach without touching the Mekanism line above. Keep the three-wide entrance clear.
 
 Place the Laser Base at E66, N1 and the first Laser Drill at E66, N3. Both sit one block above the floor. Face the drill north so its back points to the base. Reserve the other three pads and keep the beam paths open. Feed each drill from above with Ender Energy Conduits. Check power and output space before enabling a drill.
 
