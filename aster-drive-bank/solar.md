@@ -20,6 +20,8 @@
 
 The second order also made 24 Cells I, 12 II, six III and three IV. It used the two stored Tier V panels alongside the two new ones. All three glass colors, three Empowered Palis and two Empowered Diamatine were in storage. Job size depends on what is already in ME. Refresh the quote if stock changes.
 
+**Single order on the expanded CPU.** With two Tier V panels and no Mana Dust in storage, ME delivered two Tier VI panels in one 5,070-byte request. The two adjacent 4k storage blocks accepted the job. It included 24 Mana Dust, 72 mirrors and 32 Tier I panels. Use the two-step method above if the larger CPU is busy.
+
 Keep freshly crafted panels in ME until they reach their intended tier. Check the stored item tags before using a previously installed panel in a pattern.
 
 ## Budget the upgrade
@@ -37,10 +39,12 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | Slots | Purpose |
 | --- | --- |
 | 1–5 | Light Blue Dye, Cyan Dye, Light Blue Glass, Cyan Glass and Blue Glass |
-| 6–9 | Cell V, Panel VII, Cell VI and Panel VIII |
-| 10–16 | Lime, Green, Magenta, Red, Black, Gray and White Glass |
-| 17–26 | Alternating cells and panels from Wyvern through Infinity |
-| 27–36 | Open for ingredients |
+| 6–7 | Cell V and Panel VII |
+| 8–9 | Lime Dye and Lime Glass |
+| 10–11 | Cell VI and Panel VIII |
+| 12–17 | Green, Magenta, Red, Black, Gray and White Glass |
+| 18–27 | Alternating cells and panels from Wyvern through Infinity |
+| 28–36 | Open for ingredients |
 
 The current recipes consume dyes or colored glass in whole batches. With no stock, a pair of Tier VI panels needs 48 Light Blue Glass, 24 Cyan Glass and 16 Blue Glass after rounding. The same order would make 48 RF Powder, leaving one spare.
 

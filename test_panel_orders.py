@@ -77,7 +77,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 27)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 28)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]
