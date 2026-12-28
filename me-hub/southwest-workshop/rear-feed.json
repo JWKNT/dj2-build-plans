@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Collect loose prints with the lever off. To assemble, add one redstone per pair of prints in the east chest and switch on. Switch off after collection.",
+  "status": "Use the wall lever for ME and the floor lever for assembly. Never power both at once. See west-feed.json for the return.",
   "containers": [
     {
       "position": [
@@ -31,7 +31,21 @@
       "front": "south",
       "insert": "blue",
       "block": "minecraft:chest",
-      "status": "Mixed feed verified"
+      "status": "Mixed feed verified",
+      "extract": "green",
+      "redstone": "active with signal",
+      "filter": {
+        "slot": "extract",
+        "item": "enderio:item_basic_item_filter@0",
+        "allow": [
+          "appliedenergistics2:material@20",
+          "appliedenergistics2:material@18",
+          "appliedenergistics2:material@16",
+          "appliedenergistics2:material@17"
+        ],
+        "matchMetadata": true,
+        "oreDictionary": false
+      }
     }
   ],
   "line": [

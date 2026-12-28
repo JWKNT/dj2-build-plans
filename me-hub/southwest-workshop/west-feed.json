@@ -133,7 +133,29 @@
     ],
     "item": "appliedenergistics2:interface@0",
     "omnidirectional": true,
-    "patterns": []
+    "patterns": [
+      {
+        "slot": 1,
+        "inputs": {
+          "appliedenergistics2:material@5": 1
+        },
+        "outputs": {
+          "appliedenergistics2:material@20": 1
+        },
+        "orders": [
+          {
+            "units": 1,
+            "bytes": 10,
+            "received": 1
+          },
+          {
+            "units": 3,
+            "bytes": 30,
+            "received": 3
+          }
+        ]
+      }
+    ]
   },
   "chest": [
     -13,
@@ -162,5 +184,46 @@
     "count": 1,
     "storedBefore": 2,
     "storedAfter": 3
+  },
+  "return": {
+    "conduit": [
+      -12,
+      0,
+      7
+    ],
+    "item": "enderio:item_item_conduit@0",
+    "up": "connected",
+    "west": {
+      "insert": "green",
+      "extract": false
+    },
+    "reusedTile": "chisel:tyrian@15",
+    "mount": [
+      -9,
+      2,
+      6
+    ],
+    "lever": [
+      -9,
+      2,
+      7
+    ],
+    "face": "south",
+    "sign": [
+      -9,
+      4,
+      7
+    ],
+    "label": [
+      "ME / RETURN",
+      "ON   To ME",
+      "OFF  To tray",
+      "ME needs 02 OFF"
+    ],
+    "manualTrial": {
+      "tray": 1,
+      "before": 4,
+      "after": 5
+    }
   }
 }

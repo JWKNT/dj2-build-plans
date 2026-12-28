@@ -2,11 +2,23 @@
 
 [Port settings and test counts](rear-feed.json) · [Machine positions](machines.json)
 
-Face north from the south aisle. The lever to the right of the **east chest** controls the assembly machine underneath it. Leave the lever **off** between orders.
+Stand in the south aisle facing north. The left lever hangs on the wall over the Engineering line. The right lever sits on the floor beside the east chest.
+
+| Mode | Left, ME return | Right, assembly |
+| --- | --- | --- |
+| Normal ME operation | On | Off |
+| Collect by hand | Off | Off |
+| Assemble a balanced tray | Off | On |
+
+**Never switch both on.** Before manual use, check that the CPU is idle and ask others to hold new orders. After collection, turn the floor lever off first, then restore the wall lever.
+
+The [ME feed and return](west-feed.json) includes the exact pattern and tested orders. The green return starts at the east chest on the west side. Allow only the four prints through its extraction filter. Keep redstone and completed processors in the tray. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
+
+### Manual orders
 
 1. Start with both chests empty and the lever off. Put three silicon, one gold ingot, one pure Certus crystal and one diamond into the **west chest**.
 2. Wait for all six prints in the east chest. For loose parts, collect them now.
-3. For finished processors, add three redstone to the **east chest** and flip the lever on. Wait for one Logic, one Calculation and one Engineering Processor to appear in that same chest. Take all three and switch off.
+3. For finished processors, add three redstone to the **east chest** and flip the floor lever on. Wait for one Logic, one Calculation and one Engineering Processor to appear in that same chest. Take all three and switch off.
 
 For a custom order, count one silicon and one redstone per circuit. Only the silicon and circuit ingredients go in the west chest. An unbalanced batch can leave an ingredient in the machine below the floor.
 
@@ -33,7 +45,7 @@ Work from the south aisle. Facing north, west is on the left. Keep the four plat
 
 Both rows are one block above the floor. The four press connections and the assembly loop use separate conduits. The west chest extracts on red. Each north connection inserts on red and extracts on blue. The east chest receives blue. Set all four press extractors to Always Active. The connection under the east chest requires a redstone signal.
 
-Install one Basic Item Filter on the **insert** side of each press connection. Allow only the input in its row of the table. Match metadata and leave ore dictionary matching off. Leave all four extraction slots unfiltered. Use the existing four conduits without covers or facades.
+Install one Basic Item Filter on the **insert** side of each press connection. Allow only the input in its row of the table. Match metadata and leave ore dictionary matching off. Leave the four north extraction slots unfiltered. Use the existing four conduits without covers or facades.
 
 ## Trial
 

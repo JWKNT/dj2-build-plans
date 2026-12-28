@@ -35,3 +35,30 @@ class WestFeed(unittest.TestCase):
         self.assertEqual(d["recovered"][trial["input"]], len(d["replaced"]))
         self.assertEqual(trial["storedAfter"]-trial["storedBefore"], trial["count"])
         self.assertEqual(trial["count"], 1)
+
+    def test_filtered_return(self):
+        d = json.loads((folder / 'west-feed.json').read_text())
+        run = json.loads((folder / 'rear-feed.json').read_text())
+        tray = run['containers'][1]
+        self.assertEqual((tray['extract'],tray['insert']),('green','blue'))
+        self.assertEqual(tray['filter']['slot'],'extract')
+        self.assertEqual(tray['filter']['allow'],[row['output'] for row in run['mixed_trial']])
+        self.assertTrue(tray['filter']['matchMetadata'])
+        self.assertFalse(tray['filter']['oreDictionary'])
+        route=d['return']
+        self.assertEqual(route['west'],dict(insert='green',extract=False))
+        x,y,z=route['conduit']
+        self.assertEqual([x-1,y,z],d['interface']['at'])
+        self.assertEqual([x,y+1,z],run['line'][0]['position'])
+        self.assertEqual(route['lever'],[-9,2,7])
+        self.assertEqual(route['mount'],[-9,2,6])
+        self.assertEqual(route['sign'],[-9,4,7])
+        self.assertTrue(all(len(line)<=15 for line in route['label']))
+        order=d['interface']['patterns'][0]
+        silicon=run['mixed_trial'][0]
+        self.assertEqual(order['inputs'],{silicon['input']:1})
+        self.assertEqual(order['outputs'],{silicon['output']:1})
+        self.assertEqual([o['units'] for o in order['orders']],[1,3])
+        for o in order['orders']:
+            self.assertGreater(o['bytes'],0)
+            self.assertEqual(o['received'],o['units'])

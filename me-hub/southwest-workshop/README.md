@@ -1,6 +1,6 @@
 # Southwest Workshop
 
-**In progress** · House lead · Revision 11
+**In progress** · House lead · Revision 12
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -9,7 +9,7 @@ Anchor at the center floor tile under the future main controller. North is up. C
 The curing bath is working. The stepped frame is installed. Five machines face north. All ten cable segments are connected below the floor. Use the [service deck](service-deck/) to reach the feed. [Machine and water positions](machines.json) use the [hall](../) origin. The structure contains only the twenty-four decorative blocks.
 Stand on the north side for the machines. The [crafting island](crafting-island/) and western passage now frame the two ends. Leave south 5, 8 and 9 open at walking height. Use the [rear feed plan](rear-feed.md) for the two chests and four installed conduits. See the [repair counter](repair-counter/) for the anvil and eight tool hooks. Keep both silver ends of the bath accessible.
 The [Fluix mixer](../../fluix-mixer/) shares all eight rim blocks with this plan. Its feed, water and lighting are in the mixer structure. Leave both rows between the bath and rear feed clear. Both lanes were walked for eleven blocks from west 13 to west 3. Light at foot level was at least 10.
-Load mixed ingredients in the west chest. Collect prints from the east chest with the lever off. For automatic assembly, add redstone there and switch on. Return the lever to off after collecting the processors. The [batch guide](rear-feed.md) shows the underfloor machine and filters.
+The left wall lever returns prints to ME. Leave it on and the floor lever off for terminal requests. For manual work, wait for requests to finish, then switch both levers off. Load the west chest and collect prints from the east chest. For assembly, add one redstone per pair to the east chest and switch on the floor lever. Switch it off before restoring the wall lever. The [batch guide](rear-feed.md) shows the underfloor machine and filters.
 
 The [numbered signs](labels.json) above the machines show each station’s role. From the north aisle, read from right to left for silicon through assembly. The gold chest two steps west of the first upright holds the Press Library. Keep the space above its lid clear.
 
@@ -19,7 +19,7 @@ The [west cable route](west-feed.json) runs from the west face of the main contr
 
 We returned one of the two recovered silver Tyrian tiles through the new interface. Its buffer emptied and the terminal count rose from two to three. The glass cable at the interface showed power with a channel count of zero during this transfer. Check the actual delivery when testing this line.
 
-The interface has no patterns yet. Use the existing chest and lever for manual orders until the print return is connected and tested.
+The first pattern takes one silicon and returns one Printed Silicon. See the [two lever settings](rear-feed.md) before using either chest by hand.
 
 ## Charger
 
