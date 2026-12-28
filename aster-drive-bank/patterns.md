@@ -43,6 +43,9 @@ Face the interface from the service aisle and count from the left. These are cra
 | 33 | 6 Birch Wood Slabs | 3 birch planks across the top |
 | 34 | 1 Piston | 3 birch slabs across the top, a pair of redstone flanking an Iron Rod in the middle, 2 stone around an Iron Plate below |
 | 35 | 2 Fluix Seeds | 1 sand and 1 Fluix Dust. The encoded output has damage 1200 and progress 1200. |
+| 36 | 2 Quartz Fiber | 3 Certus Quartz Dust across the middle, 3 glass above and 3 below. |
+
+With no fiber or Certus Quartz Dust in storage, a 101-byte request made four Quartz Fiber. The network enriched one Certus Quartz Ore into four crystals, milled those and two stored crystals into six dust, then used twelve glass to finish the order.
 
 A 21-byte request from zero Fluix Dust took one Fluix Crystal and one sand. MEK 02 supplied the dust. Two fresh seeds reached storage. The enrichment input in slot twelve has matching progress. A separate order of four Pure Fluix Crystals used the first two seeds and made two more from one crystal and one sand. With neither seeds nor dust left, a 39-byte order converted one Fluix Crystal and one sand into two Pure Fluix Crystals. Keep regular Fluix in supply for the crusher.
 
@@ -160,6 +163,10 @@ The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin
 ## Expansion card
 
 The first three upgrade sockets hold Pattern Expansion Cards. After the third card went in, the interface reopened with all 27 recipes in place and nine empty slots in row four. The three cards share the existing interface channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
+
+**Expansion limit.** Each interface accepts three Pattern Expansion Cards, even with a fourth upgrade socket showing. AE2 UEL 0.56.4 sets the same limit on interface blocks and parts. Save further cards for a different interface.
+
+**Spare expansion.** The west CPU used 1,389 bytes with two Blank Patterns in stock. ME made 46 products including a Basic Card, an Advanced Card, an ME Interface, a Machine Frame and 26 Steel Ingots.
 
 **First machine expansion.** The MEK 01 interface uses a separate card. Starting from a stored Advanced Card, the west CPU made the Pattern Expansion Card in 130 seconds. With no ME Interface or Blank Patterns in storage, the request used 1,676 bytes and 44 products. It scheduled one interface, two blanks, 30 Steel Ingots and the full Machine Frame. Two Nether Quartz, one Certus Quartz Crystal and one RF Powder remained in the recipe balance. The [order record](recursive-orders.json) includes the starting materials.
 

@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 13, 17, 20, 20, 21, 21, 35, 39, 40, 40, 42, 56, 63, 65, 76, 92, 115, 123, 126, 129, 133, 138, 227, 231, 231, 255, 257, 257, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 514, 629, 687, 744, 780, 1019, 1136, 1350, 1676, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 13, 17, 20, 20, 21, 21, 35, 39, 40, 40, 42, 56, 63, 65, 76, 92, 101, 115, 123, 126, 129, 133, 138, 227, 231, 231, 255, 257, 257, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 514, 629, 687, 744, 780, 1019, 1136, 1350, 1389, 1676, 2781])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -34,6 +34,16 @@ class RecursiveOrders(unittest.TestCase):
                     self.assertEqual(receipt["jobs"]["mekanism:" + kind + "@0"], 2)
                 self.assertEqual(receipt["jobs"]["thermalexpansion:frame@0"], 1)
                 self.assertEqual(receipt["jobs"]["mekanism:ingot@0"], 2)
+            elif receipt["item"] == "appliedenergistics2:material@58" and receipt["bytes"] == 1389:
+                self.assertGreater(receipt["bytes"], bay["cpuBytes"])
+                self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])
+                jobs = receipt["jobs"]
+                self.assertEqual(len(jobs), 46)
+                for product in ("appliedenergistics2:interface@0", "appliedenergistics2:material@25",
+                                "appliedenergistics2:material@28", "thermalexpansion:frame@0"):
+                    self.assertEqual(jobs[product], 1)
+                self.assertEqual(receipt["withdrawals"]["appliedenergistics2:material@52"], 2)
+                self.assertEqual(jobs["thermalfoundation:material@160"], 26)
             elif receipt["item"] == "appliedenergistics2:material@58":
                 self.assertGreater(receipt["bytes"], bay["cpuBytes"])
                 self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])
@@ -264,7 +274,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+1, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns']), bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

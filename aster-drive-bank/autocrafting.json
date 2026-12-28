@@ -731,6 +731,24 @@
       "outputForgeCaps": {
         "progress": 1200
       }
+    },
+    {
+      "slot": 35,
+      "result": "appliedenergistics2:part@140",
+      "count": 2,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:glass@0",
+        "minecraft:glass@0",
+        "minecraft:glass@0",
+        "appliedenergistics2:material@2",
+        "appliedenergistics2:material@2",
+        "appliedenergistics2:material@2",
+        "minecraft:glass@0",
+        "minecraft:glass@0",
+        "minecraft:glass@0"
+      ]
     }
   ],
   "order": {

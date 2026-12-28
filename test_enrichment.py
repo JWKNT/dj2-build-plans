@@ -67,3 +67,18 @@ class Enrichment(unittest.TestCase):
         charcoal, = [r for r in jobs if r["item"] == "thermalfoundation:material@769" and r["bytes"] == 20]
         self.assertEqual(charcoal["withdrawals"], {"minecraft:coal@1": 2})
         self.assertEqual(charcoal["received"], 2)
+
+    def test_last_slot_fiber(self):
+        bay = json.loads((self.root / "autocrafting.json").read_text())
+        slot = bay["patterns"][35]
+        fiber = "appliedenergistics2:part@140"
+        glass = "minecraft:glass@0"
+        ore = "appliedenergistics2:quartz_ore@0"
+        dust = "appliedenergistics2:material@2"
+        crystal = "appliedenergistics2:material@0"
+        self.assertEqual((slot["result"], slot["count"]), (fiber, 2))
+        self.assertEqual(slot["grid"], [glass]*3 + [dust]*3 + [glass]*3)
+        run, = [row for row in self.book["receipts"] if row["item"] == fiber and row["bytes"] == 101]
+        self.assertEqual(run["withdrawals"], {glass: 12, crystal: 2, ore: 1})
+        self.assertEqual(run["jobs"], {crystal: 4, dust: 6, fiber: 4})
+        self.assertEqual((run["received"], run["remainder"]), (4, {}))
