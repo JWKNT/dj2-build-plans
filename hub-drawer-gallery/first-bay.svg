@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="808" viewBox="0 0 1100 808" font-family="Arial,Helvetica,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="936" viewBox="0 0 1100 936" font-family="Arial,Helvetica,sans-serif">
 <title>Drawer gallery, first bay</title>
-<desc>West and east elevations, facing each cabinet from the aisle. Letters match the six detailed cabinet fronts below.</desc>
-<rect width="1100" height="808" fill="#101b25"/>
+<desc>West and east elevations, facing each cabinet from the aisle. Letters match the eight detailed cabinet fronts below.</desc>
+<rect width="1100" height="936" fill="#101b25"/>
 <text x="37" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#f1f4f5">First bay</text>
 <text x="37" y="76" font-size="18" font-weight="400" text-anchor="start" fill="#bacdd9">Stand in the aisle facing each wall. North 20 is closest to the hall. Leave unmarked drawers as found.</text>
 <text x="79" y="118" font-size="16" font-weight="700" text-anchor="start" fill="#d6e5ec">WEST WALL</text>
 <text x="391" y="118" font-size="16" font-weight="400" text-anchor="start" fill="#92abbc">Hall on left</text>
 <text x="131" y="151" font-size="16" font-weight="700" text-anchor="middle" fill="#bdd2de">N 20</text>
 <text x="52" y="191" font-size="16" font-weight="700" text-anchor="middle" fill="#98b0bf">4</text>
-<rect x="78" y="164" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="132" y="164" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="78" y="186" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="132" y="186" width="52" height="20" rx="2" fill="#293c4b"/>
+<rect x="78" y="164" width="106" height="42" rx="4" fill="#e1b283"/>
+<text x="131" y="192" font-size="20" font-weight="700" text-anchor="middle" fill="#101b25">H</text>
 <text x="52" y="239" font-size="16" font-weight="700" text-anchor="middle" fill="#98b0bf">3</text>
 <rect x="78" y="212" width="106" height="42" rx="4" fill="#73d5f8"/>
 <text x="131" y="240" font-size="20" font-weight="700" text-anchor="middle" fill="#101b25">E</text>
@@ -91,10 +89,8 @@
 <rect x="616" y="260" width="106" height="42" rx="4" fill="#f69982"/>
 <text x="669" y="288" font-size="20" font-weight="700" text-anchor="middle" fill="#101b25">D</text>
 <text x="590" y="335" font-size="16" font-weight="700" text-anchor="middle" fill="#98b0bf">1</text>
-<rect x="616" y="308" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="670" y="308" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="616" y="330" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="670" y="330" width="52" height="20" rx="2" fill="#293c4b"/>
+<rect x="616" y="308" width="106" height="42" rx="4" fill="#b6d888"/>
+<text x="669" y="336" font-size="20" font-weight="700" text-anchor="middle" fill="#101b25">G</text>
 <text x="781" y="151" font-size="16" font-weight="700" text-anchor="middle" fill="#bdd2de">N 22</text>
 <rect x="728" y="164" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="782" y="164" width="52" height="20" rx="2" fill="#293c4b"/>
@@ -213,4 +209,28 @@
 <text x="820" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Blizz Powder</text>
 <rect x="808" y="733" width="245" height="31" rx="2" fill="#203443"/>
 <text x="820" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Sulfur</text>
+<rect x="38" y="789" width="29" height="29" rx="4" fill="#b6d888"/>
+<text x="52.5" y="810" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">G</text>
+<text x="77" y="810" font-size="19" font-weight="700" text-anchor="start" fill="#b6d888">Big Tiles</text>
+<text x="403" y="810" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
+<rect x="38" y="827" width="245" height="31" rx="2" fill="#203443"/>
+<text x="50" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Granite tile</text>
+<rect x="38" y="861" width="245" height="31" rx="2" fill="#203443"/>
+<text x="50" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Diorite tile</text>
+<rect x="286" y="827" width="245" height="31" rx="2" fill="#203443"/>
+<text x="298" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Andesite tile</text>
+<rect x="286" y="861" width="245" height="31" rx="2" fill="#203443"/>
+<text x="298" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Cobblestone tile</text>
+<rect x="560" y="789" width="29" height="29" rx="4" fill="#e1b283"/>
+<text x="574.5" y="810" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">H</text>
+<text x="599" y="810" font-size="19" font-weight="700" text-anchor="start" fill="#e1b283">Oak</text>
+<text x="925" y="810" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
+<rect x="560" y="827" width="245" height="31" rx="2" fill="#203443"/>
+<text x="572" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak planks</text>
+<rect x="560" y="861" width="245" height="31" rx="2" fill="#203443"/>
+<text x="572" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak log</text>
+<rect x="808" y="827" width="245" height="31" rx="2" fill="#203443"/>
+<text x="820" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Smooth oak planks</text>
+<rect x="808" y="861" width="245" height="31" rx="2" fill="#203443"/>
+<text x="820" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak slab</text>
 </svg>

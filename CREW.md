@@ -8,8 +8,8 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Sort the small mixed cabinets in the [first bay](hub-drawer-gallery/first-bay.svg) | Match stone tiles to the plain stone drawer | Audit the remaining bulk materials |
-| Deck crew | Replenish Ender Energy Conduits to 25 or more | Make conductor alloys if needed | Add eight Basic Capacitors to the reserve |
+| House lead | Sort the small mixed cabinets in the [first bay](hub-drawer-gallery/first-bay.svg) | Check the mixed component drawers | Audit the remaining bulk materials |
+| Deck crew | Add eight Basic Capacitors to the reserve | Top up conduit binder to 128 | Stock 16 Vibrant Alloy |
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |
 

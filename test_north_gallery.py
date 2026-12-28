@@ -111,14 +111,14 @@ class NorthGallery(unittest.TestCase):
         banks = read(GALLERY / 'storage.json')['banks']
         east = next(b for b in banks if b['bay'] == 'east 1')
         sorted_rows = east['sorted']
-        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20]])
-        raw, stone, rods, powders = [row['front_view'] for row in sorted_rows]
+        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20], [4,1,-23]])
+        raw, stone, rods, powders, tiles = [row['front_view'] for row in sorted_rows]
         self.assertEqual(powders, {
             'top_left': 'appliedenergistics2:material@5', 'bottom_left': 'minecraft:gunpowder@0',
             'top_right': 'thermalfoundation:material@2049', 'bottom_right': 'thermalfoundation:material@771',
         })
-        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 16)
-        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096)):
+        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 20)
+        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096, 512)):
             self.assertIn(row['at'], east['drawers'])
             self.assertFalse(row['void'])
             self.assertEqual(capacity, row['capacity_per_slot'])
@@ -128,7 +128,21 @@ class NorthGallery(unittest.TestCase):
         self.assertEqual(labels.count('6,144 per slot'), 1)
         self.assertEqual(labels.count('F'), 2)
         self.assertEqual(labels.count('4,096 per slot'), 3)
-        self.assertEqual(sorted_rows[-1]['storage_III'], 1)
+        self.assertEqual(sorted_rows[3]['storage_III'], 1)
+        order = ['top_left', 'bottom_left', 'top_right', 'bottom_right']
+        self.assertEqual([tiles[k] for k in order], [
+            'chisel:granite@7','chisel:diorite@7','chisel:andesite@7','chisel:cobblestone@7'])
+        west = next(b for b in banks if b['bay'] == 'west 1')
+        oak, = [c for c in west['sorted'] if c['title'] == 'Oak']
+        self.assertEqual(oak['at'], [-4,4,-20])
+        self.assertEqual(oak['capacity_per_slot'], 512)
+        self.assertFalse(oak['void'])
+        self.assertEqual([oak['front_view'][k] for k in order], [
+            'minecraft:planks@0','minecraft:log@0','chisel:planks-oak@0','minecraft:wooden_slab@0'])
+        for letter in 'GH':
+            self.assertEqual(labels.count(letter), 2)
+        for word in ('Big Tiles', 'Oak', 'Smooth oak planks', 'Cobblestone tile'):
+            self.assertEqual(labels.count(word), 1)
         for name in ['Silicon', 'Blizz Powder', 'Gunpowder', 'Sulfur']:
             self.assertEqual(labels.count(name), 1)
         for side in ['left', 'right']:

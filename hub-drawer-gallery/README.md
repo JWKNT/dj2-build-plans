@@ -116,24 +116,29 @@ For the first two banks, put the most frequently used materials closest to the h
 
 The table gives the sorting plan. Check the live label and contents before moving any supplies. Keep the existing network connected and lock every empty compartment.
 
-![First bay elevations and individual slots for timber, glass, stone, rods and powders](first-bay.svg)
+![First bay elevations and individual slots for oak, timber, glass, stone, Big Tiles, rods and powders](first-bay.svg)
 
 ### West wall by the hall
 
 Face west. The first cabinet in row three holds glass. Plain glass sits above Steel Glass on the left. Hardened Glass sits above Light Glass on the right. Leave one gold Storage Upgrade III in place for 4,096 of each.
 
+The oak cabinet sits immediately above the glass at north 20. Facing west, look for plain oak planks over logs on the left, with smooth oak planks over slabs on the right. Each compartment holds 512.
+
 The timber reserve is in the top row, third cabinet from the left. Birch and jungle logs are on top, spruce and dark oak underneath. Both gold Storage Upgrades III stay installed. Each slot holds 8,192 logs. Use the existing storage bus and keep both locks on. Leave the [farm and resin buffers](../hub-service-walk/farming/west-terraces.md#count-the-birch-reserve) in place.
 
 ### East wall by the hall
 
-Face east. The cabinet nearest the hall is on your right. These four cabinets are sorted and connected. Keep both locks set. Rows count up from the floor.
+Face east. The cabinet nearest the hall is on your right. These five cabinets are sorted and connected. Keep both locks set. Rows count up from the floor.
 
 | North | Row | Top left | Top right | Bottom left | Bottom right | Per slot |
 | --- | --- | --- | --- | --- | --- | --- |
 | 20 | 1 | Black Granite Cobblestone | Quartzite Cobblestone | Black Granite | Quartzite | 4,096 |
 | 21 | 1 | Granite | Andesite | Diorite | Stone | 6,144 |
+| 23 | 1 | Granite Big Tile | Andesite Big Tile | Diorite Big Tile | Cobblestone Big Tile | 512 |
 | 23 | 2 | Iron Rod | Aluminium Rod | Steel Rod | Treated Stick | 512 |
 | 20 | 3 | Silicon | Blizz Powder | Gunpowder | Sulfur | 4,096 |
+
+The four Big Tiles at north 23 follow the stone layout at north 21. The bottom right holds the cobblestone version of Big Tile.
 
 The powders face the glass cabinet across the aisle. Keep one Storage Upgrade III in this cabinet. Leave the four compartments locked and keep void upgrades out of the gallery.
 

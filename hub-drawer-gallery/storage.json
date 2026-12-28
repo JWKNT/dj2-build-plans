@@ -149,6 +149,24 @@
           "storage_III": 1,
           "capacity_per_slot": 4096,
           "void": false
+        },
+        {
+          "at": [
+            -4,
+            4,
+            -20
+          ],
+          "title": "Oak",
+          "front_view": {
+            "top_left": "minecraft:planks@0",
+            "bottom_left": "minecraft:log@0",
+            "top_right": "chisel:planks-oak@0",
+            "bottom_right": "minecraft:wooden_slab@0"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
         }
       ]
     },
@@ -713,6 +731,24 @@
           "storage_II": 0,
           "storage_III": 1,
           "capacity_per_slot": 4096,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            1,
+            -23
+          ],
+          "title": "Big Tiles",
+          "front_view": {
+            "top_left": "chisel:granite@7",
+            "bottom_left": "chisel:diorite@7",
+            "top_right": "chisel:andesite@7",
+            "bottom_right": "chisel:cobblestone@7"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
           "void": false
         }
       ]
