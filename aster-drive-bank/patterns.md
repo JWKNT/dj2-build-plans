@@ -1,0 +1,23 @@
+# Aster crafting bench
+
+Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. A running job needs the single 1k CPU, so check the monitor before repeating a request.
+
+## Pattern slots
+
+Face the interface from the service aisle and count from the left. These are crafting patterns with substitutions off. The [equipment map](autocrafting.json) lists the exact nine cells in reading order, with zero-based slot numbers and empty cells marked null.
+
+| Slot | Output per craft | Inputs per craft |
+| --- | --- | --- |
+| 1 | 1 ME Interface | 4 Electrical Steel, 2 Methodology Processors, both cores and 1 Industrial Machine Chassis |
+| 2 | 1 Formation Core | 2 Certus Quartz Crystals, 1 Logic Processor, 1 Fluix Dust and 1 Redstone |
+| 3 | 1 Annihilation Core | 2 Black Quartz, 1 Logic Processor, 1 Fluix Dust and 1 Redstone |
+| 4 | 1 Industrial Machine Chassis | 4 Dark Steel, 4 Industrial Dye Blend and 1 Simple Machine Chassis |
+| 5 | 2 Industrial Dye Blend | 4 Nether Quartz Dust, 2 Crushed Lapis, 2 Organic Green Dye and 1 Organic Black Dye |
+
+## Order test
+
+With both cores, Industrial Machine Chassis and Industrial Dye Blend at zero, one ME Interface used **95 bytes**. The assembler ran six crafts, including two batches of dye blend. The network received one interface. The ingredient totals matched the CPU quote. Stocking any of the four intermediate products reduces the work for a repeat order.
+
+The current chain still needs stocked processors, metals, a Simple Machine Chassis, powders, organic dyes and crystals. For two chassis, a useful dye batch is 8 cactus green, 20 pulverized charcoal, 4 charcoal and 12 eggs. Smelt 8 cactus green with 8 eggs and 8 pulverized charcoal for 8 Organic Green Dye. Separately smelt 4 charcoal with the remaining 4 eggs and 12 pulverized charcoal for 4 Organic Black Dye. Keep the two feeds separate until the machine is empty.
+
+Reserve the last two channels of this branch for the drive expansion. Put processing interfaces on independent feeds and return the finished products to ME. Keep intermediate chests isolated from storage buses that could expose unfinished orders.

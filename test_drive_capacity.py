@@ -76,6 +76,39 @@ class Capacity(unittest.TestCase):
                 self.assertIn([x-1,y,z],net['path'])
         self.assertEqual(max(bay['branchLoadsBefore'])+bay['requestedChannels'], 6)
 
+    def test_interface_order_with_empty_subassemblies(self):
+        from collections import Counter
+        root = Path(__file__).parent / 'aster-drive-bank'
+        bay = json.loads((root / 'autocrafting.json').read_text())
+        order = bay['order']
+        patterns = {p['result']: p for p in bay['patterns']}
+        self.assertEqual([p['slot'] for p in patterns.values()], list(range(5)))
+        self.assertGreater(order['bytes'], 0)
+        self.assertLessEqual(order['bytes'], bay['cpuBytes'])
+        built, stock = Counter(), Counter()
+        def need(item, n, parents=()):
+            self.assertNotIn(item, parents)
+            if item not in patterns:
+                stock[item] += n
+                return
+            p = patterns[item]
+            self.assertTrue(p['crafting'])
+            self.assertFalse(p['substitute'])
+            self.assertEqual(len(p['grid']), 9)
+            runs, excess = divmod(n, p['count'])
+            self.assertEqual(excess, 0)
+            built[item] += runs * p['count']
+            for sub, count in Counter(x for x in p['grid'] if x).items():
+                need(sub, runs * count, (*parents, item))
+        need(order['item'], order['count'])
+        self.assertEqual(built, order['jobs'])
+        self.assertEqual(stock, order['withdrawals'])
+        self.assertEqual(stock['appliedenergistics2:material@3'], 8)
+        self.assertEqual(stock['enderio:item_material@48'], 4)
+        self.assertEqual(stock['enderio:item_material@50'], 2)
+        self.assertEqual(stock['contenttweaker:methodology_processor@0'], 2)
+        self.assertEqual(len(stock), 13)
+
     def test_tower_routes(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         d = json.loads((root / 'tower-module.json').read_text())

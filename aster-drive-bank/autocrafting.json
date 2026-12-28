@@ -61,7 +61,7 @@
       "assembler"
     ]
   ],
-  "status": "First ME Interface pattern installed",
+  "status": "Five crafting patterns installed and tested",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -102,7 +102,119 @@
     {
       "slot": 0,
       "result": "appliedenergistics2:interface@0",
-      "count": 1
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "enderio:item_alloy_ingot@0",
+        "contenttweaker:methodology_processor@0",
+        "enderio:item_alloy_ingot@0",
+        "appliedenergistics2:material@44",
+        "enderio:item_material@1",
+        "appliedenergistics2:material@43",
+        "enderio:item_alloy_ingot@0",
+        "contenttweaker:methodology_processor@0",
+        "enderio:item_alloy_ingot@0"
+      ]
+    },
+    {
+      "slot": 1,
+      "result": "appliedenergistics2:material@43",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        null,
+        "minecraft:redstone@0",
+        null,
+        "appliedenergistics2:material@0",
+        "appliedenergistics2:material@22",
+        "appliedenergistics2:material@0",
+        null,
+        "appliedenergistics2:material@8",
+        null
+      ]
+    },
+    {
+      "slot": 2,
+      "result": "appliedenergistics2:material@44",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        null,
+        "minecraft:redstone@0",
+        null,
+        "actuallyadditions:item_misc@5",
+        "appliedenergistics2:material@22",
+        "actuallyadditions:item_misc@5",
+        null,
+        "appliedenergistics2:material@8",
+        null
+      ]
+    },
+    {
+      "slot": 3,
+      "result": "enderio:item_material@1",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "enderio:item_alloy_ingot@6",
+        "enderio:item_material@51",
+        "enderio:item_alloy_ingot@6",
+        "enderio:item_material@51",
+        "enderio:item_material@0",
+        "enderio:item_material@51",
+        "enderio:item_alloy_ingot@6",
+        "enderio:item_material@51",
+        "enderio:item_alloy_ingot@6"
+      ]
+    },
+    {
+      "slot": 4,
+      "result": "enderio:item_material@51",
+      "count": 2,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "actuallyadditions:item_dust@4",
+        "appliedenergistics2:material@3",
+        "enderio:item_material@48",
+        "appliedenergistics2:material@3",
+        "enderio:item_material@50",
+        "appliedenergistics2:material@3",
+        "enderio:item_material@48",
+        "appliedenergistics2:material@3",
+        "actuallyadditions:item_dust@4"
+      ]
     }
-  ]
+  ],
+  "order": {
+    "item": "appliedenergistics2:interface@0",
+    "count": 1,
+    "bytes": 95,
+    "jobs": {
+      "appliedenergistics2:interface@0": 1,
+      "appliedenergistics2:material@43": 1,
+      "appliedenergistics2:material@44": 1,
+      "enderio:item_material@1": 1,
+      "enderio:item_material@51": 4
+    },
+    "withdrawals": {
+      "actuallyadditions:item_dust@4": 4,
+      "actuallyadditions:item_misc@5": 2,
+      "appliedenergistics2:material@0": 2,
+      "appliedenergistics2:material@22": 2,
+      "appliedenergistics2:material@3": 8,
+      "appliedenergistics2:material@8": 2,
+      "contenttweaker:methodology_processor@0": 2,
+      "enderio:item_alloy_ingot@0": 4,
+      "enderio:item_alloy_ingot@6": 4,
+      "enderio:item_material@0": 1,
+      "enderio:item_material@48": 4,
+      "enderio:item_material@50": 2,
+      "minecraft:redstone@0": 2
+    }
+  }
 }
