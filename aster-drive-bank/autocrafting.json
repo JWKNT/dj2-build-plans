@@ -61,7 +61,7 @@
       "assembler"
     ]
   ],
-  "status": "Sixteen crafting patterns installed",
+  "status": "Seventeen usable patterns. Slot eighteen failed its seed test.",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -386,6 +386,24 @@
         "minecraft:stone@0",
         "minecraft:stone@0"
       ]
+    },
+    {
+      "slot": 16,
+      "result": "tconstruct:soil@0",
+      "count": 2,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:clay_ball@0",
+        "minecraft:gravel@0",
+        "minecraft:sand@0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "order": {
@@ -630,5 +648,22 @@
     "received": 1,
     "remainder": {},
     "spareCasingRestored": true
+  },
+  "inactivePowderTrial": {
+    "grid": [
+      "contenttweaker:gp_powder@0",
+      "mekanism:otherdust@0",
+      "minecraft:glowstone_dust@0",
+      "minecraft:redstone@0",
+      "actuallyadditions:item_dust@7",
+      null,
+      null,
+      null,
+      null
+    ],
+    "output": "contenttweaker:gp_powder@0",
+    "count": 2,
+    "seed": 1,
+    "net": 1
   }
 }

@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [13,40,295,339,385,406,408,486,494,502,687,744])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [11, 13, 40, 295, 339, 385, 406, 408, 486, 494, 502, 629, 687, 744])
         for receipt in records["receipts"]:
             self.assertLessEqual(receipt["bytes"], bay["cpuBytes"])
             self.assertEqual(receipt["count"], receipt["received"])
@@ -31,7 +31,7 @@ class RecursiveOrders(unittest.TestCase):
                     required[material] += n * runs
             supplied = Counter(receipt["withdrawals"]) + Counter(jobs)
             self.assertEqual(supplied, required + Counter(receipt["remainder"]))
-            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (295, 406, 486, 494, 687, 744) else {}
+            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (295, 406, 486, 494, 629, 687, 744) else {}
             if receipt["bytes"] == 744:
                 expected["minecraft:quartz@0"] = 1
             self.assertEqual(receipt["remainder"], expected)
@@ -70,6 +70,21 @@ class RecursiveOrders(unittest.TestCase):
         self.assertEqual(polished['grid'][4], 'contenttweaker:gp_powder@0')
         self.assertEqual(polished['grid'].count('minecraft:stone@0'), 8)
         self.assertEqual(polished['count'],4)
+
+    def test_seeded_powder(self):
+        root = Path(__file__).parent / 'aster-drive-bank'
+        bay = json.loads((root / 'autocrafting.json').read_text())
+        self.assertEqual(len(bay['patterns'])+1, bay['patternExpansion']['enabled'])
+        grout, powder = bay['patterns'][16], bay['inactivePowderTrial']
+        self.assertCountEqual([k for k in grout['grid'] if k],
+                              ['minecraft:gravel@0', 'minecraft:clay_ball@0', 'minecraft:sand@0'])
+        self.assertEqual(grout['count'], 2)
+        self.assertEqual(powder['output'], 'contenttweaker:gp_powder@0')
+        self.assertEqual(powder['grid'].count(powder['output']), 1)
+        self.assertEqual(powder['count'] - powder['grid'].count(powder['output']), 1)
+        self.assertCountEqual([k for k in powder['grid'] if k and k != powder['output']],
+                              ['minecraft:redstone@0','mekanism:otherdust@0',
+                               'actuallyadditions:item_dust@7','minecraft:glowstone_dust@0'])
 
     def test_expansion(self):
         root = Path(__file__).parent / "aster-drive-bank"

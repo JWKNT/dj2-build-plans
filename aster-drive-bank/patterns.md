@@ -24,6 +24,10 @@ Face the interface from the service aisle and count from the left. These are cra
 | 14 | 1 Crafting Unit | 4 Electrical Steel, 2 Methodology Processors, 2 Fluix ME Glass Cables and 1 Cosmic Alloy |
 | 15 | 1 1k Crafting Storage | 4 Electrical Steel, 3 Energetic Alloy, 1 Crafting Unit and 1 1k ME Storage Component |
 | 16 | 4 Polished Stone | 8 Stone around 1 GP Powder |
+| 17 | 2 Grout | 1 Clay Ball, 1 Gravel and 1 Sand |
+| 18 | Unavailable during GP Powder trial | Check that the failed pattern has been cleared before reusing this slot |
+
+**Use the crafting bench for GP Powder.** The ME order failed even with eight GP Powder in storage. The planner could not use its own output as a seed. The [recorded trial grid](autocrafting.json) mixes one GP Powder with one each of Diamond Dust, Glowstone Dust, Redstone and Crushed Black Quartz. Each operation consumes one GP Powder and produces two, a net gain of one. Keep a backup outside the network. MEK 02 can crush one Diamond into one Diamond Dust and one Black Quartz into one Crushed Black Quartz. The GP recipe uses the crushed form. The Annihilation Core uses the intact crystal.
 
 ### Parallel crafting
 
@@ -38,6 +42,12 @@ One **687-byte** ME Interface order produced 24 distinct items, including the fi
 The ninth E9 processing slot converts one cactus into one Cactus Green. This job used one stored green and made the other three. E9 also smelted eight Energized Dark Ingots from dust. Keep E9 in blocking mode so different recipes wait for the previous inputs to clear.
 
 For a repeat order, check the [withdrawals](recursive-orders.json). The trial started with stocked Stoneburnt, Atomic Alloys, Refined Obsidian, Tin Gears, Steel Rods, RF Powder and Energized Osmium. Separate tests returned four Crushed Lapis from four lapis and four Certus Quartz Crystals from one ore. Black Quartz is a different input. Reserve two per Annihilation Core.
+
+### Black Quartz from ore
+
+At MEK 01, open the south face of the interface above the input crate. Slot seven is a processing pattern for one Black Quartz Ore into two Black Quartz. The return behind the output crate uses the existing conduit. The [Certus gallery](../hub-service-walk/excavator/certus.md) supplies the ore.
+
+An 11-byte order made two Black Quartz. A separate 629-byte ME Interface request started with no Black Quartz. ME ordered a pair from one ore for its Annihilation Core. Check the two jobs in the [material records](recursive-orders.json).
 
 ### Simple Machine Chassis
 
