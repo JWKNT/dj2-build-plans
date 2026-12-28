@@ -101,7 +101,7 @@ class Capacity(unittest.TestCase):
         from collections import Counter
         order = bay[which]
         patterns = {p['result']: p for p in bay['patterns']}
-        self.assertEqual([p['slot'] for p in patterns.values()], list(range(25)))
+        self.assertEqual([p['slot'] for p in patterns.values()], list(range(27)))
         coal = patterns['minecraft:coal_block@0']
         furnace = patterns['minecraft:furnace@0']
         self.assertEqual([coal['count'], furnace['count']], [1, 1])
@@ -114,6 +114,10 @@ class Capacity(unittest.TestCase):
             rod, coal['result'], rod,
             cobble, slab, cobble,
         ])
+        if order.get('patternVersion') == 'previousGlassPattern':
+            previous = bay['previousGlassPattern']
+            self.assertEqual(previous['slot'], 5)
+            patterns[previous['result']] = previous
         if which == 'chassisOrder':
             self.assertEqual(order['availablePatterns'], 9)
             patterns = {k:v for k,v in patterns.items() if v['slot'] < 9}

@@ -13,7 +13,7 @@ Face the interface from the service aisle and count from the left. These are cra
 | 3 | 1 Annihilation Core | 2 Black Quartz, 1 Logic Processor, 1 Fluix Dust and 1 Redstone |
 | 4 | 1 Industrial Machine Chassis | 4 Dark Steel, 4 Industrial Dye Blend and 1 Simple Machine Chassis |
 | 5 | 2 Industrial Dye Blend | 4 Nether Quartz Dust, 2 Crushed Lapis, 2 Organic Green Dye and 1 Organic Black Dye |
-| 6 | 2 Quartz Glass | 5 Nether Quartz Dust and 4 Glass |
+| 6 | 2 Quartz Glass | 5 Certus Quartz Dust and 4 Glass |
 | 7 | 1 Vibrant Quartz Glass | 2 Glowstone Dust and 1 Quartz Glass |
 | 8 | 1 Blank Pattern | 6 Electrical Steel, 2 Vibrant Quartz Glass and 1 Methodology Processor |
 | 9 | 1 Simple Machine Chassis | 4 Energized Dark Ingots, 4 Grains of Infinity and 1 Machine Frame |
@@ -33,6 +33,8 @@ Face the interface from the service aisle and count from the left. These are cra
 | 23 | 6 Cobblestone Slabs | 3 cobblestone across the top row |
 | 24 | 1 Block of Coal | 9 Coal |
 | 25 | 1 Furnace | 4 Compressed Cobblestone, 2 Cobblestone Slabs, 2 Iron Rods and 1 Block of Coal |
+| 26 | 1 Simple Alloy Smelter | 3 Steel Plates, 3 Furnaces, 1 Simple Machine Chassis and 2 Infinity Bimetal Gears |
+| 27 | 1 Alloy Smelter | 3 Steel Plates, 2 Simple Alloy Smelters, 1 Industrial Machine Chassis, 2 Dark Bimetal Gears and 1 Electrical Steel Ingot |
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
@@ -40,7 +42,13 @@ The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity 
 
 **Furnaces.** The first furnace took 35 bytes and nine loose Coal. The next five took 231 bytes and 45 Coal. With only five Iron Rods and five Cobblestone Slabs left, ME made another five rods and six slabs. One slab remained. Each order used stored Compressed Cobblestone. The batch of six supplies both Simple Alloy Smelters for one Alloy Smelter.
 
-**Infuser supplies.** Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all four Reinforced Alloys on the way. Two Refined Obsidian Ingots took 20 bytes with two Refined Obsidian Dust available. The [order record](recursive-orders.json) counts ME inputs. Check the machines for their local infusion materials and osmium separately.
+**Alloy Smelter.** Request the finished machine on the west CPU. The first order took 2,781 bytes and arrived in 3 minutes 19 seconds. It consumed the six stored furnaces from the two runs above. Allow for extra CPU space, 54 loose Coal and other furnace inputs when none are available.
+
+ME made 30 distinct products, including 70 Steel Ingots from 35 iron and 35 Coal Coke. It made 21 plates, 12 rods, 96 sticks, 24 Stone Gears, six Infinity Bimetal Gears, two Dark Bimetal Gears, three Machine Frames and both Simple Alloy Smelters. The order used six stored Atomic Alloys, six RF Powder and 24 Energized Dark Dust. See the [full materials list](recursive-orders.json) before repeating.
+
+**Infuser supplies.** A separate 56-byte order made two Atomic Alloys starting with two iron ingots. ME made both Enriched and Reinforced Alloys in the same job. A later ME Interface took 1,136 bytes and 38 different products, including that same infuser sequence, both Refined Obsidian Ingots, a Machine Frame and both chassis tiers. Use the west CPU for that starting inventory.
+
+Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all four Reinforced Alloys on the way. Two Refined Obsidian Ingots took 20 bytes with two Refined Obsidian Dust available. The [order record](recursive-orders.json) counts ME inputs. Check the machines for their local infusion materials and osmium separately.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
@@ -63,6 +71,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
+| 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
 | 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
 
 The tank above the Fluid Transposer was filled to about 40,000 mB. That supplies about 400 ingots per refill. Check it before ordering a large batch.
@@ -139,6 +148,12 @@ Fit Pattern Expansion Cards in the top two upgrade slots of the ME Interface. Th
 We used one stored Simple Machine Chassis per interface in these runs. Check the balance of Fluix Crystals, Certus Quartz Crystals, organic dyes and Osmiridium before repeating the jobs. Each receipt lists items taken from ME under `withdrawals`. The quantities under `jobs` count items produced, including those consumed later in the order.
 
 ## Blank patterns
+
+**Current recipe.** Slot 6 uses Certus Quartz Dust for Quartz Glass. Keep Nether Quartz Dust for the Industrial Dye Blend in slot 5. The first two blanks on the new recipe took 406 bytes with ten Certus Quartz Dust available.
+
+A three-pattern order on the 1k CPU used 780 bytes. There were no loose crystals, dust, Quartz Glass or Vibrant Quartz Glass in ME. MEK 01 processed four Certus Quartz Ore into 16 crystals. The [South Works](#south-works) milled 15 into dust. That left one spare crystal. Six Quartz Glass and six Vibrant Quartz Glass went into the three patterns. The two dust set aside for the test were returned.
+
+**Earlier Nether Quartz runs.** The measurements below and the earlier batch table use the previous glass recipe. The [order record](recursive-orders.json) marks those receipts with `previousGlassPattern`.
 
 Request a Blank Pattern before setting up another machine. With both kinds of quartz glass depleted, one pattern used **57 bytes**. ME made two Quartz Glass in one operation and then two Vibrant Quartz Glass in separate operations. The last step consumed both pieces. The live stock changes matched the CPU quote. Four glass returned to stock within eleven seconds, so a later inventory check alone can miss the withdrawal.
 

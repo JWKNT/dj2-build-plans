@@ -196,15 +196,15 @@
       "crafting": true,
       "substitute": false,
       "grid": [
-        "appliedenergistics2:material@3",
+        "appliedenergistics2:material@2",
         "minecraft:glass@0",
-        "appliedenergistics2:material@3",
+        "appliedenergistics2:material@2",
         "minecraft:glass@0",
-        "appliedenergistics2:material@3",
+        "appliedenergistics2:material@2",
         "minecraft:glass@0",
-        "appliedenergistics2:material@3",
+        "appliedenergistics2:material@2",
         "minecraft:glass@0",
-        "appliedenergistics2:material@3"
+        "appliedenergistics2:material@2"
       ]
     },
     {
@@ -548,6 +548,42 @@
         "minecraft:stone_slab@3",
         "extrautils2:compressedcobblestone@0"
       ]
+    },
+    {
+      "slot": 25,
+      "result": "enderio:block_simple_alloy_smelter@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "minecraft:furnace@0",
+        "enderio:item_material@0",
+        "minecraft:furnace@0",
+        "enderio:item_material@11",
+        "minecraft:furnace@0",
+        "enderio:item_material@11"
+      ]
+    },
+    {
+      "slot": 26,
+      "result": "enderio:block_alloy_smelter@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "enderio:block_simple_alloy_smelter@0",
+        "enderio:item_material@1",
+        "enderio:block_simple_alloy_smelter@0",
+        "enderio:item_material@73",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_material@73"
+      ]
     }
   ],
   "order": {
@@ -593,7 +629,8 @@
       "enderio:item_alloy_ingot@0": 6,
       "minecraft:glass@0": 4,
       "minecraft:glowstone_dust@0": 4
-    }
+    },
+    "patternVersion": "previousGlassPattern"
   },
   "patternBatch": {
     "item": "appliedenergistics2:material@52",
@@ -610,7 +647,8 @@
       "enderio:item_alloy_ingot@0": 12,
       "minecraft:glass@0": 8,
       "minecraft:glowstone_dust@0": 8
-    }
+    },
+    "patternVersion": "previousGlassPattern"
   },
   "alloyBatches": [
     {
@@ -631,7 +669,8 @@
         "minecraft:glowstone_dust@0": 16,
         "thermalfoundation:material@160": 11
       },
-      "confirmation": "recipient"
+      "confirmation": "recipient",
+      "patternVersion": "previousGlassPattern"
     },
     {
       "count": 3,
@@ -650,7 +689,8 @@
         "minecraft:glowstone_dust@0": 12,
         "thermalfoundation:material@160": 18
       },
-      "confirmation": "terminal"
+      "confirmation": "terminal",
+      "patternVersion": "previousGlassPattern"
     }
   ],
   "steelBatches": [
@@ -684,7 +724,8 @@
         "immersiveengineering:material@17": 2,
         "minecraft:iron_ingot@0": 2,
         "minecraft:redstone@0": 2
-      }
+      },
+      "patternVersion": "previousGlassPattern"
     },
     {
       "item": "appliedenergistics2:material@52",
@@ -706,7 +747,8 @@
         "minecraft:glass@0": 12,
         "minecraft:glowstone_dust@0": 12,
         "minecraft:iron_ingot@0": 9
-      }
+      },
+      "patternVersion": "previousGlassPattern"
     }
   ],
   "chassisOrder": {
@@ -749,7 +791,8 @@
       "plustic:osmiridiumingot@0": 1,
       "thermalfoundation:material@160": 12
     },
-    "received": 2
+    "received": 2,
+    "patternVersion": "previousGlassPattern"
   },
   "patternExpansion": {
     "item": "appliedenergistics2:material@58",
@@ -866,5 +909,23 @@
       "thermalfoundation:material@802": 2
     },
     "received": 1
+  },
+  "previousGlassPattern": {
+    "slot": 5,
+    "result": "appliedenergistics2:quartz_glass@0",
+    "count": 2,
+    "crafting": true,
+    "substitute": false,
+    "grid": [
+      "appliedenergistics2:material@3",
+      "minecraft:glass@0",
+      "appliedenergistics2:material@3",
+      "minecraft:glass@0",
+      "appliedenergistics2:material@3",
+      "minecraft:glass@0",
+      "appliedenergistics2:material@3",
+      "minecraft:glass@0",
+      "appliedenergistics2:material@3"
+    ]
   }
 }
