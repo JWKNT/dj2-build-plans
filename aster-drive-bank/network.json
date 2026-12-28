@@ -373,8 +373,11 @@
     "additionalLoads": [
       "ME Interface",
       "1k Crafting Storage",
-      "ME Pattern Terminal"
-    ]
+      "ME Pattern Terminal",
+      "North ME Interface"
+    ],
+    "onCurrentBranch": 1,
+    "secondDrive": "Move one channel to a separate feed before installing the second reserved drive."
   },
   "autocrafting": "autocrafting.json"
 }

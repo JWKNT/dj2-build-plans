@@ -9,7 +9,7 @@
     [
       7,
       1,
-      -6
+      -7
     ],
     [
       7,
@@ -59,9 +59,16 @@
       -6,
       "A",
       "assembler"
+    ],
+    [
+      7,
+      2,
+      -7,
+      "I",
+      "north interface"
     ]
   ],
-  "status": "Seventeen usable patterns. Slot eighteen cleared after the GP Powder trial.",
+  "status": "36 patterns on the original interface, 1 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -86,7 +93,7 @@
     2,
     2
   ],
-  "requestedChannels": 3,
+  "requestedChannels": 4,
   "terminal": {
     "at": [
       6,
@@ -1092,6 +1099,40 @@
       "appliedenergistics2:material@3",
       "minecraft:glass@0",
       "appliedenergistics2:material@3"
+    ]
+  },
+  "north": {
+    "at": [
+      7,
+      2,
+      -7
+    ],
+    "access": "east",
+    "enabled": 9,
+    "sharesAssemblerAt": [
+      7,
+      2,
+      -6
+    ],
+    "patterns": [
+      {
+        "slot": 0,
+        "result": "appliedenergistics2:part@16",
+        "count": 6,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "appliedenergistics2:material@12",
+          "appliedenergistics2:material@12",
+          "appliedenergistics2:material@12",
+          "appliedenergistics2:part@140",
+          "appliedenergistics2:part@140",
+          "appliedenergistics2:part@140",
+          "appliedenergistics2:material@12",
+          "appliedenergistics2:material@12",
+          "appliedenergistics2:material@12"
+        ]
+      }
     ]
   }
 }

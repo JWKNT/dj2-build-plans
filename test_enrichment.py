@@ -82,3 +82,15 @@ class Enrichment(unittest.TestCase):
         self.assertEqual(run["withdrawals"], {glass: 12, crystal: 2, ore: 1})
         self.assertEqual(run["jobs"], {crystal: 4, dust: 6, fiber: 4})
         self.assertEqual((run["received"], run["remainder"]), (4, {}))
+
+    def test_cable_uses_both_interfaces(self):
+        records = self.book["receipts"]
+        key = "appliedenergistics2:part@16"
+        job, = [r for r in records if r["item"] == key and r["bytes"] == 173]
+        self.assertEqual(job["received"], 12)
+        self.assertEqual(job["jobs"], {
+            key: 12, "appliedenergistics2:material@12": 4,
+            "appliedenergistics2:crystal_seed@1200": 4, "appliedenergistics2:material@8": 2,
+            "appliedenergistics2:part@140": 2, "appliedenergistics2:material@2": 3,
+            "appliedenergistics2:material@0": 4})
+        self.assertEqual(job["remainder"], {"appliedenergistics2:material@0": 2})

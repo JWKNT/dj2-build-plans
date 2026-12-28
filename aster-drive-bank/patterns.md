@@ -2,6 +2,16 @@
 
 Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The west CPU handles up to 4,096 bytes. Use the smaller CPU for short orders when a large machine job is waiting. A single job must fit on one CPU. Check the monitor before repeating a request.
 
+## North interface
+
+The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the assembler.
+
+| Slot | Output | Grid |
+| --- | --- | --- |
+| 1 | 6 ME Glass Cable, Fluix | Three Pure Fluix Crystals across both the top and bottom. Three Quartz Fiber across the middle. |
+
+A request for 12 cables used 173 bytes. With eight Pure Fluix Crystals and four Quartz Fiber already in stock, ME made another four crystals via fresh seeds and two fiber from milled Certus. The job used two regular Fluix Crystals, two sand, six glass, one Certus Quartz Crystal and one Certus Quartz Ore in addition to the stored parts. Both batches arrived in ME.
+
 ## Pattern slots
 
 Face the interface from the service aisle and count from the left. These are crafting patterns with substitutions off. The [equipment map](autocrafting.json) lists the exact nine cells in reading order, with zero-based slot numbers and empty cells marked null.
@@ -239,4 +249,4 @@ The interface order included both cores, the chassis and both batches of dye ble
 
 Request [Methodology Processors](../me-hub/southwest-workshop/rear-feed.md#methodology-station) directly from ME. The workshop can make both prints from silicon and Osmiridium, then assemble each pair with redstone. Check the remaining metals, Simple Machine Chassis, powders, organic dyes and crystals before large orders. For two chassis, a useful dye batch is 8 cactus green, 20 pulverized charcoal, 4 charcoal and 12 eggs. Smelt 8 cactus green with 8 eggs and 8 pulverized charcoal for 8 Organic Green Dye. Separately smelt 4 charcoal with the remaining 4 eggs and 12 pulverized charcoal for 4 Organic Black Dye. Keep the two feeds separate until the machine is empty.
 
-Reserve the last two channels of this branch for the drive expansion. Put processing interfaces on independent feeds and return the finished products to ME. Keep intermediate chests isolated from storage buses that could expose unfinished orders.
+Reserve the last channel for one more drive. A second drive needs a new feed or a channel moved to the planned tower. Put processing interfaces on independent feeds and return the finished products to ME. Keep intermediate chests isolated from storage buses that could expose unfinished orders.

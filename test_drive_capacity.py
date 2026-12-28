@@ -58,23 +58,36 @@ class Capacity(unittest.TestCase):
             self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
         self.assertEqual(pair['channelsByPath'], [3]*15+[2]*4)
         self.assertEqual(pair['secondaryPorts'], [[net['path'][14], 'west', 1]])
-        self.assertEqual(pair['branchLimit']-max(pair['channelsByPath'])-len(pair['positions'])-len(pair['additionalLoads']), 0)
+        self.assertEqual(pair['branchLimit']-max(pair['channelsByPath'])-len(pair['additionalLoads']), pair['onCurrentBranch'])
+        self.assertEqual(pair['onCurrentBranch'], 1)
+        self.assertIn('secondDrive', pair)
 
     def test_first_crafting_bay(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         net = json.loads((root / 'network.json').read_text())
         bay = json.loads((root / net['autocrafting']).read_text())
         self.assertEqual(bay['branchLoadsBefore'], net['futurePair']['channelsByPath'])
-        self.assertEqual(bay['requestedChannels'], 3)
+        self.assertEqual(bay['requestedChannels'], 4)
         self.assertEqual(bay['terminal']['at'], [6,2,-5])
         self.assertEqual(bay['terminal']['channels'], 1)
         self.assertEqual(bay['patterns'][0]['result'], 'appliedenergistics2:interface@0')
         self.assertEqual((bay['cpuBytes'], bay['cards']), (1024, 2))
-        self.assertEqual({row[3]:row[:3] for row in bay['blocks']}, {'I':[7,1,-6], 'C':[7,1,-5], 'A':[7,2,-6]})
-        for x,y,z,k,_ in bay['blocks']:
-            if k in ('I','C'):
+        self.assertEqual({row[4]:row[:4] for row in bay['blocks']}, {
+            'interface':[7,1,-6,'I'], 'storage':[7,1,-5,'C'], 'assembler':[7,2,-6,'A'],
+            'north interface':[7,2,-7,'I']})
+        for x,y,z,k,name in bay['blocks']:
+            if name in ('interface','storage'):
                 self.assertIn([x-1,y,z],net['path'])
-        self.assertEqual(max(bay['branchLoadsBefore'])+bay['requestedChannels'], 6)
+        north = bay['north']
+        self.assertEqual(north['at'], [7,2,-7])
+        self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])
+        self.assertEqual(north['enabled'], 9)
+        self.assertNotIn([7,2,-5], [r[:3] for r in bay['blocks']])
+        first = north['patterns'][0]
+        self.assertEqual((first['slot'], first['count'], first['result']), (0,6,'appliedenergistics2:part@16'))
+        pure = 'appliedenergistics2:material@12'
+        self.assertEqual(first['grid'], [pure]*3 + ['appliedenergistics2:part@140']*3 + [pure]*3)
+        self.assertEqual(max(bay['branchLoadsBefore'])+bay['requestedChannels'], 7)
 
     def test_interface_order_with_empty_subassemblies(self):
         from collections import Counter
