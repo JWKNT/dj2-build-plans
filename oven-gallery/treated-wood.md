@@ -1,4 +1,4 @@
-# Treated wood and automatic coke storage
+# Treated wood and automatic coke ovens
 
 From the lower gallery, cross the low stone sill. Look up beside the blue columns. Feed **birch planks** into the spruce drawer facing south. Take **treated wood and coke** from ME or walk around to the drawer above the transposer on the north side.
 
@@ -27,11 +27,17 @@ three below   F  F  M  P  P
 - **T → P → M**. Enable downward output on the existing tank. Place a Basic Mechanical Pipe directly below it. Run two more straight down. Turn east through the top of the column with the fourth pipe. Keep the oven drains and overflow above the tank intact.
 - **E → F → M**. Run three Ender IO Energy Conduits down from the existing Universal Cable. Turn west once to power the transposer.
 - **M**. Face north, set fill mode and enable automatic input and output. West takes fluid, south takes planks and the top exports boards. Leave the bottom and east item ports off.
-- **K → O**. Stack two bare Ender IO Item Conduits above the output drawer. Extract from the north and south ovens on green, ignoring redstone. On the lower conduit insert down on green at priority zero, with extraction off.
-- **O → C**. Fit a north-facing birch 1×2 drawer above the transposer. Assign boards to the top and coal coke to the bottom. Lock both slots. Each holds 1,024 items. Put the storage bus on the west side of the existing glass cable, against the drawer's east face. It uses one channel.
+- **K ↔ O**. Stack two bare Ender IO Item Conduits above the drawer. Set all three external item connections to insert and extract, always active. At the upper conduit, both ovens receive coal on orange and send coke on green. The lower conduit connects down to O. It sends coal on orange and receives coke on green at priority zero.
+- **O → C**. Fit a north-facing birch 2×2 drawer above the transposer. Put the storage bus on the west side of the existing glass cable against the drawer’s east face. It uses one channel.
 - **Behind M**. The locked spruce input drawer is one block south of the machine at the same height, facing south. It feeds directly into the machine. Leave both drawers without void upgrades.
 
-## Commissioning
+## Fuel and output limits
+
+Lock the populated and empty slots. Each holds 512 items. In drawer index order, assign coal coke, regular coal and treated wood. Leave the fourth slot empty and locked.
+
+Fit a basic whitelist filter on extraction from the drawer. Match regular coal with metadata 0. On insertion into the drawer, use a limited whitelist filter for 64 coal coke, matching metadata and NBT. The cap applies to the coke in the drawer. The transposer feeds boards directly. Leave at least 128 loose coal in the separate ME store. The conduits can reach only the drawer. Restock its coal slot when needed. Do not count a compacted block and its loose equivalent twice.
+
+## Original transposer test
 
 The output drawer started with one board. Four birch planks raised the count to five. The machine pulled from the input drawer and emptied both internal item slots. The ME bus reported one active channel.
 
@@ -47,6 +53,6 @@ Keep all four power conduits bare. Leave covers and facades off the fluid connec
 
 The power and fluid lines enter opposite sides of the transposer. Keep both elbows accessible from below.
 
-## Shared output check
+## Automatic feed test
 
-One coal in each oven delivered two coke to the drawer without manual transfer. Two planks followed the existing route to the upper slot. ME showed 61 coke and 187 boards across the network. A separate read of this drawer found 3 coke and 187 boards. Both slots keep excess stock upstream when full.
+Both ovens were active with the tank at 80,000 mB. The south oven finished and restarted as the drawer changed from 25 to 24 coal and from one to two coke. The 195 boards stayed in place. The fourth slot stayed empty. A second test captured both ovens completing and restarting. The drawer went from 24 coal and 16 coke to 22 coal and 18 coke. The board count and the empty slot were unchanged. Both oven fluid buffers drained even with the main tank full.

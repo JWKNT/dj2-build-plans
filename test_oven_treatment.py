@@ -37,19 +37,27 @@ class TreatedWood(unittest.TestCase):
 
     def test_coke_and_boards(self):
         cells = {tuple(c['at']): c for c in self.plan['cells']}
-        self.assertEqual(cells[2, -2, 0]['block'], 'storagedrawers:basicdrawers@1')
+        self.assertEqual(cells[2, -2, 0]['block'], 'storagedrawers:basicdrawers@2')
         out = self.plan['drawers']['output']
         self.assertEqual((out['front'], out['material']), ('north', 'birch'))
-        self.assertEqual(out['slots'], [
-            dict(position='top', item='immersiveengineering:treated_wood@0', capacity=1024),
-            dict(position='bottom', item='thermalfoundation:material@802', capacity=1024)])
-        for y, sides, mode, signal in [(0, ['north', 'south'], 'INPUT', 'IGNORE'),
-                                       (-1, ['down'], 'OUTPUT', 'NEVER')]:
+        keys = ['thermalfoundation:material@802', 'minecraft:coal@0', 'immersiveengineering:treated_wood@0', None]
+        self.assertEqual(out['slots'], [dict(index=i, item=k, capacity=512) for i, k in enumerate(keys)])
+        self.assertEqual(self.plan['fuelReserve']['count'], 128)
+        self.assertFalse(self.plan['fuelReserve']['automaticRefill'])
+        for y, sides, extract, insert in [(0, ['north', 'south'], 'green', 'orange'),
+                                         (-1, ['down'], 'orange', 'green')]:
             line = cells[2, y, 0]
             self.assertEqual(line['role'], 'coke')
             self.assertEqual(line['item'], 'enderio:item_item_conduit@0')
-            self.assertEqual(line['ports'], [
-                dict(side=d, mode=mode, signal=signal, color='green', priority=0) for d in sides])
+            self.assertEqual([p['side'] for p in line['ports']], sides)
+            for p in line['ports']:
+                self.assertEqual((p['mode'], p['signal'], p['priority']), ('IN_OUT', 'IGNORE', 0))
+                self.assertEqual((p['extract'], p['insert']), (extract, insert))
+        plate = cells[2, -1, 0]['ports'][0]
+        self.assertEqual(plate['insertFilter'], dict(item=keys[0], type='enderio:item_limited_item_filter@0',
+                                                     limit=64, matchMeta=True, matchNBT=True))
+        self.assertEqual(plate['extractFilter'], dict(item=keys[1], type='enderio:item_basic_item_filter@0',
+                                                      matchMeta=True, matchNBT=False))
 
     def test_conduits(self):
         self.assertEqual(self.plan['facades'], [])

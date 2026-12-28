@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "anchor": "Creosote tank between the two coke ovens",
   "axes": [
     "east",
@@ -131,7 +131,7 @@
         0
       ],
       "role": "output",
-      "block": "storagedrawers:basicdrawers@1"
+      "block": "storagedrawers:basicdrawers@2"
     },
     {
       "at": [
@@ -154,17 +154,19 @@
       "ports": [
         {
           "side": "north",
-          "mode": "INPUT",
+          "mode": "IN_OUT",
           "signal": "IGNORE",
-          "color": "green",
-          "priority": 0
+          "priority": 0,
+          "insert": "orange",
+          "extract": "green"
         },
         {
           "side": "south",
-          "mode": "INPUT",
+          "mode": "IN_OUT",
           "signal": "IGNORE",
-          "color": "green",
-          "priority": 0
+          "priority": 0,
+          "insert": "orange",
+          "extract": "green"
         }
       ]
     },
@@ -180,10 +182,24 @@
       "ports": [
         {
           "side": "down",
-          "mode": "OUTPUT",
-          "signal": "NEVER",
-          "color": "green",
-          "priority": 0
+          "mode": "IN_OUT",
+          "signal": "IGNORE",
+          "priority": 0,
+          "insert": "green",
+          "extract": "orange",
+          "insertFilter": {
+            "item": "thermalfoundation:material@802",
+            "type": "enderio:item_limited_item_filter@0",
+            "limit": 64,
+            "matchMeta": true,
+            "matchNBT": true
+          },
+          "extractFilter": {
+            "item": "minecraft:coal@0",
+            "type": "enderio:item_basic_item_filter@0",
+            "matchMeta": true,
+            "matchNBT": false
+          }
         }
       ]
     }
@@ -226,14 +242,24 @@
       "void": false,
       "slots": [
         {
-          "position": "top",
-          "item": "immersiveengineering:treated_wood@0",
-          "capacity": 1024
+          "index": 0,
+          "item": "thermalfoundation:material@802",
+          "capacity": 512
         },
         {
-          "position": "bottom",
-          "item": "thermalfoundation:material@802",
-          "capacity": 1024
+          "index": 1,
+          "item": "minecraft:coal@0",
+          "capacity": 512
+        },
+        {
+          "index": 2,
+          "item": "immersiveengineering:treated_wood@0",
+          "capacity": 512
+        },
+        {
+          "index": 3,
+          "item": null,
+          "capacity": 512
         }
       ]
     }
@@ -326,5 +352,11 @@
       "role": "overflow",
       "block": "extrautils2:trashcanfluid@3"
     }
-  ]
+  ],
+  "fuelReserve": {
+    "item": "minecraft:coal@0",
+    "count": 128,
+    "location": "separate ME storage outside the conduit route",
+    "automaticRefill": false
+  }
 }
