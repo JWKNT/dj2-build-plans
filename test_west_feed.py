@@ -61,7 +61,7 @@ class WestFeed(unittest.TestCase):
         self.assertEqual(route['sign'],[-9,4,7])
         self.assertTrue(all(len(line)<=15 for line in route['label']))
         recipes=d['interface']['patterns']
-        self.assertEqual(len(recipes),4)
+        self.assertEqual(len(recipes),5)
         for index,(pattern,trial) in enumerate(zip(recipes,run['mixed_trial']),1):
             self.assertEqual(pattern['slot'],index)
             self.assertEqual(pattern['inputs'],{trial['input']:1})
@@ -94,6 +94,7 @@ class WestFeed(unittest.TestCase):
         self.assertFalse(d['covers'] or d['facades'])
         printed = [next(iter(p['outputs'])) for p in w['interface']['patterns']]
         finished = ['appliedenergistics2:material@' + str(i) for i in range(22, 25)]
+        finished.append('contenttweaker:methodology_processor@0')
         for i, key in enumerate(finished, 1):
             self.assertEqual(d['patterns'][i-1], dict(slot=i, inputs={
                 printed[0]: 1, printed[i]: 1, 'minecraft:redstone@0': 1}, outputs={key: 1}))
@@ -140,3 +141,21 @@ class WestFeed(unittest.TestCase):
         self.assertIn(cell['circuit'], rear['containers'][1]['filter']['allow'])
         self.assertEqual(cell['access']['at'], [x, y-2, z+1])
         self.assertEqual(cell['access']['connectorAt'], [x-1, y-2, z+1])
+
+
+    def test_methodology_orders(self):
+        west = json.loads((folder / 'west-feed.json').read_text())
+        lower = json.loads((folder / 'assembly-feed.json').read_text())
+        part = 'contenttweaker:printed_methodolgy_circuit@0'
+        ingot = 'plustic:osmiridiumingot@0'
+        proc = 'contenttweaker:methodology_processor@0'
+        self.assertEqual(west['interface']['patterns'][4],
+                         dict(slot=5, inputs={ingot: 1}, outputs={part: 1}, testedIn='assembly-feed.json'))
+        orders = [r for r in lower['orders'] if r['item'] == proc]
+        self.assertEqual([r['received'] for r in orders], [1, 3])
+        for r in orders:
+            n = r['received']
+            self.assertEqual(r['jobs'], {proc: n, part: n, 'appliedenergistics2:material@20': n})
+            self.assertEqual(r['withdrawals'], {ingot: n, 'appliedenergistics2:material@5': n,
+                                                'minecraft:redstone@0': n})
+            self.assertGreater(r['bytes'], 0)

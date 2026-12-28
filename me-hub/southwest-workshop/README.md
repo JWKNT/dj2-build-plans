@@ -1,6 +1,6 @@
 # Southwest Workshop
 
-**In progress** · House lead · Revision 12
+**In progress** · House lead · Revision 13
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
@@ -19,9 +19,9 @@ The [west cable route](west-feed.json) runs from the west face of the main contr
 
 We returned one of the two recovered silver Tyrian tiles through the new interface. Its buffer emptied and the terminal count rose from two to three. The glass cable at the interface showed power with a channel count of zero during this transfer. Check the actual delivery when testing this line.
 
-The [second interface](assembly-feed.json) supplies finished Logic, Calculation and Engineering Processors. Keep the wall lever on and the floor lever off. Each request can also schedule its own missing prints.
+The [second interface](assembly-feed.json) supplies finished Logic, Calculation, Engineering and Methodology Processors. Keep the wall lever on and the floor lever off. Each request can also schedule its own missing prints.
 
-The four patterns in the west interface supply Printed Silicon, Printed Logic Circuit, Printed Calculation Circuit and Printed Engineering Circuit, in that order. Each pattern takes one item. Two terminal orders per pattern returned the requested quantities. Each print used 10 bytes in these tests. See the [two lever settings](rear-feed.md) before using either chest by hand.
+The first four patterns in the west interface supply Printed Silicon, Printed Logic Circuit, Printed Calculation Circuit and Printed Engineering Circuit, in that order. Each pattern takes one item. Two terminal orders per pattern returned the requested quantities. Each print used 10 bytes in these tests. Slot five turns an Osmiridium ingot into a Printed Methodology Circuit. A dedicated press sits below the Logic feed. The assembly tests include the fifth pattern. See the [two lever settings](rear-feed.md) before using either chest by hand.
 
 ## Charger
 

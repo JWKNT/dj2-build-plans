@@ -12,11 +12,11 @@ Stand in the south aisle facing north. The left lever hangs on the wall over the
 
 **Never switch both on.** Before manual use, check that the CPU is idle and ask others to hold new orders. After collection, turn the floor lever off first, then restore the wall lever.
 
-The [ME feed and return](west-feed.json) includes the four exact patterns and tested orders. The green return starts at the east chest on the west side. Fit an Advanced Item Filter on extraction. Allow the four prints, the three standard processors, the printed Methodology circuit and the Methodology Processor. Match metadata and NBT. Redstone stays in the tray. This filter determines what can return to ME. The west interface supplies four prints. The second interface supplies three finished processors. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
+The [ME feed and return](west-feed.json) includes the five exact patterns and tested orders. The green return starts at the east chest on the west side. Fit an Advanced Item Filter on extraction. Allow the four prints, the three standard processors, the printed Methodology circuit and the Methodology Processor. Match metadata and NBT. Redstone stays in the tray. This filter determines what can return to ME. The west interface supplies five prints. The second interface supplies four finished processors. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
 
 ### Request a print from ME
 
-Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. To request a finished processor instead, search for **Logic Processor**, **Calculation Processor** or **Engineering Processor**. Use the same switch positions. Leave the east chest empty so it can collect the outputs.
+Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. To request a finished processor instead, search for **Logic Processor**, **Calculation Processor**, **Engineering Processor** or **Methodology Processor**. Use the same switch positions. Leave the east chest empty so it can collect the outputs.
 
 ### How the assembly order moves
 
@@ -26,7 +26,7 @@ The [assembly feed](assembly-feed.json) branches east from the last glass cable 
 | --- | --- | --- |
 | W13 | Existing Fluix glass cable | Keep the connection above to the print interface |
 | W12 and W11 | Two Fluix smart cables | One channel east to the assembly interface |
-| W10 | ME Interface | Processing patterns in order, Logic, Calculation and Engineering |
+| W10 | ME Interface | Processing patterns in order, Logic, Calculation, Engineering and Methodology |
 | W9 | Wooden Storage Crate | Buffer one printed circuit, one Printed Silicon and one redstone per unit |
 | W8 | Existing item conduit | Extract from the west on green, always active |
 
@@ -34,13 +34,15 @@ Keep the crate off storage buses. The three filters around the Inscriber send th
 
 ### Methodology station
 
-At W11, S7, replace the charcoal floor tile beneath the Logic feed with an upright Inscriber. The smart cable immediately below it powers the machine. Keep the extra connection above it set to extraction disabled. The north face of the conduit above still serves the Logic press.
+At W11, S7, replace the charcoal floor tile beneath the Logic feed with an upright Inscriber. Fit a dedicated Methodology Press in the top slot. To copy the library press, put it above one steel block in the manual Inscriber. Return the original to the library. The smart cable immediately below it powers the machine. Keep the extra connection above it set to extraction disabled. The north face of the conduit above still serves the Logic press.
 
 The existing return conduit at W12, S7 has two independent faces. The **west face** still sends finished items into ME on green. On the **east face**, insert only Osmiridium on red and extract prints on blue. Use metadata matching and disable ore dictionary matching. The green assembly filter above the lower Inscriber now accepts four printed circuits. Keep Printed Silicon on the bottom.
 
 For service, approach from S8 below the counter. Stand on temporary steps two blocks above the raised rail at W11 to open the Inscriber, or W12 to adjust the connector. Remove the steps after use. [Port positions and item IDs](rear-feed.json) use the hall origin.
 
 ### Test orders
+
+Both Methodology tests began with zero Printed Silicon and zero Printed Methodology Circuits. ME scheduled both printing steps and assembly. Each processor used one silicon, one Osmiridium ingot and one redstone. The single order used 30 bytes and the three-processor order used 90 bytes.
 
 With both prints stocked, each of the three processors took 12 bytes and arrived in ME. A 63-byte order for three Logic Processors used two stocked circuits and one stocked Printed Silicon. The CPU made the missing circuit and two more Printed Silicon. With both print bins empty, a 60-byte order made two Logic Processors from two gold, two silicon and two redstone.
 

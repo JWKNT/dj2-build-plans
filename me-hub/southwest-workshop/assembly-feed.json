@@ -89,6 +89,17 @@
       "outputs": {
         "appliedenergistics2:material@24": 1
       }
+    },
+    {
+      "slot": 4,
+      "inputs": {
+        "contenttweaker:printed_methodolgy_circuit@0": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "outputs": {
+        "contenttweaker:methodology_processor@0": 1
+      }
     }
   ],
   "orders": [
@@ -194,6 +205,48 @@
         "minecraft:redstone@0": 2
       },
       "received": 2
+    },
+    {
+      "item": "contenttweaker:methodology_processor@0",
+      "count": 1,
+      "bytes": 30,
+      "jobs": {
+        "appliedenergistics2:material@20": 1,
+        "contenttweaker:methodology_processor@0": 1,
+        "contenttweaker:printed_methodolgy_circuit@0": 1
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 1,
+        "minecraft:redstone@0": 1,
+        "plustic:osmiridiumingot@0": 1
+      },
+      "observed": {
+        "appliedenergistics2:material@5": 0,
+        "minecraft:redstone@0": 1,
+        "plustic:osmiridiumingot@0": 1
+      },
+      "received": 1
+    },
+    {
+      "item": "contenttweaker:methodology_processor@0",
+      "count": 3,
+      "bytes": 90,
+      "jobs": {
+        "appliedenergistics2:material@20": 3,
+        "contenttweaker:methodology_processor@0": 3,
+        "contenttweaker:printed_methodolgy_circuit@0": 3
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 3,
+        "minecraft:redstone@0": 3,
+        "plustic:osmiridiumingot@0": 3
+      },
+      "observed": {
+        "appliedenergistics2:material@5": 0,
+        "minecraft:redstone@0": 3,
+        "plustic:osmiridiumingot@0": 3
+      },
+      "received": 3
     }
   ]
 }

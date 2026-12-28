@@ -217,6 +217,16 @@
             "received": 1
           }
         ]
+      },
+      {
+        "slot": 5,
+        "inputs": {
+          "plustic:osmiridiumingot@0": 1
+        },
+        "outputs": {
+          "contenttweaker:printed_methodolgy_circuit@0": 1
+        },
+        "testedIn": "assembly-feed.json"
       }
     ]
   },
