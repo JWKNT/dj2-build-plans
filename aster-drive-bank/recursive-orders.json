@@ -1165,6 +1165,22 @@
       "ingredients": {
         "enderio:item_material@14": 1
       }
+    },
+    "solarflux:photovoltaic_cell_5@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@5": 3,
+        "alchemistry:ingot@3": 3,
+        "solarflux:photovoltaic_cell_4@0": 3
+      }
+    },
+    "solarflux:solar_panel_7@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "solarflux:photovoltaic_cell_5@0": 3,
+        "solarflux:solar_panel_6@0": 4,
+        "actuallyadditions:item_crystal_empowered@4": 2
+      }
     }
   },
   "receipts": [

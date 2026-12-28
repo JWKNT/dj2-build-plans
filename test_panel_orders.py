@@ -93,6 +93,23 @@ class SolarChain(unittest.TestCase):
                 for attr in ("grid", "count"):
                     self.assertEqual(row[attr], rows[row["result"]][attr])
 
+    def test_installed_only(self):
+        installed = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
+        for i, tier in enumerate(self.db["tiers"], 1):
+            plan = self.order(i, 2, installed=True)
+            self.assertLessEqual(set(plan["make"]), set(installed))
+            self.assertFalse(set(plan["supply"]) & set(installed))
+            if tier["item"] not in installed:
+                self.assertEqual(plan["supply"], {tier["item"]: 2})
+                self.assertFalse(plan["make"])
+        self.assertEqual(self.order(6, 2, installed=True), self.order(6, 2, upstream=True))
+        pair = self.order(7, 2, {"solarflux:solar_panel_6@0": 4}, installed=True)
+        self.assertEqual(pair["make"]["solarflux:photovoltaic_cell_5@0"], 3)
+        self.assertNotIn("solarflux:solar_panel_6@0", pair["make"])
+        lime = "minecraft:stained_glass@5"
+        if lime not in installed:
+            self.assertEqual(pair["supply"][lime], 3)
+
     def test_upstream_batches(self):
         for tier in range(1, 14):
             plan = self.order(tier, 2, upstream=True)

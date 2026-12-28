@@ -554,7 +554,8 @@
         "solarflux:photovoltaic_cell_4@0",
         "solarflux:photovoltaic_cell_4@0",
         "solarflux:photovoltaic_cell_4@0"
-      ]
+      ],
+      "westSlot": 6
     },
     {
       "plannedSlot": 7,
@@ -570,7 +571,8 @@
         "solarflux:solar_panel_6@0",
         "actuallyadditions:item_crystal_empowered@4",
         "solarflux:solar_panel_6@0"
-      ]
+      ],
+      "westSlot": 7
     },
     {
       "plannedSlot": 8,
@@ -900,7 +902,7 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 5,
+    "installed": 7,
     "enabled": 9
   }
 }

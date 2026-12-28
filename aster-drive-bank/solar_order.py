@@ -5,16 +5,19 @@ import json
 from pathlib import Path
 
 
-def order(tier, amount, stock=None, upstream=False):
+def order(tier, amount, stock=None, upstream=False, installed=False):
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
     joint = {}
-    if upstream:
+    if installed:
+        by_item = {}
+    if upstream or installed:
         data = json.loads(Path(__file__).with_name("recursive-orders.json").read_text())
         for key, row in data["recipes"].items():
             by_item.setdefault(key, {"count": row["yieldPerOperation"], "inputs": row["ingredients"]})
-        for row in records["plannedBranch"]:
-            by_item.setdefault(row["result"], row)
+        if not installed:
+            for row in records["plannedBranch"]:
+                by_item.setdefault(row["result"], row)
         for group in data["jointProducts"]:
             for product in group["outputs"]:
                 joint[product] = group["outputs"]
@@ -58,8 +61,11 @@ if __name__ == "__main__":
     parser.add_argument("tier", type=int, choices=range(1, 14))
     parser.add_argument("amount", type=int)
     parser.add_argument("--stock", type=Path)
-    parser.add_argument("--upstream", action="store_true",
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--installed", action="store_true",
+                      help="Use only the published ME patterns and list missing recipes as supplies")
+    mode.add_argument("--upstream", action="store_true",
                         help="Include ME recipes and planned glass and dye patterns")
     args = parser.parse_args()
     stock = json.loads(args.stock.read_text()) if args.stock else {}
-    print(json.dumps(order(args.tier, args.amount, stock, args.upstream), indent=2))
+    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed), indent=2))

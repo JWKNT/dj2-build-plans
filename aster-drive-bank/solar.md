@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VI passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The other grids match the recipes shown by JEI in this pack. Check the required machines and available technology before installing those.
+**Panels I through VI passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface now lists Cell V and Panel VII in ME. Their first production run is pending. The remaining grids match the recipes shown by JEI in this pack.
 
 ## Repeat the first run
 
@@ -26,9 +26,11 @@ Keep freshly crafted panels in ME until they reach their intended tier. Check th
 
 Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and the remaining planned glass patterns. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
 
+Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the calculation to the patterns confirmed in ME at this revision. Read `make` for machine jobs and `supply` for everything you still need to provide. If the panel itself has no installed pattern, it appears in `supply` and the job list is empty. Use `--upstream` to see the full planned route instead. Neither mode reads live inventory.
+
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–5 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–7 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
