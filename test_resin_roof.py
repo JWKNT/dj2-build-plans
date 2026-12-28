@@ -74,3 +74,37 @@ class CrossbeamWindows(unittest.TestCase):
             self.assertEqual(t['palette'][block['state']],
                              dict(Name=state['id'], Properties=state['properties']))
         self.assertFalse(self.cells)
+
+class EastSkylights(unittest.TestCase):
+    def setUp(self):
+        self.doc = json.loads((farm / 'resin-wings.json').read_text())
+        self.row = {(x,y,z): k for x,y,z,k,_ in self.doc['blocks']}
+
+    def test_pair(self):
+        mid = json.loads((farm / self.doc['joins']).read_text())
+        for k in ('origin','axes','palette'):
+            self.assertEqual(mid[k], self.doc[k])
+        grid = {(x,y,z): k for x,y,z,k,_ in mid['blocks']}
+        self.assertTrue(self.row.keys().isdisjoint(grid))
+        self.assertEqual(len(self.row), 54)
+        self.assertEqual(Counter(self.row.values()), {'M':24,'D':6,'G':20,'L':4})
+        self.assertEqual(self.doc['counts'], Counter(self.row.values()))
+        grid.update(self.row)
+        for z in range(14,24):
+            beam = z in (14,17,20,23)
+            self.assertEqual(''.join(grid[x,4,z] for x in range(8)), 'DMLMDMLD' if beam else 'MGGGMGGM')
+            self.assertEqual(''.join(grid.get((x,3,z),'.') for x in range(8)), 'M...M..M' if beam else '........')
+        for area, n in [('aisle',40),('roof',48)]:
+            self.assertGreaterEqual(self.doc[area]['minimum'], 8)
+            self.assertEqual(self.doc[area]['positions'], n)
+
+    def test_structure(self):
+        t = structure(farm / 'resin-wings.nbt')
+        self.assertEqual(t['size'], [8,2,10])
+        self.assertFalse(t['entities'])
+        for block in t['blocks']:
+            x,y,z = block['pos']
+            spec = self.doc['palette'][self.row.pop((x,y+3,z+14))]
+            self.assertEqual(t['palette'][block['state']],
+                             dict(Name=spec['id'], Properties=spec['properties']))
+        self.assertFalse(self.row)

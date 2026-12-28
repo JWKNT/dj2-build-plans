@@ -95,7 +95,7 @@ Stand on temporary scaffolding to set the two end frames on the window lintels. 
 
 [50 placements](resin-crossing.json) · [Java structure](resin-crossing.nbt)
 
-Two ribs continue east from the middle lamps of the west skylight. The three windows look down on the log, the Frozen Stone aisle and the east bench. Keep the openings to the north and south free for the risers and service access.
+Two ribs continue east from the middle lamps of the west skylight. The three windows look down on the log, the Frozen Stone aisle and the east bench. Keep the riser clear at west 3. The east skylights below complete both ends of the roof.
 
 Read from west 3 to east 7. Use the same material key as the west skylight. The extension takes 22 marble, 6 basalt, 16 Steel Glass and 6 Neon Glowstone.
 
@@ -110,6 +110,31 @@ South   +4            +3
 Start at the east wall. Place the marble feet on the lamps at east 7, then the four blocks above. Work west over the bench. From the south crossing, extend the lower edge of the drawing from the west skylight to the middle aisle. Fill toward the north and hang the four inner brackets last.
 
 The 12 aisle positions measured block light 11–14. The 44 exposed roof positions measured 11–14.
+
+## East skylights
+
+![Skylights and east bench](resin-lights.svg)
+
+[54 placements](resin-wings.json) · [Java structure](resin-wings.nbt)
+
+Stand in the central aisle facing the seven machines. Two pairs of windows extend the crossbeams to the north and south walls. Keep the three columns west of the aisle open on either end for the insulated feed and access. The structure starts on the station axis at height +3, south 14. It skips the completed middle windows.
+
+Read each row from the station axis to east 7. Use 24 Marble Big Tiles, 6 Basalt Big Tiles, 20 Steel Glass and 4 Neon Glowstone.
+
+```text
+South   +4          +3
+   14   DMLMDMLD    M...M..M
+   15   MGGGMGGM    ........
+   16   MGGGMGGM    ........
+   17 through 20 use the existing crossbeams
+   21   MGGGMGGM    ........
+   22   MGGGMGGM    ........
+   23   DMLMDMLD    M...M..M
+```
+
+Start above the two corner lamps at east 7. Use a temporary three-block column in the aisle at east 4, first at south 15 and then at south 22. From each column, place the marble bracket and basalt corner. Remove the temporary column before installing the glass. Work back from the east wall and hang the inner brackets last. Leave both sides of the machine row clear.
+
+The 40 floor readings ranged from 11 to 14. The 48 roof readings ranged from 11 to 14.
 
 ## Service access
 
@@ -159,7 +184,7 @@ After glazing, all 118 new pieces matched. The lowest block light remained 11 at
 
 ## East bench
 
-Apply the [east bench overlay](east-bench.json) after the floor and walls. It uses the same north Farming Station origin. The five machines below are installed. Stand in the aisle at east 4, facing east. Machines face west.
+Apply the [east bench overlay](east-bench.json) after the floor and walls. It uses the same north Farming Station origin. All seven bays are occupied. Stand in the aisle at east 4, facing east. Machines face west.
 
 | South | East 5, crop height | East 6, crop height |
 | ---: | --- | --- |
@@ -167,10 +192,10 @@ Apply the [east bench overlay](east-bench.json) after the floor and walls. It us
 | 16 | Electrolytic Separator | Hydrogen tube |
 | 17 | Pressurized Reaction Chamber | Hydrogen tube |
 | 18 | Rotary Condensentrator | Rear access |
-| 19 | Spare bay | Rear access |
+| 19 | Chemical Crystallizer | Rear access |
 | 20 | Vat | Rear access |
 | 21 | Fluid Transposer | Rear access |
-| 22 | Spare bay | Rear access |
+| 22 | Magma Crucible | Rear access |
 
 Keep the walkway at east 4 open. At east 5, south 14 through 22, the eleven Basic Universal Cables replace nine original floor blocks and continue one position north and one up. Place the MV connector above the raised end. One insulated span joins the gallery relay. The new diorite landing west of the connector provides access from the walk.
 
@@ -178,7 +203,9 @@ The Separator uses nine basic Ender IO Fluid Conduits. Start at the shared water
 
 Keep the four hydrogen tubes separate. The service aisle is behind the last five bays. The three original deck rows measured block light 11–13 before machines went in.
 
-During substrate production, ethene passes directly into the Rotary Condensentrator. The Vat and Fluid Transposer share a separate pair of bays. Carry the HDPE pellets to the Enrichment Chamber on Press Road. Keep the final bay available for service.
+During substrate production, ethene passes directly into the Rotary Condensentrator. Keep the dosing tank above the reaction chamber accessible from the front. Carry the HDPE pellets to the Enrichment Chamber on Press Road.
+
+At the south end the Magma Crucible sends fluid north to the Fluid Transposer. Both face the aisle. Leave the Transposer in fill mode. For a [redstone batch](../excavator/cinnabar.md#destabilized-redstone-at-the-plastic-shop), pause its automatic output and leave the Crucible’s automatic output on. With 15 Destabilized Redstone Ore and 15 Cryotheum Dust, collect 60, 60 and 30 redstone. Check that both tanks are empty and turn automatic output back on before switching recipes.
 
 ## West bench
 

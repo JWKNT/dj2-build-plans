@@ -165,7 +165,14 @@ class ResinShop(unittest.TestCase):
         for x,y,z in machines:
             self.assertIn((x,y-1,z),cables)
         self.assertEqual(bench['dosing_access'],[5,1,17])
-        self.assertEqual(bench['row'][-2:], [[5,0,20,'Vat'],[5,0,21,'Fluid Transposer']])
+        self.assertEqual(bench['row'][3:], [[5,0,19,'Chemical Crystallizer'],[5,0,20,'Vat'],
+                                             [5,0,21,'Fluid Transposer'],[5,0,22,'Magma Crucible']])
+        self.assertEqual(machines, [(5,0,z) for z in range(16,23)])
+        self.assertFalse(bench['spare_bays'])
+        self.assertEqual(bench['dosing_tank']['at'], bench['dosing_access'])
+        self.assertEqual(bench['transposer_mode'], 'fill')
+        self.assertEqual([m['south'] for m in bench['casting_pair']], [22,21])
+        self.assertTrue(all(m['auto_output'] and not m['auto_input'] for m in bench['casting_pair']))
         self.assertEqual(bench['water']['item'],'enderio:item_liquid_conduit@0')
         self.assertEqual(bench['water']['tee'],[6,-3,16])
         self.assertEqual(ducts[2:6],[(6,h,14) for h in range(-2,2)])

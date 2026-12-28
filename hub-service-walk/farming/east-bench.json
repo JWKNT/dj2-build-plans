@@ -7,7 +7,7 @@
   ],
   "base": "resin-shop.json",
   "row_facing": "west",
-  "phase": "Substrate commissioning. Use the existing foundry Enrichment Chamber.",
+  "phase": "Seven machines installed. Leave the rear aisle open for service.",
   "row": [
     [
       5,
@@ -30,6 +30,12 @@
     [
       5,
       0,
+      19,
+      "Chemical Crystallizer"
+    ],
+    [
+      5,
+      0,
       20,
       "Vat"
     ],
@@ -38,6 +44,12 @@
       0,
       21,
       "Fluid Transposer"
+    ],
+    [
+      5,
+      0,
+      22,
+      "Magma Crucible"
     ]
   ],
   "hydrogen_tubes": [
@@ -62,18 +74,7 @@
       17
     ]
   ],
-  "spare_bays": [
-    [
-      5,
-      0,
-      19
-    ],
-    [
-      5,
-      0,
-      22
-    ]
-  ],
+  "spare_bays": [],
   "water_isolation": {
     "at": [
       5,
@@ -307,5 +308,45 @@
       0,
       22
     ]
-  ]
+  ],
+  "dosing_tank": {
+    "at": [
+      5,
+      1,
+      17
+    ],
+    "id": "thermalexpansion:tank",
+    "meta": 0
+  },
+  "casting_pair": [
+    {
+      "south": 22,
+      "model": "thermalexpansion:machine@6",
+      "side_cache": [
+        0,
+        0,
+        2,
+        3,
+        0,
+        3
+      ],
+      "auto_input": false,
+      "auto_output": true
+    },
+    {
+      "south": 21,
+      "model": "thermalexpansion:machine@8",
+      "side_cache": [
+        3,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "auto_input": false,
+      "auto_output": true
+    }
+  ],
+  "transposer_mode": "fill"
 }

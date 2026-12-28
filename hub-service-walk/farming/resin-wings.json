@@ -1,0 +1,123 @@
+{
+  "origin": "North Farming Station at crop height",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      0,
+      3,
+      14
+    ],
+    [
+      7,
+      4,
+      23
+    ]
+  ],
+  "joins": "resin-crossing.json",
+  "palette": {
+    "M": {
+      "id": "chisel:marble2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "D": {
+      "id": "chisel:basalt2",
+      "meta": 7,
+      "properties": {
+        "variation": "7"
+      }
+    },
+    "L": {
+      "id": "chisel:glowstone1",
+      "meta": 15,
+      "properties": {
+        "variation": "15"
+      }
+    },
+    "G": {
+      "id": "chisel:glass",
+      "meta": 9,
+      "properties": {
+        "variation": "9"
+      }
+    }
+  },
+  "counts": {
+    "M": 24,
+    "D": 6,
+    "L": 4,
+    "G": 20
+  },
+  "aisle": {
+    "positions": 40,
+    "minimum": 11,
+    "maximum": 14
+  },
+  "roof": {
+    "positions": 48,
+    "minimum": 11,
+    "maximum": 14
+  },
+  "blocks": [
+    [0, 3, 14, "M", "rib"],
+    [4, 3, 14, "M", "rib"],
+    [7, 3, 14, "M", "rib"],
+    [0, 3, 23, "M", "rib"],
+    [4, 3, 23, "M", "rib"],
+    [7, 3, 23, "M", "rib"],
+    [0, 4, 14, "D", "roof"],
+    [1, 4, 14, "M", "roof"],
+    [2, 4, 14, "L", "roof"],
+    [3, 4, 14, "M", "roof"],
+    [4, 4, 14, "D", "roof"],
+    [5, 4, 14, "M", "roof"],
+    [6, 4, 14, "L", "roof"],
+    [7, 4, 14, "D", "roof"],
+    [0, 4, 15, "M", "roof"],
+    [1, 4, 15, "G", "roof"],
+    [2, 4, 15, "G", "roof"],
+    [3, 4, 15, "G", "roof"],
+    [4, 4, 15, "M", "roof"],
+    [5, 4, 15, "G", "roof"],
+    [6, 4, 15, "G", "roof"],
+    [7, 4, 15, "M", "roof"],
+    [0, 4, 16, "M", "roof"],
+    [1, 4, 16, "G", "roof"],
+    [2, 4, 16, "G", "roof"],
+    [3, 4, 16, "G", "roof"],
+    [4, 4, 16, "M", "roof"],
+    [5, 4, 16, "G", "roof"],
+    [6, 4, 16, "G", "roof"],
+    [7, 4, 16, "M", "roof"],
+    [0, 4, 21, "M", "roof"],
+    [1, 4, 21, "G", "roof"],
+    [2, 4, 21, "G", "roof"],
+    [3, 4, 21, "G", "roof"],
+    [4, 4, 21, "M", "roof"],
+    [5, 4, 21, "G", "roof"],
+    [6, 4, 21, "G", "roof"],
+    [7, 4, 21, "M", "roof"],
+    [0, 4, 22, "M", "roof"],
+    [1, 4, 22, "G", "roof"],
+    [2, 4, 22, "G", "roof"],
+    [3, 4, 22, "G", "roof"],
+    [4, 4, 22, "M", "roof"],
+    [5, 4, 22, "G", "roof"],
+    [6, 4, 22, "G", "roof"],
+    [7, 4, 22, "M", "roof"],
+    [0, 4, 23, "D", "roof"],
+    [1, 4, 23, "M", "roof"],
+    [2, 4, 23, "L", "roof"],
+    [3, 4, 23, "M", "roof"],
+    [4, 4, 23, "D", "roof"],
+    [5, 4, 23, "M", "roof"],
+    [6, 4, 23, "L", "roof"],
+    [7, 4, 23, "D", "roof"]
+  ]
+}
