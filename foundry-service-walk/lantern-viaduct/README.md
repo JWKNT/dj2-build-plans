@@ -12,6 +12,28 @@ Install the [vault feed](../../east-machine-gallery/reliquary-feed.json) separat
 
 The [Lantern stair](../../aster-foundry/#lantern-stair) now opens the north rail at east 43–44. Build the stair before the upper rails. The original structure below still contains the two rail blocks at the foot of the stair.
 
+## Machine terrace
+
+[Terrace blocks and access lanes](machine-terrace.json) · [Java structure](machine-terrace.nbt)
+
+![Two five by five machine bays with a central cross aisle and an exposed service route below](machine-terrace.svg)
+
+Both bays span S5–9. Bay A occupies E60–64 and Bay B occupies E66–70. Each has six blocks of clear height above the floor. Keep E65 open between them. From the road, enter at E65 or E71. The eastern aisle widens to include E72 just past the post. Leave the glazed lane at S11 clear between the press hall and tower.
+
+The 401 blocks include the existing road edge, the original beam lights and the glazed roof. Use the structure as a repair reference for the complete shell. Keep the Fluix line at S10 accessible from below. The 117 light readings record the empty terrace before machine installation.
+
+## North service walk
+
+[Block list and openings](north-walk.json) · [Java structure](north-walk.nbt)
+
+Turn north at E61–62 or E71–72 on the way to Tower B. The blue border marks the edge of the lower walk. Seven flush lamps light 42 standing positions under the machine bays. Light ranges from 11 to 14, with three blocks of headroom.
+
+![The two entrances below the machine bays](north-walk.svg)
+
+For repairs, the new walk takes 28 blue Tyrian, 29 silver Tyrian, seven Neon and 22 gold-edged glass blocks. The structure includes only these additions. Keep the graphite sills and the exposed Fluix line at S10.
+
+**These openings supersede the original rails below.** At S8, leave out the four panes and four glass blocks at the entrance pairs. Keep the rest of the rail intact. When rebuilding, finish the deck and guard before opening the entrances.
+
 ## Upper rails and eaves
 
 [148 additions and clearance](upper-rails.json) · [Java structure](upper-rails.nbt) · [Stair and chevrons](../../aster-foundry/#road-inlay)

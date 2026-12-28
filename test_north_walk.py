@@ -1,0 +1,71 @@
+import json
+from collections import Counter
+from pathlib import Path
+import unittest
+from xml.etree import ElementTree
+
+
+class NorthWalk(unittest.TestCase):
+    def test_openings_and_lights(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        read = lambda name: json.loads((folder / (name + '.json')).read_text())
+        deck = read('north-walk')
+        previous = {}
+        for part in (read('plan'), read('upper-rails')):
+            self.assertEqual(part['anchor'], deck['anchor'])
+            for x, h, z, c, _ in part['blocks']:
+                k = part['palette'][c]
+                previous[x, h, z] = k if isinstance(k, str) else f"{k['id']}@{k['meta']}"
+        arches = {(x, h, 8) for x in (61, 62, 71, 72) for h in (-4, -3)}
+        self.assertEqual({tuple(r[:3]) for r in deck['remove']}, arches)
+        for x, h, z, expected in deck['remove']:
+            self.assertEqual(previous.pop((x, h, z)), expected)
+        tiles = {(x, h, z): c for x, h, z, c, _ in deck['blocks']}
+        self.assertFalse(previous.keys() & tiles.keys())
+        self.assertEqual(Counter(tiles.values()), dict(S=29, B=28, C=22, L=7))
+        self.assertEqual(len(tiles), len(deck['blocks']))
+        for x in range(60, 76):
+            for z in range(4, 8):
+                self.assertIn(tiles[x, -5, z], 'SBL')
+                self.assertEqual(tiles.get((x, -4, z)) == 'C', x in (60, 75) or z == 4)
+        clear = {(x, h, z) for x in range(61, 75) for h in range(-4, -1) for z in range(5, 8)}
+        self.assertEqual(clear, set(map(tuple, deck['keep_clear'])))
+        self.assertFalse(clear & (tiles.keys() | previous.keys()))
+        self.assertEqual({tuple(r[:3]) for r in deck['light']}, {q for q in clear if q[1] == -4})
+        self.assertTrue(all(8 <= r[3] <= 15 for r in deck['light']))
+        self.assertEqual(deck['keep_cable'], [[x, -1, 10] for x in range(60, 76)])
+        ElementTree.parse(folder / 'north-walk.svg')
+
+    def test_terrace_and_passages(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        doc = json.loads((folder / 'machine-terrace.json').read_text())
+        grid = {(x, h, z): c for x, h, z, c, _ in doc['blocks']}
+        self.assertEqual(len(grid), 401)
+        self.assertEqual(len(grid), len(doc['blocks']))
+        self.assertEqual(doc['bounds'], [[59, 0, 4], [75, 8, 12]])
+        for x in range(59, 76):
+            for z in range(4, 13):
+                self.assertIn(grid[x, 0, z], 'FSLID')
+                self.assertIn(grid[x, 8, z], 'FBIL')
+        free = {(x, 1, z) for x in range(59, 76) for z in range(4, 13)} - grid.keys()
+        self.assertEqual(free, {tuple(row[:3]) for row in doc['light']})
+        self.assertEqual(len(free), 117)
+        self.assertTrue(all(8 <= row[3] <= 15 for row in doc['light']))
+        self.assertEqual([bay['id'] for bay in doc['bays']], ['A', 'B'])
+        for i, bay in enumerate(doc['bays']):
+            low = 60 + i * 6
+            self.assertEqual(bay['low'], [low, 1, 5])
+            self.assertEqual(bay['high'], [low + 4, 6, 9])
+            for x in range(low, low + 5):
+                for z in range(5, 10):
+                    free.remove((x, 1, z))
+                    self.assertTrue(all((x, h, z) not in grid for h in range(1, 7)))
+        self.assertEqual(free, set(map(tuple, doc['aisles'])))
+        self.assertTrue(all((x, 2, z) not in grid for x, _, z in free))
+        self.assertIn((72, 1, 4), grid)
+        self.assertTrue(all((72, 1, z) in free for z in range(5, 12)))
+        for x in (65, 71):
+            self.assertTrue(all((x, 1, z) in free for z in range(4, 12)))
+        self.assertTrue(all((x, 1, 11) in free for x in range(59, 76)))
+        self.assertEqual(doc['keep_cable'], [[x, -1, 10] for x in range(60, 76)])
+        ElementTree.parse(folder / 'machine-terrace.svg')
