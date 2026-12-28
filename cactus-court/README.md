@@ -6,6 +6,10 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Finished rail
+
+Use the [shared glazing layer](../nursery/glazing.json) for the 24 blocks in the upper ring at height +2. This rail now matches the Steel-Framed Glass around the nursery. Keep the water channel and hopper intact. The builder checked pickup before and after the change. A test item from the southwest corner reached the north chest both times.
+
 Revision 3 uses one central lamp. All four corner drops reached the north chest in a single collection test.
 The north chest opens onto the birch walk. A raised, unbroken channel passes beneath all four planting pads.
 The drawing shows the filled channel. Use the two marked sources only. Remove staging blocks from the water layer and check all four approaches before planting.

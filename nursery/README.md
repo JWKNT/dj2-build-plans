@@ -6,6 +6,14 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Finished rails
+
+[Current glass and corner lamps](glazing.json) · [Java structure](glazing.nbt)
+
+Apply this layer after the two garden walks. It replaces 51 plain glass blocks with Steel-Framed Glass and four corner lights with Neon. Keep the north openings and south stairs clear. At east 6, south 0 the path now has a flush floor lamp. Leave the space above it open. The floor lamp is outside this glass and corner light template.
+
+The same layer includes the [Cactus Court](../cactus-court/) ring. Both walks measured at least 9 block light in the builder’s final check. The original layouts below show the construction sequence.
+
 [Orchard Walk](orchard-walk/) adds four working oaks to the north. Use the two blue entrances on the north side of the courts. The four panels at these openings have been removed.
 
 [Harvest Arches](harvest-arches/) face the orchard above the northern rail. The matching lights upstairs mark the Roots room.
