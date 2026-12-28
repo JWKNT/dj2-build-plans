@@ -25,7 +25,12 @@ Face the interface from the service aisle and count from the left. These are cra
 | 15 | 1 1k Crafting Storage | 4 Electrical Steel, 3 Energetic Alloy, 1 Crafting Unit and 1 1k ME Storage Component |
 | 16 | 4 Polished Stone | 8 Stone around 1 GP Powder |
 | 17 | 2 Grout | 1 Clay Ball, 1 Gravel and 1 Sand |
-| 18 | Free | Removed the GP Powder pattern and reused it for Bronze Blend at MEK 02 |
+| 18 | 1 Stone Gear | 4 sticks in the corners, 4 cobblestone on the edges, center empty |
+| 19 | 1 Infinity Bimetal Gear | 4 Steel Ingots in the corners, 4 Stone Gears on the edges, 1 Grains of Infinity in the center |
+
+Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
+
+The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two iron ingots and two Coal Coke for the steel, then delivered one Infinity Bimetal Gear. The cobblestone supply refilled during the test. Stick stock dropped from 16 to zero.
 
 **Order GP Powder from the [South Works](#south-works).** The original [bench recipe](autocrafting.json) consumes one GP Powder to produce two. Its assembler pattern failed even with eight in storage because ME could not resolve the circular dependency. The South Works keeps one seed in the machine and sends each net gain to ME. Use the intact Black Quartz crystal for Annihilation Cores and the crushed form for GP Powder.
 

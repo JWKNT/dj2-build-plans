@@ -74,7 +74,14 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+10, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+8, bay['patternExpansion']['enabled'])
+        stone, gear = bay['patterns'][17:19]
+        self.assertEqual(stone['grid'][4], None)
+        self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)
+        self.assertEqual(stone['grid'].count('minecraft:cobblestone@0'), 4)
+        self.assertEqual(gear['grid'].count(stone['result']), 4)
+        self.assertEqual(gear['grid'].count('thermalfoundation:material@160'), 4)
+        self.assertEqual(gear['grid'][4], 'enderio:item_material@20')
         grout, powder = bay['patterns'][16], bay['inactivePowderTrial']
         self.assertCountEqual([k for k in grout['grid'] if k],
                               ['minecraft:gravel@0', 'minecraft:clay_ball@0', 'minecraft:sand@0'])
@@ -85,6 +92,22 @@ class RecursiveOrders(unittest.TestCase):
         self.assertCountEqual([k for k in powder['grid'] if k and k != powder['output']],
                               ['minecraft:redstone@0','mekanism:otherdust@0',
                                'actuallyadditions:item_dust@7','minecraft:glowstone_dust@0'])
+
+    def test_gear_delivery(self):
+        from collections import Counter
+        bay = json.loads((Path(__file__).parent / 'aster-drive-bank' / 'autocrafting.json').read_text())
+        stone, gear = bay['patterns'][17:19]
+        job = bay['gearOrder']
+        self.assertEqual(job['received'], job['pending'][gear['result']])
+        self.assertLessEqual(job['bytes'], bay['cpuBytes'])
+        raw = Counter(gear['grid'])
+        raw.update({k:n * raw[stone['result']] for k,n in Counter(stone['grid']).items() if k})
+        self.assertEqual(raw.pop(stone['result']), job['pending'][stone['result']])
+        steel = raw.pop('thermalfoundation:material@160')
+        self.assertEqual(steel, job['pending']['thermalfoundation:material@160'])
+        self.assertEqual(steel, 2 * job['pending']['immersiveengineering:material@17'])
+        raw.update({'minecraft:iron_ingot@0':steel//2,'thermalfoundation:material@802':steel//2})
+        self.assertEqual(dict(raw), job['storage'])
 
     def test_expansion(self):
         root = Path(__file__).parent / "aster-drive-bank"

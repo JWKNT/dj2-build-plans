@@ -404,6 +404,42 @@
         null,
         null
       ]
+    },
+    {
+      "slot": 17,
+      "result": "thermalfoundation:material@23",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:stick@0",
+        "minecraft:cobblestone@0",
+        "minecraft:stick@0",
+        "minecraft:cobblestone@0",
+        null,
+        "minecraft:cobblestone@0",
+        "minecraft:stick@0",
+        "minecraft:cobblestone@0",
+        "minecraft:stick@0"
+      ]
+    },
+    {
+      "slot": 18,
+      "result": "enderio:item_material@11",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@160",
+        "thermalfoundation:material@23",
+        "thermalfoundation:material@160",
+        "thermalfoundation:material@23",
+        "enderio:item_material@20",
+        "thermalfoundation:material@23",
+        "thermalfoundation:material@160",
+        "thermalfoundation:material@23",
+        "thermalfoundation:material@160"
+      ]
     }
   ],
   "order": {
@@ -705,5 +741,22 @@
       "take": 1,
       "make": 1
     }
-  ]
+  ],
+  "gearOrder": {
+    "bytes": 120,
+    "pending": {
+      "enderio:item_material@11": 1,
+      "immersiveengineering:material@17": 2,
+      "thermalfoundation:material@160": 4,
+      "thermalfoundation:material@23": 4
+    },
+    "storage": {
+      "enderio:item_material@20": 1,
+      "minecraft:cobblestone@0": 16,
+      "minecraft:iron_ingot@0": 2,
+      "minecraft:stick@0": 16,
+      "thermalfoundation:material@802": 2
+    },
+    "received": 1
+  }
 }
