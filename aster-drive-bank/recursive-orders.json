@@ -317,6 +317,51 @@
       "ingredients": {
         "minecraft:log@2": 1
       }
+    },
+    "minecraft:stone_slab@3": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:cobblestone@0": 3
+      }
+    },
+    "minecraft:coal_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:coal@0": 9
+      }
+    },
+    "minecraft:furnace@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extrautils2:compressedcobblestone@0": 4,
+        "minecraft:stone_slab@3": 2,
+        "immersiveengineering:material@1": 2,
+        "minecraft:coal_block@0": 1
+      }
+    },
+    "immersiveengineering:material@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 1
+      }
+    },
+    "mekanism:atomicalloy@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:reinforcedalloy@0": 1
+      }
+    },
+    "mekanism:reinforcedalloy@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:enrichedalloy@0": 1
+      }
+    },
+    "mekanism:ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:otherdust@5": 1
+      }
     }
   },
   "receipts": [
@@ -931,6 +976,120 @@
       "received": 1,
       "remainder": {
         "minecraft:stick@0": 2
+      }
+    },
+    {
+      "item": "minecraft:stone_slab@3",
+      "count": 6,
+      "bytes": 17,
+      "jobs": {
+        "minecraft:stone_slab@3": 6
+      },
+      "withdrawals": {
+        "minecraft:cobblestone@0": 3
+      },
+      "received": 6,
+      "remainder": {}
+    },
+    {
+      "item": "mekanism:atomicalloy@0",
+      "count": 4,
+      "bytes": 76,
+      "jobs": {
+        "mekanism:atomicalloy@0": 4,
+        "mekanism:reinforcedalloy@0": 4
+      },
+      "withdrawals": {
+        "mekanism:enrichedalloy@0": 4
+      },
+      "received": 4,
+      "remainder": {}
+    },
+    {
+      "item": "mekanism:ingot@0",
+      "count": 2,
+      "bytes": 20,
+      "jobs": {
+        "mekanism:ingot@0": 2
+      },
+      "withdrawals": {
+        "mekanism:otherdust@5": 2
+      },
+      "received": 2,
+      "remainder": {}
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 2,
+      "bytes": 476,
+      "jobs": {
+        "appliedenergistics2:material@20": 2,
+        "appliedenergistics2:material@3": 10,
+        "appliedenergistics2:material@52": 2,
+        "appliedenergistics2:quartz_glass@0": 4,
+        "appliedenergistics2:quartz_vibrant_glass@0": 4,
+        "contenttweaker:methodology_processor@0": 2,
+        "contenttweaker:printed_methodolgy_circuit@0": 2,
+        "enderio:item_alloy_ingot@0": 12,
+        "immersiveengineering:material@17": 4,
+        "minecraft:quartz@0": 12,
+        "thermalfoundation:material@160": 8
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 14,
+        "minecraft:glass@0": 8,
+        "minecraft:glowstone_dust@0": 8,
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:quartz@0": 3,
+        "minecraft:quartz_ore@0": 2,
+        "minecraft:redstone@0": 2,
+        "plustic:osmiridiumingot@0": 2,
+        "thermalfoundation:material@160": 4,
+        "thermalfoundation:material@802": 4
+      },
+      "received": 2,
+      "remainder": {
+        "minecraft:quartz@0": 5
+      }
+    },
+    {
+      "item": "minecraft:furnace@0",
+      "count": 1,
+      "bytes": 35,
+      "jobs": {
+        "minecraft:coal_block@0": 1,
+        "minecraft:furnace@0": 1
+      },
+      "withdrawals": {
+        "extrautils2:compressedcobblestone@0": 4,
+        "immersiveengineering:material@1": 2,
+        "minecraft:coal@0": 9,
+        "minecraft:stone_slab@3": 2
+      },
+      "received": 1,
+      "remainder": {}
+    },
+    {
+      "item": "minecraft:furnace@0",
+      "count": 5,
+      "bytes": 231,
+      "jobs": {
+        "immersiveengineering:material@1": 5,
+        "minecraft:coal_block@0": 5,
+        "minecraft:furnace@0": 5,
+        "minecraft:stone_slab@3": 6
+      },
+      "withdrawals": {
+        "extrautils2:compressedcobblestone@0": 20,
+        "immersiveengineering:material@1": 5,
+        "minecraft:coal@0": 45,
+        "minecraft:cobblestone@0": 3,
+        "minecraft:iron_ingot@0": 5,
+        "minecraft:stone_slab@3": 5
+      },
+      "received": 5,
+      "remainder": {
+        "minecraft:stone_slab@3": 1
       }
     }
   ]

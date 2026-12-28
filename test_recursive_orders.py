@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [11, 13, 40, 133, 255, 295, 339, 385, 406, 408, 486, 494, 502, 629, 687, 744, 1350])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [11, 13, 17, 20, 35, 40, 76, 133, 231, 255, 295, 339, 385, 406, 408, 476, 486, 494, 502, 629, 687, 744, 1350])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -45,7 +45,25 @@ class RecursiveOrders(unittest.TestCase):
                 expected["minecraft:stick@0"] = 2
             if receipt["bytes"] == 744:
                 expected["minecraft:quartz@0"] = 1
+            if receipt["bytes"] == 476:
+                self.assertEqual(jobs["minecraft:quartz@0"], 12)
+                expected["minecraft:quartz@0"] = 5
+            if receipt["bytes"] == 231:
+                self.assertEqual(jobs["immersiveengineering:material@1"], 5)
+                self.assertEqual(jobs["minecraft:stone_slab@3"], 6)
+                expected["minecraft:stone_slab@3"] = 1
             self.assertEqual(receipt["remainder"], expected)
+
+    def test_furnace_lots(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        data = json.loads((root / "recursive-orders.json").read_text())
+        runs = [r for r in data["receipts"] if r["item"] == "minecraft:furnace@0"]
+        self.assertEqual([(r["received"], r["bytes"]) for r in runs], [(1, 35), (5, 231)])
+        for row in runs:
+            n = row["received"]
+            self.assertEqual(row["withdrawals"]["minecraft:coal@0"], 9 * n)
+            self.assertEqual(row["withdrawals"]["extrautils2:compressedcobblestone@0"], 4 * n)
+            self.assertEqual(row["jobs"]["minecraft:coal_block@0"], n)
 
     def test_deep_interface(self):
         root = Path(__file__).parent / 'aster-drive-bank'
@@ -114,7 +132,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+4, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+2, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

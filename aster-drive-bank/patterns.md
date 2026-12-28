@@ -31,10 +31,16 @@ Face the interface from the service aisle and count from the left. These are cra
 | 21 | 1 Simple SAG Mill | 3 Steel Plates, 2 Forged Cincinnasite Blocks, 1 Simple Machine Chassis, 2 Infinity Bimetal Gears and 1 Piston |
 | 22 | 1 SAG Mill | 3 Steel Plates, 2 Simple SAG Mills, 1 Industrial Machine Chassis, 2 Dark Bimetal Gears and 1 Electrical Steel Ingot |
 | 23 | 6 Cobblestone Slabs | 3 cobblestone across the top row |
+| 24 | 1 Block of Coal | 9 Coal |
+| 25 | 1 Furnace | 4 Compressed Cobblestone, 2 Cobblestone Slabs, 2 Iron Rods and 1 Block of Coal |
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
 The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity Bimetal Gear, a piston and two Forged Cincinnasite Blocks. It made the second gear, all four Stone Gears inside it, eight steel ingots, three plates and a Simple Machine Chassis. A separate 133-byte Dark Bimetal Gear order made its Infinity Bimetal Gear and used four stored Dark Steel Ingots. The full SAG Mill then took 1,350 bytes. The 1k CPU could not take the order. The upgraded west CPU delivered it using 25 different products in the [order record](recursive-orders.json). The network built another Simple SAG Mill and Dark Bimetal Gear, made 34 Steel Ingots and cut six sticks from a birch plank. Two sticks remained. It used one stored piston, a pair of Forged Cincinnasite Blocks and one stored Machine Frame. Budget for additional bytes and supplies if these inputs are depleted.
+
+**Furnaces.** The first furnace took 35 bytes and nine loose Coal. The next five took 231 bytes and 45 Coal. With only five Iron Rods and five Cobblestone Slabs left, ME made another five rods and six slabs. One slab remained. Each order used stored Compressed Cobblestone. The batch of six supplies both Simple Alloy Smelters for one Alloy Smelter.
+
+**Infuser supplies.** Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all four Reinforced Alloys on the way. Two Refined Obsidian Ingots took 20 bytes with two Refined Obsidian Dust available. The [order record](recursive-orders.json) counts ME inputs. Check the machines for their local infusion materials and osmium separately.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 

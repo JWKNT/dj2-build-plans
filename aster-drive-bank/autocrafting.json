@@ -512,6 +512,42 @@
         null,
         null
       ]
+    },
+    {
+      "slot": 23,
+      "result": "minecraft:coal_block@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0",
+        "minecraft:coal@0"
+      ]
+    },
+    {
+      "slot": 24,
+      "result": "minecraft:furnace@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "extrautils2:compressedcobblestone@0",
+        "minecraft:stone_slab@3",
+        "extrautils2:compressedcobblestone@0",
+        "immersiveengineering:material@1",
+        "minecraft:coal_block@0",
+        "immersiveengineering:material@1",
+        "extrautils2:compressedcobblestone@0",
+        "minecraft:stone_slab@3",
+        "extrautils2:compressedcobblestone@0"
+      ]
     }
   ],
   "order": {
