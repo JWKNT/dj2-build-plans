@@ -31,6 +31,14 @@ The first CPU built the second in a 295-byte order. ME made both components, all
 
 The second CPU sits on the [west processor cable](../me-hub/southwest-workshop/west-feed.json). A 486-byte ME Interface job ran for about a minute. During that time a second operator requested eight Nether Quartz Dust and received nine, including a mill bonus. The dust arrived 18 seconds before the interface. The interface order used a stored Machine Frame and four existing Energized Dark Ingots. E9 smelted four more from dust. Both the CPU and interface orders left one spare steel ingot. The [material records](recursive-orders.json) include both orders.
 
+### Interface with no stored frame
+
+One **687-byte** ME Interface order produced 24 distinct items, including the finished interface. We set aside eight Machine Frames for the test. No Steel Casing or Machine Block was available. The order pressed all four plates, assembled the casing, block, frame, both chassis and both cores, and returned one interface. All eight original frames went back into storage.
+
+The ninth E9 processing slot converts one cactus into one Cactus Green. This job used one stored green and made the other three. E9 also smelted eight Energized Dark Ingots from dust. Keep E9 in blocking mode so different recipes wait for the previous inputs to clear.
+
+For a repeat order, check the [withdrawals](recursive-orders.json). The trial started with stocked Stoneburnt, Atomic Alloys, Refined Obsidian, Tin Gears, Steel Rods, RF Powder and Energized Osmium. Separate tests returned four Crushed Lapis from four lapis and four Certus Quartz Crystals from one ore. Black Quartz is a different input. Reserve two per Annihilation Core.
+
 ### Simple Machine Chassis
 
 The ninth slot uses a Machine Frame at the center, Energized Dark Ingots in the corners and Grains of Infinity along the edges. One live order used 18 bytes and delivered one chassis. The first order used a stored Machine Frame. The second row now supplies the frame recipe and its two nested crafting steps. The earlier interface test below used a stored chassis.

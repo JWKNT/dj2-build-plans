@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [295,339,385,408,486,494,502,744])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [13,40,295,339,385,406,408,486,494,502,687,744])
         for receipt in records["receipts"]:
             self.assertLessEqual(receipt["bytes"], bay["cpuBytes"])
             self.assertEqual(receipt["count"], receipt["received"])
@@ -31,10 +31,25 @@ class RecursiveOrders(unittest.TestCase):
                     required[material] += n * runs
             supplied = Counter(receipt["withdrawals"]) + Counter(jobs)
             self.assertEqual(supplied, required + Counter(receipt["remainder"]))
-            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (295, 486, 494, 744) else {}
+            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (295, 406, 486, 494, 687, 744) else {}
             if receipt["bytes"] == 744:
                 expected["minecraft:quartz@0"] = 1
             self.assertEqual(receipt["remainder"], expected)
+
+    def test_deep_interface(self):
+        root = Path(__file__).parent / 'aster-drive-bank'
+        data = json.loads((root / 'recursive-orders.json').read_text())
+        run = next(r for r in data['receipts'] if r['bytes'] == 687)
+        self.assertEqual(len(run['jobs']), 24)
+        self.assertEqual(run['item'], 'appliedenergistics2:interface@0')
+        for key in ('thermalexpansion:frame@0','extrautils2:machine@0','mekanism:basicblock@8',
+                    'enderio:item_material@0','enderio:item_material@1'):
+            self.assertNotIn(key, run['withdrawals'])
+            self.assertEqual(run['jobs'][key], 1)
+        self.assertEqual(run['jobs']['minecraft:dye@2'], 3)
+        self.assertEqual(run['withdrawals']['minecraft:dye@2'], 1)
+        self.assertEqual(run['withdrawals']['minecraft:cactus@0'], 3)
+        self.assertEqual(run['jobs']['thermalfoundation:material@352'], 4)
 
     def test_second_cpu(self):
         root = Path(__file__).parent
