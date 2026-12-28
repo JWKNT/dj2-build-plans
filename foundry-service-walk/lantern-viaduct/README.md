@@ -82,9 +82,15 @@ The chamber opens off the north side of the service walk at E65–67, S4. The sh
 
 Four graphite ribs at E64 and E68, N5 and S3, connect the ceiling lights to the piers. Install the north ribs first so the trim can attach without touching the Mekanism line above. Keep the three-wide entrance clear.
 
-Place the Laser Base at E66, N1 and the first Laser Drill at E66, N3. Both sit one block above the floor. Face the drill north so its back points to the base. Reserve the other three pads and keep the beam paths open. Feed each drill from above with Ender Energy Conduits. Check power and output space before enabling a drill.
+**The north drill is running.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1 and holds one white lens at depth 150. Check its 18 output slots, especially before leaving the drill running for a long period. The output stays in the base for manual collection.
 
-For iridium in the Overworld, start with a white lens and try a depth setting of 150. The pack allows iridium across the full depth range. This setting avoids several common ore bands. Test the yield and power draw before adding drills.
+[Machine positions, settings and first output](laser-machines.json) · [Machine placement overlay](laser-machines.nbt)
+
+The overlay shares the shell origin. It shows the lever off for assembly and indicates the two conduit positions. Fit Ender Energy Conduits by hand, set the drill to require a high signal and insert the lens before switching on. The north drill faces north at E66, N3. Leave the air gap at N2 open. Drop two conduits from the existing E66 ceiling line at N3. The Viaduct now has 21 energy conduits. The drill uses no ME channels.
+
+During the first run the drill charged to 50,000 FE with the lever off. The first output appeared between 146.8 and 149.5 seconds after startup and yielded 1 × `minecraft:quartz_ore@0`. The generator monitor read 12 across 50 samples. The white lens improves the odds of iridium. Other ores can still appear.
+
+Keep the three other graphite pads free. Check power and collection capacity before adding drills.
 
 ## Upper rails and eaves
 

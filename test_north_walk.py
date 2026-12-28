@@ -156,7 +156,7 @@ class NorthWalk(unittest.TestCase):
         folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
         d = json.loads((folder/'laser-chamber.json').read_text())
         walk = json.loads((folder/'north-walk.json').read_text())
-        self.assertEqual(d['status'],'Shell installed')
+        self.assertEqual(d['status'],'North drill operational')
         result = d['inspection']
         self.assertEqual(result['unplannedChanges'], 0)
         self.assertEqual(result['added'], len(d['blocks']))
@@ -196,3 +196,17 @@ class NorthWalk(unittest.TestCase):
             for name in ('tyrian','glass','glowstone1'):
                 self.assertIn(('chisel:'+name).encode(),data)
         ElementTree.parse(folder/'laser-chamber.svg')
+        machine = json.loads((folder/d['installation']).read_text())
+        self.assertEqual(machine['bounds'],d['bounds'])
+        installed = {tuple(row[:3]):row[3] for row in machine['blocks']}
+        self.assertEqual(installed,{(66,-4,-1):'A',(66,-4,-3):'D',(66,-4,-4):'V',
+                                    (66,-2,-3):'C',(66,-3,-3):'C'})
+        self.assertFalse(build & installed.keys())
+        self.assertEqual(machine['palette']['D']['properties']['facing'],'north')
+        self.assertEqual(machine['control'],'RedstoneOn')
+        self.assertEqual(machine['depth'],150)
+        self.assertTrue(machine['trial']['firstOutput'])
+        with gzip.open(folder/'laser-machines.nbt','rb') as f:
+            overlay = f.read()
+            for spec in machine['palette'].values():
+                self.assertIn(spec['block'].encode(),overlay)
