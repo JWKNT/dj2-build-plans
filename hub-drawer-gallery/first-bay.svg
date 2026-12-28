@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="936" viewBox="0 0 1100 936" font-family="Arial,Helvetica,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="806" viewBox="0 0 1100 806" font-family="Arial,Helvetica,sans-serif">
 <title>Drawer gallery, first bay</title>
-<desc>West and east elevations, facing each cabinet from the aisle. Letters match the eight detailed cabinet fronts below.</desc>
-<rect width="1100" height="936" fill="#101b25"/>
+<desc>West and east elevations, facing each cabinet from the aisle. Letters match the nine detailed cabinet fronts below.</desc>
+<rect width="1100" height="806" fill="#101b25"/>
 <text x="37" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#f1f4f5">First bay</text>
 <text x="37" y="76" font-size="18" font-weight="400" text-anchor="start" fill="#bacdd9">Stand in the aisle facing each wall. North 20 is closest to the hall. Leave unmarked drawers as found.</text>
 <text x="79" y="118" font-size="16" font-weight="700" text-anchor="start" fill="#d6e5ec">WEST WALL</text>
@@ -96,10 +96,8 @@
 <rect x="782" y="164" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="728" y="186" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="782" y="186" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="728" y="212" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="782" y="212" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="728" y="234" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="782" y="234" width="52" height="20" rx="2" fill="#293c4b"/>
+<rect x="728" y="212" width="106" height="42" rx="4" fill="#91c9fb"/>
+<text x="781" y="240" font-size="20" font-weight="700" text-anchor="middle" fill="#101b25">I</text>
 <rect x="728" y="260" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="782" y="260" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="728" y="282" width="52" height="20" rx="2" fill="#293c4b"/>
@@ -140,97 +138,109 @@
 <rect x="38" y="405" width="29" height="29" rx="4" fill="#f9ca73"/>
 <text x="52.5" y="426" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">A</text>
 <text x="77" y="426" font-size="19" font-weight="700" text-anchor="start" fill="#f9ca73">Timber</text>
-<text x="403" y="426" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">8,192 per slot</text>
-<rect x="38" y="443" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="464" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Birch</text>
-<rect x="38" y="477" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="498" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Spruce</text>
-<rect x="286" y="443" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="464" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Jungle</text>
-<rect x="286" y="477" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="498" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Dark oak</text>
-<rect x="560" y="405" width="29" height="29" rx="4" fill="#7ad9ca"/>
-<text x="574.5" y="426" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">B</text>
-<text x="599" y="426" font-size="19" font-weight="700" text-anchor="start" fill="#7ad9ca">Black granite and quartzite</text>
-<text x="925" y="426" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
-<rect x="560" y="443" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="464" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Black granite cobble</text>
-<rect x="560" y="477" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="498" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Black granite</text>
-<rect x="808" y="443" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="464" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Quartzite cobble</text>
-<rect x="808" y="477" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="498" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Quartzite</text>
-<rect x="38" y="533" width="29" height="29" rx="4" fill="#b3bafa"/>
-<text x="52.5" y="554" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">C</text>
-<text x="77" y="554" font-size="19" font-weight="700" text-anchor="start" fill="#b3bafa">Stone</text>
-<text x="403" y="554" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">6,144 per slot</text>
-<rect x="38" y="571" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="592" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Granite</text>
-<rect x="38" y="605" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="626" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Diorite</text>
-<rect x="286" y="571" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="592" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Andesite</text>
-<rect x="286" y="605" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="626" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Stone</text>
-<rect x="560" y="533" width="29" height="29" rx="4" fill="#f69982"/>
-<text x="574.5" y="554" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">D</text>
-<text x="599" y="554" font-size="19" font-weight="700" text-anchor="start" fill="#f69982">Rods and sticks</text>
-<text x="925" y="554" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
-<rect x="560" y="571" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="592" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Iron rod</text>
-<rect x="560" y="605" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="626" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Steel rod</text>
-<rect x="808" y="571" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="592" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Aluminium rod</text>
-<rect x="808" y="605" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="626" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Treated stick</text>
-<rect x="38" y="661" width="29" height="29" rx="4" fill="#73d5f8"/>
-<text x="52.5" y="682" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">E</text>
-<text x="77" y="682" font-size="19" font-weight="700" text-anchor="start" fill="#73d5f8">Glazing</text>
-<text x="403" y="682" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
-<rect x="38" y="699" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Plain glass</text>
-<rect x="38" y="733" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Steel Glass</text>
-<rect x="286" y="699" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Hardened Glass</text>
-<rect x="286" y="733" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Light Glass</text>
-<rect x="560" y="661" width="29" height="29" rx="4" fill="#d8abd9"/>
-<text x="574.5" y="682" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">F</text>
-<text x="599" y="682" font-size="19" font-weight="700" text-anchor="start" fill="#d8abd9">Powders</text>
-<text x="925" y="682" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
-<rect x="560" y="699" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Silicon</text>
-<rect x="560" y="733" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Gunpowder</text>
-<rect x="808" y="699" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Blizz Powder</text>
-<rect x="808" y="733" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Sulfur</text>
-<rect x="38" y="789" width="29" height="29" rx="4" fill="#b6d888"/>
-<text x="52.5" y="810" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">G</text>
-<text x="77" y="810" font-size="19" font-weight="700" text-anchor="start" fill="#b6d888">Big Tiles</text>
-<text x="403" y="810" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
-<rect x="38" y="827" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Granite tile</text>
-<rect x="38" y="861" width="245" height="31" rx="2" fill="#203443"/>
-<text x="50" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Diorite tile</text>
-<rect x="286" y="827" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Andesite tile</text>
-<rect x="286" y="861" width="245" height="31" rx="2" fill="#203443"/>
-<text x="298" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Cobblestone tile</text>
-<rect x="560" y="789" width="29" height="29" rx="4" fill="#e1b283"/>
-<text x="574.5" y="810" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">H</text>
-<text x="599" y="810" font-size="19" font-weight="700" text-anchor="start" fill="#e1b283">Oak</text>
-<text x="925" y="810" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
-<rect x="560" y="827" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak planks</text>
-<rect x="560" y="861" width="245" height="31" rx="2" fill="#203443"/>
-<text x="572" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak log</text>
-<rect x="808" y="827" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="848" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Smooth oak planks</text>
-<rect x="808" y="861" width="245" height="31" rx="2" fill="#203443"/>
-<text x="820" y="882" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak slab</text>
+<text x="251" y="426" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">8,192 per slot</text>
+<rect x="38" y="443" width="162" height="31" rx="2" fill="#203443"/>
+<text x="45" y="464" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Birch</text>
+<rect x="38" y="477" width="162" height="31" rx="2" fill="#203443"/>
+<text x="45" y="498" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Spruce</text>
+<rect x="203" y="443" width="162" height="31" rx="2" fill="#203443"/>
+<text x="210" y="464" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Jungle</text>
+<rect x="203" y="477" width="162" height="31" rx="2" fill="#203443"/>
+<text x="210" y="498" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Dark oak</text>
+<rect x="386" y="405" width="29" height="29" rx="4" fill="#7ad9ca"/>
+<text x="400.5" y="426" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">B</text>
+<text x="425" y="426" font-size="19" font-weight="700" text-anchor="start" fill="#7ad9ca">Stone pairs</text>
+<text x="599" y="426" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
+<rect x="386" y="443" width="162" height="31" rx="2" fill="#203443"/>
+<text x="393" y="464" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Black granite cobble</text>
+<rect x="386" y="477" width="162" height="31" rx="2" fill="#203443"/>
+<text x="393" y="498" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Black granite</text>
+<rect x="551" y="443" width="162" height="31" rx="2" fill="#203443"/>
+<text x="558" y="464" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Quartzite cobble</text>
+<rect x="551" y="477" width="162" height="31" rx="2" fill="#203443"/>
+<text x="558" y="498" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Quartzite</text>
+<rect x="734" y="405" width="29" height="29" rx="4" fill="#b3bafa"/>
+<text x="748.5" y="426" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">C</text>
+<text x="773" y="426" font-size="19" font-weight="700" text-anchor="start" fill="#b3bafa">Stone</text>
+<text x="947" y="426" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">6,144 per slot</text>
+<rect x="734" y="443" width="162" height="31" rx="2" fill="#203443"/>
+<text x="741" y="464" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Granite</text>
+<rect x="734" y="477" width="162" height="31" rx="2" fill="#203443"/>
+<text x="741" y="498" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Diorite</text>
+<rect x="899" y="443" width="162" height="31" rx="2" fill="#203443"/>
+<text x="906" y="464" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Andesite</text>
+<rect x="899" y="477" width="162" height="31" rx="2" fill="#203443"/>
+<text x="906" y="498" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Stone</text>
+<rect x="38" y="533" width="29" height="29" rx="4" fill="#f69982"/>
+<text x="52.5" y="554" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">D</text>
+<text x="77" y="554" font-size="19" font-weight="700" text-anchor="start" fill="#f69982">Rods and sticks</text>
+<text x="251" y="554" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
+<rect x="38" y="571" width="162" height="31" rx="2" fill="#203443"/>
+<text x="45" y="592" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Iron rod</text>
+<rect x="38" y="605" width="162" height="31" rx="2" fill="#203443"/>
+<text x="45" y="626" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Steel rod</text>
+<rect x="203" y="571" width="162" height="31" rx="2" fill="#203443"/>
+<text x="210" y="592" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Aluminium rod</text>
+<rect x="203" y="605" width="162" height="31" rx="2" fill="#203443"/>
+<text x="210" y="626" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Treated stick</text>
+<rect x="386" y="533" width="29" height="29" rx="4" fill="#73d5f8"/>
+<text x="400.5" y="554" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">E</text>
+<text x="425" y="554" font-size="19" font-weight="700" text-anchor="start" fill="#73d5f8">Glazing</text>
+<text x="599" y="554" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
+<rect x="386" y="571" width="162" height="31" rx="2" fill="#203443"/>
+<text x="393" y="592" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Plain glass</text>
+<rect x="386" y="605" width="162" height="31" rx="2" fill="#203443"/>
+<text x="393" y="626" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Steel Glass</text>
+<rect x="551" y="571" width="162" height="31" rx="2" fill="#203443"/>
+<text x="558" y="592" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Hardened Glass</text>
+<rect x="551" y="605" width="162" height="31" rx="2" fill="#203443"/>
+<text x="558" y="626" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Light Glass</text>
+<rect x="734" y="533" width="29" height="29" rx="4" fill="#d8abd9"/>
+<text x="748.5" y="554" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">F</text>
+<text x="773" y="554" font-size="19" font-weight="700" text-anchor="start" fill="#d8abd9">Powders</text>
+<text x="947" y="554" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
+<rect x="734" y="571" width="162" height="31" rx="2" fill="#203443"/>
+<text x="741" y="592" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Silicon</text>
+<rect x="734" y="605" width="162" height="31" rx="2" fill="#203443"/>
+<text x="741" y="626" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Gunpowder</text>
+<rect x="899" y="571" width="162" height="31" rx="2" fill="#203443"/>
+<text x="906" y="592" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Blizz Powder</text>
+<rect x="899" y="605" width="162" height="31" rx="2" fill="#203443"/>
+<text x="906" y="626" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Sulfur</text>
+<rect x="38" y="661" width="29" height="29" rx="4" fill="#b6d888"/>
+<text x="52.5" y="682" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">G</text>
+<text x="77" y="682" font-size="19" font-weight="700" text-anchor="start" fill="#b6d888">Big Tiles</text>
+<text x="251" y="682" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
+<rect x="38" y="699" width="162" height="31" rx="2" fill="#203443"/>
+<text x="45" y="720" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Granite tile</text>
+<rect x="38" y="733" width="162" height="31" rx="2" fill="#203443"/>
+<text x="45" y="754" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Diorite tile</text>
+<rect x="203" y="699" width="162" height="31" rx="2" fill="#203443"/>
+<text x="210" y="720" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Andesite tile</text>
+<rect x="203" y="733" width="162" height="31" rx="2" fill="#203443"/>
+<text x="210" y="754" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Cobblestone tile</text>
+<rect x="386" y="661" width="29" height="29" rx="4" fill="#e1b283"/>
+<text x="400.5" y="682" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">H</text>
+<text x="425" y="682" font-size="19" font-weight="700" text-anchor="start" fill="#e1b283">Oak</text>
+<text x="599" y="682" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
+<rect x="386" y="699" width="162" height="31" rx="2" fill="#203443"/>
+<text x="393" y="720" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak planks</text>
+<rect x="386" y="733" width="162" height="31" rx="2" fill="#203443"/>
+<text x="393" y="754" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak log</text>
+<rect x="551" y="699" width="162" height="31" rx="2" fill="#203443"/>
+<text x="558" y="720" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Smooth oak planks</text>
+<rect x="551" y="733" width="162" height="31" rx="2" fill="#203443"/>
+<text x="558" y="754" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Oak slab</text>
+<rect x="734" y="661" width="29" height="29" rx="4" fill="#91c9fb"/>
+<text x="748.5" y="682" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">I</text>
+<text x="773" y="682" font-size="19" font-weight="700" text-anchor="start" fill="#91c9fb">Processors</text>
+<text x="947" y="682" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">512 per slot</text>
+<rect x="734" y="699" width="162" height="31" rx="2" fill="#203443"/>
+<text x="741" y="720" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Calculation</text>
+<rect x="734" y="733" width="162" height="31" rx="2" fill="#203443"/>
+<text x="741" y="754" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Pure Certus Quartz</text>
+<rect x="899" y="699" width="162" height="31" rx="2" fill="#203443"/>
+<text x="906" y="720" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Logic</text>
+<rect x="899" y="733" width="162" height="31" rx="2" fill="#203443"/>
+<text x="906" y="754" font-size="13" font-weight="400" text-anchor="start" fill="#f1f4f5">Engineering</text>
 </svg>

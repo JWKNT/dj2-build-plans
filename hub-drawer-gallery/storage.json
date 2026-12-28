@@ -750,6 +750,24 @@
           "storage_III": 0,
           "capacity_per_slot": 512,
           "void": false
+        },
+        {
+          "at": [
+            4,
+            3,
+            -22
+          ],
+          "title": "Processors",
+          "front_view": {
+            "top_left": "appliedenergistics2:material@23",
+            "bottom_left": "appliedenergistics2:material@10",
+            "top_right": "appliedenergistics2:material@22",
+            "bottom_right": "appliedenergistics2:material@24"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
         }
       ]
     },

@@ -111,14 +111,14 @@ class NorthGallery(unittest.TestCase):
         banks = read(GALLERY / 'storage.json')['banks']
         east = next(b for b in banks if b['bay'] == 'east 1')
         sorted_rows = east['sorted']
-        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20], [4,1,-23]])
-        raw, stone, rods, powders, tiles = [row['front_view'] for row in sorted_rows]
+        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20], [4,1,-23], [4,3,-22]])
+        raw, stone, rods, powders, tiles, processors = [row['front_view'] for row in sorted_rows]
         self.assertEqual(powders, {
             'top_left': 'appliedenergistics2:material@5', 'bottom_left': 'minecraft:gunpowder@0',
             'top_right': 'thermalfoundation:material@2049', 'bottom_right': 'thermalfoundation:material@771',
         })
-        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 20)
-        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096, 512)):
+        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 24)
+        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096, 512, 512)):
             self.assertIn(row['at'], east['drawers'])
             self.assertFalse(row['void'])
             self.assertEqual(capacity, row['capacity_per_slot'])
@@ -139,7 +139,9 @@ class NorthGallery(unittest.TestCase):
         self.assertFalse(oak['void'])
         self.assertEqual([oak['front_view'][k] for k in order], [
             'minecraft:planks@0','minecraft:log@0','chisel:planks-oak@0','minecraft:wooden_slab@0'])
-        for letter in 'GH':
+        self.assertEqual([processors[k] for k in order],
+                         ['appliedenergistics2:material@'+str(i) for i in (23,10,22,24)])
+        for letter in 'GHI':
             self.assertEqual(labels.count(letter), 2)
         for word in ('Big Tiles', 'Oak', 'Smooth oak planks', 'Cobblestone tile'):
             self.assertEqual(labels.count(word), 1)
