@@ -34,6 +34,18 @@ Keep the cable connected east and west, with the chamber above and the conduit b
 
 Keep the E65 cross aisle intact. The western end feeds a Basic Capacitor Bank at E62 S6, height zero. It replaces one silver tile in the shell drawing above. The bank reached 1,000,000 FE through the underside connection. Keep the bank in place when repairing the floor.
 
+### Batch induction smelter
+
+[Block positions, settings and test batch](induction.json) · [Java structure](induction.nbt)
+
+![Front view of the induction bench with input on the left and both products on the right](induction.svg)
+
+Approach Bay A from the south. Put both ingredients in the **left chest** and collect both products from the **right chest**. Use matched amounts for a single recipe. Let both inputs clear before changing recipes. The [automatic iron line](../../aster-foundry/#reinforced-induction-smelter) can keep running.
+
+One Nickel Ore and one Cinnabar yielded three Nickel Ingots and one Platinum Ingot in the right chest after about seven seconds. The input chest and all four process slots cleared. Both chests open under the sign beam.
+
+For repairs, leave the floor bank intact. The structure starts at E60, height +1, S6. It records blocks and labels only. Fit a Hardened Upgrade Kit and one Auxiliary Reception Coil in the south-facing machine. Enable automatic input and output. Assign both input slots to the west side and both output slots to the east. Leave the other item faces off. The power connection below works with item transfer off. The panel should show 60 FE/t and a full 60,000 FE buffer at rest.
+
 ## North service walk
 
 [Block list and openings](north-walk.json) · [Java structure](north-walk.nbt)

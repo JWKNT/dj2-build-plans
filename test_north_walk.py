@@ -104,3 +104,35 @@ class NorthWalk(unittest.TestCase):
         self.assertEqual(bank['replaced'], 'chisel:tyrian@15')
         self.assertNotIn((62, 1, 6), shell)
         ElementTree.parse(folder / 'bay-power.svg')
+
+    def test_induction_station(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        doc = json.loads((folder / 'induction.json').read_text())
+        shell = json.loads((folder / 'machine-terrace.json').read_text())
+        power = json.loads((folder / 'bay-power.json').read_text())
+        self.assertEqual(doc['anchor'], shell['anchor'])
+        self.assertEqual(doc['anchor'], power['anchor'])
+        cells = {(x,h,z): code for x,h,z,code,_ in doc['blocks']}
+        self.assertEqual(len(cells), len(doc['blocks']))
+        self.assertEqual(Counter(cells.values()), Counter(B=7, S=1, G=2, L=2, M=1, C=2, T=3))
+        self.assertTrue(all(60 <= x <= 64 and 1 <= h <= 4 and z in (6,7) for x,h,z in cells))
+        self.assertFalse(cells.keys() & {tuple(row[:3]) for row in shell['blocks']})
+        self.assertEqual([cells[x,1,6] for x in range(61,64)], ['C','M','C'])
+        for x in (61,62,63):
+            self.assertNotIn((x,2,6), cells)
+            self.assertEqual(cells[x,3,7], 'T')
+        self.assertEqual({tuple(r[:3]) for r in doc['labels']}, {q for q,c in cells.items() if c == 'T'})
+        self.assertTrue(all(len(text)==4 and all(len(t)<=15 for t in text) for *_,text in doc['labels']))
+        st = doc['station']
+        self.assertEqual(st['power_below'], power['buffer']['at'])
+        self.assertEqual(st['at'], [62,1,6])
+        self.assertEqual(st['inputs'], dict(at=[61,1,6], slots=[0,1]))
+        self.assertEqual(st['outputs'], dict(at=[63,1,6], slots=[2,3]))
+        self.assertTrue(st['transfer_in'] and st['transfer_out'])
+        self.assertEqual(st['side_modes'], [0,0,0,0,1,4])
+        self.assertEqual(st['channels'], 0)
+        self.assertEqual(doc['trial']['outputs'], {'thermalfoundation:material@133':3,'thermalfoundation:material@134':1})
+        self.assertEqual({tuple(v[:3]) for v in doc['light']},
+                         {(x,1,z) for x in range(60,66) for z in range(5,12) if (x,1,z) not in cells})
+        self.assertTrue(all(8<=v[3]<=15 for v in doc['light']))
+        ElementTree.parse(folder / 'induction.svg')

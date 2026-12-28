@@ -179,7 +179,7 @@ Use the kit once on an idle Hardened machine. Verify the coil and the new rating
 
 ### Platinum from Nickel Ore
 
-Use the north Induction Smelter at E36 for the highest platinum yield measured so far. Follow the manual changeover above, including the iron stop lever. Keep some Cinnabar in ME for other recipes. Use the [Daybreak SAG Mill](../hub-service-walk/thermal/#south-row) if Cinnabar is scarce. These are observed batches. The SAG Mill has random secondary outputs.
+For a batch without pausing iron, use the [Viaduct induction smelter at E62](../foundry-service-walk/lantern-viaduct/#batch-induction-smelter). It returned the same three nickel and one platinum per ore as E36. For the north Induction Smelter at E36, follow the manual changeover above, including the iron stop lever. Keep some Cinnabar in ME for other recipes. Use the [Daybreak SAG Mill](../hub-service-walk/thermal/#south-row) if Cinnabar is scarce. These are observed batches. The SAG Mill has random secondary outputs.
 
 | Route | Inputs | Collected | Approximate time |
 | --- | --- | --- | --- |

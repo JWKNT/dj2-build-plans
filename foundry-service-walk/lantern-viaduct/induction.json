@@ -1,0 +1,487 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      60,
+      1,
+      6
+    ],
+    [
+      64,
+      4,
+      7
+    ]
+  ],
+  "palette": {
+    "B": "chisel:tyrian@11",
+    "S": "chisel:tyrian@15",
+    "L": "chisel:glowstone1@15",
+    "G": "chisel:glass@4",
+    "C": "minecraft:chest@3",
+    "M": "thermalexpansion:machine@3",
+    "T": "minecraft:wall_sign@3"
+  },
+  "blocks": [
+    [
+      60,
+      1,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      61,
+      1,
+      6,
+      "C",
+      "trays"
+    ],
+    [
+      62,
+      1,
+      6,
+      "M",
+      "smelter"
+    ],
+    [
+      63,
+      1,
+      6,
+      "C",
+      "trays"
+    ],
+    [
+      64,
+      1,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      60,
+      2,
+      6,
+      "L",
+      "arch"
+    ],
+    [
+      64,
+      2,
+      6,
+      "L",
+      "arch"
+    ],
+    [
+      60,
+      3,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      61,
+      3,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      62,
+      3,
+      6,
+      "S",
+      "arch"
+    ],
+    [
+      63,
+      3,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      64,
+      3,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      61,
+      3,
+      7,
+      "T",
+      "signs"
+    ],
+    [
+      62,
+      3,
+      7,
+      "T",
+      "signs"
+    ],
+    [
+      63,
+      3,
+      7,
+      "T",
+      "signs"
+    ],
+    [
+      61,
+      4,
+      6,
+      "G",
+      "arch"
+    ],
+    [
+      62,
+      4,
+      6,
+      "B",
+      "arch"
+    ],
+    [
+      63,
+      4,
+      6,
+      "G",
+      "arch"
+    ]
+  ],
+  "labels": [
+    [
+      61,
+      3,
+      7,
+      [
+        "01 / LOAD",
+        "Both inputs",
+        "One recipe",
+        "per batch"
+      ]
+    ],
+    [
+      62,
+      3,
+      7,
+      [
+        "INDUCTION",
+        "- - - + - - -",
+        "Nickel ore",
+        "+ Cinnabar"
+      ]
+    ],
+    [
+      63,
+      3,
+      7,
+      [
+        "02 / COLLECT",
+        "Both outputs",
+        "3 Nickel",
+        "1 Platinum"
+      ]
+    ]
+  ],
+  "light": [
+    [
+      60,
+      1,
+      5,
+      14
+    ],
+    [
+      60,
+      1,
+      7,
+      13
+    ],
+    [
+      60,
+      1,
+      8,
+      14
+    ],
+    [
+      60,
+      1,
+      9,
+      13
+    ],
+    [
+      60,
+      1,
+      10,
+      12
+    ],
+    [
+      60,
+      1,
+      11,
+      13
+    ],
+    [
+      61,
+      1,
+      5,
+      13
+    ],
+    [
+      61,
+      1,
+      7,
+      12
+    ],
+    [
+      61,
+      1,
+      8,
+      13
+    ],
+    [
+      61,
+      1,
+      9,
+      12
+    ],
+    [
+      61,
+      1,
+      10,
+      12
+    ],
+    [
+      61,
+      1,
+      11,
+      13
+    ],
+    [
+      62,
+      1,
+      5,
+      14
+    ],
+    [
+      62,
+      1,
+      7,
+      12
+    ],
+    [
+      62,
+      1,
+      8,
+      13
+    ],
+    [
+      62,
+      1,
+      9,
+      12
+    ],
+    [
+      62,
+      1,
+      10,
+      13
+    ],
+    [
+      62,
+      1,
+      11,
+      14
+    ],
+    [
+      63,
+      1,
+      5,
+      13
+    ],
+    [
+      63,
+      1,
+      7,
+      13
+    ],
+    [
+      63,
+      1,
+      8,
+      14
+    ],
+    [
+      63,
+      1,
+      9,
+      13
+    ],
+    [
+      63,
+      1,
+      10,
+      13
+    ],
+    [
+      63,
+      1,
+      11,
+      13
+    ],
+    [
+      64,
+      1,
+      5,
+      14
+    ],
+    [
+      64,
+      1,
+      7,
+      13
+    ],
+    [
+      64,
+      1,
+      8,
+      13
+    ],
+    [
+      64,
+      1,
+      9,
+      13
+    ],
+    [
+      64,
+      1,
+      10,
+      14
+    ],
+    [
+      64,
+      1,
+      11,
+      13
+    ],
+    [
+      65,
+      1,
+      5,
+      13
+    ],
+    [
+      65,
+      1,
+      6,
+      13
+    ],
+    [
+      65,
+      1,
+      7,
+      13
+    ],
+    [
+      65,
+      1,
+      8,
+      14
+    ],
+    [
+      65,
+      1,
+      9,
+      13
+    ],
+    [
+      65,
+      1,
+      10,
+      13
+    ],
+    [
+      65,
+      1,
+      11,
+      13
+    ]
+  ],
+  "station": {
+    "at": [
+      62,
+      1,
+      6
+    ],
+    "tier": "Hardened",
+    "facing": "south",
+    "augment": "thermalexpansion:augment@128",
+    "rated_fe_per_tick": 60,
+    "buffer_fe": 60000,
+    "power_below": [
+      62,
+      0,
+      6
+    ],
+    "channels": 0,
+    "transfer_in": true,
+    "transfer_out": true,
+    "side_order": [
+      "down",
+      "up",
+      "north",
+      "south",
+      "west",
+      "east"
+    ],
+    "side_modes": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      4
+    ],
+    "inputs": {
+      "at": [
+        61,
+        1,
+        6
+      ],
+      "slots": [
+        0,
+        1
+      ]
+    },
+    "outputs": {
+      "at": [
+        63,
+        1,
+        6
+      ],
+      "slots": [
+        2,
+        3
+      ]
+    }
+  },
+  "trial": {
+    "inputs": {
+      "thermalfoundation:ore@5": 1,
+      "thermalfoundation:material@866": 1
+    },
+    "outputs": {
+      "thermalfoundation:material@133": 3,
+      "thermalfoundation:material@134": 1
+    },
+    "observed_seconds": 6.8
+  }
+}
