@@ -821,6 +821,59 @@
         "minecraft:iron_ingot@0": 1,
         "minecraft:ender_pearl@0": 1
       }
+    },
+    "minecraft:stone_slab@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:stone@0": 3
+      }
+    },
+    "chisel:stonebrick2@8": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stone_slab@0": 2
+      }
+    },
+    "thermalfoundation:storage_alloy@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 9
+      }
+    },
+    "teslacorelib:machine_case@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "chisel:stonebrick2@9": 4,
+        "enderio:item_material@68": 4,
+        "thermalfoundation:storage_alloy@0": 1
+      }
+    },
+    "chisel:stonebrick2@9": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "chisel:stonebrick2@8": 1
+      }
+    },
+    "minecraft:chorus_fruit_popped@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:chorus_fruit@0": 1
+      }
+    },
+    "enderio:item_material@39": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@131": 3,
+        "thermalfoundation:material@134": 1,
+        "minecraft:ender_pearl@0": 4
+      }
+    },
+    "thermalfoundation:material@167": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "enderio:item_material@39": 2,
+        "minecraft:sand@0": 1
+      }
     }
   },
   "receipts": [
@@ -3002,6 +3055,146 @@
       },
       "received": 4,
       "remainder": {}
+    },
+    {
+      "item": "enderio:item_material@15",
+      "count": 4,
+      "bytes": 189,
+      "jobs": {
+        "enderio:item_alloy_ingot@1": 8,
+        "enderio:item_alloy_ingot@2": 8,
+        "enderio:item_material@15": 4
+      },
+      "withdrawals": {
+        "actuallyadditions:item_crystal@4": 1,
+        "minecraft:ender_pearl@0": 8,
+        "minecraft:glowstone_dust@0": 8,
+        "minecraft:gold_ingot@0": 8,
+        "minecraft:redstone@0": 8
+      },
+      "received": 4,
+      "remainder": {}
+    },
+    {
+      "item": "projectred-core:resource_item@103",
+      "count": 12,
+      "bytes": 324,
+      "jobs": {
+        "projectred-core:resource_item@103": 12,
+        "projectred-core:resource_item@251": 12
+      },
+      "withdrawals": {
+        "minecraft:iron_ingot@0": 12,
+        "minecraft:redstone@0": 96
+      },
+      "received": 12,
+      "remainder": {}
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 4,
+      "bytes": 1037,
+      "jobs": {
+        "appliedenergistics2:material@0": 20,
+        "appliedenergistics2:material@2": 20,
+        "appliedenergistics2:material@20": 4,
+        "appliedenergistics2:material@52": 4,
+        "appliedenergistics2:quartz_glass@0": 8,
+        "appliedenergistics2:quartz_vibrant_glass@0": 8,
+        "contenttweaker:methodology_processor@0": 4,
+        "contenttweaker:printed_methodolgy_circuit@0": 4,
+        "enderio:item_alloy_ingot@0": 24,
+        "immersiveengineering:material@17": 12,
+        "thermalfoundation:material@160": 24
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 28,
+        "appliedenergistics2:quartz_ore@0": 5,
+        "minecraft:glass@0": 16,
+        "minecraft:glowstone_dust@0": 16,
+        "minecraft:iron_ingot@0": 12,
+        "minecraft:redstone@0": 4,
+        "plustic:osmiridiumingot@0": 4,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 12
+      },
+      "received": 4,
+      "remainder": {
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "thermalexpansion:frame@0",
+      "count": 1,
+      "bytes": 432,
+      "jobs": {
+        "contenttweaker:energized_osmium_ingot@0": 1,
+        "contenttweaker:rf_powder@0": 2,
+        "extrautils2:decorativesolid@2": 8,
+        "extrautils2:decorativesolid@3": 6,
+        "extrautils2:machine@0": 1,
+        "immersiveengineering:material@17": 4,
+        "immersiveengineering:material@2": 4,
+        "mekanism:atomicalloy@0": 2,
+        "mekanism:basicblock@8": 1,
+        "mekanism:enrichedalloy@0": 1,
+        "mekanism:reinforcedalloy@0": 2,
+        "tconstruct:materials@0": 4,
+        "tconstruct:soil@0": 4,
+        "thermalexpansion:frame@0": 1,
+        "thermalfoundation:material@160": 8,
+        "thermalfoundation:material@257": 1,
+        "thermalfoundation:material@352": 4,
+        "thermalfoundation:material@99": 1
+      },
+      "withdrawals": {
+        "contenttweaker:gp_powder@0": 3,
+        "contenttweaker:rf_powder@0": 1,
+        "mekanism:enrichedalloy@0": 1,
+        "mekanism:ingot@1": 1,
+        "minecraft:clay_ball@0": 2,
+        "minecraft:experience_bottle@0": 1,
+        "minecraft:gravel@0": 2,
+        "minecraft:iron_ingot@0": 5,
+        "minecraft:sand@0": 2,
+        "minecraft:stone@0": 16,
+        "thermalfoundation:material@129": 4,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@163": 1,
+        "thermalfoundation:material@257": 1,
+        "thermalfoundation:material@802": 4
+      },
+      "received": 1,
+      "remainder": {
+        "contenttweaker:rf_powder@0": 1,
+        "thermalfoundation:material@160": 1,
+        "extrautils2:decorativesolid@2": 2
+      }
+    },
+    {
+      "item": "teslacorelib:machine_case@0",
+      "count": 1,
+      "bytes": 209,
+      "jobs": {
+        "chisel:stonebrick2@8": 4,
+        "chisel:stonebrick2@9": 4,
+        "immersiveengineering:material@17": 4,
+        "minecraft:stone_slab@0": 12,
+        "teslacorelib:machine_case@0": 1,
+        "thermalfoundation:material@160": 8,
+        "thermalfoundation:storage_alloy@0": 1
+      },
+      "withdrawals": {
+        "enderio:item_material@68": 4,
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:stone@0": 6,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 4
+      },
+      "received": 1,
+      "remainder": {
+        "minecraft:stone_slab@0": 4
+      }
     }
   ],
   "previousGlassRecipe": {

@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 14 on the north interface",
+  "status": "36 patterns on the original interface, 18 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1372,6 +1372,78 @@
           "enderio:item_alloy_ingot@2",
           "enderio:item_alloy_ingot@2",
           "enderio:item_alloy_ingot@2"
+        ]
+      },
+      {
+        "slot": 14,
+        "result": "minecraft:stone_slab@0",
+        "count": 6,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:stone@0",
+          "minecraft:stone@0",
+          "minecraft:stone@0",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 15,
+        "result": "chisel:stonebrick2@8",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:stone_slab@0",
+          null,
+          null,
+          "minecraft:stone_slab@0",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 16,
+        "result": "thermalfoundation:storage_alloy@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160",
+          "thermalfoundation:material@160"
+        ]
+      },
+      {
+        "slot": 17,
+        "result": "teslacorelib:machine_case@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "chisel:stonebrick2@9",
+          "enderio:item_material@68",
+          "chisel:stonebrick2@9",
+          "enderio:item_material@68",
+          "thermalfoundation:storage_alloy@0",
+          "enderio:item_material@68",
+          "chisel:stonebrick2@9",
+          "enderio:item_material@68",
+          "chisel:stonebrick2@9"
         ]
       }
     ],

@@ -22,6 +22,14 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 12 | 1 Vibrant Bimetal Gear | Four Vibrant Alloy Ingots around an Energized Bimetal Gear. |
 | 13 | 4 Pulsating Crystals | Eight Pulsating Iron Ingots around one Diamatine Crystal. |
 | 14 | 4 Vibrant Crystals | Eight Vibrant Alloy Ingots around one Emeradic Crystal. |
+| 15 | 6 Stone Slabs | Three stone along the top row. |
+| 16 | 1 Chiseled Stone | Two Stone Slabs, one above the other. Process this block in the E8 Redstone Furnace. |
+| 17 | 1 Block of Steel | Nine Steel Ingots. |
+| 18 | 1 Machine Case | Fired blocks in the corners, Enhanced Machine Parts at each edge and a Block of Steel in the middle. |
+
+The repeat Vibrant Crystal test took 189 bytes. With both alloy stocks depleted, ME made eight Energetic Alloy Ingots, upgraded all eight and delivered four crystals.
+
+The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone, fired blocks or steel blocks. Six stone yielded twelve slabs. The assembler used eight of them to make four double slabs and the E8 furnace fired all four. One stored steel ingot and eight fresh ones supplied the steel block. The case arrived with four slabs left over. Keep four Enhanced Machine Parts in stock per case until that recipe is automated.
 
 The 101-byte Pulsating Crystal request started with no Pulsating Iron. ME made eight ingots from iron and Ender Pearls and returned four crystals. The 147-byte Vibrant Crystal request used two stored Vibrant Alloy Ingots. ME made six Energetic Alloy Ingots, upgraded them to Vibrant Alloy and returned four crystals.
 
@@ -131,10 +139,14 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | East | Request | Ingredients per item | Proof |
 | --- | --- | --- | --- |
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
+| 8 | Popped Chorus Fruit | 1 Chorus Fruit | Slot 4. |
+| 8 | Chiseled Stone, seamless (`chisel:stonebrick2@9`) | 1 double slab (`chisel:stonebrick2@8`) | Slot 5. Four fired blocks supplied one Machine Case. |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
 | 9 | 4 Signalum Ingots | 3 Copper Ingots, 1 Silver Ingot and 10 Redstone per batch | Slot 11 of 18, blocking enabled. Four ordered and four returned. |
 | 9 | 2 Constantan Ingots | 1 Copper and 1 Nickel Ingot | Slot 12. Both returned. |
 | 9 | 3 Invar Ingots | 2 Iron and 1 Nickel Ingot | Slot 13. All three returned. |
+| 9 | 4 Enderium Base | 3 Lead Ingots, 1 Platinum Ingot and 4 Ender Pearls | Slot 14. The test started with no base. |
+| 9 | 2 Enderium Ingots | 2 Enderium Base and 1 Sand | Slot 15. Two ingots returned first, followed by 32 more. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
 | 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
@@ -245,6 +257,8 @@ We used one stored Simple Machine Chassis per interface in these runs. Check the
 **Current recipe.** Slot 6 uses Certus Quartz Dust for Quartz Glass. Keep Nether Quartz Dust for the Industrial Dye Blend in slot 5. The first two blanks on the new recipe took 406 bytes with ten Certus Quartz Dust available.
 
 A three-pattern order on the 1k CPU used 780 bytes. There were no loose crystals, dust, Quartz Glass or Vibrant Quartz Glass in ME. MEK 01 processed four Certus Quartz Ore into 16 crystals. The [South Works](#south-works) milled 15 into dust. That left one spare crystal. Six Quartz Glass and six Vibrant Quartz Glass went into the three patterns. The two dust set aside for the test were returned.
+
+A four-pattern request with no stored crystals or dust used 1,037 bytes on the west 4k CPU. Five Certus ore supplied all 20 crystals and the crusher supplied all 20 dust. A single steel ingot was left after the job.
 
 A four-pattern test used 1,019 bytes. With two dust, one crystal and one steel ingot on hand, ME used five Certus ore and made 20 crystals. Three crystals and one steel ingot remained. Check the quote each time. Five more bytes would fill the smaller CPU.
 

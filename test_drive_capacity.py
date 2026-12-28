@@ -77,7 +77,7 @@ class Capacity(unittest.TestCase):
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
         self.assertEqual(bay['north']['upgrades'], [dict(socket=1,item='appliedenergistics2:material@58')])
-        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(14)))
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(18)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
         self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)
@@ -98,6 +98,14 @@ class Capacity(unittest.TestCase):
             self.assertEqual(crystal['result'], f'enderio:item_material@{item}')
             self.assertEqual(crystal['count'], 4)
             self.assertFalse(crystal['substitute'])
+        slab, rough, steel, case = bay['north']['patterns'][14:18]
+        self.assertEqual(slab["count"], 6)
+        self.assertEqual(slab["grid"], ["minecraft:stone@0"] * 3 + [None] * 6)
+        self.assertEqual([i for i, v in enumerate(rough["grid"]) if v == slab["result"]], [0, 3])
+        self.assertEqual(steel["grid"], ["thermalfoundation:material@160"] * 9)
+        self.assertEqual(case["grid"][4], steel["result"])
+        self.assertEqual(case["grid"][1::2], ["enderio:item_material@68"] * 4)
+        self.assertEqual([case["grid"][i] for i in (0,2,6,8)], ["chisel:stonebrick2@9"] * 4)
         north = bay['north']
         self.assertEqual(north['at'], [7,2,-7])
         self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])
