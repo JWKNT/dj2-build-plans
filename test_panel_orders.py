@@ -164,10 +164,24 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(route[1], [0, 0, 1])
         for a, b in zip(route, route[1:]):
             self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
-        self.assertEqual(set(map(tuple, panels + plan["planned"])),
+        south = plan["southRow"]
+        self.assertEqual(south["tier"], 7)
+        self.assertEqual(south["panels"], [[1, 13, -2], [0, 13, -2]])
+        self.assertEqual(south["tap"], [1, 12, -2])
+        def distance(a, b):
+            return sum(abs(i - j) for i, j in zip(a, b))
+        self.assertEqual(distance(route[-3], south["tap"]), 1)
+        self.assertEqual(distance(south["tap"], south["panels"][0]), 1)
+        self.assertEqual(distance(*south["panels"]), 1)
+        self.assertEqual(len(plan["planned"]), 2)
+        self.assertEqual(set(map(tuple, panels + south["panels"] + plan["planned"])),
                          {(x, 13, z) for x in range(-1, 2) for z in (-3, -2)})
         peak = self.db["tiers"][plan["tier"] - 1]["peakRFperTick"]
         self.assertEqual(plan["observedDaylightFEperTick"], [peak, peak])
+        power = 2 * (peak + self.db["tiers"][south["tier"] - 1]["peakRFperTick"])
+        self.assertEqual(plan["combinedPeakFEperTick"], power)
+        self.assertEqual(plan["connectionLimitFEperTick"], power)
+        self.assertEqual(plan["combinedStorageFE"], 2 * (plan["capacityFE"] + south["capacityPerPanelFE"]))
 
     def test_cycle_and_next_upgrade(self):
         obs = json.loads((self.folder / "solar-roof.json").read_text())["observations"]["cycle"]

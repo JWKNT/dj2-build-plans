@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VI passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V. The first Panel VII order is pending. The remaining grids match the recipes shown by JEI in this pack.
+**Panels I through VII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. The remaining grids match the recipes shown by JEI in this pack.
 
 ## Repeat the first run
 
@@ -114,14 +114,18 @@ The first three rows cover the colored glass for a new Tier VI pair. The lime te
 
 ## Generator hall roof
 
-[Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. Both installed panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
+[Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
 
 | Row | West | Center | East |
 | --- | --- | --- | --- |
 | North | Planned | VI | VI with feed underneath |
-| South | Planned | Planned | Planned |
+| South | Planned | VII | VII with feed underneath |
 
-Keep the glass strip south of the second row clear. The 22 Ender Energy Conduits start at the south input of the cube, turn west around the two MV lines, then climb the inside wall. Keep the adjacent diesel output disconnected from this conduit. Leave the generator cutoff in service.
+Keep the glass strip south of the second row clear. The 22 Ender Energy Conduits on the original route start at the south input of the cube, turn west around the two MV lines, then climb the inside wall. Keep the adjacent diesel output disconnected from this conduit. Leave the generator cutoff in service.
+
+The west Tier VII panel showed 7,427 FE/t at 91% and the east one showed 7,836 FE/t at 96%. These were separate readings late in the day. Each panel reported a 64 million FE capacity and clear sky.
+
+The 23rd conduit branches one block south under the second row. The four panels together can store 192 million FE. Their combined daylight rating of 20,480 FE/t matches the Ender Energy Conduit limit at the cube connection. A single Tier VI face would limit output to roughly 16,384 FE/t. Use a second cube connection before adding generating capacity to the two reserved positions. Test at full load before relying on the theoretical peak.
 
 ## First overnight test
 
@@ -135,13 +139,15 @@ The bank gauge held at signal 14 in 146 samples over 24,597 ticks. The longest g
 
 ## Tier VII supply plan
 
-A pair of VII panels uses four plain VI panels, three Cells V and two Empowered Emeradic Crystals. The four VI panels peak at 8,192 FE/t together. The VII pair peaks at 16,384 FE/t. The installed Ender Energy Conduit is configured for 20,480 FE/t per connection. Keeping the existing VI pair alongside the VII pair would reach that limit at full sun. Test each pair's discharge into the cube separately before adding another row.
+A pair of VII panels uses four plain VI panels, three Cells V and two Empowered Emeradic Crystals. The four VI panels peak at 8,192 FE/t together. The VII pair peaks at 16,384 FE/t. The installed Ender Energy Conduit is configured for 20,480 FE/t per connection. Both pairs together reach that rating at full sun. Test each pair's discharge into the cube separately before adding another row.
 
 - A 149-byte order made three Cells IV, including three each of Cells I, II and III. A 20-byte order then delivered all three Cells V.
 - For three Cells V, combine three Lime Glass, three Lithium Ingots and three Cells IV. The three Cells IV need three Empowered Palis in addition to the glass and lower cells. Use the lithium line and check the brine and lithium tanks first.
 - A 611-byte ME order made two Vibrant Bimetal Gears, including 16 Energetic Alloy Ingots and eight Vibrant Alloy Ingots.
 - For the two crystals, use the Atomic Reconstructor on two emeralds. At the Empowerer each Emeradic Crystal takes one Vibrant Bimetal Gear, one Green Congealed Slime Block, one Spirit Herb and one cactus.
-- Keep the first VI pair in service during the upgrade. The VII supply plan still needs an end-to-end trial.
+- The first two Tier VI panels stayed on the roof during this order. The ME network supplied two other VI panels, two V panels, three Cells V and both Empowered Emeradic Crystals from storage.
+
+**One order through seven tiers.** The 4,524-byte request delivered two Tier VII panels. It scheduled 72 Mirrors, 32 Panels I, 16 II, eight III, four IV, two V, two VI and two VII. Inspect the [order record](recursive-orders.json) for the remaining stocked materials and processing jobs.
 
 ## Power checks
 

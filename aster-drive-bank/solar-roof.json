@@ -137,16 +137,6 @@
       -3
     ],
     [
-      1,
-      13,
-      -2
-    ],
-    [
-      0,
-      13,
-      -2
-    ],
-    [
       -1,
       13,
       -2
@@ -198,5 +188,29 @@
         "Cinnabar"
       ]
     }
-  }
+  },
+  "southRow": {
+    "tier": 7,
+    "panels": [
+      [
+        1,
+        13,
+        -2
+      ],
+      [
+        0,
+        13,
+        -2
+      ]
+    ],
+    "tap": [
+      1,
+      12,
+      -2
+    ],
+    "capacityPerPanelFE": 64000000
+  },
+  "combinedPeakFEperTick": 20480,
+  "combinedStorageFE": 192000000,
+  "connectionLimitFEperTick": 20480
 }
