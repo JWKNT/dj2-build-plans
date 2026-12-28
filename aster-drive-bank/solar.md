@@ -52,6 +52,20 @@ The current recipes consume dyes or colored glass in whole batches. With no stoc
 | Mirrors | 141 | 108 |
 | Mana Dust | 47 | 36 |
 
+## Reusing earlier tiers
+
+Four untagged Tier VI panels can supply both lower rows of a Tier VII pair. Keep enough panels online to carry the base, then prepare the three Cells V and two core crystals before collecting the four panels. Check the available technology first. This is a planning example.
+
+| Stored VI available | Additional I to make | Mirrors | Mana Dust |
+| --- | ---: | ---: | ---: |
+| 0 | 128 | 285 | 95 |
+| 2 | 64 | 144 | 48 |
+| 4 | 0 | 3 | 1 |
+
+For the last row, save `{"solarflux:solar_panel_6@0": 4}` in `stock.json` and run `python3 solar_order.py 7 2 --upstream --stock stock.json`. This assumes no other stock. You still need the mirrors and glass for the new cells.
+
+In Solar Flux Reborn 12.4.11, crouching during pickup retains energy and inventory data. The exact ME patterns expect plain items. To recover a crafting ingredient, empty the upgrade and charging slots, drain its energy into the network, then mine it while standing. Check one item against the pattern before lifting the others. Ordinary pickup discards remaining charge.
+
 ## Mana Dust
 
 North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. Slot 32 combines one of each with RF Powder for one Mana Dust. Order in pairs. Each component recipe produces two.

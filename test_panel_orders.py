@@ -46,6 +46,15 @@ class SolarChain(unittest.TestCase):
             for key, amount in plan["make"].items():
                 self.assertEqual(r["jobs"][key], amount)
 
+    def test_recovered_panels_in_next_tier(self):
+        for available, first, mirrors, mana in [(0, 128, 285, 95), (2, 64, 144, 48), (4, 0, 3, 1)]:
+            stock = {"solarflux:solar_panel_6@0": available}
+            jobs = self.order(7, 2, stock, upstream=True)["make"]
+            self.assertEqual(jobs.get("solarflux:solar_panel_1@0", 0), first)
+            self.assertEqual(jobs["solarflux:mirror@0"], mirrors)
+            self.assertEqual(jobs["thermalfoundation:material@1028"], mana)
+            self.assertEqual(jobs["solarflux:photovoltaic_cell_5@0"], 3)
+
     def test_west_rack(self):
         from collections import Counter
         west = self.db["west"]
