@@ -1218,6 +1218,46 @@
         "minecraft:glass@0": 8,
         "minecraft:dye@2": 1
       }
+    },
+    "thermalfoundation:material@256": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@128": 4
+      }
+    },
+    "thermalfoundation:material@259": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@131": 4
+      }
+    },
+    "thermalfoundation:material@163": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@128": 3,
+        "thermalfoundation:material@129": 1
+      }
+    },
+    "enderio:item_alloy_endergy_ingot@5": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone@0": 1,
+        "thermalfoundation:material@130": 1,
+        "minecraft:glowstone_dust@0": 1
+      }
+    },
+    "enderio:item_alloy_endergy_ingot@6": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:ender_pearl@0": 1,
+        "enderio:item_alloy_endergy_ingot@5": 1
+      }
+    },
+    "integrateddynamics:crystalized_menril_chunk@0": {
+      "yieldPerOperation": 9,
+      "ingredients": {
+        "integrateddynamics:crystalized_menril_block@0": 1
+      }
     }
   },
   "receipts": [
@@ -4627,6 +4667,33 @@
         "minecraft:glass@0": 8
       },
       "received": 8,
+      "remainder": {}
+    },
+    {
+      "item": "thermalfoundation:material@256",
+      "count": 2,
+      "bytes": 26,
+      "jobs": {
+        "thermalfoundation:material@256": 2
+      },
+      "withdrawals": {
+        "thermalfoundation:material@128": 8
+      },
+      "received": 2,
+      "remainder": {}
+    },
+    {
+      "item": "enderio:item_alloy_endergy_ingot@6",
+      "count": 1,
+      "bytes": 11,
+      "jobs": {
+        "enderio:item_alloy_endergy_ingot@6": 1
+      },
+      "withdrawals": {
+        "enderio:item_alloy_endergy_ingot@5": 1,
+        "minecraft:ender_pearl@0": 1
+      },
+      "received": 1,
       "remainder": {}
     }
   ],

@@ -32,7 +32,7 @@ Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the 
 
 ### Prepare crystals at Daybreak
 
-Use `python3 solar_order.py 7 2 --installed --daybreak --diamond-charge 0` to count the extra work at the [Empowerer](../empowerer/). With no stock, the pair needs nine Empowered Palis, four Empowered Diamatine and two Empowered Emeradic. The Reconstructor also needs to make a fifth plain Diamatine for the Pulsating Crystals used in the slime alloy chain.
+Use `python3 solar_order.py 7 2 --installed --daybreak --diamond-charge 0` to count the extra work at the [Empowerer](../empowerer/). With no stock, the pair needs nine Empowered Palis, four Empowered Diamatine and two Empowered Emeradic. For these crystals the installed recipes can now press nine Lead Gears and smelt four Vivid Alloy from four Energetic Silver and four Ender Pearls. The Reconstructor also needs to make a fifth plain Diamatine for the Pulsating Crystals used in the slime alloy chain.
 
 Read `daybreak` for the separate workshop batches. Each line gives the total inputs for its batch. Use the Reconstructor on lapis, diamonds and emeralds first. Request missing gears and alloys from ME where available. Place one ingredient on each charged stand and load the center last. Return finished crystals to ME before requesting the panels. This option accounts for both plain and empowered crystals already in stock. Omit it to see the parts ME expects ready to use.
 
@@ -44,7 +44,7 @@ Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty inf
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–12 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–13 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -54,9 +54,13 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | 6–7 | Cell V and Panel VII |
 | 8–9 | Lime Dye and Lime Glass |
 | 10–11 | Cell VI and Panel VIII |
-| 12–17 | Green, Magenta, Red, Black, Gray and White Glass |
-| 18–27 | Alternating cells and panels from Wyvern through Infinity |
-| 28–36 | Open for ingredients |
+| 12 | Green Glass |
+| 13 | One Crystallized Menril Block into nine chunks for Cells III |
+| 14–18 | Magenta, Red, Black, Gray and White Glass |
+| 19–28 | Alternating cells and panels from Wyvern through Infinity |
+| 29–36 | Open for ingredients |
+
+West slot 13 unpacks Menril blocks. When starting with no supplies, a pair of Tier VII panels consumes 21 chunks across its Cell III batches. Three blocks make 27 chunks and leave six. Credit stored chunks before casting more blocks. The pack lists the item as `Crystalized Menril Chunk`.
 
 The current recipes consume dyes or colored glass in whole batches. With no stock, a pair of Tier VI panels needs 48 Light Blue Glass, 24 Cyan Glass and 16 Blue Glass after rounding. The same order would make 48 RF Powder, leaving one spare.
 
@@ -94,7 +98,7 @@ A 152-byte request delivered four Mana Dust. ME scheduled four of each component
 
 ## Brown slime for Tier V
 
-E9 now has 27 slots. The last three occupied slots supply Crystalline Brown Slime Ingots, the Tier V core material.
+E9 now has 27 slots. Slots 17 through 19 supply Crystalline Brown Slime Ingots, the Tier V core material.
 
 | Machine | Slot | Inputs | Output |
 | --- | ---: | --- | --- |

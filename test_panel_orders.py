@@ -77,7 +77,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 28)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 29)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]
@@ -127,6 +127,20 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(pair["remaining"][lime], 5)
         self.assertEqual(pair["remaining"][dye], 1)
         self.assertEqual(pair["supply"]["minecraft:cactus@0"], 1)
+
+    def test_menril_and_crystal_ingredients(self):
+        chunk = "integrateddynamics:crystalized_menril_chunk@0"
+        block = "integrateddynamics:crystalized_menril_block@0"
+        pair = self.order(7, 2, installed=True, daybreak=True)
+        self.assertEqual(pair["make"][chunk], 27)
+        self.assertEqual(pair["remaining"][chunk], 6)
+        self.assertEqual(pair["make"]["thermalfoundation:material@259"], 9)
+        for metal in ("5", "6"):
+            self.assertEqual(pair["make"]["enderio:item_alloy_endergy_ingot@" + metal], 4)
+        stocked = self.order(7, 2, {chunk: 21}, installed=True, daybreak=True)
+        self.assertNotIn(chunk, stocked["make"])
+        self.assertNotIn(block, stocked["supply"])
+        self.assertNotIn(block, stocked["make"])
 
     def test_green_glass_and_tier_eight(self):
         stock = {"solarflux:solar_panel_7@0": 4, "solarflux:photovoltaic_cell_5@0": 3}
