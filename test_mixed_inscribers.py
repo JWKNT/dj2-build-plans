@@ -46,3 +46,22 @@ class InscriberFeed(unittest.TestCase):
             self.assertEqual([r[key] for r in rows], [8,1,1,6])
         for key in ("input", "output"):
             self.assertEqual([r[key] for r in rows], [r[key] for r in self.d["mixed_trial"]])
+
+    def test_instructions_match_installed_feed(self):
+        plan = json.loads((folder / "plan.json").read_text())
+        note = plan["notes"][-1]
+        self.assertIn(note, (folder / "README.md").read_text())
+        self.assertIn("west chest",note)
+        self.assertIn("east chest",note)
+        self.assertNotIn("selector",note)
+        machines = json.loads((folder / "machines.json").read_text())["machines"]
+        self.assertIn("rear-feed.json", machines["status"])
+        self.assertEqual(machines["cells"], [[x,1,6] for x in range(-12,-7)])
+        self.assertEqual(machines["roles_west_to_east"],
+                         ["silicon","logic","calculation","engineering","assembly"])
+        import xml.etree.ElementTree as ET
+        drawing = ET.parse(folder / "rear-feed.svg")
+        words = list(drawing.getroot().itertext())
+        for term in ("6 inputs","6 prints","Redstone","West chest","East chest"):
+            self.assertIn(term,words)
+        self.assertIn("rear-feed.svg", (folder / "rear-feed.md").read_text())

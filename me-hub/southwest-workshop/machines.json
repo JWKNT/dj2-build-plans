@@ -61,7 +61,7 @@
         6
       ]
     ],
-    "status": "Five north-facing inscribers. All five processed one item successfully through the manual controls. Rear automation is a separate project.",
+    "status": "Five north-facing inscribers. All five processed one item successfully through the manual controls. Feed all four printing stations from the west chest. Collect prints on the east and assemble at the front of the fifth machine. See rear-feed.json for filters and channels.",
     "roles_west_to_east": [
       "silicon",
       "logic",

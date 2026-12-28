@@ -13,9 +13,11 @@ Load the **west chest** on the back of the Southwest Workshop. The four material
 
 For three processors, use three silicon, one gold ingot, one **pure** Certus crystal and one diamond. Keep the redstone for assembly. Use the fifth Inscriber from the front, with the circuit above the redstone and printed silicon below it.
 
+![Mixed input example from the south aisle](rear-feed.svg)
+
 ## Maintenance
 
-Work from the south aisle. Keep the four plates seated and the upper and lower slots off the conduit line. Check for free space in the east chest before loading a new order.
+Work from the south aisle. Facing north, west is on the left. Keep the four plates seated and the upper and lower slots off the conduit line. Check for free space in the east chest before loading a new order.
 
 | South offset | West 13 | West 12 | West 11 | West 10 | West 9 | West 8 | West 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
