@@ -128,6 +128,17 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(pair["remaining"][dye], 1)
         self.assertEqual(pair["supply"]["minecraft:cactus@0"], 1)
 
+    def test_green_glass_and_tier_eight(self):
+        stock = {"solarflux:solar_panel_7@0": 4, "solarflux:photovoltaic_cell_5@0": 3}
+        pair = self.order(8, 2, stock, installed=True)
+        self.assertEqual(pair["make"], {"solarflux:solar_panel_8@0": 2,
+                         "solarflux:photovoltaic_cell_6@0": 3,
+                         "minecraft:stained_glass@13": 8, "minecraft:dye@2": 1})
+        self.assertEqual(pair["supply"], {"enderutilities:enderpart@16": 2,
+                         "enderutilities:enderpart@1": 3, "minecraft:cactus@0": 1,
+                         "minecraft:glass@0": 8})
+        self.assertEqual(pair["remaining"], {"minecraft:stained_glass@13": 5})
+
     def test_core_activation(self):
         part = "enderutilities:enderpart@"
         core = part + "16"

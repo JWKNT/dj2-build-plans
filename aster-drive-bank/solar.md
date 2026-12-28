@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. The remaining grids match the recipes shown by JEI in this pack.
+**Panels I through VII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII still needs stocked Enhanced Ender Alloy and active cores. The remaining grids match the recipes shown by JEI in this pack.
 
 ## Repeat the first run
 
@@ -38,7 +38,7 @@ Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty inf
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–9 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–12 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -112,6 +112,8 @@ ME ran all five west patterns in three orders. The cyan order started with no gr
 
 The first three rows cover the colored glass for a new Tier VI pair. The lime test began with no Lime Dye or Cactus Green in ME. Reserve three lime blocks for Cells V. ME also needs regular glass for the mirrors.
 
+The first Tier VIII glass test returned eight Green Stained Glass in 34 bytes. ME started with eight Glass and one cactus. The furnace supplied the dye. With four Tier VII panels, three Cells V and no other stock, the installed recipes for a pair of Tier VIII panels still require three Enhanced Ender Alloy and two active Enhanced Ender Cores alongside the glass ingredients.
+
 ## Generator hall roof
 
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
@@ -136,6 +138,12 @@ At the measured night load, the 30 million FE left in the panels at dawn would c
 ## Full cycle with intermittent mining
 
 The bank gauge held at signal 14 in 146 samples over 24,597 ticks. The longest gap was 217 ticks. Four separate excavator runs took place with the second drill paused. The bank read 108 million FE and the biodiesel tank read 180 buckets when the second drill resumed. The generator was off at that check. A steady gauge can hide smaller changes in charge. Weather was clear in all 124 samples with a weather reading.
+
+## Four-panel cycle
+
+The gauge read 14 at all 142 observations across 24,661 ticks with two Tier VI and two Tier VII panels. The longest gap was 817 ticks during a ladder crossing. A coal cut and a Magnetite cut each had a separate watch with 58 readings at 14. The second drill was paused during both cuts.
+
+The two panel rows and the main bank held their full 300 million FE at sunset. Both drills were back on. The generator was off and the fuel tank held 180 buckets. Rain appeared in the last eight weather readings. Measure the following dawn before drawing conclusions about rainy days.
 
 ## Tier VII supply plan
 

@@ -1195,6 +1195,29 @@
         "minecraft:glass@0": 8,
         "minecraft:dye@10": 1
       }
+    },
+    "solarflux:photovoltaic_cell_6@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@13": 3,
+        "enderutilities:enderpart@1": 3,
+        "solarflux:photovoltaic_cell_5@0": 3
+      }
+    },
+    "solarflux:solar_panel_8@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "solarflux:photovoltaic_cell_6@0": 3,
+        "solarflux:solar_panel_7@0": 4,
+        "enderutilities:enderpart@16": 2
+      }
+    },
+    "minecraft:stained_glass@13": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@2": 1
+      }
     }
   },
   "receipts": [
@@ -4590,6 +4613,21 @@
         "minecraft:stick@0": 2,
         "thermalfoundation:material@162": 1
       }
+    },
+    {
+      "item": "minecraft:stained_glass@13",
+      "count": 8,
+      "bytes": 34,
+      "jobs": {
+        "minecraft:dye@2": 1,
+        "minecraft:stained_glass@13": 8
+      },
+      "withdrawals": {
+        "minecraft:cactus@0": 1,
+        "minecraft:glass@0": 8
+      },
+      "received": 8,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

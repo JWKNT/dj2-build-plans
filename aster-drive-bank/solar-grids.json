@@ -622,7 +622,8 @@
         "solarflux:photovoltaic_cell_5@0",
         "solarflux:photovoltaic_cell_5@0",
         "solarflux:photovoltaic_cell_5@0"
-      ]
+      ],
+      "westSlot": 10
     },
     {
       "plannedSlot": 11,
@@ -638,7 +639,8 @@
         "solarflux:solar_panel_7@0",
         "enderutilities:enderpart@16",
         "solarflux:solar_panel_7@0"
-      ]
+      ],
+      "westSlot": 11
     },
     {
       "plannedSlot": 12,
@@ -654,7 +656,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 12
     },
     {
       "plannedSlot": 13,
@@ -920,8 +923,8 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 9,
-    "enabled": 9
+    "installed": 12,
+    "enabled": 18
   },
   "futureEnderParts": [
     {
