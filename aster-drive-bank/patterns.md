@@ -1,6 +1,6 @@
 # Aster crafting bench
 
-Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The west CPU handles up to 4,096 bytes. Use the smaller CPU for short orders when a large machine job is waiting. A single job must fit on one CPU. Check the monitor before repeating a request.
+Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. Use the smaller CPU for short orders when a large machine job is waiting. A single job must fit on one CPU. Check the monitor before repeating a request.
 
 ## North interface
 
@@ -205,6 +205,8 @@ Slot 2 of the same interface sends one GP Powder, one Bronze Blend and one Bottl
 Orders for two and four RF Powder raised stock from 7 to 13. GP stock fell from 21 to 18. Rod wear increased from 60 to 63, and the rod returned to the crafter. Check wear before large runs.
 
 ### Parallel crafting
+
+The [west CPU](../me-hub/southwest-workshop/west-feed.json) occupies W5 S2 and W5 S3 at level −1. The north block touches the feed. The second block extends the same CPU one block south and uses the same channel. Check both blocks from below. Allow the current job to finish before changing the cluster.
 
 The west CPU was upgraded from 1k to 4k in the same position. For the upgrade, check its job list first. Reuse the idle 1k block in the center, with Electrical Steel in the corners, Glod Crystals above, left and right, and a 4k ME Storage Component below. The component itself uses four Conductive Iron Ingots in the corners, four 1k components on the edges and a Calculation Processor in the center. Allow 20 Conductive Iron Ingots for the entire component when starting from scratch.
 

@@ -317,7 +317,7 @@
       2
     ],
     "mountBlock": "chisel:tyrian@13",
-    "bytes": 4096,
+    "bytes": 8192,
     "channels": 1,
     "extraCable": 0,
     "previousItem": "appliedenergistics2:crafting_storage_1k@0",
@@ -333,6 +333,20 @@
         "appliedenergistics2:material@23": 1,
         "enderio:item_alloy_ingot@4": 4
       }
+    },
+    "bytesPerBlock": 4096,
+    "extension": {
+      "at": [
+        -5,
+        -1,
+        3
+      ],
+      "mount": [
+        -5,
+        0,
+        3
+      ],
+      "item": "appliedenergistics2:crafting_storage_4k@0"
     }
   }
 }

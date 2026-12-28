@@ -30,7 +30,7 @@ Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To c
 
 The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–5 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
 
-Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. Leave the south side of the CPU clear for additional storage.
+Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
 | Slots | Purpose |
 | --- | --- |

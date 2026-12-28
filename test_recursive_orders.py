@@ -310,7 +310,14 @@ class RecursiveOrders(unittest.TestCase):
         self.assertEqual([p for p in west['path'] if touches(p)], [cpu['tap']])
         self.assertNotIn(cpu['at'], west['path'])
         self.assertEqual(cpu['mount'], [cpu['at'][0],cpu['at'][1]+1,cpu['at'][2]])
-        self.assertEqual((cpu['channels'],cpu['extraCable'],cpu['bytes']),(1,0,4096))
+        self.assertEqual((cpu['channels'],cpu['extraCable'],cpu['bytes']),(1,0,8192))
+        self.assertEqual(cpu['bytes'], 2 * cpu['bytesPerBlock'])
+        extra = cpu['extension']
+        self.assertEqual(extra['item'], cpu['item'])
+        self.assertTrue(touches(extra['at']))
+        self.assertEqual(extra['at'], [-5,-1,3])
+        self.assertEqual(extra['mount'], [-5,0,3])
+        self.assertFalse(any(sum(abs(a-b) for a,b in zip(pos,extra['at'])) < 2 for pos in west['path']))
         data = json.loads((root / 'aster-drive-bank/autocrafting.json').read_text())
         part, unit, storage, polished = data['patterns'][12:16]
         self.assertEqual(cpu['item'], 'appliedenergistics2:crafting_storage_4k@0')
