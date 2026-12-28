@@ -65,3 +65,25 @@ class InscriberFeed(unittest.TestCase):
         for term in ("6 inputs","6 prints","Redstone","West chest","East chest"):
             self.assertIn(term,words)
         self.assertIn("rear-feed.svg", (folder / "rear-feed.md").read_text())
+
+    def test_rear_labels_and_cards(self):
+        setup = self.d["acceleration"]
+        self.assertEqual(setup["card"], "appliedenergistics2:material@30")
+        self.assertEqual(setup["slots"], [0,1])
+        self.assertEqual(setup["count_per_machine"], len(setup["slots"]))
+        machines = json.loads((folder / "machines.json").read_text())["machines"]
+        self.assertEqual(setup["machines"], [machines["cells"][i] for i in (0,4)])
+        self.assertEqual(setup["processors"], ["Logic","Calculation","Engineering"])
+        guide = (folder / "rear-feed.md").read_text()
+        for seconds in setup["mixed_trial_seconds"]:
+            self.assertGreater(seconds,0)
+            self.assertIn(f"{seconds:.2f}", guide)
+        labels = self.d["south_labels"]
+        self.assertEqual(labels["face"], "south")
+        beam = json.loads((folder / "plan.json").read_text())["blocks"]
+        self.assertEqual([row["at"] for row in labels["signs"]],[[x,4,7] for x in (-13,-10,-7)])
+        for row in labels["signs"]:
+            x,y,z = row["at"]
+            self.assertIn([x,y,z-1,"E","beam"],beam)
+            self.assertEqual(len(row["lines"]),4)
+            self.assertTrue(all(0<len(line)<=15 for line in row["lines"]))

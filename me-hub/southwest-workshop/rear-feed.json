@@ -330,5 +330,80 @@
       "output": "appliedenergistics2:material@17",
       "received": 6
     }
-  ]
+  ],
+  "acceleration": {
+    "card": "appliedenergistics2:material@30",
+    "count_per_machine": 2,
+    "machines": [
+      [
+        -12,
+        1,
+        6
+      ],
+      [
+        -8,
+        1,
+        6
+      ]
+    ],
+    "slots": [
+      0,
+      1
+    ],
+    "mixed_trial_seconds": [
+      30.65,
+      16.81
+    ],
+    "timing": "From leaving the empty output chest to seeing all six prints there, including the walk to load the input chest. Times are before and after fitting cards.",
+    "processors": [
+      "Logic",
+      "Calculation",
+      "Engineering"
+    ]
+  },
+  "south_labels": {
+    "id": "minecraft:wall_sign",
+    "face": "south",
+    "signs": [
+      {
+        "at": [
+          -13,
+          4,
+          7
+        ],
+        "lines": [
+          "01 / LOAD",
+          "- - - + - - -",
+          "West chest",
+          "Mixed inputs"
+        ]
+      },
+      {
+        "at": [
+          -10,
+          4,
+          7
+        ],
+        "lines": [
+          "3 Silicon",
+          "1 Gold Ingot",
+          "1 Pure Certus",
+          "1 Diamond"
+        ]
+      },
+      {
+        "at": [
+          -7,
+          4,
+          7
+        ],
+        "lines": [
+          "02 / COLLECT",
+          "East chest",
+          "Add redstone",
+          "at front / 05"
+        ]
+      }
+    ]
+  }
 }

@@ -32,3 +32,11 @@ Install one Basic Item Filter on the **insert** side of each press connection. A
 ## Trial
 
 The earlier selector required four colors and separate loads. The new mixed batch delivered three Printed Silicon and one each of the three circuits in the same chest. Both chests were empty after collection. A second order delivered eight Printed Silicon, one Printed Logic Circuit, one Printed Calculation Circuit and six Printed Engineering Circuits in one batch. Neither test required a change of color.
+
+## Acceleration and signs
+
+Fit two Acceleration Cards to the silicon press at W12 and two to the assembly machine at W8. Use the first two upgrade slots on each. Keep the Silicon Press in its original slot.
+
+The six-print order took 30.65 seconds before the upgrade and 16.81 seconds afterward. Each time includes loading the chest and checking delivery. These are individual runs, so server load and conduit timing can affect the result. We added three redstone at the front station to finish one Logic, one Calculation and one Engineering Processor.
+
+The three signs face the south aisle. Mount them on the graphite beam at W13, W10 and W7, height +4. The middle sign gives the ingredients for this order. The chests open below the beam. The fourteen walking positions directly behind the row measured light 11 to 13.
