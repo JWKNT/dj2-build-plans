@@ -494,6 +494,24 @@
         "enderio:item_alloy_ingot@0",
         "enderio:item_material@73"
       ]
+    },
+    {
+      "slot": 22,
+      "result": "minecraft:stone_slab@3",
+      "count": 6,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:cobblestone@0",
+        "minecraft:cobblestone@0",
+        "minecraft:cobblestone@0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "order": {

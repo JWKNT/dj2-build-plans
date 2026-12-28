@@ -105,10 +105,16 @@ class RecursiveOrders(unittest.TestCase):
         self.assertEqual(final['grid'], [steel, steel, steel, mill['result'], bay['patterns'][3]['result'],
                                          mill['result'], dark['result'], 'enderio:item_alloy_ingot@0', dark['result']])
 
+    def test_furnace_slab(self):
+        bay = json.loads((Path(__file__).parent / 'aster-drive-bank' / 'autocrafting.json').read_text())
+        slab = bay['patterns'][22]
+        self.assertEqual((slab['result'], slab['count']), ('minecraft:stone_slab@3', 6))
+        self.assertEqual(slab['grid'], ['minecraft:cobblestone@0'] * 3 + [None] * 6)
+
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+5, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+4, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

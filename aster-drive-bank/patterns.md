@@ -30,6 +30,7 @@ Face the interface from the service aisle and count from the left. These are cra
 | 20 | 1 Dark Bimetal Gear | 4 Dark Steel Ingots around an Infinity Bimetal Gear |
 | 21 | 1 Simple SAG Mill | 3 Steel Plates, 2 Forged Cincinnasite Blocks, 1 Simple Machine Chassis, 2 Infinity Bimetal Gears and 1 Piston |
 | 22 | 1 SAG Mill | 3 Steel Plates, 2 Simple SAG Mills, 1 Industrial Machine Chassis, 2 Dark Bimetal Gears and 1 Electrical Steel Ingot |
+| 23 | 6 Cobblestone Slabs | 3 cobblestone across the top row |
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
