@@ -768,6 +768,114 @@
           "storage_III": 0,
           "capacity_per_slot": 512,
           "void": false
+        },
+        {
+          "at": [
+            4,
+            3,
+            -23
+          ],
+          "title": "Chassis",
+          "front_view": {
+            "top_left": "enderio:item_material@0",
+            "bottom_left": "enderio:item_material@1",
+            "top_right": "enderio:item_material@53",
+            "bottom_right": "enderio:item_material@54"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            4,
+            -23
+          ],
+          "title": "Machine parts",
+          "front_view": {
+            "top_left": "mekanism:basicblock@8",
+            "bottom_left": "quantumflux:craftingpiece@1",
+            "top_right": "thermalexpansion:frame@0",
+            "bottom_right": "contenttweaker:rf_powder@0"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            3,
+            -21
+          ],
+          "title": "Capacitors",
+          "front_view": {
+            "top_left": "enderio:item_basic_capacitor@0",
+            "bottom_left": "enderio:item_basic_capacitor@2",
+            "top_right": "enderio:item_basic_capacitor@1",
+            "bottom_right": "enderio:item_material@11"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            4,
+            -21
+          ],
+          "title": "Gears",
+          "front_view": {
+            "top_left": "thermalfoundation:material@256",
+            "bottom_left": "thermalfoundation:material@261",
+            "top_right": "thermalfoundation:material@257",
+            "bottom_right": "thermalfoundation:material@25"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            4,
+            -20
+          ],
+          "title": "Conduits",
+          "front_view": {
+            "top_left": "enderio:item_item_conduit@0",
+            "bottom_left": "enderio:item_redstone_conduit@0",
+            "top_right": "enderio:item_liquid_conduit@2",
+            "bottom_right": "enderio:item_power_conduit@2"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
+        },
+        {
+          "at": [
+            4,
+            4,
+            -22
+          ],
+          "title": "Spare presses",
+          "front_view": {
+            "top_left": "appliedenergistics2:material@13",
+            "bottom_left": "appliedenergistics2:material@19",
+            "top_right": "appliedenergistics2:material@15",
+            "bottom_right": "appliedenergistics2:material@14"
+          },
+          "storage_II": 0,
+          "storage_III": 0,
+          "capacity_per_slot": 512,
+          "void": false
         }
       ]
     },

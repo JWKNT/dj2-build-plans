@@ -116,7 +116,7 @@ For the first two banks, put the most frequently used materials closest to the h
 
 The table gives the sorting plan. Check the live label and contents before moving any supplies. Keep the existing network connected and lock every empty compartment.
 
-![First bay elevations and individual slots for oak, timber, glass, stone, Big Tiles, rods, powders and processors](first-bay.svg)
+![First bay elevations and individual slots for oak, timber, glass, stone, Big Tiles, rods, powders, processors, machine parts, conduits and spare presses](first-bay.svg)
 
 ### West wall by the hall
 
@@ -128,7 +128,7 @@ The timber reserve is in the top row, third cabinet from the left. Birch and jun
 
 ### East wall by the hall
 
-Face east. The cabinet nearest the hall is on your right. These six cabinets are sorted and connected. Keep both locks set. Rows count up from the floor.
+Face east. The cabinet nearest the hall is on your right. These twelve cabinets are sorted and connected. Keep both locks set. Rows count up from the floor.
 
 | North | Row | Top left | Top right | Bottom left | Bottom right | Per slot |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -137,7 +137,15 @@ Face east. The cabinet nearest the hall is on your right. These six cabinets are
 | 23 | 1 | Granite Big Tile | Andesite Big Tile | Diorite Big Tile | Cobblestone Big Tile | 512 |
 | 23 | 2 | Iron Rod | Aluminium Rod | Steel Rod | Treated Stick | 512 |
 | 20 | 3 | Silicon | Blizz Powder | Gunpowder | Sulfur | 4,096 |
+| 21 | 3 | Basic Capacitor | Double-Layer Capacitor | Octadic Capacitor | Infinity Bimetal Gear | 512 |
 | 22 | 3 | Calculation Processor | Logic Processor | Pure Certus Quartz | Engineering Processor | 512 |
+| 23 | 3 | Simple Machine Chassis | Soul Machine Chassis | Industrial Machine Chassis | Enhanced Machine Chassis | 512 |
+| 20 | 4 | Item Conduit | Ender Fluid Conduit | Redstone Conduit | Ender Energy Conduit | 512 |
+| 21 | 4 | Copper Gear | Tin Gear | Nickel Gear | Gold Gear | 512 |
+| 22 | 4 | Calculation Press | Logic Press | Silicon Press | Engineering Press | 512 |
+| 23 | 4 | Steel Casing | Machine Frame | Gold Casing | RF Powder | 512 |
+
+Look directly above the processors for the spare presses. Calculation, Logic and Engineering match the slots below. The Silicon Press sits above the Pure Certus Quartz. Leave the four working presses in their machines.
 
 The [Southwest Workshop](../me-hub/southwest-workshop/rear-feed.md) supplies the processors at north 22. They share their cabinet with Pure Certus Quartz Crystals.
 

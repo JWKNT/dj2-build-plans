@@ -111,14 +111,15 @@ class NorthGallery(unittest.TestCase):
         banks = read(GALLERY / 'storage.json')['banks']
         east = next(b for b in banks if b['bay'] == 'east 1')
         sorted_rows = east['sorted']
-        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20], [4,1,-23], [4,3,-22]])
-        raw, stone, rods, powders, tiles, processors = [row['front_view'] for row in sorted_rows]
+        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20], [4,1,-23], [4,3,-22],
+            [4,3,-23], [4,4,-23], [4,3,-21], [4,4,-21], [4,4,-20], [4,4,-22]])
+        raw, stone, rods, powders, tiles, processors = [row['front_view'] for row in sorted_rows[:6]]
         self.assertEqual(powders, {
             'top_left': 'appliedenergistics2:material@5', 'bottom_left': 'minecraft:gunpowder@0',
             'top_right': 'thermalfoundation:material@2049', 'bottom_right': 'thermalfoundation:material@771',
         })
-        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 24)
-        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096, 512, 512)):
+        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 48)
+        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096, 512, 512) + (512,) * 6):
             self.assertIn(row['at'], east['drawers'])
             self.assertFalse(row['void'])
             self.assertEqual(capacity, row['capacity_per_slot'])
@@ -141,7 +142,7 @@ class NorthGallery(unittest.TestCase):
             'minecraft:planks@0','minecraft:log@0','chisel:planks-oak@0','minecraft:wooden_slab@0'])
         self.assertEqual([processors[k] for k in order],
                          ['appliedenergistics2:material@'+str(i) for i in (23,10,22,24)])
-        for letter in 'GHI':
+        for letter in 'GHIJKLMNO':
             self.assertEqual(labels.count(letter), 2)
         for word in ('Big Tiles', 'Oak', 'Smooth oak planks', 'Cobblestone tile'):
             self.assertEqual(labels.count(word), 1)
@@ -150,6 +151,28 @@ class NorthGallery(unittest.TestCase):
         for side in ['left', 'right']:
             self.assertEqual(raw['top_'+side].replace('_cobble', '_stone'), raw['bottom_'+side])
         self.assertEqual([int(rods[q].split('@')[1]) for q in ('top_left','top_right','bottom_left','bottom_right')], [1, 3, 2, 0])
+
+    def test_machine_cabinets(self):
+        banks = read(GALLERY / 'storage.json')['banks']
+        east = next(b for b in banks if b['bay'] == 'east 1')
+        expected = [
+            ['enderio:item_material@'+str(i) for i in (0,1,53,54)],
+            ['mekanism:basicblock@8','quantumflux:craftingpiece@1',
+             'thermalexpansion:frame@0','contenttweaker:rf_powder@0'],
+            ['enderio:item_basic_capacitor@'+str(i) for i in (0,2,1)] + ['enderio:item_material@11'],
+            ['thermalfoundation:material@'+str(i) for i in (256,261,257,25)],
+            ['enderio:item_item_conduit@0','enderio:item_redstone_conduit@0',
+             'enderio:item_liquid_conduit@2','enderio:item_power_conduit@2'],
+            ['appliedenergistics2:material@'+str(i) for i in (13,19,15,14)],
+        ]
+        order = ('top_left', 'bottom_left', 'top_right', 'bottom_right')
+        for cabinet, keys in zip(east['sorted'][6:], expected):
+            self.assertFalse(cabinet['void'])
+            self.assertEqual([cabinet['front_view'][k] for k in order], keys)
+        labels = [n.text for n in ET.parse(GALLERY / 'first-bay.svg').findall('.//{*}text')]
+        for name in ('Soul', 'Gold Casing', 'Infinity Bimetal Gear', 'Nickel Gear',
+                     'Ender Fluid Conduit', 'Calculation Press'):
+            self.assertEqual(labels.count(name), 1)
 
     def test_metals(self):
         overlay = read(GALLERY / 'metals.json')
