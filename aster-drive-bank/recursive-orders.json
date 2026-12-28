@@ -683,6 +683,19 @@
         "minecraft:stone_axe@0": 1,
         "contenttweaker:crafting_base@0": 2
       }
+    },
+    "projectred-core:resource_item@251": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone@0": 8,
+        "minecraft:iron_ingot@0": 1
+      }
+    },
+    "projectred-core:resource_item@103": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@251": 1
+      }
     }
   },
   "receipts": [
@@ -2603,6 +2616,21 @@
       "remainder": {
         "minecraft:planks@2": 2
       }
+    },
+    {
+      "item": "projectred-core:resource_item@103",
+      "count": 2,
+      "bytes": 54,
+      "jobs": {
+        "projectred-core:resource_item@103": 2,
+        "projectred-core:resource_item@251": 2
+      },
+      "withdrawals": {
+        "minecraft:iron_ingot@0": 2,
+        "minecraft:redstone@0": 16
+      },
+      "received": 2,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

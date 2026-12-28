@@ -68,7 +68,7 @@
       "north interface"
     ]
   ],
-  "status": "36 patterns on the original interface, 7 on the north interface",
+  "status": "36 patterns on the original interface, 8 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1239,6 +1239,24 @@
           null,
           null,
           null
+        ]
+      },
+      {
+        "slot": 7,
+        "result": "projectred-core:resource_item@251",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:redstone@0",
+          "minecraft:redstone@0",
+          "minecraft:redstone@0",
+          "minecraft:redstone@0",
+          "minecraft:iron_ingot@0",
+          "minecraft:redstone@0",
+          "minecraft:redstone@0",
+          "minecraft:redstone@0",
+          "minecraft:redstone@0"
         ]
       }
     ]

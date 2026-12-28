@@ -17,6 +17,7 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 7 | 1 Crafting Table | One Stone Pickaxe and one Stone Axe above two Crafting Bases. |
 
 A 135-byte request for two Crafting Tables started without picks, axes or Crafting Bases. ME made two of each tool from cobblestone and sticks, built four bases from birch and delivered both tables.
+| 8 | 1 Red Iron Compound | Eight redstone around one iron ingot. Smelt in slot three of the Redstone Furnace interface. |
 
 A request for four Smart Cables ran both steps in 88 bytes. It used four of each raw input including four Glass Cables.
 
@@ -94,6 +95,8 @@ The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two i
 **Order GP Powder from the [South Works](#south-works).** The original [bench recipe](autocrafting.json) consumes one GP Powder to produce two. Its assembler pattern failed even with eight in storage because ME could not resolve the circular dependency. The South Works keeps one seed in the machine and sends each net gain to ME. Use the intact Black Quartz crystal for Annihilation Cores and the crushed form for GP Powder.
 
 ### Processing beside the assembler
+
+The Redstone Furnace interface at E8, four below floor level and 16 south, uses slot three for Red Alloy. The ME terminal returned two ingots from two iron and sixteen redstone with no compound in stock. The request used 54 bytes. The furnace returns its output through the top interface.
 
 Request Seared Brick directly. The Redstone Furnace takes one Grout per brick through its top interface and returns the brick automatically. A request for three bricks succeeded from clay, gravel and sand. Leave the front clear for hand use. E10 remains available for manual alloys.
 

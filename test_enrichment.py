@@ -123,3 +123,17 @@ class Enrichment(unittest.TestCase):
         for k, n in (("minecraft:stone_pickaxe@0",2), ("minecraft:stone_axe@0",2), ("contenttweaker:crafting_base@0",4)):
             self.assertEqual(job["jobs"][k],n)
             self.assertNotIn(k,job["withdrawals"])
+
+    def test_red_alloy(self):
+        bay = json.loads((self.root / "autocrafting.json").read_text())
+        compound = "projectred-core:resource_item@251"
+        result = "projectred-core:resource_item@103"
+        row = bay["north"]["patterns"][7]
+        self.assertEqual((row["result"],row["slot"]),(compound,7))
+        dust, iron = "minecraft:redstone@0", "minecraft:iron_ingot@0"
+        self.assertEqual(row["grid"], [dust]*4 + [iron] + [dust]*4)
+        self.assertEqual(self.book["recipes"][result], {"ingredients":{compound:1},"yieldPerOperation":1})
+        job, = [r for r in self.book["receipts"] if r["item"] == result and r["bytes"] == 54]
+        self.assertEqual(job["jobs"], {result:2,compound:2})
+        self.assertEqual(job["withdrawals"], {iron:2,dust:16})
+        self.assertEqual(job["received"],2)
