@@ -90,6 +90,12 @@ The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity 
 
 ME made 30 distinct products, including 70 Steel Ingots from 35 iron and 35 Coal Coke. It made 21 plates, 12 rods, 96 sticks, 24 Stone Gears, six Infinity Bimetal Gears, two Dark Bimetal Gears, three Machine Frames and both Simple Alloy Smelters. The order used six stored Atomic Alloys, six RF Powder and 24 Energized Dark Dust. See the [full materials list](recursive-orders.json) before repeating.
 
+[Infuser layout and installed upgrades](infusers.svg)
+
+**Basic Control Circuits.** Request circuits at the terminal. Slot two at E12 sends one Osmium Ingot to the redstone infuser. Slot one still makes Enriched Alloy from iron. Keep Compressed Redstone in the first stock slot. One disc supports eight operations across the two patterns. Check the buffer at the machine before refilling it.
+
+Tested in sequence, ME delivered one circuit, two more circuits, then one Enriched Alloy. The three requests used three Osmium Ingots and one Iron Ingot in total.
+
 **Infuser supplies.** A separate 56-byte order made two Atomic Alloys starting with two iron ingots. ME made both Enriched and Reinforced Alloys in the same job. A later ME Interface took 1,136 bytes and 38 different products, including that same infuser sequence, both Refined Obsidian Ingots, a Machine Frame and both chassis tiers. Use the west CPU for that starting inventory.
 
 Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all four Reinforced Alloys on the way. Two Refined Obsidian Ingots took 20 bytes with two Refined Obsidian Dust available. The [order record](recursive-orders.json) counts ME inputs. Check the machines for their local infusion materials and osmium separately.
@@ -110,7 +116,7 @@ MEK 02 holds [seven of nine patterns](crusher.json). Slot seven turns one charco
 
 ### South Works
 
-The [machine layout and recipe file](south-works.json) uses the same anchor as the drive bank. Approach the four stations from the north at south offset 16. Leave the charger and the front of the E10 Alloy Smelter accessible. Avoid putting a solid block on the chest at E16.
+The [machine layout and recipe file](south-works.json) uses the same anchor as the drive bank. Approach the stations from the north at south offset 16. Leave the charger and the front of the E10 Alloy Smelter accessible. Avoid putting a solid block on the chest at E16.
 
 | East | Request | Ingredients per item | Proof |
 | --- | --- | --- | --- |

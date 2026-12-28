@@ -721,6 +721,36 @@
       "ingredients": {
         "mekanism:ingot@1": 1
       }
+    },
+    "mekanism:controlcircuit@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:ingot@1": 1
+      }
+    },
+    "thermalfoundation:material@128": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:ore@0": 1
+      }
+    },
+    "thermalfoundation:material@129": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:ore@1": 1
+      }
+    },
+    "thermalfoundation:material@133": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:ore@5": 1
+      }
+    },
+    "minecraft:gold_ingot@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:gold_ore@0": 1
+      }
     }
   },
   "receipts": [
@@ -2703,6 +2733,79 @@
         "thermalfoundation:material@160": 1,
         "appliedenergistics2:material@0": 2
       }
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 1,
+      "bytes": 266,
+      "jobs": {
+        "appliedenergistics2:material@0": 8,
+        "appliedenergistics2:material@2": 5,
+        "appliedenergistics2:material@20": 1,
+        "appliedenergistics2:material@52": 1,
+        "appliedenergistics2:quartz_glass@0": 2,
+        "appliedenergistics2:quartz_vibrant_glass@0": 2,
+        "contenttweaker:methodology_processor@0": 1,
+        "contenttweaker:printed_methodolgy_circuit@0": 1,
+        "enderio:item_alloy_ingot@0": 6,
+        "immersiveengineering:material@17": 3,
+        "thermalfoundation:material@160": 6
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 7,
+        "appliedenergistics2:quartz_ore@0": 2,
+        "minecraft:glass@0": 4,
+        "minecraft:glowstone_dust@0": 4,
+        "minecraft:iron_ingot@0": 3,
+        "minecraft:redstone@0": 1,
+        "plustic:osmiridiumingot@0": 1,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 3
+      },
+      "received": 1,
+      "remainder": {
+        "thermalfoundation:material@160": 1,
+        "appliedenergistics2:material@0": 3
+      }
+    },
+    {
+      "item": "mekanism:controlcircuit@0",
+      "count": 1,
+      "bytes": 10,
+      "jobs": {
+        "mekanism:controlcircuit@0": 1
+      },
+      "withdrawals": {
+        "mekanism:ingot@1": 1
+      },
+      "received": 1,
+      "remainder": {}
+    },
+    {
+      "item": "mekanism:controlcircuit@0",
+      "count": 2,
+      "bytes": 20,
+      "jobs": {
+        "mekanism:controlcircuit@0": 2
+      },
+      "withdrawals": {
+        "mekanism:ingot@1": 2
+      },
+      "received": 2,
+      "remainder": {}
+    },
+    {
+      "item": "mekanism:enrichedalloy@0",
+      "count": 1,
+      "bytes": 10,
+      "jobs": {
+        "mekanism:enrichedalloy@0": 1
+      },
+      "withdrawals": {
+        "minecraft:iron_ingot@0": 1
+      },
+      "received": 1,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

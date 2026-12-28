@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="526" viewBox="0 0 1120 526" role="img" aria-labelledby="title desc">
+<title id="title">South Works metallurgic infusers</title>
+<desc id="desc">Facing south from the service aisle, the obsidian, diamond and redstone infusers appear from left to right. Redstone feeds two recipes.</desc>
+<rect x="0" y="0" width="1120" height="526" fill="#0d1d31" rx="0"/>
+<text x="37" y="54" fill="#edf5ff" font-family="sans-serif" font-size="31" font-weight="700" text-anchor="start">South Works   /   Infusers</text>
+<text x="1082" y="51" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="end">NORTH AISLE     •     FACE SOUTH</text>
+<text x="38" y="91" fill="#a7c2dc" font-family="sans-serif" font-size="19" font-weight="500" text-anchor="start">Stand at S14. Each machine faces the aisle at S16. The middle infuser sits one block lower.</text>
+<rect x="38" y="127" width="338" height="295" fill="#19334e" rx="6"/>
+<rect x="55" y="146" width="304" height="4" fill="#dfafff" rx="2"/>
+<text x="55" y="186" fill="#dfafff" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start">Obsidian</text>
+<text x="356" y="185" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="end">E14   /   Y-5</text>
+<text x="55" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">Reinforced Alloy</text>
+<text x="55" y="249" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">→   Atomic Alloy</text>
+<rect x="55" y="352" width="304" height="1" fill="#45627e" rx="0"/>
+<text x="55" y="381" fill="#edf5ff" font-family="sans-serif" font-size="17" font-weight="600" text-anchor="start">149 ticks per item</text>
+<text x="55" y="405" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">1 Speed     /     4 Energy</text>
+<rect x="390" y="127" width="338" height="295" fill="#19334e" rx="6"/>
+<rect x="407" y="146" width="304" height="4" fill="#9fd4ff" rx="2"/>
+<text x="407" y="186" fill="#9fd4ff" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start">Diamond</text>
+<text x="708" y="185" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="end">E13   /   Y-6</text>
+<text x="407" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">Enriched Alloy</text>
+<text x="407" y="249" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">→   Reinforced Alloy</text>
+<rect x="407" y="352" width="304" height="1" fill="#45627e" rx="0"/>
+<text x="407" y="381" fill="#edf5ff" font-family="sans-serif" font-size="17" font-weight="600" text-anchor="start">20 ticks per item</text>
+<text x="407" y="405" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">8 Speed     /     8 Energy</text>
+<rect x="742" y="127" width="338" height="295" fill="#19334e" rx="6"/>
+<rect x="759" y="146" width="304" height="4" fill="#ff998c" rx="2"/>
+<text x="759" y="186" fill="#ff998c" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start">Redstone</text>
+<text x="1060" y="185" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="end">E12   /   Y-5</text>
+<text x="759" y="224" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">Iron Ingot</text>
+<text x="759" y="249" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">→   Enriched Alloy</text>
+<text x="759" y="289" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">Osmium Ingot</text>
+<text x="759" y="314" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">→   Basic Control Circuit</text>
+<rect x="759" y="352" width="304" height="1" fill="#45627e" rx="0"/>
+<text x="759" y="381" fill="#edf5ff" font-family="sans-serif" font-size="17" font-weight="600" text-anchor="start">200 ticks per item</text>
+<text x="759" y="405" fill="#a7c2dc" font-family="sans-serif" font-size="16" font-weight="500" text-anchor="start">0 Speed     /     4 Energy</text>
+<text x="38" y="464" fill="#6be1c4" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Redstone interface   /   E12   Y−4   S16</text>
+<text x="38" y="495" fill="#a7c2dc" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="start">Keep Compressed Redstone in the stock slot. Send only iron or osmium through the processing patterns.</text>
+</svg>

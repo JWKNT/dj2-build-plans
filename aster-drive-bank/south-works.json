@@ -109,6 +109,38 @@
         16
       ],
       "enderio:block_simple_crafter@0"
+    ],
+    [
+      [
+        12,
+        -5,
+        16
+      ],
+      "mekanism:machineblock@8"
+    ],
+    [
+      [
+        13,
+        -6,
+        16
+      ],
+      "mekanism:machineblock@8"
+    ],
+    [
+      [
+        14,
+        -5,
+        16
+      ],
+      "mekanism:machineblock@8"
+    ],
+    [
+      [
+        12,
+        -4,
+        16
+      ],
+      "appliedenergistics2:interface@0"
     ]
   ],
   "circuit": {
@@ -297,5 +329,59 @@
         63
       ]
     }
+  },
+  "infusers": [
+    {
+      "at": [
+        12,
+        -5,
+        16
+      ],
+      "ticks": 200,
+      "speed": 0,
+      "energy": 4
+    },
+    {
+      "at": [
+        13,
+        -6,
+        16
+      ],
+      "ticks": 20,
+      "speed": 8,
+      "energy": 8
+    },
+    {
+      "at": [
+        14,
+        -5,
+        16
+      ],
+      "ticks": 149,
+      "speed": 1,
+      "energy": 4
+    }
+  ],
+  "redstoneInfuser": {
+    "interface": [
+      12,
+      -4,
+      16
+    ],
+    "stockSlot": 1,
+    "stock": "mekanism:compressedredstone@0",
+    "perDisc": 8,
+    "patterns": [
+      {
+        "slot": 1,
+        "input": "minecraft:iron_ingot@0",
+        "output": "mekanism:enrichedalloy@0"
+      },
+      {
+        "slot": 2,
+        "input": "mekanism:ingot@1",
+        "output": "mekanism:controlcircuit@0"
+      }
+    ]
   }
 }

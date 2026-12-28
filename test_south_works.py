@@ -56,3 +56,31 @@ class SouthWorks(unittest.TestCase):
             self.assertEqual(job['after'] - job['before'], job['request'])
         self.assertEqual(set(jobs[-1]['made']) | set(jobs[-1]['storage']),
                          set(gp['inputs']) | {gp['output'], 'minecraft:diamond@0', 'actuallyadditions:item_misc@5'})
+
+    def test_redstone_infuser(self):
+        root = Path(__file__).parent / 'aster-drive-bank'
+        shop = json.loads((root / 'south-works.json').read_text())
+        book = json.loads((root / 'recursive-orders.json').read_text())
+        stations = shop['infusers']
+        self.assertEqual([u['at'] for u in stations], [[12,-5,16],[13,-6,16],[14,-5,16]])
+        self.assertEqual([(u['energy'],u['speed'],u['ticks']) for u in stations],
+                         [(4,0,200),(8,8,20),(4,1,149)])
+        for u in stations:
+            self.assertIn([u['at'],'mekanism:machineblock@8'], shop['positions'])
+        red = shop['redstoneInfuser']
+        self.assertEqual(red['interface'], [12,-4,16])
+        self.assertIn([red['interface'],'appliedenergistics2:interface@0'], shop['positions'])
+        self.assertEqual((red['stockSlot'],red['stock'],red['perDisc']),
+                         (1,'mekanism:compressedredstone@0',8))
+        self.assertEqual([p['slot'] for p in red['patterns']], [1,2])
+        for row in red['patterns']:
+            self.assertEqual(book['recipes'][row['output']],
+                             dict(yieldPerOperation=1,ingredients={row['input']:1}))
+        circuit = red['patterns'][1]
+        self.assertEqual(circuit['output'], 'mekanism:controlcircuit@0')
+        self.assertEqual(circuit['input'], 'mekanism:ingot@1')
+        orders = [r for r in book['receipts'] if r['item']==circuit['output']]
+        self.assertEqual([r['count'] for r in orders], [1,2])
+        for r in orders:
+            self.assertEqual(r['withdrawals'], {circuit['input']:r['count']})
+            self.assertEqual(r['received'], r['count'])
