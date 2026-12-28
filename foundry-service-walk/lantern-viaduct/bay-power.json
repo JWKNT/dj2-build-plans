@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "source": {
+    "at": [
+      66,
+      0,
+      -6
+    ],
+    "id": "mekanism:transmitter@0",
+    "tier": "Basic",
+    "keep": [
+      "up",
+      "east",
+      "west"
+    ],
+    "new": "down"
+  },
+  "material": "enderio:item_power_conduit@2",
+  "count": 19,
+  "channel_cost": 0,
+  "run": [
+    {
+      "at": [
+        66,
+        -1,
+        -6
+      ],
+      "conduits": [
+        "south"
+      ],
+      "external": [
+        "up"
+      ],
+      "up_mode": "INPUT"
+    },
+    {
+      "at": [
+        66,
+        -1,
+        -5
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        -4
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        -3
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        -2
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        -1
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        0
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        1
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        2
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        3
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        4
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        5
+      ],
+      "conduits": [
+        "north",
+        "south"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        66,
+        -1,
+        6
+      ],
+      "conduits": [
+        "east",
+        "north",
+        "west"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        65,
+        -1,
+        6
+      ],
+      "conduits": [
+        "east",
+        "west"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        64,
+        -1,
+        6
+      ],
+      "conduits": [
+        "east",
+        "west"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        63,
+        -1,
+        6
+      ],
+      "conduits": [
+        "east",
+        "west"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        62,
+        -1,
+        6
+      ],
+      "conduits": [
+        "east"
+      ],
+      "external": [
+        "up"
+      ],
+      "up_mode": "IN_OUT"
+    },
+    {
+      "at": [
+        67,
+        -1,
+        6
+      ],
+      "conduits": [
+        "east",
+        "west"
+      ],
+      "external": []
+    },
+    {
+      "at": [
+        68,
+        -1,
+        6
+      ],
+      "conduits": [
+        "west"
+      ],
+      "external": []
+    }
+  ],
+  "buffer": {
+    "at": [
+      62,
+      0,
+      6
+    ],
+    "id": "enderio:block_cap_bank@1",
+    "replaced": "chisel:tyrian@15",
+    "input": "down",
+    "capacity_fe": 1000000,
+    "verified_fe": 1000000
+  }
+}

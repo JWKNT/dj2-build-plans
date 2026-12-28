@@ -22,6 +22,18 @@ Both bays span S5–9. Bay A occupies E60–64 and Bay B occupies E66–70. Each
 
 The 401 blocks include the existing road edge, the original beam lights and the glazed roof. Use the structure as a repair reference for the complete shell. Keep the Fluix line at S10 accessible from below. The 117 light readings record the empty terrace before machine installation.
 
+### Power below the bays
+
+[Conduit positions and connections](bay-power.json) · [Mekanism row](../../east-machine-gallery/)
+
+![Route under the floor from the original cable to the two bays](bay-power.svg)
+
+Start on the underside of the Basic Universal Cable directly below the first Enrichment Chamber at E66 N6. Run 13 Ender Energy Conduits south along the underside of the ceiling to S6. Extend four west and two east to span E62–68. The complete T uses 19 conduits and no ME channels.
+
+Keep the cable connected east and west, with the chamber above and the conduit below. Set the north conduit’s upper connection to **Extract only** (INPUT). Leave the upper connection under the bank on **Insert and Extract** (IN_OUT).
+
+Keep the E65 cross aisle intact. The western end feeds a Basic Capacitor Bank at E62 S6, height zero. It replaces one silver tile in the shell drawing above. The bank reached 1,000,000 FE through the underside connection. Keep the bank in place when repairing the floor.
+
 ## North service walk
 
 [Block list and openings](north-walk.json) · [Java structure](north-walk.nbt)

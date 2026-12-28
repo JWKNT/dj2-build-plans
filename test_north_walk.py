@@ -69,3 +69,38 @@ class NorthWalk(unittest.TestCase):
         self.assertTrue(all((x, 1, 11) in free for x in range(59, 76)))
         self.assertEqual(doc['keep_cable'], [[x, -1, 10] for x in range(60, 76)])
         ElementTree.parse(folder / 'machine-terrace.svg')
+
+    def test_power_route(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        doc = json.loads((folder / 'bay-power.json').read_text())
+        bays = json.loads((folder / 'machine-terrace.json').read_text())
+        machines = json.loads((folder.parents[1] / 'east-machine-gallery/equipment.json').read_text())
+        self.assertEqual(doc['anchor'], bays['anchor'])
+        self.assertIn(doc['source']['at'], machines['power']['cables'])
+        self.assertEqual(doc['material'], 'enderio:item_power_conduit@2')
+        self.assertEqual(doc['channel_cost'], 0)
+        vec = dict(east=(1,0,0), west=(-1,0,0), north=(0,0,-1), south=(0,0,1))
+        path = {tuple(r['at']): r for r in doc['run']}
+        self.assertEqual(len(path), len(doc['run']))
+        self.assertEqual(len(path), doc['count'])
+        self.assertEqual(set(path), {(66,-1,z) for z in range(-6,7)} | {(x,-1,6) for x in range(62,69)})
+        self.assertFalse(set(path) & set(map(tuple, bays['keep_cable'])))
+        for (x,y,z), tile in path.items():
+            expected = {k for k,(i,j,h) in vec.items() if (x+i,y+j,z+h) in path}
+            self.assertEqual(set(tile['conduits']), expected)
+            self.assertEqual(tile['external'], ['up'] if (x,y,z) in {(66,-1,-6), (62,-1,6)} else [])
+
+        self.assertEqual(path[66, -1, -6]['up_mode'], 'INPUT')
+        self.assertEqual(path[62, -1, 6]['up_mode'], 'IN_OUT')
+        self.assertEqual({p for p,tile in path.items() if 'up_mode' in tile},
+                         {p for p,tile in path.items() if tile['external']})
+        bank = doc['buffer']
+        self.assertEqual(bank['at'], [62, 0, 6])
+        self.assertEqual(bank['input'], 'down')
+        self.assertEqual(bank['id'], 'enderio:block_cap_bank@1')
+        self.assertEqual(bank['capacity_fe'], 1000000)
+        shell = {(x,h,z): bays['palette'][key] for x,h,z,key,_ in bays['blocks']}
+        self.assertEqual(shell[tuple(bank['at'])], bank['replaced'])
+        self.assertEqual(bank['replaced'], 'chisel:tyrian@15')
+        self.assertNotIn((62, 1, 6), shell)
+        ElementTree.parse(folder / 'bay-power.svg')
