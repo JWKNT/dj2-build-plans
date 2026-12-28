@@ -1181,6 +1181,20 @@
         "solarflux:solar_panel_6@0": 4,
         "actuallyadditions:item_crystal_empowered@4": 2
       }
+    },
+    "minecraft:dye@10": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:dye@2": 1,
+        "minecraft:dye@15": 1
+      }
+    },
+    "minecraft:stained_glass@5": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@10": 1
+      }
     }
   },
   "receipts": [
@@ -4358,6 +4372,57 @@
         "thermalfoundation:material@770": 1,
         "thermalfoundation:material@162": 1
       }
+    },
+    {
+      "item": "enderio:item_material@13",
+      "count": 2,
+      "bytes": 611,
+      "jobs": {
+        "enderio:item_alloy_ingot@1": 16,
+        "enderio:item_alloy_ingot@2": 8,
+        "enderio:item_material@11": 2,
+        "enderio:item_material@12": 2,
+        "enderio:item_material@13": 2,
+        "immersiveengineering:material@17": 4,
+        "minecraft:planks@2": 6,
+        "minecraft:stick@0": 36,
+        "thermalfoundation:material@160": 8,
+        "thermalfoundation:material@23": 8
+      },
+      "withdrawals": {
+        "enderio:item_material@20": 2,
+        "minecraft:cobblestone@0": 32,
+        "minecraft:ender_pearl@0": 8,
+        "minecraft:glowstone_dust@0": 16,
+        "minecraft:gold_ingot@0": 16,
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:log@2": 1,
+        "minecraft:redstone@0": 16,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 4
+      },
+      "received": 2,
+      "remainder": {
+        "thermalfoundation:material@160": 1,
+        "minecraft:stick@0": 4
+      }
+    },
+    {
+      "item": "minecraft:stained_glass@5",
+      "count": 16,
+      "bytes": 69,
+      "jobs": {
+        "minecraft:dye@10": 2,
+        "minecraft:dye@2": 1,
+        "minecraft:stained_glass@5": 16
+      },
+      "withdrawals": {
+        "minecraft:cactus@0": 1,
+        "minecraft:dye@15": 1,
+        "minecraft:glass@0": 16
+      },
+      "received": 16,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

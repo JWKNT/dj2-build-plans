@@ -588,7 +588,8 @@
         null,
         null,
         null
-      ]
+      ],
+      "westSlot": 8
     },
     {
       "plannedSlot": 9,
@@ -604,7 +605,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 9
     },
     {
       "plannedSlot": 10,
@@ -918,7 +920,7 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 7,
+    "installed": 9,
     "enabled": 9
   }
 }

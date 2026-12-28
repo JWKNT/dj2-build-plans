@@ -110,6 +110,24 @@ class SolarChain(unittest.TestCase):
         if lime not in installed:
             self.assertEqual(pair["supply"][lime], 3)
 
+    def test_lime_from_cactus(self):
+        records = json.loads((self.folder / "recursive-orders.json").read_text())
+        lime = "minecraft:stained_glass@5"
+        dye = "minecraft:dye@10"
+        live = {p["result"]: p.get("westSlot") for p in self.db["plannedBranch"]}
+        self.assertEqual((live[dye], live[lime]), (8, 9))
+        receipt = next(r for r in records["receipts"] if r["item"] == lime and r["bytes"] == 69)
+        self.assertEqual(receipt["received"], 16)
+        self.assertEqual(receipt["withdrawals"], {"minecraft:glass@0": 16,
+                         "minecraft:cactus@0": 1, "minecraft:dye@15": 1})
+        self.assertEqual(receipt["jobs"], {lime: 16, dye: 2, "minecraft:dye@2": 1})
+        stock = {"solarflux:solar_panel_6@0": 4, "solarflux:photovoltaic_cell_4@0": 3}
+        pair = self.order(7, 2, stock, installed=True)
+        self.assertEqual(pair["make"][lime], 8)
+        self.assertEqual(pair["remaining"][lime], 5)
+        self.assertEqual(pair["remaining"][dye], 1)
+        self.assertEqual(pair["supply"]["minecraft:cactus@0"], 1)
+
     def test_upstream_batches(self):
         for tier in range(1, 14):
             plan = self.order(tier, 2, upstream=True)

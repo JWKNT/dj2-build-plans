@@ -32,7 +32,7 @@ Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the 
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–7 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–9 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -102,8 +102,9 @@ ME ran all five west patterns in three orders. The cyan order started with no gr
 | 24 Cyan Stained Glass | Smelt two cactus, make four Cyan Dye, use three | 113 |
 | 48 Light Blue Stained Glass | Process one lapis ore for 12 lapis, make six Light Blue Dye | 189 |
 | 16 Blue Stained Glass | Combine two lapis with 16 glass | 50 |
+| 16 Lime Stained Glass | Smelt one cactus and add one bone meal for two Lime Dye | 69 |
 
-These amounts cover the glass for two new Tier VI panels from scratch. ME also needs regular glass for the mirrors.
+The first three rows cover the colored glass for a new Tier VI pair. The lime test began with no Lime Dye or Cactus Green in ME. Reserve three lime blocks for Cells V. ME also needs regular glass for the mirrors.
 
 ## Generator hall roof
 
@@ -131,6 +132,7 @@ The bank gauge held at signal 14 in 146 samples over 24,597 ticks. The longest g
 A pair of VII panels uses four plain VI panels, three Cells V and two Empowered Emeradic Crystals. The four VI panels peak at 8,192 FE/t together. The VII pair peaks at 16,384 FE/t. The installed Ender Energy Conduit is configured for 20,480 FE/t per connection. Keeping the existing VI pair alongside the VII pair would reach that limit at full sun. Test each pair's discharge into the cube separately before adding another row.
 
 - For three Cells V, combine three Lime Glass, three Lithium Ingots and three Cells IV. The three Cells IV need three Empowered Palis in addition to the glass and lower cells. Use the lithium line and check the brine and lithium tanks first.
+- A 611-byte ME order made two Vibrant Bimetal Gears, including 16 Energetic Alloy Ingots and eight Vibrant Alloy Ingots.
 - For the two crystals, use the Atomic Reconstructor on two emeralds. At the Empowerer each Emeradic Crystal takes one Vibrant Bimetal Gear, one Green Congealed Slime Block, one Spirit Herb and one cactus.
 - Keep the first VI pair in service during the upgrade. The VII supply plan still needs an end-to-end trial.
 
