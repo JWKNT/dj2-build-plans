@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 18 of 27 on the north interface",
+  "status": "36 patterns on the original interface, 22 of 27 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1444,6 +1444,78 @@
           "chisel:stonebrick2@9",
           "enderio:item_material@68",
           "chisel:stonebrick2@9"
+        ]
+      },
+      {
+        "slot": 18,
+        "result": "enderio:item_basic_capacitor@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          null,
+          "contenttweaker:energized_dark_ingot@0",
+          null,
+          "enderio:item_material@20",
+          "contenttweaker:energized_dark_ingot@0",
+          "enderio:item_material@20",
+          "immersiveengineering:material@2",
+          null,
+          "immersiveengineering:material@2"
+        ]
+      },
+      {
+        "slot": 19,
+        "result": "enderio:item_basic_capacitor@1",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          null,
+          "enderio:item_alloy_ingot@1",
+          null,
+          "thermalfoundation:material@769",
+          "enderio:item_alloy_ingot@1",
+          "thermalfoundation:material@769",
+          "enderio:item_basic_capacitor@0",
+          null,
+          "enderio:item_basic_capacitor@0"
+        ]
+      },
+      {
+        "slot": 20,
+        "result": "solarflux:mirror@0",
+        "count": 3,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:glass@0",
+          "minecraft:glass@0",
+          "minecraft:glass@0",
+          null,
+          "thermalfoundation:material@1028",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 21,
+        "result": "solarflux:solar_panel_1@0",
+        "count": 2,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "solarflux:mirror@0",
+          "solarflux:mirror@0",
+          "solarflux:mirror@0",
+          "minecraft:planks@2",
+          "minecraft:redstone@0",
+          "minecraft:planks@2",
+          "minecraft:stone@0",
+          "enderio:item_alloy_ingot@0",
+          "minecraft:stone@0"
         ]
       }
     ],

@@ -32,6 +32,14 @@ The repeat Vibrant Crystal test took 189 bytes. With both alloy stocks depleted,
 The second expansion card arrived in one 1,486-byte order on the west CPU. ME scheduled 46 products, including a new ME Interface and a Machine Frame. It used one blank from storage and made the other. After installation the interface showed all 18 existing patterns and nine free slots.
 
 The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone, fired blocks or steel blocks. Six stone yielded twelve slabs. The assembler used eight of them to make four double slabs and the E8 furnace fired all four. One stored steel ingot and eight fresh ones supplied the steel block. The case arrived with four slabs left over. Keep four Enhanced Machine Parts in stock per case until that recipe is automated.
+| 19 | 1 Basic Capacitor | Energized Dark Ingots in the top and center of the middle column, Grains of Infinity to either side of center and Steel Rods in both lower corners. |
+| 20 | 1 Double-Layer Capacitor | Use the same shape. Replace the ingots with Energetic Alloy, the grains with Pulverized Charcoal and the rods with Basic Capacitors. |
+| 21 | 3 Mirrors | Three clear Glass across the top row, one Mana Dust in the center. |
+| 22 | 2 Solar Panels I | Three Mirrors on top. Birch Planks flank Redstone in the middle row. Stone flanks Electrical Steel on the bottom. |
+
+**Solar Panel I.** The first eight arrived in one 220-byte request. ME made 12 Mirrors, 12 Birch Planks, four Electrical Steel and four Steel. Those eight panels feed one batch of four Tier II panels. Keep the panels in storage until their upgrade to preserve the item state tested here.
+
+**Solar supply plan.** Two Tier VI panels starting from scratch require 64 Tier I panels. Their mirrors use 32 Mana Dust. The photovoltaic cells consume 45 additional mirrors, or 15 more Mana Dust. Budget 47 Mana Dust in total. The first test drew its Mana Dust from storage. Each subsequent craft of Mana Dust takes RF Powder and one each of Pyrotheum, Cryotheum, Aerotheum and Petrotheum Dust.
 
 The 101-byte Pulsating Crystal request started with no Pulsating Iron. ME made eight ingots from iron and Ender Pearls and returned four crystals. The 147-byte Vibrant Crystal request used two stored Vibrant Alloy Ingots. ME made six Energetic Alloy Ingots, upgraded them to Vibrant Alloy and returned four crystals.
 

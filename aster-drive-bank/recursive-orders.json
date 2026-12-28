@@ -894,6 +894,39 @@
       "ingredients": {
         "thermalfoundation:material@134": 4
       }
+    },
+    "enderio:item_basic_capacitor@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:energized_dark_ingot@0": 2,
+        "enderio:item_material@20": 2,
+        "immersiveengineering:material@2": 2
+      }
+    },
+    "enderio:item_basic_capacitor@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@1": 2,
+        "thermalfoundation:material@769": 2,
+        "enderio:item_basic_capacitor@0": 2
+      }
+    },
+    "solarflux:mirror@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:glass@0": 3,
+        "thermalfoundation:material@1028": 1
+      }
+    },
+    "solarflux:solar_panel_1@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "solarflux:mirror@0": 3,
+        "minecraft:planks@2": 2,
+        "minecraft:redstone@0": 1,
+        "minecraft:stone@0": 2,
+        "enderio:item_alloy_ingot@0": 1
+      }
     }
   },
   "receipts": [
@@ -3310,6 +3343,48 @@
         "contenttweaker:rf_powder@0": 1,
         "minecraft:quartz@0": 5,
         "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "minecraft:redstone@0",
+      "count": 24,
+      "bytes": 42,
+      "jobs": {
+        "minecraft:redstone@0": 24
+      },
+      "withdrawals": {
+        "minecraft:redstone_ore@0": 2
+      },
+      "received": 24,
+      "remainder": {}
+    },
+    {
+      "item": "solarflux:solar_panel_1@0",
+      "count": 8,
+      "bytes": 220,
+      "jobs": {
+        "enderio:item_alloy_ingot@0": 4,
+        "immersiveengineering:material@17": 2,
+        "minecraft:planks@2": 12,
+        "solarflux:mirror@0": 12,
+        "solarflux:solar_panel_1@0": 8,
+        "thermalfoundation:material@160": 4
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 4,
+        "minecraft:glass@0": 12,
+        "minecraft:iron_ingot@0": 2,
+        "minecraft:log@2": 2,
+        "minecraft:redstone@0": 4,
+        "minecraft:stone@0": 8,
+        "thermalfoundation:material@1028": 4,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 2
+      },
+      "received": 8,
+      "remainder": {
+        "thermalfoundation:material@160": 1,
+        "minecraft:planks@2": 4
       }
     }
   ],

@@ -77,7 +77,7 @@ class Capacity(unittest.TestCase):
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
         self.assertEqual(bay['north']['upgrades'], [dict(socket=i,item='appliedenergistics2:material@58') for i in (1,2)])
-        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(18)))
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(22)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
         self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)
@@ -106,6 +106,19 @@ class Capacity(unittest.TestCase):
         self.assertEqual(case["grid"][4], steel["result"])
         self.assertEqual(case["grid"][1::2], ["enderio:item_material@68"] * 4)
         self.assertEqual([case["grid"][i] for i in (0,2,6,8)], ["chisel:stonebrick2@9"] * 4)
+        tiers = bay['north']['patterns'][18:20]
+        for level, row in enumerate(tiers):
+            self.assertEqual(row["result"], f"enderio:item_basic_capacitor@{level}")
+            high = ["contenttweaker:energized_dark_ingot@0", "enderio:item_alloy_ingot@1", "enderio:item_alloy_ingot@2"][level]
+            edge = ["enderio:item_material@20", "thermalfoundation:material@769", "mekanism:ingot@3"][level]
+            low = tiers[level-1]["result"] if level else "immersiveengineering:material@2"
+            self.assertEqual(row["grid"], [None,high,None,edge,high,edge,low,None,low])
+        mirror, panel = bay['north']['patterns'][20:22]
+        self.assertEqual(mirror["grid"], ["minecraft:glass@0"] * 3 + [None, "thermalfoundation:material@1028"] + [None] * 4)
+        self.assertEqual(mirror["count"], 3)
+        self.assertEqual(panel["grid"][:3], [mirror["result"]] * 3)
+        self.assertEqual(panel["count"], 2)
+        self.assertEqual(panel["grid"][7], "enderio:item_alloy_ingot@0")
         north = bay['north']
         self.assertEqual(north['at'], [7,2,-7])
         self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])
