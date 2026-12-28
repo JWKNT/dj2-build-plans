@@ -25,9 +25,15 @@ Face the interface from the service aisle and count from the left. These are cra
 | 15 | 1 1k Crafting Storage | 4 Electrical Steel, 3 Energetic Alloy, 1 Crafting Unit and 1 1k ME Storage Component |
 | 16 | 4 Polished Stone | 8 Stone around 1 GP Powder |
 | 17 | 2 Grout | 1 Clay Ball, 1 Gravel and 1 Sand |
-| 18 | Unavailable during GP Powder trial | Check that the failed pattern has been cleared before reusing this slot |
+| 18 | Free | Removed the GP Powder pattern and reused it for Bronze Blend at MEK 02 |
 
 **Use the crafting bench for GP Powder.** The ME order failed even with eight GP Powder in storage. The planner could not use its own output as a seed. The [recorded trial grid](autocrafting.json) mixes one GP Powder with one each of Diamond Dust, Glowstone Dust, Redstone and Crushed Black Quartz. Each operation consumes one GP Powder and produces two, a net gain of one. Keep a backup outside the network. MEK 02 can crush one Diamond into one Diamond Dust and one Black Quartz into one Crushed Black Quartz. The GP recipe uses the crushed form. The Annihilation Core uses the intact crystal.
+
+### Processing beside the assembler
+
+Request Seared Brick directly. The Redstone Furnace takes one Grout per brick through its top interface and returns the brick automatically. A request for three bricks succeeded from clay, gravel and sand. Leave the front clear for hand use. E10 remains available for manual alloys.
+
+MEK 02 holds six of nine patterns, including Bronze Blend. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
 
 ### Parallel crafting
 

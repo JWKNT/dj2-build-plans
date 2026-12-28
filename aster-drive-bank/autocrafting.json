@@ -61,7 +61,7 @@
       "assembler"
     ]
   ],
-  "status": "Seventeen usable patterns. Slot eighteen failed its seed test.",
+  "status": "Seventeen usable patterns. Slot eighteen cleared after the GP Powder trial.",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -664,6 +664,42 @@
     "output": "contenttweaker:gp_powder@0",
     "count": 2,
     "seed": 1,
-    "net": 1
-  }
+    "net": 1,
+    "removed": true,
+    "benchStart": 8,
+    "benchFinish": 16,
+    "backupInToolChest": 1
+  },
+  "linkedProcessing": [
+    {
+      "machine": "MEK 02",
+      "input": "minecraft:diamond@0",
+      "output": "mekanism:otherdust@0",
+      "take": 1,
+      "make": 1
+    },
+    {
+      "machine": "MEK 02",
+      "input": "actuallyadditions:item_misc@5",
+      "output": "actuallyadditions:item_dust@7",
+      "take": 1,
+      "make": 1
+    },
+    {
+      "machine": "MEK 02",
+      "input": "thermalfoundation:material@163",
+      "output": "thermalfoundation:material@99",
+      "take": 1,
+      "make": 1
+    },
+    {
+      "machine": "Redstone Furnace",
+      "input": "tconstruct:soil@0",
+      "output": "tconstruct:materials@0",
+      "trial": 3,
+      "delivered": 3,
+      "take": 1,
+      "make": 1
+    }
+  ]
 }
