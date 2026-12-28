@@ -27,8 +27,13 @@ Face the interface from the service aisle and count from the left. These are cra
 | 17 | 2 Grout | 1 Clay Ball, 1 Gravel and 1 Sand |
 | 18 | 1 Stone Gear | 4 sticks in the corners, 4 cobblestone on the edges, center empty |
 | 19 | 1 Infinity Bimetal Gear | 4 Steel Ingots in the corners, 4 Stone Gears on the edges, 1 Grains of Infinity in the center |
+| 20 | 1 Dark Bimetal Gear | 4 Dark Steel Ingots around an Infinity Bimetal Gear |
+| 21 | 1 Simple SAG Mill | 3 Steel Plates, 2 Forged Cincinnasite Blocks, 1 Simple Machine Chassis, 2 Infinity Bimetal Gears and 1 Piston |
+| 22 | 1 SAG Mill | 3 Steel Plates, 2 Simple SAG Mills, 1 Industrial Machine Chassis, 2 Dark Bimetal Gears and 1 Electrical Steel Ingot |
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
+
+The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity Bimetal Gear, a piston and two Forged Cincinnasite Blocks. It made the second gear, all four Stone Gears inside it, eight steel ingots, three plates and a Simple Machine Chassis. A separate 133-byte Dark Bimetal Gear order made its Infinity Bimetal Gear and used four stored Dark Steel Ingots. Test the full-size mill separately.
 
 The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two iron ingots and two Coal Coke for the steel, then delivered one Infinity Bimetal Gear. The cobblestone supply refilled during the test. Stick stock dropped from 16 to zero.
 

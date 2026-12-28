@@ -71,10 +71,28 @@ class RecursiveOrders(unittest.TestCase):
         self.assertEqual(polished['grid'].count('minecraft:stone@0'), 8)
         self.assertEqual(polished['count'],4)
 
+    def test_sag_inputs(self):
+        bay = json.loads((Path(__file__).parent / 'aster-drive-bank' / 'autocrafting.json').read_text())
+        simple_chassis = bay['patterns'][8]['result']
+        gear, dark, mill = bay['patterns'][18:21]
+        self.assertEqual(dark['grid'], [None, 'enderio:item_alloy_ingot@6', None,
+                                      'enderio:item_alloy_ingot@6', gear['result'], 'enderio:item_alloy_ingot@6',
+                                      None, 'enderio:item_alloy_ingot@6', None])
+        forged = 'betternether:cincinnasite_forged@0'
+        self.assertEqual(mill['grid'], ['thermalfoundation:material@352'] * 3 +
+                         [forged, simple_chassis, forged, gear['result'], 'minecraft:piston@0', gear['result']])
+        self.assertEqual(mill['result'], 'enderio:block_simple_sag_mill@0')
+
+        final = bay['patterns'][21]
+        steel = 'thermalfoundation:material@352'
+        self.assertEqual(final['result'], 'enderio:block_sag_mill@0')
+        self.assertEqual(final['grid'], [steel, steel, steel, mill['result'], bay['patterns'][3]['result'],
+                                         mill['result'], dark['result'], 'enderio:item_alloy_ingot@0', dark['result']])
+
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+8, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+5, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

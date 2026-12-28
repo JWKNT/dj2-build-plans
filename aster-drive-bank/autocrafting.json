@@ -440,6 +440,60 @@
         "thermalfoundation:material@23",
         "thermalfoundation:material@160"
       ]
+    },
+    {
+      "slot": 19,
+      "result": "enderio:item_material@73",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        null,
+        "enderio:item_alloy_ingot@6",
+        null,
+        "enderio:item_alloy_ingot@6",
+        "enderio:item_material@11",
+        "enderio:item_alloy_ingot@6",
+        null,
+        "enderio:item_alloy_ingot@6",
+        null
+      ]
+    },
+    {
+      "slot": 20,
+      "result": "enderio:block_simple_sag_mill@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "betternether:cincinnasite_forged@0",
+        "enderio:item_material@0",
+        "betternether:cincinnasite_forged@0",
+        "enderio:item_material@11",
+        "minecraft:piston@0",
+        "enderio:item_material@11"
+      ]
+    },
+    {
+      "slot": 21,
+      "result": "enderio:block_sag_mill@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "thermalfoundation:material@352",
+        "enderio:block_simple_sag_mill@0",
+        "enderio:item_material@1",
+        "enderio:block_simple_sag_mill@0",
+        "enderio:item_material@73",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_material@73"
+      ]
     }
   ],
   "order": {
