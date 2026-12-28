@@ -696,6 +696,24 @@
           "storage_II": 0,
           "capacity_per_slot": 512,
           "void": false
+        },
+        {
+          "at": [
+            4,
+            3,
+            -20
+          ],
+          "title": "Powders",
+          "front_view": {
+            "top_left": "appliedenergistics2:material@5",
+            "bottom_left": "minecraft:gunpowder@0",
+            "top_right": "thermalfoundation:material@2049",
+            "bottom_right": "thermalfoundation:material@771"
+          },
+          "storage_II": 0,
+          "storage_III": 1,
+          "capacity_per_slot": 4096,
+          "void": false
         }
       ]
     },

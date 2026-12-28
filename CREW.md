@@ -8,12 +8,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Refile sand and glass in the [west banks](hub-drawer-gallery/#west-wall-by-the-hall) | Check the farm storage counter | Sort the east dusts and powders |
-| Deck crew | Guard the exposed sides of the west farm stairs | Walk the stairs both ways | Review the nursery and collect loose drops |
+| House lead | Sort the small mixed cabinets in the [first bay](hub-drawer-gallery/first-bay.svg) | Match stone tiles to the plain stone drawer | Audit the remaining bulk materials |
+| Deck crew | Replenish Ender Energy Conduits to 25 or more | Make conductor alloys if needed | Add eight Basic Capacitors to the reserve |
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |
 
 **Building supplies** · The first west cabinet in row three has four kinds of glass. Its left column holds plain glass above Steel Glass, and its right holds Hardened Glass above Light Glass. Sand is in the bottom left cabinet of the third west bank. Leave its iron and gold upgrades in place.
+
+**Powders** · Facing east in the [first bay](hub-drawer-gallery/#east-wall-by-the-hall), look at the third row on the right. Silicon sits above gunpowder and Blizz Powder sits above sulfur. Leave the matching farm and machine buffers connected for extraction.
 
 **Farm storage** · The cactus chest opens from the nursery aisle, two blocks north of the latch. The [automatic return](cactus-court/#cactus-return) sends only cactus to the new spruce drawer west of eggs. Clear other items by hand. Preserve the lock and void upgrade on this drawer. On the mixed field, check both the hemp and wheat signals before treating an idle station as a fault.
 

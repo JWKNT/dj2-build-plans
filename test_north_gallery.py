@@ -111,10 +111,14 @@ class NorthGallery(unittest.TestCase):
         banks = read(GALLERY / 'storage.json')['banks']
         east = next(b for b in banks if b['bay'] == 'east 1')
         sorted_rows = east['sorted']
-        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23]])
-        raw, stone, rods = [row['front_view'] for row in sorted_rows]
-        self.assertEqual(len(set(raw.values()) | set(stone.values()) | set(rods.values())), 12)
-        for row, capacity in zip(sorted_rows, (4096, 6144, 512)):
+        self.assertEqual([row['at'] for row in sorted_rows], [[4,1,-20], [4,1,-21], [4,2,-23], [4,3,-20]])
+        raw, stone, rods, powders = [row['front_view'] for row in sorted_rows]
+        self.assertEqual(powders, {
+            'top_left': 'appliedenergistics2:material@5', 'bottom_left': 'minecraft:gunpowder@0',
+            'top_right': 'thermalfoundation:material@2049', 'bottom_right': 'thermalfoundation:material@771',
+        })
+        self.assertEqual(len({k for row in sorted_rows for k in row["front_view"].values()}), 16)
+        for row, capacity in zip(sorted_rows, (4096, 6144, 512, 4096)):
             self.assertIn(row['at'], east['drawers'])
             self.assertFalse(row['void'])
             self.assertEqual(capacity, row['capacity_per_slot'])
@@ -122,6 +126,11 @@ class NorthGallery(unittest.TestCase):
             self.assertEqual(capacity, 512 * max(1, multiplier))
         labels = [n.text for n in ET.parse(GALLERY / 'first-bay.svg').findall('.//{*}text')]
         self.assertEqual(labels.count('6,144 per slot'), 1)
+        self.assertEqual(labels.count('F'), 2)
+        self.assertEqual(labels.count('4,096 per slot'), 3)
+        self.assertEqual(sorted_rows[-1]['storage_III'], 1)
+        for name in ['Silicon', 'Blizz Powder', 'Gunpowder', 'Sulfur']:
+            self.assertEqual(labels.count(name), 1)
         for side in ['left', 'right']:
             self.assertEqual(raw['top_'+side].replace('_cobble', '_stone'), raw['bottom_'+side])
         self.assertEqual([int(rods[q].split('@')[1]) for q in ('top_left','top_right','bottom_left','bottom_right')], [1, 3, 2, 0])
