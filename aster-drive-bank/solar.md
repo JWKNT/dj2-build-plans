@@ -26,7 +26,7 @@ Keep freshly crafted panels in ME until they reach their intended tier. Check th
 
 ## Budget the upgrade
 
-Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and the remaining planned glass patterns. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
+Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and planned glass and Ender Core recipes. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
 
 Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the calculation to the patterns confirmed in ME at this revision. Read `make` for machine jobs and `supply` for everything you still need to provide. If the panel itself has no installed pattern, it appears in `supply` and the job list is empty. Use `--upstream` to see the full planned route instead. Neither mode reads live inventory.
 
@@ -148,6 +148,14 @@ A pair of VII panels uses four plain VI panels, three Cells V and two Empowered 
 - The first two Tier VI panels stayed on the roof during this order. The ME network supplied two other VI panels, two V panels, three Cells V and both Empowered Emeradic Crystals from storage.
 
 **One order through seven tiers.** The 4,524-byte request delivered two Tier VII panels. It scheduled 72 Mirrors, 32 Panels I, 16 II, eight III, four IV, two V, two VI and two VII. Inspect the [order record](recursive-orders.json) for the remaining stocked materials and processing jobs.
+
+## Tier VIII supply plan
+
+For two Tier VIII panels, set aside four plain Tier VII panels, three Cells VI and two active Enhanced Ender Cores. Three Cells VI use three Green Glass, three Enhanced Ender Alloy and three Cells V.
+
+The alloy bill includes the cores themselves. With no Ender Utilities parts on hand, the pair needs 11 Enhanced Ender Alloy and 41 Basic Ender Alloy. The enhanced alloy line alone takes 22 Industrial Leather and 11 Steaming Restonia Crystals. Count four enhanced ingots per core plus the three for the cells. Each enhanced ingot uses three basic ingots across two recipes. Each core also uses four basic ingots in its first stage.
+
+Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. Until the interaction has a tested automatic route, keep active cores stocked in ME.
 
 ## Power checks
 

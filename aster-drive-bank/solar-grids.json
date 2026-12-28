@@ -922,5 +922,86 @@
     "access": "From below, standing on the lamp at floor level -6",
     "installed": 9,
     "enabled": 9
-  }
+  },
+  "futureEnderParts": [
+    {
+      "result": "enderutilities:enderpart@0",
+      "count": 1,
+      "method": "AlloySmelter",
+      "inputs": {
+        "plustic:osmiridiumingot@0": 1,
+        "thermalfoundation:material@167": 1
+      }
+    },
+    {
+      "result": "enderutilities:enderpart@21",
+      "count": 1,
+      "method": "minecraft.crafting",
+      "grid": [
+        "minecraft:string@0",
+        "contenttweaker:industrial_leather@0",
+        "minecraft:string@0",
+        "enderutilities:enderpart@0",
+        "enderio:item_material@15",
+        "enderutilities:enderpart@0",
+        "minecraft:string@0",
+        "contenttweaker:industrial_leather@0",
+        "minecraft:string@0"
+      ]
+    },
+    {
+      "result": "enderutilities:enderpart@1",
+      "count": 1,
+      "method": "AlloySmelter",
+      "inputs": {
+        "enderutilities:enderpart@0": 1,
+        "enderutilities:enderpart@21": 1,
+        "contenttweaker:steaming_restonia_crystal@0": 1
+      }
+    },
+    {
+      "result": "enderutilities:enderpart@10",
+      "count": 1,
+      "method": "minecraft.crafting",
+      "grid": [
+        "wrcbe:material@0",
+        "enderutilities:enderpart@0",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@0",
+        "quantumflux:craftingpiece@3",
+        "enderutilities:enderpart@0",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@0",
+        "wrcbe:material@0"
+      ]
+    },
+    {
+      "result": "enderutilities:enderpart@11",
+      "count": 1,
+      "method": "minecraft.crafting",
+      "grid": [
+        "wrcbe:material@0",
+        "enderutilities:enderpart@1",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@1",
+        "enderutilities:enderpart@10",
+        "enderutilities:enderpart@1",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@1",
+        "wrcbe:material@0"
+      ]
+    },
+    {
+      "result": "enderutilities:enderpart@16",
+      "count": 1,
+      "method": "requious.activate_block_or_entity",
+      "inputs": {
+        "enderutilities:enderpart@11": 1
+      },
+      "useOneOf": [
+        "minecraft:end_crystal@0",
+        "contenttweaker:stabilized_end_crystal@0"
+      ]
+    }
+  ]
 }

@@ -9,6 +9,7 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
     joint = {}
+    activations = {}
     if installed:
         by_item = {}
     if upstream or installed:
@@ -16,7 +17,7 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         for key, row in data["recipes"].items():
             by_item.setdefault(key, {"count": row["yieldPerOperation"], "inputs": row["ingredients"]})
         if not installed:
-            for row in records["plannedBranch"]:
+            for row in records["plannedBranch"] + records["futureEnderParts"]:
                 by_item.setdefault(row["result"], row)
         for group in data["jointProducts"]:
             for product in group["outputs"]:
@@ -45,6 +46,9 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         size = pattern["count"]
         times = (remaining + size - 1) // size
         inputs = pattern.get("inputs") or Counter(i for i in pattern["grid"] if i)
+        if "useOneOf" in pattern:
+            action = activations.setdefault(key, {"items": 0, "useOneOf": pattern["useOneOf"]})
+            action["items"] += times
         for part, n in inputs.items():
             get(part, times * n, stack + (key,))
         for product, units in joint.get(key, {key: size}).items():
@@ -54,6 +58,8 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
 
     get(panel, amount, ())
     result = {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
+    if activations:
+        result["worldActivation"] = activations
     if diamond_charge is not None:
         if not (installed or upstream) or type(diamond_charge) is not int or diamond_charge < 0:
             raise ValueError("Supply the diamond charge in infusion units and select --upstream or --installed")
@@ -81,7 +87,7 @@ if __name__ == "__main__":
     mode.add_argument("--installed", action="store_true",
                       help="Use only the published ME patterns and list missing recipes as supplies")
     mode.add_argument("--upstream", action="store_true",
-                        help="Include ME recipes and planned glass and dye patterns")
+                        help="Include ME recipes and planned glass, dye and Ender Core recipes")
     parser.add_argument("--diamond-charge", type=int, metavar="UNITS",
                         help="Report extra Compressed Diamond for the infuser, 80 units per disc")
     args = parser.parse_args()

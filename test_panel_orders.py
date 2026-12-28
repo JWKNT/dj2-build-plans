@@ -128,6 +128,24 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(pair["remaining"][dye], 1)
         self.assertEqual(pair["supply"]["minecraft:cactus@0"], 1)
 
+    def test_core_activation(self):
+        part = "enderutilities:enderpart@"
+        core = part + "16"
+        stock = {"solarflux:solar_panel_7@0": 4}
+        pair = self.order(8, 2, stock, upstream=True)
+        for meta, count in [(0, 41), (21, 11), (1, 11), (10, 2), (11, 2), (16, 2)]:
+            self.assertEqual(pair["make"][part + str(meta)], count)
+        self.assertEqual(pair["supply"]["contenttweaker:industrial_leather@0"], 22)
+        targets = ["minecraft:end_crystal@0", "contenttweaker:stabilized_end_crystal@0"]
+        self.assertEqual(pair["worldActivation"][core], {"items": 2, "useOneOf": targets})
+        for target in targets:
+            self.assertNotIn(target, pair["supply"])
+        half = self.order(8, 2, {core: 1, part + "11": 1}, upstream=True)
+        self.assertEqual(half["worldActivation"][core]["items"], 1)
+        self.assertNotIn(part + "11", half["make"])
+        self.assertNotIn("worldActivation", self.order(8, 2, {core: 2}, upstream=True))
+        self.assertNotIn("worldActivation", self.order(8, 2, installed=True))
+
     def test_upstream_batches(self):
         for tier in range(1, 14):
             plan = self.order(tier, 2, upstream=True)
