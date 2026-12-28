@@ -101,7 +101,10 @@ class Capacity(unittest.TestCase):
         from collections import Counter
         order = bay[which]
         patterns = {p['result']: p for p in bay['patterns']}
-        self.assertEqual([p['slot'] for p in patterns.values()], list(range(8)))
+        self.assertEqual([p['slot'] for p in patterns.values()], list(range(9)))
+        if which == 'order':
+            self.assertEqual(order['availablePatterns'], 8)
+            patterns = {k:v for k,v in patterns.items() if v['slot'] < 8}
         self.assertGreater(order['bytes'], 0)
         self.assertLessEqual(order['bytes'], bay['cpuBytes'])
         built, stock = Counter(), Counter()
@@ -123,6 +126,28 @@ class Capacity(unittest.TestCase):
         self.assertEqual(built, order['jobs'])
         self.assertEqual(stock, order['withdrawals'])
         return stock
+
+    def test_ninth_slot(self):
+        folder = Path(__file__).parent / 'aster-drive-bank'
+        bay = json.loads((folder / 'autocrafting.json').read_text())
+        order = bay['chassisOrder']
+        self.assertEqual(order['received'], 1)
+        self.assertEqual(order['item'], 'enderio:item_material@0')
+        self.assertEqual(order['bytes'], 18)
+        ingot = 'contenttweaker:energized_dark_ingot@0'
+        grain = 'enderio:item_material@20'
+        frame = 'thermalexpansion:frame@0'
+        self.assertEqual(bay['patterns'][8]['grid'], [ingot,grain,ingot,grain,frame,grain,ingot,grain,ingot])
+        self.assertEqual(self.verify_order(bay,'chassisOrder'), {ingot:4,grain:4,frame:1})
+        job = bay['processorBatch']
+        processor = 'contenttweaker:methodology_processor@0'
+        self.assertEqual(job['received'], 2)
+        self.assertEqual(job['jobs'][processor] + job['withdrawals'][processor], 2)
+        self.assertEqual(job['jobs']['contenttweaker:printed_methodolgy_circuit@0'], 1)
+        self.assertEqual(job['jobs']['appliedenergistics2:material@20'], 1)
+        self.assertEqual(job['jobs']['appliedenergistics2:material@52'], 2)
+        self.assertEqual(job['withdrawals']['appliedenergistics2:material@5'], 13)
+        self.assertEqual(job['withdrawals']['plustic:osmiridiumingot@0'], 1)
 
     def test_blank_orders_with_alloy_smelter(self):
         from collections import Counter

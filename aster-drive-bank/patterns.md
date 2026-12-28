@@ -16,10 +16,15 @@ Face the interface from the service aisle and count from the left. These are cra
 | 6 | 2 Quartz Glass | 5 Nether Quartz Dust and 4 Glass |
 | 7 | 1 Vibrant Quartz Glass | 2 Glowstone Dust and 1 Quartz Glass |
 | 8 | 1 Blank Pattern | 6 Electrical Steel, 2 Vibrant Quartz Glass and 1 Methodology Processor |
+| 9 | 1 Simple Machine Chassis | 4 Energized Dark Ingots, 4 Grains of Infinity and 1 Machine Frame |
+
+### Simple Machine Chassis
+
+The ninth slot uses a Machine Frame at the center, Energized Dark Ingots in the corners and Grains of Infinity along the edges. One live order used 18 bytes and delivered one chassis. Machine Frames still need a reserve. The earlier interface test below used a stored chassis.
 
 ## Blank patterns
 
-Request a Blank Pattern before setting up another machine. Leave the ninth slot free until the next recipe is ready. With both kinds of quartz glass depleted, one pattern used **57 bytes**. ME made two Quartz Glass in one operation and then two Vibrant Quartz Glass in separate operations. The last step consumed both pieces. The live stock changes matched the CPU quote. Four glass returned to stock within eleven seconds, so a later inventory check alone can miss the withdrawal.
+Request a Blank Pattern before setting up another machine. With both kinds of quartz glass depleted, one pattern used **57 bytes**. ME made two Quartz Glass in one operation and then two Vibrant Quartz Glass in separate operations. The last step consumed both pieces. The live stock changes matched the CPU quote. Four glass returned to stock within eleven seconds, so a later inventory check alone can miss the withdrawal.
 
 A single request for two blanks used 114 bytes. With neither glass intermediate stocked, the CPU scheduled four Quartz Glass, four Vibrant Quartz Glass and two Blank Patterns. Both arrived. Of the eight glass withdrawn, four had already returned by the second delivery.
 
@@ -37,6 +42,10 @@ The recipient confirmed the four-pattern delivery. The terminal showed the three
 ## Interface order test
 
 With both cores, Industrial Machine Chassis and Industrial Dye Blend at zero, one ME Interface used **95 bytes**. The assembler ran six crafts, including two batches of dye blend. The network received one interface. The ingredient totals matched the CPU quote. Stocking any of the four intermediate products reduces the work for a repeat order.
+
+### Starting with one Methodology Processor
+
+With one processor and no printed parts in stock, ME delivered two Blank Patterns. The 344-byte order made both missing prints and assembled the second processor. It also made nine Nether Quartz Dust, twelve Electrical Steel, four Quartz Glass and four Vibrant Quartz Glass. See the exact withdrawals in [the equipment map](autocrafting.json) under `processorBatch`.
 
 ### Starting without steel
 

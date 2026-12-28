@@ -61,7 +61,7 @@
       "assembler"
     ]
   ],
-  "status": "Eight crafting patterns installed and tested",
+  "status": "Nine crafting patterns installed and tested",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -242,6 +242,24 @@
         "enderio:item_alloy_ingot@0",
         "enderio:item_alloy_ingot@0"
       ]
+    },
+    {
+      "slot": 8,
+      "result": "enderio:item_material@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "contenttweaker:energized_dark_ingot@0",
+        "enderio:item_material@20",
+        "contenttweaker:energized_dark_ingot@0",
+        "enderio:item_material@20",
+        "thermalexpansion:frame@0",
+        "enderio:item_material@20",
+        "contenttweaker:energized_dark_ingot@0",
+        "enderio:item_material@20",
+        "contenttweaker:energized_dark_ingot@0"
+      ]
     }
   ],
   "order": {
@@ -269,7 +287,8 @@
       "enderio:item_material@48": 4,
       "enderio:item_material@50": 2,
       "minecraft:redstone@0": 2
-    }
+    },
+    "availablePatterns": 8
   },
   "patternOrder": {
     "item": "appliedenergistics2:material@52",
@@ -401,5 +420,46 @@
         "minecraft:iron_ingot@0": 9
       }
     }
-  ]
+  ],
+  "chassisOrder": {
+    "item": "enderio:item_material@0",
+    "count": 1,
+    "bytes": 18,
+    "jobs": {
+      "enderio:item_material@0": 1
+    },
+    "withdrawals": {
+      "contenttweaker:energized_dark_ingot@0": 4,
+      "enderio:item_material@20": 4,
+      "thermalexpansion:frame@0": 1
+    },
+    "received": 1
+  },
+  "processorBatch": {
+    "item": "appliedenergistics2:material@52",
+    "count": 2,
+    "bytes": 344,
+    "jobs": {
+      "appliedenergistics2:material@20": 1,
+      "appliedenergistics2:material@3": 9,
+      "appliedenergistics2:material@52": 2,
+      "appliedenergistics2:quartz_glass@0": 4,
+      "appliedenergistics2:quartz_vibrant_glass@0": 4,
+      "contenttweaker:methodology_processor@0": 1,
+      "contenttweaker:printed_methodolgy_circuit@0": 1,
+      "enderio:item_alloy_ingot@0": 12
+    },
+    "withdrawals": {
+      "appliedenergistics2:material@3": 1,
+      "appliedenergistics2:material@5": 13,
+      "contenttweaker:methodology_processor@0": 1,
+      "minecraft:glass@0": 8,
+      "minecraft:glowstone_dust@0": 8,
+      "minecraft:quartz@0": 9,
+      "minecraft:redstone@0": 1,
+      "plustic:osmiridiumingot@0": 1,
+      "thermalfoundation:material@160": 12
+    },
+    "received": 2
+  }
 }
