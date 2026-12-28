@@ -1,6 +1,6 @@
 # Aster crafting bench
 
-Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. Two independent 1k CPUs can run concurrent jobs. Each order must fit within 1,024 bytes. Check the monitor before repeating a request.
+Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The west CPU handles up to 4,096 bytes. Use the smaller CPU for short orders when a large machine job is waiting. A single job must fit on one CPU. Check the monitor before repeating a request.
 
 ## Pattern slots
 
@@ -33,7 +33,9 @@ Face the interface from the service aisle and count from the left. These are cra
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
-The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity Bimetal Gear, a piston and two Forged Cincinnasite Blocks. It made the second gear, all four Stone Gears inside it, eight steel ingots, three plates and a Simple Machine Chassis. A separate 133-byte Dark Bimetal Gear order made its Infinity Bimetal Gear and used four stored Dark Steel Ingots. Test the full-size mill separately.
+The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity Bimetal Gear, a piston and two Forged Cincinnasite Blocks. It made the second gear, all four Stone Gears inside it, eight steel ingots, three plates and a Simple Machine Chassis. A separate 133-byte Dark Bimetal Gear order made its Infinity Bimetal Gear and used four stored Dark Steel Ingots. The full SAG Mill then took 1,350 bytes. The 1k CPU could not take the order. The upgraded west CPU delivered it using 25 different products in the [order record](recursive-orders.json). The network built another Simple SAG Mill and Dark Bimetal Gear, made 34 Steel Ingots and cut six sticks from a birch plank. Two sticks remained. It used one stored piston, a pair of Forged Cincinnasite Blocks and one stored Machine Frame. Budget for additional bytes and supplies if these inputs are depleted.
+
+**Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
 The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two iron ingots and two Coal Coke for the steel, then delivered one Infinity Bimetal Gear. The cobblestone supply refilled during the test. Stick stock dropped from 16 to zero.
 
@@ -79,6 +81,8 @@ Slot 2 of the same interface sends one GP Powder, one Bronze Blend and one Bottl
 Orders for two and four RF Powder raised stock from 7 to 13. GP stock fell from 21 to 18. Rod wear increased from 60 to 63, and the rod returned to the crafter. Check wear before large runs.
 
 ### Parallel crafting
+
+The west CPU was upgraded from 1k to 4k in the same position. For the upgrade, check its job list first. Reuse the idle 1k block in the center, with Electrical Steel in the corners, Glod Crystals above, left and right, and a 4k ME Storage Component below. The component itself uses four Conductive Iron Ingots in the corners, four 1k components on the edges and a Calculation Processor in the center. Allow 20 Conductive Iron Ingots for the entire component when starting from scratch.
 
 The first CPU built the second in a 295-byte order. ME made both components, all eight Electrical Steel, two Methodology Processors and one Logic Processor. The order used a stored Cosmic Alloy, four Conductive Iron and three Energetic Alloy. The component recipe uses **pure** Certus. Keep the regular crystals for other recipes.
 

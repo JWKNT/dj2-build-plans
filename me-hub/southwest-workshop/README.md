@@ -17,7 +17,7 @@ The [numbered signs](labels.json) above the machines show each station’s role.
 
 The [west cable route](west-feed.json) runs from the west face of the main controller to a full ME Interface directly under the west chest. Follow the 22 glass cables from the controller in the listed order. The vertical run follows the teal corner. Below the floor it crosses west at S1, clear of the tunnel network, then turns south at W13. Keep the older press power feed separate.
 
-A second independent 1k crafting CPU sits at W5 S2, one block below the floor. Attach it to the underside of the graphite Tyrian tile from the service aisle. Its north face touches the eighth cable at W5 S1. It uses one west channel and no new cable. Both reserved drive positions remain free. After placement, allow the network to update and check that the CPU reads formed, powered and active before requesting [two orders at once](../../aster-drive-bank/patterns.md#parallel-crafting).
+An independent 4k crafting CPU sits at W5 S2, one block below the floor. Attach it to the underside of the graphite Tyrian tile from the service aisle. Its north face touches the eighth cable at W5 S1. It uses one west channel and no new cable. Both reserved drive positions remain free. After placement, allow the network to update and check that the CPU reads formed, powered and active before requesting [two orders at once](../../aster-drive-bank/patterns.md#parallel-crafting).
 
 We returned one of the two recovered silver Tyrian tiles through the new interface. Its buffer emptied and the terminal count rose from two to three. The glass cable at the interface showed power with a channel count of zero during this transfer. Check the actual delivery when testing this line.
 

@@ -300,7 +300,7 @@
     }
   },
   "cpu": {
-    "item": "appliedenergistics2:crafting_storage_1k@0",
+    "item": "appliedenergistics2:crafting_storage_4k@0",
     "at": [
       -5,
       -1,
@@ -317,8 +317,22 @@
       2
     ],
     "mountBlock": "chisel:tyrian@13",
-    "bytes": 1024,
+    "bytes": 4096,
     "channels": 1,
-    "extraCable": 0
+    "extraCable": 0,
+    "previousItem": "appliedenergistics2:crafting_storage_1k@0",
+    "upgrade": {
+      "ingredients": {
+        "appliedenergistics2:crafting_storage_1k@0": 1,
+        "appliedenergistics2:material@36": 1,
+        "enderio:item_alloy_ingot@0": 4,
+        "contenttweaker:glod_crystal@0": 3
+      },
+      "component": {
+        "appliedenergistics2:material@35": 4,
+        "appliedenergistics2:material@23": 1,
+        "enderio:item_alloy_ingot@4": 4
+      }
+    }
   }
 }

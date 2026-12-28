@@ -257,6 +257,66 @@
       "ingredients": {
         "actuallyadditions:block_misc@3": 1
       }
+    },
+    "thermalfoundation:material@23": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stick@0": 4,
+        "minecraft:cobblestone@0": 4
+      }
+    },
+    "enderio:item_material@11": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 4,
+        "thermalfoundation:material@23": 4,
+        "enderio:item_material@20": 1
+      }
+    },
+    "enderio:item_material@73": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 4,
+        "enderio:item_material@11": 1
+      }
+    },
+    "enderio:block_simple_sag_mill@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 3,
+        "betternether:cincinnasite_forged@0": 2,
+        "enderio:item_material@0": 1,
+        "enderio:item_material@11": 2,
+        "minecraft:piston@0": 1
+      }
+    },
+    "enderio:block_sag_mill@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 3,
+        "enderio:block_simple_sag_mill@0": 2,
+        "enderio:item_material@1": 1,
+        "enderio:item_material@73": 2,
+        "enderio:item_alloy_ingot@0": 1
+      }
+    },
+    "immersiveengineering:material@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 1
+      }
+    },
+    "minecraft:stick@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:planks@2": 1
+      }
+    },
+    "minecraft:planks@2": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:log@2": 1
+      }
     }
   },
   "receipts": [
@@ -749,6 +809,128 @@
       "received": 1,
       "remainder": {
         "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "enderio:block_simple_sag_mill@0",
+      "count": 1,
+      "bytes": 255,
+      "jobs": {
+        "contenttweaker:energized_dark_ingot@0": 4,
+        "enderio:block_simple_sag_mill@0": 1,
+        "enderio:item_material@0": 1,
+        "enderio:item_material@11": 1,
+        "immersiveengineering:material@17": 4,
+        "thermalfoundation:material@160": 8,
+        "thermalfoundation:material@23": 4,
+        "thermalfoundation:material@352": 3
+      },
+      "withdrawals": {
+        "betternether:cincinnasite_forged@0": 2,
+        "contenttweaker:energized_dark_dust@0": 4,
+        "enderio:item_material@11": 1,
+        "enderio:item_material@20": 5,
+        "minecraft:cobblestone@0": 16,
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:piston@0": 1,
+        "minecraft:stick@0": 16,
+        "thermalexpansion:frame@0": 1,
+        "thermalfoundation:material@802": 4
+      },
+      "received": 1,
+      "remainder": {
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "enderio:item_material@73",
+      "count": 1,
+      "bytes": 133,
+      "jobs": {
+        "enderio:item_material@11": 1,
+        "enderio:item_material@73": 1,
+        "immersiveengineering:material@17": 2,
+        "thermalfoundation:material@160": 4,
+        "thermalfoundation:material@23": 4
+      },
+      "withdrawals": {
+        "enderio:item_alloy_ingot@6": 4,
+        "enderio:item_material@20": 1,
+        "minecraft:cobblestone@0": 16,
+        "minecraft:iron_ingot@0": 2,
+        "minecraft:stick@0": 16,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 2
+      },
+      "received": 1,
+      "remainder": {
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "enderio:block_sag_mill@0",
+      "count": 1,
+      "bytes": 1350,
+      "jobs": {
+        "actuallyadditions:item_dust@4": 4,
+        "appliedenergistics2:material@3": 8,
+        "contenttweaker:energized_dark_ingot@0": 16,
+        "enderio:block_sag_mill@0": 1,
+        "enderio:block_simple_sag_mill@0": 1,
+        "enderio:item_alloy_ingot@0": 1,
+        "enderio:item_alloy_ingot@6": 8,
+        "enderio:item_material@0": 2,
+        "enderio:item_material@1": 1,
+        "enderio:item_material@11": 3,
+        "enderio:item_material@48": 4,
+        "enderio:item_material@50": 2,
+        "enderio:item_material@51": 4,
+        "enderio:item_material@73": 1,
+        "extrautils2:machine@0": 1,
+        "immersiveengineering:material@17": 17,
+        "immersiveengineering:material@2": 4,
+        "mekanism:basicblock@8": 1,
+        "minecraft:dye@2": 4,
+        "minecraft:quartz@0": 6,
+        "minecraft:stick@0": 6,
+        "thermalexpansion:frame@0": 1,
+        "thermalfoundation:material@160": 34,
+        "thermalfoundation:material@23": 12,
+        "thermalfoundation:material@352": 10
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 1,
+        "betternether:cincinnasite_forged@0": 2,
+        "contenttweaker:energized_dark_dust@0": 16,
+        "contenttweaker:energized_osmium_ingot@0": 1,
+        "contenttweaker:rf_powder@0": 2,
+        "enderio:block_simple_sag_mill@0": 1,
+        "enderio:item_material@20": 11,
+        "enderio:item_material@73": 1,
+        "extrautils2:decorativesolid@3": 6,
+        "mekanism:atomicalloy@0": 2,
+        "mekanism:ingot@0": 8,
+        "minecraft:cactus@0": 4,
+        "minecraft:coal@1": 2,
+        "minecraft:cobblestone@0": 48,
+        "minecraft:dye@4": 4,
+        "minecraft:egg@0": 6,
+        "minecraft:iron_ingot@0": 17,
+        "minecraft:piston@0": 1,
+        "minecraft:planks@2": 1,
+        "minecraft:quartz@0": 2,
+        "minecraft:quartz_ore@0": 1,
+        "minecraft:stick@0": 44,
+        "tconstruct:materials@0": 4,
+        "thermalexpansion:frame@0": 1,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@257": 2,
+        "thermalfoundation:material@769": 10,
+        "thermalfoundation:material@802": 17
+      },
+      "received": 1,
+      "remainder": {
+        "minecraft:stick@0": 2
       }
     }
   ]

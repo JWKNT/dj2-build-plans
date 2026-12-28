@@ -16,9 +16,18 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [11, 13, 40, 295, 339, 385, 406, 408, 486, 494, 502, 629, 687, 744])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [11, 13, 40, 133, 255, 295, 339, 385, 406, 408, 486, 494, 502, 629, 687, 744, 1350])
+        west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
-            self.assertLessEqual(receipt["bytes"], bay["cpuBytes"])
+            if receipt["item"] == "enderio:block_sag_mill@0":
+                self.assertGreater(receipt["bytes"], bay["cpuBytes"])
+                self.assertLessEqual(receipt["bytes"], west["cpu"]["bytes"])
+                self.assertEqual(len(receipt["jobs"]), 25)
+                self.assertEqual(receipt["jobs"]["enderio:block_simple_sag_mill@0"], 1)
+                self.assertEqual(receipt["withdrawals"]["enderio:block_simple_sag_mill@0"], 1)
+                self.assertEqual(receipt["jobs"]["thermalfoundation:material@160"], 34)
+            else:
+                self.assertLessEqual(receipt["bytes"], bay["cpuBytes"])
             self.assertEqual(receipt["count"], receipt["received"])
             required = Counter({receipt["item"]: receipt["received"]})
             jobs = receipt["jobs"]
@@ -31,7 +40,9 @@ class RecursiveOrders(unittest.TestCase):
                     required[material] += n * runs
             supplied = Counter(receipt["withdrawals"]) + Counter(jobs)
             self.assertEqual(supplied, required + Counter(receipt["remainder"]))
-            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (295, 406, 486, 494, 629, 687, 744) else {}
+            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (133, 255, 295, 406, 486, 494, 629, 687, 744) else {}
+            if receipt["bytes"] == 1350:
+                expected["minecraft:stick@0"] = 2
             if receipt["bytes"] == 744:
                 expected["minecraft:quartz@0"] = 1
             self.assertEqual(receipt["remainder"], expected)
@@ -60,10 +71,15 @@ class RecursiveOrders(unittest.TestCase):
         self.assertEqual([p for p in west['path'] if touches(p)], [cpu['tap']])
         self.assertNotIn(cpu['at'], west['path'])
         self.assertEqual(cpu['mount'], [cpu['at'][0],cpu['at'][1]+1,cpu['at'][2]])
-        self.assertEqual((cpu['channels'],cpu['extraCable'],cpu['bytes']),(1,0,1024))
+        self.assertEqual((cpu['channels'],cpu['extraCable'],cpu['bytes']),(1,0,4096))
         data = json.loads((root / 'aster-drive-bank/autocrafting.json').read_text())
         part, unit, storage, polished = data['patterns'][12:16]
-        self.assertEqual(storage['result'], cpu['item'])
+        self.assertEqual(cpu['item'], 'appliedenergistics2:crafting_storage_4k@0')
+        self.assertEqual(storage['result'], cpu['previousItem'])
+        self.assertEqual(cpu['upgrade']['ingredients'][storage['result']], 1)
+        self.assertEqual(cpu['upgrade']['component'][part['result']], 4)
+        self.assertEqual(sum(cpu['upgrade']['component'].values()), 9)
+        self.assertEqual(sum(cpu['upgrade']['ingredients'].values()), 9)
         for component in (unit,part):
             self.assertEqual(storage['grid'].count(component['result']), 1)
         self.assertEqual(part['grid'].count('appliedenergistics2:material@10'), 4)
