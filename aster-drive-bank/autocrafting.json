@@ -674,6 +674,42 @@
         "minecraft:planks@2",
         "minecraft:log@2"
       ]
+    },
+    {
+      "slot": 32,
+      "result": "minecraft:wooden_slab@2",
+      "count": 6,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:planks@2",
+        "minecraft:planks@2",
+        "minecraft:planks@2",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "slot": 33,
+      "result": "minecraft:piston@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:wooden_slab@2",
+        "minecraft:wooden_slab@2",
+        "minecraft:wooden_slab@2",
+        "minecraft:redstone@0",
+        "immersiveengineering:material@1",
+        "minecraft:redstone@0",
+        "minecraft:stone@0",
+        "thermalfoundation:material@32",
+        "minecraft:stone@0"
+      ]
     }
   ],
   "order": {

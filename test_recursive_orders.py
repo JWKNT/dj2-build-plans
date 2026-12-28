@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 17, 20, 35, 40, 40, 56, 63, 65, 76, 126, 133, 138, 227, 231, 231, 255, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 629, 687, 744, 780, 1019, 1136, 1350, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 13, 17, 20, 35, 40, 40, 56, 63, 65, 76, 92, 115, 123, 126, 133, 138, 227, 231, 231, 255, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 514, 629, 687, 744, 780, 1019, 1136, 1350, 2781])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -78,6 +78,47 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(jobs["immersiveengineering:material@1"], 5)
                 self.assertEqual(jobs["minecraft:stone_slab@3"], 6)
                 self.assertEqual(receipt["remainder"], {"minecraft:stone_slab@3": 1})
+
+    def test_piston_chain(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        bay = json.loads((root / "autocrafting.json").read_text())
+        recipes = json.loads((root / "recursive-orders.json").read_text())["recipes"]
+        slab, piston = bay["patterns"][32:34]
+        self.assertEqual((slab["result"], slab["count"]), ("minecraft:wooden_slab@2", 6))
+        self.assertEqual(slab["grid"], ["minecraft:planks@2"] * 3 + [None] * 6)
+        self.assertEqual((piston["result"], piston["count"]), ("minecraft:piston@0", 1))
+        plate = "thermalfoundation:material@32"
+        self.assertEqual(piston["grid"], [slab["result"]] * 3 + [
+            "minecraft:redstone@0", "immersiveengineering:material@1", "minecraft:redstone@0",
+            "minecraft:stone@0", plate, "minecraft:stone@0"])
+        self.assertEqual(recipes[plate], {"yieldPerOperation": 1, "ingredients": {"minecraft:iron_ingot@0": 1}})
+
+        result, = [r for r in json.loads((root / "recursive-orders.json").read_text())["receipts"]
+                   if r["item"] == piston["result"] and r["bytes"] == 92]
+        self.assertEqual(result["received"], 2)
+        self.assertEqual(result["jobs"][plate], 2)
+        self.assertEqual(result["jobs"][slab["result"]], 6)
+        self.assertEqual(result["jobs"]["immersiveengineering:material@1"], 2)
+        self.assertEqual(result["jobs"]["minecraft:planks@2"], 6)
+        self.assertEqual(result["remainder"], {"minecraft:planks@2": 4})
+
+    def test_card_orders(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        data = json.loads((root / "recursive-orders.json").read_text())
+        m = "appliedenergistics2:material@"
+        for slot, cost in ((27, 123), (28, 115)):
+            r, = [r for r in data["receipts"] if r["item"] == m + str(slot) and r["bytes"] == cost]
+            self.assertEqual(r["jobs"][m + "25"], 1)
+            self.assertEqual(r["withdrawals"][m + "23"], 1)
+            self.assertEqual(r["jobs"]["thermalfoundation:material@160"], 6)
+            if slot == 27:
+                self.assertEqual(r["jobs"]["minecraft:chest@0"], 1)
+                self.assertEqual(r["jobs"][m + "0"], 4)
+                used = r["withdrawals"]
+                self.assertEqual(9 * used["minecraft:iron_ingot@0"] + used["minecraft:iron_nugget@0"], 37)
+            else:
+                self.assertEqual(r["jobs"]["mekanism:enrichedalloy@0"], 2)
+                self.assertEqual(r["jobs"]["mekanism:reinforcedalloy@0"], 1)
 
     def test_glass_change(self):
         root = Path(__file__).parent / "aster-drive-bank"
@@ -203,7 +244,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+4, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+2, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

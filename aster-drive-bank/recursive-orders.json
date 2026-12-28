@@ -484,6 +484,34 @@
       "ingredients": {
         "minecraft:redstone_ore@0": 1
       }
+    },
+    "thermalfoundation:material@770": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:obsidian@0": 1
+      }
+    },
+    "minecraft:wooden_slab@2": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:planks@2": 3
+      }
+    },
+    "minecraft:piston@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:wooden_slab@2": 3,
+        "minecraft:redstone@0": 2,
+        "immersiveengineering:material@1": 1,
+        "minecraft:stone@0": 2,
+        "thermalfoundation:material@32": 1
+      }
+    },
+    "thermalfoundation:material@32": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 1
+      }
     }
   },
   "receipts": [
@@ -1641,6 +1669,132 @@
       "remainder": {
         "appliedenergistics2:material@0": 2,
         "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "thermalfoundation:material@770",
+      "count": 4,
+      "bytes": 13,
+      "jobs": {
+        "thermalfoundation:material@770": 4
+      },
+      "withdrawals": {
+        "minecraft:obsidian@0": 1
+      },
+      "received": 4,
+      "remainder": {}
+    },
+    {
+      "item": "appliedenergistics2:material@27",
+      "count": 1,
+      "bytes": 123,
+      "jobs": {
+        "appliedenergistics2:material@0": 4,
+        "appliedenergistics2:material@25": 1,
+        "appliedenergistics2:material@27": 1,
+        "immersiveengineering:material@17": 3,
+        "mekanism:enrichedalloy@0": 1,
+        "minecraft:chest@0": 1,
+        "thermalfoundation:material@160": 6
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@0": 1,
+        "appliedenergistics2:material@23": 1,
+        "appliedenergistics2:quartz_ore@0": 1,
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:iron_nugget@0": 1,
+        "minecraft:log@2": 4,
+        "minecraft:planks@2": 4,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@165": 2,
+        "thermalfoundation:material@802": 3
+      },
+      "received": 1,
+      "remainder": {
+        "appliedenergistics2:material@0": 3,
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "appliedenergistics2:material@28",
+      "count": 1,
+      "bytes": 115,
+      "jobs": {
+        "appliedenergistics2:material@25": 1,
+        "appliedenergistics2:material@28": 1,
+        "immersiveengineering:material@17": 3,
+        "mekanism:enrichedalloy@0": 2,
+        "mekanism:reinforcedalloy@0": 1,
+        "thermalfoundation:material@160": 6
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@23": 1,
+        "minecraft:iron_ingot@0": 5,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@165": 4,
+        "thermalfoundation:material@802": 3
+      },
+      "received": 1,
+      "remainder": {
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 2,
+      "bytes": 514,
+      "jobs": {
+        "appliedenergistics2:material@0": 8,
+        "appliedenergistics2:material@2": 10,
+        "appliedenergistics2:material@20": 2,
+        "appliedenergistics2:material@52": 2,
+        "appliedenergistics2:quartz_glass@0": 4,
+        "appliedenergistics2:quartz_vibrant_glass@0": 4,
+        "contenttweaker:methodology_processor@0": 2,
+        "contenttweaker:printed_methodolgy_circuit@0": 2,
+        "enderio:item_alloy_ingot@0": 12,
+        "immersiveengineering:material@17": 6,
+        "thermalfoundation:material@160": 12
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@0": 3,
+        "appliedenergistics2:material@5": 14,
+        "appliedenergistics2:quartz_ore@0": 2,
+        "minecraft:glass@0": 8,
+        "minecraft:glowstone_dust@0": 8,
+        "minecraft:iron_ingot@0": 6,
+        "minecraft:redstone@0": 2,
+        "plustic:osmiridiumingot@0": 2,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 6
+      },
+      "received": 2,
+      "remainder": {
+        "appliedenergistics2:material@0": 1,
+        "thermalfoundation:material@160": 1
+      }
+    },
+    {
+      "item": "minecraft:piston@0",
+      "count": 2,
+      "bytes": 92,
+      "jobs": {
+        "immersiveengineering:material@1": 2,
+        "minecraft:piston@0": 2,
+        "minecraft:planks@2": 6,
+        "minecraft:wooden_slab@2": 6,
+        "thermalfoundation:material@32": 2
+      },
+      "withdrawals": {
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:log@2": 1,
+        "minecraft:planks@2": 1,
+        "minecraft:redstone@0": 4,
+        "minecraft:stone@0": 4
+      },
+      "received": 2,
+      "remainder": {
+        "minecraft:planks@2": 4
       }
     }
   ],

@@ -101,7 +101,7 @@ class Capacity(unittest.TestCase):
         from collections import Counter
         order = bay[which]
         patterns = {p['result']: p for p in bay['patterns']}
-        self.assertEqual([p['slot'] for p in patterns.values()], list(range(32)))
+        self.assertEqual([p['slot'] for p in patterns.values()], list(range(34)))
         coal = patterns['minecraft:coal_block@0']
         furnace = patterns['minecraft:furnace@0']
         self.assertEqual([coal['count'], furnace['count']], [1, 1])

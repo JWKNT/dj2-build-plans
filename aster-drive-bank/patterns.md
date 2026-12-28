@@ -40,10 +40,14 @@ Face the interface from the service aisle and count from the left. These are cra
 | 30 | 1 Pattern Expansion Card | 2 Blank Patterns, 3 Steel, 1 ME Interface and 1 Advanced Card |
 | 31 | 1 Capacity Card | 2 regular Certus Quartz Crystals, 3 Steel, 1 Chest and 1 Basic Card |
 | 32 | 1 Chest | 4 birch logs at the corners, 4 birch planks on the edges, 1 iron nugget in the center |
+| 33 | 6 Birch Wood Slabs | 3 birch planks across the top |
+| 34 | 1 Piston | 3 birch slabs across the top, a pair of redstone flanking an Iron Rod in the middle, 2 stone around an Iron Plate below |
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
 The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity Bimetal Gear, a piston and two Forged Cincinnasite Blocks. It made the second gear, all four Stone Gears inside it, eight steel ingots, three plates and a Simple Machine Chassis. A separate 133-byte Dark Bimetal Gear order made its Infinity Bimetal Gear and used four stored Dark Steel Ingots. The full SAG Mill then took 1,350 bytes. The 1k CPU could not take the order. The upgraded west CPU delivered it using 25 different products in the [order record](recursive-orders.json). The network built another Simple SAG Mill and Dark Bimetal Gear, made 34 Steel Ingots and cut six sticks from a birch plank. Two sticks remained. It used one stored piston, a pair of Forged Cincinnasite Blocks and one stored Machine Frame. Budget for additional bytes and supplies if these inputs are depleted.
+
+**Pistons.** Request two to use all six slabs from a single recipe. The 92-byte test started with no slabs, rods or iron plates. It used one birch log, one stored birch plank, four redstone, four stone and four Iron Ingots. The sawmill made six planks. ME scheduled six slabs, two Iron Rods and two Iron Plates. Both pistons arrived. The recipe balance leaves four planks for the next job. Press 01 uses slot two of nine for one Iron Plate per ingot.
 
 **Furnaces.** The first furnace took 35 bytes and nine loose Coal. The next five took 231 bytes and 45 Coal. With only five Iron Rods and five Cobblestone Slabs left, ME made another five rods and six slabs. One slab remained. Each order used stored Compressed Cobblestone. The batch of six supplies both Simple Alloy Smelters for one Alloy Smelter.
 
@@ -137,6 +141,14 @@ The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin
 ## Expansion card
 
 The first three upgrade sockets hold Pattern Expansion Cards. After the third card went in, the interface reopened with all 27 recipes in place and nine empty slots in row four. The three cards share the existing interface channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
+
+### Ordering the cards
+
+With no Chest or Basic Card in storage, one Capacity Card used **123 bytes**. ME built both parts, made six Steel Ingots, processed one Certus ore into four crystals and made an Enriched Alloy. It used one stored Calculation Processor, two Signalum Ingots and four birch planks from stock. Three crystals and a Steel Ingot remained.
+
+The iron drawer presents blocks, ingots and nuggets as three views of one supply. Check in nugget units before a mixed order. Four ingots and one nugget consumed 37 units in this test. Counting the three views separately would overstate the stock.
+
+One Advanced Card used **115 bytes**. ME made a fresh Basic Card, two Enriched Alloys and a Reinforced Alloy. Allow for a Calculation Processor and four Signalum Ingots when starting from the same stock. The byte count will change if those have to be crafted.
 
 ## Repeating larger orders
 
