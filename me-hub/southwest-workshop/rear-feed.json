@@ -36,15 +36,26 @@
       "redstone": "active with signal",
       "filter": {
         "slot": "extract",
-        "item": "enderio:item_basic_item_filter@0",
+        "item": "enderio:item_advanced_item_filter@0",
         "allow": [
           "appliedenergistics2:material@20",
           "appliedenergistics2:material@18",
           "appliedenergistics2:material@16",
-          "appliedenergistics2:material@17"
+          "appliedenergistics2:material@17",
+          "appliedenergistics2:material@22",
+          "appliedenergistics2:material@23",
+          "appliedenergistics2:material@24",
+          "contenttweaker:printed_methodolgy_circuit@0",
+          "contenttweaker:methodology_processor@0"
         ],
         "matchMetadata": true,
-        "oreDictionary": false
+        "oreDictionary": false,
+        "matchNBT": true,
+        "trial": {
+          "units": 4,
+          "item": "appliedenergistics2:material@20",
+          "received": 4
+        }
       }
     }
   ],

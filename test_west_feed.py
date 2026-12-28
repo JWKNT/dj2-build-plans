@@ -42,7 +42,13 @@ class WestFeed(unittest.TestCase):
         tray = run['containers'][1]
         self.assertEqual((tray['extract'],tray['insert']),('green','blue'))
         self.assertEqual(tray['filter']['slot'],'extract')
-        self.assertEqual(tray['filter']['allow'],[row['output'] for row in run['mixed_trial']])
+        parts = [row['output'] for row in run['mixed_trial']]
+        extra = ['appliedenergistics2:material@'+str(i) for i in (22,23,24)]
+        extra += ['contenttweaker:printed_methodolgy_circuit@0','contenttweaker:methodology_processor@0']
+        self.assertEqual(tray['filter']['item'],'enderio:item_advanced_item_filter@0')
+        self.assertEqual(tray['filter']['allow'],parts+extra)
+        self.assertTrue(tray['filter']['matchNBT'])
+        self.assertEqual(tray['filter']['trial'],dict(units=4,item=parts[0],received=4))
         self.assertTrue(tray['filter']['matchMetadata'])
         self.assertFalse(tray['filter']['oreDictionary'])
         route=d['return']
