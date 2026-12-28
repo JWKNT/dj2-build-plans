@@ -1,0 +1,48 @@
+import json
+import unittest
+from pathlib import Path
+
+folder = Path(__file__).resolve().parent / "me-hub" / "southwest-workshop"
+
+
+class InscriberFeed(unittest.TestCase):
+    def setUp(self):
+        self.d = json.loads((folder / "rear-feed.json").read_text())
+
+    def test_connections(self):
+        west, east = self.d["containers"]
+        self.assertEqual(west["extract"], "red")
+        self.assertNotIn("selector", west)
+        self.assertEqual(east["insert"], "blue")
+        self.assertEqual([west["position"], east["position"]], [[-13,1,7], [-8,1,7]])
+        self.assertEqual(self.d["wiring"], {"covers": [], "facades": []})
+        self.assertEqual([row["position"] for row in self.d["line"]],
+                         [[x,1,7] for x in range(-12,-8)])
+        for row in self.d["line"]:
+            self.assertEqual(row["id"], "enderio:item_item_conduit")
+            face = row["north"]
+            self.assertEqual((face["insert"], face["extract"]), ("red","blue"))
+            self.assertEqual(face["redstone"], "always active")
+            self.assertEqual(face["filter"], {
+                "slot": "insert", "item": "enderio:item_basic_item_filter@0",
+                "allow": [face["material"]], "matchMetadata": True, "oreDictionary": False,
+            })
+
+    def test_trial(self):
+        ae = "appliedenergistics2:material@"
+        trial = self.d["mixed_trial"]
+        self.assertEqual([r["input"] for r in trial],
+                         [ae+"5", "minecraft:gold_ingot@0", ae+"10", "minecraft:diamond@0"])
+        self.assertEqual([r["input"] for r in trial],
+                         [r["north"]["material"] for r in self.d["line"]])
+        self.assertEqual([r["plate"] for r in trial], [ae+i for i in ("19","15","13","14")])
+        self.assertEqual([r["output"] for r in trial], [ae+i for i in ("20","18","16","17")])
+        for key in ("quantity", "received"):
+            self.assertEqual([r[key] for r in trial], [3,1,1,1])
+
+    def test_second_batch(self):
+        rows = self.d["second_trial"]
+        for key in ("quantity", "received"):
+            self.assertEqual([r[key] for r in rows], [8,1,1,6])
+        for key in ("input", "output"):
+            self.assertEqual([r[key] for r in rows], [r[key] for r in self.d["mixed_trial"]])

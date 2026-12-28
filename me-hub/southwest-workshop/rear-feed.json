@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Each route passed separately. Select one material at the west chest before loading it. No mixed input.",
+  "status": "Add the four materials together to the west chest. Leave the red feed and blue return connected.",
   "containers": [
     {
       "position": [
@@ -18,9 +18,8 @@
       "front": "south",
       "extract": "red",
       "block": "minecraft:chest",
-      "status": "Tested individually with all four materials",
-      "redstone": "always active",
-      "selector": "Change the extract color at the west chest while the line is empty. Return it to red after use."
+      "status": "Mixed feed verified",
+      "redstone": "always active"
     },
     {
       "position": [
@@ -32,7 +31,7 @@
       "front": "south",
       "insert": "blue",
       "block": "minecraft:chest",
-      "status": "Tested individually with all four materials"
+      "status": "Mixed feed verified"
     }
   ],
   "line": [
@@ -44,14 +43,22 @@
       ],
       "id": "enderio:item_item_conduit",
       "north": {
-        "insert": "black",
+        "insert": "red",
         "extract": "blue",
         "redstone": "always active",
         "material": "appliedenergistics2:material@5",
-        "filter": false
+        "filter": {
+          "slot": "insert",
+          "item": "enderio:item_basic_item_filter@0",
+          "allow": [
+            "appliedenergistics2:material@5"
+          ],
+          "matchMetadata": true,
+          "oreDictionary": false
+        }
       },
       "south": "open",
-      "status": "Tested separately"
+      "status": "Mixed feed verified"
     },
     {
       "position": [
@@ -65,10 +72,18 @@
         "extract": "blue",
         "redstone": "always active",
         "material": "minecraft:gold_ingot@0",
-        "filter": false
+        "filter": {
+          "slot": "insert",
+          "item": "enderio:item_basic_item_filter@0",
+          "allow": [
+            "minecraft:gold_ingot@0"
+          ],
+          "matchMetadata": true,
+          "oreDictionary": false
+        }
       },
       "south": "open",
-      "status": "Tested separately"
+      "status": "Mixed feed verified"
     },
     {
       "position": [
@@ -78,14 +93,22 @@
       ],
       "id": "enderio:item_item_conduit",
       "north": {
-        "insert": "green",
+        "insert": "red",
         "extract": "blue",
         "redstone": "always active",
         "material": "appliedenergistics2:material@10",
-        "filter": false
+        "filter": {
+          "slot": "insert",
+          "item": "enderio:item_basic_item_filter@0",
+          "allow": [
+            "appliedenergistics2:material@10"
+          ],
+          "matchMetadata": true,
+          "oreDictionary": false
+        }
       },
       "south": "open",
-      "status": "Tested separately"
+      "status": "Mixed feed verified"
     },
     {
       "position": [
@@ -95,14 +118,22 @@
       ],
       "id": "enderio:item_item_conduit",
       "north": {
-        "insert": "brown",
+        "insert": "red",
         "extract": "blue",
         "redstone": "always active",
         "material": "minecraft:diamond@0",
-        "filter": false
+        "filter": {
+          "slot": "insert",
+          "item": "enderio:item_basic_item_filter@0",
+          "allow": [
+            "minecraft:diamond@0"
+          ],
+          "matchMetadata": true,
+          "oreDictionary": false
+        }
       },
       "south": "open",
-      "status": "Tested separately"
+      "status": "Mixed feed verified"
     }
   ],
   "keep_clear": [
@@ -129,8 +160,8 @@
       7
     ]
   ],
-  "revision": 4,
-  "trials": [
+  "revision": 5,
+  "previous_single_trials": [
     {
       "input": "appliedenergistics2:material@5",
       "quantity": 1,
@@ -238,6 +269,66 @@
           7
         ]
       ]
+    }
+  ],
+  "mixed_trial": [
+    {
+      "input": "appliedenergistics2:material@5",
+      "quantity": 3,
+      "output": "appliedenergistics2:material@20",
+      "received": 3,
+      "plate": "appliedenergistics2:material@19"
+    },
+    {
+      "input": "minecraft:gold_ingot@0",
+      "quantity": 1,
+      "output": "appliedenergistics2:material@18",
+      "received": 1,
+      "plate": "appliedenergistics2:material@15"
+    },
+    {
+      "input": "appliedenergistics2:material@10",
+      "quantity": 1,
+      "output": "appliedenergistics2:material@16",
+      "received": 1,
+      "plate": "appliedenergistics2:material@13"
+    },
+    {
+      "input": "minecraft:diamond@0",
+      "quantity": 1,
+      "output": "appliedenergistics2:material@17",
+      "received": 1,
+      "plate": "appliedenergistics2:material@14"
+    }
+  ],
+  "wiring": {
+    "covers": [],
+    "facades": []
+  },
+  "second_trial": [
+    {
+      "input": "appliedenergistics2:material@5",
+      "quantity": 8,
+      "output": "appliedenergistics2:material@20",
+      "received": 8
+    },
+    {
+      "input": "minecraft:gold_ingot@0",
+      "quantity": 1,
+      "output": "appliedenergistics2:material@18",
+      "received": 1
+    },
+    {
+      "input": "appliedenergistics2:material@10",
+      "quantity": 1,
+      "output": "appliedenergistics2:material@16",
+      "received": 1
+    },
+    {
+      "input": "minecraft:diamond@0",
+      "quantity": 6,
+      "output": "appliedenergistics2:material@17",
+      "received": 6
     }
   ]
 }

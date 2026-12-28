@@ -87,7 +87,7 @@ All structural phases of the [hall](me-hub/progress.json) have been checked. Kee
 
 ## Workshop handoff
 
-The [rear feed](me-hub/southwest-workshop/rear-feed.md) has passed four single-material trials. Set the west connector before loading. Use black for silicon, red for gold, green for pure Certus and brown for diamond. Leave the selector on red.
+The [Inscriber feed](me-hub/southwest-workshop/rear-feed.md) accepts silicon, gold ingots, pure Certus crystals and diamonds together. Leave the west chest on red and collect prints from the east chest. Use the front of the fifth machine for assembly.
 
 ## Cornice reference
 
