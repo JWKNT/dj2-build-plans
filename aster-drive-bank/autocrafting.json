@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 10 on the north interface",
+  "status": "36 patterns on the original interface, 12 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1300,6 +1300,42 @@
           "enderio:item_alloy_ingot@0",
           "contenttweaker:methodology_processor@0",
           "enderio:item_alloy_ingot@0"
+        ]
+      },
+      {
+        "slot": 10,
+        "result": "enderio:item_material@12",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          null,
+          "enderio:item_alloy_ingot@1",
+          null,
+          "enderio:item_alloy_ingot@1",
+          "enderio:item_material@11",
+          "enderio:item_alloy_ingot@1",
+          null,
+          "enderio:item_alloy_ingot@1",
+          null
+        ]
+      },
+      {
+        "slot": 11,
+        "result": "enderio:item_material@13",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          null,
+          "enderio:item_alloy_ingot@2",
+          null,
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_material@12",
+          "enderio:item_alloy_ingot@2",
+          null,
+          "enderio:item_alloy_ingot@2",
+          null
         ]
       }
     ],

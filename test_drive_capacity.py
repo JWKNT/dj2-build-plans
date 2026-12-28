@@ -77,12 +77,17 @@ class Capacity(unittest.TestCase):
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
         self.assertEqual(bay['north']['upgrades'], [dict(socket=1,item='appliedenergistics2:material@58')])
-        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(10)))
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(12)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
         self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)
         self.assertEqual(assembler['grid'][4], formulaic['result'])
         self.assertEqual(assembler['result'], 'appliedenergistics2:molecular_assembler@0')
+        for tier, row in enumerate(bay['north']['patterns'][10:12], 1):
+            metal = 'enderio:item_alloy_ingot@' + str(tier)
+            self.assertEqual(row['grid'][4], 'enderio:item_material@' + str(10+tier))
+            self.assertEqual(row['grid'][1::2], [metal]*4)
+            self.assertEqual(row['result'], 'enderio:item_material@' + str(11+tier))
         for x,y,z,k,name in bay['blocks']:
             if name in ('interface','storage'):
                 self.assertIn([x-1,y,z],net['path'])

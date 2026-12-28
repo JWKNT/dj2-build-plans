@@ -18,6 +18,10 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 8 | 1 Red Iron Compound | Eight redstone around one iron ingot. Smelt in slot three of the Redstone Furnace interface. |
 | 9 | 1 Formulaic Assemblicator | Four Red Alloy Ingots in the corners, two Basic Control Circuits above and below, two Crafting Tables beside the Steel Casing. |
 | 10 | 1 Molecular Assembler | Four Electrical Steel Ingots in the corners, Methodology Processors above and below, an Annihilation Core on the left and a Formation Core on the right of the Formulaic Assemblicator. |
+| 11 | 1 Energized Bimetal Gear | Four Energetic Alloy Ingots around an Infinity Bimetal Gear. |
+| 12 | 1 Vibrant Bimetal Gear | Four Vibrant Alloy Ingots around an Energized Bimetal Gear. |
+
+The 215-byte Vibrant Bimetal Gear test started without any of the three bimetal gears. ME made four Stone Gears, then the Infinity, Energized and Vibrant gears in order. It took four Vibrant Alloy Ingots and one Energetic Alloy Ingot from storage and made three more Energetic Alloy Ingots.
 
 A 135-byte request for two Crafting Tables started without picks, axes or Crafting Bases. ME made two of each tool from cobblestone and sticks, built four bases from birch and delivered both tables.
 
@@ -82,7 +86,7 @@ The 255-byte Simple SAG Mill order started with one Machine Frame, one Infinity 
 
 **Pistons.** Request two to use all six slabs from a single recipe. The 92-byte test started with no slabs, rods or iron plates. It used one birch log, one stored birch plank, four redstone, four stone and four Iron Ingots. The sawmill made six planks. ME scheduled six slabs, two Iron Rods and two Iron Plates. Both pistons arrived. The recipe balance leaves four planks for the next job. Press 01 uses slot two of nine for one Iron Plate per ingot.
 
-**Press 01.** The first four slots press Steel, Iron, Tin and Constantan Plates in that order. Load one ingot per plate. The tin test returned two plates and the constantan test returned one.
+**Press 01.** The first four slots press Steel, Iron, Tin and Constantan Plates in that order. Slot five takes Invar. Load one ingot per plate. The tin test returned two plates and the constantan test returned one.
 
 **Furnaces.** The first furnace took 35 bytes and nine loose Coal. The next five took 231 bytes and 45 Coal. With only five Iron Rods and five Cobblestone Slabs left, ME made another five rods and six slabs. One slab remained. Each order used stored Compressed Cobblestone. The batch of six supplies both Simple Alloy Smelters for one Alloy Smelter.
 
@@ -123,6 +127,8 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
 | 9 | 4 Signalum Ingots | 3 Copper Ingots, 1 Silver Ingot and 10 Redstone per batch | Slot 11 of 18, blocking enabled. Four ordered and four returned. |
+| 9 | 2 Constantan Ingots | 1 Copper and 1 Nickel Ingot | Slot 12. Both returned. |
+| 9 | 3 Invar Ingots | 2 Iron and 1 Nickel Ingot | Slot 13. All three returned. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
 | 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
