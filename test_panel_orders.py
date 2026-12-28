@@ -139,6 +139,27 @@ class SolarChain(unittest.TestCase):
                          "minecraft:glass@0": 8})
         self.assertEqual(pair["remaining"], {"minecraft:stained_glass@13": 5})
 
+    def test_daybreak_stock(self):
+        base = "actuallyadditions:item_crystal"
+        stock = {"solarflux:solar_panel_6@0": 4, "solarflux:photovoltaic_cell_5@0": 3,
+                 base + "_empowered@4": 1}
+        simple = self.order(7, 2, stock, installed=True)
+        self.assertEqual(simple["supply"], {base + "_empowered@4": 1})
+        plan = self.order(7, 2, stock, installed=True, daybreak=True)
+        self.assertEqual([(r["item"], r["quantity"]) for r in plan["daybreak"]],
+                         [(base + "@4", 1), (base + "_empowered@4", 1)])
+        self.assertEqual(plan["supply"]["minecraft:emerald@0"], 1)
+        self.assertEqual(plan["make"]["enderio:item_material@13"], 1)
+        self.assertFalse(any(k.startswith(base) for k in plan["make"]))
+        stock[base + "@4"] = 1
+        paid = self.order(7, 2, stock, installed=True, daybreak=True)
+        self.assertEqual(len(paid["daybreak"]), 1)
+        self.assertNotIn("minecraft:emerald@0", paid["supply"])
+        stock[base + "_empowered@4"] = 2
+        self.assertEqual(self.order(7, 2, stock, upstream=True, daybreak=True)["daybreak"], [])
+        with self.assertRaises(ValueError):
+            self.order(7, 2, daybreak=True)
+
     def test_core_activation(self):
         part = "enderutilities:enderpart@"
         core = part + "16"

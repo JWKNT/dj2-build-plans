@@ -30,6 +30,12 @@ Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To c
 
 Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the calculation to the patterns confirmed in ME at this revision. Read `make` for machine jobs and `supply` for everything you still need to provide. If the panel itself has no installed pattern, it appears in `supply` and the job list is empty. Use `--upstream` to see the full planned route instead. Neither mode reads live inventory.
 
+### Prepare crystals at Daybreak
+
+Use `python3 solar_order.py 7 2 --installed --daybreak --diamond-charge 0` to count the extra work at the [Empowerer](../empowerer/). With no stock, the pair needs nine Empowered Palis, four Empowered Diamatine and two Empowered Emeradic. The Reconstructor also needs to make a fifth plain Diamatine for the Pulsating Crystals used in the slime alloy chain.
+
+Read `daybreak` for the separate workshop batches. Each line gives the total inputs for its batch. Use the Reconstructor on lapis, diamonds and emeralds first. Request missing gears and alloys from ME where available. Place one ingredient on each charged stand and load the center last. Return finished crystals to ME before requesting the panels. This option accounts for both plain and empowered crystals already in stock. Omit it to see the parts ME expects ready to use.
+
 ### Charge the diamond infuser
 
 The ME quote omits infusion charge. With no parts in storage, a pair of Tier VI panels needs 32 Refined Obsidian Dust. That consumes 320 units of diamond infusion, or four Compressed Diamonds from an empty infuser. A separate order for four discs used 40 bytes and four diamonds. The pending Machine Frame finished after the refill. No discs remained visible in ME. Look for progress in the CPU and check the local charge before repeating an order.
@@ -143,7 +149,9 @@ The bank gauge held at signal 14 in 146 samples over 24,597 ticks. The longest g
 
 The gauge read 14 at all 142 observations across 24,661 ticks with two Tier VI and two Tier VII panels. The longest gap was 817 ticks during a ladder crossing. A coal cut and a Magnetite cut each had a separate watch with 58 readings at 14. The second drill was paused during both cuts.
 
-The two panel rows and the main bank held their full 300 million FE at sunset. Both drills were back on. The generator was off and the fuel tank held 180 buckets. Rain appeared in the last eight weather readings. Measure the following dawn before drawing conclusions about rainy days.
+The two panel rows and the main bank held their full 300 million FE at sunset. Both drills were back on. The generator was off and the fuel tank held 180 buckets. Rain appeared in the last eight weather readings.
+
+**Second night with both drills.** The panel buffers went from 192 million FE to 186 million FE while the main bank stayed at 108 million FE. Fuel remained at 180 buckets. Combined charge rose by about 3,636 FE/t at first light and returned to 300 million FE shortly afterward. Rain cleared before dawn. Daytime output in sustained rain is still unmeasured.
 
 ## Tier VII supply plan
 

@@ -1006,5 +1006,88 @@
         "contenttweaker:stabilized_end_crystal@0"
       ]
     }
+  ],
+  "daybreak": [
+    {
+      "result": "actuallyadditions:item_crystal@1",
+      "count": 1,
+      "method": "actuallyadditions.reconstructor",
+      "inputs": {
+        "minecraft:dye@4": 1
+      }
+    },
+    {
+      "result": "actuallyadditions:item_crystal_empowered@1",
+      "count": 1,
+      "method": "actuallyadditions.empowerer",
+      "inputs": {
+        "actuallyadditions:item_crystal@1": 1,
+        "thermalfoundation:material@259": 1,
+        "minecraft:prismarine_shard@0": 1,
+        "roots:moonglow_leaf@0": 1,
+        "enderio:item_material@39": 1
+      },
+      "center": "actuallyadditions:item_crystal@1",
+      "stands": [
+        "thermalfoundation:material@259",
+        "minecraft:prismarine_shard@0",
+        "roots:moonglow_leaf@0",
+        "enderio:item_material@39"
+      ]
+    },
+    {
+      "result": "actuallyadditions:item_crystal@2",
+      "count": 1,
+      "method": "actuallyadditions.reconstructor",
+      "inputs": {
+        "minecraft:diamond@0": 1
+      }
+    },
+    {
+      "result": "actuallyadditions:item_crystal_empowered@2",
+      "count": 1,
+      "method": "actuallyadditions.empowerer",
+      "inputs": {
+        "actuallyadditions:item_crystal@2": 1,
+        "thermalfoundation:material@262": 1,
+        "enderio:item_alloy_endergy_ingot@6": 1,
+        "roots:cloud_berry@0": 1,
+        "minecraft:clay@0": 1
+      },
+      "center": "actuallyadditions:item_crystal@2",
+      "stands": [
+        "thermalfoundation:material@262",
+        "enderio:item_alloy_endergy_ingot@6",
+        "roots:cloud_berry@0",
+        "minecraft:clay@0"
+      ]
+    },
+    {
+      "result": "actuallyadditions:item_crystal@4",
+      "count": 1,
+      "method": "actuallyadditions.reconstructor",
+      "inputs": {
+        "minecraft:emerald@0": 1
+      }
+    },
+    {
+      "result": "actuallyadditions:item_crystal_empowered@4",
+      "count": 1,
+      "method": "actuallyadditions.empowerer",
+      "inputs": {
+        "actuallyadditions:item_crystal@4": 1,
+        "enderio:item_material@13": 1,
+        "tconstruct:slime_congealed@0": 1,
+        "roots:spirit_herb@0": 1,
+        "minecraft:cactus@0": 1
+      },
+      "center": "actuallyadditions:item_crystal@4",
+      "stands": [
+        "enderio:item_material@13",
+        "tconstruct:slime_congealed@0",
+        "roots:spirit_herb@0",
+        "minecraft:cactus@0"
+      ]
+    }
   ]
 }

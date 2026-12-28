@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 
-def order(tier, amount, stock=None, upstream=False, installed=False, diamond_charge=None):
+def order(tier, amount, stock=None, upstream=False, installed=False, diamond_charge=None, daybreak=False):
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
     joint = {}
@@ -22,6 +22,14 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         for group in data["jointProducts"]:
             for product in group["outputs"]:
                 joint[product] = group["outputs"]
+    workshop = {}
+    if daybreak:
+        if not (installed or upstream):
+            raise ValueError("Select --installed or --upstream for Daybreak planning")
+        for row in records["daybreak"]:
+            if row["result"] not in by_item:
+                by_item[row["result"]] = row
+                workshop[row["result"]] = row
     inventory = Counter(stock or {})
     jobs, costs = Counter(), Counter()
     if not 1 <= tier <= len(records["tiers"]) or amount <= 0:
@@ -58,6 +66,14 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
 
     get(panel, amount, ())
     result = {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
+    if daybreak:
+        batches = []
+        for key, row in workshop.items():
+            if key in jobs:
+                batches.append({"item": key, "quantity": jobs[key], "station": row["method"],
+                                "inputs": {k: n * jobs[key] for k, n in row["inputs"].items()}})
+                del result["make"][key]
+        result["daybreak"] = batches
     if activations:
         result["worldActivation"] = activations
     if diamond_charge is not None:
@@ -88,10 +104,14 @@ if __name__ == "__main__":
                       help="Use only the published ME patterns and list missing recipes as supplies")
     mode.add_argument("--upstream", action="store_true",
                         help="Include ME recipes and planned glass, dye and Ender Core recipes")
+    parser.add_argument("--daybreak", action="store_true",
+                        help="Plan the separate Reconstructor and Empowerer work for solar crystals")
     parser.add_argument("--diamond-charge", type=int, metavar="UNITS",
                         help="Report extra Compressed Diamond for the infuser, 80 units per disc")
     args = parser.parse_args()
+    if args.daybreak and not (args.installed or args.upstream):
+        parser.error("--daybreak needs --installed or --upstream")
     if args.diamond_charge is not None and (args.diamond_charge < 0 or not (args.installed or args.upstream)):
         parser.error("--diamond-charge needs nonnegative units and either --installed or --upstream")
     stock = json.loads(args.stock.read_text()) if args.stock else {}
-    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed, args.diamond_charge), indent=2))
+    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed, args.diamond_charge, args.daybreak), indent=2))
