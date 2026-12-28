@@ -6,6 +6,18 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Cactus house
+
+[Block positions](house.json) · [Java structure](house.nbt) · [Walk and planting beds](../nursery/cactus-walk/)
+
+![Cactus house walls and light positions](house.svg)
+
+Build this layer after the shared glazing and Cactus Walk. The raised glass keeps outward drops inside the water tray. Start on the paving in front of the chest. Raise the north and south walls with blue Tyrian corners, then fill the two side openings on each side of the stone arch. The blue corners are shared between faces. The highest course leaves a three-block window above the chest and another on the opposite wall.
+
+Use the four scaffold positions from the block file. Remove each scaffold before moving to the next side. Above the blue posts on the outer walk, swap the 11 torches for Neon. The finished walk measured 9 to 13 block light across 92 paving positions. Keep both crop beds clear.
+
+For access, stand at east 11, south 3 in the nursery and look below the steel frame. The chest opens from there. The hopper feeds it from the south. After the last wall went up, the chest count rose from 131 to 132 cactus during the collection check.
+
 ## Finished rail
 
 Use the [shared glazing layer](../nursery/glazing.json) for the 24 blocks in the upper ring at height +2. This rail now matches the Steel-Framed Glass around the nursery. Keep the water channel and hopper intact. The builder checked pickup before and after the change. A test item from the southwest corner reached the north chest both times.

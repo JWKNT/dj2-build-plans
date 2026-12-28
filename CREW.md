@@ -8,10 +8,14 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Prepare a faster route between Tower B and Ninefold | Review intermediate stops and light levels | Check the [east stone drawers](hub-drawer-gallery/#east-wall-by-the-hall) |
-| Deck crew | Supply elevator pads and wool | Check the stair detour | Review tool access by the [casting terminal](me-hub/northwest-casting/#tool-benches-and-me-terminal) |
+| House lead | Check the [cactus house](cactus-court/#cactus-house) and farm drawer capacity | Plan the east bay of the [Lantern Viaduct](foundry-service-walk/lantern-viaduct/) | Check the [east stone drawers](hub-drawer-gallery/#east-wall-by-the-hall) |
+| Deck crew | Check wheat and hemp shutoffs with both stocks full | Check crops sharing an output for backlogs | Review the nursery and collect any loose drops |
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |
+
+**Farm storage** · The cactus chest opens from the nursery aisle, two blocks north of the latch. Leave two stacks in the chest when moving surplus to ME. All twenty farm drawers have assignments. Check for a free locked destination before adding a line. On the mixed field, check both the hemp and wheat signals before treating an idle station as a fault.
+
+**Batch alloys** · The [west bay smelter](foundry-service-walk/lantern-viaduct/#batch-induction-smelter) accepts both ingredients in the left chest. Clear the output on the right before changing recipes. Use [Cinnabar](hub-service-walk/excavator/cinnabar.md#thermal-cinnabar-at-the-plastic-shop) and nickel ore for platinum. Keep the middle aisle and the second bay clear.
 
 **Ninefold access** · Take all supplies down with you. The gallery has no ME terminal. The storage bus connects to the main terminal for withdrawals only. Both Foundry branches are using all eight channels. Leave the ladder and spiral clear while the crew services the drawers.
 

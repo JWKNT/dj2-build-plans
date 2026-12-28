@@ -6,6 +6,8 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+The [cactus house](../../cactus-court/#cactus-house) is the final lighting layer. Its 11 Neon blocks replace the torches shown on the original walk.
+
 A loop between the oak and birch courts of the [Nursery](../). The rear aisle overlooks the cactus channel and turns back toward the trees at the two blue diamonds.
 After installation, the 92 open walking positions measured 9–12 block light. The sixteen growing positions measured 9–12. Both plots use water from the collector through its existing glass wall.
 Use sixteen plain dirt blocks for the tilled soil. The structure records hydrated farmland. Plant eight beetroot seeds and eight Mystical World aubergine seeds by hand. The crops are omitted so their growth stages can vary.
