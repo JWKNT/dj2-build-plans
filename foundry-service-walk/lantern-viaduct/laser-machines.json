@@ -82,6 +82,8 @@
   "conduitItem": "enderio:item_power_conduit@2",
   "depth": 150,
   "lenses": [
+    "industrialforegoing:laser_lens@0",
+    "industrialforegoing:laser_lens@0",
     "industrialforegoing:laser_lens@0"
   ],
   "control": "RedstoneOn",
@@ -102,6 +104,13 @@
       12,
       12
     ],
-    "observations": 50
+    "observations": 50,
+    "whiteLenses": 1,
+    "secondOutput": [
+      {
+        "item": "thermalfoundation:ore@7",
+        "count": 1
+      }
+    ]
   }
 }

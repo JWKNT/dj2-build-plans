@@ -206,6 +206,9 @@ class NorthWalk(unittest.TestCase):
         self.assertEqual(machine['control'],'RedstoneOn')
         self.assertEqual(machine['depth'],150)
         self.assertTrue(machine['trial']['firstOutput'])
+        self.assertEqual(machine['trial']['whiteLenses'],1)
+        self.assertEqual(machine['lenses'],['industrialforegoing:laser_lens@0']*3)
+        self.assertEqual(machine['trial']['secondOutput'],[{'item':'thermalfoundation:ore@7','count':1}])
         with gzip.open(folder/'laser-machines.nbt','rb') as f:
             overlay = f.read()
             for spec in machine['palette'].values():
