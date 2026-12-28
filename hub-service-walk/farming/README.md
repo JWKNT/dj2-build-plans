@@ -280,7 +280,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 
 ## Farm storage counter
 
-[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. Seven cabinets face east. Two spruce drawers face south. From the pearl cabinet, move one block west for Ender Lillies and two for eggs.
+[Drawer and inlet coordinates](farm-counter.json) · Stand on the lower level and face west. From the north Farming Station, the drawers are 40 blocks east and five down. Seven cabinets face east. Three spruce drawers face south. From the pearl cabinet, move one block west for Ender Lillies, two for eggs and three for [cactus](../../cactus-court/#cactus-return).
 
 | Blocks north | Drawer | Face |
 | ---: | --- | --- |
@@ -292,7 +292,7 @@ Approach from the south at east 45, south 15. Climb north two steps to the landi
 | 7 | Chorus fruit | East |
 | 8 | Birch logs | East |
 
-Keep every slot locked, including when empty. Keep void upgrades out of all nine cabinets. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
+Keep every slot locked, including when empty. Keep void upgrades out of the nine original cabinets. The [cactus extension](../../cactus-court/return.json) adds its own graphite foot and one locked drawer with a void upgrade. The farm storage bus already serves the counter. Keep the east aisle clear for hand access.
 
 The south-facing spruce drawer at east 39, north 4 holds Ender Lillies. Keep the eleven graphite Tyrian feet. Leave the space beneath the access point at east 39, north 8 open. Keep the space above the eight cabinets without a relay free for service. Above the birch log drawer, the east-facing Ender IO output belongs to the [wireless cutoff](aubergine-cutoff.md).
 

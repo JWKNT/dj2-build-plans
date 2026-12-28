@@ -6,6 +6,20 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
+## Cactus return
+
+[Service walk, conduit path and drawer](return.json) · [Farm counter](../hub-service-walk/farming/#farm-storage-counter)
+
+![Cactus return path and drawer assignments](return.svg)
+The collection chest on the north edge feeds the white farm line. Open the chest from the nursery aisle. Other items stay in the chest. The first part of the block file uses the oak as its origin. Only the counter section uses the north Farming Station.
+
+1. Extend the graphite base one block west of the egg cabinet. Fit a full-depth spruce drawer facing south. Lock it while empty, insert one cactus and apply a void upgrade. Check the lock again.
+2. Follow the 27 service tiles beneath the orchard. Six Neon tiles mark the approach, bend and end. Restore the stone guard at the west end when leaving. The walk has open edges.
+3. Replace only the stone directly under the chest with an Ender IO item conduit. Open its upward port before extending the drop. Set it to extract on white with a cactus whitelist, metadata on, ore dictionary off and insert disabled.
+4. Run the exposed line down, north and then west. Check that the hopper still feeds the chest. Set extraction to always active and connect the last segment to the east side of the farm line. Check the cactus drawer and confirm unrelated items remain in the chest.
+
+The 38 conduits share the existing storage bus. No additional channels are needed.
+
 ## Cactus house
 
 [Block positions](house.json) · [Java structure](house.nbt) · [Walk and planting beds](../nursery/cactus-walk/)

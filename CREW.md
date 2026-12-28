@@ -13,7 +13,7 @@ Read your latest private assignment before starting. Work through your row in or
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |
 
-**Farm storage** · The cactus chest opens from the nursery aisle, two blocks north of the latch. Leave two stacks in the chest when moving surplus to ME. All twenty farm drawers have assignments. Check for a free locked destination before adding a line. On the mixed field, check both the hemp and wheat signals before treating an idle station as a fault.
+**Farm storage** · The cactus chest opens from the nursery aisle, two blocks north of the latch. The [automatic return](cactus-court/#cactus-return) sends only cactus to the new spruce drawer west of eggs. Clear other items by hand. Preserve the lock and void upgrade on this drawer. On the mixed field, check both the hemp and wheat signals before treating an idle station as a fault.
 
 **Batch alloys** · The [west bay smelter](foundry-service-walk/lantern-viaduct/#batch-induction-smelter) accepts both ingredients in the left chest. Clear the output on the right before changing recipes. Use [Cinnabar](hub-service-walk/excavator/cinnabar.md#thermal-cinnabar-at-the-plastic-shop) and nickel ore for platinum. Keep the middle aisle and the second bay clear.
 
