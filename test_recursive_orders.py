@@ -74,7 +74,7 @@ class RecursiveOrders(unittest.TestCase):
             if receipt["bytes"] == 476:
                 self.assertEqual(jobs["minecraft:quartz@0"], 12)
                 self.assertEqual(receipt["remainder"], {"minecraft:quartz@0": 5})
-            if receipt["bytes"] == 231:
+            if receipt["item"] == "minecraft:furnace@0" and receipt["bytes"] == 231:
                 self.assertEqual(jobs["immersiveengineering:material@1"], 5)
                 self.assertEqual(jobs["minecraft:stone_slab@3"], 6)
                 self.assertEqual(receipt["remainder"], {"minecraft:stone_slab@3": 1})
@@ -182,7 +182,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+0, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+9, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)
@@ -221,7 +221,7 @@ class RecursiveOrders(unittest.TestCase):
         root = Path(__file__).parent / "aster-drive-bank"
         bay = json.loads((root / "autocrafting.json").read_text())
         card = bay["patternExpansion"]
-        self.assertEqual((card["slots"], card["enabled"], card["extraChannels"]), ([0,1], 27, 0))
+        self.assertEqual((card["slots"], card["enabled"], card["extraChannels"]), ([0,1,2], 36, 0))
         self.assertLessEqual(len(bay["patterns"]), card["enabled"])
         blank = bay["patterns"][7]["result"]
         interface = bay["patterns"][0]["result"]

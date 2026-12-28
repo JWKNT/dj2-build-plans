@@ -130,7 +130,7 @@ The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin
 
 ## Expansion card
 
-Fit Pattern Expansion Cards in the top two upgrade slots of the ME Interface. The reopened interface showed three rows of nine active slots with the original 17 patterns intact. Neither card requires an extra channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
+The first three upgrade sockets hold Pattern Expansion Cards. After the third card went in, the interface reopened with all 27 recipes in place and nine empty slots in row four. The three cards share the existing interface channel. To craft one, put Blank Patterns in the upper and lower left corners, an ME Interface between them and an Advanced Card in the center. Place Steel Ingots above, below and to the right of the Advanced Card. Leave both right corners empty.
 
 ## Repeating larger orders
 
