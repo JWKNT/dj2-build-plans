@@ -42,6 +42,8 @@ Keep the E65 cross aisle intact. The Basic Capacitor Banks at E62 and E68 both s
 
 Approach Bay A from the south. Put both ingredients in the **left chest** and collect both products from the **right chest**. Use matched amounts for a single recipe. Let both inputs clear before changing recipes. The [automatic iron line](../../aster-foundry/#reinforced-induction-smelter) can keep running.
 
+**Leave the flux lock off.** With the lock on, the smelter took Red Alloy and left the Silicon in the input chest. Turn it off with the Mode button while the smelter and both chests are empty. With the lock off, 14 ProjectRed Red Alloy Ingots and 14 AE2 Silicon produced 14 Ender IO Redstone Alloy Ingots in the right chest in 131.34 seconds.
+
 One Nickel Ore and one Cinnabar yielded three Nickel Ingots and one Platinum Ingot in the right chest after about seven seconds. The input chest and all four process slots cleared. Both chests open under the sign beam.
 
 For repairs, leave the floor bank intact. The structure starts at E60, height +1, S6. It records blocks and labels only. Fit a Hardened Upgrade Kit and one Auxiliary Reception Coil in the south-facing machine. Enable automatic input and output. Assign both input slots to the west side and both output slots to the east. Leave the other item faces off. The power connection below works with item transfer off. The panel should show 60 FE/t and a full 60,000 FE buffer at rest.
@@ -67,6 +69,18 @@ Turn north at E61–62 or E71–72 on the way to Tower B. The blue border marks 
 For repairs, the new walk takes 28 blue Tyrian, 29 silver Tyrian, seven Neon and 22 gold-edged glass blocks. The structure includes only these additions. Keep the graphite sills and the exposed Fluix line at S10.
 
 **These openings supersede the original rails below.** At S8, leave out the four panes and four glass blocks at the entrance pairs. Keep the rest of the rail intact. When rebuilding, finish the deck and guard before opening the entrances.
+
+### Proposed laser chamber
+
+[Relative block list and machine centers](laser-chamber.json) · [Shell structure](laser-chamber.nbt)
+
+![Octagonal chamber floor with a central laser base, north drill and three future drill positions](laser-chamber.svg)
+
+The site is under the road. Keep the north guard at S4 until the floor and outer guard are in place. The shell starts at E61, height −5, N6. It adds 165 blocks and reuses the five blue sill tiles and two glass pier bases. Keep the existing E66 energy conduit overhead. Leave the three central glass blocks at S4 out of the finished entrance.
+
+Place the Laser Base at E66, N1 and the first Laser Drill at E66, N3. Both sit one block above the floor. Face the drill north so its back points to the base. Reserve the other three pads and keep the beam paths open. Feed each drill from above with Ender Energy Conduits. Check power and output space before enabling a drill.
+
+For iridium in the Overworld, start with a white lens and try a depth setting of 150. The pack allows iridium across the full depth range. This setting avoids several common ore bands. Test the yield and power draw before adding drills.
 
 ## Upper rails and eaves
 

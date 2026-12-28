@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -471,7 +471,8 @@
         2,
         3
       ]
-    }
+    },
+    "flux_lock": false
   },
   "trial": {
     "inputs": {
@@ -483,5 +484,15 @@
       "thermalfoundation:material@134": 1
     },
     "observed_seconds": 6.8
+  },
+  "alloy_trial": {
+    "inputs": {
+      "projectred-core:resource_item@103": 14,
+      "appliedenergistics2:material@5": 14
+    },
+    "outputs": {
+      "enderio:item_alloy_ingot@3": 14
+    },
+    "observed_seconds": 131.34
   }
 }

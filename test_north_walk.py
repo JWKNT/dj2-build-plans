@@ -141,3 +141,48 @@ class NorthWalk(unittest.TestCase):
                          {(x,1,z) for x in range(60,66) for z in range(5,12) if (x,1,z) not in cells})
         self.assertTrue(all(8<=v[3]<=15 for v in doc['light']))
         ElementTree.parse(folder / 'induction.svg')
+
+    def test_alloy_with_flux_lock_off(self):
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        doc = json.loads((folder / 'induction.json').read_text())
+        self.assertIs(doc['station']['flux_lock'], False)
+        run = doc['alloy_trial']
+        self.assertEqual(run['inputs'], {'projectred-core:resource_item@103':14,'appliedenergistics2:material@5':14})
+        self.assertEqual(run['outputs'], {'enderio:item_alloy_ingot@3':14})
+        self.assertIn(f"{run['observed_seconds']:.2f} seconds", (folder/'README.md').read_text())
+
+    def test_chamber_proposal(self):
+        import gzip
+        folder = Path(__file__).parent / 'foundry-service-walk/lantern-viaduct'
+        d = json.loads((folder/'laser-chamber.json').read_text())
+        walk = json.loads((folder/'north-walk.json').read_text())
+        self.assertEqual(d['status'],'Proposed')
+        self.assertEqual(d['anchor'],walk['anchor'])
+        self.assertEqual(Counter(row[3] for row in d['blocks']), d['counts'])
+        build = {tuple(row[:3]) for row in d['blocks']}
+        deck = {tuple(row[:3]) for row in walk['blocks']}
+        keep = set(map(tuple,d['keep']))
+        gates = set(map(tuple,d['open_after_rails']))
+        self.assertEqual(len(build),165)
+        self.assertFalse(build & deck)
+        self.assertEqual(gates,{(x,-4,4) for x in range(65,68)})
+        self.assertTrue((keep|gates)<=deck)
+        self.assertFalse(keep & gates)
+        machines = {role:(x,h,z) for x,h,z,role in d['machine_centers']}
+        self.assertEqual(machines.pop('base'), (66,-4,-1))
+        self.assertEqual(machines,dict(north=(66,-4,-3),east=(68,-4,-1),south=(66,-4,1),west=(64,-4,-1)))
+        trunk = set(map(tuple,d['keep_power']))
+        wiring = set(map(tuple,d['add_energy_conduits']))
+        self.assertFalse(build & (trunk|wiring))
+        self.assertFalse(trunk & wiring)
+        for x,h,z in machines.values():
+            self.assertIn((x,h-1,z),build)
+            for y in range(-3,0):
+                self.assertIn((x,y,z),trunk|wiring)
+            for y in range(-4,-1):
+                self.assertNotIn(((x+66)//2,y,(z-1)//2),build|wiring)
+        with gzip.open(folder/'laser-chamber.nbt','rb') as f:
+            data = f.read()
+            for name in ('tyrian','glass','glowstone1'):
+                self.assertIn(('chisel:'+name).encode(),data)
+        ElementTree.parse(folder/'laser-chamber.svg')
