@@ -104,7 +104,7 @@
     ]
   ],
   "circuit": {
-    "status": "Uncommissioned",
+    "status": "Online. Single, four queued and repeat from idle verified.",
     "crafterFacing": "north",
     "template": [
       "contenttweaker:gp_powder@0",
@@ -149,43 +149,6 @@
         17
       ]
     ],
-    "plannedCable": [
-      [
-        14,
-        -3,
-        16
-      ],
-      [
-        15,
-        -3,
-        16
-      ],
-      [
-        15,
-        -3,
-        17
-      ],
-      [
-        15,
-        -2,
-        17
-      ],
-      [
-        16,
-        -2,
-        17
-      ],
-      [
-        17,
-        -2,
-        17
-      ],
-      [
-        17,
-        -2,
-        16
-      ]
-    ],
     "filter": "enderio:item_limited_item_filter@0",
     "limit": 1,
     "inputs": [
@@ -201,9 +164,87 @@
       16
     ],
     "reservedForRF": [
-      16,
-      -3,
+      17,
+      -2,
       16
+    ],
+    "cable": [
+      [
+        14,
+        -3,
+        16
+      ],
+      [
+        15,
+        -3,
+        16
+      ],
+      [
+        16,
+        -3,
+        16
+      ]
+    ],
+    "reservedRFReturn": [
+      17,
+      -2,
+      17
+    ],
+    "connections": [
+      {
+        "facing": "north",
+        "target": "crate",
+        "insert": "orange",
+        "extract": "green",
+        "always": true
+      },
+      {
+        "facing": "north",
+        "target": "crafter",
+        "insert": "green",
+        "extract": "orange",
+        "always": true,
+        "priority": 1,
+        "filter": "enderio:item_limited_item_filter@0",
+        "allowed": "contenttweaker:gp_powder@0",
+        "count": 1
+      },
+      {
+        "facing": "north",
+        "target": "interface",
+        "insert": "green",
+        "extract": null,
+        "priority": 0
+      }
+    ],
+    "orders": [
+      {
+        "request": 1,
+        "before": 15,
+        "after": 16
+      },
+      {
+        "request": 4,
+        "before": 16,
+        "after": 20
+      },
+      {
+        "request": 1,
+        "before": 20,
+        "after": 21,
+        "bytes": 31,
+        "storage": [
+          "minecraft:diamond@0",
+          "minecraft:redstone@0",
+          "minecraft:glowstone_dust@0",
+          "actuallyadditions:item_misc@5"
+        ],
+        "made": [
+          "mekanism:otherdust@0",
+          "actuallyadditions:item_dust@7",
+          "contenttweaker:gp_powder@0"
+        ]
+      }
     ]
   }
 }

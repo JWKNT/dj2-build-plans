@@ -16,9 +16,30 @@ class SouthWorks(unittest.TestCase):
         self.assertTrue(set(map(tuple, gp['sharedWithPower'])) <= set(map(tuple, gp['behind'])))
         placements = [point for point, item in data['positions']]
         self.assertEqual(len(placements), len(set(map(tuple, placements))))
-        self.assertNotIn([16, -4, 16], placements + gp['plannedCable'])
+        self.assertNotIn([16, -4, 16], placements + gp['cable'])
         self.assertIn(gp['interface'], placements)
-        self.assertNotIn(gp['reservedForRF'], placements + gp['plannedCable'])
-        for run in [gp['behind'], gp['plannedCable'] + [gp['interface']]]:
+        self.assertNotIn(gp['reservedForRF'], placements + gp['cable'])
+        for run in [gp['behind'], gp['cable'] + [gp['interface']]]:
             for a, b in zip(run, run[1:]):
                 self.assertEqual(sum(abs(u-v) for u, v in zip(a,b)), 1)
+
+        buffer, crafter, outlet = gp['connections']
+        self.assertEqual(buffer['insert'], crafter['extract'])
+        self.assertEqual(buffer['extract'], crafter['insert'])
+        self.assertEqual(buffer['extract'], outlet['insert'])
+        self.assertNotEqual(buffer['insert'], buffer['extract'])
+        self.assertIsNone(outlet['extract'])
+        self.assertGreater(crafter['priority'], outlet['priority'])
+        self.assertEqual(crafter['count'], gp['limit'])
+        self.assertEqual(crafter['allowed'], gp['seed'])
+        self.assertEqual(crafter['filter'], gp['filter'])
+        self.assertTrue(buffer['always'] and crafter['always'])
+        self.assertEqual(len(gp['cable']), 3)
+        self.assertTrue(set(map(tuple, gp['cable'])).isdisjoint(map(tuple, placements)))
+
+        jobs = gp['orders']
+        self.assertEqual([job['request'] for job in jobs], [1, 4, 1])
+        for job in jobs:
+            self.assertEqual(job['after'] - job['before'], job['request'])
+        self.assertEqual(set(jobs[-1]['made']) | set(jobs[-1]['storage']),
+                         set(gp['inputs']) | {gp['output'], 'minecraft:diamond@0', 'actuallyadditions:item_misc@5'})

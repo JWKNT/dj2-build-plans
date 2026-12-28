@@ -27,7 +27,7 @@ Face the interface from the service aisle and count from the left. These are cra
 | 17 | 2 Grout | 1 Clay Ball, 1 Gravel and 1 Sand |
 | 18 | Free | Removed the GP Powder pattern and reused it for Bronze Blend at MEK 02 |
 
-**Use the crafting bench for GP Powder.** The ME order failed even with eight GP Powder in storage. The planner could not use its own output as a seed. The [recorded trial grid](autocrafting.json) mixes one GP Powder with one each of Diamond Dust, Glowstone Dust, Redstone and Crushed Black Quartz. Each operation consumes one GP Powder and produces two, a net gain of one. Keep a backup outside the network. MEK 02 can crush one Diamond into one Diamond Dust and one Black Quartz into one Crushed Black Quartz. The GP recipe uses the crushed form. The Annihilation Core uses the intact crystal.
+**Order GP Powder from the [South Works](#south-works).** The original [bench recipe](autocrafting.json) consumes one GP Powder to produce two. Its assembler pattern failed even with eight in storage because ME could not resolve the circular dependency. The South Works keeps one seed in the machine and sends each net gain to ME. Use the intact Black Quartz crystal for Annihilation Cores and the crushed form for GP Powder.
 
 ### Processing beside the assembler
 
@@ -44,11 +44,23 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
-| 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | Crafter installed, awaiting return circuit tests |
+| 17 | GP Powder | 1 each of Diamond Dust, Redstone, Glowstone Dust and Crushed Black Quartz | One, four queued and one from idle delivered |
 
 The tank above the Fluid Transposer was filled to about 40,000 mB. That supplies about 400 ingots per refill. Check it before ordering a large batch.
 
-**GP Powder is still manual.** The powered Simple Crafter above the charger holds a recipe template. Its interface sits directly above it. The planned cable path leaves room for an RF Powder crafter over the adjacent chest. The lower crate is a return buffer. The item conduits behind both blocks share their route with power. Extraction is disabled. Keep one GP Powder inside the machine when commissioning. Send its two outputs to the crate. Return one through a Limited Item Filter with higher priority and pass the surplus to the interface. Only encode the four consumed ingredients and a single net output. Test one request, four queued and a restart before relying on this circuit.
+**GP Powder return circuit**
+
+Three Fluix cables run east above the machines at E14 through E16. The E17 interface sits between the GP crafter below and the reserved RF position above. Slot 1 requests the four powders and expects one GP Powder. Keep the backup seed in the tool chest.
+
+| North connection on rear conduit | Extract | Insert | Setting |
+| --- | --- | --- | --- |
+| Buffer crate | Green | Orange | Always active |
+| GP crafter | Orange | Green | Always active, insert priority 1, Limited Item Filter set to 1 GP Powder |
+| ME Interface | Disabled | Green | Insert priority 0 |
+
+The bottom two item conduits share blocks with power. For a cold start, check that the crafter and buffer are empty and no order is running. Put one GP Powder in the buffer. Verify that the buffer empties and the crafter holds one powder. Leave the template in place. A single order raised stock from 15 to 16. The output held two powders, then one returned to the first slot. A batch of four raised ME stock from 16 to 20 and ended with one seed and nine empty slots.
+
+The next order started with no Diamond Dust or Crushed Black Quartz. ME used 31 bytes to mill one diamond and one Black Quartz, then combined both products with one redstone and one glowstone dust. GP Powder reached 21. Both intermediate powders returned to zero.
 
 ### Parallel crafting
 
