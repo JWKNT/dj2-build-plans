@@ -77,7 +77,7 @@ class Capacity(unittest.TestCase):
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
         self.assertEqual(bay['north']['upgrades'], [dict(socket=1,item='appliedenergistics2:material@58')])
-        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(12)))
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(14)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
         self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)
@@ -91,6 +91,13 @@ class Capacity(unittest.TestCase):
         for x,y,z,k,name in bay['blocks']:
             if name in ('interface','storage'):
                 self.assertIn([x-1,y,z],net['path'])
+        for index, alloy, center, item in [(12, 5, 2, 14), (13, 2, 4, 15)]:
+            crystal = bay['north']['patterns'][index]
+            ring = [f'enderio:item_alloy_ingot@{alloy}'] * 4
+            self.assertEqual(crystal['grid'], ring + [f'actuallyadditions:item_crystal@{center}'] + ring)
+            self.assertEqual(crystal['result'], f'enderio:item_material@{item}')
+            self.assertEqual(crystal['count'], 4)
+            self.assertFalse(crystal['substitute'])
         north = bay['north']
         self.assertEqual(north['at'], [7,2,-7])
         self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])

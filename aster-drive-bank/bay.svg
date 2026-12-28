@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="718" viewBox="0 0 1100 718" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="766" viewBox="0 0 1100 766" role="img" aria-labelledby="title desc">
 <title id="title">Aster crafting bay from the service aisle</title>
 <desc id="desc">Facing west, the pattern terminal is on the left. The assembler at center serves interfaces to its right and below. A second assembler below the right interface completes the square.</desc>
-<rect x="0" y="0" width="1100" height="718" fill="#0d1d31" rx="0"/>
+<rect x="0" y="0" width="1100" height="766" fill="#0d1d31" rx="0"/>
 <text x="42" y="55" fill="#edf5ff" font-family="sans-serif" font-size="32" font-weight="700" text-anchor="start">Aster   /   Crafting bay</text>
 <text x="1056" y="52" fill="#6be1c4" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="end">EAST AISLE     •     FACE WEST</text>
 <text x="42" y="89" fill="#a7c2dc" font-family="sans-serif" font-size="19" font-weight="500" text-anchor="start">Each interface touches both assemblers. Leave the terminal face clear.</text>
@@ -38,7 +38,7 @@
 <text x="477" y="367" fill="#9fd4ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">Molecular</text>
 <text x="477" y="392" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">Assembler</text>
 <text x="477" y="422" fill="#a7c2dc" font-family="sans-serif" font-size="14" font-weight="500" text-anchor="middle">E7   /   level 1</text>
-<text x="614" y="142" fill="#6be1c4" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">NORTH INTERFACE     /     12 OF 18</text>
+<text x="614" y="142" fill="#6be1c4" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">NORTH INTERFACE     /     14 OF 18</text>
 <rect x="614" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
 <text x="624.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">1</text>
 <rect x="639" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
@@ -63,10 +63,10 @@
 <text x="874.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">11</text>
 <rect x="889" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
 <text x="899.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">12</text>
-<rect x="914" y="160" width="21" height="43" fill="#203b56" rx="6"/>
-<text x="924.5" y="187" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">13</text>
-<rect x="939" y="160" width="21" height="43" fill="#203b56" rx="6"/>
-<text x="949.5" y="187" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">14</text>
+<rect x="914" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
+<text x="924.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">13</text>
+<rect x="939" y="160" width="21" height="43" fill="#6be1c4" rx="6"/>
+<text x="949.5" y="187" fill="#0d1d31" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">14</text>
 <rect x="964" y="160" width="21" height="43" fill="#203b56" rx="6"/>
 <text x="974.5" y="187" fill="#a7c2dc" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">15</text>
 <rect x="989" y="160" width="21" height="43" fill="#203b56" rx="6"/>
@@ -111,21 +111,27 @@
 <text x="615" y="494" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">12</text>
 <text x="662" y="494" fill="#edf5ff" font-family="sans-serif" font-size="18" font-weight="600" text-anchor="start">Vibrant Bimetal Gear</text>
 <text x="1055" y="494" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">GEAR</text>
+<text x="615" y="518" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">13</text>
+<text x="662" y="518" fill="#edf5ff" font-family="sans-serif" font-size="18" font-weight="600" text-anchor="start">4 Pulsating Crystals</text>
+<text x="1055" y="518" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">CRYSTAL</text>
+<text x="615" y="542" fill="#6be1c4" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">14</text>
+<text x="662" y="542" fill="#edf5ff" font-family="sans-serif" font-size="18" font-weight="600" text-anchor="start">4 Vibrant Crystals</text>
+<text x="1055" y="542" fill="#a7c2dc" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">CRYSTAL</text>
 <text x="42" y="482" fill="#a7c2dc" font-family="sans-serif" font-size="18" font-weight="500" text-anchor="start">The two assemblers can work in parallel.</text>
-<rect x="42" y="519" width="1016" height="2" fill="#305270" rx="0"/>
-<text x="42" y="560" fill="#dfafff" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">ORIGINAL INTERFACE     /     36 OF 36</text>
-<text x="42" y="596" fill="#edf5ff" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start">Slot 35 makes Fluix Seeds.</text>
-<text x="42" y="628" fill="#edf5ff" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start">Slot 36 makes Quartz Fiber.</text>
-<text x="42" y="670" fill="#a7c2dc" font-family="sans-serif" font-size="17" font-weight="500" text-anchor="start">Keep both service lanes open at E8 and E9.</text>
-<text x="614" y="560" fill="#ffd383" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">BRANCH BUDGET     /     7 OF 8</text>
-<rect x="614" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="670" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="726" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="782" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="838" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="894" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="950" y="579" width="49" height="14" fill="#ffd383" rx="3"/>
-<rect x="1006" y="579" width="49" height="14" fill="#29445e" rx="3"/>
-<text x="614" y="630" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="600" text-anchor="start">Allow one more drive on this feed.</text>
-<text x="614" y="670" fill="#a7c2dc" font-family="sans-serif" font-size="17" font-weight="500" text-anchor="start">Reroute one channel before adding the second.</text>
+<rect x="42" y="567" width="1016" height="2" fill="#305270" rx="0"/>
+<text x="42" y="608" fill="#dfafff" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">ORIGINAL INTERFACE     /     36 OF 36</text>
+<text x="42" y="644" fill="#edf5ff" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start">Slot 35 makes Fluix Seeds.</text>
+<text x="42" y="676" fill="#edf5ff" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="start">Slot 36 makes Quartz Fiber.</text>
+<text x="42" y="718" fill="#a7c2dc" font-family="sans-serif" font-size="17" font-weight="500" text-anchor="start">Keep both service lanes open at E8 and E9.</text>
+<text x="614" y="608" fill="#ffd383" font-family="sans-serif" font-size="15" font-weight="700" text-anchor="start">BRANCH BUDGET     /     7 OF 8</text>
+<rect x="614" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="670" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="726" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="782" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="838" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="894" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="950" y="627" width="49" height="14" fill="#ffd383" rx="3"/>
+<rect x="1006" y="627" width="49" height="14" fill="#29445e" rx="3"/>
+<text x="614" y="678" fill="#edf5ff" font-family="sans-serif" font-size="19" font-weight="600" text-anchor="start">Allow one more drive on this feed.</text>
+<text x="614" y="718" fill="#a7c2dc" font-family="sans-serif" font-size="17" font-weight="500" text-anchor="start">Reroute one channel before adding the second.</text>
 </svg>

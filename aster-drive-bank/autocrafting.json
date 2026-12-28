@@ -75,7 +75,7 @@
       "north assembler"
     ]
   ],
-  "status": "36 patterns on the original interface, 12 on the north interface",
+  "status": "36 patterns on the original interface, 14 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1336,6 +1336,42 @@
           null,
           "enderio:item_alloy_ingot@2",
           null
+        ]
+      },
+      {
+        "slot": 12,
+        "result": "enderio:item_material@14",
+        "count": 4,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "enderio:item_alloy_ingot@5",
+          "enderio:item_alloy_ingot@5",
+          "enderio:item_alloy_ingot@5",
+          "enderio:item_alloy_ingot@5",
+          "actuallyadditions:item_crystal@2",
+          "enderio:item_alloy_ingot@5",
+          "enderio:item_alloy_ingot@5",
+          "enderio:item_alloy_ingot@5",
+          "enderio:item_alloy_ingot@5"
+        ]
+      },
+      {
+        "slot": 13,
+        "result": "enderio:item_material@15",
+        "count": 4,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_alloy_ingot@2",
+          "actuallyadditions:item_crystal@4",
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_alloy_ingot@2",
+          "enderio:item_alloy_ingot@2"
         ]
       }
     ],

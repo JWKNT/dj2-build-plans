@@ -20,6 +20,12 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 10 | 1 Molecular Assembler | Four Electrical Steel Ingots in the corners, Methodology Processors above and below, an Annihilation Core on the left and a Formation Core on the right of the Formulaic Assemblicator. |
 | 11 | 1 Energized Bimetal Gear | Four Energetic Alloy Ingots around an Infinity Bimetal Gear. |
 | 12 | 1 Vibrant Bimetal Gear | Four Vibrant Alloy Ingots around an Energized Bimetal Gear. |
+| 13 | 4 Pulsating Crystals | Eight Pulsating Iron Ingots around one Diamatine Crystal. |
+| 14 | 4 Vibrant Crystals | Eight Vibrant Alloy Ingots around one Emeradic Crystal. |
+
+The 101-byte Pulsating Crystal request started with no Pulsating Iron. ME made eight ingots from iron and Ender Pearls and returned four crystals. The 147-byte Vibrant Crystal request used two stored Vibrant Alloy Ingots. ME made six Energetic Alloy Ingots, upgraded them to Vibrant Alloy and returned four crystals.
+
+Prepare the center gems at the Atomic Reconstructor with the conversion lens. Each diamond gives one Diamatine Crystal and each emerald gives one Emeradic Crystal. Stock these before ordering. The two patterns each produce four crystals per gem.
 
 The 215-byte Vibrant Bimetal Gear test started without any of the three bimetal gears. ME made four Stone Gears, then the Infinity, Energized and Vibrant gears in order. It took four Vibrant Alloy Ingots and one Energetic Alloy Ingot from storage and made three more Energetic Alloy Ingots.
 
