@@ -23,6 +23,17 @@ Request a Blank Pattern before setting up another machine. Leave the ninth slot 
 
 A single request for two blanks used 114 bytes. With neither glass intermediate stocked, the CPU scheduled four Quartz Glass, four Vibrant Quartz Glass and two Blank Patterns. Both arrived. Of the eight glass withdrawn, four had already returned by the second delivery.
 
+### When Electrical Steel runs low
+
+E9 supplies Electrical Steel on demand. Each ingot takes one steel and one silicon. The CPU can combine stocked and freshly made ingots in the same order.
+
+| Blank Patterns received | Electrical Steel in storage used | Electrical Steel made at E9 | CPU bytes |
+| --- | --- | --- | --- |
+| 4 | 13 | 11 | 338 |
+| 3 | 0 | 18 | 351 |
+
+The recipient confirmed the four-pattern delivery. The terminal showed the three-pattern delivery. Both started with no Quartz Glass or Vibrant Quartz Glass. Keep the shared terminal on **All**. Filtering it to craftable items hides stored ingredients from other operators. Check the CPU and ask the recipient before repeating an order.
+
 ## Interface order test
 
 With both cores, Industrial Machine Chassis and Industrial Dye Blend at zero, one ME Interface used **95 bytes**. The assembler ran six crafts, including two batches of dye blend. The network received one interface. The ingredient totals matched the CPU quote. Stocking any of the four intermediate products reduces the work for a repeat order.

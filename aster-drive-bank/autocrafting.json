@@ -304,5 +304,46 @@
       "minecraft:glass@0": 8,
       "minecraft:glowstone_dust@0": 8
     }
-  }
+  },
+  "alloyBatches": [
+    {
+      "count": 4,
+      "bytes": 338,
+      "jobs": {
+        "appliedenergistics2:material@52": 4,
+        "appliedenergistics2:quartz_glass@0": 8,
+        "appliedenergistics2:quartz_vibrant_glass@0": 8,
+        "enderio:item_alloy_ingot@0": 11
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@3": 20,
+        "appliedenergistics2:material@5": 11,
+        "contenttweaker:methodology_processor@0": 4,
+        "enderio:item_alloy_ingot@0": 13,
+        "minecraft:glass@0": 16,
+        "minecraft:glowstone_dust@0": 16,
+        "thermalfoundation:material@160": 11
+      },
+      "confirmation": "recipient"
+    },
+    {
+      "count": 3,
+      "bytes": 351,
+      "jobs": {
+        "appliedenergistics2:material@52": 3,
+        "appliedenergistics2:quartz_glass@0": 6,
+        "appliedenergistics2:quartz_vibrant_glass@0": 6,
+        "enderio:item_alloy_ingot@0": 18
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@3": 15,
+        "appliedenergistics2:material@5": 18,
+        "contenttweaker:methodology_processor@0": 3,
+        "minecraft:glass@0": 12,
+        "minecraft:glowstone_dust@0": 12,
+        "thermalfoundation:material@160": 18
+      },
+      "confirmation": "terminal"
+    }
+  ]
 }

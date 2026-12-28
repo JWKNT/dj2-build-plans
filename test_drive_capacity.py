@@ -124,6 +124,28 @@ class Capacity(unittest.TestCase):
         self.assertEqual(stock, order['withdrawals'])
         return stock
 
+    def test_blank_orders_with_alloy_smelter(self):
+        from collections import Counter
+        root = Path(__file__).parent / 'aster-drive-bank'
+        bay = json.loads((root / 'autocrafting.json').read_text())
+        base = bay['patternOrder']
+        electrical = 'enderio:item_alloy_ingot@0'
+        self.assertEqual([job['count'] for job in bay['alloyBatches']], [4,3])
+        for order in bay['alloyBatches']:
+            n = order['count']
+            made = order['jobs'][electrical]
+            pending = {key: n*count for key,count in base['jobs'].items()}
+            pending[electrical] = made
+            self.assertEqual(pending, order['jobs'])
+            bill = Counter({key: n*count for key,count in base['withdrawals'].items()})
+            bill[electrical] -= made
+            self.assertGreaterEqual(bill[electrical],0)
+            bill['thermalfoundation:material@160'] += made
+            bill['appliedenergistics2:material@5'] += made
+            self.assertEqual(dict(+bill), order['withdrawals'])
+            self.assertEqual(order['bytes'], base['bytes'] * n + 10 * made)
+            self.assertLessEqual(order['bytes'], bay['cpuBytes'])
+
     def test_tower_routes(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         d = json.loads((root / 'tower-module.json').read_text())
