@@ -75,3 +75,17 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(quote["make"]["minecraft:stained_glass@3"], 48)
         self.assertEqual(quote["make"]["minecraft:stained_glass@9"], 24)
         self.assertEqual(quote["make"]["minecraft:stained_glass@11"], 16)
+
+    def test_roof(self):
+        plan = json.loads((self.folder / "solar-roof.json").read_text())
+        panels = plan["panels"]
+        self.assertEqual(len(panels), 2)
+        route = [[0, 0, 0], *plan["conduits"], *panels]
+        self.assertEqual(len(set(map(tuple, route))), 25)
+        self.assertEqual(route[1], [0, 0, 1])
+        for a, b in zip(route, route[1:]):
+            self.assertEqual(sum(abs(x-y) for x,y in zip(a,b)), 1)
+        self.assertEqual(set(map(tuple, panels + plan["planned"])),
+                         {(x, 13, z) for x in range(-1, 2) for z in (-3, -2)})
+        peak = self.db["tiers"][plan["tier"] - 1]["peakRFperTick"]
+        self.assertEqual(plan["observedDaylightFEperTick"], [peak, peak])

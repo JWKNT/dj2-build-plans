@@ -56,6 +56,17 @@ North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. S
 
 A 152-byte request delivered four Mana Dust. ME scheduled four of each component dust, using eight Redstone, four each of Blaze, Blizz, Blitz and Basalz Powder and two each of Sulfur, Snowballs, Niter and Pulverized Obsidian. This trial drew four RF Powder from storage.
 
+## Generator hall roof
+
+[Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. Both installed panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
+
+| Row | West | Center | East |
+| --- | --- | --- | --- |
+| North | Planned | VI | VI with feed underneath |
+| South | Planned | Planned | Planned |
+
+Keep the glass strip south of the second row clear. The 22 Ender Energy Conduits start at the south input of the cube, turn west around the two MV lines, then climb the inside wall. Keep the adjacent diesel output disconnected from this conduit. Leave the generator cutoff in service.
+
 ## Power checks
 
 Each Tier VI panel peaks at 2,048 RF/t and holds 32 million RF. One diesel generator supplies 4,096 RF/t while running. The two panels only match it at full intensity. Keep the sky clear above the panels. Check source output, cable throughput and battery charge separately. Record the minimum charge overnight and compare consecutive dawn readings under normal load before changing the diesel cutoff.
