@@ -12,7 +12,11 @@ Stand in the south aisle facing north. The left lever hangs on the wall over the
 
 **Never switch both on.** Before manual use, check that the CPU is idle and ask others to hold new orders. After collection, turn the floor lever off first, then restore the wall lever.
 
-The [ME feed and return](west-feed.json) includes the exact pattern and tested orders. The green return starts at the east chest on the west side. Allow only the four prints through its extraction filter. Keep redstone and completed processors in the tray. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
+The [ME feed and return](west-feed.json) includes the four exact patterns and tested orders. The green return starts at the east chest on the west side. Allow only the four prints through its extraction filter. Keep redstone and completed processors in the tray. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
+
+### Request a print from ME
+
+Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. The assembly step still uses the manual procedure below.
 
 ### Manual orders
 

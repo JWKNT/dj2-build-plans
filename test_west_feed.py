@@ -54,6 +54,17 @@ class WestFeed(unittest.TestCase):
         self.assertEqual(route['mount'],[-9,2,6])
         self.assertEqual(route['sign'],[-9,4,7])
         self.assertTrue(all(len(line)<=15 for line in route['label']))
+        recipes=d['interface']['patterns']
+        self.assertEqual(len(recipes),4)
+        for index,(pattern,trial) in enumerate(zip(recipes,run['mixed_trial']),1):
+            self.assertEqual(pattern['slot'],index)
+            self.assertEqual(pattern['inputs'],{trial['input']:1})
+            self.assertEqual(pattern['outputs'],{trial['output']:1})
+            self.assertEqual(len(pattern['orders']),2)
+            for job in pattern['orders']:
+                self.assertEqual(job['bytes'],10*job['units'])
+                self.assertEqual(job['units'],job['received'])
+                self.assertGreater(job['received'],0)
         order=d['interface']['patterns'][0]
         silicon=run['mixed_trial'][0]
         self.assertEqual(order['inputs'],{silicon['input']:1})

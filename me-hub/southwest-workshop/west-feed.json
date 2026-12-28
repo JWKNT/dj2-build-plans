@@ -154,6 +154,69 @@
             "received": 3
           }
         ]
+      },
+      {
+        "slot": 2,
+        "inputs": {
+          "minecraft:gold_ingot@0": 1
+        },
+        "outputs": {
+          "appliedenergistics2:material@18": 1
+        },
+        "orders": [
+          {
+            "units": 1,
+            "bytes": 10,
+            "received": 1
+          },
+          {
+            "units": 2,
+            "bytes": 20,
+            "received": 2
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "inputs": {
+          "appliedenergistics2:material@10": 1
+        },
+        "outputs": {
+          "appliedenergistics2:material@16": 1
+        },
+        "orders": [
+          {
+            "units": 1,
+            "bytes": 10,
+            "received": 1
+          },
+          {
+            "units": 2,
+            "bytes": 20,
+            "received": 2
+          }
+        ]
+      },
+      {
+        "slot": 4,
+        "inputs": {
+          "minecraft:diamond@0": 1
+        },
+        "outputs": {
+          "appliedenergistics2:material@17": 1
+        },
+        "orders": [
+          {
+            "units": 1,
+            "bytes": 10,
+            "received": 1
+          },
+          {
+            "units": 1,
+            "bytes": 10,
+            "received": 1
+          }
+        ]
       }
     ]
   },
