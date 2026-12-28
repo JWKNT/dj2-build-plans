@@ -24,11 +24,13 @@ Keep freshly crafted panels in ME until they reach their intended tier. Check th
 
 ## Budget the upgrade
 
-Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and the **planned** dye and glass patterns. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
+Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and the remaining planned glass patterns. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
 
-## Next workbench
+## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Reserve one interface and one assembler. Fit the three expansion cards as needed.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–5 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
+
+Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. Leave the south side of the CPU clear for additional storage.
 
 | Slots | Purpose |
 | --- | --- |

@@ -469,7 +469,8 @@
         null,
         null,
         null
-      ]
+      ],
+      "westSlot": 1
     },
     {
       "plannedSlot": 2,
@@ -485,7 +486,8 @@
         null,
         null,
         null
-      ]
+      ],
+      "westSlot": 2
     },
     {
       "plannedSlot": 3,
@@ -501,7 +503,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 3
     },
     {
       "plannedSlot": 4,
@@ -517,7 +520,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 4
     },
     {
       "plannedSlot": 5,
@@ -533,7 +537,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 5
     },
     {
       "plannedSlot": 6,
@@ -871,5 +876,31 @@
         "solarflux:solar_panel_neutronium@0"
       ]
     }
-  ]
+  ],
+  "west": {
+    "anchor": "Center floor tile under the main controller",
+    "axes": [
+      "east",
+      "up",
+      "south"
+    ],
+    "tap": [
+      -5,
+      -1,
+      1
+    ],
+    "interface": [
+      -5,
+      -1,
+      0
+    ],
+    "assembler": [
+      -5,
+      -1,
+      -1
+    ],
+    "access": "From below, standing on the lamp at floor level -6",
+    "installed": 5,
+    "enabled": 9
+  }
 }

@@ -46,6 +46,26 @@ class SolarChain(unittest.TestCase):
             for key, amount in plan["make"].items():
                 self.assertEqual(r["jobs"][key], amount)
 
+    def test_west_rack(self):
+        from collections import Counter
+        west = self.db["west"]
+        route = json.loads((self.folder.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
+        self.assertIn(west["tap"], route["path"])
+        sequence = [route["cpu"]["at"], west["tap"], west["interface"], west["assembler"]]
+        self.assertEqual(sequence, [[-5, -1, z] for z in (2, 1, 0, -1)])
+        live = [p for p in self.db["plannedBranch"] if "westSlot" in p]
+        self.assertEqual(len(live), west["installed"])
+        self.assertLessEqual(len(live), west["enabled"])
+        rules = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
+        for i, row in enumerate(live, 1):
+            self.assertEqual(i, row["westSlot"])
+            recipe = rules[row["result"]]
+            self.assertEqual(row["count"], recipe["yieldPerOperation"])
+            self.assertEqual(Counter(x for x in row["grid"] if x), recipe["ingredients"])
+        self.assertEqual([p["result"] for p in live[:5]], [
+            "minecraft:dye@12", "minecraft:dye@6", "minecraft:stained_glass@3",
+            "minecraft:stained_glass@9", "minecraft:stained_glass@11"])
+
     def test_future_slots(self):
         future = self.db["plannedBranch"]
         self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 27)))
