@@ -36,8 +36,14 @@ The first Machine Case used 209 bytes. ME started with no slabs, chiseled stone,
 | 20 | 1 Double-Layer Capacitor | Use the same shape. Replace the ingots with Energetic Alloy, the grains with Pulverized Charcoal and the rods with Basic Capacitors. |
 | 21 | 3 Mirrors | Three clear Glass across the top row, one Mana Dust in the center. |
 | 22 | 2 Solar Panels I | Three Mirrors on top. Birch Planks flank Redstone in the middle row. Stone flanks Electrical Steel on the bottom. |
+| 23 | 4 Solar Panels II | Eight Solar Panels I around one Piston. |
+| 24 | 3 Photovoltaic Cells I | Fill the rows with Light Blue Stained Glass, Conductive Iron and Mirrors, in that order. |
+| 25 | 2 Solar Panels III | Three Photovoltaic Cells I across the top. Flank each of two Invar Gears with Solar Panels II. |
+| 26 | 3 Photovoltaic Cells II | Fill the rows with Cyan Stained Glass, Electrical Steel and Photovoltaic Cells I. |
 
 **Solar Panel I.** The first eight arrived in one 220-byte request. ME made 12 Mirrors, 12 Birch Planks, four Electrical Steel and four Steel. Those eight panels feed one batch of four Tier II panels. Keep the panels in storage until their upgrade to preserve the item state tested here.
+
+**Solar Panel II and III.** The 21-byte order used eight Tier I panels and a Piston to make four Tier II panels. A subsequent 356-byte order made four Tier III panels. With no Tier I panels in storage, ME made eight from scratch and upgraded those to four more Tier II panels. It combined all eight Tier II panels with six newly crafted Photovoltaic Cells I and four stored Invar Gears. The job used 18 Mirrors, six Mana Dust and six Light Blue Stained Glass. Use the gear mold with four Invar Ingots for each gear.
 
 **Solar supply plan.** Two Tier VI panels starting from scratch require 64 Tier I panels. Their mirrors use 32 Mana Dust. The photovoltaic cells consume 45 additional mirrors, or 15 more Mana Dust. Budget 47 Mana Dust in total. The first test drew its Mana Dust from storage. Each subsequent craft of Mana Dust takes RF Powder and one each of Pyrotheum, Cryotheum, Aerotheum and Petrotheum Dust.
 

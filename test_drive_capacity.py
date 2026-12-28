@@ -77,7 +77,7 @@ class Capacity(unittest.TestCase):
             'north interface':[7,2,-7,'I'], 'north assembler':[7,1,-7,'A']})
         self.assertEqual(bay['north']['secondAssemblerAt'], [7,1,-7])
         self.assertEqual(bay['north']['upgrades'], [dict(socket=i,item='appliedenergistics2:material@58') for i in (1,2)])
-        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(22)))
+        self.assertEqual([r['slot'] for r in bay['north']['patterns']], list(range(26)))
         formulaic, assembler = bay['north']['patterns'][8:10]
         self.assertEqual(formulaic['grid'].count('projectred-core:resource_item@103'), 4)
         self.assertEqual(formulaic['grid'].count('minecraft:crafting_table@0'), 2)
@@ -119,6 +119,11 @@ class Capacity(unittest.TestCase):
         self.assertEqual(panel["grid"][:3], [mirror["result"]] * 3)
         self.assertEqual(panel["count"], 2)
         self.assertEqual(panel["grid"][7], "enderio:item_alloy_ingot@0")
+        second, photovoltaic = bay['north']['patterns'][22:24]
+        self.assertEqual(second['grid'], [panel['result']] * 4 + ['minecraft:piston@0'] + [panel['result']] * 4)
+        self.assertEqual(second['count'], 4)
+        self.assertEqual(photovoltaic['count'], 3)
+        self.assertEqual(photovoltaic['grid'], ['minecraft:stained_glass@3'] * 3 + ['enderio:item_alloy_ingot@4'] * 3 + [mirror['result']] * 3)
         north = bay['north']
         self.assertEqual(north['at'], [7,2,-7])
         self.assertEqual(north['sharesAssemblerAt'], [7,2,-6])
