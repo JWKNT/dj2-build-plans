@@ -654,6 +654,35 @@
         "minecraft:redstone@0": 1,
         "minecraft:glowstone_dust@0": 1
       }
+    },
+    "minecraft:stone_pickaxe@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:cobblestone@0": 3,
+        "minecraft:stick@0": 2
+      }
+    },
+    "minecraft:stone_axe@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:cobblestone@0": 3,
+        "minecraft:stick@0": 2
+      }
+    },
+    "contenttweaker:crafting_base@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:planks@2": 2,
+        "minecraft:log@2": 2
+      }
+    },
+    "minecraft:crafting_table@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stone_pickaxe@0": 1,
+        "minecraft:stone_axe@0": 1,
+        "contenttweaker:crafting_base@0": 2
+      }
     }
   },
   "receipts": [
@@ -2518,6 +2547,62 @@
       },
       "received": 4,
       "remainder": {}
+    },
+    {
+      "item": "appliedenergistics2:material@52",
+      "count": 2,
+      "bytes": 523,
+      "jobs": {
+        "appliedenergistics2:material@0": 12,
+        "appliedenergistics2:material@2": 10,
+        "appliedenergistics2:material@20": 2,
+        "appliedenergistics2:material@52": 2,
+        "appliedenergistics2:quartz_glass@0": 4,
+        "appliedenergistics2:quartz_vibrant_glass@0": 4,
+        "contenttweaker:methodology_processor@0": 2,
+        "contenttweaker:printed_methodolgy_circuit@0": 2,
+        "enderio:item_alloy_ingot@0": 12,
+        "immersiveengineering:material@17": 6,
+        "thermalfoundation:material@160": 12
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 14,
+        "appliedenergistics2:quartz_ore@0": 3,
+        "minecraft:glass@0": 8,
+        "minecraft:glowstone_dust@0": 8,
+        "minecraft:iron_ingot@0": 6,
+        "minecraft:redstone@0": 2,
+        "plustic:osmiridiumingot@0": 2,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 6
+      },
+      "received": 2,
+      "remainder": {
+        "thermalfoundation:material@160": 1,
+        "appliedenergistics2:material@0": 2
+      }
+    },
+    {
+      "item": "minecraft:crafting_table@0",
+      "count": 2,
+      "bytes": 135,
+      "jobs": {
+        "contenttweaker:crafting_base@0": 4,
+        "minecraft:crafting_table@0": 2,
+        "minecraft:planks@2": 6,
+        "minecraft:stone_axe@0": 2,
+        "minecraft:stone_pickaxe@0": 2
+      },
+      "withdrawals": {
+        "minecraft:cobblestone@0": 12,
+        "minecraft:log@2": 9,
+        "minecraft:planks@2": 4,
+        "minecraft:stick@0": 8
+      },
+      "received": 2,
+      "remainder": {
+        "minecraft:planks@2": 2
+      }
     }
   ],
   "previousGlassRecipe": {

@@ -11,6 +11,12 @@ The second interface sits one block north of the Molecular Assembler. Stand in t
 | 1 | 6 ME Glass Cable, Fluix | Three Pure Fluix Crystals across both the top and bottom. Three Quartz Fiber across the middle. |
 | 2 | 1 ME Covered Cable, Fluix | One white wool and one ME Glass Cable. Used in slot 3. |
 | 3 | 1 ME Smart Cable, Fluix | One ME Covered Cable, one redstone and one glowstone dust. |
+| 4 | 1 Stone Pickaxe | Three cobblestone across the top and two sticks down the middle. |
+| 5 | 1 Stone Axe | Two cobblestone in the upper left, one below the first and two sticks down the middle. |
+| 6 | 1 Crafting Base | Two birch planks above two birch logs. |
+| 7 | 1 Crafting Table | One Stone Pickaxe and one Stone Axe above two Crafting Bases. |
+
+A 135-byte request for two Crafting Tables started without picks, axes or Crafting Bases. ME made two of each tool from cobblestone and sticks, built four bases from birch and delivered both tables.
 
 A request for four Smart Cables ran both steps in 88 bytes. It used four of each raw input including four Glass Cables.
 

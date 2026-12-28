@@ -68,7 +68,7 @@
       "north interface"
     ]
   ],
-  "status": "36 patterns on the original interface, 3 on the north interface",
+  "status": "36 patterns on the original interface, 7 on the north interface",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -1163,6 +1163,78 @@
           "minecraft:glowstone_dust@0",
           null,
           null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 3,
+        "result": "minecraft:stone_pickaxe@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:cobblestone@0",
+          "minecraft:cobblestone@0",
+          "minecraft:cobblestone@0",
+          null,
+          "minecraft:stick@0",
+          null,
+          null,
+          "minecraft:stick@0",
+          null
+        ]
+      },
+      {
+        "slot": 4,
+        "result": "minecraft:stone_axe@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:cobblestone@0",
+          "minecraft:cobblestone@0",
+          null,
+          "minecraft:cobblestone@0",
+          "minecraft:stick@0",
+          null,
+          null,
+          "minecraft:stick@0",
+          null
+        ]
+      },
+      {
+        "slot": 5,
+        "result": "contenttweaker:crafting_base@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:planks@2",
+          "minecraft:planks@2",
+          null,
+          "minecraft:log@2",
+          "minecraft:log@2",
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "slot": 6,
+        "result": "minecraft:crafting_table@0",
+        "count": 1,
+        "crafting": true,
+        "substitute": false,
+        "grid": [
+          "minecraft:stone_pickaxe@0",
+          "minecraft:stone_axe@0",
+          null,
+          "contenttweaker:crafting_base@0",
+          "contenttweaker:crafting_base@0",
           null,
           null,
           null,
