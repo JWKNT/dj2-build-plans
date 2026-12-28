@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VI passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface now lists Cell V and Panel VII in ME. Their first production run is pending. The remaining grids match the recipes shown by JEI in this pack.
+**Panels I through VI passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V. The first Panel VII order is pending. The remaining grids match the recipes shown by JEI in this pack.
 
 ## Repeat the first run
 
@@ -137,6 +137,7 @@ The bank gauge held at signal 14 in 146 samples over 24,597 ticks. The longest g
 
 A pair of VII panels uses four plain VI panels, three Cells V and two Empowered Emeradic Crystals. The four VI panels peak at 8,192 FE/t together. The VII pair peaks at 16,384 FE/t. The installed Ender Energy Conduit is configured for 20,480 FE/t per connection. Keeping the existing VI pair alongside the VII pair would reach that limit at full sun. Test each pair's discharge into the cube separately before adding another row.
 
+- A 149-byte order made three Cells IV, including three each of Cells I, II and III. A 20-byte order then delivered all three Cells V.
 - For three Cells V, combine three Lime Glass, three Lithium Ingots and three Cells IV. The three Cells IV need three Empowered Palis in addition to the glass and lower cells. Use the lithium line and check the brine and lithium tanks first.
 - A 611-byte ME order made two Vibrant Bimetal Gears, including 16 Energetic Alloy Ingots and eight Vibrant Alloy Ingots.
 - For the two crystals, use the Atomic Reconstructor on two emeralds. At the Empowerer each Emeradic Crystal takes one Vibrant Bimetal Gear, one Green Congealed Slime Block, one Spirit Herb and one cactus.

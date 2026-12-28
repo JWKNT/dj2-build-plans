@@ -4423,6 +4423,56 @@
       },
       "received": 16,
       "remainder": {}
+    },
+    {
+      "item": "solarflux:photovoltaic_cell_4@0",
+      "count": 3,
+      "bytes": 149,
+      "jobs": {
+        "enderio:item_alloy_ingot@0": 3,
+        "immersiveengineering:material@17": 1,
+        "minecraft:stained_glass@11": 8,
+        "solarflux:mirror@0": 3,
+        "solarflux:photovoltaic_cell_1@0": 3,
+        "solarflux:photovoltaic_cell_2@0": 3,
+        "solarflux:photovoltaic_cell_3@0": 3,
+        "solarflux:photovoltaic_cell_4@0": 3,
+        "thermalfoundation:material@160": 2
+      },
+      "withdrawals": {
+        "actuallyadditions:item_crystal_empowered@1": 3,
+        "appliedenergistics2:material@5": 3,
+        "enderio:item_alloy_ingot@4": 3,
+        "integrateddynamics:crystalized_menril_chunk@0": 3,
+        "minecraft:dye@4": 1,
+        "minecraft:glass@0": 11,
+        "minecraft:iron_ingot@0": 1,
+        "minecraft:stained_glass@11": 4,
+        "minecraft:stained_glass@3": 3,
+        "minecraft:stained_glass@9": 3,
+        "thermalfoundation:material@1028": 1,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@802": 1
+      },
+      "received": 3,
+      "remainder": {
+        "minecraft:stained_glass@11": 6
+      }
+    },
+    {
+      "item": "solarflux:photovoltaic_cell_5@0",
+      "count": 3,
+      "bytes": 20,
+      "jobs": {
+        "solarflux:photovoltaic_cell_5@0": 3
+      },
+      "withdrawals": {
+        "alchemistry:ingot@3": 3,
+        "minecraft:stained_glass@5": 3,
+        "solarflux:photovoltaic_cell_4@0": 3
+      },
+      "received": 3,
+      "remainder": {}
     }
   ],
   "previousGlassRecipe": {

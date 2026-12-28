@@ -214,3 +214,15 @@ class SolarChain(unittest.TestCase):
             self.order(6, 2, diamond_charge=0)
         with self.assertRaises(ValueError):
             self.order(6, 2, upstream=True, diamond_charge=-1)
+
+    def test_assembled_lithium_cells(self):
+        orders = json.loads((self.folder / "recursive-orders.json").read_text())
+        cell = "solarflux:photovoltaic_cell_"
+        fourth, fifth = cell + "4@0", cell + "5@0"
+        first = next(r for r in orders["receipts"] if r["item"] == fourth and r["bytes"] == 149)
+        second = next(r for r in orders["receipts"] if r["item"] == fifth and r["bytes"] == 20)
+        for tier in range(1, 5):
+            self.assertEqual(first["jobs"][f"{cell}{tier}@0"], 3)
+        self.assertEqual(second["withdrawals"], {fourth: 3, "alchemistry:ingot@3": 3,
+                                                 "minecraft:stained_glass@5": 3})
+        self.assertEqual(second["received"], 3)
