@@ -191,3 +191,26 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(sum(night["endPanelFE"]) // (load * 20 * 60), 22)
         self.assertGreater(sum(day["panelFE"]), sum(night["endPanelFE"]))
         self.assertGreater(day["combinedNetFEperTick"], 0)
+
+    def test_diamond_infuser_charge_is_separate_from_the_me_order(self):
+        pair = self.order(6, 2, installed=True, diamond_charge=0)
+        fuel = pair.pop("diamondInfuser")
+        self.assertEqual(pair, self.order(6, 2, installed=True))
+        self.assertEqual((fuel["operations"], fuel["chargeUsed"]), (32, 320))
+        self.assertEqual((fuel["discsToOrderSeparately"], fuel["chargeAfter"]), (4, 0))
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 4)
+
+    def test_infuser_rounding_and_stock(self):
+        stock = {"mekanism:compresseddiamond@0": 1, "minecraft:diamond@0": 25}
+        part = self.order(6, 2, stock, installed=True, diamond_charge=90)["diamondInfuser"]
+        self.assertEqual(part["storedDiscsToUse"], 1)
+        self.assertEqual(part["discsToOrderSeparately"], 2)
+        self.assertEqual(part["additionalRawDiamondsNeeded"], 1)
+        self.assertEqual(part["chargeAfter"], 10)
+        full = self.order(7, 2, {"solarflux:solar_panel_6@0": 4},
+                          installed=True, diamond_charge=20)["diamondInfuser"]
+        self.assertEqual((full["operations"], full["chargeAfter"]), (0, 20))
+        with self.assertRaises(ValueError):
+            self.order(6, 2, diamond_charge=0)
+        with self.assertRaises(ValueError):
+            self.order(6, 2, upstream=True, diamond_charge=-1)

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 
-def order(tier, amount, stock=None, upstream=False, installed=False):
+def order(tier, amount, stock=None, upstream=False, installed=False, diamond_charge=None):
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
     joint = {}
@@ -53,7 +53,23 @@ def order(tier, amount, stock=None, upstream=False, installed=False):
         inventory[key] -= remaining
 
     get(panel, amount, ())
-    return {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
+    result = {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
+    if diamond_charge is not None:
+        if not (installed or upstream) or type(diamond_charge) is not int or diamond_charge < 0:
+            raise ValueError("Supply the diamond charge in infusion units and select --upstream or --installed")
+        operations = jobs["mekanism:otherdust@5"] + jobs["mekanism:reinforcedalloy@0"]
+        units = max(0, 10 * operations - diamond_charge)
+        discs = (units + 79) // 80
+        stored = min(inventory["mekanism:compresseddiamond@0"], discs)
+        new = discs - stored
+        result["diamondInfuser"] = {
+            "operations": operations, "chargeUsed": operations * 10,
+            "chargeBefore": diamond_charge, "storedDiscsToUse": stored,
+            "discsToOrderSeparately": new,
+            "additionalRawDiamondsNeeded": max(0, new - inventory["minecraft:diamond@0"]),
+            "chargeAfter": diamond_charge + discs * 80 - operations * 10,
+        }
+    return result
 
 
 if __name__ == "__main__":
@@ -66,6 +82,10 @@ if __name__ == "__main__":
                       help="Use only the published ME patterns and list missing recipes as supplies")
     mode.add_argument("--upstream", action="store_true",
                         help="Include ME recipes and planned glass and dye patterns")
+    parser.add_argument("--diamond-charge", type=int, metavar="UNITS",
+                        help="Report extra Compressed Diamond for the infuser, 80 units per disc")
     args = parser.parse_args()
+    if args.diamond_charge is not None and (args.diamond_charge < 0 or not (args.installed or args.upstream)):
+        parser.error("--diamond-charge needs nonnegative units and either --installed or --upstream")
     stock = json.loads(args.stock.read_text()) if args.stock else {}
-    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed), indent=2))
+    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed, args.diamond_charge), indent=2))

@@ -30,6 +30,12 @@ Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To c
 
 Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the calculation to the patterns confirmed in ME at this revision. Read `make` for machine jobs and `supply` for everything you still need to provide. If the panel itself has no installed pattern, it appears in `supply` and the job list is empty. Use `--upstream` to see the full planned route instead. Neither mode reads live inventory.
 
+### Charge the diamond infuser
+
+The ME quote omits infusion charge. With no parts in storage, a pair of Tier VI panels needs 32 Refined Obsidian Dust. That consumes 320 units of diamond infusion, or four Compressed Diamonds from an empty infuser. A separate order for four discs used 40 bytes and four diamonds. The pending Machine Frame finished after the refill. No discs remained visible in ME. Look for progress in the CPU and check the local charge before repeating an order.
+
+Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty infuser. Substitute the measured charge in units and pass the same stock file used for the panel order. Each loose disc in ME offsets 80 units. The `diamondInfuser` estimate counts Refined Obsidian Dust and Reinforced Alloy. It keeps the refill separate from the main quote so the diamond cost for GP Powder is counted only once. Order the indicated discs first. Check osmium at the compressor separately and allow for any other jobs running on the same machines.
+
 ## West solar workbench
 
 The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–9 are installed and marked with `westSlot`. Nine slots are enabled. Each expansion card adds nine more.
