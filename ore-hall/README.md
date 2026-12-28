@@ -127,9 +127,18 @@ A separate two-ore test checked the line with smelter extraction disabled. Two i
 
 With all four filters enabled, four more iron ore raised the iron drawer from 19 to 27 ingots. Both chests and both machine inventories were clear of materials. Each machine recharged to 500,000 FE. The intake lever was off at the end of the run.
 
-Leave the lever **off** behind the west intake post at E3, level −6, S42. It controls extraction from the left chest. The center machine accepts raw ore from that chest. The right chest catches unlisted items and overflow. Keep smelter extraction enabled on blue. Leave the quarry disconnected.
+## West ME ore orders
 
-All 35 item and 30 energy links match the plan. An insulated MV line enters the east riser at E16, level −3, S39 from a west-facing connector. It feeds both machines. The final five conduit segments to storage carry items only. Leave these runs bare.
+Request **Tin Ingot**, **Gold Ingot** or **Nickel Ingot** at an ME terminal. Each processing pattern takes one ore for two ingots. Each of the three single-ore trials returned two ingots through ME. Leave the west intake lever **on** at E3, level −6, S42. Switch it off for maintenance. Both separate batch stations still rest off. Keep the quarry crate disconnected.
+
+The [meOrders section of the layout](layout.json) gives the exact cable positions, return settings and patterns in slot order. Fit a 117-slot Small Storage Crate at E4, level −6, S43. Fit a full ME Interface immediately above it. The crate opens from the south beneath the interface.
+
+1. Run six Dense Smart segments from the south tunnel face at E4, level −1, S19. Start one block south, then go west to W1. Verify nine channels along that run. One goes up to the hub drawer and eight go down to the Works. Feed future machines from a separate branch or extend the dense cable.
+2. Add seven Fluix Glass Cables from E3, level −1, S40. Go south twice, down four times and east once. Verify the ore drawer bus, both crusher buses and the farm terminal after the change.
+3. Route the finished ingots back into the interface through its east side. Set the west face of the adjacent item conduit to **insert only**, blue, priority +1. Disable the connection below it toward the mill. Keep the drawer controller as the fallback and keep its storage bus on Extract Only.
+4. Confirm each test order consumes one ore, delivers two ingots and releases the CPU. If an order stalls, check that blue reaches the interface before issuing another order. A drawer increase alone cannot confirm delivery to the crafting CPU.
+
+The original branch has 35 item and 30 energy links before the interface return. An insulated MV line enters the east riser at E16, level −3, S39 from a west-facing connector. It feeds both machines. The final five conduit segments to storage carry items only. Leave these runs bare.
 
 The wall has 13 compacting drawers and two single drawers for mill byproducts. The framed Drawer Controller faces west. Its top connects to the item branch. The [storage cable plan](storage-spur.json) uses 42 Fluix Glass Cables and one channel. Start at the existing cable at W9, level −3, S42. Count each bend once. Leave the first new cable out until the bus is set to **Extract Only**. Run the cable between the two ceiling lights and down behind the drawers. Mount the bus on the west face of the final cable core and check its settings before placing the controller.
 
@@ -237,7 +246,7 @@ Fit 35 Item Conduits. Add Energy Conduits to the 30 positions marked for both. R
 
 1. Use green from the intake to the mill. Enable extraction by lever. Fit a large item filter and allow one tested ore at a time.
 2. Use brown from the mill to the smelter. Prioritize the smelter for approved dusts. Set the smelter to +1 and leave the byproduct chest at 0 so every other drop has a destination. Set the right chest to insert and extract on brown. Fit its extraction filter with the same ten dust IDs as the smelter input. The locked pair takes cinnabar and cobblestone first. Full drawers and unassigned drops fall back to the chest. Keep green separate.
-3. Use blue for finished ingots. Send only assigned outputs to the drawer controller. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
+3. Use blue for finished ingots. Prioritize the ME Interface and retain the drawer controller for overflow. Keep the raw quarry feed off while testing. Verify a full drawer stalls cleanly and the chest cannot feed back.
 4. Check one complete batch against [Daybreak records](../hub-service-walk/thermal/). Keep coal ore on the existing Crusher route. Test gems separately and divert them around the furnace before admitting them. Leave unfamiliar ores in the buffer.
 5. Check the energy bank before and after a loaded run with the other workshops active. Add the next pair only if reserves recover between runs.
 

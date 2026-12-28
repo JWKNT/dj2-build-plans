@@ -2,9 +2,9 @@
 <rect width="1060" height="547" rx="18" fill="#101e2a"/>
 <g font-family="system-ui, sans-serif" text-anchor="middle">
 <text x="530" y="43" fill="#f0f6ff" font-size="26" font-weight="700">Ore hall  /  Ender IO routing</text>
-<text x="530" y="75" fill="#aec5d7" font-size="17" font-weight="500">The lever controls the intake. Leave it off between batches.</text>
+<text x="530" y="75" fill="#aec5d7" font-size="17" font-weight="500">West lever on for ME orders. Switch off for service. Keep quarry ore separate.</text>
 <rect x="21.0" y="143" width="184" height="102" rx="8" stroke="#84da8c" stroke-width="2" fill="#172c3d"/>
-<text x="113" y="174" fill="#84da8c" font-size="19" font-weight="700">Intake</text>
+<text x="113" y="174" fill="#84da8c" font-size="19" font-weight="700">ME + crate</text>
 <text x="113" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Nine ores</text>
 <text x="113" y="224" fill="#f0f6ff" font-size="16" font-weight="500">Exact matches</text>
 <rect x="285.0" y="143" width="176" height="102" rx="8" stroke="#84da8c" stroke-width="2" fill="#172c3d"/>
@@ -16,9 +16,9 @@
 <text x="634" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Furnace only</text>
 <text x="634" y="224" fill="#f0f6ff" font-size="16" font-weight="500">Dust priority +1</text>
 <rect x="795.0" y="143" width="242" height="102" rx="8" stroke="#70baff" stroke-width="2" fill="#172c3d"/>
-<text x="916" y="174" fill="#70baff" font-size="19" font-weight="700">Drawer Controller</text>
-<text x="916" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Insert from above</text>
-<text x="916" y="224" fill="#f0f6ff" font-size="16" font-weight="500">10 metal drawers</text>
+<text x="916" y="174" fill="#70baff" font-size="19" font-weight="700">ME Interface +1</text>
+<text x="916" y="202" fill="#f0f6ff" font-size="16" font-weight="500">Blue insert only</text>
+<text x="916" y="224" fill="#f0f6ff" font-size="16" font-weight="500">Drawers as fallback</text>
 <path d="M 205 191 H 280" fill="none" stroke="#84da8c" stroke-width="4"/><path d="M 285 191 l -12 -8 v 16 Z" fill="#84da8c"/>
 <text x="245.0" y="173" fill="#84da8c" font-size="15" font-weight="700">Ore</text>
 <path d="M 461 191 H 529" fill="none" stroke="#e3a369" stroke-width="4"/><path d="M 534 191 l -12 -8 v 16 Z" fill="#e3a369"/>

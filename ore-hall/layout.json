@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 9,
-  "status": "West metal line, east AE2 dust mill and east batch alloy station. The three intakes rest off.",
+  "revision": 10,
+  "status": "West metal line accepts ME orders. East dust mill and north alloy station rest off.",
   "anchor": "the center floor tile under the future main controller",
   "axes": [
     "east",
@@ -745,7 +745,7 @@
       -6,
       42
     ],
-    "rest": "off",
+    "rest": "on",
     "powerConnector": [
       16,
       -3,
@@ -1156,5 +1156,144 @@
       "cinnabarDelta": 0,
       "overflow": []
     }
+  },
+  "meOrders": {
+    "mode": "processing",
+    "interface": [
+      4,
+      -5,
+      43
+    ],
+    "input": [
+      4,
+      -6,
+      43
+    ],
+    "block": "actuallyadditions:block_giant_chest@0",
+    "slots": 117,
+    "return": {
+      "at": [
+        5,
+        -5,
+        43
+      ],
+      "face": "west",
+      "color": "blue",
+      "insert": true,
+      "extract": false,
+      "priority": 1,
+      "millFace": "disabled"
+    },
+    "patterns": [
+      [
+        "thermalfoundation:ore@1",
+        1,
+        "thermalfoundation:material@129",
+        2
+      ],
+      [
+        "minecraft:gold_ore@0",
+        1,
+        "minecraft:gold_ingot@0",
+        2
+      ],
+      [
+        "thermalfoundation:ore@5",
+        1,
+        "thermalfoundation:material@133",
+        2
+      ]
+    ],
+    "denseSmart": [
+      [
+        4,
+        -1,
+        20
+      ],
+      [
+        3,
+        -1,
+        20
+      ],
+      [
+        2,
+        -1,
+        20
+      ],
+      [
+        1,
+        -1,
+        20
+      ],
+      [
+        0,
+        -1,
+        20
+      ],
+      [
+        -1,
+        -1,
+        20
+      ]
+    ],
+    "tunnel": [
+      4,
+      -1,
+      19
+    ],
+    "tunnelFace": "south",
+    "channels": {
+      "trunk": 9,
+      "up": 1,
+      "down": 8
+    },
+    "branchFrom": [
+      3,
+      -1,
+      40
+    ],
+    "fluixGlass": [
+      [
+        3,
+        -1,
+        41
+      ],
+      [
+        3,
+        -1,
+        42
+      ],
+      [
+        3,
+        -2,
+        42
+      ],
+      [
+        3,
+        -3,
+        42
+      ],
+      [
+        3,
+        -4,
+        42
+      ],
+      [
+        3,
+        -5,
+        42
+      ],
+      [
+        4,
+        -5,
+        42
+      ]
+    ],
+    "sign": [
+      "BAY 1  INTAKE",
+      "ME ore orders",
+      "Tin Gold Nickel",
+      "Lever ON"
+    ]
   }
 }

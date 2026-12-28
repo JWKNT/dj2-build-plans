@@ -137,7 +137,7 @@ class OreHall(unittest.TestCase):
         self.assertEqual(lever, (x-1, y, z-1))
         self.assertIn((x,y,z-1), self.wire)
         self.assertIn((x-1,y-1,z-1), self.grid)
-        self.assertEqual(controls['rest'], 'off')
+        self.assertEqual(controls['rest'], 'on')
         self.assertEqual(controls['feedFace'], 'west')
         x, y, z = feed
         self.assertIn([x-1,y,z,'item + energy'], self.d['conduits'])
@@ -174,7 +174,33 @@ class OreHall(unittest.TestCase):
         self.assertEqual(self.d['tinTest']['tinIngots'], 16)
         self.assertEqual(self.d['tinTest']['ironIngots'], 1)
         self.assertEqual(self.d['tinTest']['overflow'], [])
-        self.assertEqual(self.d['controls']['rest'], 'off')
+        self.assertEqual(self.d['controls']['rest'], 'on')
+
+    def test_me_intake(self):
+        order = self.d['meOrders']
+        x, y, z = self.d['equipment']['receive']
+        self.assertEqual(order['input'], [x,y,z])
+        self.assertEqual(order['interface'], [x,y+1,z])
+        self.assertEqual(order['slots'], 117)
+        self.assertEqual(order['return'], dict(at=[x+1,y+1,z], face='west', color='blue',
+                         insert=True, extract=False, priority=1, millFace='disabled'))
+        self.assertEqual(order['mode'], 'processing')
+        self.assertEqual(len(order['patterns']), 3)
+        for ore, n, metal, amount in order['patterns']:
+            self.assertIn(ore, self.d['intakeWhitelist'])
+            self.assertEqual((n,amount), (1,2))
+        self.assertEqual(len({p[2] for p in order['patterns']}), 3)
+        for start, path, end, size in [
+            (order['tunnel'], order['denseSmart'], [-1,-2,20], 6),
+            (order['branchFrom'], order['fluixGlass'], order['interface'], 7)
+        ]:
+            self.assertEqual(len(set(map(tuple,path))), size)
+            for a,b in zip([start]+path, path+[end]):
+                self.assertIn(tuple(b),next_to(tuple(a)))
+        c = order['channels']
+        self.assertEqual(c['trunk'], c['up'] + c['down'])
+        self.assertEqual(c['trunk'], 9)
+        self.assertLessEqual(max(c['up'], c['down']), 8)
 
     def test_storage_spur(self):
         root = Path(__file__).parent / 'ore-hall'
