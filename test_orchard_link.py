@@ -55,3 +55,36 @@ class OrchardLink(unittest.TestCase):
         for k in ('wood','block','facing'):
             self.assertEqual(receiver[k],egg[k])
         self.assertNotIn(receiver['drawer'],[r['at'] for r in counter['drawers']])
+
+    def test_completed_deck(self):
+        walk = json.loads((court / 'service-walk.json').read_text())
+        self.assertEqual(walk['anchor'], link['anchor'])
+        self.assertEqual(walk['axes'], link['axes'])
+        self.assertEqual(walk['clear'], link['guard'])
+        deck = {(x,y,z):walk['palette'][k] for x,y,z,k,_ in walk['blocks']}
+        self.assertEqual(len(deck),131)
+        for x,y,z,k in link['walk']:
+            self.assertEqual(deck[x,y,z],k)
+        self.assertFalse(set(deck) & set(map(tuple,link['route'])))
+        self.assertNotIn(tuple(walk['clear']),deck)
+        self.assertEqual(list(deck.values()).count('chisel:glass@9'),40)
+        self.assertEqual(list(deck.values()).count('chisel:tyrian@13'),13)
+
+    def test_no_open_edges(self):
+        walk = json.loads((court / 'service-walk.json').read_text())
+        p = [tuple(walk['clear'])] + list(map(tuple,walk['lane']))
+        self.assertEqual(len(p),26)
+        self.assertEqual(len(set(p)),26)
+        self.assertTrue(all(distance(a,b)==1 for a,b in zip(p,p[1:])))
+        self.assertEqual(len(walk['light']),25)
+        self.assertGreaterEqual(min(walk['light']),8)
+        blocks = {tuple(r[:3]) for r in walk['blocks']}
+        conduit = set(map(tuple,link['route']))
+        for x,y,z in p[1:]:
+            self.assertIn((x,y-1,z),blocks)
+            for h in (y,y+1):
+                self.assertNotIn((x,h,z),blocks | conduit)
+            for dx,dz in ((0,1),(0,-1),(1,0),(-1,0)):
+                self.assertIn((x+dx,y,z+dz), blocks | set(p))
+        x,y,z=p[-1]
+        self.assertEqual([x,y+6,z],link['chest'])

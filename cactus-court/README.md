@@ -14,11 +14,23 @@ Anchor at the soil directly beneath the oak. North is up. Count east from the le
 The collection chest on the north edge feeds the white farm line. Open the chest from the nursery aisle. Other items stay in the chest. The first part of the block file uses the oak as its origin. Only the counter section uses the north Farming Station.
 
 1. Extend the graphite base one block west of the egg cabinet. Fit a full-depth spruce drawer facing south. Lock it while empty, insert one cactus and apply a void upgrade. Check the lock again.
-2. Follow the 27 service tiles beneath the orchard. Six Neon tiles mark the approach, bend and end. Restore the stone guard at the west end when leaving. The walk has open edges.
+2. Follow the [service walk](#service-walk) beneath the orchard. Six Neon tiles mark the approach, bend and end. The original 27 tiles in the return file form part of the completed deck.
 3. Replace only the stone directly under the chest with an Ender IO item conduit. Open its upward port before extending the drop. Set it to extract on white with a cactus whitelist, metadata on, ore dictionary off and insert disabled.
 4. Run the exposed line down, north and then west. Check that the hopper still feeds the chest. Set extraction to always active and connect the last segment to the east side of the farm line. Check the cactus drawer and confirm unrelated items remain in the chest.
 
 The 38 conduits share the existing storage bus. No additional channels are needed.
+
+## Service walk
+
+[Completed deck, guardrails and light readings](service-walk.json) · [Java structure](service-walk.nbt)
+
+![Service deck and railing seen from above](service-walk.svg)
+
+Enter from the lower farm gallery. Follow the row of lamps east and turn right at the fifth lamp. The last lamp is directly beneath the collection chest. The end of the walk gives access to the lower elbow of the conduit.
+
+The structure starts nine blocks west and six below the oak soil. For repairs, check the 78 deck tiles before fitting the 13 graphite posts and 40 steel-framed glass blocks. The raised edges leave the center lane clear. The stone guard at the gallery entrance has been removed. Leave that opening clear once both sides are protected.
+
+Block light across the 25 center tiles measured 12 to 14. The exposed item line runs above the north rail and ends over the center of the short walk.
 
 ## Cactus house
 
