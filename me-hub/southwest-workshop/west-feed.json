@@ -298,5 +298,27 @@
       "before": 4,
       "after": 5
     }
+  },
+  "cpu": {
+    "item": "appliedenergistics2:crafting_storage_1k@0",
+    "at": [
+      -5,
+      -1,
+      2
+    ],
+    "tap": [
+      -5,
+      -1,
+      1
+    ],
+    "mount": [
+      -5,
+      0,
+      2
+    ],
+    "mountBlock": "chisel:tyrian@13",
+    "bytes": 1024,
+    "channels": 1,
+    "extraCable": 0
   }
 }

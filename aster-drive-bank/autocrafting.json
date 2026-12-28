@@ -61,7 +61,7 @@
       "assembler"
     ]
   ],
-  "status": "Nine crafting patterns installed and tested",
+  "status": "Sixteen crafting patterns installed",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -313,6 +313,78 @@
         "tconstruct:materials@0",
         "thermalfoundation:material@257",
         "tconstruct:materials@0"
+      ]
+    },
+    {
+      "slot": 12,
+      "result": "appliedenergistics2:material@35",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "enderio:item_alloy_ingot@4",
+        "appliedenergistics2:material@10",
+        "enderio:item_alloy_ingot@4",
+        "appliedenergistics2:material@10",
+        "appliedenergistics2:material@22",
+        "appliedenergistics2:material@10",
+        "enderio:item_alloy_ingot@4",
+        "appliedenergistics2:material@10",
+        "enderio:item_alloy_ingot@4"
+      ]
+    },
+    {
+      "slot": 13,
+      "result": "appliedenergistics2:crafting_unit@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "enderio:item_alloy_ingot@0",
+        "contenttweaker:methodology_processor@0",
+        "enderio:item_alloy_ingot@0",
+        "appliedenergistics2:part@16",
+        "contenttweaker:cosmic_alloy@0",
+        "appliedenergistics2:part@16",
+        "enderio:item_alloy_ingot@0",
+        "contenttweaker:methodology_processor@0",
+        "enderio:item_alloy_ingot@0"
+      ]
+    },
+    {
+      "slot": 14,
+      "result": "appliedenergistics2:crafting_storage_1k@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@1",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@1",
+        "appliedenergistics2:crafting_unit@0",
+        "enderio:item_alloy_ingot@1",
+        "enderio:item_alloy_ingot@0",
+        "appliedenergistics2:material@35",
+        "enderio:item_alloy_ingot@0"
+      ]
+    },
+    {
+      "slot": 15,
+      "result": "extrautils2:decorativesolid@2",
+      "count": 4,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:stone@0",
+        "minecraft:stone@0",
+        "minecraft:stone@0",
+        "minecraft:stone@0",
+        "contenttweaker:gp_powder@0",
+        "minecraft:stone@0",
+        "minecraft:stone@0",
+        "minecraft:stone@0",
+        "minecraft:stone@0"
       ]
     }
   ],

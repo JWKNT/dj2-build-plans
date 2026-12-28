@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [339,385,408,494,502,744])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [295,339,385,408,486,494,502,744])
         for receipt in records["receipts"]:
             self.assertLessEqual(receipt["bytes"], bay["cpuBytes"])
             self.assertEqual(receipt["count"], receipt["received"])
@@ -31,10 +31,30 @@ class RecursiveOrders(unittest.TestCase):
                     required[material] += n * runs
             supplied = Counter(receipt["withdrawals"]) + Counter(jobs)
             self.assertEqual(supplied, required + Counter(receipt["remainder"]))
-            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (494, 744) else {}
+            expected = {"thermalfoundation:material@160": 1} if receipt["bytes"] in (295, 486, 494, 744) else {}
             if receipt["bytes"] == 744:
                 expected["minecraft:quartz@0"] = 1
             self.assertEqual(receipt["remainder"], expected)
+
+    def test_second_cpu(self):
+        root = Path(__file__).parent
+        west = json.loads((root / 'me-hub/southwest-workshop/west-feed.json').read_text())
+        cpu = west['cpu']
+        def touches(p):
+            return sum(abs(i-j) for i,j in zip(cpu['at'],p)) == 1
+        self.assertEqual([p for p in west['path'] if touches(p)], [cpu['tap']])
+        self.assertNotIn(cpu['at'], west['path'])
+        self.assertEqual(cpu['mount'], [cpu['at'][0],cpu['at'][1]+1,cpu['at'][2]])
+        self.assertEqual((cpu['channels'],cpu['extraCable'],cpu['bytes']),(1,0,1024))
+        data = json.loads((root / 'aster-drive-bank/autocrafting.json').read_text())
+        part, unit, storage, polished = data['patterns'][12:16]
+        self.assertEqual(storage['result'], cpu['item'])
+        for component in (unit,part):
+            self.assertEqual(storage['grid'].count(component['result']), 1)
+        self.assertEqual(part['grid'].count('appliedenergistics2:material@10'), 4)
+        self.assertEqual(polished['grid'][4], 'contenttweaker:gp_powder@0')
+        self.assertEqual(polished['grid'].count('minecraft:stone@0'), 8)
+        self.assertEqual(polished['count'],4)
 
     def test_expansion(self):
         root = Path(__file__).parent / "aster-drive-bank"

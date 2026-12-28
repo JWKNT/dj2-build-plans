@@ -1,6 +1,6 @@
 # Aster crafting bench
 
-Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. A running job needs the single 1k CPU, so check the monitor before repeating a request.
+Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. Two independent 1k CPUs can run concurrent jobs. Each order must fit within 1,024 bytes. Check the monitor before repeating a request.
 
 ## Pattern slots
 
@@ -20,6 +20,16 @@ Face the interface from the service aisle and count from the left. These are cra
 | 10 | 1 Steel Casing | 4 Steel Plates, 4 Steel Rods and 1 Energized Osmium Ingot |
 | 11 | 1 Machine Block | 6 Stoneburnt, 2 Atomic Alloys and 1 Steel Casing |
 | 12 | 1 Machine Frame | 4 Seared Bricks, 2 Tin Gears, 2 RF Powder and 1 Machine Block |
+| 13 | 1 1k ME Storage Component | 4 Conductive Iron, 4 Pure Certus Quartz Crystals and 1 Logic Processor |
+| 14 | 1 Crafting Unit | 4 Electrical Steel, 2 Methodology Processors, 2 Fluix ME Glass Cables and 1 Cosmic Alloy |
+| 15 | 1 1k Crafting Storage | 4 Electrical Steel, 3 Energetic Alloy, 1 Crafting Unit and 1 1k ME Storage Component |
+| 16 | 4 Polished Stone | 8 Stone around 1 GP Powder |
+
+### Parallel crafting
+
+The first CPU built the second in a 295-byte order. ME made both components, all eight Electrical Steel, two Methodology Processors and one Logic Processor. The order used a stored Cosmic Alloy, four Conductive Iron and three Energetic Alloy. The component recipe uses **pure** Certus. Keep the regular crystals for other recipes.
+
+The second CPU sits on the [west processor cable](../me-hub/southwest-workshop/west-feed.json). A 486-byte ME Interface job ran for about a minute. During that time a second operator requested eight Nether Quartz Dust and received nine, including a mill bonus. The dust arrived 18 seconds before the interface. The interface order used a stored Machine Frame and four existing Energized Dark Ingots. E9 smelted four more from dust. Both the CPU and interface orders left one spare steel ingot. The [material records](recursive-orders.json) include both orders.
 
 ### Simple Machine Chassis
 
