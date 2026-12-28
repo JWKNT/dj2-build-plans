@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" font-family="Arial,Helvetica,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="808" viewBox="0 0 1100 808" font-family="Arial,Helvetica,sans-serif">
 <title>Drawer gallery, first bay</title>
-<desc>West and east elevations, facing each cabinet from the aisle. Letters match the four detailed cabinet fronts below.</desc>
-<rect width="1100" height="680" fill="#101b25"/>
+<desc>West and east elevations, facing each cabinet from the aisle. Letters match the five detailed cabinet fronts below.</desc>
+<rect width="1100" height="808" fill="#101b25"/>
 <text x="37" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#f1f4f5">First bay</text>
 <text x="37" y="76" font-size="18" font-weight="400" text-anchor="start" fill="#bacdd9">Stand in the aisle facing each wall. North 20 is closest to the hall. Leave unmarked drawers as found.</text>
 <text x="79" y="118" font-size="16" font-weight="700" text-anchor="start" fill="#d6e5ec">WEST WALL</text>
@@ -13,10 +13,8 @@
 <rect x="78" y="186" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="132" y="186" width="52" height="20" rx="2" fill="#293c4b"/>
 <text x="52" y="239" font-size="16" font-weight="700" text-anchor="middle" fill="#98b0bf">3</text>
-<rect x="78" y="212" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="132" y="212" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="78" y="234" width="52" height="20" rx="2" fill="#293c4b"/>
-<rect x="132" y="234" width="52" height="20" rx="2" fill="#293c4b"/>
+<rect x="78" y="212" width="106" height="42" rx="4" fill="#73d5f8"/>
+<text x="131" y="240" font-size="20" font-weight="700" text-anchor="middle" fill="#101b25">E</text>
 <text x="52" y="287" font-size="16" font-weight="700" text-anchor="middle" fill="#98b0bf">2</text>
 <rect x="78" y="260" width="52" height="20" rx="2" fill="#293c4b"/>
 <rect x="132" y="260" width="52" height="20" rx="2" fill="#293c4b"/>
@@ -193,4 +191,16 @@
 <text x="820" y="592" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Aluminium rod</text>
 <rect x="808" y="605" width="245" height="31" rx="2" fill="#203443"/>
 <text x="820" y="626" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Treated stick</text>
+<rect x="38" y="661" width="29" height="29" rx="4" fill="#73d5f8"/>
+<text x="52.5" y="682" font-size="17" font-weight="700" text-anchor="middle" fill="#101b25">E</text>
+<text x="77" y="682" font-size="19" font-weight="700" text-anchor="start" fill="#73d5f8">Glazing</text>
+<text x="403" y="682" font-size="15" font-weight="400" text-anchor="start" fill="#bfd2db">4,096 per slot</text>
+<rect x="38" y="699" width="245" height="31" rx="2" fill="#203443"/>
+<text x="50" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Plain glass</text>
+<rect x="38" y="733" width="245" height="31" rx="2" fill="#203443"/>
+<text x="50" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Steel Glass</text>
+<rect x="286" y="699" width="245" height="31" rx="2" fill="#203443"/>
+<text x="298" y="720" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Hardened Glass</text>
+<rect x="286" y="733" width="245" height="31" rx="2" fill="#203443"/>
+<text x="298" y="754" font-size="16" font-weight="400" text-anchor="start" fill="#f1f4f5">Light Glass</text>
 </svg>

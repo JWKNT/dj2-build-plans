@@ -66,13 +66,14 @@ class NorthGallery(unittest.TestCase):
             self.assertEqual(row['at'], [-4, 1, -depth])
             self.assertIn(row['at'], west['drawers'])
             self.assertEqual(row['upgrade'], 'storagedrawers:upgrade_storage@1')
-            self.assertEqual(row['capacity_per_slot'], 2048)
+            self.assertEqual(row['capacity_per_slot'], 6144 if depth == 30 else 2048)
+            self.assertEqual(row.get('additional_upgrade'), 'storagedrawers:upgrade_storage@2' if depth == 30 else None)
             self.assertFalse(row['void'])
         self.assertEqual(len({k for row in (old, new) for k in row['front_view'].values()}), 8)
 
     def test_entry_timber(self):
         west = next(b for b in read(GALLERY / 'storage.json')['banks'] if b['bay'] == 'west 1')
-        timber, = west['sorted']
+        timber, = [c for c in west['sorted'] if c['title'] == 'Timber']
         self.assertEqual(timber['at'], [-4, 4, -22])
         self.assertIn(timber['at'], west['drawers'])
         self.assertEqual(timber['front_view'], {
@@ -88,6 +89,23 @@ class NorthGallery(unittest.TestCase):
             self.assertEqual(labels.count(caption), 1)
         for key in 'ABCD':
             self.assertEqual(labels.count(key), 2)
+
+    def test_glass(self):
+        west = next(b for b in read(GALLERY / 'storage.json')['banks'] if b['bay'] == 'west 1')
+        cabinet, = [c for c in west['sorted'] if c['title'] == 'Glazing']
+        self.assertEqual(cabinet['at'], [-4, 3, -20])
+        self.assertIn(cabinet['at'], west['drawers'])
+        self.assertFalse(cabinet['void'])
+        self.assertEqual(cabinet['storage_III'], 1)
+        self.assertEqual(cabinet['capacity_per_slot'], 4096)
+        self.assertEqual(cabinet['front_view'], {
+            'top_left': 'minecraft:glass@0', 'bottom_left': 'chisel:glass@9',
+            'top_right': 'thermalfoundation:glass@3', 'bottom_right': 'chisel:glass@4',
+        })
+        labels = [n.text for n in ET.parse(GALLERY / 'first-bay.svg').findall('.//{*}text')]
+        self.assertEqual(labels.count('E'), 2)
+        for name in ['Plain glass', 'Light Glass', 'Hardened Glass', 'Steel Glass']:
+            self.assertEqual(labels.count(name), 1)
 
     def test_entry_materials(self):
         banks = read(GALLERY / 'storage.json')['banks']

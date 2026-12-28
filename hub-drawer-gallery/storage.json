@@ -132,6 +132,23 @@
           "storage_III": 2,
           "capacity_per_slot": 8192,
           "void": false
+        },
+        {
+          "at": [
+            -4,
+            3,
+            -20
+          ],
+          "title": "Glazing",
+          "front_view": {
+            "top_left": "minecraft:glass@0",
+            "bottom_left": "chisel:glass@9",
+            "top_right": "thermalfoundation:glass@3",
+            "bottom_right": "chisel:glass@4"
+          },
+          "storage_III": 1,
+          "capacity_per_slot": 4096,
+          "void": false
         }
       ]
     },
@@ -398,8 +415,9 @@
             "bottom_right": "minecraft:gravel@0"
           },
           "upgrade": "storagedrawers:upgrade_storage@1",
-          "capacity_per_slot": 2048,
-          "void": false
+          "capacity_per_slot": 6144,
+          "void": false,
+          "additional_upgrade": "storagedrawers:upgrade_storage@2"
         },
         {
           "at": [

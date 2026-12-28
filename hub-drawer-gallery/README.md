@@ -76,7 +76,7 @@ The far row at north 33 is eleven blocks north of the shared controller. Its con
 
 ### West wall bulk storage
 
-Stand in the center aisle facing west. The first two cabinets in the bottom row share the existing storage bus. Each slot holds 2,048 blocks with one Storage Upgrade II per cabinet. Keep both locks on and leave void upgrades out.
+Stand in the center aisle facing west. The first two cabinets in the bottom row share the existing storage bus. The left cabinet has a Storage Upgrade II and a Storage Upgrade III for 6,144 blocks per slot. The right cabinet has a Storage Upgrade II for 2,048 per slot. Keep both locks on and leave void upgrades out.
 
 | Facing west | North 30, left cabinet | North 31, right cabinet |
 | --- | --- | --- |
@@ -116,11 +116,13 @@ For the first two banks, put the most frequently used materials closest to the h
 
 The table gives the sorting plan. Check the live label and contents before moving any supplies. Keep the existing network connected and lock every empty compartment.
 
-![First bay elevations and individual slots for timber, stone and rods](first-bay.svg)
+![First bay elevations and individual slots for timber, glass, stone and rods](first-bay.svg)
 
 ### West wall by the hall
 
-Face west. The timber reserve is in the top row, third cabinet from the left. Birch and jungle logs are on top, spruce and dark oak underneath. Both gold Storage Upgrades III stay installed. Each slot holds 8,192 logs. Use the existing storage bus and keep both locks on. Leave the [farm and resin buffers](../hub-service-walk/farming/west-terraces.md#count-the-birch-reserve) in place.
+Face west. The first cabinet in row three holds glass. Plain glass sits above Steel Glass on the left. Hardened Glass sits above Light Glass on the right. Leave one gold Storage Upgrade III in place for 4,096 of each.
+
+The timber reserve is in the top row, third cabinet from the left. Birch and jungle logs are on top, spruce and dark oak underneath. Both gold Storage Upgrades III stay installed. Each slot holds 8,192 logs. Use the existing storage bus and keep both locks on. Leave the [farm and resin buffers](../hub-service-walk/farming/west-terraces.md#count-the-birch-reserve) in place.
 
 ### East wall by the hall
 

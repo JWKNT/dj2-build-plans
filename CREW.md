@@ -8,14 +8,16 @@ Read your latest private assignment before starting. Work through your row in or
 
 | Role | Current work | Next | Independent fallback |
 | --- | --- | --- | --- |
-| House lead | Review access below the [orchard](cactus-court/#cactus-return) | Check the east stone drawers | Review the [Viaduct charging bay](foundry-service-walk/lantern-viaduct/#chargepad) |
-| Deck crew | Harvest Lucis for lighting supplies | Bank 64 glowstone blocks and 16 Neon | Review the nursery and collect any loose drops |
+| House lead | Refile sand and glass in the [west banks](hub-drawer-gallery/#west-wall-by-the-hall) | Check the farm storage counter | Sort the east dusts and powders |
+| Deck crew | Guard the exposed sides of the west farm stairs | Walk the stairs both ways | Review the nursery and collect loose drops |
 | Machine crew | Increase capacity of the [west loot drawers](east-machine-gallery/#drawer-assignments) | Verify both locks, voids and counts | Review the east chest for unsorted drops |
 | Supply | Check farm and diesel wiring | Verify the charcoal kiln and surplus timber stock | Keep spare processors in stock |
 
+**Building supplies** · The first west cabinet in row three has four kinds of glass. Its left column holds plain glass above Steel Glass, and its right holds Hardened Glass above Light Glass. Sand is in the bottom left cabinet of the third west bank. Leave its iron and gold upgrades in place.
+
 **Farm storage** · The cactus chest opens from the nursery aisle, two blocks north of the latch. The [automatic return](cactus-court/#cactus-return) sends only cactus to the new spruce drawer west of eggs. Clear other items by hand. Preserve the lock and void upgrade on this drawer. On the mixed field, check both the hemp and wheat signals before treating an idle station as a fault.
 
-**Batch alloys** · The [west bay smelter](foundry-service-walk/lantern-viaduct/#batch-induction-smelter) accepts both ingredients in the left chest. Clear the output on the right before changing recipes. Use [Cinnabar](hub-service-walk/excavator/cinnabar.md#thermal-cinnabar-at-the-plastic-shop) and nickel ore for platinum. Keep the middle aisle and the second bay clear.
+**Batch alloys** · The [west bay smelter](foundry-service-walk/lantern-viaduct/#batch-induction-smelter) accepts both ingredients in the left chest. Clear the output on the right before changing recipes. Use [Cinnabar](hub-service-walk/excavator/cinnabar.md#thermal-cinnabar-at-the-plastic-shop) and nickel ore for platinum. The [Chargepad](foundry-service-walk/lantern-viaduct/#chargepad) is in the second bay. Leave room to walk onto it.
 
 **Ninefold access** · Take all supplies down with you. The gallery has no ME terminal. The storage bus connects to the main terminal for withdrawals only. Both Foundry branches are using all eight channels. Leave the ladder and spiral clear while the crew services the drawers.
 
