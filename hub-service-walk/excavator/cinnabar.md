@@ -79,3 +79,15 @@ Leave overflow visible and keep the void upgrade out. Check the charge and free 
 5. Empty both machines and restore the Transposer’s automatic ejection. Leave all side assignments intact.
 
 For 25 ores and 24 existing clathrates, prepare 32 Cryotheum Dust. This costs 32 Blizz powder, 16 snowballs and 16 redstone. The machines use 31 dust to return 310 redstone. That leaves 294 net redstone and one spare Cryotheum Dust.
+
+## Thermal Cinnabar at the plastic shop
+
+Use the [same two machines](#destabilized-redstone-at-the-plastic-shop) with the ingredients reversed. For this batch the **Cryotheum Dust goes into the Crucible**. The **Cinnabar Ore goes into the Transposer**. Start with empty tanks, empty slots and the Transposer set to fill.
+
+1. Craft four Cryotheum Dust from four Blizz Powder, two snowballs and two redstone.
+2. Keep automatic ejection on at the Crucible. Switch it off at the Transposer for manual collection.
+3. Melt all four dust in the Crucible. Check for exactly 1,000 mB of Cryotheum in the Transposer.
+4. Load five Thaumcraft Cinnabar Ore into the Transposer. Each ore uses 200 mB and yields four Thermal Cinnabar. The tested batch returned **20 Cinnabar**.
+5. Collect the output, check both tank amounts are zero and restore automatic ejection. Leave the side assignments unchanged.
+
+Take one Cinnabar and one Nickel Ore to the [Viaduct induction smelter](../../foundry-service-walk/lantern-viaduct/#batch-induction-smelter) for three Nickel Ingots and one Platinum Ingot.
