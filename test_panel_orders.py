@@ -134,6 +134,18 @@ class SolarChain(unittest.TestCase):
         peak = self.db["tiers"][plan["tier"] - 1]["peakRFperTick"]
         self.assertEqual(plan["observedDaylightFEperTick"], [peak, peak])
 
+    def test_cycle_and_next_upgrade(self):
+        obs = json.loads((self.folder / "solar-roof.json").read_text())["observations"]["cycle"]
+        self.assertGreaterEqual(obs["elapsedTicks"], 24000)
+        self.assertGreaterEqual(obs["readings"], obs["weatherReadings"])
+        self.assertLessEqual(obs["maxGapTicks"], 220)
+        self.assertEqual((obs["minimumSignal"], obs["maximumSignal"]), (14, 14))
+        pair = self.order(7, 2, {"solarflux:solar_panel_6@0": 4}, upstream=True)
+        for key, n in (("alchemistry:ingot@3", 3), ("actuallyadditions:item_crystal_empowered@1", 3),
+                       ("actuallyadditions:item_crystal_empowered@4", 2)):
+            self.assertEqual(pair["supply"][key], n)
+        self.assertEqual(sum(2*t["peakRFperTick"] for t in self.db["tiers"][5:7]), 20480)
+
     def test_overnight_reserve(self):
         obs = json.loads((self.folder / "solar-roof.json").read_text())["observations"]
         night, day = obs["night"], obs["morning"]

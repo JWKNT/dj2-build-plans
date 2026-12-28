@@ -182,6 +182,21 @@
         22400000
       ],
       "combinedNetFEperTick": 3216
+    },
+    "cycle": {
+      "elapsedTicks": 24597,
+      "readings": 146,
+      "maxGapTicks": 217,
+      "minimumSignal": 14,
+      "maximumSignal": 14,
+      "weatherReadings": 124,
+      "rainReadings": 0,
+      "excavations": [
+        "Magnetite",
+        "Coal",
+        "Oilgravel",
+        "Cinnabar"
+      ]
     }
   }
 }

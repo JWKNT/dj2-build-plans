@@ -116,6 +116,18 @@ Both drills ran with the excavators stopped. The panels supplied 557 and 561 FE/
 
 At the measured night load, the 30 million FE left in the panels at dawn would cover another 22 minutes at 20 ticks per second. That estimate excludes the main bank and assumes a steady load. Retain the diesel cutoff for heavy loads and poor weather. Run a fresh test after adding machines.
 
+## Full cycle with intermittent mining
+
+The bank gauge held at signal 14 in 146 samples over 24,597 ticks. The longest gap was 217 ticks. Four separate excavator runs took place with the second drill paused. The bank read 108 million FE and the biodiesel tank read 180 buckets when the second drill resumed. The generator was off at that check. A steady gauge can hide smaller changes in charge. Weather was clear in all 124 samples with a weather reading.
+
+## Tier VII supply plan
+
+A pair of VII panels uses four plain VI panels, three Cells V and two Empowered Emeradic Crystals. The four VI panels peak at 8,192 FE/t together. The VII pair peaks at 16,384 FE/t. The installed Ender Energy Conduit is configured for 20,480 FE/t per connection. Keeping the existing VI pair alongside the VII pair would reach that limit at full sun. Test each pair's discharge into the cube separately before adding another row.
+
+- For three Cells V, combine three Lime Glass, three Lithium Ingots and three Cells IV. The three Cells IV need three Empowered Palis in addition to the glass and lower cells. Use the lithium line and check the brine and lithium tanks first.
+- For the two crystals, use the Atomic Reconstructor on two emeralds. At the Empowerer each Emeradic Crystal takes one Vibrant Bimetal Gear, one Green Congealed Slime Block, one Spirit Herb and one cactus.
+- Keep the first VI pair in service during the upgrade. The VII supply plan still needs an end-to-end trial.
+
 ## Power checks
 
 Each Tier VI panel peaks at 2,048 RF/t and holds 32 million RF. One diesel generator supplies 4,096 RF/t while running. The two panels only match it at full intensity. Keep the sky clear above the panels. Check source output, cable throughput and battery charge separately. Record the minimum charge overnight and compare consecutive dawn readings under normal load before changing the diesel cutoff.
