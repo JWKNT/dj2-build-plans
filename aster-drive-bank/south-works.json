@@ -141,6 +141,38 @@
         16
       ],
       "appliedenergistics2:interface@0"
+    ],
+    [
+      [
+        8,
+        -3,
+        16
+      ],
+      "appliedenergistics2:interface@0"
+    ],
+    [
+      [
+        8,
+        -2,
+        16
+      ],
+      "thermalexpansion:machine@8"
+    ],
+    [
+      [
+        9,
+        -2,
+        16
+      ],
+      "tconstruct:casting@1"
+    ],
+    [
+      [
+        9,
+        -3,
+        16
+      ],
+      "minecraft:hopper@4"
     ]
   ],
   "circuit": {
@@ -383,5 +415,138 @@
         "output": "mekanism:controlcircuit@0"
       }
     ]
+  },
+  "menril": {
+    "interface": [
+      8,
+      -3,
+      16
+    ],
+    "slot": 1,
+    "slotBase": 1,
+    "transposer": [
+      8,
+      -2,
+      16
+    ],
+    "interfaceOutput": "up",
+    "mode": "extract",
+    "facing": "north",
+    "input": "down",
+    "output": "east",
+    "autoOutput": true,
+    "basin": [
+      9,
+      -2,
+      16
+    ],
+    "cast": null,
+    "hopper": [
+      9,
+      -3,
+      16
+    ],
+    "hopperFacing": "west",
+    "feed": [
+      9,
+      -5,
+      17
+    ],
+    "energyConduit": [
+      [
+        9,
+        -4,
+        17
+      ],
+      [
+        9,
+        -3,
+        17
+      ],
+      [
+        9,
+        -2,
+        17
+      ],
+      [
+        8,
+        -2,
+        17
+      ]
+    ],
+    "wire": "enderio:item_power_conduit@0",
+    "ingredients": {
+      "integrateddynamics:menril_log@0": 1
+    },
+    "resinMB": 1000,
+    "result": "integrateddynamics:crystalized_menril_block@0",
+    "westSlot": 13,
+    "network": {
+      "tap": [
+        4,
+        -1,
+        20
+      ],
+      "glassCable": [
+        [
+          4,
+          -2,
+          20
+        ],
+        [
+          4,
+          -3,
+          20
+        ],
+        [
+          5,
+          -3,
+          20
+        ],
+        [
+          6,
+          -3,
+          20
+        ],
+        [
+          7,
+          -3,
+          20
+        ],
+        [
+          8,
+          -3,
+          20
+        ],
+        [
+          8,
+          -3,
+          19
+        ],
+        [
+          8,
+          -3,
+          18
+        ],
+        [
+          8,
+          -3,
+          17
+        ]
+      ],
+      "anchor": {
+        "at": [
+          8,
+          -3,
+          17
+        ],
+        "face": "west"
+      },
+      "transportToAvoid": [
+        4,
+        -1,
+        19
+      ]
+    }
   }
 }

@@ -1258,6 +1258,12 @@
       "ingredients": {
         "integrateddynamics:crystalized_menril_block@0": 1
       }
+    },
+    "integrateddynamics:crystalized_menril_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "integrateddynamics:menril_log@0": 1
+      }
     }
   },
   "receipts": [
@@ -4694,6 +4700,33 @@
         "minecraft:ender_pearl@0": 1
       },
       "received": 1,
+      "remainder": {}
+    },
+    {
+      "item": "integrateddynamics:crystalized_menril_block@0",
+      "count": 1,
+      "bytes": 10,
+      "jobs": {
+        "integrateddynamics:crystalized_menril_block@0": 1
+      },
+      "withdrawals": {
+        "integrateddynamics:menril_log@0": 1
+      },
+      "received": 1,
+      "remainder": {}
+    },
+    {
+      "item": "integrateddynamics:crystalized_menril_chunk@0",
+      "count": 18,
+      "bytes": 54,
+      "jobs": {
+        "integrateddynamics:crystalized_menril_block@0": 2,
+        "integrateddynamics:crystalized_menril_chunk@0": 18
+      },
+      "withdrawals": {
+        "integrateddynamics:menril_log@0": 2
+      },
+      "received": 18,
       "remainder": {}
     }
   ],

@@ -60,6 +60,12 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | 19–28 | Alternating cells and panels from Wyvern through Infinity |
 | 29–36 | Open for ingredients |
 
+The [South Works](south-works.json) interface above the E8 furnace takes one plain Menril Log for one block. Use a Certus Quartz Wrench to point the interface up. The default setting can send a log straight back through the hopper. The north-facing Fluid Transposer above it extracts 1,000 mB of resin. Set its bottom to item input and its east face to fluid output with automatic output enabled. The basin to the east uses no cast. The hopper below the basin faces west into the interface. Four Energy Conduits run behind the machines from the E9 feed.
+
+The older eight-channel cable was full. From the dense junction at E4 S20, one below the hub floor, go down two, east four and north three with Fluix glass cable. Fit a Cable Anchor on the west face of the last cable. Keep clear of the P2P transport line north of the dense junction. Check that GP Powder, RF Powder and Block of Crystalized Menril are all visible in the terminal after a change.
+
+A 10-byte test returned one block from one log. The first combined order stalled after unpacking a stored block. It needed one log fed by hand. After pointing the interface upward, a fresh 54-byte order started with no blocks in storage. ME consumed two logs, cast two blocks and unpacked them into 18 chunks. Stock went from 24 to 42.
+
 West slot 13 unpacks Menril blocks. When starting with no supplies, a pair of Tier VII panels consumes 21 chunks across its Cell III batches. Three blocks make 27 chunks and leave six. Credit stored chunks before casting more blocks. The pack lists the item as `Crystalized Menril Chunk`.
 
 The current recipes consume dyes or colored glass in whole batches. With no stock, a pair of Tier VI panels needs 48 Light Blue Glass, 24 Cyan Glass and 16 Blue Glass after rounding. The same order would make 48 RF Powder, leaving one spare.

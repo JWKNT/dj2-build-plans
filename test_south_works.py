@@ -4,6 +4,34 @@ import unittest
 
 
 class SouthWorks(unittest.TestCase):
+    def test_menril_return(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        shop = json.loads((root / "south-works.json").read_text())
+        rules = json.loads((root / "recursive-orders.json").read_text())["recipes"]
+        station = shop["menril"]
+        x, y, z = station["interface"]
+        self.assertEqual(station["transposer"], [x, y+1, z])
+        self.assertEqual(station["basin"], [x+1, y+1, z])
+        self.assertIsNone(station["cast"])
+        self.assertEqual(station["hopper"], [x+1, y, z])
+        self.assertEqual(station["hopperFacing"], "west")
+        self.assertEqual(station["output"], "east")
+        self.assertEqual(station["interfaceOutput"], "up")
+        run = [station["feed"]] + station["energyConduit"] + [station["transposer"]]
+        for a, b in zip(run, run[1:]):
+            self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
+        net = station["network"]
+        line = [net["tap"]] + net["glassCable"] + [station["interface"]]
+        self.assertEqual(len(set(map(tuple, line))), 11)
+        self.assertNotIn(net["transportToAvoid"], line)
+        self.assertEqual(net["anchor"], {"at": line[-2], "face": "west"})
+        for a, b in zip(line, line[1:]):
+            self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
+        result = station["result"]
+        self.assertEqual(rules[result], {"ingredients": station["ingredients"], "yieldPerOperation": 1})
+        self.assertEqual(rules["integrateddynamics:crystalized_menril_chunk@0"],
+                         {"ingredients": {result: 1}, "yieldPerOperation": 9})
+
     def test_template(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         data = json.loads((root / 'south-works.json').read_text())
