@@ -81,6 +81,8 @@ class Capacity(unittest.TestCase):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
         stock = self.verify_order(bay, 'patternOrder')
+        pair = self.verify_order(bay, 'patternBatch')
+        self.assertEqual(pair, {k: 2 * n for k, n in stock.items()})
         self.assertEqual(stock, {
             'minecraft:glass@0': 4,
             'minecraft:glowstone_dust@0': 4,

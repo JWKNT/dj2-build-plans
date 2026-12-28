@@ -21,6 +21,8 @@ Face the interface from the service aisle and count from the left. These are cra
 
 Request a Blank Pattern before setting up another machine. Leave the ninth slot free until the next recipe is ready. With both kinds of quartz glass depleted, one pattern used **57 bytes**. ME made two Quartz Glass in one operation and then two Vibrant Quartz Glass in separate operations. The last step consumed both pieces. The live stock changes matched the CPU quote. Four glass returned to stock within eleven seconds, so a later inventory check alone can miss the withdrawal.
 
+A single request for two blanks used 114 bytes. With neither glass intermediate stocked, the CPU scheduled four Quartz Glass, four Vibrant Quartz Glass and two Blank Patterns. Both arrived. Of the eight glass withdrawn, four had already returned by the second delivery.
+
 ## Interface order test
 
 With both cores, Industrial Machine Chassis and Industrial Dye Blend at zero, one ME Interface used **95 bytes**. The assembler ran six crafts, including two batches of dye blend. The network received one interface. The ingredient totals matched the CPU quote. Stocking any of the four intermediate products reduces the work for a repeat order.

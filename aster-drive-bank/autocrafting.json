@@ -287,5 +287,22 @@
       "minecraft:glass@0": 4,
       "minecraft:glowstone_dust@0": 4
     }
+  },
+  "patternBatch": {
+    "item": "appliedenergistics2:material@52",
+    "count": 2,
+    "bytes": 114,
+    "jobs": {
+      "appliedenergistics2:material@52": 2,
+      "appliedenergistics2:quartz_glass@0": 4,
+      "appliedenergistics2:quartz_vibrant_glass@0": 4
+    },
+    "withdrawals": {
+      "appliedenergistics2:material@3": 10,
+      "contenttweaker:methodology_processor@0": 2,
+      "enderio:item_alloy_ingot@0": 12,
+      "minecraft:glass@0": 8,
+      "minecraft:glowstone_dust@0": 8
+    }
   }
 }

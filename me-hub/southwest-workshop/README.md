@@ -13,6 +13,14 @@ Load mixed ingredients in the west chest. Collect prints from the east chest wit
 
 The [numbered signs](labels.json) above the machines show each station’s role. From the north aisle, read from right to left for silicon through assembly. The gold chest two steps west of the first upright holds the Press Library. Keep the space above its lid clear.
 
+## Dedicated ME feed
+
+The [west cable route](west-feed.json) runs from the west face of the main controller to a full ME Interface directly under the west chest. Follow the 22 glass cables from the controller in the listed order. The vertical run follows the teal corner. Below the floor it crosses west at S1, clear of the tunnel network, then turns south at W13. Keep the older press power feed separate.
+
+We returned one of the two recovered silver Tyrian tiles through the new interface. Its buffer emptied and the terminal count rose from two to three. The glass cable at the interface showed power with a channel count of zero during this transfer. Check the actual delivery when testing this line.
+
+The interface has no patterns yet. Use the existing chest and lever for manual orders until the print return is connected and tested.
+
 ## Charger
 
 The upright charger stands three blocks west and five south of the hall center, beside the crafting island. Look for the Charged Certus sign at the end of the inscriber row. Use an empty hand to collect the charged crystal. The [machine plan](machines.json) shows the smart cable directly below the charger. It joins the existing east–west Fluix line. Keep the crafting position immediately south clear.
