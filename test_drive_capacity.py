@@ -80,9 +80,26 @@ class Capacity(unittest.TestCase):
         from collections import Counter
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        order = bay['order']
+        stock = self.verify_order(bay, 'patternOrder')
+        self.assertEqual(stock, {
+            'minecraft:glass@0': 4,
+            'minecraft:glowstone_dust@0': 4,
+            'appliedenergistics2:material@3': 5,
+            'enderio:item_alloy_ingot@0': 6,
+            'contenttweaker:methodology_processor@0': 1,
+        })
+        stock = self.verify_order(bay, 'order')
+        self.assertEqual(stock['appliedenergistics2:material@3'], 8)
+        self.assertEqual(stock['enderio:item_material@48'], 4)
+        self.assertEqual(stock['enderio:item_material@50'], 2)
+        self.assertEqual(stock['contenttweaker:methodology_processor@0'], 2)
+        self.assertEqual(len(stock), 13)
+
+    def verify_order(self, bay, which):
+        from collections import Counter
+        order = bay[which]
         patterns = {p['result']: p for p in bay['patterns']}
-        self.assertEqual([p['slot'] for p in patterns.values()], list(range(5)))
+        self.assertEqual([p['slot'] for p in patterns.values()], list(range(8)))
         self.assertGreater(order['bytes'], 0)
         self.assertLessEqual(order['bytes'], bay['cpuBytes'])
         built, stock = Counter(), Counter()
@@ -103,11 +120,7 @@ class Capacity(unittest.TestCase):
         need(order['item'], order['count'])
         self.assertEqual(built, order['jobs'])
         self.assertEqual(stock, order['withdrawals'])
-        self.assertEqual(stock['appliedenergistics2:material@3'], 8)
-        self.assertEqual(stock['enderio:item_material@48'], 4)
-        self.assertEqual(stock['enderio:item_material@50'], 2)
-        self.assertEqual(stock['contenttweaker:methodology_processor@0'], 2)
-        self.assertEqual(len(stock), 13)
+        return stock
 
     def test_tower_routes(self):
         root = Path(__file__).parent / 'aster-drive-bank'

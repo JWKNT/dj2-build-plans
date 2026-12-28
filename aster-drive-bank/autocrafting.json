@@ -61,7 +61,7 @@
       "assembler"
     ]
   ],
-  "status": "Five crafting patterns installed and tested",
+  "status": "Eight crafting patterns installed and tested",
   "cards": 2,
   "cpuBytes": 1024,
   "access": "East face, leave E8 and E9 open",
@@ -188,6 +188,60 @@
         "appliedenergistics2:material@3",
         "actuallyadditions:item_dust@4"
       ]
+    },
+    {
+      "slot": 5,
+      "result": "appliedenergistics2:quartz_glass@0",
+      "count": 2,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "appliedenergistics2:material@3",
+        "minecraft:glass@0",
+        "appliedenergistics2:material@3",
+        "minecraft:glass@0",
+        "appliedenergistics2:material@3",
+        "minecraft:glass@0",
+        "appliedenergistics2:material@3",
+        "minecraft:glass@0",
+        "appliedenergistics2:material@3"
+      ]
+    },
+    {
+      "slot": 6,
+      "result": "appliedenergistics2:quartz_vibrant_glass@0",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:glowstone_dust@0",
+        "appliedenergistics2:quartz_glass@0",
+        "minecraft:glowstone_dust@0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "slot": 7,
+      "result": "appliedenergistics2:material@52",
+      "count": 1,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@0",
+        "appliedenergistics2:quartz_vibrant_glass@0",
+        "contenttweaker:methodology_processor@0",
+        "appliedenergistics2:quartz_vibrant_glass@0",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@0",
+        "enderio:item_alloy_ingot@0"
+      ]
     }
   ],
   "order": {
@@ -215,6 +269,23 @@
       "enderio:item_material@48": 4,
       "enderio:item_material@50": 2,
       "minecraft:redstone@0": 2
+    }
+  },
+  "patternOrder": {
+    "item": "appliedenergistics2:material@52",
+    "count": 1,
+    "bytes": 57,
+    "jobs": {
+      "appliedenergistics2:material@52": 1,
+      "appliedenergistics2:quartz_glass@0": 2,
+      "appliedenergistics2:quartz_vibrant_glass@0": 2
+    },
+    "withdrawals": {
+      "appliedenergistics2:material@3": 5,
+      "contenttweaker:methodology_processor@0": 1,
+      "enderio:item_alloy_ingot@0": 6,
+      "minecraft:glass@0": 4,
+      "minecraft:glowstone_dust@0": 4
     }
   }
 }

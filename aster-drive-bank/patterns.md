@@ -13,8 +13,15 @@ Face the interface from the service aisle and count from the left. These are cra
 | 3 | 1 Annihilation Core | 2 Black Quartz, 1 Logic Processor, 1 Fluix Dust and 1 Redstone |
 | 4 | 1 Industrial Machine Chassis | 4 Dark Steel, 4 Industrial Dye Blend and 1 Simple Machine Chassis |
 | 5 | 2 Industrial Dye Blend | 4 Nether Quartz Dust, 2 Crushed Lapis, 2 Organic Green Dye and 1 Organic Black Dye |
+| 6 | 2 Quartz Glass | 5 Nether Quartz Dust and 4 Glass |
+| 7 | 1 Vibrant Quartz Glass | 2 Glowstone Dust and 1 Quartz Glass |
+| 8 | 1 Blank Pattern | 6 Electrical Steel, 2 Vibrant Quartz Glass and 1 Methodology Processor |
 
-## Order test
+## Blank patterns
+
+Request a Blank Pattern before setting up another machine. Leave the ninth slot free until the next recipe is ready. With both kinds of quartz glass depleted, one pattern used **57 bytes**. ME made two Quartz Glass in one operation and then two Vibrant Quartz Glass in separate operations. The last step consumed both pieces. The live stock changes matched the CPU quote. Four glass returned to stock within eleven seconds, so a later inventory check alone can miss the withdrawal.
+
+## Interface order test
 
 With both cores, Industrial Machine Chassis and Industrial Dye Blend at zero, one ME Interface used **95 bytes**. The assembler ran six crafts, including two batches of dye blend. The network received one interface. The ingredient totals matched the CPU quote. Stocking any of the four intermediate products reduces the work for a repeat order.
 

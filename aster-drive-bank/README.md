@@ -24,7 +24,7 @@ Before the first crafting machines went in, the controller supplied the two driv
 
 ## First autocrafting bay
 
-Stand on the east side of the drive wall. The 1k CPU sits on the left and the ME Interface on the right. The Molecular Assembler sits directly above the interface. Both machines reported active and powered. Two Acceleration Cards are in the assembler. Leave east 8 and 9 open for service. The first five slots make ME Interfaces, both cores, Industrial Machine Chassis and Industrial Dye Blend. See the [recipe list and order test](patterns.md). The Pattern Terminal is recessed above the CPU. Its smart cable reads one channel.
+Stand on the east side of the drive wall. The 1k CPU sits on the left and the ME Interface on the right. The Molecular Assembler sits directly above the interface. Both machines reported active and powered. Two Acceleration Cards are in the assembler. Leave east 8 and 9 open for service. The first five slots make ME Interfaces, both cores, Industrial Machine Chassis and Industrial Dye Blend. Slots six through eight make both kinds of quartz glass and Blank Patterns. See the [recipe list and order test](patterns.md). The Pattern Terminal is recessed above the CPU. Its smart cable reads one channel.
 
 [Equipment positions](autocrafting.json) · [Machine overlay](autocrafting.nbt) · [Future tower plan](towers.md)
 
