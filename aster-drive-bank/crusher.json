@@ -1,0 +1,58 @@
+{
+  "machine": "MEK 02",
+  "slotBase": 1,
+  "enabled": 9,
+  "access": "south",
+  "interface": "above input crate",
+  "process": [
+    {
+      "slot": 1,
+      "input": "thermalfoundation:material@802",
+      "take": 1,
+      "output": "immersiveengineering:material@17",
+      "make": 1
+    },
+    {
+      "slot": 2,
+      "input": "minecraft:dye@4",
+      "take": 1,
+      "output": "actuallyadditions:item_dust@4",
+      "make": 1
+    },
+    {
+      "slot": 3,
+      "input": "appliedenergistics2:material@7",
+      "take": 1,
+      "output": "appliedenergistics2:material@8",
+      "make": 1
+    },
+    {
+      "slot": 4,
+      "input": "minecraft:diamond@0",
+      "take": 1,
+      "output": "mekanism:otherdust@0",
+      "make": 1
+    },
+    {
+      "slot": 5,
+      "input": "actuallyadditions:item_misc@5",
+      "take": 1,
+      "output": "actuallyadditions:item_dust@7",
+      "make": 1
+    },
+    {
+      "slot": 6,
+      "input": "thermalfoundation:material@163",
+      "take": 1,
+      "output": "thermalfoundation:material@99",
+      "make": 1
+    },
+    {
+      "slot": 7,
+      "input": "minecraft:coal@1",
+      "take": 1,
+      "output": "thermalfoundation:material@769",
+      "make": 1
+    }
+  ]
+}

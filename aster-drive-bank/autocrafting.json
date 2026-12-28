@@ -710,6 +710,27 @@
         "thermalfoundation:material@32",
         "minecraft:stone@0"
       ]
+    },
+    {
+      "slot": 34,
+      "result": "appliedenergistics2:crystal_seed@1200",
+      "count": 2,
+      "crafting": true,
+      "substitute": false,
+      "grid": [
+        "minecraft:sand@0",
+        "appliedenergistics2:material@8",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "outputForgeCaps": {
+        "progress": 1200
+      }
     }
   ],
   "order": {

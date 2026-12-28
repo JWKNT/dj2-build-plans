@@ -42,6 +42,9 @@ Face the interface from the service aisle and count from the left. These are cra
 | 32 | 1 Chest | 4 birch logs at the corners, 4 birch planks on the edges, 1 iron nugget in the center |
 | 33 | 6 Birch Wood Slabs | 3 birch planks across the top |
 | 34 | 1 Piston | 3 birch slabs across the top, a pair of redstone flanking an Iron Rod in the middle, 2 stone around an Iron Plate below |
+| 35 | 2 Fluix Seeds | 1 sand and 1 Fluix Dust. The encoded output has damage 1200 and progress 1200. |
+
+A 21-byte request from zero Fluix Dust took one Fluix Crystal and one sand. MEK 02 supplied the dust. Two fresh seeds reached storage. The enrichment input in slot twelve has matching progress. A separate order of four Pure Fluix Crystals used the first two seeds and made two more from one crystal and one sand. With neither seeds nor dust left, a 39-byte order converted one Fluix Crystal and one sand into two Pure Fluix Crystals. Keep regular Fluix in supply for the crusher.
 
 Use the direct Stone Gear recipe to save a slot and a crafting step. One Infinity Bimetal Gear from zero Stone Gears needs 16 sticks, 16 cobblestone, 4 Steel Ingots and one portion of Grains of Infinity. Each Simple SAG Mill or Simple Alloy Smelter takes two of these gears.
 
@@ -71,7 +74,7 @@ The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two i
 
 Request Seared Brick directly. The Redstone Furnace takes one Grout per brick through its top interface and returns the brick automatically. A request for three bricks succeeded from clay, gravel and sand. Leave the front clear for hand use. E10 remains available for manual alloys.
 
-MEK 02 holds six of nine patterns, including Bronze Blend. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
+MEK 02 holds [seven of nine patterns](crusher.json). Slot seven turns one charcoal into one Pulverized Charcoal for the dye line. The 20-byte test raised stock from 18 to 20. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
 
 ### South Works
 
@@ -133,6 +136,8 @@ For a repeat order, check the [withdrawals](recursive-orders.json). The trial st
 The first expansion card takes the interface from nine to eighteen slots on the same channel. Each pattern takes one input item. Slots two and ten work together for Pure Certus Quartz. The direct route uses one crystal and one operation for a single immediate order. For bulk supply, milling a crystal to dust and crafting it with sand yields two seeds. Each seed can be enriched into one Pure Certus Quartz Crystal. Keep that batch separate until a seed pattern and its output tags are tested.
 
 With one Certus Quartz Crystal and two Printed Calculation Circuits in storage, a request for four Calculation Processors used 129 bytes. ME enriched one ore into four crystals. It made two pure crystals and two more circuits, printed four silicon and delivered all four processors.
+
+Slot eleven turns one Charged Certus Quartz Ore into four Charged Certus Quartz Crystals. Slot twelve enriches one Fluix Seed into one Pure Fluix Crystal. Use the northeast assembler’s slot 35 for seeds.
 
 Slot nine returned twelve Lapis Lazuli from one ore. The stock rose from five to seventeen. The order used 21 bytes. Use the processed lapis for Industrial Dye Blend.
 

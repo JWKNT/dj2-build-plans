@@ -16,7 +16,7 @@ class RecursiveOrders(unittest.TestCase):
                 self.assertEqual(row["count"], rule["yieldPerOperation"])
                 inputs = Counter(x for x in row["grid"] if x)
                 self.assertEqual(inputs, rule["ingredients"])
-        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 13, 17, 20, 21, 35, 40, 40, 42, 56, 63, 65, 76, 92, 115, 123, 126, 129, 133, 138, 227, 231, 231, 255, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 514, 629, 687, 744, 780, 1019, 1136, 1350, 1676, 2781])
+        self.assertEqual(sorted(r["bytes"] for r in records["receipts"]), [10, 11, 13, 13, 17, 20, 20, 21, 21, 35, 39, 40, 40, 42, 56, 63, 65, 76, 92, 115, 123, 126, 129, 133, 138, 227, 231, 231, 255, 257, 257, 257, 295, 339, 385, 406, 406, 408, 476, 486, 494, 502, 514, 629, 687, 744, 780, 1019, 1136, 1350, 1676, 2781])
         west = json.loads((root.parent / "me-hub/southwest-workshop/west-feed.json").read_text())
         for receipt in records["receipts"]:
             if receipt["item"] == "enderio:block_sag_mill@0":
@@ -264,7 +264,7 @@ class RecursiveOrders(unittest.TestCase):
     def test_seeded_powder(self):
         root = Path(__file__).parent / 'aster-drive-bank'
         bay = json.loads((root / 'autocrafting.json').read_text())
-        self.assertEqual(len(bay['patterns'])+2, bay['patternExpansion']['enabled'])
+        self.assertEqual(len(bay['patterns'])+1, bay['patternExpansion']['enabled'])
         stone, gear = bay['patterns'][17:19]
         self.assertEqual(stone['grid'][4], None)
         self.assertEqual(stone['grid'].count('minecraft:stick@0'), 4)

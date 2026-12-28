@@ -80,6 +80,23 @@
       "take": 1,
       "output": "appliedenergistics2:material@10",
       "make": 1
+    },
+    {
+      "slot": 11,
+      "input": "appliedenergistics2:charged_quartz_ore@0",
+      "take": 1,
+      "output": "appliedenergistics2:material@1",
+      "make": 4
+    },
+    {
+      "slot": 12,
+      "input": "appliedenergistics2:crystal_seed@1200",
+      "take": 1,
+      "output": "appliedenergistics2:material@12",
+      "make": 1,
+      "inputForgeCaps": {
+        "progress": 1200
+      }
     }
   ]
 }

@@ -13,15 +13,15 @@ class Enrichment(unittest.TestCase):
         s = self.station
         self.assertEqual((s["slotBase"], s["enabled"], s["access"]), (1, 18, "south"))
         self.assertEqual(s["upgrades"], [{"socket": 1, "item": "appliedenergistics2:material@58"}])
-        self.assertEqual([p["slot"] for p in s["process"]], list(range(1, 11)))
-        self.assertEqual([p["make"] for p in s["process"]], [1, 4, 6, 4, 1, 1, 2, 12, 12, 1])
-        self.assertEqual(len(set(p["output"] for p in s["process"])), 10)
+        self.assertEqual([p["slot"] for p in s["process"]], list(range(1, 13)))
+        self.assertEqual([p["make"] for p in s["process"]], [1, 4, 6, 4, 1, 1, 2, 12, 12, 1, 4, 1])
+        self.assertEqual(len(set(p["output"] for p in s["process"])), 12)
         for p in s["process"]:
             self.assertEqual(self.book["recipes"][p["output"]], {
                 "yieldPerOperation": p["make"], "ingredients": {p["input"]: 1}})
         svg = ElementTree.parse(self.root / "enrichment.svg")
         labels = [node.text for node in svg.iter() if node.tag.endswith("}text")]
-        self.assertEqual(labels.count("Free"), 8)
+        self.assertEqual(labels.count("Free"), 6)
         self.assertEqual(labels.count("Pure Certus Quartz Crystal"), 1)
 
     def test_intermediate_delivery(self):
@@ -36,3 +36,34 @@ class Enrichment(unittest.TestCase):
         self.assertEqual(job["jobs"], {m + k: v for k, v in
                                       [("0", 4), ("10", 2), ("16", 2), ("20", 4), ("23", 4)]})
         self.assertEqual(job["remainder"], {m + "0": 3})
+
+    def test_crusher_and_seed_tags(self):
+        station = json.loads((self.root / "crusher.json").read_text())
+        self.assertEqual(station["enabled"], 9)
+        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 8)))
+        for r in station["process"]:
+            self.assertEqual(self.book["recipes"][r["output"]], {
+                "yieldPerOperation": r["make"], "ingredients": {r["input"]: r["take"]}})
+        last = station["process"][-1]
+        self.assertEqual((last["input"], last["output"]), ("minecraft:coal@1", "thermalfoundation:material@769"))
+        bay = json.loads((self.root / "autocrafting.json").read_text())
+        grid = bay["patterns"][34]
+        process = self.station["process"][11]
+        self.assertEqual(grid["result"], "appliedenergistics2:crystal_seed@1200")
+        self.assertEqual(grid["result"], process["input"])
+        self.assertEqual(grid["count"], 2)
+        self.assertEqual(grid["outputForgeCaps"], {"progress": 1200})
+        self.assertEqual(process["inputForgeCaps"], grid["outputForgeCaps"])
+        self.assertEqual(grid["grid"], ["minecraft:sand@0", "appliedenergistics2:material@8"] + [None] * 7)
+
+    def test_two_station_jobs(self):
+        jobs = self.book["receipts"]
+        pure = "appliedenergistics2:material@12"
+        result, = [r for r in jobs if r["item"] == pure and r["bytes"] == 39]
+        self.assertEqual(result["withdrawals"], {"minecraft:sand@0": 1, "appliedenergistics2:material@7": 1})
+        self.assertEqual(result["jobs"], {pure: 2, "appliedenergistics2:material@8": 1,
+                                         "appliedenergistics2:crystal_seed@1200": 2})
+        self.assertEqual(result["received"], 2)
+        charcoal, = [r for r in jobs if r["item"] == "thermalfoundation:material@769" and r["bytes"] == 20]
+        self.assertEqual(charcoal["withdrawals"], {"minecraft:coal@1": 2})
+        self.assertEqual(charcoal["received"], 2)
