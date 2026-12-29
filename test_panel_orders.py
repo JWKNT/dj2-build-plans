@@ -450,6 +450,22 @@ class SolarChain(unittest.TestCase):
         self.assertNotIn("steamingRestonia", filled)
         self.assertNotIn("actuallyadditions:item_crystal_empowered@0", filled["make"])
 
+    def test_obsidian_shortfall(self):
+        key, rock = "minecraft:obsidian@0", "minecraft:netherrack@0"
+        stock = {"solarflux:solar_panel_7@0": 4}
+        full = self.order(8, 2, stock, upstream=True)
+        n = full["make"][key]
+        self.assertGreaterEqual(n, 16)
+        self.assertNotIn(key, full["supply"])
+        self.assertEqual(full["supply"][rock], n)
+        some = self.order(8, 2, {**stock, key: n - 3, rock: 1}, upstream=True)
+        self.assertEqual(some["supply"][rock], 2)
+        self.assertEqual(some["obsidianFoundry"],
+                         dict(batches=3, netherrack=3, lavaMB=3000, waterMB=3000))
+        ready = self.order(8, 2, {**stock, key: n}, upstream=True)
+        self.assertNotIn("obsidianFoundry", ready)
+        self.assertNotIn(rock, ready["supply"])
+
     def test_core_activation(self):
         part = "enderutilities:enderpart@"
         core = part + "16"
@@ -462,8 +478,8 @@ class SolarChain(unittest.TestCase):
         stocked = self.order(8, 2, {**stock, part + "10": 1}, upstream=True)
         self.assertEqual(stocked["make"]["wrcbe:material@0"], 12)
         self.assertEqual(stocked["make"][part + "0"], 37)
-        self.assertEqual(pair["supply"]["minecraft:obsidian@0"] -
-                         stocked["supply"]["minecraft:obsidian@0"], 8)
+        self.assertEqual(pair["make"]["minecraft:obsidian@0"] -
+                         stocked["make"]["minecraft:obsidian@0"], 8)
         targets = ["minecraft:end_crystal@0", "contenttweaker:stabilized_end_crystal@0"]
         self.assertEqual(pair["worldActivation"][core], {"items": 2, "useOneOf": targets})
         for target in targets:

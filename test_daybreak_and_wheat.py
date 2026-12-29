@@ -33,8 +33,11 @@ class ServiceConnections(unittest.TestCase):
         self.assertEqual(terminal["up"], outputs["south"]["load"])
         self.assertEqual(terminal["down"], terminal["up"] - 1)
         self.assertEqual(outputs["east"]["load"], 1)
-        self.assertEqual(outputs["north"]["load"], 6)
-        self.assertEqual(len(outputs["north"]["reserved"]), 2)
+        self.assertEqual(outputs["north"]["load"], 8)
+        self.assertFalse(outputs["north"]["reserved"])
+        junction = json.loads((self.root / "thermal" / branch["junction"]).read_text())
+        self.assertEqual(outputs["east"]["path"], junction["separateInput"]["terminalPath"])
+        self.assertEqual(sum(junction["endpoints"]["ore"].values()), outputs["north"]["load"])
         routes = {"south": path[1:]}
         for face in ("north", "east"):
             route = list(map(tuple, outputs[face]["path"]))

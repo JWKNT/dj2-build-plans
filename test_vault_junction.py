@@ -9,7 +9,7 @@ class VaultJunction(unittest.TestCase):
         old = json.loads((site / 'reliquary-feed.json').read_text())
         link = json.loads((site / old['currentRoute']).read_text())
         path = link['fullPath']
-        self.assertEqual(path[0], [15, -1, 4])
+        self.assertEqual(path[:4], [[13, -2, 4], [13, -3, 4], [14, -3, 4], [15, -3, 4]])
         self.assertEqual(path[-1], old['end'])
         self.assertEqual(len(path), len(set(map(tuple, path))))
         for a, b in zip(path, path[1:]):
@@ -28,12 +28,32 @@ class VaultJunction(unittest.TestCase):
         link = json.loads((site / 'vault-junction.json').read_text())
         feed = link['separateInput']
         x, y, z = feed['at']
-        self.assertEqual(feed['controller'], [x, y + 1, z])
-        self.assertEqual(feed['connectTo'], [x + 1, y, z])
+        self.assertEqual(feed['controller'], [x, y, z + 1])
+        self.assertEqual(feed['face'], 'south')
+        self.assertEqual(feed['connectTo'], [x, y, z - 1])
         x, y, z = feed['output']
-        self.assertEqual(feed['outputFace'], 'east')
-        self.assertEqual(link['fullPath'][0], [x + 1, y, z])
+        self.assertEqual(feed['outputFace'], 'down')
+        self.assertEqual(link['fullPath'][0], [x, y - 1, z])
         self.assertEqual(feed['unchangedFaces'], ['north', 'south'])
+        self.assertEqual(feed['terminalChannels'], 1)
+        self.assertEqual(feed['terminalOutput'], [14, -1, 4])
+        self.assertEqual(feed['terminalFace'], 'east')
+        for terminal in feed['terminalPath']:
+            for block in link['fullPath']:
+                self.assertGreater(sum(abs(a-b) for a, b in zip(terminal, block)), 1)
+        self.assertEqual(feed['gap'], [15, -2, 4])
+        self.assertNotIn(feed['gap'], link['fullPath'] + feed['terminalPath'])
+
+    def test_obsidian_channel(self):
+        foundry = Path(__file__).parent / 'aster-foundry'
+        plan = json.loads((foundry / 'obsidian.json').read_text())
+        link = json.loads((foundry / plan['channelRoute']).read_text())
+        self.assertEqual(link['endpoints']['steel']['obsidianInterface'], 1)
+        bus = link['backbone']
+        self.assertEqual(bus['bridge'], [[7, -1, z] for z in range(1, 5)])
+        self.assertEqual(bus['omit'], [6, -1, 4])
+        self.assertEqual(bus['existingLoad'] + len(bus['outputs']), bus['channelLimit'])
+        self.assertEqual(len(set(map(tuple, bus['outputs']))), 4)
 
     def test_service_clearance(self):
         site = Path(__file__).parent / 'east-machine-gallery'

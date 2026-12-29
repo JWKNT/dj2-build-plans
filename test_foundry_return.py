@@ -183,10 +183,32 @@ class OreReturn(unittest.TestCase):
             self.assertEqual(trial['gears'] * 4, trial['tin'])
             self.assertGreaterEqual(trial['ticks'] * trial['rated'], trial['gears'] * 4000)
 
+    def test_obsidian_order(self):
+        plan = json.loads((DIR / 'obsidian.json').read_text())
+        changes = {tuple(r['position']): r for r in plan['changes']}
+        me = changes[37, 1, 7]
+        self.assertEqual(me['item'], 'appliedenergistics2:interface@0')
+        self.assertEqual(me['processing']['slot'], 1)
+        trial = plan['service']['meTrial']
+        self.assertEqual(trial['storage'], me['processing']['inputs'])
+        self.assertEqual(trial['pending'], me['processing']['outputs'])
+        self.assertGreater(trial['bytesUsed'], 0)
+        line = changes[38, 1, 7]['itemConduit']
+        self.assertEqual(line['north'], 'extract only, ignore redstone')
+        self.assertEqual(line['west'], 'insert only')
+        prev = plan['cableSource']
+        for step in [[36,5,7]] + [[37,y,7] for y in range(5, 0, -1)]:
+            self.assertEqual(sum(abs(a-b) for a,b in zip(prev,step)), 1)
+            if step[1] > 1:
+                self.assertEqual(changes[tuple(step)]['item'], 'appliedenergistics2:part@56')
+            prev = step
+        self.assertEqual(prev, me['position'])
+
     def test_obsidian_pair(self):
         plan = json.loads((DIR / 'obsidian.json').read_text())
         changes = {tuple(r['position']): r for r in plan['changes']}
-        self.assertEqual(len(changes), 6)
+        self.assertEqual(len(changes), 13)
+        self.assertEqual(len(changes), len(plan['changes']))
         self.assertFalse(set(map(tuple, plan['keepClear'])) & changes.keys())
         self.assertNotIn((36, 1, 7), changes)
         for x in (37, 38):
@@ -195,9 +217,9 @@ class OreReturn(unittest.TestCase):
             self.assertIn([x, 1, 8], plan['keepClear'])
             self.assertTrue(all(changes[x, y, 6]['installed'] for y in (0, 1)))
         self.assertEqual(changes[37, 1, 6]['augment'], 'thermalexpansion:augment@352')
-        self.assertEqual(changes[37, 1, 6]['sides'], [0, 0, 0, 0, 0, 2])
+        self.assertEqual(changes[37, 1, 6]['sides'], [0, 0, 0, 1, 0, 2])
         self.assertEqual(changes[38, 1, 6]['selected'], 'minecraft:obsidian@0')
-        self.assertEqual(changes[38, 1, 6]['sides'], [0, 0, 0, 1, 1, 0])
+        self.assertEqual(changes[38, 1, 6]['sides'], [0, 0, 0, 4, 1, 0])
         self.assertEqual(changes[37, 1, 6]['fluid']['east'], 'lava out')
         self.assertEqual(changes[38, 1, 6]['fluid'], {'west': 'lava in', 'south': 'water in'})
         water = changes[38, 1, 7]

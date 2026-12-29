@@ -113,7 +113,16 @@ class FoundryTests(unittest.TestCase):
         self.assertEqual(power['sharedWithItems'], [[36,1,7],[36,2,7]])
         self.assertEqual(power['materials'], ['mekanism:transmitter@0']*2+['enderio:item_power_conduit@0']*4)
         self.assertEqual(overlay['commissioning']['afterSecondWithdrawal'], [4,4])
-        self.assertEqual(overlay['keepClearCells'], [[33,2,7],[35,1,7],[37,2,7],[37,3,7]])
+        self.assertEqual(overlay['keepClearCells'], [[33,2,7],[35,1,7]])
+        self.assertEqual(power['secondFloor'], [36,0,7])
+        self.assertEqual(power['cables'][1], power['secondFloor'])
+        occupied.discard(tuple(power['secondFloor']))
+        obs = {tuple(r['position']): r['item'] for r in read('obsidian')['changes']}
+        self.assertEqual(obs[36,0,7], power['materials'][1])
+        self.assertEqual(overlay['adjacentSmartCable'], [[37,h,7] for h in range(2,5)])
+        for q in overlay['adjacentSmartCable']:
+            self.assertEqual(obs[tuple(q)], 'appliedenergistics2:part@56')
+            self.assertNotIn(q, power['cables'])
         for q in overlay['keepClearCells']:
             self.assertNotIn(tuple(q), occupied)
         for q in power['cables'] + network['glassCable']:

@@ -3223,7 +3223,7 @@
     }
   },
   "dustImport": {
-    "origin": "South face of the three ME P2P outputs below the Foundry terminal. All share the controller input frequency.",
+    "origin": "South output below the Foundry terminal. North and south share the original input. East and the new downward output share a second input.",
     "source": [
       14,
       -1,
@@ -3347,19 +3347,18 @@
         "face": "west"
       },
       "north": {
-        "load": 6,
+        "load": 8,
         "consumers": [
-          "steel import",
-          "excavator import",
-          "vault storage",
-          "XP fluid tunnel",
-          "iron ingot import",
-          "sand export"
+          "gold feed",
+          "gold emitter",
+          "ore return",
+          "iron return",
+          "sand export",
+          "iron ore feed",
+          "iron emitter",
+          "steel return"
         ],
-        "reserved": [
-          "iron ore export",
-          "iron ore level emitter"
-        ],
+        "reserved": [],
         "path": [
           [
             14,
@@ -3448,6 +3447,7 @@
       "face": "south",
       "up": 8,
       "down": 7
-    }
+    },
+    "junction": "../../east-machine-gallery/vault-junction.json"
   }
 }

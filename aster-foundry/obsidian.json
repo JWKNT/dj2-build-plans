@@ -1,5 +1,5 @@
 {
-  "status": "Installed and tested. Feed Netherrack and collect Obsidian by hand. Both fluid transfers run automatically.",
+  "status": "Netherrack to Obsidian. Water and lava flow automatically.",
   "anchor": "Center floor under the main ME controller",
   "axes": [
     "east",
@@ -48,13 +48,16 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         2
       ],
       "tier": "Hardened",
       "augment": "thermalexpansion:augment@352",
-      "specialization": "Pyroconvective Loop"
+      "specialization": "Pyroconvective Loop",
+      "items": {
+        "south": "Netherrack in"
+      }
     },
     {
       "position": [
@@ -98,12 +101,15 @@
         0,
         0,
         0,
-        1,
+        4,
         1,
         0
       ],
       "tier": "Basic",
-      "selected": "minecraft:obsidian@0"
+      "selected": "minecraft:obsidian@0",
+      "items": {
+        "south": "Obsidian out"
+      }
     },
     {
       "position": [
@@ -131,6 +137,12 @@
             8
           ]
         }
+      },
+      "itemConduit": {
+        "item": "enderio:item_item_conduit@0",
+        "north": "extract only, ignore redstone",
+        "west": "insert only",
+        "color": "green"
       }
     },
     {
@@ -140,6 +152,95 @@
         7
       ],
       "item": "roots:unending_bowl@0",
+      "replace": "minecraft:air@0",
+      "installed": true
+    },
+    {
+      "position": [
+        36,
+        0,
+        7
+      ],
+      "item": "mekanism:transmitter@0",
+      "tier": "Basic",
+      "replace": "chisel:tyrian@13",
+      "connect": [
+        "east",
+        "up"
+      ],
+      "installed": true
+    },
+    {
+      "position": [
+        37,
+        1,
+        7
+      ],
+      "item": "appliedenergistics2:interface@0",
+      "replace": "mekanism:transmitter@0",
+      "installed": true,
+      "processing": {
+        "slot": 1,
+        "inputs": {
+          "minecraft:netherrack@0": 1
+        },
+        "outputs": {
+          "minecraft:obsidian@0": 1
+        }
+      },
+      "access": [
+        37,
+        1,
+        8
+      ]
+    },
+    {
+      "position": [
+        36,
+        5,
+        7
+      ],
+      "item": "appliedenergistics2:part@56",
+      "replace": "minecraft:air@0",
+      "installed": true
+    },
+    {
+      "position": [
+        37,
+        5,
+        7
+      ],
+      "item": "appliedenergistics2:part@56",
+      "replace": "minecraft:air@0",
+      "installed": true
+    },
+    {
+      "position": [
+        37,
+        4,
+        7
+      ],
+      "item": "appliedenergistics2:part@56",
+      "replace": "minecraft:air@0",
+      "installed": true
+    },
+    {
+      "position": [
+        37,
+        3,
+        7
+      ],
+      "item": "appliedenergistics2:part@56",
+      "replace": "minecraft:air@0",
+      "installed": true
+    },
+    {
+      "position": [
+        37,
+        2,
+        7
+      ],
+      "item": "appliedenergistics2:part@56",
       "replace": "minecraft:air@0",
       "installed": true
     }
@@ -238,13 +339,37 @@
   ],
   "service": {
     "waterAfterRun_mB": 4000,
-    "input": "manual",
-    "output": "manual",
+    "input": "ME Interface into south of Crucible",
+    "output": "Shared Item Conduit to same Interface",
     "commissioning": {
       "netherrack": 1,
       "obsidian": 1,
       "secondsToObservedOutput": 9.83,
       "waterAfterRun_mB": 4000
+    },
+    "manualRetest": {
+      "netherrack": 4,
+      "obsidian": 4,
+      "secondsToObservedOutput": 25.65,
+      "waterAfterRun_mB": 4000,
+      "gaugeMinimum": 14,
+      "gaugeSamples": 54,
+      "activeNetworks": "82 devices online in both mid-run checks"
+    },
+    "meTrial": {
+      "storage": {
+        "minecraft:netherrack@0": 1
+      },
+      "pending": {
+        "minecraft:obsidian@0": 1
+      },
+      "bytesUsed": 10
     }
-  }
+  },
+  "cableSource": [
+    35,
+    5,
+    7
+  ],
+  "channelRoute": "../east-machine-gallery/vault-junction.json"
 }

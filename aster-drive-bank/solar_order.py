@@ -114,6 +114,12 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             "dtFuelInput": 240 * steam, "dtFuelReturned": 180 * steam,
             "dtFuelRequiredWithRecycling": 240 + 60 * (steam - 1),
         }
+    obsidian = jobs["minecraft:obsidian@0"]
+    if obsidian:
+        result["obsidianFoundry"] = {
+            "batches": obsidian, "netherrack": obsidian,
+            "lavaMB": 1000 * obsidian, "waterMB": 1000 * obsidian,
+        }
     if activations:
         result["worldActivation"] = activations
     if diamond_charge is not None:

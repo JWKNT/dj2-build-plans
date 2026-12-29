@@ -36,6 +36,10 @@ Use `python3 solar_order.py 7 2 --installed --daybreak --diamond-charge 0` to co
 
 The [crystal line](../empowerer/#solar-crystal-line) handles these three crystals and Empowered Restonia. The [Reconstructor](../empowerer/#reconstructor) supplies Palis from lapis, Diamatine from diamonds, Emeradic from emeralds and Restonia from redstone. Both stations appear in `make` with `--installed`. The optional `daybreak` list is empty for these recipes. With enough plain crystals and side ingredients, the panel order sends each set of five items to the correct positions and receives the result back into ME. A single request returned two Empowered Palis. Individual tests returned one Empowered Diamatine and one Empowered Emeradic. Check the [routing file](../empowerer/routing.json) for the order sizes and stock changes.
 
+### Obsidian supply
+
+The [foundry](../aster-foundry/README.md#obsidian-pair) processes one Netherrack per missing Obsidian. In the calculator, `obsidianFoundry` counts only the blocks the machines have to make. The lava comes from melting Netherrack. The Unending Bowl refills the water. Check `supply` for the net Netherrack shortage after using stored blocks.
+
 ### Charge the diamond infuser
 
 The ME quote omits infusion charge. With no parts in storage, a pair of Tier VI panels needs 32 Refined Obsidian Dust. That consumes 320 units of diamond infusion, or four Compressed Diamonds from an empty infuser. The installed recipes now use 27 raw diamonds for two Tier VI panels from scratch, including three for Diamatine. With an empty infuser and no discs, budget 31 diamonds in total. A separate order for four discs used 40 bytes and four diamonds. The pending Machine Frame finished after the refill. No discs remained visible in ME. Look for progress in the CPU and check the local charge before repeating an order.

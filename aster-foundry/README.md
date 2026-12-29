@@ -328,9 +328,19 @@ For a shortfall of five RF Powder, put three Bronze Ingots through [MEK 02](../e
 
 ## Obsidian pair
 
+**ME capacity** · Build the [split feed](../east-machine-gallery/vault-junction.json) before connecting the Interface. Keep the terminal on its own output. Check that the vault XP tunnel and the south storage buses remain online after the network settles.
+
 **In service** · [Blocks, signs and service clearances](obsidian.json)
 
-Stand under the ingot emblem facing south. Place Netherrack in **LAVA / FEED**. Take Obsidian from the machine immediately to its left, **OBSIDIAN / OUT**. Both fluids move automatically. Leave the recipe on Obsidian and the Daybreak coal line on its own Crucible.
+Request **Obsidian** from ME. One Netherrack melts into one bucket of lava. The Extruder adds one bucket of water and returns one block. The pattern is in the first slot of the Interface directly behind **LAVA / FEED**. Keep both machines set to ignore redstone. Leave the Pyroconvective Loop fitted.
+
+**Rear aisle** · Face north from South 8. The Smart Cable branches east twice from the carbon feed at E35, height +5. Drop three blocks at E37 into the Interface. The carbon feed takes its power through the floor at E36. Put that cable in place and check both machines above it before removing the original elbow at E37.
+
+The Item Conduit at E38 shares the water line. Stand at E39 S8 to reach its north plate. Extract from the Extruder on green with redstone ignored. Send green west into the Interface with extraction off on that face. The bowl stays above the bundle. Keep water on its own tab. Set the rear of the Extruder to combined input and output. Its west face takes lava only.
+
+The first ME order used 10 bytes, drew one Netherrack and returned one Obsidian. The Smart Cable showed one channel. Keep the adjacent carbon conduit isolated. Its east item port has insertion off and extraction set to Never.
+
+**Direct feed tests before connecting ME**
 
 | Netherrack loaded | Obsidian collected | Time to see the full output |
 | --- | --- | --- |
@@ -339,12 +349,12 @@ Stand under the ingot emblem facing south. Place Netherrack in **LAVA / FEED**. 
 
 These times include walking to the Extruder and checking its output. A repeat test with the Pressurized Fluid Conduit produced one Obsidian in 9.83 s. The water tank refilled to 4,000 mB.
 
-The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. Only the west and south inputs are enabled. Keep the rear aisle at south 8 open and preserve the carbon conduit at east 36.
+The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. The west inlet and the south combination port are enabled. Keep the rear aisle at south 8 open and preserve the carbon conduit at east 36.
 
 | Position | Machine | Connection |
 | --- | --- | --- |
-| E37 S6 | Magma Crucible | Power from below. Send lava east into the Extruder. |
-| E38 S6 | Igneous Extruder | Power from below. Take lava from the west and water from the south. |
+| E37 S6 | Magma Crucible | Power from below. Receive Netherrack from the south. Send lava east into the Extruder. |
+| E38 S6 | Igneous Extruder | Power from below. Take lava from the west and water from the south. Send Obsidian south. |
 | E38 S7 | Pressurized Fluid Conduit | Extract from above with redstone ignored. Insert north only. |
 
 Face both machines north. Replace each floor tile behind the gold plates with one Basic Universal Cable. Leave both existing cables at level −1 in place. Finish the wiring beneath each machine before setting it down.
@@ -361,7 +371,7 @@ Face the ingot emblem from the main road. The **carbon crate at 36** sits immedi
 
 ![Rear elevation of the birch feed](birch.svg)
 
-The [carbon feed](carbon-feed.json) sits behind the iron hopper. Face north from South 8. At E35, stack the smelter at +4 over the enrichment chamber at +3. Both accept items from above and eject down. Turn west at E37, height +1, into the energy conduit at E36. Run that conduit up to +4. The two lowest segments share their blocks with the item line. The front crate remains available for manual compressed carbon.
+The [carbon feed](carbon-feed.json) sits behind the iron hopper. Face north from South 8. At E35, stack the smelter at +4 over the enrichment chamber at +3. Both accept items from above and eject down. Run Basic Universal Cable south from E37 S6 at floor level and turn west before rising into the energy conduit at E36 S7. The old above-floor elbow now holds the Obsidian Interface. Run that conduit up to +4. The two lowest segments share their blocks with the item line. The front crate remains available for manual compressed carbon.
 
 Keep the existing E34 control cable. Rise one block to +5 and turn east into E35. Place the level emitter facing north into the Tyrian panel and the export bus facing down. Use a Redstone Card and set both controls to High. Configure the filter with an actual birch log. Keep South 8 open. Face both machines south for service.
 
