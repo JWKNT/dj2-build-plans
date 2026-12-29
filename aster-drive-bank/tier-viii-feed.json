@@ -223,9 +223,62 @@
   "totalBufferFE": 102400,
   "stock": {
     "immersiveengineering:material@2": 24,
-    "contenttweaker:energized_osmium_ingot@0": 4,
     "minecraft:redstone@0": 12,
-    "projectred-core:resource_item@103": 4,
-    "mekanism:reinforcedalloy@0": 1
-  }
+    "contenttweaker:energized_osmium_ingot@0": 4,
+    "projectred-core:resource_item@103": 6,
+    "mekanism:reinforcedalloy@0": 2
+  },
+  "recipes": [
+    {
+      "tier": 0,
+      "previousTier": null,
+      "grid": [
+        "immersiveengineering:material@2",
+        "minecraft:redstone@0",
+        "immersiveengineering:material@2",
+        "immersiveengineering:material@2",
+        "contenttweaker:energized_osmium_ingot@0",
+        "immersiveengineering:material@2",
+        "immersiveengineering:material@2",
+        "minecraft:redstone@0",
+        "immersiveengineering:material@2"
+      ],
+      "count": 6,
+      "operations": 4
+    },
+    {
+      "tier": 1,
+      "previousTier": 0,
+      "grid": [
+        "minecraft:redstone@0",
+        "projectred-core:resource_item@103",
+        "minecraft:redstone@0",
+        "mekanism:transmitter@0",
+        "mekanism:transmitter@0",
+        "mekanism:transmitter@0",
+        "minecraft:redstone@0",
+        "projectred-core:resource_item@103",
+        "minecraft:redstone@0"
+      ],
+      "count": 3,
+      "operations": 1
+    },
+    {
+      "tier": 2,
+      "previousTier": 1,
+      "grid": [
+        "projectred-core:resource_item@103",
+        "mekanism:reinforcedalloy@0",
+        "projectred-core:resource_item@103",
+        "mekanism:transmitter@0",
+        "mekanism:transmitter@0",
+        "mekanism:transmitter@0",
+        "projectred-core:resource_item@103",
+        "mekanism:reinforcedalloy@0",
+        "projectred-core:resource_item@103"
+      ],
+      "count": 3,
+      "operations": 1
+    }
+  ]
 }

@@ -20,7 +20,22 @@ class SolarChain(unittest.TestCase):
             self.assertIn([x, y - 1, z], route)
         tiers = Counter(part["tier"] for part in p["parts"])
         self.assertEqual(tiers, {0: 20, 2: 3})
-        self.assertEqual(sum(tiers.values()) + 1, 4 * 6)
+        supply, made = Counter(), Counter()
+        for recipe in p["recipes"]:
+            tier = recipe["tier"]
+            self.assertEqual(len(recipe["grid"]), 9)
+            runs = recipe["operations"]
+            for key in recipe["grid"]:
+                if key == "mekanism:transmitter@0":
+                    self.assertEqual(recipe["previousTier"], tier - 1)
+                    made[tier - 1] -= runs
+                else:
+                    supply[key] += runs
+            made[tier] += recipe["count"] * runs
+        self.assertEqual(dict(supply), p["stock"])
+        self.assertEqual(supply["projectred-core:resource_item@103"], 6)
+        self.assertEqual(supply["mekanism:reinforcedalloy@0"], 2)
+        self.assertEqual(made, tiers + Counter({0: 1}))
         capacity = sum(p["bufferJ"][i] * n for i, n in tiers.items())
         self.assertEqual(p["totalBufferFE"], capacity * p["FEperJ"])
         peak = self.db["tiers"][p["panelTier"] - 1]["peakRFperTick"] * len(p["targets"])

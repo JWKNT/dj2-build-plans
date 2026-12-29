@@ -193,7 +193,7 @@ The [replacement route](tier-viii-feed.json) reuses all 23 positions inside the 
 
 Place the new panels above the two existing taps. The first three cable positions from the cube would use Elite Universal Cable. The other twenty use Basic Universal Cable. Their combined buffer holds 256,000 J at 0.4 FE per joule. A full buffer can hold more than one tick of peak generation. Measure actual throughput under load before relying on this route.
 
-1. Make four batches of six Basic Universal Cables with 24 Steel Rods, four Energized Osmium and eight Redstone. Upgrade three cables with two Red Alloy and four Redstone. Upgrade those three again with two Red Alloy and one Reinforced Alloy. One Basic cable remains spare.
+1. Make four batches of six Basic Universal Cables with 24 Steel Rods, four Energized Osmium and eight Redstone. Upgrade three cables with two Red Alloy and four Redstone. For Elite, put two Red Alloy and one Reinforced Alloy in each of the top and bottom rows. The three Advanced cables fill the middle row. All three steps together take six Red Alloy and two Reinforced Alloy. Check ME by cable tier first. The three tiers share an item ID. One Basic cable remains spare.
 2. Check the generator outputs, MV connector faces and the underside of the cube. Keep the diesel outlet isolated from the new feed. Preserve the comparator and test the automatic cutoff after any change.
 3. Test an isolated cable section first. Check both panels during discharge with room in the cube. Compare the cube gain with panel discharge and simultaneous loads. Check power at the far end of each outgoing branch before retiring any backup.
 
