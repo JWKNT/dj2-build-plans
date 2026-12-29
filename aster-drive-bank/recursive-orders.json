@@ -1324,6 +1324,30 @@
       "ingredients": {
         "minecraft:emerald@0": 1
       }
+    },
+    "enderutilities:enderpart@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "plustic:osmiridiumingot@0": 1,
+        "thermalfoundation:material@167": 1
+      }
+    },
+    "enderutilities:enderpart@21": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:string@0": 4,
+        "contenttweaker:industrial_leather@0": 2,
+        "enderutilities:enderpart@0": 2,
+        "enderio:item_material@15": 1
+      }
+    },
+    "enderutilities:enderpart@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderutilities:enderpart@0": 1,
+        "enderutilities:enderpart@21": 1,
+        "contenttweaker:steaming_restonia_crystal@0": 1
+      }
     }
   },
   "receipts": [

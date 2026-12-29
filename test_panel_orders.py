@@ -77,7 +77,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 31)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 32)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]
@@ -147,12 +147,19 @@ class SolarChain(unittest.TestCase):
 
     def test_green_glass_and_tier_eight(self):
         stock = {"solarflux:solar_panel_7@0": 4, "solarflux:photovoltaic_cell_5@0": 3}
+        part = "enderutilities:enderpart@"
+        fresh = self.order(8, 2, stock, installed=True)
+        for meta, expected in ((1, 3), (21, 3), (0, 9)):
+            self.assertEqual(fresh["make"][part + str(meta)], expected)
+        self.assertEqual(fresh["supply"][part + "16"], 2)
+        self.assertEqual(fresh["supply"]["contenttweaker:industrial_leather@0"], 6)
+        stock[part + "1"] = 3
         pair = self.order(8, 2, stock, installed=True)
         self.assertEqual(pair["make"], {"solarflux:solar_panel_8@0": 2,
                          "solarflux:photovoltaic_cell_6@0": 3,
                          "minecraft:stained_glass@13": 8, "minecraft:dye@2": 1})
         self.assertEqual(pair["supply"], {"enderutilities:enderpart@16": 2,
-                         "enderutilities:enderpart@1": 3, "minecraft:cactus@0": 1,
+                         "minecraft:cactus@0": 1,
                          "minecraft:glass@0": 8})
         self.assertEqual(pair["remaining"], {"minecraft:stained_glass@13": 5})
 
@@ -223,6 +230,34 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(self.order(7, 2, stock, upstream=True, daybreak=True)["daybreak"], [])
         with self.assertRaises(ValueError):
             self.order(7, 2, daybreak=True)
+
+    def test_ender_alloy_trial(self):
+        trial = self.db["enderAlloyTrial"]
+        data = json.loads((self.folder / "recursive-orders.json").read_text())
+        from collections import Counter
+        balance = Counter(trial["inputs"])
+        jobs = dict(trial["jobs"])
+        for group in data["jointProducts"]:
+            if jobs.keys() & group["outputs"].keys():
+                for product, count in group["outputs"].items():
+                    self.assertEqual(jobs.pop(product), count)
+                    balance[product] += count
+                balance.subtract(group["inputs"])
+        for result, count in jobs.items():
+            recipe = data["recipes"][result]
+            repeats, extra = divmod(count, recipe["yieldPerOperation"])
+            self.assertEqual(extra, 0)
+            balance[result] += count
+            for ingredient, number in recipe["ingredients"].items():
+                balance[ingredient] -= repeats * number
+        self.assertEqual(trial["ropeSlot"], self.db["plannedBranch"][15]["westSlot"])
+        self.assertEqual(trial["jobs"]["enderutilities:enderpart@0"], 3)
+        self.assertEqual(trial["jobs"]["enderutilities:enderpart@21"], 1)
+        self.assertEqual(balance[trial["requested"]], trial["delivered"])
+        self.assertEqual(trial["delivered"], 1)
+        self.assertEqual(balance, Counter({trial["requested"]: 1,
+                                          "thermalfoundation:material@135": 2,
+                                          "thermalfoundation:material@134": 1}))
 
     def test_core_activation(self):
         part = "enderutilities:enderpart@"

@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII still needs stocked Enhanced Ender Alloy and active cores. The remaining grids match the recipes shown by JEI in this pack.
+**Panels I through VII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII can request Enhanced Ender Alloy through ME. The active cores still need to be stocked. The remaining grids match the recipes shown by JEI in this pack.
 
 ## Repeat the first run
 
@@ -44,7 +44,7 @@ Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty inf
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–15 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–16 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -58,9 +58,10 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | 13 | One Crystallized Menril Block into nine chunks for Cells III |
 | 14 | Four clay balls into one block for Empowered Diamatine |
 | 15 | Four vanilla slimeballs into one Congealed Slime Block for Empowered Emeradic |
-| 16–20 | Magenta, Red, Black, Gray and White Glass |
-| 21–30 | Alternating cells and panels from Wyvern through Infinity |
-| 31–36 | Open for ingredients |
+| 16 | Ender Rope for Enhanced Ender Alloy |
+| 17–21 | Magenta, Red, Black, Gray and White Glass |
+| 22–31 | Alternating cells and panels from Wyvern through Infinity |
+| 32–36 | Open for ingredients |
 
 The [South Works](south-works.json) interface above the E8 furnace takes one plain Menril Log for one block. Use a Certus Quartz Wrench to point the interface up. The default setting can send a log straight back through the hopper. The north-facing Fluid Transposer above it extracts 1,000 mB of resin. Set its bottom to item input and its east face to fluid output with automatic output enabled. The basin to the east uses no cast. The hopper below the basin faces west into the interface. Four Energy Conduits run behind the machines from the E9 feed.
 
@@ -192,6 +193,8 @@ A pair of VII panels uses four plain VI panels, three Cells V and two Empowered 
 ## Tier VIII supply plan
 
 For two Tier VIII panels, set aside four plain Tier VII panels, three Cells VI and two active Enhanced Ender Cores. Three Cells VI use three Green Glass, three Enhanced Ender Alloy and three Cells V.
+
+The E9 Alloy Smelter uses slots 23 and 24 for Basic and Enhanced Ender Alloy. Leave blocking mode enabled. The west assembler makes Ender Rope in slot 16. A single 79-byte order returned one Enhanced Ender Alloy with all three stocks empty. ME made two Osmiridium, three Basic Ender Alloy and one Ender Rope in the same order. The `enderAlloyTrial` record in [the grids](solar-grids.json) lists the withdrawals and jobs.
 
 The alloy bill includes the cores themselves. With no Ender Utilities parts on hand, the pair needs 11 Enhanced Ender Alloy and 41 Basic Ender Alloy. The enhanced alloy line alone takes 22 Industrial Leather and 11 Steaming Restonia Crystals. Count four enhanced ingots per core plus the three for the cells. Each enhanced ingot uses three basic ingots across two recipes. Each core also uses four basic ingots in its first stage.
 
