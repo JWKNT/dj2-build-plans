@@ -212,5 +212,41 @@
   },
   "combinedPeakFEperTick": 20480,
   "combinedStorageFE": 192000000,
-  "connectionLimitFEperTick": 20480
+  "connectionLimitFEperTick": 20480,
+  "current": {
+    "tier": 8,
+    "panels": [
+      [
+        1,
+        13,
+        -3
+      ],
+      [
+        1,
+        13,
+        -2
+      ]
+    ],
+    "taps": [
+      [
+        1,
+        12,
+        -3
+      ],
+      [
+        1,
+        12,
+        -2
+      ]
+    ],
+    "combinedPeakFEperTick": 65536,
+    "combinedStorageFE": 256000000,
+    "connectionLimitFEperTick": 20480,
+    "receiver": "south",
+    "observedDaylightFEperTick": [
+      32768,
+      32768
+    ]
+  },
+  "historyNote": "Use current for the live array. The original tier, panels, southRow, planned expansion and observations describe the earlier roof before the upgrade."
 }

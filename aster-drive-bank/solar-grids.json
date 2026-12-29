@@ -1467,5 +1467,22 @@
       "thermalfoundation:material@167": 6,
       "wrcbe:material@0": 8
     }
+  },
+  "upgradeVIII": {
+    "requested": "solarflux:solar_panel_8@0",
+    "delivered": 2,
+    "bytes": 36,
+    "inputs": {
+      "actuallyadditions:item_crystal_empowered@4": 2,
+      "enderutilities:enderpart@16": 2,
+      "solarflux:photovoltaic_cell_5@0": 3,
+      "solarflux:photovoltaic_cell_6@0": 3,
+      "solarflux:solar_panel_6@0": 4,
+      "solarflux:solar_panel_7@0": 2
+    },
+    "jobs": {
+      "solarflux:solar_panel_7@0": 2,
+      "solarflux:solar_panel_8@0": 2
+    }
   }
 }

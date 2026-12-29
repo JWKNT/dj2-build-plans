@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII can request Enhanced Ender Alloy through ME. The active cores still need to be stocked. The remaining grids match the recipes shown by JEI in this pack.
+**Panels I through VIII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII can request Enhanced Ender Alloy through ME. The active cores still need to be stocked. The remaining grids match the recipes shown by JEI in this pack.
 
 ## Repeat the first run
 
@@ -113,7 +113,9 @@ For the last row, save `{"solarflux:solar_panel_6@0": 4}` in `stock.json` and ru
 
 In Solar Flux Reborn 12.4.11, crouching during pickup retains energy and inventory data. The exact ME patterns expect plain items. To recover a crafting ingredient, empty the upgrade and charging slots, drain its energy into the network, then mine it while standing. Check one item against the pattern before lifting the others. Ordinary pickup discards remaining charge.
 
-**Recovery test.** One of eight fresh Tier I panels was placed indoors, with no sky exposure and no upgrades. After normal pickup with an amethyst pickaxe, it stacked with the other seven in ME. A 21-byte order consumed all eight and one piston, delivering four Tier II panels. Verify one discharged rooftop panel the same way before committing the rest.
+**Recovery test.** One of eight fresh Tier I panels was placed indoors, with no sky exposure and no upgrades. After normal pickup with an amethyst pickaxe, it stacked with the other seven in ME. A 21-byte order consumed all eight and one piston, delivering four Tier II panels. The roof upgrade also passed this test on charged panels. Remove all upgrades and charging items first. Standing pickup returned two plain Panels VI and two plain Panels VII. The charge was lost.
+
+**Reuse four installed panels.** Have two spare Panels VI ready in ME. Set aside three Cells V, two Empowered Emeradic, three Cells VI and two activated Enhanced Ender Cores. Check backup power, bring in both installed pairs and request two Panels VIII directly. The 36-byte order combined the recovered pair of VI with the spares to craft two VII. Those joined the two recovered VII to make both VIII. See [the exact inputs and jobs](solar-grids.json) under `upgradeVIII`.
 
 ## Mana Dust
 
@@ -167,6 +169,10 @@ The steam trial was manual. Seven Empowered Restonia and 7,000 mB steam became s
 
 ## Generator hall roof
 
+**Current layout.** Read the `current` section of [the roof plan](solar-roof.json) for the installed Tier VIII pair. One panel sits on each tap. The center and west positions are clear. Both panel displays read 32,768 FE/t at 100% efficiency. Together the panels hold 256 million FE and can generate 65,536 FE/t in full sun. The bank signal rose from 13 to 14 after installation. The existing south connection accepts at most 20,480 FE/t. Excess generation can replenish the panels' own buffers. Keep diesel available for backup while checking delivery to the machines.
+
+### Previous array and baseline
+
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
 
 | Row | West | Center | East |
@@ -182,7 +188,7 @@ The 23rd conduit branches one block south under the second row. The four panels 
 
 ## Tier VIII feed proposal
 
-The [replacement route](tier-viii-feed.json) reuses all 23 positions inside the existing riser. The current Ender Energy Conduit and the four rooftop panels are still installed. Keep them in service until the new feed and both cores pass their checks.
+The [replacement route](tier-viii-feed.json) reuses all 23 positions inside the existing riser. The Tier VIII pair is on the original Ender Energy Conduits. Only the cable replacement is proposed.
 
 | Check | Result |
 | --- | ---: |
@@ -191,10 +197,10 @@ The [replacement route](tier-viii-feed.json) reuses all 23 positions inside the 
 | Additional transfer needed for the full peak | 45,056 FE/t |
 | Proposed cable network buffer | 102,400 FE |
 
-Place the new panels above the two existing taps. The first three cable positions from the cube would use Elite Universal Cable. The other twenty use Basic Universal Cable. Their combined buffer holds 256,000 J at 0.4 FE per joule. A full buffer can hold more than one tick of peak generation. Measure actual throughput under load before relying on this route.
+Keep the panels above the two existing taps. The first three cable positions from the cube would use Elite Universal Cable. The other twenty use Basic Universal Cable. Their combined buffer holds 256,000 J at 0.4 FE per joule. A full buffer can hold more than one tick of peak generation. Measure actual throughput under load before relying on this route.
 
 1. Make four batches of six Basic Universal Cables with 24 Steel Rods, four Energized Osmium and eight Redstone. Upgrade three cables with two Red Alloy and four Redstone. For Elite, put two Red Alloy and one Reinforced Alloy in each of the top and bottom rows. The three Advanced cables fill the middle row. All three steps together take six Red Alloy and two Reinforced Alloy. Check ME by cable tier first. The three tiers share an item ID. One Basic cable remains spare.
-2. Check the generator outputs, MV connector faces and the underside of the cube. Keep the diesel outlet isolated from the new feed. Preserve the comparator and test the automatic cutoff after any change.
+2. The bottom face receives diesel power. The top MV connector is the output and the north MV connector is an input. The comparator is on the east. The first cable touches the generator below it, and the fourth is beside the MV output. Test for unintended connections and keep the diesel outlet isolated. Preserve the comparator and test the automatic cutoff after any change.
 3. Test an isolated cable section first. Check both panels during discharge with room in the cube. Compare the cube gain with panel discharge and simultaneous loads. Check power at the far end of each outgoing branch before retiring any backup.
 
 ## First overnight test
@@ -241,7 +247,7 @@ A 282-byte request for one Inactive Ender Core (Enhanced) used one stored inacti
 
 The alloy bill includes the cores themselves. With no Ender Utilities parts on hand, the pair needs 11 Enhanced Ender Alloy and 41 Basic Ender Alloy. The enhanced alloy line alone takes 22 Industrial Leather and 11 Steaming Restonia Crystals. Count four enhanced ingots per core plus the three for the cells. Each enhanced ingot uses three basic ingots across two recipes. Each core also uses four basic ingots in its first stage.
 
-Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. The stabilized block is a later option. Its Thaumcraft infusion already needs an activated higher-tier core (metadata 17). Until an activation station has passed a test, keep active cores stocked in ME.
+Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. The stabilized block is a later option. Its Thaumcraft infusion already needs an activated higher-tier core (metadata 17). A single manual interaction through a shielded port activated both cores in one stack. The station is reusable. Keep active cores stocked in ME until this step has an automatic supply.
 
 ### Supply the alloy line
 

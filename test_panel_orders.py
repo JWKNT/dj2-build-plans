@@ -292,6 +292,22 @@ class SolarChain(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.order(7, 2, daybreak=True)
 
+    def test_reuse_the_array(self):
+        record = self.db["upgradeVIII"]
+        sixth, seventh, eighth = [s["item"] for s in self.db["tiers"][5:8]]
+        self.assertEqual(record["requested"], eighth)
+        self.assertEqual(record["delivered"], 2)
+        self.assertEqual(record["inputs"][sixth], 4)
+        self.assertEqual(record["inputs"][seventh], 2)
+        self.assertEqual(record["inputs"]["enderutilities:enderpart@16"], 2)
+        self.assertEqual(record["jobs"], {seventh: 2, eighth: 2})
+        net = self.trial_balance(record)
+        self.assertEqual(+net, {eighth: 2})
+        self.assertFalse(-net)
+        order = self.order(8, 2, record["inputs"].copy(), installed=True)
+        self.assertEqual(order["make"], record["jobs"])
+        self.assertFalse(order["supply"])
+
     def test_two_cell_orders(self):
         fifth, sixth = self.db["cellTrials"]
         for tier, record, count in [(5, fifth, 6), (6, sixth, 3)]:
@@ -460,6 +476,19 @@ class SolarChain(unittest.TestCase):
         for key in ("industrialforegoing:fertilizer@0", "industrialforegoing:pink_slime@0",
                     "thermalfoundation:material@136"):
             self.assertEqual(pair["supply"][key], 2)
+
+    def test_current_roof(self):
+        plan = json.loads((self.folder / "solar-roof.json").read_text())
+        live = plan["current"]
+        self.assertEqual(live["tier"], 8)
+        self.assertEqual(live["panels"], [[1, 13, -3], [1, 13, -2]])
+        self.assertEqual(live["taps"], [plan["conduits"][-1], plan["southRow"]["tap"]])
+        self.assertEqual(live["taps"], [[x, y-1, z] for x, y, z in live["panels"]])
+        self.assertEqual(live["combinedStorageFE"], 256000000)
+        self.assertEqual(live["combinedPeakFEperTick"], 2*self.db["tiers"][7]["peakRFperTick"])
+        self.assertEqual(sum(live["observedDaylightFEperTick"]), live["combinedPeakFEperTick"])
+        self.assertEqual(live["receiver"], plan["input"])
+        self.assertEqual(live["connectionLimitFEperTick"], plan["connectionLimitFEperTick"])
 
     def test_roof(self):
         plan = json.loads((self.folder / "solar-roof.json").read_text())
