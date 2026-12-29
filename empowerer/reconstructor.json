@@ -1,0 +1,141 @@
+{
+  "anchor": "light tile directly below the beam",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "existing": [
+    [
+      0,
+      0,
+      0,
+      "chisel:glowstone1@15"
+    ],
+    [
+      0,
+      3,
+      0,
+      "actuallyadditions:block_atomic_reconstructor@0"
+    ],
+    [
+      0,
+      3,
+      -1,
+      "minecraft:lever"
+    ],
+    [
+      -1,
+      2,
+      3,
+      "appliedenergistics2:cable_bus@0"
+    ],
+    [
+      0,
+      2,
+      1,
+      "enderio:item_power_conduit@0"
+    ]
+  ],
+  "add": [
+    [
+      -1,
+      2,
+      2,
+      "appliedenergistics2:part@16"
+    ],
+    [
+      -1,
+      2,
+      1,
+      "appliedenergistics2:interface@0"
+    ],
+    [
+      0,
+      1,
+      1,
+      "enderio:block_vacuum_chest@0"
+    ],
+    [
+      0,
+      2,
+      1,
+      "enderio:item_item_conduit@0"
+    ],
+    [
+      -1,
+      2,
+      0,
+      "actuallyadditions:block_dropper@0"
+    ]
+  ],
+  "clear": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      2,
+      -1
+    ]
+  ],
+  "dropper": "east",
+  "interface": "north",
+  "blocking": true,
+  "range": 2,
+  "return": {
+    "down": "extract",
+    "west": "insert",
+    "redstone": "ignore",
+    "color": "green",
+    "channel": 2
+  },
+  "filter": {
+    "type": "enderio:item_basic_item_filter@0",
+    "matchMetadata": true,
+    "oreDictionary": false,
+    "allow": [
+      "actuallyadditions:item_crystal@1",
+      "actuallyadditions:item_crystal@2",
+      "actuallyadditions:item_crystal@4"
+    ]
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "source": "minecraft:dye@4",
+      "output": "actuallyadditions:item_crystal@1",
+      "bytes": 10,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "slot": 2,
+      "source": "minecraft:diamond@0",
+      "output": "actuallyadditions:item_crystal@2",
+      "bytes": 10,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "slot": 3,
+      "source": "minecraft:emerald@0",
+      "output": "actuallyadditions:item_crystal@4",
+      "bytes": 10,
+      "before": 0,
+      "after": 1
+    }
+  ]
+}

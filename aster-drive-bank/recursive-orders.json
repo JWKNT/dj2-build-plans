@@ -1306,6 +1306,24 @@
       "ingredients": {
         "minecraft:slime_ball@0": 4
       }
+    },
+    "actuallyadditions:item_crystal@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:dye@4": 1
+      }
+    },
+    "actuallyadditions:item_crystal@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:diamond@0": 1
+      }
+    },
+    "actuallyadditions:item_crystal@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:emerald@0": 1
+      }
     }
   },
   "receipts": [

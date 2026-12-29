@@ -41,6 +41,16 @@ The original bundle uses basic Energy Conduit and Fluid Conduit. The Ender Energ
 
 The structure contains the deck, rails and steps. Use the separate equipment file for hand placement of machines and power. The existing feed is the green point on the right and is excluded from the material count.
 
+## Reconstructor
+
+[Relative placement and tested ME orders](reconstructor.json)
+
+Use the light tile directly under the beam as the origin. Stand on the north side. The Precision Dropper sits to the west, facing east. The ME interface behind it faces north into the dropper. The glass cable runs south to the existing riser. Enable blocking and leave the beam path and lever clear.
+
+One block south of the light, the Vacuum Chest sits below the existing energy conduit. Set range to two and fit a Basic Item Filter. Allow only Palis, Diamatine and Emeradic crystals. Match metadata and disable ore dictionary matching. Add an Item Conduit to the energy bundle. Extract from below on green with redstone ignored. Insert west on green into the interface. The chest and the dropper need no separate energy cables.
+
+For automatic service leave the north lever off. Power it to stop the beam for maintenance after clearing pending jobs. Avoid standing on the light during orders. The chest returns the three filtered crystals to ME even if someone drops them by hand. A manual redstone test left its Restonia Crystal available for pickup.
+
 ## Solar crystal line
 
 [Underfloor layout](routing.json) · [Recipes](../aster-drive-bank/solar-grids.json)

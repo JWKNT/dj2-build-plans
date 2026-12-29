@@ -179,6 +179,27 @@ class SolarChain(unittest.TestCase):
         stock["minecraft:slime_ball@0"] = 8
         self.assertNotIn("riceAlternative", self.order(7, 2, stock, installed=True))
 
+    def test_reconstructor(self):
+        base = Path(__file__).parent
+        line = json.loads((base / "empowerer/reconstructor.json").read_text())
+        cells = {tuple(cell[:3]): cell[3] for cell in line["add"]}
+        self.assertEqual(len(cells), 5)
+        self.assertTrue(set(cells).isdisjoint(map(tuple, line["clear"])))
+        self.assertEqual(cells[-1, 2, 0], "actuallyadditions:block_dropper@0")
+        self.assertEqual(line["dropper"], "east")
+        self.assertEqual(line["interface"], "north")
+        self.assertTrue(line["blocking"])
+        self.assertEqual(cells[0, 1, 1], "enderio:block_vacuum_chest@0")
+        self.assertEqual(cells[0, 2, 1], "enderio:item_item_conduit@0")
+        self.assertEqual((line["return"]["down"], line["return"]["west"]), ("extract", "insert"))
+        self.assertEqual(line["range"], 2)
+        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4)])
+        billed = self.order(7, 2, installed=True)["make"]
+        self.assertEqual([billed[k] for k in line["filter"]["allow"]], [9, 5, 2])
+        self.assertEqual([x["output"] for x in line["slots"]], line["filter"]["allow"])
+        for x in line["slots"]:
+            self.assertEqual(x["after"] - x["before"], 1)
+
     def test_daybreak_stock(self):
         base = "actuallyadditions:item_crystal"
         stock = {"solarflux:solar_panel_6@0": 4, "solarflux:photovoltaic_cell_5@0": 3,
@@ -186,10 +207,11 @@ class SolarChain(unittest.TestCase):
         simple = self.order(7, 2, stock, installed=True)
         self.assertEqual(simple["make"][base + "_empowered@4"], 1)
         self.assertNotIn(base + "_empowered@4", simple["supply"])
-        self.assertEqual(simple["supply"][base + "@4"], 1)
+        self.assertEqual(simple["make"][base + "@4"], 1)
+        self.assertEqual(simple["supply"]["minecraft:emerald@0"], 1)
         plan = self.order(7, 2, stock, installed=True, daybreak=True)
-        self.assertEqual([(r["item"], r["quantity"]) for r in plan["daybreak"]],
-                         [(base + "@4", 1)])
+        self.assertEqual(plan["daybreak"], [])
+        self.assertEqual(plan["make"], simple["make"])
         self.assertEqual(plan["supply"]["minecraft:emerald@0"], 1)
         self.assertEqual(plan["make"]["enderio:item_material@13"], 1)
         self.assertEqual(plan["make"][base + "_empowered@4"], 1)
@@ -309,6 +331,11 @@ class SolarChain(unittest.TestCase):
 
     def test_infuser_rounding_and_stock(self):
         stock = {"mekanism:compresseddiamond@0": 1, "minecraft:diamond@0": 25}
+        plan = self.order(6, 2, stock, installed=True, diamond_charge=90)
+        self.assertEqual(plan["make"]["actuallyadditions:item_crystal@2"], 3)
+        self.assertEqual(plan["supply"]["minecraft:diamond@0"], 2)
+        self.assertEqual(plan["diamondInfuser"]["additionalRawDiamondsNeeded"], 2)
+        stock["minecraft:diamond@0"] = 28
         part = self.order(6, 2, stock, installed=True, diamond_charge=90)["diamondInfuser"]
         self.assertEqual(part["storedDiscsToUse"], 1)
         self.assertEqual(part["discsToOrderSeparately"], 2)
