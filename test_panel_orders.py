@@ -126,7 +126,10 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(pair["make"][lime], 8)
         self.assertEqual(pair["remaining"][lime], 5)
         self.assertEqual(pair["remaining"][dye], 1)
-        self.assertEqual(pair["supply"]["minecraft:cactus@0"], 1)
+        self.assertEqual(pair["supply"]["minecraft:cactus@0"], 3)
+        stock["actuallyadditions:item_crystal_empowered@4"] = 2
+        lime_only = self.order(7, 2, stock, installed=True)
+        self.assertEqual(lime_only["supply"]["minecraft:cactus@0"], 1)
 
     def test_menril_and_crystal_ingredients(self):
         chunk = "integrateddynamics:crystalized_menril_chunk@0"
@@ -158,16 +161,18 @@ class SolarChain(unittest.TestCase):
         stock = {"solarflux:solar_panel_6@0": 4, "solarflux:photovoltaic_cell_5@0": 3,
                  base + "_empowered@4": 1}
         simple = self.order(7, 2, stock, installed=True)
-        self.assertEqual(simple["supply"], {base + "_empowered@4": 1})
+        self.assertEqual(simple["make"][base + "_empowered@4"], 1)
+        self.assertNotIn(base + "_empowered@4", simple["supply"])
+        self.assertEqual(simple["supply"][base + "@4"], 1)
         plan = self.order(7, 2, stock, installed=True, daybreak=True)
         self.assertEqual([(r["item"], r["quantity"]) for r in plan["daybreak"]],
-                         [(base + "@4", 1), (base + "_empowered@4", 1)])
+                         [(base + "@4", 1)])
         self.assertEqual(plan["supply"]["minecraft:emerald@0"], 1)
         self.assertEqual(plan["make"]["enderio:item_material@13"], 1)
-        self.assertFalse(any(k.startswith(base) for k in plan["make"]))
+        self.assertEqual(plan["make"][base + "_empowered@4"], 1)
         stock[base + "@4"] = 1
         paid = self.order(7, 2, stock, installed=True, daybreak=True)
-        self.assertEqual(len(paid["daybreak"]), 1)
+        self.assertEqual(paid["daybreak"], [])
         self.assertNotIn("minecraft:emerald@0", paid["supply"])
         stock[base + "_empowered@4"] = 2
         self.assertEqual(self.order(7, 2, stock, upstream=True, daybreak=True)["daybreak"], [])
@@ -256,7 +261,8 @@ class SolarChain(unittest.TestCase):
         pair = self.order(7, 2, {"solarflux:solar_panel_6@0": 4}, upstream=True)
         for key, n in (("alchemistry:ingot@3", 3), ("actuallyadditions:item_crystal_empowered@1", 3),
                        ("actuallyadditions:item_crystal_empowered@4", 2)):
-            self.assertEqual(pair["supply"][key], n)
+            bucket = "make" if "_empowered@" in key else "supply"
+            self.assertEqual(pair[bucket][key], n)
         self.assertEqual(sum(2*t["peakRFperTick"] for t in self.db["tiers"][5:7]), 20480)
 
     def test_overnight_reserve(self):

@@ -4,13 +4,13 @@
 
 ![Floor plan and power route with four connections](plan.svg)
 
-Use the silver tile directly beneath the Empowerer as zero. It sits 23 east, 12 down and 12 south of the [central hub floor](../me-hub/) anchor. Count east, up and south in both files. North is up on the drawing.
+Use the block directly beneath the Empowerer as zero. The original silver tile now holds the item conduit. It sits 23 east, 12 down and 12 south of the [central hub floor](../me-hub/) anchor. Count east, up and south in both files. North is up on the drawing.
 
 Enter from the east side of the Reconstructor deck. The shallow steps face the gap just south of the ladder. Leave the ladder, hatch landing and lever clear. The elevated floor keeps the new power line below the walking surface. The underside stays open for maintenance.
 
 ## Site status
 
-Both west steps are open. All 178 positions match the two plans. The 76 clear walking spaces measured light levels of 11–14.
+Both west steps are open. The original deck and power plans cover 178 positions. Apply the [solar update](routing.json) after building the deck. The 76 clear walking spaces measured light levels of 11–14.
 
 All four stands charged to 80,000 FE before the first craft. For an Empowered Enori Crystal, put an Iron Gear on the north stand, a pressed Steel Gear on the east, a snow block on the south and AE2 Silicon on the west. Set the Enori Crystal in the center last. The test produced one empowered crystal. All stands emptied and read 79,980 FE each afterward.
 
@@ -40,3 +40,21 @@ The original bundle uses basic Energy Conduit and Fluid Conduit. The Ender Energ
 | Empowerer | 1 |
 
 The structure contains the deck, rails and steps. Use the separate equipment file for hand placement of machines and power. The existing feed is the green point on the right and is excluded from the material count.
+
+## Solar crystal line
+
+[Underfloor layout](routing.json) · [Recipes](../aster-drive-bank/solar-grids.json)
+
+Use the position directly below the Empowerer as zero. The item line replaces the silver center tile. Under each stand, the power conduit and the item conduit share a block. Preserve the power link into the south arm.
+
+The interface faces north into a wooden storage crate. Enable blocking before loading any patterns. The crate sends ingredients on green (2). The center returns completed crystals on blue (4) to the west face of the interface. The stands are insert only. Match metadata exactly, with ore dictionary matching disabled.
+
+| Destination | Palis | Diamatine | Emeradic |
+| --- | --- | --- | --- |
+| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal |
+| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear |
+| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime |
+| South | Moonglow Leaf | Cloud Berry | Spirit Herb |
+| West | Enderium Base | Clay Block | Cactus |
+
+Insert one item per row for each processing pattern. Each produces one empowered crystal. If an order stalls, inspect the crate, five slots and stand charge before sending any more items. Keep magnets clear of the Reconstructor next door.

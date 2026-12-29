@@ -34,7 +34,7 @@ Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the 
 
 Use `python3 solar_order.py 7 2 --installed --daybreak --diamond-charge 0` to count the extra work at the [Empowerer](../empowerer/). With no stock, the pair needs nine Empowered Palis, four Empowered Diamatine and two Empowered Emeradic. For these crystals the installed recipes can now press nine Lead Gears and smelt four Vivid Alloy from four Energetic Silver and four Ender Pearls. The Reconstructor also needs to make a fifth plain Diamatine for the Pulsating Crystals used in the slime alloy chain.
 
-Read `daybreak` for the separate workshop batches. Each line gives the total inputs for its batch. Use the Reconstructor on lapis, diamonds and emeralds first. Request missing gears and alloys from ME where available. Place one ingredient on each charged stand and load the center last. Return finished crystals to ME before requesting the panels. This option accounts for both plain and empowered crystals already in stock. Omit it to see the parts ME expects ready to use.
+The [crystal line](../empowerer/#solar-crystal-line) now handles all three empowered variants. Read `make` for ME jobs and `daybreak` for plain crystals to prepare at the Reconstructor. Use lapis, diamonds and emeralds respectively. With enough plain crystals and side ingredients, the panel order sends each set of five items to the correct positions and receives the result back into ME. A single request returned two Empowered Palis. Individual tests returned one Empowered Diamatine and one Empowered Emeradic. Check the [routing file](../empowerer/routing.json) for the order sizes and stock changes.
 
 ### Charge the diamond infuser
 
