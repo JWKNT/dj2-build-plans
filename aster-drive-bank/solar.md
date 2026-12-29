@@ -26,6 +26,22 @@ The second order also made 24 Cells I, 12 II, six III and three IV. It used the 
 
 Keep freshly crafted panels in ME until they reach their intended tier. Check the stored item tags before using a previously installed panel in a pattern.
 
+## Choose the next ME request
+
+[Batch planner](solar_stage.py) · [Example stock for Tier VI](example-vi.json)
+
+Run this command from the `aster-drive-bank` folder to replay the parallel production example.
+
+```sh
+python3 solar_stage.py 6 2 --stock example-vi.json
+```
+
+The example contains only the exact withdrawals and the two existing Tier VI panels. The planner asks for **two additional Tier VI panels** and expects four after delivery. It counts 736 outputs including intermediates. This matched the live request, which used 3,868 bytes.
+
+For your build, replace the example with a JSON map of stored item IDs and counts. Give the tier and the number of new panels wanted. Keep installed panels out of the stock file. Read `nextOrder` for the highest useful batch you can request now. Check the quote in the terminal. Update stock after delivery and subtract any finished panels of the target tier from your remaining order. The `supply` list covers the full goal, so it can still contain shortages while a lower tier is ready.
+
+The planner uses whole batches. Tier II yields four. The other panel patterns yield two. The default limits allow up to 32 new Tier I panels and 1,060 total recipe outputs per request. These counts help divide work. ME determines the byte cost. If the CPU is busy, try `--max-starters 12 --max-units 150` and review the smaller quote. Specify `--osmium-stock` to check the load in the compressor. A null `nextOrder` means no panel batch fits the stock and limits. Check the supply list, machine buffers and the limits before retrying.
+
 ## Budget the upgrade
 
 Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and planned glass and Ender Core recipes. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.

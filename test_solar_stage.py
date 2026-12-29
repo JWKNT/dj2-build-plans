@@ -1,0 +1,51 @@
+import json
+from pathlib import Path
+import runpy
+import unittest
+
+root = Path(__file__).parent / 'aster-drive-bank'
+mod = runpy.run_path(str(root/'solar_stage.py'))
+stage, order, panels = (mod[k] for k in ('stage', 'order', 'panels'))
+
+
+class SolarStage(unittest.TestCase):
+    def test_real_order(self):
+        stock = json.loads((root/'example-vi.json').read_text())
+        snapshot = dict(stock)
+        step = stage(6, 2, stock)
+        self.assertEqual(stock, snapshot)
+        self.assertEqual(step['supply'], {})
+        o = step['nextOrder']
+        self.assertEqual(o['outputUnits'], 736)
+        self.assertEqual(o['before'], 2)
+        self.assertEqual(o['expected'], 4)
+        self.assertEqual(o['panelJobs'], dict(zip(panels[:6], [20, 16, 8, 4, 2, 2])))
+
+    def test_empty_and_bad_limits(self):
+        self.assertIsNone(stage(8, 2, {})['nextOrder'])
+        self.assertRaises(ValueError, stage, 8, 2, {}, max_starters=-1)
+        self.assertRaises(ValueError, stage, 8, 2, {}, max_units=0)
+        self.assertRaises(ValueError, stage, 8, 2, [])
+
+    def test_batches(self):
+        stock = order(2, 2, installed=True)['supply']
+        self.assertEqual(stage(2, 2, stock)['nextOrder']['count'], 4)
+        self.assertEqual(stage(2, 2, stock, 6)['nextOrder']['count'], 6)
+        self.assertIsNone(stage(2, 2, stock, 1)['nextOrder'])
+        self.assertIsNone(stage(2, 2, stock, max_units=1)['nextOrder'])
+
+    def test_all_tiers(self):
+        for i, k in enumerate(panels, start=1):
+            direct = mod['recipes'][k]
+            stock = dict(direct['ingredients'])
+            step = stage(i, direct['yieldPerOperation'], stock)
+            self.assertFalse(step['supply'])
+            self.assertEqual(step['nextOrder']['tier'], i)
+            self.assertEqual(step['nextOrder']['panelJobs'], {k: direct['yieldPerOperation']})
+
+    def test_first_stage_of_infinity(self):
+        stock = order(13, 2, installed=True)['supply']
+        first = stage(13, 2, stock)['nextOrder']
+        self.assertLessEqual(first['outputUnits'], 1060)
+        self.assertLessEqual(first['panelJobs'][panels[0]], 32)
+        self.assertFalse(order(first['tier'], first['count'], stock, installed=True)['supply'])
