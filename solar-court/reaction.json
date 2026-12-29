@@ -1,0 +1,161 @@
+{
+  "anchor": "northwest corner of the new deck",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "hubOffset": [
+    29,
+    -12,
+    13
+  ],
+  "status": "Draft, awaiting route check",
+  "chamber": [
+    5,
+    1,
+    6
+  ],
+  "facing": "south",
+  "interface": [
+    5,
+    0,
+    6
+  ],
+  "displacedFloor": [
+    [
+      5,
+      0,
+      6
+    ],
+    [
+      5,
+      0,
+      5
+    ],
+    [
+      6,
+      0,
+      6
+    ]
+  ],
+  "keepClear": [
+    [
+      5,
+      1,
+      7
+    ],
+    [
+      5,
+      2,
+      7
+    ],
+    [
+      6,
+      1,
+      4
+    ],
+    [
+      4,
+      1,
+      3
+    ],
+    [
+      5,
+      1,
+      3
+    ]
+  ],
+  "recipe": {
+    "input": "actuallyadditions:item_crystal_empowered@0",
+    "output": "contenttweaker:steaming_restonia_crystal@0",
+    "steamMb": 1000,
+    "fuel": "fusionfuel",
+    "draw": 240,
+    "return": 180
+  },
+  "routes": {
+    "gas": {
+      "out": "west",
+      "in": "up",
+      "via": [
+        [
+          4,
+          1,
+          6
+        ],
+        [
+          4,
+          2,
+          6
+        ],
+        [
+          5,
+          2,
+          6
+        ]
+      ]
+    },
+    "steam": {
+      "tank": [
+        8,
+        3,
+        6
+      ],
+      "in": "east",
+      "via": [
+        [
+          7,
+          3,
+          6
+        ],
+        [
+          6,
+          3,
+          6
+        ],
+        [
+          6,
+          2,
+          6
+        ],
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    },
+    "item": {
+      "out": "north",
+      "in": "down",
+      "via": [
+        [
+          5,
+          1,
+          5
+        ],
+        [
+          5,
+          0,
+          5
+        ]
+      ]
+    },
+    "energy": {
+      "in": "east",
+      "via": [
+        [
+          6,
+          0,
+          6
+        ],
+        [
+          6,
+          1,
+          6
+        ]
+      ]
+    }
+  }
+}

@@ -108,3 +108,15 @@ At the back, the Fuelwood Heater sits on the deck against the southeast corner c
 2. Set the north face of the top tank to Pull, then the north face of the lower tank to Push. Leave all other faces at None.
 3. Confirm the boiler shows the full water charge. Load one charcoal into the heater. The steam gauge can stay empty while the upper tank collects the output.
 4. Compare the collected steam against the original water charge. Reset both north faces to None before removing the upper tank for transport. Leave the rear aisle open and the valves accessible.
+
+### Proposed Steaming Restonia line
+
+[Placement and port plan](reaction.json) · Draft for the dedicated Pressurized Reaction Chamber. Keep the existing plastic chamber available. Check the live steam tank and heater before changing the deck.
+
+Face the chamber south toward the open service aisle. Fit a full ME Interface directly beneath it. The pattern sends one Empowered Restonia Crystal up into the chamber. Use two Item Conduits on the north side to return the finished crystal to that same interface. Set extraction only on the chamber and insertion only on the interface. Keep both connections separate from the Chemical Infuser.
+
+Run the steam line from the west side of the upper tank to the east side of the chamber. Share the last conduit block with the energy feed from below. Leave the lower water tank disconnected from this line. Neither isotope machine needs a new connection.
+
+Use three Basic Pressurized Tubes to send the gas from the west output back into the top input. Start with one crystal and 1,000 mB of steam. Verify that the 240 units of D-T Fuel drawn yield 180 units back at the input. Check for fuel still in the tubes before continuing. With full return, 840 units at the start and 11 buckets of steam support eleven crafts. The last craft leaves 180 units. Reserve extra fuel during testing.
+
+The plan replaces three floor tiles and leaves the south aisle clear. The underfloor ME and power routes still need a live survey.
