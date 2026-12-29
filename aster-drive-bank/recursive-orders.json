@@ -1463,6 +1463,21 @@
       "ingredients": {
         "minecraft:diamond_ore@0": 1
       }
+    },
+    "enderio:item_material@22": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:gravel@0": 4,
+        "minecraft:clay_ball@0": 2,
+        "minecraft:sand@0": 2,
+        "contenttweaker:energized_dark_dust@0": 1
+      }
+    },
+    "enderio:item_material@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@22": 1
+      }
     }
   },
   "receipts": [

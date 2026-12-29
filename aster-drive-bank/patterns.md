@@ -158,6 +158,8 @@ The Redstone Furnace interface at E8, four below floor level and 16 south, uses 
 
 The seventh E8 furnace slot converts loose Osmium Dust into ingots. A 80-byte order returned 8 ingots from 8 dust. This recipe leaves raw Osmium Ore for the higher-yield lines. Keep a supply of dust or ingots for the panel alloys.
 
+Request Conduit Binder for Ender IO wiring. West slot 21 makes four Binder Composite from four gravel, two clay balls, two sand and one Energized Dark Dust. E8 furnace slot 8 fires each composite into one binder. The first 285-byte order delivered 20 binder from five mixes. Six binder go into each batch of six energy conduits at all three tiers.
+
 Request Seared Brick directly. The Redstone Furnace takes one Grout per brick through its top interface and returns the brick automatically. A request for three bricks succeeded from clay, gravel and sand. Leave the front clear for hand use. E10 remains available for manual alloys.
 
 MEK 02 holds [nine patterns](crusher.json). Slot eight turns one Blitz Rod into four Blitz Powder. Slot nine turns one Basalz Rod into four Basalz Powder. Each order returned four powder to ME. Slot seven turns one charcoal into one Pulverized Charcoal for the dye line. The 20-byte test raised stock from 18 to 20. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.

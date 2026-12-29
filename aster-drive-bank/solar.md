@@ -62,7 +62,7 @@ Use `ingotsToLoad` to plan refills. The slot holds at most 64 ingots at once. Th
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–20 are installed and marked with `westSlot`. Twenty-seven slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–21 are installed and marked with `westSlot`. Twenty-seven slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -81,9 +81,9 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | 18 | Inactive Ender Core (Basic) |
 | 19 | Inactive Ender Core (Enhanced) |
 | 20 | Bricks from four fired bricks |
-| 21–25 | Magenta, Red, Black, Gray and White Glass |
-| 26–35 | Alternating cells and panels from Wyvern through Infinity |
-| 36 | Open for ingredients |
+| 21 | Binder Composite for the generator cables |
+| 22–26 | Magenta, Red, Black, Gray and White Glass |
+| 27–36 | Alternating cells and panels from Wyvern through Infinity |
 
 The [South Works](south-works.json) interface above the E8 furnace takes one plain Menril Log for one block. Use a Certus Quartz Wrench to point the interface up. The default setting can send a log straight back through the hopper. The north-facing Fluid Transposer above it extracts 1,000 mB of resin. Set its bottom to item input and its east face to fluid output with automatic output enabled. The basin to the east uses no cast. The hopper below the basin faces west into the interface. Four Energy Conduits run behind the machines from the E9 feed.
 

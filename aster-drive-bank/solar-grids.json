@@ -796,7 +796,24 @@
       "plannedSlot": 20
     },
     {
-      "plannedSlot": 21,
+      "westSlot": 21,
+      "result": "enderio:item_material@22",
+      "count": 4,
+      "grid": [
+        "minecraft:gravel@0",
+        "minecraft:clay_ball@0",
+        "minecraft:gravel@0",
+        "minecraft:sand@0",
+        "contenttweaker:energized_dark_dust@0",
+        "minecraft:sand@0",
+        "minecraft:gravel@0",
+        "minecraft:clay_ball@0",
+        "minecraft:gravel@0"
+      ],
+      "plannedSlot": 21
+    },
+    {
+      "plannedSlot": 22,
       "result": "minecraft:stained_glass@2",
       "count": 8,
       "grid": [
@@ -812,7 +829,7 @@
       ]
     },
     {
-      "plannedSlot": 22,
+      "plannedSlot": 23,
       "result": "minecraft:stained_glass@14",
       "count": 8,
       "grid": [
@@ -828,7 +845,7 @@
       ]
     },
     {
-      "plannedSlot": 23,
+      "plannedSlot": 24,
       "result": "minecraft:stained_glass@15",
       "count": 8,
       "grid": [
@@ -844,7 +861,7 @@
       ]
     },
     {
-      "plannedSlot": 24,
+      "plannedSlot": 25,
       "result": "minecraft:stained_glass@7",
       "count": 8,
       "grid": [
@@ -860,7 +877,7 @@
       ]
     },
     {
-      "plannedSlot": 25,
+      "plannedSlot": 26,
       "result": "minecraft:stained_glass@0",
       "count": 8,
       "grid": [
@@ -876,7 +893,7 @@
       ]
     },
     {
-      "plannedSlot": 26,
+      "plannedSlot": 27,
       "result": "contenttweaker:photovoltaic_cell_vii@0",
       "count": 3,
       "grid": [
@@ -892,7 +909,7 @@
       ]
     },
     {
-      "plannedSlot": 27,
+      "plannedSlot": 28,
       "result": "solarflux:solar_panel_wyvern@0",
       "count": 2,
       "grid": [
@@ -908,7 +925,7 @@
       ]
     },
     {
-      "plannedSlot": 28,
+      "plannedSlot": 29,
       "result": "contenttweaker:photovoltaic_cell_viii@0",
       "count": 3,
       "grid": [
@@ -924,7 +941,7 @@
       ]
     },
     {
-      "plannedSlot": 29,
+      "plannedSlot": 30,
       "result": "solarflux:solar_panel_draconic@0",
       "count": 2,
       "grid": [
@@ -940,7 +957,7 @@
       ]
     },
     {
-      "plannedSlot": 30,
+      "plannedSlot": 31,
       "result": "contenttweaker:photovoltaic_cell_ix@0",
       "count": 3,
       "grid": [
@@ -956,7 +973,7 @@
       ]
     },
     {
-      "plannedSlot": 31,
+      "plannedSlot": 32,
       "result": "solarflux:solar_panel_chaotic@0",
       "count": 2,
       "grid": [
@@ -972,7 +989,7 @@
       ]
     },
     {
-      "plannedSlot": 32,
+      "plannedSlot": 33,
       "result": "contenttweaker:photovoltaic_cell_x@0",
       "count": 3,
       "grid": [
@@ -988,7 +1005,7 @@
       ]
     },
     {
-      "plannedSlot": 33,
+      "plannedSlot": 34,
       "result": "solarflux:solar_panel_neutronium@0",
       "count": 2,
       "grid": [
@@ -1004,7 +1021,7 @@
       ]
     },
     {
-      "plannedSlot": 34,
+      "plannedSlot": 35,
       "result": "contenttweaker:photovoltaic_cell_xi@0",
       "count": 3,
       "grid": [
@@ -1020,7 +1037,7 @@
       ]
     },
     {
-      "plannedSlot": 35,
+      "plannedSlot": 36,
       "result": "solarflux:solar_panel_infinity@0",
       "count": 2,
       "grid": [
@@ -1059,7 +1076,7 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 20,
+    "installed": 21,
     "enabled": 27
   },
   "futureEnderParts": [
@@ -1520,6 +1537,23 @@
     },
     "jobs": {
       "contenttweaker:industrial_leather@0": 2
+    }
+  },
+  "conduitBinder": {
+    "assemblerSlot": 21,
+    "furnaceSlot": 8,
+    "trial": {
+      "storage": {
+        "contenttweaker:energized_dark_dust@0": 5,
+        "minecraft:clay_ball@0": 10,
+        "minecraft:gravel@0": 20,
+        "minecraft:sand@0": 10
+      },
+      "pending": {
+        "enderio:item_material@22": 20,
+        "enderio:item_material@4": 20
+      },
+      "bytesUsed": 285
     }
   }
 }

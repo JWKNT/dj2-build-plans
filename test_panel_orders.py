@@ -135,7 +135,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 36)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 37)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]
@@ -291,6 +291,17 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(self.order(7, 2, stock, upstream=True, daybreak=True)["daybreak"], [])
         with self.assertRaises(ValueError):
             self.order(7, 2, daybreak=True)
+
+    def test_conduit_binder(self):
+        supply = self.db["conduitBinder"]
+        mix = self.db["plannedBranch"][supply["assemblerSlot"] - 1]
+        self.assertEqual(mix["westSlot"], 21)
+        self.assertEqual(mix["count"], 4)
+        trial = supply["trial"]
+        self.assertEqual(trial["pending"], {mix["result"]: 20, "enderio:item_material@4": 20})
+        self.assertEqual(trial["storage"], {key: mix["grid"].count(key) * 5 for key in set(mix["grid"])})
+        db = json.loads((self.folder / "recursive-orders.json").read_text())
+        self.assertEqual(db["recipes"]["enderio:item_material@4"]["ingredients"], {mix["result"]: 1})
 
     def test_furnace_osmium(self):
         order = self.db["osmiumDustTrial"]
