@@ -44,7 +44,7 @@ Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty inf
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–13 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–15 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -56,15 +56,29 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | 10–11 | Cell VI and Panel VIII |
 | 12 | Green Glass |
 | 13 | One Crystallized Menril Block into nine chunks for Cells III |
-| 14–18 | Magenta, Red, Black, Gray and White Glass |
-| 19–28 | Alternating cells and panels from Wyvern through Infinity |
-| 29–36 | Open for ingredients |
+| 14 | Four clay balls into one block for Empowered Diamatine |
+| 15 | Four vanilla slimeballs into one Congealed Slime Block for Empowered Emeradic |
+| 16–20 | Magenta, Red, Black, Gray and White Glass |
+| 21–30 | Alternating cells and panels from Wyvern through Infinity |
+| 31–36 | Open for ingredients |
 
 The [South Works](south-works.json) interface above the E8 furnace takes one plain Menril Log for one block. Use a Certus Quartz Wrench to point the interface up. The default setting can send a log straight back through the hopper. The north-facing Fluid Transposer above it extracts 1,000 mB of resin. Set its bottom to item input and its east face to fluid output with automatic output enabled. The basin to the east uses no cast. The hopper below the basin faces west into the interface. Four Energy Conduits run behind the machines from the E9 feed.
 
 The older eight-channel cable was full. From the dense junction at E4 S20, one below the hub floor, go down two, east four and north three with Fluix glass cable. Fit a Cable Anchor on the west face of the last cable. Keep clear of the P2P transport line north of the dense junction. Check that GP Powder, RF Powder and Block of Crystalized Menril are all visible in the terminal after a change.
 
 A 10-byte test returned one block from one log. The first combined order stalled after unpacking a stored block. It needed one log fed by hand. After pointing the interface upward, a fresh 54-byte order started with no blocks in storage. ME consumed two logs, cast two blocks and unpacked them into 18 chunks. Stock went from 24 to 42.
+
+### Slime from the rice farm
+
+If ME lacks ordinary slimeballs, the calculator lists a `riceAlternative` alongside the original supply list. Use this route once per four slimeballs. Each batch takes six rice and a bucket of water. Keep four blaze powder available for the first batch.
+
+1. Craft three rice into two Rice Dough twice.
+2. Arrange the four dough above, below, left and right of a water bucket. Collect all four Rice Slimeballs and recover the empty bucket.
+3. Craft the four Rice Slimeballs with four blaze powder into four Magma Cream. The bench accepts this combination even when the recipe viewer omits rice.
+4. Use the manual E39 Centrifugal Separator. The first run took 411 ticks. It returned four ordinary slimeballs and all four blaze powder.
+5. Store the slimeballs in ME for west slot 15. Reuse the powder and refill the bucket for another batch.
+
+### Menril supply
 
 West slot 13 unpacks Menril blocks. When starting with no supplies, a pair of Tier VII panels consumes 21 chunks across its Cell III batches. Three blocks make 27 chunks and leave six. Credit stored chunks before casting more blocks. The pack lists the item as `Crystalized Menril Chunk`.
 

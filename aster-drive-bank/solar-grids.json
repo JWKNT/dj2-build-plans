@@ -677,7 +677,41 @@
       "westSlot": 13
     },
     {
-      "plannedSlot": 14,
+      "westSlot": 14,
+      "result": "minecraft:clay@0",
+      "count": 1,
+      "grid": [
+        "minecraft:clay_ball@0",
+        "minecraft:clay_ball@0",
+        null,
+        "minecraft:clay_ball@0",
+        "minecraft:clay_ball@0",
+        null,
+        null,
+        null,
+        null
+      ],
+      "plannedSlot": 14
+    },
+    {
+      "westSlot": 15,
+      "result": "tconstruct:slime_congealed@0",
+      "count": 1,
+      "grid": [
+        "minecraft:slime_ball@0",
+        "minecraft:slime_ball@0",
+        null,
+        "minecraft:slime_ball@0",
+        "minecraft:slime_ball@0",
+        null,
+        null,
+        null,
+        null
+      ],
+      "plannedSlot": 15
+    },
+    {
+      "plannedSlot": 16,
       "result": "minecraft:stained_glass@2",
       "count": 8,
       "grid": [
@@ -693,7 +727,7 @@
       ]
     },
     {
-      "plannedSlot": 15,
+      "plannedSlot": 17,
       "result": "minecraft:stained_glass@14",
       "count": 8,
       "grid": [
@@ -709,7 +743,7 @@
       ]
     },
     {
-      "plannedSlot": 16,
+      "plannedSlot": 18,
       "result": "minecraft:stained_glass@15",
       "count": 8,
       "grid": [
@@ -725,7 +759,7 @@
       ]
     },
     {
-      "plannedSlot": 17,
+      "plannedSlot": 19,
       "result": "minecraft:stained_glass@7",
       "count": 8,
       "grid": [
@@ -741,7 +775,7 @@
       ]
     },
     {
-      "plannedSlot": 18,
+      "plannedSlot": 20,
       "result": "minecraft:stained_glass@0",
       "count": 8,
       "grid": [
@@ -757,7 +791,7 @@
       ]
     },
     {
-      "plannedSlot": 19,
+      "plannedSlot": 21,
       "result": "contenttweaker:photovoltaic_cell_vii@0",
       "count": 3,
       "grid": [
@@ -773,7 +807,7 @@
       ]
     },
     {
-      "plannedSlot": 20,
+      "plannedSlot": 22,
       "result": "solarflux:solar_panel_wyvern@0",
       "count": 2,
       "grid": [
@@ -789,7 +823,7 @@
       ]
     },
     {
-      "plannedSlot": 21,
+      "plannedSlot": 23,
       "result": "contenttweaker:photovoltaic_cell_viii@0",
       "count": 3,
       "grid": [
@@ -805,7 +839,7 @@
       ]
     },
     {
-      "plannedSlot": 22,
+      "plannedSlot": 24,
       "result": "solarflux:solar_panel_draconic@0",
       "count": 2,
       "grid": [
@@ -821,7 +855,7 @@
       ]
     },
     {
-      "plannedSlot": 23,
+      "plannedSlot": 25,
       "result": "contenttweaker:photovoltaic_cell_ix@0",
       "count": 3,
       "grid": [
@@ -837,7 +871,7 @@
       ]
     },
     {
-      "plannedSlot": 24,
+      "plannedSlot": 26,
       "result": "solarflux:solar_panel_chaotic@0",
       "count": 2,
       "grid": [
@@ -853,7 +887,7 @@
       ]
     },
     {
-      "plannedSlot": 25,
+      "plannedSlot": 27,
       "result": "contenttweaker:photovoltaic_cell_x@0",
       "count": 3,
       "grid": [
@@ -869,7 +903,7 @@
       ]
     },
     {
-      "plannedSlot": 26,
+      "plannedSlot": 28,
       "result": "solarflux:solar_panel_neutronium@0",
       "count": 2,
       "grid": [
@@ -885,7 +919,7 @@
       ]
     },
     {
-      "plannedSlot": 27,
+      "plannedSlot": 29,
       "result": "contenttweaker:photovoltaic_cell_xi@0",
       "count": 3,
       "grid": [
@@ -901,7 +935,7 @@
       ]
     },
     {
-      "plannedSlot": 28,
+      "plannedSlot": 30,
       "result": "solarflux:solar_panel_infinity@0",
       "count": 2,
       "grid": [
@@ -940,7 +974,7 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 13,
+    "installed": 15,
     "enabled": 18
   },
   "futureEnderParts": [

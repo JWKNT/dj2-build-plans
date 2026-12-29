@@ -74,6 +74,20 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
                                 "inputs": {k: n * jobs[key] for k, n in row["inputs"].items()}})
                 del result["make"][key]
         result["daybreak"] = batches
+    # This companion estimate leaves the ME bill unchanged. Each spin returns
+    # its blaze powder. Run one four-item batch at a time to reuse the powder.
+    slime = costs["minecraft:slime_ball@0"]
+    if slime:
+        batches = (slime + 3) // 4
+        result["riceAlternative"] = {
+            "vanillaSlimeballsNeeded": slime,
+            "fullBatches": batches,
+            "rice": 6 * batches,
+            "waterBucketFills": batches,
+            "blazePowderToBorrow": 4,
+            "blazePowderToReturn": 4,
+            "extraSlimeballs": 4 * batches - slime,
+        }
     if activations:
         result["worldActivation"] = activations
     if diamond_charge is not None:
@@ -105,7 +119,7 @@ if __name__ == "__main__":
     mode.add_argument("--upstream", action="store_true",
                         help="Include ME recipes and planned glass, dye and Ender Core recipes")
     parser.add_argument("--daybreak", action="store_true",
-                        help="Plan the separate Reconstructor and Empowerer work for solar crystals")
+                        help="Plan solar crystal steps still outside ME")
     parser.add_argument("--diamond-charge", type=int, metavar="UNITS",
                         help="Report extra Compressed Diamond for the infuser, 80 units per disc")
     args = parser.parse_args()

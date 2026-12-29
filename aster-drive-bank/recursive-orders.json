@@ -1294,6 +1294,18 @@
         "roots:spirit_herb@0": 1,
         "minecraft:cactus@0": 1
       }
+    },
+    "minecraft:clay@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:clay_ball@0": 4
+      }
+    },
+    "tconstruct:slime_congealed@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:slime_ball@0": 4
+      }
     }
   },
   "receipts": [

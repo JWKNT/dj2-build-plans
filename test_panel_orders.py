@@ -77,7 +77,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 29)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 31)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]
@@ -155,6 +155,29 @@ class SolarChain(unittest.TestCase):
                          "enderutilities:enderpart@1": 3, "minecraft:cactus@0": 1,
                          "minecraft:glass@0": 8})
         self.assertEqual(pair["remaining"], {"minecraft:stained_glass@13": 5})
+
+    def test_daybreak_compacting(self):
+        solids = self.db["plannedBranch"][13:15]
+        for row, slot, material in zip(solids, (14, 15), ("minecraft:clay_ball@0", "minecraft:slime_ball@0")):
+            self.assertEqual(row["westSlot"], slot)
+            self.assertEqual([x for x in row["grid"] if x], [material]*4)
+        pair = self.order(7, 2, installed=True)
+        self.assertEqual(pair["make"]["minecraft:clay@0"], 4)
+        self.assertEqual(pair["make"]["tconstruct:slime_congealed@0"], 2)
+        self.assertGreaterEqual(pair["supply"]["minecraft:clay_ball@0"], 16)
+        self.assertGreaterEqual(pair["supply"]["minecraft:slime_ball@0"], 8)
+
+    def test_rice_alternative(self):
+        stock = {"solarflux:solar_panel_6@0": 4, "solarflux:photovoltaic_cell_5@0": 3,
+                 "minecraft:slime_ball@0": 1}
+        plan = self.order(7, 2, stock, installed=True)
+        self.assertEqual(plan["supply"]["minecraft:slime_ball@0"], 7)
+        self.assertEqual(plan["riceAlternative"], {
+            "vanillaSlimeballsNeeded": 7, "fullBatches": 2, "rice": 12,
+            "waterBucketFills": 2, "blazePowderToBorrow": 4,
+            "blazePowderToReturn": 4, "extraSlimeballs": 1})
+        stock["minecraft:slime_ball@0"] = 8
+        self.assertNotIn("riceAlternative", self.order(7, 2, stock, installed=True))
 
     def test_daybreak_stock(self):
         base = "actuallyadditions:item_crystal"
