@@ -600,6 +600,30 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(fuel["additionalRawDiamondsNeeded"], 3)
         self.assertEqual(fuel["extraOreToGather"], 2)
 
+    def test_osmium_is_a_separate_machine_feed(self):
+        ore, ingot = "mekanism:oreblock@0", "mekanism:ingot@1"
+        stock = {ore: 3, ingot: 2, "mekanism:ingot@0": 1}
+        plan = self.order(6, 2, stock, installed=True, osmium_stock=16)
+        extra = plan.pop("osmiumCompressor")
+        self.assertEqual(plan, self.order(6, 2, stock, installed=True))
+        self.assertEqual(extra, dict(refinedObsidianIngots=31, loadedIngots=16,
+                                     ingotsToLoad=15, useRemainingMEIngots=2,
+                                     extraIngotsNeeded=13, oreToTriple=5,
+                                     extraOreToGather=2, richSlagNeeded=5))
+        enough = self.order(6, 2, stock, upstream=True, osmium_stock=32)
+        self.assertEqual(enough["osmiumCompressor"]["ingotsToLoad"], 0)
+
+    def test_osmium_does_not_spend_recipe_ingots_twice(self):
+        feed = self.order(8, 2, {"mekanism:ingot@1": 6}, installed=True,
+                          osmium_stock=56)["osmiumCompressor"]
+        self.assertEqual(feed["useRemainingMEIngots"], 1)
+        self.assertEqual(feed["extraOreToGather"], 24)
+        for invalid in (False, -1, 3.5):
+            with self.assertRaises(ValueError):
+                self.order(6, 1, installed=True, osmium_stock=invalid)
+        with self.assertRaises(ValueError):
+            self.order(6, 1, osmium_stock=0)
+
     def test_extra_diamond_ore(self):
         ore = "minecraft:diamond_ore@0"
         stock = {"minecraft:diamond@0": 26, ore: 2}

@@ -50,7 +50,15 @@ For panel ingredients, `diamondMill.oreToProcess` counts whole ore blocks and `s
 
 The ME quote omits infusion charge. With no parts in storage, a pair of Tier VI panels needs 32 Refined Obsidian Dust. That consumes 320 units of diamond infusion, or four Compressed Diamonds from an empty infuser. The installed recipes now use 27 raw diamonds for two Tier VI panels from scratch, including three for Diamatine. With an empty infuser and no discs, budget 31 diamonds in total. A separate order for four discs used 40 bytes and four diamonds. The pending Machine Frame finished after the refill. No discs remained visible in ME. Look for progress in the CPU and check the local charge before repeating an order.
 
-Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty infuser. Substitute the measured charge in units and pass the same stock file used for the panel order. Each loose disc in ME offsets 80 units. The `diamondInfuser` estimate counts Refined Obsidian Dust and Reinforced Alloy. It keeps the refill separate from the main quote so the diamond cost for GP Powder is counted only once. Order the indicated discs first. Check osmium at the compressor separately and allow for any other jobs running on the same machines.
+Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty infuser. Substitute the measured charge in units and pass the same stock file used for the panel order. Each loose disc in ME offsets 80 units. The `diamondInfuser` estimate counts Refined Obsidian Dust and Reinforced Alloy. It keeps the refill separate from the main quote so the diamond cost for GP Powder is counted only once. Order the indicated discs first. Allow for any other jobs running on the same machines.
+
+### Budget the compressor supply
+
+An 80-byte ME request took eight Refined Obsidian Dust and returned eight Refined Obsidian Ingots. The order window only showed the dust. Check the lower slot on [MEK 04](../east-machine-gallery/#station-upgrades) before sending a large job.
+
+Run `python3 solar_order.py 8 2 --installed --stock stock.json --diamond-charge 0 --osmium-stock 47` with the actual infusion charge and the number of Osmium Ingots in the machine. Keep that slot out of the ME stock file. The `osmiumCompressor` budget allows one ingot per Refined Obsidian at eight Speed and eight Energy upgrades. It ignores gas in the tank and assumes no competing jobs. Check the supply between batches.
+
+Use `ingotsToLoad` to plan refills. The slot holds at most 64 ingots at once. The calculator first reserves ingots needed for ordinary ME recipes. Its `oreToTriple` assumes one Rich Slag per Osmium Ore for three ingots at the induction smelter. `extraOreToGather` deducts ore on hand. Check Rich Slag separately. A pair of Tier VIII panels from scratch needs 128 Refined Obsidian Ingots, so even a full input slot needs a refill.
 
 ## West solar workbench
 

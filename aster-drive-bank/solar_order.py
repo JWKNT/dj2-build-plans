@@ -5,7 +5,8 @@ import json
 from pathlib import Path
 
 
-def order(tier, amount, stock=None, upstream=False, installed=False, diamond_charge=None, daybreak=False):
+def order(tier, amount, stock=None, upstream=False, installed=False, diamond_charge=None, daybreak=False,
+          osmium_stock=None):
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
     joint = {}
@@ -148,6 +149,21 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             extraOreToProcess=ore,
             extraOreToGather=max(0, ore - inventory["minecraft:diamond_ore@0"]),
         )
+    if osmium_stock is not None:
+        if not (installed or upstream) or type(osmium_stock) is not int or osmium_stock < 0:
+            raise ValueError("Supply whole compressor ingots and select --upstream or --installed")
+        operations = jobs["mekanism:ingot@0"]
+        feed = max(0, operations - osmium_stock)
+        available = min(feed, inventory["mekanism:ingot@1"])
+        missing = feed - available
+        ore = (missing + 2) // 3
+        result["osmiumCompressor"] = {
+            "refinedObsidianIngots": operations, "loadedIngots": osmium_stock,
+            "ingotsToLoad": feed, "useRemainingMEIngots": available,
+            "extraIngotsNeeded": missing, "oreToTriple": ore,
+            "extraOreToGather": max(0, ore - inventory["mekanism:oreblock@0"]),
+            "richSlagNeeded": ore,
+        }
     return result
 
 
@@ -165,10 +181,15 @@ if __name__ == "__main__":
                         help="Plan solar crystal steps still outside ME")
     parser.add_argument("--diamond-charge", type=int, metavar="UNITS",
                         help="Report extra Compressed Diamond for the infuser, 80 units per disc")
+    parser.add_argument("--osmium-stock", type=int, metavar="INGOTS",
+                        help="Budget Refined Obsidian using osmium already in the compressor")
     args = parser.parse_args()
+    if args.osmium_stock is not None and (args.osmium_stock < 0 or not (args.installed or args.upstream)):
+        parser.error("--osmium-stock needs nonnegative ingots and either --installed or --upstream")
     if args.daybreak and not (args.installed or args.upstream):
         parser.error("--daybreak needs --installed or --upstream")
     if args.diamond_charge is not None and (args.diamond_charge < 0 or not (args.installed or args.upstream)):
         parser.error("--diamond-charge needs nonnegative units and either --installed or --upstream")
     stock = json.loads(args.stock.read_text()) if args.stock else {}
-    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed, args.diamond_charge, args.daybreak), indent=2))
+    print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed, args.diamond_charge,
+                           args.daybreak, args.osmium_stock), indent=2))

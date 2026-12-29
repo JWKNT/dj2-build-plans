@@ -82,7 +82,7 @@ The chamber opens off the north side of the service walk at E65–67, S4. The sh
 
 Four graphite ribs at E64 and E68, N5 and S3, connect the ceiling lights to the piers. Install the north ribs first so the trim can attach without touching the Mekanism line above. Keep the three-wide entrance clear.
 
-**The north drill is running.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1 and holds three white lenses at depth 150. The [green item conduit return](laser-return.json) sends ores to ME. Keep lens access disabled on the top face of the Laser Base. Before enabling extraction, verify the top face exposes only ores and all three lenses remain in the machine.
+**The north drill is running.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1. The initial iridium setup used three white lenses at depth 150. The [green item conduit return](laser-return.json) sends ores to ME. Keep lens access disabled on the top face of the Laser Base. Before enabling extraction, verify the top face exposes only ores and all three lenses remain in the machine.
 
 Start above the base at E66, up −3, N1. Rise to up −1 and turn south to S6. Turn west to E61 and insert upward. E62’s existing output joins this run at E63, S6 from above. Use extract only, always active, on the downward connection to the Laser Base. Use insert only at the west end. During the first transfer five iridium ores and two Nether Quartz ores left the base. The laser retained all three lenses and ME received the ores.
 
@@ -99,6 +99,14 @@ For Methodology processors, use the E62 induction smelter twice. One iridium ore
 The installer mounted the east drill facing east at E68, N1, level −4. Leave E67 clear at beam height. Fit a floor lever at E69 on the same row, oriented east–west. Require a high signal. The extension shares the north installation’s origin and base. Fit Ender Energy Conduits by hand from the ceiling tap at E66, N1 on level −1, across to E68 and down to level −3. The overlay shows the lever off. All six placements were checked in the chamber. Both beam paths were clear. The 64 open, two-block-high spaces surveyed over the tiled floor measured light 11–14. Keep the south and west pads free.
 
 The operator timed one ore every 149 seconds with one drill and 75.1 seconds with two. That works out to about 48 ores per hour combined if the measured rate holds. Both energy buffers stayed full at 50,000 FE. The generator refilled the bank from 92.5 to 100.2 million FE. Biodiesel measured 180,000 mB at both ends of the trial. Check the return and fuel trend after a full cycle under any new machine load.
+
+### Osmium setting
+
+For solar components, set the depth to 1. Use three gray lenses (`industrialforegoing:laser_lens@7`) in sockets 1–3. The six sockets appear twice in some inventory views. Count each socket once. Keep the top connection restricted to ore.
+
+With both levers off, take out one white lens and use the iron Chisel to select gray. Fit the converted lens back into the empty socket before moving on. The three conversions used no Mithril. The first run with both beams on showed work advancing from 65 to 87 out of 100 and all three lenses still fitted. This setting favors Osmium Ore and Silver Ore. It cannot guarantee a particular drop.
+
+To return to iridium, stop both beams, chisel each lens back to white, set depth 150 and restart when the bank has capacity. Check both levers and confirm the work counter is moving in the open Laser Base menu.
 
 ## Upper rails and eaves
 
