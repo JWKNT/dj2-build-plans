@@ -11,7 +11,15 @@ class SolarTaps(unittest.TestCase):
         roof = json.loads((root / "solar-roof.json").read_text())
         self.assertEqual(plan["origin"], roof["origin"])
         self.assertEqual(plan["axes"], roof["axes"])
-        self.assertEqual(plan["status"], "proposal")
+        self.assertEqual(plan["status"], "four taps installed, two panels running")
+        ports = {tuple(row["at"]): row for row in plan["verifiedConnections"]}
+        self.assertEqual(len(ports), 4)
+        for (x, y, z), row in ports.items():
+            self.assertEqual(row["panelAbove"], x == 1)
+            self.assertIn("east" if x == 0 else "west", row["links"])
+            self.assertIn("north" if z == -2 else "south", row["links"])
+        self.assertIn("down", ports[1, 12, -3]["links"])
+        self.assertIn("east", ports[1, 12, -2]["links"])
         live = roof["current"]
         self.assertEqual(plan["preserved"], live["panels"] + live["taps"])
         blocks = {(x, y, z): kind for x, y, z, kind, _ in plan["blocks"]}

@@ -1,5 +1,5 @@
 {
-  "status": "proposal",
+  "status": "four taps installed, two panels running",
   "origin": "Generator hall energy cube",
   "axes": [
     "east",
@@ -62,7 +62,7 @@
       12,
       -3,
       "C",
-      "new tap"
+      "installed"
     ],
     [
       0,
@@ -76,7 +76,7 @@
       12,
       -2,
       "C",
-      "new tap"
+      "installed"
     ],
     [
       0,
@@ -112,5 +112,57 @@
       -2
     ]
   ],
-  "replaceUnderNew": "chisel:cobblestone@6"
+  "replaceUnderNew": "chisel:cobblestone@6",
+  "verifiedConnections": [
+    {
+      "at": [
+        0,
+        12,
+        -3
+      ],
+      "links": [
+        "south",
+        "east"
+      ],
+      "panelAbove": false
+    },
+    {
+      "at": [
+        0,
+        12,
+        -2
+      ],
+      "links": [
+        "north",
+        "east"
+      ],
+      "panelAbove": false
+    },
+    {
+      "at": [
+        1,
+        12,
+        -3
+      ],
+      "links": [
+        "down",
+        "south",
+        "west"
+      ],
+      "panelAbove": true
+    },
+    {
+      "at": [
+        1,
+        12,
+        -2
+      ],
+      "links": [
+        "north",
+        "west",
+        "east"
+      ],
+      "panelAbove": true
+    }
+  ]
 }

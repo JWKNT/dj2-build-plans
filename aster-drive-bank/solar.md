@@ -22,6 +22,8 @@ The second order also made 24 Cells I, 12 II, six III and three IV. It used the 
 
 **Single order on the expanded CPU.** With two Tier V panels and no Mana Dust in storage, ME delivered two Tier VI panels in one 5,070-byte request. The two adjacent 4k storage blocks accepted the job. It included 24 Mana Dust, 72 mirrors and 32 Tier I panels. Use the two-step method above if the larger CPU is busy.
 
+**Parallel production.** A 3,868-byte request delivered two fresh Tier VI panels on the expanded CPU. ME used twelve stored Tier I panels and two Tier V panels. It made twenty more I, sixteen II, eight III, four IV and two V along the way. That order also completed three Empowered Palis through the Empowerer. A 747-byte job on a second CPU supplied twelve new Tier I panels for the next run. Verify both item counts before starting the next order. The byte cost changes with the contents of storage.
+
 Keep freshly crafted panels in ME until they reach their intended tier. Check the stored item tags before using a previously installed panel in a pattern.
 
 ## Budget the upgrade
@@ -216,7 +218,7 @@ Large requests can exceed the CPU. Stage the lower tiers and check the live quot
 
 ## Generator hall roof
 
-**Current layout.** Read the `current` section of [the roof plan](solar-roof.json) for the installed Tier VIII pair. One panel sits on each tap. The center and west positions are clear. Both panel displays read 32,768 FE/t at 100% efficiency. Together the panels hold 256 million FE and can generate 65,536 FE/t in full sun. The bank signal rose from 13 to 14 after installation. The existing south connection accepts at most 20,480 FE/t. Excess generation can replenish the panels' own buffers.
+**Current layout.** Read the `current` section of [the roof plan](solar-roof.json) for the installed Tier VIII pair. One panel sits on each tap. Two more taps are ready in the center row. Keep the west aisle clear. Both panel displays read 32,768 FE/t at 100% efficiency. Together the panels hold 256 million FE and can generate 65,536 FE/t in full sun. The bank signal rose from 13 to 14 after installation. The existing south connection accepts at most 20,480 FE/t. Excess generation can replenish the panels' own buffers.
 
 **Count the connections.** The installed Ender IO version pools energy across the network and checks the transfer limit at each external connection. The two roof taps can accept up to 40,960 FE/t combined. The original south cube connection and the newer branch towards the hub share those taps. A second destination can draw from the network at the same time. It does not increase the number of panel taps. A full cube or idle hub may draw far less than the limit.
 
@@ -226,13 +228,17 @@ For two panels producing 65,536 FE/t, handling the whole peak through Ender Ener
 
 **Second cycle.** The gauge stayed at 14 on all 142 readings over 24,511 ticks during ME orders and the start of a small quarry trial. This measures the bank level. It does not establish maximum throughput.
 
-### Four-tap roof proposal
+<a id="four-tap-roof-proposal"></a>
+
+### Four roof taps
 
 [Existing and proposed blocks](four-taps.json) · [Placement overlay](four-taps.nbt)
 
-Keep both east panels and their taps in service. Work from the west aisle. Replace just the two cobblestone tiles immediately west of the existing taps, one at a time. Use one Ender Energy Conduit per tile. Confirm each joins the adjacent bundle before placing a Tier VIII panel directly over it. Check all four panels for clear sky and review their charge during a working night. Keep the two recovered tiles in ME.
+All four Ender Energy Conduits are installed. The two center taps replaced two cobblestone tiles. Each connects east to a live tap and across to the other center tap. The northeast tap still feeds down and the southeast tap still feeds east. The bank read 14/15 after installation. Both existing panels had clear sky.
 
-The proposed square has 512 million FE of internal storage and peaks at 131,072 FE/t. Four taps could accept up to 81,920 FE/t. Delivery is also limited by the receiving connections. Before changing the cube wiring, measure the actual demand of each branch under load. The placement overlay shows the conduits as empty bundles. Fit the power conduits by hand.
+Work from the west aisle. The east aisle now contains a vertical cable. Place one additional Tier VIII panel on each exposed tap. Check all four for clear sky and review their charge during a working night.
+
+The completed square will have 512 million FE of internal storage and peaks at 131,072 FE/t. Four taps could accept up to 81,920 FE/t. Delivery is also limited by the receiving connections. Before changing the cube wiring, measure the actual demand of each branch under load. The placement overlay shows the conduits as empty bundles. Fit the power conduits by hand.
 
 ### Previous array and baseline
 
