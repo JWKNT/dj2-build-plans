@@ -159,6 +159,12 @@ Press 02 slot 10 supplies one Signalum Gear per crystal. Put four Signalum Ingot
 
 The fourth Empowerer pattern uses these ingredients, a Restonia Crystal from the Reconstructor and an Infernal Bulb. See the [stand filters](../empowerer/README.md#solar-crystal-line) for the exact positions. ME returned 7 Empowered Restonia in a single 98-byte order. The subsequent steam step still needs a charged reaction chamber.
 
+## From Cell I to Cell VI
+
+The [two order records](solar-grids.json) under `cellTrials` cover the six photovoltaic cell tiers. A 547-byte order made six of each tier through V. A second order used three of those Cells V and three Green Glass for three Cells VI. ME produced three Enhanced Ender Alloys from scratch in that 254-byte order, including three Ender Ropes, nine Basic Ender Alloys, ten Osmiridium and the joint Iridium and Platinum operation. Stock six Industrial Leather and three Steaming Restonia for this step. Three Cells V remained for the Tier VII panel pair.
+
+The steam trial was manual. Seven Empowered Restonia and 7,000 mB steam became seven Steaming Restonia. Starting with 624 units of D-T, returning 180 after each cycle left 204. Turn off gas eject while recycling in a shared chamber. Use a Gauge Dropper on the output gauge, then empty it into the input. Recover residual gas and restore the original settings before switching recipes.
+
 ## Generator hall roof
 
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.

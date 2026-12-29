@@ -1332,5 +1332,96 @@
         "bytesUsed": 113
       }
     }
-  }
+  },
+  "cellTrials": [
+    {
+      "requested": "solarflux:photovoltaic_cell_5@0",
+      "delivered": 6,
+      "bytes": 547,
+      "inputs": {
+        "actuallyadditions:item_crystal_empowered@1": 6,
+        "actuallyadditions:item_misc@5": 1,
+        "alchemistry:ingot@3": 6,
+        "appliedenergistics2:material@5": 6,
+        "contenttweaker:rf_powder@0": 1,
+        "integrateddynamics:crystalized_menril_chunk@0": 6,
+        "minecraft:blaze_powder@0": 2,
+        "minecraft:diamond@0": 1,
+        "minecraft:dye@4": 2,
+        "minecraft:experience_bottle@0": 1,
+        "minecraft:glass@0": 22,
+        "minecraft:glowstone_dust@0": 1,
+        "minecraft:iron_ingot@0": 9,
+        "minecraft:redstone@0": 11,
+        "minecraft:snowball@0": 1,
+        "minecraft:stained_glass@11": 2,
+        "minecraft:stained_glass@3": 6,
+        "minecraft:stained_glass@5": 6,
+        "minecraft:stained_glass@9": 6,
+        "thermalfoundation:material@1024": 1,
+        "thermalfoundation:material@1027": 1,
+        "thermalfoundation:material@128": 3,
+        "thermalfoundation:material@129": 1,
+        "thermalfoundation:material@160": 1,
+        "thermalfoundation:material@2049": 2,
+        "thermalfoundation:material@2051": 2,
+        "thermalfoundation:material@2053": 2,
+        "thermalfoundation:material@770": 1,
+        "thermalfoundation:material@771": 1,
+        "thermalfoundation:material@772": 1,
+        "thermalfoundation:material@802": 3
+      },
+      "jobs": {
+        "actuallyadditions:item_dust@7": 1,
+        "contenttweaker:gp_powder@0": 1,
+        "contenttweaker:rf_powder@0": 2,
+        "enderio:item_alloy_ingot@0": 6,
+        "enderio:item_alloy_ingot@4": 6,
+        "immersiveengineering:material@17": 3,
+        "mekanism:otherdust@0": 1,
+        "minecraft:stained_glass@11": 16,
+        "solarflux:mirror@0": 6,
+        "solarflux:photovoltaic_cell_1@0": 6,
+        "solarflux:photovoltaic_cell_2@0": 6,
+        "solarflux:photovoltaic_cell_3@0": 6,
+        "solarflux:photovoltaic_cell_4@0": 6,
+        "solarflux:photovoltaic_cell_5@0": 6,
+        "thermalfoundation:material@1024": 2,
+        "thermalfoundation:material@1025": 2,
+        "thermalfoundation:material@1026": 2,
+        "thermalfoundation:material@1027": 2,
+        "thermalfoundation:material@1028": 2,
+        "thermalfoundation:material@160": 6,
+        "thermalfoundation:material@163": 4,
+        "thermalfoundation:material@99": 1
+      }
+    },
+    {
+      "requested": "solarflux:photovoltaic_cell_6@0",
+      "delivered": 3,
+      "bytes": 254,
+      "inputs": {
+        "contenttweaker:industrial_leather@0": 6,
+        "contenttweaker:steaming_restonia_crystal@0": 3,
+        "enderio:item_material@15": 3,
+        "mekanism:ingot@1": 5,
+        "minecraft:stained_glass@13": 3,
+        "minecraft:string@0": 12,
+        "solarflux:photovoltaic_cell_5@0": 3,
+        "thermalfoundation:material@135": 4,
+        "thermalfoundation:material@167": 9,
+        "thermalfoundation:material@866": 1,
+        "thermalfoundation:ore@7": 1
+      },
+      "jobs": {
+        "enderutilities:enderpart@0": 9,
+        "enderutilities:enderpart@1": 3,
+        "enderutilities:enderpart@21": 3,
+        "plustic:osmiridiumingot@0": 10,
+        "solarflux:photovoltaic_cell_6@0": 3,
+        "thermalfoundation:material@134": 1,
+        "thermalfoundation:material@135": 3
+      }
+    }
+  ]
 }

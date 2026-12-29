@@ -255,6 +255,21 @@ class SolarChain(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.order(7, 2, daybreak=True)
 
+    def test_two_cell_orders(self):
+        fifth, sixth = self.db["cellTrials"]
+        for tier, record, count in [(5, fifth, 6), (6, sixth, 3)]:
+            cell = f"solarflux:photovoltaic_cell_{tier}@0"
+            self.assertEqual(record["requested"], cell)
+            self.assertEqual(record["delivered"], count)
+            net = self.trial_balance(record)
+            self.assertEqual(net[cell], count)
+            self.assertTrue(all(q >= 0 for q in net.values()))
+        for tier in range(1, 6):
+            self.assertEqual(fifth["jobs"][f"solarflux:photovoltaic_cell_{tier}@0"], 6)
+        self.assertEqual(sixth["inputs"][fifth["requested"]], 3)
+        self.assertEqual(sixth["inputs"]["contenttweaker:steaming_restonia_crystal@0"], 3)
+        self.assertEqual(sixth["jobs"]["enderutilities:enderpart@1"], 3)
+
     def test_ender_alloy_trial(self):
         trial = self.db["enderAlloyTrial"]
         balance = self.trial_balance(trial)
