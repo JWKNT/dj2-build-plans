@@ -258,15 +258,27 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(cells[0, 2, 1], "enderio:item_item_conduit@0")
         self.assertEqual((line["return"]["down"], line["return"]["west"]), ("extract", "insert"))
         self.assertEqual(line["range"], 2)
-        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4, 0)])
+        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4, 0)] + ["minecraft:prismarine_shard@0"])
         billed = self.order(7, 2, installed=True)["make"]
-        self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0])
+        self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0, 9])
         self.assertEqual([x["output"] for x in line["slots"]], line["filter"]["allow"])
-        self.assertEqual([x["after"] - x["before"] for x in line["slots"]], [1, 1, 1, 6])
+        self.assertEqual([x["after"] - x["before"] for x in line["slots"]], [1, 1, 1, 6, 4])
         self.assertEqual(line["slots"][3]["source"], "minecraft:redstone@0")
         recipes = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
         for x in line["slots"]:
             self.assertEqual(recipes[x["output"]], {"yieldPerOperation": 1, "ingredients": {x["source"]: 1}})
+
+    def test_solar_quartz_shards(self):
+        key = "minecraft:prismarine_shard@0"
+        run = self.order(7, 2, {key: 5}, installed=True)
+        self.assertEqual(run["make"][key], 4)
+        self.assertNotIn(key, run["supply"])
+        full = self.order(7, 2, {key: 9}, installed=True)
+        self.assertNotIn(key, full["make"])
+        self.assertEqual(run["supply"]["minecraft:quartz_ore@0"], 1)
+        self.assertEqual(run["make"]["minecraft:quartz@0"], 6)
+        self.assertEqual(run["remaining"]["minecraft:quartz@0"], 2)
+        self.assertNotIn("minecraft:quartz_ore@0", full["supply"])
 
     def test_daybreak_stock(self):
         base = "actuallyadditions:item_crystal"

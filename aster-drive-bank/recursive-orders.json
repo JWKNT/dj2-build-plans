@@ -1478,6 +1478,12 @@
       "ingredients": {
         "enderio:item_material@22": 1
       }
+    },
+    "minecraft:prismarine_shard@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:quartz@0": 1
+      }
     }
   },
   "receipts": [
