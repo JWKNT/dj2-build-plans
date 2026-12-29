@@ -1348,6 +1348,28 @@
         "enderutilities:enderpart@21": 1,
         "contenttweaker:steaming_restonia_crystal@0": 1
       }
+    },
+    "wrcbe:material@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:obsidian@0": 2
+      }
+    },
+    "enderutilities:enderpart@10": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "wrcbe:material@0": 4,
+        "enderutilities:enderpart@0": 4,
+        "quantumflux:craftingpiece@3": 1
+      }
+    },
+    "enderutilities:enderpart@11": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "wrcbe:material@0": 4,
+        "enderutilities:enderpart@1": 4,
+        "enderutilities:enderpart@10": 1
+      }
     }
   },
   "receipts": [

@@ -728,7 +728,58 @@
       "plannedSlot": 16
     },
     {
-      "plannedSlot": 17,
+      "result": "wrcbe:material@0",
+      "count": 1,
+      "grid": [
+        "minecraft:obsidian@0",
+        null,
+        null,
+        "minecraft:obsidian@0",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "westSlot": 17,
+      "plannedSlot": 17
+    },
+    {
+      "result": "enderutilities:enderpart@10",
+      "count": 1,
+      "grid": [
+        "wrcbe:material@0",
+        "enderutilities:enderpart@0",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@0",
+        "quantumflux:craftingpiece@3",
+        "enderutilities:enderpart@0",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@0",
+        "wrcbe:material@0"
+      ],
+      "westSlot": 18,
+      "plannedSlot": 18
+    },
+    {
+      "result": "enderutilities:enderpart@11",
+      "count": 1,
+      "grid": [
+        "wrcbe:material@0",
+        "enderutilities:enderpart@1",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@1",
+        "enderutilities:enderpart@10",
+        "enderutilities:enderpart@1",
+        "wrcbe:material@0",
+        "enderutilities:enderpart@1",
+        "wrcbe:material@0"
+      ],
+      "westSlot": 19,
+      "plannedSlot": 19
+    },
+    {
+      "plannedSlot": 20,
       "result": "minecraft:stained_glass@2",
       "count": 8,
       "grid": [
@@ -744,7 +795,7 @@
       ]
     },
     {
-      "plannedSlot": 18,
+      "plannedSlot": 21,
       "result": "minecraft:stained_glass@14",
       "count": 8,
       "grid": [
@@ -760,7 +811,7 @@
       ]
     },
     {
-      "plannedSlot": 19,
+      "plannedSlot": 22,
       "result": "minecraft:stained_glass@15",
       "count": 8,
       "grid": [
@@ -776,7 +827,7 @@
       ]
     },
     {
-      "plannedSlot": 20,
+      "plannedSlot": 23,
       "result": "minecraft:stained_glass@7",
       "count": 8,
       "grid": [
@@ -792,7 +843,7 @@
       ]
     },
     {
-      "plannedSlot": 21,
+      "plannedSlot": 24,
       "result": "minecraft:stained_glass@0",
       "count": 8,
       "grid": [
@@ -808,7 +859,7 @@
       ]
     },
     {
-      "plannedSlot": 22,
+      "plannedSlot": 25,
       "result": "contenttweaker:photovoltaic_cell_vii@0",
       "count": 3,
       "grid": [
@@ -824,7 +875,7 @@
       ]
     },
     {
-      "plannedSlot": 23,
+      "plannedSlot": 26,
       "result": "solarflux:solar_panel_wyvern@0",
       "count": 2,
       "grid": [
@@ -840,7 +891,7 @@
       ]
     },
     {
-      "plannedSlot": 24,
+      "plannedSlot": 27,
       "result": "contenttweaker:photovoltaic_cell_viii@0",
       "count": 3,
       "grid": [
@@ -856,7 +907,7 @@
       ]
     },
     {
-      "plannedSlot": 25,
+      "plannedSlot": 28,
       "result": "solarflux:solar_panel_draconic@0",
       "count": 2,
       "grid": [
@@ -872,7 +923,7 @@
       ]
     },
     {
-      "plannedSlot": 26,
+      "plannedSlot": 29,
       "result": "contenttweaker:photovoltaic_cell_ix@0",
       "count": 3,
       "grid": [
@@ -888,7 +939,7 @@
       ]
     },
     {
-      "plannedSlot": 27,
+      "plannedSlot": 30,
       "result": "solarflux:solar_panel_chaotic@0",
       "count": 2,
       "grid": [
@@ -904,7 +955,7 @@
       ]
     },
     {
-      "plannedSlot": 28,
+      "plannedSlot": 31,
       "result": "contenttweaker:photovoltaic_cell_x@0",
       "count": 3,
       "grid": [
@@ -920,7 +971,7 @@
       ]
     },
     {
-      "plannedSlot": 29,
+      "plannedSlot": 32,
       "result": "solarflux:solar_panel_neutronium@0",
       "count": 2,
       "grid": [
@@ -936,7 +987,7 @@
       ]
     },
     {
-      "plannedSlot": 30,
+      "plannedSlot": 33,
       "result": "contenttweaker:photovoltaic_cell_xi@0",
       "count": 3,
       "grid": [
@@ -952,7 +1003,7 @@
       ]
     },
     {
-      "plannedSlot": 31,
+      "plannedSlot": 34,
       "result": "solarflux:solar_panel_infinity@0",
       "count": 2,
       "grid": [
@@ -991,8 +1042,8 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 16,
-    "enabled": 18
+    "installed": 19,
+    "enabled": 27
   },
   "futureEnderParts": [
     {

@@ -77,7 +77,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 32)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 35)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]
@@ -259,6 +259,24 @@ class SolarChain(unittest.TestCase):
                                           "thermalfoundation:material@135": 2,
                                           "thermalfoundation:material@134": 1}))
 
+    def test_solar_consumables(self):
+        stock = {"solarflux:solar_panel_7@0": 4}
+        fresh = self.order(8, 2, stock, upstream=True)
+        for kind in ("imp", "buffalo"):
+            self.assertEqual(fresh["industrialLeather"][kind]["wholeHides"], 6)
+        self.assertEqual(fresh["steamingRestonia"]["dtFuelRequiredWithRecycling"], 840)
+        stock.update({"contenttweaker:industrial_leather@0": 2,
+                      "contenttweaker:buffao_hide_scrap@0": 4,
+                      "contenttweaker:steaming_restonia_crystal@0": 10})
+        partial = self.order(8, 2, stock, upstream=True)
+        self.assertEqual(partial["industrialLeather"]["buffalo"]["wholeHides"], 4)
+        self.assertEqual(partial["industrialLeather"]["imp"]["wholeHides"], 6)
+        self.assertEqual(partial["steamingRestonia"]["dtFuelRequiredWithRecycling"], 240)
+        stock["enderutilities:enderpart@1"] = 11
+        supplied = self.order(8, 2, stock, upstream=True)
+        self.assertNotIn("industrialLeather", supplied)
+        self.assertNotIn("steamingRestonia", supplied)
+
     def test_core_activation(self):
         part = "enderutilities:enderpart@"
         core = part + "16"
@@ -267,6 +285,12 @@ class SolarChain(unittest.TestCase):
         for meta, count in [(0, 41), (21, 11), (1, 11), (10, 2), (11, 2), (16, 2)]:
             self.assertEqual(pair["make"][part + str(meta)], count)
         self.assertEqual(pair["supply"]["contenttweaker:industrial_leather@0"], 22)
+        self.assertEqual(pair["make"]["wrcbe:material@0"], 16)
+        stocked = self.order(8, 2, {**stock, part + "10": 1}, upstream=True)
+        self.assertEqual(stocked["make"]["wrcbe:material@0"], 12)
+        self.assertEqual(stocked["make"][part + "0"], 37)
+        self.assertEqual(pair["supply"]["minecraft:obsidian@0"] -
+                         stocked["supply"]["minecraft:obsidian@0"], 8)
         targets = ["minecraft:end_crystal@0", "contenttweaker:stabilized_end_crystal@0"]
         self.assertEqual(pair["worldActivation"][core], {"items": 2, "useOneOf": targets})
         for target in targets:

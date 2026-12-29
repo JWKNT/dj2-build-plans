@@ -44,7 +44,7 @@ Run `python3 solar_order.py 6 2 --installed --diamond-charge 0` for an empty inf
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–16 are installed and marked with `westSlot`. Eighteen slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–19 are installed and marked with `westSlot`. Twenty-seven slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -59,9 +59,12 @@ Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at th
 | 14 | Four clay balls into one block for Empowered Diamatine |
 | 15 | Four vanilla slimeballs into one Congealed Slime Block for Empowered Emeradic |
 | 16 | Ender Rope for Enhanced Ender Alloy |
-| 17–21 | Magenta, Red, Black, Gray and White Glass |
-| 22–31 | Alternating cells and panels from Wyvern through Infinity |
-| 32–36 | Open for ingredients |
+| 17 | Obsidian Stick |
+| 18 | Inactive Ender Core (Basic) |
+| 19 | Inactive Ender Core (Enhanced) |
+| 20–24 | Magenta, Red, Black, Gray and White Glass |
+| 25–34 | Alternating cells and panels from Wyvern through Infinity |
+| 35–36 | Open for ingredients |
 
 The [South Works](south-works.json) interface above the E8 furnace takes one plain Menril Log for one block. Use a Certus Quartz Wrench to point the interface up. The default setting can send a log straight back through the hopper. The north-facing Fluid Transposer above it extracts 1,000 mB of resin. Set its bottom to item input and its east face to fluid output with automatic output enabled. The basin to the east uses no cast. The hopper below the basin faces west into the interface. Four Energy Conduits run behind the machines from the E9 feed.
 
@@ -196,9 +199,17 @@ For two Tier VIII panels, set aside four plain Tier VII panels, three Cells VI a
 
 The E9 Alloy Smelter uses slots 23 and 24 for Basic and Enhanced Ender Alloy. Leave blocking mode enabled. The west assembler makes Ender Rope in slot 16. A single 79-byte order returned one Enhanced Ender Alloy with all three stocks empty. ME made two Osmiridium, three Basic Ender Alloy and one Ender Rope in the same order. The `enderAlloyTrial` record in [the grids](solar-grids.json) lists the withdrawals and jobs.
 
+One 128-byte order delivered an Inactive Ender Core (Basic). It used eight Obsidian for four sticks and four Enderium for the alloys. ME also made all four Osmiridium and all four Basic Ender Alloy in that order. Each Enhanced Core needs four more sticks, so budget 32 Obsidian for a pair starting with no sticks or cores.
+
 The alloy bill includes the cores themselves. With no Ender Utilities parts on hand, the pair needs 11 Enhanced Ender Alloy and 41 Basic Ender Alloy. The enhanced alloy line alone takes 22 Industrial Leather and 11 Steaming Restonia Crystals. Count four enhanced ingots per core plus the three for the cells. Each enhanced ingot uses three basic ingots across two recipes. Each core also uses four basic ingots in its first stage.
 
-Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. Until the interaction has a tested automatic route, keep active cores stocked in ME.
+Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. The stabilized block is a later option. Its Thaumcraft infusion already needs an activated higher-tier core (metadata 17). Until an activation station has passed a test, keep active cores stocked in ME.
+
+### Supply the alloy line
+
+One pair of VIII panels needs 22 Industrial Leather when all 11 enhanced ingots must be made. Each leather takes a Treated Leather, a Buffalo Hide Scrap, an Imp Leather Scrap, Stalicripe and sugar. Two hides or two Imp Leather yield eight matching scraps. For 22 of each scrap, start with six of each whole material. The Arc Furnace can combine these directly. The Chemical Injection Chamber route uses the same inputs combined as Raw Industrial Leather and another 200 units of sodium per leather.
+
+The eleven Steaming Restonia Crystals require eleven Empowered Restonia and eleven buckets of steam. The Pressurized Reaction Chamber takes 240 units of D-T Fuel per cycle and returns 180. With full recycling, have 840 units available for eleven consecutive cycles. Without recycling, budget 2,640 and provide room for 1,980 in the output. These are supply estimates. The verified Ender Alloy order drew its leather and Steaming Restonia from storage.
 
 ## Power checks
 

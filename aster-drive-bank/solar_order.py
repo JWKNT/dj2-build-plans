@@ -88,6 +88,29 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             "blazePowderToReturn": 4,
             "extraSlimeballs": 4 * batches - slime,
         }
+    # Estimate only the shortfall after consuming stock. These manual routes
+    # do not add recipes or subtract ingredients from the ME quote.
+    leather = costs["contenttweaker:industrial_leather@0"]
+    if leather:
+        def scraps(item):
+            held = min(inventory[item], leather)
+            batches = (leather - held + 7) // 8
+            return {"useStored": held, "wholeHides": 2 * batches,
+                    "surplusScraps": 8 * batches + held - leather}
+
+        result["industrialLeather"] = {
+            "needed": leather, "treatedLeather": leather, "stalicripe": leather,
+            "sugar": leather, "buffalo": scraps("contenttweaker:buffao_hide_scrap@0"),
+            "imp": scraps("contenttweaker:imp_leather_scrap@0"),
+            "sodiumIfUsingInjection": 200 * leather,
+        }
+    steam = costs["contenttweaker:steaming_restonia_crystal@0"]
+    if steam:
+        result["steamingRestonia"] = {
+            "empoweredRestonia": steam, "steamMB": 1000 * steam,
+            "dtFuelInput": 240 * steam, "dtFuelReturned": 180 * steam,
+            "dtFuelRequiredWithRecycling": 240 + 60 * (steam - 1),
+        }
     if activations:
         result["worldActivation"] = activations
     if diamond_charge is not None:
