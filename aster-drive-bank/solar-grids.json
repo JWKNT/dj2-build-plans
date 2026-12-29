@@ -779,7 +779,24 @@
       "plannedSlot": 19
     },
     {
-      "plannedSlot": 20,
+      "westSlot": 20,
+      "result": "minecraft:brick_block@0",
+      "count": 1,
+      "grid": [
+        "minecraft:brick@0",
+        "minecraft:brick@0",
+        null,
+        "minecraft:brick@0",
+        "minecraft:brick@0",
+        null,
+        null,
+        null,
+        null
+      ],
+      "plannedSlot": 20
+    },
+    {
+      "plannedSlot": 21,
       "result": "minecraft:stained_glass@2",
       "count": 8,
       "grid": [
@@ -795,7 +812,7 @@
       ]
     },
     {
-      "plannedSlot": 21,
+      "plannedSlot": 22,
       "result": "minecraft:stained_glass@14",
       "count": 8,
       "grid": [
@@ -811,7 +828,7 @@
       ]
     },
     {
-      "plannedSlot": 22,
+      "plannedSlot": 23,
       "result": "minecraft:stained_glass@15",
       "count": 8,
       "grid": [
@@ -827,7 +844,7 @@
       ]
     },
     {
-      "plannedSlot": 23,
+      "plannedSlot": 24,
       "result": "minecraft:stained_glass@7",
       "count": 8,
       "grid": [
@@ -843,7 +860,7 @@
       ]
     },
     {
-      "plannedSlot": 24,
+      "plannedSlot": 25,
       "result": "minecraft:stained_glass@0",
       "count": 8,
       "grid": [
@@ -859,7 +876,7 @@
       ]
     },
     {
-      "plannedSlot": 25,
+      "plannedSlot": 26,
       "result": "contenttweaker:photovoltaic_cell_vii@0",
       "count": 3,
       "grid": [
@@ -875,7 +892,7 @@
       ]
     },
     {
-      "plannedSlot": 26,
+      "plannedSlot": 27,
       "result": "solarflux:solar_panel_wyvern@0",
       "count": 2,
       "grid": [
@@ -891,7 +908,7 @@
       ]
     },
     {
-      "plannedSlot": 27,
+      "plannedSlot": 28,
       "result": "contenttweaker:photovoltaic_cell_viii@0",
       "count": 3,
       "grid": [
@@ -907,7 +924,7 @@
       ]
     },
     {
-      "plannedSlot": 28,
+      "plannedSlot": 29,
       "result": "solarflux:solar_panel_draconic@0",
       "count": 2,
       "grid": [
@@ -923,7 +940,7 @@
       ]
     },
     {
-      "plannedSlot": 29,
+      "plannedSlot": 30,
       "result": "contenttweaker:photovoltaic_cell_ix@0",
       "count": 3,
       "grid": [
@@ -939,7 +956,7 @@
       ]
     },
     {
-      "plannedSlot": 30,
+      "plannedSlot": 31,
       "result": "solarflux:solar_panel_chaotic@0",
       "count": 2,
       "grid": [
@@ -955,7 +972,7 @@
       ]
     },
     {
-      "plannedSlot": 31,
+      "plannedSlot": 32,
       "result": "contenttweaker:photovoltaic_cell_x@0",
       "count": 3,
       "grid": [
@@ -971,7 +988,7 @@
       ]
     },
     {
-      "plannedSlot": 32,
+      "plannedSlot": 33,
       "result": "solarflux:solar_panel_neutronium@0",
       "count": 2,
       "grid": [
@@ -987,7 +1004,7 @@
       ]
     },
     {
-      "plannedSlot": 33,
+      "plannedSlot": 34,
       "result": "contenttweaker:photovoltaic_cell_xi@0",
       "count": 3,
       "grid": [
@@ -1003,7 +1020,7 @@
       ]
     },
     {
-      "plannedSlot": 34,
+      "plannedSlot": 35,
       "result": "solarflux:solar_panel_infinity@0",
       "count": 2,
       "grid": [
@@ -1042,7 +1059,7 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 19,
+    "installed": 20,
     "enabled": 27
   },
   "futureEnderParts": [
@@ -1266,6 +1283,37 @@
       "thermalfoundation:material@134": 1,
       "thermalfoundation:material@135": 3,
       "wrcbe:material@0": 4
+    }
+  },
+  "restoniaSupply": {
+    "alloy": {
+      "station": "E9",
+      "slot": 25,
+      "trial": {
+        "storage": {
+          "appliedenergistics2:material@5": 7,
+          "projectred-core:resource_item@103": 7
+        },
+        "pending": {
+          "enderio:item_alloy_ingot@3": 7
+        },
+        "bytesUsed": 77
+      }
+    },
+    "clay": {
+      "station": "E8",
+      "slot": 6,
+      "assemblerSlot": 20,
+      "trial": {
+        "storage": {
+          "minecraft:clay_ball@0": 28
+        },
+        "pending": {
+          "minecraft:brick@0": 28,
+          "minecraft:brick_block@0": 7
+        },
+        "bytesUsed": 343
+      }
     }
   }
 }

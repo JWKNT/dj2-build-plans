@@ -7,6 +7,21 @@ import unittest
 class SolarChain(unittest.TestCase):
     folder = Path(__file__).parent / "aster-drive-bank"
 
+    def test_restonia_supply(self):
+        parts = self.db["restoniaSupply"]
+        recipes = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
+        wall = self.db["plannedBranch"][parts["clay"]["assemblerSlot"] - 1]
+        self.assertEqual(wall["westSlot"], 20)
+        self.assertEqual(wall["grid"], ["minecraft:brick@0" if i in (0, 1, 3, 4) else None for i in range(9)])
+        for trial in [part["trial"] for part in parts.values()]:
+            balance = dict(trial["storage"])
+            for key, count in trial["pending"].items():
+                self.assertEqual(recipes[key]["yieldPerOperation"], 1)
+                balance[key] = balance.get(key, 0) + count
+                for item, n in recipes[key]["ingredients"].items():
+                    balance[item] = balance.get(item, 0) - n * count
+            self.assertEqual([n for n in balance.values() if n], [7])
+
     def setUp(self):
         self.db = json.loads((self.folder / "solar-grids.json").read_text())
         self.order = runpy.run_path(str(self.folder / "solar_order.py"))["order"]
@@ -77,7 +92,7 @@ class SolarChain(unittest.TestCase):
 
     def test_future_slots(self):
         future = self.db["plannedBranch"]
-        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 35)))
+        self.assertEqual([row["plannedSlot"] for row in future], list(range(1, 36)))
         rows = {row["result"]: row for row in future}
         self.assertEqual(len(rows), len(future))
         glass = {k for row in self.db["patterns"] for k in row["grid"]

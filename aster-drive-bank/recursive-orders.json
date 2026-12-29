@@ -1388,6 +1388,25 @@
       "ingredients": {
         "minecraft:redstone@0": 1
       }
+    },
+    "enderio:item_alloy_ingot@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 1,
+        "appliedenergistics2:material@5": 1
+      }
+    },
+    "minecraft:brick@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:clay_ball@0": 1
+      }
+    },
+    "minecraft:brick_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:brick@0": 4
+      }
     }
   },
   "receipts": [
