@@ -1314,6 +1314,23 @@
         },
         "bytesUsed": 343
       }
+    },
+    "gear": {
+      "station": "Press 02",
+      "slot": 10,
+      "trial": {
+        "storage": {
+          "minecraft:redstone@0": 10,
+          "thermalfoundation:material@128": 3,
+          "thermalfoundation:material@130": 1,
+          "thermalfoundation:material@165": 25
+        },
+        "pending": {
+          "thermalfoundation:material@165": 4,
+          "thermalfoundation:material@293": 7
+        },
+        "bytesUsed": 113
+      }
     }
   }
 }

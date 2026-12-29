@@ -13,14 +13,20 @@ class SolarChain(unittest.TestCase):
         wall = self.db["plannedBranch"][parts["clay"]["assemblerSlot"] - 1]
         self.assertEqual(wall["westSlot"], 20)
         self.assertEqual(wall["grid"], ["minecraft:brick@0" if i in (0, 1, 3, 4) else None for i in range(9)])
-        for trial in [part["trial"] for part in parts.values()]:
+        expected = {"alloy": {"enderio:item_alloy_ingot@3": 7},
+                    "clay": {"minecraft:brick_block@0": 7},
+                    "gear": {"thermalfoundation:material@293": 7, "thermalfoundation:material@165": 1}}
+        self.assertEqual(set(parts), set(expected))
+        for kind, part in parts.items():
+            trial = part["trial"]
             balance = dict(trial["storage"])
             for key, count in trial["pending"].items():
-                self.assertEqual(recipes[key]["yieldPerOperation"], 1)
+                batches, remainder = divmod(count, recipes[key]["yieldPerOperation"])
+                self.assertEqual(remainder, 0)
                 balance[key] = balance.get(key, 0) + count
                 for item, n in recipes[key]["ingredients"].items():
-                    balance[item] = balance.get(item, 0) - n * count
-            self.assertEqual([n for n in balance.values() if n], [7])
+                    balance[item] = balance.get(item, 0) - n * batches
+            self.assertEqual({k: n for k, n in balance.items() if n}, expected[kind])
 
     def setUp(self):
         self.db = json.loads((self.folder / "solar-grids.json").read_text())

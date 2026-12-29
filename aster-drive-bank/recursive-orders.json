@@ -1407,6 +1407,12 @@
       "ingredients": {
         "minecraft:brick@0": 4
       }
+    },
+    "thermalfoundation:material@293": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@165": 4
+      }
     }
   },
   "receipts": [

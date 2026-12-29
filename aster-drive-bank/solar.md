@@ -155,6 +155,8 @@ The first Tier VIII glass test returned eight Green Stained Glass in 34 bytes. M
 
 The E8 furnace takes one Clay Ball in slot 6. West slot 20 combines four fired bricks in a square. ME delivered seven brick blocks from 28 Clay Balls in 343 bytes. E9 slot 25 combines one ProjectRed Red Alloy Ingot with one AE2 Silicon for one Ender IO Redstone Alloy Ingot. A separate order returned seven ingots in 77 bytes.
 
+Press 02 slot 10 supplies one Signalum Gear per crystal. Put four Signalum Ingots through the gear mold. The first seven-gear order also tested making a missing batch of Signalum in the E9 Alloy Smelter.
+
 ## Generator hall roof
 
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
