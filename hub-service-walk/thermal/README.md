@@ -92,7 +92,7 @@ Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB ref
 
 A full automatic run with 48 coal and 16 bitumen raised ME stock from 29 to 45 dust. All 16 pieces arrived within seven minutes. A second order of the same size raised stock from 45 to 61. There were 311 coal and 96 bitumen left after that run. Batch times can vary.
 
-[Automatic restock controls and tests](meter.md) · Keep at least 65 coal and 9 bitumen available for the intake to start.
+[Automatic restock controls and tests](meter.md) · Keep at least 28 coal and 9 bitumen available for the intake to start.
 
 ### Taking ingots
 

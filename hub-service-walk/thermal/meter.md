@@ -2,7 +2,9 @@
 
 [Block positions, gate settings and filters](meter.json) · [Daybreak operating guide](README.md#daybreak)
 
-Take **Energized Dark Dust** from ME. The line requests more below 64 dust when at least 65 ordinary coal and 9 bitumen are available. The target controls the intake. The machines finish any work already in progress.
+Take **Energized Dark Dust** from ME. The line requests more below 64 dust when at least 28 ordinary coal and 9 bitumen are available. The target controls the intake. The machines finish any work already in progress.
+
+The [oven gallery](../../oven-gallery/treated-wood.md) keeps 64 coal in the drawer. With enough bitumen, Daybreak can use 36 of those coal to make 12 dust while the ovens wait. The emitter checks the total before each pulse. At 27 coal it stops sending new requests. That leaves enough coal for three furnace crafts if nobody else draws from storage. The other ingredients and the dust target can stop the line sooner.
 
 For ingots, maintenance or manual batches, **power the lever at E10, level −8, S9 first**. Look up from the service deck. Wait for the line to clear. Restore the upper Pulverizer to Ignored before switching the lever off to resume automatic restocking.
 
@@ -48,7 +50,7 @@ South             9 10 11 12       17
   9                  L  F
 ```
 
-- **C** points south and signals when at least 65 coal remain.
+- **C** points south and signals when at least 28 coal remain.
 - **F** points north and signals when at least 9 bitumen remain.
 - **D** points west and signals while ME holds fewer than 64 Energized Dark Dust.
 - **N** is a west-facing NAND gate with all three inputs enabled. It holds the timer off whenever an input is missing.
