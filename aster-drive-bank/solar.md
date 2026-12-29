@@ -201,6 +201,8 @@ The E9 Alloy Smelter uses slots 23 and 24 for Basic and Enhanced Ender Alloy. Le
 
 One 128-byte order delivered an Inactive Ender Core (Basic). It used eight Obsidian for four sticks and four Enderium for the alloys. ME also made all four Osmiridium and all four Basic Ender Alloy in that order. Each Enhanced Core needs four more sticks, so budget 32 Obsidian for a pair starting with no sticks or cores.
 
+A 282-byte request for one Inactive Ender Core (Enhanced) used one stored inactive Basic Core and one stored Enhanced Ender Alloy. ME made the four sticks, eight Osmiridium, nine Basic Ender Alloys, three Ender Ropes and three more Enhanced Ender Alloys. It also processed one Iridium Ore with Cinnabar. The [order record](solar-grids.json) lists every ingredient under `enhancedCoreTrial`. The resulting core still needs activation before the panel can use it.
+
 The alloy bill includes the cores themselves. With no Ender Utilities parts on hand, the pair needs 11 Enhanced Ender Alloy and 41 Basic Ender Alloy. The enhanced alloy line alone takes 22 Industrial Leather and 11 Steaming Restonia Crystals. Count four enhanced ingots per core plus the three for the cells. Each enhanced ingot uses three basic ingots across two recipes. Each core also uses four basic ingots in its first stage.
 
 Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. The stabilized block is a later option. Its Thaumcraft infusion already needs an activated higher-tier core (metadata 17). Until an activation station has passed a test, keep active cores stocked in ME.
@@ -208,6 +210,8 @@ Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for 
 ### Supply the alloy line
 
 One pair of VIII panels needs 22 Industrial Leather when all 11 enhanced ingots must be made. Each leather takes a Treated Leather, a Buffalo Hide Scrap, an Imp Leather Scrap, Stalicripe and sugar. Two hides or two Imp Leather yield eight matching scraps. For 22 of each scrap, start with six of each whole material. The Arc Furnace can combine these directly. The Chemical Injection Chamber route uses the same inputs combined as Raw Industrial Leather and another 200 units of sodium per leather.
+
+For a tested batch, load 18 Treated Leather and 18 of each additive into the Arc Furnace. With all three electrodes installed, the furnace produced 18 Industrial Leather in 183 seconds. The batch ran unattended after loading. Stock the leather before requesting the alloys from ME.
 
 The eleven Steaming Restonia Crystals require eleven Empowered Restonia and eleven buckets of steam. The Pressurized Reaction Chamber takes 240 units of D-T Fuel per cycle and returns 180. With full recycling, have 840 units available for eleven consecutive cycles. Without recycling, budget 2,640 and provide room for 1,980 in the output. These are supply estimates. The verified Ender Alloy order drew its leather and Steaming Restonia from storage.
 

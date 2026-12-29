@@ -548,5 +548,55 @@
         19
       ]
     }
+  },
+  "alloyReturn": {
+    "machine": [
+      9,
+      -6,
+      16
+    ],
+    "interface": [
+      9,
+      -7,
+      16
+    ],
+    "bottom": "NONE",
+    "blocking": true,
+    "wire": "enderio:item_item_conduit@0",
+    "channel": "GREEN",
+    "extract": {
+      "at": [
+        9,
+        -6,
+        17
+      ],
+      "face": "north",
+      "mode": "INPUT",
+      "signal": "IGNORE",
+      "sharesPower": true
+    },
+    "insert": {
+      "at": [
+        9,
+        -7,
+        17
+      ],
+      "face": "north",
+      "mode": "OUTPUT",
+      "signal": "NEVER"
+    },
+    "trial": {
+      "storage": {
+        "appliedenergistics2:material@5": 6,
+        "minecraft:iron_ingot@0": 3,
+        "thermalfoundation:material@802": 3
+      },
+      "pending": {
+        "enderio:item_alloy_ingot@0": 6,
+        "immersiveengineering:material@17": 3,
+        "thermalfoundation:material@160": 6
+      },
+      "bytesUsed": 123
+    }
   }
 }

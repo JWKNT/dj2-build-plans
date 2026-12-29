@@ -1237,5 +1237,35 @@
       24
     ],
     "ropeSlot": 16
+  },
+  "enhancedCoreTrial": {
+    "requested": "enderutilities:enderpart@11",
+    "delivered": 1,
+    "bytes": 282,
+    "inputs": {
+      "contenttweaker:industrial_leather@0": 6,
+      "contenttweaker:steaming_restonia_crystal@0": 3,
+      "enderio:item_material@15": 3,
+      "enderutilities:enderpart@1": 1,
+      "enderutilities:enderpart@10": 1,
+      "mekanism:ingot@1": 4,
+      "minecraft:obsidian@0": 8,
+      "minecraft:string@0": 12,
+      "plustic:osmiridiumingot@0": 1,
+      "thermalfoundation:material@135": 2,
+      "thermalfoundation:material@167": 9,
+      "thermalfoundation:material@866": 1,
+      "thermalfoundation:ore@7": 1
+    },
+    "jobs": {
+      "enderutilities:enderpart@0": 9,
+      "enderutilities:enderpart@1": 3,
+      "enderutilities:enderpart@11": 1,
+      "enderutilities:enderpart@21": 3,
+      "plustic:osmiridiumingot@0": 8,
+      "thermalfoundation:material@134": 1,
+      "thermalfoundation:material@135": 3,
+      "wrcbe:material@0": 4
+    }
   }
 }

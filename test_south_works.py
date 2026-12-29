@@ -4,6 +4,30 @@ import unittest
 
 
 class SouthWorks(unittest.TestCase):
+    def test_alloy_return(self):
+        root = Path(__file__).parent / "aster-drive-bank"
+        shop = json.loads((root / "south-works.json").read_text())
+        port = shop["alloyReturn"]
+        self.assertTrue(port["blocking"])
+        self.assertEqual(port["bottom"], "NONE")
+        self.assertEqual(port["channel"], "GREEN")
+        self.assertTrue(port["extract"]["sharesPower"])
+        for machine, role, block, mode, signal in [
+            ("machine", "extract", "enderio:block_alloy_smelter@0", "INPUT", "IGNORE"),
+            ("interface", "insert", "appliedenergistics2:interface@0", "OUTPUT", "NEVER")
+        ]:
+            x, y, z = port[machine]
+            self.assertIn([[x, y, z], block], shop["positions"])
+            end = port[role]
+            self.assertEqual(end["at"], [x, y, z + 1])
+            self.assertEqual((end["face"], end["mode"], end["signal"]), ("north", mode, signal))
+        x, y, z = port["extract"]["at"]
+        self.assertEqual(port["insert"]["at"], [x, y - 1, z])
+        trial = port["trial"]
+        self.assertEqual(trial["pending"]["enderio:item_alloy_ingot@0"], 6)
+        self.assertEqual(trial["pending"]["thermalfoundation:material@160"], 6)
+        self.assertTrue(trial["storage"].keys().isdisjoint(trial["pending"]))
+
     def test_menril_return(self):
         root = Path(__file__).parent / "aster-drive-bank"
         shop = json.loads((root / "south-works.json").read_text())

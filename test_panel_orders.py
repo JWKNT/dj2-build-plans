@@ -233,6 +233,29 @@ class SolarChain(unittest.TestCase):
 
     def test_ender_alloy_trial(self):
         trial = self.db["enderAlloyTrial"]
+        balance = self.trial_balance(trial)
+        from collections import Counter
+        self.assertEqual(trial["ropeSlot"], self.db["plannedBranch"][15]["westSlot"])
+        self.assertEqual(trial["jobs"]["enderutilities:enderpart@0"], 3)
+        self.assertEqual(trial["jobs"]["enderutilities:enderpart@21"], 1)
+        self.assertEqual(balance[trial["requested"]], trial["delivered"])
+        self.assertEqual(trial["delivered"], 1)
+        self.assertEqual(balance, Counter({trial["requested"]: 1,
+                                          "thermalfoundation:material@135": 2,
+                                          "thermalfoundation:material@134": 1}))
+
+    def test_enhanced_core_trial(self):
+        from collections import Counter
+        trial = self.db["enhancedCoreTrial"]
+        self.assertEqual(trial["inputs"]["enderutilities:enderpart@10"], 1)
+        self.assertEqual(trial["inputs"]["enderutilities:enderpart@1"], 1)
+        self.assertEqual(trial["jobs"]["enderutilities:enderpart@1"], 3)
+        self.assertEqual(trial["jobs"]["enderutilities:enderpart@0"], 9)
+        self.assertEqual(self.trial_balance(trial), Counter({"enderutilities:enderpart@11": 1,
+                                                           "thermalfoundation:material@135": 1,
+                                                           "thermalfoundation:material@134": 1}))
+
+    def trial_balance(self, trial):
         data = json.loads((self.folder / "recursive-orders.json").read_text())
         from collections import Counter
         balance = Counter(trial["inputs"])
@@ -250,14 +273,7 @@ class SolarChain(unittest.TestCase):
             balance[result] += count
             for ingredient, number in recipe["ingredients"].items():
                 balance[ingredient] -= repeats * number
-        self.assertEqual(trial["ropeSlot"], self.db["plannedBranch"][15]["westSlot"])
-        self.assertEqual(trial["jobs"]["enderutilities:enderpart@0"], 3)
-        self.assertEqual(trial["jobs"]["enderutilities:enderpart@21"], 1)
-        self.assertEqual(balance[trial["requested"]], trial["delivered"])
-        self.assertEqual(trial["delivered"], 1)
-        self.assertEqual(balance, Counter({trial["requested"]: 1,
-                                          "thermalfoundation:material@135": 2,
-                                          "thermalfoundation:material@134": 1}))
+        return balance
 
     def test_solar_consumables(self):
         stock = {"solarflux:solar_panel_7@0": 4}

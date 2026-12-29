@@ -308,6 +308,10 @@ A single request for two blanks used 114 bytes. With neither glass intermediate 
 
 E9 supplies Electrical Steel on demand. Each ingot takes one steel and one silicon. The CPU can combine stocked and freshly made ingots in the same order.
 
+**Keep the output separate.** The old push/pull setting occasionally left a finished ingot in an input slot. Set the bottom face to None and keep the ME Interface in blocking mode. Behind the smelter, add a green item conduit to the existing power bundle. Extract from the north face with Always Active. Run it one block down and insert north into the interface. Disable extraction on that lower connection. See `alloyReturn` in the [layout](south-works.json).
+
+A 123-byte test started with neither alloy in storage. ME ground three Coal Coke, combined the dust with three Iron Ingots, then added six Silicon to the resulting steel. All six Electrical Steel Ingots arrived without intervention.
+
 | Blank Patterns received | Electrical Steel in storage used | Electrical Steel made at E9 | CPU bytes |
 | --- | --- | --- | --- |
 | 4 | 13 | 11 | 338 |
