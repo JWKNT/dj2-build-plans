@@ -171,6 +171,8 @@ The steam trial was manual. Seven Empowered Restonia and 7,000 mB steam became s
 
 **Current layout.** Read the `current` section of [the roof plan](solar-roof.json) for the installed Tier VIII pair. One panel sits on each tap. The center and west positions are clear. Both panel displays read 32,768 FE/t at 100% efficiency. Together the panels hold 256 million FE and can generate 65,536 FE/t in full sun. The bank signal rose from 13 to 14 after installation. The existing south connection accepts at most 20,480 FE/t. Excess generation can replenish the panels' own buffers. Keep diesel available for backup while checking delivery to the machines.
 
+**First full cycle with the Tier VIII pair.** The bank gauge held at 14 across 142 readings over 24,656 ticks. Of 109 sky observations, 35 fell between 13,000 and 22,999 on the world clock. It was raining at the end. The test included one short Magnetite run. Both laser drills resumed partway through the cycle. This measures the gauge under mixed loads. It cannot tell us how much each source supplied or guarantee uptime through a long storm.
+
 ### Previous array and baseline
 
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
@@ -248,6 +250,10 @@ A 282-byte request for one Inactive Ender Core (Enhanced) used one stored inacti
 The alloy bill includes the cores themselves. With no Ender Utilities parts on hand, the pair needs 11 Enhanced Ender Alloy and 41 Basic Ender Alloy. The enhanced alloy line alone takes 22 Industrial Leather and 11 Steaming Restonia Crystals. Count four enhanced ingots per core plus the three for the cells. Each enhanced ingot uses three basic ingots across two recipes. Each core also uses four basic ingots in its first stage.
 
 Run `python3 solar_order.py 8 2 --upstream` for the complete forecast. Look for `worldActivation` when an active core is missing. The pack converts the held stack of inactive cores on interaction with either an End Crystal entity or a Stabilized End Crystal block. The target is reusable. Prefer the stabilized block for an indoor station. Do not put an explosive crystal in the workshop. The stabilized block is a later option. Its Thaumcraft infusion already needs an activated higher-tier core (metadata 17). A single manual interaction through a shielded port activated both cores in one stack. The station is reusable. Keep active cores stocked in ME until this step has an automatic supply.
+
+**The Mechanical User is a later upgrade.** It takes two Rainbow Stone, five Stoneburnt, a Machine Block and a Block Placer. The Resonator will accept Stoneburnt now, but conversion to Rainbow Stone requires a running Rainbow Generator. Quest 1435 describes this condition. We tested the recipe without the generator, retrieved the unchanged input and left the Resonator clear. The Integrated Tunnels Player Simulator also uses a Mechanical User.
+
+Once available, set the empty User to Entity mode and verify Right Click with a harmless target first. Keep the crystal shielded and never use attack mode at this station. Filter the input for inactive cores and return only activated cores. Prove the return path before installing an ME processing pattern. Until then, activate a stack by hand and store the results.
 
 ### Supply the alloy line
 

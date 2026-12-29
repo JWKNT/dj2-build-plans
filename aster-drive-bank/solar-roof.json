@@ -246,7 +246,16 @@
     "observedDaylightFEperTick": [
       32768,
       32768
-    ]
+    ],
+    "cycle": {
+      "ticks": 24656,
+      "readings": 142,
+      "low": 14,
+      "high": 14,
+      "skySamples": 109,
+      "nightSamples": 35,
+      "rainAtEnd": true
+    }
   },
   "historyNote": "Use current for the live array. The original tier, panels, southRow, planned expansion and observations describe the earlier roof before the upgrade."
 }

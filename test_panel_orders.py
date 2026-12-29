@@ -292,6 +292,15 @@ class SolarChain(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.order(7, 2, daybreak=True)
 
+    def test_furnace_osmium(self):
+        order = self.db["osmiumDustTrial"]
+        ingot, dust = "mekanism:ingot@1", "mekanism:dust@2"
+        self.assertEqual(order["requested"], ingot)
+        self.assertEqual(order["inputs"], {dust: order["delivered"]})
+        self.assertEqual(+self.trial_balance(order), {ingot: order["delivered"]})
+        self.assertFalse(-self.trial_balance(order))
+        self.assertNotIn("mekanism:oreblock@0", order["inputs"])
+
     def test_reuse_the_array(self):
         record = self.db["upgradeVIII"]
         sixth, seventh, eighth = [s["item"] for s in self.db["tiers"][5:8]]
@@ -489,6 +498,13 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(sum(live["observedDaylightFEperTick"]), live["combinedPeakFEperTick"])
         self.assertEqual(live["receiver"], plan["input"])
         self.assertEqual(live["connectionLimitFEperTick"], plan["connectionLimitFEperTick"])
+
+        cycle = live["cycle"]
+        self.assertGreaterEqual(cycle["ticks"], 24000)
+        self.assertGreaterEqual(cycle["readings"], cycle["skySamples"])
+        self.assertGreater(cycle["skySamples"], cycle["nightSamples"])
+        self.assertGreater(cycle["nightSamples"], 0)
+        self.assertEqual((cycle["low"], cycle["high"]), (14, 14))
 
     def test_roof(self):
         plan = json.loads((self.folder / "solar-roof.json").read_text())

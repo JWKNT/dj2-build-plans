@@ -1423,6 +1423,12 @@
         "roots:infernal_bulb@0": 1,
         "minecraft:brick_block@0": 1
       }
+    },
+    "mekanism:ingot@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:dust@2": 1
+      }
     }
   },
   "receipts": [
