@@ -28,8 +28,8 @@ class TestCrystalRouting(unittest.TestCase):
         outputs=r['interface']['patternOutputs']
         rules=read('aster-drive-bank/recursive-orders.json')['recipes']
         pool=[k for row in f.values()for k in row['accept']]
-        self.assertEqual(len(pool),15)
-        self.assertEqual(len(set(pool)),15)
+        self.assertEqual(len(pool),20)
+        self.assertEqual(len(set(pool)),20)
         self.assertTrue(all(v['insertChannel']==r['input']['extractChannel'] for v in f.values()))
         self.assertNotEqual(f['center']['insertChannel'],f['center']['extractChannel'])
         self.assertEqual(f['center']['extractChannel'],r['interface']['receiveChannel'])

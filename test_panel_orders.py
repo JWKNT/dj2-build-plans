@@ -317,6 +317,24 @@ class SolarChain(unittest.TestCase):
         self.assertNotIn("industrialLeather", supplied)
         self.assertNotIn("steamingRestonia", supplied)
 
+    def test_prc_precursors(self):
+        stock = {"solarflux:solar_panel_7@0": 4,
+                 "contenttweaker:steaming_restonia_crystal@0": 4,
+                 "actuallyadditions:item_crystal_empowered@0": 2,
+                 "thermalfoundation:material@293": 1,
+                 "thermalfoundation:material@165": 16,
+                 "minecraft:brick_block@0": 2}
+        order = self.order(8, 2, stock, upstream=True)
+        aux = order["steamingRestonia"]["precursors"]
+        self.assertEqual(aux["storedEmpowered"], 2)
+        self.assertEqual(aux["make"]["actuallyadditions:item_crystal_empowered@0"], 5)
+        self.assertEqual(aux["make"]["thermalfoundation:material@293"], 4)
+        self.assertNotIn("thermalfoundation:material@165", aux["make"])
+        self.assertEqual(aux["make"]["minecraft:brick@0"], 12)
+        self.assertEqual(aux["supply"]["roots:infernal_bulb@0"], 5)
+        self.assertNotIn("actuallyadditions:item_crystal_empowered@0", order["make"])
+        self.assertEqual(order["supply"]["contenttweaker:steaming_restonia_crystal@0"], 7)
+
     def test_core_activation(self):
         part = "enderutilities:enderpart@"
         core = part + "16"

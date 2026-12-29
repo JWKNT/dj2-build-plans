@@ -128,6 +128,17 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             "additionalRawDiamondsNeeded": max(0, new - inventory["minecraft:diamond@0"]),
             "chargeAfter": diamond_charge + discs * 80 - operations * 10,
         }
+    # Steaming Restonia is still a PRC supply. Quote its ME precursors
+    # separately, using only stock that the main bill leaves available.
+    empowered = "actuallyadditions:item_crystal_empowered@0"
+    if steam and empowered in by_item:
+        available = inventory[empowered]
+        jobs, costs = Counter(), Counter()
+        get(empowered, steam, ("PRC",))
+        result["steamingRestonia"]["precursors"] = {
+            "storedEmpowered": min(available, steam),
+            "make": dict(jobs), "supply": dict(costs),
+        }
     return result
 
 

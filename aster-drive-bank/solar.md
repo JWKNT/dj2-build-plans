@@ -34,7 +34,7 @@ Use `python3 solar_order.py 7 2 --installed --stock stock.json` to restrict the 
 
 Use `python3 solar_order.py 7 2 --installed --daybreak --diamond-charge 0` to count the extra work at the [Empowerer](../empowerer/). With no stock, the pair needs nine Empowered Palis, four Empowered Diamatine and two Empowered Emeradic. For these crystals the installed recipes can now press nine Lead Gears and smelt four Vivid Alloy from four Energetic Silver and four Ender Pearls. The Reconstructor also needs to make a fifth plain Diamatine for the Pulsating Crystals used in the slime alloy chain.
 
-The [crystal line](../empowerer/#solar-crystal-line) now handles all three empowered variants. The [Reconstructor](../empowerer/#reconstructor) supplies Palis from lapis, Diamatine from diamonds and Emeradic from emeralds. Both stations appear in `make` with `--installed`. The optional `daybreak` list is empty for these recipes. With enough plain crystals and side ingredients, the panel order sends each set of five items to the correct positions and receives the result back into ME. A single request returned two Empowered Palis. Individual tests returned one Empowered Diamatine and one Empowered Emeradic. Check the [routing file](../empowerer/routing.json) for the order sizes and stock changes.
+The [crystal line](../empowerer/#solar-crystal-line) handles these three crystals and Empowered Restonia. The [Reconstructor](../empowerer/#reconstructor) supplies Palis from lapis, Diamatine from diamonds, Emeradic from emeralds and Restonia from redstone. Both stations appear in `make` with `--installed`. The optional `daybreak` list is empty for these recipes. With enough plain crystals and side ingredients, the panel order sends each set of five items to the correct positions and receives the result back into ME. A single request returned two Empowered Palis. Individual tests returned one Empowered Diamatine and one Empowered Emeradic. Check the [routing file](../empowerer/routing.json) for the order sizes and stock changes.
 
 ### Charge the diamond infuser
 
@@ -157,6 +157,8 @@ The E8 furnace takes one Clay Ball in slot 6. West slot 20 combines four fired b
 
 Press 02 slot 10 supplies one Signalum Gear per crystal. Put four Signalum Ingots through the gear mold. The first seven-gear order also tested making a missing batch of Signalum in the E9 Alloy Smelter.
 
+The fourth Empowerer pattern uses these ingredients, a Restonia Crystal from the Reconstructor and an Infernal Bulb. See the [stand filters](../empowerer/README.md#solar-crystal-line) for the exact positions. ME returned 7 Empowered Restonia in a single 98-byte order. The subsequent steam step still needs a charged reaction chamber.
+
 ## Generator hall roof
 
 [Relative positions and the conduit route](solar-roof.json) use the energy cube as the origin. The two original Tier VI panels showed clear sky, 100% efficiency and 2,048 FE/t apiece in daylight. The bank reading includes the other generators and all consumers.
@@ -222,7 +224,7 @@ One pair of VIII panels needs 22 Industrial Leather when all 11 enhanced ingots 
 
 For a tested batch, load 18 Treated Leather and 18 of each additive into the Arc Furnace. With all three electrodes installed, the furnace produced 18 Industrial Leather in 183 seconds. The batch ran unattended after loading. Stock the leather before requesting the alloys from ME.
 
-The eleven Steaming Restonia Crystals require eleven Empowered Restonia and eleven buckets of steam. The Pressurized Reaction Chamber takes 240 units of D-T Fuel per cycle and returns 180. With full recycling, have 840 units available for eleven consecutive cycles. Without recycling, budget 2,640 and provide room for 1,980 in the output. These are supply estimates. The verified Ender Alloy order drew its leather and Steaming Restonia from storage.
+The eleven Steaming Restonia Crystals require eleven Empowered Restonia and eleven buckets of steam. The Pressurized Reaction Chamber takes 240 units of D-T Fuel per cycle and returns 180. With full recycling, have 840 units available for eleven consecutive cycles. Without recycling, budget 2,640 and provide room for 1,980 in the output. The `precursors` section applies leftover inventory to a separate ME order for Empowered Restonia. Its ingredient counts exclude supplies already reserved for panels. Keep the finished Steaming Restonia on the main bill until the chamber can be requested through ME. The verified Ender Alloy order drew its leather and Steaming Restonia from storage.
 
 ## Power checks
 
