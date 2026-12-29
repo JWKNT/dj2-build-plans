@@ -180,6 +180,23 @@ The west Tier VII panel showed 7,427 FE/t at 91% and the east one showed 7,836 F
 
 The 23rd conduit branches one block south under the second row. The four panels together can store 192 million FE. Their combined daylight rating of 20,480 FE/t matches the Ender Energy Conduit limit at the cube connection. A single Tier VI face would limit output to roughly 16,384 FE/t. Use a second cube connection before adding generating capacity to the two reserved positions. Test at full load before relying on the theoretical peak.
 
+## Tier VIII feed proposal
+
+The [replacement route](tier-viii-feed.json) reuses all 23 positions inside the existing riser. The current Ender Energy Conduit and the four rooftop panels are still installed. Keep them in service until the new feed and both cores pass their checks.
+
+| Check | Result |
+| --- | ---: |
+| Two Tier VIII panels at full sun | 65,536 FE/t |
+| Current south connection | 20,480 FE/t |
+| Additional transfer needed for the full peak | 45,056 FE/t |
+| Proposed cable network buffer | 102,400 FE |
+
+Place the new panels above the two existing taps. The first three cable positions from the cube would use Elite Universal Cable. The other twenty use Basic Universal Cable. Their combined buffer holds 256,000 J at 0.4 FE per joule. A full buffer can hold more than one tick of peak generation. Measure actual throughput under load before relying on this route.
+
+1. Make four batches of six Basic Universal Cables with 24 Steel Rods, four Energized Osmium and eight Redstone. Upgrade three cables with two Red Alloy and four Redstone. Upgrade those three again with two Red Alloy and one Reinforced Alloy. One Basic cable remains spare.
+2. Check the generator outputs, MV connector faces and the underside of the cube. Keep the diesel outlet isolated from the new feed. Preserve the comparator and test the automatic cutoff after any change.
+3. Test an isolated cable section first. Check both panels during discharge with room in the cube. Compare the cube gain with panel discharge and simultaneous loads. Check power at the far end of each outgoing branch before retiring any backup.
+
 ## First overnight test
 
 Both drills ran with the excavators stopped. The panels supplied 557 and 561 FE/t from their buffers at night. By dawn each held about 15 million FE, the 108 million FE bank was full and the diesel generators were idle. Later that morning, both panels had reached 22.4 million FE each. Their combined charge was rising by about 3,216 FE/t.

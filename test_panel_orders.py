@@ -7,6 +7,28 @@ import unittest
 class SolarChain(unittest.TestCase):
     folder = Path(__file__).parent / "aster-drive-bank"
 
+    def test_eighth_tier_proposal(self):
+        from collections import Counter
+        p = json.loads((self.folder / "tier-viii-feed.json").read_text())
+        roof = json.loads((self.folder / p["route"]).read_text())
+        self.assertEqual(p["status"], "proposal")
+        route = [part["at"] for part in p["parts"]]
+        self.assertEqual(route, roof["conduits"] + [roof["southRow"]["tap"]])
+        for a, b in zip([p["receiver"]] + route, route):
+            self.assertEqual(sum(abs(i - j) for i, j in zip(a, b)), 1)
+        for x, y, z in p["targets"]:
+            self.assertIn([x, y - 1, z], route)
+        tiers = Counter(part["tier"] for part in p["parts"])
+        self.assertEqual(tiers, {0: 20, 2: 3})
+        self.assertEqual(sum(tiers.values()) + 1, 4 * 6)
+        capacity = sum(p["bufferJ"][i] * n for i, n in tiers.items())
+        self.assertEqual(p["totalBufferFE"], capacity * p["FEperJ"])
+        peak = self.db["tiers"][p["panelTier"] - 1]["peakRFperTick"] * len(p["targets"])
+        self.assertEqual(peak, p["peakFEperTick"])
+        self.assertGreater(p["totalBufferFE"], peak)
+        self.assertEqual(p["existingLimitFEperTick"], roof["connectionLimitFEperTick"])
+        self.assertEqual(peak - p["existingLimitFEperTick"], 45056)
+
     def test_restonia_supply(self):
         parts = self.db["restoniaSupply"]
         recipes = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
