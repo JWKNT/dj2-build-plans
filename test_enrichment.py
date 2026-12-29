@@ -40,11 +40,16 @@ class Enrichment(unittest.TestCase):
     def test_crusher_and_seed_tags(self):
         station = json.loads((self.root / "crusher.json").read_text())
         self.assertEqual(station["enabled"], 9)
-        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 8)))
+        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 10)))
         for r in station["process"]:
             self.assertEqual(self.book["recipes"][r["output"]], {
                 "yieldPerOperation": r["make"], "ingredients": {r["input"]: r["take"]}})
-        last = station["process"][-1]
+        for entry, meta in zip(station["process"][7:], (2050, 2052)):
+            self.assertEqual(entry["input"], f"thermalfoundation:material@{meta}")
+            self.assertEqual(entry["output"], f"thermalfoundation:material@{meta+1}")
+            self.assertEqual((entry["take"], entry["make"]), (1, 4))
+            self.assertEqual(entry["trial"]["after"] - entry["trial"]["before"], 4)
+        last = station["process"][6]
         self.assertEqual((last["input"], last["output"]), ("minecraft:coal@1", "thermalfoundation:material@769"))
         bay = json.loads((self.root / "autocrafting.json").read_text())
         grid = bay["patterns"][34]

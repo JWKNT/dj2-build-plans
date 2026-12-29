@@ -1370,6 +1370,18 @@
         "enderutilities:enderpart@1": 4,
         "enderutilities:enderpart@10": 1
       }
+    },
+    "thermalfoundation:material@2051": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@2050": 1
+      }
+    },
+    "thermalfoundation:material@2053": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@2052": 1
+      }
     }
   },
   "receipts": [

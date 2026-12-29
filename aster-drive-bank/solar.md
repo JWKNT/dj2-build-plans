@@ -120,6 +120,8 @@ North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. S
 
 A 152-byte request delivered four Mana Dust. ME scheduled four of each component dust, using eight Redstone, four each of Blaze, Blizz, Blitz and Basalz Powder and two each of Sulfur, Snowballs, Niter and Pulverized Obsidian. This trial drew four RF Powder from storage.
 
+The [crusher](crusher.json) can replenish Blitz Powder for Aerotheum and Basalz Powder for Petrotheum in batches of four. When planning Mana Dust, count stored powder first, then reserve one matching rod per four missing powder, rounding up. Check Blaze and Blizz separately.
+
 ## Brown slime for Tier V
 
 E9 now has 27 slots. Slots 17 through 19 supply Crystalline Brown Slime Ingots, the Tier V core material.

@@ -53,6 +53,30 @@
       "take": 1,
       "output": "thermalfoundation:material@769",
       "make": 1
+    },
+    {
+      "slot": 8,
+      "input": "thermalfoundation:material@2050",
+      "take": 1,
+      "output": "thermalfoundation:material@2051",
+      "make": 4,
+      "trial": {
+        "before": 72,
+        "after": 76,
+        "bytes": 13
+      }
+    },
+    {
+      "slot": 9,
+      "input": "thermalfoundation:material@2052",
+      "take": 1,
+      "output": "thermalfoundation:material@2053",
+      "make": 4,
+      "trial": {
+        "before": 73,
+        "after": 77,
+        "bytes": 13
+      }
     }
   ]
 }
