@@ -1527,6 +1527,78 @@
         "draconicevolution:wyvern_energy_core@0": 3,
         "solarflux:photovoltaic_cell_6@0": 3
       }
+    },
+    "solarflux:solar_panel_wyvern@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "contenttweaker:photovoltaic_cell_vii@0": 3,
+        "solarflux:solar_panel_8@0": 4,
+        "draconicevolution:wyvern_core@0": 2
+      }
+    },
+    "contenttweaker:photovoltaic_cell_viii@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@14": 3,
+        "draconicevolution:draconic_energy_core@0": 3,
+        "contenttweaker:photovoltaic_cell_vii@0": 3
+      }
+    },
+    "solarflux:solar_panel_draconic@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "contenttweaker:photovoltaic_cell_viii@0": 3,
+        "solarflux:solar_panel_wyvern@0": 4,
+        "draconicevolution:awakened_core@0": 2
+      }
+    },
+    "contenttweaker:photovoltaic_cell_ix@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@15": 3,
+        "draconicadditions:chaotic_energy_core@0": 3,
+        "contenttweaker:photovoltaic_cell_viii@0": 3
+      }
+    },
+    "solarflux:solar_panel_chaotic@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "contenttweaker:photovoltaic_cell_ix@0": 3,
+        "solarflux:solar_panel_draconic@0": 4,
+        "draconicevolution:chaotic_core@0": 2
+      }
+    },
+    "contenttweaker:photovoltaic_cell_x@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@7": 3,
+        "avaritia:resource@4": 3,
+        "contenttweaker:photovoltaic_cell_ix@0": 3
+      }
+    },
+    "solarflux:solar_panel_neutronium@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "contenttweaker:photovoltaic_cell_x@0": 3,
+        "solarflux:solar_panel_chaotic@0": 4,
+        "contenttweaker:neutronium_singularity@0": 2
+      }
+    },
+    "contenttweaker:photovoltaic_cell_xi@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@0": 3,
+        "avaritia:resource@6": 3,
+        "contenttweaker:photovoltaic_cell_x@0": 3
+      }
+    },
+    "solarflux:solar_panel_infinity@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "contenttweaker:photovoltaic_cell_xi@0": 3,
+        "solarflux:solar_panel_neutronium@0": 4,
+        "contenttweaker:infinite_singularity@0": 2
+      }
     }
   },
   "receipts": [

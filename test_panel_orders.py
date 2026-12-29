@@ -151,6 +151,36 @@ class SolarChain(unittest.TestCase):
                 for attr in ("grid", "count"):
                     self.assertEqual(row[attr], rows[row["result"]][attr])
 
+    def test_upper_panels_reuse_an_existing_set(self):
+        self.assertEqual(self.db["west"]["installed"], 36)
+        grids = self.db["plannedBranch"]
+        for i, name in enumerate(("Wyvern", "Draconic", "Chaotic", "Neutronium", "Infinity")):
+            cell, panel = grids[26 + 2*i:28 + 2*i]
+            tier = self.db["tiers"][8+i]
+            self.assertEqual(tier["name"], name)
+            self.assertEqual(tier["item"], panel["result"])
+            supplies = {}
+            for grid in (cell, panel):
+                for ingredient in grid["grid"]:
+                    if ingredient != cell["result"]:
+                        supplies[ingredient] = supplies.get(ingredient, 0) + 1
+            upgrade = self.order(9+i, 2, supplies, installed=True)
+            self.assertEqual(upgrade["make"], {cell["result"]: 3, panel["result"]: 2})
+            self.assertFalse(upgrade["supply"])
+            self.assertFalse(upgrade["remaining"])
+            core = panel["grid"][4]
+            supplies[core] -= 1
+            missing = self.order(9+i, 2, supplies, installed=True)
+            self.assertEqual(missing["supply"], {core: 1})
+
+    def test_upgrades_from_an_empty_network(self):
+        for i, light in enumerate((256, 512, 1024, 2048, 4096, 8192), 8):
+            plan = self.order(i, 2, installed=True)
+            self.assertEqual(plan["make"]["solarflux:solar_panel_1@0"], light)
+            self.assertEqual(plan["make"]["solarflux:photovoltaic_cell_6@0"], 3 * (light // 128 - 1))
+            self.assertEqual(plan["supply"]["enderutilities:enderpart@16"], light // 128)
+            self.assertEqual(plan["make"][self.db["tiers"][i - 1]["item"]], 2)
+
     def test_installed_only(self):
         installed = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
         for i, tier in enumerate(self.db["tiers"], 1):

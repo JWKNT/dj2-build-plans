@@ -928,7 +928,8 @@
         "solarflux:solar_panel_8@0",
         "draconicevolution:wyvern_core@0",
         "solarflux:solar_panel_8@0"
-      ]
+      ],
+      "westSlot": 28
     },
     {
       "plannedSlot": 29,
@@ -944,7 +945,8 @@
         "contenttweaker:photovoltaic_cell_vii@0",
         "contenttweaker:photovoltaic_cell_vii@0",
         "contenttweaker:photovoltaic_cell_vii@0"
-      ]
+      ],
+      "westSlot": 29
     },
     {
       "plannedSlot": 30,
@@ -960,7 +962,8 @@
         "solarflux:solar_panel_wyvern@0",
         "draconicevolution:awakened_core@0",
         "solarflux:solar_panel_wyvern@0"
-      ]
+      ],
+      "westSlot": 30
     },
     {
       "plannedSlot": 31,
@@ -976,7 +979,8 @@
         "contenttweaker:photovoltaic_cell_viii@0",
         "contenttweaker:photovoltaic_cell_viii@0",
         "contenttweaker:photovoltaic_cell_viii@0"
-      ]
+      ],
+      "westSlot": 31
     },
     {
       "plannedSlot": 32,
@@ -992,7 +996,8 @@
         "solarflux:solar_panel_draconic@0",
         "draconicevolution:chaotic_core@0",
         "solarflux:solar_panel_draconic@0"
-      ]
+      ],
+      "westSlot": 32
     },
     {
       "plannedSlot": 33,
@@ -1008,7 +1013,8 @@
         "contenttweaker:photovoltaic_cell_ix@0",
         "contenttweaker:photovoltaic_cell_ix@0",
         "contenttweaker:photovoltaic_cell_ix@0"
-      ]
+      ],
+      "westSlot": 33
     },
     {
       "plannedSlot": 34,
@@ -1024,7 +1030,8 @@
         "solarflux:solar_panel_chaotic@0",
         "contenttweaker:neutronium_singularity@0",
         "solarflux:solar_panel_chaotic@0"
-      ]
+      ],
+      "westSlot": 34
     },
     {
       "plannedSlot": 35,
@@ -1040,7 +1047,8 @@
         "contenttweaker:photovoltaic_cell_x@0",
         "contenttweaker:photovoltaic_cell_x@0",
         "contenttweaker:photovoltaic_cell_x@0"
-      ]
+      ],
+      "westSlot": 35
     },
     {
       "plannedSlot": 36,
@@ -1056,7 +1064,8 @@
         "solarflux:solar_panel_neutronium@0",
         "contenttweaker:infinite_singularity@0",
         "solarflux:solar_panel_neutronium@0"
-      ]
+      ],
+      "westSlot": 36
     }
   ],
   "west": {
@@ -1082,7 +1091,7 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 27,
+    "installed": 36,
     "enabled": 36
   },
   "futureEnderParts": [

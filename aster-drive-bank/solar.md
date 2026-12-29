@@ -2,7 +2,7 @@
 
 [Exact 3 × 3 grids](solar-grids.json) · [North interface slots](patterns.md#north-interface) · [Order calculator](solar_order.py)
 
-**Panels I through VIII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII can request Enhanced Ender Alloy through ME. The active cores still need to be stocked. The remaining grids match the recipes shown by JEI in this pack.
+**Panels I through VIII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII can request Enhanced Ender Alloy through ME. The active cores still need to be stocked. All five higher panel patterns, their cells and their glass are also installed. The five higher tiers still need late-game parts before a live trial.
 
 ## Repeat the first run
 
@@ -62,7 +62,7 @@ Use `ingotsToLoad` to plan refills. The slot holds at most 64 ingots at once. Th
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–27 are installed and marked with `westSlot`. Thirty-six slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–36 are installed and marked with `westSlot`. Thirty-six slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -184,6 +184,35 @@ The fourth Empowerer pattern uses these ingredients, a Restonia Crystal from the
 The [two order records](solar-grids.json) under `cellTrials` cover the six photovoltaic cell tiers. A 547-byte order made six of each tier through V. A second order used three of those Cells V and three Green Glass for three Cells VI. ME produced three Enhanced Ender Alloys from scratch in that 254-byte order, including three Ender Ropes, nine Basic Ender Alloys, ten Osmiridium and the joint Iridium and Platinum operation. Stock six Industrial Leather and three Steaming Restonia for this step. Three Cells V remained for the Tier VII panel pair.
 
 The steam trial was manual. Seven Empowered Restonia and 7,000 mB steam became seven Steaming Restonia. Starting with 624 units of D-T, returning 180 after each cycle left 204. Turn off gas eject while recycling in a shared chamber. Use a Gauge Dropper on the output gauge, then empty it into the input. Recover residual gas and restore the original settings before switching recipes.
+
+## Upgrade beyond Tier VIII
+
+Use the west assembler. For each row, start with four panels of the preceding tier and three cells of the preceding grade. The cell pattern uses three pieces of glass and three ingredients from the middle column below. The panel pattern uses the three new cells, four old panels and two of the listed final ingredients. Order panels in pairs. If you order cells separately, order in threes.
+
+| Slots | Panel | Cell and glass | Three for the cells | Two for the panels | Pair at full sun |
+| --- | --- | --- | --- | --- | ---: |
+| 27–28 | Wyvern | VII · Magenta | Wyvern Energy Core | Wyvern Core | 131,072 FE/t |
+| 29–30 | Draconic | VIII · Red | Draconic Energy Core | Awakened Core | 524,288 FE/t |
+| 31–32 | Chaotic | IX · Black | Chaotic Energy Core | Chaotic Core | 1,048,576 FE/t |
+| 33–34 | Neutronium | X · Gray | Neutronium Ingot | Neutronium Singularity | 16,777,216 FE/t |
+| 35–36 | Infinity | XI · White | Infinity Ingot | Infinite Singularity | 33,554,432 FE/t |
+
+Four Tier VIII panels and two Wyvern panels have the same combined peak. The Wyvern pair frees two roof positions. Check the transfer limits before committing four live panels. Keep a separate source online during any swap. To see the remaining bill without submitting work, run `python3 solar_order.py 9 2 --installed --stock stock.json` for Wyvern. Use tier numbers 10 through 13 for the remaining rows.
+
+### From an empty network
+
+Use these counts for long-term production planning. Each row covers one pair, including the intermediate panels it consumes. Do not add the rows. Credit every spare panel, cell and activated core before sending work to ME.
+
+| Pair | Tier I panels | Cells VI | Activated Enhanced Ender Cores |
+| --- | ---: | ---: | ---: |
+| VIII | 256 | 3 | 2 |
+| Wyvern | 512 | 9 | 4 |
+| Draconic | 1,024 | 21 | 8 |
+| Chaotic | 2,048 | 45 | 16 |
+| Neutronium | 4,096 | 93 | 32 |
+| Infinity | 8,192 | 189 | 64 |
+
+Large requests can exceed the CPU. Stage the lower tiers and check the live quote after each delivery. For the crystal interaction, see [the activation steps](#tier-viii-supply-plan).
 
 ## Generator hall roof
 
