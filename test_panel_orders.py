@@ -210,7 +210,7 @@ class SolarChain(unittest.TestCase):
         for meta, expected in ((1, 3), (21, 3), (0, 9)):
             self.assertEqual(fresh["make"][part + str(meta)], expected)
         self.assertEqual(fresh["supply"][part + "16"], 2)
-        self.assertEqual(fresh["supply"]["contenttweaker:industrial_leather@0"], 6)
+        self.assertEqual(fresh["make"]["contenttweaker:industrial_leather@0"], 6)
         stock[part + "1"] = 3
         pair = self.order(8, 2, stock, installed=True)
         self.assertEqual(pair["make"], {"solarflux:solar_panel_8@0": 2,
@@ -399,6 +399,13 @@ class SolarChain(unittest.TestCase):
                 balance[ingredient] -= repeats * number
         return balance
 
+    def test_arc_and_biodiesel(self):
+        for name, size in (("arcTrial", 5), ("certusTrial", 1)):
+            trial = self.db[name]
+            self.assertEqual(len(trial["inputs"]), size)
+            self.assertEqual(+self.trial_balance(trial), {trial["requested"]: trial["delivered"]})
+            self.assertFalse(-self.trial_balance(trial))
+
     def test_solar_consumables(self):
         stock = {"solarflux:solar_panel_7@0": 4}
         fresh = self.order(8, 2, stock, upstream=True)
@@ -410,6 +417,10 @@ class SolarChain(unittest.TestCase):
                       "contenttweaker:steaming_restonia_crystal@0": 10})
         partial = self.order(8, 2, stock, upstream=True)
         self.assertEqual(partial["industrialLeather"]["buffalo"]["wholeHides"], 4)
+        self.assertEqual(partial["industrialLeather"]["buffalo"]["useStored"], 4)
+        self.assertEqual(partial["supply"]["contenttweaker:buffao_hide_scrap@0"], 16)
+        self.assertEqual(partial["supply"]["contenttweaker:treated_leather@0"], 20)
+        self.assertNotIn("contenttweaker:industrial_leather@0", partial["supply"])
         self.assertEqual(partial["industrialLeather"]["imp"]["wholeHides"], 6)
         self.assertEqual(partial["steamingRestonia"]["dtFuelRequiredWithRecycling"], 240)
         stock["enderutilities:enderpart@1"] = 11
@@ -442,7 +453,7 @@ class SolarChain(unittest.TestCase):
         pair = self.order(8, 2, stock, upstream=True)
         for meta, count in [(0, 41), (21, 11), (1, 11), (10, 2), (11, 2), (16, 2)]:
             self.assertEqual(pair["make"][part + str(meta)], count)
-        self.assertEqual(pair["supply"]["contenttweaker:industrial_leather@0"], 22)
+        self.assertEqual(pair["make"]["contenttweaker:industrial_leather@0"], 22)
         self.assertEqual(pair["make"]["wrcbe:material@0"], 16)
         stocked = self.order(8, 2, {**stock, part + "10": 1}, upstream=True)
         self.assertEqual(stocked["make"]["wrcbe:material@0"], 12)

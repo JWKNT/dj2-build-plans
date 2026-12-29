@@ -1495,5 +1495,31 @@
     "jobs": {
       "mekanism:ingot@1": 8
     }
+  },
+  "certusTrial": {
+    "requested": "contenttweaker:energized_certus_quartz_crystal@0",
+    "delivered": 1,
+    "bytes": 10,
+    "inputs": {
+      "appliedenergistics2:material@0": 1
+    },
+    "jobs": {
+      "contenttweaker:energized_certus_quartz_crystal@0": 1
+    }
+  },
+  "arcTrial": {
+    "requested": "contenttweaker:industrial_leather@0",
+    "delivered": 2,
+    "bytes": 28,
+    "inputs": {
+      "contenttweaker:buffao_hide_scrap@0": 2,
+      "contenttweaker:imp_leather_scrap@0": 2,
+      "contenttweaker:treated_leather@0": 2,
+      "minecraft:sugar@0": 2,
+      "roots:stalicripe@0": 2
+    },
+    "jobs": {
+      "contenttweaker:industrial_leather@0": 2
+    }
   }
 }

@@ -90,10 +90,11 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         }
     # Estimate only the shortfall after consuming stock. These manual routes
     # do not add recipes or subtract ingredients from the ME quote.
-    leather = costs["contenttweaker:industrial_leather@0"]
+    # The Arc Furnace now supplies leather. Its five inputs are in the ME bill.
+    leather = jobs["contenttweaker:industrial_leather@0"]
     if leather:
         def scraps(item):
-            held = min(inventory[item], leather)
+            held = min((stock or {}).get(item, 0), leather)
             batches = (leather - held + 7) // 8
             return {"useStored": held, "wholeHides": 2 * batches,
                     "surplusScraps": 8 * batches + held - leather}

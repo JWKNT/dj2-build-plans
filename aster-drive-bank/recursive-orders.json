@@ -1429,6 +1429,22 @@
       "ingredients": {
         "mekanism:dust@2": 1
       }
+    },
+    "contenttweaker:energized_certus_quartz_crystal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@0": 1
+      }
+    },
+    "contenttweaker:industrial_leather@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:buffao_hide_scrap@0": 1,
+        "contenttweaker:imp_leather_scrap@0": 1,
+        "contenttweaker:treated_leather@0": 1,
+        "minecraft:sugar@0": 1,
+        "roots:stalicripe@0": 1
+      }
     }
   },
   "receipts": [
