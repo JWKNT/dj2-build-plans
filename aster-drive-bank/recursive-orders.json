@@ -1382,6 +1382,12 @@
       "ingredients": {
         "thermalfoundation:material@2052": 1
       }
+    },
+    "actuallyadditions:item_crystal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone@0": 1
+      }
     }
   },
   "receipts": [
