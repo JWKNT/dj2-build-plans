@@ -318,3 +318,24 @@ class ThermalRoom(unittest.TestCase):
         for port in supply['powerFeeds']:
             x,y,z = port['at']
             self.assertIn([x,y+1,z,'power'],d['installed'])
+
+    def test_blaze_supply(self):
+        d = json.loads((self.root / 'thermal/powder.json').read_text())
+        s = d['sulfurFeed']
+        points = s['sharedPathCorners']
+        self.assertEqual(points[0], s['extract']['at'])
+        self.assertEqual(points[-1], s['insert']['at'])
+        self.assertEqual(s['channel'], 'orange')
+        for p, port in [(s['source'], s['extract']), (s['destination'], s['insert'])]:
+            self.assertEqual(port['face'], 'west')
+            self.assertEqual(port['at'], [p[0]+1, *p[1:]])
+        self.assertIn(s['destination']+['input'], d['installed'])
+        self.assertEqual(d['drawers']['overrides']['16']['inputCapacity'], 64)
+        self.assertEqual(d['drawers']['overrides']['16']['outputCapacity'], 256)
+        n = 1
+        for a, b in zip(points, points[1:]):
+            strides = [abs(x-y) for x,y in zip(a,b) if x != y]
+            self.assertEqual(len(strides), 1)
+            n += strides[0]
+        self.assertEqual(n, s['positions'])
+        self.assertEqual(n, 22)

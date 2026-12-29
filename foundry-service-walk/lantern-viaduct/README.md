@@ -99,7 +99,7 @@ Set each drill to require a high signal. The overlay shows the levers off. Conne
 
 All four drills charged to 50,000 FE before startup. At depth 1 with two gray lenses, two full cycles took 36.56 and 37.86 seconds. That averages about 97 ores per hour if sustained, compared with 48 for two drills. The bank read 14/15 in all 113 samples. Lenses influence the ore mix. The timing covers all ores combined.
 
-**North drill and return.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1. The initial iridium setup used three white lenses at depth 150. The [green item conduit return](laser-return.json) sends ores to ME. Keep lens access disabled on the top face of the Laser Base. Before enabling extraction, verify the top face exposes only ores and all three lenses remain in the machine.
+**North drill and return.** Its floor lever is one tile north of the drill at E66, N4. Turn it off for maintenance or if power is low. Leave the drill in high signal mode. The Laser Base faces south at E66, N1. The initial iridium setup used three white lenses at depth 150. The [green item conduit return](laser-return.json) sends ores to ME. Keep lens access disabled on the top face of the Laser Base. Before enabling extraction, verify the top face exposes only ores and all fitted lenses remain in the machine.
 
 Start above the base at E66, up −3, N1. Rise to up −1 and turn south to S6. Turn west to E61 and insert upward. E62’s existing output joins this run at E63, S6 from above. Use extract only, always active, on the downward connection to the Laser Base. Use insert only at the west end. During the first transfer five iridium ores and two Nether Quartz ores left the base. The laser retained all three lenses and ME received the ores.
 
@@ -119,9 +119,11 @@ The operator timed one ore every 149 seconds with one drill and 75.1 seconds wit
 
 ### Osmium setting
 
-For solar components, set the depth to 1. Use three gray lenses (`industrialforegoing:laser_lens@7`) in sockets 1–3. The six sockets appear twice in some inventory views. Count each socket once. Keep the top connection restricted to ore.
+For solar components, set the depth to 1. The current setup uses four gray lenses (`industrialforegoing:laser_lens@7`) in sockets 1–4. The six sockets appear twice in some inventory views. Count each socket once. Keep the top connection restricted to ore.
 
 With all four levers off, take out one white lens and use the iron Chisel to select gray. Fit the converted lens back into the empty socket before moving on. The three conversions used no Mithril. The first run with both beams on showed work advancing from 65 to 87 out of 100 and all three lenses still fitted. This setting favors Osmium Ore and Silver Ore. It cannot guarantee a particular drop.
+
+Quest 1398 requires a white lens and four Iridium Ingots together. The quest leaves them in your inventory. The iron Chisel can turn the original lens back to gray and recolor the Light Blue reward lens to match. Both stayed in place after closing and reopening the Laser Base, bringing the total to four.
 
 To return to iridium, stop all four beams, chisel each lens back to white, set depth 150 and restart when the bank has capacity. Check all four levers and confirm the work counter is moving in the open Laser Base menu.
 

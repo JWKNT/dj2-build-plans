@@ -54,14 +54,16 @@ All four powders are available at the ME terminal. The storage bus on the framed
 
 ### Refill from the aisle
 
-Descend through the lower service hatch and face south. Right-click the appropriate top drawer with the supply. The machine may pull the entire deposit immediately. The bottom drawer holds up to 64 powder, with room for additional material inside the machine.
+Descend through the lower service hatch and face south. Right-click the appropriate top drawer with the supply. The machine may pull the entire deposit immediately. The E16 output holds 256 Blaze Powder. The other bottom drawers each hold 64 powder, with additional space inside the machines.
 
 | From the left | Upper drawer | Refill method | First batch added to ME |
 | --- | --- | --- | --- |
-| E16 · Blaze | Sulfur | Hand load | 8 sulfur gave 4 powder |
+| E16 · Blaze | Sulfur | Orange conduit from E9 | 8 sulfur gave 4 powder |
 | E14 · Blitz | Niter | Hand load | 16 niter gave 8 powder |
 | E12 · Basalz | Pulverized obsidian | Hand load | 16 dust gave 8 powder |
 | E10 · Blizz | Snowballs | Glacial Precipitator and Unending Bowl | 22 powder observed and still rising |
+
+**E16 sulfur feed.** Yellow still delivers sulfur from the fuel line to the E9 drawer. Orange extracts from the east side of that drawer and runs east in the same bundles along S7 at level −6. At E16, descend to −8 and turn south to S15. Go east to E17, descend to −10 at S15, then move south to S16. Insert west into the top drawer at E16. It holds 64 sulfur and has no void upgrade. This extension uses no extra ME channel.
 
 Each transposer takes two items from the top and 200 mB of XP from behind. The XP bottler has first call on the mob farm supply. If the machines pause, check the reservoir level before changing the pipes. The west water line and the XP line have an air gap at E10, level −10, S17.
 
@@ -71,7 +73,7 @@ Each transposer takes two items from the top and 200 mB of XP from behind. The X
 2. The downward bus shares the cable at E13, level −9, S16. The controller is one block below it. Verify all eight locks and item types before reconnecting after service.
 3. Follow the remaining seven cables east and behind the row. The fluid tunnel faces west into the XP pipe at E16, level −11, S17. Preserve the overflow drain at the source.
 4. Share seven Ender IO bundles along S17 at level −11 from E10 through E16. Each contains both a Fluid Conduit and an Energy Conduit. Extract liquid XP on the east face of E16 with redstone ignored. Set the four north faces at E10, E12, E14 and E16 to insert only.
-5. Feed power from above at E11 and E15. Keep the level below free for access. When replacing a drawer, copy the dark igneous stone and bone trim and fit a one-stack downgrade to each lower drawer.
+5. Feed power from above at E11 and E15. Keep the level below free for access. When replacing a drawer, copy the dark igneous stone and bone trim and keep the one-stack limits on E10, E12 and E14. At E16 the one-stack limit belongs on the upper drawer.
 6. At E10, level −9, S17, place one Fluid Conduit under the Unending Bowl. Set the top to extract with redstone ignored and the north face to insert only. Leave the block below empty to separate water from XP. The line held 500 mB of water with the snow machine full at 8,000 mB.
 
 ## Canopy
