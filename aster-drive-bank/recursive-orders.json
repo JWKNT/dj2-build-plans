@@ -1484,6 +1484,49 @@
       "ingredients": {
         "minecraft:quartz@0": 1
       }
+    },
+    "minecraft:stained_glass@2": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@13": 1
+      }
+    },
+    "minecraft:stained_glass@14": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@1": 1
+      }
+    },
+    "minecraft:stained_glass@15": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@0": 1
+      }
+    },
+    "minecraft:stained_glass@7": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@8": 1
+      }
+    },
+    "minecraft:stained_glass@0": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "minecraft:glass@0": 8,
+        "minecraft:dye@15": 1
+      }
+    },
+    "contenttweaker:photovoltaic_cell_vii@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stained_glass@2": 3,
+        "draconicevolution:wyvern_energy_core@0": 3,
+        "solarflux:photovoltaic_cell_6@0": 3
+      }
     }
   },
   "receipts": [

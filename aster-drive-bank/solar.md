@@ -62,7 +62,7 @@ Use `ingotsToLoad` to plan refills. The slot holds at most 64 ingots at once. Th
 
 ## West solar workbench
 
-The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–21 are installed and marked with `westSlot`. Twenty-seven slots are enabled. Each expansion card adds nine more.
+The `plannedBranch` array in [the grids](solar-grids.json) gives one-based slot numbers and exact inputs checked against the pack. Slots 1–27 are installed and marked with `westSlot`. Thirty-six slots are enabled. Each expansion card adds nine more.
 
 Use the [west feed](../me-hub/southwest-workshop/west-feed.json). Starting at the 4k CPU, step north to the cable, north again to the interface and north once more to the assembler. All four blocks are one level below the hub floor. Open the interface from the lamp in the lower aisle. The second 4k storage block extends the CPU one block south. Keep the service aisle underneath clear.
 
@@ -194,6 +194,16 @@ The steam trial was manual. Seven Empowered Restonia and 7,000 mB steam became s
 For two panels producing 65,536 FE/t, handling the whole peak through Ender Energy Conduits would require at least four independent input connections and four outputs to receptive loads or storage. Buffering the daytime surplus is also useful. Compare the panels' stored charge across successive dawns, the cube level and the diesel cutoff under normal load before changing the riser. Keep diesel available for backup while checking delivery to the machines.
 
 **First full cycle with the Tier VIII pair.** The bank gauge held at 14 across 142 readings over 24,656 ticks. Of 109 sky observations, 35 fell between 13,000 and 22,999 on the world clock. It was raining at the end. The test included one short Magnetite run. Both laser drills resumed partway through the cycle. This measures the gauge under mixed loads. It cannot tell us how much each source supplied or guarantee uptime through a long storm.
+
+**Second cycle.** The gauge stayed at 14 on all 142 readings over 24,511 ticks during ME orders and the start of a small quarry trial. This measures the bank level. It does not establish maximum throughput.
+
+### Four-tap roof proposal
+
+[Existing and proposed blocks](four-taps.json) · [Placement overlay](four-taps.nbt)
+
+Keep both east panels and their taps in service. Work from the west aisle. Replace just the two cobblestone tiles immediately west of the existing taps, one at a time. Use one Ender Energy Conduit per tile. Confirm each joins the adjacent bundle before placing a Tier VIII panel directly over it. Check all four panels for clear sky and review their charge during a working night. Keep the two recovered tiles in ME.
+
+The proposed square has 512 million FE of internal storage and peaks at 131,072 FE/t. Four taps could accept up to 81,920 FE/t. Delivery is also limited by the receiving connections. Before changing the cube wiring, measure the actual demand of each branch under load. The placement overlay shows the conduits as empty bundles. Fit the power conduits by hand.
 
 ### Previous array and baseline
 

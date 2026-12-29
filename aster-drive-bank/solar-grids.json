@@ -826,7 +826,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 22
     },
     {
       "plannedSlot": 23,
@@ -842,7 +843,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 23
     },
     {
       "plannedSlot": 24,
@@ -858,7 +860,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 24
     },
     {
       "plannedSlot": 25,
@@ -874,7 +877,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 25
     },
     {
       "plannedSlot": 26,
@@ -890,7 +894,8 @@
         "minecraft:glass@0",
         "minecraft:glass@0",
         "minecraft:glass@0"
-      ]
+      ],
+      "westSlot": 26
     },
     {
       "plannedSlot": 27,
@@ -906,7 +911,8 @@
         "solarflux:photovoltaic_cell_6@0",
         "solarflux:photovoltaic_cell_6@0",
         "solarflux:photovoltaic_cell_6@0"
-      ]
+      ],
+      "westSlot": 27
     },
     {
       "plannedSlot": 28,
@@ -1076,8 +1082,8 @@
       -1
     ],
     "access": "From below, standing on the lamp at floor level -6",
-    "installed": 21,
-    "enabled": 27
+    "installed": 27,
+    "enabled": 36
   },
   "futureEnderParts": [
     {

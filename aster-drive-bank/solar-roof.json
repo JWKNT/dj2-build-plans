@@ -255,6 +255,15 @@
       "skySamples": 109,
       "nightSamples": 35,
       "rainAtEnd": true
+    },
+    "secondCycle": {
+      "ticks": 24511,
+      "readings": 142,
+      "low": 14,
+      "high": 14,
+      "skySamples": 93,
+      "drySamples": 93,
+      "nightSamples": 42
     }
   },
   "historyNote": "Use current for the live array. The original tier, panels, southRow, planned expansion and observations describe the earlier roof before the upgrade."
