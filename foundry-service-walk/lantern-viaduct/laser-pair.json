@@ -1,0 +1,179 @@
+{
+  "anchor": "the center floor tile under the future main controller",
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "bounds": [
+    [
+      61,
+      -5,
+      -6
+    ],
+    [
+      71,
+      -1,
+      4
+    ]
+  ],
+  "conduitItem": "enderio:item_power_conduit@2",
+  "control": "RedstoneOn",
+  "palette": {
+    "W": {
+      "block": "industrialforegoing:laser_drill",
+      "properties": {
+        "facing": "west"
+      }
+    },
+    "S": {
+      "block": "industrialforegoing:laser_drill",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    "U": {
+      "block": "minecraft:lever",
+      "properties": {
+        "facing": "up_x",
+        "powered": "false"
+      }
+    },
+    "V": {
+      "block": "minecraft:lever",
+      "properties": {
+        "facing": "up_z",
+        "powered": "false"
+      }
+    },
+    "C": {
+      "block": "enderio:block_conduit_bundle",
+      "properties": {}
+    }
+  },
+  "blocks": [
+    [
+      64,
+      -4,
+      -1,
+      "W",
+      "west drill"
+    ],
+    [
+      63,
+      -4,
+      -1,
+      "U",
+      "west switch"
+    ],
+    [
+      66,
+      -4,
+      1,
+      "S",
+      "south drill"
+    ],
+    [
+      66,
+      -4,
+      2,
+      "V",
+      "south switch"
+    ],
+    [
+      65,
+      -1,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      64,
+      -1,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      64,
+      -2,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      64,
+      -3,
+      -1,
+      "C",
+      "power"
+    ],
+    [
+      66,
+      -2,
+      1,
+      "C",
+      "power"
+    ],
+    [
+      66,
+      -3,
+      1,
+      "C",
+      "power"
+    ]
+  ],
+  "extends": [
+    "laser-machines.json",
+    "laser-east.json",
+    "laser-return.json"
+  ],
+  "sharedTap": [
+    66,
+    -1,
+    -1
+  ],
+  "southExistingPowerInItemBundles": [
+    [
+      66,
+      -1,
+      0
+    ],
+    [
+      66,
+      -1,
+      1
+    ]
+  ],
+  "beamAir": [
+    [
+      65,
+      -4,
+      -1
+    ],
+    [
+      66,
+      -4,
+      0
+    ]
+  ],
+  "assembly": "Place the two machines facing out, then require high signal on each before enabling either lever.",
+  "trial": {
+    "depth": 1,
+    "grayLenses": 2,
+    "cycleSeconds": [
+      36.56,
+      37.86
+    ],
+    "cycleTicks": [
+      730,
+      757
+    ],
+    "readings": 113,
+    "bankRange": [
+      14,
+      14
+    ],
+    "longestSampleGapSeconds": 1.25
+  }
+}
