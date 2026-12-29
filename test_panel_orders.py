@@ -316,6 +316,22 @@ class SolarChain(unittest.TestCase):
                                                            "thermalfoundation:material@135": 1,
                                                            "thermalfoundation:material@134": 1}))
 
+    def test_enhanced_core_from_alloys_and_ore(self):
+        trial = self.db["fullEnhancedCoreTrial"]
+        self.assertEqual(trial["bytes"], 721)
+        self.assertEqual(trial["inputs"]["minecraft:obsidian@0"], 16)
+        self.assertEqual(trial["inputs"]["thermalfoundation:material@866"], 2)
+        self.assertEqual(trial["inputs"]["thermalfoundation:ore@7"], 2)
+        self.assertEqual(trial["inputs"]["thermalfoundation:material@134"], 1)
+        self.assertEqual(trial["inputs"]["contenttweaker:industrial_leather@0"], 8)
+        self.assertEqual(trial["inputs"]["contenttweaker:steaming_restonia_crystal@0"], 4)
+        for suffix, expected in [(0, 16), (1, 4), (10, 1), (11, 1), (21, 4)]:
+            self.assertEqual(trial["jobs"][f"enderutilities:enderpart@{suffix}"], expected)
+        balance = self.trial_balance(trial)
+        self.assertEqual(balance[trial["requested"]], trial["delivered"])
+        self.assertEqual(balance["thermalfoundation:material@134"], 2)
+        self.assertTrue(all(n >= 0 for n in balance.values()))
+
     def trial_balance(self, trial):
         data = json.loads((self.folder / "recursive-orders.json").read_text())
         from collections import Counter
@@ -323,10 +339,17 @@ class SolarChain(unittest.TestCase):
         jobs = dict(trial["jobs"])
         for group in data["jointProducts"]:
             if jobs.keys() & group["outputs"].keys():
+                batches = None
                 for product, count in group["outputs"].items():
-                    self.assertEqual(jobs.pop(product), count)
-                    balance[product] += count
-                balance.subtract(group["inputs"])
+                    total = jobs.pop(product)
+                    runs, extra = divmod(total, count)
+                    self.assertEqual(extra, 0)
+                    self.assertGreater(runs, 0)
+                    if batches is None:
+                        batches = runs
+                    self.assertEqual(runs, batches)
+                    balance[product] += total
+                balance.subtract({k: n * batches for k, n in group["inputs"].items()})
         for result, count in jobs.items():
             recipe = data["recipes"][result]
             repeats, extra = divmod(count, recipe["yieldPerOperation"])

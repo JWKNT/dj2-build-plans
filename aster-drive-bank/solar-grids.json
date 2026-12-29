@@ -1423,5 +1423,49 @@
         "thermalfoundation:material@135": 3
       }
     }
-  ]
+  ],
+  "fullEnhancedCoreTrial": {
+    "requested": "enderutilities:enderpart@11",
+    "delivered": 1,
+    "bytes": 721,
+    "inputs": {
+      "actuallyadditions:item_crystal@4": 1,
+      "contenttweaker:industrial_leather@0": 8,
+      "contenttweaker:steaming_restonia_crystal@0": 4,
+      "enderio:item_material@15": 1,
+      "enderio:item_material@39": 3,
+      "mekanism:ingot@1": 8,
+      "minecraft:ender_pearl@0": 12,
+      "minecraft:glowstone_dust@0": 8,
+      "minecraft:gold_ingot@0": 8,
+      "minecraft:obsidian@0": 16,
+      "minecraft:redstone@0": 8,
+      "minecraft:sand@0": 3,
+      "minecraft:string@0": 16,
+      "plustic:osmiridiumingot@0": 1,
+      "quantumflux:craftingpiece@3": 1,
+      "thermalfoundation:material@131": 3,
+      "thermalfoundation:material@134": 1,
+      "thermalfoundation:material@135": 2,
+      "thermalfoundation:material@167": 11,
+      "thermalfoundation:material@866": 2,
+      "thermalfoundation:ore@7": 2
+    },
+    "jobs": {
+      "enderio:item_alloy_ingot@1": 8,
+      "enderio:item_alloy_ingot@2": 8,
+      "enderio:item_material@15": 4,
+      "enderio:item_material@39": 4,
+      "enderutilities:enderpart@0": 16,
+      "enderutilities:enderpart@1": 4,
+      "enderutilities:enderpart@10": 1,
+      "enderutilities:enderpart@11": 1,
+      "enderutilities:enderpart@21": 4,
+      "plustic:osmiridiumingot@0": 16,
+      "thermalfoundation:material@134": 2,
+      "thermalfoundation:material@135": 6,
+      "thermalfoundation:material@167": 6,
+      "wrcbe:material@0": 8
+    }
+  }
 }
