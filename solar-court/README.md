@@ -109,14 +109,20 @@ At the back, the Fuelwood Heater sits on the deck against the southeast corner c
 3. Confirm the boiler shows the full water charge. Load one charcoal into the heater. The steam gauge can stay empty while the upper tank collects the output.
 4. Compare the collected steam against the original water charge. Reset both north faces to None before removing the upper tank for transport. Leave the rear aisle open and the valves accessible.
 
-### Proposed Steaming Restonia line
+### Steaming Restonia on demand
 
-[Placement and port plan](reaction.json) · Draft for the dedicated Pressurized Reaction Chamber. Keep the existing plastic chamber available. Check the live steam tank and heater before changing the deck.
+[Placement and port plan](reaction.json) · The dedicated Pressurized Reaction Chamber has its own interface. The western chamber stays available for plastic.
 
 Face the chamber south toward the open service aisle. Fit a full ME Interface directly beneath it. The pattern sends one Empowered Restonia Crystal up into the chamber. Use two Item Conduits on the north side to return the finished crystal to that same interface. Set extraction only on the chamber and insertion only on the interface. Keep both connections separate from the Chemical Infuser.
 
-Run the steam line from the west side of the upper tank to the east side of the chamber. Share the last conduit block with the energy feed from below. Leave the lower water tank disconnected from this line. Neither isotope machine needs a new connection.
+The tanks have changed since the original boiler test above. Verify the lower tank contains steam before opening its west outlet. Use three Ender Fluid Conduits to reach the east input of the chamber. Keep the upper tank separate.
+
+Run two Ender Energy Conduits from the south face of the Tier V panel above the Chemical Infuser. Share the rear item bundle at height 1. Leave the panel clear overhead and the glowing tile east of the chamber intact.
 
 Use three Basic Pressurized Tubes to send the gas from the west output back into the top input. Start with one crystal and 1,000 mB of steam. Verify that the 240 units of D-T Fuel drawn yield 180 units back at the input. Check for fuel still in the tubes before continuing. With full return, 840 units at the start and 11 buckets of steam support eleven crafts. The last craft leaves 180 units. Reserve extra fuel during testing.
 
-The plan replaces three floor tiles and leaves the south aisle clear. The underfloor ME and power routes still need a live survey.
+The first 150-byte ME order made the plain crystal, empowered it and returned one Steaming Restonia to storage. The chamber refilled to 10,000 mB. The lower reservoir fell from 18 to 17 buckets with its west side set to None. The output gas gauge emptied and the input gauge stayed near full. The gauge resolution could not confirm the exact fuel balance.
+
+Before returning the lower tank to water service, isolate the steam line and move its inlet to the upper steam tank. Verify the fluid at the new source before reopening extraction. The lower tank touches the boiler water valve.
+
+The interface and lower return replace two cobblestone tiles. Ten glass cables run under row 6, from column −4 to 5 at height −1. Keep the south aisle clear along row 7.

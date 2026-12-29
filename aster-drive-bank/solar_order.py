@@ -105,7 +105,9 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             "imp": scraps("contenttweaker:imp_leather_scrap@0"),
             "sodiumIfUsingInjection": 200 * leather,
         }
-    steam = costs["contenttweaker:steaming_restonia_crystal@0"]
+    # Include chamber demand from scheduled work and any manual supply.
+    crystal = "contenttweaker:steaming_restonia_crystal@0"
+    steam = jobs[crystal] + costs[crystal]
     if steam:
         result["steamingRestonia"] = {
             "empoweredRestonia": steam, "steamMB": 1000 * steam,
@@ -128,17 +130,6 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             "discsToOrderSeparately": new,
             "additionalRawDiamondsNeeded": max(0, new - inventory["minecraft:diamond@0"]),
             "chargeAfter": diamond_charge + discs * 80 - operations * 10,
-        }
-    # Steaming Restonia is still a PRC supply. Quote its ME precursors
-    # separately, using only stock that the main bill leaves available.
-    empowered = "actuallyadditions:item_crystal_empowered@0"
-    if steam and empowered in by_item:
-        available = inventory[empowered]
-        jobs, costs = Counter(), Counter()
-        get(empowered, steam, ("PRC",))
-        result["steamingRestonia"]["precursors"] = {
-            "storedEmpowered": min(available, steam),
-            "make": dict(jobs), "supply": dict(costs),
         }
     return result
 

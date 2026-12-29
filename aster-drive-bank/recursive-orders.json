@@ -1445,6 +1445,12 @@
         "minecraft:sugar@0": 1,
         "roots:stalicripe@0": 1
       }
+    },
+    "contenttweaker:steaming_restonia_crystal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "actuallyadditions:item_crystal_empowered@0": 1
+      }
     }
   },
   "receipts": [

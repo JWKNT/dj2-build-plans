@@ -24,8 +24,8 @@ class TestReaction(unittest.TestCase):
             self.assertIn((x,0,z), cells)
             self.assertNotEqual(z, 7)
             self.assertNotIn([x,z], [[a,c] for a,b,c in bench['openSkyFrom']])
-        self.assertEqual({q:n for q,n in links.items() if n>1}, {(6,1,6):2})
-        self.assertEqual([k for k,r in routes.items() if [6,1,6] in r['via']], ['steam','energy'])
+        self.assertEqual({q:n for q,n in links.items() if n>1}, {(5,1,5):2})
+        self.assertEqual([k for k,r in routes.items() if [5,1,5] in r['via']], ['item','energy'])
 
     def test_run(self):
         def connects(*path):
@@ -36,7 +36,12 @@ class TestReaction(unittest.TestCase):
         connects(steam['tank'], *steam['via'], chamber)
         connects(chamber, *routes['gas']['via'], chamber)
         connects(chamber, *routes['item']['via'], interface, chamber)
-        connects(*routes['energy']['via'], chamber)
+        energy = routes['energy']
+        panel = next(p for p in plant['isotopes']['parts'] if p['item'] == 'solarflux:solar_panel_5@0')
+        self.assertEqual(energy['source'], panel['at'])
+        connects(energy['source'], *energy['via'], chamber)
+        self.assertEqual(steam['tank'], [8,2,6])
+        self.assertNotIn((6,0,6), built)
         self.assertEqual((len(routes['gas']['via']),len(routes['item']['via'])), (3,2))
         self.assertNotRegex(str(layout), 'facade|cover|thermaldynamics')
 
@@ -49,3 +54,22 @@ class TestReaction(unittest.TestCase):
         self.assertEqual(reserve, 180)
         self.assertLess(reserve, r['draw'])
         self.assertEqual(r['steamMb'] * 11, 11000)
+
+    def test_first_delivery(self):
+        trial, r = layout['trial'], layout['recipe']
+        self.assertEqual(trial['pending'][r['output']], 1)
+        self.assertEqual(trial['pending'][r['input']], 1)
+        self.assertNotIn(r['input'], trial['storage'])
+        self.assertEqual(trial['chamberSteamBefore'], trial['chamberSteamAfter'])
+        self.assertEqual(trial['lowerSteamBefore'] - trial['lowerSteamAfter'], r['steamMb'])
+        self.assertGreaterEqual(trial['initialFuel'], r['draw'])
+        self.assertEqual(trial['outputGasAfter'], 0)
+
+    def test_core_delivery(self):
+        job = layout['coreTrial']
+        self.assertEqual(job['pending']['enderutilities:enderpart@11'], 1)
+        self.assertEqual(job['pending']['contenttweaker:industrial_leather@0'], 5)
+        self.assertEqual(job['pending'][layout['recipe']['output']], 3)
+        self.assertEqual(job['storage'][layout['recipe']['output']], 1)
+        self.assertEqual(job['storage']['thermalfoundation:material@134'], 4)
+        self.assertEqual(job['pending']['thermalfoundation:material@134'], 3)

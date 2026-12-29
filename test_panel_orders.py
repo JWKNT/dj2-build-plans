@@ -436,15 +436,19 @@ class SolarChain(unittest.TestCase):
                  "thermalfoundation:material@165": 16,
                  "minecraft:brick_block@0": 2}
         order = self.order(8, 2, stock, upstream=True)
-        aux = order["steamingRestonia"]["precursors"]
-        self.assertEqual(aux["storedEmpowered"], 2)
-        self.assertEqual(aux["make"]["actuallyadditions:item_crystal_empowered@0"], 5)
-        self.assertEqual(aux["make"]["thermalfoundation:material@293"], 4)
-        self.assertNotIn("thermalfoundation:material@165", aux["make"])
-        self.assertEqual(aux["make"]["minecraft:brick@0"], 12)
-        self.assertEqual(aux["supply"]["roots:infernal_bulb@0"], 5)
-        self.assertNotIn("actuallyadditions:item_crystal_empowered@0", order["make"])
-        self.assertEqual(order["supply"]["contenttweaker:steaming_restonia_crystal@0"], 7)
+        self.assertEqual(order["steamingRestonia"]["steamMB"], 7000)
+        self.assertEqual(order["steamingRestonia"]["dtFuelRequiredWithRecycling"], 600)
+        self.assertEqual(order["make"]["actuallyadditions:item_crystal_empowered@0"], 5)
+        self.assertEqual(order["make"]["thermalfoundation:material@293"], 4)
+        self.assertNotIn("thermalfoundation:material@165", order["make"])
+        self.assertEqual(order["make"]["minecraft:brick@0"], 12)
+        self.assertEqual(order["supply"]["roots:infernal_bulb@0"], 5)
+        self.assertEqual(order["make"]["contenttweaker:steaming_restonia_crystal@0"], 7)
+        self.assertNotIn("contenttweaker:steaming_restonia_crystal@0", order["supply"])
+        stock["contenttweaker:steaming_restonia_crystal@0"] = 11
+        filled = self.order(8, 2, stock, upstream=True)
+        self.assertNotIn("steamingRestonia", filled)
+        self.assertNotIn("actuallyadditions:item_crystal_empowered@0", filled["make"])
 
     def test_core_activation(self):
         part = "enderutilities:enderpart@"
