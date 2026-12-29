@@ -122,6 +122,11 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         }
     if activations:
         result["worldActivation"] = activations
+    if jobs["minecraft:diamond@0"]:
+        result["diamondMill"] = {
+            "oreToProcess": jobs["minecraft:diamond@0"] // 2,
+            "guaranteedDiamonds": jobs["minecraft:diamond@0"],
+        }
     if diamond_charge is not None:
         if not (installed or upstream) or type(diamond_charge) is not int or diamond_charge < 0:
             raise ValueError("Supply the diamond charge in infusion units and select --upstream or --installed")
@@ -137,6 +142,12 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             "additionalRawDiamondsNeeded": max(0, new - inventory["minecraft:diamond@0"]),
             "chargeAfter": diamond_charge + discs * 80 - operations * 10,
         }
+        extra = result["diamondInfuser"]["additionalRawDiamondsNeeded"]
+        ore = (extra + 1) // 2
+        result["diamondInfuser"].update(
+            extraOreToProcess=ore,
+            extraOreToGather=max(0, ore - inventory["minecraft:diamond_ore@0"]),
+        )
     return result
 
 

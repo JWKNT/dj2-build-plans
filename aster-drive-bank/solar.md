@@ -40,6 +40,12 @@ The [crystal line](../empowerer/#solar-crystal-line) handles these three crystal
 
 The [foundry](../aster-foundry/README.md#obsidian-pair) processes one Netherrack per missing Obsidian. In the calculator, `obsidianFoundry` counts only the blocks the machines have to make. The lava comes from melting Netherrack. The Unending Bowl refills the water. Check `supply` for the net Netherrack shortage after using stored blocks.
 
+### Diamond supply
+
+The SAG Mill at east 14 has a processing pattern in slot 4. One Diamond Ore returns two Diamonds. A third Diamond and Pulverized Coal are chance outputs. Leave both off the pattern. The first 44-byte order took 4 ore and returned 10 Diamonds. Use a Soularium Grinding Ball to improve the chance of additional drops.
+
+For panel ingredients, `diamondMill.oreToProcess` counts whole ore blocks and `supply` shows how many are missing. The separate infuser estimate uses any leftover Diamonds first. Its `extraOreToProcess` counts additional ore, and `extraOreToGather` subtracts remaining stock. Add only that last figure to the shortfall in `supply`.
+
 ### Charge the diamond infuser
 
 The ME quote omits infusion charge. With no parts in storage, a pair of Tier VI panels needs 32 Refined Obsidian Dust. That consumes 320 units of diamond infusion, or four Compressed Diamonds from an empty infuser. The installed recipes now use 27 raw diamonds for two Tier VI panels from scratch, including three for Diamatine. With an empty infuser and no discs, budget 31 diamonds in total. A separate order for four discs used 40 bytes and four diamonds. The pending Machine Frame finished after the refill. No discs remained visible in ME. Look for progress in the CPU and check the local charge before repeating an order.

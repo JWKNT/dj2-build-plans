@@ -1457,6 +1457,12 @@
       "ingredients": {
         "minecraft:netherrack@0": 1
       }
+    },
+    "minecraft:diamond@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:diamond_ore@0": 1
+      }
     }
   },
   "receipts": [

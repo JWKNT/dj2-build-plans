@@ -595,13 +595,32 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(pair, self.order(6, 2, installed=True))
         self.assertEqual((fuel["operations"], fuel["chargeUsed"]), (32, 320))
         self.assertEqual((fuel["discsToOrderSeparately"], fuel["chargeAfter"]), (4, 0))
-        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 4)
+        self.assertEqual(pair["diamondMill"]["guaranteedDiamonds"], 28)
+        self.assertEqual(pair["remaining"]["minecraft:diamond@0"], 1)
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 3)
+        self.assertEqual(fuel["extraOreToGather"], 2)
+
+    def test_extra_diamond_ore(self):
+        ore = "minecraft:diamond_ore@0"
+        stock = {"minecraft:diamond@0": 26, ore: 2}
+        quote = self.order(6, 2, stock, installed=True, diamond_charge=0)
+        self.assertEqual(quote["diamondMill"]["oreToProcess"], 1)
+        self.assertNotIn(ore, quote["supply"])
+        fuel = quote["diamondInfuser"]
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 3)
+        self.assertEqual(fuel["extraOreToProcess"], 2)
+        self.assertEqual(fuel["extraOreToGather"], 1)
+        stock[ore] += 1
+        enough = self.order(6, 2, stock, installed=True, diamond_charge=0)
+        self.assertEqual(enough["diamondInfuser"]["extraOreToGather"], 0)
 
     def test_infuser_rounding_and_stock(self):
         stock = {"mekanism:compresseddiamond@0": 1, "minecraft:diamond@0": 25}
         plan = self.order(6, 2, stock, installed=True, diamond_charge=90)
         self.assertEqual(plan["make"]["actuallyadditions:item_crystal@2"], 3)
-        self.assertEqual(plan["supply"]["minecraft:diamond@0"], 2)
+        self.assertNotIn("minecraft:diamond@0", plan["supply"])
+        self.assertEqual(plan["supply"]["minecraft:diamond_ore@0"], 1)
+        self.assertEqual(plan["diamondMill"], {"oreToProcess": 1, "guaranteedDiamonds": 2})
         self.assertEqual(plan["diamondInfuser"]["additionalRawDiamondsNeeded"], 2)
         stock["minecraft:diamond@0"] = 28
         part = self.order(6, 2, stock, installed=True, diamond_charge=90)["diamondInfuser"]
