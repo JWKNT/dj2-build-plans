@@ -369,7 +369,7 @@ Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all 
 
 ### Second smelter
 
-The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with nine slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
+The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with one Pattern Expansion Card and 18 slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -382,10 +382,19 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 7 | Seared Brick | 1 Grout. Also at E8. |
 | 8 | Red Alloy Ingot | 1 Red Iron Compound. Also at E8. |
 | 9 | Conduit Binder | 1 Conduit Binder Composite. Also at E8. |
+| 10 | 2 Steel Ingots | 1 Iron Ingot and 1 Coke Dust. Also at E9. |
+| 11 | Dark Steel Ingot | 1 Energized Dark Ingot, 1 Steel Ingot and 1 Refined Obsidian Ingot. Also at E9. |
+| 12 | Energetic Alloy Ingot | 1 Gold Ingot, 1 Glowstone Dust and 1 Redstone. Also at E9. |
+| 13 | Pulsating Iron Ingot | 1 Iron Ingot and 1 Ender Pearl. Also at E9. |
+| 14 | 2 Enderium Ingots | 2 Enderium Base and 1 Sand. Also at E9. |
+| 15 | Vibrant Alloy Ingot | 1 Energetic Alloy Ingot and 1 Ender Pearl. Also at E9. |
+| 16 | End Steel Ingot | 1 End Stone, 1 Dark Steel Ingot and 1 Obsidian. Also at E9. |
+| 17 | Electrical Steel Ingot | 1 Steel Ingot and 1 Silicon. Also at E9. |
+| 18 | Soularium Ingot | 1 Soul Sand and 1 Gold Ingot. Also at E9. |
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
-All nine slots are in use. Rows 5 to 9 repeat furnace recipes, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+All 18 slots are in use. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
