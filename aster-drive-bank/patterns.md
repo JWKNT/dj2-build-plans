@@ -2,6 +2,27 @@
 
 Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. The independent west 64k CPU provides 65,536 bytes. Leave the small CPUs available for other players during large solar orders. A single job must fit on one CPU. Check the monitor before repeating a request.
 
+## Sixth assembler
+
+The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 10 patterns with three Pattern Expansion Cards, so slots 11 through 36 are free.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Wireless Receiver | A Fluix Pearl at top middle, a Methodology Processor in the center and Dark Steel Ingots left, right and below. |
+| 2 | Wireless Booster | A Wireless Receiver in the center, Osmiridium Ingots on the four sides and Steaming Restonia Crystals in the corners. |
+| 3 | ME Wireless Access Point | A Wireless Receiver at top middle, a Dark Bimetal Gear in the center and an Ender Casing below. Dark Steel Ingots beside the upper two rows. |
+| 4 | MV Wire Coil | A Stick in the center with Electrum Wire on the four sides. |
+| 5 | Bucket | Three Iron Plates in a V. |
+| 6 | 4 Clay | Two Slag above one Dirt and one Water Bucket, in the upper left corner. The empty Bucket returns to ME. |
+| 7 | 4 Clay | The same grid with Engineering Slag (`immersiveengineering:material@7`). |
+| 8 | Wireless Terminal | The left column holds a Wireless Receiver, an ME Terminal and a Dense Energy Cell from top to bottom. |
+| 9 | Dense Energy Cell | A Calculation Processor in the center with eight Energy Cells around it. |
+| 10 | Energy Cell | An Energized Certus Quartz Block in the center, Fluix Dust on the four sides and Steel Plates in the corners. |
+
+**Clay.** Slag is the only raw input that needs a source. One Iron Ingot and one Coal Coke in the advanced blast furnace give one Steel Ingot and one Slag. Water Buckets come from a tank below the interface at the Refined Obsidian infuser. The first order returned 449 clay at about four per second.
+
+**Fluix limits this bay.** One Wireless Terminal from raw materials needs 34 Fluix Dust and one Fluix Pearl. Check the Fluix Crystal count before you order one. A Fluix Block returns four crystals, but the seeds for it start from Fluix Dust, so that recipe cannot add to the supply.
+
 ## Fifth assembler
 
 The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 36 patterns with three Pattern Expansion Cards. The bay is full.
@@ -283,6 +304,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | --- | --- | --- | --- |
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
 | 8 | Popped Chorus Fruit | 1 Chorus Fruit | Slot 4. |
+| 8 | Sky Stone Block, smooth | 1 raw Sky Stone | Slot 9. The bay is full. |
 | 8 | Chiseled Stone, seamless (`chisel:stonebrick2@9`) | 1 double slab (`chisel:stonebrick2@8`) | Slot 5. Four fired blocks supplied one Machine Case. |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
 | 9 | 4 Signalum Ingots | 3 Copper Ingots, 1 Silver Ingot and 10 Redstone per batch | Slot 11 of 18, blocking enabled. Four ordered and four returned. |

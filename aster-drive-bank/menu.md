@@ -1,6 +1,6 @@
 # What ME can make
 
-**322 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**333 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -347,6 +347,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Chiseled Stone (`chisel:stonebrick2@8`) | 1 | 2 × Stone Slab |
 | Chiseled Stone (`chisel:stonebrick2@9`) | 1 | 1 × Chiseled Stone (`chisel:stonebrick2@8`) |
 | Clay (`minecraft:clay@0`) | 1 | 4 × Clay (`minecraft:clay_ball@0`) |
+| Clay (`minecraft:clay_ball@0`) | 4 | 2 × Slag, 1 × Dirt, 1 × Water Bucket |
 | Cobblestone Slab | 6 | 3 × Cobblestone |
 | Energized Certus Quartz Block | 1 | 4 × Energized Certus Quartz Crystal |
 | Fluix Block | 1 | 8 × Pure Fluix Crystal |
@@ -354,6 +355,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Polished Stone | 4 | 8 × Stone, 1 × GP Powder |
 | Sea Lantern | 1 | 5 × Prismarine Crystals, 4 × Prismarine Shard |
 | Seared Brick | 1 | 1 × Grout |
+| Sky Stone Block | 1 | 1 × Sky Stone |
 | Soul Sand | 1 | 1 × Sand |
 | Stone Slab | 6 | 3 × Stone |
 | Stoneburnt | 1 | 1 × Polished Stone |
@@ -363,6 +365,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Item | Per craft | Made from |
 |---|---:|---|
 | Aluminium Wire | 2 | 1 × Aluminum Plate |
+| Bucket | 1 | 3 × Iron Plate |
 | Charger | 1 | 5 × Steel Ingot, 2 × Energized Certus Quartz Crystal |
 | Congealed Slime Block | 1 | 4 × Slimeball |
 | Copper Wire | 2 | 1 × Copper Plate |
@@ -384,6 +387,8 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
 | ME Storage Bus | 1 | 3 × Steel Plate, 1 × Atomic Alloy, 1 × ME Export Bus, 1 × ME Import Bus |
 | ME Terminal | 1 | 2 × Logic Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Illuminated Panel |
+| ME Wireless Access Point | 1 | 4 × Dark Steel Ingot, 1 × Dark Bimetal Gear, 1 × Ender Casing, 1 × Wireless Receiver |
+| MV Wire Coil | 1 | 4 × Electrum Wire, 1 × Stick |
 | MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
@@ -392,6 +397,12 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Steel Wire | 2 | 1 × Steel Plate |
 | Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
+| Water Bucket | 1 | 1 × Bucket |
+| Wireless Booster | 1 | 4 × Osmiridium Ingot, 4 × Steaming Restonia Crystal, 1 × Wireless Receiver |
+| Wireless Receiver | 1 | 3 × Dark Steel Ingot, 1 × Fluix Pearl, 1 × Methodology Processor |
+| Wireless Terminal | 1 | 1 × Dense Energy Cell, 1 × ME Terminal, 1 × Wireless Receiver |
+| Dense Energy Cell | 1 | 8 × Energy Cell, 1 × Calculation Processor |
+| Energy Cell | 1 | 4 × Fluix Dust, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 
 ## Raw stock
 
@@ -403,7 +414,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Iron Ingot | 9 |
 | Ender Pearl | 5 |
 | Sand | 5 |
-| Clay | 4 |
 | Cobblestone | 4 |
 | Silver Ingot | 4 |
 | Stone | 4 |
@@ -444,6 +454,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
 | Diamond Ore | 1 |
+| Dirt | 1 |
 | Draconic Energy Core | 1 |
 | Emerald | 1 |
 | End Stone | 1 |
@@ -479,7 +490,8 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Redstone Ore | 1 |
 | Rose Red | 1 |
 | Sentient Ender | 1 |
-| Sky Stone Block | 1 |
+| Sky Stone | 1 |
+| Slag | 1 |
 | Slimeball | 1 |
 | Snowball | 1 |
 | Solidified Experience | 1 |

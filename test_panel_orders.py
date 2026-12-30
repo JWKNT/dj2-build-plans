@@ -260,7 +260,10 @@ class SolarChain(unittest.TestCase):
         pair = self.order(7, 2, installed=True)
         self.assertEqual(pair["make"]["minecraft:clay@0"], 4)
         self.assertEqual(pair["make"]["tconstruct:slime_congealed@0"], 2)
-        self.assertGreaterEqual(pair["supply"]["minecraft:clay_ball@0"], 16)
+        # Clay balls are crafted from slag, so slag is the raw input that has to be on hand.
+        self.assertGreaterEqual(pair["make"]["minecraft:clay_ball@0"], 16)
+        self.assertNotIn("minecraft:clay_ball@0", pair["supply"])
+        self.assertGreaterEqual(pair["supply"]["thermalfoundation:material@864"], 8)
         self.assertGreaterEqual(pair["supply"]["minecraft:slime_ball@0"], 8)
 
     def test_rice_alternative(self):

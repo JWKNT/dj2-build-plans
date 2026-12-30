@@ -2352,6 +2352,87 @@
       "ingredients": {
         "thermalfoundation:material@352": 1
       }
+    },
+    "appliedenergistics2:smooth_sky_stone_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:sky_stone_block@0": 1
+      }
+    },
+    "appliedenergistics2:material@41": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@9": 1,
+        "enderio:item_alloy_ingot@6": 3,
+        "contenttweaker:methodology_processor@0": 1
+      }
+    },
+    "appliedenergistics2:material@42": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:steaming_restonia_crystal@0": 4,
+        "plustic:osmiridiumingot@0": 4,
+        "appliedenergistics2:material@41": 1
+      }
+    },
+    "appliedenergistics2:wireless_access_point@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 4,
+        "appliedenergistics2:material@41": 1,
+        "enderio:item_material@73": 1,
+        "actuallyadditions:block_misc@8": 1
+      }
+    },
+    "immersiveengineering:wirecoil@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@21": 4,
+        "minecraft:stick@0": 1
+      }
+    },
+    "minecraft:bucket@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@32": 3
+      }
+    },
+    "minecraft:clay_ball@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@864": 2,
+        "minecraft:dirt@0": 1,
+        "minecraft:water_bucket@0": 1
+      }
+    },
+    "appliedenergistics2:dense_energy_cell@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:energy_cell@0": 8,
+        "appliedenergistics2:material@23": 1
+      }
+    },
+    "appliedenergistics2:wireless_terminal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@41": 1,
+        "appliedenergistics2:part@380": 1,
+        "appliedenergistics2:dense_energy_cell@0": 1
+      }
+    },
+    "minecraft:water_bucket@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:bucket@0": 1
+      }
+    },
+    "appliedenergistics2:energy_cell@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 4,
+        "appliedenergistics2:material@8": 4,
+        "contenttweaker:energized_certus_quartz_block@0": 1
+      }
     }
   },
   "receipts": [
