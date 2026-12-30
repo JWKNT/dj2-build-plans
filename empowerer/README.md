@@ -55,7 +55,7 @@ Slot five takes one Nether Quartz for one Prismarine Shard. The first 40-byte jo
 
 Slot six takes one Sand for one Soul Sand. The first 20-byte order took stock from 6 to 8. Keep Sand out of the filter. A 168-byte Soularium order supplied 12 ingots from 12 Gold Ingots, 8 stored Soul Sand and 4 Sand. The E9 Alloy Smelter received the missing Soul Sand automatically. Two Palis Crystals also passed through the new filter.
 
-Slot seven converts one Gold Ingot to one Glod Crystal. A 60-byte order delivered six crystals. Slot eight accepts one Empowered Crystal Bundle for one Elevatium Ingot. The pattern and filter have been checked. Test with a bundle in stock before relying on that recipe. Keep both Gold Ingots and Empowered Crystal Bundles off the return filter.
+Slot seven converts one Gold Ingot to one Glod Crystal. A 60-byte order delivered six crystals. Slot eight accepts one Empowered Crystal Bundle for one Elevatium Ingot. The first order delivered one ingot in 10 bytes. A second 46-byte order delivered two more from two ordinary Crystal Bundles and eight Solidified Experience. The Empowerer supplied both empowered bundles automatically. Keep both Gold Ingots and Empowered Crystal Bundles off the return filter.
 
 ## Solar crystal line
 
@@ -65,14 +65,14 @@ Use the position directly below the Empowerer as zero. The item line replaces th
 
 The interface faces north into a wooden storage crate. Enable blocking before loading any patterns. The crate sends ingredients on green (2). The center returns completed crystals on blue (4) to the west face of the interface. The stands are insert only. Match metadata exactly, with ore dictionary matching disabled.
 
-| Destination | Palis | Diamatine | Emeradic | Restonia | Glod |
-| --- | --- | --- | --- | --- | --- |
-| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal | Restonia Crystal | Glod Crystal |
-| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear | Signalum Gear | Lumium Gear |
-| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime | Redstone Alloy Ingot | Energized Bimetal Gear |
-| South | Moonglow Leaf | Cloud Berry | Spirit Herb | Infernal Bulb | Wildewheet |
-| West | Enderium Base | Clay Block | Cactus | Bricks | Blaze Rod |
+| Destination | Palis | Diamatine | Emeradic | Restonia | Glod | Bundle |
+| --- | --- | --- | --- | --- | --- | --- |
+| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal | Restonia Crystal | Glod Crystal | Crystal Bundle |
+| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear | Signalum Gear | Lumium Gear | Solidified Experience |
+| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime | Redstone Alloy Ingot | Energized Bimetal Gear | Solidified Experience |
+| South | Moonglow Leaf | Cloud Berry | Spirit Herb | Infernal Bulb | Wildewheet | Solidified Experience |
+| West | Enderium Base | Clay Block | Cactus | Bricks | Blaze Rod | Solidified Experience |
 
-All five filters now use their five slots. The fifth ME recipe delivered 6 Empowered Glod in a 1251-byte order. Upgrade filters before routing additional materials to the stands.
+Fit an Advanced Item Filter at each destination. Each now has six entries and four spare slots. The first five recipes have distinct ingredients in every position. The Glod trial delivered six Empowered Glod Crystals in a 1,251-byte order.
 
-Insert one item per row for each processing pattern. Each produces one empowered crystal. If an order stalls, inspect the crate, five slots and stand charge before sending any more items. Keep magnets clear of the Reconstructor next door.
+For the sixth pattern use one Crystal Bundle and four Solidified Experience. Each stand holds one, so all four stands can accept the same ingredient. Keep the center filter clear of experience. A 14-byte order delivered one Empowered Crystal Bundle. If the line stalls, check the crate, stand contents and charge before sending more items. Keep magnets clear of the Reconstructor next door.

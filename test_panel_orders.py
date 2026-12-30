@@ -292,7 +292,10 @@ class SolarChain(unittest.TestCase):
         billed = self.order(7, 2, installed=True)["make"]
         self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0, 9, 0, 0, 0])
         self.assertEqual([x["output"] for x in line["slots"]], line["filter"]["allow"])
-        self.assertEqual([x["after"] - x["before"] for x in line["slots"] if "after" in x], [1, 1, 1, 6, 4, 2, 6])
+        self.assertEqual([x["after"] - x["before"] for x in line["slots"] if "after" in x], [1, 1, 1, 6, 4, 2, 6, 1])
+        pair = line["elevatiumTrial"]
+        self.assertEqual(pair["storage"], {"contenttweaker:crystal_bundle@0": 2, "actuallyadditions:item_solidified_experience@0": 8})
+        self.assertEqual(pair["pending"], {line["slots"][7]["source"]: 2, line["slots"][7]["output"]: 2})
         self.assertEqual(line["slots"][3]["source"], "minecraft:redstone@0")
         recipes = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
         for x in line["slots"]:

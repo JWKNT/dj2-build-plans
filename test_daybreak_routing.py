@@ -1,4 +1,5 @@
 import json
+from collections import Counter
 from pathlib import Path
 import unittest
 root=Path(__file__).parent
@@ -28,13 +29,17 @@ class TestCrystalRouting(unittest.TestCase):
         outputs=r['interface']['patternOutputs']
         rules=read('aster-drive-bank/recursive-orders.json')['recipes']
         pool=[k for row in f.values()for k in row['accept']]
-        self.assertEqual(len(pool),25)
-        self.assertEqual(len(set(pool)),25)
+        self.assertEqual(len(pool),30)
+        self.assertEqual(len(set(pool)),27)
+        self.assertEqual(Counter(pool).most_common(1), [('actuallyadditions:item_solidified_experience@0', 4)])
+        for v in f.values():
+            self.assertEqual(v['item'], 'enderio:item_advanced_item_filter@0')
+            self.assertEqual(len(v['accept']), len(set(v['accept'])))
         self.assertTrue(all(v['insertChannel']==r['input']['extractChannel'] for v in f.values()))
         self.assertNotEqual(f['center']['insertChannel'],f['center']['extractChannel'])
         self.assertEqual(f['center']['extractChannel'],r['interface']['receiveChannel'])
         self.assertEqual(outputs,[v['result']for v in r['tests']])
         for i,k in enumerate(outputs):
-            self.assertEqual(rules[k]['ingredients'],{v['accept'][i]:1 for v in f.values()})
+            self.assertEqual(rules[k]['ingredients'],Counter(v['accept'][i] for v in f.values()))
             t=r['tests'][i]
             self.assertEqual(t['after']-t['before'],t['count'])

@@ -118,8 +118,10 @@
         "thermalfoundation:material@262",
         "enderio:item_material@13",
         "thermalfoundation:material@293",
-        "thermalfoundation:material@294"
-      ]
+        "thermalfoundation:material@294",
+        "actuallyadditions:item_solidified_experience@0"
+      ],
+      "item": "enderio:item_advanced_item_filter@0"
     },
     "east": {
       "at": [
@@ -134,8 +136,10 @@
         "enderio:item_alloy_endergy_ingot@6",
         "tconstruct:slime_congealed@0",
         "enderio:item_alloy_ingot@3",
-        "enderio:item_material@12"
-      ]
+        "enderio:item_material@12",
+        "actuallyadditions:item_solidified_experience@0"
+      ],
+      "item": "enderio:item_advanced_item_filter@0"
     },
     "south": {
       "at": [
@@ -150,8 +154,10 @@
         "roots:cloud_berry@0",
         "roots:spirit_herb@0",
         "roots:infernal_bulb@0",
-        "roots:wildewheet@0"
-      ]
+        "roots:wildewheet@0",
+        "actuallyadditions:item_solidified_experience@0"
+      ],
+      "item": "enderio:item_advanced_item_filter@0"
     },
     "west": {
       "at": [
@@ -166,8 +172,10 @@
         "minecraft:clay@0",
         "minecraft:cactus@0",
         "minecraft:brick_block@0",
-        "minecraft:blaze_rod@0"
-      ]
+        "minecraft:blaze_rod@0",
+        "actuallyadditions:item_solidified_experience@0"
+      ],
+      "item": "enderio:item_advanced_item_filter@0"
     },
     "center": {
       "at": [
@@ -182,9 +190,11 @@
         "actuallyadditions:item_crystal@2",
         "actuallyadditions:item_crystal@4",
         "actuallyadditions:item_crystal@0",
-        "contenttweaker:glod_crystal@0"
+        "contenttweaker:glod_crystal@0",
+        "contenttweaker:crystal_bundle@0"
       ],
-      "extractChannel": 4
+      "extractChannel": 4,
+      "item": "enderio:item_advanced_item_filter@0"
     }
   },
   "input": {
@@ -210,7 +220,8 @@
       "actuallyadditions:item_crystal_empowered@2",
       "actuallyadditions:item_crystal_empowered@4",
       "actuallyadditions:item_crystal_empowered@0",
-      "contenttweaker:empowered_glod_crystal@0"
+      "contenttweaker:empowered_glod_crystal@0",
+      "contenttweaker:empowered_crystal_bundle@0"
     ]
   },
   "existingTap": [
@@ -400,6 +411,13 @@
       "bytes": 1251,
       "before": 0,
       "after": 6
+    },
+    {
+      "result": "contenttweaker:empowered_crystal_bundle@0",
+      "count": 1,
+      "bytes": 14,
+      "before": 0,
+      "after": 1
     }
   ]
 }

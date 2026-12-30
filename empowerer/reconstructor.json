@@ -180,7 +180,9 @@
       "slot": 8,
       "source": "contenttweaker:empowered_crystal_bundle@0",
       "output": "contenttweaker:ingot_of_elevation@0",
-      "status": "pattern and filter checked, awaiting first order"
+      "before": 8,
+      "after": 9,
+      "bytes": 10
     }
   ],
   "soulariumTrial": {
@@ -203,5 +205,16 @@
       "actuallyadditions:item_crystal@1": 2
     },
     "bytesUsed": 20
+  },
+  "elevatiumTrial": {
+    "storage": {
+      "actuallyadditions:item_solidified_experience@0": 8,
+      "contenttweaker:crystal_bundle@0": 2
+    },
+    "pending": {
+      "contenttweaker:empowered_crystal_bundle@0": 2,
+      "contenttweaker:ingot_of_elevation@0": 2
+    },
+    "bytesUsed": 46
   }
 }
