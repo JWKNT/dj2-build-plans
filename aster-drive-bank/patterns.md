@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fourth assembler
 
-The W6 assembly bay occupies the centerline and the block immediately north. The 17 patterns below are visible in ME. One Pattern Expansion Card opens slots 10 through 18. Item Conduits and the Reception Coil passed live orders.
+The W6 assembly bay occupies the centerline and the block immediately north. The 26 patterns below are visible in ME. Two Pattern Expansion Cards open slots 10 through 27. Slot 27 is free. Item Conduits and the Reception Coil passed live orders.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -25,8 +25,21 @@ The W6 assembly bay occupies the centerline and the block immediately north. The
 | 15 | Weather Crystal | Pulsating Crystals above and below, Vibrant Crystals left and right and an Ender Crystal in the center. |
 | 16 | Dimensional Transceiver | Dark Soularium Ingots in the corners, Sentient Ender above, Weather Crystals left and right, Ender Casing in the center and a Melodic Capacitor below. |
 | 17 | Quantum Entangloporter | Dark Steel Blocks in the corners, Cosmic Alloy above and below, Steaming Restonia Crystals left and right and the Dimensional Transceiver in the center. |
+| 18 | 4k ME Storage Component | Conductive Iron in the corners, 1k Components on the four sides and a Calculation Processor in the center. |
+| 19 | 16k ME Storage Component | Lumium in the corners, 4k Components on the four sides and a Calculation Processor in the center. |
+| 20 | 64k ME Storage Component | Lumium in the corners, 16k Components on the four sides and an Engineering Processor in the center. |
+| 21 | 4k Crafting Storage | Electrical Steel in the corners, Glod Crystals above, left and right, the 1k Crafting Storage in the center and a 4k Component below. |
+| 22 | 16k Crafting Storage | Electrical Steel in the corners, Lithium above, left and right, the 4k Crafting Storage in the center and a 16k Component below. |
+| 23 | 64k Crafting Storage | Electrical Steel in the corners, Osmiridium above, left and right, the 16k Crafting Storage in the center and a 64k Component below. |
+| 24 | Crafting Co-Processing Unit | Crystalline Pink Slime in the corners, Engineering Processors on the four sides and a Crafting Unit in the center. |
+| 25 | 6 Redstone Conduits | Three Redstone Alloy Ingots across the middle. Fill both other rows with Conduit Binder. |
+| 26 | 3 ME Conduits | Three ME Glass Cables across the middle. Fill both other rows with Conduit Binder. |
 
 **Tested in one order.** One Ender Casing used **1,544 bytes** and 29 recipes. Its Machine Frame, Iron Casing, Blocks of Black Quartz, Blocks of Enderium and Empowered Diamatine all started at zero, and ME made each of them. Weather Crystal, Dimensional Transceiver and Quantum Entangloporter are installed and visible but have not run yet.
+
+One 16k ME Storage Component used **2,557 bytes** and delivered. ME made its four 4k Components and sixteen 1k Components along the way. The 64k Component, the three Crafting Storages, the Co-Processing Unit and both conduits are installed and visible but have not run yet.
+
+**Prismarine from quartz.** The Reconstructor turns one Nether Quartz into one Prismarine Shard for 30,000 FE. Slot 5 of the E14 SAG Mill interface turns one Shard into one Prismarine Crystal. Four crystals ordered with no shards in stock used four quartz and arrived in under 30 seconds. An Entangloporter needs 16 shards and 20 crystals for its four Sea Lanterns.
 
 **Three parts still need a player.** The Ender Resonator comes from the Slice'N'Splice. Place Soularium, an Enderman Head and Soularium in the top row, then Silicon, Vibrant Alloy and Silicon below. The Soul Binder turns that Resonator and a Witch into Sentient Ender. It also turns each Vibrant Crystal and an Enderman into an Ender Crystal. One Entangloporter needs one Witch and two Endermen. The Soul Vial comes back empty each time, so one is enough.
 

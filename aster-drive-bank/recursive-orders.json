@@ -1832,6 +1832,85 @@
         "contenttweaker:steaming_restonia_crystal@0": 2,
         "enderio:block_transceiver@0": 1
       }
+    },
+    "appliedenergistics2:material@36": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@4": 4,
+        "appliedenergistics2:material@35": 4,
+        "appliedenergistics2:material@23": 1
+      }
+    },
+    "appliedenergistics2:material@37": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@166": 4,
+        "appliedenergistics2:material@36": 4,
+        "appliedenergistics2:material@23": 1
+      }
+    },
+    "appliedenergistics2:material@38": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@166": 4,
+        "appliedenergistics2:material@37": 4,
+        "appliedenergistics2:material@24": 1
+      }
+    },
+    "appliedenergistics2:crafting_storage_4k@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "contenttweaker:glod_crystal@0": 3,
+        "appliedenergistics2:crafting_storage_1k@0": 1,
+        "appliedenergistics2:material@36": 1
+      }
+    },
+    "appliedenergistics2:crafting_storage_16k@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "alchemistry:ingot@3": 3,
+        "appliedenergistics2:crafting_storage_4k@0": 1,
+        "appliedenergistics2:material@37": 1
+      }
+    },
+    "appliedenergistics2:crafting_storage_64k@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "plustic:osmiridiumingot@0": 3,
+        "appliedenergistics2:crafting_storage_16k@0": 1,
+        "appliedenergistics2:material@38": 1
+      }
+    },
+    "appliedenergistics2:crafting_accelerator@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@4": 4,
+        "appliedenergistics2:material@24": 4,
+        "appliedenergistics2:crafting_unit@0": 1
+      }
+    },
+    "enderio:item_redstone_conduit@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_ingot@3": 3
+      }
+    },
+    "enderio:item_me_conduit@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "appliedenergistics2:part@16": 3
+      }
+    },
+    "minecraft:prismarine_crystals@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:prismarine_shard@0": 1
+      }
     }
   },
   "receipts": [
