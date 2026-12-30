@@ -112,7 +112,9 @@
       "actuallyadditions:item_crystal@4",
       "actuallyadditions:item_crystal@0",
       "minecraft:prismarine_shard@0",
-      "minecraft:soul_sand@0"
+      "minecraft:soul_sand@0",
+      "contenttweaker:glod_crystal@0",
+      "contenttweaker:ingot_of_elevation@0"
     ],
     "capacity": 10,
     "matchNBT": true
@@ -165,6 +167,20 @@
       "bytes": 20,
       "before": 6,
       "after": 8
+    },
+    {
+      "slot": 7,
+      "source": "minecraft:gold_ingot@0",
+      "output": "contenttweaker:glod_crystal@0",
+      "before": 0,
+      "after": 6,
+      "bytes": 60
+    },
+    {
+      "slot": 8,
+      "source": "contenttweaker:empowered_crystal_bundle@0",
+      "output": "contenttweaker:ingot_of_elevation@0",
+      "status": "pattern and filter checked, awaiting first order"
     }
   ],
   "soulariumTrial": {

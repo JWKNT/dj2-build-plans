@@ -24,6 +24,18 @@ class WestFeed(unittest.TestCase):
                 self.assertGreaterEqual(distance, 1)
                 self.assertEqual(distance == 1, i-j == 1)
 
+    def test_independent_cpu(self):
+        d = json.loads((folder / 'west-feed.json').read_text())
+        unit = d["independentCPU"]
+        self.assertTrue(unit["formed"] and unit["powered"] and unit["active"])
+        self.assertEqual(unit["bytes"], 64 * 1024)
+        x, y, z = unit["at"]
+        self.assertIn(unit["tap"], d["path"])
+        self.assertEqual(unit["tap"], [x, y, z+1])
+        self.assertEqual(unit["mount"], [x, y+1, z])
+        for q in (d["cpu"]["at"], d["cpu"]["extension"]["at"]):
+            self.assertGreater(sum(abs(u-v) for u, v in zip(q, unit["at"])), 1)
+
     def test_interface_and_chest(self):
         d = json.loads((folder / "west-feed.json").read_text())
         chest = json.loads((folder / "rear-feed.json").read_text())["containers"][0]

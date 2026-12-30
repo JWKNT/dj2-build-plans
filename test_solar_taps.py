@@ -21,6 +21,13 @@ class SolarTaps(unittest.TestCase):
         self.assertIn("down", ports[1, 12, -3]["links"])
         self.assertIn("east", ports[1, 12, -2]["links"])
         live = roof["current"]
+        survey = live["engineSurvey"]
+        self.assertGreaterEqual(survey["ticks"], 24000)
+        self.assertGreater(survey["nightSamples"], 0)
+        self.assertGreater(survey["readings"], survey["nightSamples"])
+        self.assertEqual(survey["activeSamples"], [0, 0])
+        self.assertEqual(survey["redstoneDisabledSamples"], [survey["readings"]]*2)
+        self.assertEqual((survey["low"], survey["high"]), (14, 14))
         pair = roof["pair"]
         self.assertEqual(plan["preserved"], pair["panels"] + pair["taps"])
         self.assertEqual(set(map(tuple, live["taps"])), set(ports))

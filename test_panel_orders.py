@@ -288,11 +288,11 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(cells[0, 2, 1], "enderio:item_item_conduit@0")
         self.assertEqual((line["return"]["down"], line["return"]["west"]), ("extract", "insert"))
         self.assertEqual(line["range"], 2)
-        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4, 0)] + ["minecraft:prismarine_shard@0", "minecraft:soul_sand@0"])
+        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4, 0)] + ["minecraft:prismarine_shard@0", "minecraft:soul_sand@0", "contenttweaker:glod_crystal@0", "contenttweaker:ingot_of_elevation@0"])
         billed = self.order(7, 2, installed=True)["make"]
-        self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0, 9, 0])
+        self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0, 9, 0, 0, 0])
         self.assertEqual([x["output"] for x in line["slots"]], line["filter"]["allow"])
-        self.assertEqual([x["after"] - x["before"] for x in line["slots"]], [1, 1, 1, 6, 4, 2])
+        self.assertEqual([x["after"] - x["before"] for x in line["slots"] if "after" in x], [1, 1, 1, 6, 4, 2, 6])
         self.assertEqual(line["slots"][3]["source"], "minecraft:redstone@0")
         recipes = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
         for x in line["slots"]:
@@ -302,7 +302,7 @@ class SolarChain(unittest.TestCase):
         line = json.loads((self.folder.parent / "empowerer/reconstructor.json").read_text())
         f = line["filter"]
         self.assertEqual(f["type"], "enderio:item_advanced_item_filter@0")
-        self.assertEqual(f["capacity"] - len(set(f["allow"])), 4)
+        self.assertEqual(f["capacity"] - len(set(f["allow"])), 2)
         self.assertTrue(set(f["allow"]).isdisjoint(row["source"] for row in line["slots"]))
         trial = line["soulariumTrial"]
         made = trial["pending"]["minecraft:soul_sand@0"]
@@ -384,6 +384,18 @@ class SolarChain(unittest.TestCase):
         order = self.order(8, 2, record["inputs"].copy(), installed=True)
         self.assertEqual(order["make"], record["jobs"])
         self.assertFalse(order["supply"])
+
+    def test_six_tier_cell_request(self):
+        trial = self.db["sixTierCells"]
+        net = self.trial_balance(trial)
+        for tier in range(1, 7):
+            key = f"solarflux:photovoltaic_cell_{tier}@0"
+            self.assertNotIn(key, trial["inputs"])
+            self.assertEqual(trial["jobs"][key], 3)
+            self.assertEqual(net[key], 3 if tier == 6 else 0)
+        self.assertEqual(trial["jobs"]["actuallyadditions:item_crystal_empowered@1"], 3)
+        self.assertEqual(trial["jobs"]["actuallyadditions:item_crystal@1"], 1)
+        self.assertFalse(-net)
 
     def test_two_cell_orders(self):
         fifth, sixth = self.db["cellTrials"]

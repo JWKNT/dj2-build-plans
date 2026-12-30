@@ -1,6 +1,6 @@
 # Aster crafting bench
 
-Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. Use the smaller CPU for short orders when a large machine job is waiting. A single job must fit on one CPU. Check the monitor before repeating a request.
+Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. The independent west 64k CPU provides 65,536 bytes. Leave the small CPUs available for other players during large solar orders. A single job must fit on one CPU. Check the monitor before repeating a request.
 
 ## North interface
 
@@ -220,6 +220,8 @@ Slot 2 of the same interface sends one GP Powder, one Bronze Blend and one Bottl
 Orders for two and four RF Powder raised stock from 7 to 13. GP stock fell from 21 to 18. Rod wear increased from 60 to 63, and the rod returned to the crafter. Check wear before large runs.
 
 ### Parallel crafting
+
+**Independent 64k CPU.** Use the [west feed](../me-hub/southwest-workshop/west-feed.json) at W3 S1, one below the hall floor. Mount the storage block on its north side, directly under the Tyrian tile at W3 on the centerline. Keep a gap to the 8k pair so they remain separate CPUs. The new unit reported 65,536 bytes, formed, powered and active. The existing two 4k blocks both remained active. No new cable was needed.
 
 The [west CPU](../me-hub/southwest-workshop/west-feed.json) occupies W5 S2 and W5 S3 at level −1. The north block touches the feed. The second block extends the same CPU one block south and uses the same channel. Check both blocks from below. Allow the current job to finish before changing the cluster.
 

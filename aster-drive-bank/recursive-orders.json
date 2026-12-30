@@ -1644,6 +1644,18 @@
       "ingredients": {
         "minecraft:sand@0": 1
       }
+    },
+    "contenttweaker:glod_crystal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 1
+      }
+    },
+    "contenttweaker:ingot_of_elevation@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:empowered_crystal_bundle@0": 1
+      }
     }
   },
   "receipts": [

@@ -1570,5 +1570,53 @@
       },
       "bytesUsed": 285
     }
+  },
+  "sixTierCells": {
+    "requested": "solarflux:photovoltaic_cell_6@0",
+    "delivered": 3,
+    "bytes": 288,
+    "jobs": {
+      "actuallyadditions:item_crystal@1": 1,
+      "actuallyadditions:item_crystal_empowered@1": 3,
+      "enderio:item_alloy_ingot@4": 1,
+      "enderio:item_material@39": 4,
+      "integrateddynamics:crystalized_menril_block@0": 1,
+      "integrateddynamics:crystalized_menril_chunk@0": 9,
+      "minecraft:dye@2": 1,
+      "minecraft:stained_glass@11": 8,
+      "minecraft:stained_glass@13": 8,
+      "solarflux:mirror@0": 3,
+      "solarflux:photovoltaic_cell_1@0": 3,
+      "solarflux:photovoltaic_cell_2@0": 3,
+      "solarflux:photovoltaic_cell_3@0": 3,
+      "solarflux:photovoltaic_cell_4@0": 3,
+      "solarflux:photovoltaic_cell_5@0": 3,
+      "solarflux:photovoltaic_cell_6@0": 3,
+      "thermalfoundation:material@259": 3
+    },
+    "inputs": {
+      "actuallyadditions:item_crystal@1": 2,
+      "alchemistry:ingot@3": 3,
+      "enderio:item_alloy_ingot@0": 3,
+      "enderio:item_alloy_ingot@4": 2,
+      "enderio:item_material@39": 2,
+      "enderutilities:enderpart@1": 3,
+      "integrateddynamics:menril_log@0": 1,
+      "minecraft:cactus@0": 1,
+      "minecraft:dye@4": 2,
+      "minecraft:ender_pearl@0": 4,
+      "minecraft:glass@0": 19,
+      "minecraft:iron_ingot@0": 1,
+      "minecraft:prismarine_shard@0": 3,
+      "minecraft:redstone@0": 1,
+      "minecraft:stained_glass@13": 2,
+      "minecraft:stained_glass@3": 3,
+      "minecraft:stained_glass@5": 3,
+      "minecraft:stained_glass@9": 3,
+      "roots:moonglow_leaf@0": 3,
+      "thermalfoundation:material@1028": 1,
+      "thermalfoundation:material@131": 15,
+      "thermalfoundation:material@134": 1
+    }
   }
 }

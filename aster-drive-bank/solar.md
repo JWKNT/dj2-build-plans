@@ -216,7 +216,9 @@ The fourth Empowerer pattern uses these ingredients, a Restonia Crystal from the
 
 ## From Cell I to Cell VI
 
-The [two order records](solar-grids.json) under `cellTrials` cover the six photovoltaic cell tiers. A 547-byte order made six of each tier through V. A second order used three of those Cells V and three Green Glass for three Cells VI. ME produced three Enhanced Ender Alloys from scratch in that 254-byte order, including three Ender Ropes, nine Basic Ender Alloys, ten Osmiridium and the joint Iridium and Platinum operation. Stock six Industrial Leather and three Steaming Restonia for this step. Three Cells V remained for the Tier VII panel pair.
+**All six cell tiers in one request.** With no lower cells in storage, a 288-byte order delivered three Cells VI. ME made three cells at each tier, eight Blue Glass, eight Green Glass, three Mirrors and three Empowered Palis Crystals. Two Palis were already in stock. The Reconstructor made the third from lapis. Reserve three Enhanced Ender Alloy, three Lithium Ingots and the other withdrawals in the [sixTierCells record](solar-grids.json) to repeat this run.
+
+Two earlier order records cover the six photovoltaic cell tiers. A 547-byte order made six of each tier through V. A second order used three of those Cells V and three Green Glass for three Cells VI. ME produced three Enhanced Ender Alloys from scratch in that 254-byte order, including three Ender Ropes, nine Basic Ender Alloys, ten Osmiridium and the joint Iridium and Platinum operation. Stock six Industrial Leather and three Steaming Restonia for this step. Three Cells V remained for the Tier VII panel pair.
 
 The steam trial was manual. Seven Empowered Restonia and 7,000 mB steam became seven Steaming Restonia. Starting with 624 units of D-T, returning 180 after each cycle left 204. Turn off gas eject while recycling in a shared chamber. Use a Gauge Dropper on the output gauge, then empty it into the input. Recover residual gas and restore the original settings before switching recipes.
 
@@ -266,6 +268,8 @@ Count 52 Draconium Ingots for these three stages together. Later tiers also cons
 ## Generator hall roof
 
 **Current layout.** The [roof plan](solar-roof.json) shows four Tier VIII panels in a 2 × 2 square. Each panel has clear sky and a separate Ender Energy Conduit underneath. All four upward connections were checked in place. Keep the west aisle open. The two new displays showed 20,759 FE/t at 63% and 18,282 FE/t at 56% near sunset. The panels share charge.
+
+**Diesel backup check.** Over 24,624 ticks the bank gauge read 14 of 15 in 268 samples, including 108 at night. Both diesel generators were idle and disabled by their redstone cutoffs at every reading. There were 0 readings in rain. The longest gap between samples was 321 ticks during normal base work. Brief starts between samples remain possible. The gauge measures a range of charge levels. Keep the automatic cutoffs available for heavier loads and poor weather.
 
 **Power limits.** In full sun the four panels can produce 131,072 FE/t. Their combined storage is 512 million FE. Each external conduit connection accepts up to 20,480 FE/t, giving a total input limit of 81,920 FE/t. The generator hall cube's south connection and the branch toward the hub draw from this network. Actual delivery depends on the receiving connections and demand. The difference can recharge the panels. Leave the diesel cutoff available for low charge and use the Fluid Transposer at E10 for Energized Certus and Energized Osmium.
 

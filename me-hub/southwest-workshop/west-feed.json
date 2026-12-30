@@ -348,5 +348,30 @@
       ],
       "item": "appliedenergistics2:crafting_storage_4k@0"
     }
+  },
+  "independentCPU": {
+    "item": "appliedenergistics2:crafting_storage_64k@0",
+    "at": [
+      -3,
+      -1,
+      0
+    ],
+    "tap": [
+      -3,
+      -1,
+      1
+    ],
+    "mount": [
+      -3,
+      0,
+      0
+    ],
+    "mountBlock": "chisel:tyrian@15",
+    "bytes": 65536,
+    "channels": 1,
+    "extraCable": 0,
+    "formed": true,
+    "powered": true,
+    "active": true
   }
 }
