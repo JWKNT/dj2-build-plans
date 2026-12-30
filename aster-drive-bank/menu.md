@@ -1,6 +1,6 @@
 # What ME can make
 
-**291 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**296 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -89,6 +89,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Energy Conduit | 6 | 6 × Conduit Binder, 3 × Conductive Iron Ingot |
 | Enhanced Energy Conduit | 6 | 6 × Conduit Binder, 2 × Energetic Alloy Ingot, 1 × Energy Conduit |
 | Item Conduit | 6 | 6 × Conduit Binder, 3 × Pulsating Iron Ingot |
+| Logic Cable | 3 | 6 × Crystalized Menril Chunk, 3 × Ender Energy Conduit |
 | ME Conduit | 3 | 6 × Conduit Binder, 3 × ME Glass Cable - Fluix |
 | ME Covered Cable - Fluix | 1 | 1 × ME Glass Cable - Fluix, 1 × White Wool |
 | ME Glass Cable - Fluix | 6 | 6 × Pure Fluix Crystal, 3 × Quartz Fiber |
@@ -352,13 +353,17 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 |---|---:|---|
 | Congealed Slime Block | 1 | 4 × Slimeball |
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
 | Hopper | 1 | 5 × Iron Plate, 1 × Chest |
 | Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
+| ME Drive | 1 | 4 × Engineering Processor, 4 × Radiator Block, 1 × Energy Acceptor |
 | ME Export Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Formation Core, 1 × Piston |
+| ME IO Port | 1 | 3 × Quartz Glass, 2 × ME Drive, 2 × ME Glass Cable - Fluix, 1 × Logic Processor, 1 × Steel Plate |
 | ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
+| Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 
@@ -398,6 +403,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Blaze Rod | 1 |
 | Blitz Rod | 1 |
 | Blizz Powder | 1 |
+| Block of Copper | 1 |
 | Bottle o' Enchanting | 1 |
 | Buffalo Hide Scrap | 1 |
 | Certus Quartz Ore | 1 |

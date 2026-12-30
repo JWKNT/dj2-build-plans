@@ -195,6 +195,8 @@ The [roof feed](roof-feed.json) supplies the Foundry, the Viaduct and Daybreak. 
 
 Connectors resting on a capacitor, cable or conduit can also push energy back into the wire. Before joining two wire networks, count every connector that reads full. Allow at most two on any shared electrum span.
 
+To join a network that has its own cables, use a one-way valve. Replace one relay with a single Ender Energy Conduit and put an MV connector on each side. Set the supply side to extract and the far side to insert. The valve passes 8,192 FE per tick and nothing can flow back.
+
 The generator gauge shows stored energy. It stays full while a wire is overloaded. If machines go dark with a full gauge, look for a missing span between relays. The connectors stay in place after a wire burns.
 
 After an outage every machine is empty and draws at once. Hang one connector wire, watch it for a minute, then hang the second. Reconnect the branches after both hold.

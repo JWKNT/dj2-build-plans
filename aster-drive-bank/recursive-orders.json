@@ -2117,6 +2117,47 @@
       "ingredients": {
         "mekanism:ingot@1": 1
       }
+    },
+    "immersiveengineering:metal_decoration0@7": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@352": 4,
+        "immersiveengineering:material@19": 4,
+        "thermalfoundation:storage@0": 1
+      }
+    },
+    "appliedenergistics2:energy_acceptor@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 4,
+        "appliedenergistics2:part@16": 4,
+        "contenttweaker:energized_certus_quartz_block@0": 1
+      }
+    },
+    "appliedenergistics2:drive@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:metal_decoration0@7": 4,
+        "appliedenergistics2:material@24": 4,
+        "appliedenergistics2:energy_acceptor@0": 1
+      }
+    },
+    "appliedenergistics2:io_port@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:quartz_glass@0": 3,
+        "appliedenergistics2:part@16": 2,
+        "appliedenergistics2:material@22": 1,
+        "appliedenergistics2:drive@0": 2,
+        "thermalfoundation:material@352": 1
+      }
+    },
+    "integrateddynamics:cable@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "integrateddynamics:crystalized_menril_chunk@0": 6,
+        "enderio:item_power_conduit@2": 3
+      }
     }
   },
   "receipts": [

@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fifth assembler
 
-The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 13 patterns. One Pattern Expansion Card opens slots 10 through 18.
+The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 18 patterns. One Pattern Expansion Card opens slots 10 through 18, and all of them are in use.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -21,6 +21,11 @@ The W7 bay stands one block west of W6. Service it from the same stand under the
 | 11 | Energy Upgrade | Steel across the top and bottom, Enriched Alloy left and right and an Osgloglas Ingot in the center. |
 | 12 | Speed Upgrade | Use Osmium Dust in the center of the Energy Upgrade layout. |
 | 13 | Acceleration Card | An Advanced Card in the center and a Glowstone Ingot on its left. Fluix Crystals in both left corners. Steel above, right and below. |
+| 14 | 2 Radiator Blocks | A Block of Copper in the center, HOP Graphite on the four sides and Steel Plates in the corners. |
+| 15 | Energy Acceptor | An Energized Certus Quartz Block in the center, ME Glass Cables on the four sides and Steel Plates in the corners. |
+| 16 | ME Drive | An Energy Acceptor in the center, Engineering Processors on the four sides and Radiator Blocks in the corners. |
+| 17 | ME IO Port | Quartz Glass across the top. A Logic Processor in the center with ME Glass Cables beside it. ME Drives in both lower corners around a Steel Plate. |
+| 18 | 3 Logic Cables | Ender Energy Conduits across the middle. Crystalized Menril Chunks fill both other rows. |
 
 Speed Upgrades use Osmium Dust, which the Crusher makes from Osmium Ingots on request.
 
