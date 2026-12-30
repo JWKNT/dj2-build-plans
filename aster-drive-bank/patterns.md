@@ -306,6 +306,13 @@ The W6 assembly bay occupies the centerline and the block immediately north. The
 
 One 16k ME Storage Component used **2,557 bytes** and delivered. ME made its four 4k Components and sixteen 1k Components along the way. The 64k Component, the three Crafting Storages, the Co-Processing Unit and both conduits are installed and visible but have not run yet.
 
+**Job board.** Two more crafting processors sit on top of the main terminal wall, so ME can work on five orders at once. Each one is a Crafting Monitor facing the players with a 16k Crafting Storage right behind it. The screen shows the item in work and how many are left. Keep at least one block between the two pairs, because neighboring crafting blocks join into one processor. ME Glass Cable runs up the back of the wall and passes behind the two center blocks. A black pilaster and cornice cover it from behind. Each processor takes one channel.
+
+| Row | West end | 2 | 3 | 4 | 5 | East end |
+| --- | --- | --- | --- | --- | --- | --- |
+| Front | Tyrian | Crafting Monitor | Magenta Concrete with sign | Magenta Concrete with sign | Crafting Monitor | Tyrian |
+| Behind | ME Glass Cable | 16k Crafting Storage | ME Glass Cable | ME Glass Cable | 16k Crafting Storage | Tyrian |
+
 **Mekanism machines on demand.** Each of these was one ME request.
 
 | Output | CPU bytes | Made along the way |
@@ -563,6 +570,8 @@ Photovoltaic Cells VII to X need magenta, red, black and gray glass. ME now make
 ### Processing beside the assembler
 
 The Redstone Furnace interface at E8, four below floor level and 16 south, uses slot three for Red Alloy. The ME terminal returned two ingots from two iron and sixteen redstone with no compound in stock. The request used 54 bytes. The furnace returns its output through the top interface.
+
+**Blaze Rods.** A Thermal Expansion Compactor stands directly east of the furnace interface at E8, in line with the furnaces. Slot 11 there sends it five Blaze Powder for one Blaze Rod. The plate mode it ships with already knows the recipe, so it needs no die. Power comes from the Energy Conduit behind it. Its west side is set to Omni with automatic output on, so the interface feeds it and takes the rod back through the same face. Leave the other sides closed or on input. The furnace accepts no Blaze Powder and the Compactor accepts nothing the furnace recipes use, so both share one interface. An order for eight rods used 112 bytes and 40 powder.
 
 The seventh E8 furnace slot converts loose Osmium Dust into ingots. A 80-byte order returned 8 ingots from 8 dust. This recipe leaves raw Osmium Ore for the higher-yield lines. Keep a supply of dust or ingots for the panel alloys.
 

@@ -1,6 +1,6 @@
 # What ME can make
 
-**502 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**503 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -178,6 +178,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Item | Per craft | Made from |
 |---|---:|---|
 | Aluminum Plate | 1 | 1 × Aluminum Ingot |
+| Blaze Rod | 1 | 5 × Blaze Powder |
 | Constantan Plate | 1 | 1 × Constantan Ingot |
 | Copper Gear | 1 | 4 × Copper Ingot |
 | Copper Plate | 1 | 1 × Copper Ingot |
@@ -593,6 +594,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Menril Wood | 4 |
 | Treated Wood Planks | 4 |
 | Birch Wood | 3 |
+| Blaze Powder | 3 |
 | Cinnabar | 3 |
 | Energized Dark Dust | 3 |
 | Grains of Infinity | 3 |
@@ -602,7 +604,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Silicon | 3 |
 | String | 3 |
 | Aluminum Ingot | 2 |
-| Blaze Powder | 2 |
 | Cactus | 2 |
 | Charcoal | 2 |
 | Coal | 2 |
@@ -612,7 +613,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Zombie Head | 2 |
 | Awakened Core | 1 |
 | Black Quartz Ore | 1 |
-| Blaze Rod | 1 |
 | Blitz Rod | 1 |
 | Blizz Powder | 1 |
 | Block of Copper | 1 |
