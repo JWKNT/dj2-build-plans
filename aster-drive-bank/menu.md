@@ -1,6 +1,6 @@
 # What ME can make
 
-**305 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**314 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -80,11 +80,13 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | 16k ME Storage Component | 1 | 4 × 4k ME Storage Component, 4 × Lumium Ingot, 1 × Calculation Processor |
 | 64k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Osmiridium Ingot, 1 × 16k Crafting Storage, 1 × 64k ME Storage Component |
 | 64k ME Storage Component | 1 | 4 × 16k ME Storage Component, 4 × Lumium Ingot, 1 × Engineering Processor |
+| 256k ME Storage Component | 1 | 4 × 64k ME Storage Component, 4 × Energetic Alloy Ingot, 1 × Operation Processor |
 
 ## Conduits and cables
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Crystalline Energy Conduit | 6 | 6 × Conduit Binder, 2 × Crystalline Alloy Ingot, 1 × Ender Energy Conduit |
 | Ender Energy Conduit | 6 | 6 × Conduit Binder, 2 × Vibrant Alloy Ingot, 1 × Enhanced Energy Conduit |
 | Energy Conduit | 6 | 6 × Conduit Binder, 3 × Conductive Iron Ingot |
 | Enhanced Energy Conduit | 6 | 6 × Conduit Binder, 2 × Energetic Alloy Ingot, 1 × Energy Conduit |
@@ -104,6 +106,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Boiler Casing | 4 | 4 × Dark Steel Ingot, 4 × Lithium Ingot, 1 × Elevatium Ingot |
 | Crafting Base | 1 | 2 × Birch Wood, 2 × Birch Wood Planks |
 | Ender Casing | 1 | 4 × Block of Enderium, 4 × Empowered Diamatine Crystal, 1 × Iron Casing |
+| Induction Casing | 4 | 4 × Electrical Steel Ingot, 4 × Osgloglas Ingot, 1 × Elevatium Ingot |
 | Industrial Machine Chassis | 1 | 4 × Dark Steel Ingot, 4 × Industrial Dye Blend, 1 × Simple Machine Chassis |
 | Iron Casing | 1 | 4 × Block of Black Quartz, 4 × Iron Plate, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Machine Block | 1 | 6 × Stoneburnt, 2 × Atomic Alloy, 1 × Steel Casing |
@@ -115,6 +118,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Redstone Reception Coil | 1 | 2 × Red Alloy Ingot, 1 × Gold Gear |
 | Simple Machine Chassis | 1 | 4 × Energized Dark Ingot, 4 × Grains of Infinity, 1 × Machine Frame (`thermalexpansion:frame@0`) |
 | Steel Casing | 1 | 4 × Steel Plate, 4 × Steel Rod, 1 × Energized Osmium Ingot |
+| Sticky Piston | 1 | 1 × Piston, 1 × Tar |
 
 ## Circuits, processors and capacitors
 
@@ -195,6 +199,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Organic Green Dye | 1 | 1 × Cactus Green, 1 × Egg, 1 × Pulverized Charcoal |
 | Quartz Glass | 2 | 5 × Certus Quartz Dust, 4 × Glass |
 | Red Stained Glass | 8 | 8 × Glass, 1 × Rose Red |
+| Structural Glass | 4 | 4 × Steel Sheetmetal, 4 × White Stained Glass, 1 × Enriched Alloy |
 | Vibrant Quartz Glass | 1 | 2 × Glowstone Dust, 1 × Quartz Glass |
 | White Stained Glass | 8 | 8 × Glass, 1 × Bone Meal |
 
@@ -353,11 +358,13 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Charger | 1 | 5 × Steel Ingot, 2 × Energized Certus Quartz Crystal |
 | Congealed Slime Block | 1 | 4 × Slimeball |
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
 | Fluix Pearl | 1 | 4 × Fluix Crystal, 4 × Osmiridium Ingot, 1 × Ender Pearl |
+| HV Wire Connector | 1 | 4 × Terracotta, 2 × Aluminum Ingot, 1 × Steel Ingot |
 | Hopper | 1 | 5 × Iron Plate, 1 × Chest |
 | Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
@@ -370,10 +377,12 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
 | ME Storage Bus | 1 | 3 × Steel Plate, 1 × Atomic Alloy, 1 × ME Export Bus, 1 × ME Import Bus |
 | ME Terminal | 1 | 2 × Logic Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Illuminated Panel |
+| MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
+| Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
 
 ## Raw stock
@@ -383,7 +392,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Item | Recipes using it |
 |---|---:|
 | Glass | 13 |
-| Iron Ingot | 8 |
+| Iron Ingot | 9 |
 | Ender Pearl | 5 |
 | Sand | 5 |
 | Clay | 4 |
@@ -404,7 +413,9 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Forged Cincinnasite Block | 2 |
 | Gravel | 2 |
 | Iridium Ore | 2 |
-| Sticky Piston | 2 |
+| Osgloglas Ingot | 2 |
+| Terracotta | 2 |
+| Aluminum Ingot | 1 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
@@ -456,7 +467,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Neutronium Singularity | 1 |
 | Nickel Ore | 1 |
 | Niter | 1 |
-| Osgloglas Ingot | 1 |
+| Operation Processor | 1 |
 | Pink Slime | 1 |
 | Plastic | 1 |
 | Redstone Ore | 1 |
@@ -471,6 +482,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | String | 1 |
 | Sugar | 1 |
 | Sulfur | 1 |
+| Tar | 1 |
 | Tin Ore | 1 |
 | Treated Leather | 1 |
 | White Wool | 1 |

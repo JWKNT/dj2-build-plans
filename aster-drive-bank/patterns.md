@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fifth assembler
 
-The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 27 patterns. Two Pattern Expansion Cards open slots 10 through 27, and all of them are in use.
+The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 36 patterns with three Pattern Expansion Cards. The bay is full.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -35,6 +35,15 @@ The W7 bay stands one block west of W6. Service it from the same stand under the
 | 25 | Laser Drill | A Machine Case in the center, Steaming Restonia Crystals on the four sides and Plastic in the corners. |
 | 26 | 4 Boiler Casings | An Elevatium Ingot in the center, Lithium Ingots on the four sides and Dark Steel Ingots in the corners. |
 | 27 | 4 Thermal Evaporation Blocks | An Elevatium Ingot in the center, Copper Plates on the four sides and Bricks in the corners. |
+| 28 | MV Wire Connector | Iron Ingots in the center and above it, a Steel Ingot below and four Terracotta beside the lower two rows. |
+| 29 | HV Wire Connector | Aluminum Ingots in the center and above it, a Steel Ingot below and four Terracotta beside the lower two rows. |
+| 30 | 6 Crystalline Energy Conduits | An Ender Energy Conduit in the center with a Crystalline Alloy Ingot on each side. Conduit Binder fills both other rows. |
+| 31 | 4 Structural Glass | An Enriched Alloy in the center, White Stained Glass on the four sides and Steel Sheetmetal in the corners. |
+| 32 | 4 Induction Casings | An Elevatium Ingot in the center, Osgloglas Ingots on the four sides and Electrical Steel Ingots in the corners. |
+| 33 | Charger | Steel Ingots in the corners and on the left. Energized Certus Quartz Crystals above and below the empty center. |
+| 34 | 2 Steel Scaffolding | Steel Ingots in the corners and Steel Rods on the four sides. The center stays empty. |
+| 35 | Sticky Piston | Tar directly above a Piston. |
+| 36 | 256k ME Storage Component | An Operation Processor in the center, 64k ME Storage Components on the four sides and Energetic Alloy Ingots in the corners. |
 
 Speed Upgrades use Osmium Dust, which the Crusher makes from Osmium Ingots on request.
 

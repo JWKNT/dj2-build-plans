@@ -2232,6 +2232,75 @@
         "thermalfoundation:material@320": 4,
         "contenttweaker:ingot_of_elevation@0": 1
       }
+    },
+    "immersiveengineering:connector@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 2,
+        "minecraft:hardened_clay@0": 4,
+        "thermalfoundation:material@160": 1
+      }
+    },
+    "immersiveengineering:connector@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@132": 2,
+        "minecraft:hardened_clay@0": 4,
+        "thermalfoundation:material@160": 1
+      }
+    },
+    "enderio:item_endergy_conduit@8": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_endergy_ingot@1": 2,
+        "enderio:item_power_conduit@2": 1
+      }
+    },
+    "mekanism:basicblock@10": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "immersiveengineering:sheetmetal@8": 4,
+        "minecraft:stained_glass@0": 4,
+        "mekanism:enrichedalloy@0": 1
+      }
+    },
+    "mekanism:basicblock2@1": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "plustic:osgloglasingot@0": 4,
+        "contenttweaker:ingot_of_elevation@0": 1
+      }
+    },
+    "appliedenergistics2:charger@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 5,
+        "contenttweaker:energized_certus_quartz_crystal@0": 2
+      }
+    },
+    "immersiveengineering:metal_decoration1@1": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@160": 4,
+        "immersiveengineering:material@2": 4
+      }
+    },
+    "minecraft:sticky_piston@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@833": 1,
+        "minecraft:piston@0": 1
+      }
+    },
+    "extracells:storage.component@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@1": 4,
+        "appliedenergistics2:material@38": 4,
+        "contenttweaker:operation_processor@0": 1
+      }
     }
   },
   "receipts": [
