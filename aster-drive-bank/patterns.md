@@ -183,6 +183,8 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 9 | 4 Bronze Ingots | 3 Copper Ingots and 1 Tin Ingot | Slot 20. |
 | 9 | Energetic Silver | 1 Silver Ingot, 1 Redstone and 1 Glowstone Dust | Slot 21. |
 | 9 | Vivid Alloy | 1 Energetic Silver and 1 Ender Pearl | Slot 22. One alloy returned from stored Energetic Silver. |
+| 9 | Soularium Ingot | 1 Soul Sand and 1 Gold Ingot | Slot 26. A 22-byte request made two ingots. |
+| 9 | End Steel Ingot | 1 End Stone, 1 Dark Steel Ingot and 1 Obsidian | Slot 27. A 24-byte request made two ingots. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 10 | Energized Certus Quartz Crystal | 1 regular Certus Quartz Crystal and 100 mB Biodiesel | Slot 2, 10 bytes. Stock rose from 2 to 3. |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
@@ -190,6 +192,8 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 52 | Industrial Leather | 1 each of Treated Leather, Buffalo Hide Scrap, Imp Leather Scrap, Stalicripe and Sugar | Arc Furnace via crate, filtered additive port and automatic return |
 
 At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. Slots 8 and 9 add Copper and Lead Gears. A 26-byte order turned eight Copper Ingots into two gears. The gear inlet now excludes Iron and Steel Ingots. Check the route before sending a new metal. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
+
+Press 01 supplies Copper Plate in slot 6 and Lead Plate in slot 7. Both take one ingot per plate. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
 
 One Pattern Expansion Card opens slots 10 through 18 at Press 02. Slot 10 takes four Signalum Ingots for one Signalum Gear. A 113-byte order for seven gears drew 25 stored ingots, made four more at E9 and left one spare. The same inlet serves the other gears.
 

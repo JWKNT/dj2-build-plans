@@ -1599,6 +1599,45 @@
         "solarflux:solar_panel_neutronium@0": 4,
         "contenttweaker:infinite_singularity@0": 2
       }
+    },
+    "thermalfoundation:material@320": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@128": 1
+      }
+    },
+    "thermalfoundation:material@323": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@131": 1
+      }
+    },
+    "thermalfoundation:material@25": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 4
+      }
+    },
+    "mekanism:ingot@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:glowstone_dust@0": 1
+      }
+    },
+    "enderio:item_alloy_ingot@7": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:soul_sand@0": 1,
+        "minecraft:gold_ingot@0": 1
+      }
+    },
+    "enderio:item_alloy_ingot@8": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:end_stone@0": 1,
+        "enderio:item_alloy_ingot@6": 1,
+        "minecraft:obsidian@0": 1
+      }
     }
   },
   "receipts": [
