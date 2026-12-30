@@ -22,8 +22,10 @@ def stage(tier, amount, stock, max_starters=32, max_units=1060, osmium_stock=Non
         key = panels[i]
         size = recipes[key]['yieldPerOperation']
         # Bound the search even for a full endgame build. Each request is a whole batch.
-        cap = max(size, 32 >> i)
+        # Reserve at least one batch even when existing panels cover the starter cost.
+        cap = max(size, min(max(32, max_starters), max_units) >> i)
         wanted = min(target['make'].get(key, 0), cap)
+        wanted -= wanted % size
         for n in range(wanted, 0, -size):
             lot = order(i+1, n, stock, installed=True, osmium_stock=osmium_stock)
             if lot['supply']:

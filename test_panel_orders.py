@@ -385,6 +385,20 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(order["make"], record["jobs"])
         self.assertFalse(order["supply"])
 
+    def test_large_solar_order(self):
+        trial = self.db["largeCpuTrial"]
+        self.assertGreater(trial["bytes"], 8192)
+        self.assertLessEqual(trial["bytes"], 65536)
+        stock = json.loads((self.folder / "example-64k.json").read_text())
+        self.assertEqual(trial["inputs"], stock)
+        self.assertFalse(any(k.startswith("solarflux:solar_panel_") for k in stock))
+        result = self.order(6, 4, stock, installed=True)
+        self.assertFalse(result["supply"])
+        self.assertEqual(trial["jobs"], result["make"])
+        for tier in range(1, 7):
+            self.assertEqual(trial["jobs"][f"solarflux:solar_panel_{tier}@0"], 4 * 2**(6-tier))
+        self.assertEqual(sum(trial["jobs"].values()), 2655)
+
     def test_six_tier_cell_request(self):
         trial = self.db["sixTierCells"]
         net = self.trial_balance(trial)

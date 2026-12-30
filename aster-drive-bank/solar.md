@@ -4,6 +4,19 @@
 
 **Panels I through VIII passed live ME orders.** The north interface has patterns for Mirrors, Photovoltaic Cells I through IV and Panels I through VI. Each installed grid has a one-based `northSlot` in the JSON. The west interface delivered three Cells V and two Panels VII. Slots 10 through 12 now hold Cell VI, Panel VIII and Green Glass. Tier VIII can request Enhanced Ender Alloy through ME. The active cores still need to be stocked. All five higher panel patterns, their cells and their glass are also installed. The five higher tiers still need late-game parts before a live trial.
 
+## Large orders on the 64k CPU
+
+The independent [64k CPU](../me-hub/southwest-workshop/west-feed.json) delivered four Tier VI panels in one 15,803-byte request. The old 8k pair stayed online. No panel was in storage. The order made 128 Tier I, 64 II, 32 III, 16 IV, eight V and four VI. The 59 recipes scheduled 2,655 items, including 42 Energized Dark Ingots. Keep refined fuel in the transposer when repeating the job.
+
+To reproduce the material estimate, use the [withdrawals from this order](example-64k.json).
+
+```sh
+python3 solar_order.py 6 4 --installed --stock example-64k.json
+python3 solar_stage.py 6 4 --max-starters 128 --max-units 2655 --stock example-64k.json
+```
+
+The exact totals are in `largeCpuTrial` in [solar-grids.json](solar-grids.json). Use the ME confirmation window for the current byte count. A shortage in an external tank or infuser can stop an accepted order.
+
 ## Repeat the first run
 
 1. Request eight Solar Panels I. The first order made 12 Mirrors, four Electrical Steel and 12 Birch Planks. It drew four Mana Dust from storage.

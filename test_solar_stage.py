@@ -45,6 +45,16 @@ class SolarStage(unittest.TestCase):
         self.assertRaises(ValueError, stage, 8, 2, {}, max_units=0)
         self.assertRaises(ValueError, stage, 8, 2, [])
 
+    def test_large_cpu_batch(self):
+        stock = json.loads((root/'example-64k.json').read_text())
+        lot = stage(6, 4, stock, max_starters=128, max_units=2655)['nextOrder']
+        self.assertEqual(lot['outputUnits'], 2655)
+        self.assertEqual(lot['panelJobs'], dict(zip(panels[:6], [128, 64, 32, 16, 8, 4])))
+        small = stage(6, 4, stock, max_starters=127, max_units=2655)['nextOrder']
+        self.assertLess(small['count'], 4)
+        self.assertEqual(small['count'] % 2, 0)
+        self.assertLess(stage(6, 4, stock, max_starters=128, max_units=2654)['nextOrder']['count'], 4)
+
     def test_batches(self):
         stock = order(2, 2, installed=True)['supply']
         self.assertEqual(stage(2, 2, stock)['nextOrder']['count'], 4)
