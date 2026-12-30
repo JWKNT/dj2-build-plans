@@ -1,6 +1,6 @@
 # What ME can make
 
-**613 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**615 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -302,6 +302,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Mithril Ingot | 1 | 1 × Demonlord Ingot, 1 × Mana Dust, 1 × Platinum Ingot |
 | Mobgrindium Ingot | 1 | 1 × Demonlord Ingot, 1 × Gunpowder |
 | Nickel Ingot | 2 | 1 × Nickel Ore |
+| Open Ingot | 1 | 1 × Demonlord Ingot, 1 × Paper |
 | Osgloglas Ingot | 1 | 1 × Glowstone Ingot, 1 × Osmium Ingot, 1 × Refined Obsidian Ingot |
 | Osmiridium Ingot | 2 | 1 × Iridium Ingot, 1 × Osmium Ingot |
 | Osmium Ingot | 1 | 1 × Osmium Dust |
@@ -518,6 +519,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Enhanced Machine Parts | 8 | 8 × Electrical Steel Ingot, 1 × Enhanced Machine Chassis |
 | External Heater | 1 | 4 × Steel Ingot, 3 × Osmium Ingot, 1 × Copper Coil Block, 1 × Redstone |
 | Extract Speed Upgrade | 1 | 4 × Electrical Steel Ingot, 1 × Energized Dark Dust, 1 × Piston, 1 × Upgrade Speed |
+| Eye of Ender | 1 | 1 × Blaze Powder, 1 × Ender Pearl |
 | Fermented Spider Eye | 1 | 1 × Brown Mushroom, 1 × Spider Eye, 1 × Sugar |
 | Flint and Steel | 1 | 1 × Flint, 1 × Steel Ingot |
 | Fluid Pipe | 3 | 6 × Iron Plate, 3 × Paper |
@@ -696,19 +698,19 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Lithium Ingot | 9 |
 | Glowstone Dust | 8 |
 | Cobblestone | 7 |
+| Ender Pearl | 7 |
 | Menril Wood | 7 |
-| Ender Pearl | 6 |
 | Plastic | 6 |
 | String | 6 |
 | Bone Meal | 5 |
 | Sand | 5 |
 | Silver Ingot | 5 |
 | Treated Wood Planks | 5 |
+| Blaze Powder | 4 |
 | Energized Dark Dust | 4 |
 | Grains of Infinity | 4 |
 | Lead Ingot | 4 |
 | Birch Wood | 3 |
-| Blaze Powder | 3 |
 | Cinnabar | 3 |
 | Gravel | 3 |
 | Leather | 3 |
@@ -726,7 +728,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
-| Open Ingot | 2 |
 | Spider Eye | 2 |
 | Sugar Canes | 2 |
 | Aechomedirus | 1 |
@@ -764,7 +765,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ender Crystal (Ender IO) | 1 |
 | Ender Crystal (QuantumFlux) | 1 |
 | Enderman Head | 1 |
-| Eye of Ender | 1 |
 | Fertilizer | 1 |
 | Fluid Pump | 1 |
 | Gold Ore | 1 |

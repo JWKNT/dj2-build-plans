@@ -55,7 +55,7 @@ This bay finishes open quests and fills gaps for builders. It makes the three Li
 | 35 | Dark Steel Anvil | Top row three Dark Steel Blocks. Middle row empty, Dark Steel Ingot, empty. Bottom row three Dark Steel Ingots. |
 | 36 | Aqueous Accumulator | Top row three Lead Plates. Middle row Bucket, Device Frame, Bucket. Bottom row Diamond Gear, Redstone Servo, Diamond Gear. |
 
-These recipes also draw on materials that ME only has in stock and cannot make: Open Ingots, Draconium Dust, Lithium Ingots, Menril Wood, Magical Wood, Fluid Pumps, Treated Wood Planks, White Conveyor Belts, Golden Apples and Grass. The preview shows a missing one in red. An Open Ingot is one Demonlord Ingot and one Paper in an Alloy Smelter.
+These recipes also draw on materials that ME only has in stock and cannot make: Draconium Dust, Lithium Ingots, Menril Wood, Magical Wood, Fluid Pumps, Treated Wood Planks, White Conveyor Belts, Golden Apples and Grass. The preview shows a missing one in red. Open Ingots come from the [second smelter](#second-smelter) on request.
 
 ## Eleventh assembler
 
@@ -100,7 +100,7 @@ This bay is for everyday building. It makes redstone parts, a full enchanting co
 | 35 | Trash Can | Top row three Stone. Middle row Cobblestone, Chest, Cobblestone. Bottom row three Cobblestone. |
 | 36 | Mob Fan Upgrade (Distance) | Top row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. Middle row Mobgrindium Ingot, Aerogel, Mobgrindium Ingot. Bottom row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. |
 
-Wooden recipes use Birch Wood Planks because birch is the most plentiful wood in storage. That turns the bookshelf into a Birch Bookshelf, which counts as a full bookshelf around an Enchantment Table. The White Bed needs Buffalo Hide and the Fermented Spider Eye needs Brown Mushrooms. ME cannot make those two, so both come from stock. The same goes for the Iron Gear in the Dropper, the Rosin in the Lead, the Eye of Ender in the Ender Chest and the Aechomedirus in the Looting upgrade.
+Wooden recipes use Birch Wood Planks because birch is the most plentiful wood in storage. That turns the bookshelf into a Birch Bookshelf, which counts as a full bookshelf around an Enchantment Table. The White Bed needs Buffalo Hide and the Fermented Spider Eye needs Brown Mushrooms. ME cannot make those two, so both come from stock. The same goes for the Iron Gear in the Dropper, the Rosin in the Lead and the Aechomedirus in the Looting upgrade.
 
 ## Tenth assembler
 
@@ -652,10 +652,14 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 21 | Fused Quartz | 4 Nether Quartz. A 36-block order for Soul Vials ran in one go. |
 | 22 | Conductive Iron Ingot | 1 Iron Ingot and 1 Redstone. Also at E9. |
 | 23 | Quite Clear Glass | 1 Glass |
+| 24 | Open Ingot | 1 Demonlord Ingot and 1 Paper |
+| 25 | Eye of Ender | 1 Ender Pearl and 1 Blaze Powder |
+
+**Powder shortcut.** Basalz Powder sets the pace of large solar orders, because the transposer makes one at a time. When an order waits for it and Basalz Rods lie in ME, crush rods by hand, put the powder into ME and restart the order. 40 rods gave 160 powder, and the rest of a Solar Panel VIII order finished from stock. Cancelling an order returns everything it holds to ME.
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
-Slots 24 to 27 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+Slots 26 and 27 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 

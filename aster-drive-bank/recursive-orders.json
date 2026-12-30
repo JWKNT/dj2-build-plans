@@ -4613,6 +4613,20 @@
         "thermalfoundation:material@26": 2,
         "thermalfoundation:material@512": 1
       }
+    },
+    "contenttweaker:open_ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:demonlord_ingot@0": 1,
+        "minecraft:paper@0": 1
+      }
+    },
+    "minecraft:ender_eye@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:ender_pearl@0": 1,
+        "minecraft:blaze_powder@0": 1
+      }
     }
   },
   "fallbackRecipes": {
