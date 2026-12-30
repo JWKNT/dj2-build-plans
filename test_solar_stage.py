@@ -21,6 +21,24 @@ class SolarStage(unittest.TestCase):
         self.assertEqual(o['expected'], 4)
         self.assertEqual(o['panelJobs'], dict(zip(panels[:6], [20, 16, 8, 4, 2, 2])))
 
+    def test_eight_tier_order(self):
+        stock = json.loads((root/'example-viii.json').read_text())
+        before = dict(stock)
+        lot = order(8, 2, stock, installed=True, osmium_stock=23)
+        self.assertEqual(len(lot['make']), 68)
+        self.assertEqual(lot['make']['solarflux:mirror@0'], 63)
+        self.assertEqual(lot['osmiumCompressor']['refinedObsidianIngots'], 16)
+        step = stage(8, 2, stock, osmium_stock=23)
+        self.assertEqual(stock, before)
+        self.assertEqual(step['supply'], {})
+        self.assertEqual(step['nextOrder']['outputUnits'], 1025)
+        self.assertEqual(step['nextOrder']['panelJobs'], dict(zip(panels[:8], [24, 16, 8, 4, 2, 2, 2, 2])))
+        self.assertLess(stage(8, 2, stock, osmium_stock=15)['nextOrder']['tier'], 8)
+        del stock['enderutilities:enderpart@16']
+        result = stage(8, 2, stock, osmium_stock=23)
+        self.assertEqual(result['supply']['enderutilities:enderpart@16'], 2)
+        self.assertEqual(result['nextOrder']['tier'], 7)
+
     def test_empty_and_bad_limits(self):
         self.assertIsNone(stage(8, 2, {})['nextOrder'])
         self.assertRaises(ValueError, stage, 8, 2, {}, max_starters=-1)

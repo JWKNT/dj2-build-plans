@@ -42,6 +42,23 @@ For your build, replace the example with a JSON map of stored item IDs and count
 
 The planner uses whole batches. Tier II yields four. The other panel patterns yield two. The default limits allow up to 32 new Tier I panels and 1,060 total recipe outputs per request. These counts help divide work. ME determines the byte cost. If the CPU is busy, try `--max-starters 12 --max-units 150` and review the smaller quote. Specify `--osmium-stock` to check the load in the compressor. A null `nextOrder` means no panel batch fits the stock and limits. Check the supply list, machine buffers and the limits before retrying.
 
+### One request through all eight tiers
+
+Run the [second roof order](example-viii.json) from this directory with the compressor loaded.
+
+```sh
+python3 solar_stage.py 8 2 --stock example-viii.json --osmium-stock 23
+```
+
+ME delivered two more Tier VIII panels in a single 5,433-byte order. It started with eight Tier I panels, two each of V, VI and VII, three Cells VI and **two activated Enhanced Ender Cores**. The example includes the other exact withdrawals. The compressor supplied 16 Refined Obsidian Ingots using its own osmium reserve.
+
+| Panel tier | I | II | III | IV | V | VI | VII | VIII |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| From storage | 8 | 0 | 0 | 0 | 2 | 2 | 2 | 0 |
+| Made in this order | 24 | 16 | 8 | 4 | 2 | 2 | 2 | 2 |
+
+The 68 recipes scheduled 1,025 outputs including 63 Mirrors. The planner matched every job and count on the ME confirmation screen. The 8k CPU took this order while the first two panels stayed online. Keep [core activation](#tier-viii-supply-plan) separate until an automatic interaction has been tested.
+
 ## Budget the upgrade
 
 Run `python3 solar_order.py 6 2` in this folder for two new Tier VI panels. To credit stored parts, add `--stock stock.json` and supply item counts such as `{"solarflux:solar_panel_4@0": 2}`. The calculator counts whole batches and carries surplus forward. It stops at the inputs to the 25 solar recipes. Add `--upstream` to count ingredients using [ME recipes](recursive-orders.json) and planned glass and Ender Core recipes. The estimate stops at supplies without a recipe. It does not check the machines, CPU space or availability of future technology. Count each compacting drawer in one form only.
