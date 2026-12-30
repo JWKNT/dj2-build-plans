@@ -105,7 +105,7 @@ class SolarChain(unittest.TestCase):
                 self.assertEqual(r["jobs"][key], amount)
 
     def test_recovered_panels_in_next_tier(self):
-        for available, first, mirrors, mana in [(0, 128, 285, 95), (2, 64, 144, 48), (4, 0, 3, 1)]:
+        for available, first, mirrors, mana in [(0, 128, 285, 99), (2, 64, 144, 50), (4, 0, 3, 1)]:
             stock = {"solarflux:solar_panel_6@0": available}
             jobs = self.order(7, 2, stock, upstream=True)["make"]
             self.assertEqual(jobs.get("solarflux:solar_panel_1@0", 0), first)
@@ -607,9 +607,9 @@ class SolarChain(unittest.TestCase):
             plan = self.order(tier, 2, upstream=True)
             self.assertFalse(set(plan["make"]) & set(plan["supply"]))
         quote = self.order(6, 2, upstream=True)
-        self.assertEqual(quote["make"]["contenttweaker:rf_powder@0"], 48)
+        self.assertEqual(quote["make"]["contenttweaker:rf_powder@0"], 50)
         self.assertEqual(quote["remaining"]["contenttweaker:rf_powder@0"], 1)
-        self.assertEqual(quote["supply"]["minecraft:blaze_powder@0"], 48)
+        self.assertEqual(quote["supply"]["minecraft:blaze_powder@0"], 50)
         self.assertEqual(quote["make"]["minecraft:stained_glass@3"], 48)
         self.assertEqual(quote["make"]["minecraft:stained_glass@9"], 24)
         self.assertEqual(quote["make"]["minecraft:stained_glass@11"], 16)
@@ -625,9 +625,14 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(jobs["enderio:item_material@14"], 4)
         self.assertEqual(pair["remaining"]["enderio:item_material@14"], 2)
         self.assertEqual(jobs["enderio:item_alloy_ingot@5"], 8)
-        for key in ("industrialforegoing:fertilizer@0", "industrialforegoing:pink_slime@0",
-                    "thermalfoundation:material@136"):
+        for key in ("industrialforegoing:fertilizer@0", "industrialforegoing:pink_slime@0"):
             self.assertEqual(pair["supply"][key], 2)
+        # Mithril comes from platinum, Mana Dust and a Demonlord Ingot. The demon bath still supplies the gold.
+        mithril = "thermalfoundation:material@136"
+        self.assertNotIn(mithril, pair["supply"])
+        self.assertEqual(jobs[mithril], 2)
+        self.assertEqual(jobs["contenttweaker:demonlord_ingot@0"], 2)
+        self.assertEqual(pair["supply"]["extrautils2:ingredients@11"], 2)
 
     def test_original_tier_viii_pair(self):
         plan = json.loads((self.folder / "solar-roof.json").read_text())
@@ -708,8 +713,9 @@ class SolarChain(unittest.TestCase):
         self.assertEqual((fuel["operations"], fuel["chargeUsed"]), (32, 320))
         self.assertEqual((fuel["discsToOrderSeparately"], fuel["chargeAfter"]), (4, 0))
         self.assertEqual(pair["diamondMill"]["guaranteedDiamonds"], 28)
-        self.assertEqual(pair["remaining"]["minecraft:diamond@0"], 1)
-        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 3)
+        # Two Mana Dust for the mithril take the last diamond.
+        self.assertNotIn("minecraft:diamond@0", pair["remaining"])
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 4)
         self.assertEqual(fuel["extraOreToGather"], 2)
 
     def test_osmium_is_a_separate_machine_feed(self):
@@ -743,7 +749,7 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(quote["diamondMill"]["oreToProcess"], 1)
         self.assertNotIn(ore, quote["supply"])
         fuel = quote["diamondInfuser"]
-        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 3)
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 4)
         self.assertEqual(fuel["extraOreToProcess"], 2)
         self.assertEqual(fuel["extraOreToGather"], 1)
         stock[ore] += 1
@@ -755,14 +761,14 @@ class SolarChain(unittest.TestCase):
         plan = self.order(6, 2, stock, installed=True, diamond_charge=90)
         self.assertEqual(plan["make"]["actuallyadditions:item_crystal@2"], 3)
         self.assertNotIn("minecraft:diamond@0", plan["supply"])
-        self.assertEqual(plan["supply"]["minecraft:diamond_ore@0"], 1)
-        self.assertEqual(plan["diamondMill"], {"oreToProcess": 1, "guaranteedDiamonds": 2})
-        self.assertEqual(plan["diamondInfuser"]["additionalRawDiamondsNeeded"], 2)
+        self.assertEqual(plan["supply"]["minecraft:diamond_ore@0"], 2)
+        self.assertEqual(plan["diamondMill"], {"oreToProcess": 2, "guaranteedDiamonds": 4})
+        self.assertEqual(plan["diamondInfuser"]["additionalRawDiamondsNeeded"], 1)
         stock["minecraft:diamond@0"] = 28
         part = self.order(6, 2, stock, installed=True, diamond_charge=90)["diamondInfuser"]
         self.assertEqual(part["storedDiscsToUse"], 1)
         self.assertEqual(part["discsToOrderSeparately"], 2)
-        self.assertEqual(part["additionalRawDiamondsNeeded"], 1)
+        self.assertEqual(part["additionalRawDiamondsNeeded"], 2)
         self.assertEqual(part["chargeAfter"], 10)
         full = self.order(7, 2, {"solarflux:solar_panel_6@0": 4},
                           installed=True, diamond_charge=20)["diamondInfuser"]

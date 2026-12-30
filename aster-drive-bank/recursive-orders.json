@@ -2606,6 +2606,89 @@
         "extracells:storage.component@0": 4,
         "contenttweaker:methodology_processor@0": 1
       }
+    },
+    "contenttweaker:osglolapis@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:dye@4": 1,
+        "plustic:osgloglasingot@0": 1
+      }
+    },
+    "contenttweaker:demonlord_ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extrautils2:ingredients@11": 1,
+        "extrautils2:ingredients@3": 1
+      }
+    },
+    "thermalfoundation:material@136": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@1028": 1,
+        "contenttweaker:demonlord_ingot@0": 1,
+        "thermalfoundation:material@134": 1
+      }
+    },
+    "enderio:item_material@68": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 8,
+        "enderio:item_material@54": 1
+      }
+    },
+    "enderio:item_material@54": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@2": 4,
+        "enderio:item_material@67": 4,
+        "enderio:item_material@66": 1
+      }
+    },
+    "enderio:item_material@67": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "enderio:item_material@36": 4,
+        "appliedenergistics2:material@3": 4,
+        "enderio:item_material@50": 1
+      }
+    },
+    "enderio:block_end_iron_bars@0": {
+      "yieldPerOperation": 16,
+      "ingredients": {
+        "enderio:item_alloy_ingot@8": 6
+      }
+    },
+    "enderio:item_material@66": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@8": 4,
+        "enderio:block_end_iron_bars@0": 4,
+        "enderio:item_material@53": 1
+      }
+    },
+    "enderio:item_material@52": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "enderio:item_material@49": 4,
+        "appliedenergistics2:material@3": 4,
+        "enderio:item_material@50": 1
+      }
+    },
+    "enderio:item_material@53": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@7": 4,
+        "enderio:item_material@52": 4,
+        "enderio:item_material@1": 1
+      }
+    },
+    "enderio:item_material@49": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:dye@3": 1,
+        "minecraft:egg@0": 1,
+        "thermalfoundation:material@768": 1
+      }
     }
   },
   "receipts": [

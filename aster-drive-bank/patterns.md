@@ -10,7 +10,7 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 ## Sixth assembler
 
-The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 29 patterns with three Pattern Expansion Cards, so slots 30 through 36 are free.
+The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 36 patterns with three Pattern Expansion Cards and is full.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -43,6 +43,13 @@ The W8 bay stands one block west of W7 and uses the last channel on that cable. 
 | 27 | 128 Cubed Spatial Component | A Methodology Processor in the center, 16 Cubed Spatial Components on the four sides and Lithium Ingots in the corners. |
 | 28 | 1024k ME Storage Component | A Methodology Processor in the center, 256k ME Storage Components on the four sides and Vibrant Alloy Ingots in the corners. |
 | 29 | Note Block | Redstone in the center, Birch Wood Planks around it. |
+| 30 | 8 Enhanced Machine Parts | An Enhanced Machine Chassis in the center, Electrical Steel Ingots around it. |
+| 31 | Enhanced Machine Chassis | An End Steel Chassis in the center, Enhanced Dye Blend on the four sides and Melodic Alloy Ingots in the corners. |
+| 32 | 2 Enhanced Dye Blend | Organic Black Dye in the center, Nether Quartz Dust on the four sides and Grains of Piezallity in the corners. |
+| 33 | 16 End Steel Bars | Two rows of three End Steel Ingots. |
+| 34 | End Steel Chassis | A Soul Machine Chassis in the center, End Steel Bars on the four sides and End Steel Ingots in the corners. |
+| 35 | Soul Machine Chassis | An Industrial Machine Chassis in the center, Soul Attuned Dye Blend on the four sides and Soularium Ingots in the corners. |
+| 36 | 2 Soul Attuned Dye Blend | Organic Black Dye in the center, Nether Quartz Dust on the four sides and Organic Brown Dye in the corners. |
 
 **Clay.** Slag is the only raw input that needs a source. One Iron Ingot and one Coal Coke in the advanced blast furnace give one Steel Ingot and one Slag. Water Buckets come from a tank below the interface at the Refined Obsidian infuser. The first order returned 449 clay at about four per second.
 
@@ -314,6 +321,20 @@ Tested in sequence, ME delivered one circuit, two more circuits, then one Enrich
 **Infuser supplies.** A separate 56-byte order made two Atomic Alloys starting with two iron ingots. ME made both Enriched and Reinforced Alloys in the same job. A later ME Interface took 1,136 bytes and 38 different products, including that same infuser sequence, both Refined Obsidian Ingots, a Machine Frame and both chassis tiers. Use the west CPU for that starting inventory.
 
 Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all four Reinforced Alloys on the way. Two Refined Obsidian Ingots took 20 bytes with two Refined Obsidian Dust available. The [order record](recursive-orders.json) counts ME inputs. Check the machines for their local infusion materials and osmium separately.
+
+### Second smelter
+
+The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with nine slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | 2 Osglolapis | 1 Lapis Lazuli and 1 Osgloglas Ingot. A 24-byte order returned four. |
+| 2 | Demonlord Ingot | 1 Demon Ingot and 1 Lunar Reactive Dust |
+| 3 | Mithril Ingot | 1 Mana Dust, 1 Demonlord Ingot and 1 Platinum Ingot |
+| 4 | Organic Brown Dye | 1 Cocoa Beans, 1 Egg and 1 Pulverized Coal |
+| 5 | Brick | 1 Clay. The E8 furnace has the same recipe, so ME can use either machine. |
+
+Slots 6 through 9 are free. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 

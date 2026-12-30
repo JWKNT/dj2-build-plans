@@ -1,6 +1,6 @@
 # What ME can make
 
-**354 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**365 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -107,7 +107,9 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 |---|---:|---|
 | Boiler Casing | 4 | 4 × Dark Steel Ingot, 4 × Lithium Ingot, 1 × Elevatium Ingot |
 | Crafting Base | 1 | 2 × Birch Wood, 2 × Birch Wood Planks |
+| End Steel Chassis | 1 | 4 × End Steel Bars, 4 × End Steel Ingot, 1 × Soul Machine Chassis |
 | Ender Casing | 1 | 4 × Block of Enderium, 4 × Empowered Diamatine Crystal, 1 × Iron Casing |
+| Enhanced Machine Chassis | 1 | 4 × Enhanced Dye Blend, 4 × Melodic Alloy Ingot, 1 × End Steel Chassis |
 | Induction Casing | 4 | 4 × Electrical Steel Ingot, 4 × Osgloglas Ingot, 1 × Elevatium Ingot |
 | Industrial Machine Chassis | 1 | 4 × Dark Steel Ingot, 4 × Industrial Dye Blend, 1 × Simple Machine Chassis |
 | Iron Casing | 1 | 4 × Block of Black Quartz, 4 × Iron Plate, 1 × Machine Frame (`rftools:machine_frame@0`) |
@@ -119,6 +121,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Piston | 1 | 3 × Birch Wood Slab, 2 × Redstone, 2 × Stone, 1 × Iron Plate, 1 × Iron Rod |
 | Redstone Reception Coil | 1 | 2 × Red Alloy Ingot, 1 × Gold Gear |
 | Simple Machine Chassis | 1 | 4 × Energized Dark Ingot, 4 × Grains of Infinity, 1 × Machine Frame (`thermalexpansion:frame@0`) |
+| Soul Machine Chassis | 1 | 4 × Soul Attuned Dye Blend, 4 × Soularium Ingot, 1 × Industrial Machine Chassis |
 | Steel Casing | 1 | 4 × Steel Plate, 4 × Steel Rod, 1 × Energized Osmium Ingot |
 | Sticky Piston | 1 | 1 × Piston, 1 × Tar |
 
@@ -191,6 +194,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Cactus Green | 1 | 1 × Cactus |
 | Cyan Dye | 2 | 1 × Cactus Green, 1 × Lapis Lazuli |
 | Cyan Stained Glass | 8 | 8 × Glass, 1 × Cyan Dye |
+| Enhanced Dye Blend | 2 | 4 × Grains of Piezallity, 4 × Nether Quartz Dust, 1 × Organic Black Dye |
 | Gray Stained Glass | 8 | 8 × Glass, 1 × Gray Dye |
 | Green Stained Glass | 8 | 8 × Glass, 1 × Cactus Green |
 | Industrial Dye Blend | 2 | 4 × Nether Quartz Dust, 2 × Crushed Lapis, 2 × Organic Green Dye, 1 × Organic Black Dye |
@@ -201,9 +205,11 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Lime Stained Glass | 8 | 8 × Glass, 1 × Lime Dye |
 | Magenta Stained Glass | 8 | 8 × Glass, 1 × Magenta Dye |
 | Organic Black Dye | 1 | 3 × Pulverized Charcoal, 1 × Charcoal, 1 × Egg |
+| Organic Brown Dye | 1 | 1 × Cocoa Beans, 1 × Egg, 1 × Pulverized Coal |
 | Organic Green Dye | 1 | 1 × Cactus Green, 1 × Egg, 1 × Pulverized Charcoal |
 | Quartz Glass | 2 | 5 × Certus Quartz Dust, 4 × Glass |
 | Red Stained Glass | 8 | 8 × Glass, 1 × Rose Red |
+| Soul Attuned Dye Blend | 2 | 4 × Nether Quartz Dust, 4 × Organic Brown Dye, 1 × Organic Black Dye |
 | Structural Glass | 4 | 4 × Steel Sheetmetal, 4 × White Stained Glass, 1 × Enriched Alloy |
 | Vibrant Quartz Glass | 1 | 2 × Glowstone Dust, 1 × Quartz Glass |
 | White Stained Glass | 8 | 8 × Glass, 1 × Bone Meal |
@@ -227,6 +233,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Dark Soularium Ingot | 1 | 1 × Dark Steel Block, 1 × Elevatium Ingot, 1 × Soularium Ingot |
 | Dark Steel Block | 1 | 9 × Dark Steel Ingot |
 | Dark Steel Ingot | 1 | 1 × Energized Dark Ingot, 1 × Refined Obsidian Ingot, 1 × Steel Ingot |
+| Demonlord Ingot | 1 | 1 × Demon Ingot, 1 × Lunar Reactive Dust |
 | Electrical Steel Ingot | 1 | 1 × Silicon, 1 × Steel Ingot |
 | Electrum Ingot | 2 | 1 × Gold Ingot, 1 × Silver Ingot |
 | Elevatium Ingot | 1 | 1 × Empowered Crystal Bundle |
@@ -248,6 +255,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Iridium Ingot | 3 | 1 × Cinnabar, 1 × Iridium Ore |
 | Lumium Ingot | 4 | 4 × Glowstone Dust, 3 × Tin Ingot, 1 × Silver Ingot |
 | Melodic Alloy Ingot | 1 | 1 × End Steel Ingot, 1 × Popped Chorus Fruit |
+| Mithril Ingot | 1 | 1 × Demonlord Ingot, 1 × Mana Dust, 1 × Platinum Ingot |
 | Nickel Ingot | 2 | 1 × Nickel Ore |
 | Osgloglas Ingot | 1 | 1 × Glowstone Ingot, 1 × Osmium Ingot, 1 × Refined Obsidian Ingot |
 | Osmiridium Ingot | 2 | 1 × Iridium Ingot, 1 × Osmium Ingot |
@@ -377,8 +385,10 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Copper Wire | 2 | 1 × Copper Plate |
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Electrum Wire | 2 | 1 × Electrum Plate |
+| End Steel Bars | 16 | 6 × End Steel Ingot |
 | Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
+| Enhanced Machine Parts | 8 | 8 × Electrical Steel Ingot, 1 × Enhanced Machine Chassis |
 | Fluix Pearl | 1 | 4 × Fluix Crystal, 4 × Osmiridium Ingot, 1 × Ender Pearl |
 | HV Wire Coil | 1 | 2 × Aluminium Wire, 2 × Steel Wire, 1 × Stick |
 | HV Wire Connector | 1 | 4 × Terracotta, 2 × Aluminum Ingot, 1 × Steel Ingot |
@@ -405,6 +415,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
 | Matter Beamer | 1 | 4 × Dark Bimetal Gear, 4 × Glowstone, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Note Block | 1 | 8 × Birch Wood Planks, 1 × Redstone |
+| Osglolapis | 2 | 1 × Lapis Lazuli, 1 × Osgloglas Ingot |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
@@ -441,6 +452,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Stone | 4 |
 | Birch Wood | 3 |
 | Bone Meal | 3 |
+| Egg | 3 |
 | Grains of Infinity | 3 |
 | Gravel | 3 |
 | Lead Ingot | 3 |
@@ -449,11 +461,11 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Cactus | 2 |
 | Charcoal | 2 |
 | Cinnabar | 2 |
-| Egg | 2 |
 | Energized Dark Dust | 2 |
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
+| Lunar Reactive Dust | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
@@ -473,9 +485,11 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Cloud Berry | 1 |
 | Coal | 1 |
 | Coal Coke | 1 |
+| Cocoa Beans | 1 |
 | Compressed Carbon | 1 |
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
+| Demon Ingot | 1 |
 | Diamond Ore | 1 |
 | Dirt | 1 |
 | Draconic Energy Core | 1 |
@@ -484,7 +498,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ender Core (Enhanced) | 1 |
 | Ender Crystal (Ender IO) | 1 |
 | Ender Crystal (QuantumFlux) | 1 |
-| Enhanced Machine Parts | 1 |
 | Fertilizer | 1 |
 | Gold Ore | 1 |
 | Gray Dye | 1 |
@@ -495,10 +508,8 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ink Sac | 1 |
 | Iron Nugget | 1 |
 | Lapis Lazuli Ore | 1 |
-| Lunar Reactive Dust | 1 |
 | Magenta Dye | 1 |
 | Menril Wood | 1 |
-| Mithril Ingot | 1 |
 | Moonglow Leaf | 1 |
 | Nether Quartz Ore | 1 |
 | Netherrack | 1 |
@@ -509,6 +520,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Operation Processor | 1 |
 | Pink Slime | 1 |
 | Plastic | 1 |
+| Pulverized Coal | 1 |
 | Redstone Ore | 1 |
 | Rose Red | 1 |
 | Sentient Ender | 1 |
