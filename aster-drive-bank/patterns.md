@@ -2,9 +2,15 @@
 
 Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. The independent west 64k CPU provides 65,536 bytes. Leave the small CPUs available for other players during large solar orders. A single job must fit on one CPU. Check the monitor before repeating a request.
 
+## Wireless access
+
+An ME Wireless Access Point with four Wireless Boosters stands behind the hall terminals and reaches 24 blocks. A Security Terminal beside it links Wireless Terminals: open it from the rear aisle and put the terminal in the link slot. Order a Wireless Terminal from ME, link it once and keep it charged.
+
+The Security Terminal holds one Biometric Card that belongs to no player and carries all five permissions. That card gives every player full access to ME, wired and wireless. Leave it in place. AE2 falls back to this card for players without one of their own, so removing it could lock them out. We have not tried the network without it. Prepare the card before the terminal joins the network and insert it at once. Three players then took items out and put them back.
+
 ## Sixth assembler
 
-The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 25 patterns with three Pattern Expansion Cards, so slots 26 through 36 are free.
+The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 29 patterns with three Pattern Expansion Cards, so slots 30 through 36 are free.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -33,6 +39,10 @@ The W8 bay stands one block west of W7 and uses the last channel on that cable. 
 | 23 | Spatial Pylon | A Fluix Pearl in the center, Methodology Processors on the four sides and Quartz Glass in the corners. |
 | 24 | Spatial IO Port | An ME IO Port in the center, Methodology Processors above and below, ME Glass Cables left and right. Electrical Steel Ingots in the upper corners, Dark Steel Ingots in the lower corners. |
 | 25 | 2 Cubed Spatial Component | A Methodology Processor in the center, Fluix Pearls on the four sides and Lithium Ingots in the corners. |
+| 26 | 16 Cubed Spatial Component | A Methodology Processor in the center, 2 Cubed Spatial Components on the four sides and Lithium Ingots in the corners. |
+| 27 | 128 Cubed Spatial Component | A Methodology Processor in the center, 16 Cubed Spatial Components on the four sides and Lithium Ingots in the corners. |
+| 28 | 1024k ME Storage Component | A Methodology Processor in the center, 256k ME Storage Components on the four sides and Vibrant Alloy Ingots in the corners. |
+| 29 | Note Block | Redstone in the center, Birch Wood Planks around it. |
 
 **Clay.** Slag is the only raw input that needs a source. One Iron Ingot and one Coal Coke in the advanced blast furnace give one Steel Ingot and one Slag. Water Buckets come from a tank below the interface at the Refined Obsidian infuser. The first order returned 449 clay at about four per second.
 

@@ -1,6 +1,6 @@
 # What ME can make
 
-**350 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**354 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -82,6 +82,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | 64k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Osmiridium Ingot, 1 × 16k Crafting Storage, 1 × 64k ME Storage Component |
 | 64k ME Storage Component | 1 | 4 × 16k ME Storage Component, 4 × Lumium Ingot, 1 × Engineering Processor |
 | 256k ME Storage Component | 1 | 4 × 64k ME Storage Component, 4 × Energetic Alloy Ingot, 1 × Operation Processor |
+| 1024k ME Storage Component | 1 | 4 × 256k ME Storage Component, 4 × Energetic Alloy Ingot, 1 × Methodology Processor |
 
 ## Conduits and cables
 
@@ -403,6 +404,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | MV Wire Coil | 1 | 4 × Electrum Wire, 1 × Stick |
 | MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
 | Matter Beamer | 1 | 4 × Dark Bimetal Gear, 4 × Glowstone, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Note Block | 1 | 8 × Birch Wood Planks, 1 × Redstone |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
@@ -418,6 +420,8 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Wireless Receiver | 1 | 3 × Dark Steel Ingot, 1 × Fluix Pearl, 1 × Methodology Processor |
 | Wireless Terminal | 1 | 1 × Dense Energy Cell, 1 × ME Terminal, 1 × Wireless Receiver |
 | 2 Cubed Spatial Component | 1 | 4 × Fluix Pearl, 4 × Lithium Ingot, 1 × Methodology Processor |
+| 16 Cubed Spatial Component | 1 | 4 × 2 Cubed Spatial Component, 4 × Lithium Ingot, 1 × Methodology Processor |
+| 128 Cubed Spatial Component | 1 | 4 × 16 Cubed Spatial Component, 4 × Lithium Ingot, 1 × Methodology Processor |
 | Dense Energy Cell | 1 | 8 × Energy Cell, 1 × Calculation Processor |
 | Energy Cell | 1 | 4 × Fluix Dust, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 
@@ -429,10 +433,10 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 |---|---:|
 | Glass | 13 |
 | Iron Ingot | 11 |
+| Lithium Ingot | 6 |
 | Cobblestone | 5 |
 | Ender Pearl | 5 |
 | Sand | 5 |
-| Lithium Ingot | 4 |
 | Silver Ingot | 4 |
 | Stone | 4 |
 | Birch Wood | 3 |

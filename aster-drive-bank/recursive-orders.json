@@ -2575,6 +2575,37 @@
         "minecraft:clay_ball@0": 1,
         "minecraft:cobblestone@0": 1
       }
+    },
+    "appliedenergistics2:material@33": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "alchemistry:ingot@3": 4,
+        "appliedenergistics2:material@32": 4,
+        "contenttweaker:methodology_processor@0": 1
+      }
+    },
+    "appliedenergistics2:material@34": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "alchemistry:ingot@3": 4,
+        "appliedenergistics2:material@33": 4,
+        "contenttweaker:methodology_processor@0": 1
+      }
+    },
+    "minecraft:noteblock@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:planks@2": 8,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "extracells:storage.component@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@1": 4,
+        "extracells:storage.component@0": 4,
+        "contenttweaker:methodology_processor@0": 1
+      }
     }
   },
   "receipts": [
