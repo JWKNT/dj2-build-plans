@@ -335,6 +335,22 @@ class ThermalRoom(unittest.TestCase):
         self.assertIn(powder, book['fallbackRecipes'])
         self.assertGreater(b['interface']['priority'], 0)
 
+    def test_shared_melted_xp(self):
+        d = json.loads((self.root / 'thermal/powder.json').read_text())
+        x = d['sharedXP']
+        self.assertEqual(x['crucible'], d['blazeXP']['crucible'])
+        e, u, s = x['crucible']
+        self.assertEqual(x['extract'], {'at': [e, u-1, s], 'face': 'up'})
+        line = [*x['path'], x['joins']]
+        self.assertEqual(line[0], x['extract']['at'])
+        for a, b in zip(line, line[1:]):
+            self.assertEqual(sum(abs(i-j) for i, j in zip(a, b)), 1)
+        # The crucible replaces the farm at the same pipe end, so the two fluids never meet.
+        old = d['xpSupply']['extract']
+        self.assertEqual(x['disabledExtract'], {'at': old['at'], 'face': old['face']})
+        self.assertEqual(x['joins'], old['at'])
+        self.assertEqual(-(-190 * d['basalzOrder']['fluidMBPerPowder'] // x['mBPerItem']), 238)
+
     def test_local_blaze_xp(self):
         d = json.loads((self.root / 'thermal/powder.json').read_text())
         x = d['blazeXP']

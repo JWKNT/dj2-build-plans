@@ -808,5 +808,54 @@
       "received": 8,
       "secondsPerPowder": 40
     }
+  },
+  "sharedXP": {
+    "crucible": [
+      17,
+      -11,
+      16
+    ],
+    "conduit": "enderio:item_liquid_conduit@0",
+    "extract": {
+      "at": [
+        17,
+        -12,
+        16
+      ],
+      "face": "up"
+    },
+    "path": [
+      [
+        17,
+        -12,
+        16
+      ],
+      [
+        17,
+        -12,
+        17
+      ],
+      [
+        16,
+        -12,
+        17
+      ]
+    ],
+    "joins": [
+      16,
+      -11,
+      17
+    ],
+    "disabledExtract": {
+      "at": [
+        16,
+        -11,
+        17
+      ],
+      "face": "east"
+    },
+    "mBPerItem": 160,
+    "restockAt": 2048,
+    "stockFloor": 2000
   }
 }

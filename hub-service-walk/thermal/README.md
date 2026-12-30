@@ -74,11 +74,20 @@ Order Basalz Powder at any ME terminal. ME grinds obsidian, which it makes from 
 
 The first order for eight took four obsidian and returned eight powder. A Basic transposer needs 40 seconds per powder. One Auxiliary Reception Coil fills its only slot and brings that to 22 seconds.
 
+**All powders now run on melted XP.** The mob farm fills its tank too slowly for a panel order, and it stops when nobody is near. The Magma Crucible that feeds Blaze Powder now supplies Blizz, Blitz and Basalz as well. One Solidified Experience melts into 160 mB, so a panel's 190 powder takes 238 pieces. Keep about 2,048 in the drawer above the crucible.
+
+1. Turn off the XP pipe's connection to the farm at E16, level −11, S17, on the east face.
+2. Order enough Basalz Powder to empty the old XP out of the pipe and that transposer. The two kinds of XP do not mix. The Blizz and Blitz machines switch by themselves once their old XP runs out.
+3. Click the pipe's Fluid Conduit three times quickly with an empty bucket. A conduit does not join a line that still remembers another fluid.
+4. Place three Fluid Conduits at level −12: E16 S17, E17 S17 and E17 S16. Place the one under the crucible last. The crucible's bottom side is its output.
+
+The first test after the switch returned eight Basalz Powder at the usual 22 seconds each. Do not connect the farm again without emptying the pipe first.
+
 **E16 sulfur feed.** Yellow still delivers sulfur from the fuel line to the E9 drawer. Orange extracts from the east side of that drawer and runs east in the same bundles along S7 at level −6. At E16, descend to −8 and turn south to S15. Go east to E17, descend to −10 at S15, then move south to S16. Insert west into the top drawer at E16. It holds 64 sulfur and has no void upgrade. This extension uses no extra ME channel.
 
 **Blaze now has its own XP supply.** At E18, level −10, S16, lock the drawer to Solidified Experience and leave void off. The adjacent Item Conduit at E17 shares the orange sulfur route. Extract east on white with redstone ignored and insert down on white into the Magma Crucible. Keep the west sulfur route orange. Power the crucible from E18 at level −11, S17 and S16. It feeds XP west into the E16 Fluid Transposer. The running line had 933 Solidified Experience in reserve and a full output drawer of 256 Blaze Powder.
 
-The original rear supply is shown below. Check the dedicated crucible first if Blaze Powder stalls. Each transposer needs two items from the top and 200 mB of XP. The XP bottler has first call on the mob farm supply. If the machines pause, check the reservoir level before changing the pipes. The west water line and the XP line have an air gap at E10, level −10, S17.
+The original rear supply is shown below. If any powder stalls, check the crucible and its drawer first. Each transposer needs two items from the top and 200 mB of XP. The mob farm now fills only the XP bottler. The west water line and the XP line have an air gap at E10, level −10, S17.
 
 ### Service connections
 
