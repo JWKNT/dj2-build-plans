@@ -12,6 +12,55 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows 35 interfaces and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
 
+## Ninth assembler
+
+This bay adds tanks, a teleporter, power storage, solar and drawer upgrades and more machines. The ME Interface and two Molecular Assemblers sit flush in the black beam under the hub floor, on the south side of the big cable junction, one assembler on each side of the interface. From the hall you see nothing. Load it from the ME Interface Terminal or from the walkway below. The bay takes one channel. It holds 36 patterns with three Pattern Expansion Cards and is full.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | 8 Imp Leather Scrap | Top row Imp Hide, empty, empty. Middle row Imp Hide, empty, empty. Bottom row empty. |
+| 2 | 8 Buffalo Hide Scrap | Top row Buffalo Hide, empty, empty. Middle row Buffalo Hide, empty, empty. Bottom row empty. |
+| 3 | 16 Dark Iron Bars | Top row three Dark Steel Ingots. Middle row three Dark Steel Ingots. Bottom row empty. |
+| 4 | Pressurized Fluid Tank | Top row Dark Steel Ingot, Dark Iron Bars, Dark Steel Ingot. Middle row Dark Iron Bars, Fluid Tank (Configured), Dark Iron Bars. Bottom row Dark Steel Ingot, Dark Iron Bars, Dark Steel Ingot. |
+| 5 | Basic Gas Tank | Top row Dark Steel Ingot, Energized Osmium Ingot, Dark Steel Ingot. Middle row Dark Steel Ingot, Pressurized Fluid Tank, Dark Steel Ingot. Bottom row three Dark Steel Ingots. |
+| 6 | Drying Basin | Top row Dark Steel Ingot, empty, Dark Steel Ingot. Middle row Menril Wood, empty, Menril Wood. Bottom row Menril Wood, Cauldron, Menril Wood. |
+| 7 | Logic Programmer | Top row Logic Processor, Menril Wood, Logic Processor. Middle row Block of Crystalized Menril, ME Controller, Block of Crystalized Menril. Bottom row Logic Processor, Menril Wood, Logic Processor. |
+| 8 | Electrolytic Separator | Top row Pressurized Fluid Tank, empty, Pressurized Fluid Tank. Middle row Pressurized Fluid Tank, Electrolytic Core, Pressurized Fluid Tank. Bottom row Dark Steel Block, Steel Casing, Dark Steel Block. |
+| 9 | Variable Store | Top row Operation Processor, Block of Crystalized Menril, Operation Processor. Middle row Block of Crystalized Menril, ME Drive, Block of Crystalized Menril. Bottom row Operation Processor, Block of Crystalized Menril, Operation Processor. |
+| 10 | Osgloglas Block | Top row three Osgloglas Ingots. Middle row three Osgloglas Ingots. Bottom row three Osgloglas Ingots. |
+| 11 | Basic Capacitor Bank | Top row Dark Steel Ingot, Basic Capacitor, Dark Steel Ingot. Middle row Basic Capacitor, Osgloglas Block, Basic Capacitor. Bottom row Dark Steel Ingot, Basic Capacitor, Dark Steel Ingot. |
+| 12 | Teleporter | Top row Osgloglas Block, Dark Bimetal Gear, Osgloglas Block. Middle row Dark Bimetal Gear, Travel Anchor, Dark Bimetal Gear. Bottom row Osgloglas Block, Enhanced Machine Chassis, Osgloglas Block. |
+| 13 | 3 Teleporter Frame | Top row Osgloglas Block, Dark Bimetal Gear, Osgloglas Block. Middle row Dark Bimetal Gear, Enhanced Machine Chassis, Dark Bimetal Gear. Bottom row Osgloglas Block, Dark Bimetal Gear, Osgloglas Block. |
+| 14 | Paper | Top row three Sugar Canes. Middle row empty. Bottom row empty. |
+| 15 | 3 Fluid Pipe | Top row three Iron Plates. Middle row three Paper. Bottom row three Iron Plates. |
+| 16 | Electric Pump | Top row empty, Advanced Control Circuit, empty. Middle row Bucket, Steel Casing, Bucket. Bottom row Steel Plate, Fluid Pipe, Steel Plate. |
+| 17 | 6 Hardened Fluiduct | Top row Invar Plate, Glass, Invar Plate. Middle row RF Powder, Fluid Pipe, RF Powder. Bottom row Invar Plate, Glass, Invar Plate. |
+| 18 | Magma Crucible (Basic) | Top row three Tin Plates. Middle row Nether Brick, Machine Frame, Nether Brick. Bottom row Copper Gear, Redstone Reception Coil, Copper Gear. |
+| 19 | Glacial Precipitator (Basic) | Top row three Tin Plates. Middle row Packed Ice, Machine Frame, Packed Ice. Bottom row Copper Gear, Redstone Reception Coil, Copper Gear. |
+| 20 | Fractionating Still (Basic) | Top row three Tin Plates. Middle row Nickel Gear, Machine Frame, Nickel Gear. Bottom row Constantan Gear, Redstone Reception Coil, Constantan Gear. |
+| 21 | Crafter Tier 3 | Top row three Steel Plates. Middle row Dark Bimetal Gear, Machine Frame, Dark Bimetal Gear. Bottom row Steel Plate, Crafter Tier 2, Steel Plate. |
+| 22 | Powercell | Top row Dark Steel Ingot, Redstone Alloy Ingot, Dark Steel Ingot. Middle row Redstone Alloy Ingot, Simple Powercell, Redstone Alloy Ingot. Bottom row Dark Steel Ingot, Redstone Alloy Ingot, Dark Steel Ingot. |
+| 23 | Advanced Powercell | Top row Dark Steel Ingot, Mithril Ingot, Dark Steel Ingot. Middle row Mithril Ingot, Powercell, Mithril Ingot. Bottom row Dark Steel Ingot, Mithril Ingot, Dark Steel Ingot. |
+| 24 | 6 Melodic Energy Conduit | Top row three Conduit Binders. Middle row Melodic Alloy Ingot, Crystalline Pink Slime Energy Conduit, Melodic Alloy Ingot. Bottom row three Conduit Binders. |
+| 25 | Materializer | Top row Menril Wood, Operation Processor, Menril Wood. Middle row Operation Processor, Variable Store, Operation Processor. Bottom row Menril Wood, Operation Processor, Menril Wood. |
+| 26 | Refined Obsidian | Top row three Refined Obsidian Ingots. Middle row three Refined Obsidian Ingots. Bottom row three Refined Obsidian Ingots. |
+| 27 | Cell Workbench | Top row Refined Obsidian, Calculation Processor, Refined Obsidian. Middle row Steel Plate, Energy Cell, Steel Plate. Bottom row Steel Plate, ME Glass Cable - Fluix, Steel Plate. |
+| 28 | Blank Upgrade | Top row empty, Dark Steel Ingot, empty. Middle row Dark Steel Ingot, Mirror, Dark Steel Ingot. Bottom row empty, Dark Steel Ingot, empty. |
+| 29 | Efficiency Upgrade | Top row empty, Photovoltaic Cell I, empty. Middle row Photovoltaic Cell I, Blank Upgrade, Photovoltaic Cell I. Bottom row empty, Photovoltaic Cell I, empty. |
+| 30 | Transfer Rate Upgrade | Top row three Redstone Alloy Ingots. Middle row Pink Slime Ingot, Blank Upgrade, Pink Slime Ingot. Bottom row three Redstone Alloy Ingots. |
+| 31 | 2 Upgrade Template | Top row three Sticks. Middle row Stick, Basic Drawer, Stick. Bottom row three Sticks. |
+| 32 | Storage Upgrade (I) | Top row three Sticks. Middle row Obsidian, Upgrade Template, Obsidian. Bottom row three Sticks. |
+| 33 | Storage Upgrade (II) | Top row three Sticks. Middle row Iron Ingot, Storage Upgrade (I), Iron Ingot. Bottom row three Sticks. |
+| 34 | Storage Upgrade (III) | Top row three Sticks. Middle row Gold Ingot, Storage Upgrade (II), Gold Ingot. Bottom row three Sticks. |
+| 35 | Storage Upgrade (IV) | Top row three Sticks. Middle row Diamond, Storage Upgrade (III), Diamond. Bottom row three Sticks. |
+| 36 | Storage Upgrade (V) | Top row three Sticks. Middle row Emerald, Storage Upgrade (IV), Emerald. Bottom row three Sticks. |
+
+An order for one Basic Gas Tank used 646 bytes and arrived. ME first built the Fluid Tank and the Pressurized Fluid Tank for it. The other recipes were checked against the game's crafting table before encoding, and ME can plan each of them from raw stock.
+
+**A machine used as an ingredient must match its tag.** The Basic Gas Tank asks for a Pressurized Fluid Tank with exactly the settings a new one has, and the Upgrade Template asks for a birch Basic Drawer. Take the ingredient for such a pattern from a fresh ME order. A pattern written with a plain copy never finds its part.
+
+**Pick the recipe that builds, not the one that converts.** The recipe viewer also offers a Logic Programmer made from its portable version and a Hardened Fluiduct made from the opaque one. Those only change a part you already own.
+
 ## Eighth assembler
 
 This bay holds machines, tanks, cables and ducts that players ask for most. It hangs three blocks east of the seventh assembler and one block lower. One Molecular Assembler sits east of the ME Interface and one on top of it. Service it from the walkway below. The whole bay takes one channel. It holds 36 patterns with three Pattern Expansion Cards and is full.

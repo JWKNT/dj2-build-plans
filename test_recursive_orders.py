@@ -467,12 +467,18 @@ class RecursiveOrders(unittest.TestCase):
         self.assertEqual(order["withdrawals"][plate], 3)
 
     def test_eighth_assembler(self):
+        self.bay_table("Eighth", "**What still needs")
+
+    def test_ninth_assembler(self):
+        self.bay_table("Ninth", "An order for one Basic Gas Tank")
+
+    def bay_table(self, bay, end):
         """The bay's table, the names and the recipe ledger describe the same 36 patterns."""
         root = Path(__file__).parent / "aster-drive-bank"
         recipes = json.loads((root / "recursive-orders.json").read_text())["recipes"]
         names = json.loads((root / "names.json").read_text())
         text = (root / "patterns.md").read_text()
-        table = text.split("## Eighth assembler")[1].split("**What still needs")[0]
+        table = text.split(f"## {bay} assembler")[1].split(end)[0]
         rows = [r.split("|")[1:4] for r in table.splitlines() if re.match(r"\| \d+ \|", r)]
         self.assertEqual([int(r[0]) for r in rows], list(range(1, 37)))
         # Two tiers can share a display name, so compare by name and yield and accept any matching recipe.
@@ -492,7 +498,8 @@ class RecursiveOrders(unittest.TestCase):
                     if cell == "empty":
                         continue
                     want[cell] = want.get(cell, 0) + n
-            plural = {"Tin Plates": "Tin Plate", "Steel Plates": "Steel Plate", "Iron Plates": "Iron Plate", "Conduit Binders": "Conduit Binder"}
+            plural = {n + "s": n for n in ("Tin Plate", "Steel Plate", "Iron Plate", "Conduit Binder", "Dark Steel Ingot", "Stick",
+                                          "Osgloglas Ingot", "Refined Obsidian Ingot", "Redstone Alloy Ingot")}
             merged = {}
             for k, v in want.items():
                 merged[plural.get(k, k)] = merged.get(plural.get(k, k), 0) + v
