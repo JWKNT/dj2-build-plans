@@ -1,5 +1,6 @@
 from collections import Counter
 import json
+import re
 from pathlib import Path
 import unittest
 
@@ -464,3 +465,36 @@ class RecursiveOrders(unittest.TestCase):
         outputs = Counter(order["jobs"])
         self.assertEqual(inputs + Counter({frame:1}), Counter(order["withdrawals"]) + outputs)
         self.assertEqual(order["withdrawals"][plate], 3)
+
+    def test_eighth_assembler(self):
+        """The bay's table, the names and the recipe ledger describe the same 36 patterns."""
+        root = Path(__file__).parent / "aster-drive-bank"
+        recipes = json.loads((root / "recursive-orders.json").read_text())["recipes"]
+        names = json.loads((root / "names.json").read_text())
+        text = (root / "patterns.md").read_text()
+        table = text.split("## Eighth assembler")[1].split("**What still needs")[0]
+        rows = [r.split("|")[1:4] for r in table.splitlines() if re.match(r"\| \d+ \|", r)]
+        self.assertEqual([int(r[0]) for r in rows], list(range(1, 37)))
+        # Two tiers can share a display name, so compare by name and yield and accept any matching recipe.
+        made = {}
+        for key, recipe in recipes.items():
+            made.setdefault((names[key], recipe["yieldPerOperation"]), []).append(recipe["ingredients"])
+        words = {"three": 3}
+        for _, output, grid in rows:
+            count, name = re.match(r"\s*(?:(\d+) )?(.*?)\s*$", output).groups()
+            self.assertIn((name, int(count or 1)), made)
+            want = {}
+            for part in re.sub(r"(Top|Middle|Bottom) row ", "", grid.strip().rstrip(".")).split(". "):
+                for cell in part.split(", "):
+                    n = 1
+                    if cell.startswith("three "):
+                        n, cell = words["three"], cell[6:]
+                    if cell == "empty":
+                        continue
+                    want[cell] = want.get(cell, 0) + n
+            plural = {"Tin Plates": "Tin Plate", "Steel Plates": "Steel Plate", "Iron Plates": "Iron Plate", "Conduit Binders": "Conduit Binder"}
+            merged = {}
+            for k, v in want.items():
+                merged[plural.get(k, k)] = merged.get(plural.get(k, k), 0) + v
+            options = [{names[i]: c for i, c in ing.items()} for ing in made[(name, int(count or 1))]]
+            self.assertIn(merged, options, name)

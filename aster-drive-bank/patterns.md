@@ -8,9 +8,62 @@ An ME Wireless Access Point with four Wireless Boosters stands behind the hall t
 
 The Security Terminal holds one Biometric Card that belongs to no player and carries all five permissions. That card gives every player full access to ME, wired and wireless. Leave it in place. AE2 falls back to this card for players without one of their own, so removing it could lock them out. We have not tried the network without it. Prepare the card before the terminal joins the network and insert it at once. Three players then took items out and put them back.
 
+## Interface terminal
+
+An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows 35 interfaces and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
+
+## Eighth assembler
+
+This bay holds machines, tanks, cables and ducts that players ask for most. It hangs three blocks east of the seventh assembler and one block lower. One Molecular Assembler sits east of the ME Interface and one on top of it. Service it from the walkway below. The whole bay takes one channel. It holds 36 patterns with three Pattern Expansion Cards and is full.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Redstone Furnace (Basic) | Top row three Tin Plates. Middle row Furnace, Machine Frame, Furnace. Bottom row Copper Gear, Redstone Reception Coil, Copper Gear. |
+| 2 | Basic Drawer | Top row three Birch Wood Planks. Middle row empty, Chest, empty. Bottom row three Birch Wood Planks. |
+| 3 | Simple Powercell | Top row Dark Steel Ingot, Fused Quartz, Dark Steel Ingot. Middle row Fused Quartz, Machine Frame, Fused Quartz. Bottom row Dark Steel Ingot, Fused Quartz, Dark Steel Ingot. |
+| 4 | Blast Furnace Preheater | Top row three Iron Sheetmetal. Middle row Iron Sheetmetal, empty, Iron Sheetmetal. Bottom row Iron Sheetmetal, External Heater, Iron Sheetmetal. |
+| 5 | Adult Filter | Top row Electrical Steel Ingot, Plastic, Electrical Steel Ingot. Middle row Conductive Iron Ingot, Egg, Conductive Iron Ingot. Bottom row Electrical Steel Ingot, Plastic, Electrical Steel Ingot. |
+| 6 | Compactor (Basic) | Top row three Tin Plates. Middle row Piston, Machine Frame, Piston. Bottom row Copper Gear, Redstone Reception Coil, Copper Gear. |
+| 7 | Kinetic Dynamo | Top row three Steel Plates. Middle row Redstone, Copper Coil Block, Redstone. Bottom row three Steel Plates. |
+| 8 | 6 Treated Wood Slab | Top row three Treated Wood Planks. Middle row empty. Bottom row empty. |
+| 9 | Transfer Node (Items) | Top row Red Alloy Ingot, Transfer Pipe, Red Alloy Ingot. Middle row three Stoneburnt. Bottom row empty. |
+| 10 | Induction Port | Top row empty, Induction Casing, empty. Middle row Induction Casing, Cosmic Alloy, Induction Casing. Bottom row empty, Induction Casing, empty. |
+| 11 | Energy Cell Frame | Top row Lead Gear, Electrum Gear, Lead Gear. Middle row Electrum Gear, RF Powder, Electrum Gear. Bottom row Lead Gear, Electrum Gear, Lead Gear. |
+| 12 | Cauldron | Top row Iron Plate, empty, Iron Plate. Middle row Iron Plate, empty, Iron Plate. Bottom row three Iron Plates. |
+| 13 | 6 Leadstone Fluxduct | Top row three Redstone. Middle row Lead Ingot, RF Powder, Lead Ingot. Bottom row three Redstone. |
+| 14 | 4 Gold Casing | Top row Darkstone, Pink Slime Ingot, Darkstone. Middle row Block of Gold, Machine Case, Block of Gold. Bottom row Darkstone, Pink Slime Ingot, Darkstone. |
+| 15 | 6 Basic Universal Cable | Top row Steel Rod, Redstone, Steel Rod. Middle row Steel Rod, Energized Osmium Ingot, Steel Rod. Bottom row Steel Rod, Redstone, Steel Rod. |
+| 16 | 6 Crystalline Pink Slime Energy Conduit | Top row three Conduit Binders. Middle row Crystalline Pink Slime Ingot, Crystalline Energy Conduit, Crystalline Pink Slime Ingot. Bottom row three Conduit Binders. |
+| 17 | Basic Fluid Tank | Top row Osmium Ingot, Steel Plate, Osmium Ingot. Middle row Osmium Ingot, Glass, Osmium Ingot. Bottom row Osmium Ingot, Steel Plate, Osmium Ingot. |
+| 18 | 6 Steel Sheetmetal Slab | Top row three Steel Sheetmetal. Middle row empty. Bottom row empty. |
+| 19 | Steel Drill Head | Top row Steel Ingot, Steel Ingot, empty. Middle row Block of Steel, Block of Steel, Steel Ingot. Bottom row Steel Ingot, Steel Ingot, empty. |
+| 20 | Servo | Top row Iron Plate, Red Alloy Ingot, Iron Plate. Middle row Glass, Iron Plate, Glass. Bottom row empty. |
+| 21 | Fluid Tank (Configured) | Top row Steel Plate, Steel Scaffolding, Steel Plate. Middle row Steel Scaffolding, Glass, Steel Scaffolding. Bottom row Steel Plate, Steel Scaffolding, Steel Plate. |
+| 22 | 64k ME Fluid Storage Component | Top row Osglolapis, 16k ME Fluid Storage Component, Osglolapis. Middle row 16k ME Fluid Storage Component, Operation Processor, 16k ME Fluid Storage Component. Bottom row Osglolapis, 16k ME Fluid Storage Component, Osglolapis. |
+| 23 | Fluid Transposer (Basic) | Top row three Tin Plates. Middle row Bucket, Machine Frame, Bucket. Bottom row Copper Gear, Redstone Reception Coil, Copper Gear. |
+| 24 | Induction Smelter (Basic) | Top row three Tin Plates. Middle row Invar Gear, Machine Frame, Invar Gear. Bottom row Copper Gear, Redstone Reception Coil, Copper Gear. |
+| 25 | ME Fluid Storage Bus | Top row three Steel Plates. Middle row ME Fluid Export Bus, Atomic Alloy, ME Fluid Import Bus. Bottom row empty. |
+| 26 | Animal Grower | Top row Plastic, Wheat, Plastic. Middle row Wheat, Machine Case, Wheat. Bottom row Plastic, Gold Gear, Plastic. |
+| 27 | MV Capacitor | Top row three Steel Plates. Middle row Electrum Plate, LV Capacitor, Electrum Plate. Bottom row Treated Wood Planks, Yellorium Block, Treated Wood Planks. |
+| 28 | Transfer Node (Energy) | Top row Red Alloy Ingot, Transfer Pipe, Red Alloy Ingot. Middle row Stoneburnt, Osglolapis, Stoneburnt. Bottom row empty. |
+| 29 | Crafter Tier 2 | Top row three Steel Plates. Middle row Dark Steel Ingot, Machine Frame, Dark Steel Ingot. Bottom row Steel Plate, Crafter Tier 1, Steel Plate. |
+| 30 | 2 Darkstone | Top row Stone, Dark Steel Ingot, Stone. Middle row Dark Steel Ingot, Stone, Dark Steel Ingot. Bottom row Stone, Dark Steel Ingot, Stone. |
+| 31 | ME Quantum Ring | Top row Dark Steel Ingot, Fluix Pearl, Dark Steel Ingot. Middle row Methodology Processor, Dark Steel Ingot, ME Dense Smart Cable - Fluix. Bottom row Dark Steel Ingot, Fluix Pearl, Dark Steel Ingot. |
+| 32 | HV Capacitor | Top row three Steel Plates. Middle row Silver Plate, MV Capacitor, Silver Plate. Bottom row Treated Wood Planks, Block of Lead, Treated Wood Planks. |
+| 33 | 6 Basic Thermodynamic Conductor | Top row Steel Rod, Vivid Alloy Ingot, Steel Rod. Middle row Steel Rod, Elevatium Ingot, Steel Rod. Bottom row Steel Rod, Vivid Alloy Ingot, Steel Rod. |
+| 34 | 3 Basic Pressurized Tube | Top row Steel Rod, Dark Steel Ingot, Steel Rod. Middle row Steel Rod, Fluiduct, Steel Rod. Bottom row Steel Rod, Dark Steel Ingot, Steel Rod. |
+| 35 | Meteorite Compass | Top row empty, Steel Ingot, empty. Middle row Steel Ingot, Energized Certus Quartz Crystal, Steel Ingot. Bottom row empty, Steel Ingot, empty. |
+| 36 | ME Quantum Link Chamber | Top row ME Quantum Ring, Fluix Pearl, ME Quantum Ring. Middle row Fluix Pearl, Quartz Glass, Fluix Pearl. Bottom row ME Quantum Ring, Fluix Pearl, ME Quantum Ring. |
+
+Orders for one HV Capacitor and one Basic Fluid Tank both arrived. The tank order made its own two Steel Plates first. The other 34 recipes were checked against the game's crafting table before encoding, but not ordered yet.
+
+**What still needs a hand.** ME does not make Silver Plate, Treated Wood Planks or Fluiduct yet. An order that needs them draws on stock and stops when it runs out.
+
+**Machines arrive with their factory settings.** The four Thermal Expansion machines, the tank, the drawer and the Mekanism cables carry a tag of their own, so a used one does not stack with a new one. The Basic Drawer comes out in birch. The Fluid Tank in slot 21 is the one from Ender IO.
+
 ## Seventh assembler
 
-This bay hangs from the second hub cable line, above the service walkway. The ME Interface sits north of the cable with one Molecular Assembler to its west and one to its east. Service it from the walkway tile two blocks below. It takes one channel on that line for the interface and one for each assembler. It holds 36 patterns with three Pattern Expansion Cards and is full.
+This bay hangs from the second hub cable line, above the service walkway. The ME Interface sits north of the cable with one Molecular Assembler to its west and one to its east. Service it from the walkway tile two blocks below. The whole bay takes one channel on that line: the assemblers join through the interface. It holds 36 patterns with three Pattern Expansion Cards and is full.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -136,7 +189,7 @@ The W7 bay stands one block west of W6. Service it from the same stand under the
 | 16 | ME Drive | An Energy Acceptor in the center, Engineering Processors on the four sides and Radiator Blocks in the corners. |
 | 17 | ME IO Port | Quartz Glass across the top. A Logic Processor in the center with ME Glass Cables beside it. ME Drives in both lower corners around a Steel Plate. |
 | 18 | 3 Logic Cables | Ender Energy Conduits across the middle. Crystalized Menril Chunks fill both other rows. |
-| 19 | Free | It held Fluix Block to 4 Fluix Crystals. ME preferred that recipe over the pool and ran in a circle, so it was removed. |
+| 19 | Hardened Upgrade Kit | Top row three Invar Plates. Middle row Invar Plate, Mithril Gear, Invar Plate. Bottom row three Red Alloy Ingots. This slot held Fluix Block to 4 Fluix Crystals. ME preferred that recipe over the pool and ran in a circle, so do not add it again. |
 | 20 | Fluix Pearl | An Ender Pearl in the center, Fluix Crystals on the four sides and Osmiridium Ingots in the corners. |
 | 21 | ME Terminal | An Illuminated Panel in the center. Logic Processors above and below, a Formation Core on the left and an Annihilation Core on the right. |
 | 22 | ME Storage Bus | Steel Plates across the top. An Export Bus, an Atomic Alloy and an Import Bus across the middle. |
@@ -514,7 +567,7 @@ Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate i
 
 Press 03 makes wire and needs no interface of its own. Its patterns sit at Press 02 in slots 12 through 15 for Electrum, Copper, Aluminium and Steel Wire. An item conduit under the Press 02 sorting crate carries only plates to the wire hopper. Each plate gives two wires, which return to ME by themselves. The first electrum order returned all eight wires.
 
-One Pattern Expansion Card opens slots 10 through 18 at Press 02. Slot 10 takes four Signalum Ingots for one Signalum Gear. A 113-byte order for seven gears drew 25 stored ingots, made four more at E9 and left one spare. The same inlet serves the other gears.
+One Pattern Expansion Card opens slots 10 through 18 at Press 02. Slot 10 takes four Signalum Ingots for one Signalum Gear. A 113-byte order for seven gears drew 25 stored ingots, made four more at E9 and left one spare. The same inlet serves the other gears. Slot 16 takes four Mithril Ingots for one Mithril Gear, the only part of the Hardened Upgrade Kit that needs a rare metal. ME cannot make Mithril Ingots yet, so check the stock first. Slots 17 and 18 are free.
 
 The tank above the Fluid Transposer was filled to about 40,000 mB. The two patterns share the E11 interface above the Soul Binder. Each consumes 100 mB from the machine, so a full 40,000 mB supplies 400 items in any mix. Use regular Certus Quartz Crystals here. Keep the charged crystals for Fluix. Check it before ordering a large batch.
 
