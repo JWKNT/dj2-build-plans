@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fourth assembler
 
-The W6 assembly bay occupies the centerline and the block immediately north. The nine patterns below are visible in ME. Item Conduits and the Reception Coil passed live orders.
+The W6 assembly bay occupies the centerline and the block immediately north. The 17 patterns below are visible in ME. One Pattern Expansion Card opens slots 10 through 18. Item Conduits and the Reception Coil passed live orders.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -17,6 +17,18 @@ The W6 assembly bay occupies the centerline and the block immediately north. The
 | 7 | Sea Lantern | Place Prismarine Shards in the corners. Fill the cross with Prismarine Crystals. |
 | 8 | Crystalline Capacitor | Crystalline Alloy at top middle and center, Sea Lanterns on either side of center and Octadic Capacitors in the lower corners. |
 | 9 | Melodic Capacitor | Melodic Alloy at top middle and center, Dark Soularium on either side of center and Crystalline Capacitors in the lower corners. |
+| 10 | Block of Black Quartz | Four Black Quartz in a square. |
+| 11 | Machine Frame | Dark Bimetal Gears in the corners, Crystalline Brown Slime Ingots on the four sides and a Machine Case in the center. |
+| 12 | Iron Casing | Blocks of Black Quartz in the corners, Iron Plates on the four sides and the Machine Frame in the center. |
+| 13 | Block of Enderium | Nine Enderium Ingots. |
+| 14 | Ender Casing | Blocks of Enderium in the corners, Empowered Diamatine Crystals on the four sides and the Iron Casing in the center. |
+| 15 | Weather Crystal | Pulsating Crystals above and below, Vibrant Crystals left and right and an Ender Crystal in the center. |
+| 16 | Dimensional Transceiver | Dark Soularium Ingots in the corners, Sentient Ender above, Weather Crystals left and right, Ender Casing in the center and a Melodic Capacitor below. |
+| 17 | Quantum Entangloporter | Dark Steel Blocks in the corners, Cosmic Alloy above and below, Steaming Restonia Crystals left and right and the Dimensional Transceiver in the center. |
+
+**Tested in one order.** One Ender Casing used **1,544 bytes** and 29 recipes. Its Machine Frame, Iron Casing, Blocks of Black Quartz, Blocks of Enderium and Empowered Diamatine all started at zero, and ME made each of them. Weather Crystal, Dimensional Transceiver and Quantum Entangloporter are installed and visible but have not run yet.
+
+**Three parts still need a player.** The Ender Resonator comes from the Slice'N'Splice. Place Soularium, an Enderman Head and Soularium in the top row, then Silicon, Vibrant Alloy and Silicon below. The Soul Binder turns that Resonator and a Witch into Sentient Ender. It also turns each Vibrant Crystal and an Enderman into an Ender Crystal. One Entangloporter needs one Witch and two Endermen. The Soul Vial comes back empty each time, so one is enough.
 
 ## North interface
 

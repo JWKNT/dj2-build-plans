@@ -1769,6 +1769,69 @@
         "simplyjetpacks:metaitemmods@12": 2,
         "enderio:item_capacitor_crystalline@0": 2
       }
+    },
+    "actuallyadditions:block_misc@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "actuallyadditions:item_misc@5": 4
+      }
+    },
+    "rftools:machine_frame@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@73": 4,
+        "contenttweaker:crystalline_brown_slime_ingot@0": 4,
+        "teslacorelib:machine_case@0": 1
+      }
+    },
+    "actuallyadditions:block_misc@9": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "actuallyadditions:block_misc@2": 4,
+        "thermalfoundation:material@32": 4,
+        "rftools:machine_frame@0": 1
+      }
+    },
+    "thermalfoundation:storage_alloy@7": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@167": 9
+      }
+    },
+    "actuallyadditions:block_misc@8": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:storage_alloy@7": 4,
+        "actuallyadditions:item_crystal_empowered@2": 4,
+        "actuallyadditions:block_misc@9": 1
+      }
+    },
+    "enderio:item_material@18": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@14": 2,
+        "enderio:item_material@15": 2,
+        "enderio:item_material@16": 1
+      }
+    },
+    "enderio:block_transceiver@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "simplyjetpacks:metaitemmods@12": 4,
+        "enderio:item_material@44": 1,
+        "enderio:item_material@18": 2,
+        "actuallyadditions:block_misc@8": 1,
+        "enderio:item_capacitor_melodic@0": 1
+      }
+    },
+    "mekanism:machineblock3@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:block_alloy@6": 4,
+        "contenttweaker:cosmic_alloy@0": 2,
+        "contenttweaker:steaming_restonia_crystal@0": 2,
+        "enderio:block_transceiver@0": 1
+      }
     }
   },
   "receipts": [
