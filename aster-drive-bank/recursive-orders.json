@@ -2435,6 +2435,35 @@
         "appliedenergistics2:material@8": 4,
         "contenttweaker:energized_certus_quartz_block@0": 1
       }
+    },
+    "immersiveengineering:wirecoil@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@20": 4,
+        "minecraft:stick@0": 1
+      }
+    },
+    "immersiveengineering:wirecoil@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@22": 2,
+        "immersiveengineering:material@23": 2,
+        "minecraft:stick@0": 1
+      }
+    },
+    "immersiveengineering:metal_decoration0@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:wirecoil@0": 8,
+        "minecraft:iron_ingot@0": 1
+      }
+    },
+    "immersiveengineering:metal_decoration0@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:wirecoil@2": 8,
+        "minecraft:iron_ingot@0": 1
+      }
     }
   },
   "receipts": [
