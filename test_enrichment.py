@@ -13,15 +13,22 @@ class Enrichment(unittest.TestCase):
         s = self.station
         self.assertEqual((s["slotBase"], s["enabled"], s["access"]), (1, 18, "south"))
         self.assertEqual(s["upgrades"], [{"socket": 1, "item": "appliedenergistics2:material@58"}])
-        self.assertEqual([p["slot"] for p in s["process"]], list(range(1, 16)))
-        self.assertEqual([p["make"] for p in s["process"]], [1, 4, 6, 4, 1, 1, 2, 12, 12, 1, 4, 1, 2, 4, 1])
-        self.assertEqual(len(set(p["output"] for p in s["process"])), 15)
+        self.assertEqual([p["slot"] for p in s["process"]], list(range(1, 17)))
+        self.assertEqual([p["make"] for p in s["process"]], [1, 4, 6, 4, 1, 1, 2, 12, 12, 1, 4, 1, 2, 2, 1, 4])
+        self.assertEqual(len(set(p["output"] for p in s["process"])), 16)
         for p in s["process"]:
             self.assertEqual(self.book["recipes"][p["output"]], {
                 "yieldPerOperation": p["make"], "ingredients": {p["input"]: 1}})
+        # A Compacting Drawer lists one material twice. Splitting its blocks by pattern counts the stock twice.
+        for block, piece in (("minecraft:glowstone@0", "minecraft:glowstone_dust@0"),
+                             ("minecraft:redstone_block@0", "minecraft:redstone@0"),
+                             ("minecraft:iron_block@0", "minecraft:iron_ingot@0"),
+                             ("thermalfoundation:storage_alloy@0", "thermalfoundation:material@160")):
+            for shelf in ("recipes", "fallbackRecipes"):
+                self.assertNotIn(block, self.book[shelf].get(piece, {}).get("ingredients", {}))
         svg = ElementTree.parse(self.root / "enrichment.svg")
         labels = [node.text for node in svg.iter() if node.tag.endswith("}text")]
-        self.assertEqual(labels.count("Free"), 3)
+        self.assertEqual(labels.count("Free"), 2)
         self.assertEqual(labels.count("Pure Certus Quartz Crystal"), 1)
 
     def test_intermediate_delivery(self):

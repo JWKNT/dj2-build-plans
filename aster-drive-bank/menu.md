@@ -1,6 +1,6 @@
 # What ME can make
 
-**464 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**468 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -198,6 +198,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Obsidian Stick | 1 | 2 × Obsidian |
 | Platinum Gear | 1 | 4 × Platinum Ingot |
 | Signalum Gear | 1 | 4 × Signalum Ingot |
+| Silver Plate | 1 | 1 × Silver Ingot |
 | Steel Plate | 1 | 1 × Steel Ingot |
 | Steel Rod | 1 | 1 × Steel Ingot |
 | Steel Sheetmetal | 4 | 4 × Steel Ingot, 4 × Steel Plate |
@@ -367,7 +368,6 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Diamond Dust | 1 | 1 × Diamond |
 | Fluix Dust | 1 | 1 × Fluix Crystal |
 | GP Powder | 1 | 1 × Crushed Black Quartz, 1 × Diamond Dust, 1 × Glowstone Dust, 1 × Redstone |
-| Glowstone Dust | 4 | 1 × Glowstone |
 | Grout | 2 | 1 × Clay (`minecraft:clay_ball@0`), 1 × Gravel, 1 × Sand |
 | Lunar Reactive Dust | 1 | 1 × Osglolapis |
 | Mana Dust | 1 | 1 × Aerotheum Dust, 1 × Cryotheum Dust, 1 × Petrotheum Dust, 1 × Pyrotheum Dust, 1 × RF Powder |
@@ -422,6 +422,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Blast Furnace Preheater | 1 | 7 × Iron Sheetmetal, 1 × External Heater |
 | Boiler Valve | 1 | 4 × Boiler Casing, 1 × Cosmic Alloy |
 | Bucket | 1 | 3 × Iron Plate |
+| Buffalo Hide Scrap | 8 | 2 × Buffalo Hide |
 | Cauldron | 1 | 7 × Iron Plate |
 | Charger | 1 | 5 × Steel Ingot, 2 × Energized Certus Quartz Crystal |
 | Compactor (Basic) | 1 | 3 × Tin Plate, 2 × Copper Gear, 2 × Piston, 1 × Machine Frame (`thermalexpansion:frame@0`), 1 × Redstone Reception Coil |
@@ -434,6 +435,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Darkstone | 2 | 5 × Stone, 4 × Dark Steel Ingot |
 | Electrolytic Core | 1 | 3 × Enhanced Machine Parts, 2 × Octadic Capacitor, 1 × Mithril Ingot, 1 × Redstone Alloy Ingot, 1 × Sentient Ender |
 | Electrum Wire | 2 | 1 × Electrum Plate |
+| Emerald | 2 | 1 × Emerald Ore |
 | End Steel Bars | 16 | 6 × End Steel Ingot |
 | Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
@@ -451,6 +453,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | High-Voltage Coil Block | 1 | 8 × HV Wire Coil, 1 × Iron Ingot |
 | Hopper | 1 | 5 × Iron Plate, 1 × Chest |
 | Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
+| Imp Leather Scrap | 8 | 2 × Imp Hide |
 | Induction Port | 1 | 4 × Induction Casing, 1 × Cosmic Alloy |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
 | Ink Sac | 3 | 1 × Ink Bush Seed |
@@ -490,6 +493,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | P2P Tunnel - ME | 1 | 3 × Fluix Crystal, 3 × Steel Ingot, 1 × Engineering Processor |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Pressure Disperser | 1 | 4 × Electrical Steel Ingot, 4 × Enhanced Machine Parts, 1 × Cosmic Alloy |
+| Prosperity Shard | 4 | 1 × Prosperity Ore |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
 | Redstone Furnace (Basic) | 1 | 3 × Tin Plate, 2 × Copper Gear, 2 × Furnace, 1 × Machine Frame (`thermalexpansion:frame@0`), 1 × Redstone Reception Coil |
@@ -543,14 +547,15 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 |---|---:|
 | Glass | 17 |
 | Iron Ingot | 13 |
+| Glowstone Dust | 8 |
 | Lithium Ingot | 6 |
 | Bone Meal | 5 |
 | Cobblestone | 5 |
 | Ender Pearl | 5 |
 | Sand | 5 |
+| Silver Ingot | 5 |
 | Stone | 5 |
 | Lead Ingot | 4 |
-| Silver Ingot | 4 |
 | Treated Wood Planks | 4 |
 | Birch Wood | 3 |
 | Cinnabar | 3 |
@@ -567,7 +572,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Charcoal | 2 |
 | Coal | 2 |
 | Forged Cincinnasite Block | 2 |
-| Glowstone | 2 |
 | Iridium Ore | 2 |
 | Zombie Head | 2 |
 | Awakened Core | 1 |
@@ -580,7 +584,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Block of Lead | 1 |
 | Block of Redstone | 1 |
 | Bottle o' Enchanting | 1 |
-| Buffalo Hide Scrap | 1 |
+| Buffalo Hide | 1 |
 | Certus Quartz Ore | 1 |
 | Chaotic Core | 1 |
 | Chaotic Energy Core | 1 |
@@ -596,7 +600,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Dirt | 1 |
 | Draconic Energy Core | 1 |
 | Egg | 1 |
-| Emerald | 1 |
+| Emerald Ore | 1 |
 | Enchanted Ingot | 1 |
 | End Stone | 1 |
 | Ender Core (Enhanced) | 1 |
@@ -606,10 +610,11 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Fertilizer | 1 |
 | Flint | 1 |
 | Fluiduct | 1 |
+| Glowstone | 1 |
 | Gold Ore | 1 |
 | Gunpowder | 1 |
 | Hardened Glass | 1 |
-| Imp Leather Scrap | 1 |
+| Imp Hide | 1 |
 | Infernal Bulb | 1 |
 | Infinite Singularity | 1 |
 | Infinity Ingot | 1 |
@@ -627,10 +632,10 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Niter | 1 |
 | Pink Slime | 1 |
 | Poppy | 1 |
+| Prosperity Ore | 1 |
 | Quibit Crystal | 1 |
 | Redstone Ore | 1 |
 | Rice | 1 |
-| Silver Plate | 1 |
 | Skeleton Skull | 1 |
 | Sky Stone | 1 |
 | Slag | 1 |

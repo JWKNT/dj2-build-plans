@@ -1999,12 +1999,6 @@
         "mekanism:basicblock@8": 1
       }
     },
-    "minecraft:glowstone_dust@0": {
-      "yieldPerOperation": 4,
-      "ingredients": {
-        "minecraft:glowstone@0": 1
-      }
-    },
     "mekanism:controlcircuit@3": {
       "yieldPerOperation": 1,
       "ingredients": {
@@ -3466,6 +3460,36 @@
       "yieldPerOperation": 1,
       "ingredients": {
         "thermalfoundation:material@136": 4
+      }
+    },
+    "minecraft:emerald@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:emerald_ore@0": 1
+      }
+    },
+    "mysticalagriculture:crafting@5": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "mysticalagriculture:prosperity_ore@0": 1
+      }
+    },
+    "thermalfoundation:material@322": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@130": 1
+      }
+    },
+    "contenttweaker:imp_leather_scrap@0": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "natura:materials@6": 2
+      }
+    },
+    "contenttweaker:buffao_hide_scrap@0": {
+      "yieldPerOperation": 8,
+      "ingredients": {
+        "totemic:buffalo_items@0": 2
       }
     }
   },

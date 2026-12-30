@@ -107,10 +107,10 @@
     },
     {
       "slot": 14,
-      "input": "minecraft:glowstone@0",
+      "input": "minecraft:emerald_ore@0",
       "take": 1,
-      "output": "minecraft:glowstone_dust@0",
-      "make": 4
+      "output": "minecraft:emerald@0",
+      "make": 2
     },
     {
       "slot": 15,
@@ -118,6 +118,13 @@
       "take": 1,
       "output": "mekanism:compressedcarbon@0",
       "make": 1
+    },
+    {
+      "slot": 16,
+      "input": "mysticalagriculture:prosperity_ore@0",
+      "take": 1,
+      "output": "mysticalagriculture:crafting@5",
+      "make": 4
     }
   ]
 }

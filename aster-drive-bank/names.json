@@ -379,6 +379,7 @@
  "minecraft:dye@8": "Gray Dye",
  "minecraft:egg@0": "Egg",
  "minecraft:emerald@0": "Emerald",
+ "minecraft:emerald_ore@0": "Emerald Ore",
  "minecraft:end_stone@0": "End Stone",
  "minecraft:ender_pearl@0": "Ender Pearl",
  "minecraft:experience_bottle@0": "Bottle o' Enchanting",
@@ -447,6 +448,9 @@
  "minecraft:wheat@0": "Wheat",
  "minecraft:wooden_slab@2": "Birch Wood Slab",
  "minecraft:wool@0": "White Wool",
+ "mysticalagriculture:crafting@5": "Prosperity Shard",
+ "mysticalagriculture:prosperity_ore@0": "Prosperity Ore",
+ "natura:materials@6": "Imp Hide",
  "plustic:osgloglasingot@0": "Osgloglas Ingot",
  "plustic:osmiridiumingot@0": "Osmiridium Ingot",
  "projectred-core:resource_item@103": "Red Alloy Ingot",
@@ -575,5 +579,6 @@
  "thermalfoundation:storage_alloy@0": "Block of Steel",
  "thermalfoundation:storage_alloy@7": "Block of Enderium",
  "thermalfoundation:upgrade@0": "Hardened Upgrade Kit",
+ "totemic:buffalo_items@0": "Buffalo Hide",
  "wrcbe:material@0": "Obsidian Stick"
 }

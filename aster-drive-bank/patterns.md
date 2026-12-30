@@ -57,7 +57,7 @@ This bay holds machines, tanks, cables and ducts that players ask for most. It h
 
 Orders for one HV Capacitor and one Basic Fluid Tank both arrived. The tank order made its own two Steel Plates first. The other 34 recipes were checked against the game's crafting table before encoding, but not ordered yet.
 
-**What still needs a hand.** ME does not make Silver Plate, Treated Wood Planks or Fluiduct yet. An order that needs them draws on stock and stops when it runs out.
+**What still needs a hand.** ME does not make Treated Wood Planks or Fluiduct yet. Silver Plate comes from Press 01, slot 10. An order that needs them draws on stock and stops when it runs out.
 
 **Machines arrive with their factory settings.** The four Thermal Expansion machines, the tank, the drawer and the Mekanism cables carry a tag of their own, so a used one does not stack with a new one. The Basic Drawer comes out in birch. The Fluid Tank in slot 21 is the one from Ender IO.
 
@@ -563,7 +563,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 
 At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. Slots 8 and 9 add Copper and Lead Gears. A 26-byte order turned eight Copper Ingots into two gears. The gear inlet now excludes Iron and Steel Ingots. Check the route before sending a new metal. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
-Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8 and Electrum Plate in slot 9. Each takes one ingot per plate. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
+Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there, and 11 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
 
 Press 03 makes wire and needs no interface of its own. Its patterns sit at Press 02 in slots 12 through 15 for Electrum, Copper, Aluminium and Steel Wire. An item conduit under the Press 02 sorting crate carries only plates to the wire hopper. Each plate gives two wires, which return to ME by themselves. The first electrum order returned all eight wires.
 
@@ -623,7 +623,9 @@ With one Certus Quartz Crystal and two Printed Calculation Circuits in storage, 
 
 Slot eleven turns one Charged Certus Quartz Ore into four Charged Certus Quartz Crystals. Slot twelve enriches one Fluix Seed into one Pure Fluix Crystal. Use the northeast assembler’s slot 35 for seeds.
 
-Slot thirteen turns one Diamond Ore into two Diamonds. Slot fourteen turns one Glowstone block into four Glowstone Dust, so ME can request dust directly from laser output. Slot fifteen turns one Coal into one Compressed Carbon.
+Slot thirteen turns one Diamond Ore into two Diamonds. Slot fourteen turns one Emerald Ore into two Emeralds. Slot fifteen turns one Coal into one Compressed Carbon. Slot sixteen turns one Prosperity Ore into four Prosperity Shards. A 22-byte order returned four emeralds and a 26-byte order returned eight shards.
+
+**No pattern may split a block that sits in a Compacting Drawer.** The drawer shows the same material as blocks and as dust or ingots, so 30 Glowstone Dust also read as 7 Glowstone. ME planned with both, took the dust and found no blocks left. The order stopped with "System reported 7 Glowstone available but could not extract anything". Slot fourteen once split Glowstone and caused this. The drawer splits blocks by itself, so the pattern was never needed.
 
 Slot nine returned twelve Lapis Lazuli from one ore. The stock rose from five to seventeen. The order used 21 bytes. Use the processed lapis for Industrial Dye Blend.
 
