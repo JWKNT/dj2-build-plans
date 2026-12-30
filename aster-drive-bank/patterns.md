@@ -1,6 +1,6 @@
 # Aster crafting bench
 
-Open any ME terminal, search for the item and middle-click it to order. Check the cost in the confirmation window. Five crafting processors take orders side by side: one with 64k, three with 16k and one with 8k. Leave the choice on Automatic. A single order must fit on one processor, so large solar orders go to the 64k one. The two screens above the main terminals show what the newest processors are working on. Look there or in the crafting status window before you repeat a request.
+Open any ME terminal, search for the item and middle-click it to order. Check the cost in the confirmation window. Five crafting processors take orders side by side: one with 128k, three with 16k and one with 8k. The smaller ones have Co-Processing Units, so Automatic gives them everyday orders first and keeps the 128k one free for large solar orders. A single order must fit on one processor. To pick one yourself, press the CPU button in the confirmation window. The two screens above the main terminals show what the newest processors are working on. Look there or in the crafting status window before you repeat a request.
 
 ## Wireless access
 
@@ -11,6 +11,51 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 ## Interface terminal
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
+
+## Twelfth assembler
+
+This bay finishes open quests and fills gaps for builders. It makes the three Link Crystals, the Drawer Controller, the Elevator, the Auto Anvil, Industrial Foregoing animal machines, the powered Integrated Dynamics squeezer and drying basin, the first Mekanism induction parts and the Railgun. It sits under the same thick cable between the tenth and eleventh bays, with the ME Interface in the middle and one Molecular Assembler to its east and one to its west. Matching plates close it from below. It takes one channel, holds 36 patterns with three Pattern Expansion Cards and is full.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Link Crystal (Location) | Top row empty, Vibrant Crystal, empty. Middle row Vibrant Crystal, Ender Alloy (Advanced), Vibrant Crystal. Bottom row empty, Vibrant Crystal, empty. |
+| 2 | Link Crystal (Block) | Top row empty, Pulsating Crystal, empty. Middle row Pulsating Crystal, Ender Alloy (Advanced), Pulsating Crystal. Bottom row empty, Pulsating Crystal, empty. |
+| 3 | Link Crystal (Portal) | Top row empty, Weather Crystal, empty. Middle row Weather Crystal, Ender Alloy (Advanced), Weather Crystal. Bottom row empty, Weather Crystal, empty. |
+| 4 | Drawer Controller | Top row three Steel Ingots. Middle row Potentiometer, Basic Drawer, Potentiometer. Bottom row Steel Ingot, Diamond Lattice, Steel Ingot. |
+| 5 | Potentiometer | Top row empty, Draconium Dust, empty. Middle row Red Alloy Ingot, Draconium Dust, Red Alloy Ingot. Bottom row three Quartz Slabs. |
+| 6 | 6 Quartz Slab | Top row three Block of Quartz. |
+| 7 | Block of Quartz | Top row Nether Quartz, Nether Quartz. Middle row Nether Quartz, Nether Quartz. |
+| 8 | Open Block | Top row three Open Ingots. Middle row three Open Ingots. Bottom row three Open Ingots. |
+| 9 | Block of Enderpearl | Top row Ender Pearl, Ender Pearl. Middle row Ender Pearl, Ender Pearl. |
+| 10 | Elevator | Top row Open Ingot, White Wool, Open Ingot. Middle row White Wool, Block of Enderpearl, White Wool. Bottom row Open Ingot, White Wool, Open Ingot. |
+| 11 | Auto Anvil | Top row three Open Blocks. Middle row Magical Wood, Anvil, Magical Wood. Bottom row three Block of Iron. |
+| 12 | Augment: Alchemical Retort | Top row Silver Plate, Glass Bottle, Silver Plate. Middle row Glass Bottle, Brewing Stand, Glass Bottle. Bottom row Silver Plate, Cauldron, Silver Plate. |
+| 13 | Potion Brewer | Top row Plastic, Augment: Alchemical Retort, Plastic. Middle row Brewing Stand, Machine Case, Brewing Stand. Bottom row Plastic, Fractionating Still (Basic), Plastic. |
+| 14 | Animal Baby Separator | Top row Plastic, White Conveyor Belt, Plastic. Middle row Lead, Machine Case, Lead. Bottom row Plastic, White Conveyor Belt, Plastic. |
+| 15 | Animal Feeder | Top row Plastic, Grass, Plastic. Middle row Golden Apple, Machine Case, Golden Apple. Bottom row Plastic, Piston, Plastic. |
+| 16 | Energy Battery | Top row Menril Wood, Block of Crystalized Menril, Menril Wood. Middle row Menril Wood, Basic Capacitor Bank, Menril Wood. Bottom row Menril Wood, Block of Crystalized Menril, Menril Wood. |
+| 17 | Squeezer | Top row three Dark Steel Ingots. Middle row Crystalized Menril Chunk, Fluid Pump, Crystalized Menril Chunk. Bottom row Dark Steel Ingot, Machine Case, Dark Steel Ingot. |
+| 18 | Mechanical Squeezer | Top row Menril Wood, Block of Crystalized Menril, Menril Wood. Middle row Energy Battery, Squeezer, Energy Battery. Bottom row Menril Wood, Block of Crystalized Menril, Menril Wood. |
+| 19 | Mechanical Drying Basin | Top row Menril Wood, Block of Crystalized Menril, Menril Wood. Middle row Energy Battery, Drying Basin, Energy Battery. Bottom row Menril Wood, Block of Crystalized Menril, Menril Wood. |
+| 20 | Energy Tablet | Top row Steel Ingot, Osgloglas Ingot, Steel Ingot. Middle row Enriched Alloy, Osgloglas Ingot, Enriched Alloy. Bottom row Steel Ingot, Osgloglas Ingot, Steel Ingot. |
+| 21 | Basic Energy Cube | Top row Osgloglas Ingot, Energy Tablet, Osgloglas Ingot. Middle row Steel Ingot, HV Capacitor, Steel Ingot. Bottom row Osgloglas Ingot, Energy Tablet, Osgloglas Ingot. |
+| 22 | Basic Induction Cell | Top row Lithium Ingot, Energy Tablet, Lithium Ingot. Middle row Energy Tablet, Basic Energy Cube, Energy Tablet. Bottom row Lithium Ingot, Energy Tablet, Lithium Ingot. |
+| 23 | Basic Induction Provider | Top row Lithium Ingot, Basic Control Circuit, Lithium Ingot. Middle row Basic Control Circuit, Basic Energy Cube, Basic Control Circuit. Bottom row Lithium Ingot, Basic Control Circuit, Lithium Ingot. |
+| 24 | 4 Treated Stick | Top row Treated Wood Planks. Middle row Treated Wood Planks. |
+| 25 | Wooden Grip | Top row Treated Stick, Treated Stick. Middle row Copper Ingot, Treated Stick. Bottom row Treated Stick, Treated Stick. |
+| 26 | Revolver Barrel | Top row Steel Rod, Steel Rod. |
+| 27 | Electrum Coil Block | Top row three MV Wire Coils. Middle row MV Wire Coil, Iron Ingot, MV Wire Coil. Bottom row three MV Wire Coils. |
+| 28 | Railgun | Top row empty, HV Capacitor, Wooden Grip. Middle row Electrum Coil Block, Revolver Barrel, HV Capacitor. Bottom row Revolver Barrel, Electrum Coil Block, empty. |
+| 29 | Flint and Steel | Top row Steel Ingot. Middle row Flint. |
+| 30 | Iron Trapdoor | Top row Iron Ingot, Iron Ingot. Middle row Iron Ingot, Iron Ingot. |
+| 31 | Personal Chest | Top row Steel Ingot, Glass, Steel Ingot. Middle row Chest, Basic Control Circuit, Chest. Bottom row three Steel Ingots. |
+| 32 | Bow | Top row empty, Stick, String. Middle row Stick, empty, String. Bottom row empty, Stick, String. |
+| 33 | 2 Tripwire Hook | Top row Iron Ingot. Middle row Stick. Bottom row Birch Wood Planks. |
+| 34 | Trapped Chest | Top row Chest. Middle row Tripwire Hook. |
+| 35 | Dark Steel Anvil | Top row three Dark Steel Blocks. Middle row empty, Dark Steel Ingot, empty. Bottom row three Dark Steel Ingots. |
+| 36 | Aqueous Accumulator | Top row three Lead Plates. Middle row Bucket, Device Frame, Bucket. Bottom row Diamond Gear, Redstone Servo, Diamond Gear. |
+
+These recipes also draw on materials that ME only has in stock and cannot make: Open Ingots, Draconium Dust, Lithium Ingots, Menril Wood, Magical Wood, Fluid Pumps, Treated Wood Planks, White Conveyor Belts, Golden Apples and Grass. The preview shows a missing one in red. An Open Ingot is one Demonlord Ingot and one Paper in an Alloy Smelter.
 
 ## Eleventh assembler
 

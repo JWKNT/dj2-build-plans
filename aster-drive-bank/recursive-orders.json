@@ -4332,6 +4332,287 @@
         "contenttweaker:mobgrindium_ingot@0": 4,
         "aether_legacy:aerogel@0": 1
       }
+    },
+    "enderutilities:linkcrystal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@15": 4,
+        "enderutilities:enderpart@2": 1
+      }
+    },
+    "enderutilities:linkcrystal@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@14": 4,
+        "enderutilities:enderpart@2": 1
+      }
+    },
+    "enderutilities:linkcrystal@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@18": 4,
+        "enderutilities:enderpart@2": 1
+      }
+    },
+    "storagedrawers:controller@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 5,
+        "draconicevolution:potentiometer@0": 2,
+        "storagedrawers:basicdrawers@0": 1,
+        "avaritia:resource@0": 1
+      }
+    },
+    "draconicevolution:potentiometer@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "draconicevolution:draconium_dust@0": 2,
+        "projectred-core:resource_item@103": 2,
+        "minecraft:stone_slab@7": 3
+      }
+    },
+    "minecraft:stone_slab@7": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:quartz_block@0": 3
+      }
+    },
+    "minecraft:quartz_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:quartz@0": 4
+      }
+    },
+    "contenttweaker:open_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:open_ingot@0": 9
+      }
+    },
+    "actuallyadditions:block_misc@6": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:ender_pearl@0": 4
+      }
+    },
+    "openblocks:elevator@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:open_ingot@0": 4,
+        "minecraft:wool@0": 4,
+        "actuallyadditions:block_misc@6": 1
+      }
+    },
+    "openblocks:auto_anvil@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:open_block@0": 3,
+        "extrautils2:decorativesolidwood@1": 2,
+        "minecraft:anvil@0": 1,
+        "minecraft:iron_block@0": 3
+      }
+    },
+    "thermalexpansion:augment@369": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@322": 4,
+        "minecraft:glass_bottle@0": 3,
+        "minecraft:brewing_stand@0": 1,
+        "minecraft:cauldron@0": 1
+      }
+    },
+    "industrialforegoing:potion_enervator@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "industrialforegoing:plastic@0": 4,
+        "thermalexpansion:augment@369": 1,
+        "minecraft:brewing_stand@0": 2,
+        "teslacorelib:machine_case@0": 1,
+        "thermalexpansion:machine@7": 1
+      }
+    },
+    "industrialforegoing:animal_independence_selector@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "industrialforegoing:plastic@0": 4,
+        "industrialforegoing:conveyor@0": 2,
+        "minecraft:lead@0": 2,
+        "teslacorelib:machine_case@0": 1
+      }
+    },
+    "industrialforegoing:animal_stock_increaser@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "industrialforegoing:plastic@0": 4,
+        "minecraft:tallgrass@1": 1,
+        "minecraft:golden_apple@0": 2,
+        "teslacorelib:machine_case@0": 1,
+        "minecraft:piston@0": 1
+      }
+    },
+    "integrateddynamics:energy_battery@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "integrateddynamics:menril_log@0": 6,
+        "integrateddynamics:crystalized_menril_block@0": 2,
+        "enderio:block_cap_bank@1": 1
+      }
+    },
+    "integrateddynamics:squeezer@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 5,
+        "integrateddynamics:crystalized_menril_chunk@0": 2,
+        "immersiveengineering:metal_device0@5": 1,
+        "teslacorelib:machine_case@0": 1
+      }
+    },
+    "integrateddynamics:mechanical_squeezer@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "integrateddynamics:menril_log@0": 4,
+        "integrateddynamics:crystalized_menril_block@0": 2,
+        "integrateddynamics:energy_battery@0": 2,
+        "integrateddynamics:squeezer@0": 1
+      }
+    },
+    "integrateddynamics:mechanical_drying_basin@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "integrateddynamics:menril_log@0": 4,
+        "integrateddynamics:crystalized_menril_block@0": 2,
+        "integrateddynamics:energy_battery@0": 2,
+        "integrateddynamics:drying_basin@0": 1
+      }
+    },
+    "mekanism:energytablet@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 4,
+        "plustic:osgloglasingot@0": 3,
+        "mekanism:enrichedalloy@0": 2
+      }
+    },
+    "mekanism:energycube@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "plustic:osgloglasingot@0": 4,
+        "mekanism:energytablet@0": 2,
+        "thermalfoundation:material@160": 2,
+        "immersiveengineering:metal_device0@2": 1
+      }
+    },
+    "mekanism:basicblock2@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "alchemistry:ingot@3": 4,
+        "mekanism:energytablet@0": 4,
+        "mekanism:energycube@0": 1
+      }
+    },
+    "mekanism:basicblock2@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "alchemistry:ingot@3": 4,
+        "mekanism:controlcircuit@0": 4,
+        "mekanism:energycube@0": 1
+      }
+    },
+    "immersiveengineering:material@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "immersiveengineering:treated_wood@0": 2
+      }
+    },
+    "immersiveengineering:material@13": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@0": 5,
+        "thermalfoundation:material@128": 1
+      }
+    },
+    "immersiveengineering:material@14": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@2": 2
+      }
+    },
+    "immersiveengineering:metal_decoration0@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:wirecoil@1": 8,
+        "minecraft:iron_ingot@0": 1
+      }
+    },
+    "immersiveengineering:railgun@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:metal_device0@2": 2,
+        "immersiveengineering:material@13": 1,
+        "immersiveengineering:metal_decoration0@1": 2,
+        "immersiveengineering:material@14": 2
+      }
+    },
+    "minecraft:flint_and_steel@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 1,
+        "minecraft:flint@0": 1
+      }
+    },
+    "minecraft:iron_trapdoor@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 4
+      }
+    },
+    "mekanism:machineblock@13": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 5,
+        "minecraft:glass@0": 1,
+        "minecraft:chest@0": 2,
+        "mekanism:controlcircuit@0": 1
+      }
+    },
+    "minecraft:bow@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stick@0": 3,
+        "minecraft:string@0": 3
+      }
+    },
+    "minecraft:tripwire_hook@0": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 1,
+        "minecraft:stick@0": 1,
+        "minecraft:planks@2": 1
+      }
+    },
+    "minecraft:trapped_chest@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:chest@0": 1,
+        "minecraft:tripwire_hook@0": 1
+      }
+    },
+    "enderio:block_dark_steel_anvil@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:block_alloy@6": 3,
+        "enderio:item_alloy_ingot@6": 4
+      }
+    },
+    "thermalexpansion:device@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@323": 3,
+        "minecraft:bucket@0": 2,
+        "thermalexpansion:frame@64": 1,
+        "thermalfoundation:material@26": 2,
+        "thermalfoundation:material@512": 1
+      }
     }
   },
   "fallbackRecipes": {
