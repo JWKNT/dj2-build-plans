@@ -52,7 +52,7 @@ class DustMeter(unittest.TestCase):
         sequence = [v for v in bus["slots"] if v]
         self.assertEqual(len(bus["slots"]), 5)
         self.assertEqual(sequence*2, [fuel,fuel,fuel,bit]*2)
-        self.assertEqual(8*self.d["intervalTicks"], 56*20)
+        self.assertEqual(8*self.d["intervalTicks"], 28*20)
 
     def test_live_controls(self):
         d = self.d

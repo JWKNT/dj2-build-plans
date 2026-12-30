@@ -207,7 +207,7 @@ Hang five Tyrian blocks under the canopy at level −2 on S8. Use blue at E11, E
 | AUTO FEED | DAYBREAK | ME PICKUP |
 | - - - + - - - | - - - + - - - | - - - + - - - |
 | Coal + Bitumen | Restocks below | Energized |
-| Keep clear | 64 dust | Dark Dust |
+| Keep clear | 512 dust | Dark Dust |
 
 Use the ME terminal for dust. The west chest receives metered ingredients automatically. The [manual batch instructions](meter.md) explain how to pause the feeder before loading the chest.
 

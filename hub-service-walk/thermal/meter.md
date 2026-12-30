@@ -55,7 +55,7 @@ South             9 10 11 12       17
 - **D** points west and signals while ME holds fewer than 512 Energized Dark Dust.
 - **N** is a west-facing NAND gate with all three inputs enabled. It holds the timer off whenever an input is missing.
 - **L** is the stop lever on the south side of the timer. Keep it powered during setup.
-- **T** is a west-facing timer set to 140 ticks. Its output powers **B**, a solid Tyrian block directly below the export bus. Vertical cable runs are marked with │.
+- **T** is a west-facing timer set to 70 ticks. Its output powers **B**, a solid Tyrian block directly below the export bus. Vertical cable runs are marked with │.
 
 Attach the timer, NAND and lever to the underside of the existing Tyrian ceiling at level −7. Stand east of each gate looking west to fit it. Verify both outputs point west. The three inputs active together should leave the NAND output dark. Either fuel signal dropping out or the dust signal turning off should light the output. On this ceiling, the gate metadata reads side 1, rotation 1 and shape 0.
 
@@ -69,7 +69,7 @@ The bus faces up into the chest. To service it, power the lever and remove the s
 4. Adjust one emitter at a time to hold the timer off. Confirm each one stops the feed independently. Restore the thresholds above. Verify that the lever also stops the feed.
 5. Check that both pulverizers are running and finished dust is reaching ME. Move the bus to the underside of the intake chest with the timer stopped. Install the cards and set pulse mode again before assigning any items. Restore service only after checking that the import bus still has its channel.
 
-One item every seven seconds at normal tick speed gives a nominal 56 seconds per six coal and two bitumen. Ingredients already in the machines can bring the final count above the target. Monitor tar, secondary outputs and empty slots in the line. Keep the lever on during manual ingot runs.
+One item every 3.5 seconds gives one dust in 14 seconds, about 257 per hour. The west Pulverizer, the Magma Crucible, Fractionating Still I and the Induction Smelter need a Hardened Upgrade Kit for that pace. The smelter is the slowest at 13.3 seconds per ingot. With plain machines set the timer to 100 ticks. Order the kits from ME, note the machine sides before the upgrade and compare them after. Ingredients already in the machines can bring the final count above the target. Monitor tar, secondary outputs and empty slots in the line. Keep the lever on during manual ingot runs.
 
 
 ## Test results

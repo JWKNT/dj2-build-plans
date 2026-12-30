@@ -166,7 +166,7 @@
     "lever": "minecraft:lever@0"
   },
   "face": "west",
-  "intervalTicks": 140,
+  "intervalTicks": 70,
   "arm": "lever unpowered",
   "emitters": [
     [
