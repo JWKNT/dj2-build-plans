@@ -187,11 +187,19 @@ The [transport split](transport-split.json) uses two faces of the lower controll
 
 Run glass cable north at (1, −3, −5) and (1, −3, −6). Turn up at the second block to meet the existing north line. Leave (1, −2, −5) empty. Bridging that gap sent both routes through the upper cable and disconnected Daybreak. Check both the northern storage bus and the upward Daybreak bus after any change. Allow time for the device status to refresh.
 
-### Power from the workshop
+### Power
 
-The [workshop feed](power.json) runs below the deck. Four insulated MV spans reach the storage side. The measured curves use the same anchor as the shell. The third cable dips to 1.82 blocks above the edge of the west walking lane. Keep the low edge clear and check for a higher mounting point before expanding the walk. Leave the workshop junction in service.
+The [roof feed](roof-feed.json) supplies the Foundry, the Viaduct and Daybreak. It starts at the high voltage connector above the main controller, which also feeds ME. Fifteen Ender Energy Conduits run down inside the controller cabinet and under the floor. Two MV connectors at (0, −2, 6) and (−1, −2, 7) each have their own insulated wire to the relay at (7, −3, 12).
 
-The acceptor replaces graphite at (7, 0, 5). The last measured MV wire now ends at (7, −1, 6), one block south of the original connector position. Verify its attachment before changing the feedthrough. The [foundry branch](../foundry-service-walk/power-study.json) leaves the last relay. The glass cable above shares its block with quartz fiber. The terminal has power. Recheck the workshop under load.
+**Never add a third connector to that relay.** Each MV connector passes up to 8,192 FE per tick and the electrum wire burns above 16,384. Two connectors cannot overload it.
+
+The generator gauge shows stored energy. It stays full while a wire is overloaded. If machines go dark with a full gauge, look for a missing span between relays. The connectors stay in place after a wire burns.
+
+After an outage every machine is empty and draws at once. Hang one connector wire, watch it for a minute, then hang the second. Reconnect the branches after both hold.
+
+The older [workshop feed](power.json) burnt out during a load test and is retired. Its file stays as a record of the wire curves. Do not restring it.
+
+The [foundry branch](../foundry-service-walk/power-study.json) leaves the relay at (7, −3, 12).
 
 ### Workstation clearances
 

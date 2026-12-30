@@ -6,7 +6,7 @@
     "up",
     "south"
   ],
-  "status": "Tunnels paired and main controller online. All four insulated spans are connected. A cable anchor went into the powered terminal and back into inventory. The drive holds ten 1K cells.",
+  "status": "Retired. The spans burnt out under load. See roof-feed.json for the current supply.",
   "max_span": 16,
   "source": [
     -27,
