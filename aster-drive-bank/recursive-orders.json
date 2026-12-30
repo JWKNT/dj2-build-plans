@@ -2695,6 +2695,317 @@
       "ingredients": {
         "contenttweaker:osglolapis@0": 1
       }
+    },
+    "extrautils2:ingredients@11": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 1
+      }
+    },
+    "enderio:block_slice_and_splice@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@7": 3,
+        "enderio:item_dark_steel_axe@0": 1,
+        "enderio:item_material@53": 1,
+        "enderio:item_dark_steel_shears@0": 1,
+        "enderio:item_material@12": 2,
+        "minecraft:skull@2": 1
+      }
+    },
+    "enderio:block_soul_binder@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@7": 4,
+        "enderio:block_enderman_skull@0": 1,
+        "minecraft:skull@4": 1,
+        "enderio:item_material@53": 1,
+        "minecraft:skull@2": 1,
+        "minecraft:skull@0": 1
+      }
+    },
+    "enderio:block_enhanced_sag_mill@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:block_sag_mill@0": 4,
+        "enderio:item_alloy_endergy_ingot@2": 2,
+        "enderio:item_material@13": 2,
+        "enderio:item_material@54": 1
+      }
+    },
+    "enderio:block_enhanced_alloy_smelter@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:block_alloy_smelter@0": 4,
+        "enderio:item_alloy_endergy_ingot@2": 2,
+        "enderio:item_material@13": 2,
+        "enderio:item_material@54": 1
+      }
+    },
+    "mekanism:electrolyticcore@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@68": 3,
+        "enderio:item_alloy_ingot@3": 1,
+        "enderio:item_material@44": 1,
+        "thermalfoundation:material@136": 1,
+        "enderio:item_basic_capacitor@2": 2
+      }
+    },
+    "mekanism:basicblock2@5": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@7": 4,
+        "enderio:item_material@68": 4,
+        "contenttweaker:cosmic_alloy@0": 1
+      }
+    },
+    "mekanism:basicblock2@6": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "enderio:item_material@68": 4,
+        "contenttweaker:cosmic_alloy@0": 1
+      }
+    },
+    "mekanism:basicblock2@8": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:basicblock2@7": 4,
+        "contenttweaker:cosmic_alloy@0": 1
+      }
+    },
+    "mekanism:basicblock@15": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:basicblock2@0": 4,
+        "contenttweaker:cosmic_alloy@0": 1
+      }
+    },
+    "mekanism:gasupgrade@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 4,
+        "mekanism:speedupgrade@0": 1,
+        "thermalfoundation:material@136": 1,
+        "enderio:item_alloy_ingot@1": 3
+      }
+    },
+    "mekanism:mufflingupgrade@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 6,
+        "mekanism:enrichedalloy@0": 2,
+        "minecraft:noteblock@0": 1
+      }
+    },
+    "extrautils2:powertransmitter@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 4,
+        "contenttweaker:rf_powder@0": 2,
+        "enderio:item_capacitor_melodic@0": 2,
+        "quantumflux:craftingpiece@0": 1
+      }
+    },
+    "appliedenergistics2:material@54": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:dye@4": 4,
+        "appliedenergistics2:material@0": 4,
+        "contenttweaker:operation_processor@0": 1
+      }
+    },
+    "appliedenergistics2:material@56": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:osglolapis@0": 4,
+        "appliedenergistics2:material@55": 4,
+        "contenttweaker:operation_processor@0": 1
+      }
+    },
+    "appliedenergistics2:part@520": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:operation_processor@0": 2,
+        "appliedenergistics2:material@22": 2,
+        "appliedenergistics2:part@380": 1
+      }
+    },
+    "appliedenergistics2:fluid_interface@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@1": 4,
+        "contenttweaker:methodology_processor@0": 2,
+        "appliedenergistics2:material@44": 1,
+        "enderio:item_material@1": 1,
+        "appliedenergistics2:material@43": 1
+      }
+    },
+    "appliedenergistics2:part@241": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@44": 2,
+        "contenttweaker:operation_processor@0": 1,
+        "thermalfoundation:material@352": 2,
+        "minecraft:sticky_piston@0": 1
+      }
+    },
+    "appliedenergistics2:part@261": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@43": 2,
+        "contenttweaker:operation_processor@0": 1,
+        "thermalfoundation:material@352": 2,
+        "minecraft:piston@0": 1
+      }
+    },
+    "appliedenergistics2:part@460": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 3,
+        "appliedenergistics2:material@7": 3,
+        "appliedenergistics2:material@24": 1
+      }
+    },
+    "appliedenergistics2:part@76": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:part@56": 4
+      }
+    },
+    "enderio:item_extract_speed_upgrade@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:energized_dark_dust@0": 1,
+        "enderio:item_alloy_ingot@0": 4,
+        "extrautils2:ingredients@6": 1,
+        "minecraft:piston@0": 1
+      }
+    },
+    "enderio:item_liquid_conduit@2": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_ingot@2": 2,
+        "enderio:item_liquid_conduit@1": 1
+      }
+    },
+    "enderio:block_travel_anchor@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "simplyjetpacks:metaitemmods@12": 4,
+        "enderio:item_alloy_endergy_ingot@1": 4,
+        "enderio:item_material@44": 1
+      }
+    },
+    "extrautils2:ingredients@5": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "extrautils2:ingredients@3": 8,
+        "extrautils2:unstableingots@2": 1
+      }
+    },
+    "extrautils2:ingredients@6": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extrautils2:ingredients@9": 1,
+        "mekanism:speedupgrade@0": 1,
+        "minecraft:gold_ingot@0": 1
+      }
+    },
+    "extrautils2:ingredients@7": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extrautils2:ingredients@9": 1,
+        "mekanism:speedupgrade@0": 1,
+        "mekanism:controlcircuit@2": 1
+      }
+    },
+    "extrautils2:ingredients@8": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extrautils2:ingredients@9": 1,
+        "mekanism:energyupgrade@0": 1,
+        "extrautils2:ingredients@12": 1
+      }
+    },
+    "extrautils2:pipe@0": {
+      "yieldPerOperation": 16,
+      "ingredients": {
+        "extrautils2:decorativesolid@3": 4,
+        "projectred-core:resource_item@103": 1
+      }
+    },
+    "thermalexpansion:frame@64": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@321": 4,
+        "thermalfoundation:glass@3": 2,
+        "thermalfoundation:material@262": 2,
+        "thermalexpansion:frame@0": 1
+      }
+    },
+    "thermalfoundation:material@512": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone@0": 4,
+        "minecraft:iron_ingot@0": 3
+      }
+    },
+    "thermalexpansion:augment@128": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 4,
+        "thermalfoundation:material@866": 4,
+        "thermalfoundation:material@513": 1
+      }
+    },
+    "immersiveengineering:connector@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@128": 2,
+        "minecraft:hardened_clay@0": 4,
+        "thermalfoundation:material@160": 1
+      }
+    },
+    "immersiveengineering:sheetmetal@9": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@32": 4,
+        "minecraft:iron_ingot@0": 4
+      }
+    },
+    "immersiveengineering:metal_device1@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 4,
+        "mekanism:ingot@1": 3,
+        "immersiveengineering:metal_decoration0@0": 1,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "quantumflux:craftingpiece@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@1": 4,
+        "minecraft:spider_eye@0": 2,
+        "industrialforegoing:pink_slime_ingot@0": 1
+      }
+    },
+    "appliedenergistics2:material@55": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:dye@4": 4,
+        "appliedenergistics2:material@54": 4,
+        "contenttweaker:operation_processor@0": 1
+      }
+    },
+    "extrautils2:ingredients@9": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:enrichedalloy@0": 1
+      }
     }
   },
   "receipts": [

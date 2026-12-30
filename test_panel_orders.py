@@ -627,12 +627,13 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(jobs["enderio:item_alloy_ingot@5"], 8)
         for key in ("industrialforegoing:fertilizer@0", "industrialforegoing:pink_slime@0"):
             self.assertEqual(pair["supply"][key], 2)
-        # Mithril comes from platinum, Mana Dust and a Demonlord Ingot. The demon bath still supplies the gold.
+        # Mithril comes from platinum, Mana Dust and a Demonlord Ingot. The bath turns one gold ingot into each Demon Ingot.
         mithril = "thermalfoundation:material@136"
         self.assertNotIn(mithril, pair["supply"])
         self.assertEqual(jobs[mithril], 2)
         self.assertEqual(jobs["contenttweaker:demonlord_ingot@0"], 2)
-        self.assertEqual(pair["supply"]["extrautils2:ingredients@11"], 2)
+        self.assertNotIn("extrautils2:ingredients@11", pair["supply"])
+        self.assertEqual(jobs["extrautils2:ingredients@11"], 2)
 
     def test_original_tier_viii_pair(self):
         plan = json.loads((self.folder / "solar-roof.json").read_text())

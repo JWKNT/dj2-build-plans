@@ -8,6 +8,51 @@ An ME Wireless Access Point with four Wireless Boosters stands behind the hall t
 
 The Security Terminal holds one Biometric Card that belongs to no player and carries all five permissions. That card gives every player full access to ME, wired and wireless. Leave it in place. AE2 falls back to this card for players without one of their own, so removing it could lock them out. We have not tried the network without it. Prepare the card before the terminal joins the network and insert it at once. Three players then took items out and put them back.
 
+## Seventh assembler
+
+This bay hangs from the second hub cable line, above the service walkway. The ME Interface sits north of the cable with one Molecular Assembler to its west and one to its east. Service it from the walkway tile two blocks below. It takes one channel on that line for the interface and one for each assembler. It holds 36 patterns with three Pattern Expansion Cards and is full.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Soul Binder | Top row Soularium Ingot, Enderman Head, Soularium Ingot. Middle row Creeper Head, Soul Machine Chassis, Zombie Head. Bottom row Soularium Ingot, Skeleton Skull, Soularium Ingot. |
+| 2 | Slice'N'Splice | Top row three Soularium Ingots. Middle row Dark Axe, Soul Machine Chassis, Dark Shears. Bottom row Energized Bimetal Gear, Zombie Head, Energized Bimetal Gear. |
+| 3 | Electrolytic Core | Top row Enhanced Machine Parts, empty, Enhanced Machine Parts. Middle row Redstone Alloy Ingot, Sentient Ender, Mithril Ingot. Bottom row Octadic Capacitor, Enhanced Machine Parts, Octadic Capacitor. |
+| 4 | Enhanced SAG Mill | Top row three SAG Mills. Middle row Melodic Alloy Ingot, SAG Mill, Melodic Alloy Ingot. Bottom row Vibrant Bimetal Gear, Enhanced Machine Chassis, Vibrant Bimetal Gear. |
+| 5 | Enhanced Alloy Smelter | Top row three Alloy Smelters. Middle row Melodic Alloy Ingot, Alloy Smelter, Melodic Alloy Ingot. Bottom row Vibrant Bimetal Gear, Enhanced Machine Chassis, Vibrant Bimetal Gear. |
+| 6 | Superheating Element | Soularium Ingot in the corners, Enhanced Machine Parts on the four sides and a Cosmic Alloy in the center. |
+| 7 | Pressure Disperser | Electrical Steel Ingot in the corners, Enhanced Machine Parts on the four sides and a Cosmic Alloy in the center. |
+| 8 | Gas Upgrade | Top row Electrical Steel Ingot, Speed Upgrade, Electrical Steel Ingot. Middle row Electrical Steel Ingot, Mithril Ingot, Electrical Steel Ingot. Bottom row three Energetic Alloy Ingots. |
+| 9 | Boiler Valve | Boiler Casing on the four sides and a Cosmic Alloy in the center. |
+| 10 | Thermal Evaporation Valve | Thermal Evaporation Block on the four sides and a Cosmic Alloy in the center. |
+| 11 | ME Fluid Terminal | Top row empty, Operation Processor, empty. Middle row Logic Processor, ME Terminal, Logic Processor. Bottom row empty, Operation Processor, empty. |
+| 12 | 1k ME Fluid Storage Component | Lapis Lazuli in the corners, Certus Quartz Crystal on the four sides and an Operation Processor in the center. |
+| 13 | 16k ME Fluid Storage Component | Osglolapis in the corners, 4k ME Fluid Storage Component on the four sides and an Operation Processor in the center. |
+| 14 | Muffling Upgrade | Top row three Steel Ingots. Middle row Enriched Alloy, Note Block, Enriched Alloy. Bottom row three Steel Ingots. |
+| 15 | Wireless RF Transmitter | Top row Dark Steel Ingot, RF Powder, Dark Steel Ingot. Middle row Melodic Capacitor, Quibit Crystal, Melodic Capacitor. Bottom row Dark Steel Ingot, RF Powder, Dark Steel Ingot. |
+| 16 | ME Dense Smart Cable - Fluix | Top row ME Smart Cable - Fluix, ME Smart Cable - Fluix, empty. Middle row ME Smart Cable - Fluix, ME Smart Cable - Fluix, empty. |
+| 17 | ME Fluid Export Bus | Top row Formation Core, Operation Processor, Formation Core. Middle row Steel Plate, Piston, Steel Plate. |
+| 18 | P2P Tunnel - ME | Top row empty, Steel Ingot, Fluix Crystal. Middle row Steel Ingot, Engineering Processor, Fluix Crystal. Bottom row empty, Steel Ingot, Fluix Crystal. |
+| 19 | ME Fluid Interface | Top row Crystalline Alloy Ingot, Methodology Processor, Crystalline Alloy Ingot. Middle row Annihilation Core, Industrial Machine Chassis, Formation Core. Bottom row Crystalline Alloy Ingot, Methodology Processor, Crystalline Alloy Ingot. |
+| 20 | ME Fluid Import Bus | Top row Annihilation Core, Operation Processor, Annihilation Core. Middle row Steel Plate, Sticky Piston, Steel Plate. |
+| 21 | Upgrade Speed | Top row Upgrade Base, Speed Upgrade, Gold Ingot. |
+| 22 | Travel Anchor | Dark Soularium Ingot in the corners, Crystalline Alloy Ingot on the four sides and a Sentient Ender in the center. |
+| 23 | 6 Moon Stone | Lunar Reactive Dust all around and a Stable-'Unstable Ingot' in the center. |
+| 24 | Extract Speed Upgrade | Top row empty, Energized Dark Dust, empty. Middle row Electrical Steel Ingot, Upgrade Speed, Electrical Steel Ingot. Bottom row Electrical Steel Ingot, Piston, Electrical Steel Ingot. |
+| 25 | 6 Ender Fluid Conduit | Top row three Conduit Binders. Middle row Vibrant Alloy Ingot, Pressurized Fluid Conduit, Vibrant Alloy Ingot. Bottom row three Conduit Binders. |
+| 26 | Redstone Servo | Top row Redstone, Iron Ingot, Redstone. Middle row empty, Iron Ingot, empty. Bottom row Redstone, Iron Ingot, Redstone. |
+| 27 | 16 Transfer Pipe | Stoneburnt on the four sides and a Red Alloy Ingot in the center. |
+| 28 | Device Frame | Top row Tin Plate, Hardened Glass, Tin Plate. Middle row Platinum Gear, Machine Frame, Platinum Gear. Bottom row Tin Plate, Hardened Glass, Tin Plate. |
+| 29 | Upgrade Stack | Top row Upgrade Base, Speed Upgrade, Elite Control Circuit. |
+| 30 | Upgrade Mining | Top row Upgrade Base, Energy Upgrade, Enchanted Ingot. |
+| 31 | Amplification Crystal | Top row Energetic Alloy Ingot, Energetic Alloy Ingot, Spider Eye. Middle row empty, empty, Pink Slime Ingot. Bottom row Energetic Alloy Ingot, Energetic Alloy Ingot, Spider Eye. |
+| 32 | 4 Iron Sheetmetal | Iron Plate in the corners, Iron Ingot on the four sides. The center stays empty. |
+| 33 | External Heater | Top row Steel Ingot, Osmium Ingot, Steel Ingot. Middle row Osmium Ingot, Copper Coil Block, Osmium Ingot. Bottom row Steel Ingot, Redstone, Steel Ingot. |
+| 34 | Augment: Auxiliary Reception Coil | Gold Ingot in the corners, Cinnabar on the four sides and a Redstone Reception Coil in the center. |
+| 35 | LV Wire Connector | Top row empty, Copper Ingot, empty. Middle row Terracotta, Copper Ingot, Terracotta. Bottom row Terracotta, Steel Ingot, Terracotta. |
+| 36 | 4k ME Fluid Storage Component | Lapis Lazuli in the corners, 1k ME Fluid Storage Component on the four sides and an Operation Processor in the center. |
+
+**What still needs a hand.** ME cannot make these parts yet, so an order stops when they run out: Quibit Crystal for the Wireless RF Transmitter, the mob heads for the Soul Binder and Slice'N'Splice, Dark Axe and Dark Shears, Sentient Ender, and the Pressurized Fluid Conduit.
+
 ## Sixth assembler
 
 The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 36 patterns with three Pattern Expansion Cards and is full.
@@ -334,6 +379,8 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 4 | Organic Brown Dye | 1 Cocoa Beans, 1 Egg and 1 Pulverized Coal |
 | 5 | Brick | 1 Clay. The E8 furnace has the same recipe, so ME can use either machine. |
 
+**Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
+
 Slots 6 through 9 are free. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
@@ -350,6 +397,7 @@ The Extra Utilities Resonator stands on its own ME Interface with nine slots. An
 | --- | --- | --- |
 | 1 | Stoneburnt | 1 Polished Stone |
 | 2 | Lunar Reactive Dust | 1 Osglolapis. A 60-byte order returned six from six. |
+| 3 | Upgrade Base | 1 Enriched Alloy |
 
 Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
 

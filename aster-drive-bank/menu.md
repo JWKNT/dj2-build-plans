@@ -1,6 +1,6 @@
 # What ME can make
 
-**366 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**404 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -46,6 +46,8 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Crystal Growth Accelerator | 1 | 4 × HOP Graphite Ingot, 2 × ME Glass Cable - Fluix, 1 × Energized Certus Quartz Block, 1 × Fluix Block, 1 × Vibrant Quartz Glass |
 | Dimensional Transceiver | 1 | 4 × Dark Soularium Ingot, 2 × Weather Crystal, 1 × Ender Casing, 1 × Melodic Capacitor, 1 × Sentient Ender |
 | Energized Smelter | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Furnace, 1 × Steel Casing |
+| Enhanced Alloy Smelter | 1 | 4 × Alloy Smelter, 2 × Melodic Alloy Ingot, 2 × Vibrant Bimetal Gear, 1 × Enhanced Machine Chassis |
+| Enhanced SAG Mill | 1 | 4 × SAG Mill, 2 × Melodic Alloy Ingot, 2 × Vibrant Bimetal Gear, 1 × Enhanced Machine Chassis |
 | Enrichment Chamber | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Crystal Growth Accelerator, 1 × Steel Casing |
 | Formulaic Assemblicator | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Crafting Table, 1 × Steel Casing |
 | Furnace | 1 | 4 × Compressed Cobblestone, 2 × Cobblestone Slab, 2 × Iron Rod, 1 × Block of Coal |
@@ -74,10 +76,13 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Formation Core | 1 | 2 × Certus Quartz Crystal, 1 × Fluix Dust, 1 × Logic Processor, 1 × Redstone |
 | Pattern Expansion Card | 1 | 3 × Steel Ingot, 2 × Blank Pattern, 1 × Advanced Card, 1 × ME Interface |
 | 1k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Energetic Alloy Ingot, 1 × 1k ME Storage Component, 1 × Crafting Unit |
+| 1k ME Fluid Storage Component | 1 | 4 × Certus Quartz Crystal, 4 × Lapis Lazuli, 1 × Operation Processor |
 | 1k ME Storage Component | 1 | 4 × Conductive Iron Ingot, 4 × Pure Certus Quartz Crystal, 1 × Logic Processor |
 | 4k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Glod Crystal, 1 × 1k Crafting Storage, 1 × 4k ME Storage Component |
+| 4k ME Fluid Storage Component | 1 | 4 × 1k ME Fluid Storage Component, 4 × Lapis Lazuli, 1 × Operation Processor |
 | 4k ME Storage Component | 1 | 4 × 1k ME Storage Component, 4 × Conductive Iron Ingot, 1 × Calculation Processor |
 | 16k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Lithium Ingot, 1 × 16k ME Storage Component, 1 × 4k Crafting Storage |
+| 16k ME Fluid Storage Component | 1 | 4 × 4k ME Fluid Storage Component, 4 × Osglolapis, 1 × Operation Processor |
 | 16k ME Storage Component | 1 | 4 × 4k ME Storage Component, 4 × Lumium Ingot, 1 × Calculation Processor |
 | 64k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Osmiridium Ingot, 1 × 16k Crafting Storage, 1 × 64k ME Storage Component |
 | 64k ME Storage Component | 1 | 4 × 16k ME Storage Component, 4 × Lumium Ingot, 1 × Engineering Processor |
@@ -90,12 +95,14 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 |---|---:|---|
 | Crystalline Energy Conduit | 6 | 6 × Conduit Binder, 2 × Crystalline Alloy Ingot, 1 × Ender Energy Conduit |
 | Ender Energy Conduit | 6 | 6 × Conduit Binder, 2 × Vibrant Alloy Ingot, 1 × Enhanced Energy Conduit |
+| Ender Fluid Conduit | 6 | 6 × Conduit Binder, 2 × Vibrant Alloy Ingot, 1 × Pressurized Fluid Conduit |
 | Energy Conduit | 6 | 6 × Conduit Binder, 3 × Conductive Iron Ingot |
 | Enhanced Energy Conduit | 6 | 6 × Conduit Binder, 2 × Energetic Alloy Ingot, 1 × Energy Conduit |
 | Item Conduit | 6 | 6 × Conduit Binder, 3 × Pulsating Iron Ingot |
 | Logic Cable | 3 | 6 × Crystalized Menril Chunk, 3 × Ender Energy Conduit |
 | ME Conduit | 3 | 6 × Conduit Binder, 3 × ME Glass Cable - Fluix |
 | ME Covered Cable - Fluix | 1 | 1 × ME Glass Cable - Fluix, 1 × White Wool |
+| ME Dense Smart Cable - Fluix | 1 | 4 × ME Smart Cable - Fluix |
 | ME Glass Cable - Fluix | 6 | 6 × Pure Fluix Crystal, 3 × Quartz Fiber |
 | ME Smart Cable - Fluix | 1 | 1 × Glowstone Dust, 1 × ME Covered Cable - Fluix, 1 × Redstone |
 | Quartz Fiber | 2 | 6 × Glass, 3 × Certus Quartz Dust |
@@ -105,8 +112,10 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Augment: Auxiliary Reception Coil | 1 | 4 × Cinnabar, 4 × Gold Ingot, 1 × Redstone Reception Coil |
 | Boiler Casing | 4 | 4 × Dark Steel Ingot, 4 × Lithium Ingot, 1 × Elevatium Ingot |
 | Crafting Base | 1 | 2 × Birch Wood, 2 × Birch Wood Planks |
+| Device Frame | 1 | 4 × Tin Plate, 2 × Hardened Glass, 2 × Platinum Gear, 1 × Machine Frame (`thermalexpansion:frame@0`) |
 | End Steel Chassis | 1 | 4 × End Steel Bars, 4 × End Steel Ingot, 1 × Soul Machine Chassis |
 | Ender Casing | 1 | 4 × Block of Enderium, 4 × Empowered Diamatine Crystal, 1 × Iron Casing |
 | Enhanced Machine Chassis | 1 | 4 × Enhanced Dye Blend, 4 × Melodic Alloy Ingot, 1 × End Steel Chassis |
@@ -168,6 +177,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Invar Plate | 1 | 1 × Invar Ingot |
 | Iron Plate | 1 | 1 × Iron Ingot |
 | Iron Rod | 1 | 1 × Iron Ingot |
+| Iron Sheetmetal | 4 | 4 × Iron Ingot, 4 × Iron Plate |
 | Lead Gear | 1 | 4 × Lead Ingot |
 | Lead Plate | 1 | 1 × Lead Ingot |
 | Lumium Gear | 1 | 4 × Lumium Ingot |
@@ -233,6 +243,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Dark Soularium Ingot | 1 | 1 × Dark Steel Block, 1 × Elevatium Ingot, 1 × Soularium Ingot |
 | Dark Steel Block | 1 | 9 × Dark Steel Ingot |
 | Dark Steel Ingot | 1 | 1 × Energized Dark Ingot, 1 × Refined Obsidian Ingot, 1 × Steel Ingot |
+| Demon Ingot | 1 | 1 × Gold Ingot |
 | Demonlord Ingot | 1 | 1 × Demon Ingot, 1 × Lunar Reactive Dust |
 | Electrical Steel Ingot | 1 | 1 × Silicon, 1 × Steel Ingot |
 | Electrum Ingot | 2 | 1 × Gold Ingot, 1 × Silver Ingot |
@@ -279,6 +290,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Amplification Crystal | 1 | 4 × Energetic Alloy Ingot, 2 × Spider Eye, 1 × Pink Slime Ingot |
 | Black Quartz | 2 | 1 × Black Quartz Ore |
 | Block of Black Quartz | 1 | 4 × Black Quartz |
 | Block of Crystalized Menril | 1 | 1 × Menril Wood |
@@ -365,6 +377,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Cobblestone Slab | 6 | 3 × Cobblestone |
 | Energized Certus Quartz Block | 1 | 4 × Energized Certus Quartz Crystal |
 | Fluix Block | 1 | 8 × Pure Fluix Crystal |
+| Moon Stone | 6 | 8 × Lunar Reactive Dust, 1 × Stable-'Unstable Ingot' |
 | Obsidian | 1 | 1 × Netherrack |
 | Polished Stone | 4 | 8 × Stone, 1 × GP Powder |
 | Sea Lantern | 1 | 5 × Prismarine Crystals, 4 × Prismarine Shard |
@@ -379,18 +392,23 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Item | Per craft | Made from |
 |---|---:|---|
 | Aluminium Wire | 2 | 1 × Aluminum Plate |
+| Boiler Valve | 1 | 4 × Boiler Casing, 1 × Cosmic Alloy |
 | Bucket | 1 | 3 × Iron Plate |
 | Charger | 1 | 5 × Steel Ingot, 2 × Energized Certus Quartz Crystal |
 | Congealed Slime Block | 1 | 4 × Slimeball |
 | Copper Coil Block | 1 | 8 × LV Wire Coil, 1 × Iron Ingot |
 | Copper Wire | 2 | 1 × Copper Plate |
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Electrolytic Core | 1 | 3 × Enhanced Machine Parts, 2 × Octadic Capacitor, 1 × Mithril Ingot, 1 × Redstone Alloy Ingot, 1 × Sentient Ender |
 | Electrum Wire | 2 | 1 × Electrum Plate |
 | End Steel Bars | 16 | 6 × End Steel Ingot |
 | Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
 | Enhanced Machine Parts | 8 | 8 × Electrical Steel Ingot, 1 × Enhanced Machine Chassis |
+| External Heater | 1 | 4 × Steel Ingot, 3 × Osmium Ingot, 1 × Copper Coil Block, 1 × Redstone |
+| Extract Speed Upgrade | 1 | 4 × Electrical Steel Ingot, 1 × Energized Dark Dust, 1 × Piston, 1 × Upgrade Speed |
 | Fluix Pearl | 1 | 4 × Fluix Crystal, 4 × Osmiridium Ingot, 1 × Ender Pearl |
+| Gas Upgrade | 1 | 4 × Electrical Steel Ingot, 3 × Energetic Alloy Ingot, 1 × Mithril Ingot, 1 × Speed Upgrade |
 | HV Wire Coil | 1 | 2 × Aluminium Wire, 2 × Steel Wire, 1 × Stick |
 | HV Wire Connector | 1 | 4 × Terracotta, 2 × Aluminum Ingot, 1 × Steel Ingot |
 | High-Voltage Coil Block | 1 | 8 × HV Wire Coil, 1 × Iron Ingot |
@@ -400,12 +418,17 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Inscriber | 1 | 4 × Steel Plate, 2 × Sticky Piston, 1 × Energized Certus Quartz Crystal, 1 × Fluix Crystal |
 | Iron Chest | 1 | 8 × Iron Plate, 1 × Chest |
 | LV Wire Coil | 1 | 4 × Copper Wire, 1 × Stick |
+| LV Wire Connector | 1 | 4 × Terracotta, 2 × Copper Ingot, 1 × Steel Ingot |
 | Laser Drill | 1 | 4 × Plastic, 4 × Steaming Restonia Crystal, 1 × Machine Case |
 | Lunar Panel | 1 | 5 × Polished Stone, 3 × Ultimate Control Circuit, 1 × GP Powder |
 | ME Chest | 1 | 2 × Fluix Crystal, 2 × Quartz Glass, 2 × Steel Plate, 1 × Engineering Processor, 1 × Iron Chest, 1 × ME Terminal |
 | ME Controller | 1 | 4 × Sky Stone Block, 2 × Engineering Processor, 2 × Fluix Crystal, 1 × Energized Certus Quartz Crystal |
 | ME Drive | 1 | 4 × Engineering Processor, 4 × Radiator Block, 1 × Energy Acceptor |
 | ME Export Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Formation Core, 1 × Piston |
+| ME Fluid Export Bus | 1 | 2 × Formation Core, 2 × Steel Plate, 1 × Operation Processor, 1 × Piston |
+| ME Fluid Import Bus | 1 | 2 × Annihilation Core, 2 × Steel Plate, 1 × Operation Processor, 1 × Sticky Piston |
+| ME Fluid Interface | 1 | 4 × Crystalline Alloy Ingot, 2 × Methodology Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Industrial Machine Chassis |
+| ME Fluid Terminal | 1 | 2 × Logic Processor, 2 × Operation Processor, 1 × ME Terminal |
 | ME IO Port | 1 | 3 × Quartz Glass, 2 × ME Drive, 2 × ME Glass Cable - Fluix, 1 × Logic Processor, 1 × Steel Plate |
 | ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
 | ME Security Terminal | 1 | 4 × Steel Plate, 2 × Energetic Alloy Ingot, 1 × 16k ME Storage Component, 1 × Engineering Processor, 1 × ME Chest |
@@ -415,20 +438,35 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | MV Wire Coil | 1 | 4 × Electrum Wire, 1 × Stick |
 | MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
 | Matter Beamer | 1 | 4 × Dark Bimetal Gear, 4 × Glowstone, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Muffling Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Note Block |
 | Note Block | 1 | 8 × Birch Wood Planks, 1 × Redstone |
 | Osglolapis | 2 | 1 × Lapis Lazuli, 1 × Osgloglas Ingot |
+| P2P Tunnel - ME | 1 | 3 × Fluix Crystal, 3 × Steel Ingot, 1 × Engineering Processor |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
+| Pressure Disperser | 1 | 4 × Electrical Steel Ingot, 4 × Enhanced Machine Parts, 1 × Cosmic Alloy |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
+| Redstone Servo | 1 | 4 × Redstone, 3 × Iron Ingot |
+| Slice'N'Splice | 1 | 3 × Soularium Ingot, 2 × Energized Bimetal Gear, 1 × Dark Axe, 1 × Dark Shears, 1 × Soul Machine Chassis, 1 × Zombie Head |
+| Soul Binder | 1 | 4 × Soularium Ingot, 1 × Creeper Head, 1 × Enderman Head, 1 × Skeleton Skull, 1 × Soul Machine Chassis, 1 × Zombie Head |
 | Spatial IO Port | 1 | 2 × Dark Steel Ingot, 2 × Electrical Steel Ingot, 2 × ME Glass Cable - Fluix, 2 × Methodology Processor, 1 × ME IO Port |
 | Spatial Pylon | 1 | 4 × Methodology Processor, 4 × Quartz Glass, 1 × Fluix Pearl |
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Steel Wire | 2 | 1 × Steel Plate |
+| Superheating Element | 1 | 4 × Enhanced Machine Parts, 4 × Soularium Ingot, 1 × Cosmic Alloy |
 | Terracotta | 1 | 1 × Clay (`minecraft:clay@0`) |
 | Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
+| Thermal Evaporation Valve | 1 | 4 × Thermal Evaporation Block, 1 × Cosmic Alloy |
+| Transfer Pipe | 16 | 4 × Stoneburnt, 1 × Red Alloy Ingot |
+| Travel Anchor | 1 | 4 × Crystalline Alloy Ingot, 4 × Dark Soularium Ingot, 1 × Sentient Ender |
+| Upgrade Base | 1 | 1 × Enriched Alloy |
+| Upgrade Mining | 1 | 1 × Enchanted Ingot, 1 × Energy Upgrade, 1 × Upgrade Base |
+| Upgrade Speed | 1 | 1 × Gold Ingot, 1 × Speed Upgrade, 1 × Upgrade Base |
+| Upgrade Stack | 1 | 1 × Elite Control Circuit, 1 × Speed Upgrade, 1 × Upgrade Base |
 | Water Bucket | 1 | 1 × Bucket |
 | Wireless Booster | 1 | 4 × Osmiridium Ingot, 4 × Steaming Restonia Crystal, 1 × Wireless Receiver |
+| Wireless RF Transmitter | 1 | 4 × Dark Steel Ingot, 2 × Melodic Capacitor, 2 × RF Powder, 1 × Quibit Crystal |
 | Wireless Receiver | 1 | 3 × Dark Steel Ingot, 1 × Fluix Pearl, 1 × Methodology Processor |
 | Wireless Terminal | 1 | 1 × Dense Energy Cell, 1 × ME Terminal, 1 × Wireless Receiver |
 | 2 Cubed Spatial Component | 1 | 4 × Fluix Pearl, 4 × Lithium Ingot, 1 × Methodology Processor |
@@ -444,7 +482,8 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Item | Recipes using it |
 |---|---:|
 | Glass | 13 |
-| Iron Ingot | 11 |
+| Iron Ingot | 13 |
+| Operation Processor | 7 |
 | Lithium Ingot | 6 |
 | Cobblestone | 5 |
 | Ender Pearl | 5 |
@@ -453,19 +492,21 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Stone | 4 |
 | Birch Wood | 3 |
 | Bone Meal | 3 |
+| Cinnabar | 3 |
 | Egg | 3 |
+| Energized Dark Dust | 3 |
 | Grains of Infinity | 3 |
 | Gravel | 3 |
 | Lead Ingot | 3 |
+| Sentient Ender | 3 |
 | Silicon | 3 |
 | Aluminum Ingot | 2 |
 | Cactus | 2 |
 | Charcoal | 2 |
-| Cinnabar | 2 |
-| Energized Dark Dust | 2 |
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
+| Zombie Head | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
@@ -489,18 +530,23 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Compressed Carbon | 1 |
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
-| Demon Ingot | 1 |
+| Creeper Head | 1 |
+| Dark Axe | 1 |
+| Dark Shears | 1 |
 | Diamond Ore | 1 |
 | Dirt | 1 |
 | Draconic Energy Core | 1 |
 | Emerald | 1 |
+| Enchanted Ingot | 1 |
 | End Stone | 1 |
 | Ender Core (Enhanced) | 1 |
 | Ender Crystal (Ender IO) | 1 |
 | Ender Crystal (QuantumFlux) | 1 |
+| Enderman Head | 1 |
 | Fertilizer | 1 |
 | Gold Ore | 1 |
 | Gray Dye | 1 |
+| Hardened Glass | 1 |
 | Imp Leather Scrap | 1 |
 | Infernal Bulb | 1 |
 | Infinite Singularity | 1 |
@@ -517,19 +563,22 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Neutronium Singularity | 1 |
 | Nickel Ore | 1 |
 | Niter | 1 |
-| Operation Processor | 1 |
 | Pink Slime | 1 |
 | Plastic | 1 |
+| Pressurized Fluid Conduit | 1 |
 | Pulverized Coal | 1 |
+| Quibit Crystal | 1 |
 | Redstone Ore | 1 |
 | Rose Red | 1 |
-| Sentient Ender | 1 |
+| Skeleton Skull | 1 |
 | Sky Stone | 1 |
 | Slag | 1 |
 | Slimeball | 1 |
 | Snowball | 1 |
 | Solidified Experience | 1 |
+| Spider Eye | 1 |
 | Spirit Herb | 1 |
+| Stable-'Unstable Ingot' | 1 |
 | Stalicripe | 1 |
 | String | 1 |
 | Sugar | 1 |
