@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fourth assembler
 
-The W6 assembly bay occupies the centerline and the block immediately north. The 26 patterns below are visible in ME. Two Pattern Expansion Cards open slots 10 through 27. Slot 27 is free. Item Conduits and the Reception Coil passed live orders.
+The W6 assembly bay occupies the centerline and the block immediately north. The 36 patterns below are visible in ME. Three Pattern Expansion Cards open slots 10 through 36, and all of them are in use. Item Conduits and the Reception Coil passed live orders.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -34,10 +34,35 @@ The W6 assembly bay occupies the centerline and the block immediately north. The
 | 24 | Crafting Co-Processing Unit | Crystalline Pink Slime in the corners, Engineering Processors on the four sides and a Crafting Unit in the center. |
 | 25 | 6 Redstone Conduits | Three Redstone Alloy Ingots across the middle. Fill both other rows with Conduit Binder. |
 | 26 | 3 ME Conduits | Three ME Glass Cables across the middle. Fill both other rows with Conduit Binder. |
+| 27 | Advanced Control Circuit | Energetic Alloy in the corners, Enriched Alloy on the four sides and a Basic Control Circuit in the center. |
+| 28 | Elite Control Circuit | Energetic Silver in the corners, Reinforced Alloy on the four sides and an Advanced Control Circuit in the center. |
+| 29 | 4 Steel Sheetmetal | Steel Plates in the corners and Steel Ingots on the four sides. Leave the center empty. |
+| 30 | Metallurgic Infuser | Steel Sheetmetal down the left column, Steel Plates down the right, Furnaces above and below and a Steel Casing in the center. |
+| 31 | Energized Smelter | Red Alloy Ingots in the corners, Basic Control Circuits above and below, Furnaces left and right and a Steel Casing in the center. |
+| 32 | Crusher | The Smelter layout with Forged Cincinnasite left and right. |
+| 33 | Fluix Block | Eight Pure Fluix Crystals around an empty center. |
+| 34 | Energized Certus Quartz Block | Four Energized Certus Quartz Crystals in a square. |
+| 35 | Crystal Growth Accelerator | HOP Graphite in the corners, Vibrant Quartz Glass above, ME Glass Cables left and right, a Fluix Block below and an Energized Certus Quartz Block in the center. |
+| 36 | Enrichment Chamber | The Smelter layout with Crystal Growth Accelerators left and right. |
 
 **Tested in one order.** One Ender Casing used **1,544 bytes** and 29 recipes. Its Machine Frame, Iron Casing, Blocks of Black Quartz, Blocks of Enderium and Empowered Diamatine all started at zero, and ME made each of them. Weather Crystal, Dimensional Transceiver and Quantum Entangloporter are installed and visible but have not run yet.
 
 One 16k ME Storage Component used **2,557 bytes** and delivered. ME made its four 4k Components and sixteen 1k Components along the way. The 64k Component, the three Crafting Storages, the Co-Processing Unit and both conduits are installed and visible but have not run yet.
+
+**Mekanism machines on demand.** Each of these was one ME request.
+
+| Output | CPU bytes | Made along the way |
+| --- | ---: | --- |
+| Metallurgic Infuser | 276 | Steel Sheetmetal, Steel Casing and Furnaces |
+| Energized Smelter | 319 | Red Alloy, Basic Control Circuits, Steel Casing and Furnaces |
+| Crusher | 238 | Red Alloy, Basic Control Circuits and Steel Casing |
+| Enrichment Chamber | 1,511 | 64 Coke Dust, eight HOP Graphite, two Fluix Blocks, two Energized Certus Quartz Blocks and two Crystal Growth Accelerators |
+| Advanced Control Circuit | 107 | Enriched Alloy and a Basic Control Circuit |
+| Elite Control Circuit | 134 | Reinforced Alloy, using a stored Advanced Control Circuit |
+
+Forged Cincinnasite is the only Crusher ingredient without an ME recipe. Each Crusher uses two.
+
+**Filled Soul Vials stay a player job.** Every captured mob writes its own data on the vial, and an ME pattern only accepts an exact match.
 
 **Prismarine from quartz.** The Reconstructor turns one Nether Quartz into one Prismarine Shard for 30,000 FE. Slot 5 of the E14 SAG Mill interface turns one Shard into one Prismarine Crystal. Four crystals ordered with no shards in stock used four quartz and arrived in under 30 seconds. An Entangloporter needs 16 shards and 20 crystals for its four Sea Lanterns.
 
@@ -230,6 +255,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 9 | Dark Soularium Ingot | 1 Block of Dark Steel, 1 Soularium Ingot and 1 Elevatium Ingot | Slot 29. |
 | 9 | Crystalline Alloy Ingot | 1 Vivid Alloy Ingot, 1 Grains of Piezallity and 1 Elevatium Ingot | Slot 30. |
 | 9 | Melodic Alloy Ingot | 1 Popped Chorus Fruit and 1 End Steel Ingot | Slot 31. |
+| 9 | HOP Graphite Ingot | 8 Coke Dust | Slot 32. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 10 | Energized Certus Quartz Crystal | 1 regular Certus Quartz Crystal and 100 mB Biodiesel | Slot 2, 10 bytes. Stock rose from 2 to 3. |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |

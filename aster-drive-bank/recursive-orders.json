@@ -1911,6 +1911,93 @@
       "ingredients": {
         "minecraft:prismarine_shard@0": 1
       }
+    },
+    "mekanism:controlcircuit@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@1": 4,
+        "mekanism:enrichedalloy@0": 4,
+        "mekanism:controlcircuit@0": 1
+      }
+    },
+    "mekanism:controlcircuit@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@5": 4,
+        "mekanism:reinforcedalloy@0": 4,
+        "mekanism:controlcircuit@1": 1
+      }
+    },
+    "immersiveengineering:sheetmetal@8": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@352": 4,
+        "thermalfoundation:material@160": 4
+      }
+    },
+    "mekanism:machineblock@8": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:sheetmetal@8": 3,
+        "minecraft:furnace@0": 2,
+        "thermalfoundation:material@352": 3,
+        "mekanism:basicblock@8": 1
+      }
+    },
+    "mekanism:machineblock@10": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "mekanism:controlcircuit@0": 2,
+        "minecraft:furnace@0": 2,
+        "mekanism:basicblock@8": 1
+      }
+    },
+    "immersiveengineering:material@19": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@17": 8
+      }
+    },
+    "mekanism:machineblock@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "mekanism:controlcircuit@0": 2,
+        "betternether:cincinnasite_forged@0": 2,
+        "mekanism:basicblock@8": 1
+      }
+    },
+    "appliedenergistics2:fluix_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@12": 8
+      }
+    },
+    "contenttweaker:energized_certus_quartz_block@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:energized_certus_quartz_crystal@0": 4
+      }
+    },
+    "appliedenergistics2:quartz_growth_accelerator@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@19": 4,
+        "appliedenergistics2:quartz_vibrant_glass@0": 1,
+        "appliedenergistics2:part@16": 2,
+        "contenttweaker:energized_certus_quartz_block@0": 1,
+        "appliedenergistics2:fluix_block@0": 1
+      }
+    },
+    "mekanism:machineblock@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "mekanism:controlcircuit@0": 2,
+        "appliedenergistics2:quartz_growth_accelerator@0": 2,
+        "mekanism:basicblock@8": 1
+      }
     }
   },
   "receipts": [
