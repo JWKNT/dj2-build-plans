@@ -2553,6 +2553,28 @@
         "appliedenergistics2:material@9": 4,
         "contenttweaker:methodology_processor@0": 1
       }
+    },
+    "minecraft:hardened_clay@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:clay@0": 1
+      }
+    },
+    "enderutilities:enderpart@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderutilities:enderpart@1": 1,
+        "enderio:item_alloy_endergy_ingot@1": 1,
+        "industrialforegoing:pink_slime_ingot@0": 1
+      }
+    },
+    "enderio:item_alloy_endergy_ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:gravel@0": 1,
+        "minecraft:clay_ball@0": 1,
+        "minecraft:cobblestone@0": 1
+      }
     }
   },
   "receipts": [

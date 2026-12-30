@@ -331,7 +331,8 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | --- | --- | --- | --- |
 | 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
 | 8 | Popped Chorus Fruit | 1 Chorus Fruit | Slot 4. |
-| 8 | Sky Stone Block, smooth | 1 raw Sky Stone | Slot 9. The bay is full. |
+| 8 | Sky Stone Block, smooth | 1 raw Sky Stone | Slot 9. |
+| 8 | Terracotta | 1 Clay block | Slot 10, opened with one Pattern Expansion Card. Slag to Terracotta runs from one request, with Clay from the sixth assembler. |
 | 8 | Chiseled Stone, seamless (`chisel:stonebrick2@9`) | 1 double slab (`chisel:stonebrick2@8`) | Slot 5. Four fired blocks supplied one Machine Case. |
 | 9 | Pulsating Iron | 1 Iron Ingot and 1 Ender Pearl | 6 ingots supplied |
 | 9 | 4 Signalum Ingots | 3 Copper Ingots, 1 Silver Ingot and 10 Redstone per batch | Slot 11 of 18, blocking enabled. Four ordered and four returned. |
@@ -352,6 +353,8 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 9 | HOP Graphite Ingot | 8 Coke Dust | Slot 32. |
 | 9 | 2 Electrum Ingots | 1 Gold Ingot and 1 Silver Ingot | Slot 33. A 48-byte order returned eight. |
 | 9 | Osgloglas Ingot | 1 Osmium Ingot, 1 Refined Obsidian Ingot and 1 Glowstone Ingot | Slot 34. A 57-byte order returned four. |
+| 9 | Ender Alloy (Advanced) | 1 Ender Alloy (Enhanced), 1 Crystalline Alloy Ingot and 1 Pink Slime Ingot | Slot 35. A 274-byte order for four. |
+| 9 | Crude Steel Ingot | 1 Gravel, 1 Clay and 1 Cobblestone | Slot 36, the last one. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 10 | Energized Certus Quartz Crystal | 1 regular Certus Quartz Crystal and 100 mB Biodiesel | Slot 2, 10 bytes. Stock rose from 2 to 3. |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |

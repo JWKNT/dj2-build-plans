@@ -1,6 +1,6 @@
 # What ME can make
 
-**347 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**350 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -219,6 +219,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Constantan Ingot | 2 | 1 × Copper Ingot, 1 × Nickel Ingot |
 | Copper Ingot | 2 | 1 × Copper Ore |
 | Cosmic Alloy | 1 | 5 × Atomic Alloy, 4 × Elevatium Ingot |
+| Crude Steel Ingot | 1 | 1 × Clay (`minecraft:clay_ball@0`), 1 × Cobblestone, 1 × Gravel |
 | Crystalline Alloy Ingot | 1 | 1 × Elevatium Ingot, 1 × Grains of Piezallity, 1 × Vivid Alloy Ingot |
 | Crystalline Brown Slime Ingot | 2 | 1 × Crystalline Pink Slime Ingot, 1 × Fertilizer |
 | Crystalline Pink Slime Ingot | 1 | 1 × Grains of Piezallity, 1 × Pink Slime Ingot |
@@ -229,6 +230,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Electrum Ingot | 2 | 1 × Gold Ingot, 1 × Silver Ingot |
 | Elevatium Ingot | 1 | 1 × Empowered Crystal Bundle |
 | End Steel Ingot | 1 | 1 × Dark Steel Ingot, 1 × End Stone, 1 × Obsidian |
+| Ender Alloy (Advanced) | 1 | 1 × Crystalline Alloy Ingot, 1 × Ender Alloy (Enhanced), 1 × Pink Slime Ingot |
 | Ender Alloy (Basic) | 1 | 1 × Enderium Ingot, 1 × Osmiridium Ingot |
 | Ender Alloy (Enhanced) | 1 | 1 × Ender Alloy (Basic), 1 × Ender Rope, 1 × Steaming Restonia Crystal |
 | Enderium Base | 4 | 4 × Ender Pearl, 3 × Lead Ingot, 1 × Platinum Ingot |
@@ -409,6 +411,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Steel Wire | 2 | 1 × Steel Plate |
+| Terracotta | 1 | 1 × Clay (`minecraft:clay@0`) |
 | Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
 | Water Bucket | 1 | 1 × Bucket |
 | Wireless Booster | 1 | 4 × Osmiridium Ingot, 4 × Steaming Restonia Crystal, 1 × Wireless Receiver |
@@ -426,15 +429,16 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 |---|---:|
 | Glass | 13 |
 | Iron Ingot | 11 |
+| Cobblestone | 5 |
 | Ender Pearl | 5 |
 | Sand | 5 |
-| Cobblestone | 4 |
 | Lithium Ingot | 4 |
 | Silver Ingot | 4 |
 | Stone | 4 |
 | Birch Wood | 3 |
 | Bone Meal | 3 |
 | Grains of Infinity | 3 |
+| Gravel | 3 |
 | Lead Ingot | 3 |
 | Silicon | 3 |
 | Aluminum Ingot | 2 |
@@ -445,9 +449,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Energized Dark Dust | 2 |
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
-| Gravel | 2 |
 | Iridium Ore | 2 |
-| Terracotta | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
