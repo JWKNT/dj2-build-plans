@@ -1,5 +1,6 @@
 """Compare coordinate and material reports across published plans."""
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import json
 import subprocess
@@ -96,16 +97,21 @@ class Counts(unittest.TestCase):
             self.assertTrue(set(reserved).isdisjoint(tuple(b['xyz']) for b in report(name)))
 
     def test_all(self):
+        jobs=[]
         for project in json.loads((ROOT/'index.json').read_text())['projects']:
             key=project['id']
-            self.compare(key)
+            jobs.append((key,))
             if project.get('handoff'):
-                self.compare(key,'--handoff')
+                jobs.append((key,'--handoff'))
             plan=ROOT/project['plan']
             if plan.with_name('progress.json').is_file():
-                self.compare(key,'--remaining')
+                jobs.append((key,'--remaining'))
                 for phase in json.loads(plan.read_text())['phases']:
-                    self.compare(key,'--phase',phase,'--remaining')
+                    jobs.append((key,'--phase',phase,'--remaining'))
+        # Each comparison only waits on its own lookup.py processes, so run a few side by side.
+        with ThreadPoolExecutor(6) as pool:
+            checked=list(pool.map(lambda job: self.compare(*job) or job, jobs))
+        self.assertEqual(checked,jobs)
 
 if __name__=='__main__':
     unittest.main()
