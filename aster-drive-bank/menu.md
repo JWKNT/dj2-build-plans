@@ -1,6 +1,6 @@
 # What ME can make
 
-**316 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**322 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -147,11 +147,13 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Aluminum Plate | 1 | 1 × Aluminum Ingot |
 | Constantan Plate | 1 | 1 × Constantan Ingot |
 | Copper Gear | 1 | 4 × Copper Ingot |
 | Copper Plate | 1 | 1 × Copper Ingot |
 | Dark Bimetal Gear | 1 | 4 × Dark Steel Ingot, 1 × Infinity Bimetal Gear |
 | Electrum Gear | 1 | 4 × Electrum Ingot |
+| Electrum Plate | 1 | 1 × Electrum Ingot |
 | Ender Rope | 1 | 4 × String, 2 × Ender Alloy (Basic), 2 × Industrial Leather, 1 × Vibrant Crystal |
 | Energized Bimetal Gear | 1 | 4 × Energetic Alloy Ingot, 1 × Infinity Bimetal Gear |
 | Gold Gear | 1 | 4 × Gold Ingot |
@@ -360,9 +362,12 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Aluminium Wire | 2 | 1 × Aluminum Plate |
 | Charger | 1 | 5 × Steel Ingot, 2 × Energized Certus Quartz Crystal |
 | Congealed Slime Block | 1 | 4 × Slimeball |
+| Copper Wire | 2 | 1 × Copper Plate |
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Electrum Wire | 2 | 1 × Electrum Plate |
 | Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
 | Fluix Pearl | 1 | 4 × Fluix Crystal, 4 × Osmiridium Ingot, 1 × Ender Pearl |
@@ -385,6 +390,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
+| Steel Wire | 2 | 1 × Steel Plate |
 | Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
 
 ## Raw stock
@@ -407,6 +413,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Lead Ingot | 3 |
 | Lithium Ingot | 3 |
 | Silicon | 3 |
+| Aluminum Ingot | 2 |
 | Cactus | 2 |
 | Charcoal | 2 |
 | Cinnabar | 2 |
@@ -416,7 +423,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Gravel | 2 |
 | Iridium Ore | 2 |
 | Terracotta | 2 |
-| Aluminum Ingot | 1 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |

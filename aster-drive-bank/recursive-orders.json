@@ -2316,6 +2316,42 @@
         "mekanism:ingot@0": 1,
         "mekanism:ingot@3": 1
       }
+    },
+    "thermalfoundation:material@324": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@132": 1
+      }
+    },
+    "thermalfoundation:material@353": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@161": 1
+      }
+    },
+    "immersiveengineering:material@21": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@353": 1
+      }
+    },
+    "immersiveengineering:material@20": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@320": 1
+      }
+    },
+    "immersiveengineering:material@22": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@324": 1
+      }
+    },
+    "immersiveengineering:material@23": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@352": 1
+      }
     }
   },
   "receipts": [

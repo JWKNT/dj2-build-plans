@@ -311,7 +311,9 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 
 At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. Slots 8 and 9 add Copper and Lead Gears. A 26-byte order turned eight Copper Ingots into two gears. The gear inlet now excludes Iron and Steel Ingots. Check the route before sending a new metal. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
-Press 01 supplies Copper Plate in slot 6 and Lead Plate in slot 7. Both take one ingot per plate. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
+Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8 and Electrum Plate in slot 9. Each takes one ingot per plate. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
+
+Press 03 makes wire and needs no interface of its own. Its patterns sit at Press 02 in slots 12 through 15 for Electrum, Copper, Aluminium and Steel Wire. An item conduit under the Press 02 sorting crate carries only plates to the wire hopper. Each plate gives two wires, which return to ME by themselves. The first electrum order returned all eight wires.
 
 One Pattern Expansion Card opens slots 10 through 18 at Press 02. Slot 10 takes four Signalum Ingots for one Signalum Gear. A 113-byte order for seven gears drew 25 stored ingots, made four more at E9 and left one spare. The same inlet serves the other gears.
 
