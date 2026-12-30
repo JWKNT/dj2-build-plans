@@ -12,6 +12,51 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
 
+## Thirteenth assembler
+
+This bay finishes more open quests and starts a few machine families. It makes the Block, World and Inventory Readers of Integrated Dynamics, the diamond armor and the Dark Steel armor above it, the Electrical Steel Jetpack, the NBT Extractor, the Mekanism Laser, the Weather Obelisk and the Syringe. It also makes a whole smeltery: Controller, Drain, Tank, Faucet, Casting Table and Seared Bricks. It sits at the west end of the same thick cable, with one assembler behind the ME Interface and one below it, and holds three Pattern Expansion Cards. Keep the block west of the interface empty, since another cable passes there.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | NBT Extractor | Top row Operation Processor, Crystalized Menril Chunk, Operation Processor. Middle row Crystalized Menril Chunk, Materializer, Crystalized Menril Chunk. Bottom row Operation Processor, Crystalized Menril Chunk, Operation Processor. |
+| 2 | 4 Input Variable Transformer | Top row Menril Wood, Variable Card, empty. Middle row Menril Wood, Annihilation Core, Variable Card. Bottom row Menril Wood, Variable Card, empty. |
+| 3 | Inventory Reader | Top row Crystalized Menril Chunk, Crystalized Menril Chunk, empty. Middle row Chest, Input Variable Transformer, ME Storage Bus. Bottom row Crystalized Menril Chunk, Crystalized Menril Chunk, empty. |
+| 4 | World Reader | Top row Crystalized Menril Chunk, Crystalized Menril Chunk, empty. Middle row Block Placer, Input Variable Transformer, ME Storage Bus. Bottom row Crystalized Menril Chunk, Crystalized Menril Chunk, empty. |
+| 5 | Block Reader | Top row Crystalized Menril Chunk, Crystalized Menril Chunk, empty. Middle row Block Detector, Input Variable Transformer, ME Storage Bus. Bottom row Crystalized Menril Chunk, Crystalized Menril Chunk, empty. |
+| 6 | Block Placer | Top row Plastic, Dark Bimetal Gear, Plastic. Middle row Dropper, Machine Case, Dropper. Bottom row Plastic, Redstone Alloy Ingot, Plastic. |
+| 7 | Block Detector | Top row Machine Parts, Dark Pressure Plate, Machine Parts. Middle row Machine Parts, Piston, Machine Parts. Bottom row Machine Parts, Block of Redstone, Machine Parts. |
+| 8 | Dark Pressure Plate | Top row Dark Steel Ingot, Dark Steel Ingot, empty. |
+| 9 | 8 Machine Parts | Top row three Electrical Steel Ingots. Middle row Electrical Steel Ingot, Industrial Machine Chassis, Electrical Steel Ingot. Bottom row three Electrical Steel Ingots. |
+| 10 | Block of Redstone | Top row three Redstone. Middle row three Redstone. Bottom row three Redstone. |
+| 11 | Diamond Helmet | Top row three Diamonds. Middle row Diamond, empty, Diamond. |
+| 12 | Diamond Chestplate | Top row Diamond, empty, Diamond. Middle row three Diamonds. Bottom row three Diamonds. |
+| 13 | Diamond Leggings | Top row three Diamonds. Middle row Diamond, empty, Diamond. Bottom row Diamond, empty, Diamond. |
+| 14 | Diamond Boots | Top row Diamond, empty, Diamond. Middle row Diamond, empty, Diamond. |
+| 15 | Dark Helm | Top row Block of Enderium, Dark Steel Block, Block of Enderium. Middle row Dark Steel Block, Diamond Helmet, Dark Steel Block. |
+| 16 | Dark Plate | Top row Block of Enderium, Diamond Chestplate, Block of Enderium. Middle row three Dark Steel Blocks. Bottom row Dark Steel Block, Block of Enderium, Dark Steel Block. |
+| 17 | Dark Leggings | Top row Block of Enderium, Dark Steel Block, Block of Enderium. Middle row Dark Steel Block, Diamond Leggings, Dark Steel Block. Bottom row Dark Steel Block, empty, Dark Steel Block. |
+| 18 | Dark Boots | Top row Dark Steel Block, empty, Dark Steel Block. Middle row Block of Enderium, Diamond Boots, Block of Enderium. |
+| 19 | Tank | Top row Obsidian, Glass Pane, Obsidian. Middle row three Glass Panes. Bottom row Obsidian, Glass Pane, Obsidian. |
+| 20 | Crystalline Brown Slime Block | Top row three Crystalline Brown Slime Ingots. Middle row three Crystalline Brown Slime Ingots. Bottom row three Crystalline Brown Slime Ingots. |
+| 21 | Electrical Steel Thruster | Top row Electrical Steel Block, Double-Layer Capacitor, Electrical Steel Block. Middle row Elevatium Ingot, Industrial Machine Chassis, Elevatium Ingot. Bottom row Redstone Alloy Ingot, Double-Layer Capacitor, Redstone Alloy Ingot. |
+| 22 | Electrical Steel Jetpack | Top row Electrical Steel Ingot, Basic Capacitor, Electrical Steel Ingot. Middle row Electrical Steel Ingot, Conductive Iron Jetpack, Electrical Steel Ingot. Bottom row Electrical Steel Thruster, empty, Electrical Steel Thruster. |
+| 23 | Inactive Ender Core (Advanced) | Top row Obsidian Stick, Ender Alloy (Advanced), Obsidian Stick. Middle row Ender Alloy (Advanced), Inactive Ender Core (Enhanced), Ender Alloy (Advanced). Bottom row Obsidian Stick, Ender Alloy (Advanced), Obsidian Stick. |
+| 24 | Lapis Lazuli Block | Top row three Lapis Lazuli. Middle row three Lapis Lazuli. Bottom row three Lapis Lazuli. |
+| 25 | Smeltery Controller | Top row Seared Bricks, Seared Brick, Seared Bricks. Middle row Seared Brick, Block of Redstone, Seared Brick. Bottom row Seared Bricks, Seared Brick, Seared Bricks. |
+| 26 | Seared Drain | Top row Seared Brick, empty, Seared Brick. Middle row Seared Bricks, Seared Faucet, Seared Bricks. Bottom row Seared Brick, empty, Seared Brick. |
+| 27 | Redstone Alloy Block | Top row three Redstone Alloy Ingots. Middle row three Redstone Alloy Ingots. Bottom row three Redstone Alloy Ingots. |
+| 28 | Seared Bricks | Top row Seared Brick, Seared Brick, empty. Middle row Seared Brick, Seared Brick, empty. |
+| 29 | Laser | Top row Dark Steel Block, Iridium Ingot, empty. Middle row Iron Casing, Cosmic Alloy, Steaming Restonia Crystal. Bottom row Dark Steel Block, Iridium Ingot, empty. |
+| 30 | Weather Obelisk | Top row empty, Weather Crystal, empty. Middle row Energized Bimetal Gear, Vibrant Capacitor Bank, Energized Bimetal Gear. Bottom row Soularium Ingot, Soul Machine Chassis, Soularium Ingot. |
+| 31 | Syringe | Top row Dark Steel Ingot, Dark Steel Ingot, empty. Middle row Dark Steel Ingot, Soul Vial, Crystalline Brown Slime Ingot. Bottom row empty, Crystalline Brown Slime Ingot, Dark Steel Ingot. |
+| 32 | Seared Faucet | Top row Seared Brick, empty, Seared Brick. Middle row empty, Seared Brick, empty. |
+| 33 | 3 Steel Fence | Top row Steel Ingot, Steel Rod, Steel Ingot. Middle row Steel Ingot, Steel Rod, Steel Ingot. |
+| 34 | 3 Treated Wood Fence | Top row Treated Wood Planks, Treated Stick, Treated Wood Planks. Middle row Treated Wood Planks, Treated Stick, Treated Wood Planks. |
+| 35 | Casting Table | Top row Seared Bricks, Iron Plate, Seared Bricks. Middle row Seared Brick, empty, Seared Brick. Bottom row Seared Brick, empty, Seared Brick. |
+| 36 | Seared Tank | Top row Seared Bricks, Seared Brick, Seared Bricks. Middle row Seared Brick, Glass, Seared Brick. Bottom row Seared Bricks, Seared Brick, Seared Bricks. |
+
+ME only has a stock of Menril Wood, Plastic, Treated Wood Planks and Glass, so the preview shows those in red when they run out. The four Dark Steel armor pieces need nine Blocks of Enderium and fifteen Dark Steel Blocks together. The Enderium Blocks alone take 81 Enderium Ingots.
+
 ## Twelfth assembler
 
 This bay finishes open quests and fills gaps for builders. It makes the three Link Crystals, the Drawer Controller, the Elevator, the Auto Anvil, Industrial Foregoing animal machines, the powered Integrated Dynamics squeezer and drying basin, the first Mekanism induction parts and the Railgun. It sits under the same thick cable between the tenth and eleventh bays, with the ME Interface in the middle and one Molecular Assembler to its east and one to its west. Matching plates close it from below. It takes one channel, holds 36 patterns with three Pattern Expansion Cards and is full.
