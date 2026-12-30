@@ -1998,6 +1998,12 @@
         "appliedenergistics2:quartz_growth_accelerator@0": 2,
         "mekanism:basicblock@8": 1
       }
+    },
+    "minecraft:glowstone_dust@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:glowstone@0": 1
+      }
     }
   },
   "receipts": [

@@ -322,6 +322,8 @@ With one Certus Quartz Crystal and two Printed Calculation Circuits in storage, 
 
 Slot eleven turns one Charged Certus Quartz Ore into four Charged Certus Quartz Crystals. Slot twelve enriches one Fluix Seed into one Pure Fluix Crystal. Use the northeast assembler’s slot 35 for seeds.
 
+Slot thirteen turns one Diamond Ore into two Diamonds. Slot fourteen turns one Glowstone block into four Glowstone Dust, so ME can request dust directly from laser output.
+
 Slot nine returned twelve Lapis Lazuli from one ore. The stock rose from five to seventeen. The order used 21 bytes. Use the processed lapis for Industrial Dye Blend.
 
 ### Black Quartz from ore

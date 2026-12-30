@@ -13,15 +13,15 @@ class Enrichment(unittest.TestCase):
         s = self.station
         self.assertEqual((s["slotBase"], s["enabled"], s["access"]), (1, 18, "south"))
         self.assertEqual(s["upgrades"], [{"socket": 1, "item": "appliedenergistics2:material@58"}])
-        self.assertEqual([p["slot"] for p in s["process"]], list(range(1, 13)))
-        self.assertEqual([p["make"] for p in s["process"]], [1, 4, 6, 4, 1, 1, 2, 12, 12, 1, 4, 1])
-        self.assertEqual(len(set(p["output"] for p in s["process"])), 12)
+        self.assertEqual([p["slot"] for p in s["process"]], list(range(1, 15)))
+        self.assertEqual([p["make"] for p in s["process"]], [1, 4, 6, 4, 1, 1, 2, 12, 12, 1, 4, 1, 2, 4])
+        self.assertEqual(len(set(p["output"] for p in s["process"])), 14)
         for p in s["process"]:
             self.assertEqual(self.book["recipes"][p["output"]], {
                 "yieldPerOperation": p["make"], "ingredients": {p["input"]: 1}})
         svg = ElementTree.parse(self.root / "enrichment.svg")
         labels = [node.text for node in svg.iter() if node.tag.endswith("}text")]
-        self.assertEqual(labels.count("Free"), 6)
+        self.assertEqual(labels.count("Free"), 4)
         self.assertEqual(labels.count("Pure Certus Quartz Crystal"), 1)
 
     def test_intermediate_delivery(self):

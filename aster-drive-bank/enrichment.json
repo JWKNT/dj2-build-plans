@@ -97,6 +97,20 @@
       "inputForgeCaps": {
         "progress": 1200
       }
+    },
+    {
+      "slot": 13,
+      "input": "minecraft:diamond_ore@0",
+      "take": 1,
+      "output": "minecraft:diamond@0",
+      "make": 2
+    },
+    {
+      "slot": 14,
+      "input": "minecraft:glowstone@0",
+      "take": 1,
+      "output": "minecraft:glowstone_dust@0",
+      "make": 4
     }
   ]
 }
