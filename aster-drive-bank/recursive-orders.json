@@ -3019,6 +3019,47 @@
         "actuallyadditions:item_misc@9": 4,
         "minecraft:water_bucket@0": 1
       }
+    },
+    "minecraft:dye@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:red_flower@0": 1
+      }
+    },
+    "minecraft:dye@8": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:dye@0": 1,
+        "minecraft:dye@15": 1
+      }
+    },
+    "minecraft:dye@13": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:dye@4": 1,
+        "minecraft:dye@1": 2,
+        "minecraft:dye@15": 1
+      }
+    },
+    "minecraft:magma_cream@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:blaze_powder@0": 1,
+        "actuallyadditions:item_misc@12": 1
+      }
+    },
+    "minecraft:dye@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "betternether:ink_bush_seed@0": 1
+      }
+    },
+    "contenttweaker:mobgrindium_ingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:demonlord_ingot@0": 1,
+        "minecraft:gunpowder@0": 1
+      }
     }
   },
   "receipts": [

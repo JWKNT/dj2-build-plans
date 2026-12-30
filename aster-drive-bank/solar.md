@@ -143,11 +143,11 @@ A 10-byte test returned one block from one log. The first combined order stalled
 
 If ME lacks ordinary slimeballs, the calculator lists a `riceAlternative` alongside the original supply list. Use this route once per four slimeballs. Each batch takes six rice and a bucket of water. Keep four blaze powder available for the first batch.
 
-1. Craft three rice into two Rice Dough twice.
-2. Arrange the four dough above, below, left and right of a water bucket. Collect all four Rice Slimeballs and recover the empty bucket.
-3. Craft the four Rice Slimeballs with four blaze powder into four Magma Cream. The bench accepts this combination even when the recipe viewer omits rice.
-4. Use the manual E39 Centrifugal Separator. The first run took 411 ticks. It returned four ordinary slimeballs and all four blaze powder.
-5. Store the slimeballs in ME for west slot 15. Reuse the powder and refill the bucket for another batch.
+1. Order Magma Cream at any ME terminal. ME makes the Rice Dough, the Rice Slimeballs and the cream, refills the buckets and keeps the empties.
+2. Load the cream into the manual E39 Centrifugal Separator. Each cream returns one ordinary Slimeball and one Blaze Powder in about five seconds.
+3. Put both products into ME. The powder serves the next batch.
+
+By hand, craft three rice into two Rice Dough twice and arrange the four dough above, below, left and right of a water bucket. The bench accepts Rice Slimeballs for Magma Cream even though the recipe viewer omits them.
 
 ### Menril supply
 

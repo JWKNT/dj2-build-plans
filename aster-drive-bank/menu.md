@@ -1,6 +1,6 @@
 # What ME can make
 
-**406 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**412 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -205,6 +205,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Cyan Dye | 2 | 1 × Cactus Green, 1 × Lapis Lazuli |
 | Cyan Stained Glass | 8 | 8 × Glass, 1 × Cyan Dye |
 | Enhanced Dye Blend | 2 | 4 × Grains of Piezallity, 4 × Nether Quartz Dust, 1 × Organic Black Dye |
+| Gray Dye | 2 | 1 × Bone Meal, 1 × Ink Sac |
 | Gray Stained Glass | 8 | 8 × Glass, 1 × Gray Dye |
 | Green Stained Glass | 8 | 8 × Glass, 1 × Cactus Green |
 | Industrial Dye Blend | 2 | 4 × Nether Quartz Dust, 2 × Crushed Lapis, 2 × Organic Green Dye, 1 × Organic Black Dye |
@@ -213,6 +214,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Light Blue Stained Glass | 8 | 8 × Glass, 1 × Light Blue Dye |
 | Lime Dye | 2 | 1 × Bone Meal, 1 × Cactus Green |
 | Lime Stained Glass | 8 | 8 × Glass, 1 × Lime Dye |
+| Magenta Dye | 4 | 2 × Rose Red, 1 × Bone Meal, 1 × Lapis Lazuli |
 | Magenta Stained Glass | 8 | 8 × Glass, 1 × Magenta Dye |
 | Organic Black Dye | 2 | 6 × Pulverized Charcoal, 1 × Charcoal, 1 × Rice Slimeball |
 | Organic Brown Dye | 2 | 2 × Cocoa Beans, 2 × Pulverized Charcoal, 1 × Rice Slimeball |
@@ -267,6 +269,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Lumium Ingot | 4 | 4 × Glowstone Dust, 3 × Tin Ingot, 1 × Silver Ingot |
 | Melodic Alloy Ingot | 1 | 1 × End Steel Ingot, 1 × Popped Chorus Fruit |
 | Mithril Ingot | 1 | 1 × Demonlord Ingot, 1 × Mana Dust, 1 × Platinum Ingot |
+| Mobgrindium Ingot | 1 | 1 × Demonlord Ingot, 1 × Gunpowder |
 | Nickel Ingot | 2 | 1 × Nickel Ore |
 | Osgloglas Ingot | 1 | 1 × Glowstone Ingot, 1 × Osmium Ingot, 1 × Refined Obsidian Ingot |
 | Osmiridium Ingot | 2 | 1 × Iridium Ingot, 1 × Osmium Ingot |
@@ -415,6 +418,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Hopper | 1 | 5 × Iron Plate, 1 × Chest |
 | Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
+| Ink Sac | 3 | 1 × Ink Bush Seed |
 | Inscriber | 1 | 4 × Steel Plate, 2 × Sticky Piston, 1 × Energized Certus Quartz Crystal, 1 × Fluix Crystal |
 | Iron Chest | 1 | 8 × Iron Plate, 1 × Chest |
 | LV Wire Coil | 1 | 4 × Copper Wire, 1 × Stick |
@@ -437,6 +441,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | ME Wireless Access Point | 1 | 4 × Dark Steel Ingot, 1 × Dark Bimetal Gear, 1 × Ender Casing, 1 × Wireless Receiver |
 | MV Wire Coil | 1 | 4 × Electrum Wire, 1 × Stick |
 | MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
+| Magma Cream | 1 | 1 × Blaze Powder, 1 × Rice Slimeball |
 | Matter Beamer | 1 | 4 × Dark Bimetal Gear, 4 × Glowstone, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Muffling Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Note Block |
 | Note Block | 1 | 8 × Birch Wood Planks, 1 × Redstone |
@@ -449,6 +454,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Redstone Servo | 1 | 4 × Redstone, 3 × Iron Ingot |
 | Rice Dough | 2 | 3 × Rice |
 | Rice Slimeball | 4 | 4 × Rice Dough, 1 × Water Bucket |
+| Rose Red | 1 | 1 × Poppy |
 | Slice'N'Splice | 1 | 3 × Soularium Ingot, 2 × Energized Bimetal Gear, 1 × Dark Axe, 1 × Dark Shears, 1 × Soul Machine Chassis, 1 × Zombie Head |
 | Soul Binder | 1 | 4 × Soularium Ingot, 1 × Creeper Head, 1 × Enderman Head, 1 × Skeleton Skull, 1 × Soul Machine Chassis, 1 × Zombie Head |
 | Spatial IO Port | 1 | 2 × Dark Steel Ingot, 2 × Electrical Steel Ingot, 2 × ME Glass Cable - Fluix, 2 × Methodology Processor, 1 × ME IO Port |
@@ -487,13 +493,13 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Iron Ingot | 13 |
 | Operation Processor | 7 |
 | Lithium Ingot | 6 |
+| Bone Meal | 5 |
 | Cobblestone | 5 |
 | Ender Pearl | 5 |
 | Sand | 5 |
 | Silver Ingot | 4 |
 | Stone | 4 |
 | Birch Wood | 3 |
-| Bone Meal | 3 |
 | Cinnabar | 3 |
 | Energized Dark Dust | 3 |
 | Grains of Infinity | 3 |
@@ -502,6 +508,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Sentient Ender | 3 |
 | Silicon | 3 |
 | Aluminum Ingot | 2 |
+| Blaze Powder | 2 |
 | Cactus | 2 |
 | Charcoal | 2 |
 | Forged Cincinnasite Block | 2 |
@@ -511,7 +518,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
-| Blaze Powder | 1 |
 | Blaze Rod | 1 |
 | Blitz Rod | 1 |
 | Blizz Powder | 1 |
@@ -546,16 +552,15 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Enderman Head | 1 |
 | Fertilizer | 1 |
 | Gold Ore | 1 |
-| Gray Dye | 1 |
+| Gunpowder | 1 |
 | Hardened Glass | 1 |
 | Imp Leather Scrap | 1 |
 | Infernal Bulb | 1 |
 | Infinite Singularity | 1 |
 | Infinity Ingot | 1 |
-| Ink Sac | 1 |
+| Ink Bush Seed | 1 |
 | Iron Nugget | 1 |
 | Lapis Lazuli Ore | 1 |
-| Magenta Dye | 1 |
 | Menril Wood | 1 |
 | Moonglow Leaf | 1 |
 | Nether Quartz Ore | 1 |
@@ -566,11 +571,11 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Niter | 1 |
 | Pink Slime | 1 |
 | Plastic | 1 |
+| Poppy | 1 |
 | Pressurized Fluid Conduit | 1 |
 | Quibit Crystal | 1 |
 | Redstone Ore | 1 |
 | Rice | 1 |
-| Rose Red | 1 |
 | Skeleton Skull | 1 |
 | Sky Stone | 1 |
 | Slag | 1 |

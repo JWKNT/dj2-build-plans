@@ -369,7 +369,7 @@ Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all 
 
 ### Second smelter
 
-The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with one Pattern Expansion Card and 18 slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
+The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with two Pattern Expansion Cards and 27 slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -391,10 +391,12 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 16 | End Steel Ingot | 1 End Stone, 1 Dark Steel Ingot and 1 Obsidian. Also at E9. |
 | 17 | Electrical Steel Ingot | 1 Steel Ingot and 1 Silicon. Also at E9. |
 | 18 | Soularium Ingot | 1 Soul Sand and 1 Gold Ingot. Also at E9. |
+| 19 | Mobgrindium Ingot | 1 Demonlord Ingot and 1 Gunpowder |
+| 20 | 3 Ink Sacs | 1 Ink Bush Seed |
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
-All 18 slots are in use. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+Slots 21 to 27 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
@@ -413,8 +415,12 @@ The Extra Utilities Resonator stands on its own ME Interface with nine slots. An
 | 3 | Upgrade Base | 1 Enriched Alloy |
 | 4 | 2 Rice Dough | 3 Rice in a row. Crafted in the Molecular Assembler. |
 | 5 | 4 Rice Slimeballs | 1 Water Bucket in the center, 4 Rice Dough on the four sides. Crafted in the Molecular Assembler, which returns the empty bucket. |
+| 6 | Rose Red | 1 Poppy. Crafted in the Molecular Assembler. |
+| 7 | 2 Gray Dye | 1 Ink Sac and 1 Bone Meal. Crafted in the Molecular Assembler. |
+| 8 | 4 Magenta Dye | 1 Lapis Lazuli, 2 Rose Red and 1 Bone Meal. Crafted in the Molecular Assembler. |
+| 9 | Magma Cream | 1 Blaze Powder and 1 Rice Slimeball. Crafted in the Molecular Assembler. |
 
-A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so the free slots here also take crafting patterns. The interface sends processing patterns to the Resonator only.
+A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. All nine slots are in use. The interface sends processing patterns to the Resonator only.
 
 Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
 
@@ -429,6 +435,10 @@ The Alloy Smelter accepts Rice Slimeballs from Actually Additions wherever a dye
 | E9 | 2 Organic Black Dye | 6 Pulverized Charcoal, 1 Rice Slimeball and 1 Charcoal |
 
 Six rice and one Water Bucket make eight dyes. ME refills the bucket at the Ender IO tank. The first run made four of each color, and an order for eight slimeballs took under 20 seconds.
+
+### Dyes for the upper solar cells
+
+Photovoltaic Cells VII to X need magenta, red, black and gray glass. ME now makes all four dyes from poppies, Ink Bush Seeds, Lapis Lazuli and Bone Meal. One dye colors eight glass blocks. The first order started from poppies and returned eight Magenta Stained Glass.
 
 ### Processing beside the assembler
 
