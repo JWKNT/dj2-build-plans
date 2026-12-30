@@ -1,15 +1,17 @@
 """Count solar parts for one ME order. Pass an optional JSON map of stocked item IDs to quantities."""
 import argparse
 from collections import Counter
+import copy
 import json
 from pathlib import Path
 
 
 def order(tier, amount, stock=None, upstream=False, installed=False, diamond_charge=None, daybreak=False,
-          osmium_stock=None):
+          osmium_stock=None, spare_first=False):
     records = json.loads(Path(__file__).with_name("solar-grids.json").read_text())
     by_item = {r["result"]: r for r in records["patterns"]}
     joint = {}
+    spares = {}
     activations = {}
     if installed:
         by_item = {}
@@ -20,6 +22,12 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         if not installed:
             for row in records["plannedBranch"] + records["futureEnderParts"]:
                 by_item.setdefault(row["result"], row)
+        for key, row in data["fallbackRecipes"].items():
+            spares[key] = {"count": row["yieldPerOperation"], "inputs": row["ingredients"]}
+        if spare_first:
+            # Replays orders from before the preferred recipe was installed.
+            by_item.update(spares)
+            spares = {}
         for group in data["jointProducts"]:
             for product in group["outputs"]:
                 joint[product] = group["outputs"]
@@ -46,7 +54,30 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         remaining = count - available
         if not remaining:
             return
-        pattern = by_item.get(key)
+        spare = spares.get(key)
+        if spare:
+            # ME tries the preferred recipe first. If that runs short, use the stocked
+            # ingredients of the second recipe and list the rest as preferred supplies.
+            counts = [(live, live.copy()) for live in (inventory, jobs, costs)]
+            started = copy.deepcopy(activations)
+            make(key, remaining, stack, by_item.get(key))
+            if costs == counts[2][1]:
+                return
+            for live, saved in counts:
+                live.clear()
+                live.update(saved)
+            activations.clear()
+            activations.update(started)
+            runs = min(inventory[part] // n for part, n in spare["inputs"].items())
+            covered = min(remaining, runs * spare["count"])
+            if covered:
+                make(key, covered, stack, spare)
+                remaining -= covered
+            if not remaining:
+                return
+        make(key, remaining, stack, by_item.get(key))
+
+    def make(key, remaining, stack, pattern):
         inputs = pattern and (pattern.get("inputs") or Counter(i for i in pattern["grid"] if i))
         # ME skips a recipe that needs an item already being made above it, such as ingot to dust to ingot.
         if not pattern or any(part in stack + (key,) for part in inputs):
@@ -203,6 +234,8 @@ if __name__ == "__main__":
                         help="Report extra Compressed Diamond for the infuser, 80 units per disc")
     parser.add_argument("--osmium-stock", type=int, metavar="INGOTS",
                         help="Budget Refined Obsidian using osmium already in the compressor")
+    parser.add_argument("--spare-first", action="store_true",
+                        help="Use the older second recipes, as recorded orders did")
     args = parser.parse_args()
     if args.osmium_stock is not None and (args.osmium_stock < 0 or not (args.installed or args.upstream)):
         parser.error("--osmium-stock needs nonnegative ingots and either --installed or --upstream")
@@ -212,4 +245,4 @@ if __name__ == "__main__":
         parser.error("--diamond-charge needs nonnegative units and either --installed or --upstream")
     stock = json.loads(args.stock.read_text()) if args.stock else {}
     print(json.dumps(order(args.tier, args.amount, stock, args.upstream, args.installed, args.diamond_charge,
-                           args.daybreak, args.osmium_stock), indent=2))
+                           args.daybreak, args.osmium_stock, args.spare_first), indent=2))

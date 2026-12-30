@@ -12,7 +12,8 @@ class SolarStage(unittest.TestCase):
     def test_real_order(self):
         stock = json.loads((root/'example-vi.json').read_text())
         snapshot = dict(stock)
-        step = stage(6, 2, stock)
+        # The recorded orders ran before Basalz Powder was made from obsidian.
+        step = stage(6, 2, stock, spare_first=True)
         self.assertEqual(stock, snapshot)
         self.assertEqual(step['supply'], {})
         o = step['nextOrder']
@@ -24,18 +25,18 @@ class SolarStage(unittest.TestCase):
     def test_eight_tier_order(self):
         stock = json.loads((root/'example-viii.json').read_text())
         before = dict(stock)
-        lot = order(8, 2, stock, installed=True, osmium_stock=23)
+        lot = order(8, 2, stock, installed=True, osmium_stock=23, spare_first=True)
         self.assertEqual(len(lot['make']), 68)
         self.assertEqual(lot['make']['solarflux:mirror@0'], 63)
         self.assertEqual(lot['osmiumCompressor']['refinedObsidianIngots'], 16)
-        step = stage(8, 2, stock, osmium_stock=23)
+        step = stage(8, 2, stock, osmium_stock=23, spare_first=True)
         self.assertEqual(stock, before)
         self.assertEqual(step['supply'], {})
         self.assertEqual(step['nextOrder']['outputUnits'], 1025)
         self.assertEqual(step['nextOrder']['panelJobs'], dict(zip(panels[:8], [24, 16, 8, 4, 2, 2, 2, 2])))
-        self.assertLess(stage(8, 2, stock, osmium_stock=15)['nextOrder']['tier'], 8)
+        self.assertLess(stage(8, 2, stock, osmium_stock=15, spare_first=True)['nextOrder']['tier'], 8)
         del stock['enderutilities:enderpart@16']
-        result = stage(8, 2, stock, osmium_stock=23)
+        result = stage(8, 2, stock, osmium_stock=23, spare_first=True)
         self.assertEqual(result['supply']['enderutilities:enderpart@16'], 2)
         self.assertEqual(result['nextOrder']['tier'], 7)
 
@@ -47,13 +48,31 @@ class SolarStage(unittest.TestCase):
 
     def test_large_cpu_batch(self):
         stock = json.loads((root/'example-64k.json').read_text())
-        lot = stage(6, 4, stock, max_starters=128, max_units=2655)['nextOrder']
+        lot = stage(6, 4, stock, max_starters=128, max_units=2655, spare_first=True)['nextOrder']
         self.assertEqual(lot['outputUnits'], 2655)
         self.assertEqual(lot['panelJobs'], dict(zip(panels[:6], [128, 64, 32, 16, 8, 4])))
-        small = stage(6, 4, stock, max_starters=127, max_units=2655)['nextOrder']
+        small = stage(6, 4, stock, max_starters=127, max_units=2655, spare_first=True)['nextOrder']
         self.assertLess(small['count'], 4)
         self.assertEqual(small['count'] % 2, 0)
-        self.assertLess(stage(6, 4, stock, max_starters=128, max_units=2654)['nextOrder']['count'], 4)
+        self.assertLess(stage(6, 4, stock, max_starters=128, max_units=2654, spare_first=True)['nextOrder']['count'], 4)
+
+    def test_basalz_routes(self):
+        powder, rod, dust = (f'thermalfoundation:material@{n}' for n in (2053, 2052, 770))
+        full = order(8, 2, installed=True)
+        need = full['make'][powder]
+        self.assertNotIn(rod, full['supply'])
+        # With plenty of netherrack ME leaves the rods alone.
+        rich = order(8, 2, {**full['supply'], rod: 99}, installed=True)
+        self.assertFalse(rich['supply'])
+        self.assertEqual(rich['remaining'][rod], 99)
+        # Without any obsidian route, whole rods cover the powder four at a time.
+        poor = dict(full['supply'])
+        poor.pop('minecraft:netherrack@0')
+        base = order(8, 2, {**poor, rod: 0}, installed=True)['supply']['minecraft:netherrack@0']
+        helped = order(8, 2, {**poor, rod: 3}, installed=True)['supply']['minecraft:netherrack@0']
+        self.assertGreater(need, 12)
+        self.assertGreater(base, helped)
+        self.assertEqual(set(order(8, 2, {**poor, rod: 3}, installed=True)['supply']), {'minecraft:netherrack@0'})
 
     def test_batches(self):
         stock = order(2, 2, installed=True)['supply']

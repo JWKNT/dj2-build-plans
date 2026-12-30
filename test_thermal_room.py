@@ -319,6 +319,22 @@ class ThermalRoom(unittest.TestCase):
             x,y,z = port['at']
             self.assertIn([x,y+1,z,'power'],d['installed'])
 
+    def test_basalz_order(self):
+        d = json.loads((self.root / 'thermal/powder.json').read_text())
+        b = d['basalzOrder']
+        x, y, z = b['interface']['at']
+        self.assertEqual(b['transposer']['at'], [x+1, y, z])
+        self.assertEqual(b['closedNeighborFace'], {'at': [x-1, y, z], 'face': 'east'})
+        self.assertIn(b['transposer']['at'] + ['transposer'], d['installed'])
+        line = [b['interface']['at'], *b['conduits']['at'], b['conduits']['joins']]
+        for a, c in zip(line, line[1:]):
+            self.assertEqual(sum(abs(i-j) for i, j in zip(a, c)), 1)
+        book = json.loads((self.root.parent / 'aster-drive-bank/recursive-orders.json').read_text())
+        powder, = b['pattern']['outputs']
+        self.assertEqual(book['recipes'][powder], {'yieldPerOperation': 1, 'ingredients': b['pattern']['inputs']})
+        self.assertIn(powder, book['fallbackRecipes'])
+        self.assertGreater(b['interface']['priority'], 0)
+
     def test_local_blaze_xp(self):
         d = json.loads((self.root / 'thermal/powder.json').read_text())
         x = d['blazeXP']

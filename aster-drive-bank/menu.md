@@ -342,7 +342,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Item | Per craft | Made from |
 |---|---:|---|
 | Aerotheum Dust | 2 | 2 × Blitz Powder, 1 × Niter, 1 × Redstone |
-| Basalz Powder | 4 | 1 × Basalz Rod |
+| Basalz Powder | 1 | 2 × Pulverized Obsidian |
 | Blitz Powder | 4 | 1 × Blitz Rod |
 | Bronze Blend | 1 | 1 × Bronze Ingot |
 | Certus Quartz Dust | 1 | 1 × Certus Quartz Crystal |
@@ -531,7 +531,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Iridium Ore | 2 |
 | Zombie Head | 2 |
 | Awakened Core | 1 |
-| Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
 | Blaze Rod | 1 |
 | Blitz Rod | 1 |

@@ -1378,9 +1378,9 @@
       }
     },
     "thermalfoundation:material@2053": {
-      "yieldPerOperation": 4,
+      "yieldPerOperation": 1,
       "ingredients": {
-        "thermalfoundation:material@2052": 1
+        "thermalfoundation:material@770": 2
       }
     },
     "actuallyadditions:item_crystal@0": {
@@ -3157,6 +3157,14 @@
         "contenttweaker:printed_operation_circuit@0": 1,
         "appliedenergistics2:material@20": 1,
         "minecraft:redstone@0": 1
+      }
+    }
+  },
+  "fallbackRecipes": {
+    "thermalfoundation:material@2053": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "thermalfoundation:material@2052": 1
       }
     }
   },

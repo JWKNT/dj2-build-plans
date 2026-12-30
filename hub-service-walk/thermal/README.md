@@ -60,8 +60,19 @@ Descend through the lower service hatch and face south. Right-click the appropri
 | --- | --- | --- | --- |
 | E16 · Blaze | Sulfur | Orange conduit from E9 | 8 sulfur gave 4 powder |
 | E14 · Blitz | Niter | Hand load | 16 niter gave 8 powder |
-| E12 · Basalz | Pulverized obsidian | Hand load | 16 dust gave 8 powder |
+| E12 · Basalz | Pulverized obsidian | [ME on request](#basalz-on-request) | 16 dust gave 8 powder |
 | E10 · Blizz | Snowballs | Glacial Precipitator and Unending Bowl | 22 powder observed and still rising |
+
+### Basalz on request
+
+Order Basalz Powder at any ME terminal. ME grinds obsidian, which it makes from netherrack, and sends two Pulverized Obsidian per powder to the E12 transposer. One Tier VIII panel needs about 190 powder. Each powder also takes 200 mB of XP.
+
+1. Place an ME Interface at E11, level −11, S16. It touches the west side of the Basalz transposer. The Blizz transposer on its other side must be closed on that face.
+2. Add ME Conduits to the bundles at E11, E10 and E9 on S17, level −11. Join them to the Reconstructor's ME Interface at E8. That branch had five free channels. The cable above the drawers looks closer, but its supply line is full.
+3. Set the transposer's west side to input and output. Close its bottom side so finished powder leaves through the interface. The upper drawer still works for hand loading.
+4. Load the pattern **2 Pulverized Obsidian → 1 Basalz Powder** and set the interface priority to **10**. At equal priority ME chose the finite Basalz Rods in the crusher.
+
+The first order for eight took four obsidian and returned eight powder. A Basic transposer needs 40 seconds per powder. One Auxiliary Reception Coil fills its only slot and brings that to 22 seconds.
 
 **E16 sulfur feed.** Yellow still delivers sulfur from the fuel line to the E9 drawer. Orange extracts from the east side of that drawer and runs east in the same bundles along S7 at level −6. At E16, descend to −8 and turn south to S15. Go east to E17, descend to −10 at S15, then move south to S16. Insert west into the top drawer at E16. It holds 64 sulfur and has no void upgrade. This extension uses no extra ME channel.
 

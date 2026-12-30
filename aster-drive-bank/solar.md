@@ -11,9 +11,11 @@ The independent [64k CPU](../me-hub/southwest-workshop/west-feed.json) delivered
 To reproduce the material estimate, use the [withdrawals from this order](example-64k.json).
 
 ```sh
-python3 solar_order.py 6 4 --installed --stock example-64k.json
-python3 solar_stage.py 6 4 --max-starters 128 --max-units 2655 --stock example-64k.json
+python3 solar_order.py 6 4 --installed --spare-first --stock example-64k.json
+python3 solar_stage.py 6 4 --max-starters 128 --max-units 2655 --spare-first --stock example-64k.json
 ```
+
+`--spare-first` replays an order from before Basalz Powder came from obsidian. Leave it out for a new order. The planner then uses netherrack and falls back to stored Basalz Rods.
 
 The exact totals are in `largeCpuTrial` in [solar-grids.json](solar-grids.json). Use the ME confirmation window for the current byte count. A shortage in an external tank or infuser can stop an accepted order.
 
@@ -46,7 +48,7 @@ Keep freshly crafted panels in ME until they reach their intended tier. Check th
 Run this command from the `aster-drive-bank` folder to replay the parallel production example.
 
 ```sh
-python3 solar_stage.py 6 2 --stock example-vi.json
+python3 solar_stage.py 6 2 --spare-first --stock example-vi.json
 ```
 
 The example contains only the exact withdrawals and the two existing Tier VI panels. The planner asks for **two additional Tier VI panels** and expects four after delivery. It counts 736 outputs including intermediates. This matched the live request, which used 3,868 bytes.
@@ -60,7 +62,7 @@ The planner uses whole batches. Tier II yields four. The other panel patterns yi
 Run the [second roof order](example-viii.json) from this directory with the compressor loaded.
 
 ```sh
-python3 solar_stage.py 8 2 --stock example-viii.json --osmium-stock 23
+python3 solar_stage.py 8 2 --spare-first --stock example-viii.json --osmium-stock 23
 ```
 
 ME delivered two more Tier VIII panels in a single 5,433-byte order. It started with eight Tier I panels, two each of V, VI and VII, three Cells VI and **two activated Enhanced Ender Cores**. The example includes the other exact withdrawals. The compressor supplied 16 Refined Obsidian Ingots using its own osmium reserve.
@@ -189,7 +191,7 @@ North slots 28 through 31 make Pyrotheum, Cryotheum, Aerotheum and Petrotheum. S
 
 A 152-byte request delivered four Mana Dust. ME scheduled four of each component dust, using eight Redstone, four each of Blaze, Blizz, Blitz and Basalz Powder and two each of Sulfur, Snowballs, Niter and Pulverized Obsidian. This trial drew four RF Powder from storage.
 
-The [crusher](crusher.json) can replenish Blitz Powder for Aerotheum and Basalz Powder for Petrotheum in batches of four. When planning Mana Dust, count stored powder first, then reserve one matching rod per four missing powder, rounding up. Check Blaze and Blizz separately.
+ME makes Basalz Powder for Petrotheum [from obsidian](../hub-service-walk/thermal/README.md#basalz-on-request). The [crusher](crusher.json) replenishes Blitz Powder for Aerotheum in batches of four, and Basalz Powder too if obsidian runs out. When planning Mana Dust, count stored powder first, then reserve one Blitz Rod per four missing Blitz Powder, rounding up. Check Blaze and Blizz separately.
 
 ## Brown slime for Tier V
 

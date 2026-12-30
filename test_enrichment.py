@@ -43,7 +43,9 @@ class Enrichment(unittest.TestCase):
         self.assertEqual(station["upgrades"], [{"socket": 1, "item": "appliedenergistics2:material@58"}])
         self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 11)))
         for r in station["process"]:
-            self.assertEqual(self.book["recipes"][r["output"]], {
+            # Basalz Powder comes from obsidian first. The rod recipe here is the spare.
+            shelf = "fallbackRecipes" if r["output"] in self.book["fallbackRecipes"] else "recipes"
+            self.assertEqual(self.book[shelf][r["output"]], {
                 "yieldPerOperation": r["make"], "ingredients": {r["input"]: r["take"]}})
         for entry, meta in zip(station["process"][7:9], (2050, 2052)):
             self.assertEqual(entry["input"], f"thermalfoundation:material@{meta}")

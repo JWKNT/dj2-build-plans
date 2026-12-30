@@ -10,13 +10,14 @@ panels = [r['item'] for r in json.loads((folder/'solar-grids.json').read_text())
 recipes = json.loads((folder/'recursive-orders.json').read_text())['recipes']
 
 
-def stage(tier, amount, stock, max_starters=32, max_units=1060, osmium_stock=None):
+def stage(tier, amount, stock, max_starters=32, max_units=1060, osmium_stock=None,
+          spare_first=False):
     """Credit stock at lower tiers and count the target as new panels."""
     if type(max_starters) is not int or max_starters < 0 or type(max_units) is not int or max_units < 1:
         raise ValueError('Choose a nonnegative starter limit and a positive output limit')
     if not isinstance(stock, dict):
         raise ValueError('Use an item ID to count mapping for stock')
-    target = order(tier, amount, stock, installed=True, osmium_stock=osmium_stock)
+    target = order(tier, amount, stock, installed=True, osmium_stock=osmium_stock, spare_first=spare_first)
     result = dict(target=panels[tier-1], additional=amount, supply=target['supply'], nextOrder=None)
     for i in range(tier-1, -1, -1):
         key = panels[i]
@@ -27,7 +28,7 @@ def stage(tier, amount, stock, max_starters=32, max_units=1060, osmium_stock=Non
         wanted = min(target['make'].get(key, 0), cap)
         wanted -= wanted % size
         for n in range(wanted, 0, -size):
-            lot = order(i+1, n, stock, installed=True, osmium_stock=osmium_stock)
+            lot = order(i+1, n, stock, installed=True, osmium_stock=osmium_stock, spare_first=spare_first)
             if lot['supply']:
                 continue
             if osmium_stock is not None and lot['osmiumCompressor']['ingotsToLoad']:
@@ -50,6 +51,7 @@ if __name__ == '__main__':
     parser.add_argument('--max-starters', type=int, default=32, help='Limit newly made Tier I panels')
     parser.add_argument('--max-units', type=int, default=1060, help='Limit all recipe outputs including intermediates')
     parser.add_argument('--osmium-stock', type=int, help='Osmium ingots already loaded in the compressor')
+    parser.add_argument('--spare-first', action='store_true', help='Use the older second recipes, as recorded orders did')
     args = parser.parse_args()
     print(json.dumps(stage(args.tier, args.amount, json.loads(args.stock.read_text()),
-                           args.max_starters, args.max_units, args.osmium_stock), indent=2))
+                           args.max_starters, args.max_units, args.osmium_stock, args.spare_first), indent=2))

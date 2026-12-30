@@ -736,5 +736,77 @@
       -11,
       16
     ]
+  },
+  "basalzOrder": {
+    "interface": {
+      "at": [
+        11,
+        -11,
+        16
+      ],
+      "item": "appliedenergistics2:interface@0",
+      "priority": 10,
+      "blocking": false
+    },
+    "conduits": {
+      "item": "enderio:item_me_conduit@0",
+      "at": [
+        [
+          11,
+          -11,
+          17
+        ],
+        [
+          10,
+          -11,
+          17
+        ],
+        [
+          9,
+          -11,
+          17
+        ]
+      ],
+      "joins": [
+        8,
+        -11,
+        17
+      ]
+    },
+    "transposer": {
+      "at": [
+        12,
+        -11,
+        16
+      ],
+      "west": "input and output",
+      "down": "closed"
+    },
+    "closedNeighborFace": {
+      "at": [
+        10,
+        -11,
+        16
+      ],
+      "face": "east"
+    },
+    "pattern": {
+      "inputs": {
+        "thermalfoundation:material@770": 2
+      },
+      "outputs": {
+        "thermalfoundation:material@2053": 1
+      }
+    },
+    "fluidMBPerPowder": 200,
+    "additionalMEChannels": 1,
+    "trial": {
+      "requested": 8,
+      "withdrawals": {
+        "minecraft:obsidian@0": 4
+      },
+      "received": 8,
+      "secondsPerPowder": 40
+    }
   }
 }

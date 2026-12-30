@@ -399,7 +399,7 @@ class SolarChain(unittest.TestCase):
         stock = json.loads((self.folder / "example-64k.json").read_text())
         self.assertEqual(trial["inputs"], stock)
         self.assertFalse(any(k.startswith("solarflux:solar_panel_") for k in stock))
-        result = self.order(6, 4, stock, installed=True)
+        result = self.order(6, 4, stock, installed=True, spare_first=True)
         self.assertFalse(result["supply"])
         self.assertEqual(trial["jobs"], result["make"])
         for tier in range(1, 7):
