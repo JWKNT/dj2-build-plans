@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 1,
+ "revision": 2,
  "anchor": "the center floor tile under the future main controller",
  "axes": [
   "east",
@@ -15,31 +15,11 @@
    2
   ],
   "item": "immersiveengineering:connector@4",
-  "column": "Ender Energy Conduits from height 16 down to 4 above the controller",
+  "column": "One Ender Energy Conduit at height 16 keeps the connector in place. The upper Powercell sits below it.",
   "buffer": 32768
  },
  "conduit": "enderio:item_power_conduit@2",
  "run": [
-  [
-   -2,
-   4,
-   1
-  ],
-  [
-   -1,
-   4,
-   1
-  ],
-  [
-   0,
-   4,
-   1
-  ],
-  [
-   0,
-   3,
-   1
-  ],
   [
    0,
    2,
@@ -189,8 +169,64 @@
   "max_connectors_on_relay": 2
  },
  "start_order": [
+  "Link both cells and set their sides on a bench. They keep card and sides when picked up.",
+  "Take the old conduits off, set the lower cell, then the upper cell.",
   "Hang the first connector wire and watch it for a minute.",
   "Hang the second connector wire.",
   "Reconnect the branches one at a time."
- ]
+ ],
+ "cells": {
+  "item": "rftools:powercell_advanced@0",
+  "per_side_FE_per_tick": 20000,
+  "store_FE_each": 4000000,
+  "network": "Both cells hold a Powercell Card with the same number. Put a second card in the lower card slot of the first cell to copy it.",
+  "roof": {
+   "at": [
+    -2,
+    15,
+    2
+   ],
+   "sides": {
+    "up": "input"
+   }
+  },
+  "controller": {
+   "at": [
+    0,
+    3,
+    1
+   ],
+   "sides": {
+    "all": "output"
+   },
+   "feeds": [
+    "main controller at (0, 3, 2)",
+    "conduit at (0, 2, 1)"
+   ]
+  }
+ },
+ "roof_conduit": [
+  -2,
+  16,
+  2
+ ],
+ "closed": [
+  {
+   "at": [
+    -2,
+    13,
+    2
+   ],
+   "now": "minecraft:concrete@2"
+  },
+  {
+   "at": [
+    -2,
+    14,
+    2
+   ],
+   "now": "chisel:tyrian@15"
+  }
+ ],
+ "removed": "Four conduits behind the controller and the column from height 15 down to 4."
 }

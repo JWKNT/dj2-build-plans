@@ -187,9 +187,17 @@ The [transport split](transport-split.json) uses two faces of the lower controll
 
 Run glass cable north at (1, −3, −5) and (1, −3, −6). Turn up at the second block to meet the existing north line. Leave (1, −2, −5) empty. Bridging that gap sent both routes through the upper cable and disconnected Daybreak. Check both the northern storage bus and the upward Daybreak bus after any change. Allow time for the device status to refresh.
 
+### Controller cabinet
+
+The [cabinet drawing](controller-cabinet.json) hides every cable around the main controller with ordinary blocks, no covers and no facades. A front panel closes the bay below the energy cells. A rim one block high runs around the open back and carries a shelf for trophies. A lit pilaster stands around the cable that feeds the crafting processors on the west side. The cable that used to show in the east wall runs down the free shaft inside.
+
+Keep the three positions in `keep_free` empty. The floor hatch opens there and people step out of it to the east.
+
 ### Power
 
-The [roof feed](roof-feed.json) supplies the Foundry, the Viaduct and Daybreak. It starts at the high voltage connector above the main controller, which also feeds ME. Fifteen Ender Energy Conduits run down inside the controller cabinet and under the floor. Two MV connectors at (0, −2, 6) and (−1, −2, 7) each have their own insulated wire to the relay at (7, −3, 12).
+The [roof feed](roof-feed.json) supplies the Foundry, the Viaduct and Daybreak. It starts at the high voltage connector above the main controller, which also feeds ME. Two linked Advanced Powercells carry the power through the dome, so no line hangs in the hall. The upper cell at (−2, 15, 2) takes in from above. The lower cell at (0, 3, 1) stands behind the controller, feeds it directly and passes the rest to eleven Ender Energy Conduits below. Two MV connectors at (0, −2, 6) and (−1, −2, 7) each have their own insulated wire to the relay at (7, −3, 12).
+
+A cell passes 20,000 FE per tick on each side and stores 4,000,000 FE. The pair keeps the hall running for minutes if the roof line stops. Link the cells and set their sides on a bench first, since a cell keeps its card and its sides when you pick it up. Leave the conduit at (−2, 16, 2) in place. The connector above it drops together with its wire as soon as the block below it is air.
 
 **Never add a third connector to that relay.** Each MV connector passes up to 8,192 FE per tick and the electrum wire burns above 16,384. Two connectors cannot overload it.
 

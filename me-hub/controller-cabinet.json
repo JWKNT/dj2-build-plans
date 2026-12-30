@@ -1,0 +1,404 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "anchor": "the center floor tile under the main controller",
+ "axes": [
+  "east",
+  "up",
+  "south"
+ ],
+ "status": "Built",
+ "blocks": [
+  {
+   "part": "front panel",
+   "at": [
+    -1,
+    1,
+    3
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "front panel",
+   "at": [
+    0,
+    1,
+    3
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "front panel",
+   "at": [
+    1,
+    1,
+    3
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "front panel",
+   "at": [
+    -1,
+    2,
+    3
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "front panel",
+   "at": [
+    0,
+    2,
+    3
+   ],
+   "block": "minecraft:concrete@2"
+  },
+  {
+   "part": "front panel",
+   "at": [
+    1,
+    2,
+    3
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    1,
+    1
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    2,
+    1
+   ],
+   "block": "minecraft:concrete@9"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    3,
+    1
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    1,
+    3
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    2,
+    3
+   ],
+   "block": "minecraft:concrete@9"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    3,
+    3
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -4,
+    1,
+    2
+   ],
+   "block": "chisel:glowstone1@15"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -4,
+    2,
+    2
+   ],
+   "block": "minecraft:concrete@2"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -4,
+    3,
+    2
+   ],
+   "block": "chisel:glowstone1@15"
+  },
+  {
+   "part": "cable pilaster",
+   "at": [
+    -3,
+    4,
+    2
+   ],
+   "block": "chisel:glowstone1@15"
+  },
+  {
+   "part": "rim",
+   "at": [
+    -2,
+    3,
+    -2
+   ],
+   "block": "minecraft:concrete@9"
+  },
+  {
+   "part": "rim",
+   "at": [
+    -1,
+    3,
+    -2
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "rim",
+   "at": [
+    0,
+    3,
+    -2
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "rim",
+   "at": [
+    1,
+    3,
+    -2
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "rim",
+   "at": [
+    2,
+    3,
+    -2
+   ],
+   "block": "minecraft:concrete@9"
+  },
+  {
+   "part": "rim",
+   "at": [
+    -2,
+    3,
+    -1
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "rim",
+   "at": [
+    -2,
+    3,
+    0
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "rim",
+   "at": [
+    -2,
+    3,
+    1
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "rim",
+   "at": [
+    2,
+    3,
+    -1
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "rim",
+   "at": [
+    2,
+    3,
+    0
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "rim",
+   "at": [
+    2,
+    3,
+    1
+   ],
+   "block": "chisel:tyrian@13"
+  },
+  {
+   "part": "east wall",
+   "at": [
+    2,
+    1,
+    0
+   ],
+   "block": "chisel:tyrian@15"
+  },
+  {
+   "part": "east wall",
+   "at": [
+    2,
+    2,
+    0
+   ],
+   "block": "chisel:tyrian@13"
+  }
+ ],
+ "machines": [
+  {
+   "at": [
+    1,
+    3,
+    3
+   ],
+   "item": "appliedenergistics2:dense_energy_cell@0",
+   "why": "third cell above the front panel"
+  },
+  {
+   "at": [
+    0,
+    3,
+    1
+   ],
+   "item": "rftools:powercell_advanced@0",
+   "why": "see roof-feed.json"
+  }
+ ],
+ "moved_cable": {
+  "channels": 7,
+  "from": [
+   [
+    2,
+    2,
+    0
+   ],
+   [
+    2,
+    1,
+    0
+   ]
+  ],
+  "to": [
+   [
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0
+   ]
+  ],
+  "why": "The last block joins the cable below the wall. Going one lower at (1, −1, 0) would touch a second line and join both."
+ },
+ "shelf": {
+  "row": [
+   [
+    -2,
+    4,
+    -2
+   ],
+   [
+    -1,
+    4,
+    -2
+   ],
+   [
+    0,
+    4,
+    -2
+   ],
+   [
+    1,
+    4,
+    -2
+   ],
+   [
+    2,
+    4,
+    -2
+   ],
+   [
+    -2,
+    4,
+    -1
+   ],
+   [
+    -2,
+    4,
+    0
+   ],
+   [
+    -2,
+    4,
+    1
+   ],
+   [
+    2,
+    4,
+    -1
+   ],
+   [
+    2,
+    4,
+    0
+   ],
+   [
+    2,
+    4,
+    1
+   ]
+  ],
+  "use": "trophies"
+ },
+ "keep_free": [
+  [
+   3,
+   1,
+   2
+  ],
+  [
+   3,
+   1,
+   3
+  ],
+  [
+   4,
+   1,
+   3
+  ]
+ ]
+}
