@@ -56,7 +56,7 @@ class WestFeed(unittest.TestCase):
         self.assertEqual(tray['filter']['slot'],'extract')
         parts = [row['output'] for row in run['mixed_trial']]
         extra = ['appliedenergistics2:material@'+str(i) for i in (22,23,24)]
-        extra += ['contenttweaker:printed_methodolgy_circuit@0','contenttweaker:methodology_processor@0']
+        extra += ['contenttweaker:printed_methodolgy_circuit@0','contenttweaker:methodology_processor@0','contenttweaker:operation_processor@0']
         self.assertEqual(tray['filter']['item'],'enderio:item_advanced_item_filter@0')
         self.assertEqual(tray['filter']['allow'],parts+extra)
         self.assertTrue(tray['filter']['matchNBT'])
@@ -73,7 +73,7 @@ class WestFeed(unittest.TestCase):
         self.assertEqual(route['sign'],[-9,4,7])
         self.assertTrue(all(len(line)<=15 for line in route['label']))
         recipes=d['interface']['patterns']
-        self.assertEqual(len(recipes),5)
+        self.assertEqual(len(recipes),6)
         for index,(pattern,trial) in enumerate(zip(recipes,run['mixed_trial']),1):
             self.assertEqual(pattern['slot'],index)
             self.assertEqual(pattern['inputs'],{trial['input']:1})
@@ -107,6 +107,7 @@ class WestFeed(unittest.TestCase):
         printed = [next(iter(p['outputs'])) for p in w['interface']['patterns']]
         finished = ['appliedenergistics2:material@' + str(i) for i in range(22, 25)]
         finished.append('contenttweaker:methodology_processor@0')
+        finished.append('contenttweaker:operation_processor@0')
         for i, key in enumerate(finished, 1):
             self.assertEqual(d['patterns'][i-1], dict(slot=i, inputs={
                 printed[0]: 1, printed[i]: 1, 'minecraft:redstone@0': 1}, outputs={key: 1}))
@@ -154,6 +155,26 @@ class WestFeed(unittest.TestCase):
         self.assertEqual(cell['access']['at'], [x, y-2, z+1])
         self.assertEqual(cell['access']['connectorAt'], [x-1, y-2, z+1])
 
+
+    def test_operation_station(self):
+        rear = json.loads((folder / 'rear-feed.json').read_text())
+        west = json.loads((folder / 'west-feed.json').read_text())
+        lower = json.loads((folder / 'assembly-feed.json').read_text())
+        cell = rear['operation']
+        x, y, z = cell['machine']['at']
+        self.assertEqual(cell['itemPort']['at'], [x, y, z+1])
+        self.assertIn([x, y-1, z+1], [c['position'] for c in rear['line']])
+        self.assertEqual(cell['additionalChannels'], 0)
+        part, proc = cell['circuit'], 'contenttweaker:operation_processor@0'
+        self.assertEqual(west['interface']['patterns'][5]['inputs'], {cell['itemPort']['filter']['allow'][0]: 1})
+        self.assertEqual(west['interface']['patterns'][5]['outputs'], {part: 1})
+        self.assertIn(part, rear['assembly']['line']['ports'][1]['filter']['allow'])
+        allow = rear['containers'][1]['filter']['allow']
+        self.assertIn(proc, allow)
+        self.assertEqual(len(allow), len(set(allow)))
+        self.assertLessEqual(len(allow), 10)
+        fresh = [r for r in lower['orders'] if r['item'] == proc and r['jobs'].get(part)]
+        self.assertEqual([r['withdrawals']['thermalfoundation:material@136'] for r in fresh], [1])
 
     def test_methodology_orders(self):
         west = json.loads((folder / 'west-feed.json').read_text())

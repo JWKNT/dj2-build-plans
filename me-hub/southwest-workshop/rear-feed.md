@@ -12,11 +12,11 @@ Stand in the south aisle facing north. The left lever hangs on the wall over the
 
 **Never switch both on.** Before manual use, check that the CPU is idle and ask others to hold new orders. After collection, turn the floor lever off first, then restore the wall lever.
 
-The [ME feed and return](west-feed.json) includes the five exact patterns and tested orders. The green return starts at the east chest on the west side. Fit an Advanced Item Filter on extraction. Allow the four prints, the three standard processors, the printed Methodology circuit and the Methodology Processor. Match metadata and NBT. Redstone stays in the tray. This filter determines what can return to ME. The west interface supplies five prints. The second interface supplies four finished processors. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
+The [ME feed and return](west-feed.json) includes the six exact patterns and tested orders. The green return starts at the east chest on the west side. Fit an Advanced Item Filter on extraction. Allow the four prints, the three standard processors, the printed Methodology circuit, the Methodology Processor and the Operation Processor. That fills all ten filter slots. Match metadata and NBT. Redstone stays in the tray. This filter determines what can return to ME. The west interface supplies six prints. The second interface supplies five finished processors. At W12, S7 a single conduit drops to floor level and inserts west into the interface. The separate green assembly circuit beneath the east chest stays independent.
 
 ### Request a print from ME
 
-Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. To request a finished processor instead, search for **Logic Processor**, **Calculation Processor**, **Engineering Processor** or **Methodology Processor**. Use the same switch positions. Leave the east chest empty so it can collect the outputs.
+Search for **Printed**. Choose a part and use the middle mouse button to request it if stock is already visible. Leave the wall switch on and the floor switch off. The west chest receives the ingredient, the east chest catches the print, and the green line returns it to ME. To request a finished processor instead, search for **Logic Processor**, **Calculation Processor**, **Engineering Processor**, **Methodology Processor** or **Operation Processor**. Use the same switch positions. Leave the east chest empty so it can collect the outputs.
 
 ### How the assembly order moves
 
@@ -26,7 +26,7 @@ The [assembly feed](assembly-feed.json) branches east from the last glass cable 
 | --- | --- | --- |
 | W13 | Existing Fluix glass cable | Keep the connection above to the print interface |
 | W12 and W11 | Two Fluix smart cables | One channel east to the assembly interface |
-| W10 | ME Interface | Processing patterns in order, Logic, Calculation, Engineering and Methodology |
+| W10 | ME Interface | Processing patterns in order, Logic, Calculation, Engineering, Methodology and Operation |
 | W9 | Wooden Storage Crate | Buffer one printed circuit, one Printed Silicon and one redstone per unit |
 | W8 | Existing item conduit | Extract from the west on green, always active |
 
@@ -39,6 +39,14 @@ At W11, S7, replace the charcoal floor tile beneath the Logic feed with an uprig
 The existing return conduit at W12, S7 has two independent faces. The **west face** still sends finished items into ME on green. On the **east face**, insert only Osmiridium on red and extract prints on blue. Use metadata matching and disable ore dictionary matching. The green assembly filter above the lower Inscriber now accepts four printed circuits. Keep Printed Silicon on the bottom.
 
 For service, approach from S8 below the counter. Stand on temporary steps two blocks above the raised rail at W11 to open the Inscriber, or W12 to adjust the connector. Remove the steps after use. [Port positions and item IDs](rear-feed.json) use the hall origin.
+
+### Operation station
+
+One more Inscriber stands on top of the Calculation press at W10, S6, two blocks above the floor line. Seat the Inscriber Operation Press in its top slot. Put one Item Conduit behind it at W10, S7. It joins the conduit below, so the station needs no channel and no new wire. On its north face insert only Mithril on red and extract on green, always active.
+
+Two filters each take one more entry. Add the Printed Operation Circuit to the filter above the lower Inscriber and the Operation Processor to the return filter at the east chest. The print recipe goes in slot six of the west interface, the processor recipe in slot five of the assembly interface.
+
+An order for one processor with no prints in stock used one Mithril, one silicon and one redstone. It took 30 bytes and arrived within 20 seconds.
 
 ### Test orders
 

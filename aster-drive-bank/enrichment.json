@@ -111,6 +111,13 @@
       "take": 1,
       "output": "minecraft:glowstone_dust@0",
       "make": 4
+    },
+    {
+      "slot": 15,
+      "input": "minecraft:coal@0",
+      "take": 1,
+      "output": "mekanism:compressedcarbon@0",
+      "make": 1
     }
   ]
 }

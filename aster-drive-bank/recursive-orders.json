@@ -3138,6 +3138,26 @@
       "ingredients": {
         "minecraft:string@0": 4
       }
+    },
+    "mekanism:compressedcarbon@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:coal@0": 1
+      }
+    },
+    "contenttweaker:printed_operation_circuit@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@136": 1
+      }
+    },
+    "contenttweaker:operation_processor@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:printed_operation_circuit@0": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      }
     }
   },
   "receipts": [

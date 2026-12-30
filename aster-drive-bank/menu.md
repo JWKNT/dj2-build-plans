@@ -1,6 +1,6 @@
 # What ME can make
 
-**423 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**426 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -153,10 +153,12 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Melodic Capacitor | 1 | 2 × Crystalline Capacitor, 2 × Dark Soularium Ingot, 2 × Melodic Alloy Ingot |
 | Methodology Processor | 1 | 1 × Printed Methodology Circuit, 1 × Printed Silicon, 1 × Redstone |
 | Octadic Capacitor | 1 | 2 × Double-Layer Capacitor, 2 × Glowstone Ingot, 2 × Vibrant Alloy Ingot |
+| Operation Processor | 1 | 1 × Printed Operation Circuit, 1 × Printed Silicon, 1 × Redstone |
 | Printed Calculation Circuit | 1 | 1 × Pure Certus Quartz Crystal |
 | Printed Engineering Circuit | 1 | 1 × Diamond |
 | Printed Logic Circuit | 1 | 1 × Gold Ingot |
 | Printed Methodology Circuit | 1 | 1 × Osmiridium Ingot |
+| Printed Operation Circuit | 1 | 1 × Mithril Ingot |
 | Printed Silicon | 1 | 1 × Silicon |
 | Ultimate Control Circuit | 1 | 4 × Atomic Alloy, 4 × Lunar Reactive Dust, 1 × Elite Control Circuit |
 
@@ -345,6 +347,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Bronze Blend | 1 | 1 × Bronze Ingot |
 | Certus Quartz Dust | 1 | 1 × Certus Quartz Crystal |
 | Coke Dust | 1 | 1 × Coal Coke |
+| Compressed Carbon | 1 | 1 × Coal |
 | Compressed Obsidian | 1 | 1 × Refined Obsidian Dust |
 | Compressed Redstone | 1 | 1 × Redstone |
 | Conduit Binder | 1 | 1 × Conduit Binder Composite |
@@ -502,7 +505,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 |---|---:|
 | Glass | 14 |
 | Iron Ingot | 13 |
-| Operation Processor | 7 |
 | Lithium Ingot | 6 |
 | Bone Meal | 5 |
 | Cobblestone | 5 |
@@ -523,6 +525,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Blaze Powder | 2 |
 | Cactus | 2 |
 | Charcoal | 2 |
+| Coal | 2 |
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
@@ -543,10 +546,8 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Charged Certus Quartz Ore | 1 |
 | Chorus Fruit | 1 |
 | Cloud Berry | 1 |
-| Coal | 1 |
 | Coal Coke | 1 |
 | Cocoa Beans | 1 |
-| Compressed Carbon | 1 |
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
 | Creeper Head | 1 |

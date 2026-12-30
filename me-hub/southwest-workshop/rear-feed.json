@@ -46,7 +46,8 @@
           "appliedenergistics2:material@23",
           "appliedenergistics2:material@24",
           "contenttweaker:printed_methodolgy_circuit@0",
-          "contenttweaker:methodology_processor@0"
+          "contenttweaker:methodology_processor@0",
+          "contenttweaker:operation_processor@0"
         ],
         "matchMetadata": true,
         "oreDictionary": false,
@@ -532,7 +533,8 @@
               "contenttweaker:printed_methodolgy_circuit@0",
               "appliedenergistics2:material@18",
               "appliedenergistics2:material@16",
-              "appliedenergistics2:material@17"
+              "appliedenergistics2:material@17",
+              "contenttweaker:printed_operation_circuit@0"
             ],
             "matchMetadata": true,
             "oreDictionary": false
@@ -672,5 +674,38 @@
         8
       ]
     }
+  },
+  "operation": {
+    "machine": {
+      "at": [
+        -10,
+        2,
+        6
+      ],
+      "item": "appliedenergistics2:inscriber@0"
+    },
+    "itemPort": {
+      "at": [
+        -10,
+        2,
+        7
+      ],
+      "face": "north",
+      "insert": "red",
+      "extract": "green",
+      "redstone": "always active",
+      "filter": {
+        "slot": "insert",
+        "item": "enderio:item_basic_item_filter@0",
+        "allow": [
+          "thermalfoundation:material@136"
+        ],
+        "matchMetadata": true,
+        "oreDictionary": false
+      }
+    },
+    "plate": "contenttweaker:inscriber_operation_press@0",
+    "circuit": "contenttweaker:printed_operation_circuit@0",
+    "additionalChannels": 0
   }
 }

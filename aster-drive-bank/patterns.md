@@ -405,7 +405,7 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
-Slots 21 to 27 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+Slots 24 to 27 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
@@ -570,7 +570,7 @@ With one Certus Quartz Crystal and two Printed Calculation Circuits in storage, 
 
 Slot eleven turns one Charged Certus Quartz Ore into four Charged Certus Quartz Crystals. Slot twelve enriches one Fluix Seed into one Pure Fluix Crystal. Use the northeast assembler’s slot 35 for seeds.
 
-Slot thirteen turns one Diamond Ore into two Diamonds. Slot fourteen turns one Glowstone block into four Glowstone Dust, so ME can request dust directly from laser output.
+Slot thirteen turns one Diamond Ore into two Diamonds. Slot fourteen turns one Glowstone block into four Glowstone Dust, so ME can request dust directly from laser output. Slot fifteen turns one Coal into one Compressed Carbon.
 
 Slot nine returned twelve Lapis Lazuli from one ore. The stock rose from five to seventeen. The order used 21 bytes. Use the processed lapis for Industrial Dye Blend.
 

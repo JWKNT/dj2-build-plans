@@ -100,6 +100,17 @@
       "outputs": {
         "contenttweaker:methodology_processor@0": 1
       }
+    },
+    {
+      "slot": 5,
+      "inputs": {
+        "contenttweaker:printed_operation_circuit@0": 1,
+        "appliedenergistics2:material@20": 1,
+        "minecraft:redstone@0": 1
+      },
+      "outputs": {
+        "contenttweaker:operation_processor@0": 1
+      }
     }
   ],
   "orders": [
@@ -247,6 +258,37 @@
         "plustic:osmiridiumingot@0": 3
       },
       "received": 3
+    },
+    {
+      "item": "contenttweaker:operation_processor@0",
+      "count": 2,
+      "bytes": 42,
+      "jobs": {
+        "appliedenergistics2:material@20": 2,
+        "contenttweaker:operation_processor@0": 2
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 2,
+        "contenttweaker:printed_operation_circuit@0": 2,
+        "minecraft:redstone@0": 2
+      },
+      "received": 2
+    },
+    {
+      "item": "contenttweaker:operation_processor@0",
+      "count": 1,
+      "bytes": 30,
+      "jobs": {
+        "appliedenergistics2:material@20": 1,
+        "contenttweaker:operation_processor@0": 1,
+        "contenttweaker:printed_operation_circuit@0": 1
+      },
+      "withdrawals": {
+        "appliedenergistics2:material@5": 1,
+        "minecraft:redstone@0": 1,
+        "thermalfoundation:material@136": 1
+      },
+      "received": 1
     }
   ]
 }

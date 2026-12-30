@@ -124,7 +124,7 @@ class InscriberFeed(unittest.TestCase):
         self.assertEqual([p["face"] for p in (chest, top, side, bottom)],
                          ["up","down","west","up"])
         outputs = [row["output"] for row in self.d["mixed_trial"]]
-        for port, allowed in [(top, outputs[1:]+["contenttweaker:printed_methodolgy_circuit@0"]),(side,["minecraft:redstone@0"]),(bottom,outputs[:1])]:
+        for port, allowed in [(top, outputs[1:]+["contenttweaker:printed_methodolgy_circuit@0","contenttweaker:printed_operation_circuit@0"]),(side,["minecraft:redstone@0"]),(bottom,outputs[:1])]:
             self.assertEqual(port["insert"],"green")
             self.assertEqual(port["filter"]["slot"],"insert")
             self.assertCountEqual(port["filter"]["allow"],allowed)
