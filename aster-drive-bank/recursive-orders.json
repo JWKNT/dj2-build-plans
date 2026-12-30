@@ -2158,6 +2158,80 @@
         "integrateddynamics:crystalized_menril_chunk@0": 6,
         "enderio:item_power_conduit@2": 3
       }
+    },
+    "appliedenergistics2:material@7": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "appliedenergistics2:fluix_block@0": 1
+      }
+    },
+    "appliedenergistics2:material@9": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "plustic:osmiridiumingot@0": 4,
+        "appliedenergistics2:material@7": 4,
+        "minecraft:ender_pearl@0": 1
+      }
+    },
+    "appliedenergistics2:part@380": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@22": 2,
+        "appliedenergistics2:material@43": 1,
+        "appliedenergistics2:part@180": 1,
+        "appliedenergistics2:material@44": 1
+      }
+    },
+    "appliedenergistics2:part@220": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 3,
+        "appliedenergistics2:part@260": 1,
+        "mekanism:atomicalloy@0": 1,
+        "appliedenergistics2:part@240": 1
+      }
+    },
+    "appliedenergistics2:controller@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:smooth_sky_stone_block@0": 4,
+        "appliedenergistics2:material@24": 2,
+        "appliedenergistics2:material@7": 2,
+        "contenttweaker:energized_certus_quartz_crystal@0": 1
+      }
+    },
+    "appliedenergistics2:inscriber@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 4,
+        "minecraft:sticky_piston@0": 2,
+        "appliedenergistics2:material@7": 1,
+        "contenttweaker:energized_certus_quartz_crystal@0": 1
+      }
+    },
+    "industrialforegoing:laser_drill@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "industrialforegoing:plastic@0": 4,
+        "contenttweaker:steaming_restonia_crystal@0": 4,
+        "teslacorelib:machine_case@0": 1
+      }
+    },
+    "mekanism:basicblock2@7": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 4,
+        "alchemistry:ingot@3": 4,
+        "contenttweaker:ingot_of_elevation@0": 1
+      }
+    },
+    "mekanism:basicblock2@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:brick_block@0": 4,
+        "thermalfoundation:material@320": 4,
+        "contenttweaker:ingot_of_elevation@0": 1
+      }
     }
   },
   "receipts": [

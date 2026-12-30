@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fifth assembler
 
-The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 18 patterns. One Pattern Expansion Card opens slots 10 through 18, and all of them are in use.
+The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 27 patterns. Two Pattern Expansion Cards open slots 10 through 27, and all of them are in use.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -26,6 +26,15 @@ The W7 bay stands one block west of W6. Service it from the same stand under the
 | 16 | ME Drive | An Energy Acceptor in the center, Engineering Processors on the four sides and Radiator Blocks in the corners. |
 | 17 | ME IO Port | Quartz Glass across the top. A Logic Processor in the center with ME Glass Cables beside it. ME Drives in both lower corners around a Steel Plate. |
 | 18 | 3 Logic Cables | Ender Energy Conduits across the middle. Crystalized Menril Chunks fill both other rows. |
+| 19 | 4 Fluix Crystals | One Fluix Block in the first cell. |
+| 20 | Fluix Pearl | An Ender Pearl in the center, Fluix Crystals on the four sides and Osmiridium Ingots in the corners. |
+| 21 | ME Terminal | An Illuminated Panel in the center. Logic Processors above and below, a Formation Core on the left and an Annihilation Core on the right. |
+| 22 | ME Storage Bus | Steel Plates across the top. An Export Bus, an Atomic Alloy and an Import Bus across the middle. |
+| 23 | ME Controller | An Energized Certus Quartz Crystal in the center, Engineering Processors above and below, Fluix Crystals left and right and Sky Stone Blocks in the corners. |
+| 24 | Inscriber | Steel Plates in the corners, Sticky Pistons above and below, a Fluix Crystal on the left and an Energized Certus Quartz Crystal on the right. The center stays empty. |
+| 25 | Laser Drill | A Machine Case in the center, Steaming Restonia Crystals on the four sides and Plastic in the corners. |
+| 26 | 4 Boiler Casings | An Elevatium Ingot in the center, Lithium Ingots on the four sides and Dark Steel Ingots in the corners. |
+| 27 | 4 Thermal Evaporation Blocks | An Elevatium Ingot in the center, Copper Plates on the four sides and Bricks in the corners. |
 
 Speed Upgrades use Osmium Dust, which the Crusher makes from Osmium Ingots on request.
 

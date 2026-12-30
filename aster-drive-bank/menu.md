@@ -1,6 +1,6 @@
 # What ME can make
 
-**296 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**305 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -101,6 +101,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Boiler Casing | 4 | 4 × Dark Steel Ingot, 4 × Lithium Ingot, 1 × Elevatium Ingot |
 | Crafting Base | 1 | 2 × Birch Wood, 2 × Birch Wood Planks |
 | Ender Casing | 1 | 4 × Block of Enderium, 4 × Empowered Diamatine Crystal, 1 × Iron Casing |
 | Industrial Machine Chassis | 1 | 4 × Dark Steel Ingot, 4 × Industrial Dye Blend, 1 × Simple Machine Chassis |
@@ -275,6 +276,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Empowered Palis Crystal | 1 | 1 × Enderium Base, 1 × Lead Gear, 1 × Moonglow Leaf, 1 × Palis Crystal, 1 × Prismarine Shard |
 | Empowered Restonia Crystal | 1 | 1 × Bricks, 1 × Infernal Bulb, 1 × Redstone Alloy Ingot, 1 × Restonia Crystal, 1 × Signalum Gear |
 | Energized Certus Quartz Crystal | 1 | 1 × Certus Quartz Crystal |
+| Fluix Crystal | 4 | 1 × Fluix Block |
 | Fluix Seed | 2 | 1 × Fluix Dust, 1 × Sand |
 | Glod Crystal | 1 | 1 × Gold Ingot |
 | Grains of Piezallity | 1 | 1 × Pulsating Crystal |
@@ -355,17 +357,24 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Energy Acceptor | 1 | 4 × ME Glass Cable - Fluix, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
+| Fluix Pearl | 1 | 4 × Fluix Crystal, 4 × Osmiridium Ingot, 1 × Ender Pearl |
 | Hopper | 1 | 5 × Iron Plate, 1 × Chest |
 | Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
+| Inscriber | 1 | 4 × Steel Plate, 2 × Sticky Piston, 1 × Energized Certus Quartz Crystal, 1 × Fluix Crystal |
+| Laser Drill | 1 | 4 × Plastic, 4 × Steaming Restonia Crystal, 1 × Machine Case |
+| ME Controller | 1 | 4 × Sky Stone Block, 2 × Engineering Processor, 2 × Fluix Crystal, 1 × Energized Certus Quartz Crystal |
 | ME Drive | 1 | 4 × Engineering Processor, 4 × Radiator Block, 1 × Energy Acceptor |
 | ME Export Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Formation Core, 1 × Piston |
 | ME IO Port | 1 | 3 × Quartz Glass, 2 × ME Drive, 2 × ME Glass Cable - Fluix, 1 × Logic Processor, 1 × Steel Plate |
 | ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
+| ME Storage Bus | 1 | 3 × Steel Plate, 1 × Atomic Alloy, 1 × ME Export Bus, 1 × ME Import Bus |
+| ME Terminal | 1 | 2 × Logic Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Illuminated Panel |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
+| Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
 
 ## Raw stock
 
@@ -375,15 +384,16 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 |---|---:|
 | Glass | 13 |
 | Iron Ingot | 8 |
+| Ender Pearl | 5 |
 | Sand | 5 |
 | Clay | 4 |
 | Cobblestone | 4 |
-| Ender Pearl | 4 |
 | Stone | 4 |
 | Birch Wood | 3 |
 | Bone Meal | 3 |
 | Grains of Infinity | 3 |
 | Lead Ingot | 3 |
+| Lithium Ingot | 3 |
 | Silicon | 3 |
 | Silver Ingot | 3 |
 | Cactus | 2 |
@@ -391,11 +401,10 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Cinnabar | 2 |
 | Egg | 2 |
 | Energized Dark Dust | 2 |
-| Fluix Crystal | 2 |
 | Forged Cincinnasite Block | 2 |
 | Gravel | 2 |
 | Iridium Ore | 2 |
-| Lithium Ingot | 2 |
+| Sticky Piston | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |
@@ -449,15 +458,16 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Niter | 1 |
 | Osgloglas Ingot | 1 |
 | Pink Slime | 1 |
+| Plastic | 1 |
 | Redstone Ore | 1 |
 | Rose Red | 1 |
 | Sentient Ender | 1 |
+| Sky Stone Block | 1 |
 | Slimeball | 1 |
 | Snowball | 1 |
 | Solidified Experience | 1 |
 | Spirit Herb | 1 |
 | Stalicripe | 1 |
-| Sticky Piston | 1 |
 | String | 1 |
 | Sugar | 1 |
 | Sulfur | 1 |
