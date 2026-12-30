@@ -249,6 +249,20 @@ Use these counts for long-term production planning. Each row covers one pair, in
 
 Large requests can exceed the CPU. Stage the lower tiers and check the live quote after each delivery. For the crystal interaction, see [the activation steps](#tier-viii-supply-plan).
 
+### Prepare for Wyvern
+
+The [three recipes](wyvern-supply.json) are from this pack's Runic Altar, Laser Focus and crafting grid. Look for `wyvernPreparation` in the output of `python3 solar_order.py 9 2 --installed --stock stock.json`. This separate estimate breaks down the missing cores listed in `supply`. Count the finished cores or the ingredients once. These stations still need their own production lines.
+
+With four Tier VIII panels, allow for three new Cells VII and two Wyvern Cores. Each Cell VII batch also takes three Cells VI. Keep those in your estimate even if all four panels are on hand.
+
+| Station | Runs | Total for two panels from four VIII, before stock |
+| --- | ---: | --- |
+| Runic Altar | 2 | 500,000 mana, 2 Livingrock, 2 Nether Stars, 8 Draconic Cores and 8 Draconium Ingots |
+| Laser Focus | 3 | 48 crystal clusters (metadata 11) and 3 Draconic Cores. Supply 32,000 FE/t for 60 ticks total and 3,840,000 laser energy separately |
+| Crafting grid | 11 | 44 Draconium Ingots and 11 each of the five other Draconic Core ingredients |
+
+Count 52 Draconium Ingots for these three stages together. Later tiers also consume earlier cells. Starting a Draconic pair with four Wyvern panels still calls for three Laser Focus runs if you have no Cells VII, Cells VIII or Wyvern Energy Cores.
+
 ## Generator hall roof
 
 **Current layout.** The [roof plan](solar-roof.json) shows four Tier VIII panels in a 2 × 2 square. Each panel has clear sky and a separate Ender Energy Conduit underneath. All four upward connections were checked in place. Keep the west aisle open. The two new displays showed 20,759 FE/t at 63% and 18,282 FE/t at 56% near sunset. The panels share charge.

@@ -1,0 +1,39 @@
+[
+  {
+    "result": "draconicevolution:wyvern_core@0",
+    "count": 1,
+    "method": "botania.runicAltar",
+    "inputs": {
+      "botania:livingrock@0": 1,
+      "minecraft:nether_star@0": 1,
+      "draconicevolution:draconic_core@0": 4,
+      "draconicevolution:draconium_ingot@0": 4
+    },
+    "mana": 250000
+  },
+  {
+    "result": "draconicevolution:wyvern_energy_core@0",
+    "count": 1,
+    "method": "modularmachinery.recipes.laser_focus",
+    "inputs": {
+      "draconicevolution:draconic_core@0": 1,
+      "abyssalcraft:crystalcluster@11": 16
+    },
+    "ticks": 20,
+    "energyPerTick": 32000,
+    "laserEnergy": 1280000
+  },
+  {
+    "result": "draconicevolution:draconic_core@0",
+    "count": 1,
+    "method": "minecraft.crafting",
+    "inputs": {
+      "contenttweaker:galactic_ingot@0": 1,
+      "draconicevolution:draconium_ingot@0": 4,
+      "lightningcraft:ingot@2": 1,
+      "contenttweaker:plasma_core@0": 1,
+      "contenttweaker:solar_ingot@0": 1,
+      "contenttweaker:corrupted_light_ingot@0": 1
+    }
+  }
+]

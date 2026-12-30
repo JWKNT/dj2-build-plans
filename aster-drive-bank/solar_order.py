@@ -67,6 +67,27 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
 
     get(panel, amount, ())
     result = {"make": dict(jobs), "supply": dict(costs), "remaining": dict(+inventory)}
+    if tier >= 9 and (installed or upstream):
+        # Keep off-network work separate. Use only the stock left after the ME job.
+        recipes = json.loads(Path(__file__).with_name('wyvern-supply.json').read_text())
+        cores, energy, basic = recipes
+        rune = costs[cores['result']]
+        laser = costs[energy['result']]
+        if rune or laser:
+            need = Counter()
+            for recipe, count in ((cores, rune), (energy, laser)):
+                for item, units in recipe['inputs'].items():
+                    need[item] += count * units
+            craft = max(0, need.pop(basic['result']) - inventory[basic['result']])
+            for item, units in basic['inputs'].items():
+                need[item] += craft * units
+            result['wyvernPreparation'] = {
+                'altarRuns': rune, 'mana': rune * cores['mana'],
+                'laserRuns': laser, 'machineTicks': laser * energy['ticks'],
+                'machineEnergy': laser * energy['ticks'] * energy['energyPerTick'],
+                'laserEnergy': laser * energy['laserEnergy'], 'draconicCoresToCraft': craft,
+                'shortfall': dict(need - inventory),
+            }
     if daybreak:
         batches = []
         for key, row in workshop.items():
