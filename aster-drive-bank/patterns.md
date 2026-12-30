@@ -1,16 +1,65 @@
 # Aster crafting bench
 
-Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. The independent west 64k CPU provides 65,536 bytes. Leave the small CPUs available for other players during large solar orders. A single job must fit on one CPU. Check the monitor before repeating a request.
+Open any ME terminal, search for the item and middle-click it to order. Check the cost in the confirmation window. Five crafting processors take orders side by side: one with 64k, three with 16k and one with 8k. Leave the choice on Automatic. A single order must fit on one processor, so large solar orders go to the 64k one. The two screens above the main terminals show what the newest processors are working on. Look there or in the crafting status window before you repeat a request.
 
 ## Wireless access
 
-An ME Wireless Access Point with four Wireless Boosters stands behind the hall terminals and reaches 24 blocks. A Security Terminal beside it links Wireless Terminals: open it from the rear aisle and put the terminal in the link slot. Order a Wireless Terminal from ME, link it once and keep it charged.
+An ME Wireless Access Point with 20 Wireless Boosters stands behind the hall terminals and reaches 105 blocks. A Security Terminal beside it links Wireless Terminals: open it from the rear aisle and put the terminal in the link slot. Order a Wireless Terminal from ME, link it once and keep it charged.
 
 The Security Terminal holds one Biometric Card that belongs to no player and carries all five permissions. That card gives every player full access to ME, wired and wireless. Leave it in place. AE2 falls back to this card for players without one of their own, so removing it could lock them out. We have not tried the network without it. Prepare the card before the terminal joins the network and insert it at once. Three players then took items out and put them back.
 
 ## Interface terminal
 
-An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows 35 interfaces and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
+An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
+
+## Tenth assembler
+
+This bay answers the quest book. It holds things that open quests ask for and that players use every day: a jetpack, the Staff of Traveling, the Enhanced Vat, bigger Capacitor Banks, Memory Cards, the Yeta Wrench, the Copy-Paste Gadget and Fluiduct. It sits in the same black beam as the ninth bay, three blocks further west, with a Molecular Assembler on each side of the ME Interface. The interface touches the big cable directly, so it needed no new cable. Load it from the ME Interface Terminal. It takes one channel, holds 36 patterns with three Pattern Expansion Cards and is full.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Infinity Rod | Top row empty, Dark Soularium Ingot, Grains of Infinity. Middle row Dark Soularium Ingot, Grains of Infinity, Dark Soularium Ingot. Bottom row Grains of Infinity, Dark Soularium Ingot, empty. |
+| 2 | Staff of Traveling | Top row empty, empty, Weather Crystal. Middle row empty, Infinity Rod, empty. Bottom row Infinity Rod, empty, empty. |
+| 3 | Simple Powered Furnace | Top row three Steel Plates. Middle row Furnace, Simple Machine Chassis, Furnace. Bottom row Infinity Bimetal Gear, Block of Coal, Infinity Bimetal Gear. |
+| 4 | The Vat | Top row three Steel Plates. Middle row Fluid Tank (Configured), Industrial Machine Chassis, Fluid Tank (Configured). Bottom row Dark Bimetal Gear, Simple Powered Furnace, Dark Bimetal Gear. |
+| 5 | The Enhanced Vat | Top row The Vat, The Vat, The Vat. Middle row Melodic Alloy Ingot, The Vat, Melodic Alloy Ingot. Bottom row Vibrant Bimetal Gear, Enhanced Machine Chassis, Vibrant Bimetal Gear. |
+| 6 | Electrical Steel Block | Top row three Electrical Steel Ingots. Middle row three Electrical Steel Ingots. Bottom row three Electrical Steel Ingots. |
+| 7 | Vibrant Alloy Block | Top row three Vibrant Alloy Ingots. Middle row three Vibrant Alloy Ingots. Bottom row three Vibrant Alloy Ingots. |
+| 8 | Capacitor Bank | Top row Energetic Alloy Ingot, Double-Layer Capacitor, Energetic Alloy Ingot. Middle row Basic Capacitor Bank, Electrical Steel Block, Basic Capacitor Bank. Bottom row Energetic Alloy Ingot, Double-Layer Capacitor, Energetic Alloy Ingot. |
+| 9 | Vibrant Capacitor Bank | Top row Vibrant Alloy Ingot, Octadic Capacitor, Vibrant Alloy Ingot. Middle row Capacitor Bank, Vibrant Alloy Block, Capacitor Bank. Bottom row Vibrant Alloy Ingot, Octadic Capacitor, Vibrant Alloy Ingot. |
+| 10 | Conductive Iron Block | Top row three Conductive Iron Ingots. Middle row three Conductive Iron Ingots. Bottom row three Conductive Iron Ingots. |
+| 11 | Leather Strap | Top row Industrial Leather, Invar Gear, Industrial Leather. Middle row Industrial Leather, Invar Plate, Industrial Leather. |
+| 12 | Conductive Iron Thruster | Top row Conductive Iron Block, Basic Capacitor, Conductive Iron Block. Middle row Elevatium Ingot, Simple Machine Chassis, Elevatium Ingot. Bottom row Redstone Alloy Ingot, Basic Capacitor, Redstone Alloy Ingot. |
+| 13 | Conductive Iron Jetpack | Top row Conductive Iron Ingot, Basic Capacitor, Conductive Iron Ingot. Middle row Conductive Iron Ingot, Leather Strap, Conductive Iron Ingot. Bottom row Conductive Iron Thruster, empty, Conductive Iron Thruster. |
+| 14 | Memory Card | Top row Calculation Processor, Steel Plate, Steel Plate. Middle row Logic Processor, Compressed Carbon, Logic Processor. |
+| 15 | Memory Card (misc) | Top row three Memory Cards. Middle row Lithium Ingot, Ender Alloy (Enhanced), Lithium Ingot. Bottom row Lithium Ingot, Ender Alloy (Enhanced), Lithium Ingot. |
+| 16 | Memory Card (items) 6 B | Top row Ender Alloy (Advanced), Memory Card, Ender Alloy (Advanced). Middle row Vivid Alloy Ingot, Memory Card (misc), Vivid Alloy Ingot. Bottom row Ender Alloy (Advanced), Vivid Alloy Ingot, Ender Alloy (Advanced). |
+| 17 | Compressed Obsidian Block | Top row three Obsidian. Middle row three Obsidian. Bottom row three Obsidian. |
+| 18 | Double Compressed Obsidian Block | Top row three Compressed Obsidian Blocks. Middle row three Compressed Obsidian Blocks. Bottom row three Compressed Obsidian Blocks. |
+| 19 | Dolly | Top row empty, empty, Ender Alloy (Advanced). Middle row empty, Ender Alloy (Advanced), empty. Bottom row Double Compressed Obsidian Block, Ender Alloy (Advanced), empty. |
+| 20 | Cardboard Box | Top row three Sawdust. Middle row Sawdust, Dolly, Sawdust. Bottom row three Sawdust. |
+| 21 | Osmiridium Block | Top row three Osmiridium Ingots. Middle row three Osmiridium Ingots. Bottom row three Osmiridium Ingots. |
+| 22 | Ender Infuser | Top row Ender Alloy (Basic), Pressurized Fluid Tank, Ender Alloy (Basic). Middle row Osmiridium Block, Ender Casing, Osmiridium Block. Bottom row Ender Alloy (Basic), Fluid Transposer (Basic), Ender Alloy (Basic). |
+| 23 | The Niard | Top row three Steel Plates. Middle row Piston, Industrial Machine Chassis, Piston. Bottom row Dark Bimetal Gear, Fluid Tank (Configured), Dark Bimetal Gear. |
+| 24 | Chemical Washer | Top row Dark Steel Ingot, Energetic Alloy Ingot, Dark Steel Ingot. Middle row Cosmic Alloy, The Niard, Cosmic Alloy. Bottom row Osmiridium Block, Ender Casing, Osmiridium Block. |
+| 25 | 6 Fluiduct | Top row Copper Plate, Glass, Copper Plate. Middle row Copper Rod, Fluid Pipe, Copper Rod. Bottom row Copper Plate, Glass, Copper Plate. |
+| 26 | 9 Dark Steel Nugget | One Dark Steel Ingot. |
+| 27 | 8 Variable Card | Top row Dark Steel Nugget, Crystalized Menril Chunk, Dark Steel Nugget. Middle row Crystalized Menril Chunk, Basic Card, Crystalized Menril Chunk. Bottom row Dark Steel Nugget, Crystalized Menril Chunk, Dark Steel Nugget. |
+| 28 | Copper Rod | Top row Copper Ingot, empty, empty. Middle row Copper Ingot, empty, empty. |
+| 29 | 9 Electrical Steel Nugget | One Electrical Steel Ingot. |
+| 30 | Yeta Wrench | Top row empty, Enderium Ingot, empty. Middle row empty, Dark Bimetal Gear, Enderium Ingot. Bottom row Enderium Ingot, empty, empty. |
+| 31 | Conduit Probe | Top row Electrical Steel Nugget, empty, Electrical Steel Nugget. Middle row Electrical Steel Ingot, Yeta Wrench, Electrical Steel Ingot. Bottom row Electrical Steel Ingot, Energized Dark Dust, Electrical Steel Ingot. |
+| 32 | Empowered Emeradic Crystal Block | Top row three Empowered Emeradic Crystals. Middle row three Empowered Emeradic Crystals. Bottom row three Empowered Emeradic Crystals. |
+| 33 | Copy-Paste Gadget | Top row Iridium Plate, Conduit Probe, Iridium Plate. Middle row Methodology Processor, Empowered Emeradic Crystal Block, Methodology Processor. Bottom row Iridium Plate, Cosmic Alloy, Iridium Plate. |
+| 34 | Block of Flesh | Top row three Rotten Flesh. Middle row three Rotten Flesh. Bottom row three Rotten Flesh. |
+| 35 | Mob Masher Upgrade (Smite) | Top row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. Middle row Mobgrindium Ingot, Block of Flesh, Mobgrindium Ingot. Bottom row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. |
+| 36 | Mob Masher Upgrade (Beheading) | Top row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. Middle row Mobgrindium Ingot, Zombie Head, Mobgrindium Ingot. Bottom row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. |
+
+All grids were checked against the game's crafting table before encoding. ME can plan every one of them from raw stock, except the Staff of Traveling. That one needs a Weather Crystal, and the Weather Crystal needs an Ender Crystal from the Soul Binder.
+
+**Left out on purpose.** The Mega Torch needs a Tank filled with 16 buckets of molten glowstone, the Dread Lamp one with 16 buckets of petrotheum. The Chemical Dissolution Chamber takes two Ultimate Gas Tanks, and the 6-pack of Ender Gas Conduits two Ultimate Pressurized Tubes. The recipe viewer shows plain ones, so read the tooltip before you encode them.
+
+**Copper Rod.** The precision sawmill makes one rod from one ingot, but its interface also feeds a Metallurgic Infuser that turns copper into bronze. The bay therefore uses two ingots on the crafting grid.
 
 ## Ninth assembler
 
@@ -106,7 +155,7 @@ This bay holds machines, tanks, cables and ducts that players ask for most. It h
 
 Orders for one HV Capacitor and one Basic Fluid Tank both arrived. The tank order made its own two Steel Plates first. The other 34 recipes were checked against the game's crafting table before encoding, but not ordered yet.
 
-**What still needs a hand.** ME does not make Treated Wood Planks or Fluiduct yet. Silver Plate comes from Press 01, slot 10. An order that needs them draws on stock and stops when it runs out.
+**What still needs a hand.** ME does not make Treated Wood Planks yet. Fluiduct comes from the [tenth assembler](#tenth-assembler). Silver Plate comes from Press 01, slot 10. An order that needs them draws on stock and stops when it runs out.
 
 **Machines arrive with their factory settings.** The four Thermal Expansion machines, the tank, the drawer and the Mekanism cables carry a tag of their own, so a used one does not stack with a new one. The Basic Drawer comes out in birch. The Fluid Tank in slot 21 is the one from Ender IO.
 
@@ -621,7 +670,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 
 At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. Slots 8 and 9 add Copper and Lead Gears. A 26-byte order turned eight Copper Ingots into two gears. The gear inlet now excludes Iron and Steel Ingots. Check the route before sending a new metal. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
-Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there, and 11 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
+Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there. Slot 11 presses one Iridium Ingot into one Iridium Plate, and 12 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
 
 Press 03 makes wire and needs no interface of its own. Its patterns sit at Press 02 in slots 12 through 15 for Electrum, Copper, Aluminium and Steel Wire. An item conduit under the Press 02 sorting crate carries only plates to the wire hopper. Each plate gives two wires, which return to ME by themselves. The first electrum order returned all eight wires.
 
