@@ -2301,6 +2301,21 @@
         "appliedenergistics2:material@38": 4,
         "contenttweaker:operation_processor@0": 1
       }
+    },
+    "thermalfoundation:material@161": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 1,
+        "thermalfoundation:material@130": 1
+      }
+    },
+    "plustic:osgloglasingot@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:ingot@1": 1,
+        "mekanism:ingot@0": 1,
+        "mekanism:ingot@3": 1
+      }
     }
   },
   "receipts": [

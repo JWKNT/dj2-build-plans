@@ -1,6 +1,6 @@
 # What ME can make
 
-**314 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**316 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -222,6 +222,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Dark Steel Block | 1 | 9 × Dark Steel Ingot |
 | Dark Steel Ingot | 1 | 1 × Energized Dark Ingot, 1 × Refined Obsidian Ingot, 1 × Steel Ingot |
 | Electrical Steel Ingot | 1 | 1 × Silicon, 1 × Steel Ingot |
+| Electrum Ingot | 2 | 1 × Gold Ingot, 1 × Silver Ingot |
 | Elevatium Ingot | 1 | 1 × Empowered Crystal Bundle |
 | End Steel Ingot | 1 | 1 × Dark Steel Ingot, 1 × End Stone, 1 × Obsidian |
 | Ender Alloy (Basic) | 1 | 1 × Enderium Ingot, 1 × Osmiridium Ingot |
@@ -241,6 +242,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Lumium Ingot | 4 | 4 × Glowstone Dust, 3 × Tin Ingot, 1 × Silver Ingot |
 | Melodic Alloy Ingot | 1 | 1 × End Steel Ingot, 1 × Popped Chorus Fruit |
 | Nickel Ingot | 2 | 1 × Nickel Ore |
+| Osgloglas Ingot | 1 | 1 × Glowstone Ingot, 1 × Osmium Ingot, 1 × Refined Obsidian Ingot |
 | Osmiridium Ingot | 2 | 1 × Iridium Ingot, 1 × Osmium Ingot |
 | Osmium Ingot | 1 | 1 × Osmium Dust |
 | Pink Slime Ingot | 1 | 1 × Mithril Ingot, 1 × Pink Slime |
@@ -397,6 +399,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Sand | 5 |
 | Clay | 4 |
 | Cobblestone | 4 |
+| Silver Ingot | 4 |
 | Stone | 4 |
 | Birch Wood | 3 |
 | Bone Meal | 3 |
@@ -404,7 +407,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Lead Ingot | 3 |
 | Lithium Ingot | 3 |
 | Silicon | 3 |
-| Silver Ingot | 3 |
 | Cactus | 2 |
 | Charcoal | 2 |
 | Cinnabar | 2 |
@@ -413,7 +415,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Forged Cincinnasite Block | 2 |
 | Gravel | 2 |
 | Iridium Ore | 2 |
-| Osgloglas Ingot | 2 |
 | Terracotta | 2 |
 | Aluminum Ingot | 1 |
 | Awakened Core | 1 |
@@ -438,7 +439,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Copper Ore | 1 |
 | Diamond Ore | 1 |
 | Draconic Energy Core | 1 |
-| Electrum Ingot | 1 |
 | Emerald | 1 |
 | End Stone | 1 |
 | Ender Core (Enhanced) | 1 |

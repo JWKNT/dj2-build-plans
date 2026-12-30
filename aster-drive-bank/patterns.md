@@ -301,6 +301,8 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 9 | Crystalline Alloy Ingot | 1 Vivid Alloy Ingot, 1 Grains of Piezallity and 1 Elevatium Ingot | Slot 30. |
 | 9 | Melodic Alloy Ingot | 1 Popped Chorus Fruit and 1 End Steel Ingot | Slot 31. |
 | 9 | HOP Graphite Ingot | 8 Coke Dust | Slot 32. |
+| 9 | 2 Electrum Ingots | 1 Gold Ingot and 1 Silver Ingot | Slot 33. A 48-byte order returned eight. |
+| 9 | Osgloglas Ingot | 1 Osmium Ingot, 1 Refined Obsidian Ingot and 1 Glowstone Ingot | Slot 34. A 57-byte order returned four. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 10 | Energized Certus Quartz Crystal | 1 regular Certus Quartz Crystal and 100 mB Biodiesel | Slot 2, 10 bytes. Stock rose from 2 to 3. |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |
