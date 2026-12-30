@@ -2,6 +2,28 @@
 
 Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. The independent west 64k CPU provides 65,536 bytes. Leave the small CPUs available for other players during large solar orders. A single job must fit on one CPU. Check the monitor before repeating a request.
 
+## Fifth assembler
+
+The W7 bay stands one block west of W6. Service it from the same stand under the hub floor. It holds 13 patterns. One Pattern Expansion Card opens slots 10 through 18.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Ultimate Control Circuit | Lunar Reactive Dust in the corners, Atomic Alloy on the four sides and an Elite Control Circuit in the center. |
+| 2 | 6 Enhanced Energy Conduits | Conduit Binder across the top and bottom, Energetic Alloy left and right and an Energy Conduit in the center. |
+| 3 | 6 Ender Energy Conduits | Use Vibrant Alloy at the sides and an Enhanced Energy Conduit in the center. |
+| 4 | Redstone Conductance Coil | An Electrum Gear in the center and Red Alloy Ingots at upper left and lower right. |
+| 5 | Crafting Card | A Basic Card in the center, a Crafting Unit on its left, Methodology Processors above and below. Steel in both left corners and on the right. |
+| 6 | ME Export Bus | Top row Steel Plate, Formation Core, Steel Plate. Middle row Iron Rod, Piston, Iron Rod. |
+| 7 | ME Import Bus | Top row Iron Rod, Annihilation Core, Iron Rod. Middle row Steel Plate, Sticky Piston, Steel Plate. |
+| 8 | Illuminated Panel | Quartz Glass down the right column. Glowstone Dust above and below a center Redstone, with one Steel Ingot on its left. |
+| 9 | Crafter Tier 1 | Steel Plates across the top and bottom, Formulaic Assemblicators left and right and a Machine Frame in the center. |
+| 10 | Hopper | Five Iron Plates in the usual hopper shape around a Chest. |
+| 11 | Energy Upgrade | Steel across the top and bottom, Enriched Alloy left and right and an Osgloglas Ingot in the center. |
+| 12 | Speed Upgrade | Use Osmium Dust in the center of the Energy Upgrade layout. |
+| 13 | Acceleration Card | An Advanced Card in the center and a Glowstone Ingot on its left. Fluix Crystals in both left corners. Steel above, right and below. |
+
+Speed Upgrades use Osmium Dust, which the Crusher makes from Osmium Ingots on request.
+
 ## Fourth assembler
 
 The W6 assembly bay occupies the centerline and the block immediately north. The 36 patterns below are visible in ME. Three Pattern Expansion Cards open slots 10 through 36, and all of them are in use. Item Conduits and the Reception Coil passed live orders.
@@ -228,7 +250,7 @@ Request Conduit Binder for Ender IO wiring. West slot 21 makes four Binder Compo
 
 Request Seared Brick directly. The Redstone Furnace takes one Grout per brick through its top interface and returns the brick automatically. A request for three bricks succeeded from clay, gravel and sand. Leave the front clear for hand use. E10 remains available for manual alloys.
 
-MEK 02 holds [nine patterns](crusher.json). Slot eight turns one Blitz Rod into four Blitz Powder. Slot nine turns one Basalz Rod into four Basalz Powder. Each order returned four powder to ME. Slot seven turns one charcoal into one Pulverized Charcoal for the dye line. The 20-byte test raised stock from 18 to 20. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
+MEK 02 holds [ten patterns](crusher.json). One Pattern Expansion Card opens slots 10 through 18. Slot ten turns one Osmium Ingot into one Osmium Dust. Slot eight turns one Blitz Rod into four Blitz Powder. Slot nine turns one Basalz Rod into four Basalz Powder. Each order returned four powder to ME. Slot seven turns one charcoal into one Pulverized Charcoal for the dye line. The 20-byte test raised stock from 18 to 20. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
 
 ### South Works
 

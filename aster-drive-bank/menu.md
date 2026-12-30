@@ -1,6 +1,6 @@
 # What ME can make
 
-**277 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**291 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -61,11 +61,13 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Acceleration Card | 1 | 3 × Steel Ingot, 2 × Fluix Crystal, 1 × Advanced Card, 1 × Glowstone Ingot |
 | Advanced Card | 1 | 3 × Steel Ingot, 2 × Signalum Ingot, 1 × Basic Card, 1 × Reinforced Alloy |
 | Annihilation Core | 1 | 2 × Black Quartz, 1 × Fluix Dust, 1 × Logic Processor, 1 × Redstone |
 | Basic Card | 1 | 3 × Steel Ingot, 2 × Signalum Ingot, 1 × Calculation Processor, 1 × Enriched Alloy |
 | Blank Pattern | 1 | 6 × Electrical Steel Ingot, 2 × Vibrant Quartz Glass, 1 × Methodology Processor |
 | Capacity Card | 1 | 3 × Steel Ingot, 2 × Certus Quartz Crystal, 1 × Basic Card, 1 × Chest |
+| Crafting Card | 1 | 3 × Steel Ingot, 2 × Methodology Processor, 1 × Basic Card, 1 × Crafting Unit |
 | Crafting Co-Processing Unit | 1 | 4 × Crystalline Pink Slime Ingot, 4 × Engineering Processor, 1 × Crafting Unit |
 | Crafting Unit | 1 | 4 × Electrical Steel Ingot, 2 × ME Glass Cable - Fluix, 2 × Methodology Processor, 1 × Cosmic Alloy |
 | Formation Core | 1 | 2 × Certus Quartz Crystal, 1 × Fluix Dust, 1 × Logic Processor, 1 × Redstone |
@@ -83,7 +85,9 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 
 | Item | Per craft | Made from |
 |---|---:|---|
+| Ender Energy Conduit | 6 | 6 × Conduit Binder, 2 × Vibrant Alloy Ingot, 1 × Enhanced Energy Conduit |
 | Energy Conduit | 6 | 6 × Conduit Binder, 3 × Conductive Iron Ingot |
+| Enhanced Energy Conduit | 6 | 6 × Conduit Binder, 2 × Energetic Alloy Ingot, 1 × Energy Conduit |
 | Item Conduit | 6 | 6 × Conduit Binder, 3 × Pulsating Iron Ingot |
 | ME Conduit | 3 | 6 × Conduit Binder, 3 × ME Glass Cable - Fluix |
 | ME Covered Cable - Fluix | 1 | 1 × ME Glass Cable - Fluix, 1 × White Wool |
@@ -131,6 +135,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Printed Logic Circuit | 1 | 1 × Gold Ingot |
 | Printed Methodology Circuit | 1 | 1 × Osmiridium Ingot |
 | Printed Silicon | 1 | 1 × Silicon |
+| Ultimate Control Circuit | 1 | 4 × Atomic Alloy, 4 × Lunar Reactive Dust, 1 × Elite Control Circuit |
 
 ## Gears, plates and rods
 
@@ -309,6 +314,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Grout | 2 | 1 × Clay (`minecraft:clay_ball@0`), 1 × Gravel, 1 × Sand |
 | Mana Dust | 1 | 1 × Aerotheum Dust, 1 × Cryotheum Dust, 1 × Petrotheum Dust, 1 × Pyrotheum Dust, 1 × RF Powder |
 | Nether Quartz Dust | 1 | 1 × Nether Quartz |
+| Osmium Dust | 1 | 1 × Osmium Ingot |
 | Petrotheum Dust | 2 | 2 × Basalz Powder, 1 × Pulverized Obsidian, 1 × Redstone |
 | Pulverized Charcoal | 1 | 1 × Charcoal |
 | Pulverized Obsidian | 4 | 1 × Obsidian |
@@ -345,8 +351,16 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Item | Per craft | Made from |
 |---|---:|---|
 | Congealed Slime Block | 1 | 4 × Slimeball |
+| Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Energy Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osgloglas Ingot |
+| Hopper | 1 | 5 × Iron Plate, 1 × Chest |
+| Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
+| ME Export Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Formation Core, 1 × Piston |
+| ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
+| Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
+| Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 
 ## Raw stock
 
@@ -372,6 +386,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Cinnabar | 2 |
 | Egg | 2 |
 | Energized Dark Dust | 2 |
+| Fluix Crystal | 2 |
 | Forged Cincinnasite Block | 2 |
 | Gravel | 2 |
 | Iridium Ore | 2 |
@@ -405,7 +420,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ender Crystal (QuantumFlux) | 1 |
 | Enhanced Machine Parts | 1 |
 | Fertilizer | 1 |
-| Fluix Crystal | 1 |
 | Glowstone | 1 |
 | Gold Ore | 1 |
 | Gray Dye | 1 |
@@ -416,6 +430,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ink Sac | 1 |
 | Iron Nugget | 1 |
 | Lapis Lazuli Ore | 1 |
+| Lunar Reactive Dust | 1 |
 | Magenta Dye | 1 |
 | Menril Wood | 1 |
 | Mithril Ingot | 1 |
@@ -426,7 +441,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Neutronium Singularity | 1 |
 | Nickel Ore | 1 |
 | Niter | 1 |
-| Osmium Dust | 1 |
+| Osgloglas Ingot | 1 |
 | Pink Slime | 1 |
 | Redstone Ore | 1 |
 | Rose Red | 1 |
@@ -436,6 +451,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Solidified Experience | 1 |
 | Spirit Herb | 1 |
 | Stalicripe | 1 |
+| Sticky Piston | 1 |
 | String | 1 |
 | Sugar | 1 |
 | Sulfur | 1 |

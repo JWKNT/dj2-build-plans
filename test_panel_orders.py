@@ -186,7 +186,8 @@ class SolarChain(unittest.TestCase):
         for i, tier in enumerate(self.db["tiers"], 1):
             plan = self.order(i, 2, installed=True)
             self.assertLessEqual(set(plan["make"]), set(installed))
-            self.assertFalse(set(plan["supply"]) & set(installed))
+            # Osmium Ingot and Osmium Dust make each other, so an empty network needs one of them.
+            self.assertLessEqual(set(plan["supply"]) & set(installed), {"mekanism:dust@2"})
             if tier["item"] not in installed:
                 self.assertEqual(plan["supply"], {tier["item"]: 2})
                 self.assertFalse(plan["make"])
@@ -502,6 +503,17 @@ class SolarChain(unittest.TestCase):
             self.assertEqual(len(trial["inputs"]), size)
             self.assertEqual(+self.trial_balance(trial), {trial["requested"]: trial["delivered"]})
             self.assertFalse(-self.trial_balance(trial))
+
+    def test_ingot_and_dust_loop(self):
+        ingot, dust = "mekanism:ingot@1", "mekanism:dust@2"
+        book = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
+        self.assertEqual((book[ingot]["ingredients"], book[dust]["ingredients"]), ({dust: 1}, {ingot: 1}))
+        empty = self.order(8, 2, installed=True)["supply"]
+        self.assertGreater(empty[dust], 0)
+        self.assertNotIn(ingot, empty)
+        stocked = self.order(8, 2, {ingot: 100000}, installed=True)
+        self.assertNotIn(dust, stocked["supply"])
+        self.assertNotIn(ingot, stocked["supply"])
 
     def test_solar_consumables(self):
         stock = {"solarflux:solar_panel_7@0": 4}

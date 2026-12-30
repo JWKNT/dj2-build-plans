@@ -40,21 +40,20 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
         raise ValueError("Use nonnegative integer stock counts")
 
     def get(key, count, stack):
-        if key in stack:
-            raise ValueError(f"Circular ingredient for {key}")
         # The request is for new panels. Only intermediate stock offsets demand.
         available = min(count, inventory[key]) if stack else 0
         inventory[key] -= available
         remaining = count - available
         if not remaining:
             return
-        if key not in by_item:
+        pattern = by_item.get(key)
+        inputs = pattern and (pattern.get("inputs") or Counter(i for i in pattern["grid"] if i))
+        # ME skips a recipe that needs an item already being made above it, such as ingot to dust to ingot.
+        if not pattern or any(part in stack + (key,) for part in inputs):
             costs[key] += remaining
             return
-        pattern = by_item[key]
         size = pattern["count"]
         times = (remaining + size - 1) // size
-        inputs = pattern.get("inputs") or Counter(i for i in pattern["grid"] if i)
         if "useOneOf" in pattern:
             action = activations.setdefault(key, {"items": 0, "useOneOf": pattern["useOneOf"]})
             action["items"] += times

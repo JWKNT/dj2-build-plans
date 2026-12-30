@@ -39,16 +39,20 @@ class Enrichment(unittest.TestCase):
 
     def test_crusher_and_seed_tags(self):
         station = json.loads((self.root / "crusher.json").read_text())
-        self.assertEqual(station["enabled"], 9)
-        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 10)))
+        self.assertEqual(station["enabled"], 18)
+        self.assertEqual(station["upgrades"], [{"socket": 1, "item": "appliedenergistics2:material@58"}])
+        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 11)))
         for r in station["process"]:
             self.assertEqual(self.book["recipes"][r["output"]], {
                 "yieldPerOperation": r["make"], "ingredients": {r["input"]: r["take"]}})
-        for entry, meta in zip(station["process"][7:], (2050, 2052)):
+        for entry, meta in zip(station["process"][7:9], (2050, 2052)):
             self.assertEqual(entry["input"], f"thermalfoundation:material@{meta}")
             self.assertEqual(entry["output"], f"thermalfoundation:material@{meta+1}")
             self.assertEqual((entry["take"], entry["make"]), (1, 4))
             self.assertEqual(entry["trial"]["after"] - entry["trial"]["before"], 4)
+        dust = station["process"][9]
+        self.assertEqual((dust["input"], dust["output"]), ("mekanism:ingot@1", "mekanism:dust@2"))
+        self.assertIn(dust["output"], self.book["recipes"]["mekanism:speedupgrade@0"]["ingredients"])
         last = station["process"][6]
         self.assertEqual((last["input"], last["output"]), ("minecraft:coal@1", "thermalfoundation:material@769"))
         bay = json.loads((self.root / "autocrafting.json").read_text())

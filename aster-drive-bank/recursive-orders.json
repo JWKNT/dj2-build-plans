@@ -2004,6 +2004,119 @@
       "ingredients": {
         "minecraft:glowstone@0": 1
       }
+    },
+    "mekanism:controlcircuit@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extrautils2:ingredients@3": 4,
+        "mekanism:atomicalloy@0": 4,
+        "mekanism:controlcircuit@2": 1
+      }
+    },
+    "enderio:item_power_conduit@1": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_ingot@1": 2,
+        "enderio:item_power_conduit@0": 1
+      }
+    },
+    "enderio:item_power_conduit@2": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_ingot@2": 2,
+        "enderio:item_power_conduit@1": 1
+      }
+    },
+    "thermalfoundation:material@515": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 2,
+        "thermalfoundation:material@289": 1
+      }
+    },
+    "appliedenergistics2:material@53": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 3,
+        "contenttweaker:methodology_processor@0": 2,
+        "appliedenergistics2:crafting_unit@0": 1,
+        "appliedenergistics2:material@25": 1
+      }
+    },
+    "appliedenergistics2:part@260": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 2,
+        "appliedenergistics2:material@43": 1,
+        "immersiveengineering:material@1": 2,
+        "minecraft:piston@0": 1
+      }
+    },
+    "appliedenergistics2:part@240": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@1": 2,
+        "appliedenergistics2:material@44": 1,
+        "thermalfoundation:material@352": 2,
+        "minecraft:sticky_piston@0": 1
+      }
+    },
+    "appliedenergistics2:part@180": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:glowstone_dust@0": 2,
+        "appliedenergistics2:quartz_glass@0": 3,
+        "thermalfoundation:material@160": 1,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "rftools:crafter1@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 6,
+        "mekanism:machineblock3@5": 2,
+        "rftools:machine_frame@0": 1
+      }
+    },
+    "minecraft:hopper@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@32": 5,
+        "minecraft:chest@0": 1
+      }
+    },
+    "mekanism:energyupgrade@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 6,
+        "mekanism:enrichedalloy@0": 2,
+        "plustic:osgloglasingot@0": 1
+      }
+    },
+    "mekanism:speedupgrade@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 6,
+        "mekanism:enrichedalloy@0": 2,
+        "mekanism:dust@2": 1
+      }
+    },
+    "appliedenergistics2:material@30": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@7": 2,
+        "thermalfoundation:material@160": 3,
+        "mekanism:ingot@3": 1,
+        "appliedenergistics2:material@28": 1
+      }
+    },
+    "mekanism:dust@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:ingot@1": 1
+      }
     }
   },
   "receipts": [

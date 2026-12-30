@@ -1,7 +1,7 @@
 {
   "machine": "MEK 02",
   "slotBase": 1,
-  "enabled": 9,
+  "enabled": 18,
   "access": "south",
   "interface": "above input crate",
   "process": [
@@ -77,6 +77,19 @@
         "after": 77,
         "bytes": 13
       }
+    },
+    {
+      "slot": 10,
+      "input": "mekanism:ingot@1",
+      "take": 1,
+      "output": "mekanism:dust@2",
+      "make": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "socket": 1,
+      "item": "appliedenergistics2:material@58"
     }
   ]
 }
