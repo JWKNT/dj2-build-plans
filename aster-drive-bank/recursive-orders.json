@@ -1733,6 +1733,42 @@
         "contenttweaker:crystal_bundle@0": 1,
         "actuallyadditions:item_solidified_experience@0": 4
       }
+    },
+    "enderio:block_alloy@6": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 9
+      }
+    },
+    "contenttweaker:cosmic_alloy@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:atomicalloy@0": 5,
+        "contenttweaker:ingot_of_elevation@0": 4
+      }
+    },
+    "minecraft:sea_lantern@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:prismarine_shard@0": 4,
+        "minecraft:prismarine_crystals@0": 5
+      }
+    },
+    "enderio:item_capacitor_crystalline@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@1": 2,
+        "minecraft:sea_lantern@0": 2,
+        "enderio:item_basic_capacitor@2": 2
+      }
+    },
+    "enderio:item_capacitor_melodic@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@2": 2,
+        "simplyjetpacks:metaitemmods@12": 2,
+        "enderio:item_capacitor_crystalline@0": 2
+      }
     }
   },
   "receipts": [

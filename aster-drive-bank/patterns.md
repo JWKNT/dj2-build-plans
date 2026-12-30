@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Fourth assembler
 
-The W6 assembly bay occupies the centerline and the block immediately north. The four patterns below are visible in ME. Item Conduits and the Reception Coil passed live orders.
+The W6 assembly bay occupies the centerline and the block immediately north. The nine patterns below are visible in ME. Item Conduits and the Reception Coil passed live orders.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -12,6 +12,11 @@ The W6 assembly bay occupies the centerline and the block immediately north. The
 | 2 | 6 Energy Conduits | Use Conductive Iron in place of Pulsating Iron. |
 | 3 | Redstone Reception Coil | Put a Gold Gear in the center and Red Alloy Ingots at upper right and lower left. |
 | 4 | Octadic Capacitor | Vibrant Alloy at top middle and center, Glowstone Ingots on either side of center and Double-Layer Capacitors in the lower corners. |
+| 5 | Dark Steel Block | Nine Dark Steel Ingots. |
+| 6 | Cosmic Alloy | Put Atomic Alloy in the corners and center. Fill the remaining four spaces with Elevatium Ingots. |
+| 7 | Sea Lantern | Place Prismarine Shards in the corners. Fill the cross with Prismarine Crystals. |
+| 8 | Crystalline Capacitor | Crystalline Alloy at top middle and center, Sea Lanterns on either side of center and Octadic Capacitors in the lower corners. |
+| 9 | Melodic Capacitor | Melodic Alloy at top middle and center, Dark Soularium on either side of center and Crystalline Capacitors in the lower corners. |
 
 ## North interface
 
