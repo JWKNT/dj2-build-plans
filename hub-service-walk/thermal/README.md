@@ -110,7 +110,7 @@ Block light ranged from 10 to 14 across all 105 walking positions and 68 exposed
 
 ## Processing
 
-ME automatically requests more below 64 dust. For a manual batch, power the stop lever on the service deck and put **6 coal and 2 bitumen** in the west chest. Collect **Energized Dark Dust** at any ME terminal. The locked east drawer buffers finished dust during network interruptions. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
+ME automatically requests more below 512 dust. For a manual batch, power the stop lever on the service deck and put **6 coal and 2 bitumen** in the west chest. Collect **Energized Dark Dust** at any ME terminal. The locked east drawer buffers finished dust during network interruptions. The two ingredients can go in together. Process oil sand or shale separately. The line needs ordinary coal, and the Crucible must receive only pulverized coal.
 
 Six coal give 600 mB liquid coal. Three runs of the first still yield 300 mB refined oil. Two runs of the second give 200 mB refined fuel, enough for two fills. Each first-stage run has a 75% chance of yielding tar, so the number of finished pieces varies. Leftover fuel, ingots or tar can carry over between runs.
 
@@ -192,7 +192,7 @@ Follow the [twelve Fluix cable positions](layout.json) to E17 S8, level −6. Th
 
 Fit the ME Crafting Terminal to the **south face at E17 S8, level −5**, one block above the import bus. Access it from the central aisle at S10. The vertical cable carries eight channels above the terminal and seven below. The south branch is full. Use the east branch for future connections.
 
-After maintenance, verify both terminals open, the vault contributes arrows and gunpowder, and the dust feeder starts below 64. Keep the riser accessible without covers or facades.
+After maintenance, verify both terminals open, the vault contributes arrows and gunpowder, and the dust feeder starts below 512. Keep the riser accessible without covers or facades.
 
 ### Signs and access
 

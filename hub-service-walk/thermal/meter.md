@@ -2,7 +2,7 @@
 
 [Block positions, gate settings and filters](meter.json) · [Daybreak operating guide](README.md#daybreak)
 
-Take **Energized Dark Dust** from ME. The line requests more below 64 dust when at least 28 ordinary coal and 9 bitumen are available. The target controls the intake. The machines finish any work already in progress.
+Take **Energized Dark Dust** from ME. The line requests more below 512 dust when at least 28 ordinary coal and 9 bitumen are available. The target controls the intake. The machines finish any work already in progress.
 
 The [oven gallery](../../oven-gallery/treated-wood.md) keeps 64 coal in the drawer. With enough bitumen, Daybreak can use 36 of those coal to make 12 dust while the ovens wait. The emitter checks the total before each pulse. At 27 coal it stops sending new requests. That leaves enough coal for three furnace crafts if nobody else draws from storage. The other ingredients and the dust target can stop the line sooner.
 
@@ -52,7 +52,7 @@ South             9 10 11 12       17
 
 - **C** points south and signals when at least 28 coal remain.
 - **F** points north and signals when at least 9 bitumen remain.
-- **D** points west and signals while ME holds fewer than 64 Energized Dark Dust.
+- **D** points west and signals while ME holds fewer than 512 Energized Dark Dust.
 - **N** is a west-facing NAND gate with all three inputs enabled. It holds the timer off whenever an input is missing.
 - **L** is the stop lever on the south side of the timer. Keep it powered during setup.
 - **T** is a west-facing timer set to 140 ticks. Its output powers **B**, a solid Tyrian block directly below the export bus. Vertical cable runs are marked with │.
@@ -69,7 +69,7 @@ The bus faces up into the chest. To service it, power the lever and remove the s
 4. Adjust one emitter at a time to hold the timer off. Confirm each one stops the feed independently. Restore the thresholds above. Verify that the lever also stops the feed.
 5. Check that both pulverizers are running and finished dust is reaching ME. Move the bus to the underside of the intake chest with the timer stopped. Install the cards and set pulse mode again before assigning any items. Restore service only after checking that the import bus still has its channel.
 
-One item every seven seconds at normal tick speed gives a nominal 56 seconds per six coal and two bitumen. Ingredients already in the machines can bring the final count above 64. Monitor tar, secondary outputs and empty slots in the line. Keep the lever on during manual ingot runs.
+One item every seven seconds at normal tick speed gives a nominal 56 seconds per six coal and two bitumen. Ingredients already in the machines can bring the final count above the target. Monitor tar, secondary outputs and empty slots in the line. Keep the lever on during manual ingot runs.
 
 
 ## Test results
@@ -79,6 +79,8 @@ The isolated crate received three coal and one bitumen after four pulses, then s
 All three emitters and the export bus acquired channels. Changing the signal on each emitter separately triggered the NAND output and restoring the setting cleared it. Three consecutive timer pulses reached the installed export bus at strength 15, seven seconds apart.
 
 With 60 dust in ME, the automatic feed started and then stopped on the dust signal alone. The export bus stayed unpowered for the next 16 seconds. Both fuel signals remained active. After the line cleared, the terminal held **65 dust**. The intake and east return drawer were empty. Five finished pieces reached ME while the sample was out of storage.
+
+The trials below ran with the first target of 64 dust. The target was raised later because one advanced machine can take 100 dust. Bitumen is the ingredient that runs out first. One [Oilgravel](../excavator/oilgravel.md) cut gives about 50, enough for 50 dust.
 
 A second test withdrew four dust from a stock of 66. The count recovered from 62 to 63 and then 64 in 112 seconds without touching the lever. The four test pieces went back into ME afterward.
 

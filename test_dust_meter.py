@@ -69,7 +69,7 @@ class DustMeter(unittest.TestCase):
         self.assertEqual(d["mount"]["gateSide"], 1)
         self.assertEqual(d["mount"]["gateShape"], 0)
         self.assertEqual([row[-2:] for row in d["emitters"]],
-                         [["at least",28],["at least",9],["below",64]])
+                         [["at least",28],["at least",9],["below",512]])
         self.assertEqual(d["export"]["speedCards"], 0)
         self.assertEqual(d["export"]["face"], "up")
         bx,by,bz = d["export"]["at"]

@@ -142,7 +142,7 @@ Check that the other wheels are parked and the power cutoff is clear. Release th
 
 ## When to move
 
-Check the stocks of energized dark dust, bitumen and coal together. [Daybreak](../thermal/meter.md) starts an order below 64 dust if at least 28 coal and 9 bitumen are on hand. Allow three coal and one bitumen per piece of dust plus those starting reserves when planning a run. Process stored oil sand or shale before scheduling a move.
+Check the stocks of energized dark dust, bitumen and coal together. [Daybreak](../thermal/meter.md) starts an order below 512 dust if at least 28 coal and 9 bitumen are on hand. Allow three coal and one bitumen per piece of dust plus those starting reserves when planning a run. Process stored oil sand or shale before scheduling a move.
 
 Oilgravel yields around nine oil shale per ten good extractions, with gravel for the remainder. Pulverize shale separately for three bitumen apiece. The live line gets its tar while processing liquid coal. Leave the coal Crucible dedicated to its existing feed.
 
