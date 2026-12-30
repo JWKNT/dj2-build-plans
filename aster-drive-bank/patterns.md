@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Sixth assembler
 
-The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 10 patterns with three Pattern Expansion Cards, so slots 11 through 36 are free.
+The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 11 patterns with three Pattern Expansion Cards, so slots 12 through 36 are free.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -18,10 +18,21 @@ The W8 bay stands one block west of W7 and uses the last channel on that cable. 
 | 8 | Wireless Terminal | The left column holds a Wireless Receiver, an ME Terminal and a Dense Energy Cell from top to bottom. |
 | 9 | Dense Energy Cell | A Calculation Processor in the center with eight Energy Cells around it. |
 | 10 | Energy Cell | An Energized Certus Quartz Block in the center, Fluix Dust on the four sides and Steel Plates in the corners. |
+| 11 | 2 Fluix Crystals | Processing pattern: one Charged Certus Quartz Crystal, one Nether Quartz and one Redstone. |
 
 **Clay.** Slag is the only raw input that needs a source. One Iron Ingot and one Coal Coke in the advanced blast furnace give one Steel Ingot and one Slag. Water Buckets come from a tank below the interface at the Refined Obsidian infuser. The first order returned 449 clay at about four per second.
 
-**Fluix limits this bay.** One Wireless Terminal from raw materials needs 34 Fluix Dust and one Fluix Pearl. Check the Fluix Crystal count before you order one. A Fluix Block returns four crystals, but the seeds for it start from Fluix Dust, so that recipe cannot add to the supply.
+**Fluix on request.** Slot 11 sends one Charged Certus Quartz Crystal, one Nether Quartz and one Redstone to a small pool under the bay and gets two Fluix Crystals back. The pool needs no ME channel and no power:
+
+| Part | Place, counted from the W8 interface |
+| --- | --- |
+| 2x2 drawer, all four slots locked, three of them to the inputs | Directly below |
+| Item conduit, extracts from the drawer | One east of the drawer, under the W7 interface |
+| Chute | One below the conduit |
+| Water source with a floor around it | Three below the conduit |
+| Vacuum Chest, filter set to Fluix Crystal | One south of the conduit |
+
+The same conduit lifts the finished Fluix from the Vacuum Chest into the W7 interface. The locked drawer is what keeps other recipes out: an interface hands a set to any neighbor that accepts every item in it. For the same reason, never add a crafting pattern to W8 that uses only these three inputs. One Wireless Terminal from raw materials still needs 34 Fluix Dust and one Fluix Pearl, so order Fluix first.
 
 ## Fifth assembler
 
@@ -47,7 +58,7 @@ The W7 bay stands one block west of W6. Service it from the same stand under the
 | 16 | ME Drive | An Energy Acceptor in the center, Engineering Processors on the four sides and Radiator Blocks in the corners. |
 | 17 | ME IO Port | Quartz Glass across the top. A Logic Processor in the center with ME Glass Cables beside it. ME Drives in both lower corners around a Steel Plate. |
 | 18 | 3 Logic Cables | Ender Energy Conduits across the middle. Crystalized Menril Chunks fill both other rows. |
-| 19 | 4 Fluix Crystals | One Fluix Block in the first cell. |
+| 19 | Free | It held Fluix Block to 4 Fluix Crystals. ME preferred that recipe over the pool and ran in a circle, so it was removed. |
 | 20 | Fluix Pearl | An Ender Pearl in the center, Fluix Crystals on the four sides and Osmiridium Ingots in the corners. |
 | 21 | ME Terminal | An Illuminated Panel in the center. Logic Processors above and below, a Formation Core on the left and an Annihilation Core on the right. |
 | 22 | ME Storage Bus | Steel Plates across the top. An Export Bus, an Atomic Alloy and an Import Bus across the middle. |

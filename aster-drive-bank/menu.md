@@ -285,7 +285,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Empowered Palis Crystal | 1 | 1 × Enderium Base, 1 × Lead Gear, 1 × Moonglow Leaf, 1 × Palis Crystal, 1 × Prismarine Shard |
 | Empowered Restonia Crystal | 1 | 1 × Bricks, 1 × Infernal Bulb, 1 × Redstone Alloy Ingot, 1 × Restonia Crystal, 1 × Signalum Gear |
 | Energized Certus Quartz Crystal | 1 | 1 × Certus Quartz Crystal |
-| Fluix Crystal | 4 | 1 × Fluix Block |
+| Fluix Crystal | 2 | 1 × Charged Certus Quartz Crystal, 1 × Nether Quartz, 1 × Redstone |
 | Fluix Seed | 2 | 1 × Fluix Dust, 1 × Sand |
 | Glod Crystal | 1 | 1 × Gold Ingot |
 | Grains of Piezallity | 1 | 1 × Pulsating Crystal |
