@@ -378,10 +378,14 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 3 | Mithril Ingot | 1 Mana Dust, 1 Demonlord Ingot and 1 Platinum Ingot |
 | 4 | Organic Brown Dye | 1 Cocoa Beans, 1 Egg and 1 Pulverized Coal |
 | 5 | Brick | 1 Clay. The E8 furnace has the same recipe, so ME can use either machine. |
+| 6 | Energized Dark Ingot | 1 Energized Dark Dust. Also at E8. |
+| 7 | Seared Brick | 1 Grout. Also at E8. |
+| 8 | Red Alloy Ingot | 1 Red Iron Compound. Also at E8. |
+| 9 | Conduit Binder | 1 Conduit Binder Composite. Also at E8. |
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
-Slots 6 through 9 are free. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+All nine slots are in use. Rows 5 to 9 repeat furnace recipes, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
