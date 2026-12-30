@@ -13,7 +13,7 @@ class SouthWorks(unittest.TestCase):
         self.assertEqual(port["channel"], "GREEN")
         self.assertTrue(port["extract"]["sharesPower"])
         for machine, role, block, mode, signal in [
-            ("machine", "extract", "enderio:block_alloy_smelter@0", "INPUT", "IGNORE"),
+            ("machine", "extract", "enderio:block_enhanced_alloy_smelter@0", "INPUT", "IGNORE"),
             ("interface", "insert", "appliedenergistics2:interface@0", "OUTPUT", "NEVER")
         ]:
             x, y, z = port[machine]
@@ -23,6 +23,8 @@ class SouthWorks(unittest.TestCase):
             self.assertEqual((end["face"], end["mode"], end["signal"]), ("north", mode, signal))
         x, y, z = port["extract"]["at"]
         self.assertEqual(port["insert"]["at"], [x, y - 1, z])
+        x, y, z = port["machine"]
+        self.assertIn([[x, y + 1, z], "enderio:block_enhanced_alloy_smelter_top@0"], shop["positions"])
         trial = port["trial"]
         self.assertEqual(trial["pending"]["enderio:item_alloy_ingot@0"], 6)
         self.assertEqual(trial["pending"]["thermalfoundation:material@160"], 6)

@@ -28,7 +28,15 @@
         -6,
         16
       ],
-      "enderio:block_alloy_smelter@0"
+      "enderio:block_enhanced_alloy_smelter@0"
+    ],
+    [
+      [
+        9,
+        -5,
+        16
+      ],
+      "enderio:block_enhanced_alloy_smelter_top@0"
     ],
     [
       [

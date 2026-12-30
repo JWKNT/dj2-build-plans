@@ -367,6 +367,12 @@ Tested in sequence, ME delivered one circuit, two more circuits, then one Enrich
 
 Four Atomic Alloys took 76 bytes. ME withdrew four Enriched Alloys and made all four Reinforced Alloys on the way. Two Refined Obsidian Ingots took 20 bytes with two Refined Obsidian Dust available. The [order record](recursive-orders.json) counts ME inputs. Check the machines for their local infusion materials and osmium separately.
 
+### Main smelter
+
+E9 is an Enhanced Alloy Smelter. It is two blocks tall, so keep the cell above it free. The interface below, the conduits behind and the Octadic Capacitor from the plain machine work unchanged. In a long order one Conductive Iron Ingot took 1.6 seconds, and the crafting CPU finished its steps about two and a half times as fast as before.
+
+To swap a smelter during a running order, check the old machine for a loaded recipe. It keeps those items when it is picked up. Put the same items into the new machine by hand, or ME waits for that ingot forever.
+
 ### Second smelter
 
 The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with two Pattern Expansion Cards and 27 slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
