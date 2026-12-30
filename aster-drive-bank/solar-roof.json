@@ -225,6 +225,64 @@
         1,
         13,
         -2
+      ],
+      [
+        0,
+        13,
+        -3
+      ],
+      [
+        0,
+        13,
+        -2
+      ]
+    ],
+    "taps": [
+      [
+        1,
+        12,
+        -3
+      ],
+      [
+        1,
+        12,
+        -2
+      ],
+      [
+        0,
+        12,
+        -3
+      ],
+      [
+        0,
+        12,
+        -2
+      ]
+    ],
+    "combinedPeakFEperTick": 131072,
+    "combinedStorageFE": 512000000,
+    "connectionLimitFEperTick": 20480,
+    "tapsFEperTick": 81920,
+    "skyVisible": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "historyNote": "Use current for the live array and pair for the first two Tier VIII panels. The original top-level observations describe the earlier roof.",
+  "pair": {
+    "tier": 8,
+    "panels": [
+      [
+        1,
+        13,
+        -3
+      ],
+      [
+        1,
+        13,
+        -2
       ]
     ],
     "taps": [
@@ -265,6 +323,5 @@
       "drySamples": 93,
       "nightSamples": 42
     }
-  },
-  "historyNote": "Use current for the live array. The original tier, panels, southRow, planned expansion and observations describe the earlier roof before the upgrade."
+  }
 }

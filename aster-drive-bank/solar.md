@@ -251,27 +251,27 @@ Large requests can exceed the CPU. Stage the lower tiers and check the live quot
 
 ## Generator hall roof
 
-**Current layout.** Read the `current` section of [the roof plan](solar-roof.json) for the installed Tier VIII pair. One panel sits on each tap. Two more taps are ready in the center row. Keep the west aisle clear. Both panel displays read 32,768 FE/t at 100% efficiency. Together the panels hold 256 million FE and can generate 65,536 FE/t in full sun. The bank signal rose from 13 to 14 after installation. The existing south connection accepts at most 20,480 FE/t. Excess generation can replenish the panels' own buffers.
+**Current layout.** The [roof plan](solar-roof.json) shows four Tier VIII panels in a 2 × 2 square. Each panel has clear sky and a separate Ender Energy Conduit underneath. All four upward connections were checked in place. Keep the west aisle open. The two new displays showed 20,759 FE/t at 63% and 18,282 FE/t at 56% near sunset. The panels share charge.
 
-**Count the connections.** The installed Ender IO version pools energy across the network and checks the transfer limit at each external connection. The two roof taps can accept up to 40,960 FE/t combined. The original south cube connection and the newer branch towards the hub share those taps. A second destination can draw from the network at the same time. It does not increase the number of panel taps. A full cube or idle hub may draw far less than the limit.
+**Power limits.** In full sun the four panels can produce 131,072 FE/t. Their combined storage is 512 million FE. Each external conduit connection accepts up to 20,480 FE/t, giving a total input limit of 81,920 FE/t. The generator hall cube's south connection and the branch toward the hub draw from this network. Actual delivery depends on the receiving connections and demand. The difference can recharge the panels. Leave the diesel cutoff available for low charge and use the Fluid Transposer at E10 for Energized Certus and Energized Osmium.
 
-For two panels producing 65,536 FE/t, handling the whole peak through Ender Energy Conduits would require at least four independent input connections and four outputs to receptive loads or storage. Buffering the daytime surplus is also useful. Compare the panels' stored charge across successive dawns, the cube level and the diesel cutoff under normal load before changing the riser. Keep diesel available for backup while checking delivery to the machines.
+### Earlier two-panel measurements
+
+The `pair` section records the original two Tier VIII panels, with 256 million FE of storage. Both displays read 32,768 FE/t at full sun. The bank signal rose from 13 to 14 after installation.
 
 **First full cycle with the Tier VIII pair.** The bank gauge held at 14 across 142 readings over 24,656 ticks. Of 109 sky observations, 35 fell between 13,000 and 22,999 on the world clock. It was raining at the end. The test included one short Magnetite run. Both laser drills resumed partway through the cycle. This measures the gauge under mixed loads. It cannot tell us how much each source supplied or guarantee uptime through a long storm.
 
 **Second cycle.** The gauge stayed at 14 on all 142 readings over 24,511 ticks during ME orders and the start of a small quarry trial. This measures the bank level. It does not establish maximum throughput.
 
+A third check sampled both diesel generators directly. The bank read 14/15 on all 273 readings over 22,833 ticks, including 106 night and 200 rain readings. Both engines showed inactive and redstone disabled at each sample. This check ended before a full day. Short starts between samples are possible.
+
 <a id="four-tap-roof-proposal"></a>
 
 ### Four roof taps
 
-[Existing and proposed blocks](four-taps.json) · [Placement overlay](four-taps.nbt)
+[Installed square](four-taps.json) · [Placement overlay](four-taps.nbt)
 
-All four Ender Energy Conduits are installed. The two center taps replaced two cobblestone tiles. Each connects east to a live tap and across to the other center tap. The northeast tap still feeds down and the southeast tap still feeds east. The bank read 14/15 after installation. Both existing panels had clear sky.
-
-Work from the west aisle. The east aisle now contains a vertical cable. Place one additional Tier VIII panel on each exposed tap. Check all four for clear sky and review their charge during a working night.
-
-The completed square will have 512 million FE of internal storage and peaks at 131,072 FE/t. Four taps could accept up to 81,920 FE/t. Delivery is also limited by the receiving connections. Before changing the cube wiring, measure the actual demand of each branch under load. The placement overlay shows the conduits as empty bundles. Fit the power conduits by hand.
+The two center taps replaced two cobblestone tiles. Each connects east to the original tap and across to the other center tap. The northeast tap still feeds down and the southeast tap still feeds east. The overlay shows empty bundles. Fit Ender Energy Conduits by hand. Work from the west aisle to avoid the vertical cable on the east side. Check that each tap shows an upward connection after placing the panel.
 
 ### Previous array and baseline
 

@@ -570,9 +570,9 @@ class SolarChain(unittest.TestCase):
                     "thermalfoundation:material@136"):
             self.assertEqual(pair["supply"][key], 2)
 
-    def test_current_roof(self):
+    def test_original_tier_viii_pair(self):
         plan = json.loads((self.folder / "solar-roof.json").read_text())
-        live = plan["current"]
+        live = plan["pair"]
         self.assertEqual(live["tier"], 8)
         self.assertEqual(live["panels"], [[1, 13, -3], [1, 13, -2]])
         self.assertEqual(live["taps"], [plan["conduits"][-1], plan["southRow"]["tap"]])

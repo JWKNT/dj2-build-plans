@@ -11,17 +11,24 @@ class SolarTaps(unittest.TestCase):
         roof = json.loads((root / "solar-roof.json").read_text())
         self.assertEqual(plan["origin"], roof["origin"])
         self.assertEqual(plan["axes"], roof["axes"])
-        self.assertEqual(plan["status"], "four taps installed, two panels running")
+        self.assertEqual(plan["status"], "four taps installed, four panels running")
         ports = {tuple(row["at"]): row for row in plan["verifiedConnections"]}
         self.assertEqual(len(ports), 4)
         for (x, y, z), row in ports.items():
-            self.assertEqual(row["panelAbove"], x == 1)
+            self.assertTrue(row["panelAbove"])
             self.assertIn("east" if x == 0 else "west", row["links"])
             self.assertIn("north" if z == -2 else "south", row["links"])
         self.assertIn("down", ports[1, 12, -3]["links"])
         self.assertIn("east", ports[1, 12, -2]["links"])
         live = roof["current"]
-        self.assertEqual(plan["preserved"], live["panels"] + live["taps"])
+        pair = roof["pair"]
+        self.assertEqual(plan["preserved"], pair["panels"] + pair["taps"])
+        self.assertEqual(set(map(tuple, live["taps"])), set(ports))
+        self.assertEqual(live["panels"], [[x, y+1, z] for x, y, z in live["taps"]])
+        self.assertEqual(live["skyVisible"], [True]*4)
+        self.assertEqual(live["tapsFEperTick"], plan["tapsFEperTick"])
+        self.assertEqual(live["combinedStorageFE"], 2 * pair["combinedStorageFE"])
+        self.assertEqual(live["combinedPeakFEperTick"], 2 * pair["combinedPeakFEperTick"])
         blocks = {(x, y, z): kind for x, y, z, kind, _ in plan["blocks"]}
         self.assertEqual(len(blocks), 8)
         for x in (0, 1):
@@ -29,9 +36,9 @@ class SolarTaps(unittest.TestCase):
                 self.assertEqual(blocks[x, 12, z], "C")
                 self.assertEqual(blocks[x, 13, z], "P")
         self.assertEqual(plan["tapsFEperTick"], 4 * live["connectionLimitFEperTick"])
-        self.assertEqual(plan["combinedCapacityFE"], 2 * live["combinedStorageFE"])
-        self.assertEqual(plan["peakFEperTick"], 2 * live["combinedPeakFEperTick"])
-        self.assertGreaterEqual(live["secondCycle"]["ticks"], 24000)
+        self.assertEqual(plan["combinedCapacityFE"], live["combinedStorageFE"])
+        self.assertEqual(plan["peakFEperTick"], live["combinedPeakFEperTick"])
+        self.assertGreaterEqual(pair["secondCycle"]["ticks"], 24000)
         packed = gzip.decompress((root / "four-taps.nbt").read_bytes())
         for details in plan["palette"].values():
             self.assertIn(details["block"].encode(), packed)
