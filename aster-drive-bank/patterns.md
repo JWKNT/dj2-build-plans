@@ -2,6 +2,17 @@
 
 Use the ME crafting terminal to request an ME Interface. Middle-click its entry if there are already some in storage. Check the item cost in the confirmation window. The drive bank CPU handles up to 1,024 bytes. The two connected 4k blocks on the west CPU provide 8,192 bytes. The independent west 64k CPU provides 65,536 bytes. Leave the small CPUs available for other players during large solar orders. A single job must fit on one CPU. Check the monitor before repeating a request.
 
+## Fourth assembler
+
+The W6 assembly bay occupies the centerline and the block immediately north. The four patterns below are visible in ME. Item Conduits and the Reception Coil passed live orders.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | 6 Item Conduits | Three Pulsating Iron Ingots across the middle. Fill both other rows with Conduit Binder. |
+| 2 | 6 Energy Conduits | Use Conductive Iron in place of Pulsating Iron. |
+| 3 | Redstone Reception Coil | Put a Gold Gear in the center and Red Alloy Ingots at upper right and lower left. |
+| 4 | Octadic Capacitor | Vibrant Alloy at top middle and center, Glowstone Ingots on either side of center and Double-Layer Capacitors in the lower corners. |
+
 ## North interface
 
 The second interface sits one block north of the Molecular Assembler. Stand in the east aisle. The Pattern Terminal sits at the left, the assembler at center and this interface on the right. The terminal remains accessible above the 1k CPU. The original 36 recipes stay in the interface below the center assembler. The second assembler sits directly below the north interface. Fit Pattern Expansion Cards in the first three sockets. Each enables another nine slots. See [Solar Flux recipes and batch sizes](solar.md) for the panel upgrades.
@@ -185,6 +196,10 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 | 9 | Vivid Alloy | 1 Energetic Silver and 1 Ender Pearl | Slot 22. One alloy returned from stored Energetic Silver. |
 | 9 | Soularium Ingot | 1 Soul Sand and 1 Gold Ingot | Slot 26. A 22-byte request made two ingots. |
 | 9 | End Steel Ingot | 1 End Stone, 1 Dark Steel Ingot and 1 Obsidian | Slot 27. A 24-byte request made two ingots. |
+| 9 | 6 Crystal Bundles | 1 Empowered Emeradic, 3 Empowered Glod and 1 Empowered Diamatine | Slot 28. Use whole batches of six. |
+| 9 | Dark Soularium Ingot | 1 Block of Dark Steel, 1 Soularium Ingot and 1 Elevatium Ingot | Slot 29. |
+| 9 | Crystalline Alloy Ingot | 1 Vivid Alloy Ingot, 1 Grains of Piezallity and 1 Elevatium Ingot | Slot 30. |
+| 9 | Melodic Alloy Ingot | 1 Popped Chorus Fruit and 1 End Steel Ingot | Slot 31. |
 | 10 | Energized Osmium | 1 Osmium Ingot and 100 mB Biodiesel | 2 ingots returned |
 | 10 | Energized Certus Quartz Crystal | 1 regular Certus Quartz Crystal and 100 mB Biodiesel | Slot 2, 10 bytes. Stock rose from 2 to 3. |
 | 14 | Certus Quartz Dust | 1 regular Certus Quartz Crystal | Interface at level −7, slot 2. The mill returned one test item and supplied the [blank pattern order](#blank-patterns). |

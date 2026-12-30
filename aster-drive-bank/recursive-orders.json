@@ -1656,6 +1656,76 @@
       "ingredients": {
         "contenttweaker:empowered_crystal_bundle@0": 1
       }
+    },
+    "enderio:item_item_conduit@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_ingot@5": 3
+      }
+    },
+    "enderio:item_power_conduit@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:item_alloy_ingot@4": 3
+      }
+    },
+    "thermalfoundation:material@513": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 2,
+        "thermalfoundation:material@25": 1
+      }
+    },
+    "enderio:item_basic_capacitor@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@2": 2,
+        "mekanism:ingot@3": 2,
+        "enderio:item_basic_capacitor@1": 2
+      }
+    },
+    "contenttweaker:empowered_glod_crystal@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:glod_crystal@0": 1,
+        "thermalfoundation:material@294": 1,
+        "enderio:item_material@12": 1,
+        "roots:wildewheet@0": 1,
+        "minecraft:blaze_rod@0": 1
+      }
+    },
+    "contenttweaker:crystal_bundle@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "actuallyadditions:item_crystal_empowered@4": 1,
+        "contenttweaker:empowered_glod_crystal@0": 3,
+        "actuallyadditions:item_crystal_empowered@2": 1
+      }
+    },
+    "simplyjetpacks:metaitemmods@12": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:block_alloy@6": 1,
+        "enderio:item_alloy_ingot@7": 1,
+        "contenttweaker:ingot_of_elevation@0": 1
+      }
+    },
+    "enderio:item_alloy_endergy_ingot@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_endergy_ingot@6": 1,
+        "enderio:item_material@36": 1,
+        "contenttweaker:ingot_of_elevation@0": 1
+      }
+    },
+    "enderio:item_alloy_endergy_ingot@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:chorus_fruit_popped@0": 1,
+        "enderio:item_alloy_ingot@8": 1
+      }
     }
   },
   "receipts": [

@@ -65,12 +65,14 @@ Use the position directly below the Empowerer as zero. The item line replaces th
 
 The interface faces north into a wooden storage crate. Enable blocking before loading any patterns. The crate sends ingredients on green (2). The center returns completed crystals on blue (4) to the west face of the interface. The stands are insert only. Match metadata exactly, with ore dictionary matching disabled.
 
-| Destination | Palis | Diamatine | Emeradic | Restonia |
-| --- | --- | --- | --- | --- |
-| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal | Restonia Crystal |
-| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear | Signalum Gear |
-| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime | Redstone Alloy Ingot |
-| South | Moonglow Leaf | Cloud Berry | Spirit Herb | Infernal Bulb |
-| West | Enderium Base | Clay Block | Cactus | Bricks |
+| Destination | Palis | Diamatine | Emeradic | Restonia | Glod |
+| --- | --- | --- | --- | --- | --- |
+| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal | Restonia Crystal | Glod Crystal |
+| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear | Signalum Gear | Lumium Gear |
+| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime | Redstone Alloy Ingot | Energized Bimetal Gear |
+| South | Moonglow Leaf | Cloud Berry | Spirit Herb | Infernal Bulb | Wildewheet |
+| West | Enderium Base | Clay Block | Cactus | Bricks | Blaze Rod |
+
+All five filters now use their five slots. The fifth ME recipe delivered 6 Empowered Glod in a 1251-byte order. Upgrade filters before routing additional materials to the stands.
 
 Insert one item per row for each processing pattern. Each produces one empowered crystal. If an order stalls, inspect the crate, five slots and stand charge before sending any more items. Keep magnets clear of the Reconstructor next door.
