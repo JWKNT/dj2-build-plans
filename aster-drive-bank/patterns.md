@@ -401,6 +401,7 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 20 | 3 Ink Sacs | 1 Ink Bush Seed |
 | 21 | Fused Quartz | 4 Nether Quartz. A 36-block order for Soul Vials ran in one go. |
 | 22 | Conductive Iron Ingot | 1 Iron Ingot and 1 Redstone. Also at E9. |
+| 23 | Quite Clear Glass | 1 Glass |
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
@@ -433,8 +434,11 @@ The Extra Utilities Resonator stands on its own ME Interface with one Pattern Ex
 | 13 | Dark Shears | 2 Dark Steel Ingots, 2 Birch Wood Planks, 1 String and 1 Iron Rod. Crafted in the Molecular Assembler. |
 | 14 | 6 Pressurized Fluid Conduits | 6 Conduit Binders, 2 Fused Quartz and 1 Fluid Conduit. Crafted in the Molecular Assembler. |
 | 15 | Treated Leather | 1 Leather, 1 Water Bucket, 1 Lime Dye and 1 Flint. Crafted in the Molecular Assembler. Each one uses up a Water Bucket from stock, so keep some filled. |
+| 16 | White Wool | 4 String. Crafted in the Molecular Assembler. |
+| 17 | 6 Fluid Conduits | 6 Conduit Binders and 3 Quite Clear Glass. Crafted in the Molecular Assembler. |
+| 18 | Sugar | 1 Sugar Canes. Crafted in the Molecular Assembler. |
 
-A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. Slots 16 to 18 are free. The interface sends processing patterns to the Resonator only.
+A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. All 18 slots are in use. The interface sends processing patterns to the Resonator only.
 
 Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
 

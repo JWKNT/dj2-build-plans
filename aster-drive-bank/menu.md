@@ -1,6 +1,6 @@
 # What ME can make
 
-**419 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**423 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -98,6 +98,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Ender Fluid Conduit | 6 | 6 × Conduit Binder, 2 × Vibrant Alloy Ingot, 1 × Pressurized Fluid Conduit |
 | Energy Conduit | 6 | 6 × Conduit Binder, 3 × Conductive Iron Ingot |
 | Enhanced Energy Conduit | 6 | 6 × Conduit Binder, 2 × Energetic Alloy Ingot, 1 × Energy Conduit |
+| Fluid Conduit | 6 | 6 × Conduit Binder, 3 × Quite Clear Glass |
 | Item Conduit | 6 | 6 × Conduit Binder, 3 × Pulsating Iron Ingot |
 | Logic Cable | 3 | 6 × Crystalized Menril Chunk, 3 × Ender Energy Conduit |
 | ME Conduit | 3 | 6 × Conduit Binder, 3 × ME Glass Cable - Fluix |
@@ -222,6 +223,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Organic Brown Dye | 2 | 2 × Cocoa Beans, 2 × Pulverized Charcoal, 1 × Rice Slimeball |
 | Organic Green Dye | 2 | 2 × Cactus Green, 2 × Pulverized Charcoal, 1 × Rice Slimeball |
 | Quartz Glass | 2 | 5 × Certus Quartz Dust, 4 × Glass |
+| Quite Clear Glass | 1 | 1 × Glass |
 | Red Stained Glass | 8 | 8 × Glass, 1 × Rose Red |
 | Soul Attuned Dye Blend | 2 | 4 × Nether Quartz Dust, 4 × Organic Brown Dye, 1 × Organic Black Dye |
 | Structural Glass | 4 | 4 × Steel Sheetmetal, 4 × White Stained Glass, 1 × Enriched Alloy |
@@ -468,6 +470,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Steel Wire | 2 | 1 × Steel Plate |
+| Sugar | 1 | 1 × Sugar Canes |
 | Superheating Element | 1 | 4 × Enhanced Machine Parts, 4 × Soularium Ingot, 1 × Cosmic Alloy |
 | Terracotta | 1 | 1 × Clay (`minecraft:clay@0`) |
 | Thermal Evaporation Block | 4 | 4 × Bricks, 4 × Copper Plate, 1 × Elevatium Ingot |
@@ -480,6 +483,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Upgrade Speed | 1 | 1 × Gold Ingot, 1 × Speed Upgrade, 1 × Upgrade Base |
 | Upgrade Stack | 1 | 1 × Elite Control Circuit, 1 × Speed Upgrade, 1 × Upgrade Base |
 | Water Bucket | 1 | 1 × Bucket |
+| White Wool | 1 | 4 × String |
 | Wireless Booster | 1 | 4 × Osmiridium Ingot, 4 × Steaming Restonia Crystal, 1 × Wireless Receiver |
 | Wireless RF Transmitter | 1 | 4 × Dark Steel Ingot, 2 × Melodic Capacitor, 2 × RF Powder, 1 × Quibit Crystal |
 | Wireless Receiver | 1 | 3 × Dark Steel Ingot, 1 × Fluix Pearl, 1 × Methodology Processor |
@@ -496,7 +500,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 
 | Item | Recipes using it |
 |---|---:|
-| Glass | 13 |
+| Glass | 14 |
 | Iron Ingot | 13 |
 | Operation Processor | 7 |
 | Lithium Ingot | 6 |
@@ -514,6 +518,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Lead Ingot | 3 |
 | Sentient Ender | 3 |
 | Silicon | 3 |
+| String | 3 |
 | Aluminum Ingot | 2 |
 | Blaze Powder | 2 |
 | Cactus | 2 |
@@ -521,7 +526,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
-| String | 2 |
 | Zombie Head | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
@@ -558,7 +562,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Enderman Head | 1 |
 | Fertilizer | 1 |
 | Flint | 1 |
-| Fluid Conduit | 1 |
 | Gold Ore | 1 |
 | Gunpowder | 1 |
 | Hardened Glass | 1 |
@@ -594,12 +597,11 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Spirit Herb | 1 |
 | Stable-'Unstable Ingot' | 1 |
 | Stalicripe | 1 |
-| Sugar | 1 |
+| Sugar Canes | 1 |
 | Sulfur | 1 |
 | Tar | 1 |
 | Tin Ore | 1 |
 | Treated Wood Planks | 1 |
-| White Wool | 1 |
 | Wildewheet | 1 |
 | Wyvern Core | 1 |
 | Wyvern Energy Core | 1 |
