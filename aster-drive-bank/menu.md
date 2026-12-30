@@ -1,6 +1,6 @@
 # What ME can make
 
-**342 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**347 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -387,6 +387,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Iron Chest | 1 | 8 × Iron Plate, 1 × Chest |
 | LV Wire Coil | 1 | 4 × Copper Wire, 1 × Stick |
 | Laser Drill | 1 | 4 × Plastic, 4 × Steaming Restonia Crystal, 1 × Machine Case |
+| Lunar Panel | 1 | 5 × Polished Stone, 3 × Ultimate Control Circuit, 1 × GP Powder |
 | ME Chest | 1 | 2 × Fluix Crystal, 2 × Quartz Glass, 2 × Steel Plate, 1 × Engineering Processor, 1 × Iron Chest, 1 × ME Terminal |
 | ME Controller | 1 | 4 × Sky Stone Block, 2 × Engineering Processor, 2 × Fluix Crystal, 1 × Energized Certus Quartz Crystal |
 | ME Drive | 1 | 4 × Engineering Processor, 4 × Radiator Block, 1 × Energy Acceptor |
@@ -399,9 +400,12 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | ME Wireless Access Point | 1 | 4 × Dark Steel Ingot, 1 × Dark Bimetal Gear, 1 × Ender Casing, 1 × Wireless Receiver |
 | MV Wire Coil | 1 | 4 × Electrum Wire, 1 × Stick |
 | MV Wire Connector | 1 | 4 × Terracotta, 2 × Iron Ingot, 1 × Steel Ingot |
+| Matter Beamer | 1 | 4 × Dark Bimetal Gear, 4 × Glowstone, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
+| Spatial IO Port | 1 | 2 × Dark Steel Ingot, 2 × Electrical Steel Ingot, 2 × ME Glass Cable - Fluix, 2 × Methodology Processor, 1 × ME IO Port |
+| Spatial Pylon | 1 | 4 × Methodology Processor, 4 × Quartz Glass, 1 × Fluix Pearl |
 | Speed Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Osmium Dust |
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Steel Wire | 2 | 1 × Steel Plate |
@@ -410,6 +414,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Wireless Booster | 1 | 4 × Osmiridium Ingot, 4 × Steaming Restonia Crystal, 1 × Wireless Receiver |
 | Wireless Receiver | 1 | 3 × Dark Steel Ingot, 1 × Fluix Pearl, 1 × Methodology Processor |
 | Wireless Terminal | 1 | 1 × Dense Energy Cell, 1 × ME Terminal, 1 × Wireless Receiver |
+| 2 Cubed Spatial Component | 1 | 4 × Fluix Pearl, 4 × Lithium Ingot, 1 × Methodology Processor |
 | Dense Energy Cell | 1 | 8 × Energy Cell, 1 × Calculation Processor |
 | Energy Cell | 1 | 4 × Fluix Dust, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 
@@ -424,13 +429,13 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ender Pearl | 5 |
 | Sand | 5 |
 | Cobblestone | 4 |
+| Lithium Ingot | 4 |
 | Silver Ingot | 4 |
 | Stone | 4 |
 | Birch Wood | 3 |
 | Bone Meal | 3 |
 | Grains of Infinity | 3 |
 | Lead Ingot | 3 |
-| Lithium Ingot | 3 |
 | Silicon | 3 |
 | Aluminum Ingot | 2 |
 | Cactus | 2 |
@@ -439,6 +444,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Egg | 2 |
 | Energized Dark Dust | 2 |
 | Forged Cincinnasite Block | 2 |
+| Glowstone | 2 |
 | Gravel | 2 |
 | Iridium Ore | 2 |
 | Terracotta | 2 |
@@ -474,7 +480,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ender Crystal (QuantumFlux) | 1 |
 | Enhanced Machine Parts | 1 |
 | Fertilizer | 1 |
-| Glowstone | 1 |
 | Gold Ore | 1 |
 | Gray Dye | 1 |
 | Imp Leather Scrap | 1 |

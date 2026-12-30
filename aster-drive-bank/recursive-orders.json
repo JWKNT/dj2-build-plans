@@ -2511,6 +2511,48 @@
         "appliedenergistics2:material@22": 2,
         "mekanism:compressedcarbon@0": 1
       }
+    },
+    "rftools:matter_beamer@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_material@73": 4,
+        "minecraft:glowstone@0": 4,
+        "rftools:machine_frame@0": 1
+      }
+    },
+    "extrautils2:passivegenerator@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "mekanism:controlcircuit@3": 3,
+        "extrautils2:decorativesolid@2": 5,
+        "contenttweaker:gp_powder@0": 1
+      }
+    },
+    "appliedenergistics2:spatial_pylon@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:quartz_glass@0": 4,
+        "contenttweaker:methodology_processor@0": 4,
+        "appliedenergistics2:material@9": 1
+      }
+    },
+    "appliedenergistics2:spatial_io_port@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@0": 2,
+        "contenttweaker:methodology_processor@0": 2,
+        "appliedenergistics2:part@16": 2,
+        "appliedenergistics2:io_port@0": 1,
+        "enderio:item_alloy_ingot@6": 2
+      }
+    },
+    "appliedenergistics2:material@32": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "alchemistry:ingot@3": 4,
+        "appliedenergistics2:material@9": 4,
+        "contenttweaker:methodology_processor@0": 1
+      }
     }
   },
   "receipts": [

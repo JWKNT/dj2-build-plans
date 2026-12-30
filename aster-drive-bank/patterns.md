@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Sixth assembler
 
-The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 20 patterns with three Pattern Expansion Cards, so slots 21 through 36 are free.
+The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 25 patterns with three Pattern Expansion Cards, so slots 26 through 36 are free.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -28,6 +28,11 @@ The W8 bay stands one block west of W7 and uses the last channel on that cable. 
 | 18 | ME Security Terminal | An ME Chest above and an Engineering Processor below a 16k ME Storage Component. Energetic Alloy Ingots in the upper corners, Steel Plates in the four cells left and right of the lower two rows. |
 | 19 | LV Capacitor | Three Steel Plates on top. A Copper Coil Block between two Steel Ingots. A Block of Redstone between two Treated Wood Planks below. |
 | 20 | Biometric Card | An Engineering Processor and two Steel Plates on top. Compressed Carbon between two Logic Processors below. |
+| 21 | Matter Beamer | A Machine Frame in the center, Glowstone on the four sides and Dark Bimetal Gears in the corners. |
+| 22 | Lunar Panel | Three Ultimate Control Circuits on top. GP Powder in the center with five Polished Stone left, right and below. |
+| 23 | Spatial Pylon | A Fluix Pearl in the center, Methodology Processors on the four sides and Quartz Glass in the corners. |
+| 24 | Spatial IO Port | An ME IO Port in the center, Methodology Processors above and below, ME Glass Cables left and right. Electrical Steel Ingots in the upper corners, Dark Steel Ingots in the lower corners. |
+| 25 | 2 Cubed Spatial Component | A Methodology Processor in the center, Fluix Pearls on the four sides and Lithium Ingots in the corners. |
 
 **Clay.** Slag is the only raw input that needs a source. One Iron Ingot and one Coal Coke in the advanced blast furnace give one Steel Ingot and one Slag. Water Buckets come from a tank below the interface at the Refined Obsidian infuser. The first order returned 449 clay at about four per second.
 
