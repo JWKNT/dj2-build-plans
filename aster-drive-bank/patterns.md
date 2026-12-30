@@ -12,6 +12,51 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
 
+## Eleventh assembler
+
+This bay is for everyday building. It makes redstone parts, a full enchanting corner, ladders, signs, frames, beds, Ender Chests and Compacting Drawers, so nobody needs a crafting table for them. It mirrors the tenth bay on the north side of the same thick cable: the ME Interface in the middle with one Molecular Assembler to its east and one to its west. Matching plates close the beam from below. The whole bay takes one channel. It holds 36 patterns with three Pattern Expansion Cards and is full.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | 3 Glass Bottle | Top row Glass, empty, Glass. Middle row empty, Glass, empty. |
+| 2 | 16 Glass Pane | Top row three Glass. Middle row three Glass. |
+| 3 | 4 Stone Bricks | Top row Stone, Stone. Middle row Stone, Stone. |
+| 4 | Compacting Drawer | Top row three Stone. Middle row Piston, Basic Drawer, Piston. Bottom row Stone, Iron Plate, Stone. |
+| 5 | Birch Bookshelf | Top row three Birch Wood Planks. Middle row three Books. Bottom row three Birch Wood Planks. |
+| 6 | Anvil | Top row three Block of Iron. Middle row empty, Iron Ingot, empty. Bottom row three Iron Ingots. |
+| 7 | Diamond Lattice | Top row Diamond, empty, Diamond. Middle row empty, Diamond, empty. Bottom row Diamond, empty, Diamond. |
+| 8 | Enchantment Table | Top row empty, Book, empty. Middle row Diamond Lattice, Compressed Obsidian Block, Diamond Lattice. Bottom row three Compressed Obsidian Blocks. |
+| 9 | Ender Chest | Top row three Compressed Obsidian Blocks. Middle row Compressed Obsidian Block, Eye of Ender, Compressed Obsidian Block. Bottom row three Compressed Obsidian Blocks. |
+| 10 | 3 Iron Door | Top row Iron Ingot, Iron Ingot. Middle row Iron Ingot, Iron Ingot. Bottom row Iron Ingot, Iron Ingot. |
+| 11 | Dropper | Top row three Stone. Middle row Stone, Iron Gear, Stone. Bottom row Stone, Redstone, Stone. |
+| 12 | Dispenser | Top row empty, Stick, String. Middle row Stick, Dropper, String. Bottom row empty, Stick, String. |
+| 13 | Observer | Top row three Stone. Middle row Nether Quartz, Block of Redstone, Iron Plate. Bottom row three Stone. |
+| 14 | Redstone Torch | Top row Redstone. Middle row Stick. |
+| 15 | Redstone Comparator | Top row empty, Redstone Torch, empty. Middle row Redstone Torch, Nether Quartz, Redstone Torch. Bottom row three Stone. |
+| 16 | Redstone Repeater | Top row Redstone Torch, Redstone, Redstone Torch. Middle row three Stone. |
+| 17 | Lever | Top row Stick. Middle row Cobblestone. |
+| 18 | Redstone Lamp | Top row empty, Redstone, empty. Middle row Redstone, Glowstone, Redstone. Bottom row empty, Redstone, empty. |
+| 19 | Blaze Mesh | Top row three Blaze Rods. Middle row three Blaze Rods. Bottom row three Blaze Rods. |
+| 20 | Brewing Stand | Top row empty, Steel Rod, empty. Middle row Steel Rod, Blaze Mesh, Steel Rod. Bottom row three Steel Ingots. |
+| 21 | Compass | Top row empty, Iron Ingot, empty. Middle row Iron Ingot, Redstone, Iron Ingot. Bottom row empty, Iron Ingot, empty. |
+| 22 | Clock | Top row empty, Gold Ingot, empty. Middle row Gold Ingot, Redstone, Gold Ingot. Bottom row empty, Gold Ingot, empty. |
+| 23 | Item Frame | Top row three Sticks. Middle row Stick, Leather, Stick. Bottom row three Sticks. |
+| 24 | 3 Sign | Top row three Birch Wood Planks. Middle row three Birch Wood Planks. Bottom row empty, Stick, empty. |
+| 25 | Daylight Sensor | Top row three Glass. Middle row three Nether Quartz. Bottom row three Oak Wood Slabs. |
+| 26 | White Bed | Top row Buffalo Hide, White Wool, White Wool. Middle row three Birch Wood Planks. |
+| 27 | Lead | Top row String, String, empty. Middle row String, Rosin, empty. Bottom row empty, empty, String. |
+| 28 | 3 Ladder | Top row Stick, empty, Stick. Middle row three Sticks. Bottom row Stick, empty, Stick. |
+| 29 | 6 Powered Rail | Top row Gold Ingot, empty, Gold Ingot. Middle row Gold Ingot, Stick, Gold Ingot. Bottom row Gold Ingot, Redstone, Gold Ingot. |
+| 30 | Tome of Knowledge | Top row empty, Bottle o' Enchanting, empty. Middle row Emerald, Book, Emerald. Bottom row empty, Bottle o' Enchanting, empty. |
+| 31 | Book | Top row Paper, Paper. Middle row Paper, Leather. |
+| 32 | Mob Masher Upgrade (Looting) | Top row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. Middle row Mobgrindium Ingot, Aechomedirus, Mobgrindium Ingot. Bottom row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. |
+| 33 | Mob Masher Upgrade (Bane of Arthropods) | Top row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. Middle row Mobgrindium Ingot, Fermented Spider Eye, Mobgrindium Ingot. Bottom row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. |
+| 34 | Fermented Spider Eye | Top row Spider Eye, Brown Mushroom, Sugar. |
+| 35 | Trash Can | Top row three Stone. Middle row Cobblestone, Chest, Cobblestone. Bottom row three Cobblestone. |
+| 36 | Mob Fan Upgrade (Distance) | Top row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. Middle row Mobgrindium Ingot, Aerogel, Mobgrindium Ingot. Bottom row Red Alloy Ingot, Mobgrindium Ingot, Red Alloy Ingot. |
+
+Wooden recipes use Birch Wood Planks because birch is the most plentiful wood in storage. That turns the bookshelf into a Birch Bookshelf, which counts as a full bookshelf around an Enchantment Table. The White Bed needs Buffalo Hide and the Fermented Spider Eye needs Brown Mushrooms. ME cannot make those two, so both come from stock. The same goes for the Iron Gear in the Dropper, the Rosin in the Lead, the Eye of Ender in the Ender Chest and the Aechomedirus in the Looting upgrade.
+
 ## Tenth assembler
 
 This bay answers the quest book. It holds things that open quests ask for and that players use every day: a jetpack, the Staff of Traveling, the Enhanced Vat, bigger Capacitor Banks, Memory Cards, the Yeta Wrench, the Copy-Paste Gadget and Fluiduct. It sits in the same black beam as the ninth bay, three blocks further west, with a Molecular Assembler on each side of the ME Interface. The interface touches the big cable directly, so it needed no new cable. Load it from the ME Interface Terminal. It takes one channel, holds 36 patterns with three Pattern Expansion Cards and is full.

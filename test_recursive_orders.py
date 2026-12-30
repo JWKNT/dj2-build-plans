@@ -475,6 +475,9 @@ class RecursiveOrders(unittest.TestCase):
     def test_tenth_assembler(self):
         self.bay_table("Tenth", "All grids were checked")
 
+    def test_eleventh_assembler(self):
+        self.bay_table("Eleventh", "Wooden recipes use Birch")
+
     def bay_table(self, bay, end):
         """The bay's table, the names and the recipe ledger describe the same 36 patterns."""
         root = Path(__file__).parent / "aster-drive-bank"
@@ -506,7 +509,8 @@ class RecursiveOrders(unittest.TestCase):
             plural = {n + "s": n for n in ("Tin Plate", "Steel Plate", "Iron Plate", "Conduit Binder", "Dark Steel Ingot", "Stick",
                                           "Osgloglas Ingot", "Refined Obsidian Ingot", "Redstone Alloy Ingot", "Electrical Steel Ingot",
                                           "Vibrant Alloy Ingot", "Conductive Iron Ingot", "Memory Card", "Osmiridium Ingot",
-                                          "Compressed Obsidian Block", "Empowered Emeradic Crystal")}
+                                          "Compressed Obsidian Block", "Empowered Emeradic Crystal", "Book", "Iron Ingot", "Blaze Rod",
+                                          "Steel Ingot", "Oak Wood Slab")}
             merged = {}
             for k, v in want.items():
                 merged[plural.get(k, k)] = merged.get(plural.get(k, k), 0) + v

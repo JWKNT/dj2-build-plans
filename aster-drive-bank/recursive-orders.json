@@ -4068,6 +4068,270 @@
       "ingredients": {
         "minecraft:glass_bottle@0": 1
       }
+    },
+    "minecraft:glass_bottle@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:glass@0": 3
+      }
+    },
+    "minecraft:glass_pane@0": {
+      "yieldPerOperation": 16,
+      "ingredients": {
+        "minecraft:glass@0": 6
+      }
+    },
+    "minecraft:stonebrick@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:stone@0": 4
+      }
+    },
+    "storagedrawers:compdrawers@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stone@0": 5,
+        "minecraft:piston@0": 2,
+        "storagedrawers:basicdrawers@0": 1,
+        "thermalfoundation:material@32": 1
+      }
+    },
+    "quark:custom_bookshelf@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:planks@2": 6,
+        "minecraft:book@0": 3
+      }
+    },
+    "minecraft:anvil@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_block@0": 3,
+        "minecraft:iron_ingot@0": 4
+      }
+    },
+    "avaritia:resource@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:diamond@0": 5
+      }
+    },
+    "minecraft:enchanting_table@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:book@0": 1,
+        "avaritia:resource@0": 2,
+        "contenttweaker:compressed_obsidian1@0": 4
+      }
+    },
+    "minecraft:ender_chest@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:compressed_obsidian1@0": 8,
+        "minecraft:ender_eye@0": 1
+      }
+    },
+    "minecraft:iron_door@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 6
+      }
+    },
+    "minecraft:dropper@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stone@0": 7,
+        "thermalfoundation:material@24": 1,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "minecraft:dispenser@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stick@0": 3,
+        "minecraft:string@0": 3,
+        "minecraft:dropper@0": 1
+      }
+    },
+    "minecraft:observer@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stone@0": 6,
+        "minecraft:quartz@0": 1,
+        "minecraft:redstone_block@0": 1,
+        "thermalfoundation:material@32": 1
+      }
+    },
+    "minecraft:redstone_torch@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone@0": 1,
+        "minecraft:stick@0": 1
+      }
+    },
+    "minecraft:comparator@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone_torch@0": 3,
+        "minecraft:quartz@0": 1,
+        "minecraft:stone@0": 3
+      }
+    },
+    "minecraft:repeater@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone_torch@0": 2,
+        "minecraft:redstone@0": 1,
+        "minecraft:stone@0": 3
+      }
+    },
+    "minecraft:lever@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stick@0": 1,
+        "minecraft:cobblestone@0": 1
+      }
+    },
+    "minecraft:redstone_lamp@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:redstone@0": 4,
+        "minecraft:glowstone@0": 1
+      }
+    },
+    "botania:blazeblock@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:blaze_rod@0": 9
+      }
+    },
+    "minecraft:brewing_stand@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@2": 3,
+        "botania:blazeblock@0": 1,
+        "thermalfoundation:material@160": 3
+      }
+    },
+    "minecraft:compass@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 4,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "minecraft:clock@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 4,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "minecraft:item_frame@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stick@0": 8,
+        "minecraft:leather@0": 1
+      }
+    },
+    "minecraft:sign@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:planks@2": 6,
+        "minecraft:stick@0": 1
+      }
+    },
+    "minecraft:daylight_detector@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:glass@0": 3,
+        "minecraft:quartz@0": 3,
+        "minecraft:wooden_slab@0": 3
+      }
+    },
+    "minecraft:bed@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "totemic:buffalo_items@0": 1,
+        "minecraft:wool@0": 2,
+        "minecraft:planks@2": 3
+      }
+    },
+    "minecraft:lead@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:string@0": 4,
+        "thermalfoundation:material@832": 1
+      }
+    },
+    "minecraft:ladder@0": {
+      "yieldPerOperation": 3,
+      "ingredients": {
+        "minecraft:stick@0": 7
+      }
+    },
+    "minecraft:golden_rail@0": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "minecraft:gold_ingot@0": 6,
+        "minecraft:stick@0": 1,
+        "minecraft:redstone@0": 1
+      }
+    },
+    "thermalfoundation:tome_experience@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:experience_bottle@0": 2,
+        "minecraft:emerald@0": 2,
+        "minecraft:book@0": 1
+      }
+    },
+    "minecraft:book@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:paper@0": 3,
+        "minecraft:leather@0": 1
+      }
+    },
+    "mob_grinding_utils:saw_upgrade@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "contenttweaker:mobgrindium_ingot@0": 4,
+        "contenttweaker:aechomedirus@0": 1
+      }
+    },
+    "mob_grinding_utils:saw_upgrade@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "contenttweaker:mobgrindium_ingot@0": 4,
+        "minecraft:fermented_spider_eye@0": 1
+      }
+    },
+    "minecraft:fermented_spider_eye@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:spider_eye@0": 1,
+        "minecraft:brown_mushroom@0": 1,
+        "minecraft:sugar@0": 1
+      }
+    },
+    "extrautils2:trashcan@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stone@0": 3,
+        "minecraft:cobblestone@0": 5,
+        "minecraft:chest@0": 1
+      }
+    },
+    "mob_grinding_utils:fan_upgrade@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 4,
+        "contenttweaker:mobgrindium_ingot@0": 4,
+        "aether_legacy:aerogel@0": 1
+      }
     }
   },
   "fallbackRecipes": {
