@@ -84,6 +84,20 @@
       "take": 1,
       "output": "mekanism:dust@2",
       "make": 1
+    },
+    {
+      "slot": 11,
+      "input": "thermalfoundation:material@131",
+      "take": 1,
+      "output": "thermalfoundation:material@67",
+      "make": 1
+    },
+    {
+      "slot": 12,
+      "input": "thermalfoundation:material@136",
+      "take": 1,
+      "output": "thermalfoundation:material@72",
+      "make": 1
     }
   ],
   "upgrades": [

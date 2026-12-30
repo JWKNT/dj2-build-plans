@@ -475,6 +475,9 @@ class RecursiveOrders(unittest.TestCase):
     def test_tenth_assembler(self):
         self.bay_table("Tenth", "All grids were checked")
 
+    def test_fourteenth_assembler(self):
+        self.bay_table("Fourteenth", "ME makes the Iron and Steel")
+
     def test_thirteenth_assembler(self):
         self.bay_table("Thirteenth", "ME only has a stock of")
 
@@ -518,7 +521,9 @@ class RecursiveOrders(unittest.TestCase):
                                           "Compressed Obsidian Block", "Empowered Emeradic Crystal", "Book", "Iron Ingot", "Blaze Rod",
                                           "Steel Ingot", "Oak Wood Slab", "Quartz Slab", "Open Ingot", "Open Block",
                                           "MV Wire Coil", "Lead Plate", "Dark Steel Block", "Diamond", "Glass Pane",
-                                          "Crystalline Brown Slime Ingot")}
+                                          "Crystalline Brown Slime Ingot", "Crafting Table", "Compressed Crafting Table",
+                                          "Double Compressed Crafting Table", "Black Iron Slate", "Constantan Plate",
+                                          "Iron Sheetmetal", "Redstone Conductance Coil", "Obsidian")}
             merged = {}
             for k, v in want.items():
                 merged[plural.get(k, k)] = merged.get(plural.get(k, k), 0) + v

@@ -48,7 +48,7 @@ class Enrichment(unittest.TestCase):
         station = json.loads((self.root / "crusher.json").read_text())
         self.assertEqual(station["enabled"], 18)
         self.assertEqual(station["upgrades"], [{"socket": 1, "item": "appliedenergistics2:material@58"}])
-        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 11)))
+        self.assertEqual([r["slot"] for r in station["process"]], list(range(1, 13)))
         for r in station["process"]:
             # Basalz Powder comes from obsidian first. The rod recipe here is the spare.
             shelf = "fallbackRecipes" if r["output"] in self.book["fallbackRecipes"] else "recipes"

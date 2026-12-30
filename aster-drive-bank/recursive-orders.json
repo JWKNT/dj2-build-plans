@@ -4902,6 +4902,323 @@
         "tconstruct:materials@0": 4,
         "minecraft:glass@0": 1
       }
+    },
+    "extendedcrafting:material@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "simplyjetpacks:metaitemmods@12": 1,
+        "quantumflux:darkstone@0": 3
+      }
+    },
+    "thermalfoundation:material@67": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@131": 1
+      }
+    },
+    "thermalfoundation:material@72": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@136": 1
+      }
+    },
+    "thermalfoundation:glass@3": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:material@770": 4,
+        "thermalfoundation:material@67": 1
+      }
+    },
+    "thermalfoundation:glass@8": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "thermalfoundation:glass@3": 2,
+        "thermalfoundation:material@72": 1
+      }
+    },
+    "thermalfoundation:material@325": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@133": 1
+      }
+    },
+    "extendedcrafting:frame@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extendedcrafting:material@0": 4,
+        "thermalfoundation:glass@8": 4,
+        "actuallyadditions:block_misc@8": 1
+      }
+    },
+    "contenttweaker:iron_hammer@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 6,
+        "minecraft:stick@0": 1
+      }
+    },
+    "extendedcrafting:material@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:iron_hammer@0": 1,
+        "extendedcrafting:material@0": 2
+      }
+    },
+    "avaritia:compressed_crafting_table@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:crafting_table@0": 9
+      }
+    },
+    "avaritia:double_compressed_crafting_table@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "avaritia:compressed_crafting_table@0": 9
+      }
+    },
+    "extendedcrafting:table_basic@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "avaritia:double_compressed_crafting_table@0": 3,
+        "extendedcrafting:frame@0": 1,
+        "extendedcrafting:material@2": 3
+      }
+    },
+    "thermalfoundation:upgrade@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "extendedcrafting:material@2": 5,
+        "thermalfoundation:storage_alloy@7": 1,
+        "thermalfoundation:material@515": 3
+      }
+    },
+    "immersiveengineering:metal_decoration0@4": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 4,
+        "immersiveengineering:material@8": 2,
+        "thermalfoundation:material@128": 2,
+        "thermalfoundation:material@320": 1
+      }
+    },
+    "immersiveengineering:metal_decoration0@5": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 4,
+        "immersiveengineering:material@9": 2,
+        "minecraft:piston@0": 2,
+        "thermalfoundation:material@353": 1
+      }
+    },
+    "immersiveengineering:drill@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:material@9": 2,
+        "immersiveengineering:material@13": 1,
+        "immersiveengineering:metal_decoration0@5": 2,
+        "immersiveengineering:material@27": 1,
+        "thermalfoundation:material@352": 1
+      }
+    },
+    "immersiveengineering:chemthrower@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "immersiveengineering:toolupgrade@0": 1,
+        "immersiveengineering:metal_device1@6": 2,
+        "immersiveengineering:metal_decoration0@5": 3,
+        "immersiveengineering:material@13": 1
+      }
+    },
+    "immersiveengineering:toolupgrade@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:bucket@0": 2,
+        "thermalfoundation:material@323": 4,
+        "immersiveengineering:material@8": 1
+      }
+    },
+    "immersiveengineering:material@15": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 4,
+        "immersiveengineering:material@8": 1
+      }
+    },
+    "immersiveengineering:material@16": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 5
+      }
+    },
+    "immersiveengineering:revolver@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 1,
+        "immersiveengineering:material@14": 1,
+        "immersiveengineering:material@15": 1,
+        "immersiveengineering:material@16": 1,
+        "immersiveengineering:material@13": 2,
+        "immersiveengineering:material@2": 1
+      }
+    },
+    "immersiveengineering:speedloader@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 4,
+        "thermalfoundation:material@160": 1
+      }
+    },
+    "immersiveengineering:metal_device1@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@356": 3,
+        "thermalfoundation:material@352": 4,
+        "immersiveengineering:metal_device0@1": 1,
+        "immersiveengineering:material@26": 1
+      }
+    },
+    "immersiveengineering:sheetmetal_slab@9": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "immersiveengineering:sheetmetal@9": 3
+      }
+    },
+    "extrautils2:grocket@2": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "projectred-core:resource_item@103": 2,
+        "extrautils2:pipe@0": 1,
+        "extrautils2:decorativesolid@3": 2,
+        "immersiveengineering:material@8": 1
+      }
+    },
+    "rftools:charged_porter@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:storage_alloy@7": 4,
+        "enderio:block_alloy@3": 1,
+        "enderio:block_alloy@6": 2
+      }
+    },
+    "minecraft:torch@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:coal@0": 1,
+        "minecraft:stick@0": 1
+      }
+    },
+    "openblocks:vacuum_hopper@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:obsidian@0": 4,
+        "minecraft:ender_pearl@0": 2,
+        "contenttweaker:open_ingot@0": 2,
+        "minecraft:hopper@0": 1
+      }
+    },
+    "minecraft:iron_bars@0": {
+      "yieldPerOperation": 16,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 6
+      }
+    },
+    "minecraft:end_rod@0": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:blaze_rod@0": 1,
+        "minecraft:chorus_fruit_popped@0": 1
+      }
+    },
+    "minecraft:armor_stand@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:stick@0": 6,
+        "minecraft:stone_slab@0": 1
+      }
+    },
+    "mekanism:configurator@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:dye@4": 1,
+        "mekanism:enrichedalloy@0": 2,
+        "mekanism:energytablet@0": 1,
+        "minecraft:stick@0": 1
+      }
+    },
+    "storagedrawers:basicdrawers@1": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "minecraft:planks@2": 7,
+        "minecraft:chest@0": 2
+      }
+    },
+    "storagedrawers:basicdrawers@2": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "minecraft:chest@0": 4,
+        "minecraft:planks@2": 5
+      }
+    },
+    "storagedrawers:upgrade_void@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:obsidian@0": 8,
+        "storagedrawers:upgrade_template@0": 1
+      }
+    },
+    "chisel:chisel_iron@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 1,
+        "minecraft:stick@0": 1
+      }
+    },
+    "enderio:item_magnet@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@3": 4,
+        "enderio:item_material@15": 1,
+        "enderio:block_alloy@0": 2
+      }
+    },
+    "enderio:item_dark_steel_pickaxe@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 3,
+        "minecraft:stick@0": 2
+      }
+    },
+    "enderio:item_dark_steel_sword@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 2,
+        "minecraft:stick@0": 1
+      }
+    },
+    "thermaldynamics:retriever@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@32": 3,
+        "minecraft:ender_eye@0": 1,
+        "projectred-core:resource_item@103": 2
+      }
+    },
+    "thermaldynamics:filter@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@32": 3,
+        "contenttweaker:rf_powder@0": 1,
+        "minecraft:paper@0": 2
+      }
+    },
+    "thermaldynamics:servo@1": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:obsidian@0": 4,
+        "minecraft:ender_pearl@0": 2,
+        "contenttweaker:open_ingot@0": 2,
+        "minecraft:hopper@0": 1
+      }
     }
   },
   "fallbackRecipes": {

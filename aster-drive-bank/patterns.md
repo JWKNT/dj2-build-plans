@@ -12,6 +12,51 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
 
+## Fourteenth assembler
+
+This bay opens three more families: Extended Crafting up to the Basic Crafting Table, the tools of Immersive Engineering (Mining Drill, Chemical Thrower, Revolver with Speedloader) with their engineering blocks, and small things builders ask for, such as Torches, End Rods, Iron Bars, Armor Stands, Drawers, a Chisel, Filters, Retrievers and the Configurator. It is the mirror image of the thirteenth bay, one step south of the same thick cable: ME Interface against the cable, one assembler behind it and one below it, three Pattern Expansion Cards. Keep the block west of the interface empty here too. With this bay the cable carries 31 of 32 channels, so the next one needs another line.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Black Iron Frame | Top row Black Iron Ingot, Hardened Mithril Glass, Black Iron Ingot. Middle row Hardened Mithril Glass, Ender Casing, Hardened Mithril Glass. Bottom row Black Iron Ingot, Hardened Mithril Glass, Black Iron Ingot. |
+| 2 | Iron Hammer | Top row three Iron Ingots. Middle row three Iron Ingots. Bottom row empty, Stick, empty. |
+| 3 | Black Iron Slate | Top row Iron Hammer, Black Iron Ingot, Black Iron Ingot. |
+| 4 | Compressed Crafting Table | Top row three Crafting Tables. Middle row three Crafting Tables. Bottom row three Crafting Tables. |
+| 5 | Double Compressed Crafting Table | Top row three Compressed Crafting Tables. Middle row three Compressed Crafting Tables. Bottom row three Compressed Crafting Tables. |
+| 6 | Basic Crafting Table | Top row three Double Compressed Crafting Tables. Middle row empty, Black Iron Frame, empty. Bottom row three Black Iron Slates. |
+| 7 | Resonant Upgrade Kit | Top row three Black Iron Slates. Middle row Black Iron Slate, Block of Enderium, Black Iron Slate. Bottom row three Redstone Conductance Coils. |
+| 8 | Light Engineering Block | Top row Iron Ingot, Iron Mechanical Component, Iron Ingot. Middle row Copper Ingot, Copper Plate, Copper Ingot. Bottom row Iron Ingot, Iron Mechanical Component, Iron Ingot. |
+| 9 | Heavy Engineering Block | Top row Steel Ingot, Steel Mechanical Component, Steel Ingot. Middle row Piston, Electrum Plate, Piston. Bottom row Steel Ingot, Steel Mechanical Component, Steel Ingot. |
+| 10 | Mining Drill | Top row empty, Steel Mechanical Component, Wooden Grip. Middle row Heavy Engineering Block, Circuit Board, Steel Mechanical Component. Bottom row Steel Plate, Heavy Engineering Block, empty. |
+| 11 | Chemical Thrower | Top row Pressurized Air Tank, empty, Fluid Pipe. Middle row Heavy Engineering Block, Fluid Pipe, Heavy Engineering Block. Bottom row Heavy Engineering Block, Wooden Grip, empty. |
+| 12 | Pressurized Air Tank | Top row Bucket, Lead Plate, empty. Middle row Lead Plate, Bucket, Lead Plate. Bottom row empty, Lead Plate, Iron Mechanical Component. |
+| 13 | Revolver Drum | Top row empty, Steel Ingot, empty. Middle row Steel Ingot, Iron Mechanical Component, Steel Ingot. Bottom row empty, Steel Ingot, empty. |
+| 14 | Revolver Hammer | Top row Steel Ingot, empty, empty. Middle row Steel Ingot, Steel Ingot, empty. Bottom row empty, Steel Ingot, Steel Ingot. |
+| 15 | Revolver | Top row empty, Steel Plate, empty. Middle row Revolver Barrel, Revolver Drum, Revolver Hammer. Bottom row Wooden Grip, Steel Rod, Wooden Grip. |
+| 16 | Revolver Speedloader | Top row empty, empty, Iron Ingot. Middle row Iron Ingot, Iron Ingot, Steel Ingot. Bottom row empty, empty, Iron Ingot. |
+| 17 | Thermoelectric Generator | Top row three Constantan Plates. Middle row Steel Plate, MV Capacitor, Steel Plate. Bottom row Steel Plate, Vacuum Tube, Steel Plate. |
+| 18 | 6 Iron Sheetmetal Slab | Top row three Iron Sheetmetals. |
+| 19 | Transfer Node (Fluids) | Top row Red Alloy Ingot, Transfer Pipe, Red Alloy Ingot. Middle row Stoneburnt, Iron Mechanical Component, Stoneburnt. |
+| 20 | Charged Porter | Top row empty, Block of Enderium, empty. Middle row Block of Enderium, Redstone Alloy Block, Block of Enderium. Bottom row Dark Steel Block, Block of Enderium, Dark Steel Block. |
+| 21 | 4 Torch | Top row Coal, empty, empty. Middle row Stick, empty, empty. |
+| 22 | Vacuum Hopper | Top row Obsidian, Ender Pearl, Obsidian. Middle row Open Ingot, Hopper, Open Ingot. Bottom row Obsidian, Ender Pearl, Obsidian. |
+| 23 | 16 Iron Bars | Top row three Iron Ingots. Middle row three Iron Ingots. |
+| 24 | 4 End Rod | Top row Blaze Rod, empty, empty. Middle row Popped Chorus Fruit, empty, empty. |
+| 25 | Armor Stand | Top row three Sticks. Middle row empty, Stick, empty. Bottom row Stick, Stone Slab, Stick. |
+| 26 | Configurator | Top row empty, Lapis Lazuli, empty. Middle row Enriched Alloy, Energy Tablet, Enriched Alloy. Bottom row empty, Stick, empty. |
+| 27 | 2 Basic Drawers 1x2 | Top row Birch Wood Planks, Chest, Birch Wood Planks. Middle row three Birch Wood Planks. Bottom row Birch Wood Planks, Chest, Birch Wood Planks. |
+| 28 | 4 Basic Drawers 2x2 | Top row Chest, Birch Wood Planks, Chest. Middle row three Birch Wood Planks. Bottom row Chest, Birch Wood Planks, Chest. |
+| 29 | Void Upgrade | Top row three Obsidians. Middle row Obsidian, Upgrade Template, Obsidian. Bottom row three Obsidians. |
+| 30 | Chisel | Top row empty, Iron Ingot, empty. Middle row Stick, empty, empty. |
+| 31 | Electromagnet | Top row Redstone Alloy Ingot, Vibrant Crystal, Redstone Alloy Ingot. Middle row Redstone Alloy Ingot, empty, Redstone Alloy Ingot. Bottom row Electrical Steel Block, empty, Electrical Steel Block. |
+| 32 | Dark Pick | Top row three Dark Steel Ingots. Middle row empty, Stick, empty. Bottom row empty, Stick, empty. |
+| 33 | The Ender | Top row Dark Steel Ingot, empty, empty. Middle row Dark Steel Ingot, empty, empty. Bottom row Stick, empty, empty. |
+| 34 | Retriever | Top row Iron Plate, Eye of Ender, Iron Plate. Middle row Red Alloy Ingot, Iron Plate, Red Alloy Ingot. |
+| 35 | Filter | Top row Iron Plate, RF Powder, Iron Plate. Middle row Paper, Iron Plate, Paper. |
+| 36 | Hardened Servo | Top row Obsidian, Ender Pearl, Obsidian. Middle row Open Ingot, Hopper, Open Ingot. Bottom row Obsidian, Ender Pearl, Obsidian. |
+
+ME makes the Iron and Steel Mechanical Components, Vacuum Tubes and Circuit Boards in none of its machines. A player makes them at the Engineer's Workbench with the components blueprint and puts them into ME, and the preview shows them in red when they run out. Basic Drawers use Birch Wood Planks. An Iron Hammer wears a little with each Black Iron Slate. ME takes the worn ones first and crafts a new one only when they are used up.
+
 ## Thirteenth assembler
 
 This bay finishes more open quests and starts a few machine families. It makes the Block, World and Inventory Readers of Integrated Dynamics, the diamond armor and the Dark Steel armor above it, the Electrical Steel Jetpack, the NBT Extractor, the Mekanism Laser, the Weather Obelisk and the Syringe. It also makes a whole smeltery: Controller, Drain, Tank, Faucet, Casting Table and Seared Bricks. It sits at the west end of the same thick cable, with one assembler behind the ME Interface and one below it, and holds three Pattern Expansion Cards. Keep the block west of the interface empty, since another cable passes there.
@@ -699,18 +744,32 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 23 | Quite Clear Glass | 1 Glass |
 | 24 | Open Ingot | 1 Demonlord Ingot and 1 Paper |
 | 25 | Eye of Ender | 1 Ender Pearl and 1 Blaze Powder |
+| 26 | 4 Black Iron Ingots | 1 Dark Soularium Ingot and 3 Darkstone |
 
 **Powder shortcut.** Basalz Powder sets the pace of large solar orders, because the transposer makes one at a time. When an order waits for it and Basalz Rods lie in ME, crush rods by hand, put the powder into ME and restart the order. 40 rods gave 160 powder, and the rest of a Solar Panel VIII order finished from stock. Cancelling an order returns everything it holds to ME.
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
-Slots 26 and 27 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+**Hidden twins.** Each of the two smelter interfaces also touches a plain Alloy Smelter below the wall, out of sight. The interface hands its next job to whichever machine is free, so a small order no longer waits behind a large one. No extra channel or pattern is needed. Set only two faces of the twin: the one toward the interface to push and pull, and one for power. Close the others, or a nearby Item Conduit will join in. Put an Octadic Capacitor inside. In the test a stack of Dark Steel and a stack of Energetic Alloy ran side by side, with six Dark Steel Ingots in progress at once.
+
+Slot 27 is free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
 The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two iron ingots and two Coal Coke for the steel, then delivered one Infinity Bimetal Gear. The cobblestone supply refilled during the test. Stick stock dropped from 16 to zero.
 
 **Order GP Powder from the [South Works](#south-works).** The original [bench recipe](autocrafting.json) consumes one GP Powder to produce two. Its assembler pattern failed even with eight in storage because ME could not resolve the circular dependency. The South Works keeps one seed in the machine and sends each net gain to ME. Use the intact Black Quartz crystal for Annihilation Cores and the crushed form for GP Powder.
+
+### Glass smelter
+
+A Thermal Expansion Induction Smelter hangs below the hall floor, right beside its own ME Interface. It makes the two glasses that the Black Iron Frame and other Thermal parts need.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | 2 Hardened Glass | 4 Pulverized Obsidian and 1 Pulverized Lead |
+| 2 | 2 Hardened Mithril Glass | 2 Hardened Glass and 1 Pulverized Mithril |
+
+MEK 02 grinds both dusts on request. Mithril glass leaves some Rich Slag, which goes into ME as well. Only the side toward the interface is open, set to input and output, and the interface runs in blocking mode. Unlock the first slot of the smelter before the first order, because a locked one takes only sand and slag. Power comes from an MV connector below the machine.
 
 ### Resonator
 
@@ -769,7 +828,7 @@ Request Conduit Binder for Ender IO wiring. West slot 21 makes four Binder Compo
 
 Request Seared Brick directly. The Redstone Furnace takes one Grout per brick through its top interface and returns the brick automatically. A request for three bricks succeeded from clay, gravel and sand. Leave the front clear for hand use. E10 remains available for manual alloys.
 
-MEK 02 holds [ten patterns](crusher.json). One Pattern Expansion Card opens slots 10 through 18. Slot ten turns one Osmium Ingot into one Osmium Dust. Slot eight turns one Blitz Rod into four Blitz Powder. Slot nine turns one Basalz Rod into four Basalz Powder. It is the spare for the [obsidian route](../hub-service-walk/thermal/README.md#basalz-on-request). Each order returned four powder to ME. Slot seven turns one charcoal into one Pulverized Charcoal for the dye line. The 20-byte test raised stock from 18 to 20. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
+MEK 02 holds [twelve patterns](crusher.json). One Pattern Expansion Card opens slots 10 through 18. Slot ten turns one Osmium Ingot into one Osmium Dust. Slots eleven and twelve do the same for lead and mithril, for the [glass smelter](#glass-smelter). Slot eight turns one Blitz Rod into four Blitz Powder. Slot nine turns one Basalz Rod into four Basalz Powder. It is the spare for the [obsidian route](../hub-service-walk/thermal/README.md#basalz-on-request). Each order returned four powder to ME. Slot seven turns one charcoal into one Pulverized Charcoal for the dye line. The 20-byte test raised stock from 18 to 20. Request one blend per Bronze Ingot. The [linked processing recipes](autocrafting.json) list exact item IDs. For manual GP Powder batches, keep the spare in the hub tool chest. Eight bench crafts took the network stock from eight to sixteen.
 
 ### South Works
 
@@ -811,7 +870,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 
 At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. Slots 8 and 9 add Copper and Lead Gears. A 26-byte order turned eight Copper Ingots into two gears. The gear inlet now excludes Iron and Steel Ingots. Check the route before sending a new metal. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
-Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there. Slot 11 presses one Iridium Ingot into one Iridium Plate, and 12 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
+Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there. Slot 11 presses one Iridium Ingot into one Iridium Plate, slot 12 one Nickel Ingot into one Nickel Plate, and 13 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
 
 Press 03 makes wire and needs no interface of its own. Its patterns sit at Press 02 in slots 12 through 15 for Electrum, Copper, Aluminium and Steel Wire. An item conduit under the Press 02 sorting crate carries only plates to the wire hopper. Each plate gives two wires, which return to ME by themselves. The first electrum order returned all eight wires.
 
