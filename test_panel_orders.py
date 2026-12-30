@@ -710,13 +710,13 @@ class SolarChain(unittest.TestCase):
         pair = self.order(6, 2, installed=True, diamond_charge=0)
         fuel = pair.pop("diamondInfuser")
         self.assertEqual(pair, self.order(6, 2, installed=True))
-        self.assertEqual((fuel["operations"], fuel["chargeUsed"]), (32, 320))
-        self.assertEqual((fuel["discsToOrderSeparately"], fuel["chargeAfter"]), (4, 0))
+        self.assertEqual((fuel["operations"], fuel["chargeUsed"]), (33, 330))
+        self.assertEqual((fuel["discsToOrderSeparately"], fuel["chargeAfter"]), (5, 70))
         self.assertEqual(pair["diamondMill"]["guaranteedDiamonds"], 28)
-        # Two Mana Dust for the mithril take the last diamond.
+        # Two Mana Dust for the mithril take the last diamond. Its Lunar Dust adds one Refined Obsidian.
         self.assertNotIn("minecraft:diamond@0", pair["remaining"])
-        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 4)
-        self.assertEqual(fuel["extraOreToGather"], 2)
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 5)
+        self.assertEqual(fuel["extraOreToGather"], 3)
 
     def test_osmium_is_a_separate_machine_feed(self):
         ore, ingot = "mekanism:oreblock@0", "mekanism:ingot@1"
@@ -724,9 +724,9 @@ class SolarChain(unittest.TestCase):
         plan = self.order(6, 2, stock, installed=True, osmium_stock=16)
         extra = plan.pop("osmiumCompressor")
         self.assertEqual(plan, self.order(6, 2, stock, installed=True))
-        self.assertEqual(extra, dict(refinedObsidianIngots=31, loadedIngots=16,
-                                     ingotsToLoad=15, useRemainingMEIngots=2,
-                                     extraIngotsNeeded=13, oreToTriple=5,
+        self.assertEqual(extra, dict(refinedObsidianIngots=32, loadedIngots=16,
+                                     ingotsToLoad=16, useRemainingMEIngots=1,
+                                     extraIngotsNeeded=15, oreToTriple=5,
                                      extraOreToGather=2, richSlagNeeded=5))
         enough = self.order(6, 2, stock, upstream=True, osmium_stock=32)
         self.assertEqual(enough["osmiumCompressor"]["ingotsToLoad"], 0)
@@ -734,8 +734,8 @@ class SolarChain(unittest.TestCase):
     def test_osmium_does_not_spend_recipe_ingots_twice(self):
         feed = self.order(8, 2, {"mekanism:ingot@1": 6}, installed=True,
                           osmium_stock=56)["osmiumCompressor"]
-        self.assertEqual(feed["useRemainingMEIngots"], 1)
-        self.assertEqual(feed["extraOreToGather"], 24)
+        self.assertEqual(feed["useRemainingMEIngots"], 0)
+        self.assertEqual(feed["extraOreToGather"], 26)
         for invalid in (False, -1, 3.5):
             with self.assertRaises(ValueError):
                 self.order(6, 1, installed=True, osmium_stock=invalid)
@@ -749,10 +749,10 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(quote["diamondMill"]["oreToProcess"], 1)
         self.assertNotIn(ore, quote["supply"])
         fuel = quote["diamondInfuser"]
-        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 4)
-        self.assertEqual(fuel["extraOreToProcess"], 2)
-        self.assertEqual(fuel["extraOreToGather"], 1)
-        stock[ore] += 1
+        self.assertEqual(fuel["additionalRawDiamondsNeeded"], 5)
+        self.assertEqual(fuel["extraOreToProcess"], 3)
+        self.assertEqual(fuel["extraOreToGather"], 2)
+        stock[ore] += 2
         enough = self.order(6, 2, stock, installed=True, diamond_charge=0)
         self.assertEqual(enough["diamondInfuser"]["extraOreToGather"], 0)
 
@@ -769,7 +769,7 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(part["storedDiscsToUse"], 1)
         self.assertEqual(part["discsToOrderSeparately"], 2)
         self.assertEqual(part["additionalRawDiamondsNeeded"], 2)
-        self.assertEqual(part["chargeAfter"], 10)
+        self.assertEqual(part["chargeAfter"], 0)
         full = self.order(7, 2, {"solarflux:solar_panel_6@0": 4},
                           installed=True, diamond_charge=20)["diamondInfuser"]
         self.assertEqual((full["operations"], full["chargeAfter"]), (0, 20))

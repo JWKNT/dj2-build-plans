@@ -2689,6 +2689,12 @@
         "minecraft:egg@0": 1,
         "thermalfoundation:material@768": 1
       }
+    },
+    "extrautils2:ingredients@3": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "contenttweaker:osglolapis@0": 1
+      }
     }
   },
   "receipts": [

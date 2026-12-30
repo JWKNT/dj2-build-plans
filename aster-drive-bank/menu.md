@@ -1,6 +1,6 @@
 # What ME can make
 
-**365 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**366 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -337,6 +337,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | GP Powder | 1 | 1 × Crushed Black Quartz, 1 × Diamond Dust, 1 × Glowstone Dust, 1 × Redstone |
 | Glowstone Dust | 4 | 1 × Glowstone |
 | Grout | 2 | 1 × Clay (`minecraft:clay_ball@0`), 1 × Gravel, 1 × Sand |
+| Lunar Reactive Dust | 1 | 1 × Osglolapis |
 | Mana Dust | 1 | 1 × Aerotheum Dust, 1 × Cryotheum Dust, 1 × Petrotheum Dust, 1 × Pyrotheum Dust, 1 × RF Powder |
 | Nether Quartz Dust | 1 | 1 × Nether Quartz |
 | Osmium Dust | 1 | 1 × Osmium Ingot |
@@ -465,7 +466,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
-| Lunar Reactive Dust | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
 | Black Quartz Ore | 1 |

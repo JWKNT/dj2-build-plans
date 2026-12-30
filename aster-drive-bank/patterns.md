@@ -342,6 +342,17 @@ The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two i
 
 **Order GP Powder from the [South Works](#south-works).** The original [bench recipe](autocrafting.json) consumes one GP Powder to produce two. Its assembler pattern failed even with eight in storage because ME could not resolve the circular dependency. The South Works keeps one seed in the machine and sends each net gain to ME. Use the intact Black Quartz crystal for Annihilation Cores and the crushed form for GP Powder.
 
+### Resonator
+
+The Extra Utilities Resonator stands on its own ME Interface with nine slots. An Item Conduit beside it brings the results back into the same interface. Open the interface from the walkway below the hall floor.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Stoneburnt | 1 Polished Stone |
+| 2 | Lunar Reactive Dust | 1 Osglolapis. A 60-byte order returned six from six. |
+
+Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
+
 ### Processing beside the assembler
 
 The Redstone Furnace interface at E8, four below floor level and 16 south, uses slot three for Red Alloy. The ME terminal returned two ingots from two iron and sixteen redstone with no compound in stock. The request used 54 bytes. The furnace returns its output through the top interface.
