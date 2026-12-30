@@ -1,6 +1,6 @@
 # What ME can make
 
-**404 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**406 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -214,9 +214,9 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Lime Dye | 2 | 1 × Bone Meal, 1 × Cactus Green |
 | Lime Stained Glass | 8 | 8 × Glass, 1 × Lime Dye |
 | Magenta Stained Glass | 8 | 8 × Glass, 1 × Magenta Dye |
-| Organic Black Dye | 1 | 3 × Pulverized Charcoal, 1 × Charcoal, 1 × Egg |
-| Organic Brown Dye | 1 | 1 × Cocoa Beans, 1 × Egg, 1 × Pulverized Coal |
-| Organic Green Dye | 1 | 1 × Cactus Green, 1 × Egg, 1 × Pulverized Charcoal |
+| Organic Black Dye | 2 | 6 × Pulverized Charcoal, 1 × Charcoal, 1 × Rice Slimeball |
+| Organic Brown Dye | 2 | 2 × Cocoa Beans, 2 × Pulverized Charcoal, 1 × Rice Slimeball |
+| Organic Green Dye | 2 | 2 × Cactus Green, 2 × Pulverized Charcoal, 1 × Rice Slimeball |
 | Quartz Glass | 2 | 5 × Certus Quartz Dust, 4 × Glass |
 | Red Stained Glass | 8 | 8 × Glass, 1 × Rose Red |
 | Soul Attuned Dye Blend | 2 | 4 × Nether Quartz Dust, 4 × Organic Brown Dye, 1 × Organic Black Dye |
@@ -447,6 +447,8 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Redstone Conductance Coil | 1 | 2 × Red Alloy Ingot, 1 × Electrum Gear |
 | Redstone Servo | 1 | 4 × Redstone, 3 × Iron Ingot |
+| Rice Dough | 2 | 3 × Rice |
+| Rice Slimeball | 4 | 4 × Rice Dough, 1 × Water Bucket |
 | Slice'N'Splice | 1 | 3 × Soularium Ingot, 2 × Energized Bimetal Gear, 1 × Dark Axe, 1 × Dark Shears, 1 × Soul Machine Chassis, 1 × Zombie Head |
 | Soul Binder | 1 | 4 × Soularium Ingot, 1 × Creeper Head, 1 × Enderman Head, 1 × Skeleton Skull, 1 × Soul Machine Chassis, 1 × Zombie Head |
 | Spatial IO Port | 1 | 2 × Dark Steel Ingot, 2 × Electrical Steel Ingot, 2 × ME Glass Cable - Fluix, 2 × Methodology Processor, 1 × ME IO Port |
@@ -493,7 +495,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Birch Wood | 3 |
 | Bone Meal | 3 |
 | Cinnabar | 3 |
-| Egg | 3 |
 | Energized Dark Dust | 3 |
 | Grains of Infinity | 3 |
 | Gravel | 3 |
@@ -566,9 +567,9 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Pink Slime | 1 |
 | Plastic | 1 |
 | Pressurized Fluid Conduit | 1 |
-| Pulverized Coal | 1 |
 | Quibit Crystal | 1 |
 | Redstone Ore | 1 |
+| Rice | 1 |
 | Rose Red | 1 |
 | Skeleton Skull | 1 |
 | Sky Stone | 1 |

@@ -168,6 +168,8 @@ class RecursiveOrders(unittest.TestCase):
                     continue
                 if product == "appliedenergistics2:quartz_glass@0" and receipt.get("patternVersion") == "previousGlassPattern":
                     recipe = records["previousGlassRecipe"]
+                elif product in records["previousDyeRecipes"] and "minecraft:egg@0" in receipt["withdrawals"]:
+                    recipe = records["previousDyeRecipes"][product]
                 else:
                     recipe = rules[product]
                 runs, spare = divmod(units, recipe["yieldPerOperation"])

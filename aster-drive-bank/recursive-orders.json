@@ -142,11 +142,11 @@
       }
     },
     "enderio:item_material@48": {
-      "yieldPerOperation": 1,
+      "yieldPerOperation": 2,
       "ingredients": {
-        "thermalfoundation:material@769": 1,
-        "minecraft:dye@2": 1,
-        "minecraft:egg@0": 1
+        "minecraft:dye@2": 2,
+        "actuallyadditions:item_misc@12": 1,
+        "thermalfoundation:material@769": 2
       }
     },
     "minecraft:quartz@0": {
@@ -208,11 +208,11 @@
       }
     },
     "enderio:item_material@50": {
-      "yieldPerOperation": 1,
+      "yieldPerOperation": 2,
       "ingredients": {
-        "thermalfoundation:material@769": 3,
-        "minecraft:coal@1": 1,
-        "minecraft:egg@0": 1
+        "thermalfoundation:material@769": 6,
+        "actuallyadditions:item_misc@12": 1,
+        "minecraft:coal@1": 1
       }
     },
     "extrautils2:machine@0": {
@@ -2683,11 +2683,11 @@
       }
     },
     "enderio:item_material@49": {
-      "yieldPerOperation": 1,
+      "yieldPerOperation": 2,
       "ingredients": {
-        "minecraft:dye@3": 1,
-        "minecraft:egg@0": 1,
-        "thermalfoundation:material@768": 1
+        "minecraft:dye@3": 2,
+        "actuallyadditions:item_misc@12": 1,
+        "thermalfoundation:material@769": 2
       }
     },
     "extrautils2:ingredients@3": {
@@ -3005,6 +3005,19 @@
       "yieldPerOperation": 1,
       "ingredients": {
         "mekanism:enrichedalloy@0": 1
+      }
+    },
+    "actuallyadditions:item_misc@9": {
+      "yieldPerOperation": 2,
+      "ingredients": {
+        "actuallyadditions:item_food@16": 3
+      }
+    },
+    "actuallyadditions:item_misc@12": {
+      "yieldPerOperation": 4,
+      "ingredients": {
+        "actuallyadditions:item_misc@9": 4,
+        "minecraft:water_bucket@0": 1
       }
     }
   },
@@ -6477,6 +6490,32 @@
     "ingredients": {
       "appliedenergistics2:material@3": 5,
       "minecraft:glass@0": 4
+    }
+  },
+  "previousDyeRecipes": {
+    "enderio:item_material@48": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@769": 1,
+        "minecraft:dye@2": 1,
+        "minecraft:egg@0": 1
+      }
+    },
+    "enderio:item_material@49": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:dye@3": 1,
+        "minecraft:egg@0": 1,
+        "thermalfoundation:material@768": 1
+      }
+    },
+    "enderio:item_material@50": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@769": 3,
+        "minecraft:coal@1": 1,
+        "minecraft:egg@0": 1
+      }
     }
   },
   "jointProducts": [

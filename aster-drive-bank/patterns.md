@@ -402,8 +402,24 @@ The Extra Utilities Resonator stands on its own ME Interface with nine slots. An
 | 1 | Stoneburnt | 1 Polished Stone |
 | 2 | Lunar Reactive Dust | 1 Osglolapis. A 60-byte order returned six from six. |
 | 3 | Upgrade Base | 1 Enriched Alloy |
+| 4 | 2 Rice Dough | 3 Rice in a row. Crafted in the Molecular Assembler. |
+| 5 | 4 Rice Slimeballs | 1 Water Bucket in the center, 4 Rice Dough on the four sides. Crafted in the Molecular Assembler, which returns the empty bucket. |
+
+A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so the free slots here also take crafting patterns. The interface sends processing patterns to the Resonator only.
 
 Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
+
+### Organic dyes from rice
+
+The Alloy Smelter accepts Rice Slimeballs from Actually Additions wherever a dye recipe asks for a slimeball. JEI does not list them. Each slimeball gives two dyes, while an egg gives one.
+
+| Smelter | Output | Ingredients |
+| --- | --- | --- |
+| E9 | 2 Organic Green Dye | 2 Cactus Green, 1 Rice Slimeball and 2 Pulverized Charcoal |
+| E10 | 2 Organic Brown Dye | 2 Cocoa Beans, 1 Rice Slimeball and 2 Pulverized Charcoal |
+| E9 | 2 Organic Black Dye | 6 Pulverized Charcoal, 1 Rice Slimeball and 1 Charcoal |
+
+Six rice and one Water Bucket make eight dyes. ME refills the bucket at the Ender IO tank. The first run made four of each color, and an order for eight slimeballs took under 20 seconds.
 
 ### Processing beside the assembler
 
