@@ -335,6 +335,15 @@ class ThermalRoom(unittest.TestCase):
         self.assertIn(powder, book['fallbackRecipes'])
         self.assertGreater(b['interface']['priority'], 0)
 
+    def test_bottle_order(self):
+        d = json.loads((self.root / 'thermal/powder.json').read_text())
+        b, z = d['bottleOrder'], d['basalzOrder']
+        self.assertEqual(b['interface'], z['interface']['at'])
+        self.assertEqual(b['transposer'], z['transposer']['at'])
+        book = json.loads((self.root.parent / 'aster-drive-bank/recursive-orders.json').read_text())
+        bottle, = b['pattern']['outputs']
+        self.assertEqual(book['recipes'][bottle], {'yieldPerOperation': 1, 'ingredients': b['pattern']['inputs']})
+
     def test_shared_melted_xp(self):
         d = json.loads((self.root / 'thermal/powder.json').read_text())
         x = d['sharedXP']

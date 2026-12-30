@@ -4062,6 +4062,12 @@
         "contenttweaker:mobgrindium_ingot@0": 4,
         "minecraft:skull@2": 1
       }
+    },
+    "minecraft:experience_bottle@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:glass_bottle@0": 1
+      }
     }
   },
   "fallbackRecipes": {

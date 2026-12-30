@@ -1,6 +1,6 @@
 # What ME can make
 
-**540 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**541 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -442,6 +442,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Blank Upgrade | 1 | 4 × Dark Steel Ingot, 1 × Mirror |
 | Blast Furnace Preheater | 1 | 7 × Iron Sheetmetal, 1 × External Heater |
 | Boiler Valve | 1 | 4 × Boiler Casing, 1 × Cosmic Alloy |
+| Bottle o' Enchanting | 1 | 1 × Glass Bottle |
 | Bucket | 1 | 3 × Iron Plate |
 | Buffalo Hide Scrap | 8 | 2 × Buffalo Hide |
 | Cardboard Box | 1 | 8 × Sawdust, 1 × Dolly |
@@ -656,7 +657,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Block of Gold | 1 |
 | Block of Lead | 1 |
 | Block of Redstone | 1 |
-| Bottle o' Enchanting | 1 |
 | Buffalo Hide | 1 |
 | Certus Quartz Ore | 1 |
 | Chaotic Core | 1 |
@@ -683,6 +683,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Enderman Head | 1 |
 | Fertilizer | 1 |
 | Flint | 1 |
+| Glass Bottle | 1 |
 | Glowstone | 1 |
 | Gold Ore | 1 |
 | Gunpowder | 1 |

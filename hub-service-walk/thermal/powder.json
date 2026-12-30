@@ -857,5 +857,31 @@
     "mBPerItem": 160,
     "restockAt": 2048,
     "stockFloor": 2000
+  },
+  "bottleOrder": {
+    "interface": [
+      11,
+      -11,
+      16
+    ],
+    "transposer": [
+      12,
+      -11,
+      16
+    ],
+    "slot": 2,
+    "pattern": {
+      "inputs": {
+        "minecraft:glass_bottle@0": 1
+      },
+      "outputs": {
+        "minecraft:experience_bottle@0": 1
+      }
+    },
+    "fluidMBPerBottle": 250,
+    "trial": {
+      "requested": 4,
+      "received": 4
+    }
   }
 }

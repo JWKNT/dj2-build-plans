@@ -74,6 +74,10 @@ Order Basalz Powder at any ME terminal. ME grinds obsidian, which it makes from 
 
 The first order for eight took four obsidian and returned eight powder. A Basic transposer needs 40 seconds per powder. One Auxiliary Reception Coil fills its only slot and brings that to 22 seconds.
 
+### Experience bottles on request
+
+Order Bottle o’ Enchanting at any ME terminal. The Basalz transposer fills them too: one Glass Bottle and 250 mB of XP make one bottle. Add the pattern **1 Glass Bottle → 1 Bottle o’ Enchanting** to the same ME Interface, in the second slot. A test order for four arrived within twelve seconds. Bottles and Basalz take turns, because the transposer holds one kind of item at a time. One Solidified Experience melts into 160 mB, so 100 bottles take about 157 pieces.
+
 **All powders now run on melted XP.** The mob farm fills its tank too slowly for a panel order, and it stops when nobody is near. The Magma Crucible that feeds Blaze Powder now supplies Blizz, Blitz and Basalz as well. One Solidified Experience melts into 160 mB, so a panel's 190 powder takes 238 pieces. Keep about 2,048 in the drawer above the crucible.
 
 1. Turn off the XP pipe's connection to the farm at E16, level −11, S17, on the east face.
