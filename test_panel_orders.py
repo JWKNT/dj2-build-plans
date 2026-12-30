@@ -288,15 +288,30 @@ class SolarChain(unittest.TestCase):
         self.assertEqual(cells[0, 2, 1], "enderio:item_item_conduit@0")
         self.assertEqual((line["return"]["down"], line["return"]["west"]), ("extract", "insert"))
         self.assertEqual(line["range"], 2)
-        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4, 0)] + ["minecraft:prismarine_shard@0"])
+        self.assertEqual(line["filter"]["allow"], ["actuallyadditions:item_crystal@" + str(i) for i in (1, 2, 4, 0)] + ["minecraft:prismarine_shard@0", "minecraft:soul_sand@0"])
         billed = self.order(7, 2, installed=True)["make"]
-        self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0, 9])
+        self.assertEqual([billed.get(k, 0) for k in line["filter"]["allow"]], [9, 5, 2, 0, 9, 0])
         self.assertEqual([x["output"] for x in line["slots"]], line["filter"]["allow"])
-        self.assertEqual([x["after"] - x["before"] for x in line["slots"]], [1, 1, 1, 6, 4])
+        self.assertEqual([x["after"] - x["before"] for x in line["slots"]], [1, 1, 1, 6, 4, 2])
         self.assertEqual(line["slots"][3]["source"], "minecraft:redstone@0")
         recipes = json.loads((self.folder / "recursive-orders.json").read_text())["recipes"]
         for x in line["slots"]:
             self.assertEqual(recipes[x["output"]], {"yieldPerOperation": 1, "ingredients": {x["source"]: 1}})
+
+    def test_soularium_restock(self):
+        line = json.loads((self.folder.parent / "empowerer/reconstructor.json").read_text())
+        f = line["filter"]
+        self.assertEqual(f["type"], "enderio:item_advanced_item_filter@0")
+        self.assertEqual(f["capacity"] - len(set(f["allow"])), 4)
+        self.assertTrue(set(f["allow"]).isdisjoint(row["source"] for row in line["slots"]))
+        trial = line["soulariumTrial"]
+        made = trial["pending"]["minecraft:soul_sand@0"]
+        self.assertGreater(made, 0)
+        self.assertEqual(made, trial["storage"]["minecraft:sand@0"])
+        gold = trial["storage"]["minecraft:gold_ingot@0"]
+        self.assertEqual(made + trial["storage"]["minecraft:soul_sand@0"], gold)
+        self.assertEqual(trial["pending"]["enderio:item_alloy_ingot@7"], gold)
+        self.assertEqual(line["palisRetest"]["pending"], {"actuallyadditions:item_crystal@1": 2})
 
     def test_solar_quartz_shards(self):
         key = "minecraft:prismarine_shard@0"

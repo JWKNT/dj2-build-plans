@@ -47,11 +47,13 @@ The structure contains the deck, rails and steps. Use the separate equipment fil
 
 Use the light tile directly under the beam as the origin. Stand on the north side. The Precision Dropper sits to the west, facing east. The ME interface behind it faces north into the dropper. The glass cable runs south to the existing riser. Enable blocking and leave the beam path and lever clear.
 
-One block south of the light, the Vacuum Chest sits below the existing energy conduit. Set range to two and fit a Basic Item Filter. Allow Palis, Diamatine, Emeradic and Restonia crystals plus Prismarine Shards. Match metadata and disable ore dictionary matching. Add an Item Conduit to the energy bundle. Extract from below on green with redstone ignored. Insert west on green into the interface. The chest and the dropper need no separate energy cables.
+One block south of the light, the Vacuum Chest sits below the existing energy conduit. Set range to two and fit an Advanced Item Filter. Allow Palis, Diamatine, Emeradic and Restonia crystals, Prismarine Shards and Soul Sand. Leave four slots free. Match metadata and disable ore dictionary matching. Add an Item Conduit to the energy bundle. Extract from below on green with redstone ignored. Insert west on green into the interface. The chest and the dropper need no separate energy cables.
 
-For automatic service leave the north lever off. Power it to stop the beam for maintenance after clearing pending jobs. Avoid standing on the light during orders. The chest returns all five filtered products to ME even if someone drops them by hand. Slot four takes one Redstone per Restonia Crystal. A single order increased the stored count from 1 to 7.
+For automatic service leave the north lever off. Power it to stop the beam for maintenance after clearing pending jobs. Avoid standing on the light during orders. The chest returns all six filtered products to ME even if someone drops them by hand. Slot four takes one Redstone per Restonia Crystal. A single order increased the stored count from 1 to 7.
 
 Slot five takes one Nether Quartz for one Prismarine Shard. The first 40-byte job returned four shards and increased stock from 14 to 18. The east stand at the Empowerer uses one shard per Empowered Palis. Keep Nether Quartz off the filter so the beam can convert it before the chest collects it.
+
+Slot six takes one Sand for one Soul Sand. The first 20-byte order took stock from 6 to 8. Keep Sand out of the filter. A 168-byte Soularium order supplied 12 ingots from 12 Gold Ingots, 8 stored Soul Sand and 4 Sand. The E9 Alloy Smelter received the missing Soul Sand automatically. Two Palis Crystals also passed through the new filter.
 
 ## Solar crystal line
 

@@ -1638,6 +1638,12 @@
         "enderio:item_alloy_ingot@6": 1,
         "minecraft:obsidian@0": 1
       }
+    },
+    "minecraft:soul_sand@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:sand@0": 1
+      }
     }
   },
   "receipts": [

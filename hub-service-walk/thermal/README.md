@@ -65,7 +65,9 @@ Descend through the lower service hatch and face south. Right-click the appropri
 
 **E16 sulfur feed.** Yellow still delivers sulfur from the fuel line to the E9 drawer. Orange extracts from the east side of that drawer and runs east in the same bundles along S7 at level −6. At E16, descend to −8 and turn south to S15. Go east to E17, descend to −10 at S15, then move south to S16. Insert west into the top drawer at E16. It holds 64 sulfur and has no void upgrade. This extension uses no extra ME channel.
 
-Each transposer takes two items from the top and 200 mB of XP from behind. The XP bottler has first call on the mob farm supply. If the machines pause, check the reservoir level before changing the pipes. The west water line and the XP line have an air gap at E10, level −10, S17.
+**Blaze now has its own XP supply.** At E18, level −10, S16, lock the drawer to Solidified Experience and leave void off. The adjacent Item Conduit at E17 shares the orange sulfur route. Extract east on white with redstone ignored and insert down on white into the Magma Crucible. Keep the west sulfur route orange. Power the crucible from E18 at level −11, S17 and S16. It feeds XP west into the E16 Fluid Transposer. The running line had 933 Solidified Experience in reserve and a full output drawer of 256 Blaze Powder.
+
+The original rear supply is shown below. Check the dedicated crucible first if Blaze Powder stalls. Each transposer needs two items from the top and 200 mB of XP. The XP bottler has first call on the mob farm supply. If the machines pause, check the reservoir level before changing the pipes. The west water line and the XP line have an air gap at E10, level −10, S17.
 
 ### Service connections
 

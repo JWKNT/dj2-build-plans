@@ -684,5 +684,57 @@
     ],
     "additionalMEChannels": 0,
     "positions": 22
+  },
+  "blazeXP": {
+    "source": [
+      18,
+      -10,
+      16
+    ],
+    "item": "actuallyadditions:item_solidified_experience@0",
+    "locked": true,
+    "void": false,
+    "extract": {
+      "at": [
+        17,
+        -10,
+        16
+      ],
+      "face": "east",
+      "signal": "IGNORE",
+      "channel": "white"
+    },
+    "insert": {
+      "at": [
+        17,
+        -10,
+        16
+      ],
+      "face": "down",
+      "channel": "white"
+    },
+    "crucible": [
+      17,
+      -11,
+      16
+    ],
+    "power": [
+      [
+        18,
+        -11,
+        17
+      ],
+      [
+        18,
+        -11,
+        16
+      ]
+    ],
+    "toTransposer": "west",
+    "destination": [
+      16,
+      -11,
+      16
+    ]
   }
 }

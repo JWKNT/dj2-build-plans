@@ -319,6 +319,22 @@ class ThermalRoom(unittest.TestCase):
             x,y,z = port['at']
             self.assertIn([x,y+1,z,'power'],d['installed'])
 
+    def test_local_blaze_xp(self):
+        d = json.loads((self.root / 'thermal/powder.json').read_text())
+        x = d['blazeXP']
+        self.assertTrue(x['locked'])
+        self.assertFalse(x['void'])
+        self.assertEqual(x['extract']['signal'], 'IGNORE')
+        self.assertEqual(x['extract']['channel'], x['insert']['channel'])
+        self.assertNotEqual(x['insert']['channel'], d['sulfurFeed']['channel'])
+        self.assertEqual(x['insert']['at'], d['sulfurFeed']['insert']['at'])
+        self.assertEqual(x['extract']['at'], x['insert']['at'])
+        east, y, south = x['insert']['at']
+        self.assertEqual(x['source'], [east+1, y, south])
+        self.assertEqual(x['crucible'], [east, y-1, south])
+        self.assertEqual(x['destination'], [east-1, y-1, south])
+        self.assertIn(x['destination'] + ['transposer'], d['installed'])
+
     def test_blaze_supply(self):
         d = json.loads((self.root / 'thermal/powder.json').read_text())
         s = d['sulfurFeed']
