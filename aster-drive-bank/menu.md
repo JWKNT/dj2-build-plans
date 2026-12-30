@@ -1,0 +1,446 @@
+# What ME can make
+
+**276 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+
+Per craft is the smallest batch. Ask for any number and ME rounds up.
+
+[Solar panels](#solar-panels) · [Machines](#machines) · [ME storage, CPUs and cards](#me-storage-cpus-and-cards) · [Conduits and cables](#conduits-and-cables) · [Frames and casings](#frames-and-casings) · [Circuits, processors and capacitors](#circuits-processors-and-capacitors) · [Gears, plates and rods](#gears-plates-and-rods) · [Glass and dyes](#glass-and-dyes) · [Metals and alloys](#metals-and-alloys) · [Crystals and gems](#crystals-and-gems) · [Dusts and powders](#dusts-and-powders) · [Stone, wood and lights](#stone-wood-and-lights) · [Everything else](#everything-else) · [Raw stock](#raw-stock)
+
+## Solar panels
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Solar Panel I | 2 | 3 × Mirror, 2 × Birch Wood Planks, 2 × Stone, 1 × Electrical Steel Ingot, 1 × Redstone |
+| Solar Panel II | 4 | 8 × Solar Panel I, 1 × Piston |
+| Solar Panel III | 2 | 4 × Solar Panel II, 3 × Photovoltaic Cell I, 2 × Invar Gear |
+| Solar Panel IV | 2 | 4 × Solar Panel III, 3 × Photovoltaic Cell II, 2 × Dark Bimetal Gear |
+| Solar Panel V | 2 | 4 × Solar Panel IV, 3 × Photovoltaic Cell III, 2 × Crystalline Brown Slime Ingot |
+| Solar Panel VI | 2 | 4 × Solar Panel V, 3 × Photovoltaic Cell IV, 2 × Empowered Diamatine Crystal |
+| Solar Panel VII | 2 | 4 × Solar Panel VI, 3 × Photovoltaic Cell V, 2 × Empowered Emeradic Crystal |
+| Solar Panel VIII | 2 | 4 × Solar Panel VII, 3 × Photovoltaic Cell VI, 2 × Ender Core (Enhanced) |
+| Wyvern Solar Panel | 2 | 4 × Solar Panel VIII, 3 × Photovoltaic Cell VII, 2 × Wyvern Core |
+| Draconic Solar Panel | 2 | 4 × Wyvern Solar Panel, 3 × Photovoltaic Cell VIII, 2 × Awakened Core |
+| Chaotic Solar Panel | 2 | 4 × Draconic Solar Panel, 3 × Photovoltaic Cell IX, 2 × Chaotic Core |
+| Neutronium Solar Panel | 2 | 4 × Chaotic Solar Panel, 3 × Photovoltaic Cell X, 2 × Neutronium Singularity |
+| Solar Panel of Infinity | 2 | 4 × Neutronium Solar Panel, 3 × Photovoltaic Cell XI, 2 × Infinite Singularity |
+| Photovoltaic Cell I | 3 | 3 × Conductive Iron Ingot, 3 × Light Blue Stained Glass, 3 × Mirror |
+| Photovoltaic Cell II | 3 | 3 × Cyan Stained Glass, 3 × Electrical Steel Ingot, 3 × Photovoltaic Cell I |
+| Photovoltaic Cell III | 3 | 3 × Blue Stained Glass, 3 × Crystalized Menril Chunk, 3 × Photovoltaic Cell II |
+| Photovoltaic Cell IV | 3 | 3 × Blue Stained Glass, 3 × Empowered Palis Crystal, 3 × Photovoltaic Cell III |
+| Photovoltaic Cell V | 3 | 3 × Lime Stained Glass, 3 × Lithium Ingot, 3 × Photovoltaic Cell IV |
+| Photovoltaic Cell VI | 3 | 3 × Ender Alloy (Enhanced), 3 × Green Stained Glass, 3 × Photovoltaic Cell V |
+| Photovoltaic Cell VII | 3 | 3 × Magenta Stained Glass, 3 × Photovoltaic Cell VI, 3 × Wyvern Energy Core |
+| Photovoltaic Cell VIII | 3 | 3 × Draconic Energy Core, 3 × Photovoltaic Cell VII, 3 × Red Stained Glass |
+| Photovoltaic Cell IX | 3 | 3 × Black Stained Glass, 3 × Chaotic Energy Core, 3 × Photovoltaic Cell VIII |
+| Photovoltaic Cell X | 3 | 3 × Gray Stained Glass, 3 × Neutronium Ingot, 3 × Photovoltaic Cell IX |
+| Photovoltaic Cell XI | 3 | 3 × Infinity Ingot, 3 × Photovoltaic Cell X, 3 × White Stained Glass |
+
+## Machines
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Alloy Smelter | 1 | 3 × Steel Plate, 2 × Dark Bimetal Gear, 2 × Simple Alloy Smelter, 1 × Electrical Steel Ingot, 1 × Industrial Machine Chassis |
+| Chest | 1 | 4 × Birch Wood, 4 × Birch Wood Planks, 1 × Iron Nugget |
+| Crafting Table | 1 | 2 × Crafting Base, 1 × Stone Axe, 1 × Stone Pickaxe |
+| Crusher | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Forged Cincinnasite Block, 1 × Steel Casing |
+| Crystal Growth Accelerator | 1 | 4 × HOP Graphite Ingot, 2 × ME Glass Cable - Fluix, 1 × Energized Certus Quartz Block, 1 × Fluix Block, 1 × Vibrant Quartz Glass |
+| Dimensional Transceiver | 1 | 4 × Dark Soularium Ingot, 2 × Weather Crystal, 1 × Ender Casing, 1 × Melodic Capacitor, 1 × Sentient Ender |
+| Energized Smelter | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Furnace, 1 × Steel Casing |
+| Enrichment Chamber | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Crystal Growth Accelerator, 1 × Steel Casing |
+| Formulaic Assemblicator | 1 | 4 × Red Alloy Ingot, 2 × Basic Control Circuit, 2 × Crafting Table, 1 × Steel Casing |
+| Furnace | 1 | 4 × Compressed Cobblestone, 2 × Cobblestone Slab, 2 × Iron Rod, 1 × Block of Coal |
+| ME Interface | 1 | 4 × Electrical Steel Ingot, 2 × Methodology Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Industrial Machine Chassis |
+| Metallurgic Infuser | 1 | 3 × Steel Plate, 3 × Steel Sheetmetal, 2 × Furnace, 1 × Steel Casing |
+| Molecular Assembler | 1 | 4 × Electrical Steel Ingot, 2 × Methodology Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Formulaic Assemblicator |
+| Quantum Entangloporter | 1 | 4 × Dark Steel Block, 2 × Cosmic Alloy, 2 × Steaming Restonia Crystal, 1 × Dimensional Transceiver |
+| SAG Mill | 1 | 3 × Steel Plate, 2 × Dark Bimetal Gear, 2 × Simple SAG Mill, 1 × Electrical Steel Ingot, 1 × Industrial Machine Chassis |
+| Simple Alloy Smelter | 1 | 3 × Furnace, 3 × Steel Plate, 2 × Infinity Bimetal Gear, 1 × Simple Machine Chassis |
+| Simple SAG Mill | 1 | 3 × Steel Plate, 2 × Forged Cincinnasite Block, 2 × Infinity Bimetal Gear, 1 × Piston, 1 × Simple Machine Chassis |
+
+## ME storage, CPUs and cards
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Advanced Card | 1 | 3 × Steel Ingot, 2 × Signalum Ingot, 1 × Basic Card, 1 × Reinforced Alloy |
+| Annihilation Core | 1 | 2 × Black Quartz, 1 × Fluix Dust, 1 × Logic Processor, 1 × Redstone |
+| Basic Card | 1 | 3 × Steel Ingot, 2 × Signalum Ingot, 1 × Calculation Processor, 1 × Enriched Alloy |
+| Blank Pattern | 1 | 6 × Electrical Steel Ingot, 2 × Vibrant Quartz Glass, 1 × Methodology Processor |
+| Capacity Card | 1 | 3 × Steel Ingot, 2 × Certus Quartz Crystal, 1 × Basic Card, 1 × Chest |
+| Crafting Co-Processing Unit | 1 | 4 × Crystalline Pink Slime Ingot, 4 × Engineering Processor, 1 × Crafting Unit |
+| Crafting Unit | 1 | 4 × Electrical Steel Ingot, 2 × ME Glass Cable - Fluix, 2 × Methodology Processor, 1 × Cosmic Alloy |
+| Formation Core | 1 | 2 × Certus Quartz Crystal, 1 × Fluix Dust, 1 × Logic Processor, 1 × Redstone |
+| Pattern Expansion Card | 1 | 3 × Steel Ingot, 2 × Blank Pattern, 1 × Advanced Card, 1 × ME Interface |
+| 1k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Energetic Alloy Ingot, 1 × 1k ME Storage Component, 1 × Crafting Unit |
+| 1k ME Storage Component | 1 | 4 × Conductive Iron Ingot, 4 × Pure Certus Quartz Crystal, 1 × Logic Processor |
+| 4k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Glod Crystal, 1 × 1k Crafting Storage, 1 × 4k ME Storage Component |
+| 4k ME Storage Component | 1 | 4 × 1k ME Storage Component, 4 × Conductive Iron Ingot, 1 × Calculation Processor |
+| 16k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Lithium Ingot, 1 × 16k ME Storage Component, 1 × 4k Crafting Storage |
+| 16k ME Storage Component | 1 | 4 × 4k ME Storage Component, 4 × Lumium Ingot, 1 × Calculation Processor |
+| 64k Crafting Storage | 1 | 4 × Electrical Steel Ingot, 3 × Osmiridium Ingot, 1 × 16k Crafting Storage, 1 × 64k ME Storage Component |
+| 64k ME Storage Component | 1 | 4 × 16k ME Storage Component, 4 × Lumium Ingot, 1 × Engineering Processor |
+
+## Conduits and cables
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Energy Conduit | 6 | 6 × Conduit Binder, 3 × Conductive Iron Ingot |
+| Item Conduit | 6 | 6 × Conduit Binder, 3 × Pulsating Iron Ingot |
+| ME Conduit | 3 | 6 × Conduit Binder, 3 × ME Glass Cable - Fluix |
+| ME Covered Cable - Fluix | 1 | 1 × ME Glass Cable - Fluix, 1 × White Wool |
+| ME Glass Cable - Fluix | 6 | 6 × Pure Fluix Crystal, 3 × Quartz Fiber |
+| ME Smart Cable - Fluix | 1 | 1 × Glowstone Dust, 1 × ME Covered Cable - Fluix, 1 × Redstone |
+| Quartz Fiber | 2 | 6 × Glass, 3 × Certus Quartz Dust |
+| Redstone Conduit | 6 | 6 × Conduit Binder, 3 × Redstone Alloy Ingot |
+
+## Frames and casings
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Crafting Base | 1 | 2 × Birch Wood, 2 × Birch Wood Planks |
+| Ender Casing | 1 | 4 × Block of Enderium, 4 × Empowered Diamatine Crystal, 1 × Iron Casing |
+| Industrial Machine Chassis | 1 | 4 × Dark Steel Ingot, 4 × Industrial Dye Blend, 1 × Simple Machine Chassis |
+| Iron Casing | 1 | 4 × Block of Black Quartz, 4 × Iron Plate, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Machine Block | 1 | 6 × Stoneburnt, 2 × Atomic Alloy, 1 × Steel Casing |
+| Machine Case | 1 | 4 × Chiseled Stone (`chisel:stonebrick2@9`), 4 × Enhanced Machine Parts, 1 × Block of Steel |
+| Machine Frame (`rftools:machine_frame@0`) | 1 | 4 × Crystalline Brown Slime Ingot, 4 × Dark Bimetal Gear, 1 × Machine Case |
+| Machine Frame (`thermalexpansion:frame@0`) | 1 | 4 × Seared Brick, 2 × RF Powder, 2 × Tin Gear, 1 × Machine Block |
+| Mirror | 3 | 3 × Glass, 1 × Mana Dust |
+| Piston | 1 | 3 × Birch Wood Slab, 2 × Redstone, 2 × Stone, 1 × Iron Plate, 1 × Iron Rod |
+| Redstone Reception Coil | 1 | 2 × Red Alloy Ingot, 1 × Gold Gear |
+| Simple Machine Chassis | 1 | 4 × Energized Dark Ingot, 4 × Grains of Infinity, 1 × Machine Frame (`thermalexpansion:frame@0`) |
+| Steel Casing | 1 | 4 × Steel Plate, 4 × Steel Rod, 1 × Energized Osmium Ingot |
+
+## Circuits, processors and capacitors
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Advanced Control Circuit | 1 | 4 × Energetic Alloy Ingot, 4 × Enriched Alloy, 1 × Basic Control Circuit |
+| Basic Capacitor | 1 | 2 × Energized Dark Ingot, 2 × Grains of Infinity, 2 × Steel Rod |
+| Basic Control Circuit | 1 | 1 × Osmium Ingot |
+| Calculation Processor | 1 | 1 × Printed Calculation Circuit, 1 × Printed Silicon, 1 × Redstone |
+| Crystalline Capacitor | 1 | 2 × Crystalline Alloy Ingot, 2 × Octadic Capacitor, 2 × Sea Lantern |
+| Double-Layer Capacitor | 1 | 2 × Basic Capacitor, 2 × Energetic Alloy Ingot, 2 × Pulverized Charcoal |
+| Elite Control Circuit | 1 | 4 × Energetic Silver Ingot, 4 × Reinforced Alloy, 1 × Advanced Control Circuit |
+| Engineering Processor | 1 | 1 × Printed Engineering Circuit, 1 × Printed Silicon, 1 × Redstone |
+| Logic Processor | 1 | 1 × Printed Logic Circuit, 1 × Printed Silicon, 1 × Redstone |
+| Melodic Capacitor | 1 | 2 × Crystalline Capacitor, 2 × Dark Soularium Ingot, 2 × Melodic Alloy Ingot |
+| Methodology Processor | 1 | 1 × Printed Methodology Circuit, 1 × Printed Silicon, 1 × Redstone |
+| Octadic Capacitor | 1 | 2 × Double-Layer Capacitor, 2 × Glowstone Ingot, 2 × Vibrant Alloy Ingot |
+| Printed Calculation Circuit | 1 | 1 × Pure Certus Quartz Crystal |
+| Printed Engineering Circuit | 1 | 1 × Diamond |
+| Printed Logic Circuit | 1 | 1 × Gold Ingot |
+| Printed Methodology Circuit | 1 | 1 × Osmiridium Ingot |
+| Printed Silicon | 1 | 1 × Silicon |
+
+## Gears, plates and rods
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Constantan Plate | 1 | 1 × Constantan Ingot |
+| Copper Gear | 1 | 4 × Copper Ingot |
+| Copper Plate | 1 | 1 × Copper Ingot |
+| Dark Bimetal Gear | 1 | 4 × Dark Steel Ingot, 1 × Infinity Bimetal Gear |
+| Electrum Gear | 1 | 4 × Electrum Ingot |
+| Ender Rope | 1 | 4 × String, 2 × Ender Alloy (Basic), 2 × Industrial Leather, 1 × Vibrant Crystal |
+| Energized Bimetal Gear | 1 | 4 × Energetic Alloy Ingot, 1 × Infinity Bimetal Gear |
+| Gold Gear | 1 | 4 × Gold Ingot |
+| Infinity Bimetal Gear | 1 | 4 × Steel Ingot, 4 × Stone Gear, 1 × Grains of Infinity |
+| Invar Gear | 1 | 4 × Invar Ingot |
+| Invar Plate | 1 | 1 × Invar Ingot |
+| Iron Plate | 1 | 1 × Iron Ingot |
+| Iron Rod | 1 | 1 × Iron Ingot |
+| Lead Gear | 1 | 4 × Lead Ingot |
+| Lead Plate | 1 | 1 × Lead Ingot |
+| Lumium Gear | 1 | 4 × Lumium Ingot |
+| Obsidian Stick | 1 | 2 × Obsidian |
+| Platinum Gear | 1 | 4 × Platinum Ingot |
+| Signalum Gear | 1 | 4 × Signalum Ingot |
+| Steel Plate | 1 | 1 × Steel Ingot |
+| Steel Rod | 1 | 1 × Steel Ingot |
+| Steel Sheetmetal | 4 | 4 × Steel Ingot, 4 × Steel Plate |
+| Stick | 6 | 1 × Birch Wood Planks |
+| Stone Axe | 1 | 3 × Cobblestone, 2 × Stick |
+| Stone Gear | 1 | 4 × Cobblestone, 4 × Stick |
+| Stone Pickaxe | 1 | 3 × Cobblestone, 2 × Stick |
+| Tin Gear | 1 | 4 × Tin Ingot |
+| Tin Plate | 1 | 1 × Tin Ingot |
+| Vibrant Bimetal Gear | 1 | 4 × Vibrant Alloy Ingot, 1 × Energized Bimetal Gear |
+
+## Glass and dyes
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Black Stained Glass | 8 | 8 × Glass, 1 × Ink Sac |
+| Blue Stained Glass | 8 | 8 × Glass, 1 × Lapis Lazuli |
+| Cactus Green | 1 | 1 × Cactus |
+| Cyan Dye | 2 | 1 × Cactus Green, 1 × Lapis Lazuli |
+| Cyan Stained Glass | 8 | 8 × Glass, 1 × Cyan Dye |
+| Gray Stained Glass | 8 | 8 × Glass, 1 × Gray Dye |
+| Green Stained Glass | 8 | 8 × Glass, 1 × Cactus Green |
+| Industrial Dye Blend | 2 | 4 × Nether Quartz Dust, 2 × Crushed Lapis, 2 × Organic Green Dye, 1 × Organic Black Dye |
+| Lapis Lazuli | 12 | 1 × Lapis Lazuli Ore |
+| Light Blue Dye | 2 | 1 × Bone Meal, 1 × Lapis Lazuli |
+| Light Blue Stained Glass | 8 | 8 × Glass, 1 × Light Blue Dye |
+| Lime Dye | 2 | 1 × Bone Meal, 1 × Cactus Green |
+| Lime Stained Glass | 8 | 8 × Glass, 1 × Lime Dye |
+| Magenta Stained Glass | 8 | 8 × Glass, 1 × Magenta Dye |
+| Organic Black Dye | 1 | 3 × Pulverized Charcoal, 1 × Charcoal, 1 × Egg |
+| Organic Green Dye | 1 | 1 × Cactus Green, 1 × Egg, 1 × Pulverized Charcoal |
+| Quartz Glass | 2 | 5 × Certus Quartz Dust, 4 × Glass |
+| Red Stained Glass | 8 | 8 × Glass, 1 × Rose Red |
+| Vibrant Quartz Glass | 1 | 2 × Glowstone Dust, 1 × Quartz Glass |
+| White Stained Glass | 8 | 8 × Glass, 1 × Bone Meal |
+
+## Metals and alloys
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Atomic Alloy | 1 | 1 × Reinforced Alloy |
+| Block of Enderium | 1 | 9 × Enderium Ingot |
+| Block of Steel | 1 | 9 × Steel Ingot |
+| Bronze Ingot | 4 | 3 × Copper Ingot, 1 × Tin Ingot |
+| Conductive Iron Ingot | 1 | 1 × Iron Ingot, 1 × Redstone |
+| Constantan Ingot | 2 | 1 × Copper Ingot, 1 × Nickel Ingot |
+| Copper Ingot | 2 | 1 × Copper Ore |
+| Cosmic Alloy | 1 | 5 × Atomic Alloy, 4 × Elevatium Ingot |
+| Crystalline Alloy Ingot | 1 | 1 × Elevatium Ingot, 1 × Grains of Piezallity, 1 × Vivid Alloy Ingot |
+| Crystalline Brown Slime Ingot | 2 | 1 × Crystalline Pink Slime Ingot, 1 × Fertilizer |
+| Crystalline Pink Slime Ingot | 1 | 1 × Grains of Piezallity, 1 × Pink Slime Ingot |
+| Dark Soularium Ingot | 1 | 1 × Dark Steel Block, 1 × Elevatium Ingot, 1 × Soularium Ingot |
+| Dark Steel Block | 1 | 9 × Dark Steel Ingot |
+| Dark Steel Ingot | 1 | 1 × Energized Dark Ingot, 1 × Refined Obsidian Ingot, 1 × Steel Ingot |
+| Electrical Steel Ingot | 1 | 1 × Silicon, 1 × Steel Ingot |
+| Elevatium Ingot | 1 | 1 × Empowered Crystal Bundle |
+| End Steel Ingot | 1 | 1 × Dark Steel Ingot, 1 × End Stone, 1 × Obsidian |
+| Ender Alloy (Basic) | 1 | 1 × Enderium Ingot, 1 × Osmiridium Ingot |
+| Ender Alloy (Enhanced) | 1 | 1 × Ender Alloy (Basic), 1 × Ender Rope, 1 × Steaming Restonia Crystal |
+| Enderium Base | 4 | 4 × Ender Pearl, 3 × Lead Ingot, 1 × Platinum Ingot |
+| Enderium Ingot | 2 | 2 × Enderium Base, 1 × Sand |
+| Energetic Alloy Ingot | 1 | 1 × Glowstone Dust, 1 × Gold Ingot, 1 × Redstone |
+| Energetic Silver Ingot | 1 | 1 × Glowstone Dust, 1 × Redstone, 1 × Silver Ingot |
+| Energized Dark Ingot | 1 | 1 × Energized Dark Dust |
+| Energized Osmium Ingot | 1 | 1 × Osmium Ingot |
+| Enriched Alloy | 1 | 1 × Iron Ingot |
+| Glowstone Ingot | 1 | 1 × Glowstone Dust |
+| Gold Ingot | 2 | 1 × Gold Ore |
+| HOP Graphite Ingot | 1 | 8 × Coke Dust |
+| Invar Ingot | 3 | 2 × Iron Ingot, 1 × Nickel Ingot |
+| Iridium Ingot | 3 | 1 × Cinnabar, 1 × Iridium Ore |
+| Lumium Ingot | 4 | 4 × Glowstone Dust, 3 × Tin Ingot, 1 × Silver Ingot |
+| Melodic Alloy Ingot | 1 | 1 × End Steel Ingot, 1 × Popped Chorus Fruit |
+| Nickel Ingot | 2 | 1 × Nickel Ore |
+| Osmiridium Ingot | 2 | 1 × Iridium Ingot, 1 × Osmium Ingot |
+| Osmium Ingot | 1 | 1 × Osmium Dust |
+| Pink Slime Ingot | 1 | 1 × Mithril Ingot, 1 × Pink Slime |
+| Platinum Ingot | 1 | 1 × Cinnabar, 1 × Iridium Ore |
+| Pulsating Iron Ingot | 1 | 1 × Ender Pearl, 1 × Iron Ingot |
+| Red Alloy Ingot | 1 | 1 × Red Iron Compound |
+| Red Iron Compound | 1 | 8 × Redstone, 1 × Iron Ingot |
+| Redstone Alloy Ingot | 1 | 1 × Red Alloy Ingot, 1 × Silicon |
+| Refined Obsidian Ingot | 1 | 1 × Refined Obsidian Dust |
+| Reinforced Alloy | 1 | 1 × Enriched Alloy |
+| Signalum Ingot | 4 | 10 × Redstone, 3 × Copper Ingot, 1 × Silver Ingot |
+| Soularium Ingot | 1 | 1 × Gold Ingot, 1 × Soul Sand |
+| Steel Ingot | 2 | 1 × Coke Dust, 1 × Iron Ingot |
+| Tin Ingot | 2 | 1 × Tin Ore |
+| Vibrant Alloy Ingot | 1 | 1 × Ender Pearl, 1 × Energetic Alloy Ingot |
+| Vivid Alloy Ingot | 1 | 1 × Ender Pearl, 1 × Energetic Silver Ingot |
+
+## Crystals and gems
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Black Quartz | 2 | 1 × Black Quartz Ore |
+| Block of Black Quartz | 1 | 4 × Black Quartz |
+| Block of Crystalized Menril | 1 | 1 × Menril Wood |
+| Certus Quartz Crystal | 4 | 1 × Certus Quartz Ore |
+| Charged Certus Quartz Crystal | 4 | 1 × Charged Certus Quartz Ore |
+| Compressed Diamond | 1 | 1 × Diamond |
+| Crushed Black Quartz | 1 | 1 × Black Quartz |
+| Crystal Bundle | 6 | 3 × Empowered Glod Crystal, 1 × Empowered Diamatine Crystal, 1 × Empowered Emeradic Crystal |
+| Crystalized Menril Chunk | 9 | 1 × Block of Crystalized Menril |
+| Diamatine Crystal | 1 | 1 × Diamond |
+| Diamond | 2 | 1 × Diamond Ore |
+| Emeradic Crystal | 1 | 1 × Emerald |
+| Empowered Crystal Bundle | 1 | 4 × Solidified Experience, 1 × Crystal Bundle |
+| Empowered Diamatine Crystal | 1 | 1 × Clay (`minecraft:clay@0`), 1 × Cloud Berry, 1 × Diamatine Crystal, 1 × Platinum Gear, 1 × Vivid Alloy Ingot |
+| Empowered Emeradic Crystal | 1 | 1 × Cactus, 1 × Congealed Slime Block, 1 × Emeradic Crystal, 1 × Spirit Herb, 1 × Vibrant Bimetal Gear |
+| Empowered Glod Crystal | 1 | 1 × Blaze Rod, 1 × Energized Bimetal Gear, 1 × Glod Crystal, 1 × Lumium Gear, 1 × Wildewheet |
+| Empowered Palis Crystal | 1 | 1 × Enderium Base, 1 × Lead Gear, 1 × Moonglow Leaf, 1 × Palis Crystal, 1 × Prismarine Shard |
+| Empowered Restonia Crystal | 1 | 1 × Bricks, 1 × Infernal Bulb, 1 × Redstone Alloy Ingot, 1 × Restonia Crystal, 1 × Signalum Gear |
+| Energized Certus Quartz Crystal | 1 | 1 × Certus Quartz Crystal |
+| Fluix Seed | 2 | 1 × Fluix Dust, 1 × Sand |
+| Glod Crystal | 1 | 1 × Gold Ingot |
+| Grains of Piezallity | 1 | 1 × Pulsating Crystal |
+| Inactive Ender Core (Basic) | 1 | 4 × Ender Alloy (Basic), 4 × Obsidian Stick, 1 × Ender Crystal (QuantumFlux) |
+| Inactive Ender Core (Enhanced) | 1 | 4 × Ender Alloy (Enhanced), 4 × Obsidian Stick, 1 × Inactive Ender Core (Basic) |
+| Nether Quartz | 6 | 1 × Nether Quartz Ore |
+| Palis Crystal | 1 | 1 × Lapis Lazuli |
+| Prismarine Crystals | 1 | 1 × Prismarine Shard |
+| Prismarine Shard | 1 | 1 × Nether Quartz |
+| Pulsating Crystal | 4 | 8 × Pulsating Iron Ingot, 1 × Diamatine Crystal |
+| Pure Certus Quartz Crystal | 1 | 1 × Certus Quartz Crystal |
+| Pure Fluix Crystal | 1 | 1 × Fluix Seed |
+| Restonia Crystal | 1 | 1 × Redstone |
+| Steaming Restonia Crystal | 1 | 1 × Empowered Restonia Crystal |
+| Vibrant Crystal | 4 | 8 × Vibrant Alloy Ingot, 1 × Emeradic Crystal |
+| Weather Crystal | 1 | 2 × Pulsating Crystal, 2 × Vibrant Crystal, 1 × Ender Crystal (Ender IO) |
+
+## Dusts and powders
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Aerotheum Dust | 2 | 2 × Blitz Powder, 1 × Niter, 1 × Redstone |
+| Basalz Powder | 4 | 1 × Basalz Rod |
+| Blitz Powder | 4 | 1 × Blitz Rod |
+| Bronze Blend | 1 | 1 × Bronze Ingot |
+| Certus Quartz Dust | 1 | 1 × Certus Quartz Crystal |
+| Coke Dust | 1 | 1 × Coal Coke |
+| Compressed Obsidian | 1 | 1 × Refined Obsidian Dust |
+| Compressed Redstone | 1 | 1 × Redstone |
+| Conduit Binder | 1 | 1 × Conduit Binder Composite |
+| Conduit Binder Composite | 4 | 4 × Gravel, 2 × Clay (`minecraft:clay_ball@0`), 2 × Sand, 1 × Energized Dark Dust |
+| Crushed Lapis | 1 | 1 × Lapis Lazuli |
+| Cryotheum Dust | 2 | 2 × Blizz Powder, 1 × Redstone, 1 × Snowball |
+| Diamond Dust | 1 | 1 × Diamond |
+| Fluix Dust | 1 | 1 × Fluix Crystal |
+| GP Powder | 1 | 1 × Crushed Black Quartz, 1 × Diamond Dust, 1 × Glowstone Dust, 1 × Redstone |
+| Grout | 2 | 1 × Clay (`minecraft:clay_ball@0`), 1 × Gravel, 1 × Sand |
+| Mana Dust | 1 | 1 × Aerotheum Dust, 1 × Cryotheum Dust, 1 × Petrotheum Dust, 1 × Pyrotheum Dust, 1 × RF Powder |
+| Nether Quartz Dust | 1 | 1 × Nether Quartz |
+| Petrotheum Dust | 2 | 2 × Basalz Powder, 1 × Pulverized Obsidian, 1 × Redstone |
+| Pulverized Charcoal | 1 | 1 × Charcoal |
+| Pulverized Obsidian | 4 | 1 × Obsidian |
+| Pyrotheum Dust | 2 | 2 × Blaze Powder, 1 × Redstone, 1 × Sulfur |
+| RF Powder | 2 | 1 × Bottle o' Enchanting, 1 × Bronze Blend, 1 × GP Powder |
+| Redstone | 12 | 1 × Redstone Ore |
+| Refined Obsidian Dust | 1 | 1 × Pulverized Obsidian |
+
+## Stone, wood and lights
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Birch Wood Planks | 6 | 1 × Birch Wood |
+| Birch Wood Slab | 6 | 3 × Birch Wood Planks |
+| Block of Coal | 1 | 9 × Coal |
+| Brick | 1 | 1 × Clay (`minecraft:clay_ball@0`) |
+| Bricks | 1 | 4 × Brick |
+| Chiseled Stone (`chisel:stonebrick2@8`) | 1 | 2 × Stone Slab |
+| Chiseled Stone (`chisel:stonebrick2@9`) | 1 | 1 × Chiseled Stone (`chisel:stonebrick2@8`) |
+| Clay (`minecraft:clay@0`) | 1 | 4 × Clay (`minecraft:clay_ball@0`) |
+| Cobblestone Slab | 6 | 3 × Cobblestone |
+| Energized Certus Quartz Block | 1 | 4 × Energized Certus Quartz Crystal |
+| Fluix Block | 1 | 8 × Pure Fluix Crystal |
+| Obsidian | 1 | 1 × Netherrack |
+| Polished Stone | 4 | 8 × Stone, 1 × GP Powder |
+| Sea Lantern | 1 | 5 × Prismarine Crystals, 4 × Prismarine Shard |
+| Seared Brick | 1 | 1 × Grout |
+| Soul Sand | 1 | 1 × Sand |
+| Stone Slab | 6 | 3 × Stone |
+| Stoneburnt | 1 | 1 × Polished Stone |
+
+## Everything else
+
+| Item | Per craft | Made from |
+|---|---:|---|
+| Congealed Slime Block | 1 | 4 × Slimeball |
+| Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
+| Popped Chorus Fruit | 1 | 1 × Chorus Fruit |
+
+## Raw stock
+
+These have no pattern. Farms, the quarry, the ore line and players supply them. A shortage here stops the orders that use them.
+
+| Item | Recipes using it |
+|---|---:|
+| Glass | 13 |
+| Iron Ingot | 8 |
+| Glowstone Dust | 7 |
+| Sand | 5 |
+| Clay | 4 |
+| Cobblestone | 4 |
+| Ender Pearl | 4 |
+| Stone | 4 |
+| Birch Wood | 3 |
+| Bone Meal | 3 |
+| Grains of Infinity | 3 |
+| Lead Ingot | 3 |
+| Silicon | 3 |
+| Silver Ingot | 3 |
+| Cactus | 2 |
+| Charcoal | 2 |
+| Cinnabar | 2 |
+| Egg | 2 |
+| Energized Dark Dust | 2 |
+| Forged Cincinnasite Block | 2 |
+| Gravel | 2 |
+| Iridium Ore | 2 |
+| Lithium Ingot | 2 |
+| Awakened Core | 1 |
+| Basalz Rod | 1 |
+| Black Quartz Ore | 1 |
+| Blaze Powder | 1 |
+| Blaze Rod | 1 |
+| Blitz Rod | 1 |
+| Blizz Powder | 1 |
+| Bottle o' Enchanting | 1 |
+| Buffalo Hide Scrap | 1 |
+| Certus Quartz Ore | 1 |
+| Chaotic Core | 1 |
+| Chaotic Energy Core | 1 |
+| Charged Certus Quartz Ore | 1 |
+| Chorus Fruit | 1 |
+| Cloud Berry | 1 |
+| Coal | 1 |
+| Coal Coke | 1 |
+| Compressed Cobblestone | 1 |
+| Copper Ore | 1 |
+| Diamond Ore | 1 |
+| Draconic Energy Core | 1 |
+| Electrum Ingot | 1 |
+| Emerald | 1 |
+| End Stone | 1 |
+| Ender Core (Enhanced) | 1 |
+| Ender Crystal (Ender IO) | 1 |
+| Ender Crystal (QuantumFlux) | 1 |
+| Enhanced Machine Parts | 1 |
+| Fertilizer | 1 |
+| Fluix Crystal | 1 |
+| Gold Ore | 1 |
+| Gray Dye | 1 |
+| Imp Leather Scrap | 1 |
+| Infernal Bulb | 1 |
+| Infinite Singularity | 1 |
+| Infinity Ingot | 1 |
+| Ink Sac | 1 |
+| Iron Nugget | 1 |
+| Lapis Lazuli Ore | 1 |
+| Magenta Dye | 1 |
+| Menril Wood | 1 |
+| Mithril Ingot | 1 |
+| Moonglow Leaf | 1 |
+| Nether Quartz Ore | 1 |
+| Netherrack | 1 |
+| Neutronium Ingot | 1 |
+| Neutronium Singularity | 1 |
+| Nickel Ore | 1 |
+| Niter | 1 |
+| Osmium Dust | 1 |
+| Pink Slime | 1 |
+| Redstone Ore | 1 |
+| Rose Red | 1 |
+| Sentient Ender | 1 |
+| Slimeball | 1 |
+| Snowball | 1 |
+| Solidified Experience | 1 |
+| Spirit Herb | 1 |
+| Stalicripe | 1 |
+| String | 1 |
+| Sugar | 1 |
+| Sulfur | 1 |
+| Tin Ore | 1 |
+| Treated Leather | 1 |
+| White Wool | 1 |
+| Wildewheet | 1 |
+| Wyvern Core | 1 |
+| Wyvern Energy Core | 1 |

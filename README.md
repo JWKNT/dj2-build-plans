@@ -1,6 +1,6 @@
 # Divine Journey 2 · Build plans
 
-[Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
+[What ME can make](aster-drive-bank/menu.md) · [Aster Hall](me-hub/) · [Crew assignments](CREW.md) · [Project index for agents](index.json) · [Fishing court](fishing-court/) · [Pearl house](pearl-house/) · [Nursery](nursery/) · [Harvest ceilings](harvest-ceilings/)
 
 [Solar Court](solar-court/) · Evaporation plant, steam boiler and solar isotope bench east of the Empowerer. [Service map](solar-court/service.svg)
 

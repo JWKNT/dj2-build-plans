@@ -4,6 +4,8 @@
 
 Anchor at the center floor tile under the future main controller. North is up. Count east from the left and south from the top.
 
+**[What ME can make](menu.md)** · Every item on request, with its ingredients.
+
 [Exact blocks](plan.json) · [Java structure](structure.nbt)
 
 Face east from the center aisle of [Aster Hall](../me-hub/). The right bank holds two powered drives in a vertical pair beside the magenta divider. The upper drive holds ten 1K cells. The lower drive holds eight 1K and two 4K cells. Both drives are powered. All twenty bays are occupied.
