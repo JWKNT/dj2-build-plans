@@ -3080,6 +3080,39 @@
         "enderio:block_alloy@7": 1,
         "enderio:item_material@41": 1
       }
+    },
+    "contenttweaker:treated_leather@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:leather@0": 1,
+        "minecraft:water_bucket@0": 1,
+        "minecraft:dye@10": 1,
+        "minecraft:flint@0": 1
+      }
+    },
+    "enderio:item_liquid_conduit@1": {
+      "yieldPerOperation": 6,
+      "ingredients": {
+        "enderio:item_material@4": 6,
+        "enderio:block_fused_quartz@0": 2,
+        "enderio:item_liquid_conduit@0": 1
+      }
+    },
+    "enderio:item_dark_steel_axe@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 3,
+        "minecraft:stick@0": 2
+      }
+    },
+    "enderio:item_dark_steel_shears@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@6": 2,
+        "minecraft:planks@2": 2,
+        "minecraft:string@0": 1,
+        "immersiveengineering:material@1": 1
+      }
     }
   },
   "receipts": [

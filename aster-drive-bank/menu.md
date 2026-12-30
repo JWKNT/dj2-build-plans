@@ -1,6 +1,6 @@
 # What ME can make
 
-**415 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**419 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -105,6 +105,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | ME Dense Smart Cable - Fluix | 1 | 4 × ME Smart Cable - Fluix |
 | ME Glass Cable - Fluix | 6 | 6 × Pure Fluix Crystal, 3 × Quartz Fiber |
 | ME Smart Cable - Fluix | 1 | 1 × Glowstone Dust, 1 × ME Covered Cable - Fluix, 1 × Redstone |
+| Pressurized Fluid Conduit | 6 | 6 × Conduit Binder, 2 × Fused Quartz, 1 × Fluid Conduit |
 | Quartz Fiber | 2 | 6 × Glass, 3 × Certus Quartz Dust |
 | Redstone Conduit | 6 | 6 × Conduit Binder, 3 × Redstone Alloy Ingot |
 
@@ -166,6 +167,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Constantan Plate | 1 | 1 × Constantan Ingot |
 | Copper Gear | 1 | 4 × Copper Ingot |
 | Copper Plate | 1 | 1 × Copper Ingot |
+| Dark Axe | 1 | 3 × Dark Steel Ingot, 2 × Stick |
 | Dark Bimetal Gear | 1 | 4 × Dark Steel Ingot, 1 × Infinity Bimetal Gear |
 | Electrum Gear | 1 | 4 × Electrum Ingot |
 | Electrum Plate | 1 | 1 × Electrum Ingot |
@@ -402,6 +404,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Copper Coil Block | 1 | 8 × LV Wire Coil, 1 × Iron Ingot |
 | Copper Wire | 2 | 1 × Copper Plate |
 | Crafter Tier 1 | 1 | 6 × Steel Plate, 2 × Formulaic Assemblicator, 1 × Machine Frame (`rftools:machine_frame@0`) |
+| Dark Shears | 1 | 2 × Birch Wood Planks, 2 × Dark Steel Ingot, 1 × Iron Rod, 1 × String |
 | Electrolytic Core | 1 | 3 × Enhanced Machine Parts, 2 × Octadic Capacitor, 1 × Mithril Ingot, 1 × Redstone Alloy Ingot, 1 × Sentient Ender |
 | Electrum Wire | 2 | 1 × Electrum Plate |
 | End Steel Bars | 16 | 6 × End Steel Ingot |
@@ -471,6 +474,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Thermal Evaporation Valve | 1 | 4 × Thermal Evaporation Block, 1 × Cosmic Alloy |
 | Transfer Pipe | 16 | 4 × Stoneburnt, 1 × Red Alloy Ingot |
 | Travel Anchor | 1 | 4 × Crystalline Alloy Ingot, 4 × Dark Soularium Ingot, 1 × Sentient Ender |
+| Treated Leather | 1 | 1 × Flint, 1 × Leather, 1 × Lime Dye, 1 × Water Bucket |
 | Upgrade Base | 1 | 1 × Enriched Alloy |
 | Upgrade Mining | 1 | 1 × Enchanted Ingot, 1 × Energy Upgrade, 1 × Upgrade Base |
 | Upgrade Speed | 1 | 1 × Gold Ingot, 1 × Speed Upgrade, 1 × Upgrade Base |
@@ -517,6 +521,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Forged Cincinnasite Block | 2 |
 | Glowstone | 2 |
 | Iridium Ore | 2 |
+| String | 2 |
 | Zombie Head | 2 |
 | Awakened Core | 1 |
 | Basalz Rod | 1 |
@@ -541,8 +546,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
 | Creeper Head | 1 |
-| Dark Axe | 1 |
-| Dark Shears | 1 |
 | Diamond Ore | 1 |
 | Dirt | 1 |
 | Draconic Energy Core | 1 |
@@ -554,6 +557,8 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ender Crystal (QuantumFlux) | 1 |
 | Enderman Head | 1 |
 | Fertilizer | 1 |
+| Flint | 1 |
+| Fluid Conduit | 1 |
 | Gold Ore | 1 |
 | Gunpowder | 1 |
 | Hardened Glass | 1 |
@@ -564,6 +569,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Ink Bush Seed | 1 |
 | Iron Nugget | 1 |
 | Lapis Lazuli Ore | 1 |
+| Leather | 1 |
 | Menril Wood | 1 |
 | Moonglow Leaf | 1 |
 | Nether Quartz Ore | 1 |
@@ -575,7 +581,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Pink Slime | 1 |
 | Plastic | 1 |
 | Poppy | 1 |
-| Pressurized Fluid Conduit | 1 |
 | Quibit Crystal | 1 |
 | Redstone Ore | 1 |
 | Rice | 1 |
@@ -589,12 +594,10 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Spirit Herb | 1 |
 | Stable-'Unstable Ingot' | 1 |
 | Stalicripe | 1 |
-| String | 1 |
 | Sugar | 1 |
 | Sulfur | 1 |
 | Tar | 1 |
 | Tin Ore | 1 |
-| Treated Leather | 1 |
 | Treated Wood Planks | 1 |
 | White Wool | 1 |
 | Wildewheet | 1 |

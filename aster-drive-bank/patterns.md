@@ -51,7 +51,7 @@ This bay hangs from the second hub cable line, above the service walkway. The ME
 | 35 | LV Wire Connector | Top row empty, Copper Ingot, empty. Middle row Terracotta, Copper Ingot, Terracotta. Bottom row Terracotta, Steel Ingot, Terracotta. |
 | 36 | 4k ME Fluid Storage Component | Lapis Lazuli in the corners, 1k ME Fluid Storage Component on the four sides and an Operation Processor in the center. |
 
-**What still needs a hand.** ME cannot make these parts yet, so an order stops when they run out: Quibit Crystal for the Wireless RF Transmitter, the mob heads for the Soul Binder and Slice'N'Splice, Dark Axe and Dark Shears, Sentient Ender, and the Pressurized Fluid Conduit.
+**What still needs a hand.** ME cannot make these parts yet, so an order stops when they run out: Quibit Crystal for the Wireless RF Transmitter, the mob heads for the Soul Binder and Slice'N'Splice, and Sentient Ender. The Dark Axe, Dark Shears and Pressurized Fluid Conduit now come from the [Resonator bay](#resonator).
 
 ## Sixth assembler
 
@@ -429,8 +429,12 @@ The Extra Utilities Resonator stands on its own ME Interface with one Pattern Ex
 | 9 | Magma Cream | 1 Blaze Powder and 1 Rice Slimeball. Crafted in the Molecular Assembler. |
 | 10 | Soularium Block | 9 Soularium Ingots. Crafted in the Molecular Assembler. |
 | 11 | Soul Vial | Fused Quartz all around, a Soularium Block in the top center and a Z-Logic Controller in the middle. Crafted in the Molecular Assembler. |
+| 12 | Dark Axe | 3 Dark Steel Ingots and 2 Sticks. Crafted in the Molecular Assembler. |
+| 13 | Dark Shears | 2 Dark Steel Ingots, 2 Birch Wood Planks, 1 String and 1 Iron Rod. Crafted in the Molecular Assembler. |
+| 14 | 6 Pressurized Fluid Conduits | 6 Conduit Binders, 2 Fused Quartz and 1 Fluid Conduit. Crafted in the Molecular Assembler. |
+| 15 | Treated Leather | 1 Leather, 1 Water Bucket, 1 Lime Dye and 1 Flint. Crafted in the Molecular Assembler. Each one uses up a Water Bucket from stock, so keep some filled. |
 
-A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. Slots 12 to 18 are free. The interface sends processing patterns to the Resonator only.
+A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. Slots 16 to 18 are free. The interface sends processing patterns to the Resonator only.
 
 Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
 
