@@ -3060,6 +3060,26 @@
         "contenttweaker:demonlord_ingot@0": 1,
         "minecraft:gunpowder@0": 1
       }
+    },
+    "enderio:block_fused_quartz@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:quartz@0": 4
+      }
+    },
+    "enderio:block_alloy@7": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@7": 9
+      }
+    },
+    "enderio:item_soul_vial@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:block_fused_quartz@0": 7,
+        "enderio:block_alloy@7": 1,
+        "enderio:item_material@41": 1
+      }
     }
   },
   "receipts": [

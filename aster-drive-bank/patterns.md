@@ -221,7 +221,7 @@ Forged Cincinnasite is the only Crusher ingredient without an ME recipe. Each Cr
 
 **Prismarine from quartz.** The Reconstructor turns one Nether Quartz into one Prismarine Shard for 30,000 FE. Slot 5 of the E14 SAG Mill interface turns one Shard into one Prismarine Crystal. Four crystals ordered with no shards in stock used four quartz and arrived in under 30 seconds. An Entangloporter needs 16 shards and 20 crystals for its four Sea Lanterns.
 
-**Three parts still need a player.** The Ender Resonator comes from the Slice'N'Splice. Place Soularium, an Enderman Head and Soularium in the top row, then Silicon, Vibrant Alloy and Silicon below. The Soul Binder turns that Resonator and a Witch into Sentient Ender. It also turns each Vibrant Crystal and an Enderman into an Ender Crystal. One Entangloporter needs one Witch and two Endermen. The Soul Vial comes back empty each time, so one is enough.
+**Three parts still need a player.** The Ender Resonator comes from the Slice'N'Splice. Place Soularium, an Enderman Head and Soularium in the top row, then Silicon, Vibrant Alloy and Silicon below. The Soul Binder turns that Resonator and a Witch into Sentient Ender. It also turns each Vibrant Crystal and an Enderman into an Ender Crystal. One Entangloporter needs one Witch and two Endermen. The Soul Vial comes back empty each time, so one is enough. ME makes Soul Vials on request, but it needs Z-Logic Controllers in stock. Cut those in the Slice'N'Splice: Soularium, a Zombie Head and Soularium in the top row, then Silicon, Redstone and Silicon below. Five took two minutes.
 
 ## North interface
 
@@ -399,6 +399,8 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 18 | Soularium Ingot | 1 Soul Sand and 1 Gold Ingot. Also at E9. |
 | 19 | Mobgrindium Ingot | 1 Demonlord Ingot and 1 Gunpowder |
 | 20 | 3 Ink Sacs | 1 Ink Bush Seed |
+| 21 | Fused Quartz | 4 Nether Quartz. A 36-block order for Soul Vials ran in one go. |
+| 22 | Conductive Iron Ingot | 1 Iron Ingot and 1 Redstone. Also at E9. |
 
 **Gold bath.** One Gold Ingot becomes one Demon Ingot in a single lava source set in nether brick. The interface beside the bath hands the ingot to an Automatic Dropper from Actually Additions, which drops it into the pool. A Vacuum Chest filtered to Demon Ingots collects the result from four blocks around, and an ME Import Bus on the chest returns it. Use no wooden parts near the pool: the chute we tried first burned. The first order of eight Mithril Ingots took under five minutes from gold, platinum and Lunar Reactive Dust.
 
@@ -412,7 +414,7 @@ The 120-byte test began with zero Stone Gears, Coke Dust or steel. ME took two i
 
 ### Resonator
 
-The Extra Utilities Resonator stands on its own ME Interface with nine slots. An Item Conduit beside it brings the results back into the same interface. Open the interface from the walkway below the hall floor.
+The Extra Utilities Resonator stands on its own ME Interface with one Pattern Expansion Card and 18 slots. An Item Conduit beside it brings the results back into the same interface. Open the interface from the walkway below the hall floor.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -425,8 +427,10 @@ The Extra Utilities Resonator stands on its own ME Interface with nine slots. An
 | 7 | 2 Gray Dye | 1 Ink Sac and 1 Bone Meal. Crafted in the Molecular Assembler. |
 | 8 | 4 Magenta Dye | 1 Lapis Lazuli, 2 Rose Red and 1 Bone Meal. Crafted in the Molecular Assembler. |
 | 9 | Magma Cream | 1 Blaze Powder and 1 Rice Slimeball. Crafted in the Molecular Assembler. |
+| 10 | Soularium Block | 9 Soularium Ingots. Crafted in the Molecular Assembler. |
+| 11 | Soul Vial | Fused Quartz all around, a Soularium Block in the top center and a Z-Logic Controller in the middle. Crafted in the Molecular Assembler. |
 
-A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. All nine slots are in use. The interface sends processing patterns to the Resonator only.
+A Molecular Assembler sits in the floor directly east of the interface. It needs no channel and gets its power through the interface, so this interface also takes crafting patterns. Slots 12 to 18 are free. The interface sends processing patterns to the Resonator only.
 
 Blocking mode is off here. The machine has a single input slot, so a second recipe simply waits until the first is done.
 
