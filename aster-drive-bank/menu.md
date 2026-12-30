@@ -1,6 +1,6 @@
 # What ME can make
 
-**337 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**342 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -65,6 +65,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Advanced Card | 1 | 3 × Steel Ingot, 2 × Signalum Ingot, 1 × Basic Card, 1 × Reinforced Alloy |
 | Annihilation Core | 1 | 2 × Black Quartz, 1 × Fluix Dust, 1 × Logic Processor, 1 × Redstone |
 | Basic Card | 1 | 3 × Steel Ingot, 2 × Signalum Ingot, 1 × Calculation Processor, 1 × Enriched Alloy |
+| Biometric Card | 1 | 2 × Logic Processor, 2 × Steel Plate, 1 × Compressed Carbon, 1 × Engineering Processor |
 | Blank Pattern | 1 | 6 × Electrical Steel Ingot, 2 × Vibrant Quartz Glass, 1 × Methodology Processor |
 | Capacity Card | 1 | 3 × Steel Ingot, 2 × Certus Quartz Crystal, 1 × Basic Card, 1 × Chest |
 | Crafting Card | 1 | 3 × Steel Ingot, 2 × Methodology Processor, 1 × Basic Card, 1 × Crafting Unit |
@@ -132,6 +133,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Double-Layer Capacitor | 1 | 2 × Basic Capacitor, 2 × Energetic Alloy Ingot, 2 × Pulverized Charcoal |
 | Elite Control Circuit | 1 | 4 × Energetic Silver Ingot, 4 × Reinforced Alloy, 1 × Advanced Control Circuit |
 | Engineering Processor | 1 | 1 × Printed Engineering Circuit, 1 × Printed Silicon, 1 × Redstone |
+| LV Capacitor | 1 | 3 × Steel Plate, 2 × Steel Ingot, 2 × Treated Wood Planks, 1 × Block of Redstone, 1 × Copper Coil Block |
 | Logic Processor | 1 | 1 × Printed Logic Circuit, 1 × Printed Silicon, 1 × Redstone |
 | Melodic Capacitor | 1 | 2 × Crystalline Capacitor, 2 × Dark Soularium Ingot, 2 × Melodic Alloy Ingot |
 | Methodology Processor | 1 | 1 × Printed Methodology Circuit, 1 × Printed Silicon, 1 × Redstone |
@@ -382,13 +384,16 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Illuminated Panel | 1 | 3 × Quartz Glass, 2 × Glowstone Dust, 1 × Redstone, 1 × Steel Ingot |
 | Industrial Leather | 1 | 1 × Buffalo Hide Scrap, 1 × Imp Leather Scrap, 1 × Stalicripe, 1 × Sugar, 1 × Treated Leather |
 | Inscriber | 1 | 4 × Steel Plate, 2 × Sticky Piston, 1 × Energized Certus Quartz Crystal, 1 × Fluix Crystal |
+| Iron Chest | 1 | 8 × Iron Plate, 1 × Chest |
 | LV Wire Coil | 1 | 4 × Copper Wire, 1 × Stick |
 | Laser Drill | 1 | 4 × Plastic, 4 × Steaming Restonia Crystal, 1 × Machine Case |
+| ME Chest | 1 | 2 × Fluix Crystal, 2 × Quartz Glass, 2 × Steel Plate, 1 × Engineering Processor, 1 × Iron Chest, 1 × ME Terminal |
 | ME Controller | 1 | 4 × Sky Stone Block, 2 × Engineering Processor, 2 × Fluix Crystal, 1 × Energized Certus Quartz Crystal |
 | ME Drive | 1 | 4 × Engineering Processor, 4 × Radiator Block, 1 × Energy Acceptor |
 | ME Export Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Formation Core, 1 × Piston |
 | ME IO Port | 1 | 3 × Quartz Glass, 2 × ME Drive, 2 × ME Glass Cable - Fluix, 1 × Logic Processor, 1 × Steel Plate |
 | ME Import Bus | 1 | 2 × Iron Rod, 2 × Steel Plate, 1 × Annihilation Core, 1 × Sticky Piston |
+| ME Security Terminal | 1 | 4 × Steel Plate, 2 × Energetic Alloy Ingot, 1 × 16k ME Storage Component, 1 × Engineering Processor, 1 × ME Chest |
 | ME Storage Bus | 1 | 3 × Steel Plate, 1 × Atomic Alloy, 1 × ME Export Bus, 1 × ME Import Bus |
 | ME Terminal | 1 | 2 × Logic Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Illuminated Panel |
 | ME Wireless Access Point | 1 | 4 × Dark Steel Ingot, 1 × Dark Bimetal Gear, 1 × Ender Casing, 1 × Wireless Receiver |
@@ -445,6 +450,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Blitz Rod | 1 |
 | Blizz Powder | 1 |
 | Block of Copper | 1 |
+| Block of Redstone | 1 |
 | Bottle o' Enchanting | 1 |
 | Buffalo Hide Scrap | 1 |
 | Certus Quartz Ore | 1 |
@@ -455,6 +461,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Cloud Berry | 1 |
 | Coal | 1 |
 | Coal Coke | 1 |
+| Compressed Carbon | 1 |
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
 | Diamond Ore | 1 |
@@ -507,6 +514,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Tar | 1 |
 | Tin Ore | 1 |
 | Treated Leather | 1 |
+| Treated Wood Planks | 1 |
 | White Wool | 1 |
 | Wildewheet | 1 |
 | Wyvern Core | 1 |

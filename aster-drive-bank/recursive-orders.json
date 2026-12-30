@@ -2464,6 +2464,53 @@
         "immersiveengineering:wirecoil@2": 8,
         "minecraft:iron_ingot@0": 1
       }
+    },
+    "ironchest:iron_chest@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@32": 8,
+        "minecraft:chest@0": 1
+      }
+    },
+    "appliedenergistics2:chest@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:quartz_glass@0": 2,
+        "appliedenergistics2:part@380": 1,
+        "appliedenergistics2:material@7": 2,
+        "appliedenergistics2:material@24": 1,
+        "thermalfoundation:material@352": 2,
+        "ironchest:iron_chest@0": 1
+      }
+    },
+    "appliedenergistics2:security_station@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "enderio:item_alloy_ingot@1": 2,
+        "appliedenergistics2:chest@0": 1,
+        "thermalfoundation:material@352": 4,
+        "appliedenergistics2:material@37": 1,
+        "appliedenergistics2:material@24": 1
+      }
+    },
+    "immersiveengineering:metal_device0@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@352": 3,
+        "thermalfoundation:material@160": 2,
+        "immersiveengineering:metal_decoration0@0": 1,
+        "immersiveengineering:treated_wood@0": 2,
+        "minecraft:redstone_block@0": 1
+      }
+    },
+    "appliedenergistics2:biometric_card@0": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "appliedenergistics2:material@24": 1,
+        "thermalfoundation:material@352": 2,
+        "appliedenergistics2:material@22": 2,
+        "mekanism:compressedcarbon@0": 1
+      }
     }
   },
   "receipts": [

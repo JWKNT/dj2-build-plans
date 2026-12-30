@@ -4,7 +4,7 @@ Use the ME crafting terminal to request an ME Interface. Middle-click its entry 
 
 ## Sixth assembler
 
-The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 15 patterns with three Pattern Expansion Cards, so slots 16 through 36 are free.
+The W8 bay stands one block west of W7 and uses the last channel on that cable. It holds 20 patterns with three Pattern Expansion Cards, so slots 21 through 36 are free.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -23,6 +23,11 @@ The W8 bay stands one block west of W7 and uses the last channel on that cable. 
 | 13 | HV Wire Coil | A Stick in the center, Aluminium Wire above and below and Steel Wire left and right. |
 | 14 | Copper Coil Block | One Iron Ingot in the center with eight LV Wire Coils around it. |
 | 15 | High-Voltage Coil Block | One Iron Ingot in the center with eight HV Wire Coils around it. |
+| 16 | Iron Chest | One Chest in the center with eight Iron Plates around it. |
+| 17 | ME Chest | An ME Terminal above and an Iron Chest below an Engineering Processor. Quartz Glass in the upper corners, Fluix Crystals left and right, Steel Plates in the lower corners. |
+| 18 | ME Security Terminal | An ME Chest above and an Engineering Processor below a 16k ME Storage Component. Energetic Alloy Ingots in the upper corners, Steel Plates in the four cells left and right of the lower two rows. |
+| 19 | LV Capacitor | Three Steel Plates on top. A Copper Coil Block between two Steel Ingots. A Block of Redstone between two Treated Wood Planks below. |
+| 20 | Biometric Card | An Engineering Processor and two Steel Plates on top. Compressed Carbon between two Logic Processors below. |
 
 **Clay.** Slag is the only raw input that needs a source. One Iron Ingot and one Coal Coke in the advanced blast furnace give one Steel Ingot and one Slag. Water Buckets come from a tank below the interface at the Refined Obsidian infuser. The first order returned 449 clay at about four per second.
 
