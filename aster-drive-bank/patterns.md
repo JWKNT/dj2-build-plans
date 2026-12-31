@@ -12,6 +12,96 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
 
+## Sixteenth assembler
+
+This bay has tools and builders' machines. The Builder of RFTools comes with its Shape Card and Quarry Card. It also makes a Block Breaker, Fluid Pump, Laser Base, Absorption Hopper, both kinds of fan, the Diamond Pickaxe, two Diamond Chisels, the Ender Offset Wand, the Crescent Hammer, a Color Applicator, a Portable Cell and the Terrain Lighter with the Feral Flare Lantern. It stands right beside the fifteenth bay, one step south, and is built the same way. Its last twelve slots hold the Reinforced Upgrade Kit, the Actually Additions Drill with its core, four more Phantom blocks, the Item and Player Interfaces and the Advanced Item Laser Relay. All 36 slots are in use.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Block Breaker | Top row Plastic, Dark Pick, Plastic. Middle row Piston, Machine Case, Piston. Bottom row Plastic, Redstone Alloy Ingot, Plastic. |
+| 2 | Mithril Block | Top row three Mithril Ingots. Middle row three Mithril Ingots. Bottom row three Mithril Ingots. |
+| 3 | Builder | Top row Block Breaker, ME Drive, Block Breaker. Middle row Mithril Block, Machine Frame, Mithril Block. Bottom row Block Placer, ME Drive, Block Placer. |
+| 4 | Shape Card | Top row three Electrical Steel Ingots. Middle row Electrical Steel Block, Crystalline Brown Slime Block, Electrical Steel Block. Bottom row three Electrical Steel Ingots. |
+| 5 | Shape Card (Quarry) | Top row three Electrical Steel Ingots. Middle row Block Breaker, Shape Card, Block Breaker. Bottom row three Electrical Steel Ingots. |
+| 6 | Lead Rod | Top row Lead Ingot, empty, empty. Middle row Lead Ingot, empty, empty. |
+| 7 | Crescent Hammer | Top row empty, Iron Rod, empty. Middle row empty, Tin Gear, Iron Rod. Bottom row Lead Rod, empty, empty. |
+| 8 | Color Applicator - Empty | Top row Formation Core, Iron Ingot, empty. Middle row Iron Ingot, 4k ME Storage Component, empty. Bottom row empty, empty, Energy Cell. |
+| 9 | Portable Cell | Top row ME Chest, 1k ME Storage Component, Energy Cell. |
+| 10 | Diamond Chisel | Top row empty, Diamond, empty. Middle row Stick, empty, empty. |
+| 11 | Ender Offset Wand | Top row Iron Ingot, Ender Pearl, empty. Middle row Stick, Iron Ingot, empty. |
+| 12 | Diamond Chisel (Chisels & Bits) | Top row Diamond, Stick, empty. |
+| 13 | Fluid Pump | Top row Plastic, Pressurized Fluid Tank, Plastic. Middle row Diamond Gear, Machine Case, Diamond Gear. Bottom row Plastic, Electric Pump, Plastic. |
+| 14 | Absorption Hopper | Top row Mobgrindium Ingot, Ender Pearl, Mobgrindium Ingot. Middle row Ender Pearl, Vacuum Hopper, Ender Pearl. Bottom row Mobgrindium Ingot, Ender Pearl, Mobgrindium Ingot. |
+| 15 | Fan | Top row empty, Open Ingot, empty. Middle row Open Ingot, Iron Gear, Open Ingot. Bottom row three Stone Slabs. |
+| 16 | Mob Fan | Top row Mobgrindium Ingot, Red Alloy Ingot, Mobgrindium Ingot. Middle row Mobgrindium Ingot, Fan, Mobgrindium Ingot. Bottom row Mobgrindium Ingot, Red Alloy Ingot, Mobgrindium Ingot. |
+| 17 | Diamond Pickaxe | Top row three Diamonds. Middle row empty, Stick, empty. Bottom row empty, Stick, empty. |
+| 18 | Flux Capacitor (Basic) | Top row Red Alloy Ingot, Sulfur, Red Alloy Ingot. Middle row Lead Plate, RF Powder, Lead Plate. Bottom row Lead Plate, Red Alloy Ingot, Lead Plate. |
+| 19 | Status Upgrade (I) | Top row Redstone Torch, Stick, Redstone Torch. Middle row Stick, Upgrade Template, Stick. Bottom row Redstone, Stick, Redstone. |
+| 20 | 3 Lantern | Top row empty, Iron Plate, empty. Middle row White Stained Glass Pane, Glowstone, White Stained Glass Pane. Bottom row empty, Iron Plate, empty. |
+| 21 | Terrain Lighter | Top row three Torches. Middle row Birch Wood, Iron Chest, Birch Wood. Bottom row three Steel Plates. |
+| 22 | Feral Flare Lantern | Top row Electrum Ingot, Lantern, Electrum Ingot. Middle row Electrum Ingot, Terrain Lighter, Electrum Ingot. Bottom row Electrum Ingot, Lantern, Electrum Ingot. |
+| 23 | Steaming Restonia Crystal Block | Top row three Steaming Restonia Crystals. Middle row three Steaming Restonia Crystals. Bottom row three Steaming Restonia Crystals. |
+| 24 | Laser Base | Top row Plastic, Machine Case, Plastic. Middle row Crystalline Alloy Ingot, Steaming Restonia Crystal Block, Crystalline Alloy Ingot. Bottom row Plastic, Steaming Restonia Crystal, Plastic. |
+| 25 | Reinforced Upgrade Kit | Top row three Fluxed Electrum Plates. Middle row Fluxed Electrum Plate, Z-Logic Controller, Fluxed Electrum Plate. Bottom row three Red Alloy Ingots. |
+| 26 | Item Interface | Top row Advanced Coil, Block of Black Quartz, Advanced Coil. Middle row Item Laser Relay, Chest, Item Laser Relay. Bottom row Advanced Coil, Block of Black Quartz, Advanced Coil. |
+| 27 | Phantom Liquiface | Top row empty, Emeradic Crystal, empty. Middle row Emeradic Crystal, Phantomface, Emeradic Crystal. Bottom row empty, Emeradic Crystal, empty. |
+| 28 | Phantom Energyface | Top row three Empowered Restonia Crystals. Middle row Empowered Restonia Crystal, Phantomface, Empowered Restonia Crystal. Bottom row three Empowered Restonia Crystals. |
+| 29 | Phantom Redstoneface | Top row Redstone Alloy Ingot, Empowered Restonia Crystal, Redstone Alloy Ingot. Middle row Empowered Restonia Crystal, Phantomface, Empowered Restonia Crystal. Bottom row Redstone Alloy Ingot, Empowered Restonia Crystal, Redstone Alloy Ingot. |
+| 30 | Phantom Booster | Top row empty, Empowered Diamatine Crystal, empty. Middle row Empowered Diamatine Crystal, Ender Casing, Empowered Diamatine Crystal. Bottom row Empowered Void Crystal, Phantomface, Empowered Void Crystal. |
+| 31 | Advanced Item Laser Relay | Top row empty, Block of Black Quartz, empty. Middle row Advanced Coil, Item Laser Relay, Advanced Coil. Bottom row empty, Block of Black Quartz, empty. |
+| 32 | Enori Crystal Block | Top row three Enori Crystals. Middle row three Enori Crystals. Bottom row three Enori Crystals. |
+| 33 | Drill Core | Top row Enori Crystal Block, Advanced Coil, Enori Crystal Block. Middle row Advanced Coil, Empowered Restonia Crystal, Advanced Coil. Bottom row Enori Crystal Block, Advanced Coil, Enori Crystal Block. |
+| 34 | Empowered Glod Crystal Block | Top row three Empowered Glod Crystals. Middle row three Empowered Glod Crystals. Bottom row three Empowered Glod Crystals. |
+| 35 | Drill | Top row Advanced Coil, Empowered Diamatine Crystal Block, Empowered Diamatine Crystal Block. Middle row Empowered Glod Crystal Block, Drill Core, Empowered Diamatine Crystal Block. Bottom row Empowered Glod Crystal Block, Empowered Glod Crystal Block, Advanced Coil. |
+| 36 | Player Interface | Top row Ender Casing, Empowered Diamatine Crystal Block, Ender Casing. Middle row Item Interface, Ender Casing, Item Interface. Bottom row Ender Casing, Empowered Diamatine Crystal Block, Ender Casing. |
+
+Lanterns come three at a time. The two Diamond Chisels look alike in the terminal: the one from Chisel swaps whole blocks for a new pattern, the one from Chisels & Bits carves small pieces out of them.
+
+## Fifteenth assembler
+
+This bay is full of Actually Additions: Coils, Laser Relays with their wrench and range modifier, the Phantomface, three Drill Speed Augments and the Experience Solidifier. It also makes the Signalum Upgrade Kit, the Black Hole Unit, Teleportation Cores with the Portable Teleporter, the Energetic Jetpack, the Item Magnet, a Robit, a Satchel, the Hang Glider and three wrenches. It sits behind the alloy wall at the east terminal, on a trunk of its own that still has free channels: ME Interface against the cable, one assembler above it and one below it, three Pattern Expansion Cards.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Basic Coil | Top row empty, empty, Crystalline Brown Slime Ingot. Middle row empty, Enori Crystal, empty. Bottom row Crystalline Brown Slime Ingot, empty, empty. |
+| 2 | Advanced Coil | Top row empty, Glod Crystal, empty. Middle row Glod Crystal, Basic Coil, Glod Crystal. Bottom row empty, Glod Crystal, empty. |
+| 3 | Energy Laser Relay | Top row empty, Empowered Restonia Crystal, empty. Middle row Restonia Crystal, Advanced Coil, Restonia Crystal. |
+| 4 | Item Laser Relay | Top row empty, Empowered Emeradic Crystal, empty. Middle row Restonia Crystal, Advanced Coil, Restonia Crystal. |
+| 5 | Laser Relay Modifier: Range | Top row Enori Crystal, Advanced Coil, Enori Crystal. Middle row Empowered Restonia Crystal, Extract Speed Upgrade, Empowered Restonia Crystal. Bottom row Enori Crystal, Advanced Coil, Enori Crystal. |
+| 6 | Laser Wrench | Top row empty, Empowered Enori Crystal, empty. Middle row empty, Advanced Coil, Empowered Enori Crystal. Bottom row Advanced Coil, empty, empty. |
+| 7 | Phantomface | Top row Advanced Coil, Empowered Diamatine Crystal, Advanced Coil. Middle row Empowered Diamatine Crystal, Ender Casing, Empowered Diamatine Crystal. Bottom row Advanced Coil, Empowered Diamatine Crystal, Advanced Coil. |
+| 8 | Phantom Connector | Top row Empowered Void Crystal, empty, empty. Middle row empty, Ender Casing, empty. Bottom row empty, empty, Empowered Void Crystal. |
+| 9 | Drill Speed Augment I | Top row three Enori Crystals. Middle row Enori Crystal, Extract Speed Upgrade, Enori Crystal. Bottom row three Enori Crystals. |
+| 10 | Drill Speed Augment II | Top row three Empowered Enori Crystals. Middle row Empowered Enori Crystal, Extract Speed Upgrade, Empowered Enori Crystal. Bottom row three Empowered Enori Crystals. |
+| 11 | Drill Speed Augment III | Top row Empowered Enori Crystal, Empowered Diamatine Crystal, Empowered Enori Crystal. Middle row Empowered Diamatine Crystal, Extract Speed Upgrade, Empowered Diamatine Crystal. Bottom row Empowered Enori Crystal, Empowered Diamatine Crystal, Empowered Enori Crystal. |
+| 12 | Empowered Diamatine Crystal Block | Top row three Empowered Diamatine Crystals. Middle row three Empowered Diamatine Crystals. Bottom row three Empowered Diamatine Crystals. |
+| 13 | Experience Solidifier | Top row three Solidified Experience. Middle row Empowered Diamatine Crystal Block, Advanced Coil, Empowered Diamatine Crystal Block. Bottom row three Solidified Experience. |
+| 14 | Ring | Top row three Gold Ingots. Middle row Gold Ingot, Empowered Glod Crystal, Gold Ingot. Bottom row three Gold Ingots. |
+| 15 | Ring of Magnetizing | Top row Restonia Crystal, Empowered Enori Crystal, Palis Crystal. Middle row Electromagnet, Ring, Electromagnet. Bottom row Palis Crystal, Empowered Enori Crystal, Restonia Crystal. |
+| 16 | Vivid Alloy Block | Top row three Vivid Alloy Ingots. Middle row three Vivid Alloy Ingots. Bottom row three Vivid Alloy Ingots. |
+| 17 | Item Magnet | Top row Redstone Alloy Block, empty, Vivid Alloy Block. Middle row Electrical Steel Ingot, Ring of Magnetizing, Electrical Steel Ingot. Bottom row Amplification Crystal, Electrical Steel Block, Amplification Crystal. |
+| 18 | Tool Workstation | Top row Ender Alloy (Basic), Iridium Gear, Ender Alloy (Basic). Middle row Osmiridium Block, Ender Casing, Osmiridium Block. Bottom row Ender Alloy (Basic), Molecular Assembler, Ender Alloy (Basic). |
+| 19 | Redstone Transmission Coil | Top row empty, empty, Red Alloy Ingot. Middle row empty, Silver Gear, empty. Bottom row Red Alloy Ingot, empty, empty. |
+| 20 | Block of Signalum | Top row three Signalum Ingots. Middle row three Signalum Ingots. Bottom row three Signalum Ingots. |
+| 21 | Signalum Upgrade Kit | Top row three Iridium Plates. Middle row Iridium Plate, Block of Signalum, Iridium Plate. Bottom row three Redstone Transmission Coils. |
+| 22 | Black Hole Unit | Top row Plastic, 64k ME Storage Component, Plastic. Middle row 64k ME Storage Component, Machine Case, 64k ME Storage Component. Bottom row Quantum Entangloporter, 64k ME Storage Component, Quantum Entangloporter. |
+| 23 | 2 Teleportation Core | Top row three Crystalline Alloy Ingots. Middle row Weather Crystal, Cosmic Alloy, Weather Crystal. Bottom row three Crystalline Alloy Ingots. |
+| 24 | 3 Machine Base | Top row Dark Bimetal Gear, Machine Case, Dark Bimetal Gear. Middle row three Crystalline Brown Slime Ingots. |
+| 25 | Screen | Top row Dark Steel Ingot, Ink Sac, Dark Steel Ingot. Middle row Ink Sac, Machine Base, Ink Sac. Bottom row Dark Steel Ingot, Ink Sac, Dark Steel Ingot. |
+| 26 | Portable Teleporter | Top row Electrical Steel Ingot, Screen, Electrical Steel Ingot. Middle row Electrical Steel Ingot, Teleportation Core, Electrical Steel Ingot. Bottom row empty, Travel Anchor, empty. |
+| 27 | Energetic Alloy Block | Top row three Energetic Alloy Ingots. Middle row three Energetic Alloy Ingots. Bottom row three Energetic Alloy Ingots. |
+| 28 | Energetic Thruster | Top row Energetic Alloy Block, Octadic Capacitor, Energetic Alloy Block. Middle row Elevatium Ingot, Soul Machine Chassis, Elevatium Ingot. Bottom row Redstone Alloy Ingot, Octadic Capacitor, Redstone Alloy Ingot. |
+| 29 | Energetic Jetpack | Top row Energetic Alloy Ingot, Double-Layer Capacitor, Energetic Alloy Ingot. Middle row Energetic Alloy Ingot, Electrical Steel Jetpack, Energetic Alloy Ingot. Bottom row Energetic Thruster, empty, Energetic Thruster. |
+| 30 | Robit | Top row empty, Steel Plate, empty. Middle row Osgloglas Ingot, Basic Energy Cube, Osgloglas Ingot. Bottom row Atomic Alloy, Personal Chest, Atomic Alloy. |
+| 31 | Satchel (Basic) | Top row empty, Tin Plate, empty. Middle row Treated Leather, Chest, Treated Leather. Bottom row empty, Tin Plate, empty. |
+| 32 | Glider Wing | Top row empty, Treated Stick, Industrial Leather. Middle row Treated Stick, Industrial Leather, Industrial Leather. Bottom row three Industrial Leathers. |
+| 33 | Hang Glider | Top row Glider Wing, Treated Stick, Glider Wing. |
+| 34 | Certus Quartz Wrench | Top row Certus Quartz Crystal, empty, Certus Quartz Crystal. Middle row empty, Certus Quartz Crystal, empty. Bottom row Certus Quartz Crystal, empty, Certus Quartz Crystal. |
+| 35 | Network Tool | Top row Certus Quartz Wrench, Steel Rod, empty. Middle row Steel Rod, Iron Chest, empty. Bottom row empty, empty, ME Terminal. |
+| 36 | Smart Wrench | Top row empty, Plastic, empty. Middle row empty, Mithril Gear, Plastic. Bottom row Mithril Ingot, empty, empty. |
+
+Enori Crystals (one Iron Ingot) and Void Crystals (one Coal) come from the Atomic Reconstructor, like the other crystals. The Teleportation Core recipe gives two and the Machine Base recipe gives three, so order them in multiples.
+
 ## Fourteenth assembler
 
 This bay opens three more families: Extended Crafting up to the Basic Crafting Table, the tools of Immersive Engineering (Mining Drill, Chemical Thrower, Revolver with Speedloader) with their engineering blocks, and small things builders ask for, such as Torches, End Rods, Iron Bars, Armor Stands, Drawers, a Chisel, Filters, Retrievers and the Configurator. It is the mirror image of the thirteenth bay, one step south of the same thick cable: ME Interface against the cable, one assembler behind it and one below it, three Pattern Expansion Cards. Keep the block west of the interface empty here too. With this bay the cable carries 31 of 32 channels, so the next one needs another line.
@@ -715,7 +805,7 @@ To swap a smelter during a running order, check the old machine for a loaded rec
 
 ### Second smelter
 
-The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with two Pattern Expansion Cards and 27 slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
+The Alloy Smelter one block east of E9 has its own ME Interface below it, in blocking mode, with three Pattern Expansion Cards and 36 slots. One Item Conduit behind the machine extracts to the north and joins the E9 return line, so both smelters share the way back into ME.
 
 | Slot | Output | Ingredients |
 | --- | --- | --- |
@@ -745,6 +835,8 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 | 24 | Open Ingot | 1 Demonlord Ingot and 1 Paper |
 | 25 | Eye of Ender | 1 Ender Pearl and 1 Blaze Powder |
 | 26 | 4 Black Iron Ingots | 1 Dark Soularium Ingot and 3 Darkstone |
+| 27 | Cactus Green | 1 Cactus |
+| 28 | Fluxed Electrum Ingot | 1 Electrum Ingot, 1 Pyrotheum Dust and 1 Redstone Alloy Ingot |
 
 **Powder shortcut.** Basalz Powder sets the pace of large solar orders, because the transposer makes one at a time. When an order waits for it and Basalz Rods lie in ME, crush rods by hand, put the powder into ME and restart the order. 40 rods gave 160 powder, and the rest of a Solar Panel VIII order finished from stock. Cancelling an order returns everything it holds to ME.
 
@@ -752,7 +844,7 @@ The Alloy Smelter one block east of E9 has its own ME Interface below it, in blo
 
 **Hidden twins.** Each of the two smelter interfaces also touches a plain Alloy Smelter below the wall, out of sight. The interface hands its next job to whichever machine is free, so a small order no longer waits behind a large one. No extra channel or pattern is needed. Set only two faces of the twin: the one toward the interface to push and pull, and one for power. Close the others, or a nearby Item Conduit will join in. Put an Octadic Capacitor inside. In the test a stack of Dark Steel and a stack of Energetic Alloy ran side by side, with six Dark Steel Ingots in progress at once.
 
-Slot 27 is free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
+Slots 29 to 36 are free. Rows 5 to 9 repeat furnace recipes and rows 10 to 18 repeat the most used alloys, so ME can hand a large order to either machine. A test order returned all 24 Seared Bricks. The cable below the row was full at eight channels. A Cable Anchor beside the E8 furnace moved that interface to the neighboring line, which had room, and freed the channel for this one. Count the channels before adding anything here.
 
 **Birch sawmill.** In the E14 interface, slot two takes one birch log and returns six birch planks. Slot three takes one birch plank and returns six sticks. The Precision Sawmill sits beside the infuser at E15. Return products and sawdust on brown. Keep orange for the infuser. The 60-stick test took eight stored planks and one log.
 
@@ -787,7 +879,15 @@ A Thermal Expansion Compactor with a Gearworking Die presses gears beside its ow
 | 8 | Emerald Gear | 4 Emeralds |
 | 9 | Iridium Gear | 4 Iridium Ingots |
 
-Only the side toward the interface is open, and the interface runs in blocking mode. Finished gears return through the same interface. All nine slots are in use, so the next gear needs a Pattern Expansion Card.
+Only the side toward the interface is open, and the interface runs in blocking mode. Finished gears return through the same interface. A Pattern Expansion Card gives it 18 slots, and nine of them are free.
+
+### Z-Logic Controller
+
+A Slice'n'Splice makes Z-Logic Controllers beside its own ME Interface. The pattern sends one Soularium Ingot, one Zombie Head, one Soularium Ingot, one Silicon, one Redstone and one Silicon, in this order, and the machine puts each piece into the right slot by itself.
+
+**Leave blocking mode off here.** The axe and the shears always lie in the machine, and with blocking on the interface waits for an empty machine and never sends anything. Each input slot takes a single item, so a second set simply waits outside. One controller wears the shears by 5 of 1,190 and the axe by 3 of 2,000, so put in new shears after about 230 controllers.
+
+The controller completes the **Reinforced Upgrade Kit**: the second smelter makes Fluxed Electrum, Press 01 presses the plates, and the [sixteenth assembler](#sixteenth-assembler) builds the kit. With it ME makes all four Thermal upgrade kits.
 
 ### Resonator
 
@@ -854,7 +954,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 
 | East | Request | Ingredients per item | Proof |
 | --- | --- | --- | --- |
-| 8 | Cactus Green | 1 Cactus | Moved to the Redstone Furnace and tested |
+| 8 | Cactus Green | 1 Cactus | Moved to the [second smelter](#second-smelter), slot 27 |
 | 8 | Popped Chorus Fruit | 1 Chorus Fruit | Slot 4. |
 | 8 | Sky Stone Block, smooth | 1 raw Sky Stone | Slot 9. |
 | 8 | Terracotta | 1 Clay block | Slot 10, opened with one Pattern Expansion Card. Slag to Terracotta runs from one request, with Clay from the sixth assembler. |
@@ -888,7 +988,7 @@ The [machine layout and recipe file](south-works.json) uses the same anchor as t
 
 At [Press 02](../heavy-machinery/#press-storage), slot 4 takes four Lumium Ingots for one Lumium Gear. Slot 5 takes four Platinum Ingots for one Platinum Gear. Slots 6 and 7 make Electrum and Invar Gears respectively. Feed four matching ingots per gear. Leave the gear mold fitted. All four gears passed individual orders. Slots 8 and 9 add Copper and Lead Gears. A 26-byte order turned eight Copper Ingots into two gears. The gear inlet now excludes Iron and Steel Ingots. Check the route before sending a new metal. With no Lumium in storage, a second gear request sent work to the E9 Alloy Smelter before the press.
 
-Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there. Slot 11 presses one Iridium Ingot into one Iridium Plate, slot 12 one Nickel Ingot into one Nickel Plate, and 13 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
+Press 01 supplies Copper Plate in slot 6, Lead Plate in slot 7, Aluminum Plate in slot 8, Electrum Plate in slot 9 and Silver Plate in slot 10. Each takes one ingot per plate. A Pattern Expansion Card opens slots 10 through 18 there. Slot 11 presses one Iridium Ingot into one Iridium Plate, slot 12 one Nickel Ingot into one Nickel Plate, slot 13 one Fluxed Electrum Ingot into one Fluxed Electrum Plate, and 14 through 18 are free. Press 02 slot 11 supplies one Gold Gear for four gold ingots. MEK 04 slot 2 takes one Glowstone Dust to make one Glowstone Ingot. Keep osmium loaded for both Glowstone and Refined Obsidian. The four recipes passed individual orders.
 
 Press 03 makes wire and needs no interface of its own. Its patterns sit at Press 02 in slots 12 through 15 for Electrum, Copper, Aluminium and Steel Wire. An item conduit under the Press 02 sorting crate carries only plates to the wire hopper. Each plate gives two wires, which return to ME by themselves. The first electrum order returned all eight wires.
 
@@ -932,7 +1032,7 @@ The second CPU sits on the [west processor cable](../me-hub/southwest-workshop/w
 
 One **687-byte** ME Interface order produced 24 distinct items, including the finished interface. We set aside eight Machine Frames for the test. No Steel Casing or Machine Block was available. The order pressed all four plates, assembled the casing, block, frame, both chassis and both cores, and returned one interface. All eight original frames went back into storage.
 
-At the time of this job the ninth E9 slot made Cactus Green. This job used one stored green and made the other three. The recipe has since moved to the Redstone Furnace. E9 also smelted eight Energized Dark Ingots from dust. Keep E9 in blocking mode so different recipes wait for the previous inputs to clear.
+At the time of this job the ninth E9 slot made Cactus Green. This job used one stored green and made the other three. The recipe has since moved to the second smelter. E9 also smelted eight Energized Dark Ingots from dust. Keep E9 in blocking mode so different recipes wait for the previous inputs to clear.
 
 For a repeat order, check the [withdrawals](recursive-orders.json). The trial started with stocked Stoneburnt, Atomic Alloys, Refined Obsidian, Tin Gears, Steel Rods, RF Powder and Energized Osmium. Separate tests returned four Crushed Lapis from four lapis and four Certus Quartz Crystals from one ore. Black Quartz is a different input. Reserve two per Annihilation Core.
 
