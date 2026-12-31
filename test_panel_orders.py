@@ -567,20 +567,20 @@ class SolarChain(unittest.TestCase):
         self.assertNotIn("actuallyadditions:item_crystal_empowered@0", filled["make"])
 
     def test_obsidian_shortfall(self):
-        key, rock = "minecraft:obsidian@0", "minecraft:netherrack@0"
+        key, rock = "minecraft:obsidian@0", "minecraft:cobblestone@0"
         stock = {"solarflux:solar_panel_7@0": 4}
         full = self.order(8, 2, stock, upstream=True)
         n = full["make"][key]
         self.assertGreaterEqual(n, 16)
         self.assertNotIn(key, full["supply"])
-        self.assertEqual(full["supply"][rock], n)
-        some = self.order(8, 2, {**stock, key: n - 3, rock: 1}, upstream=True)
-        self.assertEqual(some["supply"][rock], 2)
-        self.assertEqual(some["obsidianFoundry"],
-                         dict(batches=3, netherrack=3, lavaMB=3000, waterMB=3000))
         ready = self.order(8, 2, {**stock, key: n}, upstream=True)
+        other = ready["supply"].get(rock, 0)  # Other parts of the panel use cobblestone too.
+        self.assertEqual(full["supply"][rock], other + n)
+        some = self.order(8, 2, {**stock, key: n - 3, rock: 1}, upstream=True)
+        self.assertEqual(some["supply"][rock], other + 2)
+        self.assertEqual(some["obsidianFoundry"],
+                         dict(batches=3, cobblestone=3, lavaMB=3000, waterMB=3000))
         self.assertNotIn("obsidianFoundry", ready)
-        self.assertNotIn(rock, ready["supply"])
 
     def test_core_activation(self):
         part = "enderutilities:enderpart@"

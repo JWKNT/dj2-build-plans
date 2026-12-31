@@ -190,7 +190,9 @@ class OreReturn(unittest.TestCase):
         self.assertEqual(me['item'], 'appliedenergistics2:interface@0')
         self.assertEqual(me['processing']['slot'], 1)
         trial = plan['service']['meTrial']
-        self.assertEqual(trial['storage'], me['processing']['inputs'])
+        # The first live order ran with Netherrack. The pattern takes Cobblestone now.
+        self.assertEqual(trial['storage'], {'minecraft:netherrack@0': 1})
+        self.assertEqual(me['processing']['inputs'], {'minecraft:cobblestone@0': 1})
         self.assertEqual(trial['pending'], me['processing']['outputs'])
         self.assertGreater(trial['bytesUsed'], 0)
         line = changes[38, 1, 7]['itemConduit']

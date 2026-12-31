@@ -65,7 +65,7 @@ Descend through the lower service hatch and face south. Right-click the appropri
 
 ### Basalz on request
 
-Order Basalz Powder at any ME terminal. ME grinds obsidian, which it makes from netherrack, and sends two Pulverized Obsidian per powder to the E12 transposer. One Tier VIII panel needs about 190 powder. Each powder also takes 200 mB of XP.
+Order Basalz Powder at any ME terminal. ME grinds obsidian, which it makes from cobblestone, and sends two Pulverized Obsidian per powder to the E12 transposer. One Tier VIII panel needs about 190 powder. Each powder also takes 200 mB of XP.
 
 1. Place an ME Interface at E11, level −11, S16. It touches the west side of the Basalz transposer. The Blizz transposer on its other side must be closed on that face.
 2. Add ME Conduits to the bundles at E11, E10 and E9 on S17, level −11. Join them to the Reconstructor's ME Interface at E8. That branch had five free channels. The cable above the drawers looks closer, but its supply line is full.

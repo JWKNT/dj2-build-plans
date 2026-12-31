@@ -1,5 +1,5 @@
 {
-  "status": "Netherrack to Obsidian. Water and lava flow automatically.",
+  "status": "Cobblestone to Obsidian. Water and lava flow automatically.",
   "anchor": "Center floor under the main ME controller",
   "axes": [
     "east",
@@ -40,7 +40,7 @@
       "fluid": {
         "east": "lava out"
       },
-      "recipe": "minecraft:netherrack@0",
+      "recipe": "minecraft:cobblestone@0",
       "installed": true,
       "chargedRF": 60000,
       "autoOutput": true,
@@ -56,7 +56,7 @@
       "augment": "thermalexpansion:augment@352",
       "specialization": "Pyroconvective Loop",
       "items": {
-        "south": "Netherrack in"
+        "south": "Cobblestone in"
       }
     },
     {
@@ -182,7 +182,7 @@
       "processing": {
         "slot": 1,
         "inputs": {
-          "minecraft:netherrack@0": 1
+          "minecraft:cobblestone@0": 1
         },
         "outputs": {
           "minecraft:obsidian@0": 1
@@ -288,7 +288,7 @@
     ]
   ],
   "test": {
-    "input": "1 Netherrack",
+    "input": "1 Cobblestone",
     "lava_mB": 1000,
     "water_mB": 1000,
     "output": "1 Obsidian"
@@ -305,7 +305,7 @@
       "lines": [
         "LAVA / FEED",
         "- - - + - - -",
-        "Netherrack",
+        "Cobblestone",
         "1 per block"
       ]
     },

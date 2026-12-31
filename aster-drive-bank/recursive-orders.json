@@ -1455,7 +1455,7 @@
     "minecraft:obsidian@0": {
       "yieldPerOperation": 1,
       "ingredients": {
-        "minecraft:netherrack@0": 1
+        "minecraft:cobblestone@0": 1
       }
     },
     "minecraft:diamond@0": {
@@ -5219,6 +5219,60 @@
         "contenttweaker:open_ingot@0": 2,
         "minecraft:hopper@0": 1
       }
+    },
+    "thermalfoundation:material@24": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:iron_ingot@0": 4
+      }
+    },
+    "thermalfoundation:material@261": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@133": 4
+      }
+    },
+    "thermalfoundation:material@292": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@164": 4
+      }
+    },
+    "thermalfoundation:material@258": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@130": 4
+      }
+    },
+    "thermalfoundation:material@26": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:diamond@0": 4
+      }
+    },
+    "thermalfoundation:material@288": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@160": 4
+      }
+    },
+    "thermalfoundation:material@295": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@167": 4
+      }
+    },
+    "thermalfoundation:material@27": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "minecraft:emerald@0": 4
+      }
+    },
+    "thermalfoundation:material@263": {
+      "yieldPerOperation": 1,
+      "ingredients": {
+        "thermalfoundation:material@135": 4
+      }
     }
   },
   "fallbackRecipes": {
@@ -8737,5 +8791,11 @@
         "thermalfoundation:material@866": 1
       }
     }
-  ]
+  ],
+  "previousObsidianRecipe": {
+    "yieldPerOperation": 1,
+    "ingredients": {
+      "minecraft:netherrack@0": 1
+    }
+  }
 }

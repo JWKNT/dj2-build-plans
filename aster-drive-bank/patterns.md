@@ -55,7 +55,7 @@ This bay opens three more families: Extended Crafting up to the Basic Crafting T
 | 35 | Filter | Top row Iron Plate, RF Powder, Iron Plate. Middle row Paper, Iron Plate, Paper. |
 | 36 | Hardened Servo | Top row Obsidian, Ender Pearl, Obsidian. Middle row Open Ingot, Hopper, Open Ingot. Bottom row Obsidian, Ender Pearl, Obsidian. |
 
-ME makes the Iron and Steel Mechanical Components, Vacuum Tubes and Circuit Boards in none of its machines. A player makes them at the Engineer's Workbench with the components blueprint and puts them into ME, and the preview shows them in red when they run out. Basic Drawers use Birch Wood Planks. An Iron Hammer wears a little with each Black Iron Slate. ME takes the worn ones first and crafts a new one only when they are used up.
+ME makes the Iron and Steel Mechanical Components, Vacuum Tubes and Circuit Boards in none of its machines. A player makes them at the Engineer's Workbench with the components blueprint and puts them into ME, and the preview shows them in red when they run out. Basic Drawers use Birch Wood Planks. Each Black Iron Slate made in ME uses up one Iron Hammer. A worn hammer works just as well, and ME takes those first.
 
 ## Thirteenth assembler
 
@@ -770,6 +770,24 @@ A Thermal Expansion Induction Smelter hangs below the hall floor, right beside i
 | 2 | 2 Hardened Mithril Glass | 2 Hardened Glass and 1 Pulverized Mithril |
 
 MEK 02 grinds both dusts on request. Mithril glass leaves some Rich Slag, which goes into ME as well. Only the side toward the interface is open, set to input and output, and the interface runs in blocking mode. Unlock the first slot of the smelter before the first order, because a locked one takes only sand and slag. Power comes from an MV connector below the machine.
+
+### Gear Compactor
+
+A Thermal Expansion Compactor with a Gearworking Die presses gears beside its own ME Interface. Each gear takes four ingots or gems, and nothing else.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Iron Gear | 4 Iron Ingots |
+| 2 | Nickel Gear | 4 Nickel Ingots |
+| 3 | Constantan Gear | 4 Constantan Ingots |
+| 4 | Silver Gear | 4 Silver Ingots |
+| 5 | Diamond Gear | 4 Diamonds |
+| 6 | Steel Gear | 4 Steel Ingots |
+| 7 | Enderium Gear | 4 Enderium Ingots |
+| 8 | Emerald Gear | 4 Emeralds |
+| 9 | Iridium Gear | 4 Iridium Ingots |
+
+Only the side toward the interface is open, and the interface runs in blocking mode. Finished gears return through the same interface. All nine slots are in use, so the next gear needs a Pattern Expansion Card.
 
 ### Resonator
 

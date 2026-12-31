@@ -1,6 +1,6 @@
 # What ME can make
 
-**693 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**702 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -190,6 +190,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 |---|---:|---|
 | Aluminum Plate | 1 | 1 × Aluminum Ingot |
 | Blaze Rod | 1 | 5 × Blaze Powder |
+| Constantan Gear | 1 | 4 × Constantan Ingot |
 | Constantan Plate | 1 | 1 × Constantan Ingot |
 | Copper Gear | 1 | 4 × Copper Ingot |
 | Copper Plate | 1 | 1 × Copper Ingot |
@@ -198,17 +199,22 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Dark Bimetal Gear | 1 | 4 × Dark Steel Ingot, 1 × Infinity Bimetal Gear |
 | Dark Plate | 1 | 5 × Dark Steel Block, 3 × Block of Enderium, 1 × Diamond Chestplate |
 | Dark Pressure Plate | 1 | 2 × Dark Steel Ingot |
+| Diamond Gear | 1 | 4 × Diamond |
 | Electrum Gear | 1 | 4 × Electrum Ingot |
 | Electrum Plate | 1 | 1 × Electrum Ingot |
+| Emerald Gear | 1 | 4 × Emerald |
 | End Rod | 4 | 1 × Blaze Rod, 1 × Popped Chorus Fruit |
 | Ender Rope | 1 | 4 × String, 2 × Ender Alloy (Basic), 2 × Industrial Leather, 1 × Vibrant Crystal |
+| Enderium Gear | 1 | 4 × Enderium Ingot |
 | Energized Bimetal Gear | 1 | 4 × Energetic Alloy Ingot, 1 × Infinity Bimetal Gear |
 | Gold Gear | 1 | 4 × Gold Ingot |
 | Infinity Bimetal Gear | 1 | 4 × Steel Ingot, 4 × Stone Gear, 1 × Grains of Infinity |
 | Infinity Rod | 1 | 4 × Dark Soularium Ingot, 3 × Grains of Infinity |
 | Invar Gear | 1 | 4 × Invar Ingot |
 | Invar Plate | 1 | 1 × Invar Ingot |
+| Iridium Gear | 1 | 4 × Iridium Ingot |
 | Iridium Plate | 1 | 1 × Iridium Ingot |
+| Iron Gear | 1 | 4 × Iron Ingot |
 | Iron Plate | 1 | 1 × Iron Ingot |
 | Iron Rod | 1 | 1 × Iron Ingot |
 | Iron Sheetmetal | 4 | 4 × Iron Ingot, 4 × Iron Plate |
@@ -217,11 +223,14 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Lead Plate | 1 | 1 × Lead Ingot |
 | Lumium Gear | 1 | 4 × Lumium Ingot |
 | Mithril Gear | 1 | 4 × Mithril Ingot |
+| Nickel Gear | 1 | 4 × Nickel Ingot |
 | Nickel Plate | 1 | 1 × Nickel Ingot |
 | Obsidian Stick | 1 | 2 × Obsidian |
 | Platinum Gear | 1 | 4 × Platinum Ingot |
 | Signalum Gear | 1 | 4 × Signalum Ingot |
+| Silver Gear | 1 | 4 × Silver Ingot |
 | Silver Plate | 1 | 1 × Silver Ingot |
+| Steel Gear | 1 | 4 × Steel Ingot |
 | Steel Plate | 1 | 1 × Steel Ingot |
 | Steel Rod | 1 | 1 × Steel Ingot |
 | Steel Sheetmetal | 4 | 4 × Steel Ingot, 4 × Steel Plate |
@@ -443,7 +452,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Energized Certus Quartz Block | 1 | 4 × Energized Certus Quartz Crystal |
 | Fluix Block | 1 | 8 × Pure Fluix Crystal |
 | Moon Stone | 6 | 8 × Lunar Reactive Dust, 1 × Stable-'Unstable Ingot' |
-| Obsidian | 1 | 1 × Netherrack |
+| Obsidian | 1 | 1 × Cobblestone |
 | Polished Stone | 4 | 8 × Stone, 1 × GP Powder |
 | Quartz Slab | 6 | 3 × Block of Quartz |
 | Refined Obsidian | 1 | 9 × Refined Obsidian Ingot |
@@ -770,21 +779,21 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 
 | Item | Recipes using it |
 |---|---:|
-| Iron Ingot | 25 |
+| Iron Ingot | 26 |
 | Glass | 24 |
 | Stone | 12 |
 | Ender Pearl | 9 |
 | Lithium Ingot | 9 |
+| Cobblestone | 8 |
 | Glowstone Dust | 8 |
 | Menril Wood | 8 |
-| Cobblestone | 7 |
 | Plastic | 7 |
+| Silver Ingot | 6 |
 | String | 6 |
 | Treated Wood Planks | 6 |
 | Bone Meal | 5 |
 | Lead Ingot | 5 |
 | Sand | 5 |
-| Silver Ingot | 5 |
 | Blaze Powder | 4 |
 | Energized Dark Dust | 4 |
 | Grains of Infinity | 4 |
@@ -829,10 +838,8 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Coal Coke | 1 |
 | Cocoa Beans | 1 |
 | Compressed Cobblestone | 1 |
-| Constantan Gear | 1 |
 | Copper Ore | 1 |
 | Creeper Head | 1 |
-| Diamond Gear | 1 |
 | Diamond Ore | 1 |
 | Dirt | 1 |
 | Draconic Energy Core | 1 |
@@ -856,17 +863,14 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Infinite Singularity | 1 |
 | Infinity Ingot | 1 |
 | Ink Bush Seed | 1 |
-| Iron Gear | 1 |
 | Iron Nugget | 1 |
 | Lapis Lazuli Ore | 1 |
 | Magical Wood | 1 |
 | Moonglow Leaf | 1 |
 | Nether Brick | 1 |
 | Nether Quartz Ore | 1 |
-| Netherrack | 1 |
 | Neutronium Ingot | 1 |
 | Neutronium Singularity | 1 |
-| Nickel Gear | 1 |
 | Nickel Ore | 1 |
 | Niter | 1 |
 | Oak Wood Slab | 1 |

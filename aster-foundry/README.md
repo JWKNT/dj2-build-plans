@@ -332,7 +332,7 @@ For a shortfall of five RF Powder, put three Bronze Ingots through [MEK 02](../e
 
 **In service** · [Blocks, signs and service clearances](obsidian.json)
 
-Request **Obsidian** from ME. One Netherrack melts into one bucket of lava. The Extruder adds one bucket of water and returns one block. The pattern is in the first slot of the Interface directly behind **LAVA / FEED**. Keep both machines set to ignore redstone. Leave the Pyroconvective Loop fitted.
+Request **Obsidian** from ME. One Cobblestone melts into one bucket of lava. Netherrack gives the same amount for a fifth of the power, but ME keeps far more Cobblestone. The Extruder adds one bucket of water and returns one block. The pattern is in the first slot of the Interface directly behind **LAVA / FEED**. Keep both machines set to ignore redstone. Leave the Pyroconvective Loop fitted.
 
 **Rear aisle** · Face north from South 8. The Smart Cable branches east twice from the carbon feed at E35, height +5. Drop three blocks at E37 into the Interface. The carbon feed takes its power through the floor at E36. Put that cable in place and check both machines above it before removing the original elbow at E37.
 
@@ -347,19 +347,19 @@ The first ME order used 10 bytes, drew one Netherrack and returned one Obsidian.
 | 1 | 1 | 10.03 s |
 | 16 | 16 | 85.51 s |
 
-These times include walking to the Extruder and checking its output. A repeat test with the Pressurized Fluid Conduit produced one Obsidian in 9.83 s. The water tank refilled to 4,000 mB.
+With Cobblestone, one Obsidian takes about 25 s and 300,000 FE. The table above dates from the time when the pattern used Netherrack. These times include walking to the Extruder and checking its output. A repeat test with the Pressurized Fluid Conduit produced one Obsidian in 9.83 s. The water tank refilled to 4,000 mB.
 
 The machines at E37 and E38 replace two blue panels. Both draw power from the existing line below the floor. The Hardened Crucible charged to 60,000 RF. Its Pyroconvective Loop specializes it for lava, with automatic output only to the east. The Extruder charged to 20,000 RF and retained **Obsidian** after reopening. The west inlet and the south combination port are enabled. Keep the rear aisle at south 8 open and preserve the carbon conduit at east 36.
 
 | Position | Machine | Connection |
 | --- | --- | --- |
-| E37 S6 | Magma Crucible | Power from below. Receive Netherrack from the south. Send lava east into the Extruder. |
+| E37 S6 | Magma Crucible | Power from below. Receive Cobblestone from the south. Send lava east into the Extruder. |
 | E38 S6 | Igneous Extruder | Power from below. Take lava from the west and water from the south. Send Obsidian south. |
 | E38 S7 | Pressurized Fluid Conduit | Extract from above with redstone ignored. Insert north only. |
 
 Face both machines north. Replace each floor tile behind the gold plates with one Basic Universal Cable. Leave both existing cables at level −1 in place. Finish the wiring beneath each machine before setting it down.
 
-When rebuilding, select **Obsidian** before admitting either fluid. Fit the Pressurized Fluid Conduit behind the Extruder, directly below the Unending Bowl. Reach the north port from E39 S7 and the upper port from E40 S8. Check for 1,000 mB of water in the conduit and 4,000 mB in the machine before loading Netherrack.
+When rebuilding, select **Obsidian** before admitting either fluid. Fit the Pressurized Fluid Conduit behind the Extruder, directly below the Unending Bowl. Reach the north port from E39 S7 and the upper port from E40 S8. Check for 1,000 mB of water in the conduit and 4,000 mB in the machine before loading Cobblestone.
 
 ## Steel bank
 

@@ -28,6 +28,8 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
             # Replays orders from before the preferred recipe was installed.
             by_item.update(spares)
             spares = {}
+            row = data["previousObsidianRecipe"]
+            by_item["minecraft:obsidian@0"] = {"count": row["yieldPerOperation"], "inputs": row["ingredients"]}
         for group in data["jointProducts"]:
             for product in group["outputs"]:
                 joint[product] = group["outputs"]
@@ -169,7 +171,7 @@ def order(tier, amount, stock=None, upstream=False, installed=False, diamond_cha
     obsidian = jobs["minecraft:obsidian@0"]
     if obsidian:
         result["obsidianFoundry"] = {
-            "batches": obsidian, "netherrack": obsidian,
+            "batches": obsidian, "cobblestone": obsidian,
             "lavaMB": 1000 * obsidian, "waterMB": 1000 * obsidian,
         }
     if activations:

@@ -15,7 +15,7 @@ python3 solar_order.py 6 4 --installed --spare-first --stock example-64k.json
 python3 solar_stage.py 6 4 --max-starters 128 --max-units 2655 --spare-first --stock example-64k.json
 ```
 
-`--spare-first` replays an order from before Basalz Powder came from obsidian. Leave it out for a new order. The planner then uses netherrack and falls back to stored Basalz Rods.
+`--spare-first` replays an order from before Basalz Powder came from obsidian. Leave it out for a new order. The planner then uses cobblestone and falls back to stored Basalz Rods.
 
 The exact totals are in `largeCpuTrial` in [solar-grids.json](solar-grids.json). Use the ME confirmation window for the current byte count. A shortage in an external tank or infuser can stop an accepted order.
 
@@ -88,7 +88,7 @@ The [crystal line](../empowerer/#solar-crystal-line) handles these three crystal
 
 ### Obsidian supply
 
-The [foundry](../aster-foundry/README.md#obsidian-pair) processes one Netherrack per missing Obsidian. In the calculator, `obsidianFoundry` counts only the blocks the machines have to make. The lava comes from melting Netherrack. The Unending Bowl refills the water. Check `supply` for the net Netherrack shortage after using stored blocks.
+The [foundry](../aster-foundry/README.md#obsidian-pair) processes one Cobblestone per missing Obsidian. In the calculator, `obsidianFoundry` counts only the blocks the machines have to make. The lava comes from melting Cobblestone. The Unending Bowl refills the water. Check `supply` for the net Cobblestone shortage after using stored blocks.
 
 ### Diamond supply
 

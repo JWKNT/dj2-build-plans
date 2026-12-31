@@ -826,5 +826,10 @@
  "thermalfoundation:upgrade@0": "Hardened Upgrade Kit",
  "thermalfoundation:upgrade@3": "Resonant Upgrade Kit",
  "totemic:buffalo_items@0": "Buffalo Hide",
- "wrcbe:material@0": "Obsidian Stick"
+ "wrcbe:material@0": "Obsidian Stick",
+ "thermalfoundation:material@258": "Silver Gear",
+ "thermalfoundation:material@288": "Steel Gear",
+ "thermalfoundation:material@295": "Enderium Gear",
+ "thermalfoundation:material@27": "Emerald Gear",
+ "thermalfoundation:material@263": "Iridium Gear"
 }

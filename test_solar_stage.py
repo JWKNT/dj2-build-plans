@@ -61,18 +61,18 @@ class SolarStage(unittest.TestCase):
         full = order(8, 2, installed=True)
         need = full['make'][powder]
         self.assertNotIn(rod, full['supply'])
-        # With plenty of netherrack ME leaves the rods alone.
+        # With plenty of cobblestone ME leaves the rods alone.
         rich = order(8, 2, {**full['supply'], rod: 99}, installed=True)
         self.assertFalse(rich['supply'])
         self.assertEqual(rich['remaining'][rod], 99)
         # Without any obsidian route, whole rods cover the powder four at a time.
         poor = dict(full['supply'])
-        poor.pop('minecraft:netherrack@0')
-        base = order(8, 2, {**poor, rod: 0}, installed=True)['supply']['minecraft:netherrack@0']
-        helped = order(8, 2, {**poor, rod: 3}, installed=True)['supply']['minecraft:netherrack@0']
+        poor.pop('minecraft:cobblestone@0')
+        base = order(8, 2, {**poor, rod: 0}, installed=True)['supply']['minecraft:cobblestone@0']
+        helped = order(8, 2, {**poor, rod: 3}, installed=True)['supply']['minecraft:cobblestone@0']
         self.assertGreater(need, 12)
         self.assertGreater(base, helped)
-        self.assertEqual(set(order(8, 2, {**poor, rod: 3}, installed=True)['supply']), {'minecraft:netherrack@0'})
+        self.assertEqual(set(order(8, 2, {**poor, rod: 3}, installed=True)['supply']), {'minecraft:cobblestone@0'})
 
     def test_batches(self):
         stock = order(2, 2, installed=True)['supply']
