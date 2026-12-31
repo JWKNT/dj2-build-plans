@@ -67,14 +67,14 @@ Use the position directly below the Empowerer as zero. The item line replaces th
 
 The interface faces north into a wooden storage crate. Enable blocking before loading any patterns. The crate sends ingredients on green (2). The center returns completed crystals on blue (4) to the west face of the interface. The stands are insert only. Match metadata exactly, with ore dictionary matching disabled.
 
-| Destination | Palis | Diamatine | Emeradic | Restonia | Glod | Bundle |
-| --- | --- | --- | --- | --- | --- | --- |
-| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal | Restonia Crystal | Glod Crystal | Crystal Bundle |
-| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear | Signalum Gear | Lumium Gear | Solidified Experience |
-| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime | Redstone Alloy Ingot | Energized Bimetal Gear | Solidified Experience |
-| South | Moonglow Leaf | Cloud Berry | Spirit Herb | Infernal Bulb | Wildewheet | Solidified Experience |
-| West | Enderium Base | Clay Block | Cactus | Bricks | Blaze Rod | Solidified Experience |
+| Destination | Palis | Diamatine | Emeradic | Restonia | Glod | Bundle | Enori | Void |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Center | Palis Crystal | Diamatine Crystal | Emeradic Crystal | Restonia Crystal | Glod Crystal | Crystal Bundle | Enori Crystal | Void Crystal |
+| North | Lead Gear | Platinum Gear | Vibrant Bimetal Gear | Signalum Gear | Lumium Gear | Solidified Experience | Iron Gear | Dark Bimetal Gear |
+| East | Prismarine Shard | Vivid Alloy Ingot | Green Congealed Slime | Redstone Alloy Ingot | Energized Bimetal Gear | Solidified Experience | Steel Gear | Invar Gear |
+| South | Moonglow Leaf | Cloud Berry | Spirit Herb | Infernal Bulb | Wildewheet | Solidified Experience | Snow Block | Flint |
+| West | Enderium Base | Clay Block | Cactus | Bricks | Blaze Rod | Solidified Experience | Silicon | Charcoal |
 
-Fit an Advanced Item Filter at each destination. Each now has six entries and four spare slots. The first five recipes have distinct ingredients in every position. The Glod trial delivered six Empowered Glod Crystals in a 1,251-byte order.
+Fit an Advanced Item Filter at each destination. Each now has eight entries and two spare slots. All recipes except the bundle have distinct ingredients in every position. The Glod trial delivered six Empowered Glod Crystals in a 1,251-byte order.
 
-For the sixth pattern use one Crystal Bundle and four Solidified Experience. Each stand holds one, so all four stands can accept the same ingredient. Keep the center filter clear of experience. A 14-byte order delivered one Empowered Crystal Bundle. If the line stalls, check the crate, stand contents and charge before sending more items. Keep magnets clear of the Reconstructor next door.
+For the sixth pattern use one Crystal Bundle and four Solidified Experience. Each stand holds one, so all four stands can accept the same ingredient. Keep the center filter clear of experience. A 14-byte order delivered one Empowered Crystal Bundle. The Enori and Void patterns came last. One of each arrived on the first order, for 14 and 135 bytes. If the line stalls, check the crate, stand contents and charge before sending more items. Keep magnets clear of the Reconstructor next door.

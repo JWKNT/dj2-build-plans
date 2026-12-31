@@ -12,6 +12,60 @@ The Security Terminal holds one Biometric Card that belongs to no player and car
 
 An ME Interface Terminal hangs above the Pattern Terminal by the hall controller. Right-click it to see the patterns of every interface in the base. Its list shows every interface that takes patterns and two search fields, one for outputs and one for inputs. You can move encoded patterns in and out right there, so changing a recipe no longer means climbing under the floor. Interfaces with fewer than three Pattern Expansion Cards show their locked slots as closed.
 
+## Eighteenth assembler
+
+This bay has nine slots for now and stands on top of the sixteenth. It has no Pattern Expansion Card yet, three of them would open 27 more slots.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Advanced Item Filter | Top row empty, Conduit Binder, empty. Middle row Conduit Binder, Basic Item Filter, Conduit Binder. Bottom row empty, Z-Logic Controller, empty. |
+| 2 | Advanced Energy Laser Relay | Top row empty, Block of Black Quartz, empty. Middle row Advanced Coil, Energy Laser Relay, Advanced Coil. Bottom row empty, Block of Black Quartz, empty. |
+| 3 | Extreme Energy Laser Relay | Top row empty, Empowered Diamatine Crystal, empty. Middle row Empowered Enori Crystal, Advanced Energy Laser Relay, Empowered Enori Crystal. Bottom row empty, Empowered Diamatine Crystal, empty. |
+| 4 | Demagnetizer | Top row Lead Plate, Item Magnet, Lead Plate. Middle row Lead Plate, Industrial Machine Chassis, Lead Plate. Bottom row Lead Plate, Redstone Torch, Lead Plate. |
+| 5 | Casting Basin | Top row Seared Brick, empty, Seared Brick. Middle row Seared Brick, empty, Seared Brick. Bottom row Seared Bricks, Cauldron, Seared Bricks. |
+| 6 | Auto-Breaker | Top row three Void Crystals. Middle row Empowered Restonia Crystal, Block Breaker, Dark Pick. Bottom row three Void Crystals. |
+| 7 | Auto-Placer | Top row three Void Crystals. Middle row Empowered Restonia Crystal, Block Placer, Dropper. Bottom row three Void Crystals. |
+| 8 | Heat Collector | Top row Steel Ingot, Redstone Conductance Coil, Steel Ingot. Middle row Advanced Coil, Empowered Enori Crystal, Advanced Coil. Bottom row Steel Ingot, Iron Casing, Steel Ingot. |
+| 9 | Fuelwood Heater | Top row three Dark Steel Ingots. Middle row Elite Control Circuit, Heat Collector, Elite Control Circuit. Bottom row Dark Steel Ingot, Cosmic Alloy, Dark Steel Ingot. |
+
+All recipes on this page were compared with the recipe book in the game before encoding. None of these nine has been ordered live yet.
+
+## Seventeenth assembler
+
+This bay makes the Mekanism ore processing machines: Purification Chamber, Chemical Injection Chamber, Chemical Oxidizer, Chemical Infuser, Chemical Dissolution Chamber, Chemical Crystallizer and the Pressurized Reaction Chamber. Most of them need the Ultimate Gas Tank, so the three tank upgrades come first. The four gas tanks share one item id and differ only in their tier tag. Every pattern asks for the exact tier. The rest are the four ME Storage Cells with their housing, the Auto Chisel, RFTools storage, the Vacuum Chest and the Basic Item Filter. It stands directly on top of the fifteenth bay in the same black box and is built the same way, with two Pattern Expansion Cards. All 27 open slots are in use.
+
+| Slot | Output | Ingredients |
+| --- | --- | --- |
+| 1 | Advanced Gas Tank | Top row Enriched Alloy, Dark Steel Ingot, Enriched Alloy. Middle row Dark Steel Ingot, Basic Gas Tank, Dark Steel Ingot. Bottom row Enriched Alloy, Dark Steel Ingot, Enriched Alloy. |
+| 2 | Elite Gas Tank | Top row Reinforced Alloy, Dark Steel Ingot, Reinforced Alloy. Middle row Dark Steel Ingot, Advanced Gas Tank, Dark Steel Ingot. Bottom row Reinforced Alloy, Dark Steel Ingot, Reinforced Alloy. |
+| 3 | Ultimate Gas Tank | Top row Atomic Alloy, Dark Steel Ingot, Atomic Alloy. Middle row Dark Steel Ingot, Elite Gas Tank, Dark Steel Ingot. Bottom row Atomic Alloy, Dark Steel Ingot, Atomic Alloy. |
+| 4 | Purification Chamber | Top row Dark Steel Ingot, Ultimate Control Circuit, Dark Steel Ingot. Middle row Cosmic Alloy, Enrichment Chamber, Cosmic Alloy. Bottom row Dark Steel Block, Ultimate Control Circuit, Dark Steel Block. |
+| 5 | Chemical Injection Chamber | Top row Dark Steel Ingot, Lithium Ingot, Dark Steel Ingot. Middle row Lithium Ingot, Purification Chamber, Lithium Ingot. Bottom row Dark Steel Block, Lithium Ingot, Dark Steel Block. |
+| 6 | Chemical Oxidizer | Top row Dark Steel Ingot, Cosmic Alloy, Dark Steel Ingot. Middle row Ultimate Gas Tank, Enhanced Machine Chassis, Ultimate Gas Tank. Bottom row Ultimate Control Circuit, Cosmic Alloy, Ultimate Control Circuit. |
+| 7 | Chemical Infuser | Top row Lithium Ingot, empty, Lithium Ingot. Middle row Ultimate Gas Tank, Cosmic Alloy, Ultimate Gas Tank. Bottom row three Enhanced Machine Parts. |
+| 8 | Chemical Dissolution Chamber | Top row three Dark Steel Ingots. Middle row Ultimate Gas Tank, Cosmic Alloy, Ultimate Gas Tank. Bottom row Osmiridium Block, Ender Casing, Osmiridium Block. |
+| 9 | Chemical Crystallizer | Top row Electrical Steel Ingot, Cosmic Alloy, Electrical Steel Ingot. Middle row Ultimate Gas Tank, Enhanced Machine Chassis, Ultimate Gas Tank. Bottom row Ultimate Control Circuit, Cosmic Alloy, Ultimate Control Circuit. |
+| 10 | Pressurized Reaction Chamber | Top row three Enhanced Machine Parts. Middle row Enhanced Machine Parts, Electrolytic Core, Enhanced Machine Parts. Bottom row Ultimate Gas Tank, Enrichment Chamber, Ultimate Gas Tank. |
+| 11 | Fluidic Plenisher | Top row Tin Plate, Basic Control Circuit, Tin Plate. Middle row Tin Plate, Electric Pump, Tin Plate. Bottom row Tin Plate, Basic Control Circuit, Tin Plate. |
+| 12 | Logistical Sorter | Top row Steel Plate, Basic Control Circuit, Steel Plate. Middle row Piston, Osgloglas Ingot, Piston. Bottom row Steel Plate, Basic Control Circuit, Steel Plate. |
+| 13 | 4 Dynamic Tank | Top row Steel Sheetmetal, Steel Plate, Steel Sheetmetal. Middle row Steel Plate, Enriched Alloy, Steel Plate. Bottom row Steel Sheetmetal, Steel Plate, Steel Sheetmetal. |
+| 14 | Dynamic Valve | Top row Dynamic Tank, Bucket, Dynamic Tank. Middle row Bucket, Basic Control Circuit, Bucket. Bottom row Dynamic Tank, Bucket, Dynamic Tank. |
+| 15 | 6 Basic Logistical Transporter | Top row Steel Rod, Osgloglas Ingot, Steel Rod. Middle row Steel Rod, Basic Control Circuit, Steel Rod. Bottom row Steel Rod, Osgloglas Ingot, Steel Rod. |
+| 16 | Jetpack | Top row Dark Steel Ingot, Advanced Control Circuit, Dark Steel Ingot. Middle row Steaming Restonia Crystal, Ultimate Gas Tank, Steaming Restonia Crystal. Bottom row Energetic Thruster, empty, Energetic Thruster. |
+| 17 | 1k ME Storage Cell | Top row ME Storage Housing, 1k ME Storage Component, empty. |
+| 18 | 4k ME Storage Cell | Top row ME Storage Housing, 4k ME Storage Component, empty. |
+| 19 | 16k ME Storage Cell | Top row 16k ME Storage Component, ME Storage Housing, empty. |
+| 20 | 64k ME Storage Cell | Top row ME Storage Housing, 64k ME Storage Component, empty. |
+| 21 | Auto Chisel | Top row three Fused Quartzs. Middle row Chisel, Machine Frame, Chisel. Bottom row three Steel Plates. |
+| 22 | Modular Storage | Top row Radiator Block, Engineering Processor, Radiator Block. Middle row Engineering Processor, Machine Frame, Engineering Processor. Bottom row Radiator Block, Engineering Processor, Radiator Block. |
+| 23 | Storage Terminal | Top row Dark Steel Ingot, Enderium Gear, Dark Steel Ingot. Middle row Iron Chest, Machine Base, Iron Chest. Bottom row Dark Steel Ingot, Enderium Gear, Dark Steel Ingot. |
+| 24 | Screen Controller | Top row three Steel Plates. Middle row Eye of Ender, Machine Frame, Eye of Ender. Bottom row Steel Plate, Screen, Steel Plate. |
+| 25 | Vacuum Chest | Top row Electrical Steel Ingot, Pulsating Crystal, Electrical Steel Ingot. Middle row Pulsating Crystal, Vacuum Hopper, Pulsating Crystal. Bottom row Electrical Steel Ingot, Pulsating Crystal, Electrical Steel Ingot. |
+| 26 | Basic Item Filter | Top row empty, Conduit Binder, empty. Middle row Conduit Binder, Filter, Conduit Binder. Bottom row empty, Conduit Binder, empty. |
+| 27 | ME Storage Housing | Top row Quartz Glass, Redstone, Quartz Glass. Middle row Redstone, empty, Redstone. Bottom row three Steel Ingots. |
+
+All recipes on this page were compared with the recipe book in the game before encoding. The first live order was one Purification Chamber for 1,393 bytes. The gas tanks and the machines that use them have not been ordered yet.
+
 ## Sixteenth assembler
 
 This bay has tools and builders' machines. The Builder of RFTools comes with its Shape Card and Quarry Card. It also makes a Block Breaker, Fluid Pump, Laser Base, Absorption Hopper, both kinds of fan, the Diamond Pickaxe, two Diamond Chisels, the Ender Offset Wand, the Crescent Hammer, a Color Applicator, a Portable Cell and the Terrain Lighter with the Feral Flare Lantern. It stands right beside the fifteenth bay, one step south, and is built the same way. Its last twelve slots hold the Reinforced Upgrade Kit, the Actually Additions Drill with its core, four more Phantom blocks, the Item and Player Interfaces and the Advanced Item Laser Relay. All 36 slots are in use.
@@ -1069,6 +1123,10 @@ The ninth slot uses a Machine Frame at the center, Energized Dark Ingots in the 
 The 61-byte request started with zero Steel Casings and zero Machine Blocks available to ME. Three Steel Plates were in stock. The press formed the fourth plate from one steel ingot. ME then assembled the casing, the block and the frame in order. Frame stock rose from nine to ten. We returned the spare casing that had been set aside for this test.
 
 The trial used two stocked Atomic Alloys, six Stoneburnt, two RF Powder, two Tin Gears, four Seared Bricks, four Steel Rods and one Energized Osmium Ingot. See `frameTrial` in the [slot map](autocrafting.json) for the full accounting. Check RF Powder before repeating.
+
+## Coal Coke
+
+A Redstone Furnace with the pyrolytic augment, a Hardened Upgrade Kit and two coils turns one Coal into one Coal Coke in 19 seconds. It has an ME Interface of its own with blocking on. A plain Redstone Furnace turns coal into Graphite Bars, so keep this pattern away from ordinary furnace interfaces. The first order of eight raised the stock from 64 to 72.
 
 ## Expansion card
 

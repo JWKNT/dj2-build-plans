@@ -1,6 +1,6 @@
 # What ME can make
 
-**779 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
+**818 items on request.** Open any ME terminal, search the name, middle-click the item and enter an amount. ME makes the missing parts first. The preview lists anything it cannot supply in red.
 
 Per craft is the smallest batch. Ask for any number and ME rounds up.
 
@@ -364,6 +364,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Block of Crystalized Menril | 1 | 1 × Menril Wood |
 | Certus Quartz Crystal | 4 | 1 × Certus Quartz Ore |
 | Charged Certus Quartz Crystal | 4 | 1 × Charged Certus Quartz Ore |
+| Chemical Crystallizer | 1 | 2 × Cosmic Alloy, 2 × Electrical Steel Ingot, 2 × Ultimate Control Circuit, 2 × Ultimate Gas Tank, 1 × Enhanced Machine Chassis |
 | Compressed Diamond | 1 | 1 × Diamond |
 | Crushed Black Quartz | 1 | 1 × Black Quartz |
 | Crystal Bundle | 6 | 3 × Empowered Glod Crystal, 1 × Empowered Diamatine Crystal, 1 × Empowered Emeradic Crystal |
@@ -377,10 +378,12 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Empowered Diamatine Crystal Block | 1 | 9 × Empowered Diamatine Crystal |
 | Empowered Emeradic Crystal | 1 | 1 × Cactus, 1 × Congealed Slime Block, 1 × Emeradic Crystal, 1 × Spirit Herb, 1 × Vibrant Bimetal Gear |
 | Empowered Emeradic Crystal Block | 1 | 9 × Empowered Emeradic Crystal |
+| Empowered Enori Crystal | 1 | 1 × Enori Crystal, 1 × Iron Gear, 1 × Silicon, 1 × Snow, 1 × Steel Gear |
 | Empowered Glod Crystal | 1 | 1 × Blaze Rod, 1 × Energized Bimetal Gear, 1 × Glod Crystal, 1 × Lumium Gear, 1 × Wildewheet |
 | Empowered Glod Crystal Block | 1 | 9 × Empowered Glod Crystal |
 | Empowered Palis Crystal | 1 | 1 × Enderium Base, 1 × Lead Gear, 1 × Moonglow Leaf, 1 × Palis Crystal, 1 × Prismarine Shard |
 | Empowered Restonia Crystal | 1 | 1 × Bricks, 1 × Infernal Bulb, 1 × Redstone Alloy Ingot, 1 × Restonia Crystal, 1 × Signalum Gear |
+| Empowered Void Crystal | 1 | 1 × Charcoal, 1 × Dark Bimetal Gear, 1 × Flint, 1 × Invar Gear, 1 × Void Crystal |
 | Energized Certus Quartz Crystal | 1 | 1 × Certus Quartz Crystal |
 | Enori Crystal | 1 | 1 × Iron Ingot |
 | Enori Crystal Block | 1 | 9 × Enori Crystal |
@@ -490,6 +493,9 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Absorption Hopper | 1 | 4 × Ender Pearl, 4 × Mobgrindium Ingot, 1 × Vacuum Hopper |
 | Adult Filter | 1 | 4 × Electrical Steel Ingot, 2 × Conductive Iron Ingot, 2 × Plastic, 1 × Egg |
 | Advanced Coil | 1 | 4 × Glod Crystal, 1 × Basic Coil |
+| Advanced Energy Laser Relay | 1 | 2 × Advanced Coil, 2 × Block of Black Quartz, 1 × Energy Laser Relay |
+| Advanced Gas Tank | 1 | 4 × Dark Steel Ingot, 4 × Enriched Alloy, 1 × Basic Gas Tank |
+| Advanced Item Filter | 1 | 3 × Conduit Binder, 1 × Basic Item Filter, 1 × Z-Logic Controller |
 | Advanced Item Laser Relay | 1 | 2 × Advanced Coil, 2 × Block of Black Quartz, 1 × Item Laser Relay |
 | Advanced Powercell | 1 | 4 × Dark Steel Ingot, 4 × Mithril Ingot, 1 × Powercell |
 | Aluminium Wire | 2 | 1 × Aluminum Plate |
@@ -501,6 +507,9 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Armor Stand | 1 | 6 × Stick, 1 × Stone Slab |
 | Augment: Alchemical Retort | 1 | 4 × Silver Plate, 3 × Glass Bottle, 1 × Brewing Stand, 1 × Cauldron |
 | Auto Anvil | 1 | 3 × Block of Iron, 3 × Open Block, 2 × Magical Wood, 1 × Anvil |
+| Auto Chisel | 1 | 3 × Fused Quartz, 3 × Steel Plate, 2 × Chisel, 1 × Machine Frame (`thermalexpansion:frame@0`) |
+| Auto-Breaker | 1 | 6 × Void Crystal, 1 × Block Breaker, 1 × Dark Pick, 1 × Empowered Restonia Crystal |
+| Auto-Placer | 1 | 6 × Void Crystal, 1 × Block Placer, 1 × Dropper, 1 × Empowered Restonia Crystal |
 | Basic Coil | 1 | 2 × Crystalline Brown Slime Ingot, 1 × Enori Crystal |
 | Basic Drawer | 1 | 6 × Birch Wood Planks, 1 × Chest |
 | Basic Drawers 1x2 | 2 | 7 × Birch Wood Planks, 2 × Chest |
@@ -509,6 +518,8 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Basic Fluid Tank | 1 | 6 × Osmium Ingot, 2 × Steel Plate, 1 × Glass |
 | Basic Gas Tank | 1 | 7 × Dark Steel Ingot, 1 × Energized Osmium Ingot, 1 × Pressurized Fluid Tank |
 | Basic Induction Provider | 1 | 4 × Basic Control Circuit, 4 × Lithium Ingot, 1 × Basic Energy Cube |
+| Basic Item Filter | 1 | 4 × Conduit Binder, 1 × Filter |
+| Basic Logistical Transporter | 6 | 6 × Steel Rod, 2 × Osgloglas Ingot, 1 × Basic Control Circuit |
 | Basic Pressurized Tube | 3 | 6 × Steel Rod, 2 × Dark Steel Ingot, 1 × Fluiduct |
 | Basic Thermodynamic Conductor | 6 | 6 × Steel Rod, 2 × Vivid Alloy Ingot, 1 × Elevatium Ingot |
 | Birch Bookshelf | 1 | 6 × Birch Wood Planks, 3 × Book |
@@ -530,15 +541,21 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Buffalo Hide Scrap | 8 | 2 × Buffalo Hide |
 | Builder | 1 | 2 × Block Breaker, 2 × Block Placer, 2 × ME Drive, 2 × Mithril Block, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Cardboard Box | 1 | 8 × Sawdust, 1 × Dolly |
+| Casting Basin | 1 | 4 × Seared Brick, 2 × Seared Bricks, 1 × Cauldron |
 | Casting Table | 1 | 4 × Seared Brick, 2 × Seared Bricks, 1 × Iron Plate |
 | Cauldron | 1 | 7 × Iron Plate |
 | Certus Quartz Wrench | 1 | 5 × Certus Quartz Crystal |
 | Charged Porter | 1 | 4 × Block of Enderium, 2 × Dark Steel Block, 1 × Redstone Alloy Block |
 | Charger | 1 | 5 × Steel Ingot, 2 × Energized Certus Quartz Crystal |
+| Chemical Dissolution Chamber | 1 | 3 × Dark Steel Ingot, 2 × Osmiridium Block, 2 × Ultimate Gas Tank, 1 × Cosmic Alloy, 1 × Ender Casing |
+| Chemical Infuser | 1 | 3 × Enhanced Machine Parts, 2 × Lithium Ingot, 2 × Ultimate Gas Tank, 1 × Cosmic Alloy |
+| Chemical Injection Chamber | 1 | 4 × Lithium Ingot, 2 × Dark Steel Block, 2 × Dark Steel Ingot, 1 × Purification Chamber |
+| Chemical Oxidizer | 1 | 2 × Cosmic Alloy, 2 × Dark Steel Ingot, 2 × Ultimate Control Circuit, 2 × Ultimate Gas Tank, 1 × Enhanced Machine Chassis |
 | Chemical Thrower | 1 | 3 × Heavy Engineering Block, 2 × Fluid Pipe, 1 × Pressurized Air Tank, 1 × Wooden Grip |
 | Chemical Washer | 1 | 2 × Cosmic Alloy, 2 × Dark Steel Ingot, 2 × Osmiridium Block, 1 × Ender Casing, 1 × Energetic Alloy Ingot, 1 × The Niard |
 | Chisel | 1 | 1 × Iron Ingot, 1 × Stick |
 | Clock | 1 | 4 × Gold Ingot, 1 × Redstone |
+| Coal Coke | 1 | 1 × Coal |
 | Color Applicator - Empty | 1 | 2 × Iron Ingot, 1 × 4k ME Storage Component, 1 × Energy Cell, 1 × Formation Core |
 | Compacting Drawer | 1 | 5 × Stone, 2 × Piston, 1 × Basic Drawer, 1 × Iron Plate |
 | Compactor (Basic) | 1 | 3 × Tin Plate, 2 × Copper Gear, 2 × Piston, 1 × Machine Frame (`thermalexpansion:frame@0`), 1 × Redstone Reception Coil |
@@ -565,6 +582,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Dark Steel Nugget | 9 | 1 × Dark Steel Ingot |
 | Darkstone | 2 | 5 × Stone, 4 × Dark Steel Ingot |
 | Daylight Sensor | 1 | 3 × Glass, 3 × Nether Quartz, 3 × Oak Wood Slab |
+| Demagnetizer | 1 | 6 × Lead Plate, 1 × Industrial Machine Chassis, 1 × Item Magnet, 1 × Redstone Torch |
 | Diamond Boots | 1 | 4 × Diamond |
 | Diamond Chestplate | 1 | 8 × Diamond |
 | Diamond Chisel | 1 | 1 × Diamond, 1 × Stick |
@@ -582,6 +600,8 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Drill Speed Augment III | 1 | 4 × Empowered Diamatine Crystal, 4 × Empowered Enori Crystal, 1 × Extract Speed Upgrade |
 | Dropper | 1 | 7 × Stone, 1 × Iron Gear, 1 × Redstone |
 | Drying Basin | 1 | 4 × Menril Wood, 2 × Dark Steel Ingot, 1 × Cauldron |
+| Dynamic Tank | 4 | 4 × Steel Plate, 4 × Steel Sheetmetal, 1 × Enriched Alloy |
+| Dynamic Valve | 1 | 4 × Bucket, 4 × Dynamic Tank, 1 × Basic Control Circuit |
 | Efficiency Upgrade | 1 | 4 × Photovoltaic Cell I, 1 × Blank Upgrade |
 | Electric Pump | 1 | 2 × Bucket, 2 × Steel Plate, 1 × Advanced Control Circuit, 1 × Fluid Pipe, 1 × Steel Casing |
 | Electrical Steel Block | 1 | 9 × Electrical Steel Ingot |
@@ -594,6 +614,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Electrum Coil Block | 1 | 8 × MV Wire Coil, 1 × Iron Ingot |
 | Electrum Wire | 2 | 1 × Electrum Plate |
 | Elevator | 1 | 4 × Open Ingot, 4 × White Wool, 1 × Block of Enderpearl |
+| Elite Gas Tank | 1 | 4 × Dark Steel Ingot, 4 × Reinforced Alloy, 1 × Advanced Gas Tank |
 | Emerald | 2 | 1 × Emerald Ore |
 | Enchantment Table | 1 | 4 × Compressed Obsidian Block, 2 × Diamond Lattice, 1 × Book |
 | End Steel Bars | 16 | 6 × End Steel Ingot |
@@ -611,6 +632,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Experience Solidifier | 1 | 6 × Solidified Experience, 2 × Empowered Diamatine Crystal Block, 1 × Advanced Coil |
 | External Heater | 1 | 4 × Steel Ingot, 3 × Osmium Ingot, 1 × Copper Coil Block, 1 × Redstone |
 | Extract Speed Upgrade | 1 | 4 × Electrical Steel Ingot, 1 × Energized Dark Dust, 1 × Piston, 1 × Upgrade Speed |
+| Extreme Energy Laser Relay | 1 | 2 × Empowered Diamatine Crystal, 2 × Empowered Enori Crystal, 1 × Advanced Energy Laser Relay |
 | Eye of Ender | 1 | 1 × Blaze Powder, 1 × Ender Pearl |
 | Fan | 1 | 3 × Open Ingot, 3 × Stone Slab, 1 × Iron Gear |
 | Fermented Spider Eye | 1 | 1 × Brown Mushroom, 1 × Spider Eye, 1 × Sugar |
@@ -620,9 +642,11 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Fluid Pump (`industrialforegoing:fluid_pump@0`) | 1 | 4 × Plastic, 2 × Diamond Gear, 1 × Electric Pump, 1 × Machine Case, 1 × Pressurized Fluid Tank |
 | Fluid Tank (Configured) | 1 | 4 × Steel Plate, 4 × Steel Scaffolding, 1 × Glass |
 | Fluid Transposer (Basic) | 1 | 3 × Tin Plate, 2 × Bucket, 2 × Copper Gear, 1 × Machine Frame (`thermalexpansion:frame@0`), 1 × Redstone Reception Coil |
+| Fluidic Plenisher | 1 | 6 × Tin Plate, 2 × Basic Control Circuit, 1 × Electric Pump |
 | Fluiduct | 6 | 4 × Copper Plate, 2 × Copper Rod, 2 × Glass, 1 × Fluid Pipe |
 | Fluix Pearl | 1 | 4 × Fluix Crystal, 4 × Osmiridium Ingot, 1 × Ender Pearl |
 | Fractionating Still (Basic) | 1 | 3 × Tin Plate, 2 × Constantan Gear, 2 × Nickel Gear, 1 × Machine Frame (`thermalexpansion:frame@0`), 1 × Redstone Reception Coil |
+| Fuelwood Heater | 1 | 5 × Dark Steel Ingot, 2 × Elite Control Circuit, 1 × Cosmic Alloy, 1 × Heat Collector |
 | Fused Quartz | 1 | 4 × Nether Quartz |
 | Gas Upgrade | 1 | 4 × Electrical Steel Ingot, 3 × Energetic Alloy Ingot, 1 × Mithril Ingot, 1 × Speed Upgrade |
 | Glacial Precipitator (Basic) | 1 | 3 × Tin Plate, 2 × Copper Gear, 2 × Packed Ice, 1 × Machine Frame (`thermalexpansion:frame@0`), 1 × Redstone Reception Coil |
@@ -635,6 +659,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Hardened Fluiduct | 6 | 4 × Invar Plate, 2 × Glass, 2 × RF Powder, 1 × Fluid Pipe |
 | Hardened Servo | 1 | 4 × Obsidian, 2 × Ender Pearl, 2 × Open Ingot, 1 × Hopper |
 | Hardened Upgrade Kit | 1 | 5 × Invar Plate, 3 × Red Alloy Ingot, 1 × Mithril Gear |
+| Heat Collector | 1 | 4 × Steel Ingot, 2 × Advanced Coil, 1 × Empowered Enori Crystal, 1 × Iron Casing, 1 × Redstone Conductance Coil |
 | Heavy Engineering Block | 1 | 4 × Steel Ingot, 2 × Piston, 2 × Steel Mechanical Component, 1 × Electrum Plate |
 | High-Voltage Coil Block | 1 | 8 × HV Wire Coil, 1 × Iron Ingot |
 | Hopper | 1 | 5 × Iron Plate, 1 × Chest |
@@ -654,6 +679,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Item Interface | 1 | 4 × Advanced Coil, 2 × Block of Black Quartz, 2 × Item Laser Relay, 1 × Chest |
 | Item Laser Relay | 1 | 2 × Restonia Crystal, 1 × Advanced Coil, 1 × Empowered Emeradic Crystal |
 | Item Magnet | 1 | 2 × Amplification Crystal, 2 × Electrical Steel Ingot, 1 × Electrical Steel Block, 1 × Redstone Alloy Block, 1 × Ring of Magnetizing, 1 × Vivid Alloy Block |
+| Jetpack | 1 | 2 × Dark Steel Ingot, 2 × Energetic Thruster, 2 × Steaming Restonia Crystal, 1 × Advanced Control Circuit, 1 × Ultimate Gas Tank |
 | Kinetic Dynamo | 1 | 6 × Steel Plate, 2 × Redstone, 1 × Copper Coil Block |
 | LV Wire Coil | 1 | 4 × Copper Wire, 1 × Stick |
 | LV Wire Connector | 1 | 4 × Terracotta, 2 × Copper Ingot, 1 × Steel Ingot |
@@ -669,6 +695,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Lever | 1 | 1 × Cobblestone, 1 × Stick |
 | Light Engineering Block | 1 | 4 × Iron Ingot, 2 × Copper Ingot, 2 × Iron Mechanical Component, 1 × Copper Plate |
 | Logic Programmer | 1 | 4 × Logic Processor, 2 × Block of Crystalized Menril, 2 × Menril Wood, 1 × ME Controller |
+| Logistical Sorter | 1 | 4 × Steel Plate, 2 × Basic Control Circuit, 2 × Piston, 1 × Osgloglas Ingot |
 | Lunar Panel | 1 | 5 × Polished Stone, 3 × Ultimate Control Circuit, 1 × GP Powder |
 | ME Chest | 1 | 2 × Fluix Crystal, 2 × Quartz Glass, 2 × Steel Plate, 1 × Engineering Processor, 1 × Iron Chest, 1 × ME Terminal |
 | ME Controller | 1 | 4 × Sky Stone Block, 2 × Engineering Processor, 2 × Fluix Crystal, 1 × Energized Certus Quartz Crystal |
@@ -685,6 +712,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | ME Quantum Ring | 1 | 5 × Dark Steel Ingot, 2 × Fluix Pearl, 1 × ME Dense Smart Cable - Fluix, 1 × Methodology Processor |
 | ME Security Terminal | 1 | 4 × Steel Plate, 2 × Energetic Alloy Ingot, 1 × 16k ME Storage Component, 1 × Engineering Processor, 1 × ME Chest |
 | ME Storage Bus | 1 | 3 × Steel Plate, 1 × Atomic Alloy, 1 × ME Export Bus, 1 × ME Import Bus |
+| ME Storage Housing | 1 | 3 × Redstone, 3 × Steel Ingot, 2 × Quartz Glass |
 | ME Terminal | 1 | 2 × Logic Processor, 1 × Annihilation Core, 1 × Formation Core, 1 × Illuminated Panel |
 | ME Wireless Access Point | 1 | 4 × Dark Steel Ingot, 1 × Dark Bimetal Gear, 1 × Ender Casing, 1 × Wireless Receiver |
 | MV Wire Coil | 1 | 4 × Electrum Wire, 1 × Stick |
@@ -708,6 +736,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Mob Masher Upgrade (Beheading) | 1 | 4 × Mobgrindium Ingot, 4 × Red Alloy Ingot, 1 × Zombie Head |
 | Mob Masher Upgrade (Looting) | 1 | 4 × Mobgrindium Ingot, 4 × Red Alloy Ingot, 1 × Aechomedirus |
 | Mob Masher Upgrade (Smite) | 1 | 4 × Mobgrindium Ingot, 4 × Red Alloy Ingot, 1 × Block of Flesh |
+| Modular Storage | 1 | 4 × Engineering Processor, 4 × Radiator Block, 1 × Machine Frame (`rftools:machine_frame@0`) |
 | Muffling Upgrade | 1 | 6 × Steel Ingot, 2 × Enriched Alloy, 1 × Note Block |
 | NBT Extractor | 1 | 4 × Crystalized Menril Chunk, 4 × Operation Processor, 1 × Materializer |
 | Network Tool | 1 | 2 × Steel Rod, 1 × Certus Quartz Wrench, 1 × Iron Chest, 1 × ME Terminal |
@@ -736,7 +765,9 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Pressure Disperser | 1 | 4 × Electrical Steel Ingot, 4 × Enhanced Machine Parts, 1 × Cosmic Alloy |
 | Pressurized Air Tank | 1 | 4 × Lead Plate, 2 × Bucket, 1 × Iron Mechanical Component |
 | Pressurized Fluid Tank | 1 | 4 × Dark Iron Bars, 4 × Dark Steel Ingot, 1 × Fluid Tank (Configured) |
+| Pressurized Reaction Chamber | 1 | 5 × Enhanced Machine Parts, 2 × Ultimate Gas Tank, 1 × Electrolytic Core, 1 × Enrichment Chamber |
 | Prosperity Shard | 4 | 1 × Prosperity Ore |
+| Purification Chamber | 1 | 2 × Cosmic Alloy, 2 × Dark Steel Block, 2 × Dark Steel Ingot, 2 × Ultimate Control Circuit, 1 × Enrichment Chamber |
 | Radiator Block | 2 | 4 × HOP Graphite Ingot, 4 × Steel Plate, 1 × Block of Copper |
 | Railgun | 1 | 2 × Electrum Coil Block, 2 × HV Capacitor, 2 × Revolver Barrel, 1 × Wooden Grip |
 | Redstone Comparator | 1 | 3 × Redstone Torch, 3 × Stone, 1 × Nether Quartz |
@@ -763,6 +794,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Rose Red | 1 | 1 × Poppy |
 | Satchel (Basic) | 1 | 2 × Tin Plate, 2 × Treated Leather, 1 × Chest |
 | Screen | 1 | 4 × Dark Steel Ingot, 4 × Ink Sac, 1 × Machine Base |
+| Screen Controller | 1 | 5 × Steel Plate, 2 × Eye of Ender, 1 × Machine Frame (`rftools:machine_frame@0`), 1 × Screen |
 | Seared Drain | 1 | 4 × Seared Brick, 2 × Seared Bricks, 1 × Seared Faucet |
 | Seared Faucet | 1 | 3 × Seared Brick |
 | Seared Tank | 1 | 4 × Seared Brick, 4 × Seared Bricks, 1 × Glass |
@@ -787,6 +819,7 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Steel Fence | 3 | 4 × Steel Ingot, 2 × Steel Rod |
 | Steel Scaffolding | 2 | 4 × Steel Ingot, 4 × Steel Rod |
 | Steel Wire | 2 | 1 × Steel Plate |
+| Storage Terminal | 1 | 4 × Dark Steel Ingot, 2 × Enderium Gear, 2 × Iron Chest, 1 × Machine Base |
 | Storage Upgrade (I) | 1 | 6 × Stick, 2 × Obsidian, 1 × Upgrade Template |
 | Storage Upgrade (II) | 1 | 6 × Stick, 2 × Iron Ingot, 1 × Storage Upgrade (I) |
 | Storage Upgrade (III) | 1 | 6 × Stick, 2 × Gold Ingot, 1 × Storage Upgrade (II) |
@@ -821,11 +854,13 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Treated Leather | 1 | 1 × Flint, 1 × Leather, 1 × Lime Dye, 1 × Water Bucket |
 | Treated Wood Fence | 3 | 4 × Treated Wood Planks, 2 × Treated Stick |
 | Tripwire Hook | 2 | 1 × Birch Wood Planks, 1 × Iron Ingot, 1 × Stick |
+| Ultimate Gas Tank | 1 | 4 × Atomic Alloy, 4 × Dark Steel Ingot, 1 × Elite Gas Tank |
 | Upgrade Base | 1 | 1 × Enriched Alloy |
 | Upgrade Mining | 1 | 1 × Enchanted Ingot, 1 × Energy Upgrade, 1 × Upgrade Base |
 | Upgrade Speed | 1 | 1 × Gold Ingot, 1 × Speed Upgrade, 1 × Upgrade Base |
 | Upgrade Stack | 1 | 1 × Elite Control Circuit, 1 × Speed Upgrade, 1 × Upgrade Base |
 | Upgrade Template | 2 | 8 × Stick, 1 × Basic Drawer |
+| Vacuum Chest | 1 | 4 × Electrical Steel Ingot, 4 × Pulsating Crystal, 1 × Vacuum Hopper |
 | Vacuum Hopper | 1 | 4 × Obsidian, 2 × Ender Pearl, 2 × Open Ingot, 1 × Hopper |
 | Variable Store | 1 | 4 × Block of Crystalized Menril, 4 × Operation Processor, 1 × ME Drive |
 | Void Upgrade | 1 | 8 × Obsidian, 1 × Upgrade Template |
@@ -849,6 +884,10 @@ Per craft is the smallest batch. Ask for any number and ME rounds up.
 | Dense Energy Cell | 1 | 8 × Energy Cell, 1 × Calculation Processor |
 | Energy Cell | 1 | 4 × Fluix Dust, 4 × Steel Plate, 1 × Energized Certus Quartz Block |
 | Portable Cell | 1 | 1 × 1k ME Storage Component, 1 × Energy Cell, 1 × ME Chest |
+| 1k ME Storage Cell | 1 | 1 × 1k ME Storage Component, 1 × ME Storage Housing |
+| 4k ME Storage Cell | 1 | 1 × 4k ME Storage Component, 1 × ME Storage Housing |
+| 16k ME Storage Cell | 1 | 1 × 16k ME Storage Component, 1 × ME Storage Housing |
+| 64k ME Storage Cell | 1 | 1 × 64k ME Storage Component, 1 × ME Storage Housing |
 
 ## Raw stock
 
@@ -861,7 +900,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Plastic | 12 |
 | Stone | 12 |
 | Ender Pearl | 11 |
-| Lithium Ingot | 9 |
+| Lithium Ingot | 11 |
 | Cobblestone | 8 |
 | Glowstone Dust | 8 |
 | Menril Wood | 8 |
@@ -870,17 +909,18 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | String | 6 |
 | Treated Wood Planks | 6 |
 | Bone Meal | 5 |
+| Coal | 5 |
 | Sand | 5 |
+| Silicon | 5 |
 | Birch Wood | 4 |
 | Blaze Powder | 4 |
-| Coal | 4 |
-| Empowered Enori Crystal | 4 |
 | Energized Dark Dust | 4 |
 | Grains of Infinity | 4 |
 | Iron Mechanical Component | 4 |
-| Silicon | 4 |
 | Zombie Head | 4 |
+| Charcoal | 3 |
 | Cinnabar | 3 |
+| Flint | 3 |
 | Glowstone | 3 |
 | Gravel | 3 |
 | Leather | 3 |
@@ -889,9 +929,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Block of Iron | 2 |
 | Buffalo Hide | 2 |
 | Cactus | 2 |
-| Charcoal | 2 |
-| Empowered Void Crystal | 2 |
-| Flint | 2 |
 | Forged Cincinnasite Block | 2 |
 | Iridium Ore | 2 |
 | Solidified Experience | 2 |
@@ -916,7 +953,6 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Chorus Fruit | 1 |
 | Circuit Board | 1 |
 | Cloud Berry | 1 |
-| Coal Coke | 1 |
 | Cocoa Beans | 1 |
 | Compressed Cobblestone | 1 |
 | Copper Ore | 1 |
@@ -969,6 +1005,7 @@ These have no pattern. Farms, the quarry, the ore line and players supply them. 
 | Sky Stone | 1 |
 | Slag | 1 |
 | Slimeball | 1 |
+| Snow | 1 |
 | Snowball | 1 |
 | Spirit Herb | 1 |
 | Stable-'Unstable Ingot' | 1 |
